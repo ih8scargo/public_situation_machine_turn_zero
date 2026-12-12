@@ -1,0 +1,1844 @@
+{
+  "revision": "constitutional-invariants/2026-12-12.2-proposed-helical-next",
+  "standing": "proposal for Human review and independent verification",
+  "changedFields": [
+    "/constitutionalEnrichments/helical-next"
+  ],
+  "governing": {
+    "commit": "2819cbee452b78bfdfc374dff3bc002dbb09fb46",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1",
+    "sha256": "d0f3354e9432a506fc29f40f448245ee43d97c7812f42b6565ff85e34de8a20a"
+  },
+  "identities": 145,
+  "sources": {
+    "issuance": {
+      "commit": "0a4797cdc362b2863f67414e9b7f5e2a2eed3ae1",
+      "path": "docs/correspondencing/gobbs-helical-next-operative-constructioning-issuance.md",
+      "section": "GOBBS — ONE Constructioning · Helical NEXT and operative Pocketing",
+      "sha256": "d666b82b132eab898868a065674437ef0ae9d758c03604aab0c3d493b7dd9b70"
+    },
+    "retreading": {
+      "commit": "8406fcba6b3baa8efd753fa2014a9131129b76d8",
+      "path": "docs/correspondencing/constitutional-retreading-quarter-opening-and-passage.md",
+      "section": "Constitutional Retreading — Seated Opening, AROUND ABOUT and LONGHOUSE staging",
+      "sha256": "59fa0ba784778280945b98b6b6dd8dc94328604754770ae6c67cdd05a12dc282"
+    },
+    "buttoning": {
+      "commit": "af745672becd4b25de7ef9a14e3c282b56881ae9",
+      "path": "docs/correspondencing/gobbs-final-buttoning-sign-passage-in-way-addendum.md",
+      "section": "GOBBS — FINAL Addendum · BUTTONING, SIGN and PASSAGE-IN-WAY",
+      "sha256": "45b61ed6d5d835a0d065ddb1ccf98fe409ded31b10caac549518c70d8be49b9b"
+    },
+    "bill": {
+      "commit": "cf10c66e26a6a6c5753b9b40d73aec9092934282",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/helical-next/README.md",
+      "section": "ONE Constructioning toward Gobbs · Helical NEXT and operative Pocketing",
+      "sha256": "b93837002670b2647a007d6c0708afc29723c3cb3e8ff0532cb0b295b4b984ae"
+    },
+    "earline": {
+      "commit": "beeefce7ab155582b98df10d5813cbe88c1c664f",
+      "path": "docs/architecture/inspectioning/earline-emergent-4402/README.md",
+      "section": "EARLINE · Constitutional fidelity and emergent Operationing",
+      "sha256": "1ce78abe97932f299bebab63c5202acbc5b9f88e65bd225703cbbe53f77db8fa"
+    }
+  },
+  "preserved": {
+    "identities": 145,
+    "adoptedOffices": 14,
+    "watch": 11,
+    "earlineFindings": "E01–E16",
+    "existingAuthorities": true,
+    "existingExpectations": true
+  },
+  "constitutionalEnrichments": {
+    "helical-next": {
+      "dependencyClosure": [
+        "CI-001",
+        "CI-002",
+        "CI-003",
+        "CI-004",
+        "CI-005",
+        "CI-006",
+        "CI-007",
+        "CI-008",
+        "CI-009",
+        "CI-010",
+        "CI-011",
+        "CI-012",
+        "CI-013",
+        "CI-014",
+        "CI-015",
+        "CI-016",
+        "CI-017",
+        "CI-018",
+        "CI-019",
+        "CI-020",
+        "CI-021",
+        "CI-022",
+        "CI-023",
+        "CI-024",
+        "CI-025",
+        "CI-026",
+        "CI-027",
+        "CI-028",
+        "CI-029",
+        "CI-030",
+        "CI-031",
+        "CI-032",
+        "CI-033",
+        "CI-034",
+        "CI-035",
+        "CI-036",
+        "CI-037",
+        "CI-038",
+        "CI-039",
+        "CI-040",
+        "CI-041",
+        "CI-042",
+        "CI-043",
+        "CI-044",
+        "CI-045",
+        "CI-046",
+        "CI-047",
+        "CI-048",
+        "CI-049",
+        "CI-050",
+        "CI-051",
+        "CI-052",
+        "CI-053",
+        "CI-054",
+        "CI-055",
+        "CI-056",
+        "CI-057",
+        "CI-058",
+        "CI-059",
+        "CI-060",
+        "CI-061",
+        "CI-062",
+        "CI-063",
+        "CI-064",
+        "CI-065",
+        "CI-066",
+        "CI-067",
+        "CI-068",
+        "CI-069",
+        "CI-070",
+        "CI-071",
+        "CI-072",
+        "CI-073",
+        "CI-074",
+        "CI-075",
+        "CI-076",
+        "CI-077",
+        "CI-078",
+        "CI-079",
+        "CI-080",
+        "CI-081",
+        "CI-082",
+        "CI-083",
+        "CI-084",
+        "CI-085",
+        "CI-086",
+        "CI-087",
+        "CI-088",
+        "CI-089",
+        "CI-090",
+        "CI-091",
+        "CI-092",
+        "CI-093",
+        "CI-094",
+        "CI-095",
+        "CI-096",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-100",
+        "CI-101",
+        "CI-102",
+        "CI-103",
+        "CI-104",
+        "CI-105",
+        "CI-106",
+        "CI-107",
+        "CI-108",
+        "CI-109",
+        "CI-110",
+        "CI-111",
+        "CI-112",
+        "CI-113",
+        "CI-117",
+        "CI-118",
+        "CI-119",
+        "CI-120",
+        "CI-123",
+        "CI-124",
+        "CI-125",
+        "CI-126",
+        "CI-127",
+        "CI-129",
+        "CI-130",
+        "CI-131",
+        "CI-132",
+        "CI-133",
+        "CI-134",
+        "CI-135",
+        "CI-136",
+        "CI-137",
+        "CI-138",
+        "CI-139",
+        "CI-140",
+        "CI-141",
+        "CI-142",
+        "CI-143",
+        "CI-144",
+        "CI-145"
+      ],
+      "proposedFields": [
+        {
+          "key": "seated-opening",
+          "ids": "004 005 008 011 014 038 039 040 045 049 055 124 125",
+          "office": "The half-turn operating course furnishes the quarter-turn seated WEDGING from Groundward ZERO toward SEAM THREE. The remaining three-quarter Tunnel serves PASSAGE-IN-WAY. The fixed Seat and separate Eye and Light retain their native keys. YT TOWARD XT interrupts XT TO XT in the signed standing chart.",
+          "source": "projectioning_manifold.ex · reciprocal_registration.ex · CardRelationings.point/2",
+          "evidence": "Bill geometry.md · finite perpendicular edge and +2.4 SEAM offset",
+          "held": "Signed installed opening boundaries, Wheel transmission and independent finite Light.",
+          "adverse": "Wrong face or reversed ray, lifted Eye, or collapse of motion angle into opening extent."
+        },
+        {
+          "key": "helical-next-and-through",
+          "ids": "001 002 003 050 058 059 060 061 062 063 082 092 113 124 127 129 139 140 141 142 143 144 145",
+          "office": "Reference +45° and +.125 UP give one same-ordinal +1 UP after eight stations. The first verified Pocketing in ROOMING/01 furnishes the THROUGH of the second. FROM WITHIN, ALONGSIDE and THROUGH TOWARD retain distinct placement qualifications and predecessor identity.",
+          "source": "InauguralComingAboard.prospect/4 · CardThreshold.pocket_reference/3 · historical Layering ZERO Steering",
+          "evidence": "Bill native.json · signed station cycle and two ROOMING/01 finite receivers",
+          "held": "Coil/Gauge common station phase, mounted next Ceiling and ALONGSIDE receiver.",
+          "adverse": "Wrong scoped predecessor, ROOMING/02, reverse/exterior ray, lost inverse, or authored TURN inferred from spatial recurrence."
+        },
+        {
+          "key": "longhouse-staging",
+          "ids": "051 053 064 075 076 083 084 088 096 099 104 117 136",
+          "office": "Material stands UP FROM DOWN UNDER by STAGING FOR STANDING up upon the LONGHOUSE Gallery Wall toward the traveled Road from Standinging Landinging. The Human's Ray remains operative. Staging, Stitching, and acquisition through consequential RE-STEP retain individual dispositions.",
+          "source": "FurnishingSurface · SeventhStaging · AtRestSuccessor · ClaspedSections",
+          "evidence": "Bill geometry.md · 90° Ceiling and 270° Tunnel reference plus earlier signed Pan controls",
+          "held": "Same-material finite passage with supported Foot/Pillar and accepted Light, receipt and mounted Wall transfer.",
+          "adverse": "Pan overlap, outside forward Light, wrong prior aperture, unstaged or changed material revision."
+        },
+        {
+          "key": "emergent-operation",
+          "ids": "013 016 072 085 086 100 101 102 139 140",
+          "office": "Affordmentings for BUTTONING, SIGN and PASSAGE-IN-WAY stand at native Things. The inner U retains the Human I/Ray, middle U carries the 135° Lettering office, and outer U carries encompassing curvature. The two I cages retain their native ordered addresses.",
+          "source": "AtRestOnOn · InscriptionResolution · ConjointDiorama · AtRestNativeIII",
+          "evidence": "EARLINE operations.md · two I sections and no automatic equipped operation",
+          "held": "Joint signed middle-U deflection, OH/OAC correspondence and measured Bar-to-I transform.",
+          "adverse": "Unappointed glyph mapping, changed material or source, simultaneous LOCK, false acquisition from a read."
+        }
+      ],
+      "records": {
+        "CI-001": {
+          "canonicalName": "THIS ONE STANDINGING LANDINGING FROM HERE",
+          "unchangedRecordDigest": "09f844fc1cc404b17f464933cec11e2b5f9ae07f3cbc6f4f2af0a51c3de4bc86",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-011",
+              "toward": "CI-001",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VE:independent circle and path match",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-002": {
+          "canonicalName": "THIS HERE APPROACHING LANDINGING FROM HERE",
+          "unchangedRecordDigest": "bca6aa0127c2a51590d1d39c1d87fa30bfb1d49e255735282995a96f0c40c54d",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-001",
+              "toward": "CI-002",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-007",
+              "toward": "CI-002",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VE:conjoint frames; VT:historic charts",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-003": {
+          "canonicalName": "THIS NEXT APPROACHING LANDINGING FROM HERE",
+          "unchangedRecordDigest": "4c086489745af39223ee76443f80bca6dd7f143f15950fc4cb4b0c4a171e1d3d",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-001",
+              "toward": "CI-003",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-002",
+              "toward": "CI-003",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-007",
+              "toward": "CI-003",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VE:conjoint order",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-004": {
+          "canonicalName": "The two differentiated invariant FOUR × FOUR Squares",
+          "unchangedRecordDigest": "e275e658a08ff4b1f1e93fa7424fb103597477f444679ad8347372e69d37ce11",
+          "directedMovement": [
+            "seated-opening"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-002",
+              "toward": "CI-004",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-003",
+              "toward": "CI-004",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VE:ordered corners and transform",
+          "expectationKeys": [
+            "proposed/helical-next/seated-opening"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-005": {
+          "canonicalName": "The ZEROETH BEARINGING THROUGH the center of each Square",
+          "unchangedRecordDigest": "aaff3646eb8eebcffc0a48c222dcba4dfe499d1bb80ef8c9b9ed6375926165b6",
+          "directedMovement": [
+            "seated-opening"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-004",
+              "toward": "CI-005",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-008",
+              "toward": "CI-005",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VE:center incidence and direction",
+          "expectationKeys": [
+            "proposed/helical-next/seated-opening"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-008": {
+          "canonicalName": "The ordered XT/YT Relationings and reciprocal diagonal references",
+          "unchangedRecordDigest": "de10b062fec6a818a4940465f4f75bbda955ee48c428cb52bc50df2571ac66d9",
+          "directedMovement": [
+            "seated-opening"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-004",
+              "toward": "CI-008",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-005",
+              "toward": "CI-008",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VM/VE:directed and current Line",
+          "expectationKeys": [
+            "proposed/helical-next/seated-opening"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-011": {
+          "canonicalName": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references",
+          "unchangedRecordDigest": "c6e856278d882ef335d4f61705d1f319f98487f2b18437fcc4c51a4dbd75087d",
+          "directedMovement": [
+            "seated-opening"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-001",
+              "toward": "CI-011",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VM/VO:anchors and fixed stock",
+          "expectationKeys": [
+            "proposed/helical-next/seated-opening"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-013": {
+          "canonicalName": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING",
+          "unchangedRecordDigest": "58bf01648a843e77ba21cc62fd2e96d3f6f82810a0f507da1eeaf0acea7dded5",
+          "directedMovement": [
+            "emergent-operation"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-011",
+              "toward": "CI-013",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-014",
+              "toward": "CI-013",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VM:native reference",
+          "expectationKeys": [
+            "proposed/helical-next/emergent-operation"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-014": {
+          "canonicalName": "The Traversaling Seat and sacral PITTONING",
+          "unchangedRecordDigest": "60734ab932c41c2380455a5962ba9a41a313a48862de2a0193c4b599872460f8",
+          "directedMovement": [
+            "seated-opening"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-011",
+              "toward": "CI-014",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-013",
+              "toward": "CI-014",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VO/VE:dimension and modeled Seat/monitor",
+          "expectationKeys": [
+            "proposed/helical-next/seated-opening"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-016": {
+          "canonicalName": "The transverse swinging bar",
+          "unchangedRecordDigest": "1b9686d1b2924909ba531d77931506f8f0f8fd301a1ee9a430de1cc551c3795f",
+          "directedMovement": [
+            "emergent-operation"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-014",
+              "toward": "CI-016",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-026",
+              "toward": "CI-016",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VO:locked fixture comparisons",
+          "expectationKeys": [
+            "proposed/helical-next/emergent-operation"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-038": {
+          "canonicalName": "The differentiated Regarding ray and illumination ray",
+          "unchangedRecordDigest": "75d77094a8e76004850b350f3bc42a194b67fe81dc33f327f17186af7deafa23",
+          "directedMovement": [
+            "seated-opening"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-026",
+              "toward": "CI-038",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-031",
+              "toward": "CI-038",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-035",
+              "toward": "CI-038",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-036",
+              "toward": "CI-038",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-037",
+              "toward": "CI-038",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VO/VA:finite ray refusal",
+          "expectationKeys": [
+            "proposed/helical-next/seated-opening"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-039": {
+          "canonicalName": "The Projectioning Crossing and its inherited TURN succession",
+          "unchangedRecordDigest": "7f385a5434d0d901bdd9a04958ab13a50d0d7286e68d3a5b796499052efb397a",
+          "directedMovement": [
+            "seated-opening"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-004",
+              "toward": "CI-039",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-008",
+              "toward": "CI-039",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-038",
+              "toward": "CI-039",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-040",
+              "toward": "CI-039",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VM/VT:trusted TURN and guard",
+          "expectationKeys": [
+            "proposed/helical-next/seated-opening"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-040": {
+          "canonicalName": "The transverse Ribbon-shaped SEAM",
+          "unchangedRecordDigest": "b2ccef9b3e4f6c5f35e815ded0b2d7819f9bede2c634994f7ebcfa4fa0bc1e8a",
+          "directedMovement": [
+            "seated-opening"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-026",
+              "toward": "CI-040",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-042",
+              "toward": "CI-040",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-043",
+              "toward": "CI-040",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VE:span and modeled endpoints; BE:closed flag",
+          "expectationKeys": [
+            "proposed/helical-next/seated-opening"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-045": {
+          "canonicalName": "The reciprocal Fold DOWN and Fold UP",
+          "unchangedRecordDigest": "722f13dda3b37b1bc3915c777322cf2fc8e7d98dff80e1c3ec80fa62b3488137",
+          "directedMovement": [
+            "seated-opening"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-042",
+              "toward": "CI-045",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-043",
+              "toward": "CI-045",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-044",
+              "toward": "CI-045",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VT:sample endpoints; VO locked trial",
+          "expectationKeys": [
+            "proposed/helical-next/seated-opening"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-049": {
+          "canonicalName": "The originating Theatre Groundward Standing",
+          "unchangedRecordDigest": "fc2a0cea5d1e67166d91b01cbc77ef708950047f8d9bd5e004bb44c72e85b9c3",
+          "directedMovement": [
+            "seated-opening"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-001",
+              "toward": "CI-049",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-052",
+              "toward": "CI-049",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-096",
+              "toward": "CI-049",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BE:bounded approval/disclosure; Human refused full office",
+          "expectationKeys": [
+            "proposed/helical-next/seated-opening"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-050": {
+          "canonicalName": "The particular HERE-to-THERE Pocketing Standing",
+          "unchangedRecordDigest": "1cfeda9cfb136bc2653535024d1973dfc15891a83bf4313e5a0e775f3870599d",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-049",
+              "toward": "CI-050",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-056",
+              "toward": "CI-050",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-062",
+              "toward": "CI-050",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-097",
+              "toward": "CI-050",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BE/BH:exact material and qualification",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-051": {
+          "canonicalName": "The differentiated incoming THROUGH and returning OVER ACROSS material courses",
+          "unchangedRecordDigest": "b8e54a98c287cb9203f2336a992c90d66b9b1f5c2611ab8a7c2c83a3df0ef4cc",
+          "directedMovement": [
+            "longhouse-staging"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-040",
+              "toward": "CI-051",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-049",
+              "toward": "CI-051",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-064",
+              "toward": "CI-051",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-065",
+              "toward": "CI-051",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-083",
+              "toward": "CI-051",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-088",
+              "toward": "CI-051",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VA/VO/BH:finite refusal and preserved exact paths",
+          "expectationKeys": [
+            "proposed/helical-next/longhouse-staging"
+          ],
+          "historicalSupersession": "The current UP FROM DOWN UNDER, through LONGHOUSE Wall to Road direction supersedes the abbreviated material-down-under description. Existing material and historic witnesses are retained."
+        },
+        "CI-053": {
+          "canonicalName": "FLOORING ZERO and the originating Gallery Floor",
+          "unchangedRecordDigest": "ed5106a89eff8cc0df9ccb085972f3687df0771528ee3d3440a56dd8255c4cce",
+          "directedMovement": [
+            "longhouse-staging"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-049",
+              "toward": "CI-053",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-052",
+              "toward": "CI-053",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-096",
+              "toward": "CI-053",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BE:floor tether and selection after inspect",
+          "expectationKeys": [
+            "proposed/helical-next/longhouse-staging"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-055": {
+          "canonicalName": "ROUNDABOUT Regarding of the encompassing Theatre",
+          "unchangedRecordDigest": "f9fc195de4e37ca34de6a762edac9e0b71b5349b8ddd904b09f744fa9d0b0dc8",
+          "directedMovement": [
+            "seated-opening"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-052",
+              "toward": "CI-055",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-054",
+              "toward": "CI-055",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BE:circular detent/return",
+          "expectationKeys": [
+            "proposed/helical-next/seated-opening"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-058": {
+          "canonicalName": "The successively furnished variable number of particular Pocketings",
+          "unchangedRecordDigest": "85ff5bdaf725c2c345e04924a5072f6f2e0983c4f8c3f14a56ce72b967a639aa",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-056",
+              "toward": "CI-058",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-059",
+              "toward": "CI-058",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-060",
+              "toward": "CI-058",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-082",
+              "toward": "CI-058",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VT/BH:bounded choice and two evaluated targets",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-059": {
+          "canonicalName": "The deterministic offsets of particular Pocketings",
+          "unchangedRecordDigest": "aeab84f6f6290bf3bdfe6e331afd82bec8738ca9a8130d2686bf3ef465cf43a6",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-056",
+              "toward": "CI-059",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-058",
+              "toward": "CI-059",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-063",
+              "toward": "CI-059",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VT:round trips, VREG:identity",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-060": {
+          "canonicalName": "The originating UP OVER succession of newly furnished Pocketings",
+          "unchangedRecordDigest": "6932d1d6486bbd95c8c1bba4714f3ff1e5cfc992274c35732b346c44927d42cf",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-058",
+              "toward": "CI-060",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-059",
+              "toward": "CI-060",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-082",
+              "toward": "CI-060",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VNEXT/VH:eligibility progression",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-061": {
+          "canonicalName": "Human RE-referencing and rearrangement with retained originating ancestry",
+          "unchangedRecordDigest": "59f7cdc5231733f59ade4f044400439c286472eea00c9c982772b160f62e7f8a",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-058",
+              "toward": "CI-061",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-059",
+              "toward": "CI-061",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-096",
+              "toward": "CI-061",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-097",
+              "toward": "CI-061",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VREG:versioned examples",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-062": {
+          "canonicalName": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING",
+          "unchangedRecordDigest": "0c3e4874a15f8d01bbc7c1510fd3128e800fe5cf9993cd805894fb3457523e37",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-050",
+              "toward": "CI-062",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-058",
+              "toward": "CI-062",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-083",
+              "toward": "CI-062",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-099",
+              "toward": "CI-062",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BH/BE/VREG:exact identity/revision",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-063": {
+          "canonicalName": "The Snail House and its inherited curvature",
+          "unchangedRecordDigest": "594c649ec57607ee7737337a20ec0c9de06754466a9436afc640c7486a39a798",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-009",
+              "toward": "CI-063",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-031",
+              "toward": "CI-063",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-056",
+              "toward": "CI-063",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-082",
+              "toward": "CI-063",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VM/VO:trace/finite cases",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": "The historical prepared helical Eye lift is superseded for the appointed same-seated-body course. Its source comparison is retained."
+        },
+        "CI-064": {
+          "canonicalName": "LONGHOUSE Gallery and the continuing RAIL LINE",
+          "unchangedRecordDigest": "df7b8fdc347eebea541bcdb3f2a979d9ef161bc9119e7f38672a888ff9e2aa5e",
+          "directedMovement": [
+            "longhouse-staging"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-051",
+              "toward": "CI-064",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-054",
+              "toward": "CI-064",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-082",
+              "toward": "CI-064",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-088",
+              "toward": "CI-064",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BE/BH/BRT:qualification and retention",
+          "expectationKeys": [
+            "proposed/helical-next/longhouse-staging"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-072": {
+          "canonicalName": "The Pointing-able Thing",
+          "unchangedRecordDigest": "f56b8d0f96fd0c736c86d24dffec4b38458529cb28fd43e867290494001c42fe",
+          "directedMovement": [
+            "emergent-operation"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-070",
+              "toward": "CI-072",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-071",
+              "toward": "CI-072",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-074",
+              "toward": "CI-072",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VREG/BR:earlier carried source",
+          "expectationKeys": [
+            "proposed/helical-next/emergent-operation"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-075": {
+          "canonicalName": "YT TOWARD YT as the newly furnished material",
+          "unchangedRecordDigest": "f38823c3edd9ce9285892bcfaeac8559dbef565bc54f5377398d09707a356af2",
+          "directedMovement": [
+            "longhouse-staging"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-062",
+              "toward": "CI-075",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-074",
+              "toward": "CI-075",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-083",
+              "toward": "CI-075",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-084",
+              "toward": "CI-075",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-099",
+              "toward": "CI-075",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BH/BE:matching source/revision across readbacks",
+          "expectationKeys": [
+            "proposed/helical-next/longhouse-staging"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-076": {
+          "canonicalName": "THIS ONE QUILLING STITCHING NEEDLE",
+          "unchangedRecordDigest": "8a84a6294f4aba4f0506c8b11516f9a31e77c545be6be9803063bbcfab400bd5",
+          "directedMovement": [
+            "longhouse-staging"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-065",
+              "toward": "CI-076",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-074",
+              "toward": "CI-076",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-075",
+              "toward": "CI-076",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-098",
+              "toward": "CI-076",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BE/BH:pointer and touch on finite annulus; edit/return",
+          "expectationKeys": [
+            "proposed/helical-next/longhouse-staging"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-082": {
+          "canonicalName": "Little ROUNDING Footings and their lawful appointment and subdivision",
+          "unchangedRecordDigest": "95bd073e5ad2afe9932b0343a822819ebed0446e401ba7bbe697d80d5e2e1614",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-001",
+              "toward": "CI-082",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-056",
+              "toward": "CI-082",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-060",
+              "toward": "CI-082",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-080",
+              "toward": "CI-082",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-081",
+              "toward": "CI-082",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VM/VRT/BE:finite and two-foot evidence",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-083": {
+          "canonicalName": "JANUSITE width, thickness, developed material measure and conservation",
+          "unchangedRecordDigest": "dd903131fb7ce749c4994ef44fe7efe5e4145341ee8e7c81c00288fc1f58a804",
+          "directedMovement": [
+            "longhouse-staging"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-051",
+              "toward": "CI-083",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-062",
+              "toward": "CI-083",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-075",
+              "toward": "CI-083",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-084",
+              "toward": "CI-083",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VA/VH/BE:finite and conserved material",
+          "expectationKeys": [
+            "proposed/helical-next/longhouse-staging"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-084": {
+          "canonicalName": "The Head and Tail of String and their differentiated offices",
+          "unchangedRecordDigest": "0aff005653d0954384b9712c73603af1eb29278123844ddc520462c1e9869e1c",
+          "directedMovement": [
+            "longhouse-staging"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-062",
+              "toward": "CI-084",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-075",
+              "toward": "CI-084",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-083",
+              "toward": "CI-084",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-098",
+              "toward": "CI-084",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-099",
+              "toward": "CI-084",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BH/BE:exact custody and adjacency",
+          "expectationKeys": [
+            "proposed/helical-next/longhouse-staging"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-085": {
+          "canonicalName": "The twenty-five-letter Projectioning law",
+          "unchangedRecordDigest": "44d9cf7f393b8126fd69b754fb67fc8aac792c165991f89a4651feda490a1840",
+          "directedMovement": [
+            "emergent-operation"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-008",
+              "toward": "CI-085",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-039",
+              "toward": "CI-085",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-083",
+              "toward": "CI-085",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VO and JS:sequence measurements",
+          "expectationKeys": [
+            "proposed/helical-next/emergent-operation"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-086": {
+          "canonicalName": "The N-to-M RETURN interval and inherited half-twist",
+          "unchangedRecordDigest": "9e4335d9f1a237a1100b4d2bdc4e12bceac6fff93fa36b1ce59619a99f70d7f1",
+          "directedMovement": [
+            "emergent-operation"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-051",
+              "toward": "CI-086",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-083",
+              "toward": "CI-086",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-085",
+              "toward": "CI-086",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VM/VO:retained track and material twist",
+          "expectationKeys": [
+            "proposed/helical-next/emergent-operation"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-088": {
+          "canonicalName": "Qualified RE-STEP and consequential Standing",
+          "unchangedRecordDigest": "09dca34132b725e424210eea2c2e453f394bee926f4e8b933e4b684b6f817a3d",
+          "directedMovement": [
+            "longhouse-staging"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-051",
+              "toward": "CI-088",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-081",
+              "toward": "CI-088",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-082",
+              "toward": "CI-088",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-083",
+              "toward": "CI-088",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-084",
+              "toward": "CI-088",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-087",
+              "toward": "CI-088",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-098",
+              "toward": "CI-088",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-099",
+              "toward": "CI-088",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BH/BE/VRT:actual local executive consequence",
+          "expectationKeys": [
+            "proposed/helical-next/longhouse-staging"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-092": {
+          "canonicalName": "Discrete TURN Registrationing and its supported interpolationing",
+          "unchangedRecordDigest": "6907f4cd0bb850a59fce464ae152d363be1130e371bebddb33b6075cd114fd9d",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-008",
+              "toward": "CI-092",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-039",
+              "toward": "CI-092",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-056",
+              "toward": "CI-092",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-087",
+              "toward": "CI-092",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-088",
+              "toward": "CI-092",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VT/VE/BE:no extra state consequences",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-096": {
+          "canonicalName": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING",
+          "unchangedRecordDigest": "25da92e7a822b80e42c4a2f3624518117c6ab6191c5d902bb61b5f4a63bcd9ab",
+          "directedMovement": [
+            "longhouse-staging"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-001",
+              "toward": "CI-096",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-049",
+              "toward": "CI-096",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-053",
+              "toward": "CI-096",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-093",
+              "toward": "CI-096",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-094",
+              "toward": "CI-096",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BA/BH/BE:explicit bounded selection; Human refused immediate ordinary locality",
+          "expectationKeys": [
+            "proposed/helical-next/longhouse-staging"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-099": {
+          "canonicalName": "Continuing authored material, identity, revision and provenance",
+          "unchangedRecordDigest": "37979684bb813d202b032ecd0978538de80943f08b9102262d01d0b7331c3f92",
+          "directedMovement": [
+            "longhouse-staging"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-062",
+              "toward": "CI-099",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-084",
+              "toward": "CI-099",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-088",
+              "toward": "CI-099",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-097",
+              "toward": "CI-099",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-098",
+              "toward": "CI-099",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BH/BE/BA:state integrity and earlier recall",
+          "expectationKeys": [
+            "proposed/helical-next/longhouse-staging"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-100": {
+          "canonicalName": "The situated Affordmentings",
+          "unchangedRecordDigest": "ae4558e8e71b36d3f13544dcb73fa0c09852ec219edbda44e4a10ac351652fd9",
+          "directedMovement": [
+            "emergent-operation"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-043",
+              "toward": "CI-100",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-052",
+              "toward": "CI-100",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-056",
+              "toward": "CI-100",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-070",
+              "toward": "CI-100",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-079",
+              "toward": "CI-100",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BE/BA:Floor, native hit and bounded control; Human refused ordinary presentation",
+          "expectationKeys": [
+            "proposed/helical-next/emergent-operation"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-101": {
+          "canonicalName": "Inscriptionings and their constituted AT REST Standings",
+          "unchangedRecordDigest": "387cb7144ead96e7b777b9daec69c77b8eafb978b8a88a11d39fa1748ea8a09a",
+          "directedMovement": [
+            "emergent-operation"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-053",
+              "toward": "CI-101",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-065",
+              "toward": "CI-101",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-072",
+              "toward": "CI-101",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-100",
+              "toward": "CI-101",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BR:located older source; no full actual return guard",
+          "expectationKeys": [
+            "proposed/helical-next/emergent-operation"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-102": {
+          "canonicalName": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding",
+          "unchangedRecordDigest": "ccb7dfc29f199507588af462b8a922862d80afb765a326c9831180665f057bce",
+          "directedMovement": [
+            "emergent-operation"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-072",
+              "toward": "CI-102",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-100",
+              "toward": "CI-102",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-101",
+              "toward": "CI-102",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BE:Floor tether only",
+          "expectationKeys": [
+            "proposed/helical-next/emergent-operation"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-104": {
+          "canonicalName": "The distinction between actual qualification and expressly PRETEND AT REST",
+          "unchangedRecordDigest": "29e16f994f587d9f5e28e4a8e144862382123c587a34c26fb0d04341d62ce016",
+          "directedMovement": [
+            "longhouse-staging"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-087",
+              "toward": "CI-104",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-088",
+              "toward": "CI-104",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-103",
+              "toward": "CI-104",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BE/VE:distinct no fabricated records",
+          "expectationKeys": [
+            "proposed/helical-next/longhouse-staging"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-113": {
+          "canonicalName": "Situation Particularizationing",
+          "unchangedRecordDigest": "a9829cc50ff78db3782e5d74faa993ec03cbb0a9a5ea4dfb1dff803e8dd71472",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-096",
+              "toward": "CI-113",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-097",
+              "toward": "CI-113",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-099",
+              "toward": "CI-113",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-110",
+              "toward": "CI-113",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-119",
+              "toward": "CI-113",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VC/BH:local exact address/term retention",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-117": {
+          "canonicalName": "Deferred, prospective and consequential records",
+          "unchangedRecordDigest": "afef4699143a764f53853aae7e74e6eb6c91021fcccf03287b7d39399658a9f7",
+          "directedMovement": [
+            "longhouse-staging"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-084",
+              "toward": "CI-117",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-088",
+              "toward": "CI-117",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-099",
+              "toward": "CI-117",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-113",
+              "toward": "CI-117",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-120",
+              "toward": "CI-117",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "VH/BH/BE:exact state and explicit qualifying act",
+          "expectationKeys": [
+            "proposed/helical-next/longhouse-staging"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-124": {
+          "canonicalName": "Hamster Wheel and the NINE Regarding arc",
+          "unchangedRecordDigest": "168f7c4512698be11e0430a1139541b83d407cb5e3a19baef244e1096486a592",
+          "directedMovement": [
+            "seated-opening",
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-001",
+              "toward": "CI-124",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-010",
+              "toward": "CI-124",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-014",
+              "toward": "CI-124",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-021",
+              "toward": "CI-124",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-063",
+              "toward": "CI-124",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "V0:arc fixed ends and frozen pose",
+          "expectationKeys": [
+            "proposed/helical-next/seated-opening",
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-125": {
+          "canonicalName": "The invariant aperture and its shared projected picking",
+          "unchangedRecordDigest": "58de09e31a9dcccb63cb0070ccbd5a6428ed5eafea2bce900069b96006bc8e28",
+          "directedMovement": [
+            "seated-opening"
+          ],
+          "maintainsDependencyEdges": [
+            {
+              "from": "CI-100",
+              "toward": "CI-125",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            },
+            {
+              "from": "CI-105",
+              "toward": "CI-125",
+              "scope": "Source or required coupling. See named movement for any reciprocal."
+            }
+          ],
+          "retainedExpectation": "BE/BA/BV:desktop/mobile specimens",
+          "expectationKeys": [
+            "proposed/helical-next/seated-opening"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-127": {
+          "canonicalName": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning",
+          "unchangedRecordDigest": "7cd0dde407604832e3b430fab5b2b42f833f3c757f92850fb08a16b72651845f",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": null,
+          "retainedExpectation": "actual inspection rejects correct circle with absent or wrong SIXTH and retained reference",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-129": {
+          "canonicalName": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry",
+          "unchangedRecordDigest": "84ba75afe553137d8c847e546aae61f4d0ed5e7c0d9273189823fbf1de0193b0",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": null,
+          "retainedExpectation": "refuses overwriting AT REST, unaccounted movement and changed source; exact inverse and independent projected/developed measures",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-136": {
+          "canonicalName": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE",
+          "unchangedRecordDigest": "8fc90fc3ea5a9eb556e49d19ab03394d2b1b99ad8fad3aed4f95c1fc35386180",
+          "directedMovement": [
+            "longhouse-staging"
+          ],
+          "maintainsDependencyEdges": null,
+          "retainedExpectation": "actual Cage replacement refuses and Pan retains finite refusal",
+          "expectationKeys": [
+            "proposed/helical-next/longhouse-staging"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-139": {
+          "canonicalName": "THE PROJECTIONING LAW",
+          "unchangedRecordDigest": "30b4e4ca92caa86f88fe6d838b0377c91199563563b3ca4ea9965faaec57de86",
+          "directedMovement": [
+            "helical-next-and-through",
+            "emergent-operation"
+          ],
+          "maintainsDependencyEdges": null,
+          "retainedExpectation": "verify-operationing.mjs, source-bound Elixir witnesses, inherited native and actual consumer gates",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through",
+            "proposed/helical-next/emergent-operation"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-140": {
+          "canonicalName": "THE ENABLING-MENTING LAW",
+          "unchangedRecordDigest": "bacfbb4a0eb79c1caa1135aa50bb6765976f3074ce1e091bf6c260df707fa4eb",
+          "directedMovement": [
+            "helical-next-and-through",
+            "emergent-operation"
+          ],
+          "maintainsDependencyEdges": null,
+          "retainedExpectation": "verify-restep.mjs and verify-harbor.mjs with missing, stale and substituted qualification refusals",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through",
+            "proposed/helical-next/emergent-operation"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-141": {
+          "canonicalName": "THE LAW OF SUCCESSION THROUGH THE MOTOR",
+          "unchangedRecordDigest": "47f9c2759dccec9a1b689fe6323f62c23c596ff4a357c3534885cb6ef9497bab",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": null,
+          "retainedExpectation": "verify-motor.mjs, verify-operating.mjs, verify-operationing.mjs, verify-restep.mjs and preceding browser gates",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-142": {
+          "canonicalName": "THE LAW OF RECIPROCAL PRESENTATIONING",
+          "unchangedRecordDigest": "6b1168807c101cf90832ac19df2c15e1d6ddeb13ef4cfd148ccd50c3f6c84e1c",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": null,
+          "retainedExpectation": "verify-operationing.mjs and browser-ordinary-regarding.mjs, together with unchanged inherited browser gates",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-143": {
+          "canonicalName": "The continuing authored Diorama",
+          "unchangedRecordDigest": "878b564b6c5aec7c4ec98f684ef204ef29ca5d48981ff675cc78970f1e6c34c2",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": null,
+          "retainedExpectation": "round-four.md; verify-furnishmenting.mjs and browser-coming-aboard.mjs",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-144": {
+          "canonicalName": "Conjoint originating String Line and Snail House Camera Eye",
+          "unchangedRecordDigest": "fb1de8fe1656f534f1ca8b6cb79d37a2fd16f9e3025c41586f7b3c91ebf1d697",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": null,
+          "retainedExpectation": "round-four.md; verify-furnishmenting.mjs and browser-coming-aboard.mjs",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        },
+        "CI-145": {
+          "canonicalName": "RESETTING THE LINE",
+          "unchangedRecordDigest": "88f03b52f70428fe4d2db25acf1ea873dd3f125ee185e54d0009f2344b865f32",
+          "directedMovement": [
+            "helical-next-and-through"
+          ],
+          "maintainsDependencyEdges": null,
+          "retainedExpectation": "round-four.md; verify-furnishmenting.mjs and browser-coming-aboard.mjs",
+          "expectationKeys": [
+            "proposed/helical-next/helical-next-and-through"
+          ],
+          "historicalSupersession": null
+        }
+      }
+    }
+  }
+}
