@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[EARLINE · Standing-build Constitutional Invariants catch-up](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/693b0f1eed95c8809e9c2b6dd784adff4973e9de/docs/architecture/inspectioning/earline-registry-catchup/README.md) files the candidate overlay, exact build deltas, current receipt and reciprocal readback findings, and historical witness custody. Human review remains appointed.
+
 [Bill Green the Sixteenth · Tunneling and Attentioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12d24f5b8158d5db958646b3a5babfec7ba190e6/docs/engineering/hardening-appliance-hallway/one-appliance/tunneling-attentioning/README.md) files the completed read-only 4402 Inspectioning and recommendations for Gobbs’s next Recommissioning.
 
 [Gobbs · Helical NEXT and Standing THROUGH Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b913d7def843c2feee4b706968db111e7c23ccd3/docs/engineering/hardening-appliance-hallway/gobbs-helical-next/README.md) files signed same-ROOMING Pocketing succession, fixed-Eye reversible station Regarding and exact 4402 custody witnesses.
