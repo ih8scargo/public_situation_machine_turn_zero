@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · Integrated Appliance, first Inspectioning Return](../../engineering/hardening-appliance-hallway/one-appliance/integrated-appliance/inspectioning.md)
+
 [Bill Green the Sixteenth · Tunneling and Attentioning](../../engineering/hardening-appliance-hallway/one-appliance/tunneling-attentioning/README.md) files the independent 4402 readback and recommendations for the next Recommissioning.
 
 [Gobbs · Helical NEXT and Standing THROUGH Standing](../../engineering/hardening-appliance-hallway/gobbs-helical-next/README.md) files the connected second ROOMING/01 Pocketing, fixed-Eye Helical NEXT, continued draft and exact 4402 evidence.
