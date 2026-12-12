@@ -165,6 +165,7 @@ try {
     await page.locator('#at-rest-undulation[aria-pressed="true"][data-seed]').waitFor()
     const seed = await $("undulation").getAttribute("data-seed")
     await page.emulateMedia({reducedMotion:"reduce"})
+    await page.locator('#at-rest-undulation[data-motion="still"]').waitFor()
     const phaseZero = await $("undulation").getAttribute("data-level")
     await hook("pose")
     assert.equal(await $("undulation").getAttribute("data-level"),phaseZero)

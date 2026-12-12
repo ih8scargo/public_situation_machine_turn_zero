@@ -405,6 +405,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
       tail: subject.tail,
       file: subject.file,
       optics: %{eye: signed_ray(instrument.eye, side), light: signed_ray(instrument.light, side)},
+      ray_meeting: ray_meeting(subject, instrument),
       draw: [from, toward],
       succeeding_projection: succeeding_projection(subject, side),
       receivers: [
@@ -449,6 +450,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
       mounted: false,
       finite:
         match?(%{inside: true, parameter: t} when t > 0 and t <= 1 + @position_tolerance, hit)
+    }
+  end
+
+  defp ray_meeting(subject, instrument) do
+    %{
+      source: subject.source,
+      authored_revision: subject.revision,
+      turn: subject.turn,
+      plane: instrument.crossing.source,
+      regard_parameter: instrument.eye.hit && instrument.eye.hit.parameter,
+      illumination_parameter: instrument.light.hit && instrument.light.hit.parameter,
+      established: false,
+      required:
+        "An independently admitted same-material finite meeting across the signed succession."
     }
   end
 

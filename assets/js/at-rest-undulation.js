@@ -50,6 +50,7 @@ export class AtRestUndulation {
     cancelAnimationFrame(this.frame)
     this.frame = null
     this.sample(0)
+    this.control.dataset.motion = this.motion.matches ? "still" : "running"
     if (this.motion.matches) return
     const start = performance.now()
     const tick = now => {
@@ -71,6 +72,7 @@ export class AtRestUndulation {
     }
     delete this.control.dataset.level
     delete this.control.dataset.seed
+    delete this.control.dataset.motion
     this.control.textContent = "Regard COB UNDULATIONING"
     this.control.setAttribute("aria-pressed","false")
   }
