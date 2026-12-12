@@ -1,0 +1,330 @@
+{
+    "baseline": "241d61a88a580ba00dc1bfe206568cb56e92a969",
+    "instrument": {
+        "bar": {
+            "center": [
+                3.0,
+                1.0999999999999999,
+                -1.0
+            ],
+            "endpoints": [
+                [
+                    1.8,
+                    1.0999999999999999,
+                    -1
+                ],
+                [
+                    4.2,
+                    1.0999999999999999,
+                    -1
+                ]
+            ],
+            "id": "transverse-bar",
+            "source": "Computatorium.reference/0 \u00b7 bar"
+        },
+        "crossing": {
+            "corners": [
+                [
+                    1.0,
+                    0.7239117953136975,
+                    -3.8042244963020826
+                ],
+                [
+                    5.0,
+                    0.7239117953136975,
+                    -3.8042244963020826
+                ],
+                [
+                    5.0,
+                    2.7760882046863022,
+                    -0.37077550369791723
+                ],
+                [
+                    1.0,
+                    2.7760882046863022,
+                    -0.37077550369791723
+                ]
+            ],
+            "source": "CardThreshold.source/0 \u00b7 historical HERE frame"
+        },
+        "eye": {
+            "direction": [
+                0.0,
+                0.0,
+                1.0
+            ],
+            "hit": {
+                "inside": true,
+                "parameter": 0.7117307692307696,
+                "point": [
+                    3.0,
+                    1.63,
+                    -2.2882692307692305
+                ],
+                "signed": 0.5130441023431512,
+                "uv": [
+                    0.5,
+                    0.4415254948590475
+                ]
+            },
+            "origin": [
+                3.0,
+                1.63,
+                -3.0
+            ],
+            "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/human-bearing"
+        },
+        "light": {
+            "direction": [
+                -0.32103687352042604,
+                -0.2691058017993423,
+                0.9080294011088863
+            ],
+            "hit": {
+                "inside": false,
+                "parameter": 1.5150842927500219,
+                "point": [
+                    2.513602075535627,
+                    3.222282026605916,
+                    0.37574108297528297
+                ],
+                "signed": 0.6968493900160698,
+                "uv": [
+                    0.3784005188839068,
+                    1.2174246911141646
+                ]
+            },
+            "origin": [
+                3,
+                3.63,
+                -1
+            ],
+            "source": "TraversalingPurchase.medium/0 \u00b7 machinePiece/fittings/main-projection"
+        },
+        "piton": {
+            "mount": null,
+            "refusal": "The source Bar and R62 PITON have separate identities. Their physical attachment is unregistered.",
+            "source": "R62 \u00b7 tuple:gimbalizing-piton \u00b7 SIX Return"
+        },
+        "six": [
+            [
+                1.5,
+                0,
+                -5.5
+            ],
+            [
+                7.5,
+                6,
+                0.5
+            ]
+        ]
+    },
+    "letters": {
+        "counts": {
+            "THIS ONE MACHINE FOR EVERY ONE": 25,
+            "THIS ONE MACHINE FOUR EVERY ONE": 26
+        },
+        "historical_developed": [
+            0.5584942845,
+            0.8377414268
+        ],
+        "proportional_control_three_of_seven_four_of_seven": [
+            0.00770479331704077,
+            0.01027305775605436
+        ],
+        "signed_branch_difference": [
+            0.2792471422999999,
+            -0.2792471422999999
+        ],
+        "signed_remainder_to_root_two": 0.01797785107309513
+    },
+    "pair": {
+        "a": {
+            "parameters": [
+                4.784959542231099,
+                3.0670367488432686
+            ],
+            "point": null,
+            "refusal": "Skew directions have no common point.",
+            "residual": 1.5327378226914639
+        },
+        "b": {
+            "parameters": [
+                4.784959542231098,
+                3.0670367488432673
+            ],
+            "point": null,
+            "refusal": "Skew directions have no common point.",
+            "residual": 1.5327378226914636
+        },
+        "eyeB": {
+            "direction": [
+                0.0,
+                1.0,
+                0.0
+            ],
+            "origin": [
+                6.0,
+                2.0199999999999996,
+                -1.23
+            ]
+        },
+        "lightB": {
+            "direction": [
+                -0.3210368735204261,
+                0.9080294011088865,
+                0.2691058017993422
+            ],
+            "origin": [
+                6.0,
+                4.02,
+                -3.23
+            ]
+        }
+    },
+    "seam": {
+        "eye": {
+            "parameters": [
+                2.0,
+                0.5
+            ],
+            "point": null,
+            "refusal": "Skew directions have no common point.",
+            "residual": 0.7700000000000005
+        },
+        "light": {
+            "parameters": [
+                0.36903456322574557,
+                0.4703815744002577
+            ],
+            "point": null,
+            "refusal": "Skew directions have no common point.",
+            "residual": 1.1793004321651468
+        },
+        "source": {
+            "common": [
+                3.0,
+                2.4000000000000004,
+                -1.0
+            ],
+            "discrepancy": 0.7330523886126938,
+            "edgeDelta": [
+                0,
+                0.37608820468630233,
+                0.6292244963020828
+            ],
+            "line": [
+                [
+                    1.0,
+                    2.4000000000000004,
+                    -1.0
+                ],
+                [
+                    5.0,
+                    2.4000000000000004,
+                    -1.0
+                ]
+            ],
+            "nativeLip": [
+                [
+                    1.0,
+                    2.7760882046863027,
+                    -0.37077550369791723
+                ],
+                [
+                    5.0,
+                    2.7760882046863027,
+                    -0.37077550369791723
+                ]
+            ]
+        }
+    },
+    "synthetic_receipt_boundary": {
+        "closure": {},
+        "consequence": {
+            "office": "YT TOWARD YT FROM THERE",
+            "pinning": null,
+            "receivingEnd": null,
+            "source": null,
+            "standing": null
+        },
+        "reZippering": {
+            "office": "RE-ZIPPERING OVER the S-E-A-M",
+            "refusal": "Mounted S-E-A-M joining, stock thickness and swept support are unregistered.",
+            "standing": "held"
+        }
+    },
+    "tongue": {
+        "axle": [
+            [
+                3,
+                0.94,
+                -3
+            ],
+            [
+                3,
+                1.04,
+                -3
+            ]
+        ],
+        "chartSamples": [
+            {
+                "axle": [
+                    3,
+                    0.94,
+                    -3
+                ],
+                "footing": [
+                    3,
+                    3.936396103067893,
+                    -0.3636038969321074
+                ],
+                "t": 0
+            },
+            {
+                "axle": [
+                    3,
+                    0.99,
+                    -3
+                ],
+                "footing": [
+                    3,
+                    3.9717514421272204,
+                    -0.32824855787278
+                ],
+                "t": 0.5
+            },
+            {
+                "axle": [
+                    3,
+                    1.04,
+                    -3
+                ],
+                "footing": [
+                    3,
+                    4.007106781186548,
+                    -0.29289321881345265
+                ],
+                "t": 1
+            }
+        ],
+        "footing": [
+            [
+                3,
+                3.936396103067893,
+                -0.3636038969321074
+            ],
+            [
+                3,
+                4.007106781186548,
+                -0.29289321881345265
+            ]
+        ],
+        "pan": {
+            "margin": -0.15,
+            "obstacle": "cb:seat",
+            "sourceMargin": -0.1499999999999999,
+            "station": 24
+        }
+    }
+}

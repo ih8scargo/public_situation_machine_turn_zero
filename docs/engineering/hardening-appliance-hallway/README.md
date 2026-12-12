@@ -4,6 +4,8 @@ Thirty-Second Compose-Menting · December 11, 2026 · Bill Green the Fifteenth
 
 This is the THROUGH-ALONG in the Engineering Hallway FOR all Constructioning TOWARD the appliance. Begin here, then follow the same Machine into the work. The maintained [Register of Acquired Recoveries](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/register.md) holds the obligations. Its [source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/sources.md) binds the original 69 requirements, sixteen discriminating witnesses and 145 protected invariants. A YELLOW Fitmenting leaves the obligation in force. Preserve prior measurements, rediscoveries, intended Refusals, displaced affordmentings and exact supersession receipts. Resolve a conflict by explicit authority at its locality.
 
+[Threshold, recurring TURN and signed Resolutioning](one-appliance/threshold-computering/threshold.md) records the native source-to-receipt succession, I–U-A-T–I replay, and exact Eye/Light and Gauge qualifications.
+
 [Ordinary Computering and three Groundward Gallery Doors](one-appliance/threshold-computering/resources.md) records the native Folder inventory, exact refusal witnesses and the remaining Pocketing-to-Route registration.
 
 [Bill Green the Sixteenth’s ONE conjoint JANUSITE Meld Constructioning](one-appliance/janusite-meld/README.md) integrates the latest Collar, complete EIGHT source-finding and four directed Line offices. Its [Collar return](one-appliance/janusite-meld/collar.md) and [paired Meld and Footing evidence](one-appliance/janusite-meld/meld.md) hold the exact native 4400 comparisons, registered clearances, and actual fitted refusals. Gobbs remains HELD pending express Human issuance.
