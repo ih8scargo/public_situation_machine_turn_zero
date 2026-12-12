@@ -1,0 +1,627 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-integrated-roundabout/entry.json",
+    "commit": "5aa885b01bd39c63b3d3ff7a5b0dcb8e81848ebc"
+  },
+  "candidate": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
+  "changedPaths": [
+    "assets/js/at-rest-aperture.js",
+    "assets/js/at-rest-roundabout.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-integrated-roundabout/entry.json",
+    "docs/architecture/inspectioning/README.md",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-integrated-roundabout.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-integrated-roundabout/README.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-integrated-roundabout/verification.json",
+    "lib/public_situation_machine_turn_zero/architecture/bounded_stage_one.ex",
+    "lib/public_situation_machine_turn_zero/architecture/helical_next.ex",
+    "lib/public_situation_machine_turn_zero/architecture/operative_at_rest.ex",
+    "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+    "lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/browser/appliance_integrated_roundabout.mjs",
+    "test/public_situation_machine_turn_zero/architecture/projectioning_law_test.exs"
+  ],
+  "executable": {
+    "commit": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
+    "profile": "constitutional-succession",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "8f5f9ac4326afef68bdf8dd5694ada4380e59806",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-013": {
+      "standing": "integrated",
+      "account": "Reciprocal Bar custody preserved. Explicit Horn read uses the native N18/M19 signed trial and exact steering source."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-015": {
+      "standing": "integrated",
+      "account": "Positive FOUR Regard and the independent closed-phase Light miss retain their own signed sources and tested phases."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-039": {
+      "standing": "integrated",
+      "account": "Retains the finite boundary and separated optical comparisons through the same projector and chart."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "Common Bar and PITON mounting, actual Gauge coupling and loaded transfer remain unregistered."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "Actual occupied Footing or filtered passage requires independent mounted qualification."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-085": {
+      "standing": "integrated",
+      "account": "The exact 25-letter ordered catalogue is exercised and rejects omitted, repeated, reordered and interval-altered evidence."
+    },
+    "CI-086": {
+      "standing": "integrated",
+      "account": "Ordinary integrated acceptance fails explicitly on the absent signed 26-to-25 correspondence, occupied aperture, normal, assent and native Gallery mounting."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "No consequential RE-STEP or RE-SOUNDING follows from any candidate read."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-096": {
+      "standing": "integrated",
+      "account": "The same authorized Groundward File and Holding remain across the connected and signed disposable scope."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "The existing COB and aperture offer a voluntary camera ROUNDABOUT, reciprocal Harbor and Horn read with exact Return."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-131": {
+      "standing": "integrated",
+      "account": "Placed quarter-winding chart and the Rail Line signed locations retain separate source measures."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The established quarter-circle law stays exact. The mounted 26-to-25 and Cage opening operands remain absent."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    },
+    "CI-144": {
+      "standing": "integrated",
+      "account": "The existing signed Eye and String custody remain through the camera-only Regarding and discrete native receipt scope."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Exact native identity, scope, historic witness and release guards carry from the preceding Return."
+    }
+  },
+  "witnesses": {
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact adopted register, historic IA/Diorama and prior Engineering Gate bytes are preserved.",
+      "evidence": {
+        "commit": "19fbfc2dd5d748869bdbb2844ecba091b9446801",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-integrated-roundabout/verification.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Exact precommit with 555 ExUnit, 273 Node checks, protected IA sources, focused IA-01 and IA-03 across viewport classes, and both read-only historical browser modes. Integrated physical acceptance explicitly refuses.",
+      "evidence": {
+        "commit": "19fbfc2dd5d748869bdbb2844ecba091b9446801",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-integrated-roundabout/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact 4402 survived restart and carried ROUNDABOUT, both signed Harbor readings and the Horn election with exact Return and read-only WebSocket events. Separate ordinary disposable fixture verifies the inherited signed Holding, File and receipts.",
+      "evidence": {
+        "commit": "19fbfc2dd5d748869bdbb2844ecba091b9446801",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-integrated-roundabout/verification.json"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The posted normal Gate range is separate from the local verification and executable GitHub readback."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "EARLINE Registry proposal and Bill independent ordinary replay are requested in the published Return."
+    }
+  },
+  "holds": [
+    "Human Furnishing suspended",
+    "ordinary cutover held",
+    "consequential material passage held"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-integrated-roundabout.json"
+}
