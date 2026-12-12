@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Proposed Helical NEXT constitutional enrichment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b0b81fce02c992f1e81df3705b07908d181210a4/docs/architecture/constitutional-invariants/helical-next-enrichment/README.md) carries the existing identities, directed dependencies and independently qualified source offices for Human review.
+
 [EARLINE · Constitutional fidelity, emergent Operationing and computational economy](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/beeefce7ab155582b98df10d5813cbe88c1c664f/docs/architecture/inspectioning/earline-emergent-4402/README.md) files the independent connected 4402 authority trace, signed Helical NEXT and ON-ON controls, matched performance measurements and read-only record of Bill’s published work.
 
 [Bill Green the Sixteenth · Helical NEXT and operative Pocketing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cf10c66e26a6a6c5753b9b40d73aec9092934282/docs/engineering/hardening-appliance-hallway/one-appliance/helical-next/README.md) files the exact signed witness for conjoint Regarding. Gobbs’s next Constructioning remains HELD.
