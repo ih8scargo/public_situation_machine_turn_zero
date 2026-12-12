@@ -1,5 +1,7 @@
 # ONE integrated successor · transverse WEDGE, THREE Cards and Draft Surfacing
 
+**Current proposal.** The [ONE bounded Stage ONE commissioning](../final-reinspection/README.md) supersedes the earlier prospective charge for the next Human issuance. This record retains the earlier evidence and custody.
+
 **Bill Green the Sixteenth · FOR conjoint Regarding, EARLINE enrichment and express Human issuance.** The exact antecedent is Gobbs's held technical checkpoint **29bc8b90bd4423037b66eda384acda5275f75f7d**, isolated 4398, with geometry generation **b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741**. The public Gobbs head **6f8519a63d65acb0397e4c2f89c155f67ccea68c** adds his Hallway Return. Independent reads confirmed both 4398 and its 4397 antecedent **3539f577e3732a7156b758e42cd6965e115ea525**. The already issued transverse and Glass round retains its own Return. This is the single next proposal integrating the earlier prepared ROUNDABOUT instructions and the two independent Card Inspectionings. [Human RE-COMMISSIONING][human] · [Gobbs checkpoint][gobbs] · [Exact Hallway Return][hallway] · [Bill’s ROUNDABOUT preparation](../roundabout-relief/constructioning.md) · [Bill’s THREE Cards](../rail-line-cards/README.md) · [EARLINE’s THREE Cards][earline] · [EARLINE’s fresh-build audit][fresh]
 
 - [Appointed 180°/135° WEDGE with the actual A/B transverse section](transverse.md). Signed upper/lower and HERE/Stage comparisons stand FOR reversible Regarding immediately.
