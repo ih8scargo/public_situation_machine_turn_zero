@@ -1,0 +1,305 @@
+{
+  "entry": {
+    "commit": "7c07c6ad758089c8238a295826ebc7cd0ccd2307",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-sixteen-operative-at-rest/entry.json"
+  },
+  "candidate": "2dc88dc33bc0772e9f091e6e29db4a0f1330bf2a",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-sixteen-operative-at-rest/entry.json",
+    "docs/architecture/inspectioning/README.md",
+    "docs/engineering/hardening-appliance-hallway/one-appliance/operative-at-rest/README.md",
+    "docs/engineering/hardening-appliance-hallway/one-appliance/operative-at-rest/evidence.json",
+    "docs/engineering/hardening-appliance-hallway/one-appliance/operative-at-rest/readback.mjs"
+  ],
+  "executable": {
+    "commit": "4dde8dabdff74ac4e0be3b0b33dcd15decf2eddd",
+    "profile": "persistent 4402 ordinary AT REST read-only",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "2dc88dc33bc0772e9f091e6e29db4a0f1330bf2a",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Retained native originating Approach and distinguished proposed successor."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Signed Human Eye and bodily references retain their source custody."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Live NINTH Regarding and full Return verified across three viewports."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Projectioning Crossing and exact TURN producer remain in custody through the prior positive signed evidence."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The Stage Apron remains a native source for the proposed Approach course."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Persistent 4402 AT REST served the existing ordinary root."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Native ROOMING and Pocketing retain their existing source and receive guards."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Native Door source and finite receipt retained; Approach articulation requires a new connected claim."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Keep native AROUND ABOUT law and carry the original localities."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "ROOMING-specific Regard and inverse remain distinct in the acceptance."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Native Table UP datum stays separate from camera positioning."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Exact renderer presents one COB across the three viewports."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "The Nozzle course remains registered independently of reversible camera Regard."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Retain the native recurring directed material role through exact TURN."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Preserve 4402's exact terminal receipt and Head/Tail succession."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Consequential RE-STEP remains held to the native admission and receiving receipt."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Live NINTH Regard and Return preserved the fresh TURN 0."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Preserve source continuity and authenticated native receipt on reconnect."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Read-only rehearsal preserved discrete TURN 0 and guarded writer."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Maintain exact Folder membership and its signed owner under the persistent service."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Maintain elected File revision, wrong-source refusal and exact authenticated Return."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Retain one ordinary authorized writer and preserve the native draft and revision."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "One ordinary renderer, documented candidate for rehearsal removal, and continuing native suite."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Preserve signed return and continuing custody across reconnect and authorized service restart."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Exact runtime shows one canvas and matched native source; retain ordinary shared projected picking."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Isolated migrated database mix precommit passed. ExUnit 545, zero failures, one inherited skip. Complementary Node/Hallway 273, zero failures. Preflight, Hallway range, and documentation whitespace succeeded.",
+      "evidence": {
+        "commit": "2dc88dc33bc0772e9f091e6e29db4a0f1330bf2a",
+        "path": "docs/engineering/hardening-appliance-hallway/one-appliance/operative-at-rest/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Read-only exact 4402 connected scope. Three viewports, one canvas, one COB, one native signed Save, exact NINTH Regard and Return at TURN 0. Existing owner operations are outside this replay.",
+      "evidence": {
+        "commit": "2dc88dc33bc0772e9f091e6e29db4a0f1330bf2a",
+        "path": "docs/engineering/hardening-appliance-hallway/one-appliance/operative-at-rest/evidence.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "This is Bill’s independent inspection of Gobbs’s exact 4402. Earline and the Human have their separate review of this new recommendation and any new implementation."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No successor app build or integration proposed by this docs-only commit. Exact GitHub artifact readback follows publication. Hosted release and administrative checks remain separate."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The active Gate verified its exact adopted inheritance, protected archives and inherited local conformity path. No protected bytes changed in this round.",
+      "evidence": {
+        "commit": "2dc88dc33bc0772e9f091e6e29db4a0f1330bf2a",
+        "path": "docs/engineering/hardening-appliance-hallway/one-appliance/operative-at-rest/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing SUSPENDED",
+    "Ordinary cutover HELD",
+    "Consequential passage HELD",
+    "Installed fitments retain their prior qualifications"
+  ]
+}
