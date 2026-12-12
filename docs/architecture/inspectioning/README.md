@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Helical NEXT and Standing THROUGH Standing](../../engineering/hardening-appliance-hallway/gobbs-helical-next/README.md) files the connected second ROOMING/01 Pocketing, fixed-Eye Helical NEXT, continued draft and exact 4402 evidence.
+
 [Gobbs · ONE Operative Machine AT REST](../../engineering/hardening-appliance-hallway/gobbs-operative-at-rest/README.md) files the first connected HEEx and native-basis checkpoint through the persistent 4402 Appliance.
 
 [Gobbs · Two ZERO,ZERO Constitutional Constructioning](../../engineering/hardening-appliance-hallway/gobbs-two-zero-localities/README.md) files the NINTH comparisons, reciprocal Return, File offices and receipt-bound Head readback.
