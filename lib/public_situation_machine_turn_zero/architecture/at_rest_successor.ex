@@ -62,6 +62,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSuccessor do
       pockets: pockets,
       prior_turn: preceding && preceding["index"],
       prior_boundary_b: CardRelationings.point(frame.ceiling, "B"),
+      computational_framing:
+        Map.take(
+          (preceding && preceding["wholeFraming"]) || %{},
+          ~w(standing actualAcquired receipt)
+        ),
       acquired: false
     }
   end

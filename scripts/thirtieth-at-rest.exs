@@ -4,6 +4,7 @@ endpoint = PublicSituationMachineTurnZeroWeb.Endpoint
 port = String.to_integer(System.get_env("PSM_THIRTIETH_PORT", "4350"))
 address = "http://127.0.0.1:#{port}"
 constitutional_shell = System.get_env("PSM_CONSTITUTIONAL_SHELL") == "1"
+constitutional_succession = System.get_env("PSM_CONSTITUTIONAL_SUCCESSION") == "1"
 database = System.fetch_env!("PSM_DEV_DATABASE")
 cabinet = System.fetch_env!("PSM_GROUNDWARD_CABINET_ROOT")
 {build, 0} = System.cmd("git", ["rev-parse", "HEAD"])
@@ -28,7 +29,10 @@ Application.put_env(app, :private_machine,
   branch: String.trim(branch),
   port: port,
   constitutional_shell: constitutional_shell,
-  encompassing_cards: constitutional_shell and System.get_env("PSM_ENCOMPASSING_CARDS") == "1",
+  constitutional_succession: constitutional_succession,
+  encompassing_cards:
+    constitutional_succession or
+      (constitutional_shell and System.get_env("PSM_ENCOMPASSING_CARDS") == "1"),
   presentation: "thirtieth-at-rest"
 )
 

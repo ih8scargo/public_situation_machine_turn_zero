@@ -179,6 +179,7 @@ function formatValue(value) {
 class Aperture {
   constructor(root, hook) {
     this.root = root
+    this.conjoint = root.dataset.constitutionalSuccession === "true"
     this.hook = hook
     this.canvas = this.element("canvas")
     this.aperture = this.element("aperture")
@@ -597,7 +598,7 @@ class Aperture {
       ? "Prepare the T from the signed center of Pocketing 1."
       : "Confirm ROOMING 1 · Pocketing 1 at its center and recover the empty TURN 0."
     const flatAddress = this.data.ninth_inscription.source
-    if (this.selected !== flatAddress && this.ninthInscription?.mesh.visible)
+    if (this.selected !== flatAddress && this.ninthInscription?.mesh.visible && !this.ninthDraftPrior)
       this.closeNinthInscription()
     this.element("on-ninth").hidden = this.selected !== flatAddress
     this.element("cob-bearing").hidden = this.selected !== "pointingable" && this.selected !== "bodily-cob"
@@ -1571,8 +1572,40 @@ class Aperture {
       if (eligible) this.regardNinthDraft(panel, focus)
     })
     this.listen(this.element("draft-return"), "click", () => this.returnNinthDraft())
+    if (this.conjoint) {
+      const editor = this.element("ninth-local-draft"), field = this.element("native-string")
+      for (const id of ["draft-edit", "signed-editor-link"]) {
+        this.listen(this.element(id), "click", () => {
+          if (editor.hidden) this.editorEntrance = document.activeElement
+          editor.hidden = false
+          this.element("draft-edit").setAttribute("aria-expanded", "true")
+          field.focus()
+        })
+      }
+      const leaveEditor = () => {
+        editor.hidden = true
+        this.element("draft-edit").setAttribute("aria-expanded", "false")
+        this.editorEntrance?.focus({preventScroll: true})
+        this.editorEntrance = null
+      }
+      this.listen(field, "input", () => { this.localDraftEdited = true })
+      this.listen(this.element("draft-editor-return"), "click", leaveEditor)
+      this.listen(editor, "keydown", event => {
+        if (event.key !== "Escape") return
+        event.preventDefault()
+        event.stopPropagation()
+        leaveEditor()
+      }, {capture: true})
+      this.listen(this.canvas, "keydown", event => {
+        if (event.key !== "Escape" || !this.ninthDraftPrior) return
+        if (this.ninthDrag) this.cancelNinthDrag()
+        else this.returnNinthDraft()
+        event.preventDefault()
+        event.stopImmediatePropagation()
+      }, {capture: true})
+    }
     this.listen(panel, "keydown", event => {
-      if (event.key === "Escape" && this.ninthDraftPrior) {
+      if (event.key === "Escape" && this.ninthDraftPrior && !event.target.closest("#at-rest-ninth-local-draft")) {
         event.preventDefault()
         event.stopPropagation()
         this.returnNinthDraft()
@@ -1585,7 +1618,8 @@ class Aperture {
   }
 
   regardNinthDraft(panel, focus) {
-    if (this.ninthDraftPrior || this.contacts.size || this.ninthDrag || !this.ninthInscription) return
+    if (this.ninthDraftPrior || this.contacts.size || this.ninthDrag || !this.ninthInscription ||
+        !this.context || this.groundwardBrowse || this.rehearsalContact) return
     const input = this.element("native-string")
     const flat = this.ninthInscription
     const output = this.element("draft-regarding")
@@ -1599,6 +1633,10 @@ class Aperture {
     flat.mesh.visible = true
     const perch = this.things.get("ninth-perch").registration.perch
     this.viewFrom(perch.groundward.eye, perch.origin)
+    if (this.conjoint) {
+      this.aperture.dataset.regarding = "ninth-flat"
+      this.showNinthReading()
+    }
     output.textContent = input.value || "No draft entered"
     output.hidden = false
     this.element("draft-return").hidden = false
@@ -1613,10 +1651,16 @@ class Aperture {
     const input = this.element("native-string")
     const panel = this.element("ninth-draft")
     const flat = this.ninthInscription
+    this.cancelNinthDrag()
     flat.move(prior.address)
     flat.mesh.visible = prior.visible
     this.model.view = prior.view
     this.ninthDraftPrior = null
+    if (this.conjoint) {
+      delete this.aperture.dataset.regarding
+      delete this.aperture.dataset.ninthReading
+      this.element("on-ninth-reading").hidden = true
+    }
     this.element("draft-regarding").hidden = true
     this.element("draft-return").hidden = true
     this.element("draft-regard").setAttribute("aria-expanded", "false")
@@ -1634,6 +1678,11 @@ class Aperture {
   toggleNinthInscription() {
     const flat = this.ninthInscription
     if (!flat || this.selected !== flat.spec.source) return
+    if (this.conjoint) {
+      if (this.ninthDraftPrior) this.returnNinthDraft()
+      else this.regardNinthDraft(this.element("ninth-draft"), document.activeElement)
+      return
+    }
     this.closeArchitecture()
     this.closeRibbon()
     if (flat.mesh.visible) {
@@ -1680,6 +1729,11 @@ class Aperture {
     } else if (event.type === "pointerup") {
       this.ninthDrag = null
       const position = flat.address
+      if (this.conjoint && this.ninthDraftPrior) {
+        this.showNinthReading()
+        this.invalidate()
+        return true
+      }
       this.sendPreference("at-rest-ninth-arrange", {address:position}, result => {
         if (result.saved) this.offsets.get(flat.spec.source).ninthAddress = position
         else {
@@ -1883,6 +1937,7 @@ class Aperture {
       const text = this.element("native-string").value
       this.sendPreference("at-rest-fashion-string", {text, occasion: reading.occasion}, reply => {
         if (reply.saved) {
+          if (this.conjoint && this.element("native-string").value === text) this.localDraftEdited = false
           this.acceptReply({context: reply.context})
           this.closeArchitecture()
           this.architectureAction("open", "framing", "stringing")
@@ -2311,7 +2366,7 @@ class Aperture {
         control.disabled = control.dataset.value.startsWith(`${reading.hold}:`)
       const draftInput = this.element("native-string")
       const draft = reading.material
-      if (draft && draftInput.dataset.readRevision !== draft.draft_revision) {
+      if (draft && !this.localDraftEdited && draftInput.dataset.readRevision !== draft.draft_revision) {
         draftInput.value = draft.draft
         draftInput.dataset.readRevision = draft.draft_revision
       }

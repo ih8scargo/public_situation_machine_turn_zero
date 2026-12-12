@@ -318,7 +318,10 @@ export class RecursiveRegarding {
         localOut: successor.local_out, localUp: successor.local_up,
         preparedCount: this.electedPockets.size,
         pockets: successor.pockets.map(pocket => ({...pocket, elected: this.electedPockets.has(pocket.key)})),
-        status: `Ceiling ${this.ceiling ? "prepared" : "available"} · succeeding Flooring ${this.flooring ? "prepared" : "available"}. ` +
+        status: (successor.computational_framing?.standing === "acquired" &&
+          successor.computational_framing.actualAcquired === false ?
+          "Computational framing recorded. Actual material acquisition HELD · Flooring receipt absent. " : "") +
+          `Ceiling ${this.ceiling ? "prepared" : "available"} · succeeding Flooring ${this.flooring ? "prepared" : "available"}. ` +
           `${this.electedPockets.size} elected Pocketings. Local OUT reference ${successor.local_out.id}. ` +
           "UP ONE receiving fit remains open."}
     }

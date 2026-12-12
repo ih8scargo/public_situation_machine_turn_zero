@@ -8,6 +8,7 @@
     data-build={@build}
     data-profile="thirtieth-at-rest"
     data-identity={@identity}
+    data-constitutional-succession={if @succession, do: "true"}
     data-geometry-revision={@scene.geometry_revision}
     data-encompassing-context={if @encompassing_context, do: Jason.encode!(@encompassing_context)}
     data-disclosure={@disclosure}
@@ -198,13 +199,21 @@
     </section>
 
     <section
-      :if={@ninth_preview}
+      :if={@ninth_preview || @succession}
       id="at-rest-ninth-draft"
+      phx-update={if @succession, do: "ignore"}
       class="at-rest-ninth-draft"
       aria-label="Flat UP UPON NINTH"
     >
       <h2>Flat UP UPON NINTH · WAISTBAND</h2>
-      <div id="at-rest-ninth-local-draft" phx-update="ignore">
+      <button
+        :if={@succession}
+        id="at-rest-draft-edit"
+        type="button"
+        aria-expanded="false"
+        aria-controls="at-rest-ninth-local-draft"
+      >Edit the signed draft</button>
+      <div id="at-rest-ninth-local-draft" phx-update="ignore" hidden={@succession}>
         <.input
           id="at-rest-native-string"
           name="native-string"
@@ -213,16 +222,22 @@
           label="Signed Stringing draft"
           maxlength="4096"
         />
+        <button :if={@succession} id="at-rest-draft-editor-return" type="button">Return from editor</button>
       </div>
       <div class="at-rest-draft-actions">
         <button id="at-rest-draft-shade" type="button" aria-pressed="false">Shade the draft</button>
-        <button id="at-rest-draft-regard" type="button" aria-expanded="false">Regard my draft in the Diorama</button>
+        <button id="at-rest-draft-regard" type="button" aria-expanded="false">
+          {if @succession, do: "Regard the NINTH Flat", else: "Regard my draft in the Diorama"}
+        </button>
         <button id="at-rest-draft-return" type="button" hidden>SHAKING OFF</button>
-        <a href={
-          if @encompassing_cards,
-            do: "/machine/at-rest?regard=diorama",
-            else: "/machine/at-rest"
-        }>Regard the seated Rail</a>
+        <a
+          :if={!@succession}
+          href={
+            if @encompassing_cards,
+              do: "/machine/at-rest?regard=diorama",
+              else: "/machine/at-rest"
+          }
+        >Regard the seated Rail</a>
       </div>
       <.at_rest_live_encompassing
         :if={@encompassing_cards}
@@ -231,7 +246,7 @@
       />
       <output id="at-rest-draft-regarding" hidden aria-live="polite"></output>
       <p>
-        Local preview. Ordinary save requires the signed Holding and confirmed Pocketing.
+        Ordinary save requires the signed Holding and confirmed Pocketing.
       </p>
     </section>
     <footer id="at-rest-instruments" class="at-rest-instruments" aria-label="Viewing controls">
@@ -791,7 +806,7 @@
           </div>
           <div class="at-rest-theatre-controls" data-architecture-section="stringing" hidden>
             <.input
-              :if={!@ninth_preview}
+              :if={!@ninth_preview and !@succession}
               id="at-rest-native-string"
               name="native-string"
               type="text"
@@ -799,6 +814,9 @@
               label="Signed Stringing draft"
               maxlength="4096"
             />
+            <button :if={@succession} id="at-rest-signed-editor-link" type="button">
+              Edit the signed draft at NINTH
+            </button>
             <p id="at-rest-native-string-source" hidden></p>
             <button type="button" data-architecture="stringing-save" disabled>Save signed draft</button>
             <button type="button" data-architecture="stringing-stop" data-value="contact">Working S-E-A-M</button>

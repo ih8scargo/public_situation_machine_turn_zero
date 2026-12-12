@@ -18,13 +18,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
               )
   @external_resource @story_path
   @story @story_path |> File.read!() |> Jason.decode!()
-  @bow_path "docs/architecture/inspectioning/one-working-machine/motor-witness.json"
-  @bow_file Path.expand("../../../" <> @bow_path, __DIR__)
-  @external_resource @bow_file
-  @bow_points @bow_file
-              |> File.read!()
-              |> Jason.decode!()
-              |> get_in(["composition", "closure", "bow"])
   @antecedent "40fcaa4ca1242091aa4a29622544e0478ec0041d"
   @correction "docs/engineering/hardening-appliance-hallway/one-appliance/encompassing-integrationing/regarding.md"
   @cob "THIS ONE STEWARDLY CO-CAPTAIN CO-BOBBINING THING STANDS UP FROM HERE FOR ATTENDING TOWARD THIS ONE CONSTITUTIONING HUMAN'S ATTENTIONING OVER ACROSS THERE FROM HERE."
@@ -139,11 +132,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
         |> Base.encode16(case: :lower),
       cob: @cob,
       correction: %{path: @correction, revision: @antecedent},
-      bow: if(ordinal == 8, do: bow(chart))
+      bow: if(ordinal == 8, do: bow(face, chart))
     }
   end
 
-  defp anchor(8, _), do: hd(@bow_points)
+  defp anchor(8, face), do: CardMotor.native_subject(face)["point"]
   defp anchor(_, face), do: face["paths"] |> hd() |> hd()
 
   defp observations(0, chart, things) do
@@ -291,8 +284,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     end)
   end
 
-  defp bow(chart) do
-    points = Enum.map(@bow_points, &CardRelationings.point(&1, chart))
+  defp bow(face, chart) do
+    %{"paths" => [native], "source" => source} = CardMotor.native_subject(face)
+    points = Enum.map(native, &CardRelationings.point(&1, chart))
     points = if chart == "B", do: Enum.reverse(points), else: points
 
     developed =
@@ -301,8 +295,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     chord = norm(sub(List.last(points), hd(points)))
 
     %{
-      source: @bow_path <> "#/composition/closure/bow",
-      revision: "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+      source: source["path"] <> "#/composition/closure/bow",
+      revision: source["revision"],
       points: points,
       developed: developed,
       chord: chord,

@@ -49,12 +49,15 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     scene = AtRestScene.read()
     sources = Map.new(scene.things, &{&1.id, &1})
 
+    succession = launch[:constitutional_succession] == true
+
     ninth_preview =
-      launch[:constitutional_shell] == true && is_map(params) &&
+      !succession && launch[:constitutional_shell] == true && is_map(params) &&
         (params["regard"] == "flat" || (launch[:encompassing_cards] && is_nil(params["regard"])))
 
     shell_packet =
-      if launch[:constitutional_shell] && !ninth_preview, do: ApplianceShell.read(scene)
+      if succession || (launch[:constitutional_shell] && !ninth_preview),
+        do: ApplianceShell.read(scene)
 
     stage_registration =
       if shell_packet, do: BoundedStageOne.registration(build, shell_packet, sources)
@@ -75,11 +78,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         profile_name: session["steward_profile_name"],
         profile_reference: PublicSituationMachineTurnZeroWeb.GroundwardReturnView.reference(),
         scene: scene,
-        scene_json: if(!shell_packet, do: Jason.encode!(scene)),
+        scene_json: if(succession || !shell_packet, do: Jason.encode!(scene)),
+        succession: succession,
         ninth_preview: ninth_preview,
         encompassing_cards: if(launch[:encompassing_cards], do: EncompassingCards.index()),
         stage_registration: stage_registration,
-        shell: if(shell_packet, do: Jason.encode!(shell_packet)),
+        shell: if(shell_packet && !succession, do: Jason.encode!(shell_packet)),
         shell_packet: shell_packet,
         optical_registration:
           if(shell_packet,

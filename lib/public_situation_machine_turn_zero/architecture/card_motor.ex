@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     HarborMouthing,
     HornTunneling,
     InauguralComingAboard,
+    NinthPerch,
     OrdinaryFraming,
     ProjectioningManifold,
     ResponsiveApproach,
@@ -107,7 +108,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     target = List.last(path)
     bearing_target = Enum.find(path, &(&1 != origin))
     cob = if bearing_target, do: half_extent(origin, bearing_target)
-    subject = @filing["things"][card["object"]]
+    subject = native_subject(card)
     cross = @filing["things"]["cross"]
     handle = cross["paths"] |> List.last() |> hd()
     eye = if optics["eye"] == "carried", do: cross["point"], else: @source["pairedEyes"][side]
@@ -152,6 +153,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       authority: "HELD"
     }
   end
+
+  def native_subject(%{"ordinal" => 8}) do
+    bow = @source["bow"]
+
+    %{
+      "id" => "bow-string",
+      "name" => "Bow String",
+      "point" => hd(bow["points"]),
+      "paths" => [bow["points"]],
+      "source" => bow["source"]
+    }
+  end
+
+  def native_subject(%{"ordinal" => 9}) do
+    perch = NinthPerch.read()
+    inherited = @filing["things"]["ninth"]
+    boundary = perch.readable.corners
+
+    Map.merge(inherited, %{
+      "id" => perch.id,
+      "point" => perch.origin,
+      "paths" => [boundary ++ [hd(boundary)]],
+      "source" => perch.source
+    })
+  end
+
+  def native_subject(%{"object" => id}), do: @filing["things"][id]
 
   def command(state, :ft, "surface_text", data), do: FurnishingSurface.draft(state, data)
 
