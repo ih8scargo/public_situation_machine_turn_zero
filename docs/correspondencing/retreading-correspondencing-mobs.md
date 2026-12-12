@@ -2354,3 +2354,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## Gobbs — ROUNDABOUT succession and conjoint architectural furnishing — December 12, 2026
 
 [Human-authorized Commissioning](gobbs-roundabout-inheritance-successor-commissioning-2026-12-12.md): incorporates Bill's complete prioritized charge, native consumption, COB ONWARD, measured joints and constitutional continuity. Human furnishing pending.
+
+
+## Gobbs — TAMPING through RE-Referencing — December 12, 2026
+
+[Immediate Human addendum](gobbs-tamping-re-referencing-addendum-2026-12-12.md): push/pull reliable center toward/away from HERE, authored Ray Relationing and finite qualification. Human furnishing pending.
