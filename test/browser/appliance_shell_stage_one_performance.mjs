@@ -14,6 +14,8 @@ const browser = await chromium.launch({executablePath: process.env.STEERING_CHRO
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
 const sizes = [[1280, 900, false], [390, 844, true], [844, 390, true]]
 const cases = []
+const trials = Number(process.env.PSM_POINTER_TRIALS ?? 3)
+assert.ok(Number.isInteger(trials) && trials >= 3 && trials <= 12)
 const near = (value, expected) => assert.ok(Math.abs(value - expected) < 1e-10,
   `${value} differs from ${expected}`)
 
@@ -82,7 +84,8 @@ try {
       const metrics = async () => Object.fromEntries((await cdp.send("Performance.getMetrics"))
         .metrics.map(metric => [metric.name, metric.value]))
       const measures = []
-      for (let trial = 0; trial < 3; trial++) {
+      for (let trial = 0; trial < trials; trial++) {
+        const canceled = trial >= Math.ceil(trials / 2)
         const before = await witness()
         const canvasRect = await canvas.boundingBox()
         assert.equal(before.purchase, null)
@@ -114,9 +117,9 @@ try {
         const after = await witness()
         near(after.view.yaw - before.view.yaw, -72 / canvasRect.width * 2 * Math.PI)
         near(after.view.elevation - before.view.elevation, 6 / canvasRect.height * Math.PI)
-        if (trial === 2 && touch) {
+        if (canceled && touch) {
           await cdp.send("Input.dispatchTouchEvent", {type: "touchCancel", touchPoints: []})
-        } else if (trial === 2) {
+        } else if (canceled) {
           await page.keyboard.press("Escape")
           await page.mouse.up()
         } else {
@@ -129,7 +132,7 @@ try {
         measures.push({...result, layouts: delta("LayoutCount"), styleRecalculations: delta("RecalcStyleCount"),
           layoutMs: delta("LayoutDuration") * 1000, scriptMs: delta("ScriptDuration") * 1000,
           mainThreadMs: delta("TaskDuration") * 1000, canvas: [canvasRect.width, canvasRect.height],
-          fullInputConsumed: true, returnedExactly: true, canceledCapture: trial === 2})
+          fullInputConsumed: true, returnedExactly: true, canceledCapture: canceled})
       }
       assert.deepEqual(errors, [])
       cases.push({label: profile.label, build: profile.build, viewport: [width, height], touch, measures})

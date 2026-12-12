@@ -4,7 +4,9 @@ const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const build = process.env.THIRTIETH_EXPECT_BUILD
 assert.match(build, /^[a-f0-9]{40}$/)
 const targets = [
-  {office: "Stage ONE", url: "http://127.0.0.1:4397/machine/at-rest", build: "3539f577e3732a7156b758e42cd6965e115ea525"},
+  {office: process.env.PSM_ECONOMY_BASELINE ? "Exact baseline" : "Stage ONE",
+    url: process.env.PSM_ECONOMY_BASELINE || "http://127.0.0.1:4397/machine/at-rest",
+    build: process.env.PSM_ECONOMY_BASELINE_BUILD || "3539f577e3732a7156b758e42cd6965e115ea525"},
   {office: "Transverse", url: process.env.PSM_BROWSER_MACHINE_URL || "http://127.0.0.1:4398/machine/at-rest", build}
 ]
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
@@ -26,6 +28,19 @@ try {
     await page.locator("#shell-aperture[data-witness]").waitFor()
     const root = page.locator("#shell-aperture")
     const mountedMs = performance.now() - started
+    const available = [
+      ["#shell-stage-begin", "#shell-stage-sign"],
+      ["#shell-traversaling-seat", "#shell-circuit-sign"],
+      ["#shell-regard-0", "#shell-ninth"]
+    ]
+    const [firstButton, firstSign] = available[await root.evaluate(root =>
+      root.querySelector("#shell-stage-begin") ? 0 : root.querySelector("#shell-traversaling-seat") ? 1 : 2)]
+    const electedAt = performance.now()
+    await page.locator(firstButton).click()
+    await page.locator(firstSign).waitFor()
+    const firstSignMs = performance.now() - electedAt
+    if (await page.locator("#shell-shake-off").isVisible()) await page.locator("#shell-shake-off").click()
+    else await page.locator(firstButton).click()
     assert.equal(await page.locator("#appliance-shell").getAttribute("data-build"), target.build)
     const manifest = await root.getAttribute("data-primitive-registration").then(JSON.parse)
     const geometry = manifest.geometry_revision
@@ -93,7 +108,7 @@ try {
     assert.deepEqual(writes, [])
     assert.deepEqual(errors, [])
     matched.push({office: target.office, build: target.build, geometry, htmlBytes: (await response.body()).length,
-      sourceBytes: Buffer.byteLength(source), mountedMs, reconnectMs, repeated,
+      sourceBytes: Buffer.byteLength(source), mountedMs, firstSignMs, reconnectMs, repeated,
       exactCages: digests, invalid: invalid.refusal, reconnectExact: true,
       staleGeometryRefused: target === targets[1]})
     await page.close()

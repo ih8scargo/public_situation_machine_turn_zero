@@ -8,6 +8,7 @@
     data-custody={@identity}
     data-regard-scope={@regard_scope}
     data-standing={Jason.encode!(@standing)}
+    data-stage-context={Jason.encode!(@stage_context)}
   >
     <div
       id="shell-aperture"
@@ -17,6 +18,7 @@
       data-primitive-registration={@primitive_registration}
       data-optical-registration={@optical_registration}
       data-circuit-registration={@circuit_registration}
+      data-stage-registration={Jason.encode!(@stage_registration)}
     >
       <header class="shell-name">
         <div>
@@ -153,6 +155,82 @@
             aria-controls="shell-sticking-read"
           >THIS ONE STICKERING THING</button>
         </div>
+        <div class="shell-route-actions" aria-label="NINTH from the seated Rail">
+          <button
+            id="shell-stage-begin"
+            type="button"
+            aria-expanded="false"
+            aria-controls="shell-stage-sign"
+          >
+            ZERO–ONE · BE-HOLDING
+          </button>
+        </div>
+        <section
+          id="shell-stage-sign"
+          class="shell-ninth"
+          aria-labelledby="shell-stage-title"
+          hidden
+        >
+          <p class="shell-inscription">NINTH · FROM THE RAIL LINE</p>
+          <h2 id="shell-stage-title" tabindex="-1"></h2>
+          <p id="shell-stage-voice"></p>
+          <p id="shell-stage-address" class="shell-inscription"></p>
+          <div class="shell-note-actions">
+            <button id="shell-stage-ground" type="button">World ZERO</button>
+            <button id="shell-stage-seat" type="button">Seat ONE</button>
+            <button id="shell-stage-table" type="button">THREE · Table and S-E-A-M</button>
+            <button id="shell-stage-ceiling" type="button">SIX · Ceiling and Flooring</button>
+          </div>
+          <div class="shell-note-actions">
+            <button id="shell-stage-noticing" type="button" aria-expanded="false">Noticing-Mentings</button>
+            <button id="shell-stage-out" type="button" aria-expanded="false">OUT-Reading-Mentings</button>
+            <button id="shell-stage-toy" type="button" aria-expanded="false">Toy Box</button>
+          </div>
+          <p id="shell-stage-detail" hidden></p>
+          <div class="shell-note-actions">
+            <button id="shell-stage-wedge" type="button">ON-ON · WEDGING</button>
+            <button id="shell-stage-around" type="button">AROUND ABOUT the held WEDGE</button>
+            <button id="shell-stage-needle" type="button">PRETEND Needle</button>
+            <button id="shell-stage-for" type="button">Inscriptioning FOR Needle</button>
+            <button id="shell-stage-upon" type="button">UP UPON Needle</button>
+            <button id="shell-stage-release-needle" type="button">Release Needle</button>
+            <button id="shell-stage-swirl" type="button">SWIRL · source reading</button>
+          </div>
+          <output id="shell-stage-geometry" aria-live="polite"></output>
+          <details id="shell-stage-buttoning">
+            <summary>Buttoning</summary>
+            <div class="shell-note-actions">
+              <button id="shell-stage-pending" type="button">PENDING UN-BUTTONING</button>
+              <button id="shell-stage-opening" type="button">Elect draft-preserving optical opening</button>
+              <button id="shell-stage-horn" type="button">RE-SOUNDING Horn</button>
+              <button id="shell-stage-observation" type="button">Observationing CLASP</button>
+              <button id="shell-stage-bell" type="button">Bells, SESSIONING and Lanterning</button>
+              <button id="shell-stage-foot" type="button">Foot-RESTING</button>
+              <button id="shell-stage-step" type="button">RE-STEP</button>
+              <button id="shell-stage-airplane" type="button">Little RE-ZIPPERING Airplane</button>
+              <button id="shell-stage-reseat" type="button">RE-SEATING</button>
+            </div>
+            <output id="shell-stage-phase" aria-live="polite"></output>
+          </details>
+          <details id="shell-stage-traction">
+            <summary>MEDIUM PLUS MEDIUM Tractioning</summary>
+            <button id="shell-stage-shoe" type="button" aria-pressed="false">Elect the medium-fitting shoe</button>
+            <button id="shell-stage-alongside" type="button">Regard the finite ALONGSIDE interval</button>
+            <div id="shell-stage-travel" class="shell-note-actions" hidden>
+              <button id="shell-stage-along-back" type="button">Earlier sample</button>
+              <button id="shell-stage-along-next" type="button">Next sample</button>
+            </div>
+            <output id="shell-stage-course" aria-live="polite"></output>
+          </details>
+          <p id="shell-stage-index" aria-live="polite"></p>
+          <p id="shell-stage-camera-range">
+            Left and right index the Wheel. Up and down index the signed Rail. Page Up and Down change camera range. The selected reference extent is retained separately.
+          </p>
+          <div class="shell-note-actions">
+            <a href="/machine/at-rest?regard=flat">Flat UP UPON NINTH</a>
+            <button id="shell-stage-return" type="button">SHAKING OFF</button>
+          </div>
+        </section>
         <p id="shell-optical-status" aria-live="polite"></p>
         <p id="shell-sticking-read" hidden></p>
         <section id="shell-ninth" class="shell-ninth" aria-label="NINTH Presentationing" hidden>

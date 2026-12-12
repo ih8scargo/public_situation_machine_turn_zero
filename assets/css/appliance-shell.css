@@ -368,3 +368,10 @@
 #shell-circuit-locks legend {
   font-size: .88rem;
 }
+
+#shell-stage-sign > :is(details, output, div) { margin-block: .55rem; }
+#shell-stage-sign output { display: block; overflow-wrap: anywhere; }
+#shell-stage-sign [hidden] { display: none; }
+#shell-stage-sign summary { cursor: pointer; font-weight: 600; }
+#shell-stage-sign .shell-note-actions { flex-wrap: wrap; }
+#shell-stage-sign .shell-note-actions button { text-align: start; }

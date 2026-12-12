@@ -17,6 +17,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestScene,
     AtRestStringing,
     AtRestTableGauge,
+    BoundedStageOne,
     CardMotor,
     PrimitiveRegistration,
     TheatreStanding,
@@ -34,7 +35,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   @impl true
   def mount(
-        _params,
+        params,
         %{
           "appliance_presentation" => "thirtieth-at-rest",
           "appliance_build" => build,
@@ -46,7 +47,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     launch = Application.get_env(:public_situation_machine_turn_zero, :private_machine, [])
     scene = AtRestScene.read()
     sources = Map.new(scene.things, &{&1.id, &1})
-    shell_packet = if launch[:constitutional_shell], do: ApplianceShell.read(scene)
+
+    ninth_preview =
+      launch[:constitutional_shell] == true && is_map(params) && params["regard"] == "flat"
+
+    shell_packet =
+      if launch[:constitutional_shell] && !ninth_preview, do: ApplianceShell.read(scene)
+
+    stage_registration =
+      if shell_packet, do: BoundedStageOne.registration(build, shell_packet, sources)
+
     elapsed = System.convert_time_unit(System.monotonic_time() - started, :native, :microsecond)
 
     if connected?(socket) and is_binary(owner) do
@@ -63,7 +73,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         profile_name: session["steward_profile_name"],
         profile_reference: PublicSituationMachineTurnZeroWeb.GroundwardReturnView.reference(),
         scene: scene,
-        scene_json: if(!launch[:constitutional_shell], do: Jason.encode!(scene)),
+        scene_json: if(!shell_packet, do: Jason.encode!(scene)),
+        ninth_preview: ninth_preview,
+        stage_registration: stage_registration,
         shell: if(shell_packet, do: Jason.encode!(shell_packet)),
         shell_packet: shell_packet,
         optical_registration:
@@ -153,6 +165,23 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   def handle_event("at-rest-circuit-read", _params, socket),
+    do: {:reply, %{refusal: :unappointed_profile}, socket}
+
+  def handle_event(
+        "at-rest-stage-one-read",
+        params,
+        %{assigns: %{stage_registration: registration}} = socket
+      )
+      when is_map(params) and is_map(registration) do
+    socket = refresh_context(socket)
+
+    case BoundedStageOne.read(params, socket.assigns.stage_context, registration) do
+      {:ok, phase} -> {:reply, %{reading: phase}, socket}
+      {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+    end
+  end
+
+  def handle_event("at-rest-stage-one-read", _params, socket),
     do: {:reply, %{refusal: :unappointed_profile}, socket}
 
   def handle_event("at-rest-context", params, socket) when is_map(params) do
@@ -716,6 +745,17 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     assign(socket,
       context: context,
+      stage_context:
+        if(socket.assigns.stage_registration,
+          do:
+            BoundedStageOne.context(
+              socket.assigns.build,
+              packet.geometry_revision,
+              owner,
+              readback,
+              cards
+            )
+        ),
       standing: readback,
       identity: identity,
       holding_folder: standing["folder"],

@@ -239,6 +239,8 @@ class Aperture {
       this.sendPreference("at-rest-reopen", {address}, reply => this.acceptReply(reply))
     })
     this.listen(this.element("on-ninth"), "click", () => this.toggleNinthInscription())
+    if (this.element("ninth-draft")) this.mountNinthDraft()
+
     this.listen(this.element("cob-bearing"), "click", () => this.toggleCobBearing())
     this.listen(this.element("ribbon"), "toggle", () => {
       if (!this.element("ribbon").open) this.closeRibbon()
@@ -1538,6 +1540,96 @@ class Aperture {
     })
   }
 
+  mountNinthDraft() {
+    const panel = this.element("ninth-draft"), action = this.element("draft-regard")
+    let contact
+    let canceled = false
+    this.listen(action, "pointerdown", event => {
+      contact = {id: event.pointerId, x: event.clientX, y: event.clientY, focus: document.activeElement}
+      canceled = false
+      action.setPointerCapture(event.pointerId)
+    })
+    this.listen(action, "pointermove", event => {
+      if (contact?.id === event.pointerId && Math.hypot(event.clientX - contact.x, event.clientY - contact.y) > 6)
+        canceled = true
+    })
+    this.listen(action, "pointercancel", () => { contact = null; canceled = true })
+    this.listen(action, "lostpointercapture", () => {
+      if (contact && !contact.released) canceled = true
+    })
+    this.listen(action, "pointerup", event => {
+      if (contact?.id === event.pointerId) {
+        contact.released = true
+        if (document.elementFromPoint(event.clientX, event.clientY)?.closest("button") !== action) canceled = true
+      }
+    })
+    this.listen(action, "click", event => {
+      const focus = event.detail ? contact?.focus : document.activeElement
+      const eligible = !event.detail || !canceled
+      contact = null
+      if (eligible) this.regardNinthDraft(panel, focus)
+    })
+    this.listen(this.element("draft-return"), "click", () => this.returnNinthDraft())
+    this.listen(panel, "keydown", event => {
+      if (event.key === "Escape" && this.ninthDraftPrior) {
+        event.preventDefault()
+        event.stopPropagation()
+        this.returnNinthDraft()
+      }
+    }, {capture: true})
+    this.listen(this.element("draft-shade"), "click", () => {
+      const shaded = panel.toggleAttribute("data-shaded")
+      this.element("draft-shade").setAttribute("aria-pressed", String(shaded))
+    })
+  }
+
+  regardNinthDraft(panel, focus) {
+    if (this.ninthDraftPrior || this.contacts.size || this.ninthDrag || !this.ninthInscription) return
+    const input = this.element("native-string")
+    const flat = this.ninthInscription
+    const output = this.element("draft-regarding")
+    this.ninthDraftPrior = {
+      view: {...this.model.view, center: this.model.view.center.clone()}, visible: flat.mesh.visible,
+      address: [...flat.address], focus,
+      source: JSON.stringify(this.context.receiver_revision), draft: input.value, start: input.selectionStart,
+      end: input.selectionEnd, direction: input.selectionDirection, scroll: input.scrollLeft,
+      panelScroll: panel.scrollTop, windowScroll: [window.scrollX, window.scrollY]
+    }
+    flat.mesh.visible = true
+    const perch = this.things.get("ninth-perch").registration.perch
+    this.viewFrom(perch.groundward.eye, perch.origin)
+    output.textContent = input.value || "No draft entered"
+    output.hidden = false
+    this.element("draft-return").hidden = false
+    this.element("draft-regard").setAttribute("aria-expanded", "true")
+    panel.dataset.source = flat.spec.source
+    this.invalidate()
+  }
+
+  returnNinthDraft() {
+    const prior = this.ninthDraftPrior
+    if (!prior) return
+    const input = this.element("native-string")
+    const panel = this.element("ninth-draft")
+    const flat = this.ninthInscription
+    flat.move(prior.address)
+    flat.mesh.visible = prior.visible
+    this.model.view = prior.view
+    this.ninthDraftPrior = null
+    this.element("draft-regarding").hidden = true
+    this.element("draft-return").hidden = true
+    this.element("draft-regard").setAttribute("aria-expanded", "false")
+    // New typed work or a changed native source stays with the only editor.
+    if (input.value === prior.draft && JSON.stringify(this.context.receiver_revision) === prior.source) {
+      input.setSelectionRange(prior.start, prior.end, prior.direction)
+      input.scrollLeft = prior.scroll
+    }
+    prior.focus?.focus({preventScroll: true})
+    panel.scrollTop = prior.panelScroll
+    window.scrollTo(...prior.windowScroll)
+    this.invalidate()
+  }
+
   toggleNinthInscription() {
     const flat = this.ninthInscription
     if (!flat || this.selected !== flat.spec.source) return
@@ -2222,7 +2314,7 @@ class Aperture {
         draftInput.value = draft.draft
         draftInput.dataset.readRevision = draft.draft_revision
       }
-      draftInput.disabled = !draft?.eligible
+      draftInput.disabled = !draft?.eligible && !this.element("ninth-draft")
       const sourceReading = this.element("native-string-source")
       const source = draft?.elected_source ?? draft?.draft_source
       sourceReading.hidden = !source

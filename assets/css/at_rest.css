@@ -509,3 +509,28 @@
   border: 0;
   background: transparent;
 }
+
+.at-rest-ninth-draft {
+  margin: .65rem auto;
+  max-inline-size: 44rem;
+  padding: .8rem 1rem;
+  border: 1px solid #a59575;
+  background: #f0e4c7;
+  color: #302a20;
+}
+.at-rest-ninth-draft[data-shaded] { background: #ded1ac; }
+.at-rest-ninth-draft h2 { font-size: 1.1rem; margin-bottom: .4rem; }
+.at-rest-ninth-draft p { font-size: .82rem; margin-block-start: .45rem; }
+.at-rest-draft-actions { display: flex; flex-wrap: wrap; gap: .45rem; align-items: center; }
+.at-rest-draft-actions button, .at-rest-draft-actions a {
+  padding: .35rem .5rem;
+  border: 1px solid currentColor;
+  border-radius: .2rem;
+}
+#at-rest-draft-regarding {
+  display: block;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin-block-start: .5rem;
+}
+#at-rest-ninth-draft [hidden] { display: none; }
