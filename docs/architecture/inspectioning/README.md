@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · ONE integrated Appliance FOR Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6f1db4b7bbcae2c2d2814f77f8debe5e6a6eb963/docs/engineering/hardening-appliance-hallway/one-appliance/integrated-appliance/README.md) files independent reciprocal Pivoting, the closed and opened phase boundary, the ordinary sensory witness and the next charge. The [Projectioning Law Sealing Return FOR EARLINE and Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6f1db4b7bbcae2c2d2814f77f8debe5e6a6eb963/docs/engineering/hardening-appliance-hallway/one-appliance/integrated-appliance/sealing.md) registers the governing dependencies, exact Rail and SEVENTH witnesses, and executable acceptance requirements.
+
 [Bill Sixteenth · Integrated Appliance, first Inspectioning Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/dd0b93c320f553badf9f84fd327c805cfec71028/docs/engineering/hardening-appliance-hallway/one-appliance/integrated-appliance/inspectioning.md) registers 4402 succession, the N18–M19 trial and the historical sensory witnesses.
 
 [Gobbs · Reciprocal ON-ON and Tunneling](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7d90d27a9cff7e50c7de2f1f71a8db3950d051fe/docs/engineering/hardening-appliance-hallway/gobbs-tunneling-pivoting/README.md) files the off-center Pocketing, held Head and File, reciprocal Bar, finite controls and exact 4402 Return.
