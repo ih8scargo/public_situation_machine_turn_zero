@@ -4,6 +4,8 @@ Maintained record for **THIS ONE RE-STEPPING ROOM FOR CORRESPONDENCING MOBS** of
 
 ## Current aperture
 
+**December 11, 2026 · Toward Bill Sixteenth — immediate addendum.** [Pointing-able Thing and PIVOTING the WEDGING](#december-11-2026--toward-bill-sixteenth--pointing-able-thing-and-pivoting-the-wedging). Register the reciprocal X test through the existing PIVOTING Affordmenting.
+
 **December 11, 2026 · Toward Bill Sixteenth — supplemental test.** [SIXTH and SEVENTH reciprocal Projectioning Crossing test](#december-11-2026--toward-bill-sixteenth--sixth-and-seventh-reciprocal-projectioning-crossing-test). Test the exchange of angular offices THROUGHBY SEVENTH at the actual X; both assignments remain open to verification.
 
 **December 11, 2026 · Toward Bill Sixteenth — immediate addendum.** [Constitutional Appointmenting of the transverse WEDGE FOR Regarding](#december-11-2026--toward-bill-sixteenth--constitutional-appointmenting-of-the-transverse-wedge-for-regarding). Distinguish appointed Regarding/Projectioning from unproved mechanical mount; source-backed transverse section.
@@ -2249,5 +2251,18 @@ The Human explicitly allows that this assignment may be inverted or otherwise in
 **Run a native discriminating test:** recover the two actual directed branches of the X in their source charts, their intersection or finite miss, common reference, signed axes, ray origins and endpoints, and the SIXTH/SEVENTH correspondence through the existing ON-ON Bar and UP OVER reciprocal Bearing. Show both Bearings and the exact inverse, preserving one seated Human, held FROM, COB and source. Compare the directed 135° against its supplementary 45°, and opposed 180° references against angular sweep; distinguish both from generic camera half-turn and the independent 180° RE-SOUNDING roll. Check whether the reciprocal transform exchanges the angular **offices**, rather than merely rotates the picture; test both assignments and reject unsupported mappings. Use the actual transverse section and shared SEAM where supported, not a fabricated crossing or inferred common mount. Recover HALF HERE and HALF OVER ACROSS from measured operands, or return the exact missing correspondence. Record native source IDs, chart and revision, finite positive and contrary witnesses, numerical residuals and reproducible test results.
 
 The constitutional lead is that the coupling stands THROUGHBY SEVENTH, not that physical incidence, occupied clearance or a material joint has thereby been demonstrated. Confirm what stands, flag any divergence YELLOW, and integrate the smallest lawful reversible Regarding/Projectioning witness into your ONE successor proposal. No new Gobbs issuance. EARLINE shall react to the integrated Return before Human issuance.
+
+**COMMON ONWARD, BILL SIXTEENTH.**
+
+
+## December 11, 2026 — Toward Bill Sixteenth — Pointing-able Thing and PIVOTING the WEDGING
+
+**Immediate addendum to the SIXTH/SEVENTH reciprocal Projectioning Crossing test.** The Human directs that the angular Relationing be registered to the PIVOTING Affordmenting standing THROUGH THIS ONE POINTING-ABLE THING FROM HERE. Recover PIVOTING the WEDGING and PIVOTING AROUND ABOUT the WEDGING as differentiated candidate offices of the existing apparatus, not a new independent mechanism.
+
+Re-tread the [original Paired Aperture source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4ce101b0c30cb3488fa8af093d2cc92b93e3adaf/docs/machine-instructionings/paired-aperture-geometry-source.txt), especially the pinned reference, Wedge, S-E-A-M, curved Pointing-able passage and retained COB appointmenting, and the [Segmentationing WEDGING antecedent](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4ce101b0c30cb3488fa8af093d2cc92b93e3adaf/docs/architecture/geometry/segmentation-wedging-commission-2026-11-15.txt). Trace the actual Pointing-able Thing, PINNING, PITTONING, PIVOTING and existing ON-ON Bar through the current native registration; do not presume these are interchangeable purchases or axes.
+
+**Discriminating witness:** identify the retained source/purchase, actual pivot center and axis, signed WEDGING faces and ray origins, SIXTH/SEVENTH reciprocal correspondence at the Projectioning Crossing, and exact inverse. Compare a change of material Bearing (PIVOTING the WEDGING) with a change of Regarding around the retained WEDGING (PIVOTING AROUND ABOUT). These are working distinctions FOR verification, not final assignments. Test which of the 135°/180° offices is supported by each registered action, including supplementary 45°, HALF HERE/HALF OVER ACROSS, and independently held RE-SOUNDING. Preserve the seated Human, ONE COB, appointed Pointing-able Thing, source and TURN. Record finite positive and contrary witnesses; identify any missing pivot or coupling operand rather than inventing one. A reversible Regarding/Projectioning affordmenting need not await proof of a loaded mechanical joint; do not certify physical movement or passage without its own witness.
+
+Integrate into the current ONE successor proposal; no separate Gobbs charge. EARLINE shall enrich the integrated Return before Human issuance.
 
 **COMMON ONWARD, BILL SIXTEENTH.**
