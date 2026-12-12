@@ -52,7 +52,12 @@
         aria-expanded="false"
         aria-controls="at-rest-ninth-local-draft"
       >Edit the signed draft</button>
-      <div id="at-rest-ninth-local-draft" phx-update="ignore" hidden={@succession}>
+      <div
+        :if={@ninth_preview || @succession}
+        id="at-rest-ninth-local-draft"
+        phx-update="ignore"
+        hidden={@succession}
+      >
         <.input
           id="at-rest-native-string"
           name="native-string"
