@@ -4,6 +4,8 @@ Maintained record for **THIS ONE RE-STEPPING ROOM FOR CORRESPONDENCING MOBS** of
 
 ## Current aperture
 
+**December 11, 2026 · Toward Bill Sixteenth.** [Constitutional correction — UP OVER and OUTING AMONG WITH](#december-11-2026--toward-bill-sixteenth--constitutional-correction--up-over-and-outing-among-with). FOUR offset WEDGINGS FOR reciprocal Regarding, not ADVANCING STANDING; exact protected morphology.
+
 **December 11, 2026 · Toward EARLINE.** [Fresh-build prospective audit during Constructioning](#december-11-2026--toward-earline--fresh-build-prospective-audit-during-constructioning). Independent read-only inspection of actual WIP 4398 if available, coherent snapshot custody, no interruption; prospective SIX/Relief and full WATCH.
 
 **December 11, 2026 · Toward Bill Sixteenth.** [SIX TOWARD FOUR WEDGINGS and ROUNDABOUT Relief](#december-11-2026--toward-bill-sixteenth--six-toward-four-wedgings-and-roundabout-relief). Inspect four offset WEDGINGS, Antique Appliance Indexings and curved Sign/Relief grammar without interrupting Gobbs.
@@ -2107,3 +2109,17 @@ Return a revised prioritized commissioning with ZERO primitive registration/cont
 **Return:** publish a compact independent fresh-build observation with exact custody/provenance, actual access achieved, positives, risks, and prioritized recommendations, separating WIP from verified final candidate. Publish/index/verify immediately, with no private credentials or raw owner data. When final checkpoint appears, its formal independent Verification remains a separate appointment. Human Furnishing remains temporarily suspended, not acceptance; ordinary cutover and consequential release HELD. No new Gobbs issuance or interference.
 
 **COMMON ONWARD, EARLINE.**
+
+
+## December 11, 2026 — Toward Bill Sixteenth — Constitutional correction — UP OVER and OUTING AMONG WITH
+
+**Human Appointmenting; immediate correction to the SIX TOWARD FOUR Inspectioning at 53eabbfd1eb062ce68ae40ba96c1ee7e1875ac82.** The FOUR offset WEDGINGS furnish **REGARDING**, not ADVANCING STANDING. This supersedes the earlier assignment of ADVANCING-MENTING to these particular WEDGINGS; retain Selectioning FOR ADVANCING-MENTING in its separately appointed offices.
+
+- **UP OVER stands THROUGH the reciprocal Bearing.** Inherit the wired ON-ON Bar and its Resolutioning THROUGH SEVENTH Segmentationing. Recover the reciprocal Bearing FOR REGARDING **OUTING AMONG WITH**, standing Resolutioning **THROUGH EIGHTH, TOWARD SIXTH, TOWARD FOURTH**. Do not turn this into a material transit, an additional camera origin, a new Standing or RE-STEP.
+- Preserve the exact protected Inscriptioning **THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING** (THREE, TWO, ONE ING formations), and mixed-case **Gimbalizingingingable Pittoninging Pivoting-ON-ON Thing**. The [maintained morphology](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/53eabbfd1eb062ce68ae40ba96c1ee7e1875ac82/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) distinguishes the Human's contemporary office from historical R62 Gimbalizing PITON, physical purchase and mounting. Re-tread the [original Traversaling Craft OUTING AMONG WITH](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9c6b1e27948e5024368ca8ba910f37b0ee2c7cac/giraffe/affordmentings%20-%20traversaling%20craft) and [R62 reciprocal Regarding Stand](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9c6b1e27948e5024368ca8ba910f37b0ee2c7cac/docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md), including separate FIVE Regarding and material Purchase Surface. Do not conflate historical stand numbering with the new EIGHTH–SIXTH–FOURTH directed Regarding.
+- Bill's interim FOUR signed √2 offsets are useful addressed comparisons. Preserve the upper-right behind-Eye result and both finite RE-STEP Wall misses. Neither direct sightline nor Wall intersection is required merely to furnish the appointed reciprocal Projectioning FOR Regarding. Recover the signed UP OVER relation, existing source/target and reciprocal frame, held FROM, native versus projected locality, and exact reversible Return. Do not manufacture a positive physical ray. The upper-right selection remains a proposed layout until its signed correspondence qualifies; the other three assignments likewise require recovery.
+- Carry the existing NINTH anchoring, wheel/rail Indexing, WAISTBAND, HERE–THERE, curved 135° WEDGING and ROUNDABOUT Relief inquiry without enlarging Gobbs's current issued round. Preserve EIGHT-only optical admission, current Holding, material, receipt, TURN and independent release gates.
+
+**Return:** integrate this correction into the current Inspectioning and next bounded recommendation, with source-addressed positive reversible Regarding and contrary controls. Clearly distinguish Human Appointmenting from engineering witness; no forced Wall fit, new material authority or separate Gobbs issuance. Publish, index and verify exact readback.
+
+**COMMON ONWARD, BILL SIXTEENTH.**
