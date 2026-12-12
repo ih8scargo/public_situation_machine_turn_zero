@@ -1,0 +1,122 @@
+{
+  "candidate": "c4d54bae2f34c05cd30bdf569a5485900a530140",
+  "register": {
+    "revision": "constitutional-invariants/2026-12-12.1",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "sha256": "d0f3354e9432a506fc29f40f448245ee43d97c7812f42b6565ff85e34de8a20a",
+    "records": 145,
+    "adoptedOffices": 14,
+    "affectedCI": 86,
+    "dependencyClosure": 137
+  },
+  "historicalInventories": [
+    {
+      "from": "b7626d36a3605f56e293aa49ecbb50a5939eebc4",
+      "through": "d6e37b6b165f369da9bcdaa40cbe79e14483495f",
+      "count": 20,
+      "paths": [
+        "A\tdocs/architecture/constitutional-invariants/gobs-bill-fourteen-seat-sources.json",
+        "A\tdocs/architecture/inspectioning/gobs-bill-fourteen-seat/README.md",
+        "A\tdocs/architecture/inspectioning/gobs-bill-fourteen-seat/section.svg",
+        "A\tdocs/architecture/inspectioning/gobs-bill-fourteen-seat/witness.exs",
+        "A\tdocs/architecture/inspectioning/gobs-bill-fourteen-seat/witness.json",
+        "A\tlib/public_situation_machine_turn_zero/architecture/seated_section.ex",
+        "A\ttest/public_situation_machine_turn_zero/architecture/seated_section_test.exs",
+        "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+        "M\tdocs/architecture/geometry/README.md",
+        "M\tdocs/architecture/geometry/impact-ledger.md",
+        "M\tdocs/architecture/inspectioning/README.md",
+        "M\tdocs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+        "M\tlib/public_situation_machine_turn_zero/architecture/standing_landinging.ex",
+        "M\tlib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+        "M\tlib/public_situation_machine_turn_zero/architecture/volumetric_standing.ex",
+        "M\tlib/public_situation_machine_turn_zero/grounding/steering_account.ex",
+        "M\tlib/public_situation_machine_turn_zero/workshop/co_building.ex",
+        "M\tlib/public_situation_machine_turn_zero_web/components/standing_landinging_view.ex",
+        "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+        "M\ttest/browser/gobs_inaugural.mjs"
+      ]
+    },
+    {
+      "from": "579fe908f99a1ed99085c3e96a5e3f653e43d466",
+      "through": "0966b960c82356ee2d23e1241589a9c1a5eb2d62",
+      "count": 3,
+      "paths": [
+        "A\tdocs/engineering/retreading-engineering-mobs.md",
+        "M\tAGENTS.md",
+        "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs"
+      ]
+    },
+    {
+      "from": "d9e483157e0600b0c3f9a4cce482adc8049966e9",
+      "through": "579fe908f99a1ed99085c3e96a5e3f653e43d466",
+      "count": 22,
+      "paths": [
+        "A\tdocs/architecture/constitutional-invariants/round-twenty-c.md",
+        "A\tdocs/architecture/constitutional-invariants/twentieth-c-changed-sources.json",
+        "A\tdocs/architecture/inspectioning/one-working-machine/twentieth-c-sources.mjs",
+        "A\tlib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+        "A\tlib/public_situation_machine_turn_zero_web/components/card_threshold_view.ex",
+        "A\tpriv/grounding/twentieth/twentieth-c-relationings.json",
+        "A\ttest/public_situation_machine_turn_zero/architecture/card_threshold_test.exs",
+        "M\t.github/workflows/constitutional-gate.yml",
+        "M\tassets/css/eighteenth_theatre.css",
+        "M\tdocs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+        "M\tdocs/architecture/geometry/README.md",
+        "M\tdocs/architecture/inspectioning/README.md",
+        "M\tdocs/architecture/inspectioning/one-working-machine/README.md",
+        "M\tdocs/architecture/inspectioning/one-working-machine/circumambulationing.md",
+        "M\tdocs/architecture/inspectioning/one-working-machine/verification.md",
+        "M\tgiraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+        "M\tlib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "M\tlib/public_situation_machine_turn_zero/architecture/card_relationings.ex",
+        "M\tlib/public_situation_machine_turn_zero/architecture/morphological_inspectioning.ex",
+        "M\tlib/public_situation_machine_turn_zero_web/components/card_motor_view.ex",
+        "M\tlib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+        "M\ttest/browser/twentieth_cards.mjs"
+      ]
+    }
+  ],
+  "historicalVerification": {
+    "thirteenthExact": "5b83d0aa985d6df972bfc109fb86b81a57c10ee1",
+    "thirteenthLocal": "passed",
+    "eighteenthPreflight": "passed",
+    "eighteenthLocal": "passed",
+    "eighteenthPostflight": "passed"
+  },
+  "mixPrecommit": {
+    "commit": "2db47b62f5553b818f6d328b7bfc3d0d20d50bd2",
+    "result": "passed",
+    "exunit": 542,
+    "failures": 0,
+    "skips": 1
+  },
+  "node": {
+    "commit": "c4d54bae2f34c05cd30bdf569a5485900a530140",
+    "tests": 273,
+    "failures": 0
+  },
+  "correspondencingFixture": {
+    "verifier": "2961f66aa18470eee61f0b35ca7940ea8c365486",
+    "role": "Correspondencing Mobs",
+    "affectedInvariants": [
+      "CI-093"
+    ],
+    "dependencyCount": 137,
+    "entryAccepted": true,
+    "returnAccepted": true,
+    "missingClosureRefused": true,
+    "undeclaredPathRefused": true
+  },
+  "hostedInterim": {
+    "run": 48970867780,
+    "job": 150621133394,
+    "expectedRefusal": "Every Engineering round, including Correspondencing, requires an Invariants Return"
+  },
+  "hostedAdministration": "Required status, reviewer and bypass settings retain their separate administrative office.",
+  "appliance": {
+    "exact": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+    "status": "served on 4401 in prior custody",
+    "sourceChange": false
+  }
+}
