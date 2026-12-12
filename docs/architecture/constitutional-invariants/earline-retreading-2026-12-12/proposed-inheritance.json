@@ -1,0 +1,2245 @@
+{
+  "status": "STAGED FOR HUMAN REVIEW · PROTECTED REGISTER AND EXPECTATIONS PRESERVED",
+  "currentRegister": {
+    "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+    "path": "docs/architecture/constitutional-invariants/register.json",
+    "blob": "653995ee4c278019f66ad13d0ec012d4cc02ab0b"
+  },
+  "structure": "HUMAN-APPOINTED · GOVERNING CONSTITUTIONAL CORRESPONDENCE",
+  "gatePinnedRound": "originating-relationings/13",
+  "registerSHA256": "74573b40be134dfe9967bdf60ec5e1116c0b043678e095225957c161b95c822e",
+  "newCIIds": [],
+  "inheritanceReadback": {
+    "affectedInvariants": [
+      "CI-002",
+      "CI-003",
+      "CI-004",
+      "CI-005",
+      "CI-006",
+      "CI-008",
+      "CI-010",
+      "CI-011",
+      "CI-012",
+      "CI-013",
+      "CI-014",
+      "CI-015",
+      "CI-016",
+      "CI-017",
+      "CI-022",
+      "CI-023",
+      "CI-024",
+      "CI-026",
+      "CI-031",
+      "CI-034",
+      "CI-037",
+      "CI-038",
+      "CI-039",
+      "CI-040",
+      "CI-044",
+      "CI-049",
+      "CI-050",
+      "CI-051",
+      "CI-052",
+      "CI-053",
+      "CI-054",
+      "CI-056",
+      "CI-062",
+      "CI-063",
+      "CI-064",
+      "CI-067",
+      "CI-068",
+      "CI-069",
+      "CI-070",
+      "CI-071",
+      "CI-074",
+      "CI-075",
+      "CI-080",
+      "CI-081",
+      "CI-082",
+      "CI-083",
+      "CI-084",
+      "CI-085",
+      "CI-088",
+      "CI-089",
+      "CI-090",
+      "CI-091",
+      "CI-092",
+      "CI-093",
+      "CI-094",
+      "CI-095",
+      "CI-096",
+      "CI-097",
+      "CI-098",
+      "CI-099",
+      "CI-100",
+      "CI-103",
+      "CI-104",
+      "CI-105",
+      "CI-107",
+      "CI-108",
+      "CI-109",
+      "CI-117",
+      "CI-118",
+      "CI-119",
+      "CI-120",
+      "CI-123",
+      "CI-125",
+      "CI-127",
+      "CI-129",
+      "CI-130",
+      "CI-131",
+      "CI-132",
+      "CI-133",
+      "CI-135",
+      "CI-138",
+      "CI-139",
+      "CI-140",
+      "CI-141",
+      "CI-142",
+      "CI-144"
+    ],
+    "dependencyClosure": [
+      "CI-001",
+      "CI-002",
+      "CI-003",
+      "CI-004",
+      "CI-005",
+      "CI-006",
+      "CI-007",
+      "CI-008",
+      "CI-009",
+      "CI-010",
+      "CI-011",
+      "CI-012",
+      "CI-013",
+      "CI-014",
+      "CI-015",
+      "CI-016",
+      "CI-017",
+      "CI-018",
+      "CI-019",
+      "CI-020",
+      "CI-021",
+      "CI-022",
+      "CI-023",
+      "CI-024",
+      "CI-025",
+      "CI-026",
+      "CI-027",
+      "CI-028",
+      "CI-029",
+      "CI-030",
+      "CI-031",
+      "CI-032",
+      "CI-033",
+      "CI-034",
+      "CI-035",
+      "CI-036",
+      "CI-037",
+      "CI-038",
+      "CI-039",
+      "CI-040",
+      "CI-041",
+      "CI-042",
+      "CI-043",
+      "CI-044",
+      "CI-045",
+      "CI-046",
+      "CI-047",
+      "CI-048",
+      "CI-049",
+      "CI-050",
+      "CI-051",
+      "CI-052",
+      "CI-053",
+      "CI-054",
+      "CI-055",
+      "CI-056",
+      "CI-057",
+      "CI-058",
+      "CI-059",
+      "CI-060",
+      "CI-061",
+      "CI-062",
+      "CI-063",
+      "CI-064",
+      "CI-065",
+      "CI-066",
+      "CI-067",
+      "CI-068",
+      "CI-069",
+      "CI-070",
+      "CI-071",
+      "CI-072",
+      "CI-073",
+      "CI-074",
+      "CI-075",
+      "CI-076",
+      "CI-077",
+      "CI-078",
+      "CI-079",
+      "CI-080",
+      "CI-081",
+      "CI-082",
+      "CI-083",
+      "CI-084",
+      "CI-085",
+      "CI-086",
+      "CI-087",
+      "CI-088",
+      "CI-089",
+      "CI-090",
+      "CI-091",
+      "CI-092",
+      "CI-093",
+      "CI-094",
+      "CI-095",
+      "CI-096",
+      "CI-097",
+      "CI-098",
+      "CI-099",
+      "CI-100",
+      "CI-101",
+      "CI-102",
+      "CI-103",
+      "CI-104",
+      "CI-105",
+      "CI-106",
+      "CI-107",
+      "CI-108",
+      "CI-109",
+      "CI-110",
+      "CI-111",
+      "CI-112",
+      "CI-113",
+      "CI-117",
+      "CI-118",
+      "CI-119",
+      "CI-120",
+      "CI-123",
+      "CI-125",
+      "CI-126",
+      "CI-127",
+      "CI-129",
+      "CI-130",
+      "CI-131",
+      "CI-132",
+      "CI-133",
+      "CI-134",
+      "CI-135",
+      "CI-136",
+      "CI-137",
+      "CI-138",
+      "CI-139",
+      "CI-140",
+      "CI-141",
+      "CI-142",
+      "CI-143",
+      "CI-144"
+    ],
+    "method": "Readback follows constructioning-gate.mjs preflight supportingThings and its enabled Round Five–Nine authorized dependency additions. This is an audit declaration, not a certified successor round."
+  },
+  "records": [
+    {
+      "office": "Actual Computer Pointer to THIS FILE; signed sacral PINNING",
+      "inheritedCI": [
+        "CI-093",
+        "CI-006",
+        "CI-014",
+        "CI-096",
+        "CI-097",
+        "CI-074",
+        "CI-080",
+        "CI-084",
+        "CI-092",
+        "CI-099",
+        "CI-118",
+        "CI-135"
+      ],
+      "disposition": "AWAITING INTEGRATION",
+      "humanAuthority": [
+        {
+          "commit": "f30df1d2ba5edf039f1030099bd0b77507cf1990",
+          "path": "docs/correspondencing/earline-invariants-retreading-and-gate.md",
+          "blob": "92a172c81875df87763958c2bed3560bd056d383",
+          "anchor": "priority-invariant--pinning-through-the-actual-computer-pointer"
+        },
+        {
+          "commit": "204c930103bef1f5e385633c569803f90ce75a7a",
+          "path": "docs/correspondencing/retreading-correspondencing-mobs.md",
+          "blob": "498208a2e4c689d37c8dcd743624c43418838e11",
+          "anchor": "one--groundward-return-xt-motor-and-the-two-pointers"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "3b6ecaac90a0dfe03f8ea59dc50654967e884ce4",
+          "path": "docs/engineering/bill-fifteen/thirty-second-compose-menting/mixing-region-tail-pinning/README.md",
+          "blob": "d788d454e6d419b329d99f43e0554c3e02309bfb"
+        },
+        {
+          "commit": "f412118ba652d663351b32a4e671c5a446824dba",
+          "path": "docs/engineering/bill-thirteen/twenty-eighth/full-pittoning/ledger.md",
+          "blob": "61be16a39dc78d2f297e632394eb37e79ad691bd"
+        },
+        {
+          "commit": "081e7d4bcb4ddfc293d211917895aa862eadc2cf",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/threshold-computering/resources.md",
+          "blob": "adc319d64722dfcd7ebbab88b30f02109f959399"
+        },
+        {
+          "commit": "829cfcabdc9eb8832927056195958bb072e3e369",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/threshold-computering/threshold.md",
+          "blob": "8d8f5cc49a78645266bdee3dcb04a7fd0fb5200f"
+        },
+        {
+          "commit": "38c930f53ef2bd72d7fc86ee7577fe62048afa96",
+          "path": "docs/engineering/hardening-appliance-hallway/gobbs-constitutional-succession/evidence/connected.json",
+          "blob": "63b2ba06cedb0e92fe36d0779a08741e6abab640"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/grounding.ex",
+          "blob": "01ef5bf9ff6e4da8bd27d997a64b18b9e3040ec5"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/grounding/resources.ex",
+          "blob": "b323a5bcd1693792fa5211c9c7666097f8ba4624"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/grounding/cabinet.ex",
+          "blob": "ba3206a72428770635b095b6ab2754ed57096328"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/head_tail_registration.ex",
+          "blob": "457ea23c5bba8e843a495154c0879e91cbe5aa44"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex",
+          "blob": "5776bc5caf1e94ae2324ddd3c0657e7d07de3d78"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex",
+          "blob": "16ed69063222e9f95b1763b21a19f1e8b5abeb15"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+          "blob": "5de8b9ab7436066103d3fa2875466e457960ab37"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/ordinary_surfacing.ex",
+          "blob": "1b64c9d7a09afee98b6dddae29e4f250cd5aa716"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+          "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": "Real pointer → same authorized Folder File/particular ROOMING and Pocketing FILE FILE TOWARD. Anchor given at sacral A [3,1.1,−3.175], separate from Seat ONE, modeled issuing pointer and XT Motor/Needle. Carry owning Standing, exact authored revision, preceding and succeeding XT references and discrete TURN.",
+      "inverse": "B(x,y,z)=(x+3,z+5.02,.4−y). Inverse A(u,v,w)=(u−3,.4−w,v−5.02). Vectors use no translation. Return same File locator, Holding, revision, prior receipt and entered Regard. Inverse does not renew TURN.",
+      "applicableTests": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/browser/appliance_constitutional_succession.mjs",
+          "blob": "bc6ed6f3a68405e072d0e3ff3caa2efab72af9ec"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/cabinet_test.exs",
+          "blob": "1b9d8055d882dc26ea2cdfe6b067ad67f06d4ad0"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/seventeenth_grounding_test.exs",
+          "blob": "93827901663ac1fb7d6ed3a9e17111af5de8eb94"
+        }
+      ],
+      "positiveWitness": "Gobbs 4401 reports disposable authorized ordinary source/save/recall. Grounding rechecks current owner, scope, folder path, revision and sequence; eligible surface_open files an existing resource descriptor on the new computational receipt.",
+      "contraryWitness": "Unowned/fresh 4401 has no selected File or native receipt. Earlier stale/wrong-scope/nonmember probes refuse. A rendered geometric pointer or draft read alone carries no File-side PINNING.",
+      "remainingOperands": "Connect one exact authorized File election to the approached ROOMING/Pocketing, sacral source and ordered preceding/succeeding XT receipt without new persistence. Qualify mounted File-side Tail/Needle separately.",
+      "directRegisterDependencies": [
+        "CI-001",
+        "CI-004",
+        "CI-005",
+        "CI-006",
+        "CI-008",
+        "CI-011",
+        "CI-012",
+        "CI-013",
+        "CI-039",
+        "CI-040",
+        "CI-049",
+        "CI-050",
+        "CI-053",
+        "CI-056",
+        "CI-062",
+        "CI-070",
+        "CI-074",
+        "CI-075",
+        "CI-080",
+        "CI-082",
+        "CI-083",
+        "CI-084",
+        "CI-085",
+        "CI-087",
+        "CI-088",
+        "CI-089",
+        "CI-093",
+        "CI-094",
+        "CI-096",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-103",
+        "CI-117",
+        "CI-119",
+        "CI-120",
+        "CI-134"
+      ]
+    },
+    {
+      "office": "REAL PRETEND under Cushion; empty Pocketing and own material",
+      "inheritedCI": [
+        "CI-094",
+        "CI-095",
+        "CI-050",
+        "CI-062",
+        "CI-075",
+        "CI-096",
+        "CI-097",
+        "CI-099",
+        "CI-104",
+        "CI-117",
+        "CI-119"
+      ],
+      "disposition": "AWAITING INTEGRATION",
+      "humanAuthority": [
+        {
+          "commit": "f30df1d2ba5edf039f1030099bd0b77507cf1990",
+          "path": "docs/correspondencing/earline-invariants-retreading-and-gate.md",
+          "blob": "92a172c81875df87763958c2bed3560bd056d383",
+          "anchor": "priority-invariant--pinning-through-the-actual-computer-pointer"
+        },
+        {
+          "commit": "1155d587915f72cbe3746d6e7deaef57870aecd8",
+          "path": "docs/correspondencing/bill-sixteenth-constitutional-succession-inheritance.md",
+          "blob": "bacf444b50052d0b19a5a9f000f369fc2f125f12"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/standing.md",
+          "blob": "edf9e6ef343bfee2820643040635c68e0bb52ad8"
+        },
+        {
+          "commit": "081e7d4bcb4ddfc293d211917895aa862eadc2cf",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/threshold-computering/resources.md",
+          "blob": "adc319d64722dfcd7ebbab88b30f02109f959399"
+        },
+        {
+          "commit": "829cfcabdc9eb8832927056195958bb072e3e369",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/threshold-computering/threshold.md",
+          "blob": "8d8f5cc49a78645266bdee3dcb04a7fd0fb5200f"
+        },
+        {
+          "commit": "38c930f53ef2bd72d7fc86ee7577fe62048afa96",
+          "path": "docs/engineering/hardening-appliance-hallway/gobbs-constitutional-succession/evidence/connected.json",
+          "blob": "63b2ba06cedb0e92fe36d0779a08741e6abab640"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/ordinary_surfacing.ex",
+          "blob": "1b64c9d7a09afee98b6dddae29e4f250cd5aa716"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+          "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/two_arrows.ex",
+          "blob": "df01ed6d04821dbe31b49bef316afc09df5d0f0b"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/grounding.ex",
+          "blob": "01ef5bf9ff6e4da8bd27d997a64b18b9e3040ec5"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+          "blob": "5de8b9ab7436066103d3fa2875466e457960ab37"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": "UP FROM DOWN, FROM DOWN UNDER, FROM HERE, FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE. The under-Cushion Table furnishes a pretend spatial Relationing through particular ROOMING/Pocketing.",
+      "inverse": "Close the prepared Regard to exact selected source and entered posture; restore same owner’s own authored material alongside AT REST independently from any foreign preview.",
+      "applicableTests": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/browser/appliance_constitutional_succession.mjs",
+          "blob": "bc6ed6f3a68405e072d0e3ff3caa2efab72af9ec"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/card_threshold_test.exs",
+          "blob": "73406814e2ec0b8fd293c85ffc18512e3390ebe7"
+        }
+      ],
+      "positiveWitness": "Exact current ordinary route offers one source read and authoring control. Authored and prepared data fields already have distinct offices.",
+      "contraryWitness": "Empty prospective Pocketing carries no authored material. Projected locality, signed Folder membership and occupied transfer remain separately accountable.",
+      "remainingOperands": "Expose the under-Cushion office with the exact authorized origin and own In-Stringing-Mentings. Require no inferred transfer or false Head/Tail at empty entry.",
+      "directRegisterDependencies": [
+        "CI-001",
+        "CI-026",
+        "CI-042",
+        "CI-043",
+        "CI-049",
+        "CI-050",
+        "CI-053",
+        "CI-056",
+        "CI-058",
+        "CI-062",
+        "CI-065",
+        "CI-074",
+        "CI-083",
+        "CI-084",
+        "CI-087",
+        "CI-088",
+        "CI-093",
+        "CI-094",
+        "CI-096",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-103",
+        "CI-113",
+        "CI-120"
+      ]
+    },
+    {
+      "office": "Seat, signed sacral PITTONING and XT/YT hip corners",
+      "inheritedCI": [
+        "CI-004",
+        "CI-011",
+        "CI-012",
+        "CI-013",
+        "CI-014",
+        "CI-015",
+        "CI-017",
+        "CI-044",
+        "CI-068"
+      ],
+      "disposition": "RECOVERED",
+      "humanAuthority": [
+        {
+          "commit": "8ffd1bde2e8ed0e3788759b10913dda723005d59",
+          "path": "docs/correspondencing/bill-sixteenth-workshop-inheritance-stitching.md",
+          "blob": "223c45eb37ecf3330fe43d653885d565761eb120",
+          "anchor": "particular-scene-to-stitch"
+        },
+        {
+          "commit": "f30df1d2ba5edf039f1030099bd0b77507cf1990",
+          "path": "docs/correspondencing/earline-invariants-retreading-and-gate.md",
+          "blob": "92a172c81875df87763958c2bed3560bd056d383",
+          "anchor": "priority-invariant--pinning-through-the-actual-computer-pointer"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/README.md",
+          "blob": "c83207820e9ac3cf348a8c8e43210458bbcac0f5"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/seat-and-passage.md",
+          "blob": "0bacf1c2811ac57c2ebdfb5450b8177a4c903cdb"
+        },
+        {
+          "commit": "f412118ba652d663351b32a4e671c5a446824dba",
+          "path": "docs/engineering/bill-thirteen/twenty-eighth/full-pittoning/ledger.md",
+          "blob": "61be16a39dc78d2f297e632394eb37e79ad691bd"
+        },
+        {
+          "commit": "38c930f53ef2bd72d7fc86ee7577fe62048afa96",
+          "path": "docs/engineering/hardening-appliance-hallway/gobbs-constitutional-succession/evidence/localities.json",
+          "blob": "e1b094c9f2eecbcc8bca64c22dbe29d4d85d03aa"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex",
+          "blob": "5776bc5caf1e94ae2324ddd3c0657e7d07de3d78"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+          "blob": "608927659df1f46db78c8d4e5ee1546563a80d52"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/seated_section.ex",
+          "blob": "3d1e6b663261964e30b4d9d3d98b0d8d59f545f5"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+          "blob": "9f99f5496103af906581a961cdeb41d9ff8f0674"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": "FOUR HERE [±2,+2,0], +X lateral, −Z depth, +Y normal. Sacral [3,1.10,−3.175] at ¾ of .70 Pan. Seat ONE→sacral [0,+.10,−.175]. Patches .12×.12, separate rear-lower corner candidates and Cushion analog +.005 Z.",
+      "inverse": "B(x,y,z)=(x+3,z+5.02,.4−y). Inverse A(u,v,w)=(u−3,.4−w,v−5.02). Vectors use no translation. Retain invariant anatomical labels and recover ordered edges before and after reverse.",
+      "applicableTests": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/seated_section_test.exs",
+          "blob": "f32170ce0c2c9aad5730b94b5456eb3277180ba5"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/browser/appliance_constitutional_succession.mjs",
+          "blob": "bc6ed6f3a68405e072d0e3ff3caa2efab72af9ec"
+        }
+      ],
+      "positiveWitness": "Archived three ordered hip fan triangles each ≈.006809027. Exact A/B acknowledges actual source, and plain regard leaves the upright Post in its own office.",
+      "contraryWitness": "1.75 is tentative recollection. Visually convenient corners and apparent Post overlap do not assign body contact.",
+      "remainingOperands": "Existing numerical office is recovered. A finite supported corner-to-Pan/Cushion contact, mount and load must qualify independently.",
+      "directRegisterDependencies": [
+        "CI-001",
+        "CI-002",
+        "CI-003",
+        "CI-011",
+        "CI-012",
+        "CI-013",
+        "CI-014",
+        "CI-016",
+        "CI-022",
+        "CI-026",
+        "CI-031",
+        "CI-043",
+        "CI-065",
+        "CI-067"
+      ]
+    },
+    {
+      "office": "Cushion, Wind Bag, Mixing, Valve and Tail phase",
+      "inheritedCI": [
+        "CI-014",
+        "CI-015",
+        "CI-022",
+        "CI-023",
+        "CI-024",
+        "CI-051",
+        "CI-067",
+        "CI-068",
+        "CI-123",
+        "CI-129"
+      ],
+      "disposition": "AWAITING QUALIFICATION",
+      "humanAuthority": [
+        {
+          "commit": "8ffd1bde2e8ed0e3788759b10913dda723005d59",
+          "path": "docs/correspondencing/bill-sixteenth-workshop-inheritance-stitching.md",
+          "blob": "223c45eb37ecf3330fe43d653885d565761eb120",
+          "anchor": "particular-scene-to-stitch"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/README.md",
+          "blob": "c83207820e9ac3cf348a8c8e43210458bbcac0f5"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/seat-and-passage.md",
+          "blob": "0bacf1c2811ac57c2ebdfb5450b8177a4c903cdb"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/stitch.json",
+          "blob": "e1e91392727537bc6bd25ccb70e6d0b374aa7de0"
+        },
+        {
+          "commit": "3b6ecaac90a0dfe03f8ea59dc50654967e884ce4",
+          "path": "docs/engineering/bill-fifteen/thirty-second-compose-menting/mixing-region-tail-pinning/README.md",
+          "blob": "d788d454e6d419b329d99f43e0554c3e02309bfb"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex",
+          "blob": "230b4c1fc82f92b6fdc49bc1259bd72179aa0800"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+          "blob": "033af70f2f60b3cdc440777cb4e4700e0ddef627"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+          "blob": "42dabe1b8e0661adec1ad37acd69d7870f492e4a"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+          "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+          "blob": "9f99f5496103af906581a961cdeb41d9ff8f0674"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": ".06 mixing Y .94–1.00, .04 lower closure, .06 Pan. U3 [3.08,1.45,−2.10]→[3.08,.67,−2.82]. /15→/16→/17 +Y through Station 24. Exact authored Tail is 1.5931650944 from separate reliable SIX candidate.",
+      "inverse": "B(x,y,z)=(x+3,z+5.02,.4−y). Inverse A(u,v,w)=(u−3,.4−w,v−5.02). Vectors use no translation. Both directed Pan hits retain their own boundary. The short candidate-to-Axle closes contact only at t=1.",
+      "applicableTests": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/native.exs",
+          "blob": "081243ecc6201b0a42fda4fb5b957a4ecdc3e0b2"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/finite_ribbon_closure_test.exs",
+          "blob": "17ef01c6de511d27dc54da947fdde42d827bc7f2"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/seated_section_test.exs",
+          "blob": "f32170ce0c2c9aad5730b94b5456eb3277180ba5"
+        }
+      ],
+      "positiveWitness": "U3 fore-oblique clears selected stock at .015 padding. Detached relief +.0423678657, ring lateral margin .0211839328.",
+      "contraryWitness": "Vertical U3 and Eye→Axle meet Pan first. Intact occupied route −.15. Installed actuation is nil in 4400 and carried as held in the 4401 Return.",
+      "remainingOperands": "Named Wind Bag inlet/outlet, Inkwell, actual Cushion delivery, mouth/support and installed flap motion require a common signed frame and loaded sweep.",
+      "directRegisterDependencies": [
+        "CI-011",
+        "CI-012",
+        "CI-013",
+        "CI-014",
+        "CI-022",
+        "CI-023",
+        "CI-024",
+        "CI-040",
+        "CI-049",
+        "CI-051",
+        "CI-064",
+        "CI-065",
+        "CI-067",
+        "CI-068",
+        "CI-083",
+        "CI-088",
+        "CI-092",
+        "CI-094",
+        "CI-095",
+        "CI-127"
+      ]
+    },
+    {
+      "office": "Gallery Floor and Door",
+      "inheritedCI": [
+        "CI-049",
+        "CI-050",
+        "CI-053",
+        "CI-054",
+        "CI-056",
+        "CI-062",
+        "CI-064",
+        "CI-123"
+      ],
+      "disposition": "AWAITING QUALIFICATION",
+      "humanAuthority": [
+        {
+          "commit": "8ffd1bde2e8ed0e3788759b10913dda723005d59",
+          "path": "docs/correspondencing/bill-sixteenth-workshop-inheritance-stitching.md",
+          "blob": "223c45eb37ecf3330fe43d653885d565761eb120",
+          "anchor": "particular-scene-to-stitch"
+        },
+        {
+          "commit": "1155d587915f72cbe3746d6e7deaef57870aecd8",
+          "path": "docs/correspondencing/bill-sixteenth-constitutional-succession-inheritance.md",
+          "blob": "bacf444b50052d0b19a5a9f000f369fc2f125f12"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/seat-and-passage.md",
+          "blob": "0bacf1c2811ac57c2ebdfb5450b8177a4c903cdb"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/stitch.json",
+          "blob": "e1e91392727537bc6bd25ccb70e6d0b374aa7de0"
+        },
+        {
+          "commit": "38c930f53ef2bd72d7fc86ee7577fe62048afa96",
+          "path": "docs/engineering/hardening-appliance-hallway/gobbs-constitutional-succession/evidence/connected.json",
+          "blob": "63b2ba06cedb0e92fe36d0779a08741e6abab640"
+        },
+        {
+          "commit": "081e7d4bcb4ddfc293d211917895aa862eadc2cf",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/threshold-computering/resources.md",
+          "blob": "adc319d64722dfcd7ebbab88b30f02109f959399"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex",
+          "blob": "a5c050f15475f80cb9c4b42998b3b0a69af767ef"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+          "blob": "cfba4dc9209012948a91df4a885476a1c8694211"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/footing_passage.ex",
+          "blob": "e537b33d673b1db7590b5b2ba229a0796d93b5c3"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+          "blob": "5de8b9ab7436066103d3fa2875466e457960ab37"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": "Historical .60 Floor→Door gauge −90° about +Z, center delta [−.16,+.94,0], lower jamb +.64. Native survey and lower Cylinder are separately located.",
+      "inverse": "Use +90° on local offsets and inverse placement; A/B world read recovers matching ordered vertices.",
+      "applicableTests": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/browser/appliance_constitutional_succession.mjs",
+          "blob": "bc6ed6f3a68405e072d0e3ff3caa2efab72af9ec"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/responsive_approach_test.exs",
+          "blob": "4f92220fa7c84cfe66e221b9328b8277c37a5851"
+        }
+      ],
+      "positiveWitness": "Selected archived Floor line clears; centered /63 +.240. Gobbs reports current signed Door reach after SWIRL.",
+      "contraryWitness": "Separate slab control hits X=4.295; offset /63 gives −.010. Survey, repertory Door title and mounted receiver remain distinct.",
+      "remainingOperands": "Bind actual Door label, shape, supported path and Floor/Cabinet correspondence. Demonstrate same-Door receiving and independent stock clearance.",
+      "directRegisterDependencies": [
+        "CI-001",
+        "CI-049",
+        "CI-050",
+        "CI-051",
+        "CI-052",
+        "CI-053",
+        "CI-054",
+        "CI-055",
+        "CI-056",
+        "CI-058",
+        "CI-062",
+        "CI-064",
+        "CI-073",
+        "CI-082",
+        "CI-083",
+        "CI-088",
+        "CI-096",
+        "CI-097",
+        "CI-099"
+      ]
+    },
+    {
+      "office": "CUBICAL Cage camera and internal ZERO,ZERO",
+      "inheritedCI": [
+        "CI-012",
+        "CI-015",
+        "CI-031",
+        "CI-034",
+        "CI-037",
+        "CI-038",
+        "CI-063",
+        "CI-085",
+        "CI-130",
+        "CI-131",
+        "CI-144"
+      ],
+      "disposition": "AWAITING QUALIFICATION",
+      "humanAuthority": [
+        {
+          "commit": "8ffd1bde2e8ed0e3788759b10913dda723005d59",
+          "path": "docs/correspondencing/bill-sixteenth-workshop-inheritance-stitching.md",
+          "blob": "223c45eb37ecf3330fe43d653885d565761eb120",
+          "anchor": "particular-scene-to-stitch"
+        },
+        {
+          "commit": "1155d587915f72cbe3746d6e7deaef57870aecd8",
+          "path": "docs/correspondencing/bill-sixteenth-constitutional-succession-inheritance.md",
+          "blob": "bacf444b50052d0b19a5a9f000f369fc2f125f12"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/README.md",
+          "blob": "c83207820e9ac3cf348a8c8e43210458bbcac0f5"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/native.json",
+          "blob": "ed95e2b51f3fa14270bf20757034ca16f9f6af87"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/bearing.md",
+          "blob": "5a318d8fa67abd93c5fd3209674739a28cb737d6"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/stringing_standing.ex",
+          "blob": "55356a309ec1a722c0cb3dbbc576f888d5acd9d1"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/card_threshold.ex",
+          "blob": "033af70f2f60b3cdc440777cb4e4700e0ddef627"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex",
+          "blob": "5776bc5caf1e94ae2324ddd3c0657e7d07de3d78"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+          "blob": "4623b9ce36bbf729fdfe9352e47f751e500cfa32"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/appliance-shell.js",
+          "blob": "5703876f527b3da27ff603897e68b4993124ff7d"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": "Ordered c-cage center [4.275128257,.495552166,−2.947043475]. Chest [3,1.43,−2.96]→Cage offset A [+1.275128257,−.934447834,+.012956525]. Actual camera named FROM CUBICAL Cage, offset from internal un-vanishing ZERO,ZERO.",
+      "inverse": "B(x,y,z)=(x+3,z+5.02,.4−y). Inverse A(u,v,w)=(u−3,.4−w,v−5.02). Vectors use no translation. Reverse chest comparison from the same named Cage. Camera pose requires its own signed basis and inverse.",
+      "applicableTests": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/native.exs",
+          "blob": "081243ecc6201b0a42fda4fb5b957a4ecdc3e0b2"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/browser/appliance_constitutional_succession.mjs",
+          "blob": "bc6ed6f3a68405e072d0e3ff3caa2efab72af9ec"
+        }
+      ],
+      "positiveWitness": "Existing Cage/Chest comparison, seated Eye, fixed Table/Snail House and historical carried shoulder cameras retain individually recoverable localities.",
+      "contraryWitness": "StringingStanding internal originCoordinate and embodiedToAxialTransform are nil. Chest point cannot supply the internal zero or installed optical transform.",
+      "remainingOperands": "Register real signed internal ZERO,ZERO, Cage optical origin, emitter, basis and phase. Keep shoulder, fixed, Eye and independent Light distinct.",
+      "directRegisterDependencies": [
+        "CI-001",
+        "CI-005",
+        "CI-006",
+        "CI-008",
+        "CI-009",
+        "CI-011",
+        "CI-012",
+        "CI-014",
+        "CI-016",
+        "CI-017",
+        "CI-021",
+        "CI-026",
+        "CI-029",
+        "CI-030",
+        "CI-031",
+        "CI-034",
+        "CI-035",
+        "CI-036",
+        "CI-037",
+        "CI-038",
+        "CI-039",
+        "CI-040",
+        "CI-041",
+        "CI-043",
+        "CI-056",
+        "CI-057",
+        "CI-063",
+        "CI-065",
+        "CI-068",
+        "CI-069",
+        "CI-074",
+        "CI-079",
+        "CI-082",
+        "CI-083",
+        "CI-125",
+        "CI-130",
+        "CI-131",
+        "CI-132",
+        "CI-134",
+        "CI-135",
+        "CI-136",
+        "CI-139",
+        "CI-142"
+      ]
+    },
+    {
+      "office": "Following Lanterning and elected carried camera",
+      "inheritedCI": [
+        "CI-031",
+        "CI-037",
+        "CI-038",
+        "CI-069",
+        "CI-070",
+        "CI-089",
+        "CI-092",
+        "CI-107",
+        "CI-108",
+        "CI-109",
+        "CI-130",
+        "CI-142"
+      ],
+      "disposition": "AWAITING INTEGRATION",
+      "humanAuthority": [
+        {
+          "commit": "8ffd1bde2e8ed0e3788759b10913dda723005d59",
+          "path": "docs/correspondencing/bill-sixteenth-workshop-inheritance-stitching.md",
+          "blob": "223c45eb37ecf3330fe43d653885d565761eb120",
+          "anchor": "particular-scene-to-stitch"
+        },
+        {
+          "commit": "1155d587915f72cbe3746d6e7deaef57870aecd8",
+          "path": "docs/correspondencing/bill-sixteenth-constitutional-succession-inheritance.md",
+          "blob": "bacf444b50052d0b19a5a9f000f369fc2f125f12"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/README.md",
+          "blob": "c83207820e9ac3cf348a8c8e43210458bbcac0f5"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/bearing.md",
+          "blob": "5a318d8fa67abd93c5fd3209674739a28cb737d6"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/native.json",
+          "blob": "ed95e2b51f3fa14270bf20757034ca16f9f6af87"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/workshop/lanterning.ex",
+          "blob": "f239c475261eb686c6053c14fa7b7ed304ccb4ea"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex",
+          "blob": "ecf7ed845c6449acd24ccdbfd3c570c8dd594a5b"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/sensory_regarding.ex",
+          "blob": "c0eaa10d337db3688f3257b66ab2f2d6a7509017"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex",
+          "blob": "16ed69063222e9f95b1763b21a19f1e8b5abeb15"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex",
+          "blob": "20a5154ab9e2cbdbc90d17313e801c2965440ea4"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-recursive.js",
+          "blob": "2a066f1f16c203a51cbb4eeb3f8413b989a05041"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": "One elected signed phase/target FROM HERE, with receipt-bound COB pose or fixed seated Eye as appropriate. +7.698297° Lean XT and +35.363395° Lean YT are historical address comparison.",
+      "inverse": "Elected camera pose transforms by R=FₕF₇ᵀ, inverse Rᵀ with corresponding Head and predecessor origins. Restore held light/target or explicit absent state.",
+      "applicableTests": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/sensory_regarding_test.exs",
+          "blob": "98e8f862667cb082cf0c89d95ed71d566eaa5ae4"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/bearing.py",
+          "blob": "d5811cb69b3a2be719f12d359eb8a8e160bca8c3"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/browser/appliance_constitutional_succession.mjs",
+          "blob": "bc6ed6f3a68405e072d0e3ff3caa2efab72af9ec"
+        }
+      ],
+      "positiveWitness": "Existing phase/attention consumers retain source revision, target and THEN/OTHERWISE. Two consecutive computational samples have actual signed transport.",
+      "contraryWitness": "Illustration lamp or freely orbiting yaw is insufficient. Current closed Eye/Light skew and raised Light negative remain external to Lanterning-phase visibility.",
+      "remainingOperands": "Apply once to same recent authorized target/receipt and restore exact view, light and focus. A mounted independent emitter and finite post-opening route need qualification.",
+      "directRegisterDependencies": [
+        "CI-005",
+        "CI-008",
+        "CI-012",
+        "CI-016",
+        "CI-017",
+        "CI-026",
+        "CI-029",
+        "CI-030",
+        "CI-031",
+        "CI-033",
+        "CI-034",
+        "CI-035",
+        "CI-036",
+        "CI-037",
+        "CI-038",
+        "CI-039",
+        "CI-050",
+        "CI-055",
+        "CI-056",
+        "CI-057",
+        "CI-062",
+        "CI-063",
+        "CI-064",
+        "CI-065",
+        "CI-068",
+        "CI-069",
+        "CI-070",
+        "CI-071",
+        "CI-072",
+        "CI-074",
+        "CI-079",
+        "CI-082",
+        "CI-087",
+        "CI-088",
+        "CI-089",
+        "CI-098",
+        "CI-099",
+        "CI-100",
+        "CI-102",
+        "CI-105",
+        "CI-106",
+        "CI-107",
+        "CI-108",
+        "CI-109",
+        "CI-125",
+        "CI-130",
+        "CI-131",
+        "CI-132",
+        "CI-133",
+        "CI-138"
+      ]
+    },
+    {
+      "office": "Invariant YT TO YT and recurring YT TOWARD YT",
+      "inheritedCI": [
+        "CI-008",
+        "CI-039",
+        "CI-051",
+        "CI-062",
+        "CI-074",
+        "CI-075",
+        "CI-084",
+        "CI-090",
+        "CI-092",
+        "CI-099",
+        "CI-141"
+      ],
+      "disposition": "RECOVERED",
+      "humanAuthority": [
+        {
+          "commit": "1155d587915f72cbe3746d6e7deaef57870aecd8",
+          "path": "docs/correspondencing/bill-sixteenth-constitutional-succession-inheritance.md",
+          "blob": "bacf444b50052d0b19a5a9f000f369fc2f125f12"
+        },
+        {
+          "commit": "8ffd1bde2e8ed0e3788759b10913dda723005d59",
+          "path": "docs/correspondencing/bill-sixteenth-workshop-inheritance-stitching.md",
+          "blob": "223c45eb37ecf3330fe43d653885d565761eb120",
+          "anchor": "particular-scene-to-stitch"
+        },
+        {
+          "commit": "204c930103bef1f5e385633c569803f90ce75a7a",
+          "path": "docs/correspondencing/retreading-correspondencing-mobs.md",
+          "blob": "498208a2e4c689d37c8dcd743624c43418838e11",
+          "anchor": "one--groundward-return-xt-motor-and-the-two-pointers"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/bearing.md",
+          "blob": "5a318d8fa67abd93c5fd3209674739a28cb737d6"
+        },
+        {
+          "commit": "829cfcabdc9eb8832927056195958bb072e3e369",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/threshold-computering/threshold.md",
+          "blob": "8d8f5cc49a78645266bdee3dcb04a7fd0fb5200f"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+          "blob": "42dabe1b8e0661adec1ad37acd69d7870f492e4a"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/two_arrows.ex",
+          "blob": "df01ed6d04821dbe31b49bef316afc09df5d0f0b"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+          "blob": "608927659df1f46db78c8d4e5ee1546563a80d52"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+          "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/ordinary_surfacing.ex",
+          "blob": "1b64c9d7a09afee98b6dddae29e4f250cd5aa716"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": "Keep YT TO YT invariant. Recurring YT TOWARD YT FROM HERE is retained HERE→TURN origin, with opposite preceding Tail. YT TOWARD YT FROM THERE retained by the receipt. YT TOWARD XT FROM HERE RE-ZIPPERING uses the same addressed Road.",
+      "inverse": "B(x,y,z)=(x+3,z+5.02,.4−y). Inverse A(u,v,w)=(u−3,.4−w,v−5.02). Vectors use no translation. Return along the same addressed Road, without a further receipt or material substitution.",
+      "applicableTests": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/card_relationings_test.exs",
+          "blob": "37ddd3ae15aadd8d7a2c14f3de2b89dacef83cb0"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/seventh_reference_test.exs",
+          "blob": "b99ea1bf4b35d45c660abe32fcf671476358de06"
+        }
+      ],
+      "positiveWitness": "Native append and prior computational receipt carry material, predecessor and separate signed directions.",
+      "contraryWitness": "Pending/appearing course and actual mounted joining remain separate. TwoArrows retains stock/S-E-A-M/support hold.",
+      "remainingOperands": "The sourced lines and recurrence are recovered. Mounted same-Road carry requires loaded S-E-A-M/support, matched receiving head and explicit qualification.",
+      "directRegisterDependencies": [
+        "CI-003",
+        "CI-004",
+        "CI-005",
+        "CI-006",
+        "CI-008",
+        "CI-038",
+        "CI-039",
+        "CI-040",
+        "CI-049",
+        "CI-050",
+        "CI-056",
+        "CI-058",
+        "CI-062",
+        "CI-064",
+        "CI-065",
+        "CI-070",
+        "CI-074",
+        "CI-075",
+        "CI-081",
+        "CI-082",
+        "CI-083",
+        "CI-084",
+        "CI-087",
+        "CI-088",
+        "CI-089",
+        "CI-090",
+        "CI-092",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-104",
+        "CI-117",
+        "CI-118",
+        "CI-120",
+        "CI-123",
+        "CI-126",
+        "CI-140"
+      ]
+    },
+    {
+      "office": "Particular XT TOWARD YT and XT TO YT FROM HERE",
+      "inheritedCI": [
+        "CI-005",
+        "CI-006",
+        "CI-008",
+        "CI-039",
+        "CI-074",
+        "CI-075",
+        "CI-080",
+        "CI-091",
+        "CI-092",
+        "CI-133",
+        "CI-139"
+      ],
+      "disposition": "RECOVERED",
+      "humanAuthority": [
+        {
+          "commit": "204c930103bef1f5e385633c569803f90ce75a7a",
+          "path": "docs/correspondencing/retreading-correspondencing-mobs.md",
+          "blob": "498208a2e4c689d37c8dcd743624c43418838e11",
+          "anchor": "one--groundward-return-xt-motor-and-the-two-pointers"
+        },
+        {
+          "commit": "1155d587915f72cbe3746d6e7deaef57870aecd8",
+          "path": "docs/correspondencing/bill-sixteenth-constitutional-succession-inheritance.md",
+          "blob": "bacf444b50052d0b19a5a9f000f369fc2f125f12"
+        },
+        {
+          "commit": "8ffd1bde2e8ed0e3788759b10913dda723005d59",
+          "path": "docs/correspondencing/bill-sixteenth-workshop-inheritance-stitching.md",
+          "blob": "223c45eb37ecf3330fe43d653885d565761eb120",
+          "anchor": "particular-scene-to-stitch"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/bearing.md",
+          "blob": "5a318d8fa67abd93c5fd3209674739a28cb737d6"
+        },
+        {
+          "commit": "829cfcabdc9eb8832927056195958bb072e3e369",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/threshold-computering/threshold.md",
+          "blob": "8d8f5cc49a78645266bdee3dcb04a7fd0fb5200f"
+        },
+        {
+          "commit": "3b6ecaac90a0dfe03f8ea59dc50654967e884ce4",
+          "path": "docs/engineering/bill-fifteen/thirty-second-compose-menting/mixing-region-tail-pinning/README.md",
+          "blob": "d788d454e6d419b329d99f43e0554c3e02309bfb"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/bearingings.ex",
+          "blob": "13c2ff728d989d8068232e78b661426bf3058320"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex",
+          "blob": "42dabe1b8e0661adec1ad37acd69d7870f492e4a"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+          "blob": "608927659df1f46db78c8d4e5ee1546563a80d52"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/two_arrows.ex",
+          "blob": "df01ed6d04821dbe31b49bef316afc09df5d0f0b"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/ordinary_surfacing.ex",
+          "blob": "1b64c9d7a09afee98b6dddae29e4f250cd5aa716"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+          "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": "Particular directed XT TOWARD YT is the appointed Nozzle/bearing and authorship office. XT TO YT FROM HERE retains its distinct named locality. Existing opening YT from HERE represents XT TO XT TURN FROM DOWN UNDER.",
+      "inverse": "Recover source direction and preceding locator, and return the resulting regard in the opposite signed chart without exchanging TO and TOWARD.",
+      "applicableTests": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/card_relationings_test.exs",
+          "blob": "37ddd3ae15aadd8d7a2c14f3de2b89dacef83cb0"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/seventh_reference_test.exs",
+          "blob": "b99ea1bf4b35d45c660abe32fcf671476358de06"
+        }
+      ],
+      "positiveWitness": "Exact native Road and source registration preserve prepared Opening, held Road and authorized computed commit.",
+      "contraryWitness": "Prepared Needle −90° about +XT and ordinary Tail +64.586987244° purchase have separate origin, axis and scope. Do not use either as universal coupling.",
+      "remainingOperands": "Continue separate mesh relation, claimed signed appointed mounting, and new-Head predecessor qualification where needed.",
+      "directRegisterDependencies": [
+        "CI-004",
+        "CI-005",
+        "CI-006",
+        "CI-008",
+        "CI-022",
+        "CI-023",
+        "CI-024",
+        "CI-025",
+        "CI-035",
+        "CI-038",
+        "CI-039",
+        "CI-040",
+        "CI-056",
+        "CI-062",
+        "CI-063",
+        "CI-064",
+        "CI-070",
+        "CI-074",
+        "CI-075",
+        "CI-082",
+        "CI-083",
+        "CI-084",
+        "CI-085",
+        "CI-086",
+        "CI-087",
+        "CI-088",
+        "CI-092",
+        "CI-098",
+        "CI-099",
+        "CI-123",
+        "CI-127",
+        "CI-129",
+        "CI-132",
+        "CI-135",
+        "CI-136"
+      ]
+    },
+    {
+      "office": "Reciprocal signed Resolutioning and SEVENTH balance",
+      "inheritedCI": [
+        "CI-008",
+        "CI-016",
+        "CI-038",
+        "CI-039",
+        "CI-040",
+        "CI-083",
+        "CI-092",
+        "CI-127",
+        "CI-129",
+        "CI-139",
+        "CI-142"
+      ],
+      "disposition": "AWAITING INTEGRATION",
+      "humanAuthority": [
+        {
+          "commit": "8ffd1bde2e8ed0e3788759b10913dda723005d59",
+          "path": "docs/correspondencing/bill-sixteenth-workshop-inheritance-stitching.md",
+          "blob": "223c45eb37ecf3330fe43d653885d565761eb120",
+          "anchor": "particular-scene-to-stitch"
+        },
+        {
+          "commit": "1155d587915f72cbe3746d6e7deaef57870aecd8",
+          "path": "docs/correspondencing/bill-sixteenth-constitutional-succession-inheritance.md",
+          "blob": "bacf444b50052d0b19a5a9f000f369fc2f125f12"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/README.md",
+          "blob": "c83207820e9ac3cf348a8c8e43210458bbcac0f5"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/native.json",
+          "blob": "ed95e2b51f3fa14270bf20757034ca16f9f6af87"
+        },
+        {
+          "commit": "829cfcabdc9eb8832927056195958bb072e3e369",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/threshold-computering/threshold.md",
+          "blob": "8d8f5cc49a78645266bdee3dcb04a7fd0fb5200f"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/seventh_reference.ex",
+          "blob": "784e7ee69dc0a5cb01afce5e3f9c1dd071ff636a"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+          "blob": "2a2e86bdf84c6334e862f4307cbed95ab160cd0d"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+          "blob": "9ca94aff99f2c551467dd4f3897c0c3ea54d87fc"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/ordinary_surfacing.ex",
+          "blob": "1b64c9d7a09afee98b6dddae29e4f250cd5aa716"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+          "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": "Use exact directed Human clause in Workshop charge, with both sides and all FROM HEREs. Current station −5/+5: ±45° and ZERO residual .9358555137; current station 0 qualifies A/B; developed 1.8250540527 minus chord 1.6860901518 = .1389639009.",
+      "inverse": "Ordered A/B station 0 returns within 4.44×10⁻¹⁶; preserve reversed-order refusal and both signed partial comparisons.",
+      "applicableTests": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/native.exs",
+          "blob": "081243ecc6201b0a42fda4fb5b957a4ecdc3e0b2"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/seventh_reference_test.exs",
+          "blob": "b99ea1bf4b35d45c660abe32fcf671476358de06"
+        }
+      ],
+      "positiveWitness": "Exact 4400 ordered ZERO in both charts and preserved directed terminal .047383600134777.",
+      "contraryWitness": "Nonzero stations refuse the ZERO test; historical 25/26 Letter count is no split law, closed Eye/Light skew gives no mounted THIRD SEAM.",
+      "remainingOperands": "Reconcile native elected receivers and predecessor balance before fixing signed THREE-over-FOUR / FOUR-over-THREE, side and mounted curve transfer.",
+      "directRegisterDependencies": [
+        "CI-001",
+        "CI-004",
+        "CI-005",
+        "CI-008",
+        "CI-009",
+        "CI-010",
+        "CI-014",
+        "CI-022",
+        "CI-023",
+        "CI-024",
+        "CI-025",
+        "CI-026",
+        "CI-031",
+        "CI-033",
+        "CI-034",
+        "CI-035",
+        "CI-036",
+        "CI-037",
+        "CI-038",
+        "CI-039",
+        "CI-040",
+        "CI-042",
+        "CI-043",
+        "CI-051",
+        "CI-053",
+        "CI-055",
+        "CI-056",
+        "CI-057",
+        "CI-062",
+        "CI-063",
+        "CI-064",
+        "CI-069",
+        "CI-070",
+        "CI-071",
+        "CI-072",
+        "CI-075",
+        "CI-079",
+        "CI-083",
+        "CI-084",
+        "CI-085",
+        "CI-086",
+        "CI-087",
+        "CI-088",
+        "CI-089",
+        "CI-092",
+        "CI-098",
+        "CI-099",
+        "CI-100",
+        "CI-102",
+        "CI-105",
+        "CI-123",
+        "CI-125",
+        "CI-127",
+        "CI-129",
+        "CI-130",
+        "CI-131",
+        "CI-132",
+        "CI-133",
+        "CI-135",
+        "CI-136",
+        "CI-138"
+      ]
+    },
+    {
+      "office": "SEVENTH terminal to succeeding Head",
+      "inheritedCI": [
+        "CI-006",
+        "CI-074",
+        "CI-075",
+        "CI-080",
+        "CI-083",
+        "CI-084",
+        "CI-088",
+        "CI-090",
+        "CI-092",
+        "CI-099",
+        "CI-141"
+      ],
+      "disposition": "RECOVERED",
+      "humanAuthority": [
+        {
+          "commit": "1155d587915f72cbe3746d6e7deaef57870aecd8",
+          "path": "docs/correspondencing/bill-sixteenth-constitutional-succession-inheritance.md",
+          "blob": "bacf444b50052d0b19a5a9f000f369fc2f125f12"
+        },
+        {
+          "commit": "8ffd1bde2e8ed0e3788759b10913dda723005d59",
+          "path": "docs/correspondencing/bill-sixteenth-workshop-inheritance-stitching.md",
+          "blob": "223c45eb37ecf3330fe43d653885d565761eb120",
+          "anchor": "particular-scene-to-stitch"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/bearing.md",
+          "blob": "5a318d8fa67abd93c5fd3209674739a28cb737d6"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/standing.md",
+          "blob": "edf9e6ef343bfee2820643040635c68e0bb52ad8"
+        },
+        {
+          "commit": "829cfcabdc9eb8832927056195958bb072e3e369",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/threshold-computering/threshold.md",
+          "blob": "8d8f5cc49a78645266bdee3dcb04a7fd0fb5200f"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/seventh_reference.ex",
+          "blob": "784e7ee69dc0a5cb01afce5e3f9c1dd071ff636a"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex",
+          "blob": "16ed69063222e9f95b1763b21a19f1e8b5abeb15"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/two_arrows.ex",
+          "blob": "df01ed6d04821dbe31b49bef316afc09df5d0f0b"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_encompassing.ex",
+          "blob": "9340e68dfa1e1f126892cf2aba6a79396c918bdf"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+          "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-recursive.js",
+          "blob": "2a066f1f16c203a51cbb4eeb3f8413b989a05041"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": "Consecutive TURNs same Holding with previous terminal equal to successor FROM Needle; same Road/material/revision. 50.7105931375° held and −1.3480962884° off-center signed change in earlier A trials.",
+      "inverse": "Apply ordered frame transport and its transpose, p→Head+R(p−terminal); prior read archived with max ~1.26×10⁻¹⁵ inverse.",
+      "applicableTests": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/bearing.py",
+          "blob": "d5811cb69b3a2be719f12d359eb8a8e160bca8c3"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/seventh_reference_test.exs",
+          "blob": "b99ea1bf4b35d45c660abe32fcf671476358de06"
+        }
+      ],
+      "positiveWitness": "Exact computational receipt ancestry and prepared Head exist, with stale/wrong source guard.",
+      "contraryWitness": "Terminal reader issues no installed mounting or Landinging receipt. Earlier directions cannot mark acquired material by label.",
+      "remainingOperands": "Repeat on same authorized receipt pair for current visible carried consumer; mounted Tail-Cage support and intervention still qualify separately.",
+      "directRegisterDependencies": [
+        "CI-003",
+        "CI-004",
+        "CI-005",
+        "CI-006",
+        "CI-008",
+        "CI-039",
+        "CI-051",
+        "CI-056",
+        "CI-062",
+        "CI-070",
+        "CI-074",
+        "CI-075",
+        "CI-081",
+        "CI-082",
+        "CI-083",
+        "CI-084",
+        "CI-087",
+        "CI-088",
+        "CI-089",
+        "CI-090",
+        "CI-092",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-104",
+        "CI-117",
+        "CI-118",
+        "CI-120",
+        "CI-123",
+        "CI-126",
+        "CI-140"
+      ]
+    },
+    {
+      "office": "Ceiling, successor Flooring and THIS NEXT APPROACHING LANDINGING FROM HERE",
+      "inheritedCI": [
+        "CI-002",
+        "CI-003",
+        "CI-010",
+        "CI-053",
+        "CI-080",
+        "CI-081",
+        "CI-082",
+        "CI-088",
+        "CI-104",
+        "CI-117",
+        "CI-127",
+        "CI-140",
+        "CI-141"
+      ],
+      "disposition": "AWAITING QUALIFICATION",
+      "humanAuthority": [
+        {
+          "commit": "1155d587915f72cbe3746d6e7deaef57870aecd8",
+          "path": "docs/correspondencing/bill-sixteenth-constitutional-succession-inheritance.md",
+          "blob": "bacf444b50052d0b19a5a9f000f369fc2f125f12"
+        },
+        {
+          "commit": "8ffd1bde2e8ed0e3788759b10913dda723005d59",
+          "path": "docs/correspondencing/bill-sixteenth-workshop-inheritance-stitching.md",
+          "blob": "223c45eb37ecf3330fe43d653885d565761eb120",
+          "anchor": "particular-scene-to-stitch"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/standing.md",
+          "blob": "edf9e6ef343bfee2820643040635c68e0bb52ad8"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/README.md",
+          "blob": "c83207820e9ac3cf348a8c8e43210458bbcac0f5"
+        },
+        {
+          "commit": "829cfcabdc9eb8832927056195958bb072e3e369",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/threshold-computering/threshold.md",
+          "blob": "8d8f5cc49a78645266bdee3dcb04a7fd0fb5200f"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/closing_framing.ex",
+          "blob": "ebe3871150d597fa8e55c167cbf3de08d2c4cd2a"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+          "blob": "2754ef540a2450d045fed38207a02cd5662afff3"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_successor.ex",
+          "blob": "784e975f1bebe3ff3e1a8e21bcb3c65fd5afe810"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_closure.ex",
+          "blob": "a8f262dd9b6fff1e090d8435c1abc3c017dc21d5"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+          "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/conjoint_diorama.ex",
+          "blob": "5a09378e916b5a05ff13a0ba39f6815dd6a97b74"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": "Centers A [3,0,−2], [3,6,−2], [3,12,−2]. On the common boundary old Ceiling receiving normal −Y, successor Floor +Y in A. B +Z/−Z.",
+      "inverse": "B(x,y,z)=(x+3,z+5.02,.4−y). Inverse A(u,v,w)=(u−3,.4−w,v−5.02). Vectors use no translation. Hold old boundary and read next Framing. Restore named owner, prior authored scene and view.",
+      "applicableTests": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/standing.exs",
+          "blob": "a7306efafeebfe0b121e4fa0de07358112dac9a8"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/conjoint_diorama_test.exs",
+          "blob": "a003d5d1fe6fdd998deb5f02e4dc4bc317b3a93b"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/finite_ribbon_closure_test.exs",
+          "blob": "17ef01c6de511d27dc54da947fdde42d827bc7f2"
+        }
+      ],
+      "positiveWitness": "Two prepared boundary comparisons and ordered computational fixture; actualAcquired false and receipt nil.",
+      "contraryWitness": "Prepared, displaced/missing predecessor and wrong terminal pin refuse. ALONGSIDE prepared clears, posed FROM WITHIN contact [−.1530687001,+.04].",
+      "remainingOperands": "Same-Door supported admission, exact predecessor pin, finite independent forward Light, mounted Footing and a separate acquired receipt before promoting Floor.",
+      "directRegisterDependencies": [
+        "CI-001",
+        "CI-002",
+        "CI-003",
+        "CI-004",
+        "CI-007",
+        "CI-008",
+        "CI-009",
+        "CI-010",
+        "CI-011",
+        "CI-014",
+        "CI-039",
+        "CI-049",
+        "CI-051",
+        "CI-052",
+        "CI-053",
+        "CI-056",
+        "CI-060",
+        "CI-062",
+        "CI-075",
+        "CI-080",
+        "CI-081",
+        "CI-082",
+        "CI-083",
+        "CI-084",
+        "CI-087",
+        "CI-088",
+        "CI-089",
+        "CI-090",
+        "CI-092",
+        "CI-096",
+        "CI-098",
+        "CI-099",
+        "CI-103",
+        "CI-104",
+        "CI-107",
+        "CI-113",
+        "CI-117",
+        "CI-118",
+        "CI-120",
+        "CI-123",
+        "CI-126",
+        "CI-140"
+      ]
+    },
+    {
+      "office": "STANDING versus REGARDING and exact Return",
+      "inheritedCI": [
+        "CI-049",
+        "CI-088",
+        "CI-089",
+        "CI-092",
+        "CI-098",
+        "CI-099",
+        "CI-104",
+        "CI-117",
+        "CI-118",
+        "CI-120",
+        "CI-140",
+        "CI-142"
+      ],
+      "disposition": "RECOVERED",
+      "humanAuthority": [
+        {
+          "commit": "1155d587915f72cbe3746d6e7deaef57870aecd8",
+          "path": "docs/correspondencing/bill-sixteenth-constitutional-succession-inheritance.md",
+          "blob": "bacf444b50052d0b19a5a9f000f369fc2f125f12"
+        },
+        {
+          "commit": "8ffd1bde2e8ed0e3788759b10913dda723005d59",
+          "path": "docs/correspondencing/bill-sixteenth-workshop-inheritance-stitching.md",
+          "blob": "223c45eb37ecf3330fe43d653885d565761eb120",
+          "anchor": "particular-scene-to-stitch"
+        },
+        {
+          "commit": "f30df1d2ba5edf039f1030099bd0b77507cf1990",
+          "path": "docs/correspondencing/earline-invariants-retreading-and-gate.md",
+          "blob": "92a172c81875df87763958c2bed3560bd056d383",
+          "anchor": "priority-invariant--pinning-through-the-actual-computer-pointer"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/standing.md",
+          "blob": "edf9e6ef343bfee2820643040635c68e0bb52ad8"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/bearing.md",
+          "blob": "5a318d8fa67abd93c5fd3209674739a28cb737d6"
+        },
+        {
+          "commit": "38c930f53ef2bd72d7fc86ee7577fe62048afa96",
+          "path": "docs/engineering/hardening-appliance-hallway/gobbs-constitutional-succession/evidence/connected.json",
+          "blob": "63b2ba06cedb0e92fe36d0779a08741e6abab640"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex",
+          "blob": "2754ef540a2450d045fed38207a02cd5662afff3"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/theatre_standing.ex",
+          "blob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+          "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+          "blob": "5de8b9ab7436066103d3fa2875466e457960ab37"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": "Keep the Human’s exact directions as registered. STANDING stands THROUGH BY WAY OF STANDING UP. REGARDING reads FROM HERE OVER ACROSS TOWARD THERE and reciprocal FROM THERE OVER ACROSS TOWARD HERE.",
+      "inverse": "Return restores bearing, selected Thing/focus, offset and authorized source/owner/revision/receipt. A legitimately committed action keeps its own receipt while the Regarding returns.",
+      "applicableTests": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/browser/appliance_constitutional_succession.mjs",
+          "blob": "bc6ed6f3a68405e072d0e3ff3caa2efab72af9ec"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/public_situation_machine_turn_zero/architecture/theatre_standing_test.exs",
+          "blob": "0165b4998a460a09b4f00febdcd6d490162ba373"
+        }
+      ],
+      "positiveWitness": "4401 fresh read held identical Standing/view. Gobbs’s separate disposable result returns selected ordinary owner source and one writer context.",
+      "contraryWitness": "No authored File or receipt in fresh Standing. An optical gesture, prepared appointment or language string cannot create material.",
+      "remainingOperands": "Verify authorized production receipt continuity and independent Human Furnishing once issued. Scoped acceptance and actual consequence are separate.",
+      "directRegisterDependencies": [
+        "CI-001",
+        "CI-003",
+        "CI-008",
+        "CI-031",
+        "CI-033",
+        "CI-034",
+        "CI-035",
+        "CI-038",
+        "CI-039",
+        "CI-049",
+        "CI-051",
+        "CI-052",
+        "CI-055",
+        "CI-056",
+        "CI-057",
+        "CI-062",
+        "CI-064",
+        "CI-069",
+        "CI-070",
+        "CI-071",
+        "CI-072",
+        "CI-075",
+        "CI-076",
+        "CI-079",
+        "CI-081",
+        "CI-082",
+        "CI-083",
+        "CI-084",
+        "CI-087",
+        "CI-088",
+        "CI-089",
+        "CI-090",
+        "CI-096",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-100",
+        "CI-102",
+        "CI-103",
+        "CI-104",
+        "CI-105",
+        "CI-107",
+        "CI-113",
+        "CI-117",
+        "CI-118",
+        "CI-119",
+        "CI-120",
+        "CI-125",
+        "CI-126",
+        "CI-130",
+        "CI-131",
+        "CI-132",
+        "CI-133",
+        "CI-138"
+      ]
+    },
+    {
+      "office": "ONE Appliance, active shell, aperture, COB and writer",
+      "inheritedCI": [
+        "CI-026",
+        "CI-052",
+        "CI-070",
+        "CI-071",
+        "CI-095",
+        "CI-099",
+        "CI-100",
+        "CI-103",
+        "CI-105",
+        "CI-119",
+        "CI-125",
+        "CI-132",
+        "CI-138",
+        "CI-142"
+      ],
+      "disposition": "RECOVERED",
+      "humanAuthority": [
+        {
+          "commit": "2c8b875912f81cbec2687ce65c1ac4dcabbf68c2",
+          "path": "docs/correspondencing/gobbs-one-appliance-constitutional-succession-issuance.md",
+          "blob": "c5fc590a975c5068b1c9af103cde63fc958b41e3"
+        },
+        {
+          "commit": "f30df1d2ba5edf039f1030099bd0b77507cf1990",
+          "path": "docs/correspondencing/earline-invariants-retreading-and-gate.md",
+          "blob": "92a172c81875df87763958c2bed3560bd056d383",
+          "anchor": "priority-invariant--pinning-through-the-actual-computer-pointer"
+        }
+      ],
+      "evidence": [
+        {
+          "commit": "38c930f53ef2bd72d7fc86ee7577fe62048afa96",
+          "path": "docs/engineering/hardening-appliance-hallway/gobbs-constitutional-succession/evidence/connected.json",
+          "blob": "63b2ba06cedb0e92fe36d0779a08741e6abab640"
+        },
+        {
+          "commit": "38c930f53ef2bd72d7fc86ee7577fe62048afa96",
+          "path": "docs/engineering/hardening-appliance-hallway/gobbs-constitutional-succession/evidence/localities.json",
+          "blob": "e1b094c9f2eecbcc8bca64c22dbe29d4d85d03aa"
+        },
+        {
+          "commit": "00c44d19bc8cce10a673f98896d593b2914a4f65",
+          "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/README.md",
+          "blob": "c83207820e9ac3cf348a8c8e43210458bbcac0f5"
+        }
+      ],
+      "nativeProducer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+          "blob": "9f99f5496103af906581a961cdeb41d9ff8f0674"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+          "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero/grounding.ex",
+          "blob": "01ef5bf9ff6e4da8bd27d997a64b18b9e3040ec5"
+        }
+      ],
+      "consumer": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+          "blob": "5de8b9ab7436066103d3fa2875466e457960ab37"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+          "blob": "aa24f482ccfb3edba7a7169ba4777910fbe0a03e"
+        },
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "18e8e14d5e6d474889a1f65fe9506202e5141a63"
+        }
+      ],
+      "signedReference": "Same registered Thing and ordinary authoring through one active document. A/B preserves signed source/geometry and COB identity.",
+      "inverse": "Return restores the same contextual release and originating writer; no second context needed.",
+      "applicableTests": [
+        {
+          "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+          "path": "test/browser/appliance_constitutional_succession.mjs",
+          "blob": "bc6ed6f3a68405e072d0e3ff3caa2efab72af9ec"
+        }
+      ],
+      "positiveWitness": "Read-only fresh 4401 verified one canvas, one COB, one writer control; Gobbs verified the authenticated disposable journey and stale/wrong-source refusals.",
+      "contraryWitness": "Single DOM writer in fresh context establishes availability only. No authentic Human Furnishing, ordinary cutover or actual acquisition occurred in this audit.",
+      "remainingOperands": "Continue independent Verification with owner-authorized same-document rejoin and held releases before applying any ordinary cutover.",
+      "directRegisterDependencies": [
+        "CI-001",
+        "CI-012",
+        "CI-014",
+        "CI-016",
+        "CI-017",
+        "CI-026",
+        "CI-031",
+        "CI-033",
+        "CI-034",
+        "CI-035",
+        "CI-038",
+        "CI-042",
+        "CI-043",
+        "CI-047",
+        "CI-049",
+        "CI-052",
+        "CI-053",
+        "CI-054",
+        "CI-055",
+        "CI-056",
+        "CI-057",
+        "CI-062",
+        "CI-065",
+        "CI-069",
+        "CI-070",
+        "CI-071",
+        "CI-072",
+        "CI-073",
+        "CI-079",
+        "CI-083",
+        "CI-084",
+        "CI-088",
+        "CI-089",
+        "CI-096",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-100",
+        "CI-101",
+        "CI-102",
+        "CI-103",
+        "CI-104",
+        "CI-105",
+        "CI-113",
+        "CI-120",
+        "CI-125",
+        "CI-130",
+        "CI-131",
+        "CI-132",
+        "CI-133",
+        "CI-138"
+      ]
+    }
+  ]
+}
