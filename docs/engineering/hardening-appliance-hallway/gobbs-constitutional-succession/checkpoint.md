@@ -2,7 +2,7 @@
 
 December 12, 2026
 
-Executable **\`ed022d8fb2aca38362112f00965df7c17d71f17c\`** · native geometry **\`b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741\`**
+Executable **`ed022d8fb2aca38362112f00965df7c17d71f17c`** · native geometry **`b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741`**
 
 [Private candidate entrance](http://127.0.0.1:4401/machine/at-rest) · [Exact served executable](http://127.0.0.1:4401/machine/status)
 
@@ -18,6 +18,20 @@ The first Constitutional Successioning checkpoint serves one ordinary LiveView, 
 ## Connected witness
 
 Desktop, touch portrait and touch landscape each used one document and one active canvas. Each case elected the finite working SEAM using a native canvas hit, canceled a SWIRL, then opened the same addressed Door after a completed SWIRL by pointer, Enter or Space. Through the existing authorized writer each read the originating Garden Notes from the signed Groundward Folder, saved a synthetic draft with that source, and recovered the same source locality, Holding, TURN, Pocketing receipt and draft through reciprocal NINTH Regarding and reconnect. Each exercised the signed Gauge and restored its entering pose. [Exact browser output](evidence/connected.json)
+
+## Signed localities and matched performance
+
+The source-addressed A/B replay retained a common native digest for eight elected Things across G04 and G16–G20, with signed frame origins and bases. Stale executable and wrong Thing-source requests refused. The previous Flat and Diorama query values both reached the same candidate shell in the HTTP replay. [Signed locality evidence](evidence/localities.json)
+
+The ordinary viewer on rollback 4400 and the candidate were measured with the same local Chromium/SwiftShader workload. Each viewport ran twelve source-context reads, three completed movements and three canceled movements of twelve pointer moves each. **Home** returned each to its exact initial view. All times are milliseconds.
+
+| Viewport | Usable start | Read median [range] | Completed CPU median [range] | Canceled CPU median [range] |
+| --- | ---: | ---: | ---: | ---: |
+| 1280×920 | 1875.8 → 1679.6 | 1.25 [0.90–2.30] → 0.95 [0.70–2.30] | 43.30 [42.71–48.10] → 45.80 [41.06–49.88] | 45.30 [44.05–47.25] → 46.46 [38.26–48.56] |
+| 390×844 | 1676.3 → 1622.8 | 1.10 [1.00–2.00] → 0.90 [0.70–2.70] | 28.31 [27.56–31.88] → 30.46 [29.67–36.36] | 27.99 [27.37–30.44] → 26.63 [26.50–27.27] |
+| 844×390 | 1668.0 → 1624.5 | 0.90 [0.70–1.60] → 0.90 [0.60–2.50] | 28.25 [26.28–31.70] → 25.90 [25.00–33.14] | 26.83 [25.58–29.09] → 27.49 [25.66–28.23] |
+
+Desktop cancellation dispatched pointercancel to the active capture. Touch used native touch cancel. This timed workload uses the comparable ordinary receiver. It carries the separate matched 4397–4400 seated and Letter evidence under its own appointment. [Raw performance](evidence/performance.json) · [Reproduction](evidence/replay-performance.mjs) · [Prior measured witness](../gobbs-encompassing/first-checkpoint.md)
 
 ## Remaining qualifications
 

@@ -1,0 +1,483 @@
+{
+  "build": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+  "nativeGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "outputs": [
+    {
+      "thing": "gallery-floor",
+      "family": "G18",
+      "digest": "83fe7130241116ff7ef4ab0eca3fd696a5da5fdca5306e7d836bea830cad797e",
+      "source": {
+        "blob": "d4f5c6179cfe8bf443c2c6cbd88557f3b50e5d6e",
+        "locator": "§V, cylinder of ROUNDABOUT entrance and Gallery Floor",
+        "path": "docs/architecture/constitutional-operationings/twenty-fourth-supplemental-commissioning.md",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "a": {
+        "origin": [
+          3,
+          0.5215,
+          -2.6087876341103406
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "b": {
+        "origin": [
+          6,
+          2.411212365889659,
+          -0.12150000000000016
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "thing": "gauge",
+      "family": "G20",
+      "digest": "542a20e321ef1724650c6df8e5984e021d44d8c9eca515294c97b101dffbca80",
+      "source": {
+        "blob": "fa65be47021422f973b0c12ee17890d77ab897ca",
+        "locator": "signed Gauge and NINTH optical/physical scopes",
+        "path": "docs/engineering/hardening-appliance-hallway/oscillationing-gauge/README.md",
+        "revision": "e9c17c814b545384e4ae55fbd54d45a620de0997"
+      },
+      "a": {
+        "origin": [
+          6,
+          3.02,
+          -2
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "b": {
+        "origin": [
+          9,
+          3.0199999999999996,
+          -2.62
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -0.9999999999999996
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "thing": "groundward-cylinder",
+      "family": "G18",
+      "digest": "83fe7130241116ff7ef4ab0eca3fd696a5da5fdca5306e7d836bea830cad797e",
+      "source": {
+        "blob": "d4f5c6179cfe8bf443c2c6cbd88557f3b50e5d6e",
+        "locator": "§V, cylinder of ROUNDABOUT entrance and Gallery Floor",
+        "path": "docs/architecture/constitutional-operationings/twenty-fourth-supplemental-commissioning.md",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "a": {
+        "origin": [
+          3,
+          0.5215,
+          -2.6087876341103406
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "b": {
+        "origin": [
+          6,
+          2.411212365889659,
+          -0.12150000000000016
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "thing": "here",
+      "family": "G04",
+      "digest": "3322d1a2eaabf19c729e20ef2c452156f8a4dc8ea4aafb0d7489f75a5a67e7da",
+      "source": {
+        "blob": "9ca94aff99f2c551467dd4f3897c0c3ea54d87fc",
+        "locator": "reliable/0, incidence, receiving and square",
+        "path": "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "a": {
+        "origin": [
+          3,
+          2.4,
+          -3
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      },
+      "b": {
+        "origin": [
+          6,
+          2.0199999999999996,
+          -2
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ]
+      }
+    },
+    {
+      "thing": "ninth-perch",
+      "family": "G17",
+      "digest": "1dba43274ef683fb67927fa6429c121663a7dc49f3caa74634ad86ae5eccb669",
+      "source": {
+        "blob": "f98014dc88ed2fd80ea8147273c9c856ca8b0fef",
+        "locator": "physical/readable/independent EIGHT optical sections",
+        "path": "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "a": {
+        "origin": [
+          1.97,
+          3.91,
+          -1
+        ],
+        "basis": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ]
+      },
+      "b": {
+        "origin": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "basis": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -0.9999999999999996
+          ],
+          [
+            0,
+            -1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "thing": "seat-back",
+      "family": "G19",
+      "digest": "cbe015806c5b123a86c9d159f5b32c9f21390ab3197b869f2492fc48e607b691",
+      "source": {
+        "blob": "2a2e86bdf84c6334e862f4307cbed95ab160cd0d",
+        "locator": "marked four-fold and waist paths",
+        "path": "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "a": {
+        "origin": [
+          3,
+          1.0999999999999999,
+          -1
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "b": {
+        "origin": [
+          6,
+          4.02,
+          -0.7
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -0.9999999999999998
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "thing": "six",
+      "family": "G16",
+      "digest": "efd17f8afc5731ec1ccd474db7a810590d24639cabe44f778045a58187d3ad2f",
+      "source": {
+        "blob": "784e7ee69dc0a5cb01afce5e3f9c1dd071ff636a",
+        "locator": "registered_zero/1 and ordinary particular reading",
+        "path": "lib/public_situation_machine_turn_zero/architecture/seventh_reference.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "a": {
+        "origin": [
+          4.5,
+          0,
+          -2.5
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "b": {
+        "origin": [
+          7.5,
+          2.5199999999999996,
+          0.3999999999999999
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "thing": "waistband",
+      "family": "G19",
+      "digest": "cbe015806c5b123a86c9d159f5b32c9f21390ab3197b869f2492fc48e607b691",
+      "source": {
+        "blob": "2a2e86bdf84c6334e862f4307cbed95ab160cd0d",
+        "locator": "marked four-fold and waist paths",
+        "path": "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+        "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+      },
+      "a": {
+        "origin": [
+          3,
+          1.0999999999999999,
+          -1
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "b": {
+        "origin": [
+          6,
+          4.02,
+          -0.7
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -0.9999999999999998
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    }
+  ],
+  "guardRefusals": [
+    "stale executable",
+    "wrong elected source"
+  ],
+  "historicalQueryNoModeSwitch": true
+}
