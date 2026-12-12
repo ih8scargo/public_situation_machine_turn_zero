@@ -1,0 +1,721 @@
+{
+  "build": "241d61a88a580ba00dc1bfe206568cb56e92a969",
+  "entrance": "http://127.0.0.1:4400/machine/at-rest",
+  "paired_sources": [
+    {
+      "ordinal": 0,
+      "thing": "rail",
+      "height": "vertical-rail-0",
+      "digest": "44c89fecb66af76e7aa60a584093f6cd12cb04d340177edb94e16d11015abdd9",
+      "here": "eighteenth:configuration/here/0",
+      "across": "eighteenth:configuration/across/0",
+      "directionA": {
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "toward": [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ],
+        "tangent": [
+          0.6339887038347868,
+          0.573576436351046,
+          0.5187180304102811
+        ]
+      },
+      "directionB": {
+        "from": [
+          6,
+          1.8449999999999998,
+          -0.7
+        ],
+        "toward": [
+          6.380393222300873,
+          2.1562308182461685,
+          -1.0441458618106276
+        ],
+        "tangent": [
+          0.6339887038347873,
+          0.518718030410281,
+          -0.5735764363510458
+        ]
+      }
+    },
+    {
+      "ordinal": 1,
+      "thing": "seat",
+      "height": "vertical-rail-1",
+      "digest": "70127419ccac40c3efdf17fe3595263957161b18b37e00695cbac62f98d2a770",
+      "here": "eighteenth:configuration/here/1",
+      "across": "eighteenth:configuration/across/1",
+      "directionA": {
+        "from": [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ],
+        "toward": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ],
+        "tangent": [
+          0.6339887038347871,
+          0.5735764363510459,
+          0.5187180304102806
+        ]
+      },
+      "directionB": {
+        "from": [
+          6.380393222300873,
+          2.1562308182461685,
+          -1.0441458618106276
+        ],
+        "toward": [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ],
+        "tangent": [
+          0.6339887038347868,
+          0.518718030410281,
+          -0.5735764363510463
+        ]
+      }
+    },
+    {
+      "ordinal": 2,
+      "thing": "projectioning-cross",
+      "height": "vertical-rail-2",
+      "digest": "766ed6d0f9c627589dbde3469bb6cc5d683b834a83954b448de92668c9558ec6",
+      "here": "eighteenth:configuration/here/2",
+      "across": "eighteenth:configuration/across/2",
+      "directionA": {
+        "from": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ],
+        "toward": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ],
+        "tangent": [
+          0.6339887038347872,
+          0.573576436351046,
+          0.5187180304102809
+        ]
+      },
+      "directionB": {
+        "from": [
+          6.760786444601744,
+          2.4674616364923367,
+          -1.388291723621255
+        ],
+        "toward": [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ],
+        "tangent": [
+          0.6339887038347872,
+          0.5187180304102809,
+          -0.573576436351046
+        ]
+      }
+    },
+    {
+      "ordinal": 3,
+      "thing": "working-seam",
+      "height": "vertical-rail-3",
+      "digest": "f1696dc5a937788eda5f0bb03260c193f10a11e9857a3b84100ebb619996e549",
+      "here": "eighteenth:configuration/here/3",
+      "across": "eighteenth:configuration/across/3",
+      "directionA": {
+        "from": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ],
+        "toward": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ],
+        "tangent": [
+          0.6339887038347868,
+          0.5735764363510463,
+          0.518718030410281
+        ]
+      },
+      "directionB": {
+        "from": [
+          7.141179666902617,
+          2.7786924547385055,
+          -1.732437585431883
+        ],
+        "toward": [
+          7.5215728892034885,
+          3.0899232729846737,
+          -2.0765834472425104
+        ],
+        "tangent": [
+          0.6339887038347868,
+          0.518718030410281,
+          -0.5735764363510463
+        ]
+      }
+    },
+    {
+      "ordinal": 4,
+      "thing": "here-square",
+      "height": "vertical-rail-4",
+      "digest": "186a1ba2e51bf9823d361a4b6cd9bf21e326980a7ca8eb05a702a55304eb195d",
+      "here": "eighteenth:configuration/here/4",
+      "across": "eighteenth:configuration/across/4",
+      "directionA": {
+        "from": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ],
+        "toward": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ],
+        "tangent": [
+          0.6339887038347874,
+          0.5735764363510456,
+          0.518718030410281
+        ]
+      },
+      "directionB": {
+        "from": [
+          7.5215728892034885,
+          3.0899232729846737,
+          -2.0765834472425104
+        ],
+        "toward": [
+          7.901966111504361,
+          3.4011540912308424,
+          -2.420729309053138
+        ],
+        "tangent": [
+          0.6339887038347874,
+          0.518718030410281,
+          -0.5735764363510456
+        ]
+      }
+    },
+    {
+      "ordinal": 5,
+      "thing": "purchase-surface-five",
+      "height": "vertical-rail-5",
+      "digest": "6cf92f4ecc6739c1c4f53c7f50a16ced43b59f9135c0933ef1909e0f4c41283f",
+      "here": "eighteenth:configuration/here/5",
+      "across": "eighteenth:configuration/across/5",
+      "directionA": {
+        "from": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ],
+        "toward": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ],
+        "tangent": [
+          0.633988703834787,
+          0.5735764363510466,
+          0.5187180304102803
+        ]
+      },
+      "directionB": {
+        "from": [
+          7.901966111504361,
+          3.4011540912308424,
+          -2.420729309053138
+        ],
+        "toward": [
+          8.282359333805234,
+          3.712384909477011,
+          -2.764875170863766
+        ],
+        "tangent": [
+          0.6339887038347868,
+          0.5187180304102805,
+          -0.5735764363510465
+        ]
+      }
+    },
+    {
+      "ordinal": 6,
+      "thing": "six",
+      "height": "vertical-rail-6",
+      "digest": "de167d4f24846bfea9ef9367727f97f95fccbd9a19ce4c0ff8f9b49e95b7f300",
+      "here": "eighteenth:configuration/here/6",
+      "across": "eighteenth:configuration/across/6",
+      "directionA": {
+        "from": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ],
+        "toward": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ],
+        "tangent": [
+          0.6339887038347876,
+          0.5735764363510457,
+          0.5187180304102808
+        ]
+      },
+      "directionB": {
+        "from": [
+          8.282359333805234,
+          3.712384909477011,
+          -2.764875170863766
+        ],
+        "toward": [
+          8.662752556106106,
+          4.023615727723179,
+          -3.1090210326743937
+        ],
+        "tangent": [
+          0.6339887038347879,
+          0.51871803041028,
+          -0.5735764363510459
+        ]
+      }
+    },
+    {
+      "ordinal": 7,
+      "thing": "particular-deformationing",
+      "height": "vertical-rail-7",
+      "digest": "2384664b51d2aec4c682eaef9dc4fe4e9dcf2c9da37138cb8e4b3ee60e0ff87a",
+      "here": "eighteenth:configuration/here/7",
+      "across": "eighteenth:configuration/across/7",
+      "directionA": {
+        "from": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ],
+        "toward": [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ],
+        "tangent": [
+          0.6339887038347868,
+          0.5735764363510463,
+          0.518718030410281
+        ]
+      },
+      "directionB": {
+        "from": [
+          8.662752556106106,
+          4.023615727723179,
+          -3.1090210326743937
+        ],
+        "toward": [
+          9.043145778406977,
+          4.334846545969348,
+          -3.453166894485021
+        ],
+        "tangent": [
+          0.6339887038347857,
+          0.518718030410282,
+          -0.5735764363510466
+        ]
+      }
+    },
+    {
+      "ordinal": 8,
+      "thing": "bow-string",
+      "height": "vertical-rail-8",
+      "digest": "7fb22da09dd4a0687b6b0793bf36eabab7a77e591f730cad55e650e4c7faabbe",
+      "here": "eighteenth:configuration/here/8",
+      "across": "eighteenth:configuration/across/8",
+      "directionA": {
+        "from": [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ],
+        "toward": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ],
+        "tangent": [
+          0.6339887038347874,
+          0.5735764363510456,
+          0.518718030410281
+        ]
+      },
+      "directionB": {
+        "from": [
+          9.043145778406977,
+          4.334846545969348,
+          -3.453166894485021
+        ],
+        "toward": [
+          9.423539000707851,
+          4.646077364215516,
+          -3.7973127562956486
+        ],
+        "tangent": [
+          0.6339887038347892,
+          0.5187180304102801,
+          -0.5735764363510445
+        ]
+      },
+      "bow": {
+        "a": {
+          "source": "docs/architecture/inspectioning/one-working-machine/motor-witness.json#/composition/closure/bow",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+          "points": [
+            [
+              3,
+              1.63,
+              -2.59
+            ],
+            [
+              3.035625,
+              1.63,
+              -2.5437499999999997
+            ],
+            [
+              3.0675000000000003,
+              1.63,
+              -2.4975
+            ],
+            [
+              3.095625,
+              1.63,
+              -2.45125
+            ],
+            [
+              3.12,
+              1.63,
+              -2.405
+            ],
+            [
+              3.140625,
+              1.63,
+              -2.35875
+            ],
+            [
+              3.1575,
+              1.63,
+              -2.3125
+            ],
+            [
+              3.1706250000000002,
+              1.63,
+              -2.26625
+            ],
+            [
+              3.18,
+              1.63,
+              -2.2199999999999998
+            ],
+            [
+              3.185625,
+              1.63,
+              -2.17375
+            ],
+            [
+              3.1875000000000004,
+              1.63,
+              -2.1275
+            ],
+            [
+              3.185625,
+              1.63,
+              -2.08125
+            ],
+            [
+              3.1799999999999997,
+              1.63,
+              -2.035
+            ],
+            [
+              3.1706250000000002,
+              1.63,
+              -1.98875
+            ],
+            [
+              3.1575,
+              1.63,
+              -1.9425000000000001
+            ],
+            [
+              3.1406250000000004,
+              1.63,
+              -1.8962500000000002
+            ],
+            [
+              3.12,
+              1.63,
+              -1.85
+            ]
+          ],
+          "developed": 0.7969971277010066,
+          "chord": 0.7496665925596523,
+          "remainder": 0.047330535141354324
+        },
+        "b": {
+          "source": "docs/architecture/inspectioning/one-working-machine/motor-witness.json#/composition/closure/bow",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12",
+          "points": [
+            [
+              6.12,
+              3.1699999999999995,
+              -1.23
+            ],
+            [
+              6.140625,
+              3.1237499999999994,
+              -1.23
+            ],
+            [
+              6.157500000000001,
+              3.0774999999999997,
+              -1.23
+            ],
+            [
+              6.170625,
+              3.0312499999999996,
+              -1.23
+            ],
+            [
+              6.18,
+              2.9849999999999994,
+              -1.23
+            ],
+            [
+              6.185625,
+              2.9387499999999998,
+              -1.23
+            ],
+            [
+              6.1875,
+              2.8924999999999996,
+              -1.23
+            ],
+            [
+              6.185625,
+              2.8462499999999995,
+              -1.23
+            ],
+            [
+              6.18,
+              2.8,
+              -1.23
+            ],
+            [
+              6.170625,
+              2.7537499999999997,
+              -1.23
+            ],
+            [
+              6.157500000000001,
+              2.7074999999999996,
+              -1.23
+            ],
+            [
+              6.140625,
+              2.6612499999999994,
+              -1.23
+            ],
+            [
+              6.12,
+              2.6149999999999998,
+              -1.23
+            ],
+            [
+              6.095625,
+              2.5687499999999996,
+              -1.23
+            ],
+            [
+              6.067500000000001,
+              2.5224999999999995,
+              -1.23
+            ],
+            [
+              6.035625,
+              2.47625,
+              -1.23
+            ],
+            [
+              6,
+              2.4299999999999997,
+              -1.23
+            ]
+          ],
+          "developed": 0.7969971277010066,
+          "chord": 0.7496665925596523,
+          "remainder": 0.047330535141354324
+        }
+      }
+    },
+    {
+      "ordinal": 9,
+      "thing": "ninth-perch",
+      "height": "vertical-rail-9",
+      "digest": "3b5eceda9d079e568e0f9f63155f9e180a3405519d14c70fd53da76d5063944a",
+      "here": "eighteenth:configuration/here/9",
+      "across": "eighteenth:configuration/across/9",
+      "directionA": {
+        "from": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ],
+        "toward": [
+          6.803932223008722,
+          4.541458618106276,
+          -0.06269181753831443
+        ],
+        "tangent": [
+          0.6339887038347866,
+          0.573576436351046,
+          0.5187180304102815
+        ]
+      },
+      "directionB": {
+        "from": [
+          9.423539000707851,
+          4.646077364215516,
+          -3.7973127562956486
+        ],
+        "toward": [
+          9.803932223008722,
+          4.957308182461685,
+          -4.141458618106276
+        ],
+        "tangent": [
+          0.633988703834786,
+          0.5187180304102823,
+          -0.5735764363510462
+        ]
+      }
+    }
+  ],
+  "viewports": {
+    "flat": {
+      "startChart": "A",
+      "returnExact": true,
+      "guardRefusals": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "foreign_receiver",
+        "foreign_owner",
+        "stale_turn",
+        "stale_draft",
+        "wrong_source",
+        "unregistered_chart",
+        "unregistered_ordinal",
+        "unregistered_mode",
+        "missing_election"
+      ]
+    },
+    "diorama": {
+      "startChart": "B",
+      "needle": {
+        "a": "Inscriptioning FOR Needle · root [3, 0, -3] · Seat [3, 1, -3] · route [3.18, 0.92, -3.02] → [3.18, 1.04, -3.02]. Station 24 margin -0.15. PRETEND route and exact Return are available.",
+        "b": "Inscriptioning FOR Needle · root [6, 2.02, 0.4] · Seat [6, 2.02, -0.6] · route [6.18, 2, -0.52] → [6.18, 2, -0.64]. Station 24 margin -0.15. PRETEND route and exact Return are available."
+      },
+      "returnExact": true,
+      "guardRefusals": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "foreign_receiver",
+        "foreign_owner",
+        "stale_turn",
+        "stale_draft",
+        "wrong_source",
+        "unregistered_chart",
+        "unregistered_ordinal",
+        "unregistered_mode",
+        "missing_election"
+      ]
+    },
+    "portrait": {
+      "startChart": "A",
+      "returnExact": true,
+      "guardRefusals": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "foreign_receiver",
+        "foreign_owner",
+        "stale_turn",
+        "stale_draft",
+        "wrong_source",
+        "unregistered_chart",
+        "unregistered_ordinal",
+        "unregistered_mode",
+        "missing_election"
+      ]
+    },
+    "landscape": {
+      "startChart": "B",
+      "returnExact": true,
+      "guardRefusals": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "foreign_receiver",
+        "foreign_owner",
+        "stale_turn",
+        "stale_draft",
+        "wrong_source",
+        "unregistered_chart",
+        "unregistered_ordinal",
+        "unregistered_mode",
+        "missing_election"
+      ]
+    },
+    "large-text": {
+      "startChart": "A",
+      "returnExact": true,
+      "guardRefusals": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "foreign_receiver",
+        "foreign_owner",
+        "stale_turn",
+        "stale_draft",
+        "wrong_source",
+        "unregistered_chart",
+        "unregistered_ordinal",
+        "unregistered_mode",
+        "missing_election"
+      ]
+    }
+  },
+  "gestures": {
+    "flat": [
+      "pointer hold",
+      "movement canceled before hold",
+      "late reply suppressed",
+      "draft and backward selection after reconnect"
+    ],
+    "portrait": [
+      "native touchCancel before hold"
+    ],
+    "large-text": [
+      "keyboard entry at 150 percent root text"
+    ]
+  }
+}
