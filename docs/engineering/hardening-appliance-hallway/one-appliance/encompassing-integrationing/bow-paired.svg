@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" role="img" aria-labelledby="title desc">
+  <title id="title">EIGHT Bow String in two Bearings</title>
+  <desc id="desc">The same 17 directed native Bow samples in A and the reciprocal returning B chart, alongside their dashed end-to-end chords.</desc>
+  <defs>
+    <style>text {fill:#15283c;font: 15px sans-serif} .heading {font-weight:bold;font-size:18px} .sub {font-size:13px} .title {font-size:27px;font-weight:bold}</style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#0f6387"/></marker>
+  </defs>
+  <rect width="880" height="450" fill="white"/>
+  <text x="30" y="45" class="title">EIGHT Bow String · paired directed readings</text>
+  <text x="30" y="77">Developed sampled extent 0.796997127701007 · chord 0.749666592559652</text>
+  <text x="30" y="105">Equal scale in both views · blue sampled length · brown dashed chord</text>
+
+    <g>
+      <rect x="30" y="143" width="395" height="224" fill="#f8fafc" stroke="#a9b9ca"/>
+      <text x="48" y="170" class="heading">A · originating</text>
+      <text x="48" y="191" class="sub">Source indices 0 → 16</text>
+      <line x1="72.0" y1="284" x2="382.7999999999999" y2="233.59999999999997" stroke="#8a4c1e" stroke-width="2" stroke-dasharray="5 4"/>
+      <polyline points="72.000,284.000 91.425,269.037 110.850,255.650 130.275,243.837 149.700,233.600 169.125,224.938 188.550,217.850 207.975,212.337 227.400,208.400 246.825,206.038 266.250,205.250 285.675,206.038 305.100,208.400 324.525,212.337 343.950,217.850 363.375,224.937 382.800,233.600" fill="none" stroke="#0f6387" stroke-width="3" marker-end="url(#arrow)"/>
+      <g fill="#0f6387"><circle cx="72.000" cy="284.000" r="2.4"/><circle cx="91.425" cy="269.037" r="2.4"/><circle cx="110.850" cy="255.650" r="2.4"/><circle cx="130.275" cy="243.837" r="2.4"/><circle cx="149.700" cy="233.600" r="2.4"/><circle cx="169.125" cy="224.938" r="2.4"/><circle cx="188.550" cy="217.850" r="2.4"/><circle cx="207.975" cy="212.337" r="2.4"/><circle cx="227.400" cy="208.400" r="2.4"/><circle cx="246.825" cy="206.038" r="2.4"/><circle cx="266.250" cy="205.250" r="2.4"/><circle cx="285.675" cy="206.038" r="2.4"/><circle cx="305.100" cy="208.400" r="2.4"/><circle cx="324.525" cy="212.337" r="2.4"/><circle cx="343.950" cy="217.850" r="2.4"/><circle cx="363.375" cy="224.937" r="2.4"/><circle cx="382.800" cy="233.600" r="2.4"/></g>
+      <text x="72.0" y="303" text-anchor="middle" class="sub">FROM</text>
+      <text x="382.7999999999999" y="252.59999999999997" text-anchor="middle" class="sub">TOWARD</text>
+      <text x="48" y="343" class="sub">Horizontal Z → · vertical X ↑ · Y=1.63</text>
+    </g>
+
+    <g>
+      <rect x="455" y="143" width="395" height="224" fill="#f8fafc" stroke="#a9b9ca"/>
+      <text x="473" y="170" class="heading">B · reciprocal Return</text>
+      <text x="473" y="191" class="sub">Same source indices 16 → 0</text>
+      <line x1="807.8" y1="233.59999999999997" x2="497.0" y2="284" stroke="#8a4c1e" stroke-width="2" stroke-dasharray="5 4"/>
+      <polyline points="807.800,233.600 788.375,224.938 768.950,217.850 749.525,212.337 730.100,208.400 710.675,206.038 691.250,205.250 671.825,206.038 652.400,208.400 632.975,212.337 613.550,217.850 594.125,224.938 574.700,233.600 555.275,243.837 535.850,255.650 516.425,269.038 497.000,284.000" fill="none" stroke="#0f6387" stroke-width="3" marker-end="url(#arrow)"/>
+      <g fill="#0f6387"><circle cx="807.800" cy="233.600" r="2.4"/><circle cx="788.375" cy="224.938" r="2.4"/><circle cx="768.950" cy="217.850" r="2.4"/><circle cx="749.525" cy="212.337" r="2.4"/><circle cx="730.100" cy="208.400" r="2.4"/><circle cx="710.675" cy="206.038" r="2.4"/><circle cx="691.250" cy="205.250" r="2.4"/><circle cx="671.825" cy="206.038" r="2.4"/><circle cx="652.400" cy="208.400" r="2.4"/><circle cx="632.975" cy="212.337" r="2.4"/><circle cx="613.550" cy="217.850" r="2.4"/><circle cx="594.125" cy="224.938" r="2.4"/><circle cx="574.700" cy="233.600" r="2.4"/><circle cx="555.275" cy="243.837" r="2.4"/><circle cx="535.850" cy="255.650" r="2.4"/><circle cx="516.425" cy="269.038" r="2.4"/><circle cx="497.000" cy="284.000" r="2.4"/></g>
+      <text x="807.8" y="252.59999999999997" text-anchor="middle" class="sub">FROM</text>
+      <text x="497.0" y="303" text-anchor="middle" class="sub">TOWARD</text>
+      <text x="473" y="343" class="sub">Horizontal Y → · vertical X ↑ · Z=−1.23</text>
+    </g>
+  <text x="30" y="407" class="sub">Loaded curvature, common purchasing contact and physical clearance unregistered.</text>
+</svg>

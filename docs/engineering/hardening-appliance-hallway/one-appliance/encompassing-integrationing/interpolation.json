@@ -1,0 +1,85 @@
+{
+  "boundaries": [
+    0,
+    1
+  ],
+  "sampleCount": 1025,
+  "witness": [
+    {
+      "fraction": 0,
+      "chordEdges": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "rigidEdges": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "fraction": 0.25,
+      "chordEdges": [
+        3.1622776601683795,
+        4,
+        3.1622776601683795,
+        4
+      ],
+      "rigidEdges": [
+        4.000000000000001,
+        4,
+        4.000000000000001,
+        4
+      ]
+    },
+    {
+      "fraction": 0.5,
+      "chordEdges": [
+        2.8284271247461903,
+        4,
+        2.8284271247461903,
+        4
+      ],
+      "rigidEdges": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "fraction": 0.75,
+      "chordEdges": [
+        3.1622776601683795,
+        4,
+        3.1622776601683795,
+        4
+      ],
+      "rigidEdges": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "fraction": 1,
+      "chordEdges": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "rigidEdges": [
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ],
+  "outsideRefused": true
+}
