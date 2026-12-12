@@ -1,0 +1,46 @@
+{
+  "predecessor": "originating-relationings/13",
+  "successor": "constitutional-invariants/2026-12-12.1",
+  "authority": {
+    "commit": "25b42af3fb36b965bcaf1da83b2089a69cfd52b8",
+    "path": "docs/architecture/constitutional-invariants/restoration-2026-12-12/issuance.md",
+    "section": "Human issuance · Constitutional Invariants inheritance and Gate restoration",
+    "sha256": "79fdbff7bf9ea66cd3e473db13e5e8bc4c0256607505dc42479f02e675e377a9"
+  },
+  "inheritedRegister": {
+    "commit": "ed022d8fb2aca38362112f00965df7c17d71f17c",
+    "path": "docs/architecture/constitutional-invariants/register.json",
+    "blob": "653995ee4c278019f66ad13d0ec012d4cc02ab0b"
+  },
+  "historicalGate": {
+    "commit": "5b83d0aa985d6df972bfc109fb86b81a57c10ee1",
+    "path": "docs/architecture/constitutional-invariants/constructioning-gate.mjs",
+    "governingBase": "885e34efa6288e259414961ed10263298ea3e01a"
+  },
+  "assurancePredecessor": {
+    "commit": "38c930f53ef2bd72d7fc86ee7577fe62048afa96",
+    "gateBlob": "ba7405c9c3a07ea2ef47a4f6d564f1fafa276703",
+    "workflowBlob": "5bf103256d8c14ebb142aac03ec020dafa00702c"
+  },
+  "authorizedAssuranceEdits": [
+    ".github/workflows/constitutional-gate.yml",
+    "AGENTS.md",
+    "docs/architecture/constitutional-invariants/constructioning-gate.mjs",
+    "docs/architecture/constitutional-invariants/coverage.md",
+    "docs/architecture/constitutional-invariants/eighteenth-conformity.mjs",
+    "docs/architecture/constitutional-invariants/engineering-round.mjs",
+    "docs/architecture/constitutional-invariants/gate.md",
+    "docs/architecture/constitutional-invariants/register.json",
+    "docs/architecture/constitutional-invariants/restoration-2026-12-12/README.md",
+    "docs/architecture/constitutional-invariants/restoration-2026-12-12/authority-succession.json",
+    "docs/architecture/constitutional-invariants/restoration-2026-12-12/verification.json",
+    "docs/architecture/constitutional-invariants/rounds/inheritance-gate-restoration/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/inheritance-gate-restoration/return.json",
+    "docs/architecture/constitutional-invariants/sources.md",
+    "docs/architecture/inspectioning/README.md",
+    "docs/engineering/hardening-appliance-hallway/check.mjs",
+    "mix.exs",
+    "test/js/engineering_round_test.mjs"
+  ],
+  "scope": "Adopt the fourteen authorized inheritance offices and restore the gate and current readbacks. Retain the historical invariant rows, expectations, authority receipts and verification."
+}

@@ -10,6 +10,14 @@ import {fileURLToPath} from "node:url"
 import {expectation, revision} from "./origin-registration.mjs"
 import {pretendRevision} from "./pretend-registration.mjs"
 
+// The adopted register uses current round receipts. Earlier checkouts retain their
+// appointed historical entry point and witness code.
+if (process.argv[3] !== "885e34efa6288e259414961ed10263298ea3e01a") {
+  const {activeGate} = await import("./engineering-round.mjs")
+  activeGate()
+  process.exit(0)
+}
+
 const directory = "docs/architecture/constitutional-invariants/"
 const atlas = "docs/architecture/inspectioning/one-working-machine/"
 const steering = atlas + "engineering-storybooking/follow-the-material/steering/"

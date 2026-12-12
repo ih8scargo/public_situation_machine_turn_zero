@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Constitutional Invariants inheritance and Gate restoration](../constitutional-invariants/restoration-2026-12-12/README.md) carries the adopted crosswalk and the required Engineering round receipts.
+
 [Gobs · Reciprocal WEDGING and PRETEND Needle](gobbs-appliance-shell/wedging-needle/README.md) files CENTER-first signed elections, the read-only Station 24 refusal and the served Hallway witnesses.
 
 [Gobs · Recessed Bug-Eyed Aperture](gobbs-appliance-shell/recess/README.md) records the experimental WEDGINGS, transverse Purchase, DOWN UNDER outreading and connected AC Register witness.

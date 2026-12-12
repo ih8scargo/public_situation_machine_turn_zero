@@ -11,6 +11,8 @@ const invariants="docs/architecture/constitutional-invariants";
 const atlas="docs/architecture/inspectioning/one-working-machine";
 const predecessor="eff574df390b8af1c31dbe432a3658f17ce2b8aa";
 const governance="885e34efa6288e259414961ed10263298ea3e01a";
+const inheritedInventoryHead="d6e37b6b165f369da9bcdaa40cbe79e14483495f";
+const engineeringHead="0966b960c82356ee2d23e1241589a9c1a5eb2d62";
 const mode=process.argv[2]??"preflight";
 assert.ok(["preflight","local","postflight","phoenix"].includes(mode));
 assert.equal(process.argv[3]??governance,governance);
@@ -35,7 +37,9 @@ const supersededMorphology=new Set([
   "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
   "giraffe/REGISTER-OF-RECOGNIZABLE-DEFORMATIONINGS.md"
 ]);
-const changed=(from,to)=>run("git",["diff","--name-status","--no-renames",from,...(to?[to]:[]),"--"],{capture:true})
+// Each unqualified comparison below belongs to the closed Gobbs Seat witness.
+run("git",["merge-base","--is-ancestor",inheritedInventoryHead,"HEAD"]);
+const changed=(from,to=inheritedInventoryHead)=>run("git",["diff","--name-status","--no-renames",from,to,"--"],{capture:true})
   .trim().split("\n").sort();
 assert.equal(nineteenth.comparison,"d722abf78618bef60daf5954392a64299ee9b414");
 run("git",["merge-base","--is-ancestor",nineteenth.comparison,"HEAD"]);
@@ -488,6 +492,13 @@ if(changed(twentyFirstParent).includes("A\t"+twentyFirstPath)){
   assert.deepEqual(changed(twentiethC.comparison),twentiethC.sources,
     "Twentieth C changes match their own manifest.");
 }
+run("git",["merge-base","--is-ancestor",twentyFirstParent,engineeringHead]);
+assert.deepEqual(changed(twentyFirstParent,engineeringHead),[
+  "A\tdocs/engineering/retreading-engineering-mobs.md",
+  "M\tAGENTS.md",
+  "M\t"+invariants+"/eighteenth-conformity.mjs"
+],"The exact Engineering succession retains its original three-path inventory.");
+
 const threshold=read("priv/grounding/twentieth/twentieth-c-relationings.json");
 assert.equal(threshold.revision,twentiethC.comparison);
 run("git",["diff","--exit-code",threshold.revision,"--",...Object.values(threshold.inputs)]);

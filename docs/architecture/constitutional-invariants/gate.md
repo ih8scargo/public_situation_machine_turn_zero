@@ -1,5 +1,22 @@
 # Mandatory Constructioning gate
 
+## Mandatory Invariants readback for every Engineering round
+
+Bill, Gobbs, Earline, Engineering agents and Correspondencing Mobs file the same committed entry and Return. This includes read-only, documentation and authority handoff rounds. In the entry pin the actual Git baseline, executable or read-only witness profile, Human authority commit, file, heading and digest, and the current Register commit, blob and revision. Declare the affected CI identities, complete inherited dependency closure, permitted paths and Verification lanes. A standalone entry comes before scoped work. Appliance work files its existing Hallway entry in the same pre-round commit and cites it from the same declaration.
+
+In the Return bind that precise entry commit, the candidate and the Register again. Account for each affected CI, identify exact changed paths and give each Verification lane its outcome. Use an exact source and commit for passed and failed evidence. An inapplicable or unexecuted lane carries its reason. An Appliance round cites its existing Hallway Return. The Human authority and exact source remain retrievable for all dependent Commissionings.
+
+```sh
+ci=docs/architecture/constitutional-invariants
+node "$ci/constructioning-gate.mjs" readback
+node "$ci/constructioning-gate.mjs" preflight "$ci/rounds/ROUND/entry.json" ENTRY_COMMIT
+mix precommit
+node "$ci/constructioning-gate.mjs" receipt "$ci/rounds/ROUND/return.json" RETURN_COMMIT
+node "$ci/constructioning-gate.mjs" range BASE_COMMIT RETURN_COMMIT
+```
+
+**Receipt** checks the post-round record and exact candidate scope. **Postflight** also runs the applicable inherited technical and detached browser courses. **Release** runs the Invariants range and existing Hallway release check together. The hosted readback checks the actual introduced Git range, including documentation. It invokes the Gate from the available trusted comparison commit. Changing the versioned Gate or expectations requires a separately adopted Human succession with independent review. Hosted required-status and bypass configuration require repository administration. [Active succession](restoration-2026-12-12/authority-succession.json) · [Original Thirteenth declaration](round.json) · [Original current-audit evidence](earline-retreading-2026-12-12/gate-audit.md)
+
 **Accepted and implemented for the first bounded scope.** The governing audit and its proposed wording remain pinned. Subsequent Engineering rounds inherit the register and declare their actual governing checkpoint, exact authorization, affected CI identities, dependency closure, movement laws, consuming routes, fitments and pre/post Circumambulationing. [First corrective execution](round-one-verification.md) · [Original proposal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f1d27a773471343bde78ad93faa342ae1ee287ec/docs/architecture/constitutional-invariants/gate.md)
 
 Run the executable gate from the repository root with Node 22. The preflight compares the independent authority to its pinned predecessor, resolves the inherited closure, requires each applicable witness and checks allowed paths. Local verification is included in mix precommit. Full postflight additionally starts the allowlisted loopback route and executes the unchanged embodied browser suite and the new actual consumer mutation suite.

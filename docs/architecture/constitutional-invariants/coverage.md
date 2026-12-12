@@ -2,6 +2,29 @@
 
 Each row gives the governing relation, dimensions, current executable consumer, tests and negative controls and the actual-route dispositions. Source keys are pinned in the [source register](sources.md). Desktop and mobile scopes, reciprocal references and dependent Things appear in the [structured register](register.json). An Engineering pass and an ordinary Human refusal can apply to the same office. Every row records an established office. The Human accepted this correspondence at the audit revision. The original audit rows below retain their baseline dispositions.
 
+## Authorized December 12 inheritance
+
+The [structured Invariants Register](register.json) carries Earline’s 14 offices with their signed source, inverse, witnesses and remaining operands. The adoption relates 86 existing CI identities and 137 identities in the transitive closure. Adopted source evidence keeps its original standing and scope. [Exact staged evidence](earline-retreading-2026-12-12/proposed-inheritance.json) · [Authority succession](restoration-2026-12-12/authority-succession.json)
+
+| Office | Primary inherited CI | Standing |
+| --- | --- | --- |
+| Actual Computer Pointer to THIS FILE; signed sacral PINNING | [CI-093](#ci-093), [CI-006](#ci-006), [CI-014](#ci-014) | AWAITING INTEGRATION |
+| REAL PRETEND under Cushion; empty Pocketing and own material | [CI-094](#ci-094), [CI-095](#ci-095), [CI-050](#ci-050) | AWAITING INTEGRATION |
+| Seat, signed sacral PITTONING and XT/YT hip corners | [CI-004](#ci-004), [CI-011](#ci-011), [CI-012](#ci-012) | RECOVERED |
+| Cushion, Wind Bag, Mixing, Valve and Tail phase | [CI-014](#ci-014), [CI-015](#ci-015), [CI-022](#ci-022) | AWAITING QUALIFICATION |
+| Gallery Floor and Door | [CI-049](#ci-049), [CI-050](#ci-050), [CI-053](#ci-053) | AWAITING QUALIFICATION |
+| CUBICAL Cage camera and internal ZERO,ZERO | [CI-012](#ci-012), [CI-015](#ci-015), [CI-031](#ci-031) | AWAITING QUALIFICATION |
+| Following Lanterning and elected carried camera | [CI-031](#ci-031), [CI-037](#ci-037), [CI-038](#ci-038) | AWAITING INTEGRATION |
+| Invariant YT TO YT and recurring YT TOWARD YT | [CI-008](#ci-008), [CI-039](#ci-039), [CI-051](#ci-051) | RECOVERED |
+| Particular XT TOWARD YT and XT TO YT FROM HERE | [CI-005](#ci-005), [CI-006](#ci-006), [CI-008](#ci-008) | RECOVERED |
+| Reciprocal signed Resolutioning and SEVENTH balance | [CI-008](#ci-008), [CI-016](#ci-016), [CI-038](#ci-038) | AWAITING INTEGRATION |
+| SEVENTH terminal to succeeding Head | [CI-006](#ci-006), [CI-074](#ci-074), [CI-075](#ci-075) | RECOVERED |
+| Ceiling, successor Flooring and THIS NEXT APPROACHING LANDINGING FROM HERE | [CI-002](#ci-002), [CI-003](#ci-003), [CI-010](#ci-010) | AWAITING QUALIFICATION |
+| STANDING versus REGARDING and exact Return | [CI-049](#ci-049), [CI-088](#ci-088), [CI-089](#ci-089) | RECOVERED |
+| ONE Appliance, active shell, aperture, COB and writer | [CI-026](#ci-026), [CI-052](#ci-052), [CI-070](#ci-070) | RECOVERED |
+
+The priority File-side PINNING keeps the REAL REAL TERRESTRIAL COMPUTER’s Pointer to THIS FILE distinct from the REAL PRETEND spatial relation. The existing protected receipts, signed sacral and XT references, originating Folder File, TURN and exact Return carry their qualified scopes. The connected file-side and mounted qualifications remain separately recorded.
+
 ## First corrective coverage update
 
 The original 126-row audit and totals below remain historically attributable. This round changes only the protections named here. No entire installed assembly or newly accepted Human Using circumstance is claimed.

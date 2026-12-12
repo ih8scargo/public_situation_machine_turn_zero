@@ -318,3 +318,11 @@ The December 1 governing commission SHA-256 is `bba78389d3eb062961e12306557fc6a1
 | <a id="gate-brt"></a>BRT | Separate explicit bounded RE-STEP witness. [browser-restep.mjs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63a2f876402c80eafea1233a8653b13ed306d6dc/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/browser-restep.mjs) |
 | <a id="gate-bv"></a>BV | Actual standing Atlas Viewer browser scope. [browser-viewer-acceptance.mjs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63a2f876402c80eafea1233a8653b13ed306d6dc/docs/architecture/inspectioning/one-working-machine/browser-viewer-acceptance.mjs) |
 | <a id="gate-js"></a>JS | Existing JavaScript source suites, 106. [js](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63a2f876402c80eafea1233a8653b13ed306d6dc/test/js) |
+
+## December 12 authorized inheritance custody
+
+| Key | Exact source | Office |
+| --- | --- | --- |
+| <a id="earline-dec12"></a>EARLINE-DEC12 | [Staged inheritance and exact source refs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/553bfb9a9672a6f0412311213ce7e50f9d52a599/docs/architecture/constitutional-invariants/earline-retreading-2026-12-12/proposed-inheritance.json) | Fourteen offices adopted into the current structured register. |
+| <a id="inv-issuance"></a>INV-ISSUANCE | [Exact recorded Human issuance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/25b42af3fb36b965bcaf1da83b2089a69cfd52b8/docs/architecture/constitutional-invariants/restoration-2026-12-12/issuance.md) | Authorizes inheritance, Gate scope and required agent readback. |
+| <a id="closed-verification"></a>CLOSED-VERIFICATION | [Bill Fourteenth Seat endpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/d6e37b6b165f369da9bcdaa40cbe79e14483495f) · [Engineering succession endpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/0966b960c82356ee2d23e1241589a9c1a5eb2d62) · [Thirteenth Gate](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5b83d0aa985d6df972bfc109fb86b81a57c10ee1/docs/architecture/constitutional-invariants/constructioning-gate.mjs) | Original independent witness records and pinned comparison endpoints. |
