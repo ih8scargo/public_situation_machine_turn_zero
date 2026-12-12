@@ -324,7 +324,7 @@ function buildTheatre(packet, canvas, recess) {
   const sweepRay = new THREE.Raycaster()
   let currentPurchase
 
-  function render(state, presentation) {
+  function render(state, presentation, courseAnchor) {
     if (!viewport.width || !viewport.height) return
     const width = Math.round(viewport.width), height = Math.round(viewport.height)
     const aspect = width / height
@@ -391,10 +391,10 @@ function buildTheatre(packet, canvas, recess) {
     rail.material.linewidth = state.purchase ? 3.6 : 2.7
     rail.material.resolution.set(width, height)
     sign.visible = Boolean(state.purchase)
-    const elected = state.stage?.anchor || state.circuit?.reading.anchor || state.advance?.target || card.origin
+    const elected = courseAnchor || state.stage?.anchor || state.circuit?.reading.anchor || state.advance?.target || card.origin
     marker.position.copy(v(elected))
     const offering = v(packet.perch.origin).addScaledVector(v(packet.perch.readable.normal), .5)
-    tether.visible = state.note || Boolean(state.advance || state.circuit || state.stage)
+    tether.visible = state.note || Boolean(courseAnchor || state.advance || state.circuit || state.stage)
     const tetherPoints = tether.geometry.attributes.position
     for (const [index, point] of [v(elected), v(packet.perch.origin), offering].entries()) {
       tetherPoints.setXYZ(index, point.x, point.y, point.z)
@@ -663,7 +663,7 @@ export const ShellAperture = {
     const course = this.el.querySelector("[data-ninth-course]")
     if (course) this.encompassing = new EncompassingCards(course,
       (payload, reply) => this.pushEvent("at-rest-encompassing-read", payload, reply),
-      {chart: () => this.state.side, changed: () => this.show(), scroll: this.exterior, signal: this.abort.signal})
+      {chart: () => this.state.side, selected: () => this.state.card, changed: () => this.show(), scroll: this.exterior, signal: this.abort.signal})
     const listen = (element, event, action) => element.addEventListener(event, action, {signal: this.abort.signal})
     this.el.addEventListener("pointerdown", event => {
       if (event.isPrimary && event.pointerType === "touch") this.activatedTouch = null
@@ -1640,7 +1640,8 @@ export const ShellAperture = {
       "Groundward · return through the ordinary entrance"
     for (const button of this.readings) button.setAttribute("aria-pressed", String(button.dataset.regard === state.card))
     const offset = this.presentation.offset
-    const witness = this.theatre?.render(state, offset)
+    const courseAnchor = this.encompassing?.reading?.anchor
+    const witness = this.theatre?.render(state, offset, courseAnchor)
     if (!witness) return
     const clippedEdges = Object.entries(witness.clipping.viewport).filter(([, count]) => count > 0).map(([edge]) => edge)
     const viewportRead = this.el.querySelector("[data-viewport-status]")
@@ -1652,7 +1653,6 @@ export const ShellAperture = {
     this.connectWedge()
     const signTie = this.el.querySelector("#shell-sign-tie")
     const [width, height] = this.stageSize
-    const courseAnchor = this.encompassing?.reading?.anchor
     const [sx, sy, sz] = this.theatre.projectLocal(courseAnchor || state.stage?.anchor || state.circuit?.reading.anchor || advance?.target || witness.offering)
     const x = clamp(sx, 0, width), y = clamp(sy, 0, height)
     const [dx, dy] = this.signBelow ? [0, height - y] : [width - x, 0]

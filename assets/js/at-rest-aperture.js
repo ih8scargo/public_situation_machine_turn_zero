@@ -2880,7 +2880,10 @@ export const AtRestAperture = {
       this.courseAbort = new AbortController()
       this.encompassing = new EncompassingCards(course,
         (payload, reply) => this.pushEvent("at-rest-encompassing-read", payload, reply),
-        {chart: () => "A", changed: () => {}, scroll: document.scrollingElement, signal: this.courseAbort.signal})
+        {chart: () => "A",
+          selected: () => ({rail: 0, seat: 1, "projectioning-cross": 2, table: 3, "working-seam": 3,
+            here: 4, "reciprocal-five": 5, six: 6, "ninth-perch": 9})[this.appliance.selected],
+          changed: () => {}, scroll: document.scrollingElement, signal: this.courseAbort.signal})
     }
   },
   disconnected() {

@@ -5,10 +5,11 @@ const pressTime = 550
 const pressTravel = 9
 
 export class EncompassingCards {
-  constructor(root, read, {chart, changed, scroll, signal}) {
+  constructor(root, read, {chart, selected, changed, scroll, signal}) {
     this.root = root
     this.read = read
     this.chart = chart
+    this.selected = selected
     this.changed = changed
     this.scroll = scroll
     this.cards = JSON.parse(root.dataset.ninthCourse)
@@ -36,6 +37,7 @@ export class EncompassingCards {
         this.cancelPress()
       }
     })
+    on("thing", "pointercancel", () => { this.suppressClick = true })
     for (const event of ["pointerup", "pointercancel", "lostpointercapture"]) {
       on("thing", event, () => this.cancelPress())
     }
@@ -54,7 +56,8 @@ export class EncompassingCards {
     const focus = this.focusBeforeOpen || document.activeElement
     this.focusBeforeOpen = null
     this.entry = {focus, top: this.scroll.scrollTop, left: this.scroll.scrollLeft}
-    this.state = {ordinal: 0, chart: this.chart(), mode: this.root.dataset.startMode}
+    const ordinal = Number(this.selected())
+    this.state = {ordinal: this.cards[ordinal] ? ordinal : 0, chart: this.chart(), mode: this.root.dataset.startMode}
     this.item("sign").hidden = false
     this.item("open").setAttribute("aria-expanded", "true")
     this.elect()
@@ -166,6 +169,11 @@ export class EncompassingCards {
     this.item("identities").textContent = `Thing ${reading.thing} · Card ${reading.card} · ${reading.height_station} · Native return ${reading.native_return_to}`
     const {from, toward, tangent} = reading.direction
     this.item("direction").textContent = `${reading.chart} · ${point(from)} → ${point(toward)} · tangent ${point(tangent)}`
+    this.item("observations").replaceChildren(...reading.observations.map(({label, source, points, limit}) => {
+      const row = document.createElement("li")
+      row.textContent = [label, points.map(point).join(" → "), limit, source].filter(Boolean).join(" · ")
+      return row
+    }))
     const bow = this.item("bow")
     bow.hidden = !reading.bow
     bow.textContent = reading.bow ?

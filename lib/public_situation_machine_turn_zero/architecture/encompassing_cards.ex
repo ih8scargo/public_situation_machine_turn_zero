@@ -1,7 +1,15 @@
 defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
   @moduledoc "The common read-only NINTH crosswalk for native Things and their authored Cards."
 
-  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, CardRelationings}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestTableGauge,
+    CardMotor,
+    CardRelationings,
+    ClosingFraming,
+    ClaspedSections,
+    ProjectioningManifold
+  }
+
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
 
   @story_path Path.expand(
@@ -102,7 +110,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     {id, anchor_id, title} = Enum.at(@things, ordinal)
     story = Enum.at(@story["entries"], ordinal)
     native = Map.get(things, anchor_id)
-    path = hd(face["paths"])
+    path = hd(if chart == "A", do: face["paths"], else: face["across"])
     [from, toward] = [hd(path), List.last(path)]
 
     %{
@@ -117,10 +125,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
       historical_object: face["object"],
       height_station: "vertical-rail-#{ordinal}",
       thing: id,
-      anchor: if(native, do: native.origin, else: anchor(ordinal, from, chart)),
+      anchor: if(native, do: native.origin, else: anchor(ordinal, face)),
       anchor_source: if(native, do: native.source, else: face["id"]),
       direction: %{from: from, toward: toward, tangent: unit(sub(toward, from))},
-      face: face["face"],
+      face: Enum.map(face["face"], &CardRelationings.point(&1, chart)),
+      observations: observations(ordinal, chart, things),
       office: Map.get(@offices, ordinal, face["office"]),
       standing: face["standing"],
       story: story,
@@ -134,8 +143,153 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     }
   end
 
-  defp anchor(8, _, _), do: hd(@bow_points)
-  defp anchor(_, point, chart), do: CardRelationings.native_point(point, chart)
+  defp anchor(8, _), do: hd(@bow_points)
+  defp anchor(_, face), do: face["paths"] |> hd() |> hd()
+
+  defp observations(0, chart, things) do
+    valve = ClaspedSections.valve()
+
+    [
+      observed("Axle foot", things["rail"].source, [things["rail"].origin], chart),
+      observed(
+        "PRETEND Needle FOR",
+        "ClaspedSections.valve/0 · Station 24",
+        [valve.route.origin, valve.references["Station 24"]],
+        chart,
+        "UP UPON awaits signed support and contact."
+      )
+    ]
+  end
+
+  defp observations(1, chart, things) do
+    [
+      locality("Physical Seat ONE", things["seat"], chart),
+      locality("Seated Eye TWO", things["regarding-eye"], chart)
+    ]
+  end
+
+  defp observations(2, chart, things) do
+    [
+      locality("Originating Eye", things["regarding-eye"], chart),
+      locality("Civic X", things["projectioning-cross"], chart),
+      locality("FOUR Projectioning Crossing", things["projectioning-crossing"], chart)
+    ]
+  end
+
+  defp observations(3, chart, things) do
+    table = AtRestTableGauge.table()
+
+    [
+      observed(
+        "Structural Table → finished Table",
+        things["table"].source,
+        [table.structural_table, table.finished_table],
+        chart
+      ),
+      locality("Working S-E-A-M", things["working-seam"], chart)
+    ]
+  end
+
+  defp observations(4, chart, _things) do
+    section = ProjectioningManifold.reliable()
+
+    [
+      observed(
+        "Finite HERE Square",
+        "ProjectioningManifold.reliable/0 · HERE",
+        section["here"]["corners"],
+        chart
+      ),
+      observed(
+        "Shared S-E-A-M",
+        "ProjectioningManifold.reliable/0 · seam",
+        section["seam"],
+        chart,
+        "180° FOR Regarding, 135° FOR Projectioning. The 45° interchange refuses."
+      )
+    ]
+  end
+
+  defp observations(5, chart, things) do
+    structural = things["reciprocal-five"]
+    miss = structural.registration.direct_miss
+
+    [
+      observed(
+        "Structural FIVE → FOUR → THREE",
+        structural.source,
+        structural.registration.reciprocal_five,
+        chart,
+        finite_limits(miss)
+      )
+    ]
+  end
+
+  defp observations(6, chart, _things) do
+    key = if chart == "A", do: :a, else: :b
+
+    Enum.map(ClosingFraming.offices(), fn office ->
+      face = Map.fetch!(office, key)
+
+      %{
+        label: office.label,
+        source: office.source,
+        points: [face.center],
+        limit: "Computed framing · outward normal #{inspect(face.normal)}."
+      }
+    end)
+  end
+
+  defp observations(9, chart, things) do
+    perch = things["ninth-perch"].registration.perch
+    ray = if chart == "A", do: perch.optics.eye, else: perch.optics.reciprocal_eye
+
+    [
+      observed("NINTH Flat", perch.source, perch.readable.corners, chart),
+      observed(
+        "NINTH / EIGHTH · signed Eye course",
+        perch.source,
+        [ray.from, ray.toward],
+        chart,
+        finite_limits(ray)
+      ),
+      %{
+        label: "NINTH and TENTH Regard",
+        source: @correction,
+        points: [],
+        limit: "The finite TENTH corner remains HELD."
+      }
+    ]
+  end
+
+  defp observations(_, _, _), do: []
+
+  defp locality(label, thing, chart), do: observed(label, thing.source, [thing.origin], chart)
+
+  defp observed(label, source, points, chart), do: observed(label, source, points, chart, nil)
+
+  defp observed(label, source, points, chart, limit) do
+    %{
+      label: label,
+      source: source,
+      points: Enum.map(points, &CardRelationings.point(&1, chart)),
+      limit: limit
+    }
+  end
+
+  defp finite_limits(ray) do
+    ray.hits
+    |> Enum.with_index(1)
+    |> Enum.map_join(" · ", fn
+      {nil, i} ->
+        "Plane #{i} parallel"
+
+      {%{uv: [u, v], parameter: t, inside: inside}, i} ->
+        disposition = if inside and t >= 0 and t <= 1, do: "finite hit", else: "finite miss"
+
+        "Plane #{i} #{disposition} at t=#{Float.round(t * 1.0, 9)}, UV #{Float.round(u * 1.0, 9)}, #{Float.round(v * 1.0, 9)}"
+    end)
+  end
 
   defp bow(chart) do
     points = Enum.map(@bow_points, &CardRelationings.point(&1, chart))
