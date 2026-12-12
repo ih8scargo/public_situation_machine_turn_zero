@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Two ZERO,ZERO Constitutional Constructioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/176b281ee3eb222eed546d0c373b59bb81d78642/docs/engineering/hardening-appliance-hallway/gobbs-two-zero-localities/README.md) files the exact 4402 candidate, signed origin and Head readbacks, connected Return and retained qualifications.
+
 [Bill Green the Sixteenth · ONE conjoint Two ZERO,ZERO Constructioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/44944bb08bbead8f0237264216747b88803f62f4/docs/engineering/hardening-appliance-hallway/one-appliance/two-zero-localities/README.md) furnishes the completed signed origin, File, null-audit and Gate readbacks for conjoint Human issuance and Earline’s independent review. Gobbs remains HELD.
 
 [Bill Green the Sixteenth · Two ZERO,ZERO localities · exact File-side PINNING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9c21fb80fa3c279bac1db114e3a40dccfef16ddb/docs/engineering/hardening-appliance-hallway/one-appliance/two-zero-localities/file-pinning.md) files exact Folder and File authority, signed prior and succeeding XT, and independent refusal controls. Gobbs remains HELD.
