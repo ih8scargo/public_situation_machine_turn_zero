@@ -229,6 +229,9 @@
         <button id="at-rest-draft-regard" type="button" aria-expanded="false">
           {if @succession, do: "Regard the NINTH Flat", else: "Regard my draft in the Diorama"}
         </button>
+        <button :if={@succession} id="at-rest-draft-bearing" type="button" aria-pressed="false">
+          Regard OVER ACROSS
+        </button>
         <button id="at-rest-draft-return" type="button" hidden>SHAKING OFF</button>
         <a
           :if={!@succession}

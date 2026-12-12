@@ -1097,7 +1097,18 @@ class Aperture {
     if (ribbon) this.ribbonAction(ribbon.dataset.ribbon)
     if (theatre) this.showTheatre(theatre.dataset.theatre)
     if (native) this.nativeAction(native.dataset.nativeIii)
-    if (door) this.select(door.dataset.nativeDoor)
+    if (door) {
+      const id = door.dataset.nativeDoor
+      if (!this.conjoint) this.select(id)
+      else if (["within", "rooming"].includes(this.native.phase) &&
+          !this.rehearsalContact && id !== this.nativeDoorRequest && id !== this.selected) {
+        this.nativeDoorRequest = id
+        this.select(id, false, () => {
+          if (this.nativeDoorRequest === id) this.nativeDoorRequest = null
+          if (this.selected === id) door.focus({preventScroll: true})
+        })
+      }
+    }
     if (rehearsal) {
       const action = rehearsal.dataset.rehearsal
       const samples = action === "swirl" ? Array.from({length: 25}, (_, i) => {
@@ -1122,7 +1133,7 @@ class Aperture {
     if (view) this.act(view.dataset.view)
   }
 
-  select(id, fromSign = false) {
+  select(id, fromSign = false, onReply) {
     if (!this.things.has(id)) return
     this.closeArchitecture(false)
     if (this.theatreMode !== "machine") this.showTheatre("machine")
@@ -1130,6 +1141,7 @@ class Aperture {
     this.element("hit-choices").hidden = true
     this.hook.pushEvent("at-rest-regard", {address: id}, reply => {
       this.acceptReply(reply)
+      onReply?.()
       if (fromSign && this.selected === id) {
         const panel = this.element("current")
         const target = panel.hidden ? this.element("things").querySelector("summary") : this.field(panel, "thing")
@@ -1573,6 +1585,7 @@ class Aperture {
     })
     this.listen(this.element("draft-return"), "click", () => this.returnNinthDraft())
     if (this.conjoint) {
+      this.listen(this.element("draft-bearing"), "click", () => this.regardReciprocalNinth())
       const editor = this.element("ninth-local-draft"), field = this.element("native-string")
       for (const id of ["draft-edit", "signed-editor-link"]) {
         this.listen(this.element(id), "click", () => {
@@ -1617,6 +1630,23 @@ class Aperture {
     })
   }
 
+  regardReciprocalNinth() {
+    if (!this.context || this.contacts.size || this.ninthDrag || this.ninthDraftPrior ||
+        this.architecture || this.ribbonPreview || this.groundwardBrowse) return
+    if (!this.reciprocalNinth) {
+      const perch = this.things.get("ninth-perch").registration.perch
+      const {from, toward} = perch.optics.reciprocal_eye
+      this.reciprocalNinth = this.viewFrom(from, toward)
+      this.aperture.dataset.regardChart = "B"
+    } else {
+      this.model.view = this.reciprocalNinth
+      this.reciprocalNinth = null
+      delete this.aperture.dataset.regardChart
+    }
+    this.element("draft-bearing").setAttribute("aria-pressed", String(Boolean(this.reciprocalNinth)))
+    this.invalidate()
+  }
+
   regardNinthDraft(panel, focus) {
     if (this.ninthDraftPrior || this.contacts.size || this.ninthDrag || !this.ninthInscription ||
         !this.context || this.groundwardBrowse || this.rehearsalContact) return
@@ -1632,7 +1662,8 @@ class Aperture {
     }
     flat.mesh.visible = true
     const perch = this.things.get("ninth-perch").registration.perch
-    this.viewFrom(perch.groundward.eye, perch.origin)
+    if (this.conjoint && this.reciprocalNinth) this.viewFrom(perch.optics.reciprocal_eye.from, perch.origin)
+    else this.viewFrom(perch.groundward.eye, perch.origin)
     if (this.conjoint) {
       this.aperture.dataset.regarding = "ninth-flat"
       this.showNinthReading()
@@ -2743,7 +2774,10 @@ class Aperture {
     const rehearsal = this.rehearsal.phase === "seated" && this.element("coming-aboard").open
     if (!contact && !(type === "pointerdown" && event.isPrimary && event.button === 0 &&
         event.target === this.canvas && (native || rehearsal))) return false
-    if (contact && id !== contact.id) return true
+    if (contact && id !== contact.id) {
+      if (this.conjoint && type === "pointerdown") this.cancelRehearsalGesture()
+      return true
+    }
     const rect = this.canvas.getBoundingClientRect()
     const sample = [550 * (event.clientX - rect.left) / rect.width, 544 * (event.clientY - rect.top) / rect.height]
     if (type === "pointerdown") {
@@ -2762,12 +2796,12 @@ class Aperture {
         this.invalidate()
       }
     } else {
+      this.cancelRehearsalGesture()
       if (type === "pointerup") {
         contact.samples.push(sample)
         if (contact.native) this.nativeAction("swirl", {samples: contact.samples})
         else this.rehearse("swirl", {samples: contact.samples})
       }
-      this.cancelRehearsalGesture()
     }
     return true
   }
@@ -2935,7 +2969,7 @@ export const AtRestAperture = {
       this.courseAbort = new AbortController()
       this.encompassing = new EncompassingCards(course,
         (payload, reply) => this.pushEvent("at-rest-encompassing-read", payload, reply),
-        {chart: () => "A",
+        {chart: () => this.appliance.reciprocalNinth ? "B" : "A",
           selected: () => ({rail: 0, seat: 1, "projectioning-cross": 2, table: 3, "working-seam": 3,
             here: 4, "reciprocal-five": 5, six: 6, "ninth-perch": 9})[this.appliance.selected],
           changed: () => {}, scroll: document.scrollingElement, signal: this.courseAbort.signal})
@@ -2943,6 +2977,7 @@ export const AtRestAperture = {
   },
   disconnected() {
     this.encompassing?.disconnected()
+    this.appliance.nativeDoorRequest = null
     this.appliance.cancelGroundward(false)
     this.appliance.cancelInput()
   },
