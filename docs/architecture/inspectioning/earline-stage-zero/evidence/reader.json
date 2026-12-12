@@ -1,0 +1,3547 @@
+{
+  "browser": "156.0.8078.4",
+  "profiles": [
+    {
+      "port": 4351,
+      "build": "310f4240c4fb4b4e8b41c22e0843ba175f4aeb08",
+      "initial": {
+        "transfer": 23425,
+        "decoded": 122464
+      },
+      "joinBytes": 111474,
+      "sceneBytes": null,
+      "manifestBytes": 0,
+      "idleWindowMs": 500,
+      "idleReadEvents": 0,
+      "blocked": [
+        "at-rest-context"
+      ],
+      "errors": []
+    },
+    {
+      "port": 4390,
+      "build": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169",
+      "initial": {
+        "transfer": 46629,
+        "decoded": 271038
+      },
+      "joinBytes": 265851,
+      "sceneBytes": 190977,
+      "manifestBytes": 0,
+      "idleWindowMs": 500,
+      "idleReadEvents": 0,
+      "blocked": [],
+      "errors": []
+    },
+    {
+      "port": 4395,
+      "build": "53fc04ae97d31b9e7d5eae0c8f17245815d47520",
+      "initial": {
+        "transfer": 46706,
+        "decoded": 271461
+      },
+      "joinBytes": 266302,
+      "sceneBytes": 190977,
+      "manifestBytes": 0,
+      "idleWindowMs": 500,
+      "idleReadEvents": 0,
+      "blocked": [],
+      "errors": []
+    },
+    {
+      "port": 4396,
+      "build": "e3d22bf97811f74f8a0b211cb84d28022f126050",
+      "initial": {
+        "transfer": 47971,
+        "decoded": 276288
+      },
+      "joinBytes": 271113,
+      "sceneBytes": 190977,
+      "manifestBytes": 3634,
+      "idleWindowMs": 500,
+      "idleReadEvents": 0,
+      "blocked": [],
+      "errors": [],
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "pairs": [
+        {
+          "id": "G01",
+          "digest": "46d5d38d208c3d0a57423ba836eab65671ecbb9ac8d9e2809482b9cb595986f3",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "area",
+            "faces",
+            "hinge",
+            "id",
+            "lengths",
+            "material_id",
+            "normal",
+            "points",
+            "source",
+            "status",
+            "thickness",
+            "vertices",
+            "width"
+          ],
+          "sourceBlob": "4ba26f5dc2c154ab008b5d13c028a789d5b63081"
+        },
+        {
+          "id": "G02",
+          "digest": "e8daa50285c7be3867fb9fbb2589c61a25d16f5fd148f29894c7d8da1732f2f3",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "census",
+            "ids",
+            "unit"
+          ],
+          "sourceBlob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd"
+        },
+        {
+          "id": "G03",
+          "digest": "d1709fb33780db032bc7c0487a2edda6fc75a5992c2e730b040a5367c6f7300c",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "bounds",
+            "ids",
+            "landinging",
+            "unit"
+          ],
+          "sourceBlob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd"
+        },
+        {
+          "id": "G04",
+          "digest": "3322d1a2eaabf19c729e20ef2c452156f8a4dc8ea4aafb0d7489f75a5a67e7da",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "correspondence",
+            "faces",
+            "historical",
+            "seam"
+          ],
+          "sourceBlob": "9ca94aff99f2c551467dd4f3897c0c3ea54d87fc"
+        },
+        {
+          "id": "G05",
+          "digest": "53228c12457886b3d216bdfbd6d62c2c1f9885a5193fd20fa9f6dda4475c5a4c",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "chart",
+            "ground",
+            "zeroeth"
+          ],
+          "sourceBlob": "bc69bb5fd8c90489ac9f195e8b61eb32229bf614"
+        },
+        {
+          "id": "G06",
+          "digest": "9f8d52b08c55d0bcdf05e0fba71d0b318ead809e41a6407182be75f0a8231357",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "chain",
+            "extent",
+            "native_intervals",
+            "original",
+            "radius",
+            "rail",
+            "source",
+            "stations"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "G07",
+          "digest": "0e13f66be3d68a3346043dfaec458079ce3b30ce086d551573cd37ddfcae9e1c",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "cages",
+            "order",
+            "relations",
+            "road",
+            "twist"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "G08",
+          "digest": "7a8a516e4202923df1189b62bff90f42d6a120788ef1e7e85c620f987f11d050",
+          "frame": "native R specimen and Opening Slice charts",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "opening",
+            "specimen"
+          ],
+          "sourceBlob": "36c23079d050f3e7f0059bf64ac30157a67e8573"
+        },
+        {
+          "id": "G09",
+          "digest": "c381486707b091d67df784de7f226ad0f616d9fbc5f7f0096a6422c74c8b4839",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "crossing",
+            "things"
+          ],
+          "sourceBlob": "5da5984a43350802814d26c028a3c80aaa719daa"
+        },
+        {
+          "id": "G10",
+          "digest": "19f20d18df2d164b34c8dcd28147e965dd85fe1e06b7c35da5dcc92361a0ad26",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "stock",
+            "stringing_sections",
+            "table",
+            "thing"
+          ],
+          "sourceBlob": "df6864c3d50f0fd2e3e7b55b3582463d71b96f90"
+        },
+        {
+          "id": "G11",
+          "digest": "853e1c1b85648c480a2f3c21bb74411f34491e787a8323590da0aa0f6be9d4da",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "instrument",
+            "seam",
+            "stations"
+          ],
+          "sourceBlob": "8aa2e89a3d50d893920f59fa0e4dddee8abb985e"
+        },
+        {
+          "id": "G12",
+          "digest": "db4ff76c7adeb328d7906aba337e2b1ef5977c56b57d22bfea1a9371a519f966",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "distances",
+            "localities",
+            "needle",
+            "optics",
+            "pocket_center",
+            "receiver_corners",
+            "wedging"
+          ],
+          "sourceBlob": "fe7abc3cc65b6b2ef3b8c9f0908d47b27acd010b"
+        },
+        {
+          "id": "G13",
+          "digest": "3d8981e1d7d2f4828626671e0923333b002b3d2915ce50d9ed9eda2d44a0cfe9",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "course",
+            "opening_law",
+            "things"
+          ],
+          "sourceBlob": "9a0faa8c979cad5de07f9031826e4a71ceb995d9"
+        },
+        {
+          "id": "G14",
+          "digest": "9900edbffafe31d6bef1b4eebbd3e372ac9669f14af31a7037f41c50e7b3b48b",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "opening_law",
+            "things",
+            "upstanding",
+            "wall"
+          ],
+          "sourceBlob": "9a0faa8c979cad5de07f9031826e4a71ceb995d9"
+        },
+        {
+          "id": "G15",
+          "digest": "88b5585de6d00afc0fb4a9881c10e58c00638bfcc0f19343edf8f1e2d673c1f8",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "ground",
+            "seat",
+            "stock",
+            "things"
+          ],
+          "sourceBlob": "5776bc5caf1e94ae2324ddd3c0657e7d07de3d78"
+        },
+        {
+          "id": "G16",
+          "digest": "efd17f8afc5731ec1ccd474db7a810590d24639cabe44f778045a58187d3ad2f",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "landinging",
+            "prospective",
+            "seventh"
+          ],
+          "sourceBlob": "784e7ee69dc0a5cb01afce5e3f9c1dd071ff636a"
+        },
+        {
+          "id": "G17",
+          "digest": "1dba43274ef683fb67927fa6429c121663a7dc49f3caa74634ad86ae5eccb669",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "perch",
+            "reciprocal",
+            "upper_join"
+          ],
+          "sourceBlob": "f98014dc88ed2fd80ea8147273c9c856ca8b0fef"
+        },
+        {
+          "id": "G18",
+          "digest": "83fe7130241116ff7ef4ab0eca3fd696a5da5fdca5306e7d836bea830cad797e",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "axle",
+            "landinging",
+            "things"
+          ],
+          "sourceBlob": "d4f5c6179cfe8bf443c2c6cbd88557f3b50e5d6e"
+        },
+        {
+          "id": "G19",
+          "digest": "cbe015806c5b123a86c9d159f5b32c9f21390ab3197b869f2492fc48e607b691",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "flats",
+            "seat_back",
+            "things"
+          ],
+          "sourceBlob": "2a2e86bdf84c6334e862f4307cbed95ab160cd0d"
+        },
+        {
+          "id": "G20",
+          "digest": "542a20e321ef1724650c6df8e5984e021d44d8c9eca515294c97b101dffbca80",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "gauge",
+            "six_rings",
+            "table",
+            "things"
+          ],
+          "sourceBlob": "fa65be47021422f973b0c12ee17890d77ab897ca"
+        },
+        {
+          "id": "G21",
+          "digest": "8ba659213672bb0a5c08faf4c11957c3e38a0551c28a7e3f6d37e92875f86df7",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "bodily",
+            "seat"
+          ],
+          "sourceBlob": "e6d110bef3aa077e821badddaea753591565bbe0"
+        },
+        {
+          "id": "G22",
+          "digest": "a4e6a4dae05520247787933dca83bf316ad53d4965750304bce080af57196079",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "doors",
+            "pockets",
+            "roomings"
+          ],
+          "sourceBlob": "7d463b6c99a2d355645cb1d946dd7b909eb1b5f0"
+        },
+        {
+          "id": "G23",
+          "digest": "fb5edb7990277a903c60712929de5692aa204c7c2500714fb04d3378c9d39b90",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "sourceBlob": "8764bf32f1514bbad6f84f85fe606f89455b5325"
+        },
+        {
+          "id": "G24",
+          "digest": "34a8fb5fccf7a1eadff7b81d8b442e8603bb71f790c9123f036932f98aabbd99",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "optics",
+            "things"
+          ],
+          "sourceBlob": "df01ed6d04821dbe31b49bef316afc09df5d0f0b"
+        },
+        {
+          "id": "G25",
+          "digest": "a772184ff80e4ec0c8aecea1fc4b5d53b941ab2bc3cd353f3b5a9abd283bf7b3",
+          "frame": "separate native source localities",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "ordinary_event_consumer",
+            "physical_output",
+            "things"
+          ],
+          "sourceBlob": "7d26fb2523a4a0a253aa5379fc9422eb292a4597"
+        },
+        {
+          "id": "G26",
+          "digest": "dca511655875647c3102741b2926f570d82a523f0746fd5312d58199d52ea303",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "footings",
+            "pan",
+            "successor"
+          ],
+          "sourceBlob": "20a5154ab9e2cbdbc90d17313e801c2965440ea4"
+        },
+        {
+          "id": "G27",
+          "digest": "bfa1e14cc159dbe7214e1cd8a216b0131398cc5ab6effabe3e50f60e31c3db53",
+          "frame": "separate native source localities",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "prospective",
+            "road",
+            "standing"
+          ],
+          "sourceBlob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+        },
+        {
+          "id": "G28",
+          "digest": "7b7ef7d2fbf55d26d3edd4d63740c427ee6a8260d6883bc62b3f299b440e751d",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "authorized_read",
+            "folder",
+            "locality",
+            "standing"
+          ],
+          "sourceBlob": "b88e308df59b8f48d7bd392472e4e3d1408a98aa"
+        },
+        {
+          "id": "G29",
+          "digest": "73080b9daee0e24f565f94c31e62ce38fd31131dc8781be396e335b984e144a0",
+          "frame": "separate native source localities",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "inaugural_cards",
+            "retained_offices"
+          ],
+          "sourceBlob": "118ae892e173b603dd899856fa68d2dc944a9c08"
+        },
+        {
+          "id": "inscription-letter-1",
+          "digest": "ea1f1ffde26163aab445549f2d5c758a27bbcce256a421883eb10d86018b1b0a",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-2",
+          "digest": "c9b17e9f6a0122d5abbb11f1665a4057650381848d23b9271af5edf3cbd82064",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-3",
+          "digest": "0d5264b145f23bc88928740430bd19368b7a273b33222042b50de65416908fa7",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-4",
+          "digest": "51f7a6764d1cbbfeff77240429eac1adcd9b1d48ca63097c1228a33780f35368",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-5",
+          "digest": "7e39cb517cc2497ccd85dd43fd22a32e92f9d0c999f63cf9e9e00866468a35d3",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-6",
+          "digest": "ece801ddfbe3d2acb7239b015d1b7f8f9b44bbf3bdfd223333c07dcc5909a97b",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-7",
+          "digest": "e476cd0697d408ba4076e624487fb3fb274ab386ccbc15548cf877b68023a924",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-8",
+          "digest": "a7a98de11045a1d2147b46dcb808a22d636199696924f6e322ff8cbe7a363026",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-9",
+          "digest": "404791b088699bc059c19ca7cfc772500199da56e6942eb6765579b0819af9dc",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-10",
+          "digest": "ae8ecac43b53fa18b630add37f18cd5e30db4ea3a76b2f22a89ac9a29a49b4a2",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-11",
+          "digest": "e4c11394c9be37c0f5895e21cd64217b6dbf9fe1b4221b7a6080e80b23841a3e",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-12",
+          "digest": "df78f7df09b18d6eb940423a45c9ad68d09099bd651261dd419adf9ec6ebe1ec",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-13",
+          "digest": "e692a271f874e5612248c362d82701e45a72ca941208c6cbe994fb682c303218",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-14",
+          "digest": "40fb420c1e422a41da7d4f9fe6764bf01dc9abba1c3968fa061a5e7aa30a1eb7",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-15",
+          "digest": "365fa3c541309a43c0bd719654c6aa98739eac5f8c6dc604f3e7c73f93b269e5",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-16",
+          "digest": "43e2237784afa240c12665b37b7608594cd8bb6826cd11fb0f4781f461874dba",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-17",
+          "digest": "e253835bfec226c9e22456955a5ff86969b1201d78a52be226fb4bf2d1768b56",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-18",
+          "digest": "c67f779dd4df9cfed6b91ab034d7f11a5f5bf3a0ad6df4b63b154ceb3d0dd094",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-19",
+          "digest": "c2f06a2647fe21657207b4cd89e81c670810f7badc29a7ab3ea753e5ee51b784",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-20",
+          "digest": "d2c715a62fd4bda33f24de13c6861a1a0908769c97f3cca3fcf343289e6abfe4",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-21",
+          "digest": "2c272d244896c4bba6b9014b5872528ffbe409f2ce8a5ad15ccb5e9175b6e0b1",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-22",
+          "digest": "c7c4dd6ac038c79869de2b00333340117ee388341106510ad9cfbbecdc878b90",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-23",
+          "digest": "bd3b6ba31eb1e27bf0bb7237c2f1909ac7b7e7c60a9d8aebaea9a27b64e0435b",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-24",
+          "digest": "368d4f85bd9085373675841647dfdd0ea974169b1382eea3cb421e1cfa74b251",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "inscription-letter-25",
+          "digest": "331b44688a3c8cf06d35054f9ee8e3505add2cda9485a449acc8a5a522b4288d",
+          "frame": "native letter source chart",
+          "hasWorldInverse": false,
+          "geometryKeys": [
+            "allocation",
+            "id",
+            "index",
+            "interval",
+            "letter",
+            "native",
+            "projection",
+            "source",
+            "word"
+          ],
+          "sourceBlob": "5252b8d44cbaf25bf70f620932c1cf951bee2d5f"
+        },
+        {
+          "id": "vertical-rail-0",
+          "digest": "871c6d1dbdc2bef0edf4d32ac96086891c22a8011937474b7653dc4bb069d3de",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "elevation",
+            "id",
+            "index",
+            "office",
+            "ordinal",
+            "point",
+            "predecessor",
+            "source"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "vertical-rail-1",
+          "digest": "605df2a4a33dd2f411cbeb3ceb0790f0e82ccf32a28b7d47fe2915d2a8dad390",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "elevation",
+            "id",
+            "index",
+            "office",
+            "ordinal",
+            "point",
+            "predecessor",
+            "source"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "vertical-rail-2",
+          "digest": "59f9025a24453a52a4148ac32560e76216e7d7b7645187d00f5ef96502a44d58",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "elevation",
+            "id",
+            "index",
+            "office",
+            "ordinal",
+            "point",
+            "predecessor",
+            "source"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "vertical-rail-3",
+          "digest": "943127a4ff69be18a58800ed76fe165192c04b80013272630df7acc1a222da65",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "elevation",
+            "id",
+            "index",
+            "office",
+            "ordinal",
+            "point",
+            "predecessor",
+            "source"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "vertical-rail-4",
+          "digest": "130a7c25ced4d807ba711cc9752d9cce2602373aa81189c0272becf24e8c3125",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "elevation",
+            "id",
+            "index",
+            "office",
+            "ordinal",
+            "point",
+            "predecessor",
+            "source"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "vertical-rail-5",
+          "digest": "03dca5a72974a0c963eaf3caa485a3a1ada0779ba93331d8cbec386e6317969c",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "elevation",
+            "id",
+            "index",
+            "office",
+            "ordinal",
+            "point",
+            "predecessor",
+            "source"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "vertical-rail-6",
+          "digest": "ea3ca7cf0b87ff55e8881e6b8b0e573c6447ff2ec110d5f45c83e06c483f1189",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "elevation",
+            "id",
+            "index",
+            "office",
+            "ordinal",
+            "point",
+            "predecessor",
+            "source"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "vertical-rail-7",
+          "digest": "c58cf059c44b9cb06c73bcd40bf539b79c95ac3e0fb9adfe271a300afc158323",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "elevation",
+            "id",
+            "index",
+            "office",
+            "ordinal",
+            "point",
+            "predecessor",
+            "source"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "vertical-rail-8",
+          "digest": "c34a5989051a20c6e1f94e3b2bb8acea8a379b3dbff4f7762a5d410345ade2f0",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "elevation",
+            "id",
+            "index",
+            "office",
+            "ordinal",
+            "point",
+            "predecessor",
+            "source"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "vertical-rail-9",
+          "digest": "d91a13aa190ce5654b226f07711cf02f35be1438b588778f00bae3df039b0556",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "elevation",
+            "id",
+            "index",
+            "office",
+            "ordinal",
+            "point",
+            "predecessor",
+            "source"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "theatre-station/crossing",
+          "digest": "c59660989de231b1ae37782137d662aa96454894a4eb2a526cb5a7da907d2e58",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "point",
+            "provisional",
+            "source",
+            "title"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "theatre-station/here",
+          "digest": "1f9f76326b214f7c616522e59ac9e35107a90556bccb8ef17f3d27ba118078ed",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "point",
+            "provisional",
+            "source",
+            "title"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "theatre-station/seam",
+          "digest": "99b5e856b6ce9b76621941dc6a9f1cf3bbb20aaee8d1c7729a2cefde787bcdb1",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "point",
+            "provisional",
+            "source",
+            "title"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "theatre-station/upper",
+          "digest": "f48eb0ef71f11c6e45d394bae350df5e2995943e1d0f43f3407f01076748c254",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "point",
+            "provisional",
+            "source",
+            "title"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "theatre-station/housing",
+          "digest": "b4e213eeb3a9713f40d8236145f7d173fd9b7536a7210b510d80ba1a0c21b0d0",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "point",
+            "provisional",
+            "source",
+            "title"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "theatre-station/upward",
+          "digest": "0cfa37c732e6b902fa26e03dcff73c96a9466136d15f636c8202c0e4d1170a07",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "point",
+            "provisional",
+            "source",
+            "title"
+          ],
+          "sourceBlob": "4befcbc4438e593766861c453497fe194eace609"
+        },
+        {
+          "id": "bar/-5",
+          "digest": "af789d73515607bed155bfce4da989106bb079765aca5eb3b41168b13b5acdc5",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "degrees",
+            "grip",
+            "id",
+            "inverse_residual",
+            "ordinal",
+            "points"
+          ],
+          "sourceBlob": "8aa2e89a3d50d893920f59fa0e4dddee8abb985e"
+        },
+        {
+          "id": "bar/-4",
+          "digest": "0f684f7681bbff349037967b124f60f8a00c077c8e3e83c89692c5146c536092",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "degrees",
+            "grip",
+            "id",
+            "inverse_residual",
+            "ordinal",
+            "points"
+          ],
+          "sourceBlob": "8aa2e89a3d50d893920f59fa0e4dddee8abb985e"
+        },
+        {
+          "id": "bar/-3",
+          "digest": "5eb0b656b0cccc9219576089661be3679728f7cef0517beace8602fc47d2eae6",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "degrees",
+            "grip",
+            "id",
+            "inverse_residual",
+            "ordinal",
+            "points"
+          ],
+          "sourceBlob": "8aa2e89a3d50d893920f59fa0e4dddee8abb985e"
+        },
+        {
+          "id": "bar/-2",
+          "digest": "a2d92d6921077f1c85c7529ec9d938b3f9186ed64c843713bb54decab87f7a51",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "degrees",
+            "grip",
+            "id",
+            "inverse_residual",
+            "ordinal",
+            "points"
+          ],
+          "sourceBlob": "8aa2e89a3d50d893920f59fa0e4dddee8abb985e"
+        },
+        {
+          "id": "bar/-1",
+          "digest": "f6e593e446cc797525b8044ef67351a40dc05d7cf8057179b3c55803067b5d8c",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "degrees",
+            "grip",
+            "id",
+            "inverse_residual",
+            "ordinal",
+            "points"
+          ],
+          "sourceBlob": "8aa2e89a3d50d893920f59fa0e4dddee8abb985e"
+        },
+        {
+          "id": "bar/0",
+          "digest": "1d33984d13b83cc49046fda095b4381b1b7d3f51459b5e6e46079df3b1012ab8",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "degrees",
+            "grip",
+            "id",
+            "inverse_residual",
+            "ordinal",
+            "points"
+          ],
+          "sourceBlob": "8aa2e89a3d50d893920f59fa0e4dddee8abb985e"
+        },
+        {
+          "id": "bar/1",
+          "digest": "513ed8526d4e29bb3dbf586a56d6e8c3033c849d37fb9d6c34b1c2f58c1045cb",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "degrees",
+            "grip",
+            "id",
+            "inverse_residual",
+            "ordinal",
+            "points"
+          ],
+          "sourceBlob": "8aa2e89a3d50d893920f59fa0e4dddee8abb985e"
+        },
+        {
+          "id": "bar/2",
+          "digest": "e60af673f9e5898810870cd221cc0aaffd264fc585e62188e5f60d62313d8542",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "degrees",
+            "grip",
+            "id",
+            "inverse_residual",
+            "ordinal",
+            "points"
+          ],
+          "sourceBlob": "8aa2e89a3d50d893920f59fa0e4dddee8abb985e"
+        },
+        {
+          "id": "bar/3",
+          "digest": "85d5c1155929e6a1db44f6c37bf9892547b9868b07b5eddda53fa8f46592335e",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "degrees",
+            "grip",
+            "id",
+            "inverse_residual",
+            "ordinal",
+            "points"
+          ],
+          "sourceBlob": "8aa2e89a3d50d893920f59fa0e4dddee8abb985e"
+        },
+        {
+          "id": "bar/4",
+          "digest": "e82610443186bbdd14242a601163a06b49fdd50557490f6e0c2db0fc807bef8d",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "degrees",
+            "grip",
+            "id",
+            "inverse_residual",
+            "ordinal",
+            "points"
+          ],
+          "sourceBlob": "8aa2e89a3d50d893920f59fa0e4dddee8abb985e"
+        },
+        {
+          "id": "bar/5",
+          "digest": "5074da4c1cd19738143018f9a6e8dbec17316e3004dc8002ea7c0b5fc345a9b0",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "degrees",
+            "grip",
+            "id",
+            "inverse_residual",
+            "ordinal",
+            "points"
+          ],
+          "sourceBlob": "8aa2e89a3d50d893920f59fa0e4dddee8abb985e"
+        },
+        {
+          "id": "ROOMING/01",
+          "digest": "059807622b1b72cab2fc76ff4c7aec348fd9608355498c48db7734d0566df3d9",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "label",
+            "origin",
+            "registration",
+            "shapes",
+            "source",
+            "standing"
+          ],
+          "sourceBlob": "7d463b6c99a2d355645cb1d946dd7b909eb1b5f0"
+        },
+        {
+          "id": "ROOMING/02",
+          "digest": "c494933b8aded69e37277ba2bb22ea0974d91a5f606bf177b23b3a8f10295705",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "label",
+            "origin",
+            "registration",
+            "shapes",
+            "source",
+            "standing"
+          ],
+          "sourceBlob": "7d463b6c99a2d355645cb1d946dd7b909eb1b5f0"
+        },
+        {
+          "id": "ROOMING/03",
+          "digest": "9a51ac6fea2cd157f51a5ed59f5d36a95c0fd251954c411a11aef68017b25580",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "label",
+            "origin",
+            "registration",
+            "shapes",
+            "source",
+            "standing"
+          ],
+          "sourceBlob": "7d463b6c99a2d355645cb1d946dd7b909eb1b5f0"
+        },
+        {
+          "id": "ROOMING/04",
+          "digest": "04687ea9733c39bd99bc11d79735d7d758e86fd28b645ecc6222e28d266aea67",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "label",
+            "origin",
+            "registration",
+            "shapes",
+            "source",
+            "standing"
+          ],
+          "sourceBlob": "7d463b6c99a2d355645cb1d946dd7b909eb1b5f0"
+        },
+        {
+          "id": "ROOMING/05",
+          "digest": "97b97ebb8391efa749000348dd52fd518752271559b279ecfceb92875ca56fb5",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "label",
+            "origin",
+            "registration",
+            "shapes",
+            "source",
+            "standing"
+          ],
+          "sourceBlob": "7d463b6c99a2d355645cb1d946dd7b909eb1b5f0"
+        },
+        {
+          "id": "ROOMING/06",
+          "digest": "41375d6787b36af8189ecfcc02b6caae313bbe4d79f93910226b144fde05fc2e",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "label",
+            "origin",
+            "registration",
+            "shapes",
+            "source",
+            "standing"
+          ],
+          "sourceBlob": "7d463b6c99a2d355645cb1d946dd7b909eb1b5f0"
+        },
+        {
+          "id": "ROOMING/07",
+          "digest": "ed93fa7e646bee4b24cbff5360263130180a4e0d71315d7d7226a715af30b2bc",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "label",
+            "origin",
+            "registration",
+            "shapes",
+            "source",
+            "standing"
+          ],
+          "sourceBlob": "7d463b6c99a2d355645cb1d946dd7b909eb1b5f0"
+        },
+        {
+          "id": "ROOMING/08",
+          "digest": "061f6f57eee9d5f5d3ea336074963c4e360cc4df3421161146c5429687baeead",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "id",
+            "label",
+            "origin",
+            "registration",
+            "shapes",
+            "source",
+            "standing"
+          ],
+          "sourceBlob": "7d463b6c99a2d355645cb1d946dd7b909eb1b5f0"
+        },
+        {
+          "id": "EIGHT/0/0/0",
+          "digest": "e5a589741f7cd7237c8f101b23408553d28de5b47f83617c9d42f704dc809fa1",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "center",
+            "faces",
+            "frameB",
+            "id",
+            "indices",
+            "inverseToA"
+          ],
+          "sourceBlob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd"
+        },
+        {
+          "id": "EIGHT/7/7/7",
+          "digest": "8083d47d3377bc19331f53c01bf8edc9332911bc293690039a6f04716e399fed",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "center",
+            "faces",
+            "frameB",
+            "id",
+            "indices",
+            "inverseToA"
+          ],
+          "sourceBlob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd"
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "digest": "706eb24173cff180c9ed2b7dd75e891271339f511ea0997f775ad8add557fcd7",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "center",
+            "faces",
+            "frameB",
+            "id",
+            "indices",
+            "inverseToA"
+          ],
+          "sourceBlob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd"
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "digest": "cfebd62fbab5a1c1f88f45384c9510028ca863635e2180bb52b9e39574914656",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "basis",
+            "basisB",
+            "corners",
+            "forward",
+            "id",
+            "interface",
+            "inverse",
+            "neighbor",
+            "office",
+            "opposite",
+            "origin",
+            "originB",
+            "seam",
+            "source",
+            "stitch"
+          ],
+          "sourceBlob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd"
+        },
+        {
+          "id": "EIGHT/2/0/1/face/X/-1",
+          "digest": "ffc61bebd81b96f1dfed0f93d58022799159dacf05083c7d505da38d1037cdcf",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "basis",
+            "basisB",
+            "corners",
+            "forward",
+            "id",
+            "interface",
+            "inverse",
+            "neighbor",
+            "office",
+            "opposite",
+            "origin",
+            "originB",
+            "seam",
+            "source",
+            "stitch"
+          ],
+          "sourceBlob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd"
+        },
+        {
+          "id": "EIGHT/0/0/0/face/X/-1",
+          "digest": "825e533f918a5f4e7344b2d33a36794d97be11939c1a1fedb4aadabffc41ac6e",
+          "frame": "native World",
+          "hasWorldInverse": true,
+          "geometryKeys": [
+            "basis",
+            "basisB",
+            "corners",
+            "forward",
+            "id",
+            "interface",
+            "inverse",
+            "neighbor",
+            "office",
+            "opposite",
+            "origin",
+            "originB",
+            "seam",
+            "source",
+            "stitch"
+          ],
+          "sourceBlob": "a1bfedda6a77c9a31a4fc0fce150b416ad99fecd"
+        }
+      ],
+      "controls": [
+        [
+          {
+            "id": "G02",
+            "revision": "98d4c1040a9bc1f0f9d188003b0faec6ee75e169"
+          },
+          "stale_revision"
+        ],
+        [
+          {
+            "id": "G02",
+            "chart": "VA"
+          },
+          "unregistered_chart"
+        ],
+        [
+          {
+            "id": [
+              "G02",
+              "G03"
+            ]
+          },
+          "ambiguous_identity"
+        ],
+        [
+          {},
+          "missing_address_or_revision"
+        ],
+        [
+          {
+            "id": "G30"
+          },
+          "unregistered_identity"
+        ],
+        [
+          {
+            "id": "inscription-letter-26"
+          },
+          "unregistered_letter"
+        ],
+        [
+          {
+            "id": "EIGHT/8/0/0"
+          },
+          "unregistered_cell_or_face"
+        ],
+        [
+          {
+            "id": "EIGHT/1/0/1/face/Y/0"
+          },
+          "unregistered_cell_or_face"
+        ],
+        [
+          {
+            "id": "EIGHT/0/0/0",
+            "within": "SIX"
+          },
+          "outside_named_region"
+        ],
+        [
+          {
+            "id": "EIGHT/1/0/1",
+            "within": "FOUR"
+          },
+          "unregistered_region"
+        ],
+        [
+          {
+            "id": "vertical-rail-10"
+          },
+          "unregistered_station"
+        ],
+        [
+          {
+            "id": "bar/+1"
+          },
+          "unregistered_station"
+        ],
+        [
+          {
+            "id": "ROOMING/09"
+          },
+          "unregistered_rooming"
+        ]
+      ],
+      "transformResidual": 1.7763568394002505e-15,
+      "timing": [
+        {
+          "id": "G01",
+          "chart": "A",
+          "ms": 3.600000001490116,
+          "queryBytes": 180,
+          "replyBytes": 3945
+        },
+        {
+          "id": "G01",
+          "chart": "B",
+          "ms": 2.899999998509884,
+          "queryBytes": 180,
+          "replyBytes": 3980
+        },
+        {
+          "id": "G02",
+          "chart": "A",
+          "ms": 3.5,
+          "queryBytes": 180,
+          "replyBytes": 11586
+        },
+        {
+          "id": "G02",
+          "chart": "B",
+          "ms": 6.300000000745058,
+          "queryBytes": 180,
+          "replyBytes": 11637
+        },
+        {
+          "id": "G03",
+          "chart": "A",
+          "ms": 6.199999999254942,
+          "queryBytes": 180,
+          "replyBytes": 19904
+        },
+        {
+          "id": "G03",
+          "chart": "B",
+          "ms": 5.199999999254942,
+          "queryBytes": 180,
+          "replyBytes": 19955
+        },
+        {
+          "id": "G04",
+          "chart": "A",
+          "ms": 2.800000000745058,
+          "queryBytes": 180,
+          "replyBytes": 5729
+        },
+        {
+          "id": "G04",
+          "chart": "B",
+          "ms": 2.900000002235174,
+          "queryBytes": 180,
+          "replyBytes": 5763
+        },
+        {
+          "id": "G05",
+          "chart": "A",
+          "ms": 2.800000000745058,
+          "queryBytes": 180,
+          "replyBytes": 3968
+        },
+        {
+          "id": "G05",
+          "chart": "B",
+          "ms": 2.399999998509884,
+          "queryBytes": 180,
+          "replyBytes": 3992
+        },
+        {
+          "id": "G06",
+          "chart": "A",
+          "ms": 3.899999998509884,
+          "queryBytes": 180,
+          "replyBytes": 9249
+        },
+        {
+          "id": "G06",
+          "chart": "B",
+          "ms": 3.600000001490116,
+          "queryBytes": 180,
+          "replyBytes": 9303
+        },
+        {
+          "id": "G07",
+          "chart": "A",
+          "ms": 4.199999999254942,
+          "queryBytes": 180,
+          "replyBytes": 8794
+        },
+        {
+          "id": "G07",
+          "chart": "B",
+          "ms": 4.599999997764826,
+          "queryBytes": 180,
+          "replyBytes": 8794
+        },
+        {
+          "id": "G08",
+          "chart": "A",
+          "ms": 296.69999999925494,
+          "queryBytes": 180,
+          "replyBytes": 6540
+        },
+        {
+          "id": "G08",
+          "chart": "B",
+          "ms": 291.8999999985099,
+          "queryBytes": 180,
+          "replyBytes": 6540
+        },
+        {
+          "id": "G09",
+          "chart": "A",
+          "ms": 3.199999999254942,
+          "queryBytes": 180,
+          "replyBytes": 4604
+        },
+        {
+          "id": "G09",
+          "chart": "B",
+          "ms": 3.199999999254942,
+          "queryBytes": 180,
+          "replyBytes": 4628
+        },
+        {
+          "id": "G10",
+          "chart": "A",
+          "ms": 3.600000001490116,
+          "queryBytes": 180,
+          "replyBytes": 12831
+        },
+        {
+          "id": "G10",
+          "chart": "B",
+          "ms": 3.400000002235174,
+          "queryBytes": 180,
+          "replyBytes": 12884
+        },
+        {
+          "id": "G11",
+          "chart": "A",
+          "ms": 4.700000002980232,
+          "queryBytes": 180,
+          "replyBytes": 14323
+        },
+        {
+          "id": "G11",
+          "chart": "B",
+          "ms": 4.800000000745058,
+          "queryBytes": 180,
+          "replyBytes": 14343
+        },
+        {
+          "id": "G12",
+          "chart": "A",
+          "ms": 3.399999998509884,
+          "queryBytes": 180,
+          "replyBytes": 10658
+        },
+        {
+          "id": "G12",
+          "chart": "B",
+          "ms": 3.099999997764826,
+          "queryBytes": 180,
+          "replyBytes": 10722
+        },
+        {
+          "id": "G13",
+          "chart": "A",
+          "ms": 3.599999997764826,
+          "queryBytes": 180,
+          "replyBytes": 13569
+        },
+        {
+          "id": "G13",
+          "chart": "B",
+          "ms": 3.7000000029802322,
+          "queryBytes": 180,
+          "replyBytes": 13592
+        },
+        {
+          "id": "G14",
+          "chart": "A",
+          "ms": 3.300000000745058,
+          "queryBytes": 180,
+          "replyBytes": 10949
+        },
+        {
+          "id": "G14",
+          "chart": "B",
+          "ms": 3,
+          "queryBytes": 180,
+          "replyBytes": 10957
+        },
+        {
+          "id": "G15",
+          "chart": "A",
+          "ms": 3,
+          "queryBytes": 180,
+          "replyBytes": 8839
+        },
+        {
+          "id": "G15",
+          "chart": "B",
+          "ms": 2.800000000745058,
+          "queryBytes": 180,
+          "replyBytes": 8894
+        },
+        {
+          "id": "G16",
+          "chart": "A",
+          "ms": 3.7000000029802322,
+          "queryBytes": 180,
+          "replyBytes": 14349
+        },
+        {
+          "id": "G16",
+          "chart": "B",
+          "ms": 3.399999998509884,
+          "queryBytes": 180,
+          "replyBytes": 14399
+        },
+        {
+          "id": "G17",
+          "chart": "A",
+          "ms": 3,
+          "queryBytes": 180,
+          "replyBytes": 9322
+        },
+        {
+          "id": "G17",
+          "chart": "B",
+          "ms": 3.099999997764826,
+          "queryBytes": 180,
+          "replyBytes": 9371
+        },
+        {
+          "id": "G18",
+          "chart": "A",
+          "ms": 5.900000002235174,
+          "queryBytes": 180,
+          "replyBytes": 24998
+        },
+        {
+          "id": "G18",
+          "chart": "B",
+          "ms": 5.199999999254942,
+          "queryBytes": 180,
+          "replyBytes": 25031
+        },
+        {
+          "id": "G19",
+          "chart": "A",
+          "ms": 4.300000000745058,
+          "queryBytes": 180,
+          "replyBytes": 12927
+        },
+        {
+          "id": "G19",
+          "chart": "B",
+          "ms": 4.300000000745058,
+          "queryBytes": 180,
+          "replyBytes": 12947
+        },
+        {
+          "id": "G20",
+          "chart": "A",
+          "ms": 3.599999997764826,
+          "queryBytes": 180,
+          "replyBytes": 12527
+        },
+        {
+          "id": "G20",
+          "chart": "B",
+          "ms": 3.599999997764826,
+          "queryBytes": 180,
+          "replyBytes": 12580
+        },
+        {
+          "id": "G21",
+          "chart": "A",
+          "ms": 2.600000001490116,
+          "queryBytes": 180,
+          "replyBytes": 5153
+        },
+        {
+          "id": "G21",
+          "chart": "B",
+          "ms": 2.5,
+          "queryBytes": 180,
+          "replyBytes": 5208
+        },
+        {
+          "id": "G22",
+          "chart": "A",
+          "ms": 3.7000000029802322,
+          "queryBytes": 180,
+          "replyBytes": 13696
+        },
+        {
+          "id": "G22",
+          "chart": "B",
+          "ms": 3.5,
+          "queryBytes": 180,
+          "replyBytes": 13706
+        },
+        {
+          "id": "G23",
+          "chart": "A",
+          "ms": 3.699999999254942,
+          "queryBytes": 180,
+          "replyBytes": 12048
+        },
+        {
+          "id": "G23",
+          "chart": "B",
+          "ms": 3.5,
+          "queryBytes": 180,
+          "replyBytes": 12097
+        },
+        {
+          "id": "G24",
+          "chart": "A",
+          "ms": 3,
+          "queryBytes": 180,
+          "replyBytes": 5223
+        },
+        {
+          "id": "G24",
+          "chart": "B",
+          "ms": 2.699999999254942,
+          "queryBytes": 180,
+          "replyBytes": 5273
+        },
+        {
+          "id": "G25",
+          "chart": "A",
+          "ms": 2.599999997764826,
+          "queryBytes": 180,
+          "replyBytes": 5462
+        },
+        {
+          "id": "G25",
+          "chart": "B",
+          "ms": 2.600000001490116,
+          "queryBytes": 180,
+          "replyBytes": 5462
+        },
+        {
+          "id": "G26",
+          "chart": "A",
+          "ms": 9.199999999254942,
+          "queryBytes": 180,
+          "replyBytes": 63708
+        },
+        {
+          "id": "G26",
+          "chart": "B",
+          "ms": 8.5,
+          "queryBytes": 180,
+          "replyBytes": 63741
+        },
+        {
+          "id": "G27",
+          "chart": "A",
+          "ms": 2.699999999254942,
+          "queryBytes": 180,
+          "replyBytes": 5736
+        },
+        {
+          "id": "G27",
+          "chart": "B",
+          "ms": 2.599999997764826,
+          "queryBytes": 180,
+          "replyBytes": 5736
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 2.099999997764826,
+          "queryBytes": 180,
+          "replyBytes": 3889
+        },
+        {
+          "id": "G28",
+          "chart": "B",
+          "ms": 2.5,
+          "queryBytes": 180,
+          "replyBytes": 3938
+        },
+        {
+          "id": "G29",
+          "chart": "A",
+          "ms": 2.600000001490116,
+          "queryBytes": 180,
+          "replyBytes": 4364
+        },
+        {
+          "id": "G29",
+          "chart": "B",
+          "ms": 2.5,
+          "queryBytes": 180,
+          "replyBytes": 4364
+        },
+        {
+          "id": "inscription-letter-1",
+          "chart": "A",
+          "ms": 5.100000001490116,
+          "queryBytes": 197,
+          "replyBytes": 21932
+        },
+        {
+          "id": "inscription-letter-1",
+          "chart": "B",
+          "ms": 4.699999999254942,
+          "queryBytes": 197,
+          "replyBytes": 21932
+        },
+        {
+          "id": "inscription-letter-2",
+          "chart": "A",
+          "ms": 4.800000000745058,
+          "queryBytes": 197,
+          "replyBytes": 21903
+        },
+        {
+          "id": "inscription-letter-2",
+          "chart": "B",
+          "ms": 4.800000000745058,
+          "queryBytes": 197,
+          "replyBytes": 21903
+        },
+        {
+          "id": "inscription-letter-3",
+          "chart": "A",
+          "ms": 4.5,
+          "queryBytes": 197,
+          "replyBytes": 21804
+        },
+        {
+          "id": "inscription-letter-3",
+          "chart": "B",
+          "ms": 4.899999998509884,
+          "queryBytes": 197,
+          "replyBytes": 21804
+        },
+        {
+          "id": "inscription-letter-4",
+          "chart": "A",
+          "ms": 4.800000000745058,
+          "queryBytes": 197,
+          "replyBytes": 21692
+        },
+        {
+          "id": "inscription-letter-4",
+          "chart": "B",
+          "ms": 5.900000002235174,
+          "queryBytes": 197,
+          "replyBytes": 21692
+        },
+        {
+          "id": "inscription-letter-5",
+          "chart": "A",
+          "ms": 4.800000000745058,
+          "queryBytes": 197,
+          "replyBytes": 21649
+        },
+        {
+          "id": "inscription-letter-5",
+          "chart": "B",
+          "ms": 5,
+          "queryBytes": 197,
+          "replyBytes": 21649
+        },
+        {
+          "id": "inscription-letter-6",
+          "chart": "A",
+          "ms": 4.699999999254942,
+          "queryBytes": 197,
+          "replyBytes": 21431
+        },
+        {
+          "id": "inscription-letter-6",
+          "chart": "B",
+          "ms": 4.899999998509884,
+          "queryBytes": 197,
+          "replyBytes": 21431
+        },
+        {
+          "id": "inscription-letter-7",
+          "chart": "A",
+          "ms": 4.5,
+          "queryBytes": 197,
+          "replyBytes": 21389
+        },
+        {
+          "id": "inscription-letter-7",
+          "chart": "B",
+          "ms": 4.800000000745058,
+          "queryBytes": 197,
+          "replyBytes": 21389
+        },
+        {
+          "id": "inscription-letter-8",
+          "chart": "A",
+          "ms": 4.399999998509884,
+          "queryBytes": 197,
+          "replyBytes": 21302
+        },
+        {
+          "id": "inscription-letter-8",
+          "chart": "B",
+          "ms": 5.900000002235174,
+          "queryBytes": 197,
+          "replyBytes": 21302
+        },
+        {
+          "id": "inscription-letter-9",
+          "chart": "A",
+          "ms": 4.900000002235174,
+          "queryBytes": 197,
+          "replyBytes": 21232
+        },
+        {
+          "id": "inscription-letter-9",
+          "chart": "B",
+          "ms": 4.800000000745058,
+          "queryBytes": 197,
+          "replyBytes": 21232
+        },
+        {
+          "id": "inscription-letter-10",
+          "chart": "A",
+          "ms": 4.699999999254942,
+          "queryBytes": 198,
+          "replyBytes": 20933
+        },
+        {
+          "id": "inscription-letter-10",
+          "chart": "B",
+          "ms": 5.199999999254942,
+          "queryBytes": 198,
+          "replyBytes": 20933
+        },
+        {
+          "id": "inscription-letter-11",
+          "chart": "A",
+          "ms": 4.600000001490116,
+          "queryBytes": 198,
+          "replyBytes": 20908
+        },
+        {
+          "id": "inscription-letter-11",
+          "chart": "B",
+          "ms": 4.899999998509884,
+          "queryBytes": 198,
+          "replyBytes": 20908
+        },
+        {
+          "id": "inscription-letter-12",
+          "chart": "A",
+          "ms": 4.799999997019768,
+          "queryBytes": 198,
+          "replyBytes": 21016
+        },
+        {
+          "id": "inscription-letter-12",
+          "chart": "B",
+          "ms": 4.699999999254942,
+          "queryBytes": 198,
+          "replyBytes": 21016
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "A",
+          "ms": 4.400000002235174,
+          "queryBytes": 198,
+          "replyBytes": 20951
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "B",
+          "ms": 4.699999999254942,
+          "queryBytes": 198,
+          "replyBytes": 20951
+        },
+        {
+          "id": "inscription-letter-14",
+          "chart": "A",
+          "ms": 4.5,
+          "queryBytes": 198,
+          "replyBytes": 20842
+        },
+        {
+          "id": "inscription-letter-14",
+          "chart": "B",
+          "ms": 4.699999999254942,
+          "queryBytes": 198,
+          "replyBytes": 20842
+        },
+        {
+          "id": "inscription-letter-15",
+          "chart": "A",
+          "ms": 4.5,
+          "queryBytes": 198,
+          "replyBytes": 20551
+        },
+        {
+          "id": "inscription-letter-15",
+          "chart": "B",
+          "ms": 4.699999999254942,
+          "queryBytes": 198,
+          "replyBytes": 20551
+        },
+        {
+          "id": "inscription-letter-16",
+          "chart": "A",
+          "ms": 4.5,
+          "queryBytes": 199,
+          "replyBytes": 20598
+        },
+        {
+          "id": "inscription-letter-16",
+          "chart": "B",
+          "ms": 6.100000001490116,
+          "queryBytes": 199,
+          "replyBytes": 20598
+        },
+        {
+          "id": "inscription-letter-17",
+          "chart": "A",
+          "ms": 4.699999999254942,
+          "queryBytes": 199,
+          "replyBytes": 20549
+        },
+        {
+          "id": "inscription-letter-17",
+          "chart": "B",
+          "ms": 4.900000002235174,
+          "queryBytes": 199,
+          "replyBytes": 20549
+        },
+        {
+          "id": "inscription-letter-18",
+          "chart": "A",
+          "ms": 4.900000002235174,
+          "queryBytes": 199,
+          "replyBytes": 20491
+        },
+        {
+          "id": "inscription-letter-18",
+          "chart": "B",
+          "ms": 4.400000002235174,
+          "queryBytes": 199,
+          "replyBytes": 20491
+        },
+        {
+          "id": "inscription-letter-19",
+          "chart": "A",
+          "ms": 4.600000001490116,
+          "queryBytes": 199,
+          "replyBytes": 20796
+        },
+        {
+          "id": "inscription-letter-19",
+          "chart": "B",
+          "ms": 4.699999999254942,
+          "queryBytes": 199,
+          "replyBytes": 20796
+        },
+        {
+          "id": "inscription-letter-20",
+          "chart": "A",
+          "ms": 4.299999997019768,
+          "queryBytes": 199,
+          "replyBytes": 20770
+        },
+        {
+          "id": "inscription-letter-20",
+          "chart": "B",
+          "ms": 4.800000000745058,
+          "queryBytes": 199,
+          "replyBytes": 20770
+        },
+        {
+          "id": "inscription-letter-21",
+          "chart": "A",
+          "ms": 4.800000000745058,
+          "queryBytes": 199,
+          "replyBytes": 20834
+        },
+        {
+          "id": "inscription-letter-21",
+          "chart": "B",
+          "ms": 4.599999997764826,
+          "queryBytes": 199,
+          "replyBytes": 20834
+        },
+        {
+          "id": "inscription-letter-22",
+          "chart": "A",
+          "ms": 5.5,
+          "queryBytes": 199,
+          "replyBytes": 20792
+        },
+        {
+          "id": "inscription-letter-22",
+          "chart": "B",
+          "ms": 4.600000001490116,
+          "queryBytes": 199,
+          "replyBytes": 20792
+        },
+        {
+          "id": "inscription-letter-23",
+          "chart": "A",
+          "ms": 4.800000000745058,
+          "queryBytes": 199,
+          "replyBytes": 20814
+        },
+        {
+          "id": "inscription-letter-23",
+          "chart": "B",
+          "ms": 4.699999999254942,
+          "queryBytes": 199,
+          "replyBytes": 20814
+        },
+        {
+          "id": "inscription-letter-24",
+          "chart": "A",
+          "ms": 4.5,
+          "queryBytes": 199,
+          "replyBytes": 20697
+        },
+        {
+          "id": "inscription-letter-24",
+          "chart": "B",
+          "ms": 4.600000001490116,
+          "queryBytes": 199,
+          "replyBytes": 20697
+        },
+        {
+          "id": "inscription-letter-25",
+          "chart": "A",
+          "ms": 6,
+          "queryBytes": 199,
+          "replyBytes": 20525
+        },
+        {
+          "id": "inscription-letter-25",
+          "chart": "B",
+          "ms": 4.699999999254942,
+          "queryBytes": 199,
+          "replyBytes": 20525
+        },
+        {
+          "id": "vertical-rail-0",
+          "chart": "A",
+          "ms": 2.2000000029802322,
+          "queryBytes": 193,
+          "replyBytes": 3384
+        },
+        {
+          "id": "vertical-rail-0",
+          "chart": "B",
+          "ms": 2.199999999254942,
+          "queryBytes": 193,
+          "replyBytes": 3438
+        },
+        {
+          "id": "vertical-rail-1",
+          "chart": "A",
+          "ms": 2.2000000029802322,
+          "queryBytes": 193,
+          "replyBytes": 3407
+        },
+        {
+          "id": "vertical-rail-1",
+          "chart": "B",
+          "ms": 2.5,
+          "queryBytes": 193,
+          "replyBytes": 3462
+        },
+        {
+          "id": "vertical-rail-2",
+          "chart": "A",
+          "ms": 2.099999997764826,
+          "queryBytes": 193,
+          "replyBytes": 3413
+        },
+        {
+          "id": "vertical-rail-2",
+          "chart": "B",
+          "ms": 2.300000000745058,
+          "queryBytes": 193,
+          "replyBytes": 3451
+        },
+        {
+          "id": "vertical-rail-3",
+          "chart": "A",
+          "ms": 2.2999999970197678,
+          "queryBytes": 193,
+          "replyBytes": 3421
+        },
+        {
+          "id": "vertical-rail-3",
+          "chart": "B",
+          "ms": 2.899999998509884,
+          "queryBytes": 193,
+          "replyBytes": 3461
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "A",
+          "ms": 2.199999999254942,
+          "queryBytes": 193,
+          "replyBytes": 3408
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "B",
+          "ms": 2.099999997764826,
+          "queryBytes": 193,
+          "replyBytes": 3461
+        },
+        {
+          "id": "vertical-rail-5",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 193,
+          "replyBytes": 3392
+        },
+        {
+          "id": "vertical-rail-5",
+          "chart": "B",
+          "ms": 2.199999999254942,
+          "queryBytes": 193,
+          "replyBytes": 3432
+        },
+        {
+          "id": "vertical-rail-6",
+          "chart": "A",
+          "ms": 2.2000000029802322,
+          "queryBytes": 193,
+          "replyBytes": 3389
+        },
+        {
+          "id": "vertical-rail-6",
+          "chart": "B",
+          "ms": 2.300000000745058,
+          "queryBytes": 193,
+          "replyBytes": 3429
+        },
+        {
+          "id": "vertical-rail-7",
+          "chart": "A",
+          "ms": 2.5,
+          "queryBytes": 193,
+          "replyBytes": 3520
+        },
+        {
+          "id": "vertical-rail-7",
+          "chart": "B",
+          "ms": 2.199999999254942,
+          "queryBytes": 193,
+          "replyBytes": 3559
+        },
+        {
+          "id": "vertical-rail-8",
+          "chart": "A",
+          "ms": 3.300000000745058,
+          "queryBytes": 193,
+          "replyBytes": 3550
+        },
+        {
+          "id": "vertical-rail-8",
+          "chart": "B",
+          "ms": 2.199999999254942,
+          "queryBytes": 193,
+          "replyBytes": 3603
+        },
+        {
+          "id": "vertical-rail-9",
+          "chart": "A",
+          "ms": 2.899999998509884,
+          "queryBytes": 193,
+          "replyBytes": 3409
+        },
+        {
+          "id": "vertical-rail-9",
+          "chart": "B",
+          "ms": 2.199999999254942,
+          "queryBytes": 193,
+          "replyBytes": 3449
+        },
+        {
+          "id": "theatre-station/crossing",
+          "chart": "A",
+          "ms": 2.399999998509884,
+          "queryBytes": 202,
+          "replyBytes": 3361
+        },
+        {
+          "id": "theatre-station/crossing",
+          "chart": "B",
+          "ms": 2.2000000029802322,
+          "queryBytes": 202,
+          "replyBytes": 3400
+        },
+        {
+          "id": "theatre-station/here",
+          "chart": "A",
+          "ms": 2.199999999254942,
+          "queryBytes": 198,
+          "replyBytes": 3322
+        },
+        {
+          "id": "theatre-station/here",
+          "chart": "B",
+          "ms": 2.199999999254942,
+          "queryBytes": 198,
+          "replyBytes": 3376
+        },
+        {
+          "id": "theatre-station/seam",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 198,
+          "replyBytes": 3322
+        },
+        {
+          "id": "theatre-station/seam",
+          "chart": "B",
+          "ms": 2.100000001490116,
+          "queryBytes": 198,
+          "replyBytes": 3346
+        },
+        {
+          "id": "theatre-station/upper",
+          "chart": "A",
+          "ms": 2.100000001490116,
+          "queryBytes": 199,
+          "replyBytes": 3337
+        },
+        {
+          "id": "theatre-station/upper",
+          "chart": "B",
+          "ms": 2.2000000029802322,
+          "queryBytes": 199,
+          "replyBytes": 3357
+        },
+        {
+          "id": "theatre-station/housing",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 201,
+          "replyBytes": 3540
+        },
+        {
+          "id": "theatre-station/housing",
+          "chart": "B",
+          "ms": 2.100000001490116,
+          "queryBytes": 201,
+          "replyBytes": 3575
+        },
+        {
+          "id": "theatre-station/upward",
+          "chart": "A",
+          "ms": 2.5,
+          "queryBytes": 200,
+          "replyBytes": 3323
+        },
+        {
+          "id": "theatre-station/upward",
+          "chart": "B",
+          "ms": 2.199999999254942,
+          "queryBytes": 200,
+          "replyBytes": 3346
+        },
+        {
+          "id": "bar/-5",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 184,
+          "replyBytes": 4382
+        },
+        {
+          "id": "bar/-5",
+          "chart": "B",
+          "ms": 2.300000000745058,
+          "queryBytes": 184,
+          "replyBytes": 4402
+        },
+        {
+          "id": "bar/-4",
+          "chart": "A",
+          "ms": 2.400000002235174,
+          "queryBytes": 184,
+          "replyBytes": 4520
+        },
+        {
+          "id": "bar/-4",
+          "chart": "B",
+          "ms": 3.600000001490116,
+          "queryBytes": 184,
+          "replyBytes": 4540
+        },
+        {
+          "id": "bar/-3",
+          "chart": "A",
+          "ms": 2.399999998509884,
+          "queryBytes": 184,
+          "replyBytes": 4486
+        },
+        {
+          "id": "bar/-3",
+          "chart": "B",
+          "ms": 2.300000000745058,
+          "queryBytes": 184,
+          "replyBytes": 4506
+        },
+        {
+          "id": "bar/-2",
+          "chart": "A",
+          "ms": 2.599999997764826,
+          "queryBytes": 184,
+          "replyBytes": 4452
+        },
+        {
+          "id": "bar/-2",
+          "chart": "B",
+          "ms": 2.5,
+          "queryBytes": 184,
+          "replyBytes": 4472
+        },
+        {
+          "id": "bar/-1",
+          "chart": "A",
+          "ms": 2.400000002235174,
+          "queryBytes": 184,
+          "replyBytes": 4471
+        },
+        {
+          "id": "bar/-1",
+          "chart": "B",
+          "ms": 2.300000000745058,
+          "queryBytes": 184,
+          "replyBytes": 4491
+        },
+        {
+          "id": "bar/0",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 183,
+          "replyBytes": 4046
+        },
+        {
+          "id": "bar/0",
+          "chart": "B",
+          "ms": 2.800000000745058,
+          "queryBytes": 183,
+          "replyBytes": 4066
+        },
+        {
+          "id": "bar/1",
+          "chart": "A",
+          "ms": 2.199999999254942,
+          "queryBytes": 183,
+          "replyBytes": 4428
+        },
+        {
+          "id": "bar/1",
+          "chart": "B",
+          "ms": 2.400000002235174,
+          "queryBytes": 183,
+          "replyBytes": 4448
+        },
+        {
+          "id": "bar/2",
+          "chart": "A",
+          "ms": 2.400000002235174,
+          "queryBytes": 183,
+          "replyBytes": 4461
+        },
+        {
+          "id": "bar/2",
+          "chart": "B",
+          "ms": 2.7000000029802322,
+          "queryBytes": 183,
+          "replyBytes": 4481
+        },
+        {
+          "id": "bar/3",
+          "chart": "A",
+          "ms": 2.2999999970197678,
+          "queryBytes": 183,
+          "replyBytes": 4435
+        },
+        {
+          "id": "bar/3",
+          "chart": "B",
+          "ms": 2.2999999970197678,
+          "queryBytes": 183,
+          "replyBytes": 4470
+        },
+        {
+          "id": "bar/4",
+          "chart": "A",
+          "ms": 2.599999997764826,
+          "queryBytes": 183,
+          "replyBytes": 4441
+        },
+        {
+          "id": "bar/4",
+          "chart": "B",
+          "ms": 2.599999997764826,
+          "queryBytes": 183,
+          "replyBytes": 4461
+        },
+        {
+          "id": "bar/5",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 183,
+          "replyBytes": 4379
+        },
+        {
+          "id": "bar/5",
+          "chart": "B",
+          "ms": 2.300000000745058,
+          "queryBytes": 183,
+          "replyBytes": 4399
+        },
+        {
+          "id": "ROOMING/01",
+          "chart": "A",
+          "ms": 2.5,
+          "queryBytes": 188,
+          "replyBytes": 4346
+        },
+        {
+          "id": "ROOMING/01",
+          "chart": "B",
+          "ms": 2.699999999254942,
+          "queryBytes": 188,
+          "replyBytes": 4363
+        },
+        {
+          "id": "ROOMING/02",
+          "chart": "A",
+          "ms": 2.800000000745058,
+          "queryBytes": 188,
+          "replyBytes": 4361
+        },
+        {
+          "id": "ROOMING/02",
+          "chart": "B",
+          "ms": 2.2000000029802322,
+          "queryBytes": 188,
+          "replyBytes": 4395
+        },
+        {
+          "id": "ROOMING/03",
+          "chart": "A",
+          "ms": 2.2000000029802322,
+          "queryBytes": 188,
+          "replyBytes": 4346
+        },
+        {
+          "id": "ROOMING/03",
+          "chart": "B",
+          "ms": 2.400000002235174,
+          "queryBytes": 188,
+          "replyBytes": 4365
+        },
+        {
+          "id": "ROOMING/04",
+          "chart": "A",
+          "ms": 2.199999999254942,
+          "queryBytes": 188,
+          "replyBytes": 4338
+        },
+        {
+          "id": "ROOMING/04",
+          "chart": "B",
+          "ms": 2.199999999254942,
+          "queryBytes": 188,
+          "replyBytes": 4355
+        },
+        {
+          "id": "ROOMING/05",
+          "chart": "A",
+          "ms": 2.199999999254942,
+          "queryBytes": 188,
+          "replyBytes": 4350
+        },
+        {
+          "id": "ROOMING/05",
+          "chart": "B",
+          "ms": 2.300000000745058,
+          "queryBytes": 188,
+          "replyBytes": 4371
+        },
+        {
+          "id": "ROOMING/06",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 188,
+          "replyBytes": 4336
+        },
+        {
+          "id": "ROOMING/06",
+          "chart": "B",
+          "ms": 2.199999999254942,
+          "queryBytes": 188,
+          "replyBytes": 4357
+        },
+        {
+          "id": "ROOMING/07",
+          "chart": "A",
+          "ms": 2.5,
+          "queryBytes": 188,
+          "replyBytes": 4334
+        },
+        {
+          "id": "ROOMING/07",
+          "chart": "B",
+          "ms": 2.300000000745058,
+          "queryBytes": 188,
+          "replyBytes": 4355
+        },
+        {
+          "id": "ROOMING/08",
+          "chart": "A",
+          "ms": 3.199999999254942,
+          "queryBytes": 188,
+          "replyBytes": 4345
+        },
+        {
+          "id": "ROOMING/08",
+          "chart": "B",
+          "ms": 2.5,
+          "queryBytes": 188,
+          "replyBytes": 4364
+        },
+        {
+          "id": "EIGHT/0/0/0",
+          "chart": "A",
+          "ms": 3,
+          "queryBytes": 189,
+          "replyBytes": 6329
+        },
+        {
+          "id": "EIGHT/0/0/0",
+          "chart": "B",
+          "ms": 2.7000000029802322,
+          "queryBytes": 189,
+          "replyBytes": 6380
+        },
+        {
+          "id": "EIGHT/7/7/7",
+          "chart": "A",
+          "ms": 2.600000001490116,
+          "queryBytes": 189,
+          "replyBytes": 6053
+        },
+        {
+          "id": "EIGHT/7/7/7",
+          "chart": "B",
+          "ms": 2.600000001490116,
+          "queryBytes": 189,
+          "replyBytes": 6075
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "A",
+          "ms": 2.5,
+          "queryBytes": 189,
+          "replyBytes": 6480
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "B",
+          "ms": 2.5,
+          "queryBytes": 189,
+          "replyBytes": 6532
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "A",
+          "ms": 2.600000001490116,
+          "queryBytes": 213,
+          "replyBytes": 3821
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "B",
+          "ms": 2.300000000745058,
+          "queryBytes": 213,
+          "replyBytes": 3873
+        },
+        {
+          "id": "EIGHT/2/0/1/face/X/-1",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 214,
+          "replyBytes": 3837
+        },
+        {
+          "id": "EIGHT/2/0/1/face/X/-1",
+          "chart": "B",
+          "ms": 2.800000000745058,
+          "queryBytes": 214,
+          "replyBytes": 3889
+        },
+        {
+          "id": "EIGHT/0/0/0/face/X/-1",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 199,
+          "replyBytes": 3592
+        },
+        {
+          "id": "EIGHT/0/0/0/face/X/-1",
+          "chart": "B",
+          "ms": 2.199999999254942,
+          "queryBytes": 199,
+          "replyBytes": 3643
+        },
+        {
+          "id": "G07",
+          "chart": "A",
+          "ms": 4.900000002235174,
+          "queryBytes": 181,
+          "replyBytes": 8795
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "A",
+          "ms": 4.600000001490116,
+          "queryBytes": 199,
+          "replyBytes": 20952
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "A",
+          "ms": 2.7999999970197678,
+          "queryBytes": 189,
+          "replyBytes": 6480
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "A",
+          "ms": 2.800000000745058,
+          "queryBytes": 198,
+          "replyBytes": 3651
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "A",
+          "ms": 2.600000001490116,
+          "queryBytes": 193,
+          "replyBytes": 3408
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 2,
+          "queryBytes": 181,
+          "replyBytes": 3890
+        },
+        {
+          "id": "G07",
+          "chart": "A",
+          "ms": 4,
+          "queryBytes": 181,
+          "replyBytes": 8795
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "A",
+          "ms": 4.700000002980232,
+          "queryBytes": 199,
+          "replyBytes": 20952
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "A",
+          "ms": 2.7000000029802322,
+          "queryBytes": 189,
+          "replyBytes": 6480
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "A",
+          "ms": 2.5,
+          "queryBytes": 198,
+          "replyBytes": 3651
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "A",
+          "ms": 2.100000001490116,
+          "queryBytes": 193,
+          "replyBytes": 3408
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 2.5,
+          "queryBytes": 181,
+          "replyBytes": 3890
+        },
+        {
+          "id": "G07",
+          "chart": "A",
+          "ms": 4.199999999254942,
+          "queryBytes": 181,
+          "replyBytes": 8795
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "A",
+          "ms": 4.5,
+          "queryBytes": 199,
+          "replyBytes": 20952
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "A",
+          "ms": 2.800000000745058,
+          "queryBytes": 189,
+          "replyBytes": 6480
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "A",
+          "ms": 2.5,
+          "queryBytes": 198,
+          "replyBytes": 3651
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "A",
+          "ms": 2.199999999254942,
+          "queryBytes": 193,
+          "replyBytes": 3408
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 181,
+          "replyBytes": 3890
+        },
+        {
+          "id": "G07",
+          "chart": "A",
+          "ms": 4.199999999254942,
+          "queryBytes": 181,
+          "replyBytes": 8795
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "A",
+          "ms": 4.300000000745058,
+          "queryBytes": 199,
+          "replyBytes": 20952
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "A",
+          "ms": 3,
+          "queryBytes": 189,
+          "replyBytes": 6480
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "A",
+          "ms": 2.399999998509884,
+          "queryBytes": 198,
+          "replyBytes": 3651
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "A",
+          "ms": 2.2000000029802322,
+          "queryBytes": 193,
+          "replyBytes": 3408
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 2.100000001490116,
+          "queryBytes": 181,
+          "replyBytes": 3890
+        },
+        {
+          "id": "G07",
+          "chart": "A",
+          "ms": 4,
+          "queryBytes": 181,
+          "replyBytes": 8795
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "A",
+          "ms": 4.5,
+          "queryBytes": 199,
+          "replyBytes": 20952
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "A",
+          "ms": 2.7000000029802322,
+          "queryBytes": 189,
+          "replyBytes": 6480
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 198,
+          "replyBytes": 3651
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "A",
+          "ms": 2.5,
+          "queryBytes": 193,
+          "replyBytes": 3408
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 181,
+          "replyBytes": 3890
+        },
+        {
+          "id": "G07",
+          "chart": "A",
+          "ms": 3.899999998509884,
+          "queryBytes": 181,
+          "replyBytes": 8795
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "A",
+          "ms": 4.5,
+          "queryBytes": 199,
+          "replyBytes": 20952
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "A",
+          "ms": 3.099999997764826,
+          "queryBytes": 189,
+          "replyBytes": 6480
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "A",
+          "ms": 2.2000000029802322,
+          "queryBytes": 198,
+          "replyBytes": 3651
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "A",
+          "ms": 2.199999999254942,
+          "queryBytes": 193,
+          "replyBytes": 3408
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 2.099999997764826,
+          "queryBytes": 181,
+          "replyBytes": 3890
+        },
+        {
+          "id": "G07",
+          "chart": "A",
+          "ms": 4.300000000745058,
+          "queryBytes": 181,
+          "replyBytes": 8795
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "A",
+          "ms": 4.399999998509884,
+          "queryBytes": 199,
+          "replyBytes": 20952
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "A",
+          "ms": 2.600000001490116,
+          "queryBytes": 189,
+          "replyBytes": 6480
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 198,
+          "replyBytes": 3651
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 193,
+          "replyBytes": 3408
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 2.199999999254942,
+          "queryBytes": 181,
+          "replyBytes": 3890
+        },
+        {
+          "id": "G07",
+          "chart": "A",
+          "ms": 4,
+          "queryBytes": 181,
+          "replyBytes": 8795
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "A",
+          "ms": 4.600000001490116,
+          "queryBytes": 199,
+          "replyBytes": 20952
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "A",
+          "ms": 2.800000000745058,
+          "queryBytes": 189,
+          "replyBytes": 6480
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "A",
+          "ms": 2.399999998509884,
+          "queryBytes": 198,
+          "replyBytes": 3651
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "A",
+          "ms": 2.399999998509884,
+          "queryBytes": 193,
+          "replyBytes": 3408
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 2.099999997764826,
+          "queryBytes": 181,
+          "replyBytes": 3890
+        },
+        {
+          "id": "G07",
+          "chart": "A",
+          "ms": 4.400000002235174,
+          "queryBytes": 181,
+          "replyBytes": 8795
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "A",
+          "ms": 5,
+          "queryBytes": 199,
+          "replyBytes": 20952
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "A",
+          "ms": 2.900000002235174,
+          "queryBytes": 189,
+          "replyBytes": 6480
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "A",
+          "ms": 2.199999999254942,
+          "queryBytes": 198,
+          "replyBytes": 3651
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "A",
+          "ms": 2.2999999970197678,
+          "queryBytes": 193,
+          "replyBytes": 3408
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 2.2999999970197678,
+          "queryBytes": 181,
+          "replyBytes": 3890
+        },
+        {
+          "id": "G07",
+          "chart": "A",
+          "ms": 3.899999998509884,
+          "queryBytes": 181,
+          "replyBytes": 8795
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "A",
+          "ms": 4.5,
+          "queryBytes": 199,
+          "replyBytes": 20952
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "A",
+          "ms": 2.600000001490116,
+          "queryBytes": 189,
+          "replyBytes": 6480
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "A",
+          "ms": 2.300000000745058,
+          "queryBytes": 198,
+          "replyBytes": 3651
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "A",
+          "ms": 2.400000002235174,
+          "queryBytes": 193,
+          "replyBytes": 3408
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 2,
+          "queryBytes": 181,
+          "replyBytes": 3890
+        },
+        {
+          "id": "G07",
+          "chart": "A",
+          "ms": 4.299999997019768,
+          "queryBytes": 181,
+          "replyBytes": 8795
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "A",
+          "ms": 4.600000001490116,
+          "queryBytes": 199,
+          "replyBytes": 20952
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "A",
+          "ms": 2.699999999254942,
+          "queryBytes": 189,
+          "replyBytes": 6480
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "A",
+          "ms": 2.7000000029802322,
+          "queryBytes": 198,
+          "replyBytes": 3651
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "A",
+          "ms": 2.399999998509884,
+          "queryBytes": 193,
+          "replyBytes": 3408
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 2.100000001490116,
+          "queryBytes": 181,
+          "replyBytes": 3890
+        },
+        {
+          "id": "G07",
+          "chart": "A",
+          "ms": 3.899999998509884,
+          "queryBytes": 181,
+          "replyBytes": 8795
+        },
+        {
+          "id": "inscription-letter-13",
+          "chart": "A",
+          "ms": 4.5,
+          "queryBytes": 199,
+          "replyBytes": 20952
+        },
+        {
+          "id": "EIGHT/1/0/1",
+          "chart": "A",
+          "ms": 3,
+          "queryBytes": 189,
+          "replyBytes": 6480
+        },
+        {
+          "id": "EIGHT/1/0/1/face/X/1",
+          "chart": "A",
+          "ms": 2.399999998509884,
+          "queryBytes": 198,
+          "replyBytes": 3651
+        },
+        {
+          "id": "vertical-rail-4",
+          "chart": "A",
+          "ms": 2.600000001490116,
+          "queryBytes": 193,
+          "replyBytes": 3408
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 2.199999999254942,
+          "queryBytes": 181,
+          "replyBytes": 3890
+        },
+        {
+          "id": "G28",
+          "chart": "A",
+          "ms": 4,
+          "queryBytes": 181,
+          "replyBytes": 3890
+        }
+      ],
+      "closureReferences": {
+        "closure-ac": {
+          "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+          "count": 54,
+          "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-ac.tsv",
+          "sha256": "9a2b4e4d33d13b41ccad961fb26a2aec1aa7b72f2385e9d99fe38ec208ea11f7"
+        },
+        "closure-earline": {
+          "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+          "count": 22,
+          "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-earline.tsv",
+          "sha256": "5dcfd184b234df79cefa4313f674fa5a7735a13cee58b6a66214470e89c712e6"
+        },
+        "closure-invariants": {
+          "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+          "count": 145,
+          "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-invariants.tsv",
+          "sha256": "95440350d3a740fdf7c6daa965a0e7014dab97c24d9826b278527f5220d125ba"
+        },
+        "closure-requirements": {
+          "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+          "count": 69,
+          "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-requirements.tsv",
+          "sha256": "987a979e6e76d6d5c9aa08d503f1436b021792e7c480d5efe7164ec5f9f4ad59"
+        },
+        "closure-witnesses": {
+          "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+          "count": 16,
+          "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/closure-witnesses.tsv",
+          "sha256": "17a9e964d39c2bd539a14799ab87d08f24f27671303a6bea70c0f5dc906d2df9"
+        },
+        "historical-test-catalog": {
+          "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+          "count": 162,
+          "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/historical-test-catalog.tsv",
+          "sha256": "000972c8acf21e5283b5e808b080055e009fd70ad2b4c898036b20ea90c76033"
+        },
+        "verification-inventory": {
+          "commit": "6ccba7d0b14b3a35830acf408de7c81d756447d4",
+          "count": 160,
+          "path": "docs/engineering/hardening-appliance-hallway/encompassing-closure/verification-inventory.tsv",
+          "sha256": "ad0d7fc23d3f4fdb17a3764b72fc8cfa801c8a38ac81318f8e8edb072990e361"
+        }
+      },
+      "readbackKeys": [
+        "elected_locality",
+        "holding",
+        "identity",
+        "material_present",
+        "revision",
+        "sequence",
+        "turn"
+      ],
+      "focusAndLocality": {
+        "localCardAfterEnter": "3",
+        "serverElectedLocality": null,
+        "escapeReturnedToZero": true,
+        "focusedControl": "shell-regard-3"
+      },
+      "extraQueryFieldsIgnored": true,
+      "unchangedAfterReads": true,
+      "letterOrder": "THEPUBLICSITUATIONMACHINE"
+    }
+  ]
+}
