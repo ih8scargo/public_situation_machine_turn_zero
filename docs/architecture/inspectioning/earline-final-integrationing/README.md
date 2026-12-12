@@ -1,6 +1,8 @@
 # EARLINE · Independent Regarding during Final Integrationing
 
-December 11, 2026 · Interim Return for the Constitutioning Human, Correspondencing Mobs and Bill Green the Sixteenth.
+December 11, 2026 · Interim Inspectioning and final Return for the Constitutioning Human, Correspondencing Mobs and Bill Green the Sixteenth.
+
+[Final Enrichmenting](enrichmenting.md) reviews Bill’s exact [published Stage ONE successor](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/98b8c9d00915d011e2631072d39f18b2104673a8/docs/engineering/hardening-appliance-hallway/one-appliance/final-reinspection/README.md) and particularizes its first bounded checkpoint.
 
 The original closed/refused phase reproduces. The independent Light crosses the historical receiver plane beyond its finite face. The Eye meets that face. A lifted Seat Pan is constitutionally appointed after the explicit Human election from PENDING UN-BUTTONING, THROUGH YT TOWARD YT FROM HERE. The changed-phase Light and receiver still need a connected witness. Carry that witness in Bill’s integrated charge before calling the phase opened and RE-SOUNDED. A read-only draft or reversible Regarding can proceed through its own already qualified sources. [Human appointment and scope](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f0a638c5be1be85045cc164ba771798aa06fb8cf/docs/correspondencing/retreading-correspondencing-mobs.md#december-11-2026--toward-earline--standing-regarding-bill-throughout-final-integrationing)
 
@@ -34,3 +36,7 @@ The earlier Seventh RE-SOUNDING fixture passed. It exercises express appointment
 ## Reproduce the interim checks
 
 From this repository with Bill’s antecedent fetched, run `python3 docs/architecture/inspectioning/earline-final-integrationing/crossing.py`. For the live read, use Node and Playwright on the authorized private host. Run `node docs/architecture/inspectioning/earline-final-integrationing/connected.mjs /tmp/earline-connected.json`. Set `STEERING_PLAYWRIGHT` to the absolute module entry if Playwright is installed outside the repository. Set `STEERING_CHROMIUM` only when selecting a particular Chromium binary. The script asserts the exact build and geometry reads, checks three viewport classes, and rejects any nonread LiveView event. No construction, cutover, Holding operation or service restart took place. Formal independent executable Verification is separately appointed.
+
+## Final review verification
+
+The in-memory Bill phase replay at `d41f56d30db572ca5dbcabd11fc2931328680e85` matched its committed JSON byte for byte. The earlier three-Card live script likewise reproduced its published exact 4398 output across three viewport classes, including nested focus and view Return. Five historical COB ALONGSIDE tests passed. The report checkout inherits the executable tree of `2fa0dcb243ed65b9fd42c20d24f6e61e358b684f`. Its `mix precommit` passed with 388 tests, zero failures and one skip on an isolated test database. Bill’s separate historical inventory stops on his branch and on the 4398 branch retain their own results. [Three-Card read and replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2fa0dcb243ed65b9fd42c20d24f6e61e358b684f/docs/architecture/inspectioning/earline-three-rail-cards/evidence/README.md) · [Bill’s Verification succession](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/98b8c9d00915d011e2631072d39f18b2104673a8/docs/engineering/hardening-appliance-hallway/one-appliance/final-reinspection/verification.md)
