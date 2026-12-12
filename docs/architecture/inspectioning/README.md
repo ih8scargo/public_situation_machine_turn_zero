@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[EARLINE · Corrected 4402 startup asset attribution](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8caf994da9f636ff4d41de279d8032ecd831e5b1/docs/architecture/inspectioning/earline-emergent-4402/interim.md) files the independently verified byte reduction and corrects the earlier inline source-map attribution.
+
 [Gobbs · Gauge, Standinging Landinging and Toy Box source checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2819cbee452b78bfdfc374dff3bc002dbb09fb46/docs/engineering/hardening-appliance-hallway/gobbs-operative-at-rest/gauge/README.md) files the distinct signed Gauge and helical frames, recovered Seat and NINTH sources, and the required connecting operands.
 
 [Gobbs · ONE Operative Machine AT REST](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/52cabb372b07d602799fb8b7d2dea5834fd9a959/docs/engineering/hardening-appliance-hallway/gobbs-operative-at-rest/README.md) files the persistent 4402, native PITTONING and ON-ON, seated Groundward, inaugural String and WHAT FOR source recovery, and connected Verification.
