@@ -28,6 +28,7 @@ Application.put_env(app, :private_machine,
   branch: String.trim(branch),
   port: port,
   constitutional_shell: constitutional_shell,
+  encompassing_cards: constitutional_shell and System.get_env("PSM_ENCOMPASSING_CARDS") == "1",
   presentation: "thirtieth-at-rest"
 )
 

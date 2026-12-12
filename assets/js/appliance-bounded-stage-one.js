@@ -74,7 +74,7 @@ export class BoundedStageOneSign {
         `Historical Crossing, Civic X ${point(signed(wedging.civic.point, side))}, and prepared receiving X ${point(signed(wedging.prepared.point, side))} retain their native frames. ${wedging.hold}`
     } else if (["needle", "for", "upon"].includes(stage.tool)) {
       const needle = wedging.needle
-      this.geometry.textContent = `Inscriptioning FOR Needle · root ${point(signed(needle.root, side))} · Seat ${point(signed(needle.seat, side))} · route ${needle.route.map(point).join(" → ")}. ` +
+      this.geometry.textContent = `Inscriptioning FOR Needle · root ${point(signed(needle.root, side))} · Seat ${point(signed(needle.seat, side))} · route ${signed(wedging.needle_route, side).map(point).join(" → ")}. ` +
         `Station 24 margin ${Number(phase.margin).toFixed(2)}. ${stage.tool === "upon" ? wedging.hold : "PRETEND route and exact Return are available."}`
     } else if (stage.card === "seat") {
       this.geometry.textContent = `Seat ONE ${point(signed(seat.point, side))} · seated Eye TWO ${point(signed(seat.eye, side))}. ` +

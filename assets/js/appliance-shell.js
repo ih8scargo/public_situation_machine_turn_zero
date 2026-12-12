@@ -1,3 +1,4 @@
+import {EncompassingCards} from "./appliance-encompassing-cards"
 import * as THREE from "three"
 import {Line2} from "three/addons/lines/Line2.js"
 import {LineGeometry} from "three/addons/lines/LineGeometry.js"
@@ -659,6 +660,10 @@ export const ShellAperture = {
     this.exterior = this.el.querySelector("#shell-exterior")
     this.corners = [...this.recess.querySelectorAll("[data-corner]")]
     this.readings = [...this.el.querySelectorAll("[data-regard]")]
+    const course = this.el.querySelector("[data-ninth-course]")
+    if (course) this.encompassing = new EncompassingCards(course,
+      (payload, reply) => this.pushEvent("at-rest-encompassing-read", payload, reply),
+      {chart: () => this.state.side, changed: () => this.show(), scroll: this.exterior, signal: this.abort.signal})
     const listen = (element, event, action) => element.addEventListener(event, action, {signal: this.abort.signal})
     this.el.addEventListener("pointerdown", event => {
       if (event.isPrimary && event.pointerType === "touch") this.activatedTouch = null
@@ -1647,10 +1652,11 @@ export const ShellAperture = {
     this.connectWedge()
     const signTie = this.el.querySelector("#shell-sign-tie")
     const [width, height] = this.stageSize
-    const [sx, sy, sz] = this.theatre.projectLocal(state.stage?.anchor || state.circuit?.reading.anchor || advance?.target || witness.offering)
+    const courseAnchor = this.encompassing?.reading?.anchor
+    const [sx, sy, sz] = this.theatre.projectLocal(courseAnchor || state.stage?.anchor || state.circuit?.reading.anchor || advance?.target || witness.offering)
     const x = clamp(sx, 0, width), y = clamp(sy, 0, height)
     const [dx, dy] = this.signBelow ? [0, height - y] : [width - x, 0]
-    signTie.hidden = !(state.note || state.stickering || advance || state.circuit || state.stage) || !Number.isFinite(sz) || Math.abs(sz) >= 1
+    signTie.hidden = !(state.note || state.stickering || advance || state.circuit || state.stage || courseAnchor) || !Number.isFinite(sz) || Math.abs(sz) >= 1
     if (!signTie.hidden) {
       signTie.style.width = `${Math.hypot(dx, dy)}px`
       signTie.style.transform = `translate(${x}px, ${y}px) rotate(${Math.atan2(dy, dx)}rad)`
@@ -1684,6 +1690,7 @@ export const ShellAperture = {
   },
 
   disconnected() {
+    this.encompassing?.disconnected()
     this.stageRequest = null
     this.circuitRequest = null
   },

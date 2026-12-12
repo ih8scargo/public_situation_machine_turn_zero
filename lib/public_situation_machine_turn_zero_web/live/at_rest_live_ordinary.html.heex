@@ -9,6 +9,7 @@
     data-profile="thirtieth-at-rest"
     data-identity={@identity}
     data-geometry-revision={@scene.geometry_revision}
+    data-encompassing-context={if @encompassing_context, do: Jason.encode!(@encompassing_context)}
     data-disclosure={@disclosure}
     data-standing={Jason.encode!(@standing)}
     data-scene-read-us={@scene_read_us}
@@ -215,8 +216,17 @@
         <button id="at-rest-draft-shade" type="button" aria-pressed="false">Shade the draft</button>
         <button id="at-rest-draft-regard" type="button" aria-expanded="false">Regard my draft in the Diorama</button>
         <button id="at-rest-draft-return" type="button" hidden>SHAKING OFF</button>
-        <a href="/machine/at-rest">Return to the seated Rail</a>
+        <a href={
+          if @encompassing_cards,
+            do: ~p"/machine/at-rest?regard=diorama",
+            else: ~p"/machine/at-rest"
+        }>Regard the seated Rail</a>
       </div>
+      <.at_rest_live_encompassing
+        :if={@encompassing_cards}
+        cards={@encompassing_cards}
+        mode="thing"
+      />
       <output id="at-rest-draft-regarding" hidden aria-live="polite"></output>
       <p>
         Local preview. Ordinary save requires the signed Holding and confirmed Pocketing.

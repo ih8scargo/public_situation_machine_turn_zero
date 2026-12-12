@@ -126,6 +126,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.BoundedStageOne do
         projection_degrees: 135,
         swap_residual: 45,
         needle: shell.wedging_needle.needle,
+        needle_route: %{
+          a: shell.wedging_needle.needle.route,
+          b: Enum.map(shell.wedging_needle.needle.route, &chart(&1, "B"))
+        },
         hold:
           "UP UPON Needle needs signed support and contact. The right-of-Seat finite face, HALF HERE/HALF OVER ACROSS and opened-phase UP OVER remain unregistered."
       },

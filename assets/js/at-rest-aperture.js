@@ -1,3 +1,4 @@
+import {EncompassingCards} from "./appliance-encompassing-cards"
 import * as THREE from "three"
 import {Line2} from "three/addons/lines/Line2.js"
 import {LineGeometry} from "three/addons/lines/LineGeometry.js"
@@ -2874,11 +2875,22 @@ export const AtRestAperture = {
     this.appliance = new Aperture(this.el.closest("#at-rest"), this)
     this.handleEvent("at-rest:context", packet => this.appliance.receiveContext(packet))
     this.appliance.syncContext()
+    const course = this.appliance.root.querySelector("[data-ninth-course]")
+    if (course) {
+      this.courseAbort = new AbortController()
+      this.encompassing = new EncompassingCards(course,
+        (payload, reply) => this.pushEvent("at-rest-encompassing-read", payload, reply),
+        {chart: () => "A", changed: () => {}, scroll: document.scrollingElement, signal: this.courseAbort.signal})
+    }
   },
   disconnected() {
+    this.encompassing?.disconnected()
     this.appliance.cancelGroundward(false)
     this.appliance.cancelInput()
   },
   reconnected() { this.appliance.syncContext(true) },
-  destroyed() { this.appliance.destroy() }
+  destroyed() {
+    this.courseAbort?.abort()
+    this.appliance.destroy()
+  }
 }

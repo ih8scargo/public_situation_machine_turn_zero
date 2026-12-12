@@ -1,0 +1,58 @@
+<section
+  aria-label="TEN Things through NINTH"
+  class="ninth-course"
+  data-ninth-course={Jason.encode!(@cards)}
+  data-start-mode={@mode}
+>
+  <button
+    id="ninth-course-open"
+    type="button"
+    aria-expanded="false"
+    aria-controls="ninth-course-sign"
+  >
+    TEN Things through NINTH
+  </button>
+  <div id="ninth-course-sign" hidden>
+    <div class="ninth-course-actions">
+      <button id="ninth-course-back" type="button" aria-label="Preceding Thing">←</button>
+      <button
+        id="ninth-course-thing"
+        type="button"
+        aria-label="Regard this Thing. Hold for the UNDERSIDE."
+      ></button>
+      <button id="ninth-course-next" type="button" aria-label="Succeeding Thing">→</button>
+    </div>
+    <div class="ninth-course-actions">
+      <button id="ninth-course-mode" type="button"></button>
+      <button id="ninth-course-reciprocal" type="button"></button>
+      <button
+        id="ninth-course-under"
+        type="button"
+        aria-expanded="false"
+        aria-controls="ninth-course-story"
+      >
+        Read UNDERSIDE
+      </button>
+      <button id="ninth-course-return" type="button">SHAKING OFF</button>
+    </div>
+    <p id="ninth-course-status" role="status"></p>
+    <div id="ninth-course-reading" hidden>
+      <p id="ninth-course-office"></p>
+      <p id="ninth-course-standing"></p>
+      <div id="ninth-course-story" tabindex="-1" hidden>
+        <h3 id="ninth-course-inscription"></h3>
+        <p id="ninth-course-passage"></p>
+        <p id="ninth-course-cob"></p>
+      </div>
+      <details id="ninth-course-source">
+        <summary>Native source and signed Bearing</summary>
+        <p id="ninth-course-identities"></p>
+        <p id="ninth-course-direction"></p>
+        <p id="ninth-course-bow" hidden></p>
+        <a id="ninth-course-rail-link" rel="noopener" target="_blank">Rail Line registration</a>
+        <a id="ninth-course-story-link" rel="noopener" target="_blank">Authored Card</a>
+        <a id="ninth-course-correction-link" rel="noopener" target="_blank">Conjoint Appointmenting</a>
+      </details>
+    </div>
+  </div>
+</section>

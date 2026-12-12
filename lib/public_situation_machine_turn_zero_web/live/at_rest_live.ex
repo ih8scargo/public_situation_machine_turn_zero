@@ -19,6 +19,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestTableGauge,
     BoundedStageOne,
     CardMotor,
+    EncompassingCards,
     PrimitiveRegistration,
     TheatreStanding,
     TransverseCircuit
@@ -49,7 +50,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     sources = Map.new(scene.things, &{&1.id, &1})
 
     ninth_preview =
-      launch[:constitutional_shell] == true && is_map(params) && params["regard"] == "flat"
+      launch[:constitutional_shell] == true && is_map(params) &&
+        (params["regard"] == "flat" || (launch[:encompassing_cards] && is_nil(params["regard"])))
 
     shell_packet =
       if launch[:constitutional_shell] && !ninth_preview, do: ApplianceShell.read(scene)
@@ -75,6 +77,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         scene: scene,
         scene_json: if(!shell_packet, do: Jason.encode!(scene)),
         ninth_preview: ninth_preview,
+        encompassing_cards: if(launch[:encompassing_cards], do: EncompassingCards.index()),
         stage_registration: stage_registration,
         shell: if(shell_packet, do: Jason.encode!(shell_packet)),
         shell_packet: shell_packet,
@@ -183,6 +186,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   def handle_event("at-rest-stage-one-read", _params, socket),
     do: {:reply, %{refusal: :unappointed_profile}, socket}
+
+  def handle_event("at-rest-encompassing-read", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+    %{encompassing_context: context, sources: sources, identity: identity} = socket.assigns
+
+    with true <- is_map(context) and identity != :return_required,
+         {:ok, reading} <- EncompassingCards.read(params, context, sources) do
+      {:reply, %{reading: reading}, socket}
+    else
+      false -> {:reply, %{refusal: :unappointed_profile}, socket}
+      {:error, reason} -> {:reply, %{refusal: reason}, socket}
+    end
+  end
 
   def handle_event("at-rest-context", params, socket) when is_map(params) do
     address = params["restore"]
@@ -743,19 +759,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
            identity != :return_required,
          do: socket.assigns.draft_source
 
+    stage_context =
+      if socket.assigns.stage_registration || socket.assigns.encompassing_cards do
+        BoundedStageOne.context(
+          socket.assigns.build,
+          packet.geometry_revision,
+          owner,
+          readback,
+          cards
+        )
+      end
+
     assign(socket,
       context: context,
-      stage_context:
-        if(socket.assigns.stage_registration,
-          do:
-            BoundedStageOne.context(
-              socket.assigns.build,
-              packet.geometry_revision,
-              owner,
-              readback,
-              cards
-            )
-        ),
+      stage_context: if(socket.assigns.stage_registration, do: stage_context),
+      encompassing_context:
+        if(socket.assigns.encompassing_cards, do: Map.put(stage_context, :scope, context.scope)),
       standing: readback,
       identity: identity,
       holding_folder: standing["folder"],

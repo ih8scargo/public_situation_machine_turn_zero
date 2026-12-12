@@ -8,6 +8,7 @@
     data-custody={@identity}
     data-regard-scope={@regard_scope}
     data-standing={Jason.encode!(@standing)}
+    data-encompassing-context={if @encompassing_context, do: Jason.encode!(@encompassing_context)}
     data-stage-context={Jason.encode!(@stage_context)}
   >
     <div
@@ -165,6 +166,11 @@
             ZERO–ONE · BE-HOLDING
           </button>
         </div>
+        <.at_rest_live_encompassing
+          :if={@encompassing_cards}
+          cards={@encompassing_cards}
+          mode="pretending"
+        />
         <section
           id="shell-stage-sign"
           class="shell-ninth"
