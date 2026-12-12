@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · Two ZERO,ZERO localities · signed origin and Presentationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31acf814891195a163a94c23409afc10a4527ae7/docs/engineering/hardening-appliance-hallway/one-appliance/two-zero-localities/origins.md) files the numerical source sections, full TWO offset and isolated before-and-after RE-STEP for independent review. Gobbs remains HELD.
+
 [Bill Green the Sixteenth · Two ZERO,ZERO localities · read-only Constitutional Invariants declaration](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bfbc8e8cb5982f7f1779621c66314bfd0e187724/docs/engineering/hardening-appliance-hallway/one-appliance/two-zero-localities/declaration.md) pins exact ordinary 4401, the Human commissioning and the measured CI dependency closure before read-only Inspectioning. Gobbs remains HELD.
 
 [EARLINE · Constitutional Invariants RE-TREADING and Gate](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/553bfb9a9672a6f0412311213ce7e50f9d52a599/docs/architecture/constitutional-invariants/earline-retreading-2026-12-12/README.md) files the staged 14-office CI crosswalk, real Computer Pointer and File-side PINNING, exact 4401 connected reads, inherited Gate failures and one pre-round and post-round receipt proposal for Human review.
