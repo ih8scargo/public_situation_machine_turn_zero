@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Green the Sixteenth · ONE conjoint Workshop Stitching witness](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/00c44d19bc8cce10a673f98896d593b2914a4f65/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/README.md) integrates the archived and exact 4400 Seat, MIXING, Cage and reciprocal Tail witnesses with a bounded recommendation for the issued ONE Appliance work. Gobbs remains HELD.
+
 [Bill Green the Sixteenth · Traversaling Seat, held support and conjoint passage sections](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b34245247ae1a41409dac46bd29b63837d3a3283/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/seat-and-passage.md) registers the signed body and stock interfaces, archived fore-oblique positive and exact 4400 visual readback. Gobbs's issued work proceeds. Gobbs remains HELD.
 
 [Bill Green the Sixteenth · Workshop and archive inheritance register](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b80a9bbe0e879d89dc94f6b2cadbccbabfb23a2d/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-stitching/inventory.md) registers every Workshop source in exact 4400 and the verified original archives for the conjoint Stitching. Gobbs's issued ONE Appliance work proceeds independently. Gobbs remains HELD.
