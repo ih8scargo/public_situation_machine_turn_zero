@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · ROUNDABOUT and architectural inheritance FOR Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3c950237d18d4085f13f5a55ead504d1715ecdc4/docs/engineering/hardening-appliance-hallway/one-appliance/roundabout-inheritance/README.md) files independent signed replay, the registered-versus-missing geometry ledger, the exact Gate-scope finding and one successor recommendation.
+
 [Bill Sixteenth · ROUNDABOUT inheritance, first Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d327e600748a973a2bc04e70837431d4db496e67/docs/engineering/hardening-appliance-hallway/one-appliance/roundabout-inheritance/checkpoint.md) registers exact successor custody and recovered versus open geometry.
 
 [Gobbs · Integrated ROUNDABOUT, Harbor and Horn Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7013d4217988a146c8712b2249cb013986a843b/docs/engineering/hardening-appliance-hallway/gobbs-integrated-roundabout/README.md) files exact reciprocal Regard, the appointed Seat-back block and source-bound PRETEND Horn and Ribbon. The complete record carries both Human addenda and the independent handoff.
