@@ -1,5 +1,6 @@
 import assert from "node:assert/strict"
 import {writeFile} from "node:fs/promises"
+import {execFileSync} from "node:child_process"
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL || "http://127.0.0.1:4402/machine/at-rest"
@@ -10,6 +11,7 @@ const browser = await chromium.launch({executablePath: process.env.STEERING_CHRO
 const cases = []
 try {
   for (const [width, height, touch] of [[1280, 920, false], [390, 844, true], [844, 390, true]]) {
+    if (process.env.PSM_VIEWPORT_WIDTH && Number(process.env.PSM_VIEWPORT_WIDTH) !== width) continue
     const page = await browser.newPage({viewport: {width, height}, hasTouch: touch})
     const errors = [], documents = []
     page.on("pageerror", error => errors.push(error.message))
@@ -22,7 +24,7 @@ try {
     const hook = (code, value) => $("hook").evaluate((el, {code, value}) => {
       const app = window.liveSocket.owner(el).getHook(el).appliance
       if (code === "receiver") return app.context
-      if (code === "pose") return app.aperture.dataset.view
+      if (code === "pose") return new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve(app.aperture.dataset.view))))
       if (code === "ray") return app.helicalRay?.geometry.attributes.position.count ?? null
       return new Promise(resolve => app.sendPreference("at-rest-native-iii", value, resolve))
     }, {code, value})
@@ -102,9 +104,35 @@ try {
     await page.locator('#at-rest-aperture[data-selected="ROOMING/01"]').waitFor()
     await press(action("door"))
     await page.locator('#at-rest-native-iii[data-phase="rooming"]').waitFor()
-    await action("default-lock").press("Enter")
-    await action("confirm").press("Enter")
+    await press(action("default-lock"))
+    await action("confirm").waitFor()
+    await press(action("confirm"))
     await status("Pocketing 1 confirmed")
+    await pick("ninth-perch")
+    await $("groundward-open").press("Enter")
+    const groundward = $("groundward")
+    await groundward.getByRole("button", {name: "Garden Situationing", exact: true}).press("Enter")
+    await groundward.getByRole("button", {name: "Garden Notes", exact: true}).press("Enter")
+    await $("groundward-use").waitFor()
+    await $("groundward-use").press("Enter")
+    await groundward.waitFor({state:"hidden"})
+    const architecture = $("architecture")
+    const arch = (type,value) => architecture.locator('[data-architecture="' + type + '"]' +
+      (value ? '[data-value="' + value + '"]' : "")).filter({visible:true})
+    const material = () => page.waitForFunction(() => {
+      const data = JSON.parse(document.querySelector("#at-rest-aperture").dataset.architectureReading || "null")
+      return data?.section === "stringing" && data?.material?.draft_source?.id === "garden-notes" && data.material
+    }).then(value => value.jsonValue())
+    await architecture.locator(":scope > summary").press("Enter")
+    await arch("open","framing").press("Enter")
+    await arch("framing-panel","stringing").press("Enter")
+    await $("draft-edit").press("Enter")
+    await $("native-string").fill("Signed draft through both Pocketings")
+    await $("draft-editor-return").press("Enter")
+    await arch("stringing-save").press("Enter")
+    const authored = await material()
+    assert.equal(authored.draft, "Signed draft through both Pocketings")
+    await arch("return").press("Enter")
     const first = await hook("receiver")
     const boundary = await hook("pose")
     const candidate = first.native_iii.successor
@@ -137,16 +165,34 @@ try {
     const duplicate = await hook("event", {action:"confirm", token:locked.native_iii.token, face:"A"})
     assert.ok(duplicate.refusal)
     await page.evaluate(() => window.liveSocket.disconnect())
+    if (process.env.PSM_RESTART_SERVICE === "1") {
+      assert.equal(entrance, "http://127.0.0.1:4402/machine/at-rest")
+      execFileSync("systemctl", ["--user", "restart", "psm-two-zero-localities.service"])
+      await page.waitForFunction(async build => {
+        try {
+          const response = await fetch("/machine/status", {cache:"no-store"})
+          return await response.text() === "PSM private appliance " + build
+        } catch {
+          return false
+        }
+      }, build)
+    }
     await page.evaluate(() => window.liveSocket.connect())
     await page.locator(".phx-connected #at-rest-aperture").waitFor()
     await status("Pocketing 2 confirmed FROM WITHIN")
     assert.deepEqual((await hook("receiver")).native_iii.successor_receipt, receipt)
+    await arch("open", "framing").press("Enter")
+    await arch("framing-panel", "stringing").press("Enter")
+    const recovered = await material()
+    assert.equal(recovered.draft, authored.draft)
+    assert.deepEqual(recovered.draft_source, authored.draft_source)
     assert.equal(await page.locator("#at-rest canvas").count(),1)
     assert.equal(await $("native-string").count(),1)
     assert.deepEqual(documents, [entrance])
     assert.deepEqual(errors, [])
     cases.push({viewport:[width,height], touch, helicalExactReturn:true, fixedEye:a.helical.fixed_eye.a,
       inherited:first.native_iii.receipt, receipt, connectedReconnect:true,
+      serviceRestart:process.env.PSM_RESTART_SERVICE === "1", recoveredFile:recovered.draft_source.id,
       refusals:[bad.refusal,reverse.refusal,duplicate.refusal]})
     console.log(`${width}×${height} · fixed Eye and guarded ROOMING/01 successor`)
     await page.close()
