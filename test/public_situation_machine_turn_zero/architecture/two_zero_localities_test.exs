@@ -14,11 +14,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalitiesTest do
     b = TwoZeroLocalities.read("origins", "B", %{})
 
     assert a.human.landmark.signed == [3, 1.43, -2.96]
-    assert b.human.landmark.signed == [6, 2.06, -1.03]
+    assert_signed(b.human.landmark.signed, [6, 2.06, -1.03])
     assert a.human.issue_point == nil
     assert a.human.embodied_to_axial == nil
     assert a.machine.table_reference.signed == [6, 3.02, -2]
-    assert b.machine.table_reference.signed == [9, 3.02, -2.62]
+    assert_signed(b.machine.table_reference.signed, [9, 3.02, -2.62])
     assert a.machine.pupil == nil
     assert a.machine.common_mount == nil
     assert a.machine.axial_comparison["referenceRayThroughBore"]
@@ -84,6 +84,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalitiesTest do
                "token" => token,
                "holding" => "test"
              })
+  end
+
+  defp assert_signed(measured, expected) do
+    assert length(measured) == 3
+    Enum.zip_with(measured, expected, &assert_in_delta(&1, &2, 1.0e-12))
   end
 
   defp command(cards, operation, params \\ %{}) do

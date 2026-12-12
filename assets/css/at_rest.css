@@ -527,6 +527,16 @@
   border: 1px solid currentColor;
   border-radius: .2rem;
 }
+#at-rest-two-origins > summary { cursor: pointer; }
+#at-rest-two-origins pre {
+  max-block-size: 15rem;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: .78rem;
+  font-variant-numeric: tabular-nums;
+}
+#at-rest-two-origins button:disabled { opacity: .65; }
 #at-rest-draft-regarding {
   display: block;
   white-space: pre-wrap;

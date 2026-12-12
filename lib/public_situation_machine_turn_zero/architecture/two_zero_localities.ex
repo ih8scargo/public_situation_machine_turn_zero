@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalities do
     AtRestTableGauge,
     CardRelationings,
     CardThreshold,
+    ConstitutionalAlignment,
     Computatorium,
     EighteenthFiling,
     NinthPerch,
@@ -103,12 +104,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalities do
   def read("succession", chart, cards) when chart in ["A", "B"] do
     case TerminalBearinging.read(cards) do
       %{charts: charts} = transfer ->
+        optics = NinthPerch.read().optics
+
         transfer
         |> Map.delete(:charts)
-        |> Map.put(:frame, charts[chart])
-        |> Map.put(:chart, chart)
-        |> Map.put(:standing, "computational")
-        |> Map.put(:source, "TerminalBearinging.read/1")
+        |> Map.merge(%{
+          frame: charts[chart],
+          chart: chart,
+          standing: "computational",
+          source: "TerminalBearinging.read/1",
+          elected_axis: elected_axis(charts[chart], chart),
+          resolutioning: ConstitutionalAlignment.read(cards, chart),
+          following_lanterning: %{
+            standing: "held",
+            source: "AtRestScene.read/0#lanterning-passages",
+            required:
+              "A signed carried COB emitter independent of the seated Eye and aimed Light.",
+            fixed_optics: Map.take(optics, [:eye, :aimed_light])
+          }
+        })
 
       nil ->
         %{
@@ -124,6 +138,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalities do
     do: %{text: @pointer, source: "Grounding.ordinary_resources/6", material_pinning: "held"}
 
   def pointer(_), do: nil
+
+  defp elected_axis(frame, chart) do
+    offset = scale(hd(frame.terminal_basis), 0.25)
+    moved = apply_columns(frame.forward_columns, offset)
+    restored = apply_columns(frame.inverse_columns, moved)
+
+    %{
+      source: "TerminalBearinging.read/1#terminal_basis/0",
+      terminal: native_segment(frame.terminal, offset, chart),
+      head: native_segment(frame.head, moved, chart),
+      extent: norm(offset),
+      return_residual: norm(sub(restored, offset))
+    }
+  end
+
+  defp native_segment(origin, offset, chart) do
+    Enum.map([origin, add(origin, offset)], &CardRelationings.native_point(&1, chart))
+  end
+
+  defp apply_columns(columns, vector),
+    do: Enum.zip_with(columns, vector, &scale/2) |> Enum.reduce([0, 0, 0], &add/2)
 
   defp monitor(chart) do
     [lower, upper] = Computatorium.native_world()["stock"]["cb:monitor"]["bounds"]

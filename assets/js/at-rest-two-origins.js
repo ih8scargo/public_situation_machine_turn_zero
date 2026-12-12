@@ -1,4 +1,6 @@
 // The existing NINTH disclosure borrows the ordinary camera for a reversible comparison.
+import {discard, stroke} from "./at-rest-architecture"
+
 export class TwoOriginsRegarding {
   constructor(aperture, disclosure) {
     this.aperture = aperture
@@ -8,20 +10,23 @@ export class TwoOriginsRegarding {
     this.lower = aperture.element("two-lower")
     this.leave = aperture.element("two-return")
     this.reading = aperture.element("two-reading")
+    this.head = aperture.element("two-head")
 
     aperture.listen(disclosure, "toggle", () => {
       if (disclosure.open) this.refresh()
-      else this.shakeOff(false)
+      else this.refresh()
     })
     for (const office of ["computering", "succession"]) {
       const section = aperture.element("two-" + office)
       aperture.listen(section, "toggle", () => {
         if (disclosure.open && section.open) this.read(office)
+        else if (office === "succession") this.releaseBearing()
       })
     }
     aperture.listen(this.center, "click", () => this.elect("center"))
     aperture.listen(this.lower, "click", () => this.elect("lower_left"))
     aperture.listen(this.leave, "click", () => this.shakeOff(true))
+    aperture.listen(this.head, "click", () => this.electBearing())
 
     aperture.listen(aperture.root, "pointerdown", event => {
       if (!disclosure.contains(event.target)) this.shakeOff(false)
@@ -38,6 +43,7 @@ export class TwoOriginsRegarding {
   refresh() {
     this.shakeOff(false)
     this.pending.clear()
+    this.releaseBearing()
     this.origins = null
     this.center.disabled = true
     this.lower.disabled = true
@@ -67,6 +73,10 @@ export class TwoOriginsRegarding {
       status.textContent = refusal ?? this.describe(office, reading)
       if (!reading) return
       measures.textContent = JSON.stringify(reading, null, 2)
+      if (office === "succession") {
+        this.transfer = reading
+        this.head.hidden = false
+      }
       if (office === "origins") {
         this.origins = reading
         this.center.disabled = !aperture.renderer || aperture.aperture.dataset.renderer === "fallback"
@@ -79,7 +89,38 @@ export class TwoOriginsRegarding {
       reading.human.required + " " + reading.machine.required
     if (office === "computering") return reading.real_real.standing + " " + reading.door_assignment.required
     return "Signed terminal through Head in chart " + reading.chart +
-      ". Mounted terminal and Landing receipt remain HELD."
+      ". " + reading.following_lanterning.required + " Mounted terminal and Landing receipt remain HELD."
+  }
+
+  electBearing() {
+    const {aperture, transfer} = this
+    if (this.bearing) {
+      this.removeBearing()
+      return
+    }
+    if (!transfer || !aperture.renderer || aperture.aperture.dataset.renderer === "fallback") return
+
+    this.bearing = stroke(transfer.elected_axis.head, 0xffcf89)
+    aperture.scene.add(this.bearing)
+    this.head.setAttribute("aria-pressed", "true")
+    this.head.textContent = "Shake off Head Bearing"
+    aperture.invalidate()
+  }
+
+  removeBearing() {
+    if (!this.bearing) return
+    this.aperture.scene.remove(this.bearing)
+    discard(this.bearing)
+    this.bearing = null
+    this.head.setAttribute("aria-pressed", "false")
+    this.head.textContent = "Regard elected Head Bearing"
+    this.aperture.invalidate()
+  }
+
+  releaseBearing() {
+    this.removeBearing()
+    this.transfer = null
+    this.head.hidden = true
   }
 
   elect(locality) {

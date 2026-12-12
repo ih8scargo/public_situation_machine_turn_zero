@@ -243,7 +243,7 @@
           }
         >Regard the seated Rail</a>
       </div>
-      <details :if={@two_zero_localities} id="at-rest-two-origins" class="at-rest-help">
+      <details :if={@two_zero_localities} id="at-rest-two-origins">
         <summary>Two ZERO,ZERO localities</summary>
         <p id="at-rest-two-reading" role="status"></p>
         <div class="at-rest-draft-actions">
@@ -263,6 +263,11 @@
         <details id="at-rest-two-succession">
           <summary>Receipt-bound Bearing</summary>
           <p id="at-rest-two-succession-standing" role="status"></p>
+          <div class="at-rest-draft-actions">
+            <button id="at-rest-two-head" type="button" aria-pressed="false" hidden>
+              Regard elected Head Bearing
+            </button>
+          </div>
           <pre id="at-rest-two-succession-measures" tabindex="0"></pre>
         </details>
       </details>
