@@ -1,5 +1,7 @@
 # Bill Sixteenth · Central Ray, Letter Bar and Tail succession
 
+The [Human correction on Voicing Boxing and the two Rays](voicing-regarding.md) governs the Human origin and its directed XT TOWARD YT correspondence with the Table. This Return remains one conjoint recommendation.
+
 December 12, 2026 · Independent Inspectioning · One successor recommendation FOR conjoint Regarding and express Human issuance
 
 The [Embodied Regarding and Constitutional Offset supplement](embodied.md) files the body, originating Letter, two ZERO,ZERO offices and differentiated Regardings with the independent exact 4402 return.

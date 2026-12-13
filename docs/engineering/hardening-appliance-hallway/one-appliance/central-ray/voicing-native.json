@@ -1,0 +1,274 @@
+{
+  "A": {
+    "return": {
+      "nativePin": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "turn": 0,
+      "xtToXt": [
+        [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        [
+          9.0,
+          2.4,
+          -3.0
+        ]
+      ],
+      "xtTowardYt": [
+        [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        [
+          3.0,
+          2.4,
+          -9.0
+        ]
+      ]
+    },
+    "receiving": {
+      "directedReceiving": true,
+      "eye": {
+        "aperture": {
+          "inside": false,
+          "parameter": 2.105580800526206,
+          "point": [
+            5.444444444444443,
+            1.63,
+            -1.0
+          ],
+          "signed": -0.9498566853858943,
+          "uv": [
+            1.1111111111111107,
+            0.1925
+          ]
+        },
+        "direction": [
+          0.7739572992033208,
+          0.0,
+          0.6332377902572627
+        ],
+        "origin": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "receiving": {
+          "inside": true,
+          "parameter": 1.0,
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "signed": -1.5,
+          "uv": [
+            0.49999999999999967,
+            0.5
+          ]
+        }
+      },
+      "monitorObstruction": {
+        "datum": "monitorPlane",
+        "eyeBetween": false,
+        "eyeSignedDepth": 2.0,
+        "geometricThrough": false,
+        "office": "Appointed obstruction",
+        "projectionBetween": false,
+        "projectionSignedDepth": 0.0,
+        "separatedOrigins": true,
+        "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+        "throughAvailable": false,
+        "verified": true
+      },
+      "monitorThrough": false,
+      "projection": {
+        "aperture": {
+          "inside": false,
+          "parameter": 0.0,
+          "point": [
+            3.0,
+            3.63,
+            -1.0
+          ],
+          "signed": 1.0501433146141057,
+          "uv": [
+            0.5,
+            -0.3075
+          ]
+        },
+        "direction": [
+          0.4570977710858086,
+          -0.787464237895856,
+          -0.41347515246201244
+        ],
+        "origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "receiving": {
+          "inside": true,
+          "parameter": 1.0,
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "signed": -0.23352441948547564,
+          "uv": [
+            0.49999999999999967,
+            0.5
+          ]
+        }
+      },
+      "target": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ]
+    }
+  },
+  "B": {
+    "return": {
+      "nativePin": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "turn": 0,
+      "xtToXt": [
+        [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        [
+          12.0,
+          2.0199999999999996,
+          -2.0
+        ]
+      ],
+      "xtTowardYt": [
+        [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        [
+          6.0,
+          -3.9800000000000004,
+          -2.0
+        ]
+      ]
+    },
+    "receiving": {
+      "directedReceiving": true,
+      "eye": {
+        "aperture": {
+          "inside": false,
+          "parameter": 2.105580800526206,
+          "point": [
+            8.444444444444443,
+            4.02,
+            -1.23
+          ],
+          "signed": -0.9498566853858943,
+          "uv": [
+            1.1111111111111107,
+            0.1925
+          ]
+        },
+        "direction": [
+          0.773957299203321,
+          0.6332377902572626,
+          0.0
+        ],
+        "origin": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "receiving": {
+          "inside": true,
+          "parameter": 1.0,
+          "point": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "signed": -1.5,
+          "uv": [
+            0.49999999999999967,
+            0.5
+          ]
+        }
+      },
+      "monitorObstruction": {
+        "datum": "monitorPlane",
+        "eyeBetween": false,
+        "eyeSignedDepth": 2.0,
+        "geometricThrough": false,
+        "office": "Appointed obstruction",
+        "projectionBetween": false,
+        "projectionSignedDepth": 0.0,
+        "separatedOrigins": true,
+        "source": "ProjectioningManifold.reliable/0 · monitor · CardThreshold.source/0 · slate",
+        "throughAvailable": false,
+        "verified": true
+      },
+      "monitorThrough": false,
+      "projection": {
+        "aperture": {
+          "inside": false,
+          "parameter": 0.0,
+          "point": [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          "signed": 1.0501433146141057,
+          "uv": [
+            0.5,
+            -0.3075
+          ]
+        },
+        "direction": [
+          0.4570977710858086,
+          -0.41347515246201283,
+          0.7874642378958558
+        ],
+        "origin": [
+          6.0,
+          4.02,
+          -3.23
+        ],
+        "receiving": {
+          "inside": true,
+          "parameter": 1.0,
+          "point": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "signed": -0.23352441948547564,
+          "uv": [
+            0.49999999999999967,
+            0.5
+          ]
+        }
+      },
+      "target": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ]
+    }
+  }
+}

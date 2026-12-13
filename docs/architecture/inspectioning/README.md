@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · Voicing Boxing and the two Rays](../../engineering/hardening-appliance-hallway/one-appliance/central-ray/voicing-regarding.md) files the Human correction, signed side view, two-Ray native replay and the Table correspondence.
+
 [Bill Sixteenth · Embodied Regarding and Constitutional Offset](../../engineering/hardening-appliance-hallway/one-appliance/central-ray/embodied.md) files the exact inherited origins, signed plate and ordinary A/B Return.
 
 [Bill Sixteenth · Central Ray, Letter Bar and Tail succession](../../engineering/hardening-appliance-hallway/one-appliance/central-ray/README.md) files the signed plate, two PRETEND TURNs, semantic controls and one successor recommendation.

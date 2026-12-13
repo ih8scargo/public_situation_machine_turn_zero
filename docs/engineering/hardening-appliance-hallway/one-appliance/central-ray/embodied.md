@@ -1,5 +1,7 @@
 # Bill Sixteenth · Embodied Regarding and Constitutional Offset
 
+**Governing correction.** The [Voicing Boxing and two-Ray Return](voicing-regarding.md) replaces the single-point reading of the Human’s ZERO,ZERO with the embodied region and the conjoint relation of the two Rays. The following source landmarks and their signed offsets retain their individual offices.
+
 December 12, 2026 · Supplemental Inspectioning · Inherits the one conjoint recommendation TOWARD Gobbs
 
 The Human’s originating Letter stands at lower-left ZERO,ZERO in the ordered screen Presentationing. From its center the ordered displacement is ((−1,−1)), exactly (sqrt{2}) in that chart. The full TWO registers the same orthogonal unit steps in the native world and resolves their inverse. The stock Monitor carries its own physical extents, giving its CENTER-to-corner chord 1.5. The inherited seated Eye reaches the issued screen CENTER and passes .0113575 below the separate Glass center in World A. The seated body, the originating Letter and the NINTH Perch keep their appointed Relationings. [Exact Human Addendum][authority] · [Signed plate](embodied.svg) · [Native A/B witness](embodied.json)

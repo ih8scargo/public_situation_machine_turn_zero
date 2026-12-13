@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="507" viewBox="0 0 1080 507" aria-labelledby="title desc" role="img">
+  <title id="title">Voicing Boxing and the two Rays</title>
+  <desc id="desc">On the left, the World A side view shows the Eye above and behind the Voicing Boxing apex and the two historical rays crossing in projection. On the right, the seated-to-Table vector and the near-body vector are tabulated separately.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="#923e51"/></marker>
+  </defs>
+  <style>
+    .panel{fill:white;stroke:#a8bec3}.heading{font:700 18px system-ui;fill:#153540}.label{font:13px system-ui;fill:#173642}.small{font:12px system-ui;fill:#45616b}.guide{stroke:#8ea8b1;fill:none}.eye{stroke:#00706d;fill:none;stroke-width:2.5}.light{stroke:#ae601f;fill:none;stroke-width:2.5}.body{fill:#923e51}.delta{stroke:#923e51;fill:none;stroke-width:2;marker-end:url(#arrow)}
+  </style>
+  <rect width="1080" height="507" fill="#ebf2f4"/>
+  <text x="24" y="36" class="heading" style="font-size:23px">Voicing Boxing and the two Rays</text>
+  <text x="24" y="58" class="label">World A · the relational UN-VANISHING office and the signed extent OVER ACROSS</text>
+  <g transform="translate(24,77)">
+    <rect width="557" height="403" rx="8" class="panel"/>
+    <text x="16" y="28" class="heading">01 · Historical side view</text>
+    <text x="16" y="48" class="small">Y ↑ and Z → on independent scales · X suppressed</text>
+    <rect x="18" y="63" width="521" height="258" fill="#f1f7f8"/>
+    <path d="M35 83V305H523" class="guide"/>
+    <!-- Display map: x = 40 + 175 * (Z + 3.5), y = 310 - 160 * (Y - 1). -->
+    <path d="M127.5 209.2L477.5 86" class="eye"/>
+    <path d="M68 172.4L442.5 209.2" class="light"/>
+    <path d="M127.5 310 L134.5 241.2 L135.025 219.12 L127.5 209.2" stroke="#98475a" fill="none" stroke-width="1.5"/>
+    <circle cx="127.5" cy="310" r="4" class="body"/>
+    <circle cx="134.5" cy="241.2" r="4" class="body"/>
+    <circle cx="135.025" cy="219.12" r="4" class="body"/>
+    <circle cx="127.5" cy="209.2" r="4" fill="#00706d"/>
+    <circle cx="196.245" cy="185.002" r="5" fill="white" stroke="#173642" stroke-width="1.5"/>
+    <text x="36" y="159" class="small">over-shoulder Light</text>
+    <text x="238" y="127" fill="#00706d" class="small">seated Regard toward issued screen</text>
+    <text x="92" y="204" class="small">Eye</text>
+    <text x="148" y="233" class="small">Voicing Boxing apex</text>
+    <text x="148" y="253" class="small">chest</text>
+    <text x="145" y="315" class="small">Seat</text>
+    <text x="208" y="179" class="small">projected crossing</text>
+    <text x="17" y="349" class="label">Projected crossing · Y 1.781238, Z −2.607173</text>
+    <text x="17" y="372" class="label">Lateral X separation there · .249872</text>
+    <text x="17" y="391" class="small">Minimum separation in the full world · .233080</text>
+  </g>
+  <g transform="translate(596,77)">
+    <rect width="460" height="403" rx="8" class="panel"/>
+    <text x="16" y="28" class="heading">02 · Two distinct directed extents</text>
+    <text x="16" y="49" class="small">Signed A and B vectors · arrow sketches use separate scales</text>
+    <text x="20" y="87" class="label">Voicing Boxing apex → Eye</text>
+    <path d="M162 143L141 112" class="delta"/>
+    <circle cx="162" cy="143" r="3" class="body"/>
+    <text x="20" y="170" class="label">A (0, +.062, −.043) · B (0, −.043, −.062)</text>
+    <text x="20" y="192" class="label">Length .075451971</text>
+    <path d="M20 211H438" class="guide"/>
+    <text x="20" y="243" class="label">Seat → finished Table reference</text>
+    <path d="M153 298L176 251" class="delta"/>
+    <circle cx="153" cy="298" r="3" class="body"/>
+    <text x="20" y="325" class="label">A (+3, +2.02, +1) · B (+3, +1, −2.02)</text>
+    <text x="20" y="347" class="label">Length 3.752385908</text>
+    <text x="20" y="378" class="small">XT TOWARD YT FROM HERE · named correspondence</text>
+    <text x="20" y="394" class="small">A common signed transform remains to be witnessed.</text>
+  </g>
+</svg>
