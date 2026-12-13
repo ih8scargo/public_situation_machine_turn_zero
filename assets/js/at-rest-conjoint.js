@@ -449,6 +449,7 @@ export class AtRestConjoint {
       const {anchor, basis} = cage.native
       const eye = new Vector3(...anchor).addScaledVector(new Vector3(...basis[2]), 0.48)
       this.appliance.viewFrom(eye.toArray(), anchor)
+      this.appliance.invalidate()
     }
     return true
   }

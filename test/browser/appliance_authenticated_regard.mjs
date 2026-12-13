@@ -404,7 +404,7 @@ try {
   await act(second, "recover-regard")
   await status(second).getByText(/Retained View B.*current String has advanced/).waitFor()
   await second.locator("[data-conjoint-agent-drafts]").getByText("Authenticated agent fixture", {exact: true}).waitFor()
-  assert.equal(await pose(second), retained.pose)
+  await second.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, retained.pose)
   assert.deepEqual(await read(second), machine)
   assert.ok(await second.locator("#at-rest-conjoint > summary").evaluate(el => el === document.activeElement))
 
@@ -419,7 +419,7 @@ try {
   const afterRelinquish = await read(third)
   await act(third, "recover-regard")
   await status(third).getByText(/Retained View B/).waitFor()
-  assert.equal(await pose(third), retained.pose)
+  await third.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, retained.pose)
   assert.deepEqual(await read(third), afterRelinquish)
   assert.equal(afterRelinquish.standing.turn, 0)
 
