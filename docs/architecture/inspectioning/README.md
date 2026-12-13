@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Conjoint Groundward Diorama from NINTH](../../engineering/hardening-appliance-hallway/gobbs-conjoint-diorama/README.md) files reciprocal Regarding of the existing apparatus, signed Collar and File custody, historical Workshop fitments and the exact held joins.
+
 [Gobbs · ROUNDABOUT succession and reliable-center TAMPING](../../engineering/hardening-appliance-hallway/gobbs-roundabout-succession/README.md) files signed Table and ON-ON Regarding, bounded reciprocal TAMPING and the held native succession.
 
 [Gobbs · Integrated Projectioning and ROUNDABOUT Regarding](../../engineering/hardening-appliance-hallway/gobbs-integrated-roundabout/README.md) records the exact quarter-winding Regard, independent Rail registration and the binding integrated Projectioning refusal.

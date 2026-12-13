@@ -1,0 +1,614 @@
+{
+  "executable": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+  "antecedent": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "authority": {
+    "human": "December 12, 2026 Human-authorized conjoint Constructioning issued in ChatGPT",
+    "billSixteenth": "2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f",
+    "billSeventeenthWorkshop": "94d7f894bf94dc390756b73074263b3824d62b42",
+    "billSeventeenthNinth": "970eac47e0ee2d3b51ff31aba788987b521d4548",
+    "earline": "d8fac473836b4b1c8eea76e837973e192919ba19"
+  },
+  "nativeSourceBlobs": {
+    "docs/architecture/constitutional-invariants/register.json": "fdd906f1a20ed1e527e398b93149864167841756",
+    "docs/architecture/constitutional-invariants/round-twelve-verification.md": "ef01df2aa6c5a0be91ecc2fb685a8c38fdeee0a7",
+    "lib/public_situation_machine_turn_zero/workshop/gallery_course.ex": "309fb036a1412f1438d8a3835d82e60b35559de6",
+    "lib/public_situation_machine_turn_zero/workshop/three_four_study.ex": "f14cff4d52d6efa68c9dae922a783b8654fac075",
+    "lib/public_situation_machine_turn_zero/workshop/double_passage_study.ex": "876d02f86d594dbd6d8816da57ba5649a140f739",
+    "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex": "5131d9f744284e90f9467b19324d46e529fc832e",
+    "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex": "fa84c7d834d924331c97363d6570c08d46145737",
+    "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex": "c09af7142e626d25984c8fc570664f7dc26683b2",
+    "lib/public_situation_machine_turn_zero/grounding.ex": "01ef5bf9ff6e4da8bd27d997a64b18b9e3040ec5"
+  },
+  "local": {
+    "precommit": {
+      "tests": 559,
+      "failures": 0,
+      "skipped": 1,
+      "protectedArchive": "passed"
+    },
+    "node": {
+      "tests": 272,
+      "failures": 0
+    },
+    "nativeSigned": "test/public_situation_machine_turn_zero/architecture/at_rest_conjoint_test.exs",
+    "fixtureCorrection": "The initial broad test boot used a database without the project tables. The isolated test database was migrated and the exact executable passed the complete alias. The disposable Cabinet fixture required mode 0700."
+  },
+  "ordinaryLive": {
+    "build": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+    "entrance": "http://127.0.0.1:4402/machine/at-rest",
+    "signedFixture": false,
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "signed": false,
+        "exactReturn": true,
+        "readonlyEvents": 7,
+        "sections": [
+          {
+            "id": "machine-piece",
+            "source": "TraversalingPurchase.medium/0"
+          },
+          {
+            "id": "foot",
+            "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+          },
+          {
+            "id": "mixing",
+            "source": "ClaspedSections.valve/0 · signed native route"
+          },
+          {
+            "id": "computering",
+            "source": "TwoZeroLocalities.read/3 · Eighteenth Filing"
+          },
+          {
+            "id": "tunnels",
+            "source": "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
+          },
+          {
+            "id": "table",
+            "source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            }
+          },
+          {
+            "id": "sail",
+            "source": "CollarRegistration · /piece/fittings/sail/0/0–3"
+          },
+          {
+            "id": "gallery",
+            "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+          },
+          {
+            "id": "waistband",
+            "source": "continuing-relationings.json#/pivot/upper/step"
+          }
+        ],
+        "collar": 50.71059313749964,
+        "reciprocalComputer": [
+          [
+            3,
+            0.46199999999999986,
+            -3.051999999999999
+          ],
+          [
+            6,
+            1.9680000000000004,
+            -0.06199999999999983
+          ]
+        ],
+        "preparedOnly": true,
+        "pan": -0.1499999999999999,
+        "workshop": {
+          "loopCollision": true,
+          "stations": [
+            [
+              90,
+              0.3999999999999999
+            ],
+            [
+              270,
+              0.6000000000000001
+            ]
+          ],
+          "measuredPerPass": [
+            4,
+            0,
+            4
+          ]
+        }
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touch": true,
+        "signed": false,
+        "exactReturn": true,
+        "readonlyEvents": 7,
+        "sections": [
+          {
+            "id": "machine-piece",
+            "source": "TraversalingPurchase.medium/0"
+          },
+          {
+            "id": "foot",
+            "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+          },
+          {
+            "id": "mixing",
+            "source": "ClaspedSections.valve/0 · signed native route"
+          },
+          {
+            "id": "computering",
+            "source": "TwoZeroLocalities.read/3 · Eighteenth Filing"
+          },
+          {
+            "id": "tunnels",
+            "source": "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
+          },
+          {
+            "id": "table",
+            "source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            }
+          },
+          {
+            "id": "sail",
+            "source": "CollarRegistration · /piece/fittings/sail/0/0–3"
+          },
+          {
+            "id": "gallery",
+            "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+          },
+          {
+            "id": "waistband",
+            "source": "continuing-relationings.json#/pivot/upper/step"
+          }
+        ],
+        "collar": 50.71059313749964,
+        "reciprocalComputer": [
+          [
+            3,
+            0.46199999999999986,
+            -3.051999999999999
+          ],
+          [
+            6,
+            1.9680000000000004,
+            -0.06199999999999983
+          ]
+        ],
+        "preparedOnly": true,
+        "pan": -0.1499999999999999,
+        "workshop": {
+          "loopCollision": true,
+          "stations": [
+            [
+              90,
+              0.3999999999999999
+            ],
+            [
+              270,
+              0.6000000000000001
+            ]
+          ],
+          "measuredPerPass": [
+            4,
+            0,
+            4
+          ]
+        }
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "touch": true,
+        "signed": false,
+        "exactReturn": true,
+        "readonlyEvents": 7,
+        "sections": [
+          {
+            "id": "machine-piece",
+            "source": "TraversalingPurchase.medium/0"
+          },
+          {
+            "id": "foot",
+            "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+          },
+          {
+            "id": "mixing",
+            "source": "ClaspedSections.valve/0 · signed native route"
+          },
+          {
+            "id": "computering",
+            "source": "TwoZeroLocalities.read/3 · Eighteenth Filing"
+          },
+          {
+            "id": "tunnels",
+            "source": "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
+          },
+          {
+            "id": "table",
+            "source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            }
+          },
+          {
+            "id": "sail",
+            "source": "CollarRegistration · /piece/fittings/sail/0/0–3"
+          },
+          {
+            "id": "gallery",
+            "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+          },
+          {
+            "id": "waistband",
+            "source": "continuing-relationings.json#/pivot/upper/step"
+          }
+        ],
+        "collar": 50.71059313749964,
+        "reciprocalComputer": [
+          [
+            3,
+            0.46199999999999986,
+            -3.051999999999999
+          ],
+          [
+            6,
+            1.9680000000000004,
+            -0.06199999999999983
+          ]
+        ],
+        "preparedOnly": true,
+        "pan": -0.1499999999999999,
+        "workshop": {
+          "loopCollision": true,
+          "stations": [
+            [
+              90,
+              0.3999999999999999
+            ],
+            [
+              270,
+              0.6000000000000001
+            ]
+          ],
+          "measuredPerPass": [
+            4,
+            0,
+            4
+          ]
+        }
+      }
+    ]
+  },
+  "disposableSigned": {
+    "build": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+    "entrance": "http://127.0.0.1:14548/machine/at-rest",
+    "signedFixture": true,
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "signed": true,
+        "exactReturn": true,
+        "readonlyEvents": 7,
+        "sections": [
+          {
+            "id": "machine-piece",
+            "source": "TraversalingPurchase.medium/0"
+          },
+          {
+            "id": "foot",
+            "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+          },
+          {
+            "id": "mixing",
+            "source": "ClaspedSections.valve/0 · signed native route"
+          },
+          {
+            "id": "computering",
+            "source": "TwoZeroLocalities.read/3 · Eighteenth Filing"
+          },
+          {
+            "id": "tunnels",
+            "source": "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
+          },
+          {
+            "id": "table",
+            "source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            }
+          },
+          {
+            "id": "sail",
+            "source": "CollarRegistration · /piece/fittings/sail/0/0–3"
+          },
+          {
+            "id": "gallery",
+            "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+          },
+          {
+            "id": "waistband",
+            "source": "continuing-relationings.json#/pivot/upper/step"
+          },
+          {
+            "id": "authored-road",
+            "source": "318627d3423fe44edadede5833b005105f097374246e34710f07763452647816"
+          }
+        ],
+        "turn": 2,
+        "receipt": "660032220ad9c2cba528ed32db986da9a47955b7678b098a76af350c375a2868",
+        "collar": 49.46059313749965,
+        "reciprocalComputer": [
+          [
+            3,
+            0.46199999999999986,
+            -3.051999999999999
+          ],
+          [
+            6,
+            1.9680000000000004,
+            -0.06199999999999983
+          ]
+        ],
+        "preparedOnly": false,
+        "pan": -0.1499999999999999,
+        "workshop": {
+          "loopCollision": true,
+          "stations": [
+            [
+              90,
+              0.3999999999999999
+            ],
+            [
+              270,
+              0.6000000000000001
+            ]
+          ],
+          "measuredPerPass": [
+            4,
+            0,
+            4
+          ]
+        },
+        "cabinet": "verified",
+        "file": "garden-notes"
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touch": true,
+        "signed": true,
+        "exactReturn": true,
+        "readonlyEvents": 7,
+        "sections": [
+          {
+            "id": "machine-piece",
+            "source": "TraversalingPurchase.medium/0"
+          },
+          {
+            "id": "foot",
+            "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+          },
+          {
+            "id": "mixing",
+            "source": "ClaspedSections.valve/0 · signed native route"
+          },
+          {
+            "id": "computering",
+            "source": "TwoZeroLocalities.read/3 · Eighteenth Filing"
+          },
+          {
+            "id": "tunnels",
+            "source": "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
+          },
+          {
+            "id": "table",
+            "source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            }
+          },
+          {
+            "id": "sail",
+            "source": "CollarRegistration · /piece/fittings/sail/0/0–3"
+          },
+          {
+            "id": "gallery",
+            "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+          },
+          {
+            "id": "waistband",
+            "source": "continuing-relationings.json#/pivot/upper/step"
+          },
+          {
+            "id": "authored-road",
+            "source": "318627d3423fe44edadede5833b005105f097374246e34710f07763452647816"
+          }
+        ],
+        "turn": 2,
+        "receipt": "660032220ad9c2cba528ed32db986da9a47955b7678b098a76af350c375a2868",
+        "collar": 49.46059313749965,
+        "reciprocalComputer": [
+          [
+            3,
+            0.46199999999999986,
+            -3.051999999999999
+          ],
+          [
+            6,
+            1.9680000000000004,
+            -0.06199999999999983
+          ]
+        ],
+        "preparedOnly": false,
+        "pan": -0.1499999999999999,
+        "workshop": {
+          "loopCollision": true,
+          "stations": [
+            [
+              90,
+              0.3999999999999999
+            ],
+            [
+              270,
+              0.6000000000000001
+            ]
+          ],
+          "measuredPerPass": [
+            4,
+            0,
+            4
+          ]
+        },
+        "cabinet": "verified",
+        "file": "garden-notes"
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "touch": true,
+        "signed": true,
+        "exactReturn": true,
+        "readonlyEvents": 7,
+        "sections": [
+          {
+            "id": "machine-piece",
+            "source": "TraversalingPurchase.medium/0"
+          },
+          {
+            "id": "foot",
+            "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+          },
+          {
+            "id": "mixing",
+            "source": "ClaspedSections.valve/0 · signed native route"
+          },
+          {
+            "id": "computering",
+            "source": "TwoZeroLocalities.read/3 · Eighteenth Filing"
+          },
+          {
+            "id": "tunnels",
+            "source": "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
+          },
+          {
+            "id": "table",
+            "source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            }
+          },
+          {
+            "id": "sail",
+            "source": "CollarRegistration · /piece/fittings/sail/0/0–3"
+          },
+          {
+            "id": "gallery",
+            "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+          },
+          {
+            "id": "waistband",
+            "source": "continuing-relationings.json#/pivot/upper/step"
+          },
+          {
+            "id": "authored-road",
+            "source": "318627d3423fe44edadede5833b005105f097374246e34710f07763452647816"
+          }
+        ],
+        "turn": 2,
+        "receipt": "660032220ad9c2cba528ed32db986da9a47955b7678b098a76af350c375a2868",
+        "collar": 49.46059313749965,
+        "reciprocalComputer": [
+          [
+            3,
+            0.46199999999999986,
+            -3.051999999999999
+          ],
+          [
+            6,
+            1.9680000000000004,
+            -0.06199999999999983
+          ]
+        ],
+        "preparedOnly": false,
+        "pan": -0.1499999999999999,
+        "workshop": {
+          "loopCollision": true,
+          "stations": [
+            [
+              90,
+              0.3999999999999999
+            ],
+            [
+              270,
+              0.6000000000000001
+            ]
+          ],
+          "measuredPerPass": [
+            4,
+            0,
+            4
+          ]
+        },
+        "cabinet": "verified",
+        "file": "garden-notes"
+      }
+    ]
+  },
+  "persistent": {
+    "unit": "psm-two-zero-localities.service",
+    "build": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+    "previous": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+    "bundleBytes": 7577431,
+    "sameDatabaseProcess": true,
+    "stopStartVerified": true
+  },
+  "inherited": {
+    "roundabout": [
+      "1280×920 · signed ROUNDABOUT, separate Rail and exact reciprocal Return",
+      "390×844 · signed ROUNDABOUT, separate Rail and exact reciprocal Return",
+      "844×390 · signed ROUNDABOUT, separate Rail and exact reciprocal Return"
+    ],
+    "tunnelingAndCustody": [
+      "1280×920 · reciprocal ON-ON, fixed Eye, held Light and off-center successor",
+      "390×844 · reciprocal ON-ON, fixed Eye, held Light and off-center successor",
+      "844×390 · reciprocal ON-ON, fixed Eye, held Light and off-center successor"
+    ],
+    "archiveReceipts": "e7aa85e3cdf269f5c8e2628379fc77662fd3b54d"
+  },
+  "standing": {
+    "HumanRegarding": "reinstated",
+    "HumanAcceptance": "pending independent Human Furnishing",
+    "productionCutover": "held",
+    "consequentialPassage": "held",
+    "installedReStep": "held",
+    "installedReSounding": "held"
+  }
+}
