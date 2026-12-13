@@ -2482,3 +2482,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## December 13 — Gobbs — Slate/Tamping inheritance
 
 [Non-interrupting addendum](gobbs-slate-tamping-inheritance-addendum-2026-12-13.md): native Keyboard, embodied RE-Referencing, WEDGING particularization, continuing Line and concurrent qualification. Human delivery pending.
+
+
+## December 13 — Gobbs — Toy Box Inheritance
+
+[Continuing Constructioning addendum](gobbs-toy-box-inheritance-addendum-2026-12-13.md): Human PRETENDING, tunnels, inherited Affordmentings, NINE Consoling Surfacings Buttonings, Groundward Files and Phoenix Scope. Human delivery pending.
