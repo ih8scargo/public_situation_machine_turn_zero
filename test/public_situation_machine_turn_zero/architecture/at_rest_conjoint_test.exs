@@ -1,0 +1,116 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
+  use ExUnit.Case, async: true
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestConjoint,
+    AtRestScene,
+    BoundedStageOne,
+    CardMotor,
+    CardRelationings,
+    FurnishingSurface,
+    HelicalNext,
+    TheatreStanding
+  }
+
+  @holding "disposable signed Groundward Holding"
+
+  test "ordinary NINTH reuses native geometry without releasing the registered refusals" do
+    cards = CardMotor.initial()
+    a = read(cards, "A")
+    b = read(cards, "B")
+
+    assert %{opened: false, return: "PENDING UN-BUTTONING"} = a.phase.pending
+    assert_in_delta a.phase.pan_margin, -0.15, 1.0e-12
+    assert a.computing.real_real.point == nil
+
+    assert b.computing.real_pretend.point.signed ==
+             CardRelationings.point(a.computing.real_pretend.point.native, "B")
+
+    assert a.sections == read(cards, "A").sections
+
+    Enum.zip(a.sections, b.sections)
+    |> Enum.each(fn {here, across} ->
+      assert here.id == across.id
+
+      Enum.zip(here.geometry, across.geometry)
+      |> Enum.each(fn {native, reciprocal} ->
+        assert native.points == reciprocal.points
+        assert reciprocal.signed == Enum.map(native.points, &CardRelationings.point(&1, "B"))
+      end)
+    end)
+
+    assert Enum.find(a.held, &(&1.office == "Fourth Leg and Foot-Restinging")).evidence.contacts
+           |> Enum.all?(&is_nil(&1.contact))
+  end
+
+  test "signed Collar, material receipt and purchase belong to the entered acquired TURN through A-B-A" do
+    {:ok, seated} =
+      CardMotor.command(CardMotor.initial(), :ft, "ordinary_aboard", %{"holding" => @holding})
+
+    first = issue(seated, "THIS ONE MACHINE FOUR EVERY ONE", 0, 0)
+    current = TheatreStanding.current_turn(first)
+    second = issue(first, "THIS ONE MACHINE FOR EVERY ONE", 1, current["bearing"] - 1.25)
+
+    a = read(second, "A")
+    b = read(second, "B")
+    returned = read(second, "A")
+    assert a == returned
+    assert a.material.identity["turn"] == 2
+    assert a.material.identity == b.material.identity
+    assert a.material.material_receipt == b.material.material_receipt
+    assert a.material.native_bearing == b.material.native_bearing
+    cloth_a = a.collar["cupToCollar"]
+    cloth_b = b.collar["cupToCollar"]
+    assert_in_delta cloth_a["signedDegrees"], cloth_b["signedDegrees"], 1.0e-10
+    assert length(cloth_a["transported"]) == 4
+
+    Enum.zip(cloth_a["transported"], cloth_b["transported"])
+    |> Enum.each(fn {point, reciprocal} ->
+      Enum.zip(CardRelationings.point(point, "B"), reciprocal)
+      |> Enum.each(fn {expected, actual} -> assert_in_delta expected, actual, 1.0e-10 end)
+    end)
+
+    assert a.collar["valve"]["matchedAttachment"] == nil
+
+    assert a.collar["valve"]["nativeThrough"]["collarPlane"]["finite"] == false or
+             a.collar["valve"]["nativeThrough"]["collarPlane"]["parameter"] == nil
+
+    assert {:error, _} = HelicalNext.onward(second)
+  end
+
+  defp read(cards, chart) do
+    scene = AtRestScene.read()
+    sources = Map.new(scene.things, &{&1.id, &1})
+    turn = get_in(TheatreStanding.current_turn(cards), ["index"]) || 0
+
+    context =
+      BoundedStageOne.context("fixture", scene.geometry_revision, @holding, %{turn: turn}, cards)
+
+    AtRestConjoint.read(
+      cards,
+      sources,
+      chart,
+      %{folder: nil, file: nil},
+      HelicalNext.reference(),
+      context
+    )
+  end
+
+  defp issue(cards, text, turn, bearing) do
+    {:ok, typed} =
+      CardMotor.command(cards, :ft, "ordinary_text", %{"text" => text, "turn" => to_string(turn)})
+
+    {:ok, table} = CardMotor.command(typed, :ft, "ordinary_square", %{"index" => 3})
+    proposal = FurnishingSurface.ordinary_proposal(table, bearing)
+
+    data = %{
+      "holding" => @holding,
+      "bearing" => proposal["bearing"],
+      "token" => FurnishingSurface.token(table, proposal)
+    }
+
+    assert {:error, _} = CardMotor.command(table, :tf, "surface_open", data)
+    {:ok, issued} = CardMotor.command(table, :ft, "surface_open", data)
+    issued
+  end
+end

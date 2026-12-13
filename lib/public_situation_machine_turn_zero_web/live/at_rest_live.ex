@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestArrangement,
     AtRestBoundedFurnishing,
     AtRestComingAboard,
+    AtRestConjoint,
     AtRestFurnishing,
     AtRestGlass,
     AtRestHarbor,
@@ -129,6 +130,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         native_iii: AtRestNativeIII.initial(),
         on_on: nil,
         tamping_session: nil,
+        conjoint_regard: nil,
         selection_sequence: 0,
         groundward_reading: nil,
         draft_source: nil,
@@ -291,6 +293,21 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       end
     else
       _ -> {:reply, %{refusal: "Recover the current signed sensory source and receiver."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-conjoint", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+    %{address: address, build: build, context: context, operative_stock: stock} = socket.assigns
+
+    with true <- socket.assigns.identity != :return_required,
+         %{invariant_basis: %{helical: basis}} <- stock,
+         "ninth-perch" <- address,
+         true <- current_packet?(socket, params),
+         true <- params["revision"] == build && params["source"] == context.selected.source do
+      conjoint_reply(socket, basis, params)
+    else
+      _ -> {:reply, %{refusal: "Recover the current signed NINTH source and receiver."}, socket}
     end
   end
 
@@ -1052,6 +1069,105 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     """
   end
 
+  defp conjoint_reply(socket, basis, %{"action" => "elect"}) do
+    receiver = socket.assigns.context.receiver_revision
+    token = Base.url_encode64(:crypto.strong_rand_bytes(15), padding: false)
+    {reading, groundward} = conjoint_read(socket, basis, "A")
+
+    session = %{receiver: receiver, token: token, groundward: groundward}
+    {:reply, %{reading: reading, token: token}, assign(socket, conjoint_regard: session)}
+  end
+
+  defp conjoint_reply(socket, basis, %{"action" => action, "token" => token}) do
+    receiver = socket.assigns.context.receiver_revision
+
+    case socket.assigns.conjoint_regard do
+      %{receiver: ^receiver, token: ^token, groundward: expected} when action in ["A", "B"] ->
+        case conjoint_read(socket, basis, action) do
+          {reading, ^expected} ->
+            {:reply, %{reading: reading, token: token}, socket}
+
+          _ ->
+            {:reply, %{refusal: "The exact authorized Groundward File or revision has changed."},
+             assign(socket, conjoint_regard: nil)}
+        end
+
+      %{receiver: ^receiver, token: ^token} when action == "return" ->
+        {:reply, %{returned: true}, assign(socket, conjoint_regard: nil)}
+
+      _ ->
+        {:reply, %{refusal: "Elect the current View A before reciprocal NINTH Regarding."},
+         socket}
+    end
+  end
+
+  defp conjoint_reply(socket, _basis, _params),
+    do: {:reply, %{refusal: "Elect a registered read-only NINTH Regarding."}, socket}
+
+  defp conjoint_read(socket, basis, chart) do
+    %{cards: cards, sources: sources, encompassing_context: phase_context} = socket.assigns
+    groundward = conjoint_groundward(socket)
+    {AtRestConjoint.read(cards, sources, chart, groundward, basis, phase_context), groundward}
+  end
+
+  defp conjoint_groundward(socket) do
+    %{owner: owner, cards: cards, holding: holding, context: context, groundward_reading: current} =
+      socket.assigns
+
+    origin = AtRestConjoint.file_origin(cards, current)
+    acquired = AtRestConjoint.acquired_file_origin(cards)
+    expected = Enum.take(context.receiver_revision, 3)
+    turn = context.standing.turn
+
+    with true <- is_binary(holding),
+         {:ok, folder, nil} <-
+           Grounding.ordinary_resources(owner, holding, [], nil, turn, standing: expected) do
+      file = conjoint_file(origin, owner, holding, turn, expected)
+      acquired_file = conjoint_file(acquired, owner, holding, turn, expected)
+
+      %{
+        folder: Map.take(folder, ~w(id label)),
+        file: file,
+        acquired_file: acquired_file,
+        cabinet: Map.take(context.selected.groundward, [:file, :file_status]),
+        standing:
+          if((origin && !file) || (acquired && !acquired_file),
+            do: "Exact File or revision unavailable.",
+            else: "Authorized Groundward read."
+          )
+      }
+    else
+      _ ->
+        %{
+          folder: nil,
+          file: nil,
+          acquired_file: nil,
+          standing: "Recover the authorized Groundward Holding."
+        }
+    end
+  end
+
+  defp conjoint_file(
+         {office, %{"id" => id, "revision" => revision} = descriptor, path},
+         owner,
+         holding,
+         turn,
+         expected
+       ) do
+    with {:ok, _, resource} <-
+           Grounding.ordinary_resources(owner, holding, path, id, turn,
+             revision: revision,
+             standing: expected
+           ),
+         true <- resource == Map.delete(descriptor, "preview") do
+      %{office: office, descriptor: Map.take(resource, ~w(id label source revision folder))}
+    else
+      _ -> nil
+    end
+  end
+
+  defp conjoint_file(nil, _owner, _holding, _turn, _expected), do: nil
+
   defp tamping_reply(socket, receiver, %{"action" => "elect"}) do
     %{cards: cards, sources: sources, holding: holding} = socket.assigns
     reference = SituatedCamera.tamping_reference(cards, sources, holding)
@@ -1274,6 +1390,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       holding_folder: standing["folder"],
       cards: cards,
       on_on: on_on,
+      conjoint_regard: if(previous == context, do: socket.assigns.conjoint_regard),
       groundward_reading: groundward_reading,
       draft_source: draft_source,
       holding: get_in(standing, ["folder", "id"])

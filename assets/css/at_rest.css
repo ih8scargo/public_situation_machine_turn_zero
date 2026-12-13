@@ -593,3 +593,26 @@
   display: block;
   margin-block: .4rem;
 }
+
+.at-rest-conjoint [data-conjoint-offices] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: .35rem .85rem;
+  padding: 0;
+  list-style: none;
+}
+
+.at-rest-conjoint [data-conjoint-offices] li {
+  padding-inline-start: .6rem;
+  border-inline-start: .2rem solid var(--regard-ink);
+}
+
+.at-rest-conjoint [data-conjoint-held] li + li {
+  margin-block-start: .55rem;
+}
+
+.at-rest-conjoint pre {
+  max-block-size: 19rem;
+  overflow: auto;
+  font-variant-numeric: tabular-nums;
+}

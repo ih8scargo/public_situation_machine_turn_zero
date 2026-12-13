@@ -338,6 +338,32 @@
           <pre id="at-rest-tamping-measures" tabindex="0"></pre>
         </details>
       </details>
+      <details
+        :if={@operative_stock}
+        id="at-rest-conjoint"
+        class="at-rest-conjoint"
+        phx-update="ignore"
+        hidden
+      >
+        <summary>Regard the conjoint Diorama from NINTH</summary>
+        <p data-conjoint-status role="status"></p>
+        <blockquote data-conjoint-inscription hidden></blockquote>
+        <div class="at-rest-draft-actions">
+          <button type="button" data-conjoint-action="elect" hidden>Recover View A</button>
+          <button type="button" data-conjoint-action="A" disabled>Regard FROM HERE</button>
+          <button type="button" data-conjoint-action="B" disabled>Regard FROM OVER ACROSS</button>
+          <button type="button" data-conjoint-action="return" disabled>Exact Return</button>
+        </div>
+        <ul data-conjoint-offices aria-label="Apparatus in this Regard"></ul>
+        <details>
+          <summary>Held Fitmentings</summary>
+          <ul data-conjoint-held></ul>
+        </details>
+        <details>
+          <summary>Signed sources and acquired Standing</summary>
+          <pre data-conjoint-measures tabindex="0"></pre>
+        </details>
+      </details>
       <details :if={@operative_stock} id="at-rest-inherited-offices" hidden>
         <summary>Inherited offices of this Thing</summary>
         <p id="at-rest-inherited-offices-status" role="status"></p>

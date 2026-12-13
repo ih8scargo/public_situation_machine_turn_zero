@@ -1,3 +1,4 @@
+import {AtRestConjoint} from "./at-rest-conjoint"
 import {EncompassingCards} from "./appliance-encompassing-cards"
 import * as THREE from "three"
 import {Line2} from "three/addons/lines/Line2.js"
@@ -317,6 +318,8 @@ class Aperture {
     if (tablePlane) this.tablePlane = new AtRestTablePlane(this, tablePlane)
     const tamping = this.element("tamping")
     if (tamping) this.tamping = new AtRestTamping(this, tamping)
+    const conjoint = this.element("conjoint")
+    if (conjoint) this.conjointRegard = new AtRestConjoint(this, conjoint)
     const offices = this.element("inherited-offices")
     if (offices) this.listen(offices, "toggle", () => {
       if (offices.open) this.readInheritedOffices(offices)
@@ -647,6 +650,7 @@ class Aperture {
     this.tablePlane?.synchronize(this.selected)
     this.undulation?.synchronize(this.selected)
     this.tamping?.synchronize(this.selected)
+    this.conjointRegard?.synchronize(packet)
     const offices = this.element("inherited-offices")
     if (offices) {
       offices.open = false
@@ -3280,6 +3284,7 @@ class Aperture {
   }
 
   destroy() {
+    this.conjointRegard?.release(false)
     this.tamping?.clear()
     this.tablePlane?.destroy()
     this.undulation?.finish()
