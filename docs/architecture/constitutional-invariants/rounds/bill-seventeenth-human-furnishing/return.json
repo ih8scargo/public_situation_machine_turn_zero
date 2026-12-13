@@ -758,7 +758,7 @@
   "witnesses": {
     "hosted": {
       "result": "passed",
-      "account": "Both substantive interim public checkpoint paths matched exact anonymous GitHub readback.",
+      "account": "Exact interim and completed packet GitHub blob readback passed on publication. Closing hosted mandatory readback passed on daa5df6734fb31bf014e1e5c3a03ffd622bb0dcc.",
       "evidence": {
         "commit": "3ff10186e4acd5ac8d7f208391b4defb6abdacc4",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/human-furnishing-conjoint/publication.md"
@@ -790,7 +790,7 @@
     },
     "protected-archive": {
       "result": "passed",
-      "account": "Current protected register and assurance source are byte-preserved. Current preflight and historical local inherited conformity passed.",
+      "account": "Full local archived Invariants and Eighteenth conformity postflight passed on exact receipt 1f046dc14347b70a36503a2a6074f422b1c43944. Final operative and assurance sources are identical.",
       "evidence": {
         "commit": "3ff10186e4acd5ac8d7f208391b4defb6abdacc4",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/human-furnishing-conjoint/verification.json"

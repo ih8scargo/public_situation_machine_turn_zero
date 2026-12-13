@@ -51,5 +51,24 @@
     "earline": "fa933c5b69e82556ea3f913a6043acaa290aab26",
     "gobbs": "013942b10c77cb81edd2c8deac38f082f5b4cee9",
     "public_branches_rechecked_during_work": true
+  },
+  "constitutional_invariants_gate": {
+    "dependency_closure": 145,
+    "preflight": "passed",
+    "receipt_and_range": "passed",
+    "full_local_postflight": {
+      "result": "passed",
+      "exact_receipt": "1f046dc14347b70a36503a2a6074f422b1c43944",
+      "operative_and_assurance_sources_preserved_through_final": true
+    },
+    "hosted_readback": {
+      "result": "passed",
+      "exact_receipt": "daa5df6734fb31bf014e1e5c3a03ffd622bb0dcc",
+      "job": "https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/49165021927/job/151242403181"
+    },
+    "verified_checkpoint_readback": [
+      "4a1a3d8f3e6a20e4f82e0e650dbf020fd6897858",
+      "adf7e7942941b13a6e5241bd4a61062175555c59"
+    ]
   }
 }
