@@ -52,6 +52,7 @@ try {
       await id("thing-list").locator(`[data-thing="${item}"]`).press("Enter")
       await page.locator(`#at-rest-aperture[data-selected="${item}"]`).waitFor()
     }
+    const pose = () => id("aperture").evaluate(node => JSON.parse(node.dataset.view))
     const state = () => id("hook").evaluate(node => {
       const app = window.liveSocket.owner(node).getHook(node).appliance
       return {standing:app.context.standing, receiver:app.context.receiver_revision}
@@ -95,6 +96,43 @@ try {
     seed()
     await page.reload()
     await wait()
+    await id("native-iii").locator(":scope > summary").press("Enter")
+    const regard = id("native-iii").locator('[data-native-iii="regard-rooming"]')
+    const back = id("native-iii").locator('[data-native-iii="back-gallery"]')
+    const rooms = []
+    for (let room = 1; room <= 8; room++) {
+      const address = `ROOMING/0${room}`
+      await pick(address)
+      const original = await pose()
+      const standing = await state()
+      await enter(regard)
+      await id("native-status").getByText(`FROM WITHIN ${address}`,{exact:false}).waitFor()
+      await page.waitForFunction(initial =>
+        document.querySelector("#at-rest-aperture").dataset.view !== JSON.stringify(initial), original)
+      if (room === 1) {
+        await id("thing-list").locator('[data-thing="ROOMING/02"]').press("Enter")
+        await id("native-status").getByText(/Return to the Gallery first|Return to the Gallery before/).waitFor()
+        assert.equal(await id("aperture").getAttribute("data-selected"),address)
+      }
+      await enter(back)
+      await page.waitForFunction(initial =>
+        document.querySelector("#at-rest-aperture").dataset.view === JSON.stringify(initial), original)
+      assert.deepEqual(await state(),standing)
+      assert.equal(await regard.evaluate(node => document.activeElement === node),true)
+      rooms.push(address)
+    }
+    await pick("bodily-cob")
+    await id("native-basis").locator(":scope > summary").press("Enter")
+    await id("native-basis-status").getByText(/View A/).waitFor()
+    await id("forbearing").locator(":scope > summary").press("Enter")
+    const inscription = (await id("forbearing").locator("blockquote p").allTextContents())
+      .map(line => line.trim())
+    assert.deepEqual(inscription,[
+      "THIS ONE ROUNDABOUT GALLERY STANDING UP FROM HERE",
+      "FOR THIS ONE CONSTITUTIONING HUMAN'S REGARDING FROM HERE",
+      "THROUGHBY PRESENTING ITS TRANSVERSE BEARING",
+      "FORBEARING TOWARD THIS ONE CONSTITUTIONING HUMAN REGARDING FROM HERE OVER ACROSS TOWARD THERE."
+    ])
     await pick("ninth-perch")
 
     const comparative = await timings()
@@ -140,7 +178,8 @@ try {
     })
     result.push({viewport:[width,height],touch,cold:comparative.cold,first_b:comparative.firstB,
       full:metric(comparative.full),reference:metric(comparative.warm),sample_count:10,
-      exact_reconstruction:true,forged_reference_refused:true,recursive_file_reloaded:true})
+      exact_reconstruction:true,crossed_reference_received_full:true,foreign_session_refused:true,
+      exact_rooming_returns:rooms,forbearing_exact:true,recursive_file_reloaded:true})
     await page.close()
   }
 } finally {

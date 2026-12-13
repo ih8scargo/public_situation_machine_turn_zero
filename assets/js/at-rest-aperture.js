@@ -216,7 +216,13 @@ class Aperture {
     this.listen(root, "click", event => this.click(event))
     this.listen(this.canvas, "keydown", event => this.key(event))
     this.listen(this.element("architecture"), "keydown", event => {
-      if (event.key === "Escape" && this.escapeFurnishing()) event.preventDefault()
+      if (event.key !== "Escape") return
+      if (this.roomingRegard || this.roomingRequest) {
+        this.nativeAction("back-gallery")
+        event.preventDefault()
+      } else if (this.escapeFurnishing()) {
+        event.preventDefault()
+      }
     })
     for (const id of ["coming-aboard", "native-iii"]) this.element(id)?.addEventListener("toggle", event => {
       if (!event.currentTarget.open) this.cancelRehearsalGesture()
@@ -1233,6 +1239,10 @@ class Aperture {
 
   select(id, fromSign = false, onReply) {
     if (!this.things.has(id)) return
+    if (this.roomingRegard && id !== this.selected) {
+      this.element("native-status").textContent = "Return to the Gallery before electing another Door."
+      return
+    }
     this.roundabout?.release()
     this.closeArchitecture(false)
     if (this.theatreMode !== "machine") this.showTheatre("machine")
@@ -2995,6 +3005,21 @@ class Aperture {
   }
 
   nativeAction(action, data = {}) {
+    if (action === "regard-rooming") {
+      this.readRooming()
+      return
+    }
+    if (action === "back-gallery" || (action === "return" && this.roomingRegard)) {
+      const previous = this.roomingRegard
+      this.roomingRegard = this.roomingRequest = null
+      if (!previous) return
+      this.model.view = previous.view
+      this.invalidate()
+      this.renderNative()
+      previous.focus.focus({preventScroll: true})
+      return
+    }
+    if (this.roomingRegard) return
     this.closeArchitecture()
     if (action === "return") {
       if (this.successorView) {
@@ -3030,6 +3055,34 @@ class Aperture {
     })
   }
 
+  readRooming() {
+    if (this.roomingRegard || this.roomingRequest || !this.context?.selected) return
+    const context = this.context
+    const view = this.model.view
+    const request = {
+      view: {...view, center: view.center.clone()},
+      focus: this.element("native-iii").querySelector('[data-native-iii="regard-rooming"]')
+    }
+    this.roomingRequest = request
+
+    this.sendPreference("at-rest-native-iii", {
+      action: "regard-rooming", source: context.selected.source
+    }, ({rooming_regard: reading, refusal}) => {
+      if (this.roomingRequest !== request) return
+      this.roomingRequest = null
+      if (context !== this.context) return
+      if (!reading) {
+        this.element("native-status").textContent = refusal
+        return
+      }
+      this.roomingRegard = {...request, reading}
+      this.viewFrom(reading.eye, reading.toward)
+      this.invalidate()
+      this.renderNative()
+      this.element("native-iii").querySelector('[data-native-iii="back-gallery"]').focus({preventScroll: true})
+    })
+  }
+
   renderNative() {
     const native = this.native
     const panel = this.element("native-iii")
@@ -3046,7 +3099,13 @@ class Aperture {
       "default-lock": rooming && this.selected === native.door?.id && !native.prospect && !native.token,
       unlock: Boolean(native.token), confirm: Boolean(native.token), close: rooming,
       return: native.phase !== "rest"}
-    this.element("native-doors").hidden = !within
+    const regarding = this.roomingRegard
+    if (regarding) {
+      for (const office of Object.keys(visible)) visible[office] = false
+    }
+    visible["regard-rooming"] = selectedDoor && !regarding
+    visible["back-gallery"] = Boolean(regarding)
+    this.element("native-doors").hidden = !within || Boolean(regarding)
     for (const button of panel.querySelectorAll("[data-native-door]"))
       button.setAttribute("aria-pressed", String(button.dataset.nativeDoor === this.selected))
     for (const button of panel.querySelectorAll("[data-native-iii]")) {
@@ -3069,7 +3128,9 @@ class Aperture {
       : native.successor_pending
         ? (native.token ? "Pocketing 2 · Cross locked for Confirmationing." : "Pocketing 2 · exact first Pocketing retained through the prospective Crossing.")
         : null
-    this.element("native-status").textContent = succession ?? notes[native.phase]
+    this.element("native-status").textContent = regarding ?
+      `FROM WITHIN ${regarding.reading.room.id} · ${regarding.reading.room.floorSource}` :
+      succession ?? notes[native.phase]
     panel.dataset.phase = native.phase
     panel.dataset.hereOpen = String(Boolean(native.token))
     this.renderNativeCross(native.prospect || native.receipt ? native.table : null)

@@ -32,6 +32,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     TheatreStanding,
     TransverseCircuit,
     RoundaboutRegarding,
+    ResponsiveApproach,
     TunnelingReference,
     TwoZeroLocalities
   }
@@ -569,6 +570,28 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
        context: socket.assigns.context,
        arrangements: AtRestArrangement.read(socket.assigns.owner)
      }, socket}
+  end
+
+  def handle_event("at-rest-native-iii", %{"action" => "regard-rooming"} = params, socket) do
+    socket = refresh_context(socket)
+    %{address: selected, context: context} = socket.assigns
+
+    with true <-
+           current_packet?(socket, params) &&
+             params["source"] == get_in(context, [:selected, :source]),
+         %{"table" => [x, level, z] = target, "threshold" => [entry_x, _, entry_z]} = room <-
+           ResponsiveApproach.rooming(selected) do
+      reading = %{
+        office: "ROOMING Regard FROM WITHIN",
+        room: Map.take(room, ~w(id thresholdSource floorSource tableSource)),
+        eye: [(x + entry_x) / 2, level, (z + entry_z) / 2],
+        toward: target
+      }
+
+      {:reply, %{rooming_regard: reading}, socket}
+    else
+      _ -> {:reply, %{refusal: "Elect the current surveyed Gallery Door first."}, socket}
+    end
   end
 
   def handle_event("at-rest-native-iii", params, socket) when is_map(params) do
