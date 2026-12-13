@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+[Bill Sixteenth · Embodied Regarding and Constitutional Offset](one-appliance/central-ray/embodied.md) files the exact inherited origins, signed plate and ordinary A/B Return.
+
 [Bill Sixteenth · Central Ray, Letter Bar and Tail succession](one-appliance/central-ray/README.md) files the signed plate, two PRETEND TURNs, semantic controls and one successor recommendation.
 
 [Bill Sixteenth · Central Ray and Letter Bar, first Return](one-appliance/central-ray/checkpoint.md)

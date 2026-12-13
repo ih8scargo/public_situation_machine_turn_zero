@@ -1,0 +1,152 @@
+{
+  "phase": "read-only ordinary Regarding",
+  "positive": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "renderer": "three",
+      "revision": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "charts": [
+        {
+          "chart": "A",
+          "center": [
+            3,
+            2.4,
+            -1
+          ],
+          "corner": [
+            1.8,
+            1.5,
+            -1
+          ],
+          "signedCorner": [
+            1.8,
+            1.5,
+            -1
+          ],
+          "exactReturn": true
+        },
+        {
+          "chart": "B",
+          "center": [
+            3,
+            2.4,
+            -1
+          ],
+          "corner": [
+            1.8,
+            1.5,
+            -1
+          ],
+          "signedCorner": [
+            4.8,
+            4.02,
+            -1.1
+          ],
+          "exactReturn": true
+        }
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "renderer": "three",
+      "revision": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "charts": [
+        {
+          "chart": "A",
+          "center": [
+            3,
+            2.4,
+            -1
+          ],
+          "corner": [
+            1.8,
+            1.5,
+            -1
+          ],
+          "signedCorner": [
+            1.8,
+            1.5,
+            -1
+          ],
+          "exactReturn": true
+        },
+        {
+          "chart": "B",
+          "center": [
+            3,
+            2.4,
+            -1
+          ],
+          "corner": [
+            1.8,
+            1.5,
+            -1
+          ],
+          "signedCorner": [
+            4.8,
+            4.02,
+            -1.1
+          ],
+          "exactReturn": true
+        }
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "renderer": "three",
+      "revision": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "charts": [
+        {
+          "chart": "A",
+          "center": [
+            3,
+            2.4,
+            -1
+          ],
+          "corner": [
+            1.8,
+            1.5,
+            -1
+          ],
+          "signedCorner": [
+            1.8,
+            1.5,
+            -1
+          ],
+          "exactReturn": true
+        },
+        {
+          "chart": "B",
+          "center": [
+            3,
+            2.4,
+            -1
+          ],
+          "corner": [
+            1.8,
+            1.5,
+            -1
+          ],
+          "signedCorner": [
+            4.8,
+            4.02,
+            -1.1
+          ],
+          "exactReturn": true
+        }
+      ]
+    }
+  ]
+}

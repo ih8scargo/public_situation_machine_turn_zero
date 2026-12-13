@@ -2,6 +2,8 @@
 
 December 12, 2026 · Independent Inspectioning · One successor recommendation FOR conjoint Regarding and express Human issuance
 
+The [Embodied Regarding and Constitutional Offset supplement](embodied.md) files the body, originating Letter, two ZERO,ZERO offices and differentiated Regardings with the independent exact 4402 return.
+
 **The historical seated Ray meets the issued screen center and passes .0113575 below the separate Glass center.** The exact ordinary fixed Eye uses a different registered direction. Neither witness supplies a mounted PITTONING joint. Two successive detached PRETEND TURNs retain both authorized 26- and 25-letter strings with their own records and Road receipts. Their receiving coordinates and developed length coincide in this consumer. The reserved YT far Wall, the File’s .12 Tail edge and the receipt-bound terminal have distinct offices. [Signed plate](plate.svg) · [Numerical results](results.json) · [Exact native replay](native.json)
 
 This Return inherits all eleven Conjoint Fitting Plates and the exact 4402 executable `46ba59f27e7cbfa360e59f9bb7956e0459abe55d`, geometry digest `b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741`. Gobbs’s published Constructioning is `e7aa85e3cdf269f5c8e2628379fc77662fd3b54d`. The adopted Registry is `2026-12-12.1`, blob `fdd906f1a20ed1e527e398b93149864167841756`, with 145 identities and 14 adopted offices. The three exact Human texts govern this Inspectioning. [Central Ray][ray] · [Letter Bar][letter] · [Interim Tails][tails] · [Prior fitting and holds][fitting] · [Gobbs’s Return][gobbs] · [EARLINE’s exact continuity Return][earline]
