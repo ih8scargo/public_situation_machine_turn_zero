@@ -1,0 +1,475 @@
+{
+  "candidate": "e2da875baafdca514c1bd1a4196444c2a83a12a5",
+  "entry": "102cb06db18aa157afce38761a1430ba60a0dbf3",
+  "register": {
+    "commit": "7da0a420b0f239a7176b9c18121f69d69826a6e3",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "predecessor": "7da0a420b0f239a7176b9c18121f69d69826a6e3",
+  "local": {
+    "mix_precommit": {
+      "tests": 574,
+      "failures": 0,
+      "inherited_skips": 1
+    },
+    "node_tests": 272
+  },
+  "isolated_authentication_and_agent_witness": {
+    "build": "e2da875baafdca514c1bd1a4196444c2a83a12a5",
+    "entrance": "http://127.0.0.1:14556/machine/at-rest",
+    "fixture": "isolated",
+    "disconnect": true,
+    "explicitRelinquishment": true,
+    "authenticatedFormerView": true,
+    "laterAuthorizedDraft": true,
+    "scopedAgentDraft": true,
+    "distinctAuthorAndCustodian": true,
+    "antecedentSequence": 4,
+    "laterSequence": 4,
+    "differentDraftAtSameLocativeSequence": true,
+    "materialTurnHeld": true
+  },
+  "private_ninth_readonly_witness": {
+    "build": "e2da875baafdca514c1bd1a4196444c2a83a12a5",
+    "entrance": "http://127.0.0.1:4402/machine/at-rest",
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "hasTouch": false,
+        "exactReciprocalReturn": true,
+        "letter": [
+          0,
+          0
+        ],
+        "diagonal": 1.4142135623730951,
+        "monitorExtent": 1.5,
+        "glassResidualA": [
+          0,
+          -0.01135749999999991,
+          0
+        ],
+        "glassResidualB": [
+          0,
+          0,
+          0.01135749999999991
+        ],
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "protectedPan": "CI-123",
+        "occupiedMargin": -0.1499999999999999,
+        "rayLine": {
+          "eye": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        }
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "hasTouch": true,
+        "exactReciprocalReturn": true,
+        "letter": [
+          0,
+          0
+        ],
+        "diagonal": 1.4142135623730951,
+        "monitorExtent": 1.5,
+        "glassResidualA": [
+          0,
+          -0.01135749999999991,
+          0
+        ],
+        "glassResidualB": [
+          0,
+          0,
+          0.01135749999999991
+        ],
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "protectedPan": "CI-123",
+        "occupiedMargin": -0.1499999999999999,
+        "rayLine": {
+          "eye": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        }
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "hasTouch": true,
+        "exactReciprocalReturn": true,
+        "letter": [
+          0,
+          0
+        ],
+        "diagonal": 1.4142135623730951,
+        "monitorExtent": 1.5,
+        "glassResidualA": [
+          0,
+          -0.01135749999999991,
+          0
+        ],
+        "glassResidualB": [
+          0,
+          0,
+          0.01135749999999991
+        ],
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "protectedPan": "CI-123",
+        "occupiedMargin": -0.1499999999999999,
+        "rayLine": {
+          "eye": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "slate_tamping_retreading": {
+    "authority": "761048cf8c1e8c388a6f8af4bc7c0824a58ff3ed",
+    "reaffirmation": "a46dc64f69362975c9779a4863395db1bf195b4f",
+    "existing_invariants": [
+      "CI-021",
+      "CI-032",
+      "CI-040"
+    ],
+    "native_readback": {
+      "line": {
+        "source": "UpstandingRegarding.source/2 · no acquired Road at AT REST",
+        "office": "UP FROM DOWN UNDER, FROM HERE",
+        "material_identity": null,
+        "mounted_transfer": null,
+        "authored_road": null
+      },
+      "build": "e2da875baafdca514c1bd1a4196444c2a83a12a5",
+      "letter": {
+        "id": "inscription-letter-18",
+        "source": "civic-registration.json#/registration/inscription/letters",
+        "interval": [
+          0.68,
+          0.72
+        ],
+        "frame": "Letter-local"
+      },
+      "slate": {
+        "center": [
+          3,
+          2.4,
+          -1.035
+        ],
+        "farPlane": -1.025,
+        "monitorPlane": -1,
+        "nearPlane": -1.034
+      },
+      "originating_offset": {
+        "native": [
+          0.6332377902572626,
+          -1.0,
+          -0.773957299203321
+        ],
+        "signed": [
+          0.6332377902572626,
+          -1.0,
+          -0.773957299203321
+        ],
+        "extent": 1.4142135623730951
+      },
+      "snail": {
+        "source": "SnailBody.reference_arc/0",
+        "frame": "Snail-local",
+        "station": 96,
+        "samples": 145
+      },
+      "helical_addresses": [
+        {
+          "index": 0,
+          "degrees": 0,
+          "sample": 96
+        },
+        {
+          "index": 1,
+          "degrees": 45,
+          "sample": 84
+        },
+        {
+          "index": 2,
+          "degrees": 90,
+          "sample": 72
+        },
+        {
+          "index": 3,
+          "degrees": 135,
+          "sample": 60
+        },
+        {
+          "index": 4,
+          "degrees": 180,
+          "sample": 48
+        },
+        {
+          "index": 5,
+          "degrees": 225,
+          "sample": 36
+        },
+        {
+          "index": 6,
+          "degrees": 270,
+          "sample": 24
+        },
+        {
+          "index": 7,
+          "degrees": 315,
+          "sample": 12
+        },
+        {
+          "index": 8,
+          "degrees": 360,
+          "sample": 96
+        },
+        {
+          "index": 9,
+          "degrees": 405,
+          "sample": 84
+        },
+        {
+          "index": 10,
+          "degrees": 450,
+          "sample": 72
+        },
+        {
+          "index": 11,
+          "degrees": 495,
+          "sample": 60
+        },
+        {
+          "index": 12,
+          "degrees": 540,
+          "sample": 48
+        },
+        {
+          "index": 13,
+          "degrees": 585,
+          "sample": 36
+        },
+        {
+          "index": 14,
+          "degrees": 630,
+          "sample": 24
+        },
+        {
+          "index": 15,
+          "degrees": 675,
+          "sample": 12
+        },
+        {
+          "index": 16,
+          "degrees": 720,
+          "sample": 96
+        }
+      ],
+      "tamping": {
+        "B": {
+          "source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · Square and TAMP OUT",
+          "interval": {
+            "a": [
+              [
+                3,
+                1.75,
+                -2.0875
+              ],
+              [
+                3,
+                2.263044102343151,
+                -1.2291377518489586
+              ]
+            ],
+            "from": [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "toward": [
+              6.0,
+              3.790862248151041,
+              -1.8630441023431512
+            ],
+            "extent": 0.9999999999999998
+          },
+          "inverse_residual": 2.220446049250313e-16,
+          "center": [
+            6.0,
+            3.790862248151041,
+            -1.8630441023431512
+          ],
+          "held_here": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "axis": [
+            0.0,
+            0.8583622481510411,
+            -0.5130441023431511
+          ]
+        },
+        "A": {
+          "source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · Square and TAMP OUT",
+          "interval": {
+            "a": [
+              [
+                3,
+                1.75,
+                -2.0875
+              ],
+              [
+                3,
+                2.263044102343151,
+                -1.2291377518489586
+              ]
+            ],
+            "from": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "toward": [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ],
+            "extent": 0.9999999999999998
+          },
+          "inverse_residual": 0.0,
+          "center": [
+            3,
+            2.263044102343151,
+            -1.2291377518489586
+          ],
+          "held_here": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "axis": [
+            0,
+            0.5130441023431511,
+            0.8583622481510413
+          ]
+        }
+      },
+      "signed_WEDGING": {
+        "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+        "regarding_degrees": 180,
+        "projection_degrees": 135,
+        "swap_residual": 45
+      },
+      "elevation": {
+        "prepared": 45,
+        "difference": -9.735610317000003,
+        "appointed_seventh": 35.264389683,
+        "material_head_confirmation": null,
+        "material_tail_pinning": null,
+        "reciprocal": 9.735610317000003,
+        "sixth": "invariant SIXTH"
+      },
+      "intentional_closed_crossing_comparison": true
+    }
+  },
+  "source": {
+    "profile": "lib/public_situation_machine_turn_zero/grounding/co_stewarding_profile.ex",
+    "groundward_writer": "lib/public_situation_machine_turn_zero/grounding.ex",
+    "ordinary": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "browser": "test/browser/appliance_authenticated_regard.mjs",
+    "agent_adverse_matrix": "test/public_situation_machine_turn_zero/architecture/rooming_fashion_test.exs"
+  },
+  "holds": [
+    "mounted Needle coupling and both physical XTs held",
+    "consequential RE-STEP, RE-STOMPING and bodily Landinging held",
+    "occupied material passage and recurring FOUR readiness held",
+    "Human Furnishing and production cutover retain independent gates",
+    "internal consequential RE-SOUNDING held",
+    "credentialed antecedent continuation and agent material authority retain their independent qualifications"
+  ]
+}
