@@ -1,0 +1,534 @@
+{
+  "cloth": {
+    "archive_numbered_A": [
+      [
+        2.52,
+        1.81,
+        -3.4899999999999998
+      ],
+      [
+        2.52,
+        2.0300000000000002,
+        -3.4899999999999998
+      ],
+      [
+        3.48,
+        1.81,
+        -3.4899999999999998
+      ],
+      [
+        3.48,
+        2.0300000000000002,
+        -3.4899999999999998
+      ]
+    ],
+    "archive_to_motor_indices": [
+      0,
+      3,
+      1,
+      2
+    ],
+    "chart_inverse_max_endpoint_error": 4.440892098500626e-16,
+    "cloth_normals_A": [
+      [
+        0.7739572992033209,
+        -0.0,
+        0.6332377902572627
+      ],
+      [
+        0.7599591087308023,
+        -0.0,
+        0.649970886314983
+      ]
+    ],
+    "comparison_pivot_A": [
+      2.25,
+      1.275,
+      -1.425
+    ],
+    "cup_A": [
+      3,
+      1.81,
+      -3.69
+    ],
+    "cyclic_archive_numbers": [
+      1,
+      3,
+      4,
+      2
+    ],
+    "edge_and_diagonal_lengths": [
+      [
+        0.9600000000000001,
+        0.21999999999999975,
+        0.9600000000000001,
+        0.21999999999999975,
+        0.9848857801796105,
+        0.9848857801796105
+      ],
+      [
+        0.9600000000000002,
+        0.21999999999999975,
+        0.9600000000000002,
+        0.21999999999999975,
+        0.9848857801796106,
+        0.9848857801796106
+      ]
+    ],
+    "forward_degrees_about_positive_Y_A": -1.249999999999988,
+    "forward_degrees_about_positive_Z_B": 1.249999999999988,
+    "forward_max_endpoint_error": 1.1102230246251565e-16,
+    "inverse_degrees_about_positive_Y_A": 1.249999999999988,
+    "inverse_max_endpoint_error": 1.1102230246251565e-16,
+    "loaded_deformation": null,
+    "proper_archival_A": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "proper_archival_B_local": [
+      [
+        -1.0,
+        -0.0,
+        -0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        -0.0,
+        -0.0,
+        -1.0
+      ]
+    ],
+    "purchases_degrees_A": [
+      50.710593137499636,
+      49.46059313749965
+    ],
+    "signed_valve_axis_to_cloth": [
+      -0.4902339872012452,
+      -0.5299415925527512
+    ],
+    "turns_A": [
+      [
+        [
+          2.100837320517178,
+          1.275,
+          -0.9268529383309536
+        ],
+        [
+          2.7087455991641503,
+          1.275,
+          -1.6698519455661418
+        ],
+        [
+          2.7087455991641503,
+          1.4949999999999997,
+          -1.6698519455661418
+        ],
+        [
+          2.100837320517178,
+          1.4949999999999997,
+          -0.9268529383309536
+        ]
+      ],
+      [
+        [
+          2.0900057963149683,
+          1.275,
+          -0.9302254505462184
+        ],
+        [
+          2.713977847177352,
+          1.275,
+          -1.6597861949277888
+        ],
+        [
+          2.713977847177352,
+          1.4949999999999997,
+          -1.6597861949277888
+        ],
+        [
+          2.0900057963149683,
+          1.4949999999999997,
+          -0.9302254505462184
+        ]
+      ]
+    ],
+    "turns_B": [
+      [
+        [
+          5.1008373205171775,
+          4.093147061669046,
+          -0.8749999999999999
+        ],
+        [
+          5.70874559916415,
+          3.3501480544338578,
+          -0.8749999999999999
+        ],
+        [
+          5.70874559916415,
+          3.3501480544338578,
+          -1.0949999999999998
+        ],
+        [
+          5.1008373205171775,
+          4.093147061669046,
+          -1.0949999999999998
+        ]
+      ],
+      [
+        [
+          5.090005796314968,
+          4.089774549453781,
+          -0.8749999999999999
+        ],
+        [
+          5.713977847177352,
+          3.3602138050722106,
+          -0.8749999999999999
+        ],
+        [
+          5.713977847177352,
+          3.3602138050722106,
+          -1.0949999999999998
+        ],
+        [
+          5.090005796314968,
+          4.089774549453781,
+          -1.0949999999999998
+        ]
+      ]
+    ]
+  },
+  "mixing": {
+    "SEVENTH_lower_extent": 0.27,
+    "SIXTH_upper_extent": 0.28,
+    "centers_A": [
+      [
+        3.18,
+        0.9199999999999999,
+        -3.02
+      ],
+      [
+        3.18,
+        1.19,
+        -3.02
+      ],
+      [
+        3.18,
+        1.47,
+        -3.02
+      ]
+    ],
+    "centers_B": [
+      [
+        6.18,
+        1.9999999999999996,
+        -0.5199999999999999
+      ],
+      [
+        6.18,
+        1.9999999999999996,
+        -0.7899999999999999
+      ],
+      [
+        6.18,
+        1.9999999999999996,
+        -1.0699999999999998
+      ]
+    ],
+    "finite_valve": {
+      "SEVENTH toward Valve": {
+        "finite_contact": true,
+        "incidence_A": 1.0,
+        "inside_directed_segment": true,
+        "inside_finite_face": true,
+        "point_A": [
+          3.18,
+          1.19,
+          -3.02
+        ],
+        "point_B": [
+          6.18,
+          1.9999999999999996,
+          -0.7899999999999999
+        ],
+        "t": 0.27
+      },
+      "SIXTH toward Valve": {
+        "finite_contact": true,
+        "incidence_A": -1.0,
+        "inside_directed_segment": true,
+        "inside_finite_face": true,
+        "point_A": [
+          3.18,
+          1.19,
+          -3.02
+        ],
+        "point_B": [
+          6.18,
+          1.9999999999999996,
+          -0.7899999999999999
+        ],
+        "t": 0.28
+      },
+      "native stock forward": {
+        "finite_contact": false,
+        "incidence_A": 1.0,
+        "inside_directed_segment": false,
+        "inside_finite_face": false,
+        "point_A": [
+          2.3,
+          1.19,
+          -1.4
+        ],
+        "point_B": [
+          5.3,
+          3.6199999999999997,
+          -0.7899999999999999
+        ],
+        "t": -0.010000000000000009
+      },
+      "native stock reverse": {
+        "finite_contact": false,
+        "incidence_A": -1.0,
+        "inside_directed_segment": false,
+        "inside_finite_face": false,
+        "point_A": [
+          2.3,
+          1.19,
+          -1.4
+        ],
+        "point_B": [
+          5.3,
+          3.6199999999999997,
+          -0.7899999999999999
+        ],
+        "t": 0.3600000000000001
+      }
+    },
+    "lower_minimax_endpoint_error": 0.040000000000000036,
+    "mounted_valve_to_collar": null,
+    "stock_minus_lower": 0.08000000000000007,
+    "stock_minus_upper": 0.07000000000000006,
+    "valve_face_A": [
+      [
+        3.12,
+        1.19,
+        -3.0099999999999993
+      ],
+      [
+        3.24,
+        1.19,
+        -3.0099999999999993
+      ],
+      [
+        3.24,
+        1.19,
+        -3.0300000000000007
+      ],
+      [
+        3.12,
+        1.19,
+        -3.0300000000000007
+      ]
+    ]
+  },
+  "needle": {
+    "A": [
+      [
+        2.3,
+        1.2,
+        -1.4
+      ],
+      [
+        2.3,
+        1.55,
+        -1.4
+      ]
+    ],
+    "B": [
+      [
+        5.3,
+        3.6199999999999997,
+        -0.7999999999999999
+      ],
+      [
+        5.3,
+        3.6199999999999997,
+        -1.15
+      ]
+    ],
+    "axis_A": [
+      0,
+      1,
+      0
+    ],
+    "axis_B": [
+      0,
+      0,
+      -1
+    ],
+    "closest_plan_delta_A": [
+      0.3600000000000003,
+      0.0,
+      -1.2600000000000002
+    ],
+    "common_Y": [
+      1.2,
+      1.28
+    ],
+    "extent": 0.3500000000000001,
+    "loaded_center": null,
+    "physical_axis": null,
+    "plan_miss": 1.3104197800704935,
+    "seat_cushion_trial_A": [
+      [
+        2.66,
+        1.1,
+        -3.34
+      ],
+      [
+        3.34,
+        1.28,
+        -2.66
+      ]
+    ],
+    "seat_pan_A": [
+      [
+        2.65,
+        1.04,
+        -3.35
+      ],
+      [
+        3.35,
+        1.1,
+        -2.65
+      ]
+    ],
+    "xt_checks": {
+      "Confirmed Door-side Pocketing": {
+        "axis_miss": 1.9712353829748779,
+        "finite_segment_miss": 1.9728580625813186,
+        "inside_axial_interval": false,
+        "normalized_parameter": 1.228571428571428,
+        "point_A": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "point_B": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ],
+        "signed_axis_distance_from_lower_end": 0.42999999999999994
+      },
+      "Groundward axis foot": {
+        "axis_miss": 1.7464249196572983,
+        "finite_segment_miss": 2.118962010041709,
+        "inside_axial_interval": false,
+        "normalized_parameter": -3.4285714285714275,
+        "point_A": [
+          3,
+          0,
+          -3
+        ],
+        "point_B": [
+          6,
+          2.0199999999999996,
+          0.4
+        ],
+        "signed_axis_distance_from_lower_end": -1.2
+      },
+      "Lower Door surveyed anchor": {
+        "axis_miss": 1.3968419897676598,
+        "finite_segment_miss": 1.5529101050537586,
+        "inside_axial_interval": false,
+        "normalized_parameter": -1.938571428571428,
+        "point_A": [
+          3,
+          0.5215,
+          -2.6087876341103406
+        ],
+        "point_B": [
+          6,
+          2.411212365889659,
+          -0.12149999999999994
+        ],
+        "signed_axis_distance_from_lower_end": -0.6785
+      },
+      "Surveyed Door threshold": {
+        "axis_miss": 3.036698514865153,
+        "finite_segment_miss": 3.0377521080865417,
+        "inside_axial_interval": false,
+        "normalized_parameter": 1.228571428571428,
+        "point_A": [
+          5.321871897609963,
+          1.63,
+          -1.1002866292282119
+        ],
+        "point_B": [
+          8.321871897609963,
+          3.9197133707717877,
+          -1.23
+        ],
+        "signed_axis_distance_from_lower_end": 0.42999999999999994
+      }
+    }
+  },
+  "sources": {
+    "Independent Groundward paired TURNs": {
+      "blob": "4fcb37147368a5b498f44aaa5d588b7b41a34eb9",
+      "commit": "2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/measurements.json",
+      "sha256": "46f9dded0a78860981dfd6f45717f908fd92d4274a366da352b38151380df04a"
+    },
+    "Native Seat Equalization": {
+      "blob": "d312c2ebd10313009c7e593a819e7a7cffbafefb",
+      "commit": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+      "path": "lib/public_situation_machine_turn_zero/architecture/seat_equalization.ex",
+      "sha256": "46aaf9e8d7605356138a88282477dac97f26a83f11bf581492191af067847d73"
+    },
+    "Original numbered Cloth and Cup": {
+      "blob": "07369bbd8e944f92ce8f8e839b9fd65f619635a5",
+      "commit": "e1c80e1743bfa9758a4ae6e977c49b9e2292129c",
+      "path": "docs/architecture/inspectioning/convergence/witness.json",
+      "sha256": "03adf8fb72efe0fb3a80c8b38d862c4b3b33ce444ff81aebb8e20ffd7c0e7b49"
+    },
+    "Signed Thirty-Third XT references": {
+      "blob": "0d0b74122d5d789dd400df50a508912c787d349d",
+      "commit": "b5a093ede2c82f00075bffea89dd32de3b33a1fe",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-motor/signed-registerings.json",
+      "sha256": "7257f1e744eb0d77c39ebaab47fbdcff32be2b15477761db79ecdc3866c121d6"
+    },
+    "Twentieth C stock": {
+      "blob": "aa66ac5263747d44d61c8ad3b3c708b31c84cc2d",
+      "commit": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+      "path": "priv/grounding/twentieth/twentieth-c-relationings.json",
+      "sha256": "915312e1f1bcee59f4f1d711389828155c7e5d0b18a49c6203e69ab7bcbaa752"
+    },
+    "Workshop Ribbon stations": {
+      "blob": "1196d15d06b3f5737da3b34137fed6743d51021d",
+      "commit": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+      "path": "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+      "sha256": "ebb92b789a54ed559dc0f48ce862e8b64e88e629513648efb452b574cda21b27"
+    }
+  }
+}

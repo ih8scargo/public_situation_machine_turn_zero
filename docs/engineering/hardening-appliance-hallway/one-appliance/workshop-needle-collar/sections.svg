@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" aria-labelledby="title description">
+<title id="title">Workshop Needle–Collar signed sectional plates</title>
+<desc id="description">Four panels distinguish measured stock and Cushion, appointed directed Standing, finite Valve witnesses, and paired Collar and Cloth purchases.</desc>
+<style>
+  text {font: 15px system-ui, sans-serif; fill: #c7d4df}
+  .title {font-size: 29px; font-weight: 650; fill: #f4fafc}
+  .heading {font-size: 19px; font-weight: 650; fill: #f4fafc}
+  .label {font-size: 14px}
+  .key {font-size: 12px; letter-spacing: 1px; fill: #c3b0ff}
+  .amber {fill: #ffd18e}
+  .mint {fill: #9aefd4}
+  .blue {fill: #a8c6ff}
+</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M 0 0 L 8 4 L 0 8 z" fill="#a8c6ff"/></marker></defs>
+<rect width="1200" height="900" fill="#121a23"/>
+<text x="40" y="47" class="title">Workshop Needle–Collar</text>
+<text x="40" y="76" class="label">Signed sections • A native machine frame • B(x, y, z) = (x+3, z+5.02, .4−y)</text>
+<rect x="40.000" y="105.000" width="552.000" height="358.000" fill="#1a2531" stroke="#3c5064" rx="14"/>
+<text x="60" y="138" class="heading">1  AT REST</text>
+<text x="60" y="163" class="key">A PLAN  /  +X RIGHT, +Z UP  /  MEASURED</text>
+<rect x="608.000" y="105.000" width="552.000" height="358.000" fill="#1a2531" stroke="#3c5064" rx="14"/>
+<text x="628" y="138" class="heading">2  Taking Seat → qualified RE-STEP</text>
+<text x="628" y="163" class="key">DIRECTED EXTENT  /  SYMBOLIC C  /  NO WORLD PLACEMENT</text>
+<rect x="40.000" y="479.000" width="552.000" height="358.000" fill="#1a2531" stroke="#3c5064" rx="14"/>
+<text x="60" y="512" class="heading">3  Mixing and Valve</text>
+<text x="60" y="537" class="key">A ELEVATION  /  +Y UP  /  SIGNED INCIDENCE</text>
+<rect x="608.000" y="479.000" width="552.000" height="358.000" fill="#1a2531" stroke="#3c5064" rx="14"/>
+<text x="628" y="512" class="heading">4  Collar and Sail Cloth</text>
+<text x="628" y="537" class="key">A ELEVATION + XZ RAIL  /  TWO PREPARED PURCHASES</text>
+<rect x="168.600" y="343.600" width="74.800" height="74.800" fill="#294640" stroke="#9aefd4" rx="2"/>
+<path d="M129.000,205.000 L168.600,343.600" stroke="#76899e" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<circle cx="129.000" cy="205.000" r="6" fill="#ffd18e"/>
+<circle cx="168.600" cy="343.600" r="4" fill="#9aefd4"/>
+<text x="143" y="199" class="amber">Registered .35 shaft</text>
+<text x="164" y="273" class="label">1.310420</text>
+<text x="263" y="367" class="mint">Prepared Cushion footprint</text>
+<path d="M434.000,345.000 L472.000,345.000" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="" fill="none" marker-end="url(#arrow)"/>
+<path d="M434.000,345.000 L434.000,307.000" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="" fill="none" marker-end="url(#arrow)"/>
+<text x="478" y="350" class="label">+X</text>
+<text x="441" y="315" class="label">+Z</text>
+<text x="60" y="424" class="label">Common Y interval .08 extents. Finite shapes remain apart.</text>
+<text x="60" y="446" class="label">Pan also measured below the prepared Cushion, at Y=1.04–1.10.</text>
+<text x="667" y="200" class="label">Seat taken</text>
+<path d="M735.000,221.000 L735.000,373.000" stroke="#a8c6ff" stroke-width="3" stroke-dasharray="7 5" fill="none"/>
+<circle cx="735.000" cy="221.000" r="4" fill="#a8c6ff"/>
+<circle cx="735.000" cy="373.000" r="4" fill="#a8c6ff"/>
+<circle cx="735.000" cy="297.000" r="6" fill="#ffd18e"/>
+<text x="747" y="302" class="amber">C • Seat Cushion</text>
+<text x="677" y="263" class="label">HALF</text>
+<text x="677" y="342" class="label">HALF</text>
+<text x="906" y="200" class="mint">Elected RE-STEP</text>
+<path d="M974.000,221.000 L974.000,373.000" stroke="#a8c6ff" stroke-width="3" stroke-dasharray="7 5" fill="none"/>
+<circle cx="974.000" cy="221.000" r="4" fill="#a8c6ff"/>
+<circle cx="974.000" cy="373.000" r="4" fill="#a8c6ff"/>
+<circle cx="974.000" cy="297.000" r="6" fill="#ffd18e"/>
+<text x="986" y="302" class="amber">C • Seat Cushion</text>
+<text x="916" y="263" class="label">HALF</text>
+<text x="916" y="342" class="label">HALF</text>
+<path d="M1109.000,367.000 L1109.000,228.000" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="" fill="none" marker-end="url(#arrow)"/>
+<text x="1062" y="212" class="label">+u</text>
+<text x="1048" y="350" class="label">ONE</text>
+<text x="631" y="424" class="label">C±.5u survives either election. Reverse swaps directed ends.</text>
+<text x="631" y="446" class="label">DOWN engagement appointed. Occupied travel and C unmeasured.</text>
+<path d="M225.000,765.700 L323.000,765.700" stroke="#76899e" stroke-width="1.5" stroke-dasharray="" fill="none"/>
+<circle cx="274.000" cy="765.700" r="4" fill="#9aefd4"/>
+<path d="M225.000,694.150 L323.000,694.150" stroke="#9aefd4" stroke-width="1.5" stroke-dasharray="" fill="none"/>
+<circle cx="274.000" cy="694.150" r="4" fill="#9aefd4"/>
+<path d="M225.000,619.950 L323.000,619.950" stroke="#76899e" stroke-width="1.5" stroke-dasharray="" fill="none"/>
+<circle cx="274.000" cy="619.950" r="4" fill="#9aefd4"/>
+<path d="M274.000,765.700 L274.000,700.150" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="" fill="none" marker-end="url(#arrow)"/>
+<path d="M274.000,619.950 L274.000,688.150" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="" fill="none" marker-end="url(#arrow)"/>
+<path d="M115.000,691.500 L115.000,598.750" stroke="#ffd18e" stroke-width="4" stroke-dasharray="" fill="none"/>
+<text x="60" y="580" class="amber">.35 stock</text>
+<text x="295" y="624.95" class="label">UPSTANDING  1.47</text>
+<text x="332" y="699.15" class="mint">VALVE  1.19</text>
+<text x="296" y="770.7" class="label">ONWARD  .92</text>
+<text x="184" y="650" class="label">.28 | −1</text>
+<text x="184" y="742" class="label">.27 | +1</text>
+<text x="60" y="805" class="label">Stock/flap plane t = −.01 (+Y), +.36 (−Y from upper end).</text>
+<text x="60" y="826" class="label">X/Z omitted here. Both stock intersections miss the finite face.</text>
+<path d="M794.243,654.806 L970.536,677.096" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="5 3" fill="none"/>
+<circle cx="794.243" cy="654.806" r="4" fill="#a8c6ff"/>
+<path d="M970.536,677.096 L970.536,620.996" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="5 3" fill="none"/>
+<circle cx="970.536" cy="677.096" r="4" fill="#a8c6ff"/>
+<path d="M970.536,620.996 L794.243,598.706" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="5 3" fill="none"/>
+<circle cx="970.536" cy="620.996" r="4" fill="#a8c6ff"/>
+<path d="M794.243,598.706 L794.243,654.806" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="5 3" fill="none"/>
+<circle cx="794.243" cy="598.706" r="4" fill="#a8c6ff"/>
+<path d="M791.102,654.907 L972.054,676.794" stroke="#9aefd4" stroke-width="2" stroke-dasharray="" fill="none"/>
+<circle cx="791.102" cy="654.907" r="4" fill="#9aefd4"/>
+<path d="M972.054,676.794 L972.054,620.694" stroke="#9aefd4" stroke-width="2" stroke-dasharray="" fill="none"/>
+<circle cx="972.054" cy="676.794" r="4" fill="#9aefd4"/>
+<path d="M972.054,620.694 L791.102,598.807" stroke="#9aefd4" stroke-width="2" stroke-dasharray="" fill="none"/>
+<circle cx="972.054" cy="620.694" r="4" fill="#9aefd4"/>
+<path d="M791.102,598.807 L791.102,654.907" stroke="#9aefd4" stroke-width="2" stroke-dasharray="" fill="none"/>
+<circle cx="791.102" cy="598.807" r="4" fill="#9aefd4"/>
+<text x="766.1016809313409" y="672.9067635163866" class="mint">/1</text>
+<text x="980.0535756814321" y="691.7935858478337" class="mint">/3</text>
+<text x="981.0535756814321" y="612.6935858478338" class="mint">/4</text>
+<text x="767.1016809313409" y="590.8067635163867" class="mint">/2</text>
+<text x="632" y="715" class="blue">TURN 1  +50.710593°</text>
+<text x="632" y="735" class="mint">TURN 2  +49.460593°</text>
+<text x="632" y="759" class="label">Forward −1.25° about A +Y / B −Z • inverse +1.25°</text>
+<text x="632" y="782" class="label">Edges .96 and .22 • diagonals .984886 • all four purchases.</text>
+<text x="632" y="805" class="label">Elevation uses an oblique Z component to expose the signed rail.</text>
+<text x="632" y="826" class="label">Purchased pose and inverse measured. Loaded Cloth response open.</text>
+<text x="40" y="873" class="label">Read with evidence.json for A and B coordinates, numbered sources and finite-contact refusals.</text>
+</svg>

@@ -1,0 +1,555 @@
+{
+  "executable": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+  "ordinary_isolated": {
+    "build": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+    "cases": [
+      {
+        "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "clothSquares": 4,
+        "earlierAndLater": true,
+        "exactABAReturn": true,
+        "exactFocus": true,
+        "held": true,
+        "independentPivot": true,
+        "needleSections": [
+          {
+            "id": "needle-upper",
+            "point": [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+          },
+          {
+            "id": "needle-lower",
+            "point": [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+          },
+          {
+            "id": "mixing-upstanding",
+            "point": [
+              3.18,
+              1.47,
+              -3.02
+            ],
+            "source": "/route/ribbon/17"
+          },
+          {
+            "id": "valve",
+            "point": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "source": "/route/ribbon/16"
+          },
+          {
+            "id": "mixing-onward",
+            "point": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "source": "/route/ribbon/15"
+          }
+        ],
+        "reconnected": true,
+        "supersededReplyRefused": true,
+        "touch": false,
+        "viewport": [
+          1280,
+          920
+        ]
+      },
+      {
+        "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "clothSquares": 4,
+        "earlierAndLater": true,
+        "exactABAReturn": true,
+        "exactFocus": true,
+        "held": true,
+        "independentPivot": true,
+        "needleSections": [
+          {
+            "id": "needle-upper",
+            "point": [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+          },
+          {
+            "id": "needle-lower",
+            "point": [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+          },
+          {
+            "id": "mixing-upstanding",
+            "point": [
+              3.18,
+              1.47,
+              -3.02
+            ],
+            "source": "/route/ribbon/17"
+          },
+          {
+            "id": "valve",
+            "point": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "source": "/route/ribbon/16"
+          },
+          {
+            "id": "mixing-onward",
+            "point": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "source": "/route/ribbon/15"
+          }
+        ],
+        "reconnected": true,
+        "supersededReplyRefused": true,
+        "touch": true,
+        "viewport": [
+          390,
+          844
+        ]
+      },
+      {
+        "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "clothSquares": 4,
+        "earlierAndLater": true,
+        "exactABAReturn": true,
+        "exactFocus": true,
+        "held": true,
+        "independentPivot": true,
+        "needleSections": [
+          {
+            "id": "needle-upper",
+            "point": [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+          },
+          {
+            "id": "needle-lower",
+            "point": [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+          },
+          {
+            "id": "mixing-upstanding",
+            "point": [
+              3.18,
+              1.47,
+              -3.02
+            ],
+            "source": "/route/ribbon/17"
+          },
+          {
+            "id": "valve",
+            "point": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "source": "/route/ribbon/16"
+          },
+          {
+            "id": "mixing-onward",
+            "point": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "source": "/route/ribbon/15"
+          }
+        ],
+        "reconnected": true,
+        "supersededReplyRefused": true,
+        "touch": true,
+        "viewport": [
+          844,
+          390
+        ]
+      }
+    ],
+    "entrance": "http://127.0.0.1:4487/machine/at-rest"
+  },
+  "phases": {
+    "at_rest": {
+      "airCourse": {
+        "cushionTrial": [
+          [
+            2.66,
+            1.1,
+            -3.34
+          ],
+          [
+            3.34,
+            1.28,
+            -2.66
+          ]
+        ],
+        "occupiedDisplacement": null,
+        "seatPan": [
+          [
+            2.65,
+            1.04,
+            -3.35
+          ],
+          [
+            3.35,
+            1.1,
+            -2.65
+          ]
+        ],
+        "transmissionRatio": null,
+        "voice": [
+          [
+            [
+              3,
+              1.568,
+              -2.9570000000000003
+            ],
+            [
+              3,
+              1.5,
+              -3.055
+            ],
+            [
+              3,
+              1.81,
+              -3.69
+            ]
+          ]
+        ],
+        "windbagPorts": [
+          [
+            2.36,
+            0.76,
+            -3.23
+          ],
+          [
+            2.36,
+            0.82,
+            -2.94
+          ]
+        ]
+      },
+      "available": true,
+      "delegated": null,
+      "equalized": false,
+      "monitor": -1,
+      "panRefusal": {
+        "margin": -0.15,
+        "obstacle": "cb:seat",
+        "sourceMargin": -0.1499999999999999,
+        "station": 24
+      },
+      "physicalTransmission": null,
+      "prepared": null,
+      "puffed": false,
+      "qualified": null,
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "standing": "Available",
+      "taken": false,
+      "turn": 0
+    },
+    "seat_left": {
+      "airCourse": {
+        "cushionTrial": [
+          [
+            2.66,
+            1.1,
+            -3.34
+          ],
+          [
+            3.34,
+            1.28,
+            -2.66
+          ]
+        ],
+        "occupiedDisplacement": null,
+        "seatPan": [
+          [
+            2.65,
+            1.04,
+            -3.35
+          ],
+          [
+            3.35,
+            1.1,
+            -2.65
+          ]
+        ],
+        "transmissionRatio": null,
+        "voice": [
+          [
+            [
+              3,
+              1.568,
+              -2.9570000000000003
+            ],
+            [
+              3,
+              1.5,
+              -3.055
+            ],
+            [
+              3,
+              1.81,
+              -3.69
+            ]
+          ]
+        ],
+        "windbagPorts": [
+          [
+            2.36,
+            0.76,
+            -3.23
+          ],
+          [
+            2.36,
+            0.82,
+            -2.94
+          ]
+        ]
+      },
+      "available": true,
+      "delegated": null,
+      "equalized": false,
+      "monitor": -1,
+      "panRefusal": {
+        "margin": -0.15,
+        "obstacle": "cb:seat",
+        "sourceMargin": -0.1499999999999999,
+        "station": 24
+      },
+      "physicalTransmission": null,
+      "prepared": null,
+      "puffed": true,
+      "qualified": null,
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "standing": "Available",
+      "taken": false,
+      "turn": 0
+    },
+    "seat_taken": {
+      "airCourse": {
+        "cushionTrial": [
+          [
+            2.66,
+            1.1,
+            -3.34
+          ],
+          [
+            3.34,
+            1.28,
+            -2.66
+          ]
+        ],
+        "occupiedDisplacement": null,
+        "seatPan": [
+          [
+            2.65,
+            1.04,
+            -3.35
+          ],
+          [
+            3.35,
+            1.1,
+            -2.65
+          ]
+        ],
+        "transmissionRatio": null,
+        "voice": [
+          [
+            [
+              3,
+              1.568,
+              -2.9570000000000003
+            ],
+            [
+              3,
+              1.5,
+              -3.055
+            ],
+            [
+              3,
+              1.81,
+              -3.69
+            ]
+          ]
+        ],
+        "windbagPorts": [
+          [
+            2.36,
+            0.76,
+            -3.23
+          ],
+          [
+            2.36,
+            0.82,
+            -2.94
+          ]
+        ]
+      },
+      "available": true,
+      "delegated": null,
+      "equalized": false,
+      "monitor": -1,
+      "panRefusal": {
+        "margin": -0.15,
+        "obstacle": "cb:seat",
+        "sourceMargin": -0.1499999999999999,
+        "station": 24
+      },
+      "physicalTransmission": null,
+      "prepared": null,
+      "puffed": false,
+      "qualified": null,
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "standing": "Occupied by the Constitutioning Human",
+      "taken": true,
+      "turn": 0
+    },
+    "seat_taken_then_puffed": {
+      "airCourse": {
+        "cushionTrial": [
+          [
+            2.66,
+            1.1,
+            -3.34
+          ],
+          [
+            3.34,
+            1.28,
+            -2.66
+          ]
+        ],
+        "occupiedDisplacement": null,
+        "seatPan": [
+          [
+            2.65,
+            1.04,
+            -3.35
+          ],
+          [
+            3.35,
+            1.1,
+            -2.65
+          ]
+        ],
+        "transmissionRatio": null,
+        "voice": [
+          [
+            [
+              3,
+              1.568,
+              -2.9570000000000003
+            ],
+            [
+              3,
+              1.5,
+              -3.055
+            ],
+            [
+              3,
+              1.81,
+              -3.69
+            ]
+          ]
+        ],
+        "windbagPorts": [
+          [
+            2.36,
+            0.76,
+            -3.23
+          ],
+          [
+            2.36,
+            0.82,
+            -2.94
+          ]
+        ]
+      },
+      "available": true,
+      "delegated": null,
+      "equalized": true,
+      "monitor": -1,
+      "panRefusal": {
+        "margin": -0.15,
+        "obstacle": "cb:seat",
+        "sourceMargin": -0.1499999999999999,
+        "station": 24
+      },
+      "physicalTransmission": null,
+      "prepared": {
+        "towardTurn": 1,
+        "wheelExtent": 1
+      },
+      "puffed": true,
+      "qualified": null,
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "standing": "Occupied by the Constitutioning Human",
+      "taken": true,
+      "turn": 0
+    }
+  }
+}
