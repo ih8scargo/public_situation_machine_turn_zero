@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Seventeenth · Historical Fitmenting Retreading](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b49ca547a5741a67f084b68fe8ea03a7d0e87a34/docs/engineering/hardening-appliance-hallway/one-appliance/historical-fitmenting/README.md) files the conjoint Workshop-to-native ledger, four sectional plates, the NINTH-to-FOUR receiving-face recovery and one subsequent Constructioning recommendation.
+
 [Gobbs · Conjoint Groundward Diorama from NINTH](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cf0d424ebca1148b45260d64dee3d76373c47692/docs/engineering/hardening-appliance-hallway/gobbs-conjoint-diorama/README.md) files the reinstated ordinary Regarding, signed File and Collar custody, the recovered Workshop comparisons and the held mounted joints.
 
 [Engineering Hallway handoff · Bill Sixteenth to Bill Seventeenth](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bf354ddcb8661326fe8a1d79812f35c836371557/docs/engineering/hardening-appliance-hallway/handoffs/bill-sixteenth-to-seventeenth.md) welcomes the Seventeenth and files exact Returns, governing holds, reproduction instructions and Verification custody.
