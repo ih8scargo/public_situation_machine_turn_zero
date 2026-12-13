@@ -2,6 +2,10 @@
 
 [Atlas entrance](README.md) · [Source and family register](register.md) · [Human trial and signs](human-furnishing.md)
 
+## Seated FOUR HERE and the two hip offices
+
+The inherited FOUR-by-FOUR HERE chart is centered at A `(3,2.40,−3)` with ordered basis `(+X,−Z,+Y)`. Its back-side reading of the appointed corners gives local `(+2,+2,0)` left XT and `(−2,+2,0)` right YT. Those are signed Square addresses. The anatomically registered pair has span `.35` in the native seated body. At the Pan’s three-quarter midline, the signed footprint calculation gives sacral A `(3,1.10,−3.175)`, B `(6,1.845,−.70)`. The Cushion trial at the corresponding ordinate has a separate `+.005` A Z / `+.005` B Y read. The earlier register gives different Pan and Cushion lower-corner candidates. The mounted support plane, actual finite contact and normal offset still require the source-selected edge on the actual Seat. [Exact Full PITTONING precedent][fullpittoning] · [Signed seated sections](02-seated-section.svg)
+
 ## Sail Cloth and the three WEDGINGS
 
 | Claim | Standing and reproduction | Next necessary evidence |
@@ -44,7 +48,7 @@ The scoped Gate records exact entry and Return, 145 inherited records, 14 adopte
 - In a compiled checkout of the exact executable, run `elixir -pa '_build/dev/lib/*/ebin' /path/to/native.exs /tmp/earline-atlas-native.json` and compare the output to [native.json](native.json). This is an in-memory synthetic witness independent of a production Repo. From the atlas checkout `python3 docs/architecture/inspectioning/earline-conjoint-atlas/render.py` regenerates the five plates and signed inventory.
 - For a separately authorized read-only ordinary replay, pass an output path to [browser.mjs](browser.mjs) with the configured Playwright Chromium. It confirms the exact served SHA, uses keyboard and touch in three layouts, verifies the optional sign with the same armed read packet, and checks quiescent Return, focus and one canvas. The request allowlist keeps the browser within the read scope. [Browser evidence](browser.json) · [Earlier timing control](../earline-fitmenting-audit/independent.json)
 
-Recommend furnishing the atlas for conjoint Human review. For any later issuance, first qualify the authored-File fix, the entry-time Return, and the independent readable controls. Keep actual mounted Cloth/COB and reverse Resolutioning, consequential RE-STEP, and Gobbs’s Constructioning within their separately issued offices.
+Recommend furnishing the atlas for conjoint Human review. For any later issuance, first qualify the authored-File fix, the entry-time Return, and the independent readable controls. The separately published Human issuance releases authored-File custody correction, prepared Needle–Mixing Registrationing and exact entry-time Regarding Return. This audit remains independent. Actual mounted Cloth/COB and reverse Resolutioning, bodily Landing and consequential RE-STEP retain their material and authority boundaries. [Publication readback and subsequent Standing](publication.md)
 
 [billfirst]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/053c1df7c3d6e20b2325c3ce17dbcb2cd09c87e1/docs/engineering/hardening-appliance-hallway/one-appliance/needle-mixing-conjoint/checkpoint.md
 [billmeasure]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e28380249a8b73aaea5848a40f5a2d8b79ff42/docs/engineering/hardening-appliance-hallway/one-appliance/needle-mixing-conjoint/registrations.json
@@ -53,3 +57,4 @@ Recommend furnishing the atlas for conjoint Human review. For any later issuance
 [billplan]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a4129c06ffa88f11c0bcadd5685fe3c2fb42ac10/docs/engineering/hardening-appliance-hallway/one-appliance/needle-mixing-conjoint/re-commissioning.md
 [fitments]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/570513d426981c8ab9483a69a2ef75ba93033485/docs/engineering/hardening-appliance-hallway/one-appliance/groundward-fitmenting/registrations.json
 [billfinal]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a4129c06ffa88f11c0bcadd5685fe3c2fb42ac10/docs/engineering/hardening-appliance-hallway/one-appliance/needle-mixing-conjoint/publication.md
+[fullpittoning]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f412118ba652d663351b32a4e671c5a446824dba/docs/engineering/bill-thirteen/twenty-eighth/full-pittoning/README.md#seat-offset-course-and-the-full-pittoning
