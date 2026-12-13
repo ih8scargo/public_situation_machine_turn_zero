@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+[Bill Seventeenth · Workshop Needle–Collar Fitmenting Return](one-appliance/workshop-needle-collar/README.md) files the signed Seat and Collar sections, the Human’s reciprocal RE-STEPPING addendum and one proposed course TOWARD Gobbs. Mounted Fitmenting, the same-Pocketing confirmation and consequential Operationing remain held.
+
 [Bill Seventeenth · Workshop Needle–Collar measured checkpoint](one-appliance/workshop-needle-collar/sections.svg) files the signed sections, [finite contact replay](one-appliance/workshop-needle-collar/evidence.json) and [native and connected evidence](one-appliance/workshop-needle-collar/native.json).
 
 [Bill Seventeenth · Workshop Needle–Collar first checkpoint](one-appliance/workshop-needle-collar/checkpoint.md) files the original shaft and route separation, appointed seated locality, and historical signed Collar transport.
