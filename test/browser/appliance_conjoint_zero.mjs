@@ -3,7 +3,7 @@ import {writeFile} from "node:fs/promises"
 
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
-assert.match(entrance, /^http:\/\/127\.0\.0\.1:(14550|4402)\/machine\/at-rest$/)
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:(14552|4402)\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
