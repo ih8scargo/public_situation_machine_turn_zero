@@ -36,6 +36,8 @@ flowchart LR
 
 THREE can furnish the **mediating region for the conjoint reading**. One possible local order is held HERE, elected THROUGH the signed region at THREE while TOWARD the named THERE, and exact Return through the same source link. The native THIRD Segmentationing and working S-E-A-M are candidates for that mediation. Three Inscriptioning offices confer no mapping to three separate mechanisms. The measured comparison supplies no selected **BY ONE EXTENT**. Preserve the Human lead until a signed directed FROM/THROUGH/TOWARD packet identifies the same-occurrence endpoints and carrier. Existing one-extent Tamping and signed upper pitches are separate witnesses. [Native Rail producer][rail] · [Native S-E-A-M and Squares][manifold] · [Independent signed verification](verification.md)
 
+For the **UP BY** and **OUT BY** wording, read the signed rise and signed run alongside one another from the same origin. Retain the protected 45° PRETENDING and 35.264389683° appointed SEVENTH comparison in their distinct frames and authority. The elected source highlight re-references each furnished invariant at the place it takes effect. [Paired angle and extent proposal](up-by-out-by.md) · [Invariant locality Atlas](invariant-localities.md)
+
 ## Continuous Prepositionings
 
 | Source phrase and office | Signed native or computational relation | Candidate inscription and practical action |

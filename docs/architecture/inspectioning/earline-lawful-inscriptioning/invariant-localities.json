@@ -1,0 +1,2850 @@
+{
+  "status": "Candidate local-furnishing atlas against the adopted Registry. This neither alters the Registry nor appoints a physical carrier or new control.",
+  "registry": {
+    "commit": "e2da875baafdca514c1bd1a4196444c2a83a12a5",
+    "path": "docs/architecture/constitutional-invariants/register.json",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "localities": {
+    "ground-and-origin": {
+      "nativeLocalityCandidate": "Appointed Groundward face, Post foot, Landinging sector and bound File pointer disclosure",
+      "invariantIds": [
+        "CI-001",
+        "CI-005",
+        "CI-011",
+        "CI-049",
+        "CI-093",
+        "CI-128"
+      ],
+      "proofBoundary": "Read the exact origin and support relation. Keep physical PINNING and computer pointer separate."
+    },
+    "squares-and-paired-regard": {
+      "nativeLocalityCandidate": "The paired signed HERE and THERE faces and their native approach; exact former Regard for Return",
+      "invariantIds": [
+        "CI-002",
+        "CI-003",
+        "CI-004",
+        "CI-008",
+        "CI-044",
+        "CI-045",
+        "CI-050",
+        "CI-061",
+        "CI-080",
+        "CI-089",
+        "CI-126",
+        "CI-127",
+        "CI-129"
+      ],
+      "proofBoundary": "Retain the two faces, local bearing and exact origin. Contextual reads do not add occupied transfer."
+    },
+    "framing-and-quadrangling": {
+      "nativeLocalityCandidate": "FOUR Resolutioning frame, ordered Quadrangling faces, rigid SIX supports and encompassing EIGHT boundary",
+      "invariantIds": [
+        "CI-007",
+        "CI-009",
+        "CI-010",
+        "CI-063",
+        "CI-121",
+        "CI-122"
+      ],
+      "proofBoundary": "Print each exact furnished extent on its own native face and keep mounted envelopes and relief separate."
+    },
+    "seat-and-bodily-pivot": {
+      "nativeLocalityCandidate": "Traversaling Seat, Cushion, bodily origins and signed Bar/Pivot references",
+      "invariantIds": [
+        "CI-006",
+        "CI-012",
+        "CI-013",
+        "CI-014",
+        "CI-015",
+        "CI-016",
+        "CI-017",
+        "CI-018",
+        "CI-020",
+        "CI-021"
+      ],
+      "proofBoundary": "Keep stable references and loaded support limits in their own phases."
+    },
+    "projectioning-cross-and-seam": {
+      "nativeLocalityCandidate": "TWO Cross, continuing Projectioning Crossing, working S-E-A-M, Stage Apron and actual issuing line",
+      "invariantIds": [
+        "CI-036",
+        "CI-038",
+        "CI-039",
+        "CI-040",
+        "CI-041",
+        "CI-043",
+        "CI-051",
+        "CI-074",
+        "CI-075",
+        "CI-134",
+        "CI-135",
+        "CI-144"
+      ],
+      "proofBoundary": "Keep face aperture, solid comparison, working span, optical conditions and authored custody independent."
+    },
+    "ninth-and-reciprocal-disclosure": {
+      "nativeLocalityCandidate": "NINTH, actual Glass, two Consoling Surfaces and signed NINE/Camera frames in the one Aperture",
+      "invariantIds": [
+        "CI-026",
+        "CI-027",
+        "CI-028",
+        "CI-029",
+        "CI-030",
+        "CI-031",
+        "CI-032",
+        "CI-033",
+        "CI-034",
+        "CI-035",
+        "CI-037",
+        "CI-042",
+        "CI-079",
+        "CI-094",
+        "CI-095",
+        "CI-101",
+        "CI-102",
+        "CI-105",
+        "CI-114",
+        "CI-116",
+        "CI-125",
+        "CI-130",
+        "CI-131",
+        "CI-137",
+        "CI-138",
+        "CI-142"
+      ],
+      "proofBoundary": "Mounted signs need their signed readable face. Inscription arrangement and presented orientation hold geometry fixed."
+    },
+    "gallery-and-rooming": {
+      "nativeLocalityCandidate": "Appointed Gallery Floor, particular Door and ROOMING WEDGING, Ceiling, Pocketing/TUBE and LONGHOUSE RAIL",
+      "invariantIds": [
+        "CI-052",
+        "CI-053",
+        "CI-054",
+        "CI-055",
+        "CI-056",
+        "CI-057",
+        "CI-058",
+        "CI-059",
+        "CI-060",
+        "CI-062",
+        "CI-064",
+        "CI-143"
+      ],
+      "proofBoundary": "Read eligible finite doors and protected reservations with whole ROOMING distinguished from Pocketing."
+    },
+    "table-and-support": {
+      "nativeLocalityCandidate": "Registered RE-Surfacing Table, bore, four named supports and the COB above it",
+      "invariantIds": [
+        "CI-065",
+        "CI-066",
+        "CI-067",
+        "CI-068",
+        "CI-069"
+      ],
+      "proofBoundary": "Read Table geometry locally. Keep the support, axle and adjusted bearing offices distinct."
+    },
+    "cob-and-stringing": {
+      "nativeLocalityCandidate": "One COB, Needle, Doll, WEDGING, source String and distinct Head/Tail in its actual office",
+      "invariantIds": [
+        "CI-070",
+        "CI-071",
+        "CI-072",
+        "CI-073",
+        "CI-076",
+        "CI-077",
+        "CI-078",
+        "CI-084",
+        "CI-087",
+        "CI-090",
+        "CI-106",
+        "CI-132",
+        "CI-133"
+      ],
+      "proofBoundary": "Read the appointed gesture and exact authored source where available. Keep released/material effects separately qualified."
+    },
+    "collar-cage-and-deformation": {
+      "nativeLocalityCandidate": "Collar/Sail Cloth, invariant SIXTH stock as related to SEVENTH, and the ordered HEX Letter CUBICAL/Ribbon/return",
+      "invariantIds": [
+        "CI-023",
+        "CI-024",
+        "CI-025",
+        "CI-083",
+        "CI-085",
+        "CI-086",
+        "CI-136",
+        "CI-139"
+      ],
+      "proofBoundary": "Print established measure and selected phase on corresponding stock. Mounted deformation and release need their independently signed operands."
+    },
+    "contraption-and-footing": {
+      "nativeLocalityCandidate": "Rigid Contraptioning framework, signed Road/Footing, native Pan/Bridge and the guarded actual RE-STEP threshold",
+      "invariantIds": [
+        "CI-081",
+        "CI-082",
+        "CI-088",
+        "CI-092",
+        "CI-123",
+        "CI-124",
+        "CI-141"
+      ],
+      "proofBoundary": "Keep developed length, ordered traction, technical fit and actual TURN independent. Distinguish the historical NINE Wheel view and material track."
+    },
+    "lanterning-and-ear": {
+      "nativeLocalityCandidate": "The field’s elected Lanterning, actual Sounding Cup, Horn/Bell and local Observationing read",
+      "invariantIds": [
+        "CI-022",
+        "CI-091",
+        "CI-107",
+        "CI-108",
+        "CI-109"
+      ],
+      "proofBoundary": "Keep bounded audio and occupied or consequential RE-SOUNDING separate."
+    },
+    "standing-file-and-return": {
+      "nativeLocalityCandidate": "Authorized originating Folder, exact File, retained Standing, same packet Return and discrete provenance",
+      "invariantIds": [
+        "CI-019",
+        "CI-096",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-117",
+        "CI-118",
+        "CI-145"
+      ],
+      "proofBoundary": "Use existing owner, authored identity, history and phase. Read exact signed Return at the effect boundary."
+    },
+    "toy-box-and-coming-aboard": {
+      "nativeLocalityCandidate": "Inaugural tab/Pull, Tray and native local Toy Box/coming-aboard affordance",
+      "invariantIds": [
+        "CI-046",
+        "CI-047",
+        "CI-048",
+        "CI-100",
+        "CI-103",
+        "CI-104",
+        "CI-140"
+      ],
+      "proofBoundary": "Keep local PRETEND, supported geometry and actual effect separate. Respect contextual visibility."
+    },
+    "tuple-ship-boundary": {
+      "nativeLocalityCandidate": "Actual Tuple Ship permission/Correspondencing edge for qualified external view; no substitute local mount",
+      "invariantIds": [
+        "CI-110",
+        "CI-111",
+        "CI-112",
+        "CI-113",
+        "CI-115",
+        "CI-119",
+        "CI-120"
+      ],
+      "proofBoundary": "These rules take effect at the authorized boundary. Use an elected exact disclosure when there is no material carrier, with scope preserved."
+    }
+  },
+  "rows": [
+    {
+      "id": "CI-001",
+      "name": "THIS ONE STANDINGING LANDINGING FROM HERE",
+      "operativeLocality": "ground-and-origin",
+      "registeredOffice": "THIS ONE STANDINGING LANDINGING FROM HERE · Ground Y=0; native F chart +X/−Z, installed rim center open",
+      "registryEntry": "coverage.md#ci-001",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "INDEPENDENTLY SUBSTITUTED",
+        "verification": "FAILED",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Human diameter 8/radius 4; native R01/v12 radius 1.5, tab/Rug radius 1.15 has separate chart",
+      "candidateQuietInscription": "THIS ONE STANDINGING LANDINGING FROM HERE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-002",
+      "name": "THIS HERE APPROACHING LANDINGING FROM HERE",
+      "operativeLocality": "squares-and-paired-regard",
+      "registeredOffice": "THIS HERE APPROACHING LANDINGING FROM HERE · Historic X0…6/Z−6…0 at y=0 versus named FOUR receiver and descending World trial",
+      "registryEntry": "coverage.md#ci-002",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "SIX predecessor and FOUR face retain different identities and extent",
+      "candidateQuietInscription": "THIS HERE APPROACHING LANDINGING FROM HERE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-003",
+      "name": "THIS NEXT APPROACHING LANDINGING FROM HERE",
+      "operativeLocality": "squares-and-paired-regard",
+      "registeredOffice": "THIS NEXT APPROACHING LANDINGING FROM HERE · Historic X0…6/Z0…6 at y=0; later signed +UP/+OUT with true earlier source chart",
+      "registryEntry": "coverage.md#ci-003",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Separate prospective FOUR Plane; represented center [3,2.75,-1.0875]",
+      "candidateQuietInscription": "THIS NEXT APPROACHING LANDINGING FROM HERE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-004",
+      "name": "The two differentiated invariant FOUR × FOUR Squares",
+      "operativeLocality": "squares-and-paired-regard",
+      "registeredOffice": "The two differentiated invariant FOUR × FOUR Squares · Right-hand ordered basis; HERE u=+X and v=reverse descent; NEXT v=HERE normal in model",
+      "registryEntry": "coverage.md#ci-004",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Each exactly 4 × 4; trial centers [3,1.75,-2.0875] and [3,2.75,-1.0875]",
+      "candidateQuietInscription": "Exact extent FOUR × FOUR on each named Square.",
+      "placementCondition": "Apply to each of the two actual edge sets separately. Retain the shared reference and paired reading."
+    },
+    {
+      "id": "CI-005",
+      "name": "The ZEROETH BEARINGING THROUGH the center of each Square",
+      "operativeLocality": "ground-and-origin",
+      "registeredOffice": "The ZEROETH BEARINGING THROUGH the center of each Square · Originating centers THROUGH signed XT TOWARD YT; trial unit [0,1,1]/√2",
+      "registryEntry": "coverage.md#ci-005",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Trial center separation √2; mounted direction open",
+      "candidateQuietInscription": "The ZEROETH BEARINGING THROUGH the center of each Square",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-006",
+      "name": "The continuing central PINNING of the particular Line",
+      "operativeLocality": "seat-and-bodily-pivot",
+      "registeredOffice": "The continuing central PINNING of the particular Line · Line FROM HERE center TOWARD material endpoint; retained ZEROETH id and predecessor",
+      "registryEntry": "coverage.md#ci-006",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Directed finite segment per TERM; physical first adapter open",
+      "candidateQuietInscription": "The continuing central PINNING of the particular Line",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-007",
+      "name": "THE LAWFUL QUADRANGLING MENTING",
+      "operativeLocality": "framing-and-quadrangling",
+      "registeredOffice": "THE LAWFUL QUADRANGLING MENTING · Shared center and actual PITTONING; independent Ground ON and transverse UPON",
+      "registryEntry": "coverage.md#ci-007",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Named signed approaches; fitted hinge envelope open",
+      "candidateQuietInscription": "FOUR × FOUR × FOUR constitutional Quadrangling comparison and its shared center.",
+      "placementCondition": "Use the qualified frame and named ordered approach. The fitted hinge envelope and physical junction remain open."
+    },
+    {
+      "id": "CI-008",
+      "name": "The ordered XT/YT Relationings and reciprocal diagonal references",
+      "operativeLocality": "squares-and-paired-regard",
+      "registeredOffice": "The ordered XT/YT Relationings and reciprocal diagonal references · Fixed diagonal A lower-left→upper-right; B upper-left→lower-right; reciprocal A reverses",
+      "registryEntry": "coverage.md#ci-008",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "FOUR chord 4√2; historical SIX chord 6√2; finite B measure per TURN",
+      "candidateQuietInscription": "The ordered XT/YT Relationings and reciprocal diagonal references",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-009",
+      "name": "The encompassing EIGHT × EIGHT × EIGHT CUBICAL and its FOUR + FOUR division",
+      "operativeLocality": "framing-and-quadrangling",
+      "registeredOffice": "The encompassing EIGHT × EIGHT × EIGHT CUBICAL and its FOUR + FOUR division · World +Y UP, native EIGHT [.5,0,-6.5]…[8.5,8,1.5]",
+      "registryEntry": "coverage.md#ci-009",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "8³; native depth spans two FOUR; full Theatre mounting separate",
+      "candidateQuietInscription": "EIGHT × EIGHT × EIGHT with distinct FOUR + FOUR division.",
+      "placementCondition": "Locate the divisions on the signed actual native volume, with installed Theatre limits separate."
+    },
+    {
+      "id": "CI-010",
+      "name": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing",
+      "operativeLocality": "framing-and-quadrangling",
+      "registeredOffice": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing · Rigid SIX native frame; local ZERO and −Z historical HERE sector",
+      "registryEntry": "coverage.md#ci-010",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "SIX frame independent of EIGHT and acquired wedged volume",
+      "candidateQuietInscription": "Rigid SIX CUBICAL frame.",
+      "placementCondition": "At each registered rigid frame side keep the differentiated Groundward datum and independent EIGHT shell clear."
+    },
+    {
+      "id": "CI-011",
+      "name": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references",
+      "operativeLocality": "ground-and-origin",
+      "registeredOffice": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references · World ZERO [3,0,-2]; axle foot [3,0,-3]; Y UP",
+      "registryEntry": "coverage.md#ci-011",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Seat ONE and embodied Eye TWO distinguished from Seat-back proxy [3,1.63,-3]",
+      "candidateQuietInscription": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-012",
+      "name": "THIS ONE CONSTITUTIONING HUMAN FROM HERE",
+      "operativeLocality": "seat-and-bodily-pivot",
+      "registeredOffice": "THIS ONE CONSTITUTIONING HUMAN FROM HERE · Actual seated Human/eye versus bounded anatomical proxy; visible Regard independent of appointed body",
+      "registryEntry": "coverage.md#ci-012",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No physical proxy-to-Human calibration",
+      "candidateQuietInscription": "THIS ONE CONSTITUTIONING HUMAN FROM HERE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-013",
+      "name": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING",
+      "operativeLocality": "seat-and-bodily-pivot",
+      "registeredOffice": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING · Named PITTONING/support and reverse way; native point is a comparison",
+      "registryEntry": "coverage.md#ci-013",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No measured finite fitted mechanism at Seat",
+      "candidateQuietInscription": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-014",
+      "name": "The Traversaling Seat and sacral PITTONING",
+      "operativeLocality": "seat-and-bodily-pivot",
+      "registeredOffice": "The Traversaling Seat and sacral PITTONING · Seat stock native, sacral [3,1.1,-3.175], bared support versus loaded contact",
+      "registryEntry": "coverage.md#ci-014",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Seat-back X2.65…3.35 Y1.10…1.75 Z−3.40…−3.34",
+      "candidateQuietInscription": "The Traversaling Seat and sacral PITTONING",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-015",
+      "name": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots",
+      "operativeLocality": "seat-and-bodily-pivot",
+      "registeredOffice": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots · Ordered source supports hip/neck/head/eye; ears retain differentiated local pivots",
+      "registryEntry": "coverage.md#ci-015",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Native/synthetic snapshots only; complete bodily measure unresolved",
+      "candidateQuietInscription": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-016",
+      "name": "The transverse swinging bar",
+      "operativeLocality": "seat-and-bodily-pivot",
+      "registeredOffice": "The transverse swinging bar · Trial +X axis through [3,1.75,-3.40], x2.65…3.35; raised y2.10 alternate",
+      "registryEntry": "coverage.md#ci-016",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Trial +30° LOCK1; roof +.35/+12° alternate separate; signed obstruction retained",
+      "candidateQuietInscription": "The transverse swinging bar",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-017",
+      "name": "The reliable bodily-to-monitor offset and its supported transformations",
+      "operativeLocality": "seat-and-bodily-pivot",
+      "registeredOffice": "The reliable bodily-to-monitor offset and its supported transformations · Signed side/vertical bodily-chart offset required between Seat/monitor and ceiling Regard",
+      "registryEntry": "coverage.md#ci-017",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No measured installed offset; native stock collision witnesses survive",
+      "candidateQuietInscription": "The reliable bodily-to-monitor offset and its supported transformations",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-018",
+      "name": "STEADY PLUS STEADY and particularized PRETEND seating Relationings",
+      "operativeLocality": "seat-and-bodily-pivot",
+      "registeredOffice": "STEADY PLUS STEADY and particularized PRETEND seating Relationings · Sacral→monitor chord, original Pull in its own u/v chart",
+      "registryEntry": "coverage.md#ci-018",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Modeled 2.533895223; explicit positive new value; historical source gesture length separate",
+      "candidateQuietInscription": "STEADY PLUS STEADY and particularized PRETEND seating Relationings",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-019",
+      "name": "COMMON ONWARD",
+      "operativeLocality": "standing-file-and-return",
+      "registeredOffice": "COMMON ONWARD · Native COMMON ONWARD reference retained through Standing changes",
+      "registryEntry": "coverage.md#ci-019",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Applicable direction, finite transfer incomplete",
+      "candidateQuietInscription": "COMMON ONWARD",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-020",
+      "name": "CLASPED and UN-CLASPED Standing",
+      "operativeLocality": "seat-and-bodily-pivot",
+      "registeredOffice": "CLASPED and UN-CLASPED Standing · CLASPED/UN-CLASPED are bodily state and independent mechanical offices",
+      "registryEntry": "coverage.md#ci-020",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No loaded Collar force model",
+      "candidateQuietInscription": "CLASPED and UN-CLASPED Standing",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-021",
+      "name": "The differentiated 45° Bearing and its particular constitutional office",
+      "operativeLocality": "seat-and-bodily-pivot",
+      "registeredOffice": "The differentiated 45° Bearing and its particular constitutional office · Perch trial −45° YZ versus defined bodily/OUTWARD 45° offices",
+      "registryEntry": "coverage.md#ci-021",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Retain separate rays, signs and finite obstruction",
+      "candidateQuietInscription": "The differentiated 45° Bearing and its particular constitutional office",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-022",
+      "name": "The Sounding Cup",
+      "operativeLocality": "lanterning-and-ear",
+      "registeredOffice": "The Sounding Cup · Native cup [3,1.81,-3.69]; sacral→Cup UP OVER trial versus local impression",
+      "registryEntry": "coverage.md#ci-022",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Finite source path preserved; mounting/load unresolved",
+      "candidateQuietInscription": "The Sounding Cup",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-023",
+      "name": "The JANUSITE Collar and its registered particular purchase angle",
+      "operativeLocality": "collar-cage-and-deformation",
+      "registeredOffice": "The JANUSITE Collar and its registered particular purchase angle · Collar owns particular signed angular purchase; Cup reflects it",
+      "registryEntry": "coverage.md#ci-023",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Earlier discrete two-mark retained; native deformed purchase measure unresolved",
+      "candidateQuietInscription": "The JANUSITE Collar and its registered particular purchase angle",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-024",
+      "name": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup",
+      "operativeLocality": "collar-cage-and-deformation",
+      "registeredOffice": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup · Cup/COLLAR reciprocal local change with predecessor and retained bearing",
+      "registryEntry": "coverage.md#ci-024",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Two-mark world/local conversion is reversible comparison only",
+      "candidateQuietInscription": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-025",
+      "name": "Sail Cloth and the continuing acquired Projectioning surface",
+      "operativeLocality": "collar-cage-and-deformation",
+      "registeredOffice": "Sail Cloth and the continuing acquired Projectioning surface · Sail Cloth Eye/PITTONING distinct from received Projectioning surface",
+      "registryEntry": "coverage.md#ci-025",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Native specimen/finite trace available; acquisition guarded and held",
+      "candidateQuietInscription": "Sail Cloth and the continuing acquired Projectioning surface",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-026",
+      "name": "The reliable perpendicular NINTH Flat Presentationing Plane",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The reliable perpendicular NINTH Flat Presentationing Plane · Reliable perpendicular Plane NINE, local U/V and fixed body relation; native display chart distinct",
+      "registryEntry": "coverage.md#ci-026",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "INDEPENDENTLY SUBSTITUTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Finite monitor stock source, actual mounted SEAM unresolved",
+      "candidateQuietInscription": "The reliable perpendicular NINTH Flat Presentationing Plane",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-027",
+      "name": "The INNER FACE OF NINE",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The INNER FACE OF NINE · Initial INNER; conditionally afforded THROUGH qualified actual passage",
+      "registryEntry": "coverage.md#ci-027",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "INDEPENDENTLY SUBSTITUTED",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Source optical cuts and bounded Bellows; physical face unavailable",
+      "candidateQuietInscription": "The INNER FACE OF NINE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-028",
+      "name": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard · Actual Human Eyes afford OUTER upon Coming Aboard; represented Eye separate",
+      "registryEntry": "coverage.md#ci-028",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Actual device/eye calibration not provided",
+      "candidateQuietInscription": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-029",
+      "name": "The ordered EIGHT, ZERO locality",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The ordered EIGHT, ZERO locality · Ordered EIGHT, ZERO stays at rear XT boundary; trial L(u)=(.5+8u,0,-6.5)",
+      "registryEntry": "coverage.md#ci-029",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "8-extent rear edge; only 1D inverse, no given Cartesian tuple",
+      "candidateQuietInscription": "The ordered EIGHT, ZERO locality",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-030",
+      "name": "The ordered ZERO, EIGHT locality",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The ordered ZERO, EIGHT locality · ZERO, EIGHT mobile inaugural UP OVER perch, source Segmentationings vertical ZERO…EIGHT",
+      "registryEntry": "coverage.md#ci-030",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No established signed 3D anchor in current World",
+      "candidateQuietInscription": "The ordered ZERO, EIGHT locality",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-031",
+      "name": "The invariant Camera locality at the ceiling of the Snail House",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The invariant Camera locality at the ceiling of the Snail House · Snail House ceiling support, Regard DOWN/UP OVER provenance; hinge offset required",
+      "registryEntry": "coverage.md#ci-031",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "INDEPENDENTLY SUBSTITUTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "No exact World point certified; historical roof y6.75 and passage trial are partial",
+      "candidateQuietInscription": "The invariant Camera locality at the ceiling of the Snail House",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-032",
+      "name": "The particular offset and apparatus affording Regarding THROUGH NINE",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The particular offset and apparatus affording Regarding THROUGH NINE · Optical origin/direction offset from body TO NINE and receiving opening with inverse",
+      "registryEntry": "coverage.md#ci-032",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "INDEPENDENTLY SUBSTITUTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Perch trial P[4.5,8,0]→O[4.5,6.5,1.5]; forcing Slate at sign refused",
+      "candidateQuietInscription": "The particular offset and apparatus affording Regarding THROUGH NINE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-033",
+      "name": "UP OVER Regarding of the Diorama",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "UP OVER Regarding of the Diorama · UP OVER affords Diorama and already furnished Grand Theatre",
+      "registryEntry": "coverage.md#ci-033",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "INDEPENDENTLY SUBSTITUTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Composition extent independent of screen magnification",
+      "candidateQuietInscription": "UP OVER Regarding of the Diorama",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-034",
+      "name": "The invariant Camera THREE UP FROM the Table",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The invariant Camera THREE UP FROM the Table · Native Table datum [6,3,-2]; invariant Camera [6,6,-2] with directed office",
+      "registryEntry": "coverage.md#ci-034",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "INDEPENDENTLY SUBSTITUTED",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "THREE UP from native datum; native visible face Y3.02",
+      "candidateQuietInscription": "The invariant Camera THREE UP FROM the Table",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-035",
+      "name": "The Looking THROUGHING THROUGHING Glass",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The Looking THROUGHING THROUGHING Glass · Invariant Glass, distinct sheet, outer/inner and receiver surfaces",
+      "registryEntry": "coverage.md#ci-035",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Finite nonfit to former ray native; supported lens not mounted",
+      "candidateQuietInscription": "The Looking THROUGHING THROUGHING Glass",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-036",
+      "name": "The Main Projectioning-er",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "registeredOffice": "The Main Projectioning-er · Main Projectioning-er own support and illumination/ray office",
+      "registryEntry": "coverage.md#ci-036",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No signed full installed mapping in inspected scope",
+      "candidateQuietInscription": "The Main Projectioning-er",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-037",
+      "name": "The Pretend Projectioning-er standing over the shoulder",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The Pretend Projectioning-er standing over the shoulder · Pretend Projectioning-er over shoulder distinct from Main and Eye",
+      "registryEntry": "coverage.md#ci-037",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Partial backward/over-shoulder trial, no measured calibration",
+      "candidateQuietInscription": "The Pretend Projectioning-er standing over the shoulder",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-038",
+      "name": "The differentiated Regarding ray and illumination ray",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "registeredOffice": "The differentiated Regarding ray and illumination ray · Sight versus illumination signed rays, distinct incidence and occlusion",
+      "registryEntry": "coverage.md#ci-038",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Native cutaway can causally block a supplied ray",
+      "candidateQuietInscription": "The differentiated Regarding ray and illumination ray",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-039",
+      "name": "The Projectioning Crossing and its inherited TURN succession",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "registeredOffice": "The Projectioning Crossing and its inherited TURN succession · Ordered signed TURN source plane/line/square; samples separate from authoritative TURN",
+      "registryEntry": "coverage.md#ci-039",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Finite stock, extents and current diagonal provenance retained",
+      "candidateQuietInscription": "Projectioning Crossing · TWO × TWO × TWO in its finite CUBICAL comparison; inaugural Cross face TWO × TWO.",
+      "placementCondition": "Use separately identified native Crossing and working Cross surfaces. Keep continuing FOUR framing and registered depth/visibility limits."
+    },
+    {
+      "id": "CI-040",
+      "name": "The transverse Ribbon-shaped SEAM",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "registeredOffice": "The transverse Ribbon-shaped SEAM · U toward XT, V above; full span and native Slate stock separate",
+      "registryEntry": "coverage.md#ci-040",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Full FOUR projected; early .24 × .08 cursor/.30 × .16 stock trial",
+      "candidateQuietInscription": "The transverse Ribbon-shaped SEAM",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-041",
+      "name": "The FOUR-extent constitutional span of the transverse SEAM",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "registeredOffice": "The FOUR-extent constitutional span of the transverse SEAM · U∈[0,4], endpoints (0,h)→(4,h); TOWARD above, FROM below",
+      "registryEntry": "coverage.md#ci-041",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "FOUR exact; h/physical offset unresolved; model midpoint at monitor",
+      "candidateQuietInscription": "Working transverse S-E-A-M · FOUR extents.",
+      "placementCondition": "Label the ordered actual endpoints and center. Do not use FOUR to infer installed offset."
+    },
+    {
+      "id": "CI-042",
+      "name": "The hinged NINTH Plane",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The hinged NINTH Plane · Hinged NINTH, finite rail, signed transverse bearing; return UP",
+      "registryEntry": "coverage.md#ci-042",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "30° trial axis and alternate roof comparison; full installed hinge absent",
+      "candidateQuietInscription": "The hinged NINTH Plane",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-043",
+      "name": "The perpendicular Stage Apron",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "registeredOffice": "The perpendicular Stage Apron · NEXT-associated perpendicular Stage Apron; independent HERE descent",
+      "registryEntry": "coverage.md#ci-043",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "FOUR relation bounded model; finite integral support absent",
+      "candidateQuietInscription": "The perpendicular Stage Apron",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-044",
+      "name": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality",
+      "operativeLocality": "squares-and-paired-regard",
+      "registeredOffice": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality · monitor [3,2.4,-1]→sacral [3,1.1,-3.175]; −30.866809° projected",
+      "registryEntry": "coverage.md#ci-044",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Exact FOUR outline; modeled Seat ONE intersection [3,1,-3.342307692]",
+      "candidateQuietInscription": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-045",
+      "name": "The reciprocal Fold DOWN and Fold UP",
+      "operativeLocality": "squares-and-paired-regard",
+      "registeredOffice": "The reciprocal Fold DOWN and Fold UP · Monitor DOWN FROM and UP along same hinge; Stage Apron differentiated",
+      "registryEntry": "coverage.md#ci-045",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "THEAT:openingSquare detached interpolation; operating.circularFold separate",
+      "candidateQuietInscription": "The reciprocal Fold DOWN and Fold UP",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-046",
+      "name": "The originating circular Toy Box purchase",
+      "operativeLocality": "toy-box-and-coming-aboard",
+      "registeredOffice": "The originating circular Toy Box purchase · Original local sheet XY and normal +Z; circular center and separate purchase",
+      "registryEntry": "coverage.md#ci-046",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "VERIFIED WITHIN NAMED ENGINEERING SCOPE"
+      },
+      "registeredFiniteEvidence": "Radius 1.15 opening; .045 anchor; separate from Groundward circle",
+      "candidateQuietInscription": "The originating circular Toy Box purchase",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-047",
+      "name": "The original suspended Stringing and hollow square tab",
+      "operativeLocality": "toy-box-and-coming-aboard",
+      "registeredOffice": "The original suspended Stringing and hollow square tab · Hollow square hanging below purchase, positive applied DOWN through inverse projection",
+      "registryEntry": "coverage.md#ci-047",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "VERIFIED WITHIN NAMED ENGINEERING SCOPE"
+      },
+      "registeredFiniteEvidence": "String .9, tab .32, opening .17; upheld proportion",
+      "candidateQuietInscription": "The original suspended Stringing and hollow square tab",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-048",
+      "name": "The actual Relationing of the inaugural Pull to the HERE Square",
+      "operativeLocality": "toy-box-and-coming-aboard",
+      "registeredOffice": "The actual Relationing of the inaugural Pull to the HERE Square · Original Pull local −Y → scalar fraction → constitutional DOWN extent; no source-to-World map",
+      "registryEntry": "coverage.md#ci-048",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": ".32→4 scalar transfer, no actual finite contact",
+      "candidateQuietInscription": "The actual Relationing of the inaugural Pull to the HERE Square",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-049",
+      "name": "The originating Theatre Groundward Standing",
+      "operativeLocality": "ground-and-origin",
+      "registeredOffice": "The originating Theatre Groundward Standing · Originating Theatre-level Groundward FROM; distinct from subsequent ROOMING Groundward samples",
+      "registryEntry": "coverage.md#ci-049",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Full rim support and ordinary Exchange receiving locality open",
+      "candidateQuietInscription": "The originating Theatre Groundward Standing",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-050",
+      "name": "The particular HERE-to-THERE Pocketing Standing",
+      "operativeLocality": "squares-and-paired-regard",
+      "registeredOffice": "The particular HERE-to-THERE Pocketing Standing · Exact HERE→THERE target, signed WEDGING, Segmentationing and prior Folder source",
+      "registryEntry": "coverage.md#ci-050",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Target retains own held/head/tail/branch; physical receiver open",
+      "candidateQuietInscription": "The particular HERE-to-THERE Pocketing Standing",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-051",
+      "name": "The differentiated incoming THROUGH and returning OVER ACROSS material courses",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "registeredOffice": "The differentiated incoming THROUGH and returning OVER ACROSS material courses · Incoming THROUGH under finite stock; reciprocal returning OVER ACROSS Bridge; signed FT/TF",
+      "registryEntry": "coverage.md#ci-051",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "REFUSED",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Native Pan station 24 margin −.15; Bridge-to-Tube gap 2.259756624",
+      "candidateQuietInscription": "The differentiated incoming THROUGH and returning OVER ACROSS material courses",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-052",
+      "name": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE",
+      "operativeLocality": "gallery-and-rooming",
+      "registeredOffice": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE · Theatre encompasses whole furnished scene from Groundward circle, not a door list",
+      "registryEntry": "coverage.md#ci-052",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Eight Door addresses distinct from circle and variable SO",
+      "candidateQuietInscription": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-053",
+      "name": "FLOORING ZERO and the originating Gallery Floor",
+      "operativeLocality": "gallery-and-rooming",
+      "registeredOffice": "FLOORING ZERO and the originating Gallery Floor · Gallery Floor native oriented face; FLOORING ZERO has distinct issuing office",
+      "registryEntry": "coverage.md#ci-053",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Native stock and tether known; installed ZERO origin unconfirmed",
+      "candidateQuietInscription": "FLOORING ZERO and the originating Gallery Floor",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-054",
+      "name": "The EIGHT Gallery Doors",
+      "operativeLocality": "gallery-and-rooming",
+      "registeredOffice": "The EIGHT Gallery Doors · Eight registered signed Gallery Door locations; Door ONE initially ahead",
+      "registryEntry": "coverage.md#ci-054",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "VERIFIED WITHIN NAMED ENGINEERING SCOPE"
+      },
+      "registeredFiniteEvidence": "Exactly eight native modeled addresses; number independent of Pocketing",
+      "candidateQuietInscription": "The EIGHT Gallery Doors",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-055",
+      "name": "ROUNDABOUT Regarding of the encompassing Theatre",
+      "operativeLocality": "gallery-and-rooming",
+      "registeredOffice": "ROUNDABOUT Regarding of the encompassing Theatre · ROUNDABOUT encompassing Theatre; view course holds selection and TERM",
+      "registryEntry": "coverage.md#ci-055",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Eight detents implemented; free local World orbit only full",
+      "candidateQuietInscription": "ROUNDABOUT Regarding of the encompassing Theatre",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-056",
+      "name": "The particular ROOMING WEDGING",
+      "operativeLocality": "gallery-and-rooming",
+      "registeredOffice": "The particular ROOMING WEDGING · Named WEDGING FROM–TOWARD HERE over COB in its local signed frame",
+      "registryEntry": "coverage.md#ci-056",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Actual target face and sampled course, whole WEDGING not carried along corresponding COB route",
+      "candidateQuietInscription": "The particular ROOMING WEDGING",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-057",
+      "name": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING",
+      "operativeLocality": "gallery-and-rooming",
+      "registeredOffice": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING · ROUNDABOUT WITHIN particular ROOMING, independent of Theatre circuit",
+      "registryEntry": "coverage.md#ci-057",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Curvature sources exist, current ordinary Table neighbor previews limited",
+      "candidateQuietInscription": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-058",
+      "name": "The successively furnished variable number of particular Pocketings",
+      "operativeLocality": "gallery-and-rooming",
+      "registeredOffice": "The successively furnished variable number of particular Pocketings · Variable addressed descendants of ROOMING and lawful sparse predecessor; not equal-angle",
+      "registryEntry": "coverage.md#ci-058",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Existing sparse then surfaced based on framework capacity; joined fit open",
+      "candidateQuietInscription": "The successively furnished variable number of particular Pocketings",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-059",
+      "name": "The deterministic offsets of particular Pocketings",
+      "operativeLocality": "gallery-and-rooming",
+      "registeredOffice": "The deterministic offsets of particular Pocketings · Signed per-Pocket offsets from predecessor/room; frame round trip",
+      "registryEntry": "coverage.md#ci-059",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Measured trial offsets plus historical THREE/SIX charts; full signed mount open",
+      "candidateQuietInscription": "The deterministic offsets of particular Pocketings",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-060",
+      "name": "The originating UP OVER succession of newly furnished Pocketings",
+      "operativeLocality": "gallery-and-rooming",
+      "registeredOffice": "The originating UP OVER succession of newly furnished Pocketings · Origin UP OVER predecessor through WEDGING/Footing acquisition",
+      "registryEntry": "coverage.md#ci-060",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Helical at-rest vs local TURN and mounted receiver separated",
+      "candidateQuietInscription": "The originating UP OVER succession of newly furnished Pocketings",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-061",
+      "name": "Human RE-referencing and rearrangement with retained originating ancestry",
+      "operativeLocality": "squares-and-paired-regard",
+      "registeredOffice": "Human RE-referencing and rearrangement with retained originating ancestry · RE-reference/rearrange only with preserved source, registered predecessor and Human authority",
+      "registryEntry": "coverage.md#ci-061",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No approved full physical rearrangement or ordinary gesture",
+      "candidateQuietInscription": "Human RE-referencing and rearrangement with retained originating ancestry",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-062",
+      "name": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING",
+      "operativeLocality": "gallery-and-rooming",
+      "registeredOffice": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING · One exact material identity in Tube and Pocketing; distinct optical representations",
+      "registryEntry": "coverage.md#ci-062",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "VERIFIED WITHIN NAMED ENGINEERING SCOPE"
+      },
+      "registeredFiniteEvidence": "Head/Tail and finite stock exact in named local result",
+      "candidateQuietInscription": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-063",
+      "name": "The Snail House and its inherited curvature",
+      "operativeLocality": "framing-and-quadrangling",
+      "registeredOffice": "The Snail House and its inherited curvature · Local helix (.85cos(3πt),−.55−1.5t,.85sin(3πt)); signed coordinates",
+      "registryEntry": "coverage.md#ci-063",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "145 Layering ZERO samples; measured historical sweep; supported foot/roof fit open",
+      "candidateQuietInscription": "The Snail House and its inherited curvature",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-064",
+      "name": "LONGHOUSE Gallery and the continuing RAIL LINE",
+      "operativeLocality": "gallery-and-rooming",
+      "registeredOffice": "LONGHOUSE Gallery and the continuing RAIL LINE · LONGHOUSE Gallery approach and material planes; recorded signed RAIL assembly",
+      "registryEntry": "coverage.md#ci-064",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Finite acquired record and bounded gaps/stock recognized",
+      "candidateQuietInscription": "LONGHOUSE Gallery and the continuing RAIL LINE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-065",
+      "name": "The native RE-Surfacing Table",
+      "operativeLocality": "table-and-support",
+      "registeredOffice": "The native RE-Surfacing Table · Native [6,3,-2]; ordered right/normal/forward; Door ONE recipe preserves metric only",
+      "registryEntry": "coverage.md#ci-065",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "diameter 3, bore .32, native top Y3.02 vs local top Y1.65",
+      "candidateQuietInscription": "The native RE-Surfacing Table",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-066",
+      "name": "Its THREE extent and differentiated concentric divisions",
+      "operativeLocality": "table-and-support",
+      "registeredOffice": "Its THREE extent and differentiated concentric divisions · Concentric ONE/TWO/THREE in native top X/Z section; common center",
+      "registryEntry": "coverage.md#ci-066",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "VERIFIED WITHIN NAMED ENGINEERING SCOPE"
+      },
+      "registeredFiniteEvidence": "Diameters 1,2,3; outer radius1.5",
+      "candidateQuietInscription": "Its THREE extent and differentiated concentric divisions",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-067",
+      "name": "Its four differentiated supporting offices",
+      "operativeLocality": "table-and-support",
+      "registeredOffice": "Its four differentiated supporting offices · Independent Table OVER fourth, four UPON contacts and differentiated supports; installed signed load path open",
+      "registryEntry": "coverage.md#ci-067",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Measured bounded footprints are trials; current working face has no support bodies",
+      "candidateQuietInscription": "Its four differentiated supporting offices",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-068",
+      "name": "Its central bore, axle correspondence and directed PIVOTING",
+      "operativeLocality": "table-and-support",
+      "registeredOffice": "Its central bore, axle correspondence and directed PIVOTING · Bore/axle independent rotating Table PIVOT about Y; registered invariant camera separate",
+      "registryEntry": "coverage.md#ci-068",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": ".32 bore radius, signed rotation of local rigid frame only",
+      "candidateQuietInscription": "Its central bore, axle correspondence and directed PIVOTING",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-069",
+      "name": "The COB's UP ONE Standing FROM the Table reference",
+      "operativeLocality": "table-and-support",
+      "registeredOffice": "The COB's UP ONE Standing FROM the Table reference · UP ONE declared from Table datum; state switches to current terminal +Y instead",
+      "registryEntry": "coverage.md#ci-069",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "INDEPENDENTLY SUBSTITUTED",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Local seat Y2.63 in inaugural case; terminal branch need not stay UP ONE from Table",
+      "candidateQuietInscription": "The COB's UP ONE Standing FROM the Table reference",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-070",
+      "name": "The continuing Globular and Square COB",
+      "operativeLocality": "cob-and-stringing",
+      "registeredOffice": "The continuing Globular and Square COB · Same Globular/Square COB and Pointing relation; source paths and world-like local basis",
+      "registryEntry": "coverage.md#ci-070",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Historical proportions and four articulated points; approach currently generic ring",
+      "candidateQuietInscription": "The continuing Globular and Square COB",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-071",
+      "name": "The inherited articulated points of the COB",
+      "operativeLocality": "cob-and-stringing",
+      "registeredOffice": "The inherited articulated points of the COB · Native scoped path coordinates projected on body right/up; four differentiated articulated points",
+      "registryEntry": "coverage.md#ci-071",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "VERIFIED WITHIN NAMED ENGINEERING SCOPE"
+      },
+      "registeredFiniteEvidence": "Four points plus inherited radius/outline; viewport projects whatever current root",
+      "candidateQuietInscription": "The inherited articulated points of the COB",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-072",
+      "name": "The Pointing-able Thing",
+      "operativeLocality": "cob-and-stringing",
+      "registeredOffice": "The Pointing-able Thing · Pointing-able Thing carried with body, directed TOWARD source target; office differs from nozzle",
+      "registryEntry": "coverage.md#ci-072",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Former SVG rotates pointer; new Table line joins root to Nozzle end; finite part unresolved",
+      "candidateQuietInscription": "The Pointing-able Thing",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-073",
+      "name": "The COB's proximate WEDGING Presentationing",
+      "operativeLocality": "cob-and-stringing",
+      "registeredOffice": "The COB's proximate WEDGING Presentationing · Proximate WEDGING presented by COB from inherited address; direct longer hold",
+      "registryEntry": "coverage.md#ci-073",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Actual Table neighbor face shares target; approaching full face over COB absent",
+      "candidateQuietInscription": "The COB's proximate WEDGING Presentationing",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-074",
+      "name": "XT TOWARD YT as the Nozzle FOR THIS TURN",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "registeredOffice": "XT TOWARD YT as the Nozzle FOR THIS TURN · XT TOWARD YT originates central PIN; current endpoint exact when held",
+      "registryEntry": "coverage.md#ci-074",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Source Line per TURN; exact incoming joint to first Tube Head open",
+      "candidateQuietInscription": "XT TOWARD YT as the Nozzle FOR THIS TURN",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-075",
+      "name": "YT TOWARD YT as the newly furnished material",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "registeredOffice": "YT TOWARD YT as the newly furnished material · YT TOWARD YT finite authorized material from Head to interim Tail",
+      "registryEntry": "coverage.md#ci-075",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "VERIFIED WITHIN NAMED ENGINEERING SCOPE"
+      },
+      "registeredFiniteEvidence": "Exact local file, revision and extent preserved",
+      "candidateQuietInscription": "YT TOWARD YT as the newly furnished material",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-076",
+      "name": "THIS ONE QUILLING STITCHING NEEDLE",
+      "operativeLocality": "cob-and-stringing",
+      "registeredOffice": "THIS ONE QUILLING STITCHING NEEDLE · Quilling Stitching Needle authorized Fashioning, exact held material/Time",
+      "registryEntry": "coverage.md#ci-076",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Direct annulus pick, FORM/edit coexist; native fitted Needle clearance open",
+      "candidateQuietInscription": "THIS ONE QUILLING STITCHING NEEDLE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-077",
+      "name": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB",
+      "operativeLocality": "cob-and-stringing",
+      "registeredOffice": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB · Particular Pocket POOFING THROUGH COB; separate Doll Stitching",
+      "registryEntry": "coverage.md#ci-077",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Local preparation of an eligible target; physical Needle geometry absent",
+      "candidateQuietInscription": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-078",
+      "name": "THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office",
+      "operativeLocality": "cob-and-stringing",
+      "registeredOffice": "THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office · Doll traces/stitches at distinct office; COB points/traces as own role",
+      "registryEntry": "coverage.md#ci-078",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Current historical retrieval plus partial stock; no ordinary Doll Stitching mechanism",
+      "candidateQuietInscription": "THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-079",
+      "name": "The two reciprocal Consoling Surfaces",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The two reciprocal Consoling Surfaces · Two reciprocal Human/COB Consoling offices with authorized IN-Stringing and inquiry",
+      "registryEntry": "coverage.md#ci-079",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Table aperture stages shared code/editor; immediate inquiry absent before holding",
+      "candidateQuietInscription": "The two reciprocal Consoling Surfaces",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-080",
+      "name": "Local ZERO TO ONE XT TO XT",
+      "operativeLocality": "squares-and-paired-regard",
+      "registeredOffice": "Local ZERO TO ONE XT TO XT · XT TO XT proceeds local ZERO→ONE; signed source direction and predecessor",
+      "registryEntry": "coverage.md#ci-080",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Local unit stands independently of particular 6-step RE-STEP measure",
+      "candidateQuietInscription": "Local ZERO TO ONE XT TO XT",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-081",
+      "name": "The inherited six-extent RE-STEP measure",
+      "operativeLocality": "contraption-and-footing",
+      "registeredOffice": "The inherited six-extent RE-STEP measure · Six-extent RE-STEP registration with same measured interval and direction",
+      "registryEntry": "coverage.md#ci-081",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "6 developed extent; no inferred stock clearance",
+      "candidateQuietInscription": "RE-STEP end-to-end developed measure SIX extents.",
+      "placementCondition": "Print ALONG THROUGH the actual signed Road interval. Preserve clearance, qualification and directed advance as separate fields."
+    },
+    {
+      "id": "CI-082",
+      "name": "Little ROUNDING Footings and their lawful appointment and subdivision",
+      "operativeLocality": "contraption-and-footing",
+      "registeredOffice": "Little ROUNDING Footings and their lawful appointment and subdivision · ⅛ TURN Footing, ¼ TURN RE-STEPPIN frame; first FROM Ground, second UP FROM predecessor",
+      "registryEntry": "coverage.md#ci-082",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Two Footings assessed, statutory capacity and variable Bug appointments independent",
+      "candidateQuietInscription": "Little ROUNDING Footing · inherited one-eighth traction office.",
+      "placementCondition": "At the actual named support contact, keep Footing extent, traction, stock clearance and TURN separately readable."
+    },
+    {
+      "id": "CI-083",
+      "name": "JANUSITE width, thickness, developed material measure and conservation",
+      "operativeLocality": "collar-cage-and-deformation",
+      "registeredOffice": "JANUSITE width, thickness, developed material measure and conservation · JANUSITE finite thickness, width, transverse section and developed/signed measure retained",
+      "registryEntry": "coverage.md#ci-083",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "REFUSED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Native Pan refusal margin −.15 at 24 currently governing; source values by selected extent",
+      "candidateQuietInscription": "JANUSITE width, thickness, developed material measure and conservation",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-084",
+      "name": "The Head and Tail of String and their differentiated offices",
+      "operativeLocality": "cob-and-stringing",
+      "registeredOffice": "The Head and Tail of String and their differentiated offices · Head signed start, interim Tail and authorized final endpoint/receipt have separate offices",
+      "registryEntry": "coverage.md#ci-084",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "VERIFIED WITHIN NAMED ENGINEERING SCOPE"
+      },
+      "registeredFiniteEvidence": "Exact positive joined intervals within term; no fabricated adapter from Nozzle",
+      "candidateQuietInscription": "The Head and Tail of String and their differentiated offices",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-085",
+      "name": "The twenty-five-letter Projectioning law",
+      "operativeLocality": "collar-cage-and-deformation",
+      "registeredOffice": "The twenty-five-letter Projectioning law · Twenty-five-letter appointed sequence with ordered register and exact chart",
+      "registryEntry": "coverage.md#ci-085",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "25 operating relation anchors; allowable interval bounded by acquired source",
+      "candidateQuietInscription": "Ordered native Cage · 25 registered letters.",
+      "placementCondition": "Read the exact issued Cage and source interval. Actual installed 26-to-25 coupling remains separately held."
+    },
+    {
+      "id": "CI-086",
+      "name": "The N-to-M RETURN interval and inherited half-twist",
+      "operativeLocality": "collar-cage-and-deformation",
+      "registeredOffice": "The N-to-M RETURN interval and inherited half-twist · N-to-M RETURN with inherited half-twist and ordered endpoints",
+      "registryEntry": "coverage.md#ci-086",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Finite developing interval versus chord; boundaries retained in witness",
+      "candidateQuietInscription": "N18 → M19 at normalized boundary .72; historical signed half-twist.",
+      "placementCondition": "Read the actual adjoining finite faces. The bounded historic half-twist is no source of material confirmation."
+    },
+    {
+      "id": "CI-087",
+      "name": "The differentiated PUFFING and POOFING offices",
+      "operativeLocality": "cob-and-stringing",
+      "registeredOffice": "The differentiated PUFFING and POOFING offices · PUFFING angular forthcoming extent; POOFING from identified already available region through COB",
+      "registryEntry": "coverage.md#ci-087",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Current succession retains two PUFFINGs/one POOFING; earlier three-PUFFING specimen historical",
+      "candidateQuietInscription": "The differentiated PUFFING and POOFING offices",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-088",
+      "name": "Qualified RE-STEP and consequential Standing",
+      "operativeLocality": "contraption-and-footing",
+      "registeredOffice": "Qualified RE-STEP and consequential Standing · Exact prior authorization, named qualified receiver, explicit action and material conservation",
+      "registryEntry": "coverage.md#ci-088",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Two Footings and paired encounters; local receipt nil, native clearance limits",
+      "candidateQuietInscription": "Qualified RE-STEP and consequential Standing",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-089",
+      "name": "NAV-STEP and its differentiated Regarding office",
+      "operativeLocality": "squares-and-paired-regard",
+      "registeredOffice": "NAV-STEP and its differentiated Regarding office · NAV-STEP only RE-REGARD current acquired Square, no new consequence",
+      "registryEntry": "coverage.md#ci-089",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "VERIFIED WITHIN NAMED ENGINEERING SCOPE"
+      },
+      "registeredFiniteEvidence": "Actual qualified record address and bounded geometric change",
+      "candidateQuietInscription": "NAV-STEP and its differentiated Regarding office",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-090",
+      "name": "RE-ZIPPERING and continuing material custody",
+      "operativeLocality": "cob-and-stringing",
+      "registeredOffice": "RE-ZIPPERING and continuing material custody · RE-ZIPPERING secures exact material, returns COB ALONGSIDE; active authority separate",
+      "registryEntry": "coverage.md#ci-090",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Local transfer is receipt-free, installed return path unverified",
+      "candidateQuietInscription": "RE-ZIPPERING and continuing material custody",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-091",
+      "name": "RE-SOUNDING",
+      "operativeLocality": "lanterning-and-ear",
+      "registeredOffice": "RE-SOUNDING · RE-SOUNDING keeps originating source and new reciprocal observation separate",
+      "registryEntry": "coverage.md#ci-091",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Two-mark and earlier signed witness only",
+      "candidateQuietInscription": "RE-SOUNDING",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-092",
+      "name": "Discrete TURN Registrationing and its supported interpolationing",
+      "operativeLocality": "contraption-and-footing",
+      "registeredOffice": "Discrete TURN Registrationing and its supported interpolationing · Ordered U/V/N sampled Bellows with one discrete authorized TURN",
+      "registryEntry": "coverage.md#ci-092",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Samples at 0,.25,.5,.75,1; preview duration is presentation; no count/receipt",
+      "candidateQuietInscription": "Discrete TURN Registrationing and its supported interpolationing",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-093",
+      "name": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE",
+      "operativeLocality": "ground-and-origin",
+      "registeredOffice": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE · Actual Terrestrial Computer and Human data/application authority",
+      "registryEntry": "coverage.md#ci-093",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "NOT APPLICABLE WITH REASON",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT APPLICABLE WITH REASON",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Actual locality conceptual, no audit-approved physical or personal file custody",
+      "candidateQuietInscription": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-094",
+      "name": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE · REAL PRETEND computing office inherits circular origin and authorized File File holding",
+      "registryEntry": "coverage.md#ci-094",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Six/three computer chart distinctions; actual mounting unjoined",
+      "candidateQuietInscription": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-095",
+      "name": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE · PRETEND PRETEND furnished THREE CUBICAL THROUGH Fold and WEDGING",
+      "registryEntry": "coverage.md#ci-095",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "3³ complete volume independently governed; no integrated Fold to ordinary Table",
+      "candidateQuietInscription": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-096",
+      "name": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING",
+      "operativeLocality": "standing-file-and-return",
+      "registeredOffice": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING · Groundward Folder File and GROUNDING EN-STANDING-MENTING originate Theatre; exact authority matters",
+      "registryEntry": "coverage.md#ci-096",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Local staged source revisions available; ordinary default not anchored/furnished at opening",
+      "candidateQuietInscription": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-097",
+      "name": "The particular TOWARD File File",
+      "operativeLocality": "standing-file-and-return",
+      "registeredOffice": "The particular TOWARD File File · TOWARD File File scoped to actual Pocketing/region, predecessor Folder retains distinct record",
+      "registryEntry": "coverage.md#ci-097",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "VERIFIED WITHIN NAMED ENGINEERING SCOPE"
+      },
+      "registeredFiniteEvidence": "Exact local file and revision with source address; no actual acquisition",
+      "candidateQuietInscription": "The particular TOWARD File File",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-098",
+      "name": "The Constitutioning Human's held piece of Time",
+      "operativeLocality": "standing-file-and-return",
+      "registeredOffice": "The Constitutioning Human's held piece of Time · Piece of Time follows authorized held TERM; release and Human departure separate",
+      "registryEntry": "coverage.md#ci-098",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "VERIFIED WITHIN NAMED ENGINEERING SCOPE"
+      },
+      "registeredFiniteEvidence": "One active Fashioning operation scoped to held material",
+      "candidateQuietInscription": "The Constitutioning Human's held piece of Time",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-099",
+      "name": "Continuing authored material, identity, revision and provenance",
+      "operativeLocality": "standing-file-and-return",
+      "registeredOffice": "Continuing authored material, identity, revision and provenance · Authorized author, stable material, source, revisions and exact directed extent",
+      "registryEntry": "coverage.md#ci-099",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "VERIFIED WITHIN NAMED ENGINEERING SCOPE"
+      },
+      "registeredFiniteEvidence": "Head/Tail and predecessor evidence retained in accepted bounded branch",
+      "candidateQuietInscription": "Continuing authored material, identity, revision and provenance",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-100",
+      "name": "The situated Affordmentings",
+      "operativeLocality": "toy-box-and-coming-aboard",
+      "registeredOffice": "The situated Affordmentings · Affordmenting alongside constituted subject and governed by exact Thing; independent label placement",
+      "registryEntry": "coverage.md#ci-100",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Floor tether stable in full; finite Table hit actual; many buttons elsewhere",
+      "candidateQuietInscription": "The situated Affordmentings",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-101",
+      "name": "Inscriptionings and their constituted AT REST Standings",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "Inscriptionings and their constituted AT REST Standings · Source Inscriptioning AT REST in actual oriented support, not label alone",
+      "registryEntry": "coverage.md#ci-101",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Source line/seat/Table samples; complete ordinary source purchase absent",
+      "candidateQuietInscription": "Inscriptionings and their constituted AT REST Standings",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-102",
+      "name": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding · Authorized transverse presentation from exact same source and reversible release",
+      "registryEntry": "coverage.md#ci-102",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "YELLOW FITMENT",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Exact hinge/axis/interval of modern Inscriptioning still unsettled; merely movable readout elsewhere",
+      "candidateQuietInscription": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-103",
+      "name": "The ordinary default and particularized Coming Aboard pathways",
+      "operativeLocality": "toy-box-and-coming-aboard",
+      "registeredOffice": "The ordinary default and particularized Coming Aboard pathways · Ordinary originating default plus explicit particularization/return from same architecture",
+      "registryEntry": "coverage.md#ci-103",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Current ordinary is staged demo; no identity-anchored returning top-level path",
+      "candidateQuietInscription": "The ordinary default and particularized Coming Aboard pathways",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-104",
+      "name": "The distinction between actual qualification and expressly PRETEND AT REST",
+      "operativeLocality": "toy-box-and-coming-aboard",
+      "registeredOffice": "The distinction between actual qualification and expressly PRETEND AT REST · Explicitly PRETEND AT REST opens anchored witness, inaugural acts preserve exact record",
+      "registryEntry": "coverage.md#ci-104",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "VERIFIED WITHIN NAMED ENGINEERING SCOPE"
+      },
+      "registeredFiniteEvidence": "Premise records zero Pull/occasions and nil real authority",
+      "candidateQuietInscription": "The distinction between actual qualification and expressly PRETEND AT REST",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-105",
+      "name": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball · One invariant principal square; quiet ordinary geometry and same-aperture complete Inspectioning retained",
+      "registryEntry": "coverage.md#ci-105",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "HUMAN INSPECTIONING REFUSED"
+      },
+      "registeredFiniteEvidence": "Actual resize, orbit and exact resource preserved; supports technical transition; Mobile actual co-visibility gaps",
+      "candidateQuietInscription": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-106",
+      "name": "Stringing and Chaining accounts",
+      "operativeLocality": "cob-and-stringing",
+      "registeredOffice": "Stringing and Chaining accounts · Stringing and Chaining accounts keep material vs gathered/held authorization independently",
+      "registryEntry": "coverage.md#ci-106",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Bounded local conserved measures and exact role/revision",
+      "candidateQuietInscription": "Stringing and Chaining accounts",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-107",
+      "name": "Lanterning Bugs and their differentiated appointments",
+      "operativeLocality": "lanterning-and-ear",
+      "registeredOffice": "Lanterning Bugs and their differentiated appointments · Lanterning counts (1–3) presence; separate from capacity for Footings, Netting defaults TWO",
+      "registryEntry": "coverage.md#ci-107",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Historical earlier local defaults and gauge sizes stay in their scope",
+      "candidateQuietInscription": "Lanterning Bugs and their differentiated appointments",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-108",
+      "name": "THE OBSERVATIONING CLASS BELL",
+      "operativeLocality": "lanterning-and-ear",
+      "registeredOffice": "THE OBSERVATIONING CLASS BELL · THE OBSERVATIONING CLASS BELL affords local addressed observation, separately held",
+      "registryEntry": "coverage.md#ci-108",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No licensed outward or fitted act; exact current TERM remains",
+      "candidateQuietInscription": "THE OBSERVATIONING CLASS BELL",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-109",
+      "name": "Observationary Netting",
+      "operativeLocality": "lanterning-and-ear",
+      "registeredOffice": "Observationary Netting · Selected Pocketing, branch, signed region u/v and logical cases; independent authorization",
+      "registryEntry": "coverage.md#ci-109",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": ".15/.10 half-spans bounded sample; exact appointed extent may replace",
+      "candidateQuietInscription": "Observationary Netting",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-110",
+      "name": "Hailing",
+      "operativeLocality": "tuple-ship-boundary",
+      "registeredOffice": "Hailing · Hailing discovers authorized subjects and opportunities, distinct from particularization and receipt",
+      "registryEntry": "coverage.md#ci-110",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "NOT APPLICABLE WITH REASON",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No geometric metric governing distributed authority",
+      "candidateQuietInscription": "Hailing",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-111",
+      "name": "Tidings",
+      "operativeLocality": "tuple-ship-boundary",
+      "registeredOffice": "Tidings · Tidings retain authorized messages/sources and intended recipient context",
+      "registryEntry": "coverage.md#ci-111",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "NOT APPLICABLE WITH REASON",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No finite local model for external custody",
+      "candidateQuietInscription": "Tidings",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-112",
+      "name": "Correspondencing",
+      "operativeLocality": "tuple-ship-boundary",
+      "registeredOffice": "Correspondencing · Correspondencing separate from local Consoling/reducer; permission and receipt explicit",
+      "registryEntry": "coverage.md#ci-112",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "NOT APPLICABLE WITH REASON",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No production mount metric for authorized exchange",
+      "candidateQuietInscription": "Correspondencing",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-113",
+      "name": "Situation Particularizationing",
+      "operativeLocality": "tuple-ship-boundary",
+      "registeredOffice": "Situation Particularizationing · Situation Particularizationing retains stable identity and signed regional references where applicable",
+      "registryEntry": "coverage.md#ci-113",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "NOT APPLICABLE WITH REASON",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Local resource fixture, broader governed model not established in ordinary workflow",
+      "candidateQuietInscription": "Situation Particularizationing",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-114",
+      "name": "Shadowing topology",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "Shadowing topology · Shadowing topology office required by §22; governing adjacency and authorized directed charts unrecovered",
+      "registryEntry": "coverage.md#ci-114",
+      "registeredDisposition": {
+        "registration": "UNREGISTERED",
+        "numericalMounting": "NOT APPLICABLE WITH REASON",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No supported finite dimensions asserted",
+      "candidateQuietInscription": "Shadowing topology",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-115",
+      "name": "Lawful drifting",
+      "operativeLocality": "tuple-ship-boundary",
+      "registeredOffice": "Lawful drifting · Lawful drifting office retained under §22; distinct from transient orbit and NAV",
+      "registryEntry": "coverage.md#ci-115",
+      "registeredDisposition": {
+        "registration": "UNREGISTERED",
+        "numericalMounting": "NOT APPLICABLE WITH REASON",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT PROTECTED BY AN APPLICABLE TEST",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Permitted course/interval not established by current sources",
+      "candidateQuietInscription": "Lawful drifting",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-116",
+      "name": "UN-FOLD and RE-FOLD",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "UN-FOLD and RE-FOLD · UN-FOLD/RE-FOLD signed native developable path, held axes and return; separate from monitor Fold",
+      "registryEntry": "coverage.md#ci-116",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Six-unit Snail furnished reach has inherited wedge lineage; unsupported scaled box historical",
+      "candidateQuietInscription": "UN-FOLD and RE-FOLD",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-117",
+      "name": "Deferred, prospective and consequential records",
+      "operativeLocality": "standing-file-and-return",
+      "registeredOffice": "Deferred, prospective and consequential records · Deferred/prospective/consequential records absolutely distinct; irreversible offices separately authorized",
+      "registryEntry": "coverage.md#ci-117",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "NOT APPLICABLE WITH REASON",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No implied physical acquisition by state change",
+      "candidateQuietInscription": "Deferred, prospective and consequential records",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-118",
+      "name": "Authorized returning and continuing Situationing",
+      "operativeLocality": "standing-file-and-return",
+      "registeredOffice": "Authorized returning and continuing Situationing · Authorized ordinary return carries exact earlier Situationing and eligibility",
+      "registryEntry": "coverage.md#ci-118",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "NOT APPLICABLE WITH REASON",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Local premised view and explicit recalls only; integrated origin-return absent",
+      "candidateQuietInscription": "Authorized returning and continuing Situationing",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-119",
+      "name": "Separate Tuple Ship identities",
+      "operativeLocality": "tuple-ship-boundary",
+      "registeredOffice": "Separate Tuple Ship identities · Separate Tuple Ship identities and scope persist for distinct authorized parties",
+      "registryEntry": "coverage.md#ci-119",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "NOT APPLICABLE WITH REASON",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Geometry is particular vessel context; no shared identity inferred from view",
+      "candidateQuietInscription": "Separate Tuple Ship identities",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-120",
+      "name": "External authority and constitutional permission",
+      "operativeLocality": "tuple-ship-boundary",
+      "registeredOffice": "External authority and constitutional permission · External authority remains separately appointed, private local records have their own scopes",
+      "registryEntry": "coverage.md#ci-120",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "NOT APPLICABLE WITH REASON",
+        "executableConsumption": "NOT IMPLEMENTED",
+        "verification": "NOT EXECUTED",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "No physical fit inference applicable to permission",
+      "candidateQuietInscription": "External authority and constitutional permission",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-121",
+      "name": "THREE-through-SIX WEDGING and two distinct circular localities",
+      "operativeLocality": "framing-and-quadrangling",
+      "registeredOffice": "THREE-through-SIX WEDGING and two distinct circular localities · THREE-in-SIX uses centered comparison and signed radii; Groundward circle independently sized",
+      "registryEntry": "coverage.md#ci-121",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Square side3, corner radius √4.5, outer circle radius1.5; radial excess √4.5−1.5",
+      "candidateQuietInscription": "THREE-through-SIX WEDGING and two distinct circular localities",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-122",
+      "name": "Differentiated CUBICAL and Crossing offices",
+      "operativeLocality": "framing-and-quadrangling",
+      "registeredOffice": "Differentiated CUBICAL and Crossing offices · Fourfold architecture, distinct TWO Crossing, FOUR central CUBICAL and five directed Relationings",
+      "registryEntry": "coverage.md#ci-122",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "DETERMINISTICALLY FURNISHED",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Protected faces and dimensions; .50 signed historical transfer remains separate",
+      "candidateQuietInscription": "Differentiated CUBICAL and Crossing offices",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-123",
+      "name": "Finite Pan, Bridge and native RAIL receiver",
+      "operativeLocality": "contraption-and-footing",
+      "registeredOffice": "Finite Pan, Bridge and native RAIL receiver · Pan stock, Bridge and native RAIL receiver keep separate signed constraints",
+      "registryEntry": "coverage.md#ci-123",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "REFUSED",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Gap 2.259756624 extents; Pan station24 margin −.15, relief trial",
+      "candidateQuietInscription": "Finite Pan, Bridge and native RAIL receiver",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-124",
+      "name": "Hamster Wheel and the NINE Regarding arc",
+      "operativeLocality": "contraption-and-footing",
+      "registeredOffice": "Hamster Wheel and the NINE Regarding arc · Historical Hamster Wheel supports POST through Craft; NINE eye-centered Regard arc separate",
+      "registryEntry": "coverage.md#ci-124",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "radius9 at Y1.63, z6 to z−12 centered XZ over axle; mount unresolved",
+      "candidateQuietInscription": "Hamster Wheel and the NINE Regarding arc",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-125",
+      "name": "The invariant aperture and its shared projected picking",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "The invariant aperture and its shared projected picking · Shared signed projected square and inverse selection; screen-only sizing with retained anchors",
+      "registryEntry": "coverage.md#ci-125",
+      "registeredDisposition": {
+        "registration": "REGISTERED",
+        "numericalMounting": "NOT APPLICABLE WITH REASON",
+        "executableConsumption": "CONSUMED BY THE ACTUAL APPLIANCE",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Same principal SVG, target and extent through rescale",
+      "candidateQuietInscription": "The invariant aperture and its shared projected picking",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-126",
+      "name": "Reciprocal UP ONE THROUGHBY OUT ONE",
+      "operativeLocality": "squares-and-paired-regard",
+      "registeredOffice": "Reciprocal UP ONE THROUGHBY OUT ONE · UP ONE THROUGHBY OUT ONE; lower +Y/+Z and upper −Y/+Z in distinct charts",
+      "registryEntry": "coverage.md#ci-126",
+      "registeredDisposition": {
+        "registration": "PARTIALLY REGISTERED",
+        "numericalMounting": "BOUNDED PRETEND",
+        "executableConsumption": "CONSUMED ONLY BY A BOUNDED WITNESS",
+        "verification": "PASSED WITHIN NAMED SCOPE",
+        "humanUsing": "AWAITING HUMAN INSPECTIONING"
+      },
+      "registeredFiniteEvidence": "Native +1 foot→Seat; proposed ±45° correspondences; Bow OUT independent",
+      "candidateQuietInscription": "Reciprocal UP ONE THROUGHBY OUT ONE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-127",
+      "name": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning",
+      "operativeLocality": "squares-and-paired-regard",
+      "registeredOffice": "At-rest ribbon /000–/006 in signed Landinging chart; original source material and Groundward support",
+      "registryEntry": "coverage.md#ci-127",
+      "registeredDisposition": "accounted in complete PRETEND",
+      "candidateQuietInscription": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-128",
+      "name": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE",
+      "operativeLocality": "ground-and-origin",
+      "registeredOffice": "The Human UPON Landinging, distinct from ON Ground; same Seat and AT REST authority",
+      "registryEntry": "coverage.md#ci-128",
+      "registeredDisposition": "accounted in complete PRETEND",
+      "candidateQuietInscription": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-129",
+      "name": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry",
+      "operativeLocality": "squares-and-paired-regard",
+      "registeredOffice": "Source Cup–Collar signed rotation about native /000 material purchase; distinct predecessor and source identity",
+      "registryEntry": "coverage.md#ci-129",
+      "registeredDisposition": "accounted in complete PRETEND",
+      "candidateQuietInscription": "SEVENTH · appointed elevation 35.264389683° from prepared 45°.",
+      "placementCondition": "Pair with the invariant SIXTH datum. The −9.735610317° comparison leaves actual contact and measured Collar/Head/Tail distinct."
+    },
+    {
+      "id": "CI-130",
+      "name": "Conjoint fixed Table and particular Snail House Camera offices",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "Both Cameras read the same registered COB Placementing and section; camera-only view has no custody effect",
+      "registryEntry": "coverage.md#ci-130",
+      "registeredDisposition": "accounted in complete PRETEND",
+      "candidateQuietInscription": "Conjoint fixed Table and particular Snail House Camera offices",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-131",
+      "name": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "SEAM (1,2.4,−1)→(5,2.4,−1), Eye (3,2.4,−1), signed bar-foot adapter +3.1 Z",
+      "registryEntry": "coverage.md#ci-131",
+      "registeredDisposition": "accounted in complete PRETEND",
+      "candidateQuietInscription": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-132",
+      "name": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE",
+      "operativeLocality": "cob-and-stringing",
+      "registeredOffice": "One source body, articulated Globular and Square, UP ONE from Table or native ribbon /000 center with a body-relative Pointer",
+      "registryEntry": "coverage.md#ci-132",
+      "registeredDisposition": "accounted in complete PRETEND",
+      "candidateQuietInscription": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-133",
+      "name": "One String received INTO, held WITHIN and issued FROM COB",
+      "operativeLocality": "cob-and-stringing",
+      "registeredOffice": "Head, interim Tail, held Time, exact authored revision and native section stay one identity across Body offices",
+      "registryEntry": "coverage.md#ci-133",
+      "registeredDisposition": "accounted in complete PRETEND",
+      "candidateQuietInscription": "One String received INTO, held WITHIN and issued FROM COB",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-134",
+      "name": "Originating Nozzle FOR IN-Stringing-Mentings from Table center",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "registeredOffice": "(6,3,−2) from bore; native top and particular XT TOWARD YT line retain individual offices",
+      "registryEntry": "coverage.md#ci-134",
+      "registeredDisposition": "accounted in complete PRETEND",
+      "candidateQuietInscription": "Originating Nozzle FOR IN-Stringing-Mentings from Table center",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-135",
+      "name": "Geometrical issuing cursor and separate caret",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "registeredOffice": "Provisional registered near issuing cursor trial at (3,1.4,−2.09) +X; caret remains ordered authoring",
+      "registryEntry": "coverage.md#ci-135",
+      "registeredDisposition": "accounted in complete PRETEND",
+      "candidateQuietInscription": "Geometrical issuing cursor and separate caret",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-136",
+      "name": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE",
+      "operativeLocality": "collar-cage-and-deformation",
+      "registeredOffice": "Signed cage bore, 25-letter source law, signed issuing Ribbon and N18→M19, distinct from SEAM and material acquisition",
+      "registryEntry": "coverage.md#ci-136",
+      "registeredDisposition": "accounted in complete PRETEND",
+      "candidateQuietInscription": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-137",
+      "name": "One registered conjoint PRETEND and accountable Fold",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "Common World with named adapters, finite 0–90° Fold and return, two Cameras, and retained local authoring",
+      "registryEntry": "coverage.md#ci-137",
+      "registeredDisposition": "accounted in complete PRETEND",
+      "candidateQuietInscription": "One registered conjoint PRETEND and accountable Fold",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-138",
+      "name": "Situated disclosure, dismissal and reciprocal RE-disclosure",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "Originating Thing and visible purchase, reversible withdrawal, same state and possible ROUNDABOUT",
+      "registryEntry": "coverage.md#ci-138",
+      "registeredDisposition": "ordinary implementation deferred",
+      "candidateQuietInscription": "Situated disclosure, dismissal and reciprocal RE-disclosure",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-139",
+      "name": "THE PROJECTIONING LAW",
+      "operativeLocality": "collar-cage-and-deformation",
+      "registeredOffice": "The opening reserves one appointed wedge. Straight source issuance precedes resolution into the same ONE-CUBICAL letter allocation and its curved Standing. A view cannot change material curvature.",
+      "registryEntry": "coverage.md#ci-139",
+      "registeredDisposition": "governing law registered; implementation bounded by its sources and witnesses",
+      "candidateQuietInscription": "THE PROJECTIONING LAW",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-140",
+      "name": "THE ENABLING-MENTING LAW",
+      "operativeLocality": "toy-box-and-coming-aboard",
+      "registeredOffice": "Furnished prospective Framing, independently evidenced directed conditions and qualified entry stand TOWARD the Motor while current FROM Standing continues.",
+      "registryEntry": "coverage.md#ci-140",
+      "registeredDisposition": "governing law registered; implementation bounded by its sources and witnesses",
+      "candidateQuietInscription": "THE ENABLING-MENTING LAW",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-141",
+      "name": "THE LAW OF SUCCESSION THROUGH THE MOTOR",
+      "operativeLocality": "contraption-and-footing",
+      "registeredOffice": "Qualified prospective authority is consumed once by explicit RE-STEP. The successor retains the predecessor, material and Bearings. Local Footing, NAV-STEP and Regarding have separate offices.",
+      "registryEntry": "coverage.md#ci-141",
+      "registeredDisposition": "governing law registered; implementation bounded by its sources and witnesses",
+      "candidateQuietInscription": "THE LAW OF SUCCESSION THROUGH THE MOTOR",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-142",
+      "name": "THE LAW OF RECIPROCAL PRESENTATIONING",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "registeredOffice": "Different readbacks derive from one authorized Standing. The fixed Table Camera remains invariant. Mobile Regarding returns exactly and preserves shared material, authored revision, authority and registered geometry.",
+      "registryEntry": "coverage.md#ci-142",
+      "registeredDisposition": "governing law registered; implementation bounded by its sources and witnesses",
+      "candidateQuietInscription": "THE LAW OF RECIPROCAL PRESENTATIONING",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-143",
+      "name": "The continuing authored Diorama",
+      "operativeLocality": "gallery-and-rooming",
+      "registeredOffice": "Inaugural AT REST composition and supported Human material through discrete TURNs and subsequent NAV-STEPPING, with one retained material history.",
+      "registryEntry": "coverage.md#ci-143",
+      "registeredDisposition": "governing law registered",
+      "candidateQuietInscription": "The continuing authored Diorama",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-144",
+      "name": "Conjoint originating String Line and Snail House Camera Eye",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "registeredOffice": "One named center of the transverse FOUR SEAM between NINE and EIGHT. Central issuance and fixed Camera Eye have differentiated offices at the same origin.",
+      "registryEntry": "coverage.md#ci-144",
+      "registeredDisposition": "governing law registered",
+      "candidateQuietInscription": "Conjoint originating String Line and Snail House Camera Eye",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    },
+    {
+      "id": "CI-145",
+      "name": "RESETTING THE LINE",
+      "operativeLocality": "standing-file-and-return",
+      "registeredOffice": "Explicit withdrawal from particular STAGING FOR STANDING can release that prospective WEDGING and restore the originating directed XT TOWARD YT Line. Held presentation withdrawal and qualified material RE-STEP have separate effects.",
+      "registryEntry": "coverage.md#ci-145",
+      "registeredDisposition": "governing law registered",
+      "candidateQuietInscription": "RESETTING THE LINE",
+      "placementCondition": "Read the exact authority, qualifying source and registered scope. Use the assigned effect locality where the finite native carrier is independently verified."
+    }
+  ],
+  "adoptedOffices": [
+    {
+      "name": "Actual Computer Pointer to THIS FILE; signed sacral PINNING",
+      "operativeLocality": "ground-and-origin",
+      "inheritedCI": [
+        "CI-093",
+        "CI-006",
+        "CI-014",
+        "CI-096",
+        "CI-097",
+        "CI-074",
+        "CI-080",
+        "CI-084",
+        "CI-092",
+        "CI-099",
+        "CI-118",
+        "CI-135"
+      ],
+      "signedReference": "Real pointer → same authorized Folder File/particular ROOMING and Pocketing FILE FILE TOWARD. Anchor given at sacral A [3,1.1,−3.175], separate from Seat ONE, modeled issuing pointer and XT Motor/Needle. Carry owning Standing, exact authored revision, preceding and succeeding XT references and discrete TURN.",
+      "remainingOperands": "Connect one exact authorized File election to the approached ROOMING/Pocketing, sacral source and ordered preceding/succeeding XT receipt without new persistence. Qualify mounted File-side Tail/Needle separately."
+    },
+    {
+      "name": "REAL PRETEND under Cushion; empty Pocketing and own material",
+      "operativeLocality": "seat-and-bodily-pivot",
+      "inheritedCI": [
+        "CI-094",
+        "CI-095",
+        "CI-050",
+        "CI-062",
+        "CI-075",
+        "CI-096",
+        "CI-097",
+        "CI-099",
+        "CI-104",
+        "CI-117",
+        "CI-119"
+      ],
+      "signedReference": "UP FROM DOWN, FROM DOWN UNDER, FROM HERE, FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE. The under-Cushion Table furnishes a pretend spatial Relationing through particular ROOMING/Pocketing.",
+      "remainingOperands": "Expose the under-Cushion office with the exact authorized origin and own In-Stringing-Mentings. Require no inferred transfer or false Head/Tail at empty entry."
+    },
+    {
+      "name": "Seat, signed sacral PITTONING and XT/YT hip corners",
+      "operativeLocality": "seat-and-bodily-pivot",
+      "inheritedCI": [
+        "CI-004",
+        "CI-011",
+        "CI-012",
+        "CI-013",
+        "CI-014",
+        "CI-015",
+        "CI-017",
+        "CI-044",
+        "CI-068"
+      ],
+      "signedReference": "FOUR HERE [±2,+2,0], +X lateral, −Z depth, +Y normal. Sacral [3,1.10,−3.175] at ¾ of .70 Pan. Seat ONE→sacral [0,+.10,−.175]. Patches .12×.12, separate rear-lower corner candidates and Cushion analog +.005 Z.",
+      "remainingOperands": "Existing numerical office is recovered. A finite supported corner-to-Pan/Cushion contact, mount and load must qualify independently."
+    },
+    {
+      "name": "Cushion, Wind Bag, Mixing, Valve and Tail phase",
+      "operativeLocality": "seat-and-bodily-pivot",
+      "inheritedCI": [
+        "CI-014",
+        "CI-015",
+        "CI-022",
+        "CI-023",
+        "CI-024",
+        "CI-051",
+        "CI-067",
+        "CI-068",
+        "CI-123",
+        "CI-129"
+      ],
+      "signedReference": ".06 mixing Y .94–1.00, .04 lower closure, .06 Pan. U3 [3.08,1.45,−2.10]→[3.08,.67,−2.82]. /15→/16→/17 +Y through Station 24. Exact authored Tail is 1.5931650944 from separate reliable SIX candidate.",
+      "remainingOperands": "Named Wind Bag inlet/outlet, Inkwell, actual Cushion delivery, mouth/support and installed flap motion require a common signed frame and loaded sweep."
+    },
+    {
+      "name": "Gallery Floor and Door",
+      "operativeLocality": "gallery-and-rooming",
+      "inheritedCI": [
+        "CI-049",
+        "CI-050",
+        "CI-053",
+        "CI-054",
+        "CI-056",
+        "CI-062",
+        "CI-064",
+        "CI-123"
+      ],
+      "signedReference": "Historical .60 Floor→Door gauge −90° about +Z, center delta [−.16,+.94,0], lower jamb +.64. Native survey and lower Cylinder are separately located.",
+      "remainingOperands": "Bind actual Door label, shape, supported path and Floor/Cabinet correspondence. Demonstrate same-Door receiving and independent stock clearance."
+    },
+    {
+      "name": "CUBICAL Cage camera and internal ZERO,ZERO",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "inheritedCI": [
+        "CI-012",
+        "CI-015",
+        "CI-031",
+        "CI-034",
+        "CI-037",
+        "CI-038",
+        "CI-063",
+        "CI-085",
+        "CI-130",
+        "CI-131",
+        "CI-144"
+      ],
+      "signedReference": "Ordered c-cage center [4.275128257,.495552166,−2.947043475]. Chest [3,1.43,−2.96]→Cage offset A [+1.275128257,−.934447834,+.012956525]. Actual camera named FROM CUBICAL Cage, offset from internal un-vanishing ZERO,ZERO.",
+      "remainingOperands": "Register real signed internal ZERO,ZERO, Cage optical origin, emitter, basis and phase. Keep shoulder, fixed, Eye and independent Light distinct."
+    },
+    {
+      "name": "Following Lanterning and elected carried camera",
+      "operativeLocality": "lanterning-and-ear",
+      "inheritedCI": [
+        "CI-031",
+        "CI-037",
+        "CI-038",
+        "CI-069",
+        "CI-070",
+        "CI-089",
+        "CI-092",
+        "CI-107",
+        "CI-108",
+        "CI-109",
+        "CI-130",
+        "CI-142"
+      ],
+      "signedReference": "One elected signed phase/target FROM HERE, with receipt-bound COB pose or fixed seated Eye as appropriate. +7.698297° Lean XT and +35.363395° Lean YT are historical address comparison.",
+      "remainingOperands": "Apply once to same recent authorized target/receipt and restore exact view, light and focus. A mounted independent emitter and finite post-opening route need qualification."
+    },
+    {
+      "name": "Invariant YT TO YT and recurring YT TOWARD YT",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "inheritedCI": [
+        "CI-008",
+        "CI-039",
+        "CI-051",
+        "CI-062",
+        "CI-074",
+        "CI-075",
+        "CI-084",
+        "CI-090",
+        "CI-092",
+        "CI-099",
+        "CI-141"
+      ],
+      "signedReference": "Keep YT TO YT invariant. Recurring YT TOWARD YT FROM HERE is retained HERE→TURN origin, with opposite preceding Tail. YT TOWARD YT FROM THERE retained by the receipt. YT TOWARD XT FROM HERE RE-ZIPPERING uses the same addressed Road.",
+      "remainingOperands": "The sourced lines and recurrence are recovered. Mounted same-Road carry requires loaded S-E-A-M/support, matched receiving head and explicit qualification."
+    },
+    {
+      "name": "Particular XT TOWARD YT and XT TO YT FROM HERE",
+      "operativeLocality": "projectioning-cross-and-seam",
+      "inheritedCI": [
+        "CI-005",
+        "CI-006",
+        "CI-008",
+        "CI-039",
+        "CI-074",
+        "CI-075",
+        "CI-080",
+        "CI-091",
+        "CI-092",
+        "CI-133",
+        "CI-139"
+      ],
+      "signedReference": "Particular directed XT TOWARD YT is the appointed Nozzle/bearing and authorship office. XT TO YT FROM HERE retains its distinct named locality. Existing opening YT from HERE represents XT TO XT TURN FROM DOWN UNDER.",
+      "remainingOperands": "Continue separate mesh relation, claimed signed appointed mounting, and new-Head predecessor qualification where needed."
+    },
+    {
+      "name": "Reciprocal signed Resolutioning and SEVENTH balance",
+      "operativeLocality": "collar-cage-and-deformation",
+      "inheritedCI": [
+        "CI-008",
+        "CI-016",
+        "CI-038",
+        "CI-039",
+        "CI-040",
+        "CI-083",
+        "CI-092",
+        "CI-127",
+        "CI-129",
+        "CI-139",
+        "CI-142"
+      ],
+      "signedReference": "Use exact directed Human clause in Workshop charge, with both sides and all FROM HEREs. Current station −5/+5: ±45° and ZERO residual .9358555137; current station 0 qualifies A/B; developed 1.8250540527 minus chord 1.6860901518 = .1389639009.",
+      "remainingOperands": "Reconcile native elected receivers and predecessor balance before fixing signed THREE-over-FOUR / FOUR-over-THREE, side and mounted curve transfer."
+    },
+    {
+      "name": "SEVENTH terminal to succeeding Head",
+      "operativeLocality": "cob-and-stringing",
+      "inheritedCI": [
+        "CI-006",
+        "CI-074",
+        "CI-075",
+        "CI-080",
+        "CI-083",
+        "CI-084",
+        "CI-088",
+        "CI-090",
+        "CI-092",
+        "CI-099",
+        "CI-141"
+      ],
+      "signedReference": "Consecutive TURNs same Holding with previous terminal equal to successor FROM Needle; same Road/material/revision. 50.7105931375° held and −1.3480962884° off-center signed change in earlier A trials.",
+      "remainingOperands": "Repeat on same authorized receipt pair for current visible carried consumer; mounted Tail-Cage support and intervention still qualify separately."
+    },
+    {
+      "name": "Ceiling, successor Flooring and THIS NEXT APPROACHING LANDINGING FROM HERE",
+      "operativeLocality": "gallery-and-rooming",
+      "inheritedCI": [
+        "CI-002",
+        "CI-003",
+        "CI-010",
+        "CI-053",
+        "CI-080",
+        "CI-081",
+        "CI-082",
+        "CI-088",
+        "CI-104",
+        "CI-117",
+        "CI-127",
+        "CI-140",
+        "CI-141"
+      ],
+      "signedReference": "Centers A [3,0,−2], [3,6,−2], [3,12,−2]. On the common boundary old Ceiling receiving normal −Y, successor Floor +Y in A. B +Z/−Z.",
+      "remainingOperands": "Same-Door supported admission, exact predecessor pin, finite independent forward Light, mounted Footing and a separate acquired receipt before promoting Floor."
+    },
+    {
+      "name": "STANDING versus REGARDING and exact Return",
+      "operativeLocality": "standing-file-and-return",
+      "inheritedCI": [
+        "CI-049",
+        "CI-088",
+        "CI-089",
+        "CI-092",
+        "CI-098",
+        "CI-099",
+        "CI-104",
+        "CI-117",
+        "CI-118",
+        "CI-120",
+        "CI-140",
+        "CI-142"
+      ],
+      "signedReference": "Keep the Human’s exact directions as registered. STANDING stands THROUGH BY WAY OF STANDING UP. REGARDING reads FROM HERE OVER ACROSS TOWARD THERE and reciprocal FROM THERE OVER ACROSS TOWARD HERE.",
+      "remainingOperands": "Verify authorized production receipt continuity and independent Human Furnishing once issued. Scoped acceptance and actual consequence are separate."
+    },
+    {
+      "name": "ONE Appliance, active shell, aperture, COB and writer",
+      "operativeLocality": "ninth-and-reciprocal-disclosure",
+      "inheritedCI": [
+        "CI-026",
+        "CI-052",
+        "CI-070",
+        "CI-071",
+        "CI-095",
+        "CI-099",
+        "CI-100",
+        "CI-103",
+        "CI-105",
+        "CI-119",
+        "CI-125",
+        "CI-132",
+        "CI-138",
+        "CI-142"
+      ],
+      "signedReference": "Same registered Thing and ordinary authoring through one active document. A/B preserves signed source/geometry and COB identity.",
+      "remainingOperands": "Continue independent Verification with owner-authorized same-document rejoin and held releases before applying any ordinary cutover."
+    }
+  ]
+}

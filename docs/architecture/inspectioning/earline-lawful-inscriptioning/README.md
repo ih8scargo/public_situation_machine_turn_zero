@@ -12,6 +12,8 @@ Read each of the 86 inherited Toy Box offices by its original intention, histori
 
 Place each concise inscription through its verified **native helical Letter-Caging** face, ordered interval, signed local frame and reliable transverse reference. Keep an accessible elected reading through the same aperture. Verified geometry and future exact mounting are distinguished from the proposed wording and use. [Native CUBICAL, Rail and surface placements](native-placement.md)
 
+For conjoint Fashioning I propose **“FROM HERE, UP BY THIS MUCH, ALONGSIDE WITH OUT BY THIS MUCH TOWARD THERE.”** The common-run comparison holds **45° PRETENDING** alongside the appointed **35.264389683° SEVENTH elevation**. It preserves the Human’s unassigned ONE extent. Print the exact furnished Invariant at each place it takes effect, with a source-bound highlight for every eligible RE-Referencing feature. The full locality atlas includes the Contraptioning frame and Road, FOUR-by-FOUR, Quadrangling and the separate Crossing and S-E-A-M. [UP BY and OUT BY](up-by-out-by.md) · [Invariant inscriptions and highlights](invariant-localities.md)
+
 Gobbs’s bounded rehearsal is already published at the served successor. This Return supplies independent ordinary evidence and proposals for subsequent wiring. Final Inscriptionings remain for conjoint Human Fashioning. The held body/receiver fit, Material Confirmationing, directed consequential RE-STEP, internal RE-SOUNDING, production cutover and Registry adoption retain existing authority. [Verification and Engineering handoff](verification.md)
 
 COMMON ONWARD.

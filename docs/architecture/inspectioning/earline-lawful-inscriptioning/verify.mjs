@@ -62,4 +62,26 @@ const supplement = "6bf0080caaad095a635e1ba100b6ec396f874b02:docs/correspondenci
 const humanSentence = git("show", supplement).split("\n").find(line => line.startsWith("> "))
 assert.ok(humanSentence)
 assert.ok(readFileSync(new URL("prepositionings.md", import.meta.url), "utf8").includes(humanSentence))
-console.log("Verified 86 inherited offices, the exact Human Inscriptioning, native reciprocal controls, and both served witnesses.")
+const atlas = read("invariant-localities.json")
+pin(atlas.registry)
+const registry = JSON.parse(git("show", atlas.registry.commit + ":" + atlas.registry.path))
+assert.equal(atlas.registry.revision, registry.currentRevision)
+assert.equal(atlas.rows.length, 145)
+assert.deepEqual(atlas.rows.map(({id, name}) => [id, name]),
+  registry.records.map(row => [row.id, row.canonicalName]))
+const assigned = Object.values(atlas.localities).flatMap(locality => locality.invariantIds)
+assert.equal(new Set(assigned).size, 145)
+assert.deepEqual([...assigned].sort(), atlas.rows.map(row => row.id))
+for (const row of atlas.rows) {
+  assert.ok(atlas.localities[row.operativeLocality].invariantIds.includes(row.id))
+  assert.ok(row.candidateQuietInscription && row.placementCondition && row.registryEntry)
+}
+const adoptedOffices = registry.inheritanceSuccessions.at(-1).records
+assert.equal(atlas.adoptedOffices.length, 14)
+assert.deepEqual(atlas.adoptedOffices.map(row => [row.name, row.inheritedCI]),
+  adoptedOffices.map(row => [row.office, row.inheritedCI]))
+assert.ok(atlas.adoptedOffices.every(row => atlas.localities[row.operativeLocality]))
+const actualElevation = Math.atan2(Math.SQRT1_2, 1) * 180 / Math.PI
+assert.ok(Math.abs(actualElevation - 35.264389683) < 1e-9)
+assert.ok(Math.abs(actualElevation - 45 - (-9.735610317)) < 1e-9)
+console.log("Verified 86 inherited offices, exact Human text, 145 invariant and 14 adopted office localities, native reciprocal controls, and both served witnesses.")
