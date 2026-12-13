@@ -1,0 +1,1203 @@
+{
+  "helical": {
+    "no_turn": "COB ONWARD requires the acquired source and its signed receipt. The prepared Eye course remains available for Regarding.",
+    "no_terminal": "COB ONWARD requires a receipt-bound terminal bearing in the same Holding.",
+    "a_step": {
+      "up": [
+        0.0,
+        0.125,
+        5.551115123125783e-17
+      ],
+      "degrees": 45
+    },
+    "b_step": {
+      "up": [
+        0.0,
+        0.0,
+        -0.125
+      ],
+      "degrees": 45
+    },
+    "prepared_stations": 17,
+    "wheel": null
+  },
+  "projectioning": {
+    "catalogue": {
+      "source": "civic-registration.json#/registration/inscription/letters",
+      "letters": [
+        {
+          "id": "inscription-letter-1",
+          "index": 1,
+          "interval": [
+            0.0,
+            0.04
+          ],
+          "glyph": "T"
+        },
+        {
+          "id": "inscription-letter-2",
+          "index": 2,
+          "interval": [
+            0.04,
+            0.08
+          ],
+          "glyph": "H"
+        },
+        {
+          "id": "inscription-letter-3",
+          "index": 3,
+          "interval": [
+            0.08,
+            0.12
+          ],
+          "glyph": "E"
+        },
+        {
+          "id": "inscription-letter-4",
+          "index": 4,
+          "interval": [
+            0.12,
+            0.16
+          ],
+          "glyph": "P"
+        },
+        {
+          "id": "inscription-letter-5",
+          "index": 5,
+          "interval": [
+            0.16,
+            0.2
+          ],
+          "glyph": "U"
+        },
+        {
+          "id": "inscription-letter-6",
+          "index": 6,
+          "interval": [
+            0.2,
+            0.24
+          ],
+          "glyph": "B"
+        },
+        {
+          "id": "inscription-letter-7",
+          "index": 7,
+          "interval": [
+            0.24,
+            0.28
+          ],
+          "glyph": "L"
+        },
+        {
+          "id": "inscription-letter-8",
+          "index": 8,
+          "interval": [
+            0.28,
+            0.32
+          ],
+          "glyph": "I"
+        },
+        {
+          "id": "inscription-letter-9",
+          "index": 9,
+          "interval": [
+            0.32,
+            0.36
+          ],
+          "glyph": "C"
+        },
+        {
+          "id": "inscription-letter-10",
+          "index": 10,
+          "interval": [
+            0.36,
+            0.4
+          ],
+          "glyph": "S"
+        },
+        {
+          "id": "inscription-letter-11",
+          "index": 11,
+          "interval": [
+            0.4,
+            0.44
+          ],
+          "glyph": "I"
+        },
+        {
+          "id": "inscription-letter-12",
+          "index": 12,
+          "interval": [
+            0.44,
+            0.48
+          ],
+          "glyph": "T"
+        },
+        {
+          "id": "inscription-letter-13",
+          "index": 13,
+          "interval": [
+            0.48,
+            0.52
+          ],
+          "glyph": "U"
+        },
+        {
+          "id": "inscription-letter-14",
+          "index": 14,
+          "interval": [
+            0.52,
+            0.56
+          ],
+          "glyph": "A"
+        },
+        {
+          "id": "inscription-letter-15",
+          "index": 15,
+          "interval": [
+            0.56,
+            0.6
+          ],
+          "glyph": "T"
+        },
+        {
+          "id": "inscription-letter-16",
+          "index": 16,
+          "interval": [
+            0.6,
+            0.64
+          ],
+          "glyph": "I"
+        },
+        {
+          "id": "inscription-letter-17",
+          "index": 17,
+          "interval": [
+            0.64,
+            0.68
+          ],
+          "glyph": "O"
+        },
+        {
+          "id": "inscription-letter-18",
+          "index": 18,
+          "interval": [
+            0.68,
+            0.72
+          ],
+          "glyph": "N"
+        },
+        {
+          "id": "inscription-letter-19",
+          "index": 19,
+          "interval": [
+            0.72,
+            0.76
+          ],
+          "glyph": "M"
+        },
+        {
+          "id": "inscription-letter-20",
+          "index": 20,
+          "interval": [
+            0.76,
+            0.8
+          ],
+          "glyph": "A"
+        },
+        {
+          "id": "inscription-letter-21",
+          "index": 21,
+          "interval": [
+            0.8,
+            0.84
+          ],
+          "glyph": "C"
+        },
+        {
+          "id": "inscription-letter-22",
+          "index": 22,
+          "interval": [
+            0.84,
+            0.88
+          ],
+          "glyph": "H"
+        },
+        {
+          "id": "inscription-letter-23",
+          "index": 23,
+          "interval": [
+            0.88,
+            0.92
+          ],
+          "glyph": "I"
+        },
+        {
+          "id": "inscription-letter-24",
+          "index": 24,
+          "interval": [
+            0.92,
+            0.96
+          ],
+          "glyph": "N"
+        },
+        {
+          "id": "inscription-letter-25",
+          "index": 25,
+          "interval": [
+            0.96,
+            1.0
+          ],
+          "glyph": "E"
+        }
+      ],
+      "inscription": "THE PUBLIC SITUATION MACHINE"
+    },
+    "opening": {
+      "address": [
+        18,
+        19
+      ],
+      "phase": null,
+      "clear_forward_line": null,
+      "registered_boundary": 0.72,
+      "signed_open_faces": null
+    },
+    "half_turn": {
+      "degrees": 180,
+      "intermediate_normal": null,
+      "moving_axis": null,
+      "receiving_assent": null
+    },
+    "correspondence": {
+      "bar_extents": 26,
+      "letter_extents": 25,
+      "ordered_signed_measure": null
+    },
+    "integrated_refusals": [
+      "Exact ordered Bar section bounds and signed 26-to-25 extent correspondence.",
+      "Finite opened N18/M19 stock faces, directed line and clear forward sweep through both solids and supports.",
+      "Signed moving half-turn trajectory, receiving face and the same identified Letter with ASSENT.",
+      "Signed Cage-to-Gallery mount tied to the exact originating custody and same receiver."
+    ],
+    "reversed_order_refused": true,
+    "altered_interior_not_in_catalogue_scope": true
+  },
+  "executable": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+  "synthetic_only": true,
+  "storybooking": {
+    "guards": [
+      "crossing-first",
+      "foreign-source",
+      "stale-revision",
+      "duplicate-crossing",
+      "held-re-step",
+      "loser-readback"
+    ],
+    "receipt": null,
+    "letters": [
+      " ",
+      "É",
+      " ",
+      "α",
+      " "
+    ],
+    "writes_acquisition": false
+  },
+  "motor": {
+    "text": " First α ",
+    "guards": [
+      "reciprocal-write",
+      "stale-turn",
+      "stale-token",
+      "wrong-Table",
+      "duplicate-turn",
+      "absent-equalization",
+      "no-material-ON-ON"
+    ],
+    "elected": [
+      0,
+      1,
+      3,
+      6
+    ],
+    "next_text": " Second β ",
+    "turn_indices": [
+      1,
+      2
+    ],
+    "held_older_during_draft": true,
+    "original_piece_and_track_exact": true,
+    "first_head": " ",
+    "track_tail_scope": "YT far Wall",
+    "first_furnished_tail": {
+      "actualPinning": null,
+      "center": [
+        3,
+        2.4,
+        -1
+      ],
+      "edge": [
+        [
+          2.94,
+          2.4,
+          -1.0
+        ],
+        [
+          3.06,
+          2.4,
+          -1.0
+        ]
+      ],
+      "material": null,
+      "source": "room-ribbon:1",
+      "width": 0.12
+    }
+  },
+  "tamping": {
+    "A": {
+      "square": {
+        "position": "square",
+        "source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · Square and TAMP OUT",
+        "interval": {
+          "a": [
+            [
+              3,
+              1.75,
+              -2.0875
+            ],
+            [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ]
+          ],
+          "from": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "toward": [
+            3,
+            2.263044102343151,
+            -1.2291377518489586
+          ],
+          "extent": 0.9999999999999998
+        },
+        "refusal": "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered.",
+        "chart": "A",
+        "held_here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "inverse_residual": 0.0,
+        "center": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "native_center": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "regarding": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+          "crossing": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "direction_a": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin_a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "proposed_plane": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          }
+        },
+        "projectioning": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+          "crossing": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "direction_a": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "origin_a": [
+            3,
+            3.63,
+            -1
+          ],
+          "proposed_plane": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        },
+        "joint": null,
+        "axis": [
+          0,
+          0.5130441023431511,
+          0.8583622481510413
+        ],
+        "boundary": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ],
+        "appointment": "927d8114fa53e6cbc000dc52c6232807ec7ccaca",
+        "pointingable": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+        "authored": null,
+        "locative": {
+          "first": null,
+          "successor": null
+        },
+        "displacement": [
+          0,
+          0.0,
+          0.0
+        ],
+        "independent_camera": {
+          "image": null,
+          "available": false,
+          "material": "joints-witness.json#/seam/string/4",
+          "station": 0,
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "aperture_parameter": 1.0465116279069768,
+          "aperture_source": "TransverseRegarding.read/4 · inner · reliable HERE",
+          "blocker": null,
+          "camera_source": "twentieth-c-relationings.json#/tongue/cup/centers/camera",
+          "inside_aperture": false,
+          "inside_tamping": true,
+          "tamping_parameter": 0.996203549544693,
+          "tamping_source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · tamp"
+        },
+        "native_boundary": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ]
+      },
+      "away": {
+        "position": "tamp",
+        "source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · Square and TAMP OUT",
+        "interval": {
+          "a": [
+            [
+              3,
+              1.75,
+              -2.0875
+            ],
+            [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ]
+          ],
+          "from": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "toward": [
+            3,
+            2.263044102343151,
+            -1.2291377518489586
+          ],
+          "extent": 0.9999999999999998
+        },
+        "refusal": "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered.",
+        "chart": "A",
+        "held_here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "inverse_residual": 0.0,
+        "center": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "native_center": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "regarding": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+          "crossing": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "direction_a": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin_a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "proposed_plane": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307694,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.1915254948590474
+            ]
+          }
+        },
+        "projectioning": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+          "crossing": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "direction_a": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "origin_a": [
+            3,
+            3.63,
+            -1
+          ],
+          "proposed_plane": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.515084292750022,
+            "point": [
+              2.513602075535627,
+              3.2222820266059156,
+              0.3757410829752832
+            ],
+            "inside": true,
+            "uv": [
+              0.3784005188839068,
+              0.9674246911141646
+            ]
+          }
+        },
+        "joint": null,
+        "axis": [
+          0,
+          0.5130441023431511,
+          0.8583622481510413
+        ],
+        "boundary": [
+          [
+            1,
+            1.2369558976568489,
+            -2.945862248151041
+          ],
+          [
+            5,
+            1.2369558976568489,
+            -2.945862248151041
+          ],
+          [
+            5,
+            3.2891323070294534,
+            0.4875867444531241
+          ],
+          [
+            1,
+            3.2891323070294534,
+            0.4875867444531241
+          ]
+        ],
+        "appointment": "927d8114fa53e6cbc000dc52c6232807ec7ccaca",
+        "pointingable": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+        "authored": null,
+        "locative": {
+          "first": null,
+          "successor": null
+        },
+        "displacement": [
+          0,
+          0.5130441023431511,
+          0.8583622481510413
+        ],
+        "independent_camera": {
+          "image": null,
+          "available": false,
+          "material": "joints-witness.json#/seam/string/4",
+          "station": 0,
+          "camera": [
+            6,
+            6,
+            -2
+          ],
+          "aperture_parameter": 1.0465116279069768,
+          "aperture_source": "TransverseRegarding.read/4 · inner · reliable HERE",
+          "blocker": null,
+          "camera_source": "twentieth-c-relationings.json#/tongue/cup/centers/camera",
+          "inside_aperture": false,
+          "inside_tamping": true,
+          "tamping_parameter": 0.996203549544693,
+          "tamping_source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · tamp"
+        },
+        "native_boundary": [
+          [
+            1,
+            1.2369558976568489,
+            -2.945862248151041
+          ],
+          [
+            5,
+            1.2369558976568489,
+            -2.945862248151041
+          ],
+          [
+            5,
+            3.2891323070294534,
+            0.4875867444531241
+          ],
+          [
+            1,
+            3.2891323070294534,
+            0.4875867444531241
+          ]
+        ]
+      }
+    },
+    "B": {
+      "square": {
+        "position": "square",
+        "source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · Square and TAMP OUT",
+        "interval": {
+          "a": [
+            [
+              3,
+              1.75,
+              -2.0875
+            ],
+            [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ]
+          ],
+          "from": [
+            6.0,
+            2.9324999999999997,
+            -1.35
+          ],
+          "toward": [
+            6.0,
+            3.790862248151041,
+            -1.8630441023431512
+          ],
+          "extent": 0.9999999999999998
+        },
+        "refusal": "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered.",
+        "chart": "B",
+        "held_here": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "inverse_residual": 0.0,
+        "center": [
+          6.0,
+          2.9324999999999997,
+          -1.35
+        ],
+        "native_center": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "regarding": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+          "crossing": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "direction_a": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin_a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "proposed_plane": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          }
+        },
+        "projectioning": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+          "crossing": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "direction_a": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "origin_a": [
+            3,
+            3.63,
+            -1
+          ],
+          "proposed_plane": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        },
+        "joint": null,
+        "axis": [
+          0.0,
+          0.8583622481510411,
+          -0.5130441023431511
+        ],
+        "boundary": [
+          [
+            4.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            8.0,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            8.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            4.0,
+            4.649224496302082,
+            -2.3760882046863023
+          ]
+        ],
+        "appointment": "927d8114fa53e6cbc000dc52c6232807ec7ccaca",
+        "pointingable": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+        "authored": null,
+        "locative": {
+          "first": null,
+          "successor": null
+        },
+        "displacement": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "independent_camera": {
+          "image": null,
+          "available": false,
+          "material": "joints-witness.json#/seam/string/4",
+          "station": 0,
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "aperture_parameter": 1.0465116279069768,
+          "aperture_source": "TransverseRegarding.read/4 · inner · reliable HERE",
+          "blocker": null,
+          "camera_source": "twentieth-c-relationings.json#/tongue/cup/centers/camera",
+          "inside_aperture": false,
+          "inside_tamping": true,
+          "tamping_parameter": 0.996203549544693,
+          "tamping_source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · tamp"
+        },
+        "native_boundary": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ]
+        ]
+      },
+      "away": {
+        "position": "tamp",
+        "source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · Square and TAMP OUT",
+        "interval": {
+          "a": [
+            [
+              3,
+              1.75,
+              -2.0875
+            ],
+            [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ]
+          ],
+          "from": [
+            6.0,
+            2.9324999999999997,
+            -1.35
+          ],
+          "toward": [
+            6.0,
+            3.790862248151041,
+            -1.8630441023431512
+          ],
+          "extent": 0.9999999999999998
+        },
+        "refusal": "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered.",
+        "chart": "B",
+        "held_here": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "inverse_residual": 2.220446049250313e-16,
+        "center": [
+          6.0,
+          3.790862248151041,
+          -1.8630441023431512
+        ],
+        "native_center": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "regarding": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+          "crossing": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "direction_a": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "origin_a": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "proposed_plane": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307694,
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.1915254948590474
+            ]
+          }
+        },
+        "projectioning": {
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+          "crossing": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "direction_a": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "origin_a": [
+            3,
+            3.63,
+            -1
+          ],
+          "proposed_plane": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.515084292750022,
+            "point": [
+              2.513602075535627,
+              3.2222820266059156,
+              0.3757410829752832
+            ],
+            "inside": true,
+            "uv": [
+              0.3784005188839068,
+              0.9674246911141646
+            ]
+          }
+        },
+        "joint": null,
+        "axis": [
+          0.0,
+          0.8583622481510411,
+          -0.5130441023431511
+        ],
+        "boundary": [
+          [
+            4.0,
+            2.0741377518489585,
+            -0.836955897656849
+          ],
+          [
+            8.0,
+            2.0741377518489585,
+            -0.836955897656849
+          ],
+          [
+            8.0,
+            5.507586744453124,
+            -2.8891323070294535
+          ],
+          [
+            4.0,
+            5.507586744453124,
+            -2.8891323070294535
+          ]
+        ],
+        "appointment": "927d8114fa53e6cbc000dc52c6232807ec7ccaca",
+        "pointingable": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+        "authored": null,
+        "locative": {
+          "first": null,
+          "successor": null
+        },
+        "displacement": [
+          0.0,
+          0.8583622481510411,
+          -0.5130441023431511
+        ],
+        "independent_camera": {
+          "image": null,
+          "available": false,
+          "material": "joints-witness.json#/seam/string/4",
+          "station": 0,
+          "camera": [
+            9.0,
+            3.0199999999999996,
+            -5.6
+          ],
+          "aperture_parameter": 1.0465116279069768,
+          "aperture_source": "TransverseRegarding.read/4 · inner · reliable HERE",
+          "blocker": null,
+          "camera_source": "twentieth-c-relationings.json#/tongue/cup/centers/camera",
+          "inside_aperture": false,
+          "inside_tamping": true,
+          "tamping_parameter": 0.996203549544693,
+          "tamping_source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · tamp"
+        },
+        "native_boundary": [
+          [
+            1,
+            1.2369558976568489,
+            -2.945862248151041
+          ],
+          [
+            5,
+            1.2369558976568489,
+            -2.945862248151041
+          ],
+          [
+            5,
+            3.2891323070294534,
+            0.4875867444531241
+          ],
+          [
+            1,
+            3.2891323070294534,
+            0.4875867444531241
+          ]
+        ]
+      }
+    }
+  }
+}

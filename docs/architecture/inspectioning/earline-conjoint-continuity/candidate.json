@@ -1,0 +1,758 @@
+{
+  "revision": "constitutional-invariants/2026-12-12.5-candidate-conjoint-continuity",
+  "active": false,
+  "authority": {
+    "commit": "b437e05fb5ee661add1a08d98b2d25a0b32fa501",
+    "path": "docs/correspondencing/earline-conjoint-constitutional-continuity-commissioning-2026-12-12.md",
+    "blob": "98e5ae2dbb1e8b1271766dca144bf8ebf091babd"
+  },
+  "adopted": {
+    "commit": "e7aa85e3cdf269f5c8e2628379fc77662fd3b54d",
+    "path": "docs/architecture/constitutional-invariants/register.json",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756"
+  },
+  "predecessor": {
+    "commit": "27ef012bb66181ec1409034faaea7bb6c62fe06a",
+    "path": "docs/architecture/inspectioning/earline-inherited-offices/continuity.json",
+    "blob": "effa4f5a8608eb01c8910b29feb762c4d4727db9"
+  },
+  "earlierCandidates": [
+    "b0b81fce02c992f1e81df3705b07908d181210a4",
+    "a095c093aec1b79e2355c843ceb9c5106fefff6c"
+  ],
+  "executable": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+  "buildReturn": "e7aa85e3cdf269f5c8e2628379fc77662fd3b54d",
+  "newIdentities": [],
+  "newDependencyEdges": [],
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "bill": {
+    "interim": "21f801d6d70adfe098ad294cb9954717b9573f09",
+    "final": {
+      "commit": "86a55f01656b6017e94de44efd5b4d47ce514d85",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/conjoint-fitting/README.md",
+      "blob": "616db3754ee9ee24c0de6e99efa4320f88509014"
+    }
+  },
+  "inheritedOffices": [
+    {
+      "key": "mixing-region",
+      "ids": [
+        "CI-014",
+        "CI-015",
+        "CI-049",
+        "CI-051",
+        "CI-053",
+        "CI-062",
+        "CI-064",
+        "CI-065",
+        "CI-076",
+        "CI-083",
+        "CI-084",
+        "CI-088",
+        "CI-096",
+        "CI-099",
+        "CI-104",
+        "CI-117",
+        "CI-123"
+      ]
+    },
+    {
+      "key": "seat-cushion-and-pan",
+      "ids": [
+        "CI-011",
+        "CI-013",
+        "CI-014",
+        "CI-015",
+        "CI-017",
+        "CI-022",
+        "CI-028",
+        "CI-029",
+        "CI-049",
+        "CI-051",
+        "CI-067",
+        "CI-068",
+        "CI-094",
+        "CI-095",
+        "CI-123",
+        "CI-128",
+        "CI-137"
+      ]
+    },
+    {
+      "key": "voicing-boxing",
+      "ids": [
+        "CI-012",
+        "CI-014",
+        "CI-015",
+        "CI-027",
+        "CI-028",
+        "CI-029",
+        "CI-075",
+        "CI-076",
+        "CI-084",
+        "CI-093",
+        "CI-096",
+        "CI-098",
+        "CI-099",
+        "CI-102",
+        "CI-104",
+        "CI-135",
+        "CI-139"
+      ]
+    },
+    {
+      "key": "inkwell-and-longhouse",
+      "ids": [
+        "CI-001",
+        "CI-039",
+        "CI-040",
+        "CI-045",
+        "CI-046",
+        "CI-049",
+        "CI-051",
+        "CI-064",
+        "CI-075",
+        "CI-076",
+        "CI-082",
+        "CI-083",
+        "CI-084",
+        "CI-088",
+        "CI-098",
+        "CI-099",
+        "CI-104",
+        "CI-106",
+        "CI-117",
+        "CI-127",
+        "CI-136",
+        "CI-140"
+      ]
+    },
+    {
+      "key": "gallery-floor-door",
+      "ids": [
+        "CI-049",
+        "CI-050",
+        "CI-051",
+        "CI-052",
+        "CI-053",
+        "CI-054",
+        "CI-056",
+        "CI-058",
+        "CI-059",
+        "CI-060",
+        "CI-062",
+        "CI-064",
+        "CI-075",
+        "CI-082",
+        "CI-088",
+        "CI-093",
+        "CI-096",
+        "CI-097",
+        "CI-099",
+        "CI-104",
+        "CI-117",
+        "CI-123"
+      ]
+    },
+    {
+      "key": "file-and-computer-offices",
+      "ids": [
+        "CI-011",
+        "CI-013",
+        "CI-014",
+        "CI-015",
+        "CI-017",
+        "CI-036",
+        "CI-038",
+        "CI-039",
+        "CI-049",
+        "CI-050",
+        "CI-074",
+        "CI-075",
+        "CI-084",
+        "CI-093",
+        "CI-094",
+        "CI-095",
+        "CI-096",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-123",
+        "CI-128",
+        "CI-134",
+        "CI-135",
+        "CI-144"
+      ]
+    },
+    {
+      "key": "mouthing-correspondencing",
+      "ids": [
+        "CI-039",
+        "CI-051",
+        "CI-064",
+        "CI-075",
+        "CI-076",
+        "CI-084",
+        "CI-088",
+        "CI-089",
+        "CI-091",
+        "CI-092",
+        "CI-096",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-104",
+        "CI-107",
+        "CI-108",
+        "CI-109",
+        "CI-117",
+        "CI-120",
+        "CI-142"
+      ]
+    },
+    {
+      "key": "harbor-gauge-block",
+      "ids": [
+        "CI-014",
+        "CI-021",
+        "CI-038",
+        "CI-039",
+        "CI-051",
+        "CI-064",
+        "CI-083",
+        "CI-087",
+        "CI-088",
+        "CI-104",
+        "CI-105",
+        "CI-107",
+        "CI-108",
+        "CI-109",
+        "CI-117",
+        "CI-123",
+        "CI-125",
+        "CI-139",
+        "CI-140",
+        "CI-142"
+      ]
+    },
+    {
+      "key": "oscillationing-airiness-gauge",
+      "ids": [
+        "CI-004",
+        "CI-010",
+        "CI-021",
+        "CI-022",
+        "CI-024",
+        "CI-025",
+        "CI-038",
+        "CI-039",
+        "CI-044",
+        "CI-051",
+        "CI-063",
+        "CI-064",
+        "CI-083",
+        "CI-084",
+        "CI-089",
+        "CI-092",
+        "CI-104",
+        "CI-106",
+        "CI-117",
+        "CI-123",
+        "CI-124",
+        "CI-139",
+        "CI-142"
+      ]
+    },
+    {
+      "key": "eye-light-current-phase",
+      "ids": [
+        "CI-014",
+        "CI-026",
+        "CI-027",
+        "CI-031",
+        "CI-034",
+        "CI-035",
+        "CI-036",
+        "CI-037",
+        "CI-038",
+        "CI-039",
+        "CI-040",
+        "CI-051",
+        "CI-085",
+        "CI-086",
+        "CI-091",
+        "CI-117",
+        "CI-125",
+        "CI-139",
+        "CI-142",
+        "CI-144"
+      ]
+    },
+    {
+      "key": "bellows-knotting-resounding",
+      "ids": [
+        "CI-022",
+        "CI-023",
+        "CI-024",
+        "CI-038",
+        "CI-039",
+        "CI-051",
+        "CI-065",
+        "CI-075",
+        "CI-076",
+        "CI-083",
+        "CI-084",
+        "CI-085",
+        "CI-086",
+        "CI-088",
+        "CI-091",
+        "CI-099",
+        "CI-104",
+        "CI-117",
+        "CI-123",
+        "CI-139",
+        "CI-142"
+      ]
+    },
+    {
+      "key": "netting-bell-and-attending",
+      "ids": [
+        "CI-064",
+        "CI-069",
+        "CI-070",
+        "CI-071",
+        "CI-079",
+        "CI-088",
+        "CI-089",
+        "CI-099",
+        "CI-104",
+        "CI-106",
+        "CI-107",
+        "CI-108",
+        "CI-109",
+        "CI-110",
+        "CI-113",
+        "CI-117",
+        "CI-125",
+        "CI-132",
+        "CI-133",
+        "CI-139",
+        "CI-142"
+      ]
+    }
+  ],
+  "proposed": [
+    {
+      "priority": 1,
+      "key": "same-authored-occasion",
+      "status": "active readbacks verified; acquired conjoint witness required",
+      "anchors": [
+        {
+          "id": "CI-049",
+          "name": "The originating Theatre Groundward Standing"
+        },
+        {
+          "id": "CI-050",
+          "name": "The particular HERE-to-THERE Pocketing Standing"
+        },
+        {
+          "id": "CI-062",
+          "name": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING"
+        },
+        {
+          "id": "CI-075",
+          "name": "YT TOWARD YT as the newly furnished material"
+        },
+        {
+          "id": "CI-083",
+          "name": "JANUSITE width, thickness, developed material measure and conservation"
+        },
+        {
+          "id": "CI-084",
+          "name": "The Head and Tail of String and their differentiated offices"
+        },
+        {
+          "id": "CI-088",
+          "name": "Qualified RE-STEP and consequential Standing"
+        },
+        {
+          "id": "CI-099",
+          "name": "Continuing authored material, identity, revision and provenance"
+        },
+        {
+          "id": "CI-104",
+          "name": "The distinction between actual qualification and expressly PRETEND AT REST"
+        },
+        {
+          "id": "CI-129",
+          "name": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry"
+        }
+      ],
+      "sources": [
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+          "blob": "7fbf5e06c19ced46b745696f59b6bc250ae5ae54"
+        },
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+          "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+        },
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+          "blob": "435dbb82871add515aefd4cd11118b75b5467c0d"
+        },
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_sensory.ex",
+          "blob": "73d42c097c625c8247a9386eeadcc4808d4dec0d"
+        },
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/grounding/cabinet.ex",
+          "blob": "ba3206a72428770635b095b6ab2754ed57096328"
+        }
+      ],
+      "positive": "One private synthetic Holding and original Pocketing, then exact authorized File and ordered graphemes, exact scoped draft, staged and acquired PRETEND TURN, File digest and signed material Head and Tail, resolution at same receiver. Compare Paper/Table's reference, ON-ON's prospective Road and UNDULATIONING's acquired Road through that one succession, each labeled with phase.",
+      "contrary": [
+        "wrong Holding",
+        "stale source digest or revision",
+        "same text from a different File",
+        "earlier TURN",
+        "duplicate election",
+        "reservation wall presented as admitted material Tail",
+        "locative receipt presented as material receipt"
+      ],
+      "expected": "Refuse the mutated claim while preserving both receipts, every earlier piece, exact File and current authority.",
+      "replay": "Connected current source reads and synthetic TURNs 1 and 2 are independently verified. Required acquired conjoint trace with simultaneous measured receiver remains held."
+    },
+    {
+      "priority": 2,
+      "key": "finite-projectioning-and-semantic-gate",
+      "status": "catalogue and prepared normals retained; installed passage held",
+      "anchors": [
+        {
+          "id": "CI-038",
+          "name": "The differentiated Regarding ray and illumination ray"
+        },
+        {
+          "id": "CI-083",
+          "name": "JANUSITE width, thickness, developed material measure and conservation"
+        },
+        {
+          "id": "CI-085",
+          "name": "The twenty-five-letter Projectioning law"
+        },
+        {
+          "id": "CI-086",
+          "name": "The N-to-M RETURN interval and inherited half-twist"
+        },
+        {
+          "id": "CI-091",
+          "name": "RE-SOUNDING"
+        },
+        {
+          "id": "CI-123",
+          "name": "Finite Pan, Bridge and native RAIL receiver"
+        },
+        {
+          "id": "CI-139",
+          "name": "THE PROJECTIONING LAW"
+        },
+        {
+          "id": "CI-142",
+          "name": "THE LAW OF RECIPROCAL PRESENTATIONING"
+        }
+      ],
+      "sources": [
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex",
+          "blob": "c09af7142e626d25984c8fc570664f7dc26683b2"
+        },
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex",
+          "blob": "35a8ec72edf2b5287603bec333f1b513e23601e6"
+        },
+        {
+          "commit": "e7aa85e3cdf269f5c8e2628379fc77662fd3b54d",
+          "path": "docs/architecture/constitutional-invariants/engineering-round.mjs",
+          "blob": "0f0a0538be24c232ea3eb46d4a25ec5d7453b6f6"
+        }
+      ],
+      "positive": "Exact 25 ordered native Letters, N18 and M19 shared .72 endpoint, finite interior samples from the original source, ordered signed 26-to-25 overlap, opening and receiving stock in the same phase, signed moving axis and intermediate normal, same Letter and receiver ASSENT.",
+      "contrary": [
+        "reverse native Letter order",
+        "alter interior N18 purchase with unchanged exterior interval",
+        "invent a clear unopened face",
+        "shorten actual sweep support",
+        "swap ±90° normals",
+        "wrong receiver or missing ASSENT"
+      ],
+      "expected": "The catalogue rejects wrong order. The separate semantic installed witness also rejects the interior mutation and any missing mounted operand. Positive FOUR and finite Light refusal remain available."
+    },
+    {
+      "priority": 3,
+      "key": "directional-tamping",
+      "status": "qualified PRETEND; independent Rays remain scoped",
+      "anchors": [
+        {
+          "id": "CI-004",
+          "name": "The two differentiated invariant FOUR × FOUR Squares"
+        },
+        {
+          "id": "CI-035",
+          "name": "The Looking THROUGHING THROUGHING Glass"
+        },
+        {
+          "id": "CI-038",
+          "name": "The differentiated Regarding ray and illumination ray"
+        },
+        {
+          "id": "CI-064",
+          "name": "LONGHOUSE Gallery and the continuing RAIL LINE"
+        },
+        {
+          "id": "CI-083",
+          "name": "JANUSITE width, thickness, developed material measure and conservation"
+        },
+        {
+          "id": "CI-104",
+          "name": "The distinction between actual qualification and expressly PRETEND AT REST"
+        },
+        {
+          "id": "CI-125",
+          "name": "The invariant aperture and its shared projected picking"
+        },
+        {
+          "id": "CI-130",
+          "name": "Conjoint fixed Table and particular Snail House Camera offices"
+        },
+        {
+          "id": "CI-139",
+          "name": "THE PROJECTIONING LAW"
+        },
+        {
+          "id": "CI-142",
+          "name": "THE LAW OF RECIPROCAL PRESENTATIONING"
+        }
+      ],
+      "sources": [
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+          "blob": "33eec6199a74dfdb8ebc0872dda81f766bbc3450"
+        },
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+          "blob": "435dbb82871add515aefd4cd11118b75b5467c0d"
+        },
+        {
+          "commit": "927d8114fa53e6cbc000dc52c6232807ec7ccaca",
+          "path": "docs/correspondencing/gobbs-tamping-re-referencing-addendum-2026-12-12.md",
+          "blob": "1f10bb7b9e573dee1171a86fb49fca150f2b43c0"
+        }
+      ],
+      "positive": "From registered constitutional:HERE Square elect AWAY exactly one native V; TOWARD returns to the same Square; same Human HERE, source, authored material and both locative occasions in each chart; independent Eye and Light remain addressed.",
+      "contrary": [
+        "overtravel each end",
+        "stale election",
+        "move Human HERE instead of reference",
+        "substitute Light for Eye",
+        "substitute the Camera drawing for the fixed Camera"
+      ],
+      "expected": "Preserve the entering pose, source, File, receipts and TURN. Refuse a finite material ray meeting until actual receiver incidence exists."
+    },
+    {
+      "priority": 4,
+      "key": "bodily-cob-onward",
+      "status": "ordinary source guard and prepared Eye enriched; loaded continuation unqualified",
+      "anchors": [
+        {
+          "id": "CI-064",
+          "name": "LONGHOUSE Gallery and the continuing RAIL LINE"
+        },
+        {
+          "id": "CI-073",
+          "name": "The COB's proximate WEDGING Presentationing"
+        },
+        {
+          "id": "CI-081",
+          "name": "The inherited six-extent RE-STEP measure"
+        },
+        {
+          "id": "CI-082",
+          "name": "Little ROUNDING Footings and their lawful appointment and subdivision"
+        },
+        {
+          "id": "CI-083",
+          "name": "JANUSITE width, thickness, developed material measure and conservation"
+        },
+        {
+          "id": "CI-084",
+          "name": "The Head and Tail of String and their differentiated offices"
+        },
+        {
+          "id": "CI-088",
+          "name": "Qualified RE-STEP and consequential Standing"
+        },
+        {
+          "id": "CI-104",
+          "name": "The distinction between actual qualification and expressly PRETEND AT REST"
+        },
+        {
+          "id": "CI-139",
+          "name": "THE PROJECTIONING LAW"
+        }
+      ],
+      "sources": [
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/helical_next.ex",
+          "blob": "c3b5723c5613df5d17786fad2f56c597a70c0525"
+        },
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex",
+          "blob": "fc1c46973ebe10aa244384a037f2ea548ebed95b"
+        },
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex",
+          "blob": "16ed69063222e9f95b1763b21a19f1e8b5abeb15"
+        }
+      ],
+      "positive": "Carry the exact receipt-bound acquired terminal to finite entry, four loaded Roller Feet and continuing Line in the same moving frame, directed supported sweep and finite exit. Test the separate prepared Eye step and inverse.",
+      "contrary": [
+        "camera-only station or same ordinal offered as bodily terminal",
+        "foreign predecessor or nil terminal",
+        "continued Line elsewhere",
+        "merely near Rail or reversed entry/exit"
+      ],
+      "expected": "No bodily move or receipt when mount is absent. Positive +45° Eye Regarding remains available from its fixed seated locality."
+    },
+    {
+      "priority": 5,
+      "key": "pittoning-camera-string-line-bar",
+      "status": "directed appointment recovered; common finite terminal unqualified",
+      "anchors": [
+        {
+          "id": "CI-031",
+          "name": "The invariant Camera locality at the ceiling of the Snail House"
+        },
+        {
+          "id": "CI-034",
+          "name": "The invariant Camera THREE UP FROM the Table"
+        },
+        {
+          "id": "CI-038",
+          "name": "The differentiated Regarding ray and illumination ray"
+        },
+        {
+          "id": "CI-049",
+          "name": "The originating Theatre Groundward Standing"
+        },
+        {
+          "id": "CI-064",
+          "name": "LONGHOUSE Gallery and the continuing RAIL LINE"
+        },
+        {
+          "id": "CI-075",
+          "name": "YT TOWARD YT as the newly furnished material"
+        },
+        {
+          "id": "CI-083",
+          "name": "JANUSITE width, thickness, developed material measure and conservation"
+        },
+        {
+          "id": "CI-084",
+          "name": "The Head and Tail of String and their differentiated offices"
+        },
+        {
+          "id": "CI-086",
+          "name": "The N-to-M RETURN interval and inherited half-twist"
+        },
+        {
+          "id": "CI-130",
+          "name": "Conjoint fixed Table and particular Snail House Camera offices"
+        },
+        {
+          "id": "CI-144",
+          "name": "Conjoint originating String Line and Snail House Camera Eye"
+        }
+      ],
+      "sources": [
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+          "blob": "33eec6199a74dfdb8ebc0872dda81f766bbc3450"
+        },
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+          "blob": "435dbb82871add515aefd4cd11118b75b5467c0d"
+        },
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md",
+          "blob": "bfd452046f3b3a2fb036615a4d3f171f9ac84861"
+        }
+      ],
+      "positive": "PITTONING stands FROM its exact Camera TOWARD that Camera in Regarding, THROUGH it at the terminating occasion. The same String crosses the finite particular Line on the same Bar and uses the exact Head, predecessor and terminal address.",
+      "contrary": [
+        "ordinary Eye or scene camera substituted",
+        "archived /4 and /5 samples merged",
+        "centerlines considered occupied stock",
+        "foreign terminal",
+        "plane hit beyond the target"
+      ],
+      "expected": "Keep the current situated /4 refusal and Bellows receiver distinct until one exact mounted operating proposition meets all three directed offices."
+    },
+    {
+      "priority": 6,
+      "key": "ia-scope",
+      "status": "historical actual route verified; current AT REST guarded",
+      "anchors": [
+        {
+          "id": "CI-104",
+          "name": "The distinction between actual qualification and expressly PRETEND AT REST"
+        }
+      ],
+      "authorities": [
+        "IA-01",
+        "IA-02",
+        "IA-03"
+      ],
+      "sources": [
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/inaugural_inspectioning.ex",
+          "blob": "1e69af144ae314642aed5c21052af61b086dc5a1"
+        },
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero/architecture/morphological_inspectioning.ex",
+          "blob": "d630840dee7a2b28f35664d8adcec983ab9591c4"
+        },
+        {
+          "commit": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+          "path": "lib/public_situation_machine_turn_zero_web/endpoint.ex",
+          "blob": "44d11f87d23d080782081f11228640a5136fb968"
+        }
+      ],
+      "positive": "Complete inherited and morphology checks in the exact historical fixture. A separate explicit sample override makes only its named request available while incomplete evidence is retained across reload.",
+      "contrary": [
+        "borrow override for other request",
+        "stale writer",
+        "unregistered source",
+        "assert ordered complete after override",
+        "create external grant"
+      ],
+      "expected": "Refuse scope escape. Keep the historical witness address independent of the guarded 4402 profile."
+    }
+  ]
+}

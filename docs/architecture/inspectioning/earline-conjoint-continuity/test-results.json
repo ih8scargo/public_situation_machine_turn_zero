@@ -1,0 +1,91 @@
+{
+  "executable": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+  "mixPrecommit": {
+    "result": "passed",
+    "tests": 557,
+    "failures": 0,
+    "skipped": 1,
+    "scope": "exact operative tree plus documentation entry, isolated migrated test database"
+  },
+  "focusedExUnit": {
+    "result": "passed",
+    "tests": 26,
+    "failures": 0,
+    "suites": [
+      "cabinet_test",
+      "ninth_perch_groundward_test",
+      "storybooking_test",
+      "inaugural_inspectioning_test",
+      "morphological_inspectioning_test",
+      "card_motor_test",
+      "sensory_regarding_test"
+    ]
+  },
+  "connected": [
+    {
+      "script": "browser.mjs",
+      "scope": "4402 read-only and isolated historical 4467",
+      "result": "passed",
+      "layouts": 3
+    },
+    {
+      "script": "test/browser/appliance_roundabout_succession.mjs",
+      "scope": "isolated exact ordinary",
+      "result": "passed",
+      "layouts": 3
+    },
+    {
+      "script": "test/browser/appliance_integrated_roundabout.mjs",
+      "scope": "isolated exact ordinary",
+      "result": "passed",
+      "layouts": 3
+    },
+    {
+      "script": "test/browser/appliance_helical_next.mjs",
+      "scope": "isolated exact ordinary desktop, connected reconnect",
+      "result": "passed",
+      "layouts": 1,
+      "serviceRestart": false
+    }
+  ],
+  "comparisonAttempts": [
+    {
+      "script": "test/browser/appliance_encompassing_cards.mjs",
+      "outcome": "older fixture expects initially visible draft; current ordinary editor opens separately; current read-only replacement passed"
+    },
+    {
+      "script": "test/browser/tenth_inspectioning.mjs",
+      "outcome": "current profile redirects historical Gallery entrance to AT REST; separately configured historical IA steps passed"
+    },
+    {
+      "script": "test/browser/eleventh_morphology.mjs",
+      "outcome": "current profile returns 404 for historical IA; isolated direct route passed"
+    }
+  ],
+  "gate": {
+    "gobbsStructuralRange": "passed",
+    "gobbsHallwayRelease": "held as appointed",
+    "reason": "The Return records a held appliance release"
+  },
+  "browserReplay": {
+    "disposablePort": 4466,
+    "isolatedHistoryPort": 4467,
+    "requiredOrdinaryEnv": [
+      "PSM_CONSTITUTIONAL_SUCCESSION=1",
+      "PSM_TWO_ZERO_LOCALITIES=1",
+      "PSM_THIRTIETH_PORT=4466",
+      "separate PSM_DEV_DATABASE",
+      "separate PSM_GROUNDWARD_CABINET_ROOT"
+    ],
+    "browserEnv": [
+      "PSM_BROWSER_MACHINE_URL=http://127.0.0.1:4466/machine/at-rest",
+      "THIRTIETH_EXPECT_BUILD=46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+      "STEERING_PLAYWRIGHT",
+      "STEERING_CHROMIUM"
+    ],
+    "helicalEnv": [
+      "PSM_VIEWPORT_WIDTH=1280",
+      "PSM_RESTART_SERVICE=0"
+    ]
+  }
+}
