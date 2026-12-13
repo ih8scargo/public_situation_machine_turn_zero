@@ -2472,3 +2472,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## December 13 — Gobbs — Seat Pan aperture invariance
 
 [Human-issued addendum](gobbs-seat-pan-aperture-invariance-addendum-2026-12-13.md): intentional directed refusal, historical polygon registration, Constitutional Invariants protection and actual consumer verification. Human delivery pending.
+
+
+## December 13 — Gobbs — Projectioning Ray THROUGH as the Line
+
+[Human-issued protective addendum](gobbs-projectioning-ray-line-addendum-2026-12-13.md): distinct Rays, intentional finite miss, Line standing UP FROM DOWN UNDER, inherited Constitutional Invariants protection. Human delivery pending.
