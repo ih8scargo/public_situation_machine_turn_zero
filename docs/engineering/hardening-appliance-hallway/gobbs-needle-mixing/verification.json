@@ -1,0 +1,2159 @@
+{
+  "executable": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+  "antecedent": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "authority": {
+    "human": "ba63f3690400ee1f45a8a01e8c2d77a63a8dd487",
+    "bill": "fe10484e8b8c13ca042d53c4b620afa842d22a6d",
+    "billCornerReadback": "a4129c06ffa88f11c0bcadd5685fe3c2fb42ac10",
+    "earlineAudit": "506dadf55b653c17d82dfe93fe8b87a168e56e0f",
+    "earlinePublishedAtlas": "e66b017b75906216ebbf1c8856d06581057f3525"
+  },
+  "interim": {
+    "filing": "3e90410e018e2e49801c56a29ffe67f4c4471a95",
+    "prepared": "df538eddecd13e0ba3862646c33b24ad89285ffb"
+  },
+  "protectedSourceBlobs": {
+    "docs/architecture/constitutional-invariants/register.json": "fdd906f1a20ed1e527e398b93149864167841756",
+    "priv/grounding/twentieth/twentieth-c-relationings.json": "aa66ac5263747d44d61c8ad3b3c708b31c84cc2d",
+    "priv/grounding/twentieth/lawful-relationings.json": "66eb4f7e4ba19db65c4302a5916aa5e442dfdc9b",
+    "priv/grounding/twentieth/continuing-relationings.json": "35597157fc1c5d3f288c900c668008c460c66aa2",
+    "docs/architecture/inspectioning/one-working-machine/operating-witness.json": "1196d15d06b3f5737da3b34137fed6743d51021d",
+    "lib/public_situation_machine_turn_zero/architecture/card_motor.ex": "7fbf5e06c19ced46b745696f59b6bc250ae5ae54",
+    "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex": "230b4c1fc82f92b6fdc49bc1259bd72179aa0800",
+    "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex": "2a2e86bdf84c6334e862f4307cbed95ab160cd0d",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex": "435dbb82871add515aefd4cd11118b75b5467c0d"
+  },
+  "local": {
+    "mixPrecommit": {
+      "tests": 564,
+      "failures": 0,
+      "skipped": 1,
+      "protectedChecks": "passed"
+    },
+    "node": {
+      "tests": 272,
+      "failures": 0
+    },
+    "lockedFilingRunner": "test/public_situation_machine_turn_zero/architecture/authored_origin_test.exs",
+    "nativeSignedRunner": "test/public_situation_machine_turn_zero/architecture/needle_mixing_regarding_test.exs",
+    "transportTrial": "The direct browser close first left the socket closed. The witness then used an explicit normal reconnect handshake and verified renewal of the signed reciprocal token, preservation of the earlier pose, and exact Return."
+  },
+  "nativeSections": {
+    "A": {
+      "authority": "fe10484e8b8c13ca042d53c4b620afa842d22a6d",
+      "bar": {
+        "free": "across",
+        "terminal": {
+          "source": "docs/engineering/hardening-appliance-hallway/final-readiness/elevation-half/README.md#terminal-elevation-over-across-and-through-seventh",
+          "angular_interchange": "refused",
+          "over_across": {
+            "bearing": [
+              -0.7071067811865475,
+              0.7071067811865475,
+              0.0
+            ],
+            "degrees": 135
+          },
+          "roll": {
+            "start": [
+              [
+                -0.7071067811865475,
+                0.7071067811865475,
+                0.0
+              ],
+              [
+                -0.408248290463863,
+                -0.408248290463863,
+                0.816496580927726
+              ],
+              [
+                0.5773502691896258,
+                0.5773502691896258,
+                0.5773502691896258
+              ]
+            ],
+            "toward": [
+              [
+                0.7071067811865475,
+                -0.7071067811865475,
+                -0.0
+              ],
+              [
+                0.408248290463863,
+                0.408248290463863,
+                -0.816496580927726
+              ],
+              [
+                0.5773502691896258,
+                0.5773502691896258,
+                0.5773502691896258
+              ]
+            ],
+            "degrees": 180
+          }
+        },
+        "source": "priv/grounding/twentieth/continuing-relationings.json#/pivot",
+        "body_lower": {
+          "axis": [
+            0,
+            -1,
+            0
+          ],
+          "degrees": 90
+        },
+        "body_upper": {
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "degrees": 45
+        },
+        "fold_limit": 45,
+        "held": [
+          "out",
+          "up"
+        ],
+        "inscription": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING",
+        "issued_seam": [
+          [
+            1.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          [
+            5.0,
+            1.0999999999999999,
+            -1.0
+          ]
+        ],
+        "mounted_joint": null,
+        "seated": [
+          [
+            1.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          [
+            5.0,
+            1.0999999999999999,
+            -1.0
+          ]
+        ],
+        "signed_axis": [
+          1,
+          0,
+          0
+        ]
+      },
+      "chains": {
+        "needle": {
+          "path": [
+            [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            [
+              2.3,
+              1.55,
+              -1.4
+            ]
+          ],
+          "span": 0.3500000000000001,
+          "axis": [
+            0.0,
+            1.0,
+            0.0
+          ]
+        },
+        "developed_mixing": 0.55,
+        "seventh": {
+          "path": [
+            [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            [
+              3.18,
+              1.19,
+              -3.02
+            ]
+          ],
+          "extent": 0.27,
+          "vector": [
+            0.0,
+            0.27,
+            0.0
+          ]
+        },
+        "seventh_reverse": {
+          "path": [
+            [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ]
+          ],
+          "vector": [
+            -0.0,
+            -0.27,
+            -0.0
+          ],
+          "continuation_through_five": null
+        },
+        "sixth": {
+          "path": [
+            [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            [
+              3.18,
+              1.47,
+              -3.02
+            ]
+          ],
+          "extent": 0.28,
+          "vector": [
+            0.0,
+            0.28,
+            0.0
+          ]
+        }
+      },
+      "medium": {
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "appointments": [
+          "MEDIUM CASE",
+          "MEDIUM SHOE",
+          "STEADY PLUS STEADY"
+        ],
+        "foot_rest": [
+          3,
+          0.94,
+          -3
+        ],
+        "hips": {
+          "left": [
+            3.187101451878825,
+            1.18,
+            -3.121679772085675
+          ],
+          "right": [
+            2.842418738324553,
+            1.18,
+            -3.0609029099022496
+          ]
+        },
+        "projectioning_light": [
+          3,
+          3.63,
+          -1
+        ],
+        "regarding_eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "stations": [
+        {
+          "id": "needle-upper",
+          "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1",
+          "inverse": [
+            2.3,
+            1.55,
+            -1.4
+          ],
+          "office": "Needle upper tip",
+          "point": [
+            2.3,
+            1.55,
+            -1.4
+          ],
+          "eligibility": "prepared_comparison"
+        },
+        {
+          "id": "needle-lower",
+          "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0",
+          "inverse": [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          "office": "Needle lower FROM",
+          "point": [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          "eligibility": "prepared_comparison"
+        },
+        {
+          "id": "mixing-upstanding",
+          "source": "/route/ribbon/17",
+          "inverse": [
+            3.18,
+            1.47,
+            -3.02
+          ],
+          "office": "SIXTH AT REST · Mixing UPSTANDING",
+          "point": [
+            3.18,
+            1.47,
+            -3.02
+          ],
+          "eligibility": "prepared_comparison"
+        },
+        {
+          "id": "valve",
+          "source": "/route/ribbon/16",
+          "inverse": [
+            3.18,
+            1.19,
+            -3.02
+          ],
+          "office": "Groundward Selectioning Valve",
+          "point": [
+            3.18,
+            1.19,
+            -3.02
+          ],
+          "eligibility": "prepared_comparison"
+        },
+        {
+          "id": "mixing-onward",
+          "source": "/route/ribbon/15",
+          "inverse": [
+            3.18,
+            0.9199999999999999,
+            -3.02
+          ],
+          "office": "SEVENTH · Mixing ONWARD",
+          "point": [
+            3.18,
+            0.9199999999999999,
+            -3.02
+          ],
+          "eligibility": "prepared_comparison"
+        }
+      ],
+      "valve": {
+        "source": "ClaspedSections.valve/0 · operating-witness.json#/route/ribbon",
+        "face": [
+          [
+            3.12,
+            1.19,
+            -3.0099999999999993
+          ],
+          [
+            3.24,
+            1.19,
+            -3.0099999999999993
+          ],
+          [
+            3.24,
+            1.19,
+            -3.0300000000000007
+          ],
+          [
+            3.12,
+            1.19,
+            -3.0300000000000007
+          ]
+        ],
+        "native_pan": {
+          "closureExtent": 0.040000000000000036,
+          "heightFromTongue": 0.040000000000000036,
+          "independentRelief": {
+            "extent": [
+              0.3,
+              0.3
+            ],
+            "margin": 0.0423678656958586
+          },
+          "lowerReference": [
+            3.0,
+            1.0,
+            -3.0
+          ],
+          "marginAboveClosure": 0.0,
+          "nativeStation24": {
+            "margin": -0.1499999999999999,
+            "occupiedPassageAvailable": false,
+            "point": [
+              3.18,
+              1.04,
+              -3.02
+            ],
+            "source": "operating-witness.json#/route/native/refusals/0"
+          },
+          "point": [
+            3.18,
+            1.04,
+            -3.02
+          ],
+          "projectedContinuationAvailable": false,
+          "source": "ClaspedSections.references/0 · Tongue return and Pan axle underside",
+          "standing": "on the closure boundary",
+          "upperReference": [
+            3,
+            1.04,
+            -3
+          ]
+        },
+        "installed_actuation": null,
+        "enclosure": 0.06000000000000005,
+        "lower_closure": 0.040000000000000036,
+        "native_lower": {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "finiteContact": true,
+          "forwardInsideSection": true,
+          "intersection": [
+            3.18,
+            1.19,
+            -3.02
+          ],
+          "origin": [
+            3.18,
+            0.9199999999999999,
+            -3.02
+          ],
+          "parameter": 0.27,
+          "signedIncidence": 1.0,
+          "signedSpan": 0.27
+        },
+        "native_needle": {
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "finiteContact": false,
+          "forwardInsideSection": false,
+          "intersection": [
+            2.3,
+            1.19,
+            -1.4
+          ],
+          "origin": [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          "parameter": -0.010000000000000009,
+          "signedIncidence": 1.0,
+          "signedSpan": 0.3500000000000001
+        },
+        "native_upper_reverse": {
+          "direction": [
+            -0.0,
+            -1.0,
+            -0.0
+          ],
+          "finiteContact": true,
+          "forwardInsideSection": true,
+          "intersection": [
+            3.18,
+            1.19,
+            -3.02
+          ],
+          "origin": [
+            3.18,
+            1.47,
+            -3.02
+          ],
+          "parameter": 0.28,
+          "signedIncidence": -1.0,
+          "signedSpan": 0.28
+        }
+      },
+      "comparisons": {
+        "balanced_scalar_reflection": {
+          "pivot": 1.2149999999999999,
+          "errors": [
+            -0.04000000000000026,
+            0.039999999999999813
+          ],
+          "appointed": false
+        },
+        "collar_fold": [
+          {
+            "degrees": -18.0,
+            "sight": {
+              "direction": [
+                0.773957299203321,
+                0.19568123866993267,
+                0.6022449267885134
+              ],
+              "forwardInsideSection": false,
+              "intersection": [
+                1.913808493448633,
+                1.19,
+                -1.6866031006598965
+              ],
+              "origin": [
+                2.25,
+                1.275,
+                -1.425
+              ],
+              "parameter": -0.43437991591710323,
+              "signedIncidence": 0.19568123866993267
+            }
+          },
+          {
+            "degrees": 18.0,
+            "sight": {
+              "direction": [
+                0.773957299203321,
+                -0.19568123866993267,
+                0.6022449267885134
+              ],
+              "forwardInsideSection": false,
+              "intersection": [
+                2.586191506551367,
+                1.19,
+                -1.1633968993401036
+              ],
+              "origin": [
+                2.25,
+                1.275,
+                -1.425
+              ],
+              "parameter": 0.43437991591710323,
+              "signedIncidence": -0.19568123866993267
+            }
+          }
+        ],
+        "rigid_endpoint_lower_bound": 0.040000000000000036,
+        "seated_bar_limit": {
+          "errors": [
+            2.368313797798503,
+            2.027867592052084
+          ],
+          "finite_valve": {
+            "direction": [
+              0.0,
+              0.7071067811865476,
+              0.7071067811865476
+            ],
+            "finiteContact": false,
+            "forwardInsideSection": false,
+            "intersection": [
+              2.3,
+              1.19,
+              -1.4756854249492377
+            ],
+            "origin": [
+              2.3,
+              1.4535533905932736,
+              -1.212132034355964
+            ],
+            "parameter": -0.3727207793864213,
+            "signedIncidence": 0.7071067811865476,
+            "signedSpan": 0.3500000000000001
+          },
+          "fitted": false,
+          "mapped": [
+            [
+              2.3,
+              1.7010407640085652,
+              -0.9646446609406725
+            ],
+            [
+              2.3,
+              1.4535533905932736,
+              -1.212132034355964
+            ]
+          ]
+        },
+        "seated_bar_out_of_range": {
+          "errors": [
+            2.5891504398161187,
+            2.582034081881957
+          ],
+          "finite_valve": {
+            "direction": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "finiteContact": false,
+            "forwardInsideSection": false,
+            "intersection": [
+              2.3,
+              1.19,
+              -0.6000000000000001
+            ],
+            "origin": [
+              2.3,
+              0.9999999999999998,
+              -0.6000000000000001
+            ],
+            "parameter": -0.19000000000000017,
+            "signedIncidence": -1.0,
+            "signedSpan": 0.3500000000000001
+          },
+          "fitted": false,
+          "mapped": [
+            [
+              2.3,
+              0.6499999999999997,
+              -0.6000000000000001
+            ],
+            [
+              2.3,
+              0.9999999999999998,
+              -0.6000000000000001
+            ]
+          ]
+        },
+        "single_end_mates": [
+          {
+            "pivot": 1.2349999999999999,
+            "errors": [
+              -2.220446049250313e-16,
+              0.07999999999999985
+            ],
+            "appointed": false
+          },
+          {
+            "pivot": 1.1949999999999998,
+            "errors": [
+              -0.0800000000000003,
+              -2.220446049250313e-16
+            ],
+            "appointed": false
+          }
+        ],
+        "trial_half_turn_x": {
+          "errors": [
+            1.8457789683491364,
+            1.843610587949636
+          ],
+          "finite_valve": {
+            "direction": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "finiteContact": false,
+            "forwardInsideSection": false,
+            "intersection": [
+              2.3,
+              1.19,
+              -4.640000000000001
+            ],
+            "origin": [
+              2.3,
+              1.1799999999999997,
+              -4.640000000000001
+            ],
+            "parameter": -0.010000000000000231,
+            "signedIncidence": -1.0,
+            "signedSpan": 0.3500000000000001
+          },
+          "fitted": false,
+          "mapped": [
+            [
+              2.3,
+              0.8299999999999996,
+              -4.640000000000001
+            ],
+            [
+              2.3,
+              1.1799999999999997,
+              -4.640000000000001
+            ]
+          ]
+        },
+        "trial_half_turn_z": {
+          "errors": [
+            1.8457789683491361,
+            1.8436105879496356
+          ],
+          "finite_valve": {
+            "direction": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "finiteContact": false,
+            "forwardInsideSection": false,
+            "intersection": [
+              4.0600000000000005,
+              1.19,
+              -1.4
+            ],
+            "origin": [
+              4.0600000000000005,
+              1.18,
+              -1.4
+            ],
+            "parameter": -0.010000000000000009,
+            "signedIncidence": -1.0,
+            "signedSpan": 0.3500000000000001
+          },
+          "fitted": false,
+          "mapped": [
+            [
+              4.0600000000000005,
+              0.8299999999999997,
+              -1.4
+            ],
+            [
+              4.0600000000000005,
+              1.18,
+              -1.4
+            ]
+          ]
+        },
+        "valve_scalar_reflection": {
+          "pivot": 1.19,
+          "errors": [
+            -0.09000000000000008,
+            -0.010000000000000009
+          ],
+          "appointed": false
+        }
+      },
+      "ready_for_reclasping": false
+    },
+    "B": {
+      "authority": "fe10484e8b8c13ca042d53c4b620afa842d22a6d",
+      "bar": {
+        "free": "across",
+        "terminal": {
+          "source": "docs/engineering/hardening-appliance-hallway/final-readiness/elevation-half/README.md#terminal-elevation-over-across-and-through-seventh",
+          "angular_interchange": "refused",
+          "over_across": {
+            "bearing": [
+              -0.7071067811865475,
+              0.0,
+              -0.7071067811865475
+            ],
+            "degrees": 135
+          },
+          "roll": {
+            "start": [
+              [
+                -0.7071067811865475,
+                0.0,
+                -0.7071067811865475
+              ],
+              [
+                -0.40824829046386313,
+                0.8164965809277263,
+                0.40824829046386313
+              ],
+              [
+                0.5773502691896257,
+                0.5773502691896262,
+                -0.5773502691896257
+              ]
+            ],
+            "toward": [
+              [
+                0.7071067811865475,
+                0.0,
+                0.7071067811865475
+              ],
+              [
+                0.40824829046386313,
+                -0.8164965809277263,
+                -0.40824829046386313
+              ],
+              [
+                0.5773502691896257,
+                0.5773502691896262,
+                -0.5773502691896257
+              ]
+            ],
+            "degrees": 180
+          }
+        },
+        "source": "priv/grounding/twentieth/continuing-relationings.json#/pivot",
+        "body_lower": {
+          "axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "degrees": 90
+        },
+        "body_upper": {
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "degrees": 45
+        },
+        "fold_limit": 45,
+        "held": [
+          "out",
+          "up"
+        ],
+        "inscription": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING",
+        "issued_seam": [
+          [
+            4.0,
+            4.02,
+            -0.7
+          ],
+          [
+            8.0,
+            4.02,
+            -0.7
+          ]
+        ],
+        "mounted_joint": null,
+        "seated": [
+          [
+            4.0,
+            4.02,
+            -0.7
+          ],
+          [
+            8.0,
+            4.02,
+            -0.7
+          ]
+        ],
+        "signed_axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      "chains": {
+        "needle": {
+          "path": [
+            [
+              5.3,
+              3.6199999999999997,
+              -0.8
+            ],
+            [
+              5.3,
+              3.6199999999999997,
+              -1.1500000000000001
+            ]
+          ],
+          "span": 0.3500000000000001,
+          "axis": [
+            0.0,
+            0.0,
+            -1.0
+          ]
+        },
+        "developed_mixing": 0.55,
+        "seventh": {
+          "path": [
+            [
+              6.18,
+              1.9999999999999996,
+              -0.52
+            ],
+            [
+              6.18,
+              1.9999999999999996,
+              -0.79
+            ]
+          ],
+          "extent": 0.27,
+          "vector": [
+            0.0,
+            0.0,
+            -0.27
+          ]
+        },
+        "seventh_reverse": {
+          "path": [
+            [
+              6.18,
+              1.9999999999999996,
+              -0.79
+            ],
+            [
+              6.18,
+              1.9999999999999996,
+              -0.52
+            ]
+          ],
+          "vector": [
+            0.0,
+            0.0,
+            0.27
+          ],
+          "continuation_through_five": null
+        },
+        "sixth": {
+          "path": [
+            [
+              6.18,
+              1.9999999999999996,
+              -0.79
+            ],
+            [
+              6.18,
+              1.9999999999999996,
+              -1.07
+            ]
+          ],
+          "extent": 0.28,
+          "vector": [
+            0.0,
+            0.0,
+            -0.2799999999999998
+          ]
+        }
+      },
+      "medium": {
+        "seat": [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "appointments": [
+          "MEDIUM CASE",
+          "MEDIUM SHOE",
+          "STEADY PLUS STEADY"
+        ],
+        "foot_rest": [
+          6.0,
+          2.0199999999999996,
+          -0.54
+        ],
+        "hips": {
+          "left": [
+            6.187101451878825,
+            1.8983202279143248,
+            -0.78
+          ],
+          "right": [
+            5.842418738324553,
+            1.95909709009775,
+            -0.78
+          ]
+        },
+        "projectioning_light": [
+          6.0,
+          4.02,
+          -3.23
+        ],
+        "regarding_eye": [
+          6.0,
+          2.0199999999999996,
+          -1.23
+        ],
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ]
+      },
+      "stations": [
+        {
+          "id": "needle-upper",
+          "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1",
+          "inverse": [
+            2.3,
+            1.55,
+            -1.4
+          ],
+          "office": "Needle upper tip",
+          "point": [
+            5.3,
+            3.6199999999999997,
+            -1.1500000000000001
+          ],
+          "eligibility": "prepared_comparison"
+        },
+        {
+          "id": "needle-lower",
+          "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0",
+          "inverse": [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          "office": "Needle lower FROM",
+          "point": [
+            5.3,
+            3.6199999999999997,
+            -0.8
+          ],
+          "eligibility": "prepared_comparison"
+        },
+        {
+          "id": "mixing-upstanding",
+          "source": "/route/ribbon/17",
+          "inverse": [
+            3.1799999999999997,
+            1.47,
+            -3.02
+          ],
+          "office": "SIXTH AT REST · Mixing UPSTANDING",
+          "point": [
+            6.18,
+            1.9999999999999996,
+            -1.07
+          ],
+          "eligibility": "prepared_comparison"
+        },
+        {
+          "id": "valve",
+          "source": "/route/ribbon/16",
+          "inverse": [
+            3.1799999999999997,
+            1.19,
+            -3.02
+          ],
+          "office": "Groundward Selectioning Valve",
+          "point": [
+            6.18,
+            1.9999999999999996,
+            -0.79
+          ],
+          "eligibility": "prepared_comparison"
+        },
+        {
+          "id": "mixing-onward",
+          "source": "/route/ribbon/15",
+          "inverse": [
+            3.1799999999999997,
+            0.9199999999999999,
+            -3.02
+          ],
+          "office": "SEVENTH · Mixing ONWARD",
+          "point": [
+            6.18,
+            1.9999999999999996,
+            -0.52
+          ],
+          "eligibility": "prepared_comparison"
+        }
+      ],
+      "valve": {
+        "source": "ClaspedSections.valve/0 · operating-witness.json#/route/ribbon",
+        "face": [
+          [
+            6.12,
+            2.0100000000000002,
+            -0.79
+          ],
+          [
+            6.24,
+            2.0100000000000002,
+            -0.79
+          ],
+          [
+            6.24,
+            1.9899999999999989,
+            -0.79
+          ],
+          [
+            6.12,
+            1.9899999999999989,
+            -0.79
+          ]
+        ],
+        "native_pan": {
+          "closureExtent": 0.040000000000000036,
+          "heightFromTongue": 0.040000000000000036,
+          "independentRelief": {
+            "extent": [
+              0.3,
+              0.3
+            ],
+            "margin": 0.0423678656958586
+          },
+          "lowerReference": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "marginAboveClosure": 0.0,
+          "nativeStation24": {
+            "margin": -0.1499999999999999,
+            "occupiedPassageAvailable": false,
+            "point": [
+              6.18,
+              1.9999999999999996,
+              -0.6400000000000001
+            ],
+            "source": "operating-witness.json#/route/native/refusals/0"
+          },
+          "point": [
+            6.18,
+            1.9999999999999996,
+            -0.6400000000000001
+          ],
+          "projectedContinuationAvailable": false,
+          "source": "ClaspedSections.references/0 · Tongue return and Pan axle underside",
+          "standing": "on the closure boundary",
+          "upperReference": [
+            6.0,
+            2.0199999999999996,
+            -0.6400000000000001
+          ]
+        },
+        "installed_actuation": null,
+        "enclosure": 0.06000000000000005,
+        "lower_closure": 0.040000000000000036,
+        "native_lower": {
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "finiteContact": true,
+          "forwardInsideSection": true,
+          "intersection": [
+            6.18,
+            1.9999999999999996,
+            -0.79
+          ],
+          "origin": [
+            6.18,
+            1.9999999999999996,
+            -0.52
+          ],
+          "parameter": 0.27,
+          "signedIncidence": 1.0,
+          "signedSpan": 0.27
+        },
+        "native_needle": {
+          "direction": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "finiteContact": false,
+          "forwardInsideSection": false,
+          "intersection": [
+            5.3,
+            3.6199999999999997,
+            -0.79
+          ],
+          "origin": [
+            5.3,
+            3.6199999999999997,
+            -0.8
+          ],
+          "parameter": -0.010000000000000009,
+          "signedIncidence": 1.0,
+          "signedSpan": 0.3500000000000001
+        },
+        "native_upper_reverse": {
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "finiteContact": true,
+          "forwardInsideSection": true,
+          "intersection": [
+            6.18,
+            1.9999999999999996,
+            -0.79
+          ],
+          "origin": [
+            6.18,
+            1.9999999999999996,
+            -1.07
+          ],
+          "parameter": 0.28,
+          "signedIncidence": -1.0,
+          "signedSpan": 0.28
+        }
+      },
+      "comparisons": {
+        "balanced_scalar_reflection": {
+          "pivot": 1.2149999999999999,
+          "errors": [
+            0.04000000000000026,
+            -0.039999999999999813
+          ],
+          "appointed": false
+        },
+        "collar_fold": [
+          {
+            "degrees": -18.0,
+            "sight": {
+              "direction": [
+                0.773957299203321,
+                0.6022449267885133,
+                -0.1956812386699327
+              ],
+              "forwardInsideSection": false,
+              "intersection": [
+                4.913808493448633,
+                3.3333968993401033,
+                -0.79
+              ],
+              "origin": [
+                5.25,
+                3.5949999999999998,
+                -0.875
+              ],
+              "parameter": -0.43437991591710323,
+              "signedIncidence": 0.19568123866993267
+            }
+          },
+          {
+            "degrees": 18.0,
+            "sight": {
+              "direction": [
+                0.773957299203321,
+                0.6022449267885133,
+                0.1956812386699327
+              ],
+              "forwardInsideSection": false,
+              "intersection": [
+                5.586191506551367,
+                3.856603100659896,
+                -0.79
+              ],
+              "origin": [
+                5.25,
+                3.5949999999999998,
+                -0.875
+              ],
+              "parameter": 0.43437991591710323,
+              "signedIncidence": -0.19568123866993267
+            }
+          }
+        ],
+        "rigid_endpoint_lower_bound": 0.040000000000000036,
+        "seated_bar_limit": {
+          "errors": [
+            2.368313797798503,
+            2.027867592052084
+          ],
+          "finite_valve": {
+            "direction": [
+              0.0,
+              0.7071067811865479,
+              -0.7071067811865475
+            ],
+            "finiteContact": false,
+            "forwardInsideSection": false,
+            "intersection": [
+              5.3,
+              3.5443145750507616,
+              -0.79
+            ],
+            "origin": [
+              5.3,
+              3.8078679656440357,
+              -1.0535533905932737
+            ],
+            "parameter": -0.3727207793864213,
+            "signedIncidence": 0.7071067811865476,
+            "signedSpan": 0.3500000000000001
+          },
+          "fitted": false,
+          "mapped": [
+            [
+              5.3,
+              4.055355339059327,
+              -1.3010407640085653
+            ],
+            [
+              5.3,
+              3.8078679656440357,
+              -1.0535533905932737
+            ]
+          ]
+        },
+        "seated_bar_out_of_range": {
+          "errors": [
+            2.5891504398161187,
+            2.582034081881957
+          ],
+          "finite_valve": {
+            "direction": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "finiteContact": false,
+            "forwardInsideSection": false,
+            "intersection": [
+              5.3,
+              4.42,
+              -0.79
+            ],
+            "origin": [
+              5.3,
+              4.42,
+              -0.5999999999999999
+            ],
+            "parameter": -0.19000000000000017,
+            "signedIncidence": -1.0,
+            "signedSpan": 0.3500000000000001
+          },
+          "fitted": false,
+          "mapped": [
+            [
+              5.3,
+              4.42,
+              -0.24999999999999978
+            ],
+            [
+              5.3,
+              4.42,
+              -0.5999999999999999
+            ]
+          ]
+        },
+        "single_end_mates": [
+          {
+            "pivot": 1.2349999999999999,
+            "errors": [
+              2.220446049250313e-16,
+              -0.07999999999999985
+            ],
+            "appointed": false
+          },
+          {
+            "pivot": 1.1949999999999998,
+            "errors": [
+              0.0800000000000003,
+              2.220446049250313e-16
+            ],
+            "appointed": false
+          }
+        ],
+        "trial_half_turn_x": {
+          "errors": [
+            1.8457789683491364,
+            1.843610587949636
+          ],
+          "finite_valve": {
+            "direction": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "finiteContact": false,
+            "forwardInsideSection": false,
+            "intersection": [
+              5.3,
+              0.379999999999999,
+              -0.79
+            ],
+            "origin": [
+              5.3,
+              0.379999999999999,
+              -0.7799999999999998
+            ],
+            "parameter": -0.010000000000000231,
+            "signedIncidence": -1.0,
+            "signedSpan": 0.3500000000000001
+          },
+          "fitted": false,
+          "mapped": [
+            [
+              5.3,
+              0.379999999999999,
+              -0.4299999999999997
+            ],
+            [
+              5.3,
+              0.379999999999999,
+              -0.7799999999999998
+            ]
+          ]
+        },
+        "trial_half_turn_z": {
+          "errors": [
+            1.8457789683491361,
+            1.8436105879496356
+          ],
+          "finite_valve": {
+            "direction": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "finiteContact": false,
+            "forwardInsideSection": false,
+            "intersection": [
+              7.0600000000000005,
+              3.6199999999999997,
+              -0.79
+            ],
+            "origin": [
+              7.0600000000000005,
+              3.6199999999999997,
+              -0.78
+            ],
+            "parameter": -0.010000000000000009,
+            "signedIncidence": -1.0,
+            "signedSpan": 0.3500000000000001
+          },
+          "fitted": false,
+          "mapped": [
+            [
+              7.0600000000000005,
+              3.6199999999999997,
+              -0.4299999999999997
+            ],
+            [
+              7.0600000000000005,
+              3.6199999999999997,
+              -0.78
+            ]
+          ]
+        },
+        "valve_scalar_reflection": {
+          "pivot": 1.19,
+          "errors": [
+            0.09000000000000008,
+            0.010000000000000009
+          ],
+          "appointed": false
+        }
+      },
+      "ready_for_reclasping": false
+    }
+  },
+  "persistent": {
+    "build": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+    "previous": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+    "unit": "psm-two-zero-localities.service",
+    "bundleBytes": 7580532,
+    "stopStartVerified": true,
+    "sameDatabaseProcess": true
+  },
+  "liveExactReturn": {
+    "build": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+    "entrance": "http://127.0.0.1:4402/machine/at-rest",
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "earlierAndLater": true,
+        "independentPivot": true,
+        "exactABAReturn": true,
+        "supersededReplyRefused": true,
+        "reconnected": true,
+        "exactFocus": true,
+        "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "needleSections": [
+          {
+            "id": "needle-upper",
+            "point": [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+          },
+          {
+            "id": "needle-lower",
+            "point": [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+          },
+          {
+            "id": "mixing-upstanding",
+            "point": [
+              3.18,
+              1.47,
+              -3.02
+            ],
+            "source": "/route/ribbon/17"
+          },
+          {
+            "id": "valve",
+            "point": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "source": "/route/ribbon/16"
+          },
+          {
+            "id": "mixing-onward",
+            "point": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "source": "/route/ribbon/15"
+          }
+        ],
+        "clothSquares": 4,
+        "held": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touch": true,
+        "earlierAndLater": true,
+        "independentPivot": true,
+        "exactABAReturn": true,
+        "supersededReplyRefused": true,
+        "reconnected": true,
+        "exactFocus": true,
+        "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "needleSections": [
+          {
+            "id": "needle-upper",
+            "point": [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+          },
+          {
+            "id": "needle-lower",
+            "point": [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+          },
+          {
+            "id": "mixing-upstanding",
+            "point": [
+              3.18,
+              1.47,
+              -3.02
+            ],
+            "source": "/route/ribbon/17"
+          },
+          {
+            "id": "valve",
+            "point": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "source": "/route/ribbon/16"
+          },
+          {
+            "id": "mixing-onward",
+            "point": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "source": "/route/ribbon/15"
+          }
+        ],
+        "clothSquares": 4,
+        "held": true
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "touch": true,
+        "earlierAndLater": true,
+        "independentPivot": true,
+        "exactABAReturn": true,
+        "supersededReplyRefused": true,
+        "reconnected": true,
+        "exactFocus": true,
+        "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "needleSections": [
+          {
+            "id": "needle-upper",
+            "point": [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+          },
+          {
+            "id": "needle-lower",
+            "point": [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+          },
+          {
+            "id": "mixing-upstanding",
+            "point": [
+              3.18,
+              1.47,
+              -3.02
+            ],
+            "source": "/route/ribbon/17"
+          },
+          {
+            "id": "valve",
+            "point": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "source": "/route/ribbon/16"
+          },
+          {
+            "id": "mixing-onward",
+            "point": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "source": "/route/ribbon/15"
+          }
+        ],
+        "clothSquares": 4,
+        "held": true
+      }
+    ]
+  },
+  "isolatedDelayedReplay": {
+    "build": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+    "entrance": "http://127.0.0.1:14548/machine/at-rest",
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "earlierAndLater": true,
+        "independentPivot": true,
+        "exactABAReturn": true,
+        "supersededReplyRefused": true,
+        "reconnected": true,
+        "exactFocus": true,
+        "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "needleSections": [
+          {
+            "id": "needle-upper",
+            "point": [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+          },
+          {
+            "id": "needle-lower",
+            "point": [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+          },
+          {
+            "id": "mixing-upstanding",
+            "point": [
+              3.18,
+              1.47,
+              -3.02
+            ],
+            "source": "/route/ribbon/17"
+          },
+          {
+            "id": "valve",
+            "point": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "source": "/route/ribbon/16"
+          },
+          {
+            "id": "mixing-onward",
+            "point": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "source": "/route/ribbon/15"
+          }
+        ],
+        "clothSquares": 4,
+        "held": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touch": true,
+        "earlierAndLater": true,
+        "independentPivot": true,
+        "exactABAReturn": true,
+        "supersededReplyRefused": true,
+        "reconnected": true,
+        "exactFocus": true,
+        "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "needleSections": [
+          {
+            "id": "needle-upper",
+            "point": [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+          },
+          {
+            "id": "needle-lower",
+            "point": [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+          },
+          {
+            "id": "mixing-upstanding",
+            "point": [
+              3.18,
+              1.47,
+              -3.02
+            ],
+            "source": "/route/ribbon/17"
+          },
+          {
+            "id": "valve",
+            "point": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "source": "/route/ribbon/16"
+          },
+          {
+            "id": "mixing-onward",
+            "point": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "source": "/route/ribbon/15"
+          }
+        ],
+        "clothSquares": 4,
+        "held": true
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "touch": true,
+        "earlierAndLater": true,
+        "independentPivot": true,
+        "exactABAReturn": true,
+        "supersededReplyRefused": true,
+        "reconnected": true,
+        "exactFocus": true,
+        "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "needleSections": [
+          {
+            "id": "needle-upper",
+            "point": [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+          },
+          {
+            "id": "needle-lower",
+            "point": [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+          },
+          {
+            "id": "mixing-upstanding",
+            "point": [
+              3.18,
+              1.47,
+              -3.02
+            ],
+            "source": "/route/ribbon/17"
+          },
+          {
+            "id": "valve",
+            "point": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "source": "/route/ribbon/16"
+          },
+          {
+            "id": "mixing-onward",
+            "point": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "source": "/route/ribbon/15"
+          }
+        ],
+        "clothSquares": 4,
+        "held": true
+      }
+    ]
+  },
+  "isolatedSignedFiling": {
+    "build": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+    "entrance": "http://127.0.0.1:14548/machine/at-rest",
+    "signedFixture": true,
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "signed": true,
+        "exactReturn": true,
+        "readonlyEvents": 10,
+        "sections": [
+          {
+            "id": "machine-piece",
+            "source": "TraversalingPurchase.medium/0"
+          },
+          {
+            "id": "foot",
+            "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+          },
+          {
+            "id": "mixing",
+            "source": "ClaspedSections.valve/0 · signed native route"
+          },
+          {
+            "id": "computering",
+            "source": "TwoZeroLocalities.read/3 · Eighteenth Filing"
+          },
+          {
+            "id": "tunnels",
+            "source": "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
+          },
+          {
+            "id": "table",
+            "source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            }
+          },
+          {
+            "id": "sail",
+            "source": "CollarRegistration · /piece/fittings/sail/0/0–3"
+          },
+          {
+            "id": "gallery",
+            "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+          },
+          {
+            "id": "waistband",
+            "source": "continuing-relationings.json#/pivot/upper/step"
+          },
+          {
+            "id": "authored-road",
+            "source": "318627d3423fe44edadede5833b005105f097374246e34710f07763452647816"
+          }
+        ],
+        "turn": 2,
+        "receipt": "9a439f75cfcd002ad5c458b82c54179553aa4ff96448ce2ce4946dc4a8013070",
+        "collar": 49.46059313749965,
+        "reciprocalComputer": [
+          [
+            3,
+            0.46199999999999986,
+            -3.051999999999999
+          ],
+          [
+            6,
+            1.9680000000000004,
+            -0.06199999999999983
+          ]
+        ],
+        "preparedOnly": false,
+        "pan": -0.1499999999999999,
+        "workshop": {
+          "loopCollision": true,
+          "stations": [
+            [
+              90,
+              0.3999999999999999
+            ],
+            [
+              270,
+              0.6000000000000001
+            ]
+          ],
+          "measuredPerPass": [
+            4,
+            0,
+            4
+          ]
+        },
+        "cabinet": "verified",
+        "file": "garden-notes",
+        "draftFile": "garden-log",
+        "comparisonFile": "garden-bed-a",
+        "canonicalReentry": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touch": true,
+        "signed": true,
+        "exactReturn": true,
+        "readonlyEvents": 10,
+        "sections": [
+          {
+            "id": "machine-piece",
+            "source": "TraversalingPurchase.medium/0"
+          },
+          {
+            "id": "foot",
+            "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+          },
+          {
+            "id": "mixing",
+            "source": "ClaspedSections.valve/0 · signed native route"
+          },
+          {
+            "id": "computering",
+            "source": "TwoZeroLocalities.read/3 · Eighteenth Filing"
+          },
+          {
+            "id": "tunnels",
+            "source": "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
+          },
+          {
+            "id": "table",
+            "source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            }
+          },
+          {
+            "id": "sail",
+            "source": "CollarRegistration · /piece/fittings/sail/0/0–3"
+          },
+          {
+            "id": "gallery",
+            "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+          },
+          {
+            "id": "waistband",
+            "source": "continuing-relationings.json#/pivot/upper/step"
+          },
+          {
+            "id": "authored-road",
+            "source": "318627d3423fe44edadede5833b005105f097374246e34710f07763452647816"
+          }
+        ],
+        "turn": 2,
+        "receipt": "43ce41b8623ffd62ffc567c82bea7beaf72c6d3c171236c096dc2030e589045f",
+        "collar": 49.46059313749965,
+        "reciprocalComputer": [
+          [
+            3,
+            0.46199999999999986,
+            -3.051999999999999
+          ],
+          [
+            6,
+            1.9680000000000004,
+            -0.06199999999999983
+          ]
+        ],
+        "preparedOnly": false,
+        "pan": -0.1499999999999999,
+        "workshop": {
+          "loopCollision": true,
+          "stations": [
+            [
+              90,
+              0.3999999999999999
+            ],
+            [
+              270,
+              0.6000000000000001
+            ]
+          ],
+          "measuredPerPass": [
+            4,
+            0,
+            4
+          ]
+        },
+        "cabinet": "verified",
+        "file": "garden-notes",
+        "draftFile": "garden-log",
+        "comparisonFile": "garden-bed-a",
+        "canonicalReentry": true
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "touch": true,
+        "signed": true,
+        "exactReturn": true,
+        "readonlyEvents": 10,
+        "sections": [
+          {
+            "id": "machine-piece",
+            "source": "TraversalingPurchase.medium/0"
+          },
+          {
+            "id": "foot",
+            "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+          },
+          {
+            "id": "mixing",
+            "source": "ClaspedSections.valve/0 · signed native route"
+          },
+          {
+            "id": "computering",
+            "source": "TwoZeroLocalities.read/3 · Eighteenth Filing"
+          },
+          {
+            "id": "tunnels",
+            "source": "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
+          },
+          {
+            "id": "table",
+            "source": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            }
+          },
+          {
+            "id": "sail",
+            "source": "CollarRegistration · /piece/fittings/sail/0/0–3"
+          },
+          {
+            "id": "gallery",
+            "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+          },
+          {
+            "id": "waistband",
+            "source": "continuing-relationings.json#/pivot/upper/step"
+          },
+          {
+            "id": "authored-road",
+            "source": "318627d3423fe44edadede5833b005105f097374246e34710f07763452647816"
+          }
+        ],
+        "turn": 2,
+        "receipt": "84b1341d7887ef0c221000a941f3275f6523d2725c3b29ee8b90c864baf428f5",
+        "collar": 49.46059313749965,
+        "reciprocalComputer": [
+          [
+            3,
+            0.46199999999999986,
+            -3.051999999999999
+          ],
+          [
+            6,
+            1.9680000000000004,
+            -0.06199999999999983
+          ]
+        ],
+        "preparedOnly": false,
+        "pan": -0.1499999999999999,
+        "workshop": {
+          "loopCollision": true,
+          "stations": [
+            [
+              90,
+              0.3999999999999999
+            ],
+            [
+              270,
+              0.6000000000000001
+            ]
+          ],
+          "measuredPerPass": [
+            4,
+            0,
+            4
+          ]
+        },
+        "cabinet": "verified",
+        "file": "garden-notes",
+        "draftFile": "garden-log",
+        "comparisonFile": "garden-bed-a",
+        "canonicalReentry": true
+      }
+    ]
+  },
+  "inherited": {
+    "roundabout": [
+      "1280×920 · signed ROUNDABOUT, separate Rail and exact reciprocal Return",
+      "390×844 · signed ROUNDABOUT, separate Rail and exact reciprocal Return",
+      "844×390 · signed ROUNDABOUT, separate Rail and exact reciprocal Return"
+    ],
+    "tunnelingAndCustody": [
+      "1280×920 · reciprocal ON-ON, fixed Eye, held Light and off-center successor",
+      "390×844 · reciprocal ON-ON, fixed Eye, held Light and off-center successor",
+      "844×390 · reciprocal ON-ON, fixed Eye, held Light and off-center successor"
+    ],
+    "earlierExactReturn": "cf0d424ebca1148b45260d64dee3d76373c47692"
+  },
+  "release": {
+    "boundedRegarding": "available",
+    "generalHumanFurnishing": "suspended",
+    "mountedReclaspingReadiness": "held",
+    "ordinaryCutover": "held",
+    "consequentialPassage": "held"
+  }
+}
