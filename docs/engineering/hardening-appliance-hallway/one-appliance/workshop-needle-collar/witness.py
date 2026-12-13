@@ -121,6 +121,14 @@ def recover(seat):
            "docs/correspondencing/bill-seventeenth-reciprocal-re-stepping-addendum-2026-12-13.md")
     source("Native two-successor refusal and preservation", EXECUTABLE,
            "test/public_situation_machine_turn_zero/architecture/clasped_passage_test.exs")
+    source("Human conjoint architectural closing addendum", "d7d44abbf865b92350f3c64c3a99ad0789c1f4ff",
+           "docs/correspondencing/bill-seventeenth-conjoint-architectural-closing-addendum-2026-12-13.md")
+    source("Original medium Human–Machine Piece settlement", "4db0819b3594be86d40b3811759c9773052d75e2",
+           "docs/correspondencing/retreading-correspondencing-mobs.md")
+    source("Earline's independent Square and Cloth qualification", "e66b017b75906216ebbf1c8856d06581057f3525",
+           f"{INSPECTION}/earline-conjoint-atlas/qualification.md")
+    motor = json.loads(source("Native AT REST posterior, Seat and sacral PITTONING", EXECUTABLE,
+                              f"{INSPECTION}/one-working-machine/motor-witness.json"))["composition"]
     r62 = json.loads(source("R62 signed FIVE Regarding source", EXECUTABLE,
                             "docs/architecture/geometry/diagrams/tuple-excursion-inheritance-v1.json"))
     five = next(entry for entry in r62["entries"] if entry["id"] == "toybox:regarding-five")
@@ -133,6 +141,22 @@ def recover(seat):
     approach = [workshop["poses"][0]["from"], *[p["contact"] for p in footings], first["receiver"]]
     jumps = [math.dist(a, b) for a, b in zip(approach, approach[1:])]
     assert jumps[0] > jumps[1] > jumps[2]
+    footing_sections = []
+    for item in footings:
+        face = item["platform"]
+        edge = sub(face[1], face[0])
+        across = sub(face[2], face[1])
+        n = unit(cross(edge, across))
+        center = mul(add(face[0], face[2]), .5)
+        assert math.dist(center, item["contact"]) < TOLERANCE
+        assert abs(math.hypot(*edge) - .25) < TOLERANCE and abs(math.hypot(*across) - .25) < TOLERANCE
+        assert item["footprintMargin"] > 0 and all(abs(dot(n, sub(p, center))) < TOLERANCE for p in face)
+        assert n == [0, -1, 0]
+        footing_sections.append({"source": item["section"], "center_A": center, "center_B": point_b(center),
+                                 "corners_A": face, "corners_B": list(map(point_b, face)),
+                                 "ordered_normal_A": n, "ordered_normal_B": direction_b(n),
+                                 "upward_support_normal_A": mul(n, -1), "phase_degrees": item["phase"],
+                                 "prepared_footprint_margin": item["footprintMargin"], "mounted_support": None})
     route = workshop["route"]["ribbon"]
     lower, flap, upper = [item["point"] for item in route[15:18]]
     pin = json.loads(source("Signed Thirty-Third XT references", MOTOR,
@@ -149,6 +173,12 @@ def recover(seat):
     cushion = seat["phases"]["seat_taken"]["airCourse"]["cushionTrial"]
     pan = seat["phases"]["seat_taken"]["airCourse"]["seatPan"]
     loaded = seat["phases"]["seat_taken"]["airCourse"]["occupiedDisplacement"]
+    contact = motor["contact"]
+    sacral = motor["sacral"]
+    assert abs(contact[1] - cushion[0][1]) < TOLERANCE and abs(contact[1] - pan[1][1]) < TOLERANCE
+    assert all(cushion[0][i] < contact[i] < cushion[1][i] for i in (0, 2))
+    posterior_offset = line_offset(contact, shaft)
+    assert posterior_offset["finite_segment_miss"] > 1
     nearest = [cushion[0][0], shaft[0][1], cushion[1][2]]
     plan_delta = sub(nearest, shaft[0])
     clearance = math.hypot(*plan_delta)
@@ -191,6 +221,19 @@ def recover(seat):
     rear = unit(sub(mul(add(points[0], points[2]), .5), cup))
     up = cross(rear, rail)
     assert dot(up, unit(sub(points[1], points[0]))) > 1 - TOLERANCE
+    chord_center = mul(add(points[0], points[3]), .5)
+    chord_direction = unit(sub(chord_center, sacral))
+    chord_incidence = dot(chord_direction, rear)
+    chord_span = math.dist(sacral, chord_center)
+    assert abs(chord_incidence + .358597625) < 1e-9
+    assert abs(chord_span - .878421880420) < TOLERANCE
+    assert abs(dot(direction_b(chord_direction), direction_b(rear)) - chord_incidence) < TOLERANCE
+
+    ray_axis = unit(sub(ray[-1], ray[0]))
+    eye_to_four = math.dist(ray[0], ray[1])
+    eye_to_three = math.dist(ray[0], ray[2])
+    assert 0 < eye_to_four < eye_to_three
+    assert max(math.dist(point_a(point_b(p)), p) for p in ray) < TOLERANCE
 
     paired = json.loads(source("Independent Groundward paired TURNs", PAIRED,
                                f"{HALL}/groundward-projectioning/measurements.json"))["collar_and_cloth"]
@@ -216,6 +259,17 @@ def recover(seat):
     assert all(abs(dot(n, sub(upper, lower))) < TOLERANCE for n in normals)
 
     return {"sources": SOURCES,
+            "common_material_attachment": {
+                "appointment": "THIS ONE CONSTITUTIONING HUMAN–MACHINE PIECE",
+                "human_continuations": [
+                    "Pivot the Ray for Regarding and RE-STEP FROM THERE",
+                    "Continue Fashioning and Stringing-Menting FROM YT TOWARD YT TOWARD HERE, FROM THERE"],
+                "autonomous_material_succession": False,
+                "native_seat_A": motor["seat"], "native_seat_B": point_b(motor["seat"]),
+                "posterior_cushion_and_pan_face": posterior_offset,
+                "supported_trial_interface_area": (cushion[1][0]-cushion[0][0])*(cushion[1][2]-cushion[0][2]),
+                "actual_loaded_needle_C": None, "signed_loaded_axis": None,
+                "occupied_compression_and_sweep": None},
             "appointed_seventh_elevation": {
                 "prepared_PRETEND_degrees": 45, "Resolutioned_degrees": 35.264389683,
                 "signed_elevation_difference_degrees": -9.735610317,
@@ -235,9 +289,15 @@ def recover(seat):
                 "workshop_A": approach, "workshop_B": list(map(point_b, approach)),
                 "workshop_jumps": jumps, "workshop_axis_rotation_A": [first["axis"], first["angle"]],
                 "footing_sources": [item["section"] for item in footings],
+                "finite_footing_sections": footing_sections,
+                "signed_approach_deltas_A": [sub(b, a) for a, b in zip(approach, approach[1:])],
+                "signed_approach_deltas_B": [direction_b(sub(b, a)) for a, b in zip(approach, approach[1:])],
                 "lily_pad_identity_and_bump_profile": None,
                 "historic_five_ray_A": ray, "historic_five_ray_B": list(map(point_b, ray)),
-                "historic_five_ray_direction_A": unit(sub(ray[-1], ray[0])),
+                "historic_five_ray_direction_A": ray_axis, "historic_five_ray_direction_B": direction_b(ray_axis),
+                "historic_eye_through_four_distance": eye_to_four,
+                "historic_eye_toward_three_distance": eye_to_three,
+                "historic_reciprocal_ray_A": ray[::-1], "historic_reciprocal_ray_B": list(map(point_b, ray[::-1])),
                 "physical_wall_terminal_to_five_transform": None,
                 "human_second_occasion": "SAME Pocketing, second PINNING FROM DOWN UNDER, discrete TURN",
                 "clasped_fixture_second_occasion": "other Pocketing, indices 4 then 5, no material receipt",
@@ -259,6 +319,14 @@ def recover(seat):
             "cloth": {"archive_numbered_A": points, "archive_to_motor_indices": [0, 3, 1, 2],
                       "cyclic_archive_numbers": [1, 3, 4, 2], "cup_A": cup,
                       "proper_archival_A": [rail, up, rear],
+                      "sacral_to_chord_axis": {"endpoints_A": [sacral, chord_center],
+                                               "endpoints_B": list(map(point_b, [sacral, chord_center])),
+                                               "directions_A": [chord_direction, mul(chord_direction, -1)],
+                                               "directions_B": [direction_b(chord_direction), direction_b(mul(chord_direction, -1))],
+                                               "span": chord_span,
+                                               "signed_incidence_forward": chord_incidence,
+                                               "signed_incidence_reverse": -chord_incidence,
+                                               "inside_ordered_cloth": True, "mounted_axis": None},
                       "proper_archival_B_local": [mul(rail, -1), up, mul(rear, -1)],
                       "comparison_pivot_A": center, "turns_A": turns,
                       "turns_B": [list(map(point_b, turn)) for turn in turns],
@@ -301,9 +369,9 @@ def read_seat():
 
 
 def sections(report):
-    art = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1450" aria-labelledby="title description">
+    art = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 2025" aria-labelledby="title description">
 <title id="title">Workshop Needle–Collar signed sectional plates</title>
-<desc id="description">Four panels distinguish measured stock and Cushion, appointed directed Standing, finite Valve witnesses, and paired Collar and Cloth purchases. A fifth section shows the historical approach and appointed reciprocal succession. A sixth section shows the appointed SEVENTH elevation.</desc>
+<desc id="description">Four panels distinguish measured stock and Cushion, appointed directed Standing, finite Valve witnesses, and paired Collar and Cloth purchases. A fifth section shows the historical approach and appointed reciprocal succession. A sixth section shows the appointed SEVENTH elevation. A conjoint closing plate relates all six through the Constitutioning Human–Machine Piece.</desc>
 <style>
   text {font: 15px system-ui, sans-serif; fill: #c7d4df}
   .title {font-size: 29px; font-weight: 650; fill: #f4fafc}
@@ -315,7 +383,7 @@ def sections(report):
   .blue {fill: #a8c6ff}
 </style>
 <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M 0 0 L 8 4 L 0 8 z" fill="#a8c6ff"/></marker></defs>
-<rect width="1200" height="1450" fill="#121a23"/>''']
+<rect width="1200" height="2025" fill="#121a23"/>''']
 
     def text(x, y, phrase, style="label"):
         art.append(f'<text x="{x}" y="{y}" class="{style}">{escape(phrase)}</text>')
@@ -465,7 +533,41 @@ def sections(report):
     text(585, 1286, "Collar takes on Deformationing THROUGHBY the Cloth.")
     text(585, 1314, "Four material purchases • prepared .96 × .22 stock.")
     text(585, 1345, "Loaded axis, deformation and occupied passage remain open.", "amber")
-    text(40, 1419, "Read with evidence.json for signed A/B points, exact sources and finite-contact refusals.")
+    art.append('<g id="conjoint">')
+    rect(40, 1402, 1120, 547, "#1a2531", radius=14)
+    text(60, 1437, "Conjoint closing plate", "heading")
+    text(60, 1462, "THIS ONE CONSTITUTIONING HUMAN–MACHINE PIECE  /  COMMON MATERIAL ATTACHMENT", "key")
+
+    # The diagram exposes constitutional dependencies without implying distances between them.
+    rect(400, 1489, 400, 53, "#293647", blue)
+    text(428, 1512, "CONSTITUTIONING HUMAN • seated FROM HERE", "blue")
+    text(428, 1533, "Originating Standing and elected material course")
+    line((530, 1542), (311, 1582), arrow=True)
+    line((670, 1542), (867, 1582), arrow=True)
+    rect(70, 1585, 450, 65, "#202e3e", blue)
+    text(89, 1611, "Pivot the Ray for Regarding")
+    text(89, 1635, "Human RE-STEPs FROM THERE.", "blue")
+    rect(680, 1585, 450, 65, "#202e3e", blue)
+    text(699, 1611, "Continue Fashioning and Stringing-Menting")
+    text(699, 1635, "FROM YT TOWARD YT TOWARD HERE, FROM THERE.", "blue")
+    line((320, 1650), (510, 1685), arrow=True)
+    line((880, 1650), (690, 1685), arrow=True)
+    rect(315, 1688, 570, 63, "#26433d", mint)
+    text(334, 1714, "First opens Pocketing and Head • second confirms Tail", "mint")
+    text(334, 1738, "SAME Pocketing • FROM DOWN UNDER • discrete TURN • pose Return")
+
+    for x, title, recovered, missing in [
+            (60, "Seat and Needle  /  1–2", ".35 stock, Pan, posterior and Cushion", "Loaded C, signed axis and both XTs"),
+            (430, "Mixing, Collar and Cloth  /  3–4, 6", "Finite Valve and four .96 × .22 purchases", "Loaded Collar axis and receiving frame"),
+            (800, "Approach and reciprocal Wall  /  5", "Finite /12, /24; FIVE → FOUR → THREE", "Actual pad support, bump and Wall pose")]:
+        rect(x, 1795, 340, 99, "#1a2531", gray)
+        text(x+13, 1819, title, "heading")
+        text(x+13, 1848, recovered, "mint")
+        text(x+13, 1874, missing, "amber")
+        line((600, 1752), (x+170, 1791), gray, 1.3)
+    text(60, 1924, "Appointed sequence in blue • recovered finite witnesses in green • operative Qualificationing in amber.")
+    art.append("</g>")
+    text(40, 1989, "Read with evidence.json for signed A/B points, exact sources and finite-contact refusals.")
     art.append("</svg>")
     return "\n".join(art) + "\n"
 

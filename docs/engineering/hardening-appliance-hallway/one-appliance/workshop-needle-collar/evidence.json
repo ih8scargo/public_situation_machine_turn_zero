@@ -167,6 +167,61 @@
       50.710593137499636,
       49.46059313749965
     ],
+    "sacral_to_chord_axis": {
+      "directions_A": [
+        [
+          0.0,
+          0.9334922299615952,
+          -0.35859762492427116
+        ],
+        [
+          -0.0,
+          -0.9334922299615952,
+          0.35859762492427116
+        ]
+      ],
+      "directions_B": [
+        [
+          0.0,
+          -0.35859762492427116,
+          -0.9334922299615952
+        ],
+        [
+          -0.0,
+          0.35859762492427116,
+          0.9334922299615952
+        ]
+      ],
+      "endpoints_A": [
+        [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        [
+          3.0,
+          1.9200000000000002,
+          -3.4899999999999998
+        ]
+      ],
+      "endpoints_B": [
+        [
+          6,
+          1.8449999999999998,
+          -0.6999999999999998
+        ],
+        [
+          6.0,
+          1.5299999999999998,
+          -1.52
+        ]
+      ],
+      "inside_ordered_cloth": true,
+      "mounted_axis": null,
+      "signed_incidence_forward": -0.35859762492427116,
+      "signed_incidence_reverse": 0.35859762492427116,
+      "span": 0.8784218804196537
+    },
     "signed_valve_axis_to_cloth": [
       -0.4902339872012452,
       -0.5299415925527512
@@ -263,6 +318,45 @@
         ]
       ]
     ]
+  },
+  "common_material_attachment": {
+    "actual_loaded_needle_C": null,
+    "appointment": "THIS ONE CONSTITUTIONING HUMAN–MACHINE PIECE",
+    "autonomous_material_succession": false,
+    "human_continuations": [
+      "Pivot the Ray for Regarding and RE-STEP FROM THERE",
+      "Continue Fashioning and Stringing-Menting FROM YT TOWARD YT TOWARD HERE, FROM THERE"
+    ],
+    "native_seat_A": [
+      3,
+      1,
+      -3
+    ],
+    "native_seat_B": [
+      6,
+      2.0199999999999996,
+      -0.6
+    ],
+    "occupied_compression_and_sweep": null,
+    "posterior_cushion_and_pan_face": {
+      "axis_miss": 1.8292348127017488,
+      "finite_segment_miss": 1.8319661568926437,
+      "inside_axial_interval": false,
+      "normalized_parameter": -0.2857142857142859,
+      "point_A": [
+        3.0000000000000004,
+        1.0999999999999999,
+        -3.0900000000000003
+      ],
+      "point_B": [
+        6.0,
+        1.9299999999999993,
+        -0.6999999999999998
+      ],
+      "signed_axis_distance_from_lower_end": -0.10000000000000009
+    },
+    "signed_loaded_axis": null,
+    "supported_trial_interface_area": 0.4623999999999996
   },
   "mixing": {
     "SEVENTH_lower_extent": 0.27,
@@ -543,10 +637,164 @@
   },
   "reciprocal_course": {
     "clasped_fixture_second_occasion": "other Pocketing, indices 4 then 5, no material receipt",
+    "finite_footing_sections": [
+      {
+        "center_A": [
+          4.2803300858899105,
+          1.5293595512902538,
+          -1.2150000000000007
+        ],
+        "center_B": [
+          7.2803300858899105,
+          3.804999999999999,
+          -1.129359551290254
+        ],
+        "corners_A": [
+          [
+            4.1553300858899105,
+            1.5293595512902538,
+            -1.3400000000000007
+          ],
+          [
+            4.4053300858899105,
+            1.5293595512902538,
+            -1.3400000000000007
+          ],
+          [
+            4.4053300858899105,
+            1.5293595512902538,
+            -1.0900000000000007
+          ],
+          [
+            4.1553300858899105,
+            1.5293595512902538,
+            -1.0900000000000007
+          ]
+        ],
+        "corners_B": [
+          [
+            7.1553300858899105,
+            3.679999999999999,
+            -1.129359551290254
+          ],
+          [
+            7.4053300858899105,
+            3.679999999999999,
+            -1.129359551290254
+          ],
+          [
+            7.4053300858899105,
+            3.929999999999999,
+            -1.129359551290254
+          ],
+          [
+            7.1553300858899105,
+            3.929999999999999,
+            -1.129359551290254
+          ]
+        ],
+        "mounted_support": null,
+        "ordered_normal_A": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "ordered_normal_B": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "phase_degrees": -45,
+        "prepared_footprint_margin": 0.06450179112211352,
+        "source": "snail:coil/12",
+        "upward_support_normal_A": [
+          -0.0,
+          1.0,
+          -0.0
+        ]
+      },
+      {
+        "center_A": [
+          4.5,
+          2.092091101295155,
+          -1.0900000000000003
+        ],
+        "center_B": [
+          7.5,
+          3.9299999999999993,
+          -1.692091101295155
+        ],
+        "corners_A": [
+          [
+            4.375,
+            2.092091101295155,
+            -1.2150000000000003
+          ],
+          [
+            4.625,
+            2.092091101295155,
+            -1.2150000000000003
+          ],
+          [
+            4.625,
+            2.092091101295155,
+            -0.9650000000000003
+          ],
+          [
+            4.375,
+            2.092091101295155,
+            -0.9650000000000003
+          ]
+        ],
+        "corners_B": [
+          [
+            7.375,
+            3.8049999999999993,
+            -1.692091101295155
+          ],
+          [
+            7.625,
+            3.8049999999999993,
+            -1.692091101295155
+          ],
+          [
+            7.625,
+            4.055,
+            -1.692091101295155
+          ],
+          [
+            7.375,
+            4.055,
+            -1.692091101295155
+          ]
+        ],
+        "mounted_support": null,
+        "ordered_normal_A": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "ordered_normal_B": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "phase_degrees": -45,
+        "prepared_footprint_margin": 0.07125260046875193,
+        "source": "snail:coil/24",
+        "upward_support_normal_A": [
+          -0.0,
+          1.0,
+          -0.0
+        ]
+      }
+    ],
     "footing_sources": [
       "snail:coil/12",
       "snail:coil/24"
     ],
+    "historic_eye_through_four_distance": 0.49999999999999983,
+    "historic_eye_toward_three_distance": 1.5,
     "historic_five_ray_A": [
       [
         7.305752794152563,
@@ -586,10 +834,83 @@
       -0.3975291839975584,
       -0.2901672875894586
     ],
+    "historic_five_ray_direction_B": [
+      -0.8705018627683755,
+      -0.2901672875894586,
+      0.3975291839975584
+    ],
+    "historic_reciprocal_ray_A": [
+      [
+        6,
+        3,
+        -2
+      ],
+      [
+        6.870501862768376,
+        3.397529183997558,
+        -1.7098327124105415
+      ],
+      [
+        7.305752794152563,
+        3.5962937759963376,
+        -1.564749068615812
+      ]
+    ],
+    "historic_reciprocal_ray_B": [
+      [
+        9,
+        3.0199999999999996,
+        -2.6
+      ],
+      [
+        9.870501862768375,
+        3.310167287589458,
+        -2.997529183997558
+      ],
+      [
+        10.305752794152564,
+        3.4552509313841875,
+        -3.1962937759963377
+      ]
+    ],
     "human_second_occasion": "SAME Pocketing, second PINNING FROM DOWN UNDER, discrete TURN",
     "lily_pad_identity_and_bump_profile": null,
     "native_same_pocketing_two_occasion_receipt": null,
     "physical_wall_terminal_to_five_transform": null,
+    "signed_approach_deltas_A": [
+      [
+        -0.21966991411008951,
+        0.42935955129025394,
+        0.8749999999999996
+      ],
+      [
+        0.21966991411008951,
+        0.562731550004901,
+        0.12500000000000044
+      ],
+      [
+        0.0,
+        0.007908898704844791,
+        0.0
+      ]
+    ],
+    "signed_approach_deltas_B": [
+      [
+        -0.21966991411008951,
+        0.8749999999999996,
+        -0.42935955129025394
+      ],
+      [
+        0.21966991411008951,
+        0.12500000000000044,
+        -0.562731550004901
+      ],
+      [
+        0.0,
+        0.0,
+        -0.007908898704844791
+      ]
+    ],
     "workshop_A": [
       [
         4.5,
@@ -649,11 +970,23 @@
     ]
   },
   "sources": {
+    "Earline's independent Square and Cloth qualification": {
+      "blob": "029b9ba5616cb9e00b155898740d390c323801a5",
+      "commit": "e66b017b75906216ebbf1c8856d06581057f3525",
+      "path": "docs/architecture/inspectioning/earline-conjoint-atlas/qualification.md",
+      "sha256": "5297fa2c9041e41df79fdce622ec8a9ace644600394c03268ec6728e4046d276"
+    },
     "Human SEVENTH elevation appointment": {
       "blob": "b57ac2b7698f5687c7cc3b71dd02ab7c8f509476",
       "commit": "36513dcbb711cfb1cc5e28350d520916e5252a44",
       "path": "docs/correspondencing/seventh-sail-cloth-elevation-appointmenting-2026-12-13.md",
       "sha256": "1cd8d5e61f29275d8cddfe9d322f971ec1ab1adcf8fcdbcd823d5ba6a7b9faaf"
+    },
+    "Human conjoint architectural closing addendum": {
+      "blob": "b4691681b77e92c1d07c2b28b460d12dd1c81e9c",
+      "commit": "d7d44abbf865b92350f3c64c3a99ad0789c1f4ff",
+      "path": "docs/correspondencing/bill-seventeenth-conjoint-architectural-closing-addendum-2026-12-13.md",
+      "sha256": "8b4312da45077b7ef54d9fbe3c3cfcaf4748405d8645407415ff653b9852b99c"
     },
     "Human reciprocal RE-STEPPING addendum": {
       "blob": "e6f37958e7df56fac52bdd7c3f5934257afc9a0e",
@@ -667,6 +1000,12 @@
       "path": "docs/engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/measurements.json",
       "sha256": "46f9dded0a78860981dfd6f45717f908fd92d4274a366da352b38151380df04a"
     },
+    "Native AT REST posterior, Seat and sacral PITTONING": {
+      "blob": "90796c812f3979e11e4c0553b0b89830b9152527",
+      "commit": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+      "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+      "sha256": "46d5609a069030a25e729d3e0c0ea9e2549346fe44b67ec48cc954a4a007b4a6"
+    },
     "Native Seat Equalization": {
       "blob": "d312c2ebd10313009c7e593a819e7a7cffbafefb",
       "commit": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
@@ -678,6 +1017,12 @@
       "commit": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
       "path": "test/public_situation_machine_turn_zero/architecture/clasped_passage_test.exs",
       "sha256": "fc454726bc2a1c27e27720c15b4693ae138568fd4f3f4fdc2315b8fa199c77da"
+    },
+    "Original medium Human–Machine Piece settlement": {
+      "blob": "924797e937088a0e77f1d2f5b0364e8ece7624f0",
+      "commit": "4db0819b3594be86d40b3811759c9773052d75e2",
+      "path": "docs/correspondencing/retreading-correspondencing-mobs.md",
+      "sha256": "46566b983f2e0472ed667a2cafecaa8780c49b386d8effb4be25aa692d51c256"
     },
     "Original numbered Cloth and Cup": {
       "blob": "07369bbd8e944f92ce8f8e839b9fd65f619635a5",
