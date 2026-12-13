@@ -59,7 +59,7 @@ The exact ordinary route is [local 4402 AT REST](http://127.0.0.1:4402/machine/a
 
 [charge]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5013a90ca54080107b76cf9b37d5638dff2cb0c9/docs/correspondencing/bill-seventeenth-needle-mixing-conjoint-recommissioning-2026-12-12.md
 [prior]: ../groundward-fitmenting/README.md
-[quarry]: ../../../../../giraffe/GIRAFFE-QUARRY.md#L2646
+[quarry]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/44dde9df75d7a18d4d0aa75dde522603e1743238/giraffe/GIRAFFE-QUARRY.md#L2646
 [forms]: ../../../../architecture/constitutional-operationings/round-five-appointmenting.txt#L89
 [r62]: ../../../../architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md
 [medium]: ../../../../architecture/constitutional-operationings/twenty-sixth-fitmenting-commissioning.md

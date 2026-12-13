@@ -26,6 +26,21 @@
   },
   "isolated_precommit": {
     "initial": "Test fixture database was absent; the run was stopped after connection failures.",
-    "retry": "Initialized a separate test database and ran the alias again."
+    "retry": "Initialized a separate test database and ran the alias again.",
+    "result": "passed",
+    "tests": 559,
+    "failures": 0,
+    "inherited_skips": 1
+  },
+  "postflight": {
+    "result": "passed",
+    "receipt_commit": "3a5f8e9b7fd45ea45495c8b179ce1cca1132a5bf",
+    "browser": "Playwright Chromium headless shell",
+    "inherited_closure": "Eighteenth conformity"
+  },
+  "reciprocal_checkpoint": {
+    "commit": "1fef1bf209bd5711dce522bf2b5d356486a4eafd",
+    "blob": "728625f34b7ec678f0ac92c2e1fb02ac6cfd6f10",
+    "exact_anonymous_readback": true
   }
 }

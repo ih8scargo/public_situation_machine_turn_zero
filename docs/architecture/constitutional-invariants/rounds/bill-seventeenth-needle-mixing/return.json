@@ -763,7 +763,7 @@
         "commit": "43c58f15ebe76a67c724ef4e03f5daf768d41c2c",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/needle-mixing-conjoint/publication.md"
       },
-      "account": "Exact anonymous candidate files and interim index match their Git blobs."
+      "account": "Exact anonymous candidate files and interim index match their Git blobs. The first formal receipt also passed hosted Mandatory Engineering Invariants readback."
     },
     "independent": {
       "result": "passed",
@@ -779,7 +779,7 @@
         "commit": "fe10484e8b8c13ca042d53c4b620afa842d22a6d",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/needle-mixing-conjoint/verification.json"
       },
-      "account": "The signed plate and registration reproduce byte for byte, scoped preflight passed and the independently chosen fixture was reprovisioned for full mix verification."
+      "account": "Signed sections reproduce byte for byte. Full local postflight through Eighteenth conformity and isolated mix precommit passed with 559 tests, zero failures and one inherited skip. See published final verification and first receipt."
     },
     "ordinary": {
       "result": "passed",
