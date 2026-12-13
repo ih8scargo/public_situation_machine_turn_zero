@@ -1,0 +1,977 @@
+{
+  "executable": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+  "ordinary_antecedent": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+  "entry": "eefa827b5a0ecacc330255199cfcc5e52b6f9749",
+  "interim": {
+    "regarding": "7739cae7de9b97768832bc346bf3b2986a0913a8",
+    "filing_and_geometry": "b57a2441bab2c9b0c5aad19db3c2e5b19fc1782b",
+    "all_eight_interior_rooms": "0674d8fc5c955f59df6addf442a96912bea6f02c",
+    "signed_road_binding": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335"
+  },
+  "local": {
+    "mix_precommit": {
+      "tests": 566,
+      "failures": 0,
+      "inherited_skips": 1,
+      "historical_gate_local": "passed"
+    },
+    "node": {
+      "tests": 272,
+      "failures": 0
+    },
+    "recursive": {
+      "path": "test/public_situation_machine_turn_zero/architecture/recursive_pocketing_test.exs",
+      "verified": [
+        "depth two plus sibling",
+        "precommit transaction rollback",
+        "postcommit exact retry",
+        "checkpoint reentry keeps newer draft",
+        "authority, revision and canonical path refusals"
+      ],
+      "simultaneous_calls_fixture": {
+        "source_equivalent_filing_commit": "0674d8fc5c955f59df6addf442a96912bea6f02c",
+        "workload": "Three separately scheduled calls to the owner-locked writer per Holding. One stale older prepared draft and two copies of the current offer. Read both distinct stock branches before submission and count committed child pairs afterward.",
+        "result": [
+          {
+            "holding": "personal",
+            "stock_file": "garden-log",
+            "new_pairs": 1,
+            "exact_retries": 1,
+            "stale_refused": true,
+            "response_us": [
+              2191,
+              15649,
+              13448
+            ]
+          },
+          {
+            "holding": "work",
+            "stock_file": "work-ledger",
+            "new_pairs": 1,
+            "exact_retries": 1,
+            "stale_refused": true,
+            "response_us": [
+              3695,
+              19298,
+              22275
+            ]
+          }
+        ],
+        "timing_scope": "Isolated two-Holding fixture. Response timing includes verification, PostgreSQL and Cabinet. One series per Holding."
+      }
+    }
+  },
+  "performance": {
+    "native": {
+      "scope": "32 warm samples per chart, BEAM four schedulers, initial synthetic native producer and JSON in each checkout. No Phoenix or SQL. The final pointer repair only selects between independently verified File outputs.",
+      "baseline": {
+        "A": {
+          "bytes": 83558,
+          "samples": 32,
+          "p50_us": 17594,
+          "p95_us": 18505,
+          "p50_reductions": 1836121
+        },
+        "B": {
+          "bytes": 86511,
+          "samples": 32,
+          "p50_us": 18833,
+          "p95_us": 20262,
+          "p50_reductions": 2140464
+        }
+      },
+      "comparison_source": "dd04ea5d2f6310637f826b4c3c757326f0f7430c",
+      "successor": {
+        "A": {
+          "bytes": 85327,
+          "samples": 32,
+          "p50_us": 7715,
+          "p95_us": 10362,
+          "p50_reductions": 1008035
+        },
+        "B": {
+          "bytes": 88550,
+          "samples": 32,
+          "p50_us": 8326,
+          "p95_us": 10764,
+          "p50_reductions": 1308235
+        }
+      }
+    },
+    "connected": {
+      "build": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+      "entrance": "http://127.0.0.1:14549/machine/at-rest",
+      "result": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "touch": false,
+          "cold": 86109,
+          "first_b": 89139,
+          "full": {
+            "bytes": 86109,
+            "median_ms": 19.69999999552965,
+            "p95_ms": 29.200000002980232
+          },
+          "reference": {
+            "bytes": 24359,
+            "median_ms": 17.19999999552965,
+            "p95_ms": 24.600000001490116
+          },
+          "sample_count": 10,
+          "exact_reconstruction": true,
+          "crossed_reference_received_full": true,
+          "foreign_session_refused": true,
+          "exact_rooming_returns": [
+            "ROOMING/01",
+            "ROOMING/02",
+            "ROOMING/03",
+            "ROOMING/04",
+            "ROOMING/05",
+            "ROOMING/06",
+            "ROOMING/07",
+            "ROOMING/08"
+          ],
+          "forbearing_exact": true,
+          "recursive_file_reloaded": true
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "touch": true,
+          "cold": 86109,
+          "first_b": 89139,
+          "full": {
+            "bytes": 86109,
+            "median_ms": 20.5,
+            "p95_ms": 46.100000001490116
+          },
+          "reference": {
+            "bytes": 24359,
+            "median_ms": 17.299999997019768,
+            "p95_ms": 37.80000000447035
+          },
+          "sample_count": 10,
+          "exact_reconstruction": true,
+          "crossed_reference_received_full": true,
+          "foreign_session_refused": true,
+          "exact_rooming_returns": [
+            "ROOMING/01",
+            "ROOMING/02",
+            "ROOMING/03",
+            "ROOMING/04",
+            "ROOMING/05",
+            "ROOMING/06",
+            "ROOMING/07",
+            "ROOMING/08"
+          ],
+          "forbearing_exact": true,
+          "recursive_file_reloaded": true
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "touch": true,
+          "cold": 86109,
+          "first_b": 89139,
+          "full": {
+            "bytes": 86109,
+            "median_ms": 20.399999998509884,
+            "p95_ms": 24.80000000447035
+          },
+          "reference": {
+            "bytes": 24359,
+            "median_ms": 19.399999998509884,
+            "p95_ms": 24.5
+          },
+          "sample_count": 10,
+          "exact_reconstruction": true,
+          "crossed_reference_received_full": true,
+          "foreign_session_refused": true,
+          "exact_rooming_returns": [
+            "ROOMING/01",
+            "ROOMING/02",
+            "ROOMING/03",
+            "ROOMING/04",
+            "ROOMING/05",
+            "ROOMING/06",
+            "ROOMING/07",
+            "ROOMING/08"
+          ],
+          "forbearing_exact": true,
+          "recursive_file_reloaded": true
+        }
+      ]
+    },
+    "verified_eighteenth_fetches_per_reply": {
+      "baseline": {
+        "A": 3,
+        "B": 3
+      },
+      "exact_candidate": {
+        "A": 1,
+        "B": 1
+      }
+    },
+    "scoped_stock_reads": {
+      "scope": "40 samples per read with BEAM query telemetry in the isolated fixture, excluding fixture creation.",
+      "baseline": {
+        "root": {
+          "writes": 0,
+          "samples": 40,
+          "median_us": 190,
+          "p95_us": 293,
+          "selects": [
+            2
+          ]
+        },
+        "depth_two": {
+          "writes": 0,
+          "samples": 40,
+          "median_us": 175,
+          "p95_us": 246,
+          "selects": [
+            2
+          ]
+        }
+      },
+      "exact_candidate": {
+        "root": {
+          "writes": 0,
+          "samples": 40,
+          "median_us": 175,
+          "p95_us": 291,
+          "selects": [
+            2
+          ]
+        },
+        "depth_two": {
+          "writes": 0,
+          "samples": 40,
+          "median_us": 167,
+          "p95_us": 212,
+          "selects": [
+            2
+          ]
+        }
+      }
+    },
+    "qualification": "Connected payload and A/B semantic reconstruction are measured. Stable native geometry object identities have separate browser witnesses. These samples do not establish general latency, scheduler capacity or loaded material performance."
+  },
+  "connected": {
+    "file_and_rooming": {
+      "path": "test/browser/appliance_thirty_third_closing.mjs",
+      "scope": "isolated signed Holding"
+    },
+    "signed_acquired_head": {
+      "build": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+      "entrance": "http://127.0.0.1:14549/machine/at-rest",
+      "signedFixture": true,
+      "cases": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "touch": false,
+          "signed": true,
+          "exactReturn": true,
+          "readonlyEvents": 10,
+          "sections": [
+            {
+              "id": "machine-piece",
+              "source": "TraversalingPurchase.medium/0"
+            },
+            {
+              "id": "foot",
+              "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+            },
+            {
+              "id": "mixing",
+              "source": "ClaspedSections.valve/0 · signed native route"
+            },
+            {
+              "id": "computering",
+              "source": "TwoZeroLocalities.read/3 · Eighteenth Filing"
+            },
+            {
+              "id": "tunnels",
+              "source": "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
+            },
+            {
+              "id": "table",
+              "source": {
+                "entry": "table",
+                "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+              }
+            },
+            {
+              "id": "sail",
+              "source": "CollarRegistration · /piece/fittings/sail/0/0–3"
+            },
+            {
+              "id": "gallery",
+              "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+            },
+            {
+              "id": "waistband",
+              "source": "continuing-relationings.json#/pivot/upper/step"
+            },
+            {
+              "id": "authored-road",
+              "source": "318627d3423fe44edadede5833b005105f097374246e34710f07763452647816"
+            }
+          ],
+          "turn": 2,
+          "receipt": "a68fa35f2e4ce6d3350934068c5500d63f21a900df9cbbc5589529d8e9cfbcdf",
+          "collar": 49.46059313749965,
+          "reciprocalComputer": [
+            [
+              3,
+              0.46199999999999986,
+              -3.051999999999999
+            ],
+            [
+              6,
+              1.9680000000000004,
+              -0.06199999999999983
+            ]
+          ],
+          "preparedOnly": false,
+          "pan": -0.1499999999999999,
+          "workshop": {
+            "loopCollision": true,
+            "stations": [
+              [
+                90,
+                0.3999999999999999
+              ],
+              [
+                270,
+                0.6000000000000001
+              ]
+            ],
+            "measuredPerPass": [
+              4,
+              0,
+              4
+            ]
+          },
+          "cabinet": "verified",
+          "file": "garden-notes",
+          "draftFile": "garden-log",
+          "comparisonFile": "garden-bed-a",
+          "canonicalReentry": true
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "touch": true,
+          "signed": true,
+          "exactReturn": true,
+          "readonlyEvents": 10,
+          "sections": [
+            {
+              "id": "machine-piece",
+              "source": "TraversalingPurchase.medium/0"
+            },
+            {
+              "id": "foot",
+              "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+            },
+            {
+              "id": "mixing",
+              "source": "ClaspedSections.valve/0 · signed native route"
+            },
+            {
+              "id": "computering",
+              "source": "TwoZeroLocalities.read/3 · Eighteenth Filing"
+            },
+            {
+              "id": "tunnels",
+              "source": "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
+            },
+            {
+              "id": "table",
+              "source": {
+                "entry": "table",
+                "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+              }
+            },
+            {
+              "id": "sail",
+              "source": "CollarRegistration · /piece/fittings/sail/0/0–3"
+            },
+            {
+              "id": "gallery",
+              "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+            },
+            {
+              "id": "waistband",
+              "source": "continuing-relationings.json#/pivot/upper/step"
+            },
+            {
+              "id": "authored-road",
+              "source": "318627d3423fe44edadede5833b005105f097374246e34710f07763452647816"
+            }
+          ],
+          "turn": 2,
+          "receipt": "48b3d4e5daf030d7891a0353333630289a1536764f4429c5960d53d52b11535b",
+          "collar": 49.46059313749965,
+          "reciprocalComputer": [
+            [
+              3,
+              0.46199999999999986,
+              -3.051999999999999
+            ],
+            [
+              6,
+              1.9680000000000004,
+              -0.06199999999999983
+            ]
+          ],
+          "preparedOnly": false,
+          "pan": -0.1499999999999999,
+          "workshop": {
+            "loopCollision": true,
+            "stations": [
+              [
+                90,
+                0.3999999999999999
+              ],
+              [
+                270,
+                0.6000000000000001
+              ]
+            ],
+            "measuredPerPass": [
+              4,
+              0,
+              4
+            ]
+          },
+          "cabinet": "verified",
+          "file": "garden-notes",
+          "draftFile": "garden-log",
+          "comparisonFile": "garden-bed-a",
+          "canonicalReentry": true
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "touch": true,
+          "signed": true,
+          "exactReturn": true,
+          "readonlyEvents": 10,
+          "sections": [
+            {
+              "id": "machine-piece",
+              "source": "TraversalingPurchase.medium/0"
+            },
+            {
+              "id": "foot",
+              "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications"
+            },
+            {
+              "id": "mixing",
+              "source": "ClaspedSections.valve/0 · signed native route"
+            },
+            {
+              "id": "computering",
+              "source": "TwoZeroLocalities.read/3 · Eighteenth Filing"
+            },
+            {
+              "id": "tunnels",
+              "source": "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
+            },
+            {
+              "id": "table",
+              "source": {
+                "entry": "table",
+                "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+                "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+              }
+            },
+            {
+              "id": "sail",
+              "source": "CollarRegistration · /piece/fittings/sail/0/0–3"
+            },
+            {
+              "id": "gallery",
+              "source": "priv/grounding/eighteenth/civic-registration.json#/floor"
+            },
+            {
+              "id": "waistband",
+              "source": "continuing-relationings.json#/pivot/upper/step"
+            },
+            {
+              "id": "authored-road",
+              "source": "318627d3423fe44edadede5833b005105f097374246e34710f07763452647816"
+            }
+          ],
+          "turn": 2,
+          "receipt": "8e5900a2e473a2e68e687c9cfccb02e3bf66b86fa6e3bfaab9a12452f9408374",
+          "collar": 49.46059313749965,
+          "reciprocalComputer": [
+            [
+              3,
+              0.46199999999999986,
+              -3.051999999999999
+            ],
+            [
+              6,
+              1.9680000000000004,
+              -0.06199999999999983
+            ]
+          ],
+          "preparedOnly": false,
+          "pan": -0.1499999999999999,
+          "workshop": {
+            "loopCollision": true,
+            "stations": [
+              [
+                90,
+                0.3999999999999999
+              ],
+              [
+                270,
+                0.6000000000000001
+              ]
+            ],
+            "measuredPerPass": [
+              4,
+              0,
+              4
+            ]
+          },
+          "cabinet": "verified",
+          "file": "garden-notes",
+          "draftFile": "garden-log",
+          "comparisonFile": "garden-bed-a",
+          "canonicalReentry": true
+        }
+      ]
+    },
+    "entry_and_return": {
+      "build": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+      "entrance": "http://127.0.0.1:14549/machine/at-rest",
+      "cases": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "touch": false,
+          "earlierAndLater": true,
+          "independentPivot": true,
+          "exactABAReturn": true,
+          "supersededReplyRefused": true,
+          "reconnected": true,
+          "exactFocus": true,
+          "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+          "needleSections": [
+            {
+              "id": "needle-upper",
+              "point": [
+                2.3,
+                1.55,
+                -1.4
+              ],
+              "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+            },
+            {
+              "id": "needle-lower",
+              "point": [
+                2.3,
+                1.2,
+                -1.4
+              ],
+              "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+            },
+            {
+              "id": "mixing-upstanding",
+              "point": [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              "source": "/route/ribbon/17"
+            },
+            {
+              "id": "valve",
+              "point": [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              "source": "/route/ribbon/16"
+            },
+            {
+              "id": "mixing-onward",
+              "point": [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              "source": "/route/ribbon/15"
+            }
+          ],
+          "clothSquares": 4,
+          "held": true
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "touch": true,
+          "earlierAndLater": true,
+          "independentPivot": true,
+          "exactABAReturn": true,
+          "supersededReplyRefused": true,
+          "reconnected": true,
+          "exactFocus": true,
+          "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+          "needleSections": [
+            {
+              "id": "needle-upper",
+              "point": [
+                2.3,
+                1.55,
+                -1.4
+              ],
+              "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+            },
+            {
+              "id": "needle-lower",
+              "point": [
+                2.3,
+                1.2,
+                -1.4
+              ],
+              "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+            },
+            {
+              "id": "mixing-upstanding",
+              "point": [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              "source": "/route/ribbon/17"
+            },
+            {
+              "id": "valve",
+              "point": [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              "source": "/route/ribbon/16"
+            },
+            {
+              "id": "mixing-onward",
+              "point": [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              "source": "/route/ribbon/15"
+            }
+          ],
+          "clothSquares": 4,
+          "held": true
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "touch": true,
+          "earlierAndLater": true,
+          "independentPivot": true,
+          "exactABAReturn": true,
+          "supersededReplyRefused": true,
+          "reconnected": true,
+          "exactFocus": true,
+          "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+          "needleSections": [
+            {
+              "id": "needle-upper",
+              "point": [
+                2.3,
+                1.55,
+                -1.4
+              ],
+              "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+            },
+            {
+              "id": "needle-lower",
+              "point": [
+                2.3,
+                1.2,
+                -1.4
+              ],
+              "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+            },
+            {
+              "id": "mixing-upstanding",
+              "point": [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              "source": "/route/ribbon/17"
+            },
+            {
+              "id": "valve",
+              "point": [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              "source": "/route/ribbon/16"
+            },
+            {
+              "id": "mixing-onward",
+              "point": [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              "source": "/route/ribbon/15"
+            }
+          ],
+          "clothSquares": 4,
+          "held": true
+        }
+      ]
+    },
+    "ordinary_private": {
+      "build": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+      "entrance": "http://127.0.0.1:4402/machine/at-rest",
+      "cases": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "touch": false,
+          "earlierAndLater": true,
+          "independentPivot": true,
+          "exactABAReturn": true,
+          "supersededReplyRefused": true,
+          "reconnected": true,
+          "exactFocus": true,
+          "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+          "needleSections": [
+            {
+              "id": "needle-upper",
+              "point": [
+                2.3,
+                1.55,
+                -1.4
+              ],
+              "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+            },
+            {
+              "id": "needle-lower",
+              "point": [
+                2.3,
+                1.2,
+                -1.4
+              ],
+              "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+            },
+            {
+              "id": "mixing-upstanding",
+              "point": [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              "source": "/route/ribbon/17"
+            },
+            {
+              "id": "valve",
+              "point": [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              "source": "/route/ribbon/16"
+            },
+            {
+              "id": "mixing-onward",
+              "point": [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              "source": "/route/ribbon/15"
+            }
+          ],
+          "clothSquares": 4,
+          "held": true
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "touch": true,
+          "earlierAndLater": true,
+          "independentPivot": true,
+          "exactABAReturn": true,
+          "supersededReplyRefused": true,
+          "reconnected": true,
+          "exactFocus": true,
+          "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+          "needleSections": [
+            {
+              "id": "needle-upper",
+              "point": [
+                2.3,
+                1.55,
+                -1.4
+              ],
+              "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+            },
+            {
+              "id": "needle-lower",
+              "point": [
+                2.3,
+                1.2,
+                -1.4
+              ],
+              "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+            },
+            {
+              "id": "mixing-upstanding",
+              "point": [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              "source": "/route/ribbon/17"
+            },
+            {
+              "id": "valve",
+              "point": [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              "source": "/route/ribbon/16"
+            },
+            {
+              "id": "mixing-onward",
+              "point": [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              "source": "/route/ribbon/15"
+            }
+          ],
+          "clothSquares": 4,
+          "held": true
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "touch": true,
+          "earlierAndLater": true,
+          "independentPivot": true,
+          "exactABAReturn": true,
+          "supersededReplyRefused": true,
+          "reconnected": true,
+          "exactFocus": true,
+          "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+          "needleSections": [
+            {
+              "id": "needle-upper",
+              "point": [
+                2.3,
+                1.55,
+                -1.4
+              ],
+              "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+            },
+            {
+              "id": "needle-lower",
+              "point": [
+                2.3,
+                1.2,
+                -1.4
+              ],
+              "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+            },
+            {
+              "id": "mixing-upstanding",
+              "point": [
+                3.18,
+                1.47,
+                -3.02
+              ],
+              "source": "/route/ribbon/17"
+            },
+            {
+              "id": "valve",
+              "point": [
+                3.18,
+                1.19,
+                -3.02
+              ],
+              "source": "/route/ribbon/16"
+            },
+            {
+              "id": "mixing-onward",
+              "point": [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              "source": "/route/ribbon/15"
+            }
+          ],
+          "clothSquares": 4,
+          "held": true
+        }
+      ]
+    },
+    "roundabout": [
+      "1280×920 · signed ROUNDABOUT, separate Rail and exact reciprocal Return",
+      "390×844 · signed ROUNDABOUT, separate Rail and exact reciprocal Return",
+      "844×390 · signed ROUNDABOUT, separate Rail and exact reciprocal Return"
+    ]
+  },
+  "service": {
+    "private_entrance": "http://127.0.0.1:4402/machine/at-rest",
+    "served_build": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+    "user_service": "psm-two-zero-localities.service",
+    "process_and_database": "Enabled persistent user service, inherited database and Cabinet, exact build after restart.",
+    "production_release": "held"
+  },
+  "release": {
+    "full_reclasping": "held",
+    "first_missing": "supported finite Needle section on appointed Seat Cushion and both actual XT mounts",
+    "general_human_furnishing": "suspended",
+    "consequential": "held",
+    "production_cutover": "held"
+  }
+}
