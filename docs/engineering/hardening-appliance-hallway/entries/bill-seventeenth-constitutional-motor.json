@@ -1,0 +1,94 @@
+{
+  "office": "Thirty-Third Constitutional Motor · Inspectioning",
+  "authority": {
+    "commit": "ce5e719b0712a180efb1b5b84746a8e114675276",
+    "path": "docs/correspondencing/bill-seventeenth-thirty-third-constitutional-motor.md",
+    "section": "THIRTY-THIRD COMPOSE-MENTING",
+    "sha256": "368f49f013a7e877d653c4d8baf6f5f68c48bdc8489c865d84e081f220237bd7"
+  },
+  "antecedent": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "4402 conjoint Groundward Diorama"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Retread PIVOTING, exit into the Gallery and exact Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-13",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/inaugural_coming_aboard.ex",
+        "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex"
+      ],
+      "affordmenting": "Retread signed Door and ROOMING addresses and the separately confirmed receiving office.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-16",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/two_arrows.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Carry authored revision, locative confirmation, TERM and TURN in their appointed offices.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-17",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/grounding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/two_zero_localities.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Carry the exact authorized Folder, File and signed Groundward Filing scope alongside Earlene.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-21",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seventh_staging.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex"
+      ],
+      "affordmenting": "Retread receptive Regarding, the held STAGING reference and qualified PRETEND succession.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-30",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/volumetric_standing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/helical_next.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex"
+      ],
+      "affordmenting": "Retread the invariant SIX and the exact supported bodily Landing obligation.",
+      "plan": "carry"
+    }
+  ]
+}
