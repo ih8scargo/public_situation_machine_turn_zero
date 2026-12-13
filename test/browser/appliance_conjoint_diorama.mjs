@@ -10,10 +10,12 @@ assert.match(build, /^[a-f0-9]{40}$/)
 
 // Only the named disposable database can receive these two synthetic PRETEND TURNs.
 function seedFixture() {
-  assert.equal(entrance, "http://127.0.0.1:14548/machine/at-rest")
-  assert.equal(process.env.PSM_DEV_DATABASE, "psm_thirtieth_conjoint_diorama")
-  assert.equal(process.env.PGPORT, "5446")
-  const owner = execFileSync("psql", ["-h", "127.0.0.1", "-p", "5446", "-U", "postgres", "-d",
+  const fixtures = {
+    "http://127.0.0.1:14548/machine/at-rest": ["psm_thirtieth_conjoint_diorama", "5446"],
+    "http://127.0.0.1:14549/machine/at-rest": ["psm_thirtieth_closing_preview", "5432"]
+  }
+  assert.deepEqual([process.env.PSM_DEV_DATABASE, process.env.PGPORT],fixtures[entrance])
+  const owner = execFileSync("psql", ["-h", "127.0.0.1", "-p", process.env.PGPORT, "-U", "postgres", "-d",
     process.env.PSM_DEV_DATABASE, "-Atc",
     "select id from grounding_stands order by updated_at desc, inserted_at desc limit 1"], {encoding:"utf8"}).trim()
   assert.match(owner, /^[a-f0-9-]{36}$/)
@@ -154,6 +156,10 @@ try {
       assert.deepEqual(a.groundward.cabinet.file.material, a.groundward.provenance.record.material)
       assert.notEqual(a.groundward.cabinet.file.digest, a.groundward.provenance.record.authoredRevision)
       assert.equal(a.groundward.acquired_file.descriptor.id, "garden-notes")
+      assert.equal(a.string_regarding.entered_file.id, "garden-notes")
+      assert.equal(a.string_regarding.draw_toward, true)
+      assert.ok(a.string_regarding.ordered_road.length > 1)
+      assert.deepEqual(a.string_regarding.head,a.string_regarding.ordered_road[0])
       assert.equal(a.groundward.cabinet.file_status, "verified")
       assert.equal(a.collar.cupToCollar.transported.length, 4)
     }

@@ -229,8 +229,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     road = (reference || %{})["road"]
 
     entered =
-      get_in(groundward, [:file, :descriptor]) ||
-        get_in(groundward, [:acquired_file, :descriptor])
+      if road,
+        do: get_in(groundward, [:acquired_file, :descriptor]),
+        else: get_in(groundward, [:file, :descriptor])
 
     piece = cards["piece"] || %{}
     zero = medium["zero"]
