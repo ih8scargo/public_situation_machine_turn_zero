@@ -774,7 +774,7 @@
     },
     "local": {
       "result": "passed",
-      "account": "An isolated mix precommit passed 570 with zero failures and one skip. Five focused existing tests and deterministic signed paper passed.",
+      "account": "An isolated mix precommit passed 570 with zero failures and one skip. Five focused Two ZERO and Filing tests and seventeen focused Motor, Head/Tail, authorship and sensory tests passed.",
       "evidence": {
         "commit": "3ff10186e4acd5ac8d7f208391b4defb6abdacc4",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/human-furnishing-conjoint/verification.json"
