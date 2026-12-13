@@ -1,0 +1,14 @@
+# Human Addendum — Active mounted joint Fitmenting
+December 13, 2026 · Thirty-Third Composementing
+
+Furnished toward [Bill Green the Seventeenth's RE-Commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad10f11d38c04cfe29ba1875df2ec893e4987e68/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/re-commissioning.md) and its [issued Human Addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cf32945f4f4cbc1e0430f1fe5deedda1859e0c0c/docs/correspondencing/gobbs-workshop-needle-collar-human-issuance-addendum-2026-12-13.md). The Human expressly authorizes the following Constructioning authority.
+
+A hold against consequential Operationing is not a hold against Constructioning. Bill's inherited YELLOWs are active Fitmenting responsibilities, not merely conditions to carry into NINTH. Continue the separately authorized ROOMING Framing and Filing work without regression.
+
+Begin with the appointed Needle pivoting ON the Seat Cushion. Construct finite candidate joints within appointed Relationings; measure contact, pressure/travel, signed issuing axis, permitted sweep, support, clearances and reciprocal recovery. Recover FROM Cushion TOWARD Valve and Collar and reciprocally FROM qualified Valve and Collar TOWARD Cushion, including both physical XT PINNINGS. Preserve paired HALF–HALF, directed ONE and inverse, DOWN engagement, .28/.27 passages, source controls and inherited refusals. The existing .35 visible shaft is a comparative control, not a mandatory final mounted geometry. If it fails, demonstrate why and construct/test lawful candidate Fitmentings, including revised stock where warranted. Keep candidate geometry distinct from qualified geometry; do not silently replace source evidence or invent constitutional appointments.
+
+Constitutionally appointed: build toward it. Geometrically unresolved: undertake Fitmenting. Computationally unqualified: construct and test. Constitutionally underdetermined: return the particular choice with exact competing finite candidates, measurements, source constraints and consequences. This last disposition requires Human adjudication before selecting an underdetermined final appointment; it does not prohibit isolated candidate construction and testing. Do not substitute a search for a preexisting completed joint or another inherited YELLOW report for the commissioned Constructioning.
+
+Carry the qualified course through Collar and Sail Cloth, reciprocal RE-STEPPING and remaining conjoint witnesses under Bill's charge. Publish interim checkpoints, candidate comparisons, first actual obstruction and exact qualification receipts. Retain CI Gate, consequential Operationing holds, Human Furnishing and production holds. No further issuance Confirmationing is required on Human delivery.
+
+COMMON ONWARD.
