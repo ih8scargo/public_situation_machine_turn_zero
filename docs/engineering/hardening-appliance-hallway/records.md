@@ -1,6 +1,6 @@
 # File an entry and an exact Return
 
-[Bill Sixteenth · Groundward Projectioning and Collar, measured interim](one-appliance/groundward-projectioning/README.md) files the directional controls and exact two-TURN Cloth comparison.
+[Bill Sixteenth · Groundward Projectioning, Collar and Sail Cloth](one-appliance/groundward-projectioning/README.md) files the signed sections, Fourth-leg test, two-TURN material and Cloth succession, and one recommendation FOR Gobbs.
 
 [Bill Sixteenth · Groundward Projectioning, first Return](one-appliance/groundward-projectioning/checkpoint.md) registers the three Computer offices and the first route controls.
 

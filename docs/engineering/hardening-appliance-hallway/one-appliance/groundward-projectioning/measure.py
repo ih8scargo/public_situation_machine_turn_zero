@@ -143,6 +143,18 @@ def run():
                ("moving_pan_polygon", "finite_forward_interval", "carried_emitter_transform", "signed_assent"))
     assert current["pending_phase"]["opened"] is False
 
+    cloth = turned["cloth_succession"]
+    first, second = [row["collar"]["A"]["cupToCollar"] for row in turned["turns"]]
+    pairs = [(0, 1), (1, 2), (2, 3), (3, 0), (0, 2), (1, 3)]
+    prior = [norm(sub(first["transported"][i], first["transported"][j])) for i, j in pairs]
+    later = [norm(sub(second["transported"][i], second["transported"][j])) for i, j in pairs]
+    maximum_strain_residual = max(abs(a - b) for a, b in zip(prior, later))
+    assert maximum_strain_residual < 1e-12
+    assert abs(cloth["relativeBearing"] + 1.25) < 1e-12
+    assert cloth["inverseResidual"] < 1e-12
+    assert all(row["collar"]["A"]["valve"]["matchedAttachment"] is None for row in turned["turns"])
+    assert all(not row["collar"]["A"]["valve"]["nativeThrough"]["collarPlane"]["forwardInsideSection"] for row in turned["turns"])
+
     files = {key: {"name": filing[key]["name"], "office": filing[key]["office"], "position": point(filing[key]["point"])}
              for key in ("rp-computer", "pp-computer", "computer", "main-projection", "lower-door", "gallery-floor", "gallery-door")}
     optical = {key: {k: item[k] for k in ("origin_A", "origin_B", "direction_A", "direction_B", "surfaces")}
@@ -190,7 +202,24 @@ def run():
             "tail_to_same_receiver_Camera": {k: old["tail"][k] for k in
                 ("archive_table_camera_at_receiver_plane", "archive_bellows_at_receiver_plane")},
         },
-        "authored": {"forward_regardings": current["detached"], "static_groundward_geometry_changed": False,
+        "collar_and_cloth": {
+            "ordered_edge_and_diagonal_pairs": pairs,
+            "turn1_lengths": prior, "turn2_lengths": later,
+            "max_intrinsic_length_change": maximum_strain_residual,
+            "relative_bearing": cloth["relativeBearing"],
+            "transport_inverse_residual": cloth["inverseResidual"],
+            "transport_from_native_comparison_residual": cloth["nativeTransportResidual"],
+            "vertices_before": [point(p) for p in first["transported"]],
+            "vertices_after": [point(p) for p in second["transported"]],
+            "per_point_shift": [measure(a, b) for a, b in zip(first["transported"], second["transported"])],
+            "mounted_Valve_attachment": None, "loaded_Cloth_deformation": None,
+        },
+        "authored": {"forward_regardings": [
+            {key: case[key] for key in ("earlier_retained", "reverse_writer_refused", "foreign_holding_refused",
+                                         "duplicate_refused", "extension", "exact_return", "entered",
+                                         "regarded", "returned", "terminal", "onward_refusal")}
+            for case in current["detached"]
+        ], "static_groundward_geometry_changed": False,
                      "road_developed_change_in_fixture": 0.0, "legal_equivalence_of_26_to_25": None,
                      "law_refusals": current["law"]["refusal"]}
     }
