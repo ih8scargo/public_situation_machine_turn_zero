@@ -151,9 +151,9 @@ export class AtRestRoomingFashion {
     this.scope.textContent = `${road.wall} · ${road.purchasing} · ${road.reciprocal}. ${standing.office} · ${regarding.office}.`
     this.pending.textContent = record.election?.tailComputation ?
       "Elected at TWO · separate Head and Tail comparisons closed · material Qualificationing held." :
-      record.election ? "Elected at TWO · material Qualificationing held." :
       record.pending?.headComputation ? "TWO retains a closed Head comparison and prospective Tail address." :
-      record.pending ? "TWO retains the pending String and prospective Tail address." : "Elect a saved String at TWO."
+      record.pending ? "Earlier pending String retained. Re-appoint PENDING UN-BUTTONING at TWO to close its Head comparison." :
+      "Elect a saved String at TWO."
     this.saved.replaceChildren(...["one", "two"].flatMap(locality => {
       const title = document.createElement("dt")
       title.textContent = `Locality ${locality.toUpperCase()}`
@@ -178,7 +178,7 @@ export class AtRestRoomingFashion {
       one: live, poof: live && !!record.one && this.locality === "one",
       two: live && !!record.two, save: live && !!stringRevision,
       pending: live && this.locality === "two" && !!record.two,
-      elect: live && !!record.pending, confirm: live && !!record.election,
+      elect: live && !!record.pending?.headComputation, confirm: live && !!record.election,
       rooming: live, pocketing: live, return: true
     }
     for (const [action, button] of this.controls) button.disabled = !enabled[action]

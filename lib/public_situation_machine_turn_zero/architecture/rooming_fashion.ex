@@ -237,8 +237,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
     binding = draft_binding(cards)
 
     case saved["pending"] do
-      %{"id" => ^id, "preparedReceiver" => ^receiver, "digest" => ^digest, "binding" => ^binding} =
-          pending ->
+      %{
+        "id" => ^id,
+        "preparedReceiver" => ^receiver,
+        "digest" => ^digest,
+        "binding" => ^binding,
+        "headComputation" => %{"comparisonReceipt" => head_receipt}
+      } = pending
+      when is_binary(head_receipt) ->
         election = %{
           "id" => key([frame["identity"], "election", id, receiver]),
           "receiver" => receiver,
@@ -252,6 +258,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
         if election == saved["election"],
           do: {:ok, saved},
           else: revised(Map.put(saved, "election", election))
+
+      %{"id" => ^id, "preparedReceiver" => ^receiver, "digest" => ^digest, "binding" => ^binding} ->
+        {:error, "Re-appoint PENDING UN-BUTTONING at TWO to close its Head comparison first."}
 
       _ ->
         {:error, "Recover the same elected Pocketing and exact pending String."}

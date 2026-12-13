@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     CardMotor,
     InauguralComingAboard,
     ResponsiveApproach,
+    RoomingFashion,
     TheatreStanding
   }
 
@@ -105,6 +106,45 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     election = elected["record"]["election"]
     head = request["headComputation"]
     tail = election["tailComputation"]
+    assert {:ok, %{"cardMotor" => cards}} = Grounding.read(owner)
+
+    legacy = %{
+      "revision" => pending["revision"],
+      "two" => pending["record"]["two"],
+      "pending" => Map.delete(request, "headComputation")
+    }
+
+    assert {:error, "Re-appoint PENDING UN-BUTTONING at TWO to close its Head comparison first."} =
+             RoomingFashion.change(
+               pending["frame"],
+               legacy,
+               cards,
+               %{
+                 "action" => "elect",
+                 "frame" => pending["frame"]["identity"],
+                 "expected" => pending["revision"],
+                 "pending" => request["id"],
+                 "receiver" => request["preparedReceiver"]
+               },
+               nil
+             )
+
+    assert {:ok, %{"pending" => %{"id" => prior_id, "headComputation" => ^head}}} =
+             RoomingFashion.change(
+               pending["frame"],
+               legacy,
+               cards,
+               %{
+                 "action" => "pending",
+                 "frame" => pending["frame"]["identity"],
+                 "expected" => pending["revision"],
+                 "locality" => "two",
+                 "draft" => request["draft"]
+               },
+               nil
+             )
+
+    assert prior_id == request["id"]
     assert head["materialConfirmation"] == nil
     assert tail["materialTailReceipt"] == nil
     assert tail["materialTailAngle"] == nil
