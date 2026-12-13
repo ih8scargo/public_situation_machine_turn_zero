@@ -1,0 +1,13 @@
+# Earline — Recursive Pocketing and Computational Efficiency Qualificationing
+
+Human-issued independent read-only commissioning. Carry forward the conjoint Filing and Human Furnishing atlas; coordinate by published checkpoints without interrupting Gobbs.
+
+## Recursive Filing
+Inventory actual fixtures, Folder paths, File Files and authenticated references; distinguish implemented, tested and proposed. Recover Groundward HERE File and eight ROOMING reference offices. Inspect deterministic ROUNDABOUT Regarding and Projectioning Cross: no Folder creation from Regarding alone. Human proposal: PENDING UN-BUTTONING furnishes a Pocketing Folder THROUGHBY its inaugural File File, pointing TOWARD the antecedent Groundward File File. Inspect recursive nested Folders, exact antecedent revision/custody, two successive depths, branching, retry, interruption, cancellation and refusal; no empty or orphan Folder, no premature RE-STEP. Distinguish pending and confirmed Standing. Recommend bounded transactional representation without prescribing filesystem versus database prematurely.
+
+Relate Groundward plan of Gallery cylinder, WEDGING, PINNING, aperture opening toward Traversaling, COB and Lanterning Bug appointmentings to the actual Filing references; distinguish computational identity from physical placement. Preserve official FORBEARING draft and reliable HERE during ROUNDABOUT Regarding.
+
+## Constitutional and computational audit
+Retread current Constitutional Invariants register and Gate, all affected dependencies and inherited holds. Audit HEEx templates, Elixir and Phoenix LiveView end-to-end for rapid computation on BEAM. Trace event handling, assigns/diff tracking, component boundaries, process mailboxes, blocking work, database queries and locks, repeated geometry computation, serialization, browser hooks/rendering, memory and reconnect. Identify redundant work and measure representative workloads: Regarding without writes, Pocketing acquisition, recursive depth and branching, rapid pivots, concurrent sessions, stale replies and exact Return. Report latency distributions, reductions, memory, query counts and payload sizes where measurable; name environment and limits, separate measurements from hypotheses. Recommend prioritized simplifications preserving custody, authorization, exact geometry and Human Furnishing; no optimization by weakening Invariants. No application changes or release authorization.
+
+Publish pre-round receipt, interim read-only checkpoints and completed independent Return; index and verify exact GitHub readback. Surface blockers and contrary witnesses; distinguish immediate Gobbs corrections from later proposals. COMMON ONWARD.
