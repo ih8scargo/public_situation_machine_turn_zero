@@ -765,7 +765,7 @@
         "commit": "063ff4a96eaca5eb111fc67a16fdbb0b089c268c",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/groundward-fitmenting/publication.md"
       },
-      "account": "Exact public candidate files and Hallway register matched their Git blobs independently of authentication."
+      "account": "Exact public candidate files and Hallway register matched their Git blobs independently of authentication. Anonymous closure and development index readback and the hosted Mandatory Engineering Invariants check also passed."
     },
     "independent": {
       "result": "passed",
@@ -781,7 +781,7 @@
         "commit": "570513d426981c8ab9483a69a2ef75ba93033485",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/groundward-fitmenting/verification.json"
       },
-      "account": "Isolated mix precommit passed 559 tests with zero failures and one inherited skip. Measurements and SVG reproduce byte for byte."
+      "account": "Isolated mix precommit passed 559 tests with zero failures and one inherited skip. Measurements and SVG reproduce byte for byte. Full local postflight and repeated mix precommit passed at the first closure receipt; see the publication record."
     },
     "ordinary": {
       "result": "passed",
