@@ -18,6 +18,10 @@ The Human directs that the RE-STEPPING ROOM furnish continuity even when a threa
 
 The registry is the Known Deformationings Registry (DEFORM, as in deforming geometry). MENTING (M-E-N-T-I-N-G) is the canonical morphology in EN-THRONING-MENTING Wheel. MINTING and the standalone forms “mint” and “ment” are not intended constitutional terms in this correspondence. Multiple gerunds intentionally furnish ongoing quality; preserve them. This correction supersedes the erroneous MINTING appointment recorded in the preceding revision.
 
+### Human Appointmenting — correction-through-resumption check
+
+When the Human corrects morphology or another furnishing, retread the actual preceding material that occasioned the correction, not merely the correction request or registry entry. Identify the affected referents and propositions; apply the correction throughout the affected material and check the proposed follow-up against it before responding. Publish the durable correction and verify readback. Do not carry forward stale wording from the preceding TURN or mistake a talk-to-text deformationing for a new appointment. Resume the original Discussioning from its corrected Standing, with minimal interruption; report publication compactly and surface only consequential unresolved ambiguity or blockers. A registry update alone does not satisfy this check. Incoming Mobs must recover this discipline during inaugural retreading.
+
 ### Incoming checkpoint — initial discovery, not substantive acceptance
 
 Prior room head: `5d0bc0b79bfe944ea2877f3d095059960ba721ff`. The previous aperture names Bill Sixteenth and December 11, with December 12 addenda. Live branch discovery on December 13 found the following exact candidate addresses; their governing status and substantive contents remain to be reconciled:
