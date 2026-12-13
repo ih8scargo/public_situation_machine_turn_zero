@@ -298,8 +298,13 @@ export class AtRestConjoint {
         return row
       }))
       const fit = this.workshopFitment
+      const trials = fit?.active_fitment?.candidates || []
+      for (const [index, trial] of trials.entries())
+        layer.add(stroke(trial.course.native_shaft, index === 0 ? 0xffd18b : 0x90d8f8, {dashed:true}))
+      if (trials.length) layer.add(stroke(trials[0].course.native_path.slice(1), 0xb5e2bb, {dashed:true}))
+      const trialText = trials.map(trial => `${trial.name} ${trial.stock.length.toFixed(6)}.`).join(" ")
       const seat = fit ?
-        ` ${fit.attachment}. Prepared Cushion miss ${fit.cushion.plan_separation.toFixed(6)}. ${fit.first_held}` : ""
+        ` ${fit.attachment}. Prepared Cushion miss ${fit.cushion.plan_separation.toFixed(6)}. ${trialText} ${fit.first_held}` : ""
       this.needleStatus.textContent = `${medium.appointments.join(" · ")}. ${bar.inscription}. ${prerequisite}${seat}`
     }
     if (this.token) this.appliance.invalidate()

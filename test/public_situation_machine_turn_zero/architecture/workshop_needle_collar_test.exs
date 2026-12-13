@@ -39,5 +39,43 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollarTest d
     assert a.cloth.loaded_deformation == nil
     assert Enum.map(a.approach.comparisons, & &1.source) == ["snail:coil/12", "snail:coil/24"]
     assert a.approach.terminal_wall_camera == nil
+
+    assert a.active_fitment.qualified_candidate == nil
+    [posterior_trial, sacral_trial] = a.active_fitment.candidates
+    assert_in_delta posterior_trial.stock.length, 0.213072757526625, 1.0e-10
+    assert_in_delta sacral_trial.stock.length, 0.254017715917611, 1.0e-10
+
+    assert posterior_trial.stock.maximum_radius_from_faces >
+             sacral_trial.stock.maximum_radius_from_faces
+
+    for {here, across} <- Enum.zip(a.active_fitment.candidates, b.active_fitment.candidates) do
+      assert here.course.reverse == Enum.reverse(here.course.forward)
+
+      assert across.course.forward ==
+               Enum.map(here.course.forward, &CardRelationings.point(&1, "B"))
+
+      assert across.signed_inverse_residual < 1.0e-9
+      assert here.stock.cushion_stock_interval == [0, 1]
+      assert here.stock.isolated_sleeve.simulated_radial_clearance > 0
+      assert here.stock.isolated_sleeve.cushion_lateral_edge_margin > 0
+      assert here.valve.incidence < 0
+      assert here.reverse_valve.incidence == -here.valve.incidence
+      assert here.collar.reverse_cloth_contact.incidence == -here.collar.cloth_contact.incidence
+      assert here.mixing.lower == 0.27 and here.mixing.upper == 0.28
+
+      assert Enum.filter(here.sweep, & &1.finite_reach)
+             |> Enum.map(& &1.degrees_about_native_xt)
+             |> Enum.member?(0)
+
+      assert Enum.all?([hd(here.sweep), List.last(here.sweep)], &(!&1.finite_reach))
+      assert List.last(here.down).required_axial_change < 0
+
+      assert Enum.all?(
+               here.first_xt ++ here.second_xt,
+               &(&1.finite_tie_span > 1 and is_nil(&1.mounted_face))
+             )
+
+      refute here.qualified
+    end
   end
 end

@@ -3,11 +3,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
-    SeatEqualization
+    CardThreshold,
+    ClaspedSections,
+    InauguralComingAboard,
+    SeatEqualization,
+    TraversalingPurchase
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
   @inspection "../../../docs/architecture/inspectioning/one-working-machine/"
   @motor Path.expand(@inspection <> "motor-witness.json", __DIR__)
@@ -20,6 +26,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
   @appointment "THIS ONE CONSTITUTIONING HUMAN–MACHINE PIECE"
   @resolutioned 35.264389683
   @prepared 45
+  @fitment_authority "3139a57d7fb2c8dc515a17e4caffca5251b5becf"
+  @tolerance 1.0e-9
 
   def read(cards, chart, needle) when chart in ["A", "B"] do
     seat = SeatEqualization.read(cards)
@@ -84,9 +92,238 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
         reciprocal_office: "RE-STOMPING",
         terminal_wall_camera: nil
       },
+      active_fitment: fitment(seat["airCourse"], needle, chart),
       first_held:
         "Recover the loaded Needle section ON the Seat Cushion, occupied pressure and travel, signed axis and permitted sweep, and both mounted XT faces."
     }
+  end
+
+  defp fitment(air, needle, chart) do
+    valve = ClaspedSections.valve()
+    [[left, _, far], [right, top, near]] = cushion = air["cushionTrial"]
+    cushion_face = [[left, top, far], [right, top, far], [right, top, near], [left, top, near]]
+
+    cloth =
+      get_in(TraversalingPurchase.medium(), ["machinePiece", "fittings", "sail"])
+      |> hd()
+      |> Enum.take(4)
+
+    cloth_center = hd(cloth) |> add(Enum.at(cloth, 2)) |> scale(0.5)
+    flap = valve.flap.site
+    upper = valve.route.toward
+    lower = valve.route.origin
+    [first | _] = InauguralComingAboard.pockets("ROOMING/01")
+    door_side = CardThreshold.pocket_reference(first, [0, 0], "A")["point"]
+    terrestrial = needle.origin.first_xt.filed_terrestrial_comparison
+    computer = if terrestrial, do: CardRelationings.native_point(terrestrial, chart)
+    foot = needle.origin.groundward
+    point = &CardRelationings.point(&1, chart)
+
+    receiver = %{
+      cushion: cushion_face,
+      cushion_stock: cushion,
+      flap: valve.flap.outline,
+      pan: valve.native_pan,
+      support_pan: air["seatPan"],
+      cloth: cloth,
+      origins: [lower, flap, upper, cloth_center],
+      first_xt: [foot, computer],
+      second_xt: door_side
+    }
+
+    candidates =
+      for {name, [x, _, z]} <- [
+            {"Posterior-aligned upper-face sleeve", @body["contact"]},
+            {"Sacral-aligned upper-face sleeve", @body["sacral"]}
+          ] do
+        candidate(name, [x, top, z], receiver, point, chart)
+      end
+
+    %{
+      authority: @fitment_authority,
+      retained_cushion: Enum.map(cushion, point),
+      native_mixing: Enum.map(receiver.origins, point),
+      candidates: candidates,
+      standing: "Constructed finite trial assemblies · actual loaded qualification held",
+      particular_choice:
+        "Both source-aligned upper-face sleeves reach the finite Valve. Establish the actual loaded Cushion interface and whether a supported sleeve and sliding Valve coupling may occupy that stock before choosing an attachment.",
+      qualified_candidate: nil
+    }
+  end
+
+  defp candidate(name, center, receiver, point, chart) do
+    [lower, flap, upper, cloth] = receiver.origins
+    shaft_axis = unit(sub(flap, center))
+    shaft_span = norm(sub(flap, center))
+    support = finite_face(receiver.cushion, center, shaft_axis)
+    entry = finite_face(receiver.flap, flap, shaft_axis)
+    cloth_axis = unit(sub(cloth, upper))
+    body = [center, flap, upper, cloth]
+    # The half-bound probe gives a strict numerical clearance control. Its radius
+    # is recomputed from both existing receiving faces and never appoints stock.
+    sleeve_radius = min(support.axial_radius_limit, entry.axial_radius_limit)
+    radius = sleeve_radius / 2
+    route = [lower, flap, upper]
+    chart_a = &CardRelationings.native_point(&1, chart)
+    cushion_depth = Enum.at(center, 1) - Enum.at(flap, 1)
+    collar_section = finite_face(receiver.cloth, cloth, cloth_axis)
+
+    %{
+      name: name,
+      center: point.(center),
+      stock: %{
+        ends: Enum.map([center, flap], point),
+        axis: ClaspedSections.vector(shaft_axis, chart),
+        length: shaft_span,
+        probe_radius: radius,
+        maximum_radius_from_faces: sleeve_radius,
+        expanded_occupied_pan_interval: clip([center, flap], receiver.pan, radius),
+        cushion_stock_interval: clip([center, flap], receiver.cushion_stock, 0),
+        isolated_sleeve: %{
+          axis: Enum.map([center, flap], point),
+          bore_radius: sleeve_radius,
+          shaft_radius: radius,
+          simulated_radial_clearance: sleeve_radius - radius,
+          cushion_lateral_edge_margin:
+            sleeve_wall([center, flap], receiver.cushion_stock) - sleeve_radius,
+          installed: nil
+        },
+        occupied_pan_centerline: clip([center, flap], receiver.pan, 0),
+        support_pan_centerline: clip([center, flap], receiver.support_pan, 0)
+      },
+      cushion: support,
+      valve: entry,
+      reverse_cushion: finite_face(receiver.cushion, center, scale(shaft_axis, -1)),
+      reverse_valve: finite_face(receiver.flap, flap, scale(shaft_axis, -1)),
+      course: %{
+        forward: Enum.map(body, point),
+        reverse: Enum.map(Enum.reverse(body), point),
+        native_path: body,
+        native_shaft: [center, flap],
+        return_requires_sliding_connection: true
+      },
+      signed_inverse_residual:
+        body |> Enum.map(&norm(sub(&1, chart_a.(point.(&1))))) |> Enum.max(),
+      mixing: %{
+        path: Enum.map(route, point),
+        reverse: Enum.map(Enum.reverse(route), point),
+        lower: norm(sub(flap, lower)),
+        upper: norm(sub(upper, flap))
+      },
+      collar: %{
+        span: norm(sub(cloth, upper)),
+        path: Enum.map([upper, cloth], point),
+        reverse: Enum.map([cloth, upper], point),
+        cloth_contact: collar_section,
+        reverse_cloth_contact: finite_face(receiver.cloth, cloth, scale(cloth_axis, -1)),
+        continued_axis: ClaspedSections.vector(cloth_axis, chart),
+        turn_from_mixing:
+          :math.acos(max(-1, min(1, dot(unit(sub(upper, flap)), cloth_axis)))) * 180 / :math.pi(),
+        actual_loaded_contact: nil
+      },
+      first_xt: xt(receiver.first_xt, body, point),
+      second_xt: xt([receiver.second_xt], body, point),
+      down: for(fraction <- [0, 0.25, 0.5], do: down(center, flap, cushion_depth * fraction)),
+      sweep:
+        for(
+          degrees <- [-45, -2, -1, 0, 1, 2, 45],
+          do: sweep(center, flap, receiver.flap, degrees, chart)
+        ),
+      material_pressure: nil,
+      qualified: false
+    }
+  end
+
+  # For a circular shaft at oblique incidence, constrain the ellipse at the
+  # finite face by its support function in each in-plane edge normal.
+  defp finite_face([a, b, _c, d] = face, site, axis) do
+    normal = unit(cross(sub(b, a), sub(d, a)))
+    coefficient = dot(axis, normal)
+
+    supports =
+      face
+      |> Enum.zip(tl(face) ++ [a])
+      |> Enum.map(fn {from, toward} ->
+        inward = unit(cross(normal, sub(toward, from)))
+        distance = dot(sub(site, from), inward)
+        ellipsoid = :math.sqrt(1 + :math.pow(dot(axis, inward) / coefficient, 2))
+        {distance, distance / ellipsoid}
+      end)
+
+    %{
+      incidence: coefficient,
+      edge_margin: supports |> Enum.map(&elem(&1, 0)) |> Enum.min(),
+      axial_radius_limit: supports |> Enum.map(&elem(&1, 1)) |> Enum.min()
+    }
+  end
+
+  defp down(center, flap, travel) do
+    translated = add(center, [0, -travel, 0])
+    length = norm(sub(flap, translated))
+
+    %{
+      vertical_input: -travel,
+      candidate_span: length,
+      required_axial_change: length - norm(sub(flap, center))
+    }
+  end
+
+  defp sweep(center, flap, outline, degrees, chart) do
+    vector = RoomRibbon.rotate(sub(flap, center), [1, 0, 0], degrees * :math.pi() / 180)
+    hit = ClaspedSections.incidence(outline, center, unit(vector), chart)
+    distance = hit["parameter"]
+
+    %{
+      degrees_about_native_xt: degrees,
+      endpoint_separation: norm(sub(add(center, vector), flap)),
+      finite_reach: hit["forwardInsideSection"] && distance <= norm(vector) + @tolerance
+    }
+  end
+
+  defp xt(anchors, body, point) do
+    for anchor <- anchors, is_list(anchor) do
+      {station, gap} =
+        body
+        |> Enum.chunk_every(2, 1, :discard)
+        |> Enum.map(fn [from, toward] ->
+          vector = sub(toward, from)
+          t = dot(sub(anchor, from), vector) / dot(vector, vector)
+          closest = add(from, scale(vector, min(1, max(t, 0))))
+          {closest, norm(sub(anchor, closest))}
+        end)
+        |> Enum.min_by(&elem(&1, 1))
+
+      %{
+        anchor: point.(anchor),
+        nearest_station: point.(station),
+        finite_tie_span: gap,
+        mounted_face: nil
+      }
+    end
+  end
+
+  defp sleeve_wall(points, [[left, _, far], [right, _, near]]) do
+    points
+    |> Enum.flat_map(fn [x, _, z] -> [x - left, right - x, z - far, near - z] end)
+    |> Enum.min()
+  end
+
+  defp clip([first, second], [lower, upper], radius) do
+    sub(second, first)
+    |> Enum.zip(first)
+    |> Enum.zip(Enum.zip(lower, upper))
+    |> Enum.reduce_while([0, 1], fn {{d, start}, {low, high}}, [enter, exit] ->
+      low = low - radius
+      high = high + radius
+
+      if abs(d) < @tolerance do
+        if start >= low and start <= high, do: {:cont, [enter, exit]}, else: {:halt, nil}
+      else
+        [near, far] = Enum.sort([(low - start) / d, (high - start) / d])
+        limit = [max(enter, near), min(exit, far)]
+        if hd(limit) <= List.last(limit), do: {:cont, limit}, else: {:halt, nil}
+      end
+    end)
   end
 
   defp comparison(office, native_point, first, second, chart) do
