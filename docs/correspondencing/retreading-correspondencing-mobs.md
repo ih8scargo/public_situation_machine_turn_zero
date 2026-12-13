@@ -2452,3 +2452,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## December 12 — Bill Sixteenth Addendum
 
 [bill-sixteenth-embodied-regarding-offset-addendum-2026-12-12.md](bill-sixteenth-embodied-regarding-offset-addendum-2026-12-12.md): Embodied Regarding and constitutional offset; durable inherited geometry and semantic protectioning.
+
+
+## December 13 — Bill Sixteenth — PITTONING, Human Return and Lanterning Bug Appointmentings
+
+[Human-authorized recommissioning](bill-sixteenth-pittoning-profile-lanterning-recommissioning-2026-12-13.md): Phoenix profile, continuing Operationing, bounded agent Pocketings, Observationing Class Bell, historical RE-SOUNDING and exact Human Return. Human furnishing pending.
