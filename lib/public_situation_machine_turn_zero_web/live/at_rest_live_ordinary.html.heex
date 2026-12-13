@@ -378,6 +378,21 @@
           <button type="button" data-rooming-fashion="return">Exact Return</button>
         </div>
         <dl data-rooming-fashion-saved></dl>
+        <details :if={@identity == :recognized}>
+          <summary>Appoint a ROOMING draft author</summary>
+          <.form for={@rooming_agent_form} id="at-rest-rooming-agent-appointment">
+            <.input
+              field={@rooming_agent_form[:name]}
+              type="text"
+              label="Registered profile"
+              required
+              maxlength="40"
+            />
+            <button type="submit">Appoint draft author here</button>
+          </.form>
+          <output id="at-rest-rooming-agent-result" role="status"></output>
+        </details>
+
         <details>
           <summary>Particular Pocketing</summary>
           <p data-rooming-fashion-pending></p>

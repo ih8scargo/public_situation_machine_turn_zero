@@ -136,6 +136,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         on_on: nil,
         tamping_session: nil,
         conjoint_regard: nil,
+        rooming_agent_form: to_form(%{"name" => ""}, as: :agent),
         selection_sequence: 0,
         groundward_reading: nil,
         draft_source: nil,
@@ -643,6 +644,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         case action do
           action when action in ~w(read poof rooming pocketing) ->
             Grounding.rooming_fashion(owner, holding, action, expected)
+
+          "appoint-agent" ->
+            case Grounding.appoint_rooming_agent(owner, holding, params["frame"], params["agent"]) do
+              {:ok, grant} -> {:ok, %{grant: grant}}
+              _ -> {:error, "Elect an existing authenticated profile for this signed ROOMING."}
+            end
 
           action when action in ~w(save pending elect confirm unbutton) ->
             command =

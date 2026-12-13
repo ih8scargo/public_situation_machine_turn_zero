@@ -145,6 +145,113 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   def rooming_operation(_, _, _, _, _), do: {:error, :unauthorized}
 
+  @doc "The authenticated custodian appoints an existing profile for draft-only work in this exact ROOMING."
+  def appoint_rooming_agent(entrance, holding, frame_id, agent_name)
+      when is_binary(agent_name) and byte_size(agent_name) <= 64 do
+    with %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %CoStewardingProfile{owner_id: agent} when agent != owner <-
+           Repo.get_by(CoStewardingProfile, [name: String.downcase(String.trim(agent_name))],
+             log: false
+           ) do
+      rooming_agent_change(owner, holding, frame_id, fn saved ->
+        with %CoStewardingProfile{owner_id: ^owner} <- CoStewardingProfile.active(entrance) do
+          grant = %{
+            "receipt" => Base.url_encode64(:crypto.strong_rand_bytes(24), padding: false),
+            "custodian" => owner,
+            "author" => agent,
+            "rooming" => frame_id,
+            "draftOnly" => true
+          }
+
+          grants = Map.put(saved["agentGrants"] || %{}, agent, grant)
+          {:ok, Map.put(saved, "agentGrants", grants), grant}
+        else
+          _ -> {:error, :unauthorized}
+        end
+      end)
+    else
+      _ -> {:error, :unauthorized}
+    end
+  end
+
+  def appoint_rooming_agent(_, _, _, _), do: {:error, :unauthorized}
+
+  @doc "Save exact agent-authored Framing under the Human's current, explicitly appointed ROOMING."
+  def rooming_agent_draft(entrance, custodian, holding, frame_id, %{
+        "grant" => receipt,
+        "expected" => revision,
+        "text" => text
+      })
+      when is_binary(receipt) and is_integer(revision) and is_binary(text) and
+             byte_size(text) <= 4096 do
+    with %CoStewardingProfile{owner_id: agent} <- CoStewardingProfile.active(entrance) do
+      rooming_agent_change(custodian, holding, frame_id, fn saved ->
+        with %CoStewardingProfile{owner_id: ^agent} <- CoStewardingProfile.active(entrance),
+             %{"receipt" => ^receipt, "draftOnly" => true} = grant <-
+               get_in(saved, ["agentGrants", agent]) do
+          draft = get_in(saved, ["agentDrafts", agent])
+
+          cond do
+            draft && draft["grant"] == receipt && draft["revision"] == revision + 1 &&
+                draft["text"] == text ->
+              {:ok, saved, draft}
+
+            revision == ((draft && draft["revision"]) || 0) && String.trim(text) != "" ->
+              authored = %{
+                "author" => grant["author"],
+                "custodian" => grant["custodian"],
+                "rooming" => grant["rooming"],
+                "grant" => receipt,
+                "revision" => revision + 1,
+                "text" => text,
+                "digest" => FurnishingSurface.digest(text)
+              }
+
+              drafts = Map.put(saved["agentDrafts"] || %{}, agent, authored)
+              {:ok, Map.put(saved, "agentDrafts", drafts), authored}
+
+            true ->
+              {:error, :stale_agent_draft}
+          end
+        else
+          _ -> {:error, :unauthorized}
+        end
+      end)
+    else
+      _ -> {:error, :unauthorized}
+    end
+  end
+
+  def rooming_agent_draft(_, _, _, _, _), do: {:error, :unauthorized}
+
+  defp rooming_agent_change(custodian, holding, frame_id, change) do
+    with {:ok, owner} <- Ecto.UUID.cast(custodian) do
+      result =
+        Repo.transaction(fn ->
+          with %Standing{} = row <- locked(owner),
+               {:ok, scope, lane, %{"identity" => ^frame_id}, saved, _cards} <-
+                 rooming_state(row, owner, holding),
+               {:ok, next, readback} <- change.(saved) do
+            if next != saved do
+              roomings = Map.put(lane["roomingFashion"] || %{}, frame_id, next)
+              standing = put_in(row.standing, ["lanes", scope, "roomingFashion"], roomings)
+              _ = save(row, owner, standing, row.revision, DateTime.utc_now())
+            end
+
+            readback
+          else
+            {:error, reason} -> Repo.rollback(reason)
+            _ -> Repo.rollback(:unappointed_rooming)
+          end
+        end)
+
+      if match?({:ok, _}, result), do: notify(owner)
+      result
+    else
+      _ -> {:error, :unauthorized}
+    end
+  end
+
   defp rooming_state(row, id, holding) do
     with {:ok, scope, lane} <- filing_lane(row, holding),
          %{} = cards <- lane["cardMotor"],

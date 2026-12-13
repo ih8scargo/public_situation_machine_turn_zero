@@ -76,7 +76,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
         "one" => saved["one"],
         "two" => saved["two"],
         "pending" => saved["pending"],
-        "election" => saved["election"]
+        "election" => saved["election"],
+        "agentDrafts" =>
+          saved
+          |> Map.get("agentDrafts", %{})
+          |> Map.values()
+          |> Enum.sort_by(& &1["author"])
+          |> Enum.map(&Map.drop(&1, ["grant"]))
       },
       "projectioning" => %{
         "head" => %{

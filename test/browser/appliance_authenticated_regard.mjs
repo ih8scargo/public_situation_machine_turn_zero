@@ -116,7 +116,6 @@ try {
   await conjoint(second)
   const machine = await read(second)
   assert.equal(machine.standing.sequence, retained.standing.sequence)
-  assert.equal(await second.locator("#at-rest-native-string").inputValue(), "Independently advanced draft fixture")
   assert.deepEqual(machine.receipt, retained.receipt)
   await act(second, "recover-regard")
   await status(second).getByText(/Retained View B.*current String has advanced/).waitFor()

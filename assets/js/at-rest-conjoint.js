@@ -73,6 +73,8 @@ export class AtRestConjoint {
         this.read(button.dataset.conjointAction)
       }
     })
+    const appointment = appliance.el.querySelector("#at-rest-rooming-agent-appointment")
+    if (appointment) appliance.listen(appointment, "submit", event => this.appointDraftAuthor(event))
     const escape = event => {
       if (event.key !== "Escape" || !panel.open) return
       event.preventDefault()
@@ -81,6 +83,37 @@ export class AtRestConjoint {
     }
     appliance.listen(panel, "keydown", escape)
     appliance.listen(appliance.canvas, "keydown", escape, {capture: true})
+  }
+
+  appointDraftAuthor(event) {
+    event.preventDefault()
+    const {appliance} = this
+    const form = event.currentTarget
+    const output = form.parentElement.querySelector("#at-rest-rooming-agent-result")
+    const context = appliance.context
+    const frame = appliance.roomingFashion?.reading?.frame
+    const holding = context?.selected?.groundward?.folder?.id
+    if (!frame || !holding || context.selected.id !== "ninth-perch") {
+      output.textContent = "Recover the signed ROOMING here before appointing its draft author."
+      return
+    }
+
+    const agent = new FormData(form).get("agent[name]")
+    const submit = form.querySelector("[type=submit]")
+    submit.disabled = true
+    appliance.sendPreference("at-rest-rooming-fashion", {
+      action: "appoint-agent", agent, holding, frame: frame.identity, source: context.selected.source
+    }, ({reading, refusal}) => {
+      submit.disabled = false
+      if (context !== appliance.context || !form.isConnected) return
+      if (reading?.grant) {
+        const {author, custodian, receipt, rooming} = reading.grant
+        output.textContent = `Draft appointment · ${holding} · ROOMING ${rooming} · author ${author} · custodian ${custodian} · receipt ${receipt}.`
+        form.reset()
+      } else {
+        output.textContent = refusal || "The draft appointment was refused."
+      }
+    })
   }
 
   retainedRegard(action) {

@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
   use PublicSituationMachineTurnZeroWeb.ConnCase, async: false
 
   alias PublicSituationMachineTurnZero.{Grounding, Repo}
+  alias PublicSituationMachineTurnZero.Grounding.CoStewardingProfile
 
   alias PublicSituationMachineTurnZero.Architecture.{
     CardMotor,
@@ -188,6 +189,105 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
     assert {:error, reason} = action(owner, same_text_other_file, "confirm", command)
     assert reason =~ "changed authored revision"
     assert read(owner)["record"]["two"]["authored"]["descriptor"] == two
+  end
+
+  test "a separately credentialed agent only saves authored material within the Human-appointed ROOMING" do
+    human = seat()
+    agent = seat()
+    stranger = seat()
+    draft(human, ["garden"], "garden-notes", "Human retained String")
+
+    frame = read(human)["frame"]["identity"]
+
+    [human_name, agent_name, stranger_name] =
+      Enum.map([human, agent, stranger], &("test-" <> binary_part(&1, 0, 18)))
+
+    passphrase = "isolated writer passphrase"
+
+    assert {:ok, authorized} =
+             CoStewardingProfile.claim(human, human_name, passphrase, preserve_standing: true)
+
+    assert {:ok, agent_entrance} =
+             CoStewardingProfile.claim(agent, agent_name, passphrase, preserve_standing: true)
+
+    assert {:ok, stranger_entrance} =
+             CoStewardingProfile.claim(stranger, stranger_name, passphrase,
+               preserve_standing: true
+             )
+
+    assert {:error, :unappointed_rooming} =
+             Grounding.appoint_rooming_agent(authorized, "personal", "other-rooming", agent_name)
+
+    assert {:ok, grant} =
+             Grounding.appoint_rooming_agent(authorized, "personal", frame, agent_name)
+
+    assert grant["draftOnly"]
+    assert {:ok, _} = CoStewardingProfile.relinquish(authorized)
+
+    command = %{"grant" => grant["receipt"], "expected" => 0, "text" => "Agent contribution"}
+
+    assert {:error, :unauthorized} =
+             Grounding.rooming_agent_draft(stranger_entrance, human, "personal", frame, command)
+
+    assert {:error, :unappointed_rooming} =
+             Grounding.rooming_agent_draft(
+               agent_entrance,
+               human,
+               "personal",
+               "other-rooming",
+               command
+             )
+
+    assert {:ok, saved} =
+             Grounding.rooming_agent_draft(agent_entrance, human, "personal", frame, command)
+
+    assert {:ok, ^saved} =
+             Grounding.rooming_agent_draft(agent_entrance, human, "personal", frame, command)
+
+    assert saved["author"] == agent
+    assert saved["custodian"] == human
+    assert saved["rooming"] == frame
+    assert saved["revision"] == 1
+
+    assert {:error, :stale_agent_draft} =
+             Grounding.rooming_agent_draft(
+               agent_entrance,
+               human,
+               "personal",
+               frame,
+               Map.put(command, "text", "Stale revision replacement")
+             )
+
+    assert {:error, _} =
+             Grounding.rooming_operation(agent_entrance, :ft, "personal", nil, %{
+               "action" => "confirm",
+               "frame" => frame
+             })
+
+    assert {:ok, returned} =
+             CoStewardingProfile.authenticate(human_name, passphrase, preserve_standing: true)
+
+    assert {:ok, standing} = Grounding.read(returned)
+    assert standing["cardMotor"]["furnishing_surface"]["text"] == "Human retained String"
+    assert TheatreStanding.current_turn(standing["cardMotor"]) == nil
+    assert [shown] = read(returned)["record"]["agentDrafts"]
+    assert shown["text"] == "Agent contribution"
+    assert shown["custodian"] == human
+    refute Map.has_key?(shown, "grant")
+
+    assert {:ok, next_grant} =
+             Grounding.appoint_rooming_agent(returned, "personal", frame, agent_name)
+
+    refute next_grant["receipt"] == grant["receipt"]
+
+    assert {:error, :unauthorized} =
+             Grounding.rooming_agent_draft(
+               agent_entrance,
+               human,
+               "personal",
+               frame,
+               Map.put(command, "expected", 1)
+             )
   end
 
   defp seat do
