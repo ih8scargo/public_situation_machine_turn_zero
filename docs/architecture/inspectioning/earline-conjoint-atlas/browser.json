@@ -1,0 +1,75 @@
+{
+  "executable": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "results": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "events": [
+        "read-context",
+        "restore",
+        "elect",
+        "B",
+        "A",
+        "return"
+      ],
+      "optionalSignedReadingInitiallyClosed": true,
+      "BWhileSignedReadingClosed": true,
+      "samePacketAfterDisclosure": true,
+      "AWhileSignedReadingOpen": true,
+      "sameGroundwardAndMaterialAcrossCharts": true,
+      "exactQuiescentReturn": true,
+      "returnedFocusToElection": true,
+      "canvases": 1
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "events": [
+        "read-context",
+        "restore",
+        "elect",
+        "B",
+        "A",
+        "return"
+      ],
+      "optionalSignedReadingInitiallyClosed": true,
+      "BWhileSignedReadingClosed": true,
+      "samePacketAfterDisclosure": true,
+      "AWhileSignedReadingOpen": true,
+      "sameGroundwardAndMaterialAcrossCharts": true,
+      "exactQuiescentReturn": true,
+      "returnedFocusToElection": true,
+      "canvases": 1
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "events": [
+        "read-context",
+        "restore",
+        "elect",
+        "B",
+        "A",
+        "return"
+      ],
+      "optionalSignedReadingInitiallyClosed": true,
+      "BWhileSignedReadingClosed": true,
+      "samePacketAfterDisclosure": true,
+      "AWhileSignedReadingOpen": true,
+      "sameGroundwardAndMaterialAcrossCharts": true,
+      "exactQuiescentReturn": true,
+      "returnedFocusToElection": true,
+      "canvases": 1
+    }
+  ]
+}
