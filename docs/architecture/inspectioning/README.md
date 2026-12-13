@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · Groundward and Projectioning RE-Commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e00f6c338f942aaaeba127f964a3cff37b43379e/docs/correspondencing/bill-sixteenth-groundward-projectioning-recommissioning-2026-12-12.md) directs read-only recovery of the three Computering offices, directed Groundward course, optical receiving and one-way Projectioning succession. Consequential offices remain held.
+
 [Bill Sixteenth · Embodied WEDGE, receiving Pocketing and Tail succession](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cc36665bb0ae80d09a7a47fc11a9f665784ed621/docs/engineering/hardening-appliance-hallway/one-appliance/embodied-wedge-tail/README.md) files the completed Inspectioning, signed body plates, native receiving evidence and one source-bound development recommendation.
 
 [Bill Sixteenth · Embodied WEDGE and Tail Inspectioning charge](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/956320d80c7455c690717774673ba8da4c09b1c0/docs/correspondencing/bill-sixteenth-embodied-wedge-tail-inspectioning-2026-12-12.md) directs read-only recovery of the embodied sections, two-Ray WEDGE, Pocketing and Tail succession. All consequential holds remain in force.
