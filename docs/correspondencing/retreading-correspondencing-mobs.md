@@ -14,11 +14,9 @@ The Human directs that the RE-STEPPING ROOM furnish continuity even when a threa
 - A welcome appointing incoming Correspondencing Mobs is sufficient to commence this read-only inaugural retreading before returning acceptance. Report compactly what was recovered, what remains open, and any actual access or continuity blocker. Do not wait for a second request.
 - Preserve Human issuance and acceptance authority, existing protected morphology, and Attentioning discipline. No automatic constructioning or new constitutional geometry follows from succession.
 
-### Human Appointmenting — Known Deformationings Registry: MINTING
+### Human Appointmenting — Known Deformationings Registry: MENTING
 
-The registry is the Known Deformationings Registry (DEFORM, as in deforming geometry), not a registry of defamationings. Recover talk-to-text deformationings accordingly.
-
-MINTING is the canonical morphology. The forms “mint” and “ment” are deprecated and are known talk-to-text deformationings, not independently intended constitutional terms, neither for real nor for pretending. Multiple gerunds intentionally furnish the ongoing quality of the process; do not normalize them away or reprint a deprecated form as intended Human speech. Preserve EN-THRONING-MINTING Wheel.
+The registry is the Known Deformationings Registry (DEFORM, as in deforming geometry). MENTING (M-E-N-T-I-N-G) is the canonical morphology in EN-THRONING-MENTING Wheel. MINTING and the standalone forms “mint” and “ment” are not intended constitutional terms in this correspondence. Multiple gerunds intentionally furnish ongoing quality; preserve them. This correction supersedes the erroneous MINTING appointment recorded in the preceding revision.
 
 ### Incoming checkpoint — initial discovery, not substantive acceptance
 
