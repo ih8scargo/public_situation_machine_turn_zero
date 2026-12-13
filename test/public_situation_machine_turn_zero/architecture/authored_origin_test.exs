@@ -64,6 +64,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.AuthoredOriginTest do
     assert origin["authoredRevision"] == FurnishingSurface.digest(@text)
     assert origin["material"] == issued["piece"]["id"]
     assert origin["holding"] == "personal"
+    assert origin["ownerScope"] == FurnishingSurface.digest(owner <> ":personal")
+    assert origin["ownerScope"] != owner
     assert origin["acquisition"]["turn"] == 1
 
     assert {:ok, %{files: [%{entry: index, status: :verified, material: file}]}} =
@@ -91,6 +93,17 @@ defmodule PublicSituationMachineTurnZero.Grounding.AuthoredOriginTest do
 
     assert later["folderPath"] == ["garden", "plans"]
     assert later["acquisition"]["turn"] == 2
+
+    other = new_owner()
+    other_prepared = draft(other, first, 0)
+
+    assert {:ok, independently_issued} =
+             operate(other, "surface_open", request(other_prepared, 0))
+
+    independently_bound = AuthoredOrigin.read(independently_issued)["record"]
+    assert independently_bound["descriptor"] == origin["descriptor"]
+    refute independently_bound["ownerScope"] == origin["ownerScope"]
+    refute independently_bound["acquisition"]["identity"] == origin["acquisition"]["identity"]
   end
 
   test "stale, foreign and wrong-root claims preserve the drafted occasion", %{owner: owner} do

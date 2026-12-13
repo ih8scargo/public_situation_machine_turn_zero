@@ -9,7 +9,13 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   import Ecto.Query
 
   alias PublicSituationMachineTurnZero.{PubSub, Repo}
-  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, NinthConjoint, TheatreStanding}
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardMotor,
+    FurnishingSurface,
+    NinthConjoint,
+    TheatreStanding
+  }
 
   alias __MODULE__.{
     AuthoredOrigin,
@@ -133,7 +139,6 @@ defmodule PublicSituationMachineTurnZero.Grounding do
            Repo.get(Standing, id, log: false),
          %{"folder" => %{"id" => ^folder}, "cardMotor" => %{} = cards} = lane <- lanes[scope] do
       alias PublicSituationMachineTurnZero.Architecture.{
-        FurnishingSurface,
         InauguralComingAboard,
         TheatreStanding
       }
@@ -277,14 +282,27 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                true <- is_nil(data["expected_holding"]) or data["expected_holding"] == holding do
             cards = lane["cardMotor"] || inherited
 
+            owner_scope = FurnishingSurface.digest(id <> ":" <> scope)
+
             identity =
               if role == :ft and operation == "surface_open",
-                do: AuthoredOrigin.request_identity(data)
+                do: AuthoredOrigin.request_identity(data, owner_scope)
 
             if AuthoredOrigin.replay?(cards, identity, data["ordinary_source"]) do
               {:replayed, cards}
             else
-              change_cards(row, id, scope, holding, lane, cards, role, operation, data, identity)
+              change_cards(
+                row,
+                id,
+                scope,
+                holding,
+                lane,
+                cards,
+                role,
+                operation,
+                data,
+                {identity, owner_scope}
+              )
             end
           else
             _ -> Repo.rollback("Stand FROM WITHIN this Groundward Holding first.")
@@ -305,9 +323,21 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
-  defp change_cards(row, id, scope, holding, lane, cards, role, operation, data, identity) do
+  defp change_cards(
+         row,
+         id,
+         scope,
+         holding,
+         lane,
+         cards,
+         role,
+         operation,
+         data,
+         {identity, owner_scope}
+       ) do
     with :ok <- expected_motor_sequence(cards, data),
-         {:ok, origin} <- acquisition_origin(cards, lane, scope, holding, identity, data),
+         {:ok, origin} <-
+           acquisition_origin(cards, lane, scope, holding, identity, owner_scope, data),
          {:ok, evidence} <-
            card_evidence(id, scope, row.standing["lanes"], role, operation, data),
          {:ok, next} <-
@@ -338,12 +368,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          scope,
          holding,
          identity,
+         owner_scope,
          data
        )
        when is_binary(identity) do
     turn = get_in(TheatreStanding.current_turn(cards), ["index"]) || 0
 
-    AuthoredOrigin.prepare(cards, scope, holding, data["ordinary_source"], fn path, descriptor ->
+    AuthoredOrigin.prepare(cards, owner_scope, scope, holding, data["ordinary_source"], fn path,
+                                                                                           descriptor ->
       with %{"id" => id} <- descriptor,
            {:ok, folder} <- resource_path(scope, lane["folder"]["id"], path) do
         resource_selection(scope, folder, id, turn, [])
@@ -353,7 +385,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end)
   end
 
-  defp acquisition_origin(_, _, _, _, _, _), do: {:ok, nil}
+  defp acquisition_origin(_, _, _, _, _, _, _), do: {:ok, nil}
 
   defp expected_motor_sequence(cards, %{"expected_sequence" => sequence}) do
     if cards["sequence"] == sequence,

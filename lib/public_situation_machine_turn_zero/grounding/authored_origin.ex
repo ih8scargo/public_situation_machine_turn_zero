@@ -3,7 +3,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.AuthoredOrigin do
 
   alias PublicSituationMachineTurnZero.Architecture.{FurnishingSurface, TheatreStanding}
 
-  def prepare(cards, scope, holding, claim, resolve) do
+  def prepare(cards, owner_scope, scope, holding, claim, resolve) do
     draft = FurnishingSurface.read(cards)
     previous = TheatreStanding.current_turn(cards)
     turn = (previous && previous["index"]) || 0
@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.AuthoredOrigin do
       {:ok,
        Map.merge(origin, %{
          "scope" => scope,
+         "ownerScope" => owner_scope,
          "holding" => holding,
          "authoredRevision" => FurnishingSurface.digest(draft["text"]),
          "authoredSequence" => cards["sequence"],
@@ -88,14 +89,12 @@ defmodule PublicSituationMachineTurnZero.Grounding.AuthoredOrigin do
     end)
   end
 
-  def request_identity(%{"token" => token} = data) when is_binary(token) do
-    data
-    |> Map.take(~w(token bearing staging framing expected_holding expected_sequence))
-    |> :erlang.term_to_binary([:deterministic])
-    |> FurnishingSurface.digest()
+  def request_identity(%{"token" => token} = data, owner_scope) when is_binary(token) do
+    command = Map.take(data, ~w(token bearing staging framing expected_holding expected_sequence))
+    FurnishingSurface.digest(:erlang.term_to_binary({owner_scope, command}, [:deterministic]))
   end
 
-  def request_identity(_), do: nil
+  def request_identity(_, _), do: nil
 
   def read(cards) do
     case TheatreStanding.current_turn(cards) do
