@@ -16,6 +16,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     FurnishingSurface,
     HelicalNext,
     NinthPerch,
+    NeedleMixingRegarding,
     ProjectioningLaw,
     RoundaboutRegarding,
     ResponsiveApproach,
@@ -125,6 +126,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
         material(current, reference, chart, alignment, cards["piece"], AuthoredOrigin.read(cards)),
       groundward: groundward,
       reliable_six: reliable_six,
+      needle_mixing: NeedleMixingRegarding.read(cards, chart),
+      cloth_wedgings: %{
+        authority: "d891792e20bd96a361e2b0507d5a7afca722431c",
+        appointment: "Sail Cloth · Pointingable Thing",
+        source: "TransverseRegarding.waistband/3 · sections /0, /1, /4 and the exact receiver",
+        squares: Enum.map(waistband.squares, &signed(&1, chart)),
+        support: nil
+      },
       workshop: workshop(chart),
       computing: computing,
       collar: signed_collar,
@@ -354,7 +363,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       ),
       section(
         "sail",
-        "Collar and four Sail Cloth purchases",
+        "Collar and Sail Cloth · Pointingable Thing",
         "CollarRegistration · /piece/fittings/sail/0/0–3",
         cloth_geometry(collar)
       ),

@@ -1,0 +1,151 @@
+import assert from "node:assert/strict"
+import {writeFile} from "node:fs/promises"
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const entrance = process.env.PSM_BROWSER_MACHINE_URL || "http://127.0.0.1:4402/machine/at-rest"
+const build = process.env.THIRTIETH_EXPECT_BUILD
+assert.match(build, /^[a-f0-9]{40}$/)
+const browser = await chromium.launch({executablePath:process.env.STEERING_CHROMIUM,
+  args:["--no-sandbox","--use-angle=swiftshader","--enable-unsafe-swiftshader"]})
+const cases = []
+
+try {
+  for (const [width,height,touch] of [[1280,920,false],[390,844,true],[844,390,true]]) {
+    if (process.env.PSM_VIEWPORT_WIDTH && Number(process.env.PSM_VIEWPORT_WIDTH) !== width) continue
+    const page = await browser.newPage({viewport:{width,height},hasTouch:touch})
+    const errors = [], events = [], loads = []
+    page.on("pageerror", error => errors.push(error.message))
+    page.on("domcontentloaded", () => loads.push(page.url()))
+    page.on("websocket", socket => socket.on("framesent", ({payload}) => {
+      const message = JSON.parse(payload.toString())
+      if (message[3] === "event") events.push(message[4].event)
+    }))
+    const element = id => page.locator("#at-rest-" + id)
+    const panel = element("conjoint")
+    const summary = panel.locator(":scope > summary")
+    const canvas = element("canvas")
+    const action = name => panel.locator('[data-conjoint-action="' + name + '"]')
+    const press = button => touch ? button.tap() : button.click()
+    const app = (mode, data) => element("hook").evaluate((element, {mode,data}) => {
+      const appliance = window.liveSocket.owner(element).getHook(element).appliance
+      if (mode === "intercept") {
+        const original = appliance.sendPreference
+        appliance.sendPreference = function(event, packet, callback) {
+          if (event !== "at-rest-conjoint" || packet.action !== "elect") return original.call(this,event,packet,callback)
+          appliance.sendPreference = original
+          original.call(this, event, packet, reply => {
+            window.releaseConjoint = () => { delete window.releaseConjoint; callback(reply) }
+          })
+        }
+        return
+      }
+      if (mode === "packet") {
+        const context = appliance.context
+        return new Promise(resolve => appliance.hook.pushEvent("at-rest-conjoint", {
+          action:"elect", source:context.selected.source, revision:appliance.root.dataset.build,
+          receiver_revision:context.receiver_revision, geometry_revision:context.geometry_revision,
+          scope:context.scope, ...data
+        }, resolve))
+      }
+      if (mode === "interrupt") return window.liveSocket.socket.conn.close()
+      return new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve({
+        pose: JSON.parse(appliance.aperture.dataset.view),
+        standing: appliance.context.standing,
+        receiver: appliance.context.receiver_revision,
+        aperture: appliance.context.geometry_revision,
+        token: appliance.conjointRegard.token
+      }))))
+    }, {mode,data})
+    const chart = value => panel.and(page.locator('[data-chart="' + value + '"]')).waitFor()
+    const captureDelay = () => page.waitForFunction(() => Boolean(window.releaseConjoint))
+    const resolveDelay = () => page.evaluate(() => window.releaseConjoint())
+    const focus = () => summary.evaluate(node => document.activeElement === node)
+
+    assert.equal((await page.goto(entrance)).status(),200)
+    await page.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
+    assert.equal(await page.locator("#at-rest").getAttribute("data-build"),build)
+    await element("things").locator(":scope > summary").press("Enter")
+    await element("thing-list").locator('[data-thing="ninth-perch"]').press("Enter")
+    await page.locator('#at-rest-aperture[data-selected="ninth-perch"]').waitFor()
+
+    const initial = await app("snapshot")
+    const startEvents = events.length
+    assert.match((await app("packet",{scope:"foreign"})).refusal,/current signed NINTH/)
+    assert.match((await app("packet",{revision:"stale"})).refusal,/current signed NINTH/)
+    await app("intercept")
+    await press(summary)
+    await captureDelay()
+    await canvas.press("ArrowRight")
+    const later = await app("snapshot")
+    assert.notDeepEqual(later.pose,initial.pose)
+    await resolveDelay()
+    await chart("A")
+    assert.deepEqual((await app("snapshot")).pose,later.pose)
+
+    const needle = panel.locator("[data-conjoint-needle]")
+    await press(needle.locator(":scope > summary"))
+    await needle.getByText(/MEDIUM CASE · MEDIUM SHOE · STEADY PLUS STEADY/).waitFor()
+    assert.equal(await needle.locator("li").count(),5)
+    const reading = JSON.parse(await panel.locator("[data-conjoint-measures]").textContent())
+    const {needle_mixing:measure, cloth_wedgings:cloth} = reading
+    assert.equal(measure.standing,"prepared")
+    assert.equal(measure.valve.native_needle.finiteContact,false)
+    assert.equal(measure.ready_for_reclasping,false)
+    assert.equal(measure.origin.roomings.length,8)
+    assert.equal(cloth.squares.length,4)
+    assert.equal(cloth.support,null)
+    await press(action("B"))
+    await chart("B")
+    await press(action("A"))
+    await chart("A")
+    assert.deepEqual((await app("snapshot")).pose,later.pose)
+    await press(action("return"))
+    await panel.and(page.locator(":not([open])")).waitFor()
+    assert.deepEqual((await app("snapshot")).pose,initial.pose)
+    assert.ok(await focus())
+
+    await app("intercept")
+    await summary.press("Enter")
+    await captureDelay()
+    await canvas.press("ArrowLeft")
+    await canvas.press("Escape")
+    assert.deepEqual((await app("snapshot")).pose,initial.pose)
+    assert.ok(await focus())
+    await summary.press("Enter")
+    await chart("A")
+    const fresh = await app("snapshot")
+    await resolveDelay()
+    assert.equal((await app("snapshot")).token,fresh.token)
+
+    await press(action("B"))
+    await chart("B")
+    const reciprocal = await app("snapshot")
+    await app("interrupt")
+    await page.waitForFunction(({previous}) => {
+      const el = document.querySelector("#at-rest-hook")
+      const reg = window.liveSocket.owner(el)?.getHook(el)?.appliance.conjointRegard
+      return reg?.token && reg.token !== previous && reg.panel.dataset.chart === "B"
+    }, {previous:reciprocal.token})
+    assert.deepEqual((await app("snapshot")).pose,reciprocal.pose)
+    await press(action("return"))
+    const returned = await app("snapshot")
+    assert.deepEqual(returned.pose,initial.pose)
+    assert.deepEqual(returned.standing,initial.standing)
+    assert.deepEqual(returned.receiver,initial.receiver)
+    assert.deepEqual([...new Set(events.slice(startEvents))].sort(),
+      ["at-rest-conjoint","at-rest-context"].sort())
+    assert.deepEqual(errors,[])
+    assert.equal(loads.length,1)
+    cases.push({viewport:[width,height],touch,earlierAndLater:true,independentPivot:true,
+      exactABAReturn:true, supersededReplyRefused:true, reconnected:true, exactFocus:true,
+      chartGeometry:initial.aperture, needleSections:measure.stations.map(({id,point,source})=>({id,point,source})),
+      clothSquares:cloth.squares.length, held:!measure.ready_for_reclasping})
+    await page.close()
+  }
+} finally {
+  await browser.close()
+}
+
+const output = JSON.stringify({build,entrance,cases},null,2) + "\n"
+if (process.env.PSM_MIXING_EVIDENCE) await writeFile(process.env.PSM_MIXING_EVIDENCE,output)
+else process.stdout.write(output)

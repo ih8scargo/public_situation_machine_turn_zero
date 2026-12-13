@@ -388,6 +388,7 @@ class Aperture {
       if (this.contextRequest !== request) return
       this.contextRequest = null
       this.acceptReply(reply, true)
+      if (restore && reply.context) this.conjointRegard?.reconnect(reply.context)
     })
   }
 
@@ -3286,7 +3287,7 @@ class Aperture {
   }
 
   destroy() {
-    this.conjointRegard?.release(false)
+    this.conjointRegard?.release(false, false)
     this.tamping?.clear()
     this.tablePlane?.destroy()
     this.undulation?.finish()
@@ -3330,6 +3331,7 @@ export const AtRestAperture = {
   disconnected() {
     this.encompassing?.disconnected()
     this.appliance.nativeDoorRequest = null
+    this.appliance.conjointRegard?.disconnect()
     this.appliance.cancelGroundward(false)
     this.appliance.cancelInput()
   },

@@ -617,17 +617,17 @@
   font-variant-numeric: tabular-nums;
 }
 
-.at-rest-conjoint [data-conjoint-computering] {
+.at-rest-conjoint :is([data-conjoint-computering], [data-conjoint-filing]) {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
   gap: .25rem .85rem;
 }
 
-.at-rest-conjoint [data-conjoint-computering] dt {
+.at-rest-conjoint :is([data-conjoint-computering], [data-conjoint-filing]) dt {
   color: #b6d9ff;
   font-weight: 600;
 }
 
-.at-rest-conjoint [data-conjoint-computering] dd {
+.at-rest-conjoint :is([data-conjoint-computering], [data-conjoint-filing]) dd {
   margin: 0 0 .35rem;
 }

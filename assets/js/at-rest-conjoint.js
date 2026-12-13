@@ -3,6 +3,10 @@ import {discard, marker, stroke} from "./at-rest-architecture"
 
 const colors = [0xffd18b, 0xf2ac79, 0xe3a3a3, 0xb6d9ff, 0x91e1d1, 0xd1b7fc, 0xffc9a6, 0x97c6f5, 0xffdf9a, 0xfff0cb]
 const copyView = view => ({...view, center: view.center.clone()})
+const sameView = (a, b) => a.center.equals(b.center) &&
+  ["yaw", "elevation", "range", "zoom"].every(axis => a[axis] === b[axis])
+const sourceKey = context => JSON.stringify([context?.geometry_revision, context?.receiver_revision,
+  context?.selected?.source])
 
 export class AtRestConjoint {
   constructor(appliance, panel) {
@@ -10,16 +14,27 @@ export class AtRestConjoint {
     this.panel = panel
     this.group = new Group()
     this.status = panel.querySelector("[data-conjoint-status]")
+    this.summary = panel.querySelector(":scope > summary")
+    this.filing = panel.querySelector("[data-conjoint-filing]")
     this.inscription = panel.querySelector("[data-conjoint-inscription]")
     this.offices = panel.querySelector("[data-conjoint-offices]")
     this.computering = panel.querySelector("[data-conjoint-computering]")
     this.held = panel.querySelector("[data-conjoint-held]")
+    this.needlePanel = panel.querySelector("[data-conjoint-needle]")
+    this.needleStations = panel.querySelector("[data-conjoint-needle-stations]")
+    this.needleStatus = panel.querySelector("[data-conjoint-needle-status]")
+    appliance.listen(this.needlePanel, "toggle", event => {
+      if (event.target === this.needlePanel) this.drawNeedle()
+    })
     this.history = panel.querySelector("[data-conjoint-history]")
     this.historyStatus = panel.querySelector("[data-conjoint-history-status]")
     appliance.listen(this.history, "toggle", event => {
       if (event.target === this.history) this.drawWorkshop()
     })
     this.measures = panel.querySelector("[data-conjoint-measures]")
+    appliance.listen(this.summary, "click", () => {
+      if (!panel.open && !appliance.ninthDraftPrior) this.captureEntry()
+    })
     appliance.listen(panel, "toggle", event => {
       if (event.target !== panel) return
       if (panel.open && !this.token && !this.request) {
@@ -32,8 +47,7 @@ export class AtRestConjoint {
       const button = event.target.closest("[data-conjoint-action]")
       if (!button) return
       if (button.dataset.conjointAction === "return") {
-        this.close()
-        panel.querySelector("summary").focus()
+        this.close(true)
       } else {
         this.read(button.dataset.conjointAction)
       }
@@ -42,20 +56,43 @@ export class AtRestConjoint {
       if (event.key !== "Escape" || !panel.open) return
       event.preventDefault()
       event.stopImmediatePropagation()
-      this.close()
-      panel.querySelector("summary").focus()
+      this.close(true)
     }
     appliance.listen(panel, "keydown", escape)
     appliance.listen(appliance.canvas, "keydown", escape, {capture: true})
   }
 
+  captureEntry() {
+    this.entry ??= {view: copyView(this.appliance.model.view), focus: this.summary,
+      source: sourceKey(this.appliance.context)}
+  }
+
   synchronize(context) {
     const available = context.selected?.id === "ninth-perch"
     this.panel.hidden = !available
-    if (!available || (this.bound && this.bound !== context)) {
-      this.release(false)
+    if (!available || (this.entry && this.entry.source !== sourceKey(context))) {
+      const active = this.panel.open
+      this.release(false, false)
       this.panel.open = false
+      if (active && available)
+        this.status.textContent = "The signed source changed. Recover its current View A."
     }
+  }
+
+  disconnect() {
+    if (!this.entry || !this.panel.open) return
+    this.resume = {chart: this.chart || "A", fromA: this.fromA}
+    this.request = this.token = null
+    this.controls()
+  }
+
+  reconnect(context) {
+    if (!this.resume || !this.panel.open) return
+    if (this.entry.source !== sourceKey(context)) {
+      this.synchronize(context)
+      return
+    }
+    this.read("elect")
   }
 
   read(action) {
@@ -63,7 +100,8 @@ export class AtRestConjoint {
     const context = appliance.context
     if (!context?.selected || context.selected.id !== "ninth-perch" || !appliance.scene ||
         this.request || appliance.ninthDraftPrior) return
-    const request = this.request = Symbol()
+    this.captureEntry()
+    const request = this.request = {view: copyView(appliance.model.view)}
     this.bound = context
     this.controls()
     appliance.sendPreference("at-rest-conjoint", {
@@ -71,21 +109,28 @@ export class AtRestConjoint {
     }, ({reading, token, refusal}) => {
       if (this.request !== request) return
       this.request = null
-      if (context !== appliance.context || !panel.open) return
-      if (refusal) {
-        this.release(false)
-        this.status.textContent = refusal
+      if (!panel.open) return
+      if (context !== appliance.context || refusal) {
+        this.release(false, false)
+        this.status.textContent = refusal || "The signed source changed. Recover its current View A."
         return
       }
-      if (!this.token) {
-        this.entered = copyView(appliance.model.view)
-        appliance.scene.add(this.group)
-      }
-      if (reading.chart === "B" && this.chart !== "B") {
-        this.fromA = copyView(appliance.model.view)
-        appliance.viewFrom(reading.regarding.reciprocal_from, reading.regarding.reciprocal_toward)
+      if (!this.group.parent) appliance.scene.add(this.group)
+      const independentlyMoved = !sameView(request.view, appliance.model.view)
+      if (this.resume) {
+        if (reading.chart !== this.resume.chart) {
+          this.token = token
+          this.read(this.resume.chart)
+          return
+        }
+        this.fromA = this.resume.fromA
+        this.resume = null
+      } else if (reading.chart === "B" && this.chart !== "B") {
+        this.fromA = request.view
+        if (!independentlyMoved)
+          appliance.viewFrom(reading.regarding.reciprocal_from, reading.regarding.reciprocal_toward)
       } else if (reading.chart === "A" && this.fromA) {
-        appliance.model.view = this.fromA
+        if (!independentlyMoved) appliance.model.view = this.fromA
         this.fromA = null
       }
       this.chart = reading.chart
@@ -97,7 +142,8 @@ export class AtRestConjoint {
 
   draw(reading) {
     this.workshop = reading.workshop
-    this.historyLayer = null
+    this.needleReading = reading.needle_mixing
+    this.historyLayer = this.needleLayer = null
     discard(this.group)
     const officeRows = reading.sections.map(({name, source, geometry}, index) => {
       const color = colors[index]
@@ -118,8 +164,25 @@ export class AtRestConjoint {
       row.append(title, " · ", required)
       return row
     })
-    const {file, acquired_file: acquiredFile, folder} = reading.groundward
-    const origin = acquiredFile?.descriptor.label || file?.descriptor.label || folder?.label
+    const {file, acquired_file: acquiredFile, comparison, folder, provenance} = reading.groundward
+    const origin = acquiredFile?.descriptor.label || folder?.label
+    const acquiredLabel = acquiredFile?.descriptor.label ||
+      (provenance.record?.kind === "local-string" ? "Local String" :
+        provenance.standing === "historical-origin-unresolved" ? "Historical origin unresolved" : null)
+    const filing = [
+      ["Acquired origin", acquiredLabel],
+      ["Authored draft File", file?.descriptor.label],
+      ["Comparison File", comparison?.descriptor.label],
+      ["Historical comparison", provenance.legacySelection?.label]
+    ]
+    this.filing?.replaceChildren(...filing.flatMap(([office, label]) => {
+      if (!label) return []
+      const term = document.createElement("dt")
+      term.textContent = office
+      const description = document.createElement("dd")
+      description.textContent = label
+      return [term, description]
+    }))
     const furnished = [
       [reading.computing.real_real, origin || reading.groundward.standing],
       [reading.computing.real_pretend, "Mixing Region"],
@@ -142,7 +205,34 @@ export class AtRestConjoint {
     this.inscription.textContent = reading.material.inscription || ""
     this.inscription.hidden = !reading.material.inscription
     this.measures.textContent = JSON.stringify(reading, null, 2)
+    this.drawNeedle()
     this.drawWorkshop()
+  }
+
+  drawNeedle() {
+    if (this.needleLayer) {
+      this.needleLayer.removeFromParent()
+      discard(this.needleLayer)
+      this.needleLayer = null
+    }
+    this.needleStations.replaceChildren()
+    this.needleStatus.textContent = ""
+    if (this.needlePanel.open && this.needleReading) {
+      const {bar, medium, stations, shapes, prerequisite} = this.needleReading
+      const ink = {needle: 0xf8c180, mixing: 0x8ee5d2, bar: 0xd6baff, flap: 0xeea1a1}
+      const layer = this.needleLayer = new Group()
+      for (const {points, office} of shapes)
+        layer.add(stroke(points, ink[office], {closed: office === "flap"}))
+      this.group.add(layer)
+      this.needleStations.replaceChildren(...stations.map(station => {
+        const row = document.createElement("li")
+        row.textContent = station.office
+        row.title = station.source
+        return row
+      }))
+      this.needleStatus.textContent = `${medium.appointments.join(" · ")}. ${bar.inscription}. ${prerequisite}`
+    }
+    if (this.token) this.appliance.invalidate()
   }
 
   drawWorkshop() {
@@ -175,17 +265,20 @@ export class AtRestConjoint {
   controls() {
     for (const button of this.panel.querySelectorAll("[data-conjoint-action]")) {
       const action = button.dataset.conjointAction
-      button.disabled = Boolean(this.request) || (action !== "elect" && (!this.token || action === this.chart))
-      if (action === "elect") button.hidden = Boolean(this.token)
+      button.disabled = action === "return" ? !this.entry :
+        Boolean(this.request || this.resume) || (action !== "elect" && (!this.token || action === this.chart))
+      if (action === "elect") button.hidden = Boolean(this.token || this.request || this.resume)
     }
   }
 
-  close() {
+  close(restoreFocus = false) {
+    const focus = this.entry?.focus
     this.release()
     this.panel.open = false
+    if (restoreFocus && focus?.isConnected) focus.focus({preventScroll: true})
   }
 
-  release(notify = true) {
+  release(notify = true, restore = true) {
     const {appliance} = this
     this.request = null
     if (notify && this.token && this.bound === appliance.context) {
@@ -196,17 +289,19 @@ export class AtRestConjoint {
     }
     this.group.removeFromParent()
     discard(this.group)
-    this.workshop = this.historyLayer = null
+    this.workshop = this.historyLayer = this.needleReading = this.needleLayer = null
+    this.needlePanel.open = false
+    this.needleStations.replaceChildren()
+    this.needleStatus.textContent = ""
     this.history.open = false
     this.historyStatus.textContent = ""
-    if (this.entered) {
-      appliance.model.view = this.entered
-      appliance.invalidate()
-    }
-    this.entered = this.fromA = this.chart = this.token = this.bound = null
+    if (restore && this.entry) appliance.model.view = this.entry.view
+    appliance.invalidate()
+    this.entry = this.resume = this.fromA = this.chart = this.token = this.bound = null
     delete this.panel.dataset.chart
     this.inscription.textContent = this.measures.textContent = this.status.textContent = ""
     this.inscription.hidden = true
+    this.filing?.replaceChildren()
     this.computering.replaceChildren()
     this.offices.replaceChildren()
     this.held.replaceChildren()
