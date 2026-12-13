@@ -1,0 +1,35 @@
+{
+  "scope": "Read-only continued Thirty-Third Inspectioning; current executable and protected source unchanged.",
+  "preflight": {
+    "result": "passed",
+    "entry": "436e462e8cf94e45bcb9c21a7f17548e4128fd0c",
+    "affected_identities": 145
+  },
+  "isolated_mix_precommit": {
+    "result": "passed",
+    "tests": 564,
+    "failures": 0,
+    "inherited_skips": 1
+  },
+  "ordinary": {
+    "result": "passed",
+    "fresh_read_only_layouts": 3,
+    "exact_return": true,
+    "readiness_held": true,
+    "native_acts": "at-rest-context and at-rest-conjoint"
+  },
+  "signed_source_comparison": {
+    "result": "passed",
+    "artifact": "evidence.json",
+    "byte_reproducible": true
+  },
+  "earline": {
+    "receipt": "6574d77b92c4521442de7166f518499d40e8bad5",
+    "exact_anonymous_readback": true,
+    "scope": "Independently published profiling and custody controls; dynamic recursive writer absent."
+  },
+  "protected_archive": {
+    "registry_revision": "constitutional-invariants/2026-12-12.1",
+    "registry_blob": "fdd906f1a20ed1e527e398b93149864167841756"
+  }
+}

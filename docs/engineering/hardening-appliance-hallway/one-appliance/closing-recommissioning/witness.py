@@ -77,7 +77,7 @@ def main():
     horizontal_misses = [cushion[0][0]-shaft[0][0], shaft[0][2]-cushion[1][2]]
     shared_y = [max(cushion[0][1], shaft[0][1]), min(cushion[1][1], shaft[1][1])]
     assert shared_y[0] < shared_y[1]
-    assert isclose(hypot(*horizontal_misses), 1.3104197805703345, abs_tol=1e-9)
+    assert isclose(hypot(*horizontal_misses), hypot(.36, 1.26), abs_tol=1e-12)
     assert dist(*shaft) > valve["native_lower"]["signedSpan"]
     cloth = prior["mixing_collar_cloth"]
     wall = prior["wall_to_surfacing"]
