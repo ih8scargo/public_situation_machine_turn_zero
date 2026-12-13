@@ -1,0 +1,793 @@
+{
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "here_here": {
+    "A_B_inverse_error": 0.0,
+    "ceiling_successor_floor": {
+      "actual_acquired": false,
+      "center_A": [
+        3,
+        6,
+        -2
+      ],
+      "receiving_normal_ceiling_A": [
+        0,
+        -1,
+        0
+      ],
+      "receiving_normal_ceiling_B": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "receiving_normal_floor_A": [
+        0,
+        1,
+        0
+      ],
+      "receiving_normal_floor_B": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "same_geometrical_corners": true
+    },
+    "grounded_HERE": {
+      "center_A": [
+        3,
+        0,
+        -3
+      ],
+      "corners_A": [
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -1
+        ],
+        [
+          5,
+          0,
+          -5
+        ],
+        [
+          1,
+          0,
+          -5
+        ]
+      ],
+      "corners_B": [
+        [
+          4,
+          4.02,
+          0.4
+        ],
+        [
+          8,
+          4.02,
+          0.4
+        ],
+        [
+          8,
+          0.019999999999999574,
+          0.4
+        ],
+        [
+          4,
+          0.019999999999999574,
+          0.4
+        ]
+      ]
+    },
+    "grounded_to_reliable_center_displacement_A": [
+      0.0,
+      2.4,
+      0.0
+    ],
+    "monitor": {
+      "center_A": [
+        3.0,
+        0.3999999999999999,
+        -1.0
+      ],
+      "corners_A": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          -1.6,
+          -1.0
+        ],
+        [
+          1.0,
+          -1.6,
+          -1.0
+        ]
+      ]
+    },
+    "nominal_upright": {
+      "center_A": [
+        3,
+        2.4,
+        -1
+      ],
+      "corners_A": [
+        [
+          1,
+          0.3999999999999999,
+          -1
+        ],
+        [
+          5,
+          0.3999999999999999,
+          -1
+        ],
+        [
+          5,
+          4.4,
+          -1
+        ],
+        [
+          1,
+          4.4,
+          -1
+        ]
+      ],
+      "scope": "Historical +90 degree XT comparison"
+    },
+    "reliable_HERE": {
+      "center_A": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "corners_A": [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        [
+          1.0,
+          2.4,
+          -5.0
+        ]
+      ]
+    },
+    "upright_monitor_comparison": {
+      "center_offset_A": [
+        0.0,
+        2.0,
+        0.0
+      ],
+      "coplanar_overlap_Y": [
+        0.3999999999999999,
+        2.4
+      ],
+      "coplanar_overlap_area": 8.0
+    }
+  },
+  "landinging": {
+    "CI_001_bounded_reference_radius": 4,
+    "appointed_title": "THIS ONE LANDINGING FOR STANDING FROM UP UPON FROM HERE",
+    "eight_segmentationings": true,
+    "historical_center_A": [
+      3,
+      0,
+      -3
+    ],
+    "historical_storybooking_radius": 1.5,
+    "installed_EN_Throning_Wheel": null,
+    "volumetric_six": {
+      "axisA": [
+        0,
+        1,
+        0
+      ],
+      "axisB": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "base": [
+        4.5,
+        0,
+        -2.5
+      ],
+      "diameter": 6.0,
+      "height": 6,
+      "inverseResidual": 9.930136612989092e-16,
+      "mountedGroundwardBinding": null,
+      "postOffset": 1.5811388300841898,
+      "top": [
+        4.5,
+        6,
+        -2.5
+      ]
+    }
+  },
+  "mixing_collar_cloth": {
+    "cloth_sections": [
+      {
+        "normal_A": [
+          0.773957299203321,
+          -0.0,
+          0.6332377902572628
+        ],
+        "normal_B": [
+          0.773957299203321,
+          0.6332377902572628,
+          0.0
+        ],
+        "points_A": [
+          [
+            2.100837320517178,
+            1.275,
+            -0.9268529383309536
+          ],
+          [
+            2.7087455991641503,
+            1.275,
+            -1.6698519455661418
+          ],
+          [
+            2.7087455991641503,
+            1.4949999999999997,
+            -1.6698519455661418
+          ],
+          [
+            2.100837320517178,
+            1.4949999999999997,
+            -0.9268529383309536
+          ]
+        ],
+        "points_B": [
+          [
+            5.1008373205171775,
+            4.093147061669046,
+            -0.8749999999999999
+          ],
+          [
+            5.70874559916415,
+            3.3501480544338578,
+            -0.8749999999999999
+          ],
+          [
+            5.70874559916415,
+            3.3501480544338578,
+            -1.0949999999999998
+          ],
+          [
+            5.1008373205171775,
+            4.093147061669046,
+            -1.0949999999999998
+          ]
+        ],
+        "signed_valve_to_cloth_plane": -0.49023398720124534,
+        "turn": 1,
+        "valve_axis_dot_normal": 0.0
+      },
+      {
+        "normal_A": [
+          0.7599591087308023,
+          -0.0,
+          0.649970886314983
+        ],
+        "normal_B": [
+          0.7599591087308023,
+          0.649970886314983,
+          0.0
+        ],
+        "points_A": [
+          [
+            2.0900057963149683,
+            1.275,
+            -0.9302254505462184
+          ],
+          [
+            2.713977847177352,
+            1.275,
+            -1.6597861949277888
+          ],
+          [
+            2.713977847177352,
+            1.4949999999999997,
+            -1.6597861949277888
+          ],
+          [
+            2.0900057963149683,
+            1.4949999999999997,
+            -0.9302254505462184
+          ]
+        ],
+        "points_B": [
+          [
+            5.090005796314968,
+            4.089774549453781,
+            -0.8749999999999999
+          ],
+          [
+            5.713977847177352,
+            3.3602138050722106,
+            -0.8749999999999999
+          ],
+          [
+            5.713977847177352,
+            3.3602138050722106,
+            -1.0949999999999998
+          ],
+          [
+            5.090005796314968,
+            4.089774549453781,
+            -1.0949999999999998
+          ]
+        ],
+        "signed_valve_to_cloth_plane": -0.5299415925527512,
+        "turn": 2,
+        "valve_axis_dot_normal": 0.0
+      }
+    ],
+    "loaded_cloth_deformation": null,
+    "mixing_course_developed": 0.55,
+    "mounted_valve_to_collar": null,
+    "pan_detached_relief_margin": 0.0423678656958586,
+    "pan_native_margin": -0.1499999999999999,
+    "relative_collar_degrees": -1.2499999999999976,
+    "rigid_inverse_residual": 4.440892098500626e-16,
+    "valve_route": {
+      "addresses": [
+        "/route/ribbon/15",
+        "/route/ribbon/16",
+        "/route/ribbon/17"
+      ],
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "origin": [
+        3.18,
+        0.9199999999999999,
+        -3.02
+      ],
+      "toward": [
+        3.18,
+        1.47,
+        -3.02
+      ]
+    }
+  },
+  "needle_and_XT": {
+    "address_comparisons": {
+      "Confirmed Door-side Pocketing": {
+        "inside_drawn_segment": false,
+        "unbounded_axis_distance": 1.9712353829748779,
+        "unbounded_axis_parameter": 1.228571428571428
+      },
+      "Groundward axis foot": {
+        "inside_drawn_segment": false,
+        "unbounded_axis_distance": 1.7464249196572983,
+        "unbounded_axis_parameter": -3.4285714285714275
+      },
+      "Lower-door surveyed anchor": {
+        "inside_drawn_segment": false,
+        "unbounded_axis_distance": 1.3968419897676598,
+        "unbounded_axis_parameter": -1.938571428571428
+      },
+      "Surveyed Door threshold": {
+        "inside_drawn_segment": false,
+        "unbounded_axis_distance": 3.036698514865153,
+        "unbounded_axis_parameter": 1.228571428571428
+      }
+    },
+    "appointed_relative_increment_per_qualified_TURN": -0.125,
+    "mounted_axis": null,
+    "mounted_first_XT": null,
+    "mounted_second_XT": null,
+    "native_shaft_A": [
+      [
+        2.3,
+        1.2,
+        -1.4
+      ],
+      [
+        2.3,
+        1.55,
+        -1.4
+      ]
+    ],
+    "native_shaft_B": [
+      [
+        5.3,
+        3.6199999999999997,
+        -0.7999999999999999
+      ],
+      [
+        5.3,
+        3.6199999999999997,
+        -1.15
+      ]
+    ],
+    "native_shaft_axis_A": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "native_shaft_axis_B": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "native_shaft_length": 0.3500000000000001
+  },
+  "provenance": {
+    "TURN_1_bound_file": "garden-notes",
+    "TURN_2_bound_file": "garden-log",
+    "cabinet_verified_turns": [
+      1,
+      2
+    ],
+    "different_selector": {
+      "folder": "plans",
+      "id": "garden-log",
+      "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
+      "source": "priv/grounding/garden-log.json"
+    },
+    "draft_origin": {
+      "folder": "garden",
+      "id": "garden-notes",
+      "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "source": "priv/grounding/garden-notes.txt"
+    },
+    "prior_turn_preserved": true
+  },
+  "source_inventory": {
+    "Earline's two-Holding native replay": {
+      "blob": "69429ee6de6eb5986395b8ac8cda463c5a9cb8d1",
+      "commit": "ff58e7c364ef9c820a8e3ee3c9c42103af450244",
+      "path": "docs/architecture/inspectioning/earlene-groundward-filing/native.json",
+      "sha256": "9b6d67b1e6f35248b3dbe4368515667e383eb430373904a43c329f2d1a26913f"
+    },
+    "Groundward FOUR and closing Framing": {
+      "blob": "a7858422a3afb1192300edbb14d2f17e6b612f99",
+      "commit": "36770e9886a209bc7c68ef74be2ba14b20419f56",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/standing.json",
+      "sha256": "98c3d3060d83e13638ebc2158ddad2225aaf6f01568394e861ad7177e67357db"
+    },
+    "Groundward Valve and actual-operation holds": {
+      "blob": "6151553aa25ea8131cfb2ad8b1c5a991c3972a7d",
+      "commit": "2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/native.json",
+      "sha256": "57760f17b62a856c438f84998608094b43a8fc0eafd804a49250712a05172387"
+    },
+    "Groundward and Collar numerical Return": {
+      "blob": "4fcb37147368a5b498f44aaa5d588b7b41a34eb9",
+      "commit": "2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/measurements.json",
+      "sha256": "46f9dded0a78860981dfd6f45717f908fd92d4274a366da352b38151380df04a"
+    },
+    "Human title and agent names": {
+      "blob": "f933ef5c3c776c68eadbab589d2e1a12e17c8e09",
+      "commit": "5668827f5d53455c433bc49660805ebef468d574",
+      "path": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+      "sha256": "bf85d284c7e1dbf0ad470383f3b6302b92192a81493f7f18fd221e65e84e0a03"
+    },
+    "Thirty-Third signed Motor": {
+      "blob": "0d0b74122d5d789dd400df50a508912c787d349d",
+      "commit": "b5a093ede2c82f00075bffea89dd32de3b33a1fe",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-motor/signed-registerings.json",
+      "sha256": "7257f1e744eb0d77c39ebaab47fbdcff32be2b15477761db79ecdc3866c121d6"
+    },
+    "Three native FOUR faces": {
+      "blob": "f49290f4287a116743c947795b45ede0eb46cffd",
+      "commit": "2f9c07a70802981d419acefa84224573a6c09341",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/three-squares-optical/squares-4400.json",
+      "sha256": "cbe127015a50e383daa3a933d42371a4b4c236cb17dc9f74ede7084bfc700381"
+    },
+    "Wall, Table and NINTH source section": {
+      "blob": "a22acc533842d2d2895e3f76170c09a23e59fb33",
+      "commit": "b49ca547a5741a67f084b68fe8ea03a7d0e87a34",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/historical-fitmenting/ninth-native.json",
+      "sha256": "b37a5ebd3d97669cffe48685313cca6022eff96ee2d93665681a8bf3219ec15f"
+    }
+  },
+  "wall_to_surfacing": {
+    "directed_installed_transform": null,
+    "native_table": {
+      "finished_a": [
+        6,
+        3.02,
+        -2
+      ],
+      "finished_b": [
+        9.0,
+        3.0199999999999996,
+        -2.62
+      ],
+      "normal_a": [
+        0,
+        1,
+        0
+      ],
+      "normal_b": [
+        0,
+        0,
+        -1
+      ],
+      "structural_a": [
+        6,
+        3,
+        -2
+      ]
+    },
+    "ninth": {
+      "aperture_a": [
+        [
+          [
+            2.94,
+            3.54,
+            -1
+          ],
+          [
+            4.64,
+            3.54,
+            -1
+          ],
+          [
+            4.64,
+            4.28,
+            -1
+          ],
+          [
+            2.94,
+            4.28,
+            -1
+          ]
+        ],
+        [
+          [
+            2.94,
+            3.54,
+            -0.88
+          ],
+          [
+            4.64,
+            3.54,
+            -0.88
+          ],
+          [
+            4.64,
+            4.28,
+            -0.88
+          ],
+          [
+            2.94,
+            4.28,
+            -0.88
+          ]
+        ]
+      ],
+      "aperture_b": [
+        [
+          [
+            5.9399999999999995,
+            4.02,
+            -3.14
+          ],
+          [
+            7.64,
+            4.02,
+            -3.14
+          ],
+          [
+            7.64,
+            4.02,
+            -3.8800000000000003
+          ],
+          [
+            5.9399999999999995,
+            4.02,
+            -3.8800000000000003
+          ]
+        ],
+        [
+          [
+            5.9399999999999995,
+            4.14,
+            -3.14
+          ],
+          [
+            7.64,
+            4.14,
+            -3.14
+          ],
+          [
+            7.64,
+            4.14,
+            -3.8800000000000003
+          ],
+          [
+            5.9399999999999995,
+            4.14,
+            -3.8800000000000003
+          ]
+        ]
+      ],
+      "flat_a": [
+        1.97,
+        3.91,
+        -1.0
+      ],
+      "flat_b": [
+        4.97,
+        4.02,
+        -3.5100000000000002
+      ],
+      "inherited": {
+        "down_for_regarding": [
+          [
+            4.5,
+            8.0,
+            0.0
+          ],
+          [
+            4.5,
+            6.5,
+            1.5
+          ]
+        ],
+        "elevation_degrees": -45.0,
+        "fitted_mount": null,
+        "historical_slate_refusal": [
+          3,
+          8,
+          -6.635
+        ],
+        "joining": [
+          [
+            3,
+            8,
+            -3
+          ],
+          [
+            4.5,
+            8.0,
+            0.0
+          ]
+        ],
+        "opening": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "perch": [
+          4.5,
+          8.0,
+          0.0
+        ],
+        "reciprocal": [
+          [
+            4.5,
+            6.5,
+            1.5
+          ],
+          [
+            4.5,
+            8.0,
+            0.0
+          ]
+        ],
+        "reference": "perch-plates/measurements.json#/perchTrial",
+        "signed_direction": [
+          0.0,
+          -0.7071067811865476,
+          0.7071067811865476
+        ],
+        "translation_from_rail": [
+          1.5,
+          0.0,
+          3.0
+        ],
+        "world_source": "source-world.json#/eight"
+      }
+    },
+    "qualified_bodily_landing": null,
+    "recurring_FOUR": null,
+    "stock_in_its_own_chart": {
+      "far_face": {
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "z": 0.55
+      },
+      "near_face": {
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "z": 0.45
+      },
+      "stock": {
+        "center": [
+          0,
+          0,
+          0.5
+        ],
+        "half": [
+          0.8,
+          1,
+          0.05
+        ],
+        "id": "RE-STEP-Wall-FOUR",
+        "kind": "solid_candidate",
+        "points": [
+          [
+            -0.8,
+            -1.0,
+            0.45
+          ],
+          [
+            -0.8,
+            -1.0,
+            0.55
+          ],
+          [
+            -0.8,
+            1.0,
+            0.45
+          ],
+          [
+            -0.8,
+            1.0,
+            0.55
+          ],
+          [
+            0.8,
+            -1.0,
+            0.45
+          ],
+          [
+            0.8,
+            -1.0,
+            0.55
+          ],
+          [
+            0.8,
+            1.0,
+            0.45
+          ],
+          [
+            0.8,
+            1.0,
+            0.55
+          ]
+        ],
+        "provenance": "explicit trial occupied profile in independent recovery frame; mounting unappointed"
+      }
+    }
+  }
+}

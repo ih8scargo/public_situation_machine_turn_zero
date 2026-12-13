@@ -1,0 +1,45 @@
+{
+  "executable": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+  "readOnly": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "signed": false,
+      "scope": {},
+      "exactReturn": true,
+      "events": [
+        "at-rest-context",
+        "at-rest-conjoint"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "signed": false,
+      "scope": {},
+      "exactReturn": true,
+      "events": [
+        "at-rest-context",
+        "at-rest-conjoint"
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "signed": false,
+      "scope": {},
+      "exactReturn": true,
+      "events": [
+        "at-rest-context",
+        "at-rest-conjoint"
+      ]
+    }
+  ],
+  "isolated": null
+}
