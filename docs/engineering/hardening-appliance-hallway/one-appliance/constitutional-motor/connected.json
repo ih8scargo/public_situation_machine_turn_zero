@@ -1,0 +1,98 @@
+{
+  "build": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+  "cases": [
+    {
+      "exactReturn": true,
+      "pan": -0.1499999999999999,
+      "preparedOnly": true,
+      "readonlyEvents": 7,
+      "touch": false,
+      "viewport": [
+        1280,
+        920
+      ],
+      "workshop": {
+        "loopCollision": true,
+        "measuredPerPass": [
+          4,
+          0,
+          4
+        ],
+        "stations": [
+          [
+            90,
+            0.3999999999999999
+          ],
+          [
+            270,
+            0.6000000000000001
+          ]
+        ]
+      }
+    },
+    {
+      "exactReturn": true,
+      "pan": -0.1499999999999999,
+      "preparedOnly": true,
+      "readonlyEvents": 7,
+      "touch": true,
+      "viewport": [
+        390,
+        844
+      ],
+      "workshop": {
+        "loopCollision": true,
+        "measuredPerPass": [
+          4,
+          0,
+          4
+        ],
+        "stations": [
+          [
+            90,
+            0.3999999999999999
+          ],
+          [
+            270,
+            0.6000000000000001
+          ]
+        ]
+      }
+    },
+    {
+      "exactReturn": true,
+      "pan": -0.1499999999999999,
+      "preparedOnly": true,
+      "readonlyEvents": 7,
+      "touch": true,
+      "viewport": [
+        844,
+        390
+      ],
+      "workshop": {
+        "loopCollision": true,
+        "measuredPerPass": [
+          4,
+          0,
+          4
+        ],
+        "stations": [
+          [
+            90,
+            0.3999999999999999
+          ],
+          [
+            270,
+            0.6000000000000001
+          ]
+        ]
+      }
+    }
+  ],
+  "entrance": "http://127.0.0.1:4402/machine/at-rest",
+  "runner": {
+    "path": "test/browser/appliance_conjoint_diorama.mjs",
+    "ref": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10"
+  },
+  "signedFixture": false
+}

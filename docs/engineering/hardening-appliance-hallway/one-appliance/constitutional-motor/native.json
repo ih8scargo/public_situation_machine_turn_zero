@@ -744,6 +744,14 @@
         ]
     },
     "travel": {
+        "active_seventh_staging": {
+            "held_bearing": 50.71059313749963,
+            "recast_refusal": "RE-STEP requires the exact staged Bar election and its unchanged receiving prospect.",
+            "release_retains_material_turn": 1,
+            "signed_occasion": "7",
+            "turned_bearing": 74.71059313749963,
+            "unchanged_prospect_admitted": true
+        },
         "detached_card_selection_can_replace_existing_regard": true,
         "direct_switch_in_responsive_arrival_refused": true,
         "free_regarding_sample": {

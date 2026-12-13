@@ -15,6 +15,7 @@ alias PublicSituationMachineTurnZero.Architecture.{
   ProjectioningManifold,
   ResponsiveApproach,
   SeatEqualization,
+  SeventhStaging,
   TheatreStanding,
   TraversalingPurchase,
   TwoArrows,
@@ -123,6 +124,23 @@ nil = TheatreStanding.current_turn(draft_one)
 nil = TheatreStanding.current_turn(draft_two)
 {:ok, turn_one} = issue_material.(draft_two, 0)
 %{"index" => 1} = first_turn = TheatreStanding.current_turn(turn_one)
+
+held_approach = ResponsiveApproach.restore(get_in(turn_one, ["native", "A"]))
+stage_token = SeventhStaging.token(turn_one, held_approach)
+
+{:ok, staged} =
+  issue.(turn_one, "stage_seventh", %{"token" => stage_token, "regarding" => held_approach})
+
+active_stage = SeventhStaging.current(staged)
+stage_id = SeventhStaging.id(active_stage)
+held_prospect = FurnishingSurface.ordinary_proposal(staged, held_approach.yaw)
+{:ok, ^active_stage} = SeventhStaging.admit(staged, stage_id, held_prospect)
+turned_eye = ResponsiveApproach.command(held_approach, "roundabout", %{"delta" => 24})
+recast = FurnishingSurface.ordinary_proposal(staged, turned_eye.yaw)
+{:error, recast_refusal} = SeventhStaging.admit(staged, stage_id, recast)
+{:ok, released} = issue.(staged, "release_seventh", %{"staging" => stage_id})
+nil = SeventhStaging.current(released)
+^first_turn = TheatreStanding.current_turn(released)
 draft_three = edit.(turn_one, "THIS ONE MACHINE FOR EVERY ONE", 1)
 ^first_turn = TheatreStanding.current_turn(draft_three)
 {:ok, turn_two} = issue_material.(draft_three, first_turn["bearing"] - 1.25)
@@ -192,6 +210,14 @@ two_computers = TwoZeroLocalities.read("computering", "A", state)
     },
     direct_switch_in_responsive_arrival_refused: true,
     gallery_return_exact_view: true,
+    active_seventh_staging: %{
+      signed_occasion: stage_id,
+      held_bearing: held_approach.yaw,
+      turned_bearing: turned_eye.yaw,
+      unchanged_prospect_admitted: true,
+      recast_refusal: recast_refusal,
+      release_retains_material_turn: 1
+    },
     detached_card_selection_can_replace_existing_regard: true,
     ordinary_shell_other_door_refusal: restricted
   },
