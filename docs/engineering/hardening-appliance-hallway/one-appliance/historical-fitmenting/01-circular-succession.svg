@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 650" width="1080" height="650" role="img" aria-labelledby="title desc">
+<title id="title">Circular succession and the open recurring FOUR</title><desc id="desc">Workshop v9 · source chart in trial extents · FOUR → THREE → recurring FOUR</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8" fill="none" stroke="context-stroke" stroke-width="1.5"/></marker></defs>
+<rect width="100%" height="100%" fill="#f5f4ef"/>
+<text x="38.00" y="48.00" fill="#17263a" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700">Circular succession and the open recurring FOUR</text>
+<text x="40.00" y="77.00" fill="#526276" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">Workshop v9 · source chart in trial extents · FOUR → THREE → recurring FOUR</text>
+<rect x="38" y="105" width="485" height="397" rx="12" fill="#fffefa" stroke="#d2d7dc"/>
+<text x="61.00" y="139.00" fill="#17263a" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">AROUND ABOUT · XZ plan of the reference</text>
+<rect x="539" y="105" width="503" height="397" rx="12" fill="#fffefa" stroke="#d2d7dc"/>
+<text x="562.00" y="139.00" fill="#17263a" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Offset and curvature · XY projected section</text>
+<polyline points="282.000,197.700 293.595,198.270 305.079,199.973 316.341,202.794 327.271,206.705 337.766,211.669 347.724,217.637 357.049,224.553 365.651,232.349 373.447,240.951 380.363,250.276 386.331,260.234 391.295,270.729 395.206,281.659 398.027,292.921 399.730,304.405 400.300,316.000 399.730,327.595 398.027,339.079 395.206,350.341 391.295,361.271 386.331,371.766 380.363,381.724 373.447,391.049 365.651,399.651 357.049,407.447 347.724,414.363 337.766,420.331 327.271,425.295 316.341,429.206 305.079,432.027 293.595,433.730 282.000,434.300 270.405,433.730 258.921,432.027 247.659,429.206 236.729,425.295 226.234,420.331 216.276,414.363 206.951,407.447 198.349,399.651 190.553,391.049 183.637,381.724 177.669,371.766 172.705,361.271 168.794,350.341 165.973,339.079 164.270,327.595 163.700,316.000 164.270,304.405 165.973,292.921 168.794,281.659 172.705,270.729 177.669,260.234 183.637,250.276 190.553,240.951 198.349,232.349 206.951,224.553 216.276,217.637 226.234,211.669 236.729,206.705 247.659,202.794 258.921,199.973 270.405,198.270 282.000,197.700" fill="none" stroke="#175d9b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="373.447,240.951 380.363,250.276 386.331,260.234 391.295,270.729 395.206,281.659 398.027,292.921" fill="none" stroke="#175d9b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<polyline points="198.349,399.651 190.553,391.049 183.637,381.724 177.669,371.766 172.705,361.271 168.794,350.341" fill="none" stroke="#175d9b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<circle cx="282.000" cy="197.700" r="4" fill="#175d9b" stroke="#175d9b" stroke-width="1.5"/>
+<text x="205.00" y="172.00" fill="#175d9b" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">0° · FROM +Z</text>
+<circle cx="400.300" cy="316.000" r="6" fill="#236a57" stroke="#236a57" stroke-width="1.5"/>
+<text x="405.00" y="344.00" fill="#236a57" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">90° · FOUR</text>
+<polyline points="948.800,303.400 948.800,253.000" fill="none" stroke="#236a57" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="948.800" cy="253.000" r="5" fill="#236a57" stroke="#236a57" stroke-width="1.5"/>
+<circle cx="163.700" cy="316.000" r="6" fill="#9c4b2b" stroke="#9c4b2b" stroke-width="1.5"/>
+<text x="53.00" y="344.00" fill="#9c4b2b" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">270° · THREE</text>
+<polyline points="621.200,303.400 621.200,379.000" fill="none" stroke="#9c4b2b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 6"/>
+<circle cx="621.200" cy="379.000" r="5" fill="#9c4b2b" stroke="#9c4b2b" stroke-width="1.5"/>
+<polyline points="948.800,303.400 621.200,303.400" fill="none" stroke="#175d9b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 7"/>
+<polyline points="621.200,379.000 622.601,373.750 626.781,368.500 633.669,363.250 643.145,358.000 655.049,352.750 669.176,347.500 685.285,342.250 703.100,337.000 722.316,331.750 742.605,326.500 763.620,321.250 785.000,316.000 806.380,310.750 827.395,305.500 847.684,300.250 866.900,295.000 884.715,289.750 900.824,284.500 914.951,279.250 926.855,274.000 936.331,268.750 943.219,263.500 947.399,258.250 948.800,253.000" fill="none" stroke="#9c4b2b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="574.00" y="399.00" fill="#9c4b2b" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">THREE · Y3</text>
+<text x="921.00" y="238.00" fill="#236a57" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">FOUR · Y4</text>
+<text x="577.00" y="327.00" fill="#9c4b2b" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">.60 gap</text>
+<text x="924.00" y="284.00" fill="#236a57" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">.40 gap</text>
+<text x="560.00" y="446.00" fill="#526276" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">The source strip runs lower-to-upper on its own parameter.</text>
+<text x="560.00" y="470.00" fill="#526276" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">Projectioning reads onto Z = -1.04.</text>
+<text x="60.00" y="448.00" fill="#526276" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">The reference meets FOUR before THREE.</text>
+<rect x="38" y="522" width="1004" height="94" rx="12" fill="#fffefa" stroke="#d2d7dc"/>
+<text x="61.00" y="556.00" fill="#17263a" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Recurring FOUR awaits a signed receiving face</text>
+<text x="60.00" y="584.00" fill="#526276" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">The proposed terminal face has no assigned coordinate on this plate.</text>
+</svg>

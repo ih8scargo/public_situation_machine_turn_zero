@@ -1,0 +1,169 @@
+{
+  "collar": {
+    "ab_max_residual": 0.0,
+    "edge_or_diagonal_max_change": 1.1102230246251565e-16,
+    "loaded_deformation": null,
+    "relative_bearing": -1.2499999999999976,
+    "transport_inverse": 4.440892098500626e-16
+  },
+  "fourth_leg": {
+    "directed_residuals": {
+      "Seat ONE to Groundward foot": 1.5822367896292966,
+      "Seat ONE to Mixing ONWARD": 1.5809903808379306,
+      "Seat ONE to REAL PRETEND filed point": 1.5485110118228278,
+      "Seat ONE to Square Axle top": 1.7189163035053288,
+      "Seat ONE to Valve site": 1.716109141139358,
+      "Seat ONE to World ZERO": 2.367226201207784,
+      "Seat ONE to native Gallery Floor": 1.58180175659886,
+      "issuing SEAM to Seat ONE": 1.62692962355475,
+      "this authored receiver to Seat ONE": 2.328249668079617
+    },
+    "file_chord": 1.7445553182563238,
+    "file_displacement": [
+      1.1609359488049815,
+      -0.77,
+      -1.0501433146141057
+    ],
+    "native_contacts": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "off_down_degrees": 63.80846909526336
+  },
+  "regardings": {
+    "exact_return": [
+      true,
+      true
+    ],
+    "pending_opened": false
+  },
+  "sources": {
+    "NINTH exact native replay": {
+      "blob": "a22acc533842d2d2895e3f76170c09a23e59fb33",
+      "commit": "970eac47e0ee2d3b51ff31aba788987b521d4548",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/historical-fitmenting/ninth-native.json",
+      "sha256": "b37a5ebd3d97669cffe48685313cca6022eff96ee2d93665681a8bf3219ec15f"
+    },
+    "Sixteenth native Replay": {
+      "blob": "6151553aa25ea8131cfb2ad8b1c5a991c3972a7d",
+      "commit": "2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/native.json",
+      "sha256": "57760f17b62a856c438f84998608094b43a8fc0eafd804a49250712a05172387"
+    },
+    "Sixteenth numerical Return": {
+      "blob": "4fcb37147368a5b498f44aaa5d588b7b41a34eb9",
+      "commit": "2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/measurements.json",
+      "sha256": "46f9dded0a78860981dfd6f45717f908fd92d4274a366da352b38151380df04a"
+    },
+    "WAISTBAND sections": {
+      "blob": "72c84e1095d5383d63fd6ed17cbc72d5a91e615e",
+      "commit": "72a9edca538e91a61faef0db0a810024332101e6",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/three-squares-optical/postures.json",
+      "sha256": "db44ec86695334def7e06d4a46d56d46f1a0edefc7a330e938b1cdb3f721a9e0"
+    },
+    "held Pedal": {
+      "blob": "dec6b1693dd2aca64c78396fa8c4405db99b4c98",
+      "commit": "87dd01be3da2642c9e2b6872530d2072d04e1d0b",
+      "path": "docs/engineering/bill-fifteen/thirty-second-compose-menting/bounded-conjoint-fitments/evidence/walking.json",
+      "sha256": "a2e718fc703f3183bea80e0a5e3e48477c1df1759d3f04a95fe1a6eb94fa46b4"
+    },
+    "v10 sections": {
+      "blob": "d4c77da416cc025d67007f875c4e220adeafdc59",
+      "commit": "63f93dff0c37c7924fcc2b0d530af121a9094e75",
+      "path": "docs/architecture/geometry/diagrams/double-passage-v10-witness.json",
+      "sha256": "f8989ec35361e9d10eba10c167557ba43d046c4c8725572867d9c126da83df80"
+    },
+    "v10 sightline control": {
+      "blob": "76b5fedbf2244c086f731db20fc8d1f5a517d812",
+      "commit": "63f93dff0c37c7924fcc2b0d530af121a9094e75",
+      "path": "docs/architecture/geometry/diagrams/double-passage-rejected-sightline.json",
+      "sha256": "0e6bbf12504b42c7c3ff230e01f6b7bf5249688b4268d4c0001cc3d6ea9c6270"
+    },
+    "v8 course": {
+      "blob": "56163e710a16c688363e0ee2600bc05b522461d3",
+      "commit": "63f93dff0c37c7924fcc2b0d530af121a9094e75",
+      "path": "docs/architecture/geometry/diagrams/gallery-course-v8-witness.json",
+      "sha256": "829d4a8d32b61a66945c34ef5c969263cb55b6d298481a3beb5e9cb7f0f6609b"
+    },
+    "v9 succession": {
+      "blob": "257ee8e6db22276ae45ba0126ea223d1435a88ec",
+      "commit": "63f93dff0c37c7924fcc2b0d530af121a9094e75",
+      "path": "docs/architecture/geometry/diagrams/three-four-v9-witness.json",
+      "sha256": "050c87f79d024ab8c83d3575eb2d574bda3b8a8afb1bb13bd834d7a1f7e67e42"
+    }
+  },
+  "v10": {
+    "appointed_contacts": null,
+    "door": {
+      "frame_points": [
+        [
+          2.1,
+          1.65,
+          -1.035
+        ],
+        [
+          3.9,
+          1.65,
+          -1.035
+        ],
+        [
+          3.9,
+          3.15,
+          -1.035
+        ],
+        [
+          2.1,
+          3.15,
+          -1.035
+        ],
+        [
+          2.1,
+          1.65,
+          -1.035
+        ]
+      ],
+      "id": "gallery-door:1",
+      "part": "cb:slate",
+      "plane_z": -1.035,
+      "x": [
+        2.1,
+        3.9
+      ],
+      "y": [
+        1.65,
+        3.15
+      ]
+    },
+    "opening_edge_count_by_branch": {
+      "double-around": 0,
+      "double-outward": 4,
+      "double-return": 4
+    }
+  },
+  "v8": {
+    "endpoint_gap": 0.0,
+    "loop_interference": true
+  },
+  "v9": {
+    "encounters": [
+      {
+        "angle_degrees": 90.0,
+        "id": "prospective-ceiling",
+        "reference_gap": 0.3999999999999999
+      },
+      {
+        "angle_degrees": 270.0,
+        "id": "current-tunnel",
+        "reference_gap": 0.6000000000000001
+      }
+    ],
+    "recurring_four": null
+  },
+  "waistband": {
+    "max_ab_inverse": 2.220446049250313e-16,
+    "panel_count": 4
+  }
+}

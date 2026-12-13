@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 650" width="1080" height="650" role="img" aria-labelledby="title desc">
+<title id="title">Passaging Tunnels through the Gallery Door</title><desc id="desc">Two independent Workshop trials · projected course and XY opening sections · finite measurements in trial extents</desc>
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L8 4 L0 8" fill="none" stroke="context-stroke" stroke-width="1.5"/></marker></defs>
+<rect width="100%" height="100%" fill="#f5f4ef"/>
+<text x="38.00" y="48.00" fill="#17263a" font-family="DejaVu Sans, sans-serif" font-size="30" font-weight="700">Passaging Tunnels through the Gallery Door</text>
+<text x="40.00" y="77.00" fill="#526276" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">Two independent Workshop trials · projected course and XY opening sections · finite measurements in trial extents</text>
+<rect x="38" y="105" width="518" height="400" rx="12" fill="#fffefa" stroke="#d2d7dc"/>
+<text x="61.00" y="139.00" fill="#17263a" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">v8 · Under-Seat to flat next PINNING</text>
+<polyline points="130.200,418.550 215.000,418.550 215.000,418.041 215.000,416.533 215.000,414.084 215.000,410.788 215.000,406.773 215.000,402.191 215.000,397.220 215.000,392.050 215.000,386.880 215.000,381.909 215.000,377.327 215.000,373.312 215.000,370.016 215.000,367.567 215.000,366.059 215.000,365.550 215.000,320.500 215.000,272.800 278.600,209.200 282.715,209.200 286.550,209.200 289.843,209.200 292.370,209.200 293.958,209.200 294.500,209.200 293.958,209.200 292.370,209.200 289.843,209.200 286.550,209.200 282.715,209.200 278.600,209.200 274.485,209.200 270.650,209.200 267.357,209.200 264.830,209.200 263.242,209.200 262.700,209.200 263.242,209.200 264.830,209.200 267.357,209.200 270.650,209.200 274.485,209.200 278.600,209.200 215.000,209.200 228.442,209.200 241.367,209.200 253.279,209.200 263.720,209.200 272.288,209.200 278.655,209.200 282.576,209.200 283.900,209.200 282.576,209.200 278.655,209.200 272.288,209.200 263.720,209.200 253.279,209.200 241.367,209.200 228.442,209.200 215.000,209.200 201.558,209.200 188.633,209.200 176.721,209.200 166.280,209.200 157.712,209.200 151.345,209.200 147.424,209.200 146.100,209.200 147.424,209.200 151.345,209.200 157.712,209.200 166.280,209.200 176.721,209.200 188.633,209.200 201.558,209.200 215.000,209.200 135.500,209.200 135.500,368.200 135.500,393.640 347.500,241.000 400.500,188.000" fill="none" stroke="#175d9b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="400.500,188.000 453.500,188.000" fill="none" stroke="#236a57" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="278.600" cy="209.200" r="7" fill="#fffefa" stroke="#a3303d" stroke-width="1.5"/>
+<text x="168.00" y="192.00" fill="#a3303d" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">Upper-loop interference</text>
+<text x="420.00" y="174.00" fill="#236a57" font-family="DejaVu Sans, sans-serif" font-size="13" font-weight="400">Flat PINNING</text>
+<text x="90.00" y="430.00" fill="#175d9b" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">Lower circuit</text>
+<text x="255.00" y="278.00" fill="#175d9b" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">Gallery departure</text>
+<text x="61.00" y="455.00" fill="#526276" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">XY projection of the full course and next flat line.</text>
+<text x="61.00" y="479.00" fill="#526276" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">Endpoint gap 0 · supported return attachment open.</text>
+<rect x="572" y="105" width="470" height="400" rx="12" fill="#fffefa" stroke="#d2d7dc"/>
+<text x="595.00" y="139.00" fill="#17263a" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">v10 · Two finite sections at one opening</text>
+<polyline points="690.900,418.750 923.100,418.750 923.100,225.250 690.900,225.250 690.900,418.750" fill="none" stroke="#17263a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="652.00" y="194.00" fill="#17263a" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="400">gallery-door:1 · Z −1.035</text>
+<circle cx="730.411" cy="288.597" r="0.78" fill="#175d9b" stroke="#175d9b" stroke-width="1.5"/>
+<circle cx="740.983" cy="288.606" r="0.78" fill="#175d9b" stroke="#175d9b" stroke-width="1.5"/>
+<circle cx="731.015" cy="290.904" r="0.78" fill="#175d9b" stroke="#175d9b" stroke-width="1.5"/>
+<circle cx="741.642" cy="290.895" r="0.78" fill="#175d9b" stroke="#175d9b" stroke-width="1.5"/>
+<circle cx="883.036" cy="378.967" r="0.78" fill="#9c4b2b" stroke="#9c4b2b" stroke-width="1.5"/>
+<circle cx="872.117" cy="378.955" r="0.78" fill="#9c4b2b" stroke="#9c4b2b" stroke-width="1.5"/>
+<circle cx="883.751" cy="381.135" r="0.78" fill="#9c4b2b" stroke="#9c4b2b" stroke-width="1.5"/>
+<circle cx="872.775" cy="381.146" r="0.78" fill="#9c4b2b" stroke="#9c4b2b" stroke-width="1.5"/>
+<text x="704.00" y="261.00" fill="#175d9b" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">Outward +Z</text>
+<text x="812.00" y="407.00" fill="#9c4b2b" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">Return −Z</text>
+<text x="597.00" y="451.00" fill="#526276" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">Eight measured points · recurring four contacts open.</text>
+<rect x="38" y="522" width="1004" height="98" rx="12" fill="#fffefa" stroke="#d2d7dc"/>
+<text x="61.00" y="556.00" fill="#17263a" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Tunnel lifecycle · R13–R15</text>
+<text x="62.00" y="583.00" fill="#526276" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">Encounter → Footing / conditions → completed exit → readiness → BUTTONING → qualified RE-STEP</text>
+</svg>
