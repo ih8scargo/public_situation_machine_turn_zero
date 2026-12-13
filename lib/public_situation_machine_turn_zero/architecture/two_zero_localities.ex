@@ -79,27 +79,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalities do
     }
   end
 
-  def read("computering", chart, _cards) when chart in ["A", "B"] do
-    with {:ok, %{"things" => things}} <- EighteenthFiling.fetch() do
-      %{
-        chart: chart,
-        real_real: %{
-          office: "REAL REAL TERRESTRIAL COMPUTER",
-          source: "Grounding.ordinary_resources/6",
-          point: nil,
-          standing: "Elect a current File through the authorized Groundward Folder."
-        },
-        real_pretend: computer(things["rp-computer"], chart),
-        pretend_pretend: computer(things["pp-computer"], chart),
-        door_assignment: %{
-          standing: "held",
-          required: "Signed Door-to-computer face identification."
-        }
-      }
-    else
-      {:error, :filing_unavailable} -> %{refusal: "The signed Eighteenth filing is unavailable."}
-    end
-  end
+  def read("computering", chart, _cards) when chart in ["A", "B"],
+    do: computering(chart, EighteenthFiling.fetch())
 
   def read("succession", chart, cards) when chart in ["A", "B"] do
     case TerminalBearinging.read(cards) do
@@ -133,6 +114,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalities do
   end
 
   def read(_, _, _), do: %{refusal: "Elect a registered office and signed chart A or B."}
+
+  def computering(chart, {:ok, %{"things" => things}}) when chart in ["A", "B"] do
+    %{
+      chart: chart,
+      real_real: %{
+        office: "REAL REAL TERRESTRIAL COMPUTER",
+        source: "Grounding.ordinary_resources/6",
+        point: nil,
+        standing: "Elect a current File through the authorized Groundward Folder."
+      },
+      real_pretend: computer(things["rp-computer"], chart),
+      pretend_pretend: computer(things["pp-computer"], chart),
+      door_assignment: %{
+        standing: "held",
+        required: "Signed Door-to-computer face identification."
+      }
+    }
+  end
+
+  def computering(chart, {:error, :filing_unavailable}) when chart in ["A", "B"],
+    do: %{refusal: "The signed Eighteenth filing is unavailable."}
 
   def pointer(%{"id" => _, "revision" => _}),
     do: %{text: @pointer, source: "Grounding.ordinary_resources/6", material_pinning: "held"}

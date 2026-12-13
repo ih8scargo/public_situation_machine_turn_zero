@@ -20,11 +20,17 @@ export class AtRestConjoint {
     this.offices = panel.querySelector("[data-conjoint-offices]")
     this.computering = panel.querySelector("[data-conjoint-computering]")
     this.held = panel.querySelector("[data-conjoint-held]")
+    this.stringPanel = panel.querySelector("[data-conjoint-string]")
+    this.stringStatus = panel.querySelector("[data-conjoint-string-status]")
+    this.stringPointer = panel.querySelector("[data-conjoint-string-pointer]")
     this.needlePanel = panel.querySelector("[data-conjoint-needle]")
     this.needleStations = panel.querySelector("[data-conjoint-needle-stations]")
     this.needleStatus = panel.querySelector("[data-conjoint-needle-status]")
     appliance.listen(this.needlePanel, "toggle", event => {
       if (event.target === this.needlePanel) this.drawNeedle()
+    })
+    appliance.listen(this.stringPanel, "toggle", event => {
+      if (event.target === this.stringPanel) this.drawString()
     })
     this.history = panel.querySelector("[data-conjoint-history]")
     this.historyStatus = panel.querySelector("[data-conjoint-history-status]")
@@ -143,7 +149,8 @@ export class AtRestConjoint {
   draw(reading) {
     this.workshop = reading.workshop
     this.needleReading = reading.needle_mixing
-    this.historyLayer = this.needleLayer = null
+    this.stringReading = reading.string_regarding
+    this.historyLayer = this.needleLayer = this.stringLayer = null
     discard(this.group)
     const officeRows = reading.sections.map(({name, source, geometry}, index) => {
       const color = colors[index]
@@ -207,6 +214,36 @@ export class AtRestConjoint {
     this.measures.textContent = JSON.stringify(reading, null, 2)
     this.drawNeedle()
     this.drawWorkshop()
+    this.drawString()
+  }
+
+  drawString() {
+    if (this.stringLayer) {
+      this.stringLayer.removeFromParent()
+      discard(this.stringLayer)
+      this.stringLayer = null
+    }
+
+    const reading = this.stringReading
+    if (!this.stringPanel.open || !reading) return
+
+    const layer = this.stringLayer = new Group()
+    const {here, points, pointing, road, tail} = reading.geometry
+    layer.add(stroke(here, 0x8ee5d2, {closed: true}))
+    for (const point of points) layer.add(marker(point, 0x8ee5d2, 0.045))
+    layer.add(stroke(tail, 0xa6a3d6))
+    if (pointing) {
+      layer.add(stroke(pointing, 0xffd18b))
+      layer.add(stroke(road, 0xf6a875))
+    }
+    this.group.add(layer)
+    this.stringStatus.textContent = reading.draw_toward ?
+      "POINTING OUT toward ZERO and DRAWING TOWARD through the entered String." :
+      "ZERO and reliable HERE stand ready. DRAWING TOWARD requires the entered signed String."
+    const pointer = reading.pointer
+    this.stringPointer.hidden = !pointer
+    this.stringPointer.textContent = pointer ? `${reading.entered_file.label} · ${pointer.text}` : ""
+    this.appliance.invalidate()
   }
 
   drawNeedle() {
@@ -290,6 +327,10 @@ export class AtRestConjoint {
     this.group.removeFromParent()
     discard(this.group)
     this.workshop = this.historyLayer = this.needleReading = this.needleLayer = null
+    this.stringReading = this.stringLayer = null
+    this.stringStatus.textContent = ""
+    this.stringPointer.hidden = true
+    this.stringPointer.textContent = ""
     this.needlePanel.open = false
     this.needleStations.replaceChildren()
     this.needleStatus.textContent = ""

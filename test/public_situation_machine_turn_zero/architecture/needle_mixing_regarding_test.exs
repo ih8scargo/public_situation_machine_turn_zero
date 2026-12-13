@@ -44,6 +44,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.NeedleMixingRegardingTest 
         ],
         do: assert_in_delta(measured, expected, 1.0e-10)
 
+    assert a.cushion.appointment == "The Needle pivots ON the Seat Cushion."
+    assert a.cushion.fitted_contact == nil
+    assert a.cushion.fitted_support == nil
+    assert_in_delta a.cushion.plan_separation, 1.31041978, 1.0e-7
+    assert_in_delta a.cushion.prepared_pan_interface_area, 0.4624, 1.0e-10
+    same_point(a.cushion.shaft_vertical_overlap_native, [1.20, 1.28])
+    same_point(a.cushion.plan_offset, [0.36, 0, -1.26])
+    same_point(hd(b.cushion.bounds), [5.66, 1.68, -0.88])
+    same_point(List.last(b.cushion.bounds), [6.34, 2.36, -0.70])
+
     assert a.valve.native_needle["finiteContact"] == false
     assert a.valve.native_lower["finiteContact"] == true
     assert a.valve.native_upper_reverse["finiteContact"] == true

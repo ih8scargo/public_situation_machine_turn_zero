@@ -13,11 +13,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     CollarRegistration,
     Computatorium,
     ConstitutionalAlignment,
+    EighteenthFiling,
     FurnishingSurface,
     HelicalNext,
     NinthPerch,
     NeedleMixingRegarding,
     ProjectioningLaw,
+    ProjectioningManifold,
     RoundaboutRegarding,
     ResponsiveApproach,
     TheatreMotor,
@@ -106,8 +108,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     phase = BoundedStageOne.phase_registration(sources)
     valve = ClaspedSections.valve()
     waistband = AtRestBodilySection.waistband()
-    computing = TwoZeroLocalities.read("computering", chart, cards)
-    native_computing = TwoZeroLocalities.read("computering", "A", cards)
+    filing = EighteenthFiling.fetch()
+    native_computing = TwoZeroLocalities.computering("A", filing)
+
+    computing =
+      if chart == "A", do: native_computing, else: TwoZeroLocalities.computering(chart, filing)
+
     table = FurnishingSurface.ordinary_table(cards)
     alignment = ConstitutionalAlignment.read(cards, chart)
     native_collar = collar(cards, current, "A")
@@ -126,7 +132,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
         material(current, reference, chart, alignment, cards["piece"], AuthoredOrigin.read(cards)),
       groundward: groundward,
       reliable_six: reliable_six,
-      needle_mixing: NeedleMixingRegarding.read(cards, chart),
+      needle_mixing: NeedleMixingRegarding.read(cards, chart, filing),
+      string_regarding: string_regarding(cards, reference, medium, groundward, chart),
       cloth_wedgings: %{
         authority: "d891792e20bd96a361e2b0507d5a7afca722431c",
         appointment: "Sail Cloth · Pointingable Thing",
@@ -213,6 +220,61 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
           evidence: %{four_three_four_installed: nil, opened: false}
         }
       ]
+    }
+  end
+
+  defp string_regarding(cards, reference, medium, groundward, chart) do
+    here = ProjectioningManifold.reliable()["here"]
+    road = (reference || %{})["road"]
+
+    entered =
+      get_in(groundward, [:file, :descriptor]) ||
+        get_in(groundward, [:acquired_file, :descriptor])
+
+    piece = cards["piece"] || %{}
+    zero = medium["zero"]
+    point = &CardRelationings.point(&1, chart)
+    tail = ProjectioningManifold.prospective_tail(nil)
+    head = if road, do: hd(road["path"])
+
+    %{
+      source:
+        "ProjectioningManifold.reliable/0 · TraversalingPurchase.medium/0 · UpstandingRegarding.source/2",
+      chart: chart,
+      here: %{center: point.(here["center"]), corners: signed(here["corners"], chart)},
+      seat: point.(medium["seat"]),
+      sacral: point.(medium["sacral"]),
+      hips: Map.new(medium["hips"], fn {side, location} -> {side, point.(location)} end),
+      zero: point.(zero),
+      entered_file: entered,
+      pointer: TwoZeroLocalities.pointer(entered),
+      head: if(head, do: point.(head)),
+      ordered_road: if(road, do: signed(road["path"], chart)),
+      point_out: true,
+      draw_toward: head != nil,
+      interim_interim_tail: %{
+        source: tail["source"],
+        width: tail["width"],
+        center: point.(tail["center"]),
+        edge: signed(tail["edge"], chart)
+      },
+      prospective_tail: if(is_map(piece["tail"]), do: piece["tail"]),
+      acquired_terminal: if(road, do: point.(List.last(road["path"]))),
+      material_identity: (reference || %{})["identity"],
+      fitted_pinning: nil,
+      geometry: %{
+        here: here["corners"],
+        points: [
+          medium["seat"],
+          medium["sacral"],
+          medium["hips"]["left"],
+          medium["hips"]["right"],
+          zero
+        ],
+        pointing: if(head, do: [head, zero]),
+        road: if(road, do: road["path"]),
+        tail: tail["edge"]
+      }
     }
   end
 

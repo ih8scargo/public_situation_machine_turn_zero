@@ -31,7 +31,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.NeedleMixingRegarding do
   @inscription "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING"
   @turn_delta -0.125
 
-  def read(cards, chart) when chart in ["A", "B"] do
+  def read(cards, chart) when chart in ["A", "B"],
+    do: read(cards, chart, EighteenthFiling.fetch())
+
+  def read(cards, chart, filing) when chart in ["A", "B"] do
     medium = TraversalingPurchase.medium()
     section = CardThreshold.source()
     valve = ClaspedSections.valve()
@@ -113,6 +116,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.NeedleMixingRegarding do
         },
         developed_mixing: norm(lower) + norm(upper)
       },
+      cushion: cushion(cards, medium["needle"], chart),
       valve: %{
         source: "ClaspedSections.valve/0 · operating-witness.json#/route/ribbon",
         face: Enum.map(flange, point),
@@ -140,7 +144,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.NeedleMixingRegarding do
         mounted_joint: nil
       },
       seam: seam_sections(section["seam"], chart),
-      origin: originating_course(cards, medium, section, chart),
+      origin: originating_course(cards, medium, section, chart, filing),
       comparisons: comparisons([needle_tip, needle_from], mixing, datum, bar, flange, chart),
       shapes: [
         %{office: :needle, points: medium["needle"]},
@@ -149,8 +153,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.NeedleMixingRegarding do
         %{office: :bar, points: bar}
       ],
       prerequisite:
-        "The .35 Needle and .27 receiver are unequal. A source-selected finite section, both XT mounts, supported Valve motion and independent inverse are required.",
+        "The prepared Needle misses the appointed Seat Cushion. Recover the mounted section and both XT supports before qualifying the Valve or independent inverse.",
       ready_for_reclasping: false
+    }
+  end
+
+  defp cushion(cards, [[x, first_y, z], [x, second_y, z]], chart) do
+    air = SeatEqualization.read(cards)["airCourse"]
+    [[min_x, min_y, min_z], [max_x, max_y, max_z]] = bounds = air["cushionTrial"]
+    nearest_x = max(min_x, min(max_x, x))
+    nearest_z = max(min_z, min(max_z, z))
+    offset = [nearest_x - x, 0, nearest_z - z]
+    overlap = [max(min(first_y, second_y), min_y), min(max(first_y, second_y), max_y)]
+    point = &CardRelationings.point(&1, chart)
+    [first, opposite] = Enum.map(bounds, point)
+
+    signed_bounds = [
+      Enum.zip_with(first, opposite, &min/2),
+      Enum.zip_with(first, opposite, &max/2)
+    ]
+
+    %{
+      appointment: "The Needle pivots ON the Seat Cushion.",
+      authority: "12821bd4c151322b8133832e03c69e11844aeae3",
+      source: "SeatEqualization.read/1#/airCourse/cushionTrial",
+      bounds: signed_bounds,
+      pan: air["seatPan"] |> Enum.map(point),
+      prepared_pan_interface_area: (max_x - min_x) * (max_z - min_z),
+      shaft_vertical_overlap_native: overlap,
+      plan_offset: ClaspedSections.vector(offset, chart),
+      plan_separation: norm(offset),
+      fitted_contact: nil,
+      fitted_support: nil,
+      permitted_loaded_sweep: nil
     }
   end
 
@@ -203,7 +238,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.NeedleMixingRegarding do
     end)
   end
 
-  defp originating_course(cards, medium, section, chart) do
+  defp originating_course(cards, medium, section, chart, filing) do
     native = AtRestNativeIII.read(cards, AtRestNativeIII.initial())
     draft = FurnishingSurface.read(cards)
     phase = InauguralComingAboard.phase(cards)
@@ -214,7 +249,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.NeedleMixingRegarding do
     under_seat = ResponsiveApproach.source()["cylinder"]
 
     terrestrial =
-      case EighteenthFiling.fetch() do
+      case filing do
         {:ok, filing} -> point.(get_in(filing, ["things", "computer", "point"]))
         _ -> nil
       end
