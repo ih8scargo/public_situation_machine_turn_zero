@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Engineering Hallway handoff · Bill Sixteenth to Bill Seventeenth](../../engineering/hardening-appliance-hallway/handoffs/bill-sixteenth-to-seventeenth.md) files exact Returns, governing holds, witness custody and resumption instructions.
+
 [Bill Sixteenth · Groundward Projectioning, Collar and Sail Cloth](../../engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/README.md) files the signed sections, Fourth-leg test, two-TURN material and Cloth succession, and one recommendation FOR Gobbs.
 
 [Bill Sixteenth · Groundward Projectioning, first Return](../../engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/checkpoint.md) registers the three Computer offices and the first route controls.
