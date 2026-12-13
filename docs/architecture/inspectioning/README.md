@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Earlene · Groundward Filing continuity, first checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/43bb50f81c6589697be25372fd5d1a80714f8af3/docs/architecture/inspectioning/earlene-groundward-filing/checkpoint.md) files the exact Filing and spatial PINNING distinction, protected Folder morphology and the same-Holding contrary witness for Bill and Gobbs.
+
 [Bill Seventeenth · Historical Fitmenting Retreading](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b49ca547a5741a67f084b68fe8ea03a7d0e87a34/docs/engineering/hardening-appliance-hallway/one-appliance/historical-fitmenting/README.md) files the conjoint Workshop-to-native ledger, four sectional plates, the NINTH-to-FOUR receiving-face recovery and one subsequent Constructioning recommendation.
 
 [Gobbs · Conjoint Groundward Diorama from NINTH](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cf0d424ebca1148b45260d64dee3d76373c47692/docs/engineering/hardening-appliance-hallway/gobbs-conjoint-diorama/README.md) files the reinstated ordinary Regarding, signed File and Collar custody, the recovered Workshop comparisons and the held mounted joints.
