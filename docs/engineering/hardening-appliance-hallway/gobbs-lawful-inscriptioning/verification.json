@@ -1,0 +1,1367 @@
+{
+  "candidate": "fb64afe4789287271ce34316d3e68a94aafea95a",
+  "opening": "4213934c67f6b14b8caf4a6676f8d711461d32ad",
+  "authority": {
+    "commit": "65e929c8a4fc0967176f862dafb2bba81e9783b6",
+    "path": "docs/correspondencing/gobbs-lawful-inscriptioning-recommissioning-2026-12-13.md",
+    "section": "Gobbs — RE-COMMISSIONING: Lawful Operationing through the Constitutional Invariants",
+    "sha256": "c254e5c5382d9bab7fc0d519f3e866416ab89f71a1daedc02509a2bd2e376e43"
+  },
+  "register": {
+    "commit": "0d900434ef1ecb9de68b656045a6b366b4f14fc0",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "ordinaryPrivateEntrance": "http://127.0.0.1:4402/machine/at-rest",
+  "persistentService": "psm-two-zero-localities.service",
+  "local": {
+    "mixPrecommit": {
+      "tests": 576,
+      "failures": 0,
+      "inheritedSkip": 1
+    },
+    "node": 272
+  },
+  "syntheticAuthorizedBrowser": [
+    {
+      "build": "fb64afe4789287271ce34316d3e68a94aafea95a",
+      "entrance": "http://127.0.0.1:14556/machine/at-rest",
+      "fixture": "isolated",
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "twoPurchasesAndSlate": true,
+      "ordinaryGalleryLockAndTamping": true,
+      "disconnect": true,
+      "explicitRelinquishment": true,
+      "authenticatedFormerView": true,
+      "lawfulInscriptioning": true,
+      "laterAuthorizedDraft": true,
+      "scopedAgentDraft": true,
+      "distinctAuthorAndCustodian": true,
+      "antecedentSequence": 4,
+      "laterSequence": 4,
+      "differentDraftAtSameLocativeSequence": true,
+      "materialTurnHeld": true
+    },
+    {
+      "build": "fb64afe4789287271ce34316d3e68a94aafea95a",
+      "entrance": "http://127.0.0.1:14556/machine/at-rest",
+      "fixture": "isolated",
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "twoPurchasesAndSlate": true,
+      "ordinaryGalleryLockAndTamping": true,
+      "disconnect": true,
+      "explicitRelinquishment": true,
+      "authenticatedFormerView": true,
+      "lawfulInscriptioning": true,
+      "laterAuthorizedDraft": true,
+      "scopedAgentDraft": true,
+      "distinctAuthorAndCustodian": true,
+      "antecedentSequence": 4,
+      "laterSequence": 4,
+      "differentDraftAtSameLocativeSequence": true,
+      "materialTurnHeld": true
+    },
+    {
+      "build": "fb64afe4789287271ce34316d3e68a94aafea95a",
+      "entrance": "http://127.0.0.1:14556/machine/at-rest",
+      "fixture": "isolated",
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "twoPurchasesAndSlate": true,
+      "ordinaryGalleryLockAndTamping": true,
+      "disconnect": true,
+      "explicitRelinquishment": true,
+      "authenticatedFormerView": true,
+      "lawfulInscriptioning": true,
+      "laterAuthorizedDraft": true,
+      "scopedAgentDraft": true,
+      "distinctAuthorAndCustodian": true,
+      "antecedentSequence": 4,
+      "laterSequence": 4,
+      "differentDraftAtSameLocativeSequence": true,
+      "materialTurnHeld": true
+    }
+  ],
+  "privateServedReadOnlyBrowser": {
+    "build": "fb64afe4789287271ce34316d3e68a94aafea95a",
+    "entrance": "http://127.0.0.1:4402/machine/at-rest",
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "hasTouch": false,
+        "exactReciprocalReturn": true,
+        "letter": [
+          0,
+          0
+        ],
+        "diagonal": 1.4142135623730951,
+        "monitorExtent": 1.5,
+        "glassResidualA": [
+          0,
+          -0.01135749999999991,
+          0
+        ],
+        "glassResidualB": [
+          0,
+          0,
+          0.01135749999999991
+        ],
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "protectedPan": "CI-123",
+        "occupiedMargin": -0.1499999999999999,
+        "rayLine": {
+          "eye": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        }
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "hasTouch": true,
+        "exactReciprocalReturn": true,
+        "letter": [
+          0,
+          0
+        ],
+        "diagonal": 1.4142135623730951,
+        "monitorExtent": 1.5,
+        "glassResidualA": [
+          0,
+          -0.01135749999999991,
+          0
+        ],
+        "glassResidualB": [
+          0,
+          0,
+          0.01135749999999991
+        ],
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "protectedPan": "CI-123",
+        "occupiedMargin": -0.1499999999999999,
+        "rayLine": {
+          "eye": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        }
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "hasTouch": true,
+        "exactReciprocalReturn": true,
+        "letter": [
+          0,
+          0
+        ],
+        "diagonal": 1.4142135623730951,
+        "monitorExtent": 1.5,
+        "glassResidualA": [
+          0,
+          -0.01135749999999991,
+          0
+        ],
+        "glassResidualB": [
+          0,
+          0,
+          0.01135749999999991
+        ],
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "protectedPan": "CI-123",
+        "occupiedMargin": -0.1499999999999999,
+        "rayLine": {
+          "eye": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "outcomes": {
+    "confirmed": [
+      "reference held through A/B/A",
+      "same authored File and receiver in reciprocal chart",
+      "nested cage approach, back and forward, exact Return",
+      "separate signed 90544 purchases and one ordinary Slate editor",
+      "authenticated former Regard beside later draft and scoped agent"
+    ],
+    "refused": [
+      "stale NINTH election",
+      "foreign source",
+      "wrong purchase order",
+      "wrong scope",
+      "outside finite receiver",
+      "material TURN and release"
+    ]
+  },
+  "fitmentReplay": {
+    "source": "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+    "reproduce": "mix test test/public_situation_machine_turn_zero/architecture/workshop_needle_collar_test.exs",
+    "signedCandidateComparisons": {
+      "A": {
+        "loaded": null,
+        "selected": null,
+        "candidates": [
+          {
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  3.0,
+                  0.6924590163934425,
+                  -2.422950819672131
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  3,
+                  0,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ]
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": -0.9889560407823949
+              },
+              "ordered_face": [
+                [
+                  4.255921617343571,
+                  1.5299999999999998,
+                  -2.1662369094946037
+                ],
+                [
+                  4.065950280266392,
+                  1.5299999999999998,
+                  -1.9340497197336075
+                ],
+                [
+                  4.065950280266392,
+                  1.73,
+                  -1.9340497197336075
+                ],
+                [
+                  4.255921617343571,
+                  1.73,
+                  -2.1662369094946037
+                ]
+              ],
+              "reverse_contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": 0.9889560407823949
+              },
+              "tie": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ]
+            },
+            "stock": {
+              "length": 0.21307275752662505,
+              "axis": [
+                0.8447818580350768,
+                -0.42239092901753944,
+                0.32852627812475393
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    3.0000000000000004,
+                    1.28,
+                    -3.0900000000000003
+                  ],
+                  [
+                    3.18,
+                    1.19,
+                    -3.02
+                  ]
+                ],
+                "bore_radius": 0.007893522173763786,
+                "cushion_lateral_edge_margin": 0.1521064778262359,
+                "shaft_radius": 0.003946761086881893,
+                "simulated_radial_clearance": 0.003946761086881893
+              },
+              "maximum_radius_from_faces": 0.007893522173763786,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.003946761086881893,
+              "support_pan_centerline": null
+            },
+            "valve": {
+              "axial_radius_limit": 0.007893522173763786,
+              "edge_margin": 0.010000000000000675,
+              "incidence": -0.42239092901753944
+            },
+            "reverse_valve": {
+              "axial_radius_limit": 0.007893522173763786,
+              "edge_margin": 0.010000000000000675,
+              "incidence": 0.42239092901753944
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.08726524903505278,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.003979760985726499,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.0019899562643003405,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.001989956264300145,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.003979760985726499,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.08726524903505307,
+                "finite_reach": false
+              }
+            ],
+            "signed_inverse_residual": 0.0,
+            "qualified": false
+          },
+          {
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  3.0,
+                  0.6924590163934425,
+                  -2.422950819672131
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  3,
+                  0,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ]
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": -0.9889560407823949
+              },
+              "ordered_face": [
+                [
+                  4.255921617343571,
+                  1.5299999999999998,
+                  -2.1662369094946037
+                ],
+                [
+                  4.065950280266392,
+                  1.5299999999999998,
+                  -1.9340497197336075
+                ],
+                [
+                  4.065950280266392,
+                  1.73,
+                  -1.9340497197336075
+                ],
+                [
+                  4.255921617343571,
+                  1.73,
+                  -2.1662369094946037
+                ]
+              ],
+              "reverse_contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": 0.9889560407823949
+              },
+              "tie": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ]
+            },
+            "stock": {
+              "length": 0.2540177159176108,
+              "axis": [
+                0.7086119932610612,
+                -0.3543059966305306,
+                0.6101936608636902
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    3,
+                    1.28,
+                    -3.175
+                  ],
+                  [
+                    3.18,
+                    1.19,
+                    -3.02
+                  ]
+                ],
+                "bore_radius": 0.005021355173865384,
+                "cushion_lateral_edge_margin": 0.15497864482613433,
+                "shaft_radius": 0.002510677586932692,
+                "simulated_radial_clearance": 0.002510677586932692
+              },
+              "maximum_radius_from_faces": 0.005021355173865384,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.002510677586932692,
+              "support_pan_centerline": null
+            },
+            "valve": {
+              "axial_radius_limit": 0.005021355173865384,
+              "edge_margin": 0.010000000000000675,
+              "incidence": -0.3543059966305306
+            },
+            "reverse_valve": {
+              "axial_radius_limit": 0.005021355173865384,
+              "edge_margin": 0.010000000000000675,
+              "incidence": 0.3543059966305306
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.13718013452670288,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.006256146099884285,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.003128192161914372,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.003128192161914606,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.0062561460998845075,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.13718013452670302,
+                "finite_reach": false
+              }
+            ],
+            "signed_inverse_residual": 0.0,
+            "qualified": false
+          }
+        ],
+        "support": {
+          "source": "TraversalingPurchase.medium/0 · Groundward and sacral line at SeatEqualization upper Cushion",
+          "parameter": 1.1636363636363638,
+          "point": [
+            3.0,
+            1.28,
+            -3.2036363636363636
+          ],
+          "grounding_line": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              1.0999999999999999,
+              -3.175
+            ]
+          ],
+          "three_native_pittons": [
+            [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            [
+              3,
+              1.0999999999999999,
+              -3.175
+            ]
+          ],
+          "projected_support": [
+            [
+              3.187101451878825,
+              1.28,
+              -3.121679772085675
+            ],
+            [
+              2.842418738324553,
+              1.28,
+              -3.0609029099022496
+            ],
+            [
+              3,
+              1.28,
+              -3.175
+            ]
+          ],
+          "actual_contact": null,
+          "inside_cushion_face": true,
+          "inside_projected_support": false,
+          "pressure_law": null,
+          "support_edge_margins": [
+            0.11320131292716785,
+            -0.02319473953894334,
+            -0.027539882582141254
+          ],
+          "support_minimum": -0.027539882582141254
+        },
+        "cloth": null,
+        "seat_pan": {
+          "office": "YT TOWARD XT FROM HERE, FROM OVER ACROSS THERE",
+          "authority": "3a1a80bceee4adecca74e6d45af2cb435175bb03",
+          "closed_stock": {
+            "bounds": [
+              [
+                2.65,
+                1.04,
+                -3.35
+              ],
+              [
+                3.35,
+                1.1,
+                -2.65
+              ]
+            ],
+            "refusal": {
+              "margin": -0.1499999999999999,
+              "occupiedPassageAvailable": false,
+              "point": [
+                3.18,
+                1.04,
+                -3.02
+              ],
+              "source": "operating-witness.json#/route/native/refusals/0"
+            },
+            "face": [
+              [
+                2.65,
+                1.04,
+                -3.35
+              ],
+              [
+                3.35,
+                1.04,
+                -3.35
+              ],
+              [
+                3.35,
+                1.04,
+                -2.65
+              ],
+              [
+                2.65,
+                1.04,
+                -2.65
+              ]
+            ],
+            "outward": [
+              0,
+              -1,
+              0
+            ]
+          },
+          "conditional_opening": "PENDING UN-BUTTONING preserves the separately appointed opening.",
+          "detached_relief": {
+            "upper": [
+              [
+                3.0300000000000002,
+                1.1,
+                -3.17
+              ],
+              [
+                3.33,
+                1.1,
+                -3.17
+              ],
+              [
+                3.33,
+                1.1,
+                -2.87
+              ],
+              [
+                3.0300000000000002,
+                1.1,
+                -2.87
+              ]
+            ],
+            "source": "operating-witness.json#/route/panRelief",
+            "aperture": [
+              [
+                3.0300000000000002,
+                1.04,
+                -3.17
+              ],
+              [
+                3.33,
+                1.04,
+                -3.17
+              ],
+              [
+                3.33,
+                1.04,
+                -2.87
+              ],
+              [
+                3.0300000000000002,
+                1.04,
+                -2.87
+              ]
+            ],
+            "margin": 0.0423678656958586
+          },
+          "invariant": "CI-123",
+          "material_release": null,
+          "mounted_opening": null
+        }
+      },
+      "B": {
+        "loaded": null,
+        "selected": null,
+        "candidates": [
+          {
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  6.0,
+                  2.5970491803278684,
+                  -0.29245901639344263
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  6.0,
+                  4.02,
+                  -2.0
+                ]
+              ]
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": -0.9889560407823949
+              },
+              "ordered_face": [
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.33
+                ],
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.33
+                ]
+              ],
+              "reverse_contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": 0.9889560407823949
+              },
+              "tie": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ]
+            },
+            "stock": {
+              "length": 0.21307275752662505,
+              "axis": [
+                0.844781858035077,
+                0.32852627812475355,
+                0.4223909290175394
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  6.0,
+                  1.9299999999999993,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    6.0,
+                    1.9299999999999993,
+                    -0.8800000000000001
+                  ],
+                  [
+                    6.18,
+                    1.9999999999999996,
+                    -0.79
+                  ]
+                ],
+                "bore_radius": 0.007893522173763786,
+                "cushion_lateral_edge_margin": 0.1521064778262359,
+                "shaft_radius": 0.003946761086881893,
+                "simulated_radial_clearance": 0.003946761086881893
+              },
+              "maximum_radius_from_faces": 0.007893522173763786,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.003946761086881893,
+              "support_pan_centerline": null
+            },
+            "valve": {
+              "axial_radius_limit": 0.007893522173763786,
+              "edge_margin": 0.010000000000000675,
+              "incidence": -0.42239092901753944
+            },
+            "reverse_valve": {
+              "axial_radius_limit": 0.007893522173763786,
+              "edge_margin": 0.010000000000000675,
+              "incidence": 0.42239092901753944
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.08726524903505278,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.003979760985726499,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.0019899562643003405,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.001989956264300145,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.003979760985726499,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.08726524903505307,
+                "finite_reach": false
+              }
+            ],
+            "signed_inverse_residual": 4.440892098500626e-16,
+            "qualified": false
+          },
+          {
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  6.0,
+                  2.5970491803278684,
+                  -0.29245901639344263
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  6.0,
+                  4.02,
+                  -2.0
+                ]
+              ]
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": -0.9889560407823949
+              },
+              "ordered_face": [
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.33
+                ],
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.33
+                ]
+              ],
+              "reverse_contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": 0.9889560407823949
+              },
+              "tie": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ]
+            },
+            "stock": {
+              "length": 0.2540177159176108,
+              "axis": [
+                0.7086119932610613,
+                0.6101936608636898,
+                0.35430599663053064
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    6.0,
+                    1.8449999999999998,
+                    -0.8800000000000001
+                  ],
+                  [
+                    6.18,
+                    1.9999999999999996,
+                    -0.79
+                  ]
+                ],
+                "bore_radius": 0.005021355173865384,
+                "cushion_lateral_edge_margin": 0.15497864482613433,
+                "shaft_radius": 0.002510677586932692,
+                "simulated_radial_clearance": 0.002510677586932692
+              },
+              "maximum_radius_from_faces": 0.005021355173865384,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.002510677586932692,
+              "support_pan_centerline": null
+            },
+            "valve": {
+              "axial_radius_limit": 0.005021355173865384,
+              "edge_margin": 0.010000000000000675,
+              "incidence": -0.3543059966305306
+            },
+            "reverse_valve": {
+              "axial_radius_limit": 0.005021355173865384,
+              "edge_margin": 0.010000000000000675,
+              "incidence": 0.3543059966305306
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.13718013452670288,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.006256146099884285,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.003128192161914372,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.003128192161914606,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.0062561460998845075,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.13718013452670302,
+                "finite_reach": false
+              }
+            ],
+            "signed_inverse_residual": 4.440892098500626e-16,
+            "qualified": false
+          }
+        ],
+        "support": {
+          "source": "TraversalingPurchase.medium/0 · Groundward and sacral line at SeatEqualization upper Cushion",
+          "parameter": 1.1636363636363638,
+          "point": [
+            6.0,
+            1.816363636363636,
+            -0.8800000000000001
+          ],
+          "grounding_line": [
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          ],
+          "three_native_pittons": [
+            [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.78
+            ],
+            [
+              5.842418738324553,
+              1.95909709009775,
+              -0.78
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ]
+          ],
+          "projected_support": [
+            [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.8800000000000001
+            ],
+            [
+              5.842418738324553,
+              1.95909709009775,
+              -0.8800000000000001
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.8800000000000001
+            ]
+          ],
+          "actual_contact": null,
+          "inside_cushion_face": true,
+          "inside_projected_support": false,
+          "pressure_law": null,
+          "support_edge_margins": [
+            0.11320131292716785,
+            -0.02319473953894334,
+            -0.027539882582141254
+          ],
+          "support_minimum": -0.027539882582141254
+        },
+        "cloth": null,
+        "seat_pan": {
+          "office": "YT TOWARD XT FROM HERE, FROM OVER ACROSS THERE",
+          "authority": "3a1a80bceee4adecca74e6d45af2cb435175bb03",
+          "closed_stock": {
+            "bounds": [
+              [
+                5.65,
+                1.6699999999999995,
+                -0.6400000000000001
+              ],
+              [
+                6.35,
+                2.3699999999999997,
+                -0.7000000000000002
+              ]
+            ],
+            "refusal": {
+              "margin": -0.1499999999999999,
+              "occupiedPassageAvailable": false,
+              "point": [
+                6.18,
+                1.9999999999999996,
+                -0.6400000000000001
+              ],
+              "source": "operating-witness.json#/route/native/refusals/0"
+            },
+            "face": [
+              [
+                5.65,
+                1.6699999999999995,
+                -0.6400000000000001
+              ],
+              [
+                6.35,
+                1.6699999999999995,
+                -0.6400000000000001
+              ],
+              [
+                6.35,
+                2.3699999999999997,
+                -0.6400000000000001
+              ],
+              [
+                5.65,
+                2.3699999999999997,
+                -0.6400000000000001
+              ]
+            ],
+            "outward": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "conditional_opening": "PENDING UN-BUTTONING preserves the separately appointed opening.",
+          "detached_relief": {
+            "upper": [
+              [
+                6.03,
+                1.8499999999999996,
+                -0.7000000000000002
+              ],
+              [
+                6.33,
+                1.8499999999999996,
+                -0.7000000000000002
+              ],
+              [
+                6.33,
+                2.1499999999999995,
+                -0.7000000000000002
+              ],
+              [
+                6.03,
+                2.1499999999999995,
+                -0.7000000000000002
+              ]
+            ],
+            "source": "operating-witness.json#/route/panRelief",
+            "aperture": [
+              [
+                6.03,
+                1.8499999999999996,
+                -0.6400000000000001
+              ],
+              [
+                6.33,
+                1.8499999999999996,
+                -0.6400000000000001
+              ],
+              [
+                6.33,
+                2.1499999999999995,
+                -0.6400000000000001
+              ],
+              [
+                6.03,
+                2.1499999999999995,
+                -0.6400000000000001
+              ]
+            ],
+            "margin": 0.0423678656958586
+          },
+          "invariant": "CI-123",
+          "material_release": null,
+          "mounted_opening": null
+        }
+      }
+    }
+  },
+  "openingHosted": {
+    "run": 49177059857,
+    "result": "failed on opening-only publication",
+    "reason": "Every Engineering round, including Correspondencing, requires an Invariants Return."
+  },
+  "holds": [
+    "mounted Needle coupling and both physical XTs held",
+    "consequential RE-STEP, RE-STOMPING and bodily Landinging held",
+    "occupied material passage and recurring FOUR readiness held",
+    "Human Furnishing and production cutover retain independent gates",
+    "internal consequential RE-SOUNDING held",
+    "credentialed antecedent continuation and agent material authority retain their independent qualifications"
+  ]
+}
