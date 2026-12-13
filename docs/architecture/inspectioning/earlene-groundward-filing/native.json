@@ -1,0 +1,187 @@
+{
+  "isolated_holdings": 2,
+  "replay": {
+    "signed": {
+      "turn": 2,
+      "bearing": -1.25,
+      "no_bodily": "The exact terminal-to-helical address, finite entry, loaded Roller Feet and continuing Line are unregistered.",
+      "original_bearing": 0,
+      "delta_bearing": -1.25,
+      "pin_a": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "pin_b": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "actual_mount": null,
+      "original_text_preserved": true,
+      "draft_unchanged_after_read": true,
+      "exact_ab_return": true,
+      "ordinary_voicing_refused": true
+    },
+    "office": {
+      "pointer": {
+        "text": "THE PUBLIC SITUATION MACHINE’S PINNING STANDS THROUGH THE REAL REAL TERRESTRIAL COMPUTER’S POINTER TO THIS FILE.",
+        "source": "Grounding.ordinary_resources/6",
+        "material_pinning": "held"
+      },
+      "real_real": "no_world_point",
+      "real_pretend": {
+        "native": [
+          3,
+          0.46199999999999986,
+          -3.051999999999999
+        ],
+        "signed": [
+          3,
+          0.46199999999999986,
+          -3.051999999999999
+        ],
+        "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+        "inverse_residual": 0.0
+      },
+      "pretend_pretend": {
+        "native": [
+          6,
+          1.5,
+          -2
+        ],
+        "signed": [
+          6,
+          1.5,
+          -2
+        ],
+        "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+        "inverse_residual": 0.0
+      }
+    },
+    "files": {
+      "draft_origin": {
+        "folder": "garden",
+        "id": "garden-notes",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "source": "priv/grounding/garden-notes.txt"
+      },
+      "different_current_selector": {
+        "folder": "plans",
+        "id": "garden-log",
+        "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
+        "source": "priv/grounding/garden-log.json"
+      },
+      "turn_one_bound_file": "garden-notes",
+      "turn_two_bound_file": "garden-log",
+      "immutable_earlier_turn": true,
+      "verified_cabinet_turns": [
+        1,
+        2
+      ],
+      "read_guards": [
+        "wrong-root",
+        "skipped-folder",
+        "stale-revision",
+        "stale-standing"
+      ],
+      "writer_guards": [
+        "reciprocal-write",
+        "stale-source"
+      ],
+      "provenance_discontinuity": true
+    },
+    "executable": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+    "synthetic": true,
+    "roomings": [
+      {
+        "id": "ROOMING/01",
+        "floor": "responsive-registration.json#/floor/0",
+        "threshold": "responsive-registration.json#/doors/0/threshold",
+        "bearing_a": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "locative_pockets": 2
+      },
+      {
+        "id": "ROOMING/02",
+        "floor": "responsive-registration.json#/floor/1",
+        "threshold": "responsive-registration.json#/doors/1/threshold",
+        "bearing_a": [
+          0.31622776601683794,
+          0,
+          0.9486832980505138
+        ],
+        "locative_pockets": 0
+      },
+      {
+        "id": "ROOMING/03",
+        "floor": "responsive-registration.json#/floor/2",
+        "threshold": "responsive-registration.json#/doors/2/threshold",
+        "bearing_a": [
+          -0.48564293117863205,
+          0,
+          0.8741572761215377
+        ],
+        "locative_pockets": 0
+      },
+      {
+        "id": "ROOMING/04",
+        "floor": "responsive-registration.json#/floor/3",
+        "threshold": "responsive-registration.json#/doors/3/threshold",
+        "bearing_a": [
+          -0.9805806756909202,
+          0,
+          0.19611613513818404
+        ],
+        "locative_pockets": 0
+      },
+      {
+        "id": "ROOMING/05",
+        "floor": "responsive-registration.json#/floor/4",
+        "threshold": "responsive-registration.json#/doors/4/threshold",
+        "bearing_a": [
+          -0.5812381937190965,
+          0,
+          -0.813733471206735
+        ],
+        "locative_pockets": 0
+      },
+      {
+        "id": "ROOMING/06",
+        "floor": "responsive-registration.json#/floor/5",
+        "threshold": "responsive-registration.json#/doors/5/threshold",
+        "bearing_a": [
+          0.39391929857916763,
+          0,
+          -0.9191450300180578
+        ],
+        "locative_pockets": 0
+      },
+      {
+        "id": "ROOMING/07",
+        "floor": "responsive-registration.json#/floor/6",
+        "threshold": "responsive-registration.json#/doors/6/threshold",
+        "bearing_a": [
+          0.8436614877321074,
+          0,
+          -0.5368754921931592
+        ],
+        "locative_pockets": 0
+      },
+      {
+        "id": "ROOMING/08",
+        "floor": "responsive-registration.json#/floor/7",
+        "threshold": "responsive-registration.json#/doors/7/threshold",
+        "bearing_a": [
+          0.9958932064677039,
+          0,
+          0.09053574604251853
+        ],
+        "locative_pockets": 0
+      }
+    ]
+  }
+}

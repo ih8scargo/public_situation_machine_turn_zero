@@ -1,0 +1,81 @@
+{
+  "executable": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "gobbsReturn": "cf0d424ebca1148b45260d64dee3d76373c47692",
+  "billSixteenth": "2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f",
+  "billSeventeenth": "d078c217ee99fa07b6297bebb619a0ffc851bf74",
+  "pinned": [
+    {
+      "path": "docs/architecture/constitutional-invariants/register.json",
+      "blob": "fdd906f1a20ed1e527e398b93149864167841756"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/constructioning-gate.mjs",
+      "blob": "cccdc1894f15fd0e2ccbee8fb57a1f97c0b1a755"
+    },
+    {
+      "path": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+      "blob": "c67b293d28cc90cc26312a797f4680005351d3a3"
+    },
+    {
+      "path": "priv/grounding/eighteenth/responsive-registration.json",
+      "blob": "7d463b6c99a2d355645cb1d946dd7b909eb1b5f0"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/grounding.ex",
+      "blob": "01ef5bf9ff6e4da8bd27d997a64b18b9e3040ec5"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/grounding/cabinet.ex",
+      "blob": "ba3206a72428770635b095b6ab2754ed57096328"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+      "blob": "1419b3a8199309ae2d011d41bd55f3f4d6296d97"
+    },
+    {
+      "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+      "blob": "b825df1ffb9e5e7eeeb6b17bf9768328ee506ecd"
+    }
+  ],
+  "local": {
+    "command": "mix precommit",
+    "tests": 559,
+    "failures": 0,
+    "skipped": 1,
+    "isolation": "Synthetic test database"
+  },
+  "native": {
+    "script": "witness.exs",
+    "holdings": 2,
+    "provenanceDiscontinuityReproduced": true,
+    "exactSignedReturn": true,
+    "staleForeignAndReciprocalRefused": true,
+    "referenceAndMaterialCustodyPreserved": true
+  },
+  "billReplay": {
+    "comparison": "Each JSON field equals the published signed Motor packet",
+    "status": "passed"
+  },
+  "connected": {
+    "protectedLive": "Read-only WebSocket allowlist, three fresh layouts, exact A→B→A and Return",
+    "signedOrdinary": "One exact isolated desktop fixture through current NINTH UI and the repository writer",
+    "locative": "One exact isolated desktop fixture; guarded successor, connected reconnect, no service restart",
+    "earlierBrowserPass": "The inherited runner used the normal NINTH election, which writes fresh-session presentation preferences. The restricted follow-up used socket context restoration before the source read. No Holding, authored material, Cabinet or service mutation was made on 4402."
+  },
+  "scope": {
+    "fixturePort": 4470,
+    "disposableDatabase": "psm_thirtieth_earlene_filing",
+    "disposableDatabasePort": 55436,
+    "cabinet": "Private 0700 temporary directory",
+    "geometryAndGate": "Unchanged exact protected artifacts",
+    "authoredTest": "Qualified synthetic PRETEND writes to separate fixture only",
+    "remaining": "Physical occupation, fitted third/fourth legs, actual emission/acquisition and consequential permissions stay held."
+  },
+  "reproduction": [
+    "Use an exact detached source checkout at the executable above. Start scripts/thirtieth-at-rest.exs with PSM_THIRTIETH_PORT=4470, PSM_CONSTITUTIONAL_SUCCESSION=1, PSM_TWO_ZERO_LOCALITIES=1, the named disposable PSM_DEV_DATABASE with PGPORT=55436, and a private Cabinet. Build assets, provide a disposable PSM_APPLIANCE_SECRET and migrate the fixture database.",
+    "In that checkout, run mix run /absolute/path/to/witness.exs /tmp/native.json with PSM_COMPOSITION_FIXTURE_DB equal to PSM_DEV_DATABASE. The writer script refuses the wrong build, database and port.",
+    "Set STEERING_PLAYWRIGHT, STEERING_CHROMIUM and EARLENE_EXACT_FIXTURE to the isolated exact checkout under /tmp/psm-earlene-filing.*. Run node browser.mjs /tmp/browser.json.",
+    "For the additional locative lane use test/browser/appliance_helical_next.mjs against 4470 with PSM_VIEWPORT_WIDTH=1280 and PSM_RESTART_SERVICE=0."
+  ]
+}

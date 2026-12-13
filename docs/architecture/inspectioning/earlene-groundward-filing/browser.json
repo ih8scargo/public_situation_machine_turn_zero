@@ -1,0 +1,96 @@
+{
+  "executable": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+  "readOnly": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "signed": false,
+      "scope": {},
+      "exactReturn": true,
+      "events": [
+        "at-rest-context",
+        "at-rest-conjoint"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "signed": false,
+      "scope": {},
+      "exactReturn": true,
+      "events": [
+        "at-rest-context",
+        "at-rest-conjoint"
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "signed": false,
+      "scope": {},
+      "exactReturn": true,
+      "events": [
+        "at-rest-context",
+        "at-rest-conjoint"
+      ]
+    }
+  ],
+  "isolated": {
+    "viewport": [
+      1280,
+      920
+    ],
+    "signed": true,
+    "scope": {
+      "turn": 2,
+      "draftFile": "garden-notes",
+      "acquiredFile": "garden-log",
+      "cabinet": "verified"
+    },
+    "exactReturn": true,
+    "events": [
+      "at-rest-context",
+      "at-rest-native-iii",
+      "at-rest-conjoint"
+    ]
+  },
+  "locative": {
+    "viewport": [
+      1280,
+      920
+    ],
+    "exactReturn": true,
+    "reconnect": true,
+    "first": {
+      "door": "ROOMING/01",
+      "address": [
+        0,
+        0
+      ],
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "occasion": 4
+    },
+    "successor": {
+      "door": "ROOMING/01",
+      "address": [
+        0,
+        0
+      ],
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "occasion": 5,
+      "prior": 4,
+      "materialReceipt": null
+    },
+    "adverse": [
+      "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+      "Confirmationing needs the current unused LOCK on the originating Face.",
+      "Confirmationing needs the current unused LOCK on the originating Face."
+    ]
+  }
+}
