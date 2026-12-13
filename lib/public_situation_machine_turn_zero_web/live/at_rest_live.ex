@@ -36,7 +36,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   }
 
   alias PublicSituationMachineTurnZero.Grounding
-  alias PublicSituationMachineTurnZero.Grounding.CoStewardingProfile
+  alias PublicSituationMachineTurnZero.Grounding.{AuthoredOrigin, CoStewardingProfile}
 
   embed_templates "at_rest_live*.html"
 
@@ -1107,15 +1107,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp conjoint_read(socket, basis, chart) do
     %{cards: cards, sources: sources, encompassing_context: phase_context} = socket.assigns
     groundward = conjoint_groundward(socket)
-    {AtRestConjoint.read(cards, sources, chart, groundward, basis, phase_context), groundward}
+
+    {AtRestConjoint.read(cards, sources, chart, groundward, basis, phase_context),
+     Map.delete(groundward, :comparison)}
   end
 
   defp conjoint_groundward(socket) do
     %{owner: owner, cards: cards, holding: holding, context: context, groundward_reading: current} =
       socket.assigns
 
-    origin = AtRestConjoint.file_origin(cards, current)
-    acquired = AtRestConjoint.acquired_file_origin(cards)
+    origin = AtRestConjoint.file_origin(cards)
+    provenance = AuthoredOrigin.read(cards)
+    acquired = AtRestConjoint.acquired_file_origin(provenance)
+    comparison = if current && current.file, do: {:regarded, current.file, current.path}
     expected = Enum.take(context.receiver_revision, 3)
     turn = context.standing.turn
 
@@ -1129,6 +1133,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         folder: Map.take(folder, ~w(id label)),
         file: file,
         acquired_file: acquired_file,
+        comparison: conjoint_file(comparison, owner, holding, turn, expected),
+        provenance: provenance,
         cabinet: Map.take(context.selected.groundward, [:file, :file_status]),
         standing:
           if((origin && !file) || (acquired && !acquired_file),
@@ -1142,6 +1148,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           folder: nil,
           file: nil,
           acquired_file: nil,
+          comparison: nil,
+          provenance: provenance,
           standing: "Recover the authorized Groundward Holding."
         }
     end

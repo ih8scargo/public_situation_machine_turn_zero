@@ -17,7 +17,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [add: 2, sub: 2]
-  alias PublicSituationMachineTurnZero.Grounding.Continuity
+  alias PublicSituationMachineTurnZero.Grounding.{AuthoredOrigin, Continuity}
   import Bitwise, only: [band: 2]
 
   @maximum_bytes 65_536
@@ -319,6 +319,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
         Map.take(piece, ~w(ordinaryTable ordinaryPlane writingReference appointedImage))
       )
 
+    authored = AuthoredOrigin.for_material(lane["cardMotor"], piece["id"])
+    snapshot = if authored, do: Map.put(snapshot, "authoredOrigin", authored), else: snapshot
     contents = Jason.encode!(snapshot)
     digest = digest(contents)
     folder = digest(Enum.join([owner, scope, lane["folder"]["id"]], "/"))
@@ -327,19 +329,19 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
 
     with {:ok, path} <- address(folder, digest),
          :ok <- store(path, contents) do
-      {:ok,
-       existing ||
-         %{
-           "reference" => Ecto.UUID.generate(),
-           "material" => piece["id"],
-           "holding" => lane["folder"]["id"],
-           "scope" => scope,
-           "folder" => folder,
-           "digest" => digest,
-           "occasion" => piece["occasion"],
-           "turn" => furnishing["turn"],
-           "origin" => here
-         }}
+      entry = %{
+        "reference" => Ecto.UUID.generate(),
+        "material" => piece["id"],
+        "holding" => lane["folder"]["id"],
+        "scope" => scope,
+        "folder" => folder,
+        "digest" => digest,
+        "occasion" => piece["occasion"],
+        "turn" => furnishing["turn"],
+        "origin" => here
+      }
+
+      {:ok, existing || if(authored, do: Map.put(entry, "authoredOrigin", authored), else: entry)}
     end
   end
 
@@ -349,7 +351,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
     public =
       Map.take(
         entry,
-        ~w(reference material holding digest occasion turn receivedAt seam receivingPoint orientation return)
+        ~w(reference material holding digest occasion turn receivedAt seam receivingPoint orientation return authoredOrigin)
       )
 
     public = Map.merge(public, %{"file" => entry["digest"] <> ".json", "directory" => folder})
@@ -360,7 +362,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
          :ok <- private_directory(Path.dirname(path)),
          {:ok, contents} <- checked_bytes(path),
          true <- digest(contents) == entry["digest"],
-         {:ok, data} <- Jason.decode(contents) do
+         {:ok, data} <- Jason.decode(contents),
+         true <- data["authoredOrigin"] == entry["authoredOrigin"] do
       %{entry: public, status: :verified, material: data}
     else
       _ -> %{entry: public, status: :unavailable, material: nil}

@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   alias PublicSituationMachineTurnZero.Architecture.{CardMotor, NinthConjoint, TheatreStanding}
 
   alias __MODULE__.{
+    AuthoredOrigin,
     Cabinet,
     Continuity,
     DevelopedCourse,
@@ -273,47 +274,86 @@ defmodule PublicSituationMachineTurnZero.Grounding do
           with %Standing{} = row <- locked(id),
                scope when is_binary(scope) <- row.standing["scope"],
                %{"folder" => %{"id" => holding}} = lane <- get_in(row.standing, ["lanes", scope]),
-               true <- is_nil(data["expected_holding"]) or data["expected_holding"] == holding,
-               cards = lane["cardMotor"] || inherited,
-               :ok <- expected_motor_sequence(cards, data),
-               {:ok, evidence} <-
-                 card_evidence(id, scope, row.standing["lanes"], role, operation, data),
-               {:ok, next} <-
-                 CardMotor.command(
-                   cards,
-                   role,
-                   operation,
-                   evidence |> Map.put("holding", holding)
-                 ),
-               next =
-                 bind_ordinary_resource(next, lane["cardMotor"], evidence["ordinary_source"]),
-               now = DateTime.utc_now(),
-               recorded = Continuity.motor(lane, role, operation, next, now),
-               {:ok, lanes} <-
-                 preserve_ordinary(
-                   id,
-                   scope,
-                   put_in(row.standing["lanes"], [scope], recorded),
-                   operation,
-                   next,
-                   now
-                 ) do
-            saved = %{row.standing | "lanes" => lanes}
-            _ = save(row, id, saved, row.revision, now)
-            next
+               true <- is_nil(data["expected_holding"]) or data["expected_holding"] == holding do
+            cards = lane["cardMotor"] || inherited
+
+            identity =
+              if role == :ft and operation == "surface_open",
+                do: AuthoredOrigin.request_identity(data)
+
+            if AuthoredOrigin.replay?(cards, identity) do
+              {:replayed, cards}
+            else
+              change_cards(row, id, scope, holding, lane, cards, role, operation, data, identity)
+            end
           else
-            {:error, reason} -> Repo.rollback(reason)
             _ -> Repo.rollback("Stand FROM WITHIN this Groundward Holding first.")
           end
         end)
 
-      if match?({:ok, _}, result) do
-        Phoenix.PubSub.broadcast(PubSub, "card-motor:" <> id, :card_motor_changed)
-      end
+      case result do
+        {:ok, {:replayed, cards}} ->
+          {:ok, cards}
 
-      result
+        {:ok, _} ->
+          Phoenix.PubSub.broadcast(PubSub, "card-motor:" <> id, :card_motor_changed)
+          result
+
+        error ->
+          error
+      end
     end
   end
+
+  defp change_cards(row, id, scope, holding, lane, cards, role, operation, data, identity) do
+    with :ok <- expected_motor_sequence(cards, data),
+         {:ok, origin} <- acquisition_origin(cards, lane, scope, holding, identity, data),
+         {:ok, evidence} <-
+           card_evidence(id, scope, row.standing["lanes"], role, operation, data),
+         {:ok, next} <-
+           CardMotor.command(cards, role, operation, Map.put(evidence, "holding", holding)),
+         {:ok, next} <- AuthoredOrigin.bind(next, origin, identity),
+         now = DateTime.utc_now(),
+         recorded = Continuity.motor(lane, role, operation, next, now),
+         {:ok, lanes} <-
+           preserve_ordinary(
+             id,
+             scope,
+             put_in(row.standing["lanes"], [scope], recorded),
+             operation,
+             next,
+             now
+           ) do
+      saved = %{row.standing | "lanes" => lanes}
+      _ = save(row, id, saved, row.revision, now)
+      next
+    else
+      {:error, reason} -> Repo.rollback(reason)
+    end
+  end
+
+  defp acquisition_origin(
+         %{"ordinary_aboard" => true} = cards,
+         lane,
+         scope,
+         holding,
+         identity,
+         data
+       )
+       when is_binary(identity) do
+    turn = get_in(TheatreStanding.current_turn(cards), ["index"]) || 0
+
+    AuthoredOrigin.prepare(cards, scope, holding, data["ordinary_source"], fn path, descriptor ->
+      with %{"id" => id} <- descriptor,
+           {:ok, folder} <- resource_path(scope, lane["folder"]["id"], path) do
+        resource_selection(scope, folder, id, turn, [])
+      else
+        _ -> {:error, :resource}
+      end
+    end)
+  end
+
+  defp acquisition_origin(_, _, _, _, _, _), do: {:ok, nil}
 
   defp expected_motor_sequence(cards, %{"expected_sequence" => sequence}) do
     if cards["sequence"] == sequence,
@@ -362,67 +402,22 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   defp card_evidence(id, scope, lanes, :ft, operation, data)
        when operation in ["stage_seventh", "surface_open"] do
-    with {:ok, data} <- ordinary_resource_evidence(scope, lanes[scope], operation, data) do
-      case get_in(lanes, [scope, "cardMotor", "horn_source"]) do
-        nil ->
-          {:ok, data}
+    case get_in(lanes, [scope, "cardMotor", "horn_source"]) do
+      nil ->
+        {:ok, data}
 
-        %{"file" => %{"reference" => reference}} = chosen ->
-          with {:ok, ^chosen} <- Cabinet.incoming_horn(id, scope, lanes, reference) do
-            {:ok, data}
-          else
-            _ ->
-              {:error, "The elected Horn source or its Groundward permission no longer agrees."}
-          end
-      end
+      %{"file" => %{"reference" => reference}} = chosen ->
+        with {:ok, ^chosen} <- Cabinet.incoming_horn(id, scope, lanes, reference) do
+          {:ok, data}
+        else
+          _ ->
+            {:error, "The elected Horn source or its Groundward permission no longer agrees."}
+        end
     end
   end
 
   defp card_evidence(_, _, _, _, _, data),
     do: {:ok, Map.drop(data, ~w(ordinary_source draft_source))}
-
-  defp ordinary_resource_evidence(
-         scope,
-         lane,
-         "surface_open",
-         %{
-           "ordinary_source" => %{"descriptor" => %{"id" => id} = selected, "path" => path}
-         } = data
-       )
-       when is_list(path) and length(path) <= 4 do
-    turn = get_in(TheatreStanding.current_turn(lane["cardMotor"]), ["index"]) || 0
-
-    with {:ok, folder} <- resource_path(scope, lane["folder"]["id"], path),
-         {:ok, ^selected} <- resource_selection(scope, folder, id, turn, []) do
-      {:ok, Map.put(data, "ordinary_source", selected)}
-    else
-      _ ->
-        {:error, "The selected ordinary resource or its originating revision no longer agrees."}
-    end
-  end
-
-  defp ordinary_resource_evidence(_, _, _, data),
-    do: {:ok, Map.delete(data, "ordinary_source")}
-
-  defp bind_ordinary_resource(next, previous, %{} = source) do
-    case TheatreStanding.current_turn(next) do
-      %{"index" => turn, "reciprocalSuccession" => %{}} ->
-        if turn == get_in(TheatreStanding.current_turn(previous), ["index"]) do
-          next
-        else
-          update_in(next, ["traversaling_purchase", "turns"], fn turns ->
-            List.update_at(turns, -1, fn current ->
-              put_in(current, ["reciprocalSuccession", "ordinaryResource"], source)
-            end)
-          end)
-        end
-
-      _ ->
-        next
-    end
-  end
-
-  defp bind_ordinary_resource(next, _, _), do: next
 
   defp preserve_ordinary(
          id,

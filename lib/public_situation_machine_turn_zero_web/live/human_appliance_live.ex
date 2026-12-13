@@ -21,6 +21,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     ResponsiveApproach,
     SeventhStaging,
     TheatreMotor,
+    TheatreStanding,
     UpstandingRegarding,
     VolumetricStanding
   }
@@ -972,14 +973,7 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         operation == "surface_open" && FurnishingSurface.ordinary?(cards) ->
           Map.merge(values, %{
             "bearing" => ordinary_bearing(socket.assigns),
-            "regarding" => socket.assigns.responsive,
-            "ordinary_source" =>
-              if(socket.assigns.ordinary_resource,
-                do: %{
-                  "descriptor" => socket.assigns.ordinary_resource,
-                  "path" => socket.assigns.resource_path
-                }
-              )
+            "regarding" => socket.assigns.responsive
           })
 
         operation == "ordinary_square" && FurnishingSurface.ordinary?(cards) ->
@@ -1741,8 +1735,13 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
     case result do
       {:ok, %{"ordinary_aboard" => true} = next} when operation == "surface_open" ->
         responsive = socket.assigns.responsive
-        bearing = restore_responsive(next, :ft).yaw
-        assign(socket, cards: next, card_objection: nil, responsive: %{responsive | yaw: bearing})
+
+        responsive =
+          if TheatreStanding.current_turn(state) == TheatreStanding.current_turn(next),
+            do: responsive,
+            else: %{responsive | yaw: restore_responsive(next, :ft).yaw}
+
+        assign(socket, cards: next, card_objection: nil, responsive: responsive)
 
       {:ok, next} ->
         assign(socket, cards: next, card_objection: nil)

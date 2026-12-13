@@ -29,7 +29,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [dot: 2]
 
-  alias PublicSituationMachineTurnZero.Grounding.Resources
+  alias PublicSituationMachineTurnZero.Grounding.AuthoredOrigin
 
   alias PublicSituationMachineTurnZero.Workshop.{
     CoBuildingGeometry,
@@ -82,42 +82,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
                        }
                      )
 
-  def file_origin(cards, reading) do
-    case {get_in(FurnishingSurface.read(cards), ["draftSource"]), reading} do
-      {%{"descriptor" => descriptor, "path" => path}, _} ->
-        {:authored, descriptor, path}
-
-      {_, %{file: %{} = descriptor, path: path}} ->
-        {:regarded, descriptor, path}
-
-      _ ->
-        nil
-    end
-  end
-
-  def acquired_file_origin(cards) do
-    with %{"scope" => scope, "folder" => folder} = descriptor <-
-           get_in(TheatreStanding.current_turn(cards), [
-             "reciprocalSuccession",
-             "ordinaryResource"
-           ]),
-         {:ok, path} <- folder_path(scope, folder, []) do
-      {:acquired, descriptor, path}
-    else
+  def file_origin(cards) do
+    case FurnishingSurface.read(cards)["draftSource"] do
+      %{"descriptor" => descriptor, "path" => path} -> {:authored, descriptor, path}
       _ -> nil
     end
   end
 
-  defp folder_path(scope, scope, path), do: {:ok, path}
+  def acquired_file_origin(%{"record" => %{"descriptor" => descriptor, "folderPath" => path}}),
+    do: {:acquired, descriptor, path}
 
-  defp folder_path(scope, folder, path) do
-    with %{"parent" => parent} when is_binary(parent) <- Resources.folder(scope, folder),
-         false <- folder in path do
-      folder_path(scope, parent, [folder | path])
-    else
-      _ -> :error
-    end
-  end
+  def acquired_file_origin(_), do: nil
 
   def read(cards, sources, chart, groundward, basis, phase_context) when chart in ["A", "B"] do
     current = TheatreStanding.current_turn(cards)
@@ -146,7 +121,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     %{
       authority: @authority,
       chart: chart,
-      material: material(current, reference, chart, alignment, cards["piece"]),
+      material:
+        material(current, reference, chart, alignment, cards["piece"], AuthoredOrigin.read(cards)),
       groundward: groundward,
       reliable_six: reliable_six,
       workshop: workshop(chart),
@@ -266,7 +242,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     Map.put(pending, :return, "PENDING UN-BUTTONING")
   end
 
-  defp material(current, %{} = reference, chart, alignment, piece) do
+  defp material(current, %{} = reference, chart, alignment, piece, provenance) do
     state = UpstandingRegarding.initial()
 
     state =
@@ -281,6 +257,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       standing: "Receipt-bound computational Regard",
       identity: reading["identity"],
       inscription: piece["text"],
+      provenance: provenance,
       native_bearing: current["bearing"],
       purchase: alignment["purchase"],
       pin: reading["pin"],
@@ -301,7 +278,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     }
   end
 
-  defp material(_, nil, _, _, _),
+  defp material(_, nil, _, _, _, _),
     do: %{standing: "Prepared native references · no signed material TURN"}
 
   defp collar(cards, current, chart) do
