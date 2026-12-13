@@ -1,5 +1,7 @@
 # Constitutional Invariant Register
 
+[December 13 Human reaffirmation — Slate, Keyboard and Tamping](slate-tamping-human-reaffirmation-2026-12-13.md) protects embodied RE-Referencing, CUBICAL particularization and inherited elevation offices; existing CI identities retained.
+
 [Seventeenth D Inspectioning](round-seventeen-d.md) records the discrete TURN, common frozen poses, HERE lip and reciprocal UPSTANDING inquiry. [24 dispositions](seventeenth-d-protection-register.json)
 
 [Seventeenth C Constitutional COMPOSEMENTING](round-seventeen-c.md) carries the signed quarter-turn and particular material into matched ordinary Regardings. [Protection Register](seventeenth-c-protection-register.json)
