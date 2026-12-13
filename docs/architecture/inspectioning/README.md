@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Earlene · Groundward Filing and Constitutional Continuity](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ff58e7c364ef9c820a8e3ee3c9c42103af450244/docs/architecture/inspectioning/earlene-groundward-filing/README.md) files the confirmed two-File provenance discrepancy, the eight ROOMING and signed Filing ledger, and independent custody and Return evidence for Bill Seventeenth and Gobbs.
+
 [Earlene · Groundward Filing continuity, first checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/43bb50f81c6589697be25372fd5d1a80714f8af3/docs/architecture/inspectioning/earlene-groundward-filing/checkpoint.md) files the exact Filing and spatial PINNING distinction, protected Folder morphology and the same-Holding contrary witness for Bill and Gobbs.
 
 [Bill Seventeenth · Historical Fitmenting Retreading](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b49ca547a5741a67f084b68fe8ea03a7d0e87a34/docs/engineering/hardening-appliance-hallway/one-appliance/historical-fitmenting/README.md) files the conjoint Workshop-to-native ledger, four sectional plates, the NINTH-to-FOUR receiving-face recovery and one subsequent Constructioning recommendation.
