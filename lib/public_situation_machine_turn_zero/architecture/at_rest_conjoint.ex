@@ -27,7 +27,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     TraversalingPurchase,
     TunnelingReference,
     TwoZeroLocalities,
-    UpstandingRegarding
+    UpstandingRegarding,
+    WorkshopNeedleCollar
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [dot: 2]
@@ -124,6 +125,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     placed = RoundaboutRegarding.read(basis.roundabout, chart)
     {:error, missing} = ProjectioningLaw.require_integrated(ProjectioningLaw.read(phase))
     {:error, onward} = HelicalNext.onward(cards)
+    needle = NeedleMixingRegarding.read(cards, chart, filing)
 
     %{
       authority: @authority,
@@ -132,7 +134,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
         material(current, reference, chart, alignment, cards["piece"], AuthoredOrigin.read(cards)),
       groundward: groundward,
       reliable_six: reliable_six,
-      needle_mixing: NeedleMixingRegarding.read(cards, chart, filing),
+      needle_mixing: needle,
+      workshop_fitment: WorkshopNeedleCollar.read(cards, chart, needle),
       string_regarding:
         string_regarding(cards, reference, medium, groundward, signed_collar, chart),
       cloth_wedgings: %{

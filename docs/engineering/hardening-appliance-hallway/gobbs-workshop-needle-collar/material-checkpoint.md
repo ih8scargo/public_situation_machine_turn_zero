@@ -1,0 +1,12 @@
+# Workshop Needle–Collar · signed material checkpoint
+
+The one common attachment is **THIS ONE CONSTITUTIONING HUMAN–MACHINE PIECE**. The ordinary NINTH Needle reading carries this appointment and the ordered material prerequisites from the existing source frame. The accepted executable at entry was `2d3b287e6b6fbe3f9aae5232ced46104ad6b9335`. [Human issuance][human] · [Bill’s signed Workshop comparison][bill]
+
+The .35 native shaft misses the prepared Seat Cushion by **1.310419780** in plan. The native posterior at the Cushion–Pan face misses the finite shaft by **1.831966157**, and the separate sacral PITTONING misses by **1.910660880**. The prepared common Cushion–Pan area is **.4624**. The native pressure-to-travel transmission, actual center C and permitted loaded sweep are unset. The finite loaded Needle section and both exact mounted XT faces are the earliest missing operands. The existing posterior and sacral comparisons do not jointly locate C.
+
+The reciprocal read carries the appointed paired HALFs and exchanges the directed relative ONE under the opposite election. The basis is a signed comparison from existing stock. The course keeps the SIXTH .28 and SEVENTH .27 from the finite Valve, Station 24’s occupied refusal, the .35 contrary control and detached relief. The source fixes the 45° PRETEND elevation and 35.264389683° Resolutioned SEVENTH separately. The four .96 × .22 Cloth purchases, /12 and /24 prepared approach pads, RE-STEPPING Wall and terminal reciprocal Camera retain their individual requirements. [Measurement and geometry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad10f11d38c04cfe29ba1875df2ec893e4987e68/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/evidence.json) · [Ordinary read](../../../../lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex)
+
+Bill’s Python witness reproduced exact signed Seat, Needle, XT, Valve and four-purchase Cloth comparisons. Active mounting, the loaded Collar/Cloth law, supported Camera contact, both same-Pocketing material receipts and recurring FOUR remain held in that order.
+
+[human]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cf32945f4f4cbc1e0430f1fe5deedda1859e0c0c/docs/correspondencing/gobbs-workshop-needle-collar-human-issuance-addendum-2026-12-13.md
+[bill]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad10f11d38c04cfe29ba1875df2ec893e4987e68/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/README.md

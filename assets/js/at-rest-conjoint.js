@@ -165,6 +165,7 @@ export class AtRestConjoint {
   draw(reading) {
     this.workshop = reading.workshop
     this.needleReading = reading.needle_mixing
+    this.workshopFitment = reading.workshop_fitment
     this.stringReading = reading.string_regarding
     const geometryKey = JSON.stringify(reading.sections.map(section =>
       section.geometry.map(({kind, points}) => [kind, points])))
@@ -296,7 +297,10 @@ export class AtRestConjoint {
         row.title = station.source
         return row
       }))
-      this.needleStatus.textContent = `${medium.appointments.join(" · ")}. ${bar.inscription}. ${prerequisite}`
+      const fit = this.workshopFitment
+      const seat = fit ?
+        ` ${fit.attachment}. Prepared Cushion miss ${fit.cushion.plan_separation.toFixed(6)}. ${fit.first_held}` : ""
+      this.needleStatus.textContent = `${medium.appointments.join(" · ")}. ${bar.inscription}. ${prerequisite}${seat}`
     }
     if (this.token) this.appliance.invalidate()
   }
