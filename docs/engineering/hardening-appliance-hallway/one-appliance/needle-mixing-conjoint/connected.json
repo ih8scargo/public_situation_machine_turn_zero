@@ -1,0 +1,123 @@
+{
+  "authority": "cec0b1eb6f5dfb322abe948c613be4504f96d1fc",
+  "proposal": "570513d426981c8ab9483a69a2ef75ba93033485",
+  "billClosure": "b28a795b77b0c7df6f57478b6804eb451603c780",
+  "executable": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "custody": [
+    {
+      "path": "docs/architecture/constitutional-invariants/register.json",
+      "blob": "fdd906f1a20ed1e527e398b93149864167841756"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/constructioning-gate.mjs",
+      "blob": "cccdc1894f15fd0e2ccbee8fb57a1f97c0b1a755"
+    },
+    {
+      "path": "docs/architecture/constitutional-invariants/engineering-round.mjs",
+      "blob": "0f0a0538be24c232ea3eb46d4a25ec5d7453b6f6"
+    },
+    {
+      "path": ".github/workflows/constitutional-gate.yml",
+      "blob": "a6ad748b1a4218907410968dbb77e56f9b5680b3"
+    }
+  ],
+  "fitments": {
+    "wheel": null,
+    "firstXt": null,
+    "secondXt": null,
+    "needleAxis": null,
+    "socketExtents": null,
+    "attachedFolder": null,
+    "valveCollar": null,
+    "loadedCloth": null,
+    "wall": null,
+    "bodilyLanding": null,
+    "recurringFour": null
+  },
+  "finiteNeedleControls": {
+    "Confirmed Door-side Pocketing": {
+      "axisDistance": 1.9712353829748779,
+      "segmentParameter": 1.228571428571428
+    },
+    "Groundward axis foot": {
+      "axisDistance": 1.7464249196572983,
+      "segmentParameter": -3.4285714285714275
+    },
+    "Lower-door surveyed anchor": {
+      "axisDistance": 1.3968419897676598,
+      "segmentParameter": -1.938571428571428
+    },
+    "Surveyed Door threshold": {
+      "axisDistance": 3.036698514865153,
+      "segmentParameter": 1.228571428571428
+    }
+  },
+  "preparedCeilingNormalsOpposed": true,
+  "independentlyReadPriorTwoFilePacket": {
+    "draft": "garden-notes",
+    "acquired": "garden-log",
+    "verifiedCabinetTurns": [
+      1,
+      2
+    ]
+  },
+  "results": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "events": [
+        "at-rest-context",
+        "at-rest-conjoint"
+      ],
+      "exactQuiescentReturn": true,
+      "compactReadingBytes": {
+        "A": 69888,
+        "B": 72108
+      },
+      "delayedFirstReply": {
+        "viewChangedBeforeReply": true,
+        "returnToReplyTimeView": true,
+        "returnToElectionTimeView": false,
+        "standingPreserved": true
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "events": [
+        "at-rest-context",
+        "at-rest-conjoint"
+      ],
+      "exactQuiescentReturn": true,
+      "compactReadingBytes": {
+        "A": 69888,
+        "B": 72108
+      },
+      "delayedFirstReply": null
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "events": [
+        "at-rest-context",
+        "at-rest-conjoint"
+      ],
+      "exactQuiescentReturn": true,
+      "compactReadingBytes": {
+        "A": 69888,
+        "B": 72108
+      },
+      "delayedFirstReply": null
+    }
+  ]
+}
