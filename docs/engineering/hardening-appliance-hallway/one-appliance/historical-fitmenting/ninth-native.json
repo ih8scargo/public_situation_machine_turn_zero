@@ -1,0 +1,287 @@
+{
+    "build": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+    "ninth": {
+        "aperture_a": [
+            [
+                [
+                    2.94,
+                    3.54,
+                    -1
+                ],
+                [
+                    4.64,
+                    3.54,
+                    -1
+                ],
+                [
+                    4.64,
+                    4.28,
+                    -1
+                ],
+                [
+                    2.94,
+                    4.28,
+                    -1
+                ]
+            ],
+            [
+                [
+                    2.94,
+                    3.54,
+                    -0.88
+                ],
+                [
+                    4.64,
+                    3.54,
+                    -0.88
+                ],
+                [
+                    4.64,
+                    4.28,
+                    -0.88
+                ],
+                [
+                    2.94,
+                    4.28,
+                    -0.88
+                ]
+            ]
+        ],
+        "aperture_b": [
+            [
+                [
+                    5.9399999999999995,
+                    4.02,
+                    -3.14
+                ],
+                [
+                    7.64,
+                    4.02,
+                    -3.14
+                ],
+                [
+                    7.64,
+                    4.02,
+                    -3.8800000000000003
+                ],
+                [
+                    5.9399999999999995,
+                    4.02,
+                    -3.8800000000000003
+                ]
+            ],
+            [
+                [
+                    5.9399999999999995,
+                    4.14,
+                    -3.14
+                ],
+                [
+                    7.64,
+                    4.14,
+                    -3.14
+                ],
+                [
+                    7.64,
+                    4.14,
+                    -3.8800000000000003
+                ],
+                [
+                    5.9399999999999995,
+                    4.14,
+                    -3.8800000000000003
+                ]
+            ]
+        ],
+        "flat_a": [
+            1.97,
+            3.91,
+            -1.0
+        ],
+        "flat_b": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+        ],
+        "inherited": {
+            "down_for_regarding": [
+                [
+                    4.5,
+                    8.0,
+                    0.0
+                ],
+                [
+                    4.5,
+                    6.5,
+                    1.5
+                ]
+            ],
+            "elevation_degrees": -45.0,
+            "fitted_mount": null,
+            "historical_slate_refusal": [
+                3,
+                8,
+                -6.635
+            ],
+            "joining": [
+                [
+                    3,
+                    8,
+                    -3
+                ],
+                [
+                    4.5,
+                    8.0,
+                    0.0
+                ]
+            ],
+            "opening": [
+                4.5,
+                6.5,
+                1.5
+            ],
+            "perch": [
+                4.5,
+                8.0,
+                0.0
+            ],
+            "reciprocal": [
+                [
+                    4.5,
+                    6.5,
+                    1.5
+                ],
+                [
+                    4.5,
+                    8.0,
+                    0.0
+                ]
+            ],
+            "reference": "perch-plates/measurements.json#/perchTrial",
+            "signed_direction": [
+                0.0,
+                -0.7071067811865476,
+                0.7071067811865476
+            ],
+            "translation_from_rail": [
+                1.5,
+                0.0,
+                3.0
+            ],
+            "world_source": "source-world.json#/eight"
+        }
+    },
+    "prepared_stage": {
+        "qualification": "prepared signed THERE Square \u00b7 shared Stage mounting requires qualification",
+        "source": "ProjectioningManifold.reliable/0 \u00b7 prepared Stage \u00b7 CardThreshold source Pocketing ONE",
+        "stageSignedDepths": [
+            3.8284271247461916,
+            6.017508943208165,
+            3.1890818184619736,
+            0.9999999999999992
+        ],
+        "upByOne": 1
+    },
+    "table": {
+        "finished_a": [
+            6,
+            3.02,
+            -2
+        ],
+        "finished_b": [
+            9.0,
+            3.0199999999999996,
+            -2.62
+        ],
+        "normal_a": [
+            0,
+            1,
+            0
+        ],
+        "normal_b": [
+            0,
+            0,
+            -1
+        ],
+        "structural_a": [
+            6,
+            3,
+            -2
+        ]
+    },
+    "wall": {
+        "far_face": {
+            "normal": [
+                0,
+                0,
+                1
+            ],
+            "z": 0.55
+        },
+        "near_face": {
+            "normal": [
+                0,
+                0,
+                -1
+            ],
+            "z": 0.45
+        },
+        "stock": {
+            "center": [
+                0,
+                0,
+                0.5
+            ],
+            "half": [
+                0.8,
+                1,
+                0.05
+            ],
+            "id": "RE-STEP-Wall-FOUR",
+            "kind": "solid_candidate",
+            "points": [
+                [
+                    -0.8,
+                    -1.0,
+                    0.45
+                ],
+                [
+                    -0.8,
+                    -1.0,
+                    0.55
+                ],
+                [
+                    -0.8,
+                    1.0,
+                    0.45
+                ],
+                [
+                    -0.8,
+                    1.0,
+                    0.55
+                ],
+                [
+                    0.8,
+                    -1.0,
+                    0.45
+                ],
+                [
+                    0.8,
+                    -1.0,
+                    0.55
+                ],
+                [
+                    0.8,
+                    1.0,
+                    0.45
+                ],
+                [
+                    0.8,
+                    1.0,
+                    0.55
+                ]
+            ],
+            "provenance": "explicit trial occupied profile in independent recovery frame; mounting unappointed"
+        }
+    }
+}
