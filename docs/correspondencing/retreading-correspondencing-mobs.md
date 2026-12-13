@@ -2384,3 +2384,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## December 12 — INTERIM INTERIM TAIL and semantic protectioning
 
 [Bill Sixteenth Addendum](bill-sixteenth-interim-tails-semantic-protectioning-addendum-2026-12-12.md): recover inherited Tail offices, reconcile EARLINE exact Return, require semantic protectioning. Pending Human furnishing.
+
+
+## December 12 — Bill Sixteenth Addendum
+
+[bill-sixteenth-embodied-regarding-offset-addendum-2026-12-12.md](bill-sixteenth-embodied-regarding-offset-addendum-2026-12-12.md): Embodied Regarding and constitutional offset; durable inherited geometry and semantic protectioning.
