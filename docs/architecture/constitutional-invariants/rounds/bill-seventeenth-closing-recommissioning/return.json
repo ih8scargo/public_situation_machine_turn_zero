@@ -762,7 +762,7 @@
         "commit": "4b69bbeb6b117a46af028ed1afa24070b6d018b6",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/closing-recommissioning/publication.md"
       },
-      "account": "Anonymous exact GitHub readback of the candidate, both measured checkpoints and Earline’s independent data."
+      "account": "Anonymous exact GitHub readback of the candidate, both measured checkpoints and Earline’s independent data. The first formal receipt and later cross-read passed Mandatory Engineering Invariants readback."
     },
     "independent": {
       "result": "passed",
@@ -778,7 +778,7 @@
         "commit": "f3ec488b5764c1b34d0337cc12e24dc5c1976224",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/closing-recommissioning/verification.json"
       },
-      "account": "Deterministic signed package and isolated mix precommit: 564 tests with zero failures and one inherited skip."
+      "account": "Deterministic signed package and isolated mix precommit: 564 tests with zero failures and one inherited skip. Full local postflight through Eighteenth conformity passed."
     },
     "ordinary": {
       "result": "passed",

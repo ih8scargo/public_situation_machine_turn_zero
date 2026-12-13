@@ -31,5 +31,21 @@
   "protected_archive": {
     "registry_revision": "constitutional-invariants/2026-12-12.1",
     "registry_blob": "fdd906f1a20ed1e527e398b93149864167841756"
+  },
+  "postflight": {
+    "result": "passed",
+    "receipt": "a79d49f87272ef68dc2b16d2526b473c551ed894",
+    "historical_closure": "Eighteenth conformity",
+    "browser": "Playwright Chromium headless shell",
+    "served_build_geometry_after": "exact"
+  },
+  "independent_registry_replay": {
+    "result": "passed",
+    "commit": "365c80cdde47590bc5d3c737e64c9b591a4baa5d",
+    "canonicalRecords": 145,
+    "adoptedOffices": 14,
+    "canonicalSupportEdges": 670,
+    "effectiveSupportEdges": 1262,
+    "cyclicComponents": 3
   }
 }

@@ -46,6 +46,8 @@ The Human’s reliable HERE presents transverse Bearing through ROUNDABOUT. Carr
 - The current [local 4402 AT REST](http://127.0.0.1:4402/machine/at-rest) is the existing ordinary route. Elect NINTH Perch and open conjoint Regarding, then the signed Needle and Mixing disclosure. Use the ordinary reciprocal and exact Return. With a compiled current checkout and Playwright available, run `THIRTIETH_EXPECT_BUILD=31ed0c90e4cab4352eebc813abe646a7154f5aad node test/browser/appliance_needle_mixing.mjs` against the existing route. The program exercises delayed reply, independent pivot, reciprocal Return, cancellation, exact focus and reconnect. [Collected result](connected.json)
 - [Verification ledger](verification.json) records the isolated full suite, exact Constitutional Invariants entry and [published closure][receipt]. Earline’s public work and this revision have separate authorship and authorities. The final course carries independently demonstrated findings and expressly named unresolved conditions.
 
+The inherited AT REST posture retains the Human’s RE-CLASPING-ABLE relation of the Sounding Cup. The present prepared Needle–Mixing report keeps full integrated readiness held for the mounted chain and its exact receiving witnesses. [AT REST source](../../../../architecture/constitutional-operationings/twenty-sixth-fitmenting-commissioning.md#L71)
+
 **Gobbs awaits revised Human issuance.** Readiness is the closing objective. Consequential RE-STEP, bodily Landing, occupied passage, RE-SOUNDING and production cutover remain HELD. General Human Furnishing remains SUSPENDED.
 
 **COMMON ONWARD.**
