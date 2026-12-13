@@ -2487,3 +2487,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## December 13 — Gobbs — Toy Box Inheritance
 
 [Continuing Constructioning addendum](gobbs-toy-box-inheritance-addendum-2026-12-13.md): Human PRETENDING, tunnels, inherited Affordmentings, NINE Consoling Surfacings Buttonings, Groundward Files and Phoenix Scope. Human delivery pending.
+
+
+## December 13 — Earline — Inscriptioning FOR Lawful Operationing
+
+[Human-authorized recommissioning](earline-lawful-operationing-inscriptioning-recommissioning-2026-12-13.md): WHAT MAY I DO FROM HERE? Historical Toy Box intention, embodied gestures, doubled Prepositionings, native HEX/LiveView Inscriptionings. Human delivery pending.
