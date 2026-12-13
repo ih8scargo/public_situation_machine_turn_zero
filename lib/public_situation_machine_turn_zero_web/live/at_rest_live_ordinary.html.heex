@@ -453,6 +453,17 @@
           <p data-conjoint-string-status></p>
           <p data-conjoint-string-pointer hidden></p>
         </details>
+        <details :if={@identity == :recognized} data-conjoint-toy>
+          <summary>Toy Box · near Square and Crossing</summary>
+          <div class="at-rest-draft-actions">
+            <button type="button" data-conjoint-toy-action="elect">Elect the prepared course</button>
+            <button type="button" data-conjoint-toy-action="near" disabled>Take near Square</button>
+            <button type="button" data-conjoint-toy-action="crossing" disabled>Take Crossing</button>
+            <button type="button" data-conjoint-toy-action="slate" disabled>Continue on the existing Slate</button>
+            <button type="button" data-conjoint-toy-action="return" disabled>Return from Toy Box</button>
+          </div>
+          <output data-conjoint-toy-status role="status"></output>
+        </details>
         <dl data-conjoint-agent-drafts hidden></dl>
         <details data-conjoint-zero>
           <summary>Two ZERO localities and conjoint PITTONING</summary>

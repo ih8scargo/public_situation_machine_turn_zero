@@ -10,6 +10,11 @@ assert.equal(process.env.PSM_DEV_DATABASE, "psm_thirtieth_gobbs_auth")
 assert.match(build, /^[a-f0-9]{40}$/)
 const name = "synthetic-" + randomUUID().slice(0, 12)
 const password = "fixture-only-" + randomUUID()
+const practice = process.env.PSM_TOY_BOX_PRACTICE === "1"
+const width = Number(process.env.PSM_VIEWPORT_WIDTH || 1280)
+const height = Number(process.env.PSM_VIEWPORT_HEIGHT || 920)
+const hasTouch = process.env.PSM_TOY_TOUCH === "1"
+const press = node => hasTouch ? node.tap() : node.press("Enter")
 const agentName = name + "-agent"
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
@@ -84,7 +89,7 @@ function agentFixture(grant) {
 }
 
 async function connect() {
-  const page = await browser.newPage({viewport: {width: 1280, height: 920}})
+  const page = await browser.newPage({viewport: {width, height}, hasTouch})
   await page.goto(entrance)
   await page.locator(".phx-connected #at-rest-aperture[data-renderer=three]").waitFor()
   assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
@@ -117,6 +122,46 @@ const read = page => page.locator("#at-rest-hook").evaluate(node => {
   return {standing: app.context.standing, receipt: app.context.native_iii.receipt}
 })
 
+async function toyPractice(page) {
+  const panel = page.locator("[data-conjoint-toy]")
+  const action = name => panel.locator('[data-conjoint-toy-action="' + name + '"]')
+  const state = await read(page)
+  const entry = await pose(page)
+  const step = payload => page.locator("#at-rest-hook").evaluate((element, payload) => {
+    const app = window.liveSocket.owner(element).getHook(element).appliance
+    return new Promise(resolve => app.sendPreference("at-rest-toy-practice", {
+      revision: app.root.dataset.build, source: app.context.selected.source, ...payload
+    }, resolve))
+  }, payload)
+  const status = panel.locator("[data-conjoint-toy-status]")
+  await press(panel.locator(":scope > summary"))
+  await press(action("elect"))
+  await status.getByText(/mounted near Square/).waitFor()
+  assert.equal(await action("crossing").isDisabled(), true)
+  assert.match((await step({action:"crossing",step:0})).refusal,/unavailable/)
+  assert.match((await step({action:"near",step:2})).refusal,/standing changed/)
+  assert.match((await step({action:"near",step:0,point:[100,100,100]})).refusal,/registered near Square/)
+  assert.match((await step({action:"near",step:0,scope:"wrong"})).refusal,/exact signed NINTH/)
+  await press(action("near"))
+  await status.getByText(/Near Square comparison retained/).waitFor()
+  await press(action("crossing"))
+  await status.getByText(/no Confirmationing/).waitFor()
+  assert.deepEqual(await read(page),state)
+  await press(action("return"))
+  await status.getByText(/retained standing is unchanged/).waitFor()
+  await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, entry)
+  await press(action("elect"))
+  await status.getByText(/mounted near Square/).waitFor()
+  await press(action("near"))
+  await status.getByText(/Near Square comparison retained/).waitFor()
+  await press(action("crossing"))
+  await status.getByText(/no Confirmationing/).waitFor()
+  await press(action("slate"))
+  await page.locator("#at-rest-draft-editor-return").waitFor()
+  await page.locator("#at-rest-draft-editor-return").press("Enter")
+  assert.deepEqual(await read(page),state)
+}
+
 try {
   const first = await connect()
   await first.locator("#at-rest-native-iii > summary").press("Enter")
@@ -128,6 +173,7 @@ try {
   await first.locator(".phx-connected #at-rest-aperture[data-renderer=three]").waitFor()
   await credentials(first, "appoint")
   await conjoint(first)
+  if (practice) await toyPractice(first)
   const fashion = first.locator("#at-rest-rooming-fashion")
   await fashion.locator(":scope > summary").press("Enter")
   await fashion.getByText(/ready for the current String/).waitFor()
@@ -183,7 +229,7 @@ try {
   assert.deepEqual(await read(third), afterRelinquish)
   assert.equal(afterRelinquish.standing.turn, 0)
 
-  const evidence = JSON.stringify({build, entrance, fixture: "isolated",
+  const evidence = JSON.stringify({build, entrance, fixture: "isolated", viewport: [width, height], touch: hasTouch, twoPurchasesAndSlate: practice,
     disconnect: true, explicitRelinquishment: true, authenticatedFormerView: true,
     laterAuthorizedDraft: true, scopedAgentDraft: true, distinctAuthorAndCustodian: true, antecedentSequence: retained.standing.sequence,
     laterSequence: machine.standing.sequence, differentDraftAtSameLocativeSequence: true, materialTurnHeld: true}, null, 2) + "\n"

@@ -17,6 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
     TheatreStanding
   }
 
+  alias PublicSituationMachineTurnZero.Floatationing.{Commissioning90544, Diorama, Storybooking}
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
@@ -60,6 +61,70 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
       _ ->
         fill(mode, context, instrument, sources)
     end
+  end
+
+  def toy_practice do
+    Diorama.build()
+    |> Storybooking.registration(Commissioning90544.witness())
+    |> Storybooking.new(%{"revision" => 0})
+  end
+
+  def toy_purchase(practice, revision, action, point) when action in ["near", "crossing"] do
+    {office, face} =
+      case action do
+        "near" -> {:near, practice.registration.near}
+        "crossing" -> {:crossing, practice.registration.crossing}
+      end
+
+    Storybooking.operate(
+      practice,
+      revision,
+      {office, face["id"], point || face["origin"], practice.registration.standing.revision}
+    )
+  end
+
+  def toy_purchase(practice, revision, "return", _point),
+    do: Storybooking.operate(practice, revision, :cancel)
+
+  def toy_purchase(practice, revision, "slate", _point) do
+    case practice do
+      %{purchase: %{second: _}} ->
+        slate = practice.registration.slate
+
+        with {:ok, released} <- Storybooking.operate(practice, revision, :cancel),
+             {:ok, held} <-
+               Storybooking.operate(
+                 released,
+                 released.revision,
+                 {:hold_slate, slate.id, slate.revision}
+               ) do
+          {:ok, held}
+        end
+
+      _ ->
+        {:error, %{practice | notice: "Take the near Square and the separate Crossing first."}}
+    end
+  end
+
+  def toy_purchase(practice, _revision, _action, _point),
+    do: {:error, %{practice | notice: "Elect a registered Toy Box purchase."}}
+
+  def toy_read(practice, chart) do
+    signed = &CardRelationings.point(&1, chart)
+    registration = practice.registration
+
+    source_face = fn face ->
+      %{id: face["id"], native: face["origin"], point: signed.(face["origin"])}
+    end
+
+    Map.merge(Storybooking.read(practice), %{
+      chart: chart,
+      near: source_face.(registration.near),
+      crossing: source_face.(registration.crossing),
+      slate: Map.put(registration.slate, :signed, signed.(registration.slate.point)),
+      qualification: registration.qualification,
+      receipt: nil
+    })
   end
 
   defp fill("toy", context, _instrument, sources) do

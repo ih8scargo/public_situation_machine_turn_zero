@@ -136,6 +136,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         on_on: nil,
         tamping_session: nil,
         conjoint_regard: nil,
+        toy_practice: nil,
         rooming_agent_form: to_form(%{"name" => ""}, as: :agent),
         selection_sequence: 0,
         groundward_reading: nil,
@@ -358,6 +359,56 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       {:reply, %{refusal: refusal}, socket}
     else
       {:reply, %{refusal: "Recover the current signed native Regarding and predecessor."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-toy-practice", %{"action" => action} = params, socket) do
+    socket = refresh_context(socket)
+
+    %{context: context, conjoint_regard: conjoint, identity: identity, build: build} =
+      socket.assigns
+
+    with :recognized <- identity,
+         %{id: "ninth-perch", source: source} <- context.selected,
+         %{} <- context.native_iii.receipt,
+         %{chart: chart, receiver: receiver} <- conjoint,
+         true <- receiver == context.receiver_revision,
+         true <-
+           current_packet?(socket, params) and params["revision"] == build and
+             params["source"] == source do
+      result =
+        case {action, socket.assigns.toy_practice} do
+          {"elect", _} ->
+            state = AtRestBoundedFurnishing.toy_practice()
+            {:ok, state}
+
+          {_, %{receiver: ^receiver, state: state}} ->
+            AtRestBoundedFurnishing.toy_purchase(state, params["step"], action, params["point"])
+
+          _ ->
+            {:error, %{notice: "Elect the Toy Box on the exact entering NINTH first."}}
+        end
+
+      case result do
+        {:ok, state} ->
+          next =
+            if action in ["return", "slate"], do: nil, else: %{receiver: receiver, state: state}
+
+          {:reply,
+           %{
+             reading: AtRestBoundedFurnishing.toy_read(state, chart),
+             released: action == "return",
+             ordinary_editor: action == "slate"
+           }, assign(socket, toy_practice: next)}
+
+        {:error, refused} ->
+          {:reply, %{refusal: refused.notice}, socket}
+      end
+    else
+      _ ->
+        {:reply,
+         %{refusal: "Authenticate and recover the exact signed NINTH Holding and Pocketing."},
+         socket}
     end
   end
 

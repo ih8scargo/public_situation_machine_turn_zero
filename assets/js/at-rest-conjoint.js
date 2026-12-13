@@ -74,6 +74,11 @@ export class AtRestConjoint {
         this.read(button.dataset.conjointAction)
       }
     })
+    this.toy = panel.querySelector("[data-conjoint-toy]")
+    if (this.toy) appliance.listen(this.toy, "click", event => {
+      const button = event.target.closest("[data-conjoint-toy-action]")
+      if (button) this.toyPractice(button.dataset.conjointToyAction)
+    })
     const appointment = appliance.root.querySelector("#at-rest-rooming-agent-appointment")
     if (appointment) appliance.listen(appointment, "submit", event => this.appointDraftAuthor(event))
     const escape = event => {
@@ -84,6 +89,50 @@ export class AtRestConjoint {
     }
     appliance.listen(panel, "keydown", escape)
     appliance.listen(appliance.canvas, "keydown", escape, {capture: true})
+  }
+
+  toyPractice(action) {
+    const {appliance} = this
+    if (!this.token || this.request || this.toyRequest) return
+    const context = appliance.context
+    const request = this.toyRequest = {}
+    const summary = this.toy.querySelector(":scope > summary")
+    const status = this.toy.querySelector("[data-conjoint-toy-status]")
+    this.toyEntry ??= copyView(appliance.model.view)
+    appliance.sendPreference("at-rest-toy-practice", {
+      action, step: this.toyReading?.revision, revision: appliance.root.dataset.build,
+      source: context.selected.source
+    }, ({reading, refusal, released, ordinary_editor: editor}) => {
+      if (this.toyRequest !== request) return
+      this.toyRequest = null
+      if (!this.panel.open || context !== appliance.context) return
+      if (refusal) {
+        status.textContent = refusal
+        return
+      }
+      this.toyReading = reading
+      status.textContent = editor ? "Both prepared purchases held in the rehearsal. Continue on the existing Slate." :
+        reading.notice || reading.qualification
+      if (released || editor) {
+        appliance.model.view = this.toyEntry
+        this.toyEntry = this.toyReading = null
+        summary.focus({preventScroll: true})
+        appliance.invalidate()
+      } else if (action === "near" || action === "crossing") {
+        const point = reading[action].native
+        const eye = appliance.camera.position.clone().toArray()
+        appliance.viewFrom(eye, point)
+      }
+      for (const button of this.toy.querySelectorAll("[data-conjoint-toy-action]")) {
+        const enabled = {
+          elect: !this.toyReading, near: Boolean(this.toyReading && !reading.purchase),
+          crossing: Boolean(reading.purchase && !reading.purchase.second && this.toyReading),
+          slate: Boolean(reading.purchase?.second && this.toyReading), return: Boolean(this.toyReading)
+        }
+        button.disabled = !enabled[button.dataset.conjointToyAction]
+      }
+      if (editor) appliance.element("draft-edit").click()
+    })
   }
 
   appointDraftAuthor(event) {
@@ -524,7 +573,13 @@ export class AtRestConjoint {
 
   release(notify = true, restore = true) {
     const {appliance} = this
-    this.request = null
+    this.request = this.toyRequest = this.toyReading = this.toyEntry = null
+    if (this.toy) {
+      this.toy.open = false
+      this.toy.querySelector("[data-conjoint-toy-status]").textContent = ""
+      for (const button of this.toy.querySelectorAll("[data-conjoint-toy-action]"))
+        button.disabled = button.dataset.conjointToyAction !== "elect"
+    }
     if (notify && this.token && this.bound === appliance.context) {
       appliance.sendPreference("at-rest-conjoint", {
         action: "return", token: this.token, source: this.bound.selected.source,
