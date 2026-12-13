@@ -86,7 +86,12 @@ try {
     }, data)
     const reading = async chart => {
       await panel.and(page.locator('[data-chart="' + chart + '"]')).waitFor()
-      return JSON.parse(await panel.locator("[data-conjoint-measures]").textContent())
+      const measures = panel.locator("[data-conjoint-measures]")
+      const disclosure = measures.locator("..")
+      if (await disclosure.getAttribute("open") === null)
+        await disclosure.locator("summary").press("Enter")
+      await measures.getByText(/"chart":/).waitFor()
+      return JSON.parse(await measures.textContent())
     }
 
     assert.equal((await page.goto(entrance)).status(), 200)

@@ -345,6 +345,35 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
     end
   end
 
+  def store_pocketing(owner, scope, holding, text, receipt) do
+    bytes = Jason.encode!(%{"receipt" => receipt, "text" => text})
+    file_digest = digest(bytes)
+    directory = digest(Enum.join([owner, scope, holding], "/"))
+
+    with {:ok, path} <- address(directory, file_digest),
+         :ok <- store(path, bytes) do
+      {:ok, file_digest}
+    else
+      _ -> {:error, "The verified Cabinet could not preserve this inaugural File File."}
+    end
+  end
+
+  def read_pocketing(owner, %{"receipt" => receipt, "digest" => file_digest, "lineage" => lineage}) do
+    directory = digest(Enum.join([owner, lineage["scope"], lineage["holding"]], "/"))
+
+    with true <- enabled?(),
+         {:ok, path} <- path(directory, file_digest),
+         :ok <- private_directory(Path.dirname(path)),
+         {:ok, bytes} <- checked_bytes(path),
+         true <- digest(bytes) == file_digest,
+         {:ok, %{"receipt" => ^receipt, "text" => text}} when is_binary(text) <-
+           Jason.decode(bytes) do
+      {:ok, text}
+    else
+      _ -> {:error, :resource}
+    end
+  end
+
   defp inspect_file(owner, entry) do
     folder = digest(Enum.join([owner, entry["scope"], entry["holding"]], "/"))
 

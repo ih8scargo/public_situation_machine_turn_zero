@@ -13,6 +13,9 @@ export class AtRestConjoint {
     this.appliance = appliance
     this.panel = panel
     this.group = new Group()
+    this.geometry = new Group()
+    this.group.add(this.geometry)
+    this.references = new Map()
     this.status = panel.querySelector("[data-conjoint-status]")
     this.summary = panel.querySelector(":scope > summary")
     this.filing = panel.querySelector("[data-conjoint-filing]")
@@ -38,6 +41,7 @@ export class AtRestConjoint {
       if (event.target === this.history) this.drawWorkshop()
     })
     this.measures = panel.querySelector("[data-conjoint-measures]")
+    appliance.listen(this.measures.parentElement, "toggle", () => this.drawMeasures())
     appliance.listen(this.summary, "click", () => {
       if (!panel.open && !appliance.ninthDraftPrior) this.captureEntry()
     })
@@ -89,6 +93,7 @@ export class AtRestConjoint {
     if (!this.entry || !this.panel.open) return
     this.resume = {chart: this.chart || "A", fromA: this.fromA}
     this.request = this.token = null
+    this.references.clear()
     this.controls()
   }
 
@@ -111,8 +116,9 @@ export class AtRestConjoint {
     this.bound = context
     this.controls()
     appliance.sendPreference("at-rest-conjoint", {
-      action, token: this.token, source: context.selected.source, revision: appliance.root.dataset.build
-    }, ({reading, token, refusal}) => {
+      action, token: this.token, source: context.selected.source, revision: appliance.root.dataset.build,
+      reference: this.references.get(action)?.id
+    }, ({reading, token, reference, reuse, refusal}) => {
       if (this.request !== request) return
       this.request = null
       if (!panel.open) return
@@ -121,6 +127,16 @@ export class AtRestConjoint {
         this.status.textContent = refusal || "The signed source changed. Recover its current View A."
         return
       }
+      if (reuse) {
+        const held = this.references.get(reading.chart)
+        if (held?.id !== reference) {
+          this.references.delete(reading.chart)
+          this.read(action)
+          return
+        }
+        reading = {...held.reading, ...reading}
+      }
+      this.references.set(reading.chart, {id: reference, reading})
       if (!this.group.parent) appliance.scene.add(this.group)
       const independentlyMoved = !sameView(request.view, appliance.model.view)
       if (this.resume) {
@@ -150,13 +166,20 @@ export class AtRestConjoint {
     this.workshop = reading.workshop
     this.needleReading = reading.needle_mixing
     this.stringReading = reading.string_regarding
-    this.historyLayer = this.needleLayer = this.stringLayer = null
-    discard(this.group)
+    const geometryKey = JSON.stringify(reading.sections.map(section =>
+      section.geometry.map(({kind, points}) => [kind, points])))
+    const repaintGeometry = this.geometryKey !== geometryKey
+    if (repaintGeometry) {
+      discard(this.geometry)
+      this.geometryKey = geometryKey
+    }
     const officeRows = reading.sections.map(({name, source, geometry}, index) => {
       const color = colors[index]
-      for (const {points, kind} of geometry) {
-        if (kind === "point") this.group.add(marker(points[0], color, 0.045))
-        else if (points.length > 1) this.group.add(stroke(points, color, {closed: kind === "face"}))
+      if (repaintGeometry) {
+        for (const {points, kind} of geometry) {
+          if (kind === "point") this.geometry.add(marker(points[0], color, 0.045))
+          else if (points.length > 1) this.geometry.add(stroke(points, color, {closed: kind === "face"}))
+        }
       }
       const row = document.createElement("li")
       row.style.setProperty("--regard-ink", "#" + color.toString(16))
@@ -211,10 +234,16 @@ export class AtRestConjoint {
     ].join(" · ")
     this.inscription.textContent = reading.material.inscription || ""
     this.inscription.hidden = !reading.material.inscription
-    this.measures.textContent = JSON.stringify(reading, null, 2)
+    this.measurement = reading
+    this.drawMeasures()
     this.drawNeedle()
     this.drawWorkshop()
     this.drawString()
+  }
+
+  drawMeasures() {
+    this.measures.textContent = this.measures.parentElement.open && this.measurement ?
+      JSON.stringify(this.measurement, null, 2) : ""
   }
 
   drawString() {
@@ -326,8 +355,13 @@ export class AtRestConjoint {
     }
     this.group.removeFromParent()
     discard(this.group)
+    this.geometry.clear()
+    this.group.add(this.geometry)
+    this.geometryKey = this.measurement = null
+    this.references.clear()
     this.workshop = this.historyLayer = this.needleReading = this.needleLayer = null
     this.stringReading = this.stringLayer = null
+    this.stringPanel.open = false
     this.stringStatus.textContent = ""
     this.stringPointer.hidden = true
     this.stringPointer.textContent = ""

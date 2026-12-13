@@ -53,7 +53,8 @@ try {
         standing: appliance.context.standing,
         receiver: appliance.context.receiver_revision,
         aperture: appliance.context.geometry_revision,
-        token: appliance.conjointRegard.token
+        token: appliance.conjointRegard.token,
+        geometryObjects: appliance.conjointRegard.geometry?.children.map(item => item.uuid)
       }))))
     }, {mode,data})
     const chart = value => panel.and(page.locator('[data-chart="' + value + '"]')).waitFor()
@@ -86,7 +87,11 @@ try {
     await press(needle.locator(":scope > summary"))
     await needle.getByText(/MEDIUM CASE · MEDIUM SHOE · STEADY PLUS STEADY/).waitFor()
     assert.equal(await needle.locator("li").count(),5)
-    const reading = JSON.parse(await panel.locator("[data-conjoint-measures]").textContent())
+    const measures = panel.locator("[data-conjoint-measures]")
+    assert.equal(await measures.textContent(),"")
+    await measures.locator("..").locator("summary").press("Enter")
+    await measures.getByText(/"chart":/).waitFor()
+    const reading = JSON.parse(await measures.textContent())
     const {needle_mixing:measure, cloth_wedgings:cloth} = reading
     assert.equal(measure.standing,"prepared")
     assert.equal(measure.valve.native_needle.finiteContact,false)
@@ -102,18 +107,23 @@ try {
     assert.equal(reading.string_regarding.fitted_pinning,null)
     assert.equal(reading.string_regarding.here.corners.length,4)
     assert.equal(reading.string_regarding.ordered_road,null)
+    const nativeObjects = (await app("snapshot")).geometryObjects
+    assert.ok(nativeObjects.length > 0)
     await press(action("B"))
     await chart("B")
     const across = JSON.parse(await panel.locator("[data-conjoint-measures]").textContent())
     assert.deepEqual(across.string_regarding.geometry,reading.string_regarding.geometry)
     assert.notDeepEqual(across.string_regarding.here,reading.string_regarding.here)
+    assert.deepEqual((await app("snapshot")).geometryObjects,nativeObjects)
     await press(action("A"))
     await chart("A")
     assert.deepEqual((await app("snapshot")).pose,later.pose)
+    assert.deepEqual((await app("snapshot")).geometryObjects,nativeObjects)
     await press(action("return"))
     await panel.and(page.locator(":not([open])")).waitFor()
     assert.deepEqual((await app("snapshot")).pose,initial.pose)
     assert.ok(await focus())
+    assert.deepEqual((await app("snapshot")).geometryObjects,[])
 
     await app("intercept")
     await summary.press("Enter")

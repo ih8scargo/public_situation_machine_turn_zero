@@ -227,6 +227,13 @@ class Aperture {
     this.listen(this.element("groundward-open"), "click", () => this.readGroundward("open"))
     this.listen(this.element("groundward-return"), "click", () => this.cancelGroundward())
     this.listen(this.element("groundward-use"), "click", () => this.readGroundward("use-for-stringing"))
+    if (this.element("groundward-filing")) {
+      this.listen(this.element("groundward-appoint"), "click", () => this.readGroundward("appoint-pending"))
+      this.listen(this.element("groundward-prepare"), "click", () => this.readGroundward("pocketing-preview"))
+      this.listen(this.element("groundward-confirm"), "click", () => {
+        this.readGroundward("pocketing-confirm", {id: this.groundward?.pocketing?.ticket})
+      })
+    }
     this.listen(this.element("groundward-entries"), "click", event => {
       const control = event.target.closest("button[data-resource]")
       if (control) this.readGroundward(control.dataset.resource, control.dataset)
@@ -463,7 +470,7 @@ class Aperture {
         pointer.textContent = reply.file_pointer?.text ?? ""
       }
       panel.hidden = false
-      status.textContent = ""
+      status.textContent = reply.filing_status || ""
       this.element("groundward-open").setAttribute("aria-expanded", "true")
       this.element(reply.reading.file ? "groundward-title" : "groundward-folder").focus({preventScroll: true})
     })
@@ -505,6 +512,11 @@ class Aperture {
     this.element("groundward-preview").textContent = file
       ? (typeof file.preview === "string" ? file.preview : JSON.stringify(file.preview, null, 2)) : ""
     this.element("groundward-use").hidden = !file || !this.context?.native_iii.receipt
+    const filing = this.element("groundward-filing")
+    if (filing) {
+      filing.hidden = !file || !this.context?.native_iii.receipt
+      this.element("groundward-confirm").hidden = !this.groundward.pocketing
+    }
   }
 
   closeGroundward(restore = true) {

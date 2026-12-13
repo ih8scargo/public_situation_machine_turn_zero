@@ -22,6 +22,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestTableGauge,
     BoundedStageOne,
     SituatedCamera,
+    FurnishingSurface,
     HelicalNext,
     CardMotor,
     EncompassingCards,
@@ -625,6 +626,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       params["step"] != (reading && reading.step) ->
         {:reply, %{refusal: "The Groundward Folder or File election has changed."}, socket}
 
+      params["action"] in ~w(appoint-pending pocketing-preview pocketing-confirm) ->
+        groundward_pocketing(socket, reading, params)
+
       params["action"] == "use-for-stringing" ->
         if reading && reading.file && context.native_iii.receipt do
           source = %{"descriptor" => Map.delete(reading.file, "preview"), "path" => reading.path}
@@ -1074,18 +1078,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     token = Base.url_encode64(:crypto.strong_rand_bytes(15), padding: false)
     {reading, groundward} = conjoint_read(socket, basis, "A")
 
-    session = %{receiver: receiver, token: token, groundward: groundward}
-    {:reply, %{reading: reading, token: token}, assign(socket, conjoint_regard: session)}
+    session = %{receiver: receiver, token: token, groundward: groundward, fragments: %{}}
+    conjoint_packet(socket, session, "A", reading, nil)
   end
 
-  defp conjoint_reply(socket, basis, %{"action" => action, "token" => token}) do
+  defp conjoint_reply(socket, basis, %{"action" => action, "token" => token} = params) do
     receiver = socket.assigns.context.receiver_revision
 
     case socket.assigns.conjoint_regard do
-      %{receiver: ^receiver, token: ^token, groundward: expected} when action in ["A", "B"] ->
+      %{receiver: ^receiver, token: ^token, groundward: expected} = session
+      when action in ["A", "B"] ->
         case conjoint_read(socket, basis, action) do
           {reading, ^expected} ->
-            {:reply, %{reading: reading, token: token}, socket}
+            conjoint_packet(socket, session, action, reading, params["reference"])
 
           _ ->
             {:reply, %{refusal: "The exact authorized Groundward File or revision has changed."},
@@ -1103,6 +1108,32 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   defp conjoint_reply(socket, _basis, _params),
     do: {:reply, %{refusal: "Elect a registered read-only NINTH Regarding."}, socket}
+
+  @conjoint_geometry ~w(sections reliable_six workshop cloth_wedgings regarding)a
+
+  defp conjoint_packet(socket, session, chart, reading, client_reference) do
+    geometry = Map.take(reading, @conjoint_geometry)
+
+    fragment =
+      case session.fragments[chart] do
+        %{geometry: ^geometry} = held ->
+          held
+
+        _ ->
+          %{
+            geometry: geometry,
+            reference: Base.url_encode64(:crypto.strong_rand_bytes(15), padding: false)
+          }
+      end
+
+    reuse = fragment.reference == client_reference
+    packet = if reuse, do: Map.drop(reading, @conjoint_geometry), else: reading
+    next = put_in(session, [:fragments, chart], fragment)
+
+    {:reply,
+     %{reading: packet, token: session.token, reference: fragment.reference, reuse: reuse},
+     assign(socket, :conjoint_regard, next)}
+  end
 
   defp conjoint_read(socket, basis, chart) do
     %{cards: cards, sources: sources, encompassing_context: phase_context} = socket.assigns
@@ -1233,6 +1264,113 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       params["geometry_revision"] == socket.assigns.scene.geometry_revision &&
       params["receiver_revision"] == socket.assigns.context.receiver_revision
   end
+
+  defp groundward_pocketing(socket, %{file: %{} = file, path: path} = reading, params) do
+    %{context: context, cards: cards, owner: owner, holding: holding} = socket.assigns
+    descriptor = Map.delete(file, "preview")
+    expected = Enum.take(context.receiver_revision, 3)
+
+    case params["action"] do
+      "appoint-pending" ->
+        draft = FurnishingSurface.read(cards)
+
+        with %{"path" => ^path, "descriptor" => ^descriptor} <- draft["draftSource"],
+             %{} <- context.native_iii.receipt,
+             {:ok, _} <-
+               Grounding.card_event(
+                 owner,
+                 :ft,
+                 "ordinary_station",
+                 %{
+                   "count" => 2,
+                   "branch" => "single",
+                   "predicate" => "seated",
+                   "effect" => "unbutton",
+                   "revision" => FurnishingSurface.digest(draft["text"]),
+                   "expected_holding" => holding,
+                   "expected_sequence" => cards["sequence"]
+                 },
+                 cards
+               ) do
+          socket = refresh_context(socket)
+          reading = Map.delete(reading, :pocketing)
+
+          {:reply,
+           %{
+             context: socket.assigns.context,
+             reading: reading,
+             file_pointer: TwoZeroLocalities.pointer(file),
+             filing_status: "TWO Lanterning Bugs appointed for seated UN-BUTTONING."
+           }, assign(socket, :groundward_reading, reading)}
+        else
+          {:error, reason} ->
+            {:reply, %{refusal: reason}, socket}
+
+          _ ->
+            {:reply,
+             %{refusal: "Furnish a draft from this File at the confirmed Pocketing first."},
+             socket}
+        end
+
+      "pocketing-preview" ->
+        case Grounding.pocketing_offer(owner, holding, path, descriptor, expected) do
+          {:ok, offer} ->
+            next = Map.put(reading, :pocketing, offer)
+
+            {:reply,
+             %{
+               reading: Map.put(next, :pocketing, Map.take(offer, ["ticket"])),
+               file_pointer: TwoZeroLocalities.pointer(file),
+               filing_status:
+                 "Prospective Pocketing Folder from " <>
+                   file["label"] <> ". Confirm to file its inaugural File File."
+             }, assign(socket, :groundward_reading, next)}
+
+          {:error, reason} ->
+            {:reply, %{refusal: reason}, socket}
+        end
+
+      "pocketing-confirm" ->
+        with %{"ticket" => ticket} = offer <- Map.get(reading, :pocketing),
+             true <- params["id"] == ticket,
+             {:ok, pair} <- Grounding.furnish_pocketing(owner, :ft, offer),
+             child_path = path ++ [pair["folder"]["id"]],
+             {:ok, folder, inaugural} <-
+               Grounding.ordinary_resources(
+                 owner,
+                 holding,
+                 child_path,
+                 pair["file"]["id"],
+                 context.standing.turn,
+                 standing: expected,
+                 preview: true
+               ) do
+          next = %{reading | path: child_path, folder: folder, file: inaugural}
+          next = Map.delete(next, :pocketing)
+
+          {:reply,
+           %{
+             reading: next,
+             file_pointer: TwoZeroLocalities.pointer(inaugural),
+             filing_status:
+               "Pocketing Folder and inaugural File File filed. Receipt " <> pair["receipt"]
+           }, assign(socket, :groundward_reading, next)}
+        else
+          {:error, reason} when is_binary(reason) ->
+            {:reply, %{refusal: reason}, socket}
+
+          _ ->
+            {:reply,
+             %{
+               refusal:
+                 "Recover the current pending Filing receipt through its Groundward Folder."
+             }, socket}
+        end
+    end
+  end
+
+  defp groundward_pocketing(socket, _reading, _params),
+    do: {:reply, %{refusal: "Elect the exact antecedent File File first."}, socket}
 
   defp groundward_action(%{"action" => "open"}, nil), do: {:ok, [], nil, []}
 

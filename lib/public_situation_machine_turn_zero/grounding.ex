@@ -23,6 +23,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     Continuity,
     DevelopedCourse,
     Operation,
+    Pocketing,
     Resources,
     SeventeenthReference,
     SixteenthApproach,
@@ -89,11 +90,103 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   end
 
   def ordinary_resources(owner, root, path, selected, turn, opts \\ []) do
-    with {:ok, %{"folder" => %{"id" => ^root}, "scope" => scope} = standing} <- read(owner),
-         true <- resource_standing?(standing, opts[:standing]),
-         {:ok, %{} = folder} <- resource_path(scope, root, path),
-         {:ok, descriptor} <- resource_selection(scope, folder, selected, turn, opts) do
+    with {:ok, id} <- owner_id(owner),
+         %Standing{} = row <- Repo.get(Standing, id, log: false),
+         {:ok, scope, lane} <- filing_lane(row, root),
+         true <-
+           resource_standing?(Operation.readback(row.standing, row.revision), opts[:standing]),
+         {:ok, %{} = folder} <- resource_path(scope, lane, root, path),
+         {:ok, descriptor} <- resource_selection(id, scope, lane, folder, selected, turn, opts) do
       {:ok, folder, descriptor}
+    else
+      _ -> {:error, :resource}
+    end
+  end
+
+  def pocketing_offer(owner, holding, path, descriptor, expected) do
+    with {:ok, id} <- owner_id(owner),
+         %Standing{} = row <- Repo.get(Standing, id, log: false),
+         true <- resource_standing?(Operation.readback(row.standing, row.revision), expected) do
+      filing_offer(row, id, holding, path, descriptor)
+    else
+      _ -> {:error, "Recover the current authorized Groundward Holding and File File."}
+    end
+  end
+
+  def furnish_pocketing(owner, :ft, %{"lineage" => lineage} = offer) do
+    with {:ok, id} <- owner_id(owner) do
+      result =
+        Repo.transaction(fn ->
+          with %Standing{} = row <- locked(id),
+               {:ok, scope, lane} <- filing_lane(row, lineage["holding"]),
+               true <- FurnishingSurface.digest(id <> ":" <> scope) == lineage["ownerScope"] do
+            case Pocketing.replay(lane, offer) do
+              %{} = pair -> {:replay, pair}
+              nil -> commit_pocketing(row, id, scope, lane, offer)
+            end
+          else
+            _ -> Repo.rollback("This pending occasion belongs to another Groundward Holding.")
+          end
+        end)
+
+      case result do
+        {:ok, {:replay, pair}} ->
+          {:ok, pair}
+
+        {:ok, pair} ->
+          notify(id)
+          {:ok, pair}
+
+        error ->
+          error
+      end
+    end
+  end
+
+  def furnish_pocketing(_, _, _), do: {:error, :unauthorized}
+
+  defp commit_pocketing(row, id, scope, lane, %{"lineage" => lineage} = offer) do
+    with {:ok, ^offer} <-
+           filing_offer(row, id, lineage["holding"], lineage["parentPath"], lineage["antecedent"]),
+         {:ok, pair, published} <- Pocketing.publish(id, lane, offer) do
+      updated = put_in(row.standing, ["lanes", scope], published)
+      _ = save(row, id, updated, row.revision, DateTime.utc_now())
+      pair
+    else
+      {:error, reason} ->
+        Repo.rollback(reason)
+
+      _ ->
+        Repo.rollback(
+          "The parent, signed LOCK or authored revision changed. Re-elect the exact pending occasion."
+        )
+    end
+  end
+
+  defp filing_offer(row, id, holding, path, %{"id" => resource_id} = descriptor) do
+    with {:ok, scope, lane} <- filing_lane(row, holding),
+         {:ok, parent} <- resource_path(scope, lane, holding, path, :canonical),
+         {:ok, ^descriptor} <- resource_selection(id, scope, lane, parent, resource_id, 0, []) do
+      Pocketing.prepare(
+        FurnishingSurface.digest(id <> ":" <> scope),
+        scope,
+        lane,
+        path,
+        parent,
+        descriptor
+      )
+    else
+      _ -> {:error, "Recover the exact authorized parent path and antecedent File File revision."}
+    end
+  end
+
+  defp filing_offer(_, _, _, _, _),
+    do: {:error, "Elect the exact authorized Groundward File File."}
+
+  defp filing_lane(row, holding) do
+    with %{"scope" => scope, "lanes" => lanes} <- row.standing,
+         %{"folder" => %{"id" => ^holding}} = lane <- lanes[scope] do
+      {:ok, scope, lane}
     else
       _ -> {:error, :resource}
     end
@@ -106,23 +199,38 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       (get_in(standing, ["cardMotor", "sequence"]) || CardMotor.initial()["sequence"]) == sequence
   end
 
-  defp resource_path(scope, root, path) do
-    Enum.reduce_while(path, {:ok, Resources.folder(scope, root)}, fn id, {:ok, current} ->
-      case Resources.navigate(scope, current["id"], id) do
-        {:ok, %{} = folder} -> {:cont, {:ok, folder}}
+  defp resource_path(scope, lane, root, path, mode \\ :navigate) when is_list(path) do
+    Enum.reduce_while(path, {:ok, Pocketing.folder(scope, lane, root)}, fn id, {:ok, current} ->
+      downward =
+        Enum.any?(current["children"] || [], &(&1["id"] == id and &1["kind"] == "folder"))
+
+      admitted = downward or (mode == :navigate and id in [current["id"], current["parent"]])
+
+      case admitted && is_binary(id) && Pocketing.folder(scope, lane, id) do
+        %{} = folder -> {:cont, {:ok, folder}}
         _ -> {:halt, {:error, :resource}}
       end
     end)
   end
 
-  defp resource_selection(_, _, nil, _, _), do: {:ok, nil}
+  defp resource_selection(_, _, _, _, nil, _, _), do: {:ok, nil}
 
-  defp resource_selection(scope, folder, selected, turn, opts) do
-    with {:ok, descriptor} <- Resources.select(scope, folder["id"], selected),
-         false <- descriptor["kind"] in ["callable", "folder"],
-         true <- is_nil(opts[:revision]) || descriptor["revision"] == opts[:revision],
-         {:ok, %{"output" => output}} <- Resources.read(descriptor, turn) do
-      descriptor = Map.put(descriptor, "folder", folder["id"])
+  defp resource_selection(owner, scope, lane, folder, selected, turn, opts) do
+    result =
+      case Pocketing.file(lane, folder["id"], selected) do
+        %{"file" => file} = pair ->
+          with {:ok, text} <- Cabinet.read_pocketing(owner, pair), do: {:ok, file, text}
+
+        nil ->
+          with {:ok, descriptor} <- Resources.select(scope, folder["id"], selected),
+               false <- descriptor["kind"] in ["callable", "folder"],
+               {:ok, %{"output" => output}} <- Resources.read(descriptor, turn) do
+            {:ok, Map.put(descriptor, "folder", folder["id"]), output}
+          end
+      end
+
+    with {:ok, descriptor, output} <- result,
+         true <- is_nil(opts[:revision]) || descriptor["revision"] == opts[:revision] do
       {:ok, if(opts[:preview], do: Map.put(descriptor, "preview", output), else: descriptor)}
     else
       _ -> {:error, :resource}
@@ -337,7 +445,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
        ) do
     with :ok <- expected_motor_sequence(cards, data),
          {:ok, origin} <-
-           acquisition_origin(cards, lane, scope, holding, identity, owner_scope, data),
+           acquisition_origin(cards, lane, scope, holding, identity, owner_scope, data, id),
          {:ok, evidence} <-
            card_evidence(id, scope, row.standing["lanes"], role, operation, data),
          {:ok, next} <-
@@ -369,7 +477,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          holding,
          identity,
          owner_scope,
-         data
+         data,
+         owner
        )
        when is_binary(identity) do
     turn = get_in(TheatreStanding.current_turn(cards), ["index"]) || 0
@@ -377,15 +486,15 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     AuthoredOrigin.prepare(cards, owner_scope, scope, holding, data["ordinary_source"], fn path,
                                                                                            descriptor ->
       with %{"id" => id} <- descriptor,
-           {:ok, folder} <- resource_path(scope, lane["folder"]["id"], path) do
-        resource_selection(scope, folder, id, turn, [])
+           {:ok, folder} <- resource_path(scope, lane, lane["folder"]["id"], path) do
+        resource_selection(owner, scope, lane, folder, id, turn, [])
       else
         _ -> {:error, :resource}
       end
     end)
   end
 
-  defp acquisition_origin(_, _, _, _, _, _, _), do: {:ok, nil}
+  defp acquisition_origin(_, _, _, _, _, _, _, _), do: {:ok, nil}
 
   defp expected_motor_sequence(cards, %{"expected_sequence" => sequence}) do
     if cards["sequence"] == sequence,
@@ -407,7 +516,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
-  defp card_evidence(_, scope, lanes, :ft, "ordinary_text", %{"draft_source" => selected} = data) do
+  defp card_evidence(
+         owner,
+         scope,
+         lanes,
+         :ft,
+         "ordinary_text",
+         %{"draft_source" => selected} = data
+       ) do
     lane = lanes[scope]
     existing = get_in(lane, ["cardMotor", "furnishing_surface", "draftSource"])
     source = selected || existing
@@ -420,8 +536,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       when is_list(path) and length(path) <= 4 ->
         turn = get_in(TheatreStanding.current_turn(lane["cardMotor"]), ["index"]) || 0
 
-        with {:ok, %{} = folder} <- resource_path(scope, lane["folder"]["id"], path),
-             {:ok, ^descriptor} <- resource_selection(scope, folder, id, turn, []) do
+        with {:ok, %{} = folder} <- resource_path(scope, lane, lane["folder"]["id"], path),
+             {:ok, ^descriptor} <- resource_selection(owner, scope, lane, folder, id, turn, []) do
           {:ok, Map.put(data, "draft_source", source)}
         else
           _ -> {:error, "The selected File or its originating revision no longer agrees."}

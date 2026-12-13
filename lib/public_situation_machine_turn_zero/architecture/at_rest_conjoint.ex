@@ -133,7 +133,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       groundward: groundward,
       reliable_six: reliable_six,
       needle_mixing: NeedleMixingRegarding.read(cards, chart, filing),
-      string_regarding: string_regarding(cards, reference, medium, groundward, chart),
+      string_regarding:
+        string_regarding(cards, reference, medium, groundward, signed_collar, chart),
       cloth_wedgings: %{
         authority: "d891792e20bd96a361e2b0507d5a7afca722431c",
         appointment: "Sail Cloth · Pointingable Thing",
@@ -223,7 +224,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     }
   end
 
-  defp string_regarding(cards, reference, medium, groundward, chart) do
+  defp string_regarding(cards, reference, medium, groundward, signed_collar, chart) do
     here = ProjectioningManifold.reliable()["here"]
     road = (reference || %{})["road"]
 
@@ -256,7 +257,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
         source: tail["source"],
         width: tail["width"],
         center: point.(tail["center"]),
-        edge: signed(tail["edge"], chart)
+        edge: signed(tail["edge"], chart),
+        retained_yt_from_there: (signed_collar || %{})["ytTowardYt"],
+        retained_source: "CollarRegistration · YT TOWARD YT FROM THERE"
       },
       prospective_tail: if(is_map(piece["tail"]), do: piece["tail"]),
       acquired_terminal: if(road, do: point.(List.last(road["path"]))),

@@ -1,0 +1,7 @@
+# Continued Thirty-Third · reusable Projectioning
+
+Earline’s completed Special Report identifies repeated verified Eighteenth reads, duplicated chart A Computering, identical Three overlay allocations and eagerly formatted optional evidence. The ordinary producer verifies the Eighteenth file once per response and shares its result, including its unavailable result, across the three consumers. A reuses the native A result. Independent consumers keep their original fetch-and-verify entry points.
+
+A signed Conjoint session keeps one reference for each chart. Every response freshly checks the native receiver, current scoped Groundward evidence and the exact recomputed fragment. If a previously furnished reference and its geometry both agree, the server sends current material, authorship, refusal, phase and Needle evidence with the reference. Cold, crossed or stale references receive a complete authoritative reading while invalid signed elections keep their existing refusal. Return or reconnect drops the client references.
+
+The viewport holds its Three overlay while the native geometry is equal. A changed shape rebuilds it, and release disposes it. The signed machine evidence is formatted only with its disclosure open. [Earline’s Special Report and measured baselines](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5e9fbf88c73c40bac41182bd4f5e1fefa16bed88/docs/architecture/inspectioning/earline-invariant-projectioning/engineering.md)
