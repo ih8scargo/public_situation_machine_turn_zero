@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+[Bill Seventeenth · Conjoint Human Furnishing Return](one-appliance/human-furnishing-conjoint/README.md) files the integrated RE-Commissioning from Gobbs’s current executable and Earline’s independent witnesses, preserving actual fitment and consequential holds.
+
 [Bill Seventeenth · Lanterning and recursive Filing](one-appliance/human-furnishing-conjoint/lanterning-filing.md) files the signed Rays, independent upper ZERO, separate closed Head/Tail comparisons and the ROOMING-to-recursive-Filing boundary.
 
 [Bill Seventeenth · Conjoint Human Furnishing, first Inspectioning](one-appliance/human-furnishing-conjoint/checkpoint.md) files the exact served lineage, the withdrawn Pedal and existing LOCKING / Confirmationing boundaries.
