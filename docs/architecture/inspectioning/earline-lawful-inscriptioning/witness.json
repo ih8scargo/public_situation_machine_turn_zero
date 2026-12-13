@@ -1,0 +1,58 @@
+{
+  "build": "e2da875baafdca514c1bd1a4196444c2a83a12a5",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "served": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "oneAperture": true,
+      "signedDetailsOnElection": true,
+      "existingAuthoredMaterialInscription": null,
+      "exactNinthReturn": true,
+      "upperOnlyPivotLowerOriginRetained": true,
+      "held": {
+        "rememberVisible": false,
+        "recoverVisible": false
+      },
+      "exactToyBoxReturn": true,
+      "ordinaryRailOrdinal": "THREE",
+      "boundedRailStatus": "RAIL LINE · THREE · Structural Table level. From NINTH through 3 / 3 / -3 toward the Table at 6 / 3 / -2. Traversaling Seat Inscriptioning is on NINTH. The fitted Rail transfer remains open.",
+      "observedEvents": [
+        "at-rest-context",
+        "at-rest-conjoint",
+        "at-rest-architecture",
+        "at-rest-bounded-furnishing"
+      ],
+      "pageErrors": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "oneAperture": true,
+      "signedDetailsOnElection": true,
+      "existingAuthoredMaterialInscription": null,
+      "exactNinthReturn": true,
+      "upperOnlyPivotLowerOriginRetained": true,
+      "held": {
+        "rememberVisible": false,
+        "recoverVisible": false
+      },
+      "exactToyBoxReturn": true,
+      "ordinaryRailOrdinal": "THREE",
+      "boundedRailStatus": "RAIL LINE · THREE · Structural Table level. From NINTH through 3 / 3 / -3 toward the Table at 6 / 3 / -2. Traversaling Seat Inscriptioning is on NINTH. The fitted Rail transfer remains open.",
+      "observedEvents": [
+        "at-rest-context",
+        "at-rest-conjoint",
+        "at-rest-architecture",
+        "at-rest-bounded-furnishing"
+      ],
+      "pageErrors": 0
+    }
+  ]
+}
