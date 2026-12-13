@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · Central Ray, Letter Bar and Tail succession](../../engineering/hardening-appliance-hallway/one-appliance/central-ray/README.md) files the signed plate, two PRETEND TURNs, semantic controls and one successor recommendation.
+
 [Bill Sixteenth · Central Ray and Letter Bar, first Return](../../engineering/hardening-appliance-hallway/one-appliance/central-ray/checkpoint.md)
 
 [Bill Sixteenth · Conjoint Fitting Retreading FOR Gobbs](../../engineering/hardening-appliance-hallway/one-appliance/conjoint-fitting/README.md) files the signed plates, exact fitted and unfitted interfaces, and one successor charge.
