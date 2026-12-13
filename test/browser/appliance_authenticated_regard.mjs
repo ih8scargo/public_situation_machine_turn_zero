@@ -236,13 +236,14 @@ async function toyPractice(page) {
     return new Promise(resolve => app.hook.pushEvent("at-rest-toy-practice", {
       revision: app.root.dataset.build, source: app.context.selected.source,
       scope: app.context.scope, receiver_revision: app.context.receiver_revision,
-      geometry_revision: app.context.geometry_revision, ...payload
+      geometry_revision: app.context.geometry_revision, token: app.conjointRegard.toyToken, ...payload
     }, resolve))
   }, payload)
   const status = panel.locator("[data-conjoint-toy-status]")
   await press(panel.locator(":scope > summary"))
   await press(action("elect"))
   await status.getByText(/mounted near Square/).waitFor()
+  assert.match((await step({action:"near",step:0,token:"superseded"})).refusal,/exact entering NINTH/)
   assert.equal(await action("crossing").isDisabled(), true)
   assert.match((await step({action:"crossing",step:0})).refusal,/unavailable/)
   assert.match((await step({action:"near",step:2})).refusal,/standing changed/)

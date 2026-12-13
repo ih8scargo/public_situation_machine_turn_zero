@@ -100,9 +100,9 @@ export class AtRestConjoint {
     const status = this.toy.querySelector("[data-conjoint-toy-status]")
     this.toyEntry ??= copyView(appliance.model.view)
     appliance.sendPreference("at-rest-toy-practice", {
-      action, step: this.toyReading?.revision, revision: appliance.root.dataset.build,
+      action, step: this.toyReading?.revision, token: this.toyToken, revision: appliance.root.dataset.build,
       source: context.selected.source
-    }, ({reading, refusal, released, ordinary_editor: editor}) => {
+    }, ({reading, token, refusal, released, ordinary_editor: editor}) => {
       if (this.toyRequest !== request) return
       this.toyRequest = null
       if (!this.panel.open || context !== appliance.context) return
@@ -111,6 +111,7 @@ export class AtRestConjoint {
         return
       }
       this.toyReading = reading
+      this.toyToken = token
       status.textContent = editor ? "Both prepared purchases held in the rehearsal. Continue on the existing Slate." :
         reading.notice || reading.qualification
       if (released || editor) {
@@ -573,7 +574,7 @@ export class AtRestConjoint {
 
   release(notify = true, restore = true) {
     const {appliance} = this
-    this.request = this.toyRequest = this.toyReading = this.toyEntry = null
+    this.request = this.toyRequest = this.toyReading = this.toyEntry = this.toyToken = null
     if (this.toy) {
       this.toy.open = false
       this.toy.querySelector("[data-conjoint-toy-status]").textContent = ""

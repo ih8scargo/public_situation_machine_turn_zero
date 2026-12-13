@@ -371,7 +371,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     with :recognized <- identity,
          %{id: "ninth-perch", source: source} <- context.selected,
          %{} <- context.native_iii.receipt,
-         %{chart: chart, receiver: receiver} <- conjoint,
+         %{chart: chart, receiver: receiver, token: conjoint_token} <- conjoint,
          true <- receiver == context.receiver_revision,
          true <-
            current_packet?(socket, params) and params["revision"] == build and
@@ -383,32 +383,62 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         draft: RoomingFashion.draft_binding(socket.assigns.cards)
       }
 
+      token = params["token"]
+
       result =
         case {action, socket.assigns.toy_practice} do
           {"elect", _} ->
             state = AtRestBoundedFurnishing.toy_practice()
-            {:ok, state}
+            {:ok, state, Base.url_encode64(:crypto.strong_rand_bytes(12), padding: false)}
 
-          {"slate", %{receiver: ^receiver, binding: ^binding}} when is_nil(file) ->
+          {"slate",
+           %{
+             receiver: ^receiver,
+             binding: ^binding,
+             token: ^token,
+             conjoint_token: ^conjoint_token
+           }}
+          when is_nil(file) ->
             {:error,
              %{
                notice:
                  "Recover the exact authored Groundward File before continuing on the Slate."
              }}
 
-          {_, %{receiver: ^receiver, binding: ^binding, state: state}} ->
-            AtRestBoundedFurnishing.toy_purchase(state, params["step"], action, params["point"])
+          {_,
+           %{
+             receiver: ^receiver,
+             binding: ^binding,
+             state: state,
+             token: ^token,
+             conjoint_token: ^conjoint_token
+           }} ->
+            case AtRestBoundedFurnishing.toy_purchase(
+                   state,
+                   params["step"],
+                   action,
+                   params["point"]
+                 ) do
+              {:ok, next} -> {:ok, next, token}
+              refused -> refused
+            end
 
           _ ->
             {:error, %{notice: "Elect the Toy Box on the exact entering NINTH first."}}
         end
 
       case result do
-        {:ok, state} ->
+        {:ok, state, practice_token} ->
           next =
             if action in ["return", "slate"],
               do: nil,
-              else: %{receiver: receiver, binding: binding, state: state}
+              else: %{
+                receiver: receiver,
+                binding: binding,
+                state: state,
+                token: practice_token,
+                conjoint_token: conjoint_token
+              }
 
           {:reply,
            %{
@@ -417,6 +447,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                  AtRestBoundedFurnishing.toy_read(state, chart),
                  Map.take(binding, [:folder, :file])
                ),
+             token: if(next, do: practice_token),
              released: action == "return",
              ordinary_editor: action == "slate"
            }, assign(socket, toy_practice: next)}
