@@ -11,6 +11,7 @@ assert.match(build, /^[a-f0-9]{40}$/)
 const name = "synthetic-" + randomUUID().slice(0, 12)
 const password = "fixture-only-" + randomUUID()
 const practice = process.env.PSM_TOY_BOX_PRACTICE === "1"
+const lawfulInscriptioning = process.env.PSM_LAWFUL_INSCRIPTIONING === "1"
 const width = Number(process.env.PSM_VIEWPORT_WIDTH || 1280)
 const height = Number(process.env.PSM_VIEWPORT_HEIGHT || 920)
 const hasTouch = process.env.PSM_TOY_TOUCH === "1"
@@ -226,6 +227,63 @@ async function tampingPractice(page) {
   await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, entering)
 }
 
+async function inspectLawfulLocalities(page) {
+  const panel = page.locator("#at-rest-conjoint")
+  const source = panel.locator("[data-conjoint-localities]")
+  const reading = source.locator("[data-locality-witness]")
+  const file = source.locator("[data-locality-binding]")
+  const send = payload => page.locator("#at-rest-hook").evaluate((element, payload) => {
+    const app = window.liveSocket.owner(element).getHook(element).appliance
+    return new Promise(resolve => app.hook.pushEvent("at-rest-conjoint", {
+      action: "inscriptioning", revision: app.root.dataset.build, source: app.context.selected.source,
+      scope: app.context.scope, receiver_revision: app.context.receiver_revision,
+      geometry_revision: app.context.geometry_revision, token: app.conjointRegard.token, ...payload
+    }, resolve))
+  }, payload)
+  const exactEntry = await panel.locator("[data-conjoint-status]").isVisible()
+  assert.equal(exactEntry, true)
+  const standing = await read(page)
+  const aPose = await pose(page)
+  await press(source.locator(":scope > summary"))
+  await file.getByText(/View A.*personal\/garden.*Garden Notes/).waitFor()
+  const a = await send({})
+  assert.ok(a.localities.binding.file.revision)
+  assert.match((await send({token: "stale"})).refusal, /same signed NINTH/)
+  assert.match((await send({source: "foreign"})).refusal, /current signed NINTH/)
+
+  for (const [id, witness] of [["here", /CI-002/], ["seat", /intentional/],
+    ["near", /prepared purchase/i], ["crossing", /prepared purchase/i], ["slate", /TAMPING:/],
+    ["gallery", /Locative LOCK/], ["there", /BY ONE EXTENT.*35\.264389683/]]) {
+    await press(source.locator(`[data-locality-id="${id}"]`))
+    await reading.getByText(witness).waitFor()
+  }
+
+  const cages = source.locator("[data-native-cages]")
+  await press(cages.locator(":scope > summary"))
+  assert.deepEqual(await cages.locator("[data-cage-id]").allTextContents(), [
+    "17 · O · SITUATION", "18 · N · SITUATION", "19 · M · MACHINE"
+  ])
+  const take = cages.locator('[data-cage-id="inscription-letter-18"]')
+  await press(take)
+  await cages.locator("[data-native-cage-witness]").getByText(/N · SITUATION.*View A/).waitFor()
+  await press(cages.locator(":scope > summary"))
+  await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, aPose)
+  await act(page, "B")
+  await file.getByText(/View B.*personal\/garden.*Garden Notes/).waitFor()
+  const b = await send({})
+  assert.deepEqual(a.localities.binding, b.localities.binding)
+  assert.deepEqual(a.localities.three.distances, b.localities.three.distances)
+  assert.notDeepEqual(a.localities.three.point, b.localities.three.point)
+  assert.equal(b.localities.three.one_extent, null)
+  assert.deepEqual(a.cages.map(cage => [cage.id, cage.interval, cage.transverse_offset]),
+    b.cages.map(cage => [cage.id, cage.interval, cage.transverse_offset]))
+  await act(page, "A")
+  await file.getByText(/View A.*Garden Notes/).waitFor()
+  await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, aPose)
+  assert.deepEqual(await read(page), standing)
+  await press(source.locator(":scope > summary"))
+}
+
 async function toyPractice(page) {
   const panel = page.locator("[data-conjoint-toy]")
   const action = name => panel.locator('[data-conjoint-toy-action="' + name + '"]')
@@ -286,6 +344,7 @@ try {
     await tampingPractice(first)
     await conjoint(first)
   }
+  if (lawfulInscriptioning) await inspectLawfulLocalities(first)
   const fashion = first.locator("#at-rest-rooming-fashion")
   await fashion.locator(":scope > summary").press("Enter")
   await fashion.getByText(/ready for the current String/).waitFor()
@@ -343,7 +402,7 @@ try {
 
   const evidence = JSON.stringify({build, entrance, fixture: "isolated", viewport: [width, height], touch: hasTouch, twoPurchasesAndSlate: practice, ordinaryGalleryLockAndTamping: practice,
     disconnect: true, explicitRelinquishment: true, authenticatedFormerView: true,
-    laterAuthorizedDraft: true, scopedAgentDraft: true, distinctAuthorAndCustodian: true, antecedentSequence: retained.standing.sequence,
+    lawfulInscriptioning, laterAuthorizedDraft: true, scopedAgentDraft: true, distinctAuthorAndCustodian: true, antecedentSequence: retained.standing.sequence,
     laterSequence: machine.standing.sequence, differentDraftAtSameLocativeSequence: true, materialTurnHeld: true}, null, 2) + "\n"
   if (process.env.PSM_AUTH_EVIDENCE) await writeFile(process.env.PSM_AUTH_EVIDENCE, evidence)
   process.stdout.write(evidence)

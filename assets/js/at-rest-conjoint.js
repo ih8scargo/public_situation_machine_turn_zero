@@ -1,4 +1,4 @@
-import {Group, Vector3} from "three"
+import {CanvasTexture, Group, Matrix4, Mesh, MeshBasicMaterial, PlaneGeometry, SRGBColorSpace, Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
 
 const colors = [0xffd18b, 0xf2ac79, 0xe3a3a3, 0xb6d9ff, 0x91e1d1, 0xd1b7fc, 0xffc9a6, 0x97c6f5, 0xffdf9a, 0xfff0cb]
@@ -23,6 +23,30 @@ export class AtRestConjoint {
     this.offices = panel.querySelector("[data-conjoint-offices]")
     this.computering = panel.querySelector("[data-conjoint-computering]")
     this.held = panel.querySelector("[data-conjoint-held]")
+    this.localities = panel.querySelector("[data-conjoint-localities]")
+    this.cages = this.localities.querySelector("[data-native-cages]")
+    this.localityLayer = new Group()
+    this.cageLayer = new Group()
+    appliance.listen(this.localities, "toggle", () => {
+      if (this.localities.open) this.readLocalities()
+      else this.clearLocalities()
+    })
+    appliance.listen(this.cages, "toggle", () => {
+      if (!this.cages.open) this.restoreCageView()
+      this.drawCages()
+    })
+    appliance.listen(this.localities, "click", event => {
+      const cue = event.target.closest("[data-locality-id]")
+      const cage = event.target.closest("[data-cage-id]")
+      if (cue) this.highlightLocality(cue.dataset.localityId)
+      if (cage) this.inspectCage(cage.dataset.cageId, true)
+      const step = event.target.closest("[data-cage-step]")
+      if (step && this.cageReading) {
+        const index = this.cageReading.findIndex(entry => entry.id === this.activeCage)
+        const next = this.cageReading[index + Number(step.dataset.cageStep)]
+        if (next) this.inspectCage(next.id, true)
+      }
+    })
     this.stringPanel = panel.querySelector("[data-conjoint-string]")
     this.stringStatus = panel.querySelector("[data-conjoint-string-status]")
     this.stringPointer = panel.querySelector("[data-conjoint-string-pointer]")
@@ -195,9 +219,11 @@ export class AtRestConjoint {
           }))
           this.agentDrafts.hidden = drafts.length === 0
           this.summary.focus({preventScroll: true})
+          const former = retained.bearingBinding
           this.status.textContent = `Retained View ${retained.chart} · ${retained.rooming} · TURN ${retained.turn}. ` +
             `Current Machine · TURN ${current.turn}.` +
-            (retained.draftRevision !== current.draft_revision ? " The current String has advanced." : "")
+            (retained.draftRevision !== current.draft_revision ? " The current String has advanced." : "") +
+            (former ? ` Originating File · ${former.file.label} · ${former.file.revision}.` : "")
         }
         if (retained.chart !== this.chart) this.read(retained.chart, restore)
         else restore()
@@ -293,9 +319,164 @@ export class AtRestConjoint {
       this.chart = reading.chart
       this.token = token
       this.draw(reading)
+      this.readLocalities()
       this.controls()
       afterRead?.()
     })
+  }
+
+  readLocalities() {
+    const {appliance, token, chart} = this
+    if (!this.panel.open || !this.localities.open || !token || !chart) return
+    const context = appliance.context
+    const request = this.localityRequest = {}
+    appliance.sendPreference("at-rest-conjoint", {
+      action: "inscriptioning", token, source: context.selected.source, revision: appliance.root.dataset.build
+    }, ({localities, cages, refusal}) => {
+      if (this.localityRequest !== request || !this.localities.open ||
+          !this.panel.open || token !== this.token || context !== appliance.context || chart !== this.chart) return
+      this.localityRequest = null
+      const status = this.localities.querySelector("[data-locality-witness]")
+      if (refusal) {
+        this.clearLocalities()
+        status.textContent = refusal
+        return
+      }
+      this.localityReading = localities
+      this.cageReading = cages
+      this.localities.querySelector("[data-locality-phrase]").textContent = localities.phrase
+      const file = localities.binding
+      this.localities.querySelector("[data-locality-binding]").textContent = file
+        ? `View ${chart} · ${[file.folder, ...file.path].join("/")} · ${file.file.label} · ${file.file.revision}`
+        : "The signed localities can be regarded. Bind this Bearing by continuing an authorized Groundward File."
+      this.fillLocalityList("[data-locality-cues]", localities.cues.map(cue => [cue.id, cue.label]), "localityId")
+      this.fillLocalityList("[data-native-cage-order]", cages.map(cage =>
+        [cage.id, `${cage.index} · ${cage.letter} · ${cage.word}`]), "cageId")
+      if (this.activeCue) this.highlightLocality(this.activeCue)
+      this.drawCages()
+    })
+  }
+
+  fillLocalityList(selector, entries, key) {
+    const parent = this.localities.querySelector(selector)
+    // Chart changes update signed readback while preserving the same focusable native address.
+    if (parent.children.length) return
+    parent.replaceChildren(...entries.map(([id, label]) => {
+      const row = document.createElement("li")
+      const button = document.createElement("button")
+      button.type = "button"
+      button.dataset[key] = id
+      button.textContent = label
+      row.append(button)
+      return row
+    }))
+  }
+
+  highlightLocality(id) {
+    const reading = this.localityReading
+    const cue = reading?.cues.find(entry => entry.id === id)
+    if (!cue) return
+    this.activeCue = id
+    discard(this.localityLayer)
+    if (cue.native.length > 1) {
+      this.localityLayer.add(stroke(cue.native, 0xffd18b, {closed: cue.closed}))
+    } else {
+      this.localityLayer.add(marker(cue.native[0], 0xffd18b, 0.03))
+    }
+    if (!this.localityLayer.parent) this.group.add(this.localityLayer)
+    let supplemental = ""
+    if (id === "there") {
+      const {prepared, appointed_seventh: appointed, difference} = this.zeroReading.signed_resolution
+      supplemental = ` Distances HERE → S-E-A-M, THREE → HERE and THREE → S-E-A-M: ${reading.three.distances.map(n => n.toFixed(6)).join(", ")}.` +
+        ` UP BY and OUT BY · ${prepared}° PRETENDING and ${appointed}° appointed SEVENTH · directed difference ${difference.toFixed(9)}°.`
+    } else if (id === "slate") {
+      supplemental = ` TAMPING: ${reading.tamping.square.join(", ")} → ${reading.tamping.tamp.join(", ")}.`
+    }
+    this.localities.querySelector("[data-locality-witness]").textContent =
+      `${cue.source} · ${cue.invariants.join(", ")} · View ${reading.chart} · ${cue.signed.map(p => p.join(", ")).join(" → ")}. ${cue.limit}${supplemental}`
+    this.appliance.invalidate()
+  }
+
+  drawCages() {
+    if (!this.cages.open || !this.cageReading) {
+      discard(this.cageLayer)
+      return
+    }
+    if (!this.cageLayer.children.length) {
+      for (const cage of this.cageReading) {
+        const {anchor, basis, edges} = cage.native
+        for (const edge of [0, 1]) this.cageLayer.add(stroke(edges.map(pair => pair[edge]), 0x87d0c6))
+        const bitmap = document.createElement("canvas")
+        bitmap.width = bitmap.height = 128
+        const ink = bitmap.getContext("2d")
+        ink.font = "600 100px system-ui"
+        ink.textAlign = "center"
+        ink.textBaseline = "middle"
+        ink.fillStyle = "#fff8e4"
+        ink.fillText(cage.letter, 64, 66)
+        const map = new CanvasTexture(bitmap)
+        map.colorSpace = SRGBColorSpace
+        const mesh = new Mesh(new PlaneGeometry(cage.span, cage.span),
+          new MeshBasicMaterial({map, transparent: true, depthWrite: false}))
+        mesh.position.set(...anchor)
+        mesh.quaternion.setFromRotationMatrix(new Matrix4().makeBasis(...basis.map(axis => new Vector3(...axis))))
+        mesh.userData.cage = cage.id
+        this.cageLayer.add(mesh)
+      }
+      if (!this.cageLayer.parent) this.group.add(this.cageLayer)
+    }
+    if (this.activeCage) this.inspectCage(this.activeCage)
+    this.appliance.invalidate()
+  }
+
+  inspectCage(id, approach = false) {
+    const cage = this.cageReading?.find(entry => entry.id === id)
+    if (!cage) return false
+    this.activeCage = id
+    const index = this.cageReading.indexOf(cage)
+    for (const step of this.cages.querySelectorAll("[data-cage-step]"))
+      step.disabled = !this.cageReading[index + Number(step.dataset.cageStep)]
+    const chart = this.localityReading.chart
+    this.cages.querySelector("[data-native-cage-witness]").textContent =
+      `${cage.letter} · ${cage.word} · ${cage.id} · ${cage.carrier} · ${cage.source} · ${cage.invariants.join(", ")}. ` +
+      `View ${chart} · ${cage.signed.anchor.map(value => value.toFixed(6)).join(", ")} · signed transverse offset ${cage.transverse_offset.toFixed(6)}. ${cage.refusal}`
+    if (approach) {
+      this.cageEntry ??= copyView(this.appliance.model.view)
+      const {anchor, basis} = cage.native
+      const eye = new Vector3(...anchor).addScaledVector(new Vector3(...basis[2]), 0.48)
+      this.appliance.viewFrom(eye.toArray(), anchor)
+    }
+    return true
+  }
+
+  pickCage(ray, solids) {
+    if (!this.cages.open || !this.cageLayer.children.length) return false
+    const meshes = this.cageLayer.children.filter(part => part.isMesh)
+    const [hit] = ray.intersectObjects(meshes, false)
+    if (!hit || ray.intersectObjects(solids, false).some(solid => solid.distance < hit.distance - .001)) return false
+    if (!this.inspectCage(hit.object.userData.cage)) return false
+    this.cages.querySelector(`[data-cage-id="${hit.object.userData.cage}"]`)?.focus({preventScroll: true})
+    return true
+  }
+
+  restoreCageView() {
+    if (!this.cageEntry) return
+    this.appliance.model.view = this.cageEntry
+    this.cageEntry = null
+    this.appliance.invalidate()
+  }
+
+  clearLocalities() {
+    this.restoreCageView()
+    this.localityRequest = this.localityReading = this.cageReading = this.activeCue = this.activeCage = null
+    this.cages.open = false
+    for (const step of this.cages.querySelectorAll("[data-cage-step]")) step.disabled = true
+    discard(this.localityLayer)
+    discard(this.cageLayer)
+    for (const selector of ["[data-locality-phrase]", "[data-locality-binding]", "[data-locality-cues]",
+      "[data-locality-witness]", "[data-native-cage-order]", "[data-native-cage-witness]"])
+      this.localities.querySelector(selector).replaceChildren()
+    this.appliance.invalidate()
   }
 
   draw(reading) {
@@ -574,6 +755,9 @@ export class AtRestConjoint {
 
   release(notify = true, restore = true) {
     const {appliance} = this
+    this.cageEntry = null
+    this.localities.open = false
+    this.clearLocalities()
     this.request = this.toyRequest = this.toyReading = this.toyEntry = this.toyToken = null
     if (this.toy) {
       this.toy.open = false

@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestGlass,
     AtRestHarbor,
     AtRestInheritedOffices,
+    AtRestInscriptioning,
     AtRestNativeIII,
     AtRestOnOn,
     AtRestRecursive,
@@ -1266,7 +1267,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     token = Base.url_encode64(:crypto.strong_rand_bytes(15), padding: false)
     {reading, groundward} = conjoint_read(socket, basis, "A")
 
-    session = %{receiver: receiver, token: token, groundward: groundward, fragments: %{}}
+    binding = AtRestInscriptioning.binding(groundward, socket.assigns)
+
+    session = %{
+      receiver: receiver,
+      token: token,
+      groundward: groundward,
+      binding: binding,
+      fragments: %{}
+    }
+
     conjoint_packet(socket, session, "A", reading, nil)
   end
 
@@ -1290,6 +1300,24 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       _ ->
         {:reply, %{refusal: "Authenticate and elect the current signed NINTH Regard first."},
          socket}
+    end
+  end
+
+  defp conjoint_reply(socket, basis, %{"action" => "inscriptioning", "token" => token}) do
+    %{context: context, cards: cards, sources: sources, holding: holding} = socket.assigns
+    receiver = context.receiver_revision
+
+    with %{token: ^token, receiver: ^receiver, chart: chart, binding: binding} <-
+           socket.assigns.conjoint_regard,
+         ^binding <- AtRestInscriptioning.binding(conjoint_groundward(socket), socket.assigns) do
+      {:reply,
+       %{
+         localities: AtRestInscriptioning.localities(sources, cards, holding, chart, binding),
+         cages: AtRestInscriptioning.cages(basis.roundabout, chart)
+       }, socket}
+    else
+      _ ->
+        {:reply, %{refusal: "Recover the same signed NINTH and originating File first."}, socket}
     end
   end
 
@@ -1344,6 +1372,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
              "pending" => pending && Map.take(pending, ~w(id phase source)),
              "draftRevision" => FurnishingSurface.digest(reading["text"]),
              "draftBinding" => RoomingFashion.draft_binding(cards),
+             "bearingBinding" => session.binding,
              "authoredSource" => get_in(reading, ["draftSource", "descriptor"]) |> retained_file()
            }) do
       %{retained: retained}
@@ -1430,8 +1459,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     next = session |> Map.put(:chart, chart) |> put_in([:fragments, chart], fragment)
 
     {:reply,
-     %{reading: packet, token: session.token, reference: fragment.reference, reuse: reuse},
-     assign(socket, :conjoint_regard, next)}
+     %{
+       reading: Map.put(packet, :bearing_binding, session.binding),
+       token: session.token,
+       reference: fragment.reference,
+       reuse: reuse
+     }, assign(socket, :conjoint_regard, next)}
   end
 
   defp conjoint_read(socket, basis, chart) do
@@ -1498,7 +1531,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
              standing: expected
            ),
          true <- resource == Map.delete(descriptor, "preview") do
-      %{office: office, descriptor: Map.take(resource, ~w(id label source revision folder))}
+      %{
+        office: office,
+        path: path,
+        descriptor: Map.take(resource, ~w(id label source revision folder))
+      }
     else
       _ -> nil
     end
