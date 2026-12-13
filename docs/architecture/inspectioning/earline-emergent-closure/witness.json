@@ -1,0 +1,136 @@
+{
+  "build": "8c2b314ea5561a92af8418faed06af4f6a9ba247",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "served": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "exactNinthReturnAndFocus": true,
+      "upperOnlyRegarding": true,
+      "instrument": {
+        "bar": "Computatorium.reference/0 · bar",
+        "piton": "R62 · tuple:gimbalizing-piton · SIX Return",
+        "mount": null,
+        "station": 0,
+        "eye": {
+          "signed": 0.5130441023431512,
+          "parameter": 0.7117307692307696,
+          "point": [
+            3,
+            1.63,
+            -2.2882692307692305
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.4415254948590475
+          ]
+        },
+        "light": {
+          "signed": 0.6968493900160698,
+          "parameter": 1.5150842927500219,
+          "point": [
+            2.513602075535627,
+            3.222282026605916,
+            0.37574108297528297
+          ],
+          "inside": false,
+          "uv": [
+            0.3784005188839068,
+            1.2174246911141646
+          ]
+        }
+      },
+      "forwardAndBackwardHoldingRefusals": 2,
+      "noReciprocalOrSoundingWithoutElectedBar": true,
+      "preparedCoiling": {
+        "nativeClasped": false,
+        "sameStanding": true,
+        "footings": [
+          {
+            "id": "snail-radial-arc-v1/12",
+            "present": 2,
+            "awake": false,
+            "acquired": false
+          },
+          {
+            "id": "snail-radial-arc-v1/24",
+            "present": 2,
+            "awake": false,
+            "acquired": false
+          }
+        ]
+      },
+      "writes": 0,
+      "pageErrors": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "exactNinthReturnAndFocus": true,
+      "upperOnlyRegarding": true,
+      "instrument": {
+        "bar": "Computatorium.reference/0 · bar",
+        "piton": "R62 · tuple:gimbalizing-piton · SIX Return",
+        "mount": null,
+        "station": 0,
+        "eye": {
+          "signed": 0.5130441023431512,
+          "parameter": 0.7117307692307696,
+          "point": [
+            3,
+            1.63,
+            -2.2882692307692305
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.4415254948590475
+          ]
+        },
+        "light": {
+          "signed": 0.6968493900160698,
+          "parameter": 1.5150842927500219,
+          "point": [
+            2.513602075535627,
+            3.222282026605916,
+            0.37574108297528297
+          ],
+          "inside": false,
+          "uv": [
+            0.3784005188839068,
+            1.2174246911141646
+          ]
+        }
+      },
+      "forwardAndBackwardHoldingRefusals": 2,
+      "noReciprocalOrSoundingWithoutElectedBar": true,
+      "preparedCoiling": {
+        "nativeClasped": false,
+        "sameStanding": true,
+        "footings": [
+          {
+            "id": "snail-radial-arc-v1/12",
+            "present": 2,
+            "awake": false,
+            "acquired": false
+          },
+          {
+            "id": "snail-radial-arc-v1/24",
+            "present": 2,
+            "awake": false,
+            "acquired": false
+          }
+        ]
+      },
+      "writes": 0,
+      "pageErrors": 0
+    }
+  ]
+}
