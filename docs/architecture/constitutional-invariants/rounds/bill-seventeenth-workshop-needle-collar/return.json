@@ -3,7 +3,7 @@
     "path": "docs/architecture/constitutional-invariants/rounds/bill-seventeenth-workshop-needle-collar/entry.json",
     "commit": "09ff71da04d1d4510dbe57f9431fa82d1cb5b087"
   },
-  "candidate": "a143e33a7c2d436f2d3e7a4a754f0b81230fb34c",
+  "candidate": "fd82912103174f557d381d0cc7cbbdccff1122c3",
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/bill-seventeenth-workshop-needle-collar/entry.json",
     "docs/architecture/constitutional-invariants/rounds/bill-seventeenth-workshop-needle-collar/return.json",
@@ -25,7 +25,7 @@
     "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
   },
   "register": {
-    "commit": "a143e33a7c2d436f2d3e7a4a754f0b81230fb34c",
+    "commit": "fd82912103174f557d381d0cc7cbbdccff1122c3",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -275,7 +275,7 @@
     },
     "CI-025": {
       "standing": "preserved",
-      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+      "account": "The four original Sail Cloth purchases, sized .96 by .22, their source frame and prepared reciprocal chart stand. Loaded response and occupied fitted passage remain held."
     },
     "CI-026": {
       "standing": "preserved",
@@ -691,7 +691,7 @@
     },
     "CI-129": {
       "standing": "preserved",
-      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+      "account": "The signed 45 degree prepared frame remains invariant. The Human appoints 35.264389683 degrees FOR Deformationing within SEVENTH through the Collar and Sail Cloth. The mounted axis and loaded transfer are still open."
     },
     "CI-130": {
       "standing": "preserved",
@@ -761,7 +761,7 @@
   "witnesses": {
     "hosted": {
       "result": "passed",
-      "account": "Anonymous exact checkpoint and prior candidate readback passed. The amended Return and index are read back on publication.",
+      "account": "Anonymous checkpoint and prior candidate readback passed, including the conjoint plate. This Return and the public Index are read back on publication.",
       "evidence": {
         "commit": "a86f234931e87a4f2f09a9305a31273d7001fe2f",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/publication.md"
@@ -769,9 +769,9 @@
     },
     "independent": {
       "result": "passed",
-      "account": "Signed Seat, XT, Valve, directional Workshop and four purchased points reproduce from exact blobs with disjoint stock and contrary route controls. The appointed 35.264389683° target, prepared 45° and their signed common-azimuth comparator reproduce independently of prior Collar Purchase.",
+      "account": "Exact finite Seat, Footings, R62 FIVE Ray, Valve and Cloth references reproduce. The appointed elevation and its inverse are signed. The conjoint Human attachment plate retains distinct source and operative scopes.",
       "evidence": {
-        "commit": "a143e33a7c2d436f2d3e7a4a754f0b81230fb34c",
+        "commit": "fd82912103174f557d381d0cc7cbbdccff1122c3",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/evidence.json"
       }
     },
@@ -779,7 +779,7 @@
       "result": "passed",
       "account": "Isolated mix precommit 566, three focused checks, signed replay and rendered plates passed.",
       "evidence": {
-        "commit": "a143e33a7c2d436f2d3e7a4a754f0b81230fb34c",
+        "commit": "fd82912103174f557d381d0cc7cbbdccff1122c3",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/verification.json"
       }
     },
@@ -787,7 +787,7 @@
       "result": "passed",
       "account": "Isolated exact ordinary build passed at desktop and two touch dimensions. Prior pose and focus return without material Operationing.",
       "evidence": {
-        "commit": "a143e33a7c2d436f2d3e7a4a754f0b81230fb34c",
+        "commit": "fd82912103174f557d381d0cc7cbbdccff1122c3",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/native.json"
       }
     },
@@ -795,7 +795,7 @@
       "result": "passed",
       "account": "Adopted register and exact historical source hashes retained. The completed verification record tracks fresh archived Gate postflight.",
       "evidence": {
-        "commit": "a143e33a7c2d436f2d3e7a4a754f0b81230fb34c",
+        "commit": "fd82912103174f557d381d0cc7cbbdccff1122c3",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/evidence.json"
       }
     }
