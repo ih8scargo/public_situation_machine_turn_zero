@@ -1900,6 +1900,7 @@ class Aperture {
   regardReciprocalNinth() {
     if (!this.context || this.contacts.size || this.ninthDrag || this.ninthDraftPrior ||
         this.architecture || this.ribbonPreview || this.groundwardBrowse) return
+    this.conjointRegard?.close()
     this.twoOrigins?.shakeOff(false)
     if (!this.reciprocalNinth) {
       const perch = this.things.get("ninth-perch").registration.perch
@@ -1921,6 +1922,7 @@ class Aperture {
   regardNinthDraft(panel, focus) {
     if (this.ninthDraftPrior || this.contacts.size || this.ninthDrag || !this.ninthInscription ||
         !this.context || this.groundwardBrowse || this.rehearsalContact) return
+    this.conjointRegard?.close()
     const input = this.element("native-string")
     const flat = this.ninthInscription
     const output = this.element("draft-regarding")

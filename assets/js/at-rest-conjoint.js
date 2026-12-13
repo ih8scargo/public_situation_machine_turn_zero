@@ -12,19 +12,22 @@ export class AtRestConjoint {
     this.status = panel.querySelector("[data-conjoint-status]")
     this.inscription = panel.querySelector("[data-conjoint-inscription]")
     this.offices = panel.querySelector("[data-conjoint-offices]")
+    this.computering = panel.querySelector("[data-conjoint-computering]")
     this.held = panel.querySelector("[data-conjoint-held]")
     this.measures = panel.querySelector("[data-conjoint-measures]")
     appliance.listen(panel, "toggle", event => {
       if (event.target !== panel) return
-      if (panel.open && !this.token && !this.request) this.read("elect")
+      if (panel.open && !this.token && !this.request) {
+        if (appliance.ninthDraftPrior) this.status.textContent = "Return from the draft editor to regard from NINTH."
+        else this.read("elect")
+      }
       if (!panel.open) this.release()
     })
     appliance.listen(panel, "click", event => {
       const button = event.target.closest("[data-conjoint-action]")
       if (!button) return
       if (button.dataset.conjointAction === "return") {
-        this.release()
-        this.panel.open = false
+        this.close()
         panel.querySelector("summary").focus()
       } else {
         this.read(button.dataset.conjointAction)
@@ -34,8 +37,7 @@ export class AtRestConjoint {
       if (event.key !== "Escape" || !panel.open) return
       event.preventDefault()
       event.stopImmediatePropagation()
-      this.release()
-      panel.open = false
+      this.close()
       panel.querySelector("summary").focus()
     }
     appliance.listen(panel, "keydown", escape)
@@ -54,7 +56,8 @@ export class AtRestConjoint {
   read(action) {
     const {appliance, panel} = this
     const context = appliance.context
-    if (!context?.selected || context.selected.id !== "ninth-perch" || !appliance.scene || this.request) return
+    if (!context?.selected || context.selected.id !== "ninth-perch" || !appliance.scene ||
+        this.request || appliance.ninthDraftPrior) return
     const request = this.request = Symbol()
     this.bound = context
     this.controls()
@@ -108,13 +111,26 @@ export class AtRestConjoint {
       row.append(title, " · ", required)
       return row
     })
+    const {file, acquired_file: acquiredFile, folder} = reading.groundward
+    const origin = acquiredFile?.descriptor.label || file?.descriptor.label || folder?.label
+    const furnished = [
+      [reading.computing.real_real, origin || reading.groundward.standing],
+      [reading.computing.real_pretend, "Mixing Region"],
+      [reading.computing.pretend_pretend, "Main Projectioning-er"]
+    ]
+    this.computering.replaceChildren(...furnished.flatMap(([entry, locality]) => {
+      if (!entry) return []
+      const term = document.createElement("dt")
+      term.textContent = entry.office
+      const description = document.createElement("dd")
+      description.textContent = locality
+      return [term, description]
+    }))
     this.offices.replaceChildren(...officeRows)
     this.held.replaceChildren(...heldRows)
-    const folder = reading.groundward.folder?.label
-    const file = reading.groundward.acquired_file?.descriptor.label || reading.groundward.file?.descriptor.label
     this.panel.dataset.chart = reading.chart
     this.status.textContent = [
-      "View " + reading.chart, reading.material.standing, file || folder || reading.groundward.standing
+      "View " + reading.chart, reading.material.standing
     ].join(" · ")
     this.inscription.textContent = reading.material.inscription || ""
     this.inscription.hidden = !reading.material.inscription
@@ -128,6 +144,11 @@ export class AtRestConjoint {
       button.disabled = Boolean(this.request) || (action !== "elect" && (!this.token || action === this.chart))
       if (action === "elect") button.hidden = Boolean(this.token)
     }
+  }
+
+  close() {
+    this.release()
+    this.panel.open = false
   }
 
   release(notify = true) {
@@ -149,6 +170,7 @@ export class AtRestConjoint {
     delete this.panel.dataset.chart
     this.inscription.textContent = this.measures.textContent = this.status.textContent = ""
     this.inscription.hidden = true
+    this.computering.replaceChildren()
     this.offices.replaceChildren()
     this.held.replaceChildren()
     this.controls()

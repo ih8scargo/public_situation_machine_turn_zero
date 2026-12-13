@@ -616,3 +616,18 @@
   overflow: auto;
   font-variant-numeric: tabular-nums;
 }
+
+.at-rest-conjoint [data-conjoint-computering] {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: .25rem .85rem;
+}
+
+.at-rest-conjoint [data-conjoint-computering] dt {
+  color: #b6d9ff;
+  font-weight: 600;
+}
+
+.at-rest-conjoint [data-conjoint-computering] dd {
+  margin: 0 0 .35rem;
+}

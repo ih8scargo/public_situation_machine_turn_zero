@@ -55,7 +55,7 @@ try {
     page.on("websocket", socket => socket.on("framesent", ({payload}) => {
       try {
         const frame = JSON.parse(payload)
-        if (typeof frame[3] === "string" && frame[3].startsWith("at-rest-")) events.push(frame[3])
+        if (frame[3] === "event" && frame[4]?.event?.startsWith("at-rest-")) events.push(frame[4].event)
       } catch {}
     }))
     const $ = id => page.locator("#at-rest-" + id)
