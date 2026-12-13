@@ -2,9 +2,11 @@ import assert from "node:assert/strict"
 import {writeFile} from "node:fs/promises"
 
 const origin = "http://127.0.0.1:4402"
-const build = "e2da875baafdca514c1bd1a4196444c2a83a12a5"
+const original = "e2da875baafdca514c1bd1a4196444c2a83a12a5"
+const successor = "28c8425ec29890432edca39ae577315e1ecb21fe"
 const geometry = "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
-const [output] = process.argv.slice(2)
+const [output, build = original] = process.argv.slice(2)
+assert.ok([original, successor].includes(build))
 assert.equal((await (await fetch(origin + "/machine/status")).text()).trim(), "PSM private appliance " + build)
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT ?? "playwright")
 const browser = await chromium.launch({
@@ -134,6 +136,8 @@ async function ordinary(width, height, touch) {
       recoverVisible: await action("recover-regard").isVisible()
     }
     assert.equal(held.rememberVisible || held.recoverVisible, false)
+    const anonymousPairedPurchaseVisible = await conjoint.locator("[data-conjoint-toy]").isVisible()
+    assert.equal(anonymousPairedPurchaseVisible, false)
     await use(action("return"))
     await conjoint.and(page.locator(":not([open])")).waitFor()
     assert.deepEqual(await state(), perch)
@@ -167,6 +171,7 @@ async function ordinary(width, height, touch) {
       existingAuthoredMaterialInscription: text.trim() || null, exactNinthReturn: true,
       upperOnlyPivotLowerOriginRetained: true, held, exactToyBoxReturn: true,
       ordinaryRailOrdinal: toy.rail.station.ordinal, boundedRailStatus: toy.status,
+      anonymousPairedPurchaseVisible,
       observedEvents: [...new Set(observed)], pageErrors: errors.length
     }
   } finally {
