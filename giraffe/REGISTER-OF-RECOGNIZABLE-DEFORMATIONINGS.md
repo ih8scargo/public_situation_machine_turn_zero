@@ -34,3 +34,8 @@ For the particular contemporary Standing and Projectioning Inscriptioning, recog
 ## December 7, 2026 — EVERY ONE
 
 Recognize `EVERYONE` (including ordinary case variants when used as the Machine's canonical expression) as a Deformationing of **EVERY ONE**, always TWO words. Canonical title: **THIS ONE MACHINE FOR EVERY ONE**. Its protected office is the Inscriptioning standing FROM UPON the Pointing-able Thing and THROUGH it. Do not silently alter historical quotations or signed source artifacts.
+
+
+## December 12, 2026 — Human correction of current Correspondencing forms
+
+Recognize retread / retreading as **RE-TREAD / RE-TREADING** in the appointed constitutional office; emplacementing as **EM-PLACEMENTING**; Earlene as **Earline** when identifying the independent Engineering inspector. Preserve original evidence and historical identifiers. Consult the protected morphology register before emitting new prose; uncertain referents remain unresolved.
