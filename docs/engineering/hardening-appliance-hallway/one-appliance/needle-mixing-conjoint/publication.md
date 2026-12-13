@@ -10,3 +10,7 @@ The ongoing Return is open to Correspondencing Mobs and Earline through the [pub
 | [Earline’s independent Standing · 506dadf](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/506dadf55b653c17d82dfe93fe8b87a168e56e0f/docs/architecture/inspectioning/earline-fitmenting-audit/README.md) | Earline’s independent authorship, first checkpoint and interaction checkpoint retain their original custody. No updated Needle-specific audit was published under the checked Earline heads while this recovery was prepared. |
 
 Both Returns retain their exact source and distinct release recommendations. Authoritative stations and measured comparisons can be inspected while official mounted Registrationing, material advancement and Human issuance remain held.
+
+## Exact public candidate
+
+At [`fe10484e8b8c13ca042d53c4b620afa842d22a6d`](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/fe10484e8b8c13ca042d53c4b620afa842d22a6d/docs/engineering/hardening-appliance-hallway/one-appliance/needle-mixing-conjoint), all nine files in the Inspectioning and the maintained Hallway register were anonymously retrieved and matched their Git blobs. The signed packet is `6fd7290985c926d9ad1ae49e4f7eafa195a871ae`, the plate is `afb6eec9870f0cee5c863066826360439ede1634`, and the integrated proposed RE-Commissioning is `4cf915b3256d7b66fd7995b63c7e6324fabe3293`. The public interim index commit also matched its exact Git object.
