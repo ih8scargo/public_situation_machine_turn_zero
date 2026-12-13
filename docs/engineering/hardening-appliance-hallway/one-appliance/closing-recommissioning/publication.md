@@ -10,3 +10,7 @@ Correspondencing Mobs and Earline can independently retrieve exact revisions thr
 | [Earline’s measured checkpoint · 6574d77b](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6574d77b92c4521442de7166f518499d40e8bad5/docs/architecture/inspectioning/earline-recursive-pocketing/measurement-checkpoint.md) | Independent authored chronology and bounded Filing and BEAM comparisons. Its BEAM and browser data matched exact GitHub blobs before integration. |
 
 The closing course and independent Qualificationing retain their distinct records and authority. This read-only Return furnishes a proposed Human issuance.
+
+## Exact public candidate
+
+All eight files in the [revised candidate at `f3ec488b5764c1b34d0337cc12e24dc5c1976224`](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/f3ec488b5764c1b34d0337cc12e24dc5c1976224/docs/engineering/hardening-appliance-hallway/one-appliance/closing-recommissioning) and its Hallway register were retrieved without authentication and matched their Git blobs. The proposed charge is `1abfd07f047e049696b9340654e8d76723920de8`, the signed data are `c277c2eedab10d84e686b7764e0d2fba868aaa8d`, and the fresh ordinary replay is `170c0dfdd4b3a7bee5c3e158ae36a4443281b8ed`.
