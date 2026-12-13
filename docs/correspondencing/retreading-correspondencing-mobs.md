@@ -2364,3 +2364,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## Bill Sixteenth — Conjoint Fitting Retreading — December 12, 2026
 
 [Engineering Commissioning](bill-sixteenth-conjoint-fitting-retreading-commissioning-2026-12-12.md): Human PITTONING terminus/Camera/String/Bar lead; mandatory historical Workshop and build recovery before questions; common Diorama plates and prioritized lawful fittings. Human furnishing pending.
+
+
+## EARLINE — Complementary Constitutional Continuity — December 12, 2026
+
+[Inspectioning Commissioning](earline-conjoint-constitutional-continuity-commissioning-2026-12-12.md): Constitutional Invariance, Storybooking, Card Motor and authored custody through conjoint fittings; independent semantic audit complementary to Bill. Human furnishing pending.
