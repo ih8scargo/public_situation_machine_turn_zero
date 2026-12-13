@@ -1,0 +1,109 @@
+{
+  "build": "fb64afe4789287271ce34316d3e68a94aafea95a",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "served": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "keyboard and pointer",
+      "sourceLabels": [
+        "17 · O · SITUATION",
+        "18 · N · SITUATION",
+        "19 · M · MACHINE"
+      ],
+      "authenticatedFileOffered": false,
+      "signedThereDisclosedWithOneExtentOpen": true,
+      "accessibleN18AndForwardBackward": true,
+      "projectedN18Center": {
+        "x": 640.0000000000006,
+        "y": 274.359375,
+        "insideCanvas": true,
+        "inViewport": true,
+        "canvasReceivesCenter": false,
+        "coveringElement": {
+          "tag": "SPAN",
+          "id": null,
+          "classes": [
+            "at-rest-cob-action"
+          ]
+        }
+      },
+      "centerPickFocus": null,
+      "exactCageApproachReturn": true,
+      "exactNinthReturnAndFocus": true,
+      "totalAllowedEvents": 8,
+      "pageErrors": 0,
+      "materialWrites": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "sourceLabels": [
+        "17 · O · SITUATION",
+        "18 · N · SITUATION",
+        "19 · M · MACHINE"
+      ],
+      "authenticatedFileOffered": false,
+      "signedThereDisclosedWithOneExtentOpen": true,
+      "accessibleN18AndForwardBackward": true,
+      "projectedN18Center": {
+        "x": 207.00000000000085,
+        "y": 314.140625,
+        "insideCanvas": true,
+        "inViewport": true,
+        "canvasReceivesCenter": false,
+        "coveringElement": {
+          "tag": "DIV",
+          "id": null,
+          "classes": [
+            "at-rest-source-detail"
+          ]
+        }
+      },
+      "centerPickFocus": null,
+      "exactCageApproachReturn": true,
+      "exactNinthReturnAndFocus": true,
+      "totalAllowedEvents": 8,
+      "pageErrors": 0,
+      "materialWrites": 0
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "touch",
+      "sourceLabels": [
+        "17 · O · SITUATION",
+        "18 · N · SITUATION",
+        "19 · M · MACHINE"
+      ],
+      "authenticatedFileOffered": false,
+      "signedThereDisclosedWithOneExtentOpen": true,
+      "accessibleN18AndForwardBackward": true,
+      "projectedN18Center": {
+        "x": 422.00000000000074,
+        "y": 194.546875,
+        "insideCanvas": true,
+        "inViewport": true,
+        "canvasReceivesCenter": false,
+        "coveringElement": {
+          "tag": "P",
+          "id": "at-rest-office",
+          "classes": []
+        }
+      },
+      "centerPickFocus": null,
+      "exactCageApproachReturn": true,
+      "exactNinthReturnAndFocus": true,
+      "totalAllowedEvents": 8,
+      "pageErrors": 0,
+      "materialWrites": 0
+    }
+  ]
+}
