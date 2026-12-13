@@ -329,3 +329,5 @@ The source authority is [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md)
 - [Bill Seventeenth — Conjoint Needle–Mixing Region Inspectioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5013a90ca54080107b76cf9b37d5638dff2cb0c9/docs/correspondencing/bill-seventeenth-needle-mixing-conjoint-recommissioning-2026-12-12.md) — Human commissioning; independent parallel audit retained.
 
 - [Earline — Conjoint Filing, Geometry and Human Furnishing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d891792e20bd96a361e2b0507d5a7afca722431c/docs/correspondencing/earline-conjoint-filing-and-human-furnishing-2026-12-12.md) — Independent Inspectioning and Qualificationing atlas commissioning.
+
+- [Earline — Recursive Pocketing and Computational Efficiency Qualificationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b909416ecb62f4c324da3097375fe896a202e7a4/docs/correspondencing/earline-recursive-pocketing-and-computational-efficiency-2026-12-13.md) — Human-issued independent audit.
