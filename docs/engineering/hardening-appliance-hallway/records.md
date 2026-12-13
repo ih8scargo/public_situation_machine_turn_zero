@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+[Bill Seventeenth · PITTONING, authenticated Human Return and Lanterning](one-appliance/human-furnishing-conjoint/profile-lanterning-cross-read.md) files the public cross-read, verified profile custody and the remaining exact Return witness.
+
 [Bill Seventeenth · Conjoint Human Furnishing Return](one-appliance/human-furnishing-conjoint/README.md) files the integrated RE-Commissioning from Gobbs’s current executable and Earline’s independent witnesses, preserving actual fitment and consequential holds.
 
 [Bill Seventeenth · Lanterning and recursive Filing](one-appliance/human-furnishing-conjoint/lanterning-filing.md) files the signed Rays, independent upper ZERO, separate closed Head/Tail comparisons and the ROOMING-to-recursive-Filing boundary.
