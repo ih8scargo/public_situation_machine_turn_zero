@@ -413,6 +413,22 @@
           <button type="button" data-conjoint-action="A" disabled>Regard FROM HERE</button>
           <button type="button" data-conjoint-action="B" disabled>Regard FROM OVER ACROSS</button>
           <button type="button" data-conjoint-action="return" disabled>Exact Return</button>
+          <button
+            :if={@identity == :recognized}
+            type="button"
+            data-conjoint-action="remember-regard"
+            disabled
+          >
+            Retain this Regard
+          </button>
+          <button
+            :if={@identity == :recognized}
+            type="button"
+            data-conjoint-action="recover-regard"
+            disabled
+          >
+            Regard my retained Bearing
+          </button>
         </div>
         <ul data-conjoint-offices aria-label="Apparatus in this Regard"></ul>
         <dl data-conjoint-filing></dl>

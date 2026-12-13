@@ -4,8 +4,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.CoStewardingProfile do
   use Ecto.Schema
   import Ecto.Query
 
-  alias PublicSituationMachineTurnZero.Architecture.SeatEqualization
-  alias PublicSituationMachineTurnZero.Grounding.Standing
+  alias PublicSituationMachineTurnZero.Architecture.{CardMotor, RoomingFashion, SeatEqualization}
+  alias PublicSituationMachineTurnZero.Grounding.{Operation, Standing}
   alias PublicSituationMachineTurnZero.Repo
 
   @ttl 86_400
@@ -128,6 +128,58 @@ defmodule PublicSituationMachineTurnZero.Grounding.CoStewardingProfile do
   end
 
   def relinquish(_), do: :ok
+
+  @doc "Keep the elected Human Regard in the same authenticated Groundward Standing."
+  def remember_regard(entrance, [scope, revision, sequence], snapshot) do
+    case active(entrance) do
+      %__MODULE__{owner_id: owner} = authorized ->
+        Repo.transaction(fn ->
+          with %Standing{revision: ^revision} = row <- lock_standing(owner),
+               %__MODULE__{session_digest: digest, expires_at: expires} <-
+                 Repo.get(__MODULE__, owner, log: false),
+               true <-
+                 digest == authorized.session_digest and
+                   DateTime.compare(expires, DateTime.utc_now()) == :gt,
+               %{"scope" => ^scope, "folder" => %{} = folder} = lane <-
+                 Operation.readback(row.standing, row.revision),
+               cards = lane["cardMotor"] || CardMotor.initial(),
+               true <- cards["sequence"] == sequence,
+               true <- snapshot["draftBinding"] == RoomingFashion.draft_binding(cards) do
+            retained =
+              Map.merge(snapshot, %{
+                "scope" => scope,
+                "folder" => folder["id"],
+                "revision" => revision,
+                "sequence" => sequence
+              })
+
+            row
+            |> Ecto.Changeset.change(
+              standing: Map.put(row.standing, "authenticatedRegard", retained)
+            )
+            |> Repo.update!(log: false)
+
+            retained
+          else
+            _ -> Repo.rollback(:stale_regard)
+          end
+        end)
+
+      _ ->
+        {:error, :unauthorized}
+    end
+  end
+
+  @doc "Read the historical Regard without resuming any of its prior operations."
+  def retained_regard(entrance) do
+    with %__MODULE__{owner_id: owner} <- active(entrance),
+         %Standing{standing: standing} <- Repo.get(Standing, owner, log: false),
+         %{} = retained <- standing["authenticatedRegard"] do
+      {:ok, retained}
+    else
+      _ -> {:error, :no_retained_regard}
+    end
+  end
 
   defp issue(profile, standing, opts) do
     raw = Base.url_encode64(:crypto.strong_rand_bytes(32), padding: false)

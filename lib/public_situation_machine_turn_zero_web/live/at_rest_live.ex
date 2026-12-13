@@ -24,6 +24,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     SituatedCamera,
     FurnishingSurface,
     HelicalNext,
+    InauguralComingAboard,
+    SeventhStaging,
     CardMotor,
     EncompassingCards,
     OperativeAtRest,
@@ -33,6 +35,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     TransverseCircuit,
     RoundaboutRegarding,
     ResponsiveApproach,
+    RoomingFashion,
     TunnelingReference,
     TwoZeroLocalities
   }
@@ -1158,6 +1161,29 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     conjoint_packet(socket, session, "A", reading, nil)
   end
 
+  defp conjoint_reply(socket, _basis, %{"action" => action, "token" => token} = params)
+       when action in ["remember-regard", "recover-regard"] do
+    %{context: context, conjoint_regard: session, owner: owner, identity: identity} =
+      socket.assigns
+
+    receiver = context.receiver_revision
+
+    case session do
+      %{token: ^token, receiver: ^receiver} when identity == :recognized ->
+        result =
+          case action do
+            "remember-regard" -> remember_regard(socket, session, params["pose"])
+            "recover-regard" -> recover_regard(owner, context, socket.assigns.cards)
+          end
+
+        {:reply, result, socket}
+
+      _ ->
+        {:reply, %{refusal: "Authenticate and elect the current signed NINTH Regard first."},
+         socket}
+    end
+  end
+
   defp conjoint_reply(socket, basis, %{"action" => action, "token" => token} = params) do
     receiver = socket.assigns.context.receiver_revision
 
@@ -1185,6 +1211,77 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp conjoint_reply(socket, _basis, _params),
     do: {:reply, %{refusal: "Elect a registered read-only NINTH Regarding."}, socket}
 
+  defp remember_regard(socket, session, pose) do
+    %{context: context, cards: cards, owner: owner} = socket.assigns
+    reading = FurnishingSurface.read(cards)
+    first = AtRestNativeIII.locative_receipts(cards).first
+    current = TheatreStanding.current_turn(cards)
+    pending = SeventhStaging.current(cards)
+
+    with true <- regard_pose?(pose),
+         %{door: door, pocket: pocket, address: address} <- first,
+         {:ok, retained} <-
+           CoStewardingProfile.remember_regard(owner, Enum.take(context.receiver_revision, 3), %{
+             "pose" => pose,
+             "focus" => "ninth-conjoint-summary",
+             "chart" => session.chart,
+             "source" => context.selected.source,
+             "geometry" => context.geometry_revision,
+             "turn" => context.standing.turn,
+             "bearing" => current && current["bearing"],
+             "rooming" => door,
+             "pocketing" => %{"source" => pocket, "address" => address},
+             "phase" => InauguralComingAboard.phase(cards),
+             "pending" => pending && Map.take(pending, ~w(id phase source)),
+             "draftRevision" => FurnishingSurface.digest(reading["text"]),
+             "draftBinding" => RoomingFashion.draft_binding(cards),
+             "authoredSource" => get_in(reading, ["draftSource", "descriptor"]) |> retained_file()
+           }) do
+      %{retained: retained}
+    else
+      _ ->
+        %{
+          refusal:
+            "Recover the exact signed Holding, first Pocketing and finite Regard before retaining it."
+        }
+    end
+  end
+
+  defp recover_regard(owner, context, cards) do
+    with {:ok, retained} <- CoStewardingProfile.retained_regard(owner),
+         true <- retained["geometry"] == context.geometry_revision,
+         true <- retained["source"] == context.selected.source,
+         true <- retained["scope"] == hd(context.receiver_revision),
+         true <- regard_pose?(retained["pose"]) do
+      current =
+        Map.put(
+          context.standing,
+          :draft_revision,
+          FurnishingSurface.digest(FurnishingSurface.read(cards)["text"])
+        )
+
+      %{retained: retained, current: current}
+    else
+      _ -> %{refusal: "No exact former Regard stands for this authenticated NINTH and geometry."}
+    end
+  end
+
+  defp retained_file(%{} = file), do: Map.take(file, ~w(id source revision))
+  defp retained_file(_), do: nil
+
+  defp regard_pose?(%{
+         "center" => [x, y, z],
+         "yaw" => yaw,
+         "elevation" => elevation,
+         "range" => range,
+         "zoom" => zoom
+       }) do
+    Enum.all?([x, y, z, yaw, elevation, range, zoom], &(is_number(&1) and abs(&1) <= 10_000)) and
+      abs(elevation) <= :math.pi() / 2 and range > 0 and zoom > 0
+  end
+
+  defp regard_pose?(_), do: false
+
   @conjoint_geometry ~w(sections reliable_six workshop cloth_wedgings regarding workshop_fitment conjoint_zero appointed_body)a
 
   defp conjoint_packet(socket, session, chart, reading, client_reference) do
@@ -1204,7 +1301,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     reuse = fragment.reference == client_reference
     packet = if reuse, do: Map.drop(reading, @conjoint_geometry), else: reading
-    next = put_in(session, [:fragments, chart], fragment)
+    next = session |> Map.put(:chart, chart) |> put_in([:fragments, chart], fragment)
 
     {:reply,
      %{reading: packet, token: session.token, reference: fragment.reference, reuse: reuse},

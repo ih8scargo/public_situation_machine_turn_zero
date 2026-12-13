@@ -1,4 +1,4 @@
-import {Group} from "three"
+import {Group, Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
 
 const colors = [0xffd18b, 0xf2ac79, 0xe3a3a3, 0xb6d9ff, 0x91e1d1, 0xd1b7fc, 0xffc9a6, 0x97c6f5, 0xffdf9a, 0xfff0cb]
@@ -67,6 +67,8 @@ export class AtRestConjoint {
       if (!button) return
       if (button.dataset.conjointAction === "return") {
         this.close(true)
+      } else if (["remember-regard", "recover-regard"].includes(button.dataset.conjointAction)) {
+        this.retainedRegard(button.dataset.conjointAction)
       } else {
         this.read(button.dataset.conjointAction)
       }
@@ -79,6 +81,37 @@ export class AtRestConjoint {
     }
     appliance.listen(panel, "keydown", escape)
     appliance.listen(appliance.canvas, "keydown", escape, {capture: true})
+  }
+
+  retainedRegard(action) {
+    const {appliance} = this
+    if (!this.token || this.request || !this.chart) return
+    const context = appliance.context
+    const token = this.token
+    const {center, yaw, elevation, range, zoom} = appliance.model.view
+    appliance.sendPreference("at-rest-conjoint", {
+      action, token, source: context.selected.source, revision: appliance.root.dataset.build,
+      pose: {center: center.toArray(), yaw, elevation, range, zoom}
+    }, ({retained, current, refusal}) => {
+      if (this.token !== token || context !== appliance.context || !this.panel.open) return
+      if (refusal) {
+        this.status.textContent = refusal
+      } else if (retained && current) {
+        const restore = () => {
+          const {center, ...pose} = retained.pose
+          appliance.model.view = {...pose, center: new Vector3(...center)}
+          appliance.invalidate()
+          this.summary.focus({preventScroll: true})
+          this.status.textContent = `Retained View ${retained.chart} · ${retained.rooming} · TURN ${retained.turn}. ` +
+            `Current Machine · TURN ${current.turn}.` +
+            (retained.draftRevision !== current.draft_revision ? " The current String has advanced." : "")
+        }
+        if (retained.chart !== this.chart) this.read(retained.chart, restore)
+        else restore()
+      } else if (retained) {
+        this.status.textContent = "This Regard is retained under the authenticated Groundward Holding."
+      }
+    })
   }
 
   captureEntry() {
@@ -115,7 +148,7 @@ export class AtRestConjoint {
     this.read("elect")
   }
 
-  read(action) {
+  read(action, afterRead) {
     const {appliance, panel} = this
     const context = appliance.context
     if (!context?.selected || context.selected.id !== "ninth-perch" || !appliance.scene ||
@@ -140,7 +173,7 @@ export class AtRestConjoint {
         const held = this.references.get(reading.chart)
         if (held?.id !== reference) {
           this.references.delete(reading.chart)
-          this.read(action)
+          this.read(action, afterRead)
           return
         }
         reading = {...held.reading, ...reading}
@@ -168,6 +201,7 @@ export class AtRestConjoint {
       this.token = token
       this.draw(reading)
       this.controls()
+      afterRead?.()
     })
   }
 
