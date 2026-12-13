@@ -129,8 +129,10 @@ async function toyPractice(page) {
   const entry = await pose(page)
   const step = payload => page.locator("#at-rest-hook").evaluate((element, payload) => {
     const app = window.liveSocket.owner(element).getHook(element).appliance
-    return new Promise(resolve => app.sendPreference("at-rest-toy-practice", {
-      revision: app.root.dataset.build, source: app.context.selected.source, ...payload
+    return new Promise(resolve => app.hook.pushEvent("at-rest-toy-practice", {
+      revision: app.root.dataset.build, source: app.context.selected.source,
+      scope: app.context.scope, receiver_revision: app.context.receiver_revision,
+      geometry_revision: app.context.geometry_revision, ...payload
     }, resolve))
   }, payload)
   const status = panel.locator("[data-conjoint-toy-status]")

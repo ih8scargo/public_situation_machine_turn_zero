@@ -375,14 +375,28 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          true <- receiver == context.receiver_revision,
          true <-
            current_packet?(socket, params) and params["revision"] == build and
-             params["source"] == source do
+             params["source"] == source,
+         %{folder: %{} = folder, file: file} <- conjoint_groundward(socket) do
+      binding = %{
+        folder: folder,
+        file: file,
+        draft: RoomingFashion.draft_binding(socket.assigns.cards)
+      }
+
       result =
         case {action, socket.assigns.toy_practice} do
           {"elect", _} ->
             state = AtRestBoundedFurnishing.toy_practice()
             {:ok, state}
 
-          {_, %{receiver: ^receiver, state: state}} ->
+          {"slate", %{receiver: ^receiver, binding: ^binding}} when is_nil(file) ->
+            {:error,
+             %{
+               notice:
+                 "Recover the exact authored Groundward File before continuing on the Slate."
+             }}
+
+          {_, %{receiver: ^receiver, binding: ^binding, state: state}} ->
             AtRestBoundedFurnishing.toy_purchase(state, params["step"], action, params["point"])
 
           _ ->
@@ -392,11 +406,17 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       case result do
         {:ok, state} ->
           next =
-            if action in ["return", "slate"], do: nil, else: %{receiver: receiver, state: state}
+            if action in ["return", "slate"],
+              do: nil,
+              else: %{receiver: receiver, binding: binding, state: state}
 
           {:reply,
            %{
-             reading: AtRestBoundedFurnishing.toy_read(state, chart),
+             reading:
+               Map.merge(
+                 AtRestBoundedFurnishing.toy_read(state, chart),
+                 Map.take(binding, [:folder, :file])
+               ),
              released: action == "return",
              ordinary_editor: action == "slate"
            }, assign(socket, toy_practice: next)}
