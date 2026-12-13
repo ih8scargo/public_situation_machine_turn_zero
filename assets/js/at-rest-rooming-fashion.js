@@ -67,6 +67,12 @@ export class AtRestRoomingFashion {
     }
   }
 
+  refreshDraft() {
+    if (!this.panel.open) return
+    this.inFlight = null
+    this.request("read")
+  }
+
   act(action) {
     if (action === "return") return this.close()
     if (action === "one" || action === "two") return this.regard(action)

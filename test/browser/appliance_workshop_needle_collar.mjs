@@ -90,6 +90,7 @@ try {
     await id("groundward-open").press("Enter")
     for (const item of ["garden","plans","garden-log"])
       await id("groundward-entries").locator(`[data-id="${item}"]`).press("Enter")
+    await id("groundward-entries").locator('[data-id="garden-log"][aria-pressed="true"]').waitFor()
     await id("groundward-use").press("Enter")
     await id("groundward").waitFor({state:"hidden"})
 

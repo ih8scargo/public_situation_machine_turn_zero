@@ -114,6 +114,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
     lower = valve.route.origin
     [first | _] = InauguralComingAboard.pockets("ROOMING/01")
     door_side = CardThreshold.pocket_reference(first, [0, 0], "A")["point"]
+    [u, v] = first["halfSpans"]
+
+    pocket_face =
+      Enum.map(
+        [[-u, -v, 0], [u, -v, 0], [u, v, 0], [-u, v, 0]],
+        &CardThreshold.resolve(&1, door_side, first["basis"])
+      )
+
     terrestrial = needle.origin.first_xt.filed_terrestrial_comparison
     computer = if terrestrial, do: CardRelationings.native_point(terrestrial, chart)
     foot = needle.origin.groundward
@@ -128,7 +136,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
       cloth: cloth,
       origins: [lower, flap, upper, cloth_center],
       first_xt: [foot, computer],
-      second_xt: door_side
+      second_xt: door_side,
+      second_face: pocket_face
     }
 
     candidates =
@@ -143,6 +152,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
       authority: @fitment_authority,
       retained_cushion: Enum.map(cushion, point),
       native_mixing: Enum.map(receiver.origins, point),
+      cloth_elevation_trials: cloth_elevation_trials(cloth, point),
       candidates: candidates,
       standing: "Constructed finite trial assemblies · actual loaded qualification held",
       particular_choice:
@@ -222,7 +232,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
         actual_loaded_contact: nil
       },
       first_xt: xt(receiver.first_xt, body, point),
+      first_xt_axis: first_xt_axis(receiver.first_xt, body, point),
       second_xt: xt([receiver.second_xt], body, point),
+      second_xt_face: second_xt_face(receiver.second_xt, receiver.second_face, body, point),
       down: for(fraction <- [0, 0.25, 0.5], do: down(center, flap, cushion_depth * fraction)),
       sweep:
         for(
@@ -257,6 +269,101 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
     }
   end
 
+  defp cloth_elevation_trials([first, second, third, fourth] = cloth, point) do
+    delta = @resolutioned - @prepared
+
+    for {office, from, toward} <- [
+          {"Lower numbered purchases /1 → /3 held", first, second},
+          {"Upper numbered purchases /2 → /4 held", fourth, third}
+        ] do
+      axis = unit(sub(toward, from))
+
+      moved =
+        Enum.map(cloth, fn vertex ->
+          add(from, RoomRibbon.rotate(sub(vertex, from), axis, delta * :math.pi() / 180))
+        end)
+
+      restored =
+        Enum.map(moved, fn vertex ->
+          add(from, RoomRibbon.rotate(sub(vertex, from), axis, -delta * :math.pi() / 180))
+        end)
+
+      %{
+        source: office,
+        elevation_difference: delta,
+        axis_points: Enum.map([from, toward], point),
+        corners_before: Enum.map(cloth, point),
+        corners_after: Enum.map(moved, point),
+        native_to_numbered: [1, 3, 4, 2],
+        nodal_displacements: Enum.zip_with(cloth, moved, &norm(sub(&2, &1))),
+        inverse_residual: Enum.zip_with(cloth, restored, &norm(sub(&2, &1))) |> Enum.max(),
+        loaded_deformation: nil
+      }
+    end
+  end
+
+  defp first_xt_axis([foot, computer], body, point) when is_list(computer) do
+    {from, toward} =
+      body
+      |> Enum.chunk_every(2, 1, :discard)
+      |> Enum.flat_map(fn [a, b] ->
+        [
+          {foot, nearest(foot, a, b)},
+          {computer, nearest(computer, a, b)},
+          {nearest(a, foot, computer), a},
+          {nearest(b, foot, computer), b}
+        ] ++
+          interior_pair(foot, computer, a, b)
+      end)
+      |> Enum.min_by(fn {a, b} -> norm(sub(b, a)) end)
+
+    %{
+      native_axis: Enum.map([foot, computer], point),
+      closest_pair: Enum.map([from, toward], point),
+      finite_lateral_gap: norm(sub(toward, from)),
+      mounted: nil
+    }
+  end
+
+  defp first_xt_axis(_, _, _), do: nil
+
+  defp interior_pair(first, second, third, fourth) do
+    u = sub(second, first)
+    v = sub(fourth, third)
+    w = sub(first, third)
+    a = dot(u, u)
+    b = dot(u, v)
+    c = dot(v, v)
+    d = dot(u, w)
+    e = dot(v, w)
+    determinant = a * c - b * b
+
+    if determinant > @tolerance do
+      s = (b * e - c * d) / determinant
+      t = (a * e - b * d) / determinant
+
+      if s >= 0 and s <= 1 and t >= 0 and t <= 1,
+        do: [{add(first, scale(u, s)), add(third, scale(v, t))}],
+        else: []
+    else
+      []
+    end
+  end
+
+  defp second_xt_face(anchor, square, body, point) do
+    {station, span} = nearest_course(anchor, body)
+    axis = unit(sub(anchor, station))
+
+    %{
+      ordered_face: Enum.map(square, point),
+      tie: Enum.map([station, anchor], point),
+      span: span,
+      contact: finite_face(square, anchor, axis),
+      reverse_contact: finite_face(square, anchor, scale(axis, -1)),
+      mounted: nil
+    }
+  end
+
   defp down(center, flap, travel) do
     translated = add(center, [0, -travel, 0])
     length = norm(sub(flap, translated))
@@ -282,16 +389,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
 
   defp xt(anchors, body, point) do
     for anchor <- anchors, is_list(anchor) do
-      {station, gap} =
-        body
-        |> Enum.chunk_every(2, 1, :discard)
-        |> Enum.map(fn [from, toward] ->
-          vector = sub(toward, from)
-          t = dot(sub(anchor, from), vector) / dot(vector, vector)
-          closest = add(from, scale(vector, min(1, max(t, 0))))
-          {closest, norm(sub(anchor, closest))}
-        end)
-        |> Enum.min_by(&elem(&1, 1))
+      {station, gap} = nearest_course(anchor, body)
 
       %{
         anchor: point.(anchor),
@@ -300,6 +398,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
         mounted_face: nil
       }
     end
+  end
+
+  defp nearest_course(anchor, body) do
+    body
+    |> Enum.chunk_every(2, 1, :discard)
+    |> Enum.map(fn [from, toward] ->
+      closest = nearest(anchor, from, toward)
+      {closest, norm(sub(anchor, closest))}
+    end)
+    |> Enum.min_by(&elem(&1, 1))
+  end
+
+  defp nearest(point, from, toward) do
+    direction = sub(toward, from)
+    t = dot(sub(point, from), direction) / dot(direction, direction)
+    add(from, scale(direction, min(1, max(t, 0))))
   end
 
   defp sleeve_wall(points, [[left, _, far], [right, _, near]]) do

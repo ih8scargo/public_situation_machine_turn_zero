@@ -21,5 +21,11 @@ Both candidates reach the Valve at zero trial sweep. Both lose that finite reach
 
 The posterior-derived shaft provides more Valve radius and calls for more axial accommodation under the same DOWN travel. The sacral-derived shaft provides less radius and calls for less axial accommodation. The present evidence leaves the loaded Cushion attachment and permissible sleeve and sliding engagement underdetermined. Neither candidate is adopted as the installed joint.
 
+### XT axes and four-purchase transfer
+
+The finite Cylinder-foot-to-Terrestrial-Computer course misses each candidate’s joined Cushion–Valve–Cloth centerline by **.797756074**. The projected ties identify where a support must reach; the direct common-axis trial refuses. The second-XT tie reaches the prepared Pocketing face with **.10** edge margin and signed incidence **−.988956041**, reversed as **+.988956041**. These bounds refer to the exact stock and finite faces used in the trial. The occupied second mount retains its own support qualification.
+
+Carrying the signed −9.735610317° elevation difference about the lower numbered rail displaces the two upper purchases by **.037337105** each. Holding the upper rail instead gives the same displacement at the two lower purchases. Both rigid trial inverses recover their antecedent. A loaded supported rail and Cloth response still require the source-bound Collar and real loading witness.
+
 [human]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cf32945f4f4cbc1e0430f1fe5deedda1859e0c0c/docs/correspondencing/gobbs-workshop-needle-collar-human-issuance-addendum-2026-12-13.md
 [bill]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad10f11d38c04cfe29ba1875df2ec893e4987e68/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/README.md

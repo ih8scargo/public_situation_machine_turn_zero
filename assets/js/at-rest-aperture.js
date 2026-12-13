@@ -2282,6 +2282,7 @@ class Aperture {
         if (reply.saved) {
           if (this.conjoint && this.element("native-string").value === text) this.localDraftEdited = false
           this.acceptReply({context: reply.context})
+          this.roomingFashion?.refreshDraft()
           this.closeArchitecture()
           this.architectureAction("open", "framing", "stringing")
         } else this.element("architecture-status").textContent = reply.refusal

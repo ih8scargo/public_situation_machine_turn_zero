@@ -41,6 +41,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollarTest d
     assert a.approach.terminal_wall_camera == nil
 
     assert a.active_fitment.qualified_candidate == nil
+    [lower_hold, upper_hold] = a.active_fitment.cloth_elevation_trials
+    assert Enum.map(lower_hold.nodal_displacements, &(&1 < 1.0e-9)) == [true, true, false, false]
+    assert Enum.map(upper_hold.nodal_displacements, &(&1 < 1.0e-9)) == [false, false, true, true]
+    assert lower_hold.inverse_residual < 1.0e-9
+    assert upper_hold.inverse_residual < 1.0e-9
+
     [posterior_trial, sacral_trial] = a.active_fitment.candidates
     assert_in_delta posterior_trial.stock.length, 0.213072757526625, 1.0e-10
     assert_in_delta sacral_trial.stock.length, 0.254017715917611, 1.0e-10
@@ -75,6 +81,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollarTest d
                &(&1.finite_tie_span > 1 and is_nil(&1.mounted_face))
              )
 
+      assert here.first_xt_axis.finite_lateral_gap > 0
+
+      assert_in_delta across.first_xt_axis.finite_lateral_gap,
+                      here.first_xt_axis.finite_lateral_gap,
+                      1.0e-9
+
+      assert here.second_xt_face.contact.edge_margin > 0
+
+      assert here.second_xt_face.contact.incidence ==
+               -here.second_xt_face.reverse_contact.incidence
+
+      assert here.second_xt_face.mounted == nil
       refute here.qualified
     end
   end
