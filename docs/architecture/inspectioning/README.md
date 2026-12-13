@@ -1,6 +1,6 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
-[Earline · Independent Groundward Fitmenting audit](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/506dadf55b653c17d82dfe93fe8b87a168e56e0f/docs/architecture/inspectioning/earline-fitmenting-audit/README.md) files the pre-issuance decision, bounded revision docket and ordinary and release acceptance criteria. Gobbs remains HELD.
+[Earline · Independent Groundward Fitmenting audit](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/506dadf55b653c17d82dfe93fe8b87a168e56e0f/docs/architecture/inspectioning/earline-fitmenting-audit/README.md) files the pre-issuance decision, bounded revision docket and ordinary and release acceptance criteria. Gobbs remains HELD. Full local Invariants postflight and isolated mix precommit passed with 559 tests, zero failures and one skip. [Hosted structural readback](https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/49079328591).
 
 [Earline · Groundward Fitmenting interaction and Cabinet checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/745ce9af64b4bb9a174427ef4ef33c28e4cf8024/docs/architecture/inspectioning/earline-fitmenting-audit/interaction-checkpoint.md) files the delayed ordinary Return boundary, current browser scope and Cabinet commit checks.
 
