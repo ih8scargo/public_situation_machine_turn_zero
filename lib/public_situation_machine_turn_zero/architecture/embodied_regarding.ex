@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
     Bearingings,
     CardRelationings,
     CardThreshold,
+    Computatorium,
     FurnishingSurface,
     ProjectioningManifold,
     TraversalingPurchase
@@ -16,6 +17,71 @@ defmodule PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding do
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @tolerance 1.0e-10
+
+  @doc "The registered FROM TWO body, issuing Letter and distinct NINTH and Nozzle references."
+  def appointed(medium, origins, perch, chart) do
+    geometry = origins.transverse
+    screen = geometry.issue_monitor.native
+    [eye, eye_tip] = hd(medium["machinePiece"]["fittings"]["human-bearing"])
+    chest = origins.human.landmark.native
+    [mouth | _] = hd(CardThreshold.source()["paths"]["c-voice"])
+    [lower, upper] = Computatorium.native_world()["stock"]["cb:glass"]["bounds"]
+    [x, y, z] = scale(add(lower, upper), 0.5)
+    [left, bottom, _] = lower
+    [right, top, _] = upper
+    glass = [[left, bottom, z], [right, bottom, z], [right, top, z], [left, top, z]]
+    point = &CardRelationings.point(&1, chart)
+
+    screen_offset = fn from ->
+      delta = sub(point.(screen), point.(from))
+      %{signed: delta, extent: norm(delta)}
+    end
+
+    center = [x, y, z]
+    issuing_hit = ProjectioningManifold.incidence(glass, eye, sub(screen, eye))
+    fixed_hit = ProjectioningManifold.incidence(glass, eye, sub(eye_tip, eye))
+
+    %{
+      source:
+        "TraversalingPurchase.medium/0 · Human body source; TwoZeroLocalities.read/3 · issuing chart",
+      body: %{
+        locality: "FROM TWO",
+        seat: point.(medium["seat"]),
+        sacral: point.(medium["sacral"]),
+        hips: Map.new(medium["hips"], fn {office, native} -> {office, point.(native)} end),
+        eye: point.(eye),
+        chest: point.(chest),
+        mouth: point.(mouth),
+        to_screen: %{
+          seat: screen_offset.(medium["seat"]),
+          sacral: screen_offset.(medium["sacral"]),
+          eye: screen_offset.(eye),
+          chest: screen_offset.(chest)
+        }
+      },
+      letter: %{
+        address: [0, 0],
+        orthogonal_steps: geometry.monitor.chart_corner,
+        unit_chart: geometry.pocket.full_two_offset,
+        stock: geometry.monitor.offset,
+        stock_corner: geometry.monitor.lower_left.signed,
+        finite_pocket: geometry.pocket.finite_offset,
+        issuing_center: point.(screen)
+      },
+      glass: %{
+        center: point.(center),
+        issuing_ray: Enum.map([eye, screen], point),
+        issuing_hit: signed_hit(issuing_hit, point),
+        issuing_residual: sub(point.(issuing_hit.point), point.(center)),
+        fixed_eye_hit: signed_hit(fixed_hit, point)
+      },
+      ninth: %{source: perch.source, origin: point.(perch.origin)},
+      openings: %{
+        human: Map.take(origins.human, [:office, :issue_point, :issue_basis, :embodied_to_axial]),
+        machine: Map.drop(origins.machine, [:axial_comparison])
+      }
+    }
+  end
 
   def receiving(pocket, address, degrees, face, datum \\ "monitorPlane") do
     body = read(degrees, datum, nil, "A")

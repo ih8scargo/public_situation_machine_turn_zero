@@ -15,6 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     ConjointZero,
     ConstitutionalAlignment,
     EighteenthFiling,
+    EmbodiedRegarding,
     FurnishingSurface,
     HelicalNext,
     NinthPerch,
@@ -138,6 +139,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       needle_mixing: needle,
       workshop_fitment: WorkshopNeedleCollar.read(cards, chart, needle),
       conjoint_zero: ConjointZero.regard(medium, basis, perch, groundward, signed_collar, chart),
+      appointed_body:
+        EmbodiedRegarding.appointed(
+          medium,
+          TwoZeroLocalities.read("origins", chart, nil),
+          perch,
+          chart
+        ),
       string_regarding:
         string_regarding(cards, reference, medium, groundward, signed_collar, chart),
       cloth_wedgings: %{
@@ -160,7 +168,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
         buttoning: TheatreMotor.stationary_rule(cards),
         source: phase.source,
         pending: pending(phase, phase_context, chart),
-        pan_margin: phase.margin
+        pan_margin: phase.margin,
+        seat_pan: ConjointZero.seat_pan(chart)
       },
       route: %{
         tunnel: tunnel,

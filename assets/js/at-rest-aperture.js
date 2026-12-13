@@ -309,14 +309,6 @@ class Aperture {
     this.listen(this.element("gallery-draft"), "input", event => this.architectureAction("draft", event.target.value))
     this.listen(this.element("closure-letter"), "change", event =>
       this.requestOnOn("closure", {action: "letter", value: Number(event.target.value)}))
-    const pedal = this.element("furnishing-pedal")
-    for (const type of ["keydown", "keyup"]) this.listen(pedal, type, event => {
-      if (![" ", "Enter"].includes(event.key)) return
-      event.preventDefault()
-      if (type === "keydown" && !event.repeat) this.furnishingAction("furnishing-pedal")
-    })
-    for (const type of ["pointerdown", "pointerup", "pointercancel", "lostpointercapture"])
-      this.listen(pedal, type, event => this.furnishingPedal(event, pedal))
     const panel = this.element("current")
     for (const element of panel.querySelectorAll("[id]")) element.dataset.field = element.id.slice("at-rest-".length)
     this.signTemplate = panel.cloneNode(true)
@@ -728,11 +720,10 @@ class Aperture {
     }
   }
 
-  cancelInput({pedal = true} = {}) {
+  cancelInput() {
     this.cancelRibbonPurchase()
     this.cancelNinthDrag()
     this.cancelOnOnDrag()
-    if (pedal) this.cancelFurnishingPedal()
     this.cancelRehearsalGesture()
     this.cancelInscription()
     const ids = [...this.contacts.keys()]
@@ -788,7 +779,7 @@ class Aperture {
       this.placeLabelsIfReady()
       return
     }
-    if (this.bounds) this.cancelInput({pedal: false})
+    if (this.bounds) this.cancelInput()
     this.bounds = bounds
     this.renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2))
     this.renderer.setSize(bounds.width, bounds.height, false)
@@ -1201,7 +1192,7 @@ class Aperture {
     const theatre = event.target.closest("button[data-theatre]")
     const ribbon = event.target.closest("button[data-ribbon]")
     const architecture = event.target.closest("button[data-architecture]")
-    if (architecture && (architecture.dataset.architecture !== "furnishing-pedal" || event.detail === 0))
+    if (architecture)
       this.architectureAction(architecture.dataset.architecture, architecture.dataset.value, undefined, event)
     if (ribbon) this.ribbonAction(ribbon.dataset.ribbon)
     if (theatre) this.showTheatre(theatre.dataset.theatre)
@@ -2388,43 +2379,12 @@ class Aperture {
       this.furnishing.pivot(table, Number(direction))
     }
     if (action === "furnishing-side") this.furnishing.reciprocal()
-    if (action === "furnishing-support") this.furnishing.appointSupport()
-    if (action === "furnishing-pedal") this.furnishing.pedal(this.furnishing.pressed ? "release" : "press")
-    if (action === "furnishing-cancel") this.furnishing.pedal("cancel")
     this.renderArchitecture()
-  }
-
-  furnishingPedal(event, button) {
-    if (this.furnishing?.source.mode !== "pedal") return
-    if (event.type === "pointerdown" && event.isPrimary && event.button === 0 && this.furnishingPress == null) {
-      this.furnishingPress = event.pointerId
-      button.setPointerCapture(event.pointerId)
-      this.furnishing.pedal("press")
-    } else if (this.furnishingPress === event.pointerId) {
-      this.furnishingPress = null
-      if (event.type === "pointerup") {
-        if (this.furnishing.pressed) this.furnishing.pedal("release")
-      } else this.furnishing.pedal("cancel")
-    } else return
-    this.renderArchitecture()
-  }
-
-  cancelFurnishingPedal() {
-    if (this.furnishing?.source.mode !== "pedal") return
-    const button = this.element("furnishing-pedal")
-    const pointer = this.furnishingPress
-    this.furnishingPress = null
-    if (pointer != null && button.hasPointerCapture(pointer)) button.releasePointerCapture(pointer)
-    if (this.furnishing.pressed) {
-      this.furnishing.pedal("cancel")
-      this.renderArchitecture()
-    }
   }
 
   closeFurnishing(focus = true, all = false) {
     this.furnishingRequest = null
     if (!this.furnishing) return
-    this.cancelFurnishingPedal()
     let prior
     do {
       prior = this.furnishingHistory.pop()
@@ -2442,10 +2402,6 @@ class Aperture {
   escapeFurnishing() {
     if (this.furnishingRequest) {
       this.furnishingRequest = null
-      return true
-    }
-    if (this.furnishingPress != null) {
-      this.cancelFurnishingPedal()
       return true
     }
     if (!this.furnishing) return false
@@ -2652,10 +2608,9 @@ class Aperture {
     for (const tools of panel.querySelectorAll("[data-architecture-section]"))
       tools.hidden = tools.dataset.architectureSection !== (furnishing ? "furnishing" : reading.section)
     this.element("furnishing-tables").hidden = furnishing?.mode !== "tables"
-    this.element("furnishing-pedal-tools").hidden = furnishing?.mode !== "pedal"
     this.element("furnishing-gauge").hidden = furnishing?.mode !== "gauge"
     const previous = this.furnishingHistory.at(-1)?.previous?.source.mode
-    const priorLabel = {toy: "Rail THREE", tables: "Table Regards", pedal: "PRETEND Pedal", gauge: "prior Gauge"}[previous]
+    const priorLabel = {toy: "Rail THREE", tables: "Table Regards", gauge: "prior Gauge"}[previous]
     const returnLabel = priorLabel ?? (reading.seat ? "Seat-back" : "held Regarding")
     this.element("toy-return").textContent = `Return to ${returnLabel}`
     if (furnishing?.mode === "tables") {
@@ -2670,12 +2625,6 @@ class Aperture {
       up.textContent = furnishing.tableUp ? "Return to preceding Table Regard" : "45° UP TOWARD right"
       this.element("table-course-reading").textContent = furnishing.tableUp ?
         "Four underside support marks and XT WEDGING. Named contact and load path remain open." : ""
-    }
-    if (furnishing?.mode === "pedal") {
-      const pedal = this.element("furnishing-pedal")
-      pedal.setAttribute("aria-pressed", String(furnishing.pressed))
-      pedal.textContent = furnishing.pressed ? "Release PRETEND Pedal" : "Press PRETEND Pedal"
-      this.element("furnishing-foot").setAttribute("aria-pressed", String(furnishing.support))
     }
     for (const choice of panel.querySelectorAll("[data-architecture=bellows-hold]"))
       choice.setAttribute("aria-pressed", String(choice.dataset.value === reading.hold))

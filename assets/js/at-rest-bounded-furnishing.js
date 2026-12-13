@@ -30,9 +30,6 @@ export class BoundedFurnishing {
     this.side = "A"
     this.tableStation = null
     this.tableUp = false
-    this.support = false
-    this.pressed = false
-    this.pedalStatus = null
     if (source.mode === "gauge") {
       this.gauge = {address: 12, pivot: 0, refusal: false, reciprocal: false, fraction: "held", ...priorGauge}
     }
@@ -42,8 +39,7 @@ export class BoundedFurnishing {
   view() {
     if (this.gauge) return [[7.1,4.8,0.2], [3.7,2.4,-2.5]]
     if (this.source.mode === "tables") return [[9,7,8], [3,3,-1.6]]
-    if (this.source.mode === "toy") return [[6,4.3,2], this.source.rail.station.point]
-    return [[4.1,1.8,-1.8], this.source.pedal.contact.point]
+    return [[6,4.3,2], this.source.rail.station.point]
   }
 
   pivot(table, direction) {
@@ -91,26 +87,9 @@ export class BoundedFurnishing {
     return null
   }
 
-  appointSupport() {
-    this.support = !this.support
-    this.pedal("cancel")
-  }
-
-  pedal(action) {
-    if (action === "press") {
-      this.pressed = this.support
-      this.pedalStatus = this.support ? "PRETEND Pedal at its finite Seat Pan contact." :
-        "Elect the opposite Foot support comparison before pressing the PRETEND Pedal."
-    } else {
-      this.pressed = false
-      this.pedalStatus = action === "release" ? "Pedal released to its exact prior point." : null
-    }
-    this.draw()
-  }
-
   draw() {
     discard(this.group)
-    const {mode, rail, tables, seam, pedal, gauge, from_here: origin} = this.source
+    const {mode, rail, tables, seam, gauge, from_here: origin} = this.source
     this.group.add(marker(origin, gold, .055))
     if (mode === "gauge") {
       const {station, finite} = this.gaugeReading()
@@ -149,30 +128,20 @@ export class BoundedFurnishing {
           this.group.add(stroke(course.xt, mint))
         }
       }
-    } else {
-      const {from, toward, point} = pedal.contact
-      this.group.add(stroke([from, toward], gold, comparison), marker(point, blocked, .025),
-        marker(this.pressed ? toward : from, gold, .045),
-        new THREE.Box3Helper(new THREE.Box3(...pedal.opposite_support.bounds.map(p => new THREE.Vector3(...p))),
-          this.support ? mint : stock))
     }
   }
 
   marks() {
-    const {mode, rail, tables, pedal, gauge} = this.source
+    const {mode, rail, tables, gauge} = this.source
     if (mode === "gauge") return [[gauge.section[0], "Oscillationing Airiness Gauge"],
       [gauge.perch.origin, "NINTH · EIGHTH reciprocal Bearing"]]
     if (mode === "toy") return [[rail.station.point, "RAIL LINE · THREE"], [rail.seat.anchor, rail.seat.inscription]]
-    if (mode === "tables") return Object.entries(tables).map(([id, table]) =>
+    return Object.entries(tables).map(([id, table]) =>
       [table.pivots[this.pivots[id]].target, `XT TOWARD YT · ${table.label}`])
-    const bounds = pedal.opposite_support.bounds
-    const axle = bounds[0].map((value,i) => (value + bounds[1][i]) / 2)
-    return [[this.pressed ? pedal.contact.toward : pedal.contact.from, "RE-STEPPING Pedal · PRETEND"],
-      [axle, pedal.opposite_support.label]]
   }
 
   read() {
-    const {mode, held, rail, tables, pedal, gauge, angle} = this.source
+    const {mode, held, rail, tables, gauge, angle} = this.source
     if (mode === "gauge") {
       const {station, finite, variance} = this.gaugeReading()
       const signed = this.gauge.reciprocal ? gauge.b : gauge.a
@@ -193,24 +162,19 @@ export class BoundedFurnishing {
         `From NINTH through ${coordinates(rail.station.point)} toward the Table at ${coordinates(rail.table.point)}. ` +
         "Traversaling Seat Inscriptioning is on NINTH. The fitted Rail transfer remains open."}
     }
-    if (mode === "tables") {
-      const table = tables[this.table]
-      const regard = table.pivots[this.pivots[this.table]]
-      const displayed = this.side === "A" ? regard.target : regard.reciprocal
-      const monitorStop = this.monitorStop(regard)
-      return {mode, held, tables, angle, pivots: {...this.pivots}, selected: this.table, side: this.side,
-        monitorStop, tableStation: this.tableStation, tableUp: this.tableUp, course: this.source.course,
-        status: `${table.label} · ${regard.hit?.inside && regard.hit.parameter > 0 ? "finite Eye aim" : "Eye aim refuses"} ` +
-          `${this.side} ${coordinates(displayed)}.${this.side === "B" ? " Reciprocal reading of the displayed A geometry." : ""} ` +
-          `Independent Light ${table.light?.inside && table.light.parameter > 0 ?
-            "meets the comparison face" : "has no forward finite hit"}. ` +
-          (monitorStop ? "The Eye comparison stops at the opaque Monitor. " : "") +
-          "Both Table charts hold their source geometry."}
-    }
-    return {mode, held, pedal, support: this.support, pressed: this.pressed,
-      point: this.pressed ? pedal.contact.toward : pedal.contact.from,
-      status: `${this.pedalStatus ?? "PRETEND RE-STEPPING Pedal."} Opposite Foot rest at the Square Axle is a support comparison. ` +
-        "Mounted Foot contact and consequential receipt remain open."}
+    const table = tables[this.table]
+    const regard = table.pivots[this.pivots[this.table]]
+    const displayed = this.side === "A" ? regard.target : regard.reciprocal
+    const monitorStop = this.monitorStop(regard)
+    return {mode, held, tables, angle, pivots: {...this.pivots}, selected: this.table, side: this.side,
+      monitorStop, tableStation: this.tableStation, tableUp: this.tableUp, course: this.source.course,
+      status: `${table.label} · ${regard.hit?.inside && regard.hit.parameter > 0 ? "finite Eye aim" : "Eye aim refuses"} ` +
+        `${this.side} ${coordinates(displayed)}.${this.side === "B" ? " Reciprocal reading of the displayed A geometry." : ""} ` +
+        `Independent Light ${table.light?.inside && table.light.parameter > 0 ?
+          "meets the comparison face" : "has no forward finite hit"}. ` +
+        (monitorStop ? "The Eye comparison stops at the opaque Monitor. " : "") +
+        "Both Table charts hold their source geometry."}
+
   }
 
   destroy() {

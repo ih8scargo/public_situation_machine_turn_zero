@@ -589,58 +589,16 @@ try {
       await press("furnishing-return")
       assert.deepEqual(await read(),selectedScan)
 
-      const pedal = await openFurnishing("pedal")
-      assert.equal(pedal.pedal.opposite_support.stock,"cb:square-axle")
-      assert.equal(pedal.pedal.opposite_support.mounted_contact,null)
-      assert.equal(pedal.pedal.native_refusal.margin,-.15)
-      const pedalButton = button("furnishing-pedal")
-      const settlePedal = async (pressed, point) => {
-        await page.waitForFunction(({pressed, point}) => {
-          const reading = JSON.parse(document.querySelector("#at-rest-aperture").dataset.furnishingReading)
-          const control = document.querySelector("#at-rest-furnishing-pedal")
-          return reading.pressed === pressed && control.getAttribute("aria-pressed") === String(pressed) &&
-            reading.point.every((coordinate, index) => coordinate === point[index])
-        }, {pressed, point})
-      }
-      await pedalButton.press("Enter")
-      assert.equal((await furnished()).pressed,false)
-      assert.match((await furnished()).status,/opposite Foot support comparison before pressing/)
-      await press("furnishing-support")
-      await page.waitForFunction(() => document.querySelector("#at-rest-furnishing-foot")
-        .getAttribute("aria-pressed") === "true")
-      await pedalButton.press("Space")
-      await settlePedal(true, pedal.pedal.contact.toward)
-      const pressed = await furnished()
-      assert.equal(pressed.pressed,true)
-      assert.deepEqual(pressed.point,pedal.pedal.contact.toward)
-      await hook.evaluate(el => {
+      assert.equal(await panel.locator('[data-architecture="furnishing-open"][data-value="pedal"]').count(),0)
+      const pedalRefusal = await hook.evaluate(el => {
         const app = window.liveSocket.owner(el).getHook(el).appliance
-        const {x,y,width,height} = app.bounds
-        app.bounds = {x:x+1,y,width,height}
-        app.resize()
+        return new Promise(resolve => app.hook.pushEvent("at-rest-bounded-furnishing", {mode:"pedal"}, resolve))
       })
-      await settlePedal(true, pedal.pedal.contact.toward)
-      await pedalButton.press("Space")
-      await settlePedal(false, pedal.point)
-      assert.deepEqual((await furnished()).point,pedal.point)
-      await pedalButton.hover()
-      await page.mouse.down()
-      await settlePedal(true, pedal.pedal.contact.toward)
-      assert.equal((await furnished()).pressed,true)
-      await pedalButton.evaluate(el => {
-        const app = window.liveSocket.owner(el).getHook(document.querySelector("#at-rest-hook")).appliance
-        if (!el.hasPointerCapture(app.furnishingPress)) throw new Error("Pedal did not capture its pointer")
-        el.dispatchEvent(new PointerEvent("pointercancel", {pointerId:app.furnishingPress}))
-      })
-      await page.mouse.up()
-      await settlePedal(false, pedal.point)
-      assert.deepEqual((await furnished()).point,pedal.point)
-      assert.equal((await furnished()).pedal.receipt,null)
-      await press("furnishing-return")
+      assert.match(pedalRefusal.refusal,/withdrawn.*Projectioning Cross/)
       assert.deepEqual(await read(),selectedScan)
       assert.deepEqual(await standing(),fixtureStanding)
-      onOn.bounded = {baselineScan,closureScan:scan.scan,toy,heldTableSource:heldTables.held,pedal,pressed,
-        pointerCanceled:true,resizePreservedPress:true,exactReturn:true}
+      onOn.bounded = {baselineScan,closureScan:scan.scan,toy,heldTableSource:heldTables.held,
+        pedalRefusal:pedalRefusal.refusal,exactReturn:true}
       assert.equal(await hook.evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.onOnAudio.count),2)
       const back = await settle("on-on-return")
       assert.equal(back.closure,null)

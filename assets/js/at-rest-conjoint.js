@@ -30,6 +30,8 @@ export class AtRestConjoint {
     this.zeroLower = panel.querySelector("[data-conjoint-zero-lower]")
     this.zeroUpper = panel.querySelector("[data-conjoint-zero-upper]")
     this.zeroExtent = panel.querySelector("[data-conjoint-zero-extent]")
+    this.bodyOffset = panel.querySelector("[data-conjoint-body]")
+    this.panReading = panel.querySelector("[data-conjoint-pan]")
     this.zeroSupport = panel.querySelector("[data-conjoint-zero-support]")
     appliance.listen(this.zeros, "toggle", () => this.showZeroes())
     this.needlePanel = panel.querySelector("[data-conjoint-needle]")
@@ -173,6 +175,8 @@ export class AtRestConjoint {
     this.needleReading = reading.needle_mixing
     this.workshopFitment = reading.workshop_fitment
     this.zeroReading = reading.conjoint_zero
+    this.appointedBody = reading.appointed_body
+    this.seatPan = reading.phase.seat_pan
     this.showZeroes()
     this.stringReading = reading.string_regarding
     const geometryKey = JSON.stringify(reading.sections.map(section =>
@@ -251,6 +255,11 @@ export class AtRestConjoint {
   }
 
   showZeroes() {
+    if (this.bodyLayer) {
+      this.bodyLayer.removeFromParent()
+      discard(this.bodyLayer)
+      this.bodyLayer = null
+    }
     if (this.zeroLayer) {
       this.zeroLayer.removeFromParent()
       discard(this.zeroLayer)
@@ -270,6 +279,24 @@ export class AtRestConjoint {
     layer.add(marker(upper.native_eye, 0xa6caff, 0.035))
     layer.add(stroke(pair.stations.map(station => station.ray_target), 0xa6caff))
     layer.add(stroke(pair.stations.map(station => station.offset_target), 0x8ee5d2, {dashed: true}))
+    if (this.appointedBody) {
+      const {body, glass, letter} = this.appointedBody
+      const bodyLayer = this.bodyLayer = new Group()
+      bodyLayer.add(stroke(glass.issuing_ray, 0xe9a8f4, {dashed: true}))
+      bodyLayer.add(marker(letter.stock_corner, 0xe9a8f4, 0.035))
+      if (this.seatPan) {
+        const {closed_stock: closed, detached_relief: detached} = this.seatPan
+        bodyLayer.add(stroke(closed.face, 0xf58f7d, {closed: true}))
+        bodyLayer.add(stroke(detached.aperture, 0xf2cc85, {closed: true, dashed: true}))
+        this.panReading.textContent = `Seat Pan · Station 24 intentional refusal ${closed.refusal.margin.toFixed(2)}. ` +
+          `Detached relief margin ${detached.margin.toFixed(8)}. ${this.seatPan.conditional_opening}`
+      }
+      this.group.add(bodyLayer)
+      const gap = Math.hypot(...glass.issuing_residual).toFixed(7)
+      this.bodyOffset.textContent = `FROM TWO · seated Eye to issuing CENTER ${body.to_screen.eye.extent.toFixed(6)}. ` +
+        `Lower-left Letter √2 in its unit chart, ${letter.stock.extent.toFixed(1)} on the stock Monitor. ` +
+        `Historical issuing Ray offset at Glass ${gap}.`
+    }
     this.group.add(layer)
     this.appliance.invalidate()
     const folder = lower.groundward_folder?.label
@@ -424,10 +451,11 @@ export class AtRestConjoint {
     this.references.clear()
     this.workshop = this.historyLayer = this.needleReading = this.needleLayer = null
     this.stringReading = this.stringLayer = this.zeroReading = this.zeroLayer = null
+    this.appointedBody = this.bodyLayer = null
     this.zeros.open = false
     delete this.zeroUpper.dataset.pose
     delete this.zeroLower.dataset.nativeOrigin
-    for (const output of [this.zeroLower,this.zeroUpper,this.zeroExtent,this.zeroSupport]) output.textContent = ""
+    for (const output of [this.zeroLower,this.zeroUpper,this.zeroExtent,this.zeroSupport,this.bodyOffset,this.panReading]) output.textContent = ""
     this.stringPanel.open = false
     this.stringStatus.textContent = ""
     this.stringPointer.hidden = true

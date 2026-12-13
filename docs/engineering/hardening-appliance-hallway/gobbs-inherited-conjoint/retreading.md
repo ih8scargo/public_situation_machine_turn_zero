@@ -13,6 +13,16 @@ Begin from the exact served `8c2b314ea5561a92af8418faed06af4f6a9ba247` on the pr
 
 The recovered joint and custody appointments above specify work to carry and test. The searched evidence establishes no conflicting Human appointment that requires a new choice at this checkpoint. Mounted material passage, consequential RE-STEP, RE-SOUNDING, Human Furnishing and production cutover retain their existing gates.
 
+## Seat Pan and aperture invariance
+
+The Human reaffirms the registered refusal in the YT TOWARD XT FROM HERE, FROM OVER ACROSS THERE office. The direct stationary source is `operating-witness.json#/route/native/refusals/0`, with the intact `cb:seat` Pan bounds A (2.65,1.04,−3.35) to (3.35,1.10,−2.65). At Station 24, the independent required onward route meets the lower face at A (3.18,1.04,−3.02), signed margin −.15. The face winding follows its lower-face outward normal (0,−1,0) in A and (0,0,+1) in B. The finite section is still closed. Absence of Holding or an authored Pocketing is a distinct ON-ON admission refusal. [Seat Pan addendum][pan] · [Native route and margin][operating] · [Prior independent ON-ON and body witnesses][body-on-on]
+
+Four historical detached relief boxes define a .30 × .30 opening with A corners (3.03,1.04,−3.17), (3.33,1.04,−3.17), (3.33,1.04,−2.87), (3.03,1.04,−2.87), and the corresponding upper face at Y=1.10. Its +.042367866 margin belongs to that detached section. R58’s plane-only miss and the occupied lower-pan refusal remain in separate signed tests. The current native sources do not establish that detached opening as the installed moving aperture under PENDING UN-BUTTONING. Recover the exact same-occasion moving polygon, directed supported interval and signed receiver ASSENT before claiming mounted passage. The ordinary NINTH consumer displays and reads both inherited sections and the pending phase retains its distinct guarded opening. [R58 and solid-Pan controls][r58] · [Closed and guarded opening consumer][bounded]
+
+Maintain **CI-123** (Finite Pan, Bridge and native RAIL receiver), with **CI-083** as the protected native finite-conservation and adverse witness. This round’s CI-123 witness binds the exact addendum, inherited geometry, signed NINTH consumer and contrary release. The adopted register names both existing identities and remains at the pre-round registered blob. Its pinned independent preflight verifies protected contents byte-for-byte. To integrate the new express wording into the adopted register, carry the existing CI-123 identity, operative and adverse browser evidence, and the independent review into the existing authorized succession procedure. No duplicate CI identity or changed expectations are needed to protect this round’s current witness. [Existing CI-123][ci123] · [Existing CI-083][ci083] · [Adoption procedure][gate]
+
+Earline’s completed Emergent Closure Return carries the authored ON-ON positive and the still-separate authenticated antecedent, mounted PITTONING, and Seat Button–Line–Bell joins. [Continuing independent Return][earline-final]
+
 [authority]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/dc48550b4dcc754967170db464e5b97949d30bd5/docs/correspondencing/gobbs-inherited-conjoint-fitmenting-recommissioning-2026-12-13.md
 [offset]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6a58ab0c84e6bd60ff3b3d7d40e8b5a2de0f4462/docs/engineering/hardening-appliance-hallway/one-appliance/central-ray/embodied.md
 [body]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63a2f876402c80eafea1233a8653b13ed306d6dc/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-relationings.md
@@ -22,3 +32,12 @@ The recovered joint and custody appointments above specify work to carry and tes
 [zero]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/013942b10c77cb81edd2c8deac38f082f5b4cee9/docs/engineering/hardening-appliance-hallway/gobbs-two-zero-pittoning/README.md
 [profile]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ff6266369e543c123918ff6b9dcc1e5c28051478/docs/engineering/hardening-appliance-hallway/one-appliance/human-furnishing-conjoint/profile-lanterning-cross-read.md
 [lantern]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/aea3b30e69966b82d83fb8e31bcd022a0e4fd27c/docs/engineering/hardening-appliance-hallway/one-appliance/human-furnishing-conjoint/lanterning-filing.md
+[pan]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3a1a80bceee4adecca74e6d45af2cb435175bb03/docs/correspondencing/gobbs-seat-pan-aperture-invariance-addendum-2026-12-13.md
+[body-on-on]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/beeefce7ab155582b98df10d5813cbe88c1c664f/docs/architecture/inspectioning/earline-emergent-4402/operations.md
+[earline-final]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/10d5f2291d5460d1175bd9c0573d285bfb785e35/docs/architecture/inspectioning/earline-emergent-closure/README.md
+[operating]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8c2b314ea5561a92af8418faed06af4f6a9ba247/docs/architecture/inspectioning/one-working-machine/operating-witness.json
+[r58]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8c2b314ea5561a92af8418faed06af4f6a9ba247/docs/architecture/inspectioning/machine-atlas/third/un-sealed-joints.md
+[bounded]: ../../../../lib/public_situation_machine_turn_zero/architecture/bounded_stage_one.ex
+[ci123]: ../../../architecture/constitutional-invariants/coverage.md#ci-123
+[ci083]: ../../../architecture/constitutional-invariants/coverage.md#ci-083
+[gate]: ../../../architecture/constitutional-invariants/gate.md

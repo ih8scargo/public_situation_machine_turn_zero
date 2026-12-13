@@ -107,6 +107,54 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointZero do
     }
   end
 
+  def seat_pan(chart) do
+    valve = ClaspedSections.valve()
+    [[left, depth, rear], [right, upper, front]] = valve.native_pan
+    [_left, _right, rear_stock, front_stock] = valve.relieved_pan
+    [[inner_left, ^depth, _], [inner_right, ^upper, inner_rear]] = rear_stock
+    [[^inner_left, ^depth, inner_front], [^inner_right, ^upper, _]] = front_stock
+    station = valve.references["Station 24"]
+    native = ClaspedSections.seat_pan(station, chart)["nativeStation24"]
+    point = &CardRelationings.point(&1, chart)
+
+    lower_face = fn lo, hi, back, fore ->
+      Enum.map(
+        [[lo, depth, back], [hi, depth, back], [hi, depth, fore], [lo, depth, fore]],
+        point
+      )
+    end
+
+    %{
+      invariant: "CI-123",
+      authority: "3a1a80bceee4adecca74e6d45af2cb435175bb03",
+      office: "YT TOWARD XT FROM HERE, FROM OVER ACROSS THERE",
+      closed_stock: %{
+        face: lower_face.(left, right, rear, front),
+        bounds: Enum.map(valve.native_pan, point),
+        outward: ClaspedSections.vector([0, -1, 0], chart),
+        refusal: native
+      },
+      detached_relief: %{
+        aperture: lower_face.(inner_left, inner_right, inner_rear, inner_front),
+        upper:
+          Enum.map(
+            [
+              [inner_left, upper, inner_rear],
+              [inner_right, upper, inner_rear],
+              [inner_right, upper, inner_front],
+              [inner_left, upper, inner_front]
+            ],
+            point
+          ),
+        margin: valve.relieved_margin,
+        source: "operating-witness.json#/route/panRelief"
+      },
+      conditional_opening: "PENDING UN-BUTTONING preserves the separately appointed opening.",
+      mounted_opening: nil,
+      material_release: nil
+    }
+  end
+
   def head_comparison(frame, draft) do
     source = RibbonSection.head(frame["two"]["pointA"], nil)
 

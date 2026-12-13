@@ -1,5 +1,5 @@
 defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
-  @moduledoc "The optional Rail station, full Table Regards and bounded Pedal comparison."
+  @moduledoc "The optional Rail station, full Table Regards and appointed Gauge."
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestBodilySection,
@@ -25,7 +25,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
   @return "622d5552b2c275154147ef6c7e8211deddb8505a4979bbad"
   @charts [{"xt", "here", "Reliable FOUR"}, {"yt", "staging", "Stage · OUT 45°"}]
 
-  def read(mode, cards, sources, on_on) when mode in ~w(toy tables pedal gauge) do
+  def read(mode, cards, sources, on_on) when mode in ~w(toy tables gauge) do
     instrument = AtRestOnOn.instrument(sources)
     from = FurnishingSurface.ordinary_proposal(cards)
     frame = from["authoringFrame"]
@@ -97,28 +97,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
       monitor: Computatorium.native_world()["stock"]["cb:monitor"]["bounds"],
       physical_tenth_mount: nil,
       authority: @return
-    })
-  end
-
-  defp fill("pedal", context, _instrument, _sources) do
-    authority = FifteenthContraption.authority()
-    {:ok, trial} = FifteenthContraption.terminal_contact(authority)
-    axle = Computatorium.native_world()["stock"]["cb:square-axle"]["bounds"]
-    pan = [authority["pan"]["low"], authority["pan"]["high"]]
-
-    Map.put(context, :pedal, %{
-      source: "fifteenth-contraption-authority.json#/pedal",
-      contact: trial["appointedContact"],
-      opposite_support: %{
-        label: "THIS ONE FOOT-RESTINGING THING",
-        stock: "cb:square-axle",
-        bounds: axle,
-        mounted_contact: nil,
-        side: nil
-      },
-      pan: pan,
-      native_refusal: authority["nativeRefusal"],
-      receipt: nil
     })
   end
 

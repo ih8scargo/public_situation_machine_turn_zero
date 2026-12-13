@@ -849,7 +849,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   def handle_event("at-rest-bounded-furnishing", %{"mode" => mode} = params, socket)
-      when mode in ~w(toy tables pedal gauge) do
+      when mode in ~w(toy tables gauge) do
     previous = socket.assigns.context
     socket = refresh_context(socket)
     %{cards: cards, sources: sources, context: context, on_on: on_on} = socket.assigns
@@ -872,6 +872,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       end
 
     {:reply, Map.merge(result, %{scope: context.scope, request: params["request"]}), socket}
+  end
+
+  def handle_event("at-rest-bounded-furnishing", %{"mode" => "pedal"} = params, socket) do
+    {:reply,
+     %{
+       refusal:
+         "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+       scope: socket.assigns.context.scope,
+       request: params["request"]
+     }, socket}
   end
 
   def handle_event("at-rest-on-on", params, socket) when is_map(params) do
@@ -1175,7 +1185,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp conjoint_reply(socket, _basis, _params),
     do: {:reply, %{refusal: "Elect a registered read-only NINTH Regarding."}, socket}
 
-  @conjoint_geometry ~w(sections reliable_six workshop cloth_wedgings regarding workshop_fitment conjoint_zero)a
+  @conjoint_geometry ~w(sections reliable_six workshop cloth_wedgings regarding workshop_fitment conjoint_zero appointed_body)a
 
   defp conjoint_packet(socket, session, chart, reading, client_reference) do
     geometry = Map.take(reading, @conjoint_geometry)
