@@ -2,6 +2,8 @@
 
 M01–M18 adjudications recorded October 4, 2026. Authority: Richard + Mobs [M01–M18 adjudications and accompanying authorization](GIRAFFE-M01-M18-ADJUDICATIONS.md), overriding conflicting developmental Quarry language and earlier flags-only procedure. This maintained resource records supplied decisions, not invented canon. [Adjudication register](GIRAFFE-MORPHOLOGY-QUESTIONS.md) separates settled morphology from unimplemented story work.
 
+**MANDATORY MORPHOLOGY — December 12, 2026 (Constitutioning Human adjudication):** Do not insert a hyphen before the suffix `ing`, including doubled gerunds. Use **standinging landinging**, without an intervening conjunction. The newly appointed title is **THIS ONE LANDINGING FOR STANDING FROM UP UPON FROM HERE**. Preserve protected prefix hyphens and exact historical source identifiers; this correction concerns suffix hyphens. Check every new commissioning and Inscriptioning against this rule.
+
 ## Settled / high-confidence current forms
 
 | ID | Exact form and scope |
