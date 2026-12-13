@@ -52,5 +52,36 @@
     "exact_closing_witness": "published; signed Seat, Footing, FIVE Ray and Cloth axis reference replay",
     "candidate_received_on_github": "6234adde35a3cb75ab89bef03d1dba629667634e",
     "remaining_work": "loaded C and both physical XTs, qualified lily-pad support and first bump, terminal Wall Camera mount, loaded Collar axis and four-purchase SEVENTH reception, linked second PINNING and material Return"
+  },
+  "constitutional_invariants_gate": {
+    "declared_dependency_closure": 145,
+    "preflight_entry": "09ff71da04d1d4510dbe57f9431fa82d1cb5b087",
+    "protected_archive_full_postflight": {
+      "result": "passed",
+      "scoped_receipt": "130dfb914d7e67313f6f1d9fede7c0f8521ac2dc",
+      "executable_and_assurance_unchanged_through_closing": true
+    },
+    "repeated_mix_precommit": {
+      "result": "passed",
+      "scoped_receipt": "130dfb914d7e67313f6f1d9fede7c0f8521ac2dc",
+      "tests": 566,
+      "failures": 0,
+      "inherited_skips": 1
+    },
+    "closing_receipt": {
+      "commit": "ad10f11d38c04cfe29ba1875df2ec893e4987e68",
+      "declared_receipt": "passed",
+      "full_round_range": "passed",
+      "signed_packet_replay": "passed",
+      "anonymous_exact_packet_readback": "passed"
+    },
+    "verified_checkpoint_readback": [
+      "6c7d9710009315378264c5e4ff92b95dda7c03b6",
+      "bb198c8144373112473c5b6dbca926fe44801a1d",
+      "b28e8444cb72f777253295ae64643eb34ac50f7d",
+      "130dfb914d7e67313f6f1d9fede7c0f8521ac2dc",
+      "6234adde35a3cb75ab89bef03d1dba629667634e",
+      "ad10f11d38c04cfe29ba1875df2ec893e4987e68"
+    ]
   }
 }

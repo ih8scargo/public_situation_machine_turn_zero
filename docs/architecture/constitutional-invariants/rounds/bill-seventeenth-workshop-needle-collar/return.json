@@ -761,9 +761,9 @@
   "witnesses": {
     "hosted": {
       "result": "passed",
-      "account": "Anonymous checkpoint and prior candidate readback passed, including the conjoint plate. This Return and the public Index are read back on publication.",
+      "account": "Anonymous exact readings matched five interim checkpoints and the complete closing packet at ad10f11d38c04cfe29ba1875df2ec893e4987e68. The maintained public Inspectioning index links the completed Return.",
       "evidence": {
-        "commit": "a86f234931e87a4f2f09a9305a31273d7001fe2f",
+        "commit": "ad10f11d38c04cfe29ba1875df2ec893e4987e68",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/publication.md"
       }
     },
@@ -793,7 +793,7 @@
     },
     "protected-archive": {
       "result": "passed",
-      "account": "Adopted register and exact historical source hashes retained. The completed verification record tracks fresh archived Gate postflight.",
+      "account": "Exact adopted Invariants and historical source hashes retained. Full local postflight passed at the elevation-amended receipt 130dfb914d7e67313f6f1d9fede7c0f8521ac2dc. The final conjoint plates preserve the same executable, assurance and dependency closure.",
       "evidence": {
         "commit": "fd82912103174f557d381d0cc7cbbdccff1122c3",
         "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/evidence.json"

@@ -18,6 +18,9 @@ For ordinary Regarding, use a clean checkout of `2d3b287e6b6fbe3f9aae5232ced4610
 
 The isolated `mix precommit` passed 566 tests, with zero failures and one inherited skip. Three focused existing Needle–Mixing and Clasped Passage tests passed, including the source-preserving confirmation and the older **other** Pocketing control. The applicable Gate entry and formal Return are filed in the [round register][gate]. See [verification.json](verification.json) for the executed scopes and held conditions.
 
+
+The full protected-archive Invariants postflight passed against the elevation-amended exact receipt `130dfb914d7e67313f6f1d9fede7c0f8521ac2dc`. The repeated isolated `mix precommit` passed against that same tree. The conjoint closing receipt `ad10f11d38c04cfe29ba1875df2ec893e4987e68` retains identical executable and assurance source. Its updated declaration, formal receipt, full-round range, signed conjoint witness and exact anonymous packet readback passed separately. The [public Inspectioning index][index] carries the completed Return. [Hosted Invariants check for the closing receipt][hosted]
+
 [first]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6c7d9710009315378264c5e4ff92b95dda7c03b6/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/checkpoint.md
 [second]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bb198c8144373112473c5b6dbca926fe44801a1d/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/sections.svg
 [third]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b28e8444cb72f777253295ae64643eb34ac50f7d/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/operationing.md
@@ -25,3 +28,5 @@ The isolated `mix precommit` passed 566 tests, with zero failures and one inheri
 [gate]: ../../../../architecture/constitutional-invariants/rounds/bill-seventeenth-workshop-needle-collar/return.json
 [fourth]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/130dfb914d7e67313f6f1d9fede7c0f8521ac2dc/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/sections.svg
 [fifth]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6234adde35a3cb75ab89bef03d1dba629667634e/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/sections.svg#conjoint
+[index]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/docs/architecture/inspectioning/README.md
+[hosted]: https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/49154715861/job/151209443411
