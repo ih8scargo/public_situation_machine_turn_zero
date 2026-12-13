@@ -1,0 +1,759 @@
+{
+  "candidate": "28c8425ec29890432edca39ae577315e1ecb21fe",
+  "entry": "9daf2609ca7058be2338f3530b3b7ca50e26dea9",
+  "authority": {
+    "commit": "0dbd1a065c00202c89a1bb66dbcd8bff600e91d7",
+    "path": "docs/correspondencing/gobbs-toy-box-inheritance-addendum-2026-12-13.md",
+    "section": "Gobbs — Toy Box Inheritance addendum",
+    "sha256": "a80bc557b9cb3216a618d7a9f1aa2b544ceacb58218fe573cf6d8288345d10ab"
+  },
+  "register": {
+    "commit": "99ea3c8fb62c79b1245392dd601c316c85eff7b6",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "local": {
+    "mix_precommit": {
+      "tests": 574,
+      "failures": 0,
+      "inherited_skips": 1
+    },
+    "node_tests": 272
+  },
+  "ordinary_synthetic_authenticated": [
+    {
+      "build": "28c8425ec29890432edca39ae577315e1ecb21fe",
+      "entrance": "http://127.0.0.1:14556/machine/at-rest",
+      "fixture": "isolated",
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "twoPurchasesAndSlate": true,
+      "ordinaryGalleryLockAndTamping": true,
+      "disconnect": true,
+      "explicitRelinquishment": true,
+      "authenticatedFormerView": true,
+      "laterAuthorizedDraft": true,
+      "scopedAgentDraft": true,
+      "distinctAuthorAndCustodian": true,
+      "antecedentSequence": 4,
+      "laterSequence": 4,
+      "differentDraftAtSameLocativeSequence": true,
+      "materialTurnHeld": true
+    },
+    {
+      "build": "28c8425ec29890432edca39ae577315e1ecb21fe",
+      "entrance": "http://127.0.0.1:14556/machine/at-rest",
+      "fixture": "isolated",
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "twoPurchasesAndSlate": true,
+      "ordinaryGalleryLockAndTamping": true,
+      "disconnect": true,
+      "explicitRelinquishment": true,
+      "authenticatedFormerView": true,
+      "laterAuthorizedDraft": true,
+      "scopedAgentDraft": true,
+      "distinctAuthorAndCustodian": true,
+      "antecedentSequence": 4,
+      "laterSequence": 4,
+      "differentDraftAtSameLocativeSequence": true,
+      "materialTurnHeld": true
+    },
+    {
+      "build": "28c8425ec29890432edca39ae577315e1ecb21fe",
+      "entrance": "http://127.0.0.1:14556/machine/at-rest",
+      "fixture": "isolated",
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "twoPurchasesAndSlate": true,
+      "ordinaryGalleryLockAndTamping": true,
+      "disconnect": true,
+      "explicitRelinquishment": true,
+      "authenticatedFormerView": true,
+      "laterAuthorizedDraft": true,
+      "scopedAgentDraft": true,
+      "distinctAuthorAndCustodian": true,
+      "antecedentSequence": 4,
+      "laterSequence": 4,
+      "differentDraftAtSameLocativeSequence": true,
+      "materialTurnHeld": true
+    }
+  ],
+  "private_ninth_readonly_witness": {
+    "build": "28c8425ec29890432edca39ae577315e1ecb21fe",
+    "entrance": "http://127.0.0.1:4402/machine/at-rest",
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "hasTouch": false,
+        "exactReciprocalReturn": true,
+        "letter": [
+          0,
+          0
+        ],
+        "diagonal": 1.4142135623730951,
+        "monitorExtent": 1.5,
+        "glassResidualA": [
+          0,
+          -0.01135749999999991,
+          0
+        ],
+        "glassResidualB": [
+          0,
+          0,
+          0.01135749999999991
+        ],
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "protectedPan": "CI-123",
+        "occupiedMargin": -0.1499999999999999,
+        "rayLine": {
+          "eye": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        }
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "hasTouch": true,
+        "exactReciprocalReturn": true,
+        "letter": [
+          0,
+          0
+        ],
+        "diagonal": 1.4142135623730951,
+        "monitorExtent": 1.5,
+        "glassResidualA": [
+          0,
+          -0.01135749999999991,
+          0
+        ],
+        "glassResidualB": [
+          0,
+          0,
+          0.01135749999999991
+        ],
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "protectedPan": "CI-123",
+        "occupiedMargin": -0.1499999999999999,
+        "rayLine": {
+          "eye": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        }
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "hasTouch": true,
+        "exactReciprocalReturn": true,
+        "letter": [
+          0,
+          0
+        ],
+        "diagonal": 1.4142135623730951,
+        "monitorExtent": 1.5,
+        "glassResidualA": [
+          0,
+          -0.01135749999999991,
+          0
+        ],
+        "glassResidualB": [
+          0,
+          0,
+          0.01135749999999991
+        ],
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "protectedPan": "CI-123",
+        "occupiedMargin": -0.1499999999999999,
+        "rayLine": {
+          "eye": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "historical_rehearsal_matches": {
+    "appliance_roundabout_succession.mjs": {
+      "executable": "e2da875baafdca514c1bd1a4196444c2a83a12a5",
+      "witnesses": [
+        "1280×920 · signed Paper/Three, native Tone and seeded COB",
+        "390×844 · signed Paper/Three, native Tone and seeded COB",
+        "844×390 · signed Paper/Three, native Tone and seeded COB"
+      ]
+    },
+    "appliance_tunneling_pivoting.mjs": {
+      "executable": "e2da875baafdca514c1bd1a4196444c2a83a12a5",
+      "witnesses": [
+        "1280×920 · reciprocal ON-ON, fixed Eye, held Light and off-center successor",
+        "390×844 · reciprocal ON-ON, fixed Eye, held Light and off-center successor",
+        "844×390 · reciprocal ON-ON, fixed Eye, held Light and off-center successor"
+      ]
+    }
+  },
+  "finite_four_wheel_contacts": {
+    "build": "28c8425ec29890432edca39ae577315e1ecb21fe",
+    "source": "snail-radial-arc-v1",
+    "stations": [
+      {
+        "index": 96,
+        "address": 5.4335215762107945,
+        "wheel_contacts": [
+          {
+            "id": "rear-left",
+            "center": {
+              "b": [
+                3.600459242325722,
+                4.825825936405067,
+                2.106094254954998
+              ],
+              "a": [
+                0.6004592423257218,
+                -1.7060942549549978,
+                -0.19417406359493233
+              ]
+            },
+            "point": {
+              "b": [
+                3.5958274937317145,
+                4.8080140282591355,
+                2.2043860798091677
+              ],
+              "a": [
+                0.5958274937317146,
+                -1.8043860798091678,
+                -0.21198597174086364
+              ]
+            },
+            "source_frame": 5.213521576210795
+          },
+          {
+            "id": "rear-right",
+            "center": {
+              "b": [
+                4.026297346113093,
+                4.715092430352129,
+                2.106094254954998
+              ],
+              "a": [
+                1.026297346113093,
+                -1.7060942549549978,
+                -0.30490756964786986
+              ]
+            },
+            "point": {
+              "b": [
+                4.021665597519085,
+                4.697280522206198,
+                2.2043860798091677
+              ],
+              "a": [
+                1.0216655975190858,
+                -1.8043860798091678,
+                -0.32271947779380117
+              ]
+            },
+            "source_frame": 5.213521576210795
+          },
+          {
+            "id": "front-left",
+            "center": {
+              "b": [
+                3.6189862367017507,
+                5.1429264310112055,
+                2.187073044461682
+              ],
+              "a": [
+                0.6189862367017508,
+                -1.7870730444616818,
+                0.1229264310112062
+              ]
+            },
+            "point": {
+              "b": [
+                3.623617985295758,
+                5.125114522865275,
+                2.2853648693158517
+              ],
+              "a": [
+                0.623617985295758,
+                -1.8853648693158518,
+                0.1051145228652749
+              ]
+            },
+            "source_frame": 5.653521576210794
+          },
+          {
+            "id": "front-right",
+            "center": {
+              "b": [
+                4.044824340489122,
+                5.253659937064143,
+                2.187073044461682
+              ],
+              "a": [
+                1.0448243404891222,
+                -1.7870730444616818,
+                0.2336599370641432
+              ]
+            },
+            "point": {
+              "b": [
+                4.0494560890831295,
+                5.235848028918212,
+                2.2853648693158517
+              ],
+              "a": [
+                1.0494560890831295,
+                -1.8853648693158518,
+                0.2158480289182119
+              ]
+            },
+            "source_frame": 5.653521576210794
+          }
+        ],
+        "local_camera": {
+          "origin": {
+            "b": [
+              3.8499999999999996,
+              3.812688121694489,
+              1.062645488825115
+            ],
+            "a": [
+              0.8499999999999996,
+              -0.6626454888251149,
+              -1.207311878305511
+            ]
+          },
+          "direction": {
+            "b": [
+              4.440892098500626e-16,
+              0.9479078509667982,
+              0.3185446688857092
+            ],
+            "a": [
+              2.3217046311462717e-16,
+              -0.3185446688857094,
+              0.9479078509667982
+            ]
+          }
+        }
+      },
+      {
+        "index": 108,
+        "address": 6.1127117732371445,
+        "wheel_contacts": [
+          {
+            "id": "rear-left",
+            "center": {
+              "b": [
+                3.561890599173178,
+                5.30728700497613,
+                2.231094254954998
+              ],
+              "a": [
+                0.5618905991731783,
+                -1.831094254954998,
+                0.28728700497613074
+              ]
+            },
+            "point": {
+              "b": [
+                3.5712103793694645,
+                5.291416943100696,
+                2.3293860798091677
+              ],
+              "a": [
+                0.5712103793694645,
+                -1.929386079809168,
+                0.2714169431006971
+              ]
+            },
+            "source_frame": 5.892711773237145
+          },
+          {
+            "id": "rear-right",
+            "center": {
+              "b": [
+                3.941304023083443,
+                5.5300996028172085,
+                2.231094254954998
+              ],
+              "a": [
+                0.9413040230834427,
+                -1.831094254954998,
+                0.5100996028172088
+              ]
+            },
+            "point": {
+              "b": [
+                3.950623803279729,
+                5.514229540941775,
+                2.3293860798091677
+              ],
+              "a": [
+                0.950623803279729,
+                -1.929386079809168,
+                0.49422954094177507
+              ]
+            },
+            "source_frame": 5.892711773237145
+          },
+          {
+            "id": "front-left",
+            "center": {
+              "b": [
+                3.350767252477865,
+                5.544611478388033,
+                2.312073044461682
+              ],
+              "a": [
+                0.3507672524778652,
+                -1.9120730444616818,
+                0.5246114783880337
+              ]
+            },
+            "point": {
+              "b": [
+                3.366637314353299,
+                5.535291698191747,
+                2.4103648693158517
+              ],
+              "a": [
+                0.3666373143532989,
+                -2.010364869315852,
+                0.5152916981917475
+              ]
+            },
+            "source_frame": 6.332711773237144
+          },
+          {
+            "id": "front-right",
+            "center": {
+              "b": [
+                3.573579850318943,
+                5.924024902298298,
+                2.312073044461682
+              ],
+              "a": [
+                0.5735798503189431,
+                -1.9120730444616818,
+                0.9040249022982982
+              ]
+            },
+            "point": {
+              "b": [
+                3.589449912194377,
+                5.914705122102012,
+                2.4103648693158517
+              ],
+              "a": [
+                0.5894499121943768,
+                -2.010364869315852,
+                0.894705122102012
+              ]
+            },
+            "source_frame": 6.332711773237144
+          }
+        ],
+        "local_camera": {
+          "origin": {
+            "b": [
+              4.4547391801654594,
+              4.76734234785167,
+              1.1876454888251144
+            ],
+            "a": [
+              1.4547391801654599,
+              -0.7876454888251148,
+              -0.2526576521483297
+            ]
+          },
+          "direction": {
+            "b": [
+              -0.6702720693585902,
+              0.6702720693585906,
+              0.31854466888570965
+            ],
+            "a": [
+              -0.6702720693585902,
+              -0.3185446688857095,
+              0.6702720693585905
+            ]
+          }
+        }
+      },
+      {
+        "index": 120,
+        "address": 6.791901970263494,
+        "wheel_contacts": [
+          {
+            "id": "rear-left",
+            "center": {
+              "b": [
+                3.194174063594932,
+                5.620459242325722,
+                2.356094254954998
+              ],
+              "a": [
+                0.19417406359493178,
+                -1.9560942549549978,
+                0.6004592423257219
+              ]
+            },
+            "point": {
+              "b": [
+                3.211985971740863,
+                5.6158274937317145,
+                2.4543860798091677
+              ],
+              "a": [
+                0.2119859717408631,
+                -2.0543860798091678,
+                0.5958274937317147
+              ]
+            },
+            "source_frame": 6.571901970263494
+          },
+          {
+            "id": "rear-right",
+            "center": {
+              "b": [
+                3.304907569647869,
+                6.046297346113093,
+                2.356094254954998
+              ],
+              "a": [
+                0.30490756964786897,
+                -1.9560942549549978,
+                1.0262973461130933
+              ]
+            },
+            "point": {
+              "b": [
+                3.3227194777938003,
+                6.041665597519086,
+                2.4543860798091677
+              ],
+              "a": [
+                0.3227194777938003,
+                -2.0543860798091678,
+                1.021665597519086
+              ]
+            },
+            "source_frame": 6.571901970263494
+          },
+          {
+            "id": "front-left",
+            "center": {
+              "b": [
+                2.8770735689887936,
+                5.638986236701751,
+                2.437073044461682
+              ],
+              "a": [
+                -0.12292643101120618,
+                -2.037073044461682,
+                0.6189862367017508
+              ]
+            },
+            "point": {
+              "b": [
+                2.894885477134725,
+                5.643617985295758,
+                2.5353648693158517
+              ],
+              "a": [
+                -0.10511452286527487,
+                -2.135364869315852,
+                0.623617985295758
+              ]
+            },
+            "source_frame": 7.0119019702634935
+          },
+          {
+            "id": "front-right",
+            "center": {
+              "b": [
+                2.766340062935857,
+                6.064824340489122,
+                2.437073044461682
+              ],
+              "a": [
+                -0.23365993706414312,
+                -2.037073044461682,
+                1.0448243404891222
+              ]
+            },
+            "point": {
+              "b": [
+                2.7841519710817884,
+                6.069456089083129,
+                2.5353648693158517
+              ],
+              "a": [
+                -0.2158480289182118,
+                -2.135364869315852,
+                1.0494560890831295
+              ]
+            },
+            "source_frame": 7.0119019702634935
+          }
+        ],
+        "local_camera": {
+          "origin": {
+            "b": [
+              4.207311878305511,
+              5.869999999999999,
+              1.312645488825115
+            ],
+            "a": [
+              1.207311878305511,
+              -0.9126454888251149,
+              0.8499999999999996
+            ]
+          },
+          "direction": {
+            "b": [
+              -0.9479078509667982,
+              0.0,
+              0.3185446688857092
+            ],
+            "a": [
+              -0.9479078509667982,
+              -0.3185446688857094,
+              2.9021307889328394e-16
+            ]
+          }
+        }
+      }
+    ],
+    "contacts": {
+      "source": "docs/cob-alongside.md · historical four-wheel contact",
+      "axles": [
+        -0.22,
+        0.22
+      ],
+      "radial_drop": 0.3,
+      "sides": [
+        -0.22,
+        0.22
+      ]
+    },
+    "camera": {
+      "up": 0.65,
+      "source": "docs/cob-alongside.md · historical shoulder pose",
+      "behind": 1.35,
+      "depression": 0.14,
+      "installed_transform": null
+    },
+    "held": "The local finite arc is addressed. The installed Tube, traveling Camera transform, coiling Meld and common closure axis are held."
+  },
+  "source": {
+    "detached_purchases": "lib/public_situation_machine_turn_zero/floatationing/storybooking.ex",
+    "ordinary_consumer": "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "buttonings": "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "signed_synthetic_runner": "test/browser/appliance_authenticated_regard.mjs",
+    "clipper_proposal": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b666aaf0872dc398a1c7913fa9a89661dcad6d4f/docs/correspondencing/toy-box-affordmentings-working-register.md"
+  },
+  "holds": [
+    "mounted Needle coupling and both physical XTs held",
+    "consequential RE-STEP, RE-STOMPING and bodily Landinging held",
+    "occupied material passage and recurring FOUR readiness held",
+    "Human Furnishing and production cutover retain independent gates",
+    "internal consequential RE-SOUNDING held",
+    "credentialed antecedent continuation and agent material authority retain their independent qualifications"
+  ]
+}
