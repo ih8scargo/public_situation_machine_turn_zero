@@ -2359,3 +2359,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## Gobbs — TAMPING through RE-Referencing — December 12, 2026
 
 [Immediate Human addendum](gobbs-tamping-re-referencing-addendum-2026-12-12.md): push/pull reliable center toward/away from HERE, authored Ray Relationing and finite qualification. Human furnishing pending.
+
+
+## Bill Sixteenth — Conjoint Fitting Retreading — December 12, 2026
+
+[Engineering Commissioning](bill-sixteenth-conjoint-fitting-retreading-commissioning-2026-12-12.md): Human PITTONING terminus/Camera/String/Bar lead; mandatory historical Workshop and build recovery before questions; common Diorama plates and prioritized lawful fittings. Human furnishing pending.
