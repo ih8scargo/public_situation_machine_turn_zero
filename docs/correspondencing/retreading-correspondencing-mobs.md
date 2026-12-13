@@ -2512,3 +2512,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## December 13 — Earline — Continuing Constitutional Invariants Inspectioning
 
 [Human issuance](earline-continuing-invariants-inspectioning-2026-12-13.md): independent Registry stewardship, checkpoint qualification and continuing feedback toward Gobbs through existing Inspectioning doorway. Human delivery pending.
+
+
+## Earline — Storybooking, FOR-bearing and Gesture Ledger RE-COMMISSIONING · December 13, 2026
+
+[Continuing independent charge](earline-storybooking-gesture-ledger-recommissioning-2026-12-13.md): Human Doll/Rail distinction, Letter-Caging PRETENDING passage, Weddinging Ring recovery, signed UP BY/OUT BY and complete gesture custody inspection. Human delivery pending; Gobbs completion to be verified independently.
