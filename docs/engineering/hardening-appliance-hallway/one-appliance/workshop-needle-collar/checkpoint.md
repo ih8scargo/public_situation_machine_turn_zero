@@ -1,0 +1,18 @@
+# Workshop Needle–Collar · first recovery
+
+The scoped Constitutional Invariants preflight passed for all **145** identities. The recovered executable lineage is Gobbs’s published **`2d3b287e6b6fbe3f9aae5232ced46104ad6b9335`** from Return **`e1c80e1743bfa9758a4ae6e977c49b9e2292129c`**. Its signed Needle comparison, Filing and Return stand in their commissioned scope. Its mounted course remains held at the Needle ON Seat Cushion and both physical XTs. [Human commissioning][charge] · [Gobbs’s exact Return][gobbs] · [Gate entry][entry]
+
+**The registered .35 is one modeled finite shaft.** The native medium producer reads only the two endpoints from Twentieth C. The historical ordinary WEDGING and Needle rehearsal explicitly separates that short shaft, the dashed Groundward tie, signed elected direction, and the separate ONWARD → Valve → UPSTANDING continuation. The Human’s present appointment names the conjoint HALF above and HALF below the actual seated locality, with ONE full extent furnished in the elected direction upon qualified RE-STEP. The earlier Taking the Seat appointment gives the downward engagement; the later appointment places the pivot **ON the Seat Cushion**. The original software registers taking the Seat and PUFFING separately and keeps occupied displacement and transmission unset. No validated amount of Cushion depression, mounted center, shaft extension, or new contour follows from the prepared drawing. [Workshop Needle overlay][overlay] · [Taking the Seat][taking] · [Seat Cushion pivot][pivot] · [Native equalization][seat]
+
+**The Workshop already furnished signed Collar succession and the four Cloth purchases.** Numbered lower Cloth /1→/3 and separately checked upper /2→/4 yield the signed frame once the rear Cup is included. The two earlier Horn TURNs resolved **−18°** relative at each step. The later independent two-TURN replay moved **+50.710593137°→+49.460593137°**, a signed **−1.25°** relative change. Each is a measured computation on its own Standing. The four-purchase inverse and retained dimensions establish rigid chart transport. Loaded deformation standing through the Sail Cloth upon RE-STEPPING, finite support, and the Valve→Collar attachment retain their separate evidence requirement. [Original numbered Cloth and Cup][cloth] · [Horn succession][horn] · [Groundward paired TURNs][paired]
+
+[charge]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2e7dd87a8f4b65a81799c43d28ba54ca9ff5b034/docs/correspondencing/bill-seventeenth-workshop-needle-collar-recovery-2026-12-13.md
+[gobbs]: ../../gobbs-thirty-third-closing/README.md
+[entry]: ../../../../architecture/constitutional-invariants/rounds/bill-seventeenth-workshop-needle-collar/entry.json
+[overlay]: ../../../../architecture/inspectioning/gobbs-appliance-shell/wedging-needle/README.md
+[taking]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8420f5f524d7922768cf259d8ded48befa5196dc/docs/correspondencing/gobbs-seated-pittoning-un-clasping-addendum.md
+[pivot]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12821bd4c151322b8133832e03c69e11844aeae3/docs/correspondencing/seat-cushion-needle-pivot-appointmenting-2026-12-13.md
+[seat]: ../../../../../lib/public_situation_machine_turn_zero/architecture/seat_equalization.ex
+[cloth]: ../../../../architecture/inspectioning/one-working-machine/seventeenth-b-support.md
+[horn]: ../../../../architecture/constitutional-invariants/twenty-fifth-horn-tail.md
+[paired]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f/docs/engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/README.md
