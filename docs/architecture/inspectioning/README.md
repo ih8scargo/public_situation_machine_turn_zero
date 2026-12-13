@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[EARLINE · Complementary Constitutional Continuity](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d8fac473836b4b1c8eea76e837973e192919ba19/docs/architecture/inspectioning/earline-conjoint-continuity/README.md) files the inherited-office succession, the ordinary authored-material trace, and the proposed protections for same-source custody, directional TAMPING, COB ONWARD, PITTONING and the Projectioning and IA semantic Gate. Human review remains appointed.
+
 [Bill Sixteenth · Conjoint Fitting Retreading FOR Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/86a55f01656b6017e94de44efd5b4d47ce514d85/docs/engineering/hardening-appliance-hallway/one-appliance/conjoint-fitting/README.md) files eleven signed fitting plates, independent successor verification, the sourced PITTONING/Camera alternatives and one integrated charge.
 
 [Bill Sixteenth · Conjoint Fitting Retreading, first Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/21f801d6d70adfe098ad294cb9954717b9573f09/docs/engineering/hardening-appliance-hallway/one-appliance/conjoint-fitting/checkpoint.md) registers the exact successor, distinct Camera references and archived PITTONING and COB witnesses.
