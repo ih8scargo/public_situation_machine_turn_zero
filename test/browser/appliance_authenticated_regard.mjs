@@ -164,8 +164,14 @@ async function ordinaryGalleryAndDraft(page) {
   await press(action("door"))
   await page.locator('#at-rest-native-iii[data-phase="rooming"]').waitFor()
   await press(action("default-lock"))
+  await native.and(page.locator('[data-here-open="true"]')).waitFor()
   await press(action("confirm"))
-  await page.locator("#at-rest-native-status").getByText(/Pocketing 1 confirmed/).waitFor()
+  const nativeStatus = page.locator("#at-rest-native-status")
+  try {
+    await nativeStatus.getByText(/Pocketing 1 confirmed/).waitFor()
+  } catch (error) {
+    throw new Error(await nativeStatus.textContent(), {cause: error})
+  }
   assert.ok((await read(page)).receipt)
 
   await selectThing(page, "ninth-perch")
@@ -252,7 +258,7 @@ async function inspectLawfulLocalities(page) {
   assert.match((await send({source: "foreign"})).refusal, /current signed NINTH/)
 
   for (const [id, witness] of [["here", /CI-002/], ["seat", /intentional/],
-    ["near", /prepared purchase/i], ["crossing", /prepared purchase/i], ["slate", /TAMPING:/],
+    ["near", /prepared authenticated purchase/i], ["crossing", /prepared authenticated purchase/i], ["slate", /TAMPING:/],
     ["gallery", /Locative LOCK/], ["there", /BY ONE EXTENT.*35\.264389683/]]) {
     await press(source.locator(`[data-locality-id="${id}"]`))
     await reading.getByText(witness).waitFor()
@@ -265,12 +271,24 @@ async function inspectLawfulLocalities(page) {
   ])
   const take = cages.locator('[data-cage-id="inscription-letter-18"]')
   await press(take)
-  await cages.locator("[data-native-cage-witness]").getByText(/N · SITUATION.*View A/).waitFor()
+  const cageWitness = cages.locator("[data-native-cage-witness]")
+  await cageWitness.getByText(/N · SITUATION.*View A/).waitFor()
+  await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view !== prior, aPose)
+  await press(cages.locator('[data-cage-step="1"]'))
+  await cageWitness.getByText(/M · MACHINE/).waitFor()
+  await press(cages.locator('[data-cage-step="-1"]'))
+  await cageWitness.getByText(/N · SITUATION/).waitFor()
   await press(cages.locator(":scope > summary"))
   await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, aPose)
   await act(page, "B")
   await file.getByText(/View B.*personal\/garden.*Garden Notes/).waitFor()
   const b = await send({})
+  const reciprocal = await page.locator("#at-rest-hook").evaluate(element => {
+    const app = window.liveSocket.owner(element).getHook(element).appliance
+    const from = app.conjointRegard.fromA
+    return {entered: from && {...from, center: from.center.toArray()}, view: app.aperture.dataset.view}
+  })
+  assert.deepEqual(reciprocal.entered?.center, JSON.parse(aPose).center)
   assert.deepEqual(a.localities.binding, b.localities.binding)
   assert.deepEqual(a.localities.three.distances, b.localities.three.distances)
   assert.notDeepEqual(a.localities.three.point, b.localities.three.point)
@@ -279,7 +297,12 @@ async function inspectLawfulLocalities(page) {
     b.cages.map(cage => [cage.id, cage.interval, cage.transverse_offset]))
   await act(page, "A")
   await file.getByText(/View A.*Garden Notes/).waitFor()
-  await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, aPose)
+  try {
+    await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, aPose,
+      {timeout: 4000})
+  } catch (error) {
+    throw new Error(JSON.stringify({aPose, actual: await pose(page), reciprocal}), {cause: error})
+  }
   assert.deepEqual(await read(page), standing)
   await press(source.locator(":scope > summary"))
 }

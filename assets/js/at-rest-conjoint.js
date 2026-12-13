@@ -31,6 +31,9 @@ export class AtRestConjoint {
       if (this.localities.open) this.readLocalities()
       else this.clearLocalities()
     })
+    appliance.listen(this.cages.querySelector(":scope > summary"), "click", () => {
+      if (this.cages.open) this.restoreCageView()
+    })
     appliance.listen(this.cages, "toggle", () => {
       if (!this.cages.open) this.restoreCageView()
       this.drawCages()
@@ -272,6 +275,7 @@ export class AtRestConjoint {
     const context = appliance.context
     if (!context?.selected || context.selected.id !== "ninth-perch" || !appliance.scene ||
         this.request || appliance.ninthDraftPrior) return
+    if (action === "A" || action === "B") this.restoreCageView()
     this.captureEntry()
     const request = this.request = {view: copyView(appliance.model.view)}
     this.bound = context
