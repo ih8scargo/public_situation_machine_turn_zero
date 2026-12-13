@@ -2,6 +2,29 @@
 
 Maintained record for **THIS ONE RE-STEPPING ROOM FOR CORRESPONDENCING MOBS** of **PUBLIC-SITUATION-MACHINE-**.
 
+## INCOMING STANDING — December 13, 2026
+
+### Human Appointmenting — continuous succession
+
+The Human directs that the RE-STEPPING ROOM furnish continuity even when a thread is interrupted, corrupted, exhausted, or otherwise unable to furnish a formal Standing Down. Maintain the last durable Correspondencing Standing throughout the tenure, not merely at its close.
+
+- At every completed substantive Human Appointmenting, commissioning, correction, or reconciled Return, publish the exact record and refresh this entrance (or its directly linked current register). Verify GitHub readback before reporting publication. Preserve historical Lanternings; distinguish drafts, issued charges, verified Returns, and Human acceptance.
+- Ordinary succession: outgoing Mobs furnishes Closing Lanterning with exact current addresses, unresolved joints and next Discussioning; incoming Mobs independently reads and verifies it.
+- Interrupted succession: incoming Mobs starts from the last durable Standing without requiring a closing Lanterning or another Human instruction. Reconcile subsequent Bill, EARLINE and Gobbs Returns against exact source revisions. Do not infer Human appointments from newer branches or claim recovery of unpublished or inaccessible conversation.
+- A welcome appointing incoming Correspondencing Mobs is sufficient to commence this read-only inaugural retreading before returning acceptance. Report compactly what was recovered, what remains open, and any actual access or continuity blocker. Do not wait for a second request.
+- Preserve Human issuance and acceptance authority, existing protected morphology, and Attentioning discipline. No automatic constructioning or new constitutional geometry follows from succession.
+
+### Incoming checkpoint — initial discovery, not substantive acceptance
+
+Prior room head: `5d0bc0b79bfe944ea2877f3d095059960ba721ff`. The previous aperture names Bill Sixteenth and December 11, with December 12 addenda. Live branch discovery on December 13 found the following exact candidate addresses; their governing status and substantive contents remain to be reconciled:
+
+- Bill Seventeenth closing recommissioning: [b2b4bc3a](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/b2b4bc3a96dfada27ded47ffc3d43af5faf6676d).
+- Gobbs Thirty-Third closing: [e1c80e17](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/e1c80e1743bfa9758a4ae6e977c49b9e2292129c).
+- EARLINE conjoint continuity candidate: [d8fac473](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/d8fac473836b4b1c8eea76e837973e192919ba19); current governing EARLINE return not yet established.
+- Development: [52b0bbfd](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/52b0bbfd84c11d8f953045a6d774632433668f0e).
+
+Approaching laboring: reconcile these and any later returns; recover the preceding correspondence's elimination of a separate pretend RE-STEPPING pedal (LOCK Projectioning Cross, then ADVANCE); verify its source appointment and current implementation separately. No new Gobbs issuance or Human acceptance is made here.
+
 ## Current aperture
 
 **December 11, 2026 · Toward Bill Sixteenth.** [Final RE-Inspectioning and RE-COMMISSIONING toward Gobbs](#december-11-2026--toward-bill-sixteenth--final-re-inspectioning-and-re-commissioning-toward-gobbs). RE-SOUNDING refusal/open phase, Pointing-able, ordinary NINTH, TWO, coiling and one final successor; Gobbs HELD.
