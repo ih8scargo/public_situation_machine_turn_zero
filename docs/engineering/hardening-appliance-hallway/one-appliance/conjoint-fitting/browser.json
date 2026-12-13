@@ -1,0 +1,829 @@
+{
+  "build": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+  "fixture": "Exact compiled successor in separate database, Cabinet and loopback endpoint. Ordinary 4402 was read for identity and public page only.",
+  "ordinaryProfileSensoryAndTamping": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "paperToThree": true,
+      "threeToPaper": true,
+      "zeroDepth": [
+        0.02149384880253439,
+        -0.021343003657826116,
+        0
+      ],
+      "paperReturn": true,
+      "seed": "f0ec0f94157f6604656a1f025bf0323b821df8fad92f5540c6ff6d02de641d5a",
+      "phaseZero": "0.49147634635608756",
+      "hearing": "c/(c+q) = 0.968085 · Sounding 440.0 → 426.0 Hz.",
+      "source": "garden-notes",
+      "turn": 0,
+      "onwardRefused": true,
+      "tamping": {
+        "square": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "toward": [
+          6,
+          2.9324999999999997,
+          -1.35
+        ],
+        "away": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "awayB": [
+          6,
+          3.790862248151041,
+          -1.8630441023431512
+        ],
+        "scope": {
+          "first": 4,
+          "successor": null
+        },
+        "exactReturn": true,
+        "boundedRefusal": true,
+        "authoredSource": {
+          "cage": "inscription-letter-1",
+          "developedInterval": [
+            0,
+            0.07300216210888492
+          ],
+          "road": "ribbon-source-25",
+          "roadRegistration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+          "sourceInterval": [
+            0,
+            0.04
+          ],
+          "sourcePurchase": [
+            0,
+            1
+          ]
+        },
+        "stale": "The TAMPING election is stale. Recover the original reference."
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "paperToThree": true,
+      "threeToPaper": true,
+      "zeroDepth": [
+        0.02155080498987093,
+        -0.021370549787554767,
+        0
+      ],
+      "paperReturn": true,
+      "seed": "f0ec0f94157f6604656a1f025bf0323b821df8fad92f5540c6ff6d02de641d5a",
+      "phaseZero": "0.49147634635608756",
+      "hearing": "c/(c+q) = 0.968085 · Sounding 440.0 → 426.0 Hz.",
+      "source": "garden-notes",
+      "turn": 0,
+      "onwardRefused": true,
+      "tamping": {
+        "square": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "toward": [
+          6,
+          2.9324999999999997,
+          -1.35
+        ],
+        "away": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "awayB": [
+          6,
+          3.790862248151041,
+          -1.8630441023431512
+        ],
+        "scope": {
+          "first": 4,
+          "successor": null
+        },
+        "exactReturn": true,
+        "boundedRefusal": true,
+        "authoredSource": {
+          "cage": "inscription-letter-1",
+          "developedInterval": [
+            0,
+            0.07300216210888492
+          ],
+          "road": "ribbon-source-25",
+          "roadRegistration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+          "sourceInterval": [
+            0,
+            0.04
+          ],
+          "sourcePurchase": [
+            0,
+            1
+          ]
+        },
+        "stale": "The TAMPING election is stale. Recover the original reference."
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "paperToThree": true,
+      "threeToPaper": true,
+      "zeroDepth": [
+        0.02149384880253439,
+        -0.0213838309572454,
+        0
+      ],
+      "paperReturn": true,
+      "seed": "f0ec0f94157f6604656a1f025bf0323b821df8fad92f5540c6ff6d02de641d5a",
+      "phaseZero": "0.49147634635608756",
+      "hearing": "c/(c+q) = 0.968085 · Sounding 440.0 → 426.0 Hz.",
+      "source": "garden-notes",
+      "turn": 0,
+      "onwardRefused": true,
+      "tamping": {
+        "square": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "toward": [
+          6,
+          2.9324999999999997,
+          -1.35
+        ],
+        "away": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "awayB": [
+          6,
+          3.790862248151041,
+          -1.8630441023431512
+        ],
+        "scope": {
+          "first": 4,
+          "successor": null
+        },
+        "exactReturn": true,
+        "boundedRefusal": true,
+        "authoredSource": {
+          "cage": "inscription-letter-1",
+          "developedInterval": [
+            0,
+            0.07300216210888492
+          ],
+          "road": "ribbon-source-25",
+          "roadRegistration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+          "sourceInterval": [
+            0,
+            0.04
+          ],
+          "sourcePurchase": [
+            0,
+            1
+          ]
+        },
+        "stale": "The TAMPING election is stale. Recover the original reference."
+      }
+    }
+  ],
+  "separateSignedCustody": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "first": "rooming:pretend/01/pocketing/01",
+      "second": "rooming:pretend/01/pocketing/02",
+      "address": [
+        0.03,
+        -0.02
+      ],
+      "foldDegrees": [
+        9,
+        9,
+        18
+      ],
+      "inverseResidual": 6.661338147750939e-16,
+      "exactReturn": true,
+      "sameHeadTailFileHolding": true,
+      "materialTurn": 0,
+      "materialReceipt": null,
+      "refusals": [
+        "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "The ON-ON election is stale. Recover the current signed source."
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "first": "rooming:pretend/01/pocketing/01",
+      "second": "rooming:pretend/01/pocketing/02",
+      "address": [
+        0.03,
+        -0.02
+      ],
+      "foldDegrees": [
+        9,
+        9,
+        18
+      ],
+      "inverseResidual": 6.661338147750939e-16,
+      "exactReturn": true,
+      "sameHeadTailFileHolding": true,
+      "materialTurn": 0,
+      "materialReceipt": null,
+      "refusals": [
+        "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "The ON-ON election is stale. Recover the current signed source."
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "first": "rooming:pretend/01/pocketing/01",
+      "second": "rooming:pretend/01/pocketing/02",
+      "address": [
+        0.03,
+        -0.02
+      ],
+      "foldDegrees": [
+        9,
+        9,
+        18
+      ],
+      "inverseResidual": 6.661338147750939e-16,
+      "exactReturn": true,
+      "sameHeadTailFileHolding": true,
+      "materialTurn": 0,
+      "materialReceipt": null,
+      "refusals": [
+        "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "The ON-ON election is stale. Recover the current signed source."
+      ]
+    }
+  ],
+  "separateFiniteControls": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "harborA": {
+        "positive": {
+          "source": "RE-STEP-Wall-FOUR",
+          "point": [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          "exterior_uv": [
+            1.0625000000000002,
+            0.5
+          ],
+          "forward_parameter": 0.9999999999999999
+        },
+        "block": {
+          "interval": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "extent": 0.06690018798194812,
+          "standing": "REFUSED",
+          "closed_light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "gauge_section": [
+            [
+              3.22,
+              1.73,
+              -3.49
+            ],
+            [
+              3,
+              1.63,
+              -3
+            ]
+          ],
+          "opened_polygon": null,
+          "seat_pan_margin": -0.1499999999999999,
+          "signed_block": [
+            [
+              3.179591836734694,
+              1.7116326530612245,
+              -3.4
+            ],
+            [
+              3.15265306122449,
+              1.6993877551020407,
+              -3.34
+            ]
+          ]
+        }
+      },
+      "harborB": {
+        "positive": {
+          "source": "RE-STEP-Wall-FOUR",
+          "point": [
+            9.870501862768375,
+            3.310167287589458,
+            -2.9975291839975586
+          ],
+          "exterior_uv": [
+            1.0625000000000002,
+            0.5
+          ],
+          "forward_parameter": 0.9999999999999999
+        },
+        "block": {
+          "interval": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "extent": 0.06690018798194812,
+          "standing": "REFUSED",
+          "closed_light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              5.513602075535627,
+              5.395741082975283,
+              -2.822282026605916
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "gauge_section": [
+            [
+              6.220000000000001,
+              1.5299999999999994,
+              -1.33
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -1.23
+            ]
+          ],
+          "opened_polygon": null,
+          "seat_pan_margin": -0.1499999999999999,
+          "signed_block": [
+            [
+              6.179591836734694,
+              1.6199999999999997,
+              -1.3116326530612246
+            ],
+            [
+              6.152653061224489,
+              1.6799999999999997,
+              -1.2993877551020407
+            ]
+          ]
+        }
+      },
+      "horn": {
+        "readings": [
+          {
+            "hand": -1,
+            "normal": [
+              -6.190030766476427e-17,
+              6.123233995736766e-17,
+              -1
+            ],
+            "room": "rooming:pretend/01/pocketing/01"
+          },
+          {
+            "hand": 1,
+            "normal": [
+              -6.056437224997105e-17,
+              -6.123233995736766e-17,
+              1
+            ],
+            "room": "rooming:pretend/01/pocketing/01"
+          }
+        ],
+        "exactReturn": true,
+        "refusals": [
+          "The same Letter refuses a duplicate roll.",
+          "The Horn refuses the wrong receiving locality.",
+          "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+          "Recover the current signed steering-column scope and View A."
+        ]
+      },
+      "cameraQuarterAddresses": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        144
+      ],
+      "exactReturnA": true,
+      "exactReturnB": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "harborA": {
+        "positive": {
+          "source": "RE-STEP-Wall-FOUR",
+          "point": [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          "exterior_uv": [
+            1.0625000000000002,
+            0.5
+          ],
+          "forward_parameter": 0.9999999999999999
+        },
+        "block": {
+          "interval": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "extent": 0.06690018798194812,
+          "standing": "REFUSED",
+          "closed_light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "gauge_section": [
+            [
+              3.22,
+              1.73,
+              -3.49
+            ],
+            [
+              3,
+              1.63,
+              -3
+            ]
+          ],
+          "opened_polygon": null,
+          "seat_pan_margin": -0.1499999999999999,
+          "signed_block": [
+            [
+              3.179591836734694,
+              1.7116326530612245,
+              -3.4
+            ],
+            [
+              3.15265306122449,
+              1.6993877551020407,
+              -3.34
+            ]
+          ]
+        }
+      },
+      "harborB": {
+        "positive": {
+          "source": "RE-STEP-Wall-FOUR",
+          "point": [
+            9.870501862768375,
+            3.310167287589458,
+            -2.9975291839975586
+          ],
+          "exterior_uv": [
+            1.0625000000000002,
+            0.5
+          ],
+          "forward_parameter": 0.9999999999999999
+        },
+        "block": {
+          "interval": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "extent": 0.06690018798194812,
+          "standing": "REFUSED",
+          "closed_light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              5.513602075535627,
+              5.395741082975283,
+              -2.822282026605916
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "gauge_section": [
+            [
+              6.220000000000001,
+              1.5299999999999994,
+              -1.33
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -1.23
+            ]
+          ],
+          "opened_polygon": null,
+          "seat_pan_margin": -0.1499999999999999,
+          "signed_block": [
+            [
+              6.179591836734694,
+              1.6199999999999997,
+              -1.3116326530612246
+            ],
+            [
+              6.152653061224489,
+              1.6799999999999997,
+              -1.2993877551020407
+            ]
+          ]
+        }
+      },
+      "horn": {
+        "readings": [
+          {
+            "hand": -1,
+            "normal": [
+              -6.190030766476427e-17,
+              6.123233995736766e-17,
+              -1
+            ],
+            "room": "rooming:pretend/01/pocketing/01"
+          },
+          {
+            "hand": 1,
+            "normal": [
+              -6.056437224997105e-17,
+              -6.123233995736766e-17,
+              1
+            ],
+            "room": "rooming:pretend/01/pocketing/01"
+          }
+        ],
+        "exactReturn": true,
+        "refusals": [
+          "The same Letter refuses a duplicate roll.",
+          "The Horn refuses the wrong receiving locality.",
+          "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+          "Recover the current signed steering-column scope and View A."
+        ]
+      },
+      "cameraQuarterAddresses": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        144
+      ],
+      "exactReturnA": true,
+      "exactReturnB": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "harborA": {
+        "positive": {
+          "source": "RE-STEP-Wall-FOUR",
+          "point": [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          "exterior_uv": [
+            1.0625000000000002,
+            0.5
+          ],
+          "forward_parameter": 0.9999999999999999
+        },
+        "block": {
+          "interval": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "extent": 0.06690018798194812,
+          "standing": "REFUSED",
+          "closed_light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "gauge_section": [
+            [
+              3.22,
+              1.73,
+              -3.49
+            ],
+            [
+              3,
+              1.63,
+              -3
+            ]
+          ],
+          "opened_polygon": null,
+          "seat_pan_margin": -0.1499999999999999,
+          "signed_block": [
+            [
+              3.179591836734694,
+              1.7116326530612245,
+              -3.4
+            ],
+            [
+              3.15265306122449,
+              1.6993877551020407,
+              -3.34
+            ]
+          ]
+        }
+      },
+      "harborB": {
+        "positive": {
+          "source": "RE-STEP-Wall-FOUR",
+          "point": [
+            9.870501862768375,
+            3.310167287589458,
+            -2.9975291839975586
+          ],
+          "exterior_uv": [
+            1.0625000000000002,
+            0.5
+          ],
+          "forward_parameter": 0.9999999999999999
+        },
+        "block": {
+          "interval": [
+            0.18367346938775564,
+            0.30612244897959245
+          ],
+          "extent": 0.06690018798194812,
+          "standing": "REFUSED",
+          "closed_light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              5.513602075535627,
+              5.395741082975283,
+              -2.822282026605916
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          },
+          "gauge_section": [
+            [
+              6.220000000000001,
+              1.5299999999999994,
+              -1.33
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -1.23
+            ]
+          ],
+          "opened_polygon": null,
+          "seat_pan_margin": -0.1499999999999999,
+          "signed_block": [
+            [
+              6.179591836734694,
+              1.6199999999999997,
+              -1.3116326530612246
+            ],
+            [
+              6.152653061224489,
+              1.6799999999999997,
+              -1.2993877551020407
+            ]
+          ]
+        }
+      },
+      "horn": {
+        "readings": [
+          {
+            "hand": -1,
+            "normal": [
+              -6.190030766476427e-17,
+              6.123233995736766e-17,
+              -1
+            ],
+            "room": "rooming:pretend/01/pocketing/01"
+          },
+          {
+            "hand": 1,
+            "normal": [
+              -6.056437224997105e-17,
+              -6.123233995736766e-17,
+              1
+            ],
+            "room": "rooming:pretend/01/pocketing/01"
+          }
+        ],
+        "exactReturn": true,
+        "refusals": [
+          "The same Letter refuses a duplicate roll.",
+          "The Horn refuses the wrong receiving locality.",
+          "The Human's own Tuple Ship or an unregistered hand refuses approaching RE-SOUNDING.",
+          "Recover the current signed steering-column scope and View A."
+        ]
+      },
+      "cameraQuarterAddresses": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        144
+      ],
+      "exactReturnA": true,
+      "exactReturnB": true
+    }
+  ],
+  "protection": [
+    "IA-01 and IA-03 in three protected fixture layouts",
+    "IA-02 scoped PRETEND override",
+    "stale revision, external and foreign refusal",
+    "exact redirect into historical Gallery"
+  ],
+  "precommit": {
+    "tests": 557,
+    "failures": 0,
+    "inheritedSkips": 1
+  },
+  "gates": {
+    "adoptedInvariantsRange": "passed",
+    "hallwayHeldReturn": "passed readback; release refused by standing=held",
+    "GobbsHostedRun": 49036863601,
+    "GobbsHostedRange": "passed",
+    "hostedApplication": "not executed in this Return"
+  }
+}

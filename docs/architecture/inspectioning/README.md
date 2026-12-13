@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · Conjoint Fitting Retreading FOR Gobbs](../../engineering/hardening-appliance-hallway/one-appliance/conjoint-fitting/README.md) files the signed plates, exact fitted and unfitted interfaces, and one successor charge.
+
 [Bill Sixteenth · Conjoint Fitting Retreading, first Return](../../engineering/hardening-appliance-hallway/one-appliance/conjoint-fitting/checkpoint.md)
 
 [Gobbs · ROUNDABOUT succession and reliable-center TAMPING](../../engineering/hardening-appliance-hallway/gobbs-roundabout-succession/README.md) files signed Table and ON-ON Regarding, bounded reciprocal TAMPING and the held native succession.
