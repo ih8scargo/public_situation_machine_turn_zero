@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · Conjoint Fitting Retreading FOR Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/86a55f01656b6017e94de44efd5b4d47ce514d85/docs/engineering/hardening-appliance-hallway/one-appliance/conjoint-fitting/README.md) files eleven signed fitting plates, independent successor verification, the sourced PITTONING/Camera alternatives and one integrated charge.
+
 [Bill Sixteenth · Conjoint Fitting Retreading, first Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/21f801d6d70adfe098ad294cb9954717b9573f09/docs/engineering/hardening-appliance-hallway/one-appliance/conjoint-fitting/checkpoint.md) registers the exact successor, distinct Camera references and archived PITTONING and COB witnesses.
 
 [Gobbs · ROUNDABOUT succession and reliable-center TAMPING](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e7aa85e3cdf269f5c8e2628379fc77662fd3b54d/docs/engineering/hardening-appliance-hallway/gobbs-roundabout-succession/README.md) files the signed Table and ON-ON Regarding, bounded reciprocal TAMPING, held succession and independent handoff for EARLINE and Bill.
