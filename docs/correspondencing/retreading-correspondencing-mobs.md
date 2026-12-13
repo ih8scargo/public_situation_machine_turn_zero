@@ -2492,3 +2492,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## December 13 — Earline — Inscriptioning FOR Lawful Operationing
 
 [Human-authorized recommissioning](earline-lawful-operationing-inscriptioning-recommissioning-2026-12-13.md): WHAT MAY I DO FROM HERE? Historical Toy Box intention, embodied gestures, doubled Prepositionings, native HEX/LiveView Inscriptionings. Human delivery pending.
+
+
+## December 13 — Earline — HERE HERE, THERE THERE and THREE
+
+[Human addendum](earline-here-here-there-there-addendum-2026-12-13.md): reciprocal RE-Referencing, Standing Bearinging, Regarding Bearinging and Return TOWARD HERE. Human delivery pending.
