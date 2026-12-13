@@ -1,0 +1,80 @@
+{
+  "office": "Historical Fitmenting Retreading · read-only Inspectioning",
+  "authority": {
+    "commit": "9263d5896079e42c939bfdcb5fa5bf4ed806f835",
+    "path": "docs/correspondencing/bill-seventeenth-historical-fitmenting-retreading-2026-12-12.md",
+    "section": "Historical Fitmenting Retreading",
+    "sha256": "5dff385073a637633a36fa0a7c1b43f9360d6184ea2cc7cb533308e2859733dd"
+  },
+  "antecedent": "46ba59f27e7cbfa360e59f9bb7956e0459abe55d",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "4402 ordinary read-only baseline"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-shell-navigation.js"
+      ],
+      "affordmenting": "Retread the independent Navigationing, Regarding and exact ordinary Return offices.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-13",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/primitive_geometry.ex",
+        "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inherited_offices.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Read Door and Floor alongside the two unregistered Hamburger receiver faces.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-16",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Carry exact authored source, predecessor, TURN, receipt and A/B Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-19",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_bodily_section.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inherited_offices.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Retread the retained Waistband and its differentiated posture and lock references.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-30",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_bodily_section.ex",
+        "lib/public_situation_machine_turn_zero/architecture/helical_next.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inherited_offices.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Retread the Foot, Seat, Axle support and current receipt-bound bodily COB refusal.",
+      "plan": "carry"
+    }
+  ]
+}

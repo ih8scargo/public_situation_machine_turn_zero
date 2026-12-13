@@ -1,6 +1,6 @@
 # File an entry and an exact Return
 
-[Bill Seventeenth · Historical Fitmenting Retreading, first Return](one-appliance/historical-fitmenting/checkpoint.md) files the Human charge, exact ordinary baseline and first Gallery-to-Workshop crosswalk.
+[Bill Seventeenth · Historical Fitmenting Retreading, first Return](one-appliance/historical-fitmenting/checkpoint.md) files the Human charge, exact ordinary baseline and first Gallery-to-Workshop crosswalk. The [Workshop recovery checkpoint](one-appliance/historical-fitmenting/workshop-recovery.md) traces the early circular, Door and phase witnesses.
 [Engineering Hallway handoff · Bill Sixteenth to Bill Seventeenth](handoffs/bill-sixteenth-to-seventeenth.md) files exact Returns, governing holds, witness custody and resumption instructions.
 
 [Bill Sixteenth · Groundward Projectioning, Collar and Sail Cloth](one-appliance/groundward-projectioning/README.md) files the signed sections, Fourth-leg test, two-TURN material and Cloth succession, and one recommendation FOR Gobbs.
