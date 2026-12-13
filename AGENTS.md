@@ -28,6 +28,10 @@ Before returning an inaugural readiness statement, EVERY incoming Correspondenci
 
 This is a standing natural-language IF–THEN Specificationing FOR the RE-STEPPING Room and future implementationing examples of working with agents. It is a documentary appointment, not evidence of an executable implementation. Preserve the antecedent and distinguish requested, published, verified and Human-furnished Standings.
 
+## Mandatory interim publication — Engineering Hall (Human appointment, 2026-12-12)
+
+EVERY agent (Correspondencing Mobs, Engineering Mobs, Bill, EARLINE and Gobbs) shall commit, publish, index and verify each coherent interim Inspectioning, recovery, build checkpoint or report as it becomes available, without waiting for the final Return. Publish on the designated authorized working branch; distinguish interim evidence from accepted conformity, preserve holds and private material, and report exact commit-addressed links, scope, emerging questions, contrary witnesses and blockers. This enables Human Correspondencing and intervention during laboring. No interim publication grants development integration, release or consequential authority. If publication or readback fails, report the obstruction and unfinished standing promptly.
+
 ## Development standing
 
 `development` is the published development baseline. The annotated tag `pre-appliance-shell-2026-11-27` pins the standing before the next shell constructioning. **Gobbs constructioning remains HELD pending Human issuance.**
