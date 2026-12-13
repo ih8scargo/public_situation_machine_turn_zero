@@ -1,0 +1,116 @@
+{
+  "here": {
+    "a": [
+      3.0,
+      2.4,
+      -3.0
+    ],
+    "b": [
+      6.0,
+      2.0199999999999996,
+      -2.0
+    ],
+    "inverse_residual": 0.0
+  },
+  "cages": 25,
+  "rail_three": {
+    "id": "vertical-rail-3",
+    "index": 3,
+    "source": "twentieth-c-relationings.json#/tongue/cup/centers/table",
+    "office": "Structural Table level",
+    "ordinal": "THREE",
+    "point": [
+      3,
+      3,
+      -3
+    ],
+    "elevation": 3,
+    "predecessor": "vertical-rail-2"
+  },
+  "rail_chart": {
+    "a": [
+      3,
+      3,
+      -3
+    ],
+    "b": [
+      6.0,
+      2.0199999999999996,
+      -2.6
+    ],
+    "inverse_residual": 0.0
+  },
+  "seam_middle": {
+    "a": [
+      3,
+      2.4,
+      -1
+    ],
+    "b": [
+      6.0,
+      4.02,
+      -2.0
+    ],
+    "inverse_residual": 0.0
+  },
+  "seam_endpoints": [
+    {
+      "a": [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      "b": [
+        4.0,
+        4.02,
+        -2.0
+      ],
+      "inverse_residual": 0.0
+    },
+    {
+      "a": [
+        5.0,
+        2.4,
+        -1.0
+      ],
+      "b": [
+        8.0,
+        4.02,
+        -2.0
+      ],
+      "inverse_residual": 0.0
+    }
+  ],
+  "here_to_seam": 2.0,
+  "rail_to_seam": 2.08806130178211,
+  "rail_to_here": 0.6000000000000001,
+  "examples": [
+    {
+      "id": "inscription-letter-1",
+      "interval": [
+        0.0,
+        0.04
+      ],
+      "handedness": 1.0000000000000002,
+      "transverse_dot": 0.0
+    },
+    {
+      "id": "inscription-letter-18",
+      "interval": [
+        0.68,
+        0.72
+      ],
+      "handedness": 1.0,
+      "transverse_dot": 0.0
+    },
+    {
+      "id": "inscription-letter-19",
+      "interval": [
+        0.72,
+        0.76
+      ],
+      "handedness": 1.0,
+      "transverse_dot": 0.0
+    }
+  ]
+}
