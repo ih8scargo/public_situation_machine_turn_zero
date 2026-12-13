@@ -22,6 +22,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     assert %{opened: false, return: "PENDING UN-BUTTONING"} = a.phase.pending
     assert_in_delta a.phase.pan_margin, -0.15, 1.0e-12
     assert a.computing.real_real.point == nil
+    assert a.workshop.course.endpoint_gap == 0
+    assert a.workshop.course.loop_collision
+    refute a.workshop.course.attached
+    assert a.workshop.offset.terminal_four == nil
+    assert a.workshop.offset.projection.scope == :projection_only
+    [four, three] = a.workshop.offset.events
+    assert_in_delta four.parameter_degrees, 90, 1.0e-10
+    assert_in_delta four.reference_gap, 0.4, 1.0e-10
+    assert_in_delta three.parameter_degrees, 270, 1.0e-10
+    assert_in_delta three.reference_gap, 0.6, 1.0e-10
+    assert Enum.map(a.workshop.passage.incidence, &length(&1.inside_opening)) == [4, 0, 4]
+    assert a.workshop.passage.quadranglementing.appointed_four_points == nil
+    assert a.workshop.passage.acquired == nil
 
     assert b.computing.real_pretend.point.signed ==
              CardRelationings.point(a.computing.real_pretend.point.native, "B")

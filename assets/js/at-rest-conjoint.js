@@ -14,6 +14,11 @@ export class AtRestConjoint {
     this.offices = panel.querySelector("[data-conjoint-offices]")
     this.computering = panel.querySelector("[data-conjoint-computering]")
     this.held = panel.querySelector("[data-conjoint-held]")
+    this.history = panel.querySelector("[data-conjoint-history]")
+    this.historyStatus = panel.querySelector("[data-conjoint-history-status]")
+    appliance.listen(this.history, "toggle", event => {
+      if (event.target === this.history) this.drawWorkshop()
+    })
     this.measures = panel.querySelector("[data-conjoint-measures]")
     appliance.listen(panel, "toggle", event => {
       if (event.target !== panel) return
@@ -91,6 +96,8 @@ export class AtRestConjoint {
   }
 
   draw(reading) {
+    this.workshop = reading.workshop
+    this.historyLayer = null
     discard(this.group)
     const officeRows = reading.sections.map(({name, source, geometry}, index) => {
       const color = colors[index]
@@ -135,7 +142,34 @@ export class AtRestConjoint {
     this.inscription.textContent = reading.material.inscription || ""
     this.inscription.hidden = !reading.material.inscription
     this.measures.textContent = JSON.stringify(reading, null, 2)
-    this.appliance.invalidate()
+    this.drawWorkshop()
+  }
+
+  drawWorkshop() {
+    if (this.historyLayer) {
+      this.historyLayer.removeFromParent()
+      discard(this.historyLayer)
+      this.historyLayer = null
+    }
+    this.historyStatus.textContent = ""
+    if (this.history.open && this.workshop) {
+      const {geometry, course, offset, passage} = this.workshop
+      const layer = this.historyLayer = new Group()
+      const ink = {course: 0xffae78, offset: 0xc7a9ff, projection: 0xf3d58b}
+      for (const {points, kind, office} of geometry) {
+        const color = ink[office] || 0xa1d7ef
+        layer.add(kind === "point" ? marker(points[0], color, 0.028) :
+          stroke(points, color, {dashed: true}))
+      }
+      this.group.add(layer)
+      const [four, three] = offset.events
+      this.historyStatus.textContent = [
+        `FOUR ${four.parameter_degrees}° → THREE ${three.parameter_degrees}° · recurring FOUR HELD.`,
+        `One Door · ${passage.quadranglementing.measured_count} measured boundary samples across both passes.`,
+        course.loop_collision ? "Upper loop meets occupied departure stock." : ""
+      ].join(" ")
+    }
+    if (this.token) this.appliance.invalidate()
   }
 
   controls() {
@@ -162,6 +196,9 @@ export class AtRestConjoint {
     }
     this.group.removeFromParent()
     discard(this.group)
+    this.workshop = this.historyLayer = null
+    this.history.open = false
+    this.historyStatus.textContent = ""
     if (this.entered) {
       appliance.model.view = this.entered
       appliance.invalidate()

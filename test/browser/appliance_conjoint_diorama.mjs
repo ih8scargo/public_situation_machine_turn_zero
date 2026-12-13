@@ -67,7 +67,8 @@ try {
       const app = window.liveSocket.owner(element).getHook(element).appliance
       return new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve({
         pose: JSON.parse(app.aperture.dataset.view), context:app.context,
-        shapes: app.conjointRegard.group.children.length
+        shapes: app.conjointRegard.group.children.length,
+        workshop: app.conjointRegard.historyLayer?.children.length || 0
       }))))
     })
     const pick = async name => {
@@ -111,6 +112,20 @@ try {
     assert.equal(a.computing.real_real.point,null)
     assert.ok(Math.abs(a.phase.pan_margin + 0.15) < 1e-12)
     assert.ok(a.sections.length >= 9)
+    assert.equal(a.workshop.course.loop_collision, true)
+    assert.equal(a.workshop.offset.terminal_four, null)
+    assert.deepEqual(a.workshop.offset.events.map(station => Math.round(station.parameter_degrees)), [90,270])
+    assert.deepEqual(a.workshop.passage.incidence.map(portion => portion.inside_opening.length), [4,0,4])
+    assert.equal(a.workshop.passage.quadranglementing.appointed_four_points, null)
+    const workshop = panel.locator("[data-conjoint-history]")
+    await press(workshop.locator(":scope > summary"))
+    await workshop.getByText(/One Door · 8 measured boundary samples/).waitFor()
+    assert.ok((await state()).workshop >= 16)
+    await press(workshop.locator(":scope > summary"))
+    await workshop.and(page.locator(":not([open])")).waitFor()
+    await page.waitForFunction(() => !document.querySelector("[data-conjoint-history-status]").textContent)
+    assert.equal((await state()).workshop, 0)
+
     assert.ok((await state()).shapes >= 11)
     assert.equal(await $("hook").locator("canvas").count(), 1)
     assert.equal(a.optical.opened.moving_pan_polygon, null)
@@ -160,6 +175,9 @@ try {
       receipt:a.material.material_receipt, collar:a.collar?.cupToCollar?.signedDegrees,
       reciprocalComputer:[a.computing.real_pretend.point.native,b.computing.real_pretend.point.signed],
       preparedOnly:!signed, pan:a.phase.pan_margin,
+      workshop: {loopCollision:a.workshop.course.loop_collision,
+        stations:a.workshop.offset.events.map(station => [station.parameter_degrees,station.reference_gap]),
+        measuredPerPass:a.workshop.passage.incidence.map(portion => portion.inside_opening.length)},
       cabinet:a.groundward.cabinet?.file_status, file:a.groundward.acquired_file?.descriptor.id
     })
     await page.close()

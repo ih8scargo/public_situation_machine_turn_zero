@@ -19,6 +19,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     ProjectioningLaw,
     RoundaboutRegarding,
     ResponsiveApproach,
+    TheatreMotor,
     TheatreStanding,
     TraversalingPurchase,
     TunnelingReference,
@@ -26,11 +27,60 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     UpstandingRegarding
   }
 
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [dot: 2]
+
   alias PublicSituationMachineTurnZero.Grounding.Resources
+
+  alias PublicSituationMachineTurnZero.Workshop.{
+    CoBuildingGeometry,
+    DoublePassageStudy,
+    GalleryCourse,
+    ThreeFourStudy
+  }
 
   @authority "2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f"
   @copper "docs/string-ribbon-workshop-reconciliation-2026-11-12.md"
   @medium "TraversalingPurchase.medium/0"
+  @workshop_readback (
+                       course = GalleryCourse.model()
+                       offset = ThreeFourStudy.model(0, false, true, 360)
+                       passage = DoublePassageStudy.model()
+                       [departure, loop] = Enum.slice(course.segments, 2, 2)
+
+                       %{
+                         course: %{
+                           id: course.id,
+                           source: "GalleryCourse.model/0 · v8",
+                           points: course.points,
+                           next_pinning: course.pin,
+                           endpoint_gap: course.endpoint_gap,
+                           loop_collision:
+                             CoBuildingGeometry.collision?(loop.geometry, departure.geometry),
+                           attached: course.actual_join
+                         },
+                         offset: %{
+                           id: offset.id,
+                           source: "ThreeFourStudy.model/4 · v9 · native zero bend",
+                           arc: offset.reference_arc,
+                           material: offset.points,
+                           projection: Map.take(offset.projection, [:matrix, :scope]),
+                           references: offset.references,
+                           events: offset.circuit.events,
+                           terminal_four: nil,
+                           attached: offset.physical_join
+                         },
+                         passage: %{
+                           id: passage.id,
+                           source: "DoublePassageStudy.model/0 · v10",
+                           door: passage.door,
+                           paths: Enum.map(passage.segments, &Map.take(&1, [:id, :points])),
+                           incidence: passage.incidence,
+                           quadranglementing: passage.quadranglementing,
+                           central_corridor_clear: !passage.sightline.course_interference,
+                           acquired: passage.lifecycle.acquired_next_footing
+                         }
+                       }
+                     )
 
   def file_origin(cards, reading) do
     case {get_in(FurnishingSurface.read(cards), ["draftSource"]), reading} do
@@ -99,6 +149,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       material: material(current, reference, chart, alignment, cards["piece"]),
       groundward: groundward,
       reliable_six: reliable_six,
+      workshop: workshop(chart),
       computing: computing,
       collar: signed_collar,
       optical: %{
@@ -108,6 +159,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       },
       phase: %{
         posture: FurnishingSurface.standing_posture(cards),
+        buttoning: TheatreMotor.stationary_rule(cards),
         source: phase.source,
         pending: pending(phase, phase_context, chart),
         pan_margin: phase.margin
@@ -178,6 +230,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       ]
     }
   end
+
+  defp workshop(chart) do
+    %{course: course, offset: offset, passage: passage} = @workshop_readback
+
+    projection =
+      Enum.map(offset.material, fn point ->
+        Enum.map(Enum.take(offset.projection.matrix, 3), &dot(point ++ [1], &1))
+      end)
+
+    geometry =
+      Enum.map([path(course.points), path(course.next_pinning)], &Map.put(&1, :office, :course)) ++
+        Enum.map([path(offset.arc), path(offset.material)], &Map.put(&1, :office, :offset)) ++
+        [Map.put(path(projection), :office, :projection)] ++
+        [path(passage.door.frame_points)] ++
+        Enum.map(passage.paths, &path(&1.points)) ++
+        Enum.map(passage.quadranglementing.measured_boundary_points, &point/1)
+
+    Map.put(@workshop_readback, :geometry, Enum.map(geometry, &sign_shape(&1, chart)))
+  end
+
+  defp sign_shape(shape, chart), do: Map.put(shape, :signed, signed(shape.points, chart))
 
   defp pending(phase, current, chart) do
     packet =
