@@ -1,0 +1,4559 @@
+{
+  "executable": "8c2b314ea5561a92af8418faed06af4f6a9ba247",
+  "authority": {
+    "commit": "7953d0b8385b65b36c61ff1910e95ed0fc9b1429",
+    "path": "docs/correspondencing/gobbs-two-zero-conjoint-pittoning-addendum-2026-12-13.md",
+    "section": "Human Addendum — Two ZERO localities, conjoint PITTONING and discrete Resolutioning",
+    "sha256": "5b9e529874086e7c6a9a95fcdeba302bc247f939073fd9e1c708e00c7654ab7d",
+    "blob": "ecfef159026a44398f341ac2014c76df64dc1d15"
+  },
+  "comparisonsCheckpoint": "b6ce48d0771db4aba699f7cdedc706ba8e5cc758",
+  "native": {
+    "A": {
+      "zero": {
+        "upper": {
+          "office": "Ray for Regarding FROM HERE",
+          "mounted_ray_origin": null,
+          "native_eye": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "pretend": {
+            "reference": [
+              [
+                3,
+                1.568,
+                -2.9570000000000003
+              ],
+              [
+                3.0,
+                1.568,
+                -2.88154802852145
+              ]
+            ],
+            "degrees": 45
+          },
+          "regarding_updates": "Pivoting retains lower ZERO Standing."
+        },
+        "lower": {
+          "update": "Optional through the first qualified RE-STEP toward the new locality.",
+          "source": "CardThreshold.source/0#/paths/c-voice · TraversalingPurchase.medium/0",
+          "office": "Voicing Boxing TOWARD · Standing FOR Standing",
+          "bodily": {
+            "left_hip": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "right_hip": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "sacral": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "sides": [
+              0.3499999999999994,
+              0.21035683967962598,
+              0.2103568396796261
+            ],
+            "vertical_rises": [
+              0.3880000000000001,
+              0.3880000000000001,
+              0.4680000000000002
+            ]
+          },
+          "groundward_folder": null,
+          "native_mouth": [
+            3,
+            1.568,
+            -2.9570000000000003
+          ],
+          "originating_pinning": null,
+          "through_sacral": [
+            [
+              3,
+              1.568,
+              -2.9570000000000003
+            ],
+            [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              3,
+              0,
+              -3
+            ]
+          ]
+        },
+        "chart": "A",
+        "authority": "7953d0b8385b65b36c61ff1910e95ed0fc9b1429",
+        "paired_extent": {
+          "offset": [
+            0.0,
+            2.0,
+            2.0
+          ],
+          "source": "HelicalNext.reference/0 · signed Snail Shell stations; NinthPerch.read/0 · independent Eye and aimed Light origins",
+          "stations": [
+            {
+              "index": 0,
+              "degrees": 0,
+              "ray_target": [
+                4.5,
+                -1,
+                -3.0000000000000004
+              ],
+              "offset_target": [
+                4.5,
+                1.0,
+                -1.0000000000000004
+              ],
+              "native_sample": 96,
+              "offset_extent": 3.027688887584059,
+              "regarding_extent": 3.027688887584059,
+              "same_target_optical_extent": 5.261834280932838,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                0.8607053638634657,
+                0.49089659535939023,
+                1.9999999999999998
+              ]
+            },
+            {
+              "index": 1,
+              "degrees": 45,
+              "ray_target": [
+                4.060660171779821,
+                -0.875,
+                -4.060660171779822
+              ],
+              "offset_target": [
+                4.060660171779821,
+                1.125,
+                -2.060660171779822
+              ],
+              "native_sample": 84,
+              "offset_extent": 2.9197645453015557,
+              "regarding_extent": 2.9197645453015557,
+              "same_target_optical_extent": 5.548663414473731,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                0.8872592702797825,
+                -0.09547273592944316,
+                1.1127407297202168
+              ]
+            },
+            {
+              "index": 2,
+              "degrees": 90,
+              "ray_target": [
+                2.9999999999999996,
+                -0.75,
+                -4.5
+              ],
+              "offset_target": [
+                2.9999999999999996,
+                1.25,
+                -2.5
+              ],
+              "native_sample": 72,
+              "offset_extent": 2.813254343282882,
+              "regarding_extent": 2.813254343282882,
+              "same_target_optical_extent": 5.606638921849703,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                -4.35425587339089e-16,
+                -0.3335691903366014,
+                0.5292631153340746
+              ]
+            },
+            {
+              "index": 3,
+              "degrees": 135,
+              "ray_target": [
+                1.9393398282201784,
+                -0.625,
+                -4.060660171779821
+              ],
+              "offset_target": [
+                1.9393398282201784,
+                1.375,
+                -2.060660171779821
+              ],
+              "native_sample": 60,
+              "offset_extent": 2.708325128192699,
+              "regarding_extent": 2.708325128192699,
+              "same_target_optical_extent": 5.347678532514766,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                -0.9589029859785065,
+                -0.03866072368219475,
+                1.041097014021494
+              ]
+            },
+            {
+              "index": 4,
+              "degrees": 180,
+              "ray_target": [
+                1.5,
+                -0.5,
+                -3.0
+              ],
+              "offset_target": [
+                1.5,
+                1.5,
+                -1.0
+              ],
+              "native_sample": 48,
+              "offset_extent": 2.6051679408437374,
+              "regarding_extent": 2.6051679408437374,
+              "same_target_optical_extent": 4.827722030109024,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                -0.941519692348495,
+                0.6630420368651373,
+                2.0
+              ]
+            },
+            {
+              "index": 5,
+              "degrees": 225,
+              "ray_target": [
+                1.9393398282201788,
+                -0.375,
+                -1.9393398282201786
+              ],
+              "offset_target": [
+                1.9393398282201788,
+                1.625,
+                0.060660171779821415
+              ],
+              "native_sample": 36,
+              "offset_extent": 2.5040017971239554,
+              "regarding_extent": 2.5040017971239554,
+              "same_target_optical_extent": 4.2482213116645315,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                -0.3194959013460207,
+                1.3960466328024341,
+                2.319495901346021
+              ]
+            },
+            {
+              "index": 6,
+              "degrees": 270,
+              "ray_target": [
+                3.0,
+                -0.25,
+                -1.5
+              ],
+              "offset_target": [
+                3.0,
+                1.75,
+                0.5
+              ],
+              "native_sample": 24,
+              "offset_extent": 2.405077961314352,
+              "regarding_extent": 2.405077961314352,
+              "same_target_optical_extent": 3.91208384368229,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                0.0,
+                1.7529908028490424,
+                2.1970818062374664
+              ]
+            },
+            {
+              "index": 7,
+              "degrees": 315,
+              "ray_target": [
+                4.060660171779821,
+                -0.125,
+                -1.9393398282201788
+              ],
+              "offset_target": [
+                4.060660171779821,
+                1.875,
+                0.06066017177982119
+              ],
+              "native_sample": 12,
+              "offset_extent": 2.3086846904677127,
+              "regarding_extent": 2.3086846904677127,
+              "same_target_optical_extent": 4.013400592126422,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                0.2763433948146909,
+                1.5427539651215842,
+                2.276343394814691
+              ]
+            },
+            {
+              "index": 8,
+              "degrees": 360,
+              "ray_target": [
+                4.5,
+                0,
+                -3.0
+              ],
+              "offset_target": [
+                4.5,
+                2.0,
+                -1.0
+              ],
+              "native_sample": 96,
+              "offset_extent": 2.2151523649627354,
+              "regarding_extent": 2.2151523649627354,
+              "same_target_optical_extent": 4.407595716487618,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                0.9965558703050806,
+                0.9170759542684792,
+                2.0
+              ]
+            },
+            {
+              "index": 9,
+              "degrees": 405,
+              "ray_target": [
+                4.060660171779821,
+                0.125,
+                -4.060660171779821
+              ],
+              "offset_target": [
+                4.060660171779821,
+                2.125,
+                -2.060660171779821
+              ],
+              "native_sample": 84,
+              "offset_extent": 2.124858818839501,
+              "regarding_extent": 2.124858818839501,
+              "same_target_optical_extent": 4.772595277950906,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                1.205438976984017,
+                0.2895693563031738,
+                0.794561023015983
+              ]
+            },
+            {
+              "index": 10,
+              "degrees": 450,
+              "ray_target": [
+                2.9999999999999996,
+                0.25,
+                -4.5
+              ],
+              "offset_target": [
+                2.9999999999999996,
+                2.25,
+                -2.5
+              ],
+              "native_sample": 72,
+              "offset_extent": 2.0382345301755636,
+              "regarding_extent": 2.0382345301755636,
+              "same_target_optical_extent": 4.865634593760612,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                -6.157216081110052e-16,
+                0.08665511265164705,
+                -0.07972270363951406
+              ]
+            },
+            {
+              "index": 11,
+              "degrees": 495,
+              "ray_target": [
+                1.9393398282201784,
+                0.375,
+                -4.060660171779821
+              ],
+              "offset_target": [
+                1.9393398282201784,
+                2.375,
+                -2.060660171779821
+              ],
+              "native_sample": 60,
+              "offset_extent": 1.955767112925258,
+              "regarding_extent": 1.955767112925258,
+              "same_target_optical_extent": 4.592130843858794,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                -1.2842418104894355,
+                0.4804525379135167,
+                0.7157581895105656
+              ]
+            },
+            {
+              "index": 12,
+              "degrees": 540,
+              "ray_target": [
+                1.5,
+                0.5,
+                -2.9999999999999996
+              ],
+              "offset_target": [
+                1.5,
+                2.5,
+                -0.9999999999999996
+              ],
+              "native_sample": 48,
+              "offset_extent": 1.8780042598460738,
+              "regarding_extent": 1.8780042598460738,
+              "same_target_optical_extent": 4.005858210171698,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                -0.9611840426436811,
+                1.2759080212084268,
+                2.0000000000000004
+              ]
+            },
+            {
+              "index": 13,
+              "degrees": 585,
+              "ray_target": [
+                1.9393398282201788,
+                0.625,
+                -1.9393398282201781
+              ],
+              "offset_target": [
+                1.9393398282201788,
+                2.625,
+                0.06066017177982186
+              ],
+              "native_sample": 36,
+              "offset_extent": 1.8055539316232014,
+              "regarding_extent": 1.8055539316232014,
+              "same_target_optical_extent": 3.3222559071932904,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                0.03621845069364818,
+                2.034317818199996,
+                1.9637815493063517
+              ]
+            },
+            {
+              "index": 14,
+              "degrees": 630,
+              "ray_target": [
+                3.0,
+                0.75,
+                -1.4999999999999996
+              ],
+              "offset_target": [
+                3.0,
+                2.75,
+                0.5000000000000004
+              ],
+              "native_sample": 24,
+              "offset_extent": 1.7390802166662702,
+              "regarding_extent": 1.7390802166662702,
+              "same_target_optical_extent": 2.9230805667993485,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                0.0,
+                2.360798836132787,
+                1.385001983864568
+              ]
+            },
+            {
+              "index": 15,
+              "degrees": 675,
+              "ray_target": [
+                4.060660171779821,
+                0.875,
+                -1.9393398282201784
+              ],
+              "offset_target": [
+                4.060660171779821,
+                2.875,
+                0.06066017177982164
+              ],
+              "native_sample": 12,
+              "offset_extent": 1.6792930059998463,
+              "regarding_extent": 1.6792930059998463,
+              "same_target_optical_extent": 3.097964543515744,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                -0.22992815333639616,
+                2.163667648119265,
+                1.7700718466636036
+              ]
+            },
+            {
+              "index": 16,
+              "degrees": 720,
+              "ray_target": [
+                4.5,
+                1,
+                -2.9999999999999996
+              ],
+              "offset_target": [
+                4.5,
+                3.0,
+                -0.9999999999999996
+              ],
+              "native_sample": 96,
+              "offset_extent": 1.62692962355475,
+              "regarding_extent": 1.62692962355475,
+              "same_target_optical_extent": 3.6286223281019474,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                -2.0
+              ],
+              "transverse": [
+                0.7140428425705536,
+                1.7001020061203675,
+                2.0
+              ]
+            }
+          ],
+          "installed_transverse_section": null,
+          "intervals": [
+            {
+              "to": 1,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966478,
+              "ray_step": 1.1548352629966478
+            },
+            {
+              "to": 2,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966474,
+              "ray_step": 1.1548352629966474
+            },
+            {
+              "to": 3,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966476,
+              "ray_step": 1.1548352629966476
+            },
+            {
+              "to": 4,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966472,
+              "ray_step": 1.1548352629966472
+            },
+            {
+              "to": 5,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966476,
+              "ray_step": 1.1548352629966476
+            },
+            {
+              "to": 6,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966474,
+              "ray_step": 1.1548352629966474
+            },
+            {
+              "to": 7,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966474,
+              "ray_step": 1.1548352629966474
+            },
+            {
+              "to": 8,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966476,
+              "ray_step": 1.1548352629966476
+            },
+            {
+              "to": 9,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966474,
+              "ray_step": 1.1548352629966474
+            },
+            {
+              "to": 10,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966478,
+              "ray_step": 1.1548352629966478
+            },
+            {
+              "to": 11,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966476,
+              "ray_step": 1.1548352629966476
+            },
+            {
+              "to": 12,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966474,
+              "ray_step": 1.1548352629966474
+            },
+            {
+              "to": 13,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966476,
+              "ray_step": 1.1548352629966476
+            },
+            {
+              "to": 14,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966474,
+              "ray_step": 1.1548352629966474
+            },
+            {
+              "to": 15,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966474,
+              "ray_step": 1.1548352629966474
+            },
+            {
+              "to": 16,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966476,
+              "ray_step": 1.1548352629966476
+            }
+          ],
+          "lantern_reference_origin": [
+            3,
+            3.63,
+            -1
+          ],
+          "max_rate_residual": 0.0,
+          "mounted_lanterning": null,
+          "qualification": "Matched-rate offset comparison. Mounted Lanterning and same-target finite range require their own evidence.",
+          "ray_origin": [
+            3.0,
+            1.63,
+            -3.0
+          ]
+        },
+        "directed_invariance": {
+          "source": "CollarRegistration · ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT",
+          "originating_basis": [
+            [
+              1.0,
+              0,
+              -2.4492935982947064e-16
+            ],
+            [
+              -2.435621963539652e-16,
+              0.10551104075352305,
+              -0.9944181315116437
+            ],
+            [
+              2.5842751666701588e-17,
+              0.9944181315116437,
+              0.10551104075352305
+            ]
+          ],
+          "signed_relations": {
+            "xtToXt": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                6.799426741543576,
+                0.0,
+                -7.643743795219926
+              ]
+            ],
+            "xtTowardYt": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                3.0,
+                6.0,
+                -3.0
+              ]
+            ],
+            "ytToXt": [
+              [
+                3.0,
+                6.0,
+                -3.0
+              ],
+              [
+                3,
+                0,
+                -3
+              ]
+            ]
+          }
+        },
+        "signed_resolution": {
+          "prepared": 45,
+          "difference": -9.735610317000003,
+          "reciprocal": 9.735610317000003,
+          "appointed_seventh": 35.264389683,
+          "material_head_confirmation": null,
+          "material_tail_pinning": null,
+          "sixth": "invariant SIXTH"
+        }
+      },
+      "fitment": {
+        "candidates": [
+          {
+            "name": "Posterior-aligned upper-face sleeve",
+            "down": [
+              {
+                "candidate_span": 0.21307275752662505,
+                "required_axial_change": 0.0,
+                "vertical_input": -0.0
+              },
+              {
+                "candidate_span": 0.20458800062564753,
+                "required_axial_change": -0.008484756900977525,
+                "vertical_input": -0.02250000000000002
+              },
+              {
+                "candidate_span": 0.19830532015051924,
+                "required_axial_change": -0.014767437376105808,
+                "vertical_input": -0.04500000000000004
+              }
+            ],
+            "collar": {
+              "reverse": [
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              ],
+              "path": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "span": 0.6751296171847301,
+              "actual_loaded_contact": null,
+              "cloth_contact": {
+                "incidence": -0.696162615350643,
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988
+              },
+              "continued_axis": [
+                -0.26661546970875705,
+                0.666538674271892,
+                -0.696162615350643
+              ],
+              "reverse_cloth_contact": {
+                "incidence": 0.696162615350643,
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988
+              },
+              "turn_from_mixing": 48.19952316959306
+            },
+            "course": {
+              "reverse": [
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ]
+              ],
+              "forward": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_path": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "center": [
+              3.0000000000000004,
+              1.28,
+              -3.0900000000000003
+            ],
+            "valve": {
+              "incidence": -0.42239092901753944,
+              "axial_radius_limit": 0.007893522173763786,
+              "edge_margin": 0.010000000000000675
+            },
+            "cushion": {
+              "incidence": 0.42239092901753944,
+              "axial_radius_limit": 0.15205262246998574,
+              "edge_margin": 0.24999999999999956
+            },
+            "first_xt": [
+              {
+                "anchor": [
+                  3,
+                  0,
+                  -3
+                ],
+                "finite_tie_span": 1.2037026210821342,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              },
+              {
+                "anchor": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "finite_tie_span": 2.2310759736055608,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              }
+            ],
+            "second_xt": [
+              {
+                "anchor": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "finite_tie_span": 1.3886890673745662,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              }
+            ],
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  3.0,
+                  0.6924590163934425,
+                  -2.422950819672131
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  3,
+                  0,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ]
+            },
+            "material_pressure": null,
+            "mixing": {
+              "reverse": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  0.9199999999999999,
+                  -3.02
+                ]
+              ],
+              "path": [
+                [
+                  3.18,
+                  0.9199999999999999,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              ],
+              "upper": 0.28,
+              "lower": 0.27
+            },
+            "qualified": false,
+            "reverse_cushion": {
+              "incidence": -0.42239092901753944,
+              "axial_radius_limit": 0.15205262246998574,
+              "edge_margin": 0.24999999999999956
+            },
+            "reverse_valve": {
+              "incidence": 0.42239092901753944,
+              "axial_radius_limit": 0.007893522173763786,
+              "edge_margin": 0.010000000000000675
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "incidence": -0.9889560407823949,
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009
+              },
+              "ordered_face": [
+                [
+                  4.255921617343571,
+                  1.5299999999999998,
+                  -2.1662369094946037
+                ],
+                [
+                  4.065950280266392,
+                  1.5299999999999998,
+                  -1.9340497197336075
+                ],
+                [
+                  4.065950280266392,
+                  1.73,
+                  -1.9340497197336075
+                ],
+                [
+                  4.255921617343571,
+                  1.73,
+                  -2.1662369094946037
+                ]
+              ],
+              "reverse_contact": {
+                "incidence": 0.9889560407823949,
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009
+              },
+              "tie": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ]
+            },
+            "signed_inverse_residual": 0.0,
+            "stock": {
+              "length": 0.21307275752662505,
+              "axis": [
+                0.8447818580350768,
+                -0.42239092901753944,
+                0.32852627812475393
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    3.0000000000000004,
+                    1.28,
+                    -3.0900000000000003
+                  ],
+                  [
+                    3.18,
+                    1.19,
+                    -3.02
+                  ]
+                ],
+                "bore_radius": 0.007893522173763786,
+                "cushion_lateral_edge_margin": 0.1521064778262359,
+                "shaft_radius": 0.003946761086881893,
+                "simulated_radial_clearance": 0.003946761086881893
+              },
+              "maximum_radius_from_faces": 0.007893522173763786,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.003946761086881893,
+              "support_pan_centerline": null
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.08726524903505278,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.003979760985726499,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.0019899562643003405,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.001989956264300145,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.003979760985726499,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.08726524903505307,
+                "finite_reach": false
+              }
+            ]
+          },
+          {
+            "name": "Sacral-aligned upper-face sleeve",
+            "down": [
+              {
+                "candidate_span": 0.2540177159176108,
+                "required_axial_change": 0.0,
+                "vertical_input": -0.0
+              },
+              {
+                "candidate_span": 0.246943819521769,
+                "required_axial_change": -0.0070738963958418,
+                "vertical_input": -0.02250000000000002
+              },
+              {
+                "candidate_span": 0.24176434807473163,
+                "required_axial_change": -0.01225336784287917,
+                "vertical_input": -0.04500000000000004
+              }
+            ],
+            "collar": {
+              "reverse": [
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              ],
+              "path": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "span": 0.6751296171847301,
+              "actual_loaded_contact": null,
+              "cloth_contact": {
+                "incidence": -0.696162615350643,
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988
+              },
+              "continued_axis": [
+                -0.26661546970875705,
+                0.666538674271892,
+                -0.696162615350643
+              ],
+              "reverse_cloth_contact": {
+                "incidence": 0.696162615350643,
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988
+              },
+              "turn_from_mixing": 48.19952316959306
+            },
+            "course": {
+              "reverse": [
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ]
+              ],
+              "forward": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_path": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "center": [
+              3,
+              1.28,
+              -3.175
+            ],
+            "valve": {
+              "incidence": -0.3543059966305306,
+              "axial_radius_limit": 0.005021355173865384,
+              "edge_margin": 0.010000000000000675
+            },
+            "cushion": {
+              "incidence": 0.3543059966305306,
+              "axial_radius_limit": 0.08285236036877326,
+              "edge_margin": 0.16500000000000004
+            },
+            "first_xt": [
+              {
+                "anchor": [
+                  3,
+                  0,
+                  -3
+                ],
+                "finite_tie_span": 1.2037026210821342,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              },
+              {
+                "anchor": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "finite_tie_span": 2.2310759736055608,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              }
+            ],
+            "second_xt": [
+              {
+                "anchor": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "finite_tie_span": 1.3886890673745662,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              }
+            ],
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  3.0,
+                  0.6924590163934425,
+                  -2.422950819672131
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  3,
+                  0,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ]
+            },
+            "material_pressure": null,
+            "mixing": {
+              "reverse": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  0.9199999999999999,
+                  -3.02
+                ]
+              ],
+              "path": [
+                [
+                  3.18,
+                  0.9199999999999999,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              ],
+              "upper": 0.28,
+              "lower": 0.27
+            },
+            "qualified": false,
+            "reverse_cushion": {
+              "incidence": -0.3543059966305306,
+              "axial_radius_limit": 0.08285236036877326,
+              "edge_margin": 0.16500000000000004
+            },
+            "reverse_valve": {
+              "incidence": 0.3543059966305306,
+              "axial_radius_limit": 0.005021355173865384,
+              "edge_margin": 0.010000000000000675
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "incidence": -0.9889560407823949,
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009
+              },
+              "ordered_face": [
+                [
+                  4.255921617343571,
+                  1.5299999999999998,
+                  -2.1662369094946037
+                ],
+                [
+                  4.065950280266392,
+                  1.5299999999999998,
+                  -1.9340497197336075
+                ],
+                [
+                  4.065950280266392,
+                  1.73,
+                  -1.9340497197336075
+                ],
+                [
+                  4.255921617343571,
+                  1.73,
+                  -2.1662369094946037
+                ]
+              ],
+              "reverse_contact": {
+                "incidence": 0.9889560407823949,
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009
+              },
+              "tie": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ]
+            },
+            "signed_inverse_residual": 0.0,
+            "stock": {
+              "length": 0.2540177159176108,
+              "axis": [
+                0.7086119932610612,
+                -0.3543059966305306,
+                0.6101936608636902
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    3,
+                    1.28,
+                    -3.175
+                  ],
+                  [
+                    3.18,
+                    1.19,
+                    -3.02
+                  ]
+                ],
+                "bore_radius": 0.005021355173865384,
+                "cushion_lateral_edge_margin": 0.15497864482613433,
+                "shaft_radius": 0.002510677586932692,
+                "simulated_radial_clearance": 0.002510677586932692
+              },
+              "maximum_radius_from_faces": 0.005021355173865384,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.002510677586932692,
+              "support_pan_centerline": null
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.13718013452670288,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.006256146099884285,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.003128192161914372,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.003128192161914606,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.0062561460998845075,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.13718013452670302,
+                "finite_reach": false
+              }
+            ]
+          }
+        ],
+        "standing": "Constructed finite trial assemblies · actual loaded qualification held",
+        "authority": "3139a57d7fb2c8dc515a17e4caffca5251b5becf",
+        "cloth_elevation_trials": [
+          {
+            "source": "Lower numbered purchases /1 → /3 held",
+            "axis_points": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ]
+            ],
+            "corners_after": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                2.026831683123927,
+                -3.5272024353187397
+              ],
+              [
+                2.52,
+                2.026831683123927,
+                -3.5272024353187397
+              ]
+            ],
+            "corners_before": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ],
+              [
+                2.52,
+                2.03,
+                -3.49
+              ]
+            ],
+            "elevation_difference": -9.735610317000003,
+            "inverse_residual": 0.0,
+            "loaded_deformation": null,
+            "native_to_numbered": [
+              1,
+              3,
+              4,
+              2
+            ],
+            "nodal_displacements": [
+              0.0,
+              0.0,
+              0.037337105210128466,
+              0.037337105210128466
+            ]
+          },
+          {
+            "source": "Upper numbered purchases /2 → /4 held",
+            "axis_points": [
+              [
+                2.52,
+                2.03,
+                -3.49
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ]
+            ],
+            "corners_after": [
+              [
+                2.52,
+                1.8131683168760733,
+                -3.4527975646812608
+              ],
+              [
+                3.48,
+                1.8131683168760733,
+                -3.4527975646812608
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ],
+              [
+                2.52,
+                2.03,
+                -3.49
+              ]
+            ],
+            "corners_before": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ],
+              [
+                2.52,
+                2.03,
+                -3.49
+              ]
+            ],
+            "elevation_difference": -9.735610317000003,
+            "inverse_residual": 0.0,
+            "loaded_deformation": null,
+            "native_to_numbered": [
+              1,
+              3,
+              4,
+              2
+            ],
+            "nodal_displacements": [
+              0.03733710521012848,
+              0.03733710521012848,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "conjoint_investigation": {
+          "elected": null,
+          "support": {
+            "source": "TraversalingPurchase.medium/0 · Groundward and sacral line at SeatEqualization upper Cushion",
+            "parameter": 1.1636363636363638,
+            "point": [
+              3.0,
+              1.28,
+              -3.2036363636363636
+            ],
+            "actual_contact": null,
+            "grounding_line": [
+              [
+                3,
+                0,
+                -3
+              ],
+              [
+                3,
+                1.0999999999999999,
+                -3.175
+              ]
+            ],
+            "inside_cushion_face": true,
+            "inside_projected_support": false,
+            "pressure_law": null,
+            "projected_support": [
+              [
+                3.187101451878825,
+                1.28,
+                -3.121679772085675
+              ],
+              [
+                2.842418738324553,
+                1.28,
+                -3.0609029099022496
+              ],
+              [
+                3,
+                1.28,
+                -3.175
+              ]
+            ],
+            "support_edge_margins": [
+              0.11320131292716785,
+              -0.02319473953894334,
+              -0.027539882582141254
+            ],
+            "support_minimum": -0.027539882582141254,
+            "three_native_pittons": [
+              [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ],
+              [
+                3,
+                1.0999999999999999,
+                -3.175
+              ]
+            ]
+          },
+          "trial": {
+            "name": "Conjoint Groundward–sacral upper-face trial",
+            "down": [
+              {
+                "candidate_span": 0.27243772508517766,
+                "required_axial_change": 0.0,
+                "vertical_input": -0.0
+              },
+              {
+                "candidate_span": 0.2658544038559204,
+                "required_axial_change": -0.006583321229257255,
+                "vertical_input": -0.02250000000000002
+              },
+              {
+                "candidate_span": 0.2610504051894707,
+                "required_axial_change": -0.01138731989570696,
+                "vertical_input": -0.04500000000000004
+              }
+            ],
+            "collar": {
+              "reverse": [
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              ],
+              "path": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "span": 0.6751296171847301,
+              "actual_loaded_contact": null,
+              "cloth_contact": {
+                "incidence": -0.696162615350643,
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988
+              },
+              "continued_axis": [
+                -0.26661546970875705,
+                0.666538674271892,
+                -0.696162615350643
+              ],
+              "reverse_cloth_contact": {
+                "incidence": 0.696162615350643,
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988
+              },
+              "turn_from_mixing": 48.19952316959306
+            },
+            "course": {
+              "reverse": [
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.28,
+                  -3.2036363636363636
+                ]
+              ],
+              "forward": [
+                [
+                  3.0,
+                  1.28,
+                  -3.2036363636363636
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_path": [
+                [
+                  3.0,
+                  1.28,
+                  -3.2036363636363636
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3.0,
+                  1.28,
+                  -3.2036363636363636
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "center": [
+              3.0,
+              1.28,
+              -3.2036363636363636
+            ],
+            "valve": {
+              "incidence": -0.3303507250027931,
+              "axial_radius_limit": 0.004400869393409299,
+              "edge_margin": 0.010000000000000675
+            },
+            "cushion": {
+              "incidence": 0.3303507250027931,
+              "axial_radius_limit": 0.06001185536466815,
+              "edge_margin": 0.13636363636363624
+            },
+            "first_xt": [
+              {
+                "anchor": [
+                  3,
+                  0,
+                  -3
+                ],
+                "finite_tie_span": 1.2037026210821342,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              },
+              {
+                "anchor": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "finite_tie_span": 2.2310759736055608,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              }
+            ],
+            "second_xt": [
+              {
+                "anchor": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "finite_tie_span": 1.3886890673745662,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              }
+            ],
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  3.0,
+                  0.6924590163934425,
+                  -2.422950819672131
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  3,
+                  0,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ]
+            },
+            "material_pressure": null,
+            "mixing": {
+              "reverse": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  0.9199999999999999,
+                  -3.02
+                ]
+              ],
+              "path": [
+                [
+                  3.18,
+                  0.9199999999999999,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              ],
+              "upper": 0.28,
+              "lower": 0.27
+            },
+            "qualified": false,
+            "reverse_cushion": {
+              "incidence": -0.3303507250027931,
+              "axial_radius_limit": 0.06001185536466815,
+              "edge_margin": 0.13636363636363624
+            },
+            "reverse_valve": {
+              "incidence": 0.3303507250027931,
+              "axial_radius_limit": 0.004400869393409299,
+              "edge_margin": 0.010000000000000675
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "incidence": -0.9889560407823949,
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009
+              },
+              "ordered_face": [
+                [
+                  4.255921617343571,
+                  1.5299999999999998,
+                  -2.1662369094946037
+                ],
+                [
+                  4.065950280266392,
+                  1.5299999999999998,
+                  -1.9340497197336075
+                ],
+                [
+                  4.065950280266392,
+                  1.73,
+                  -1.9340497197336075
+                ],
+                [
+                  4.255921617343571,
+                  1.73,
+                  -2.1662369094946037
+                ]
+              ],
+              "reverse_contact": {
+                "incidence": 0.9889560407823949,
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009
+              },
+              "tie": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ]
+            },
+            "signed_inverse_residual": 0.0,
+            "stock": {
+              "length": 0.27243772508517766,
+              "axis": [
+                0.6607014500055862,
+                -0.3303507250027931,
+                0.6740489540461024
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  3.0,
+                  1.28,
+                  -3.2036363636363636
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    3.0,
+                    1.28,
+                    -3.2036363636363636
+                  ],
+                  [
+                    3.18,
+                    1.19,
+                    -3.02
+                  ]
+                ],
+                "bore_radius": 0.004400869393409299,
+                "cushion_lateral_edge_margin": 0.13196276697022694,
+                "shaft_radius": 0.0022004346967046495,
+                "simulated_radial_clearance": 0.0022004346967046495
+              },
+              "maximum_radius_from_faces": 0.004400869393409299,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.0022004346967046495,
+              "support_pan_centerline": null
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.15652138627172033,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.007138210380466745,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.0035692410959974365,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.0035692410959974915,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.007138210380466792,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.15652138627172038,
+                "finite_reach": false
+              }
+            ]
+          }
+        },
+        "native_mixing": [
+          [
+            3.18,
+            0.9199999999999999,
+            -3.02
+          ],
+          [
+            3.18,
+            1.19,
+            -3.02
+          ],
+          [
+            3.18,
+            1.47,
+            -3.02
+          ],
+          [
+            3.0,
+            1.92,
+            -3.49
+          ]
+        ],
+        "particular_choice": "Both source-aligned upper-face sleeves reach the finite Valve. Establish the actual loaded Cushion interface and whether a supported sleeve and sliding Valve coupling may occupy that stock before choosing an attachment.",
+        "qualified_candidate": null,
+        "retained_cushion": [
+          [
+            2.66,
+            1.1,
+            -3.34
+          ],
+          [
+            3.34,
+            1.28,
+            -2.66
+          ]
+        ]
+      }
+    },
+    "B": {
+      "zero": {
+        "upper": {
+          "office": "Ray for Regarding FROM HERE",
+          "mounted_ray_origin": null,
+          "native_eye": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "pretend": {
+            "reference": [
+              [
+                6.0,
+                2.0629999999999993,
+                -1.1680000000000001
+              ],
+              [
+                6.0,
+                2.1384519714785495,
+                -1.1680000000000001
+              ]
+            ],
+            "degrees": 45
+          },
+          "regarding_updates": "Pivoting retains lower ZERO Standing."
+        },
+        "lower": {
+          "update": "Optional through the first qualified RE-STEP toward the new locality.",
+          "source": "CardThreshold.source/0#/paths/c-voice · TraversalingPurchase.medium/0",
+          "office": "Voicing Boxing TOWARD · Standing FOR Standing",
+          "bodily": {
+            "left_hip": [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.78
+            ],
+            "right_hip": [
+              5.842418738324553,
+              1.95909709009775,
+              -0.78
+            ],
+            "sacral": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "sides": [
+              0.3499999999999994,
+              0.21035683967962598,
+              0.2103568396796261
+            ],
+            "vertical_rises": [
+              0.3880000000000001,
+              0.3880000000000001,
+              0.4680000000000002
+            ]
+          },
+          "groundward_folder": null,
+          "native_mouth": [
+            6.0,
+            2.0629999999999993,
+            -1.1680000000000001
+          ],
+          "originating_pinning": null,
+          "through_sacral": [
+            [
+              6.0,
+              2.0629999999999993,
+              -1.1680000000000001
+            ],
+            [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          ]
+        },
+        "chart": "B",
+        "authority": "7953d0b8385b65b36c61ff1910e95ed0fc9b1429",
+        "paired_extent": {
+          "offset": [
+            0.0,
+            2.0,
+            -2.0
+          ],
+          "source": "HelicalNext.reference/0 · signed Snail Shell stations; NinthPerch.read/0 · independent Eye and aimed Light origins",
+          "stations": [
+            {
+              "index": 0,
+              "degrees": 0,
+              "ray_target": [
+                7.5,
+                2.019999999999999,
+                1.4
+              ],
+              "offset_target": [
+                7.5,
+                4.02,
+                -0.6000000000000001
+              ],
+              "native_sample": 96,
+              "offset_extent": 3.027688887584059,
+              "regarding_extent": 3.027688887584059,
+              "same_target_optical_extent": 5.261834280932838,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                0.8607053638634659,
+                2.0,
+                -0.49089659535939023
+              ]
+            },
+            {
+              "index": 1,
+              "degrees": 45,
+              "ray_target": [
+                7.060660171779821,
+                0.9593398282201777,
+                1.275
+              ],
+              "offset_target": [
+                7.060660171779821,
+                2.9593398282201777,
+                -0.7250000000000001
+              ],
+              "native_sample": 84,
+              "offset_extent": 2.9197645453015557,
+              "regarding_extent": 2.9197645453015557,
+              "same_target_optical_extent": 5.548663414473731,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                0.8872592702797824,
+                1.1127407297202172,
+                0.09547273592944316
+              ]
+            },
+            {
+              "index": 2,
+              "degrees": 90,
+              "ray_target": [
+                6.0,
+                0.5199999999999996,
+                1.15
+              ],
+              "offset_target": [
+                6.0,
+                2.5199999999999996,
+                -0.8500000000000001
+              ],
+              "native_sample": 72,
+              "offset_extent": 2.813254343282882,
+              "regarding_extent": 2.813254343282882,
+              "same_target_optical_extent": 5.606638921849703,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                -4.440892098500626e-16,
+                0.529263115334075,
+                0.3335691903366014
+              ]
+            },
+            {
+              "index": 3,
+              "degrees": 135,
+              "ray_target": [
+                4.939339828220178,
+                0.9593398282201786,
+                1.025
+              ],
+              "offset_target": [
+                4.939339828220178,
+                2.9593398282201786,
+                -0.9750000000000001
+              ],
+              "native_sample": 60,
+              "offset_extent": 2.708325128192699,
+              "regarding_extent": 2.708325128192699,
+              "same_target_optical_extent": 5.347678532514766,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                -0.9589029859785065,
+                1.041097014021494,
+                0.03866072368219475
+              ]
+            },
+            {
+              "index": 4,
+              "degrees": 180,
+              "ray_target": [
+                4.5,
+                2.0199999999999996,
+                0.8999999999999999
+              ],
+              "offset_target": [
+                4.5,
+                4.02,
+                -1.1
+              ],
+              "native_sample": 48,
+              "offset_extent": 2.6051679408437374,
+              "regarding_extent": 2.6051679408437374,
+              "same_target_optical_extent": 4.827722030109024,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                -0.941519692348495,
+                2.0,
+                -0.6630420368651373
+              ]
+            },
+            {
+              "index": 5,
+              "degrees": 225,
+              "ray_target": [
+                4.939339828220179,
+                3.080660171779821,
+                0.7749999999999999
+              ],
+              "offset_target": [
+                4.939339828220179,
+                5.0806601717798205,
+                -1.225
+              ],
+              "native_sample": 36,
+              "offset_extent": 2.5040017971239554,
+              "regarding_extent": 2.5040017971239554,
+              "same_target_optical_extent": 4.2482213116645315,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                -0.3194959013460208,
+                2.319495901346021,
+                -1.3960466328024341
+              ]
+            },
+            {
+              "index": 6,
+              "degrees": 270,
+              "ray_target": [
+                6.0,
+                3.5199999999999996,
+                0.6499999999999999
+              ],
+              "offset_target": [
+                6.0,
+                5.52,
+                -1.35
+              ],
+              "native_sample": 24,
+              "offset_extent": 2.405077961314352,
+              "regarding_extent": 2.405077961314352,
+              "same_target_optical_extent": 3.91208384368229,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                0.0,
+                2.197081806237467,
+                -1.7529908028490424
+              ]
+            },
+            {
+              "index": 7,
+              "degrees": 315,
+              "ray_target": [
+                7.060660171779821,
+                3.0806601717798205,
+                0.5249999999999999
+              ],
+              "offset_target": [
+                7.060660171779821,
+                5.0806601717798205,
+                -1.475
+              ],
+              "native_sample": 12,
+              "offset_extent": 2.3086846904677127,
+              "regarding_extent": 2.3086846904677127,
+              "same_target_optical_extent": 4.013400592126422,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                0.27634339481469095,
+                2.276343394814691,
+                -1.5427539651215842
+              ]
+            },
+            {
+              "index": 8,
+              "degrees": 360,
+              "ray_target": [
+                7.5,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              "offset_target": [
+                7.5,
+                4.02,
+                -1.6
+              ],
+              "native_sample": 96,
+              "offset_extent": 2.2151523649627354,
+              "regarding_extent": 2.2151523649627354,
+              "same_target_optical_extent": 4.407595716487618,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                0.9965558703050807,
+                2.0,
+                -0.9170759542684792
+              ]
+            },
+            {
+              "index": 9,
+              "degrees": 405,
+              "ray_target": [
+                7.060660171779821,
+                0.9593398282201786,
+                0.2749999999999999
+              ],
+              "offset_target": [
+                7.060660171779821,
+                2.9593398282201786,
+                -1.725
+              ],
+              "native_sample": 84,
+              "offset_extent": 2.124858818839501,
+              "regarding_extent": 2.124858818839501,
+              "same_target_optical_extent": 4.772595277950906,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                1.2054389769840173,
+                0.7945610230159827,
+                -0.2895693563031738
+              ]
+            },
+            {
+              "index": 10,
+              "degrees": 450,
+              "ray_target": [
+                6.0,
+                0.5199999999999996,
+                0.1499999999999999
+              ],
+              "offset_target": [
+                6.0,
+                2.5199999999999996,
+                -1.85
+              ],
+              "native_sample": 72,
+              "offset_extent": 2.0382345301755636,
+              "regarding_extent": 2.0382345301755636,
+              "same_target_optical_extent": 4.865634593760612,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                -4.440892098500626e-16,
+                -0.07972270363951406,
+                -0.08665511265164705
+              ]
+            },
+            {
+              "index": 11,
+              "degrees": 495,
+              "ray_target": [
+                4.939339828220178,
+                0.9593398282201786,
+                0.02499999999999991
+              ],
+              "offset_target": [
+                4.939339828220178,
+                2.9593398282201786,
+                -1.975
+              ],
+              "native_sample": 60,
+              "offset_extent": 1.955767112925258,
+              "regarding_extent": 1.955767112925258,
+              "same_target_optical_extent": 4.592130843858794,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                -1.2842418104894353,
+                0.7157581895105656,
+                -0.4804525379135167
+              ]
+            },
+            {
+              "index": 12,
+              "degrees": 540,
+              "ray_target": [
+                4.5,
+                2.02,
+                -0.10000000000000009
+              ],
+              "offset_target": [
+                4.5,
+                4.02,
+                -2.1
+              ],
+              "native_sample": 48,
+              "offset_extent": 1.8780042598460738,
+              "regarding_extent": 1.8780042598460738,
+              "same_target_optical_extent": 4.005858210171698,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                -0.9611840426436808,
+                2.0,
+                -1.2759080212084268
+              ]
+            },
+            {
+              "index": 13,
+              "degrees": 585,
+              "ray_target": [
+                4.939339828220179,
+                3.0806601717798214,
+                -0.2250000000000001
+              ],
+              "offset_target": [
+                4.939339828220179,
+                5.080660171779821,
+                -2.225
+              ],
+              "native_sample": 36,
+              "offset_extent": 1.8055539316232014,
+              "regarding_extent": 1.8055539316232014,
+              "same_target_optical_extent": 3.3222559071932904,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                0.03621845069364804,
+                1.9637815493063515,
+                -2.034317818199996
+              ]
+            },
+            {
+              "index": 14,
+              "degrees": 630,
+              "ray_target": [
+                6.0,
+                3.52,
+                -0.3500000000000001
+              ],
+              "offset_target": [
+                6.0,
+                5.52,
+                -2.35
+              ],
+              "native_sample": 24,
+              "offset_extent": 1.7390802166662702,
+              "regarding_extent": 1.7390802166662702,
+              "same_target_optical_extent": 2.9230805667993485,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                0.0,
+                1.3850019838645675,
+                -2.360798836132787
+              ]
+            },
+            {
+              "index": 15,
+              "degrees": 675,
+              "ray_target": [
+                7.060660171779821,
+                3.0806601717798214,
+                -0.4750000000000001
+              ],
+              "offset_target": [
+                7.060660171779821,
+                5.080660171779821,
+                -2.475
+              ],
+              "native_sample": 12,
+              "offset_extent": 1.6792930059998463,
+              "regarding_extent": 1.6792930059998463,
+              "same_target_optical_extent": 3.097964543515744,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                -0.22992815333639616,
+                1.7700718466636038,
+                -2.163667648119265
+              ]
+            },
+            {
+              "index": 16,
+              "degrees": 720,
+              "ray_target": [
+                7.5,
+                2.02,
+                -0.6000000000000001
+              ],
+              "offset_target": [
+                7.5,
+                4.02,
+                -2.6
+              ],
+              "native_sample": 96,
+              "offset_extent": 1.62692962355475,
+              "regarding_extent": 1.62692962355475,
+              "same_target_optical_extent": 3.6286223281019474,
+              "toward_ray": [
+                0.0,
+                -2.0,
+                2.0000000000000004
+              ],
+              "transverse": [
+                0.7140428425705538,
+                2.0,
+                -1.7001020061203675
+              ]
+            }
+          ],
+          "installed_transverse_section": null,
+          "intervals": [
+            {
+              "to": 1,
+              "residual": 4.440892098500626e-16,
+              "lantern_step": 1.154835262996648,
+              "ray_step": 1.1548352629966478
+            },
+            {
+              "to": 2,
+              "residual": 0.0,
+              "lantern_step": 1.154835262996647,
+              "ray_step": 1.154835262996647
+            },
+            {
+              "to": 3,
+              "residual": 0.0,
+              "lantern_step": 1.154835262996648,
+              "ray_step": 1.154835262996648
+            },
+            {
+              "to": 4,
+              "residual": 0.0,
+              "lantern_step": 1.154835262996647,
+              "ray_step": 1.154835262996647
+            },
+            {
+              "to": 5,
+              "residual": 4.440892098500626e-16,
+              "lantern_step": 1.1548352629966474,
+              "ray_step": 1.1548352629966478
+            },
+            {
+              "to": 6,
+              "residual": 4.440892098500626e-16,
+              "lantern_step": 1.1548352629966474,
+              "ray_step": 1.1548352629966472
+            },
+            {
+              "to": 7,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966474,
+              "ray_step": 1.1548352629966474
+            },
+            {
+              "to": 8,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966474,
+              "ray_step": 1.1548352629966474
+            },
+            {
+              "to": 9,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966474,
+              "ray_step": 1.1548352629966474
+            },
+            {
+              "to": 10,
+              "residual": 0.0,
+              "lantern_step": 1.1548352629966474,
+              "ray_step": 1.1548352629966474
+            },
+            {
+              "to": 11,
+              "residual": 0.0,
+              "lantern_step": 1.154835262996648,
+              "ray_step": 1.154835262996648
+            },
+            {
+              "to": 12,
+              "residual": 4.440892098500626e-16,
+              "lantern_step": 1.154835262996647,
+              "ray_step": 1.1548352629966474
+            },
+            {
+              "to": 13,
+              "residual": 4.440892098500626e-16,
+              "lantern_step": 1.154835262996648,
+              "ray_step": 1.1548352629966478
+            },
+            {
+              "to": 14,
+              "residual": 4.440892098500626e-16,
+              "lantern_step": 1.154835262996647,
+              "ray_step": 1.1548352629966472
+            },
+            {
+              "to": 15,
+              "residual": 4.440892098500626e-16,
+              "lantern_step": 1.154835262996647,
+              "ray_step": 1.1548352629966472
+            },
+            {
+              "to": 16,
+              "residual": 4.440892098500626e-16,
+              "lantern_step": 1.154835262996648,
+              "ray_step": 1.1548352629966478
+            }
+          ],
+          "lantern_reference_origin": [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          "max_rate_residual": 4.440892098500626e-16,
+          "mounted_lanterning": null,
+          "qualification": "Matched-rate offset comparison. Mounted Lanterning and same-target finite range require their own evidence.",
+          "ray_origin": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ]
+        },
+        "directed_invariance": {
+          "source": "CollarRegistration · ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT",
+          "originating_basis": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              -4.440892098500626e-16,
+              -0.9944181315116438,
+              -0.10551104075352313
+            ],
+            [
+              0.0,
+              0.10551104075352313,
+              -0.9944181315116438
+            ]
+          ],
+          "signed_relations": {
+            "xtToXt": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                9.799426741543577,
+                -2.6237437952199265,
+                0.3999999999999999
+              ]
+            ],
+            "xtTowardYt": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -5.6
+              ]
+            ],
+            "ytToXt": [
+              [
+                6.0,
+                2.0199999999999996,
+                -5.6
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ]
+            ]
+          }
+        },
+        "signed_resolution": {
+          "prepared": 45,
+          "difference": -9.735610317000003,
+          "reciprocal": 9.735610317000003,
+          "appointed_seventh": 35.264389683,
+          "material_head_confirmation": null,
+          "material_tail_pinning": null,
+          "sixth": "invariant SIXTH"
+        }
+      },
+      "fitment": {
+        "candidates": [
+          {
+            "name": "Posterior-aligned upper-face sleeve",
+            "down": [
+              {
+                "candidate_span": 0.21307275752662505,
+                "required_axial_change": 0.0,
+                "vertical_input": -0.0
+              },
+              {
+                "candidate_span": 0.20458800062564753,
+                "required_axial_change": -0.008484756900977525,
+                "vertical_input": -0.02250000000000002
+              },
+              {
+                "candidate_span": 0.19830532015051924,
+                "required_axial_change": -0.014767437376105808,
+                "vertical_input": -0.04500000000000004
+              }
+            ],
+            "collar": {
+              "reverse": [
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              ],
+              "path": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ]
+              ],
+              "span": 0.6751296171847301,
+              "actual_loaded_contact": null,
+              "cloth_contact": {
+                "incidence": -0.696162615350643,
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988
+              },
+              "continued_axis": [
+                -0.26661546970875705,
+                -0.6961626153506426,
+                -0.666538674271892
+              ],
+              "reverse_cloth_contact": {
+                "incidence": 0.696162615350643,
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988
+              },
+              "turn_from_mixing": 48.19952316959306
+            },
+            "course": {
+              "reverse": [
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.0,
+                  1.9299999999999993,
+                  -0.8800000000000001
+                ]
+              ],
+              "forward": [
+                [
+                  6.0,
+                  1.9299999999999993,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ]
+              ],
+              "native_path": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "center": [
+              6.0,
+              1.9299999999999993,
+              -0.8800000000000001
+            ],
+            "valve": {
+              "incidence": -0.42239092901753944,
+              "axial_radius_limit": 0.007893522173763786,
+              "edge_margin": 0.010000000000000675
+            },
+            "cushion": {
+              "incidence": 0.42239092901753944,
+              "axial_radius_limit": 0.15205262246998574,
+              "edge_margin": 0.24999999999999956
+            },
+            "first_xt": [
+              {
+                "anchor": [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "finite_tie_span": 1.2037026210821342,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              },
+              {
+                "anchor": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ],
+                "finite_tie_span": 2.2310759736055608,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              }
+            ],
+            "second_xt": [
+              {
+                "anchor": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "finite_tie_span": 1.3886890673745662,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              }
+            ],
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  6.0,
+                  2.5970491803278684,
+                  -0.29245901639344263
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  6.0,
+                  4.02,
+                  -2.0
+                ]
+              ]
+            },
+            "material_pressure": null,
+            "mixing": {
+              "reverse": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.52
+                ]
+              ],
+              "path": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              ],
+              "upper": 0.28,
+              "lower": 0.27
+            },
+            "qualified": false,
+            "reverse_cushion": {
+              "incidence": -0.42239092901753944,
+              "axial_radius_limit": 0.15205262246998574,
+              "edge_margin": 0.24999999999999956
+            },
+            "reverse_valve": {
+              "incidence": 0.42239092901753944,
+              "axial_radius_limit": 0.007893522173763786,
+              "edge_margin": 0.010000000000000675
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "incidence": -0.9889560407823949,
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009
+              },
+              "ordered_face": [
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.33
+                ],
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.33
+                ]
+              ],
+              "reverse_contact": {
+                "incidence": 0.9889560407823949,
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009
+              },
+              "tie": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ]
+            },
+            "signed_inverse_residual": 4.440892098500626e-16,
+            "stock": {
+              "length": 0.21307275752662505,
+              "axis": [
+                0.844781858035077,
+                0.32852627812475355,
+                0.4223909290175394
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  6.0,
+                  1.9299999999999993,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    6.0,
+                    1.9299999999999993,
+                    -0.8800000000000001
+                  ],
+                  [
+                    6.18,
+                    1.9999999999999996,
+                    -0.79
+                  ]
+                ],
+                "bore_radius": 0.007893522173763786,
+                "cushion_lateral_edge_margin": 0.1521064778262359,
+                "shaft_radius": 0.003946761086881893,
+                "simulated_radial_clearance": 0.003946761086881893
+              },
+              "maximum_radius_from_faces": 0.007893522173763786,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.003946761086881893,
+              "support_pan_centerline": null
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.08726524903505278,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.003979760985726499,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.0019899562643003405,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.001989956264300145,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.003979760985726499,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.08726524903505307,
+                "finite_reach": false
+              }
+            ]
+          },
+          {
+            "name": "Sacral-aligned upper-face sleeve",
+            "down": [
+              {
+                "candidate_span": 0.2540177159176108,
+                "required_axial_change": 0.0,
+                "vertical_input": -0.0
+              },
+              {
+                "candidate_span": 0.246943819521769,
+                "required_axial_change": -0.0070738963958418,
+                "vertical_input": -0.02250000000000002
+              },
+              {
+                "candidate_span": 0.24176434807473163,
+                "required_axial_change": -0.01225336784287917,
+                "vertical_input": -0.04500000000000004
+              }
+            ],
+            "collar": {
+              "reverse": [
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              ],
+              "path": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ]
+              ],
+              "span": 0.6751296171847301,
+              "actual_loaded_contact": null,
+              "cloth_contact": {
+                "incidence": -0.696162615350643,
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988
+              },
+              "continued_axis": [
+                -0.26661546970875705,
+                -0.6961626153506426,
+                -0.666538674271892
+              ],
+              "reverse_cloth_contact": {
+                "incidence": 0.696162615350643,
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988
+              },
+              "turn_from_mixing": 48.19952316959306
+            },
+            "course": {
+              "reverse": [
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.8800000000000001
+                ]
+              ],
+              "forward": [
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ]
+              ],
+              "native_path": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "center": [
+              6.0,
+              1.8449999999999998,
+              -0.8800000000000001
+            ],
+            "valve": {
+              "incidence": -0.3543059966305306,
+              "axial_radius_limit": 0.005021355173865384,
+              "edge_margin": 0.010000000000000675
+            },
+            "cushion": {
+              "incidence": 0.3543059966305306,
+              "axial_radius_limit": 0.08285236036877326,
+              "edge_margin": 0.16500000000000004
+            },
+            "first_xt": [
+              {
+                "anchor": [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "finite_tie_span": 1.2037026210821342,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              },
+              {
+                "anchor": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ],
+                "finite_tie_span": 2.2310759736055608,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              }
+            ],
+            "second_xt": [
+              {
+                "anchor": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "finite_tie_span": 1.3886890673745662,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              }
+            ],
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  6.0,
+                  2.5970491803278684,
+                  -0.29245901639344263
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  6.0,
+                  4.02,
+                  -2.0
+                ]
+              ]
+            },
+            "material_pressure": null,
+            "mixing": {
+              "reverse": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.52
+                ]
+              ],
+              "path": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              ],
+              "upper": 0.28,
+              "lower": 0.27
+            },
+            "qualified": false,
+            "reverse_cushion": {
+              "incidence": -0.3543059966305306,
+              "axial_radius_limit": 0.08285236036877326,
+              "edge_margin": 0.16500000000000004
+            },
+            "reverse_valve": {
+              "incidence": 0.3543059966305306,
+              "axial_radius_limit": 0.005021355173865384,
+              "edge_margin": 0.010000000000000675
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "incidence": -0.9889560407823949,
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009
+              },
+              "ordered_face": [
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.33
+                ],
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.33
+                ]
+              ],
+              "reverse_contact": {
+                "incidence": 0.9889560407823949,
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009
+              },
+              "tie": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ]
+            },
+            "signed_inverse_residual": 4.440892098500626e-16,
+            "stock": {
+              "length": 0.2540177159176108,
+              "axis": [
+                0.7086119932610613,
+                0.6101936608636898,
+                0.35430599663053064
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    6.0,
+                    1.8449999999999998,
+                    -0.8800000000000001
+                  ],
+                  [
+                    6.18,
+                    1.9999999999999996,
+                    -0.79
+                  ]
+                ],
+                "bore_radius": 0.005021355173865384,
+                "cushion_lateral_edge_margin": 0.15497864482613433,
+                "shaft_radius": 0.002510677586932692,
+                "simulated_radial_clearance": 0.002510677586932692
+              },
+              "maximum_radius_from_faces": 0.005021355173865384,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.002510677586932692,
+              "support_pan_centerline": null
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.13718013452670288,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.006256146099884285,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.003128192161914372,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.003128192161914606,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.0062561460998845075,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.13718013452670302,
+                "finite_reach": false
+              }
+            ]
+          }
+        ],
+        "standing": "Constructed finite trial assemblies · actual loaded qualification held",
+        "authority": "3139a57d7fb2c8dc515a17e4caffca5251b5becf",
+        "cloth_elevation_trials": [
+          {
+            "source": "Lower numbered purchases /1 → /3 held",
+            "axis_points": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ]
+            ],
+            "corners_after": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.49279756468126,
+                -1.626831683123927
+              ],
+              [
+                5.52,
+                1.49279756468126,
+                -1.626831683123927
+              ]
+            ],
+            "corners_before": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "elevation_difference": -9.735610317000003,
+            "inverse_residual": 0.0,
+            "loaded_deformation": null,
+            "native_to_numbered": [
+              1,
+              3,
+              4,
+              2
+            ],
+            "nodal_displacements": [
+              0.0,
+              0.0,
+              0.037337105210128466,
+              0.037337105210128466
+            ]
+          },
+          {
+            "source": "Upper numbered purchases /2 → /4 held",
+            "axis_points": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "corners_after": [
+              [
+                5.52,
+                1.5672024353187388,
+                -1.4131683168760734
+              ],
+              [
+                6.48,
+                1.5672024353187388,
+                -1.4131683168760734
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "corners_before": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "elevation_difference": -9.735610317000003,
+            "inverse_residual": 0.0,
+            "loaded_deformation": null,
+            "native_to_numbered": [
+              1,
+              3,
+              4,
+              2
+            ],
+            "nodal_displacements": [
+              0.03733710521012848,
+              0.03733710521012848,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "conjoint_investigation": {
+          "elected": null,
+          "support": {
+            "source": "TraversalingPurchase.medium/0 · Groundward and sacral line at SeatEqualization upper Cushion",
+            "parameter": 1.1636363636363638,
+            "point": [
+              6.0,
+              1.816363636363636,
+              -0.8800000000000001
+            ],
+            "actual_contact": null,
+            "grounding_line": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                1.8449999999999998,
+                -0.7
+              ]
+            ],
+            "inside_cushion_face": true,
+            "inside_projected_support": false,
+            "pressure_law": null,
+            "projected_support": [
+              [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.8800000000000001
+              ],
+              [
+                5.842418738324553,
+                1.95909709009775,
+                -0.8800000000000001
+              ],
+              [
+                6.0,
+                1.8449999999999998,
+                -0.8800000000000001
+              ]
+            ],
+            "support_edge_margins": [
+              0.11320131292716785,
+              -0.02319473953894334,
+              -0.027539882582141254
+            ],
+            "support_minimum": -0.027539882582141254,
+            "three_native_pittons": [
+              [
+                6.187101451878825,
+                1.8983202279143248,
+                -0.78
+              ],
+              [
+                5.842418738324553,
+                1.95909709009775,
+                -0.78
+              ],
+              [
+                6.0,
+                1.8449999999999998,
+                -0.7
+              ]
+            ]
+          },
+          "trial": {
+            "name": "Conjoint Groundward–sacral upper-face trial",
+            "down": [
+              {
+                "candidate_span": 0.27243772508517766,
+                "required_axial_change": 0.0,
+                "vertical_input": -0.0
+              },
+              {
+                "candidate_span": 0.2658544038559204,
+                "required_axial_change": -0.006583321229257255,
+                "vertical_input": -0.02250000000000002
+              },
+              {
+                "candidate_span": 0.2610504051894707,
+                "required_axial_change": -0.01138731989570696,
+                "vertical_input": -0.04500000000000004
+              }
+            ],
+            "collar": {
+              "reverse": [
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              ],
+              "path": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ]
+              ],
+              "span": 0.6751296171847301,
+              "actual_loaded_contact": null,
+              "cloth_contact": {
+                "incidence": -0.696162615350643,
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988
+              },
+              "continued_axis": [
+                -0.26661546970875705,
+                -0.6961626153506426,
+                -0.666538674271892
+              ],
+              "reverse_cloth_contact": {
+                "incidence": 0.696162615350643,
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988
+              },
+              "turn_from_mixing": 48.19952316959306
+            },
+            "course": {
+              "reverse": [
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.0,
+                  1.816363636363636,
+                  -0.8800000000000001
+                ]
+              ],
+              "forward": [
+                [
+                  6.0,
+                  1.816363636363636,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ]
+              ],
+              "native_path": [
+                [
+                  3.0,
+                  1.28,
+                  -3.2036363636363636
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3.0,
+                  1.28,
+                  -3.2036363636363636
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "center": [
+              6.0,
+              1.816363636363636,
+              -0.8800000000000001
+            ],
+            "valve": {
+              "incidence": -0.3303507250027931,
+              "axial_radius_limit": 0.004400869393409299,
+              "edge_margin": 0.010000000000000675
+            },
+            "cushion": {
+              "incidence": 0.3303507250027931,
+              "axial_radius_limit": 0.06001185536466815,
+              "edge_margin": 0.13636363636363624
+            },
+            "first_xt": [
+              {
+                "anchor": [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "finite_tie_span": 1.2037026210821342,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              },
+              {
+                "anchor": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ],
+                "finite_tie_span": 2.2310759736055608,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              }
+            ],
+            "second_xt": [
+              {
+                "anchor": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "finite_tie_span": 1.3886890673745662,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              }
+            ],
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  6.0,
+                  2.5970491803278684,
+                  -0.29245901639344263
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  6.0,
+                  4.02,
+                  -2.0
+                ]
+              ]
+            },
+            "material_pressure": null,
+            "mixing": {
+              "reverse": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.52
+                ]
+              ],
+              "path": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              ],
+              "upper": 0.28,
+              "lower": 0.27
+            },
+            "qualified": false,
+            "reverse_cushion": {
+              "incidence": -0.3303507250027931,
+              "axial_radius_limit": 0.06001185536466815,
+              "edge_margin": 0.13636363636363624
+            },
+            "reverse_valve": {
+              "incidence": 0.3303507250027931,
+              "axial_radius_limit": 0.004400869393409299,
+              "edge_margin": 0.010000000000000675
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "incidence": -0.9889560407823949,
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009
+              },
+              "ordered_face": [
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.33
+                ],
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.33
+                ]
+              ],
+              "reverse_contact": {
+                "incidence": 0.9889560407823949,
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009
+              },
+              "tie": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ]
+            },
+            "signed_inverse_residual": 4.440892098500626e-16,
+            "stock": {
+              "length": 0.27243772508517766,
+              "axis": [
+                0.6607014500055861,
+                0.6740489540461025,
+                0.33035072500279306
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  6.0,
+                  1.816363636363636,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    6.0,
+                    1.816363636363636,
+                    -0.8800000000000001
+                  ],
+                  [
+                    6.18,
+                    1.9999999999999996,
+                    -0.79
+                  ]
+                ],
+                "bore_radius": 0.004400869393409299,
+                "cushion_lateral_edge_margin": 0.13196276697022694,
+                "shaft_radius": 0.0022004346967046495,
+                "simulated_radial_clearance": 0.0022004346967046495
+              },
+              "maximum_radius_from_faces": 0.004400869393409299,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.0022004346967046495,
+              "support_pan_centerline": null
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.15652138627172033,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.007138210380466745,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.0035692410959974365,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.0035692410959974915,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.007138210380466792,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.15652138627172038,
+                "finite_reach": false
+              }
+            ]
+          }
+        },
+        "native_mixing": [
+          [
+            6.18,
+            1.9999999999999996,
+            -0.52
+          ],
+          [
+            6.18,
+            1.9999999999999996,
+            -0.79
+          ],
+          [
+            6.18,
+            1.9999999999999996,
+            -1.07
+          ],
+          [
+            6.0,
+            1.5299999999999994,
+            -1.52
+          ]
+        ],
+        "particular_choice": "Both source-aligned upper-face sleeves reach the finite Valve. Establish the actual loaded Cushion interface and whether a supported sleeve and sliding Valve coupling may occupy that stock before choosing an attachment.",
+        "qualified_candidate": null,
+        "retained_cushion": [
+          [
+            5.66,
+            1.6799999999999997,
+            -0.7000000000000002
+          ],
+          [
+            6.34,
+            2.3599999999999994,
+            -0.8800000000000001
+          ]
+        ]
+      }
+    }
+  },
+  "discrete": {
+    "head": "Signed prepared closure occurs only upon particular PENDING UN-BUTTONING of the exact draft.",
+    "tail": "Separate prepared closure on election retains directed native reference and preceding Head receipt.",
+    "actualHeadConfirmation": null,
+    "actualInterimInterimPinning": null,
+    "actualTailPinning": null,
+    "actualTailElevation": null
+  },
+  "missingMountedOperands": [
+    "Loaded support law for the Needle on the occupied Cushion, with measured coefficient and permitted sweep.",
+    "Actual first XT mount, positive overlapping second XT mounted faces and moving Valve coupling.",
+    "Loaded Valve–Collar continuity, cloth deformation, permitted reciprocal material RE-STEP and recurring FOUR.",
+    "Measured mounted Lanterning section and independent finite common-target coverage."
+  ]
+}

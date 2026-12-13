@@ -1,0 +1,244 @@
+{
+  "executable": "8c2b314ea5561a92af8418faed06af4f6a9ba247",
+  "entry": "f81e7630b1b63947a84fc1b3a73ee7855955bd29",
+  "baseline": "21fbfa1cdaac8b85577e2df87ce54cc3585f1470",
+  "interimPublications": [
+    "b6ce48d0771db4aba699f7cdedc706ba8e5cc758",
+    "cb6e3bbcb71dc22db65ba0b072bbe0e14baffe31"
+  ],
+  "local": {
+    "mix_precommit": {
+      "tests": 570,
+      "failures": 0,
+      "inherited_skips": 1
+    },
+    "node": {
+      "tests": 272,
+      "failures": 0
+    },
+    "native_test": "test/public_situation_machine_turn_zero/architecture/conjoint_zero_test.exs",
+    "storage_test": "test/public_situation_machine_turn_zero/architecture/rooming_fashion_test.exs"
+  },
+  "ordinary": {
+    "new_browser_test": "test/browser/appliance_conjoint_zero.mjs",
+    "inherited_browser_test": "test/browser/appliance_workshop_needle_collar.mjs",
+    "inherited_fixture_port": {
+      "historical": 14550,
+      "this_round": 14552
+    },
+    "candidate_zero": {
+      "build": "8c2b314ea5561a92af8418faed06af4f6a9ba247",
+      "entrance": "http://127.0.0.1:14552/machine/at-rest",
+      "cases": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "hasTouch": false,
+          "stations": 17,
+          "rateResidual": 0,
+          "supportMinimum": -0.027539882582141254,
+          "upperPivot": true,
+          "lowerHeld": true,
+          "exactReciprocalAndEntryReturn": true,
+          "materialHoldsPreserved": true
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "hasTouch": true,
+          "stations": 17,
+          "rateResidual": 0,
+          "supportMinimum": -0.027539882582141254,
+          "upperPivot": true,
+          "lowerHeld": true,
+          "exactReciprocalAndEntryReturn": true,
+          "materialHoldsPreserved": true
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "hasTouch": true,
+          "stations": 17,
+          "rateResidual": 0,
+          "supportMinimum": -0.027539882582141254,
+          "upperPivot": true,
+          "lowerHeld": true,
+          "exactReciprocalAndEntryReturn": true,
+          "materialHoldsPreserved": true
+        }
+      ]
+    },
+    "inherited_rooming": {
+      "build": "8c2b314ea5561a92af8418faed06af4f6a9ba247",
+      "entrance": "http://127.0.0.1:14552/machine/at-rest",
+      "cases": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "touch": false,
+          "localities": [
+            "one",
+            "two"
+          ],
+          "sources": [
+            "garden-notes",
+            "garden-log"
+          ],
+          "replayedAfterReload": true,
+          "exactReturn": true,
+          "pocketingConfirmationHeld": true,
+          "correspondence": [
+            "rooming",
+            "constituted-pocketing"
+          ],
+          "finiteCandidates": [
+            0.213072758,
+            0.254017716
+          ]
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "touch": true,
+          "localities": [
+            "one",
+            "two"
+          ],
+          "sources": [
+            "garden-notes",
+            "garden-log"
+          ],
+          "replayedAfterReload": true,
+          "exactReturn": true,
+          "pocketingConfirmationHeld": true,
+          "correspondence": [
+            "rooming",
+            "constituted-pocketing"
+          ],
+          "finiteCandidates": [
+            0.213072758,
+            0.254017716
+          ]
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "touch": true,
+          "localities": [
+            "one",
+            "two"
+          ],
+          "sources": [
+            "garden-notes",
+            "garden-log"
+          ],
+          "replayedAfterReload": true,
+          "exactReturn": true,
+          "pocketingConfirmationHeld": true,
+          "correspondence": [
+            "rooming",
+            "constituted-pocketing"
+          ],
+          "finiteCandidates": [
+            0.213072758,
+            0.254017716
+          ]
+        }
+      ]
+    },
+    "served_4402": {
+      "build": "8c2b314ea5561a92af8418faed06af4f6a9ba247",
+      "entrance": "http://127.0.0.1:4402/machine/at-rest",
+      "cases": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "hasTouch": false,
+          "stations": 17,
+          "rateResidual": 0,
+          "supportMinimum": -0.027539882582141254,
+          "upperPivot": true,
+          "lowerHeld": true,
+          "exactReciprocalAndEntryReturn": true,
+          "materialHoldsPreserved": true
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "hasTouch": true,
+          "stations": 17,
+          "rateResidual": 0,
+          "supportMinimum": -0.027539882582141254,
+          "upperPivot": true,
+          "lowerHeld": true,
+          "exactReciprocalAndEntryReturn": true,
+          "materialHoldsPreserved": true
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "hasTouch": true,
+          "stations": 17,
+          "rateResidual": 0,
+          "supportMinimum": -0.027539882582141254,
+          "upperPivot": true,
+          "lowerHeld": true,
+          "exactReciprocalAndEntryReturn": true,
+          "materialHoldsPreserved": true
+        }
+      ]
+    }
+  },
+  "sourceReuse": {
+    "inherited": {
+      "build": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+      "cold_a": 99310,
+      "cold_b": 103689,
+      "warm_a": 23311,
+      "reused": true,
+      "crossed_reused": false,
+      "matching": true,
+      "returned": true
+    },
+    "candidate": {
+      "build": "8c2b314ea5561a92af8418faed06af4f6a9ba247",
+      "cold_a": 114272,
+      "cold_b": 119991,
+      "warm_a": 23311,
+      "reused": true,
+      "crossed_reused": false,
+      "matching": true,
+      "returned": true
+    }
+  },
+  "service": {
+    "private": "http://127.0.0.1:4402/machine/at-rest",
+    "build": "8c2b314ea5561a92af8418faed06af4f6a9ba247",
+    "startup": "systemctl --user start psm-two-zero-localities.service",
+    "lifecycle": "Enabled systemd user unit with lingering and existing Groundward custody"
+  },
+  "release": [
+    "mounted Needle coupling and both physical XTs held",
+    "consequential RE-STEP, RE-STOMPING and bodily Landinging held",
+    "occupied material passage and recurring FOUR readiness held",
+    "Human Furnishing and production cutover retain independent gates"
+  ]
+}
