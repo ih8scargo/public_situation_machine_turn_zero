@@ -1,0 +1,18 @@
+# Bill Sixteenth · Groundward Projectioning · first Return
+
+December 12, 2026 · READ-ONLY Inspectioning · [Exact Human charge][charge]
+
+The Workshop already differentiates three offices of **THIS ONE TERRESTRIAL COMPUTER FROM HERE**. REAL REAL supplies the Human’s ordinary keys and exact authorized File. REAL PRETEND participates DOWN UNDER with the Mixing Chamber and the source Filing through its little lateral Cylinder Door. PRETEND PRETEND stands with the Main Projectioning Thing, furnishing the signed receiving WEDGING for the prospective material. That office is also readable as the Snail House from NINTH. Exact Eighteenth filed references in A are `(3,.462,−3.052)` for REAL PRETEND and `(6,1.5,−2)` for PRETEND PRETEND. The filed `computer` point `(3,2.4,−1)` is the invariant Groundward comparison. Ordinary REAL REAL uses the owner-scoped authorized Folder/File read, with no appointed World coordinate in that producer. [Original bodily Storybooking][bodily] · [XT Rail and the three offices][steering] · [Signed filing][filing] · [Actual ordinary reader][reader]
+
+Groundward first, then ONWARD and UPSTANDING, is the appointed order toward the Gallery Door/Floor and authored receiving. The older copper line names the growing tunnel relation in its Workshop. The signed route keeps the originating XT TO XT Rail Line, the Ribbon opening, the Pocketing Tube and the occupied carrier separately addressable. The native station-24 Seat Pan refusal **−.15** and the detached relieved course remain separate stock conditions. The inherited Chamber-to-Valve, Gallery and Table comparators will supply numerical controls for the proposed **1.744555318** descending extent. [Copper Workshop][copper] · [Native seat/valve tests][valve] · [Previously measured Tail and Camera controls][prior]
+
+The Groundward interpretation and one-way A→B inheritance govern. Reversible Regarding and PENDING UN-BUTTONING retain their own Return scope. Gobbs and consequential offices remain HELD. Human Furnishing remains suspended.
+
+[charge]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e00f6c338f942aaaeba127f964a3cff37b43379e/docs/correspondencing/bill-sixteenth-groundward-projectioning-recommissioning-2026-12-12.md
+[bodily]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/46ba59f27e7cbfa360e59f9bb7956e0459abe55d/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/bodily-standing/README.md
+[steering]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/46ba59f27e7cbfa360e59f9bb7956e0459abe55d/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/specificationings.md
+[filing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/46ba59f27e7cbfa360e59f9bb7956e0459abe55d/priv/grounding/eighteenth/configurationings.json
+[reader]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/46ba59f27e7cbfa360e59f9bb7956e0459abe55d/lib/public_situation_machine_turn_zero/architecture/two_zero_localities.ex
+[copper]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/46ba59f27e7cbfa360e59f9bb7956e0459abe55d/docs/string-ribbon-workshop-reconciliation-2026-11-12.md
+[valve]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/46ba59f27e7cbfa360e59f9bb7956e0459abe55d/lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex
+[prior]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cc36665bb0ae80d09a7a47fc11a9f665784ed621/docs/engineering/hardening-appliance-hallway/one-appliance/embodied-wedge-tail/README.md

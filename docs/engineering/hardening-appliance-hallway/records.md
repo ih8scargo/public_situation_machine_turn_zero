@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+[Bill Sixteenth · Groundward Projectioning, first Return](one-appliance/groundward-projectioning/checkpoint.md) registers the three Computer offices and the first route controls.
+
 [Bill Sixteenth · Embodied WEDGE, receiving Pocketing and Tail succession](one-appliance/embodied-wedge-tail/README.md) files the signed plates, angle and receiver readback, and one bounded development recommendation.
 
 [Bill Sixteenth · Voicing Boxing and the two Rays](one-appliance/central-ray/voicing-regarding.md) files the Human correction, signed side view, two-Ray native replay and the Table correspondence.

@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · Groundward Projectioning, first Return](../../engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/checkpoint.md) registers the three Computer offices and the first route controls.
+
 [Bill Sixteenth · Embodied WEDGE, receiving Pocketing and Tail succession](../../engineering/hardening-appliance-hallway/one-appliance/embodied-wedge-tail/README.md) files the signed plates, angle and receiver readback, and one bounded development recommendation.
 
 [Bill Sixteenth · Voicing Boxing and the two Rays](../../engineering/hardening-appliance-hallway/one-appliance/central-ray/voicing-regarding.md) files the Human correction, signed side view, two-Ray native replay and the Table correspondence.
