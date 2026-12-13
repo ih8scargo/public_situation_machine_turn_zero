@@ -107,3 +107,7 @@ The Constitutioning Human's approved *Recovering the lawful operationing of the 
 - Preserve **RE-STEP**, **RE-STEPPING**, **RE-STOMPING**, **RE-ZIPPERING**, **UN-CLASPED**, **PENDING UN-BUTTONING**, **ZEROETH Bearinging**, **XT TO XT**, **CUBICAL**, **JANUSITE**, **substrationing**, **infrastructioning**, **floatationing**, **composementing**, **Tuple Ship**, **Toy Box of Affordmentings**, **Spinningaker** and **Gobbs**. Continue to UN-NORMALIZE known substitutions by exact grammatical office.
 
 **Protected agent name — December 12, 2026:** Earline (E-A-R-L-I-N-E; uppercase EARLINE) is the Human-appointed name. Earlene is a transcription error, not a renamed role. Use Earline in all newly furnished material; preserve exact historical source identifiers and quotations.
+
+### COMMON ONWARD — protected salutation
+
+COMMON ONWARD is the appointed expression. Never normalize or transcribe it as Coming Onward. Coming-Aboard retains its distinct office. Preserve historical quotations and identifiers verbatim.
