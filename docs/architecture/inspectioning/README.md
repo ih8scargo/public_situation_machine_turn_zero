@@ -315,3 +315,5 @@ Commit and publish each completed Engineering Hall Return immediately under the 
 The source authority is [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md) and the [standing morphology register](../../../giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md). The witnessed current shell and future prospective architecture have distinct standings. The next shell and any consequential operationing remain HELD.
 
 - [Bill Seventeenth — Conjoint Needle–Mixing Region Inspectioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5013a90ca54080107b76cf9b37d5638dff2cb0c9/docs/correspondencing/bill-seventeenth-needle-mixing-conjoint-recommissioning-2026-12-12.md) — Human commissioning; independent parallel audit retained.
+
+- [Earline — Conjoint Filing, Geometry and Human Furnishing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d891792e20bd96a361e2b0507d5a7afca722431c/docs/correspondencing/earline-conjoint-filing-and-human-furnishing-2026-12-12.md) — Independent Inspectioning and Qualificationing atlas commissioning.
