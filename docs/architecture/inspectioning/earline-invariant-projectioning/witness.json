@@ -1,0 +1,531 @@
+{
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "measured": {
+    "runtime": {
+      "otp": "27",
+      "schedulers": 4,
+      "elixir": "1.18.3"
+    },
+    "traces": {
+      "full_ninth_A": {
+        "bookshelf.json": 3,
+        "configurationings.json": 3,
+        "gardening.json": 3
+      },
+      "full_ninth_B": {
+        "bookshelf.json": 3,
+        "configurationings.json": 3,
+        "gardening.json": 3
+      },
+      "full_roundabout_B": {}
+    },
+    "cold_stock": {
+      "reductions": 71773953,
+      "microseconds": 308358,
+      "mailbox": 0,
+      "process_bytes_before": 1115920,
+      "process_bytes_after": 11171144
+    },
+    "warm_full_ninth": {
+      "reductions": {
+        "max": 1799880,
+        "min": 1785696,
+        "n": 32,
+        "p50": 1795165,
+        "p95": 1796955
+      },
+      "microseconds": {
+        "max": 21556,
+        "min": 16011,
+        "n": 32,
+        "p50": 18892,
+        "p95": 20432
+      },
+      "mailbox": {
+        "max": 0,
+        "min": 0,
+        "n": 32,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_bytes_before": {
+        "max": 9571736,
+        "min": 2552864,
+        "n": 32,
+        "p50": 4647280,
+        "p95": 7808144
+      },
+      "process_bytes_after": {
+        "max": 9571736,
+        "min": 2552864,
+        "n": 32,
+        "p50": 4647280,
+        "p95": 7808144
+      }
+    },
+    "warm_full_on_material_miss": {
+      "reductions": {
+        "max": 1954803,
+        "min": 1952805,
+        "n": 24,
+        "p50": 1953853,
+        "p95": 1954542
+      },
+      "microseconds": {
+        "max": 19068,
+        "min": 17094,
+        "n": 24,
+        "p50": 17645,
+        "p95": 18537
+      },
+      "mailbox": {
+        "max": 0,
+        "min": 0,
+        "n": 24,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_bytes_before": {
+        "max": 4565784,
+        "min": 4564056,
+        "n": 24,
+        "p50": 4565704,
+        "p95": 4565784
+      },
+      "process_bytes_after": {
+        "max": 4565800,
+        "min": 4565592,
+        "n": 24,
+        "p50": 4565704,
+        "p95": 4565784
+      }
+    },
+    "warm_authorized_repeat_comparison": {
+      "reductions": {
+        "max": 635,
+        "min": 635,
+        "n": 100,
+        "p50": 635,
+        "p95": 635
+      },
+      "microseconds": {
+        "max": 2,
+        "min": 1,
+        "n": 100,
+        "p50": 1,
+        "p95": 2
+      },
+      "mailbox": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_bytes_before": {
+        "max": 4642432,
+        "min": 4568776,
+        "n": 100,
+        "p50": 4605232,
+        "p95": 4638712
+      },
+      "process_bytes_after": {
+        "max": 4643176,
+        "min": 4569520,
+        "n": 100,
+        "p50": 4605976,
+        "p95": 4639456
+      }
+    },
+    "warm_changed_data_encoding_only": {
+      "reductions": {
+        "max": 43107,
+        "min": 40335,
+        "n": 100,
+        "p50": 41069,
+        "p95": 42927
+      },
+      "microseconds": {
+        "max": 1011,
+        "min": 198,
+        "n": 100,
+        "p50": 227,
+        "p95": 794
+      },
+      "mailbox": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_bytes_before": {
+        "max": 9669704,
+        "min": 4120192,
+        "n": 100,
+        "p50": 4284000,
+        "p95": 9644960
+      },
+      "process_bytes_after": {
+        "max": 9669704,
+        "min": 4120192,
+        "n": 100,
+        "p50": 4257992,
+        "p95": 9644960
+      }
+    },
+    "warm_full_roundabout": {
+      "reductions": {
+        "max": 81172,
+        "min": 75986,
+        "n": 100,
+        "p50": 76579,
+        "p95": 78585
+      },
+      "microseconds": {
+        "max": 1651,
+        "min": 241,
+        "n": 100,
+        "p50": 307,
+        "p95": 956
+      },
+      "mailbox": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_bytes_before": {
+        "max": 10857976,
+        "min": 4120192,
+        "n": 100,
+        "p50": 4450600,
+        "p95": 10754472
+      },
+      "process_bytes_after": {
+        "max": 10857976,
+        "min": 4120192,
+        "n": 100,
+        "p50": 4450600,
+        "p95": 10754472
+      }
+    },
+    "warm_bearing_index": {
+      "reductions": {
+        "max": 245,
+        "min": 245,
+        "n": 100,
+        "p50": 245,
+        "p95": 245
+      },
+      "microseconds": {
+        "max": 1,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "mailbox": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_bytes_before": {
+        "max": 4221824,
+        "min": 4196480,
+        "n": 100,
+        "p50": 4209024,
+        "p95": 4220544
+      },
+      "process_bytes_after": {
+        "max": 4222080,
+        "min": 4196736,
+        "n": 100,
+        "p50": 4209280,
+        "p95": 4220800
+      }
+    },
+    "computing_A_twice": {
+      "reductions": {
+        "max": 802903,
+        "min": 800151,
+        "n": 32,
+        "p50": 800307,
+        "p95": 801847
+      },
+      "microseconds": {
+        "max": 9915,
+        "min": 8255,
+        "n": 32,
+        "p50": 8465,
+        "p95": 9493
+      },
+      "mailbox": {
+        "max": 0,
+        "min": 0,
+        "n": 32,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_bytes_before": {
+        "max": 4207840,
+        "min": 4204432,
+        "n": 32,
+        "p50": 4204432,
+        "p95": 4206112
+      },
+      "process_bytes_after": {
+        "max": 4206112,
+        "min": 4204432,
+        "n": 32,
+        "p50": 4204432,
+        "p95": 4205256
+      }
+    },
+    "computing_A_once": {
+      "reductions": {
+        "max": 401216,
+        "min": 399736,
+        "n": 32,
+        "p50": 400092,
+        "p95": 401188
+      },
+      "microseconds": {
+        "max": 4488,
+        "min": 4041,
+        "n": 32,
+        "p50": 4216,
+        "p95": 4399
+      },
+      "mailbox": {
+        "max": 0,
+        "min": 0,
+        "n": 32,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_bytes_before": {
+        "max": 10555424,
+        "min": 4204432,
+        "n": 32,
+        "p50": 4205256,
+        "p95": 10555424
+      },
+      "process_bytes_after": {
+        "max": 10555424,
+        "min": 4204432,
+        "n": 32,
+        "p50": 4204432,
+        "p95": 10555424
+      }
+    },
+    "eighteenth_integrity_read": {
+      "reductions": {
+        "max": 400913,
+        "min": 399637,
+        "n": 32,
+        "p50": 400249,
+        "p95": 400877
+      },
+      "microseconds": {
+        "max": 5164,
+        "min": 3948,
+        "n": 32,
+        "p50": 4253,
+        "p95": 4835
+      },
+      "mailbox": {
+        "max": 0,
+        "min": 0,
+        "n": 32,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_bytes_before": {
+        "max": 10554088,
+        "min": 4203440,
+        "n": 32,
+        "p50": 4204272,
+        "p95": 10554088
+      },
+      "process_bytes_after": {
+        "max": 10554088,
+        "min": 4203440,
+        "n": 32,
+        "p50": 4203440,
+        "p95": 10554088
+      }
+    },
+    "four_callers_full": {
+      "samples": {
+        "reductions": {
+          "max": 1811669,
+          "min": 1799471,
+          "n": 48,
+          "p50": 1804646,
+          "p95": 1809247
+        },
+        "microseconds": {
+          "max": 21110,
+          "min": 16695,
+          "n": 48,
+          "p50": 18484,
+          "p95": 20053
+        },
+        "mailbox": {
+          "max": 0,
+          "min": 0,
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "process_bytes_before": {
+          "max": 4720576,
+          "min": 973256,
+          "n": 48,
+          "p50": 1601848,
+          "p95": 4720576
+        },
+        "process_bytes_after": {
+          "max": 4720576,
+          "min": 1580248,
+          "n": 48,
+          "p50": 1601864,
+          "p95": 4720576
+        }
+      },
+      "callers": 4,
+      "wall_microseconds": 225596,
+      "vm_cpu_milliseconds": 973
+    },
+    "four_callers_repeat": {
+      "samples": {
+        "reductions": {
+          "max": 635,
+          "min": 635,
+          "n": 48,
+          "p50": 635,
+          "p95": 635
+        },
+        "microseconds": {
+          "max": 9,
+          "min": 1,
+          "n": 48,
+          "p50": 2,
+          "p95": 4
+        },
+        "mailbox": {
+          "max": 0,
+          "min": 0,
+          "n": 48,
+          "p50": 0,
+          "p95": 0
+        },
+        "process_bytes_before": {
+          "max": 430240,
+          "min": 142816,
+          "n": 48,
+          "p50": 146536,
+          "p95": 430240
+        },
+        "process_bytes_after": {
+          "max": 430984,
+          "min": 143560,
+          "n": 48,
+          "p50": 426520,
+          "p95": 430984
+        }
+      },
+      "callers": 4,
+      "wall_microseconds": 308,
+      "vm_cpu_milliseconds": 1
+    }
+  },
+  "packet_comparison": {
+    "reference_keys": [
+      "authority",
+      "chart",
+      "reliable_six",
+      "cloth_wedgings",
+      "workshop",
+      "computing",
+      "optical",
+      "regarding"
+    ],
+    "scoped_held_and_authorship_always_in_current_fields": true,
+    "per_case": {
+      "A/arriving": {
+        "full": 83644,
+        "stable_reference": 38970,
+        "changed_with_context": 45153,
+        "same_revision_repeat": 472
+      },
+      "A/authored": {
+        "full": 83801,
+        "stable_reference": 38970,
+        "changed_with_context": 45310,
+        "same_revision_repeat": 472
+      },
+      "A/first": {
+        "full": 89980,
+        "stable_reference": 38970,
+        "changed_with_context": 51489,
+        "same_revision_repeat": 472
+      },
+      "A/second": {
+        "full": 90380,
+        "stable_reference": 38970,
+        "changed_with_context": 51889,
+        "same_revision_repeat": 472
+      },
+      "B/arriving": {
+        "full": 86597,
+        "stable_reference": 39967,
+        "changed_with_context": 47109,
+        "same_revision_repeat": 472
+      },
+      "B/authored": {
+        "full": 86754,
+        "stable_reference": 39967,
+        "changed_with_context": 47266,
+        "same_revision_repeat": 472
+      },
+      "B/first": {
+        "full": 92845,
+        "stable_reference": 39967,
+        "changed_with_context": 53357,
+        "same_revision_repeat": 472
+      },
+      "B/second": {
+        "full": 93175,
+        "stable_reference": 39967,
+        "changed_with_context": 53687,
+        "same_revision_repeat": 472
+      }
+    },
+    "roundabout_B": {
+      "full_bytes": 46538,
+      "bearing_only_comparison_bytes": 153,
+      "station_controls": 145
+    }
+  },
+  "custody_controls": {
+    "reference_stamp_and_receiver_refusals": true,
+    "semantic_full_reconstruction_A_B_each_case": true,
+    "earlier_chart_retains_own_prepared_evidence": true,
+    "synthetic_material_revision_changes_required": true,
+    "existing_authorized_Filing_and_SQL_from_prior_report": true,
+    "native_operations_or_changes_to_served_machine": false
+  },
+  "copy_comparison": {
+    "processes": 16,
+    "shared_process_bytes": 45312,
+    "copied_process_bytes": 2285056,
+    "static_external_term_bytes": 33362,
+    "flat_term_words": 12820
+  },
+  "executable": "31ed0c90e4cab4352eebc813abe646a7154f5aad"
+}

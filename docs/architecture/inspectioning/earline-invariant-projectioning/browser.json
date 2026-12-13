@@ -1,0 +1,370 @@
+{
+  "executable": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "desktop": {
+    "viewport": {
+      "width": 1280,
+      "height": 920
+    },
+    "readyMs": 583.4440629999999,
+    "baseGeometryObjects": 240,
+    "metrics": {
+      "cameraOnlyRenderedFrames": 24,
+      "cameraDrawMs": {
+        "n": 24,
+        "median": 5.5,
+        "p95": 8.200000002980232,
+        "max": 12.900000005960464
+      },
+      "cameraOnlyConjointEvents": 0,
+      "ordinaryConjointEventsAfterCamera": 18,
+      "overlayDrawMs": {
+        "n": 17,
+        "median": 1.2999999970197678,
+        "p95": 2.7999999970197678,
+        "max": 2.7999999970197678
+      },
+      "overlayObjectsPerChart": {
+        "n": 17,
+        "median": 16,
+        "p95": 16,
+        "max": 16
+      },
+      "reusedOverlayGeometries": 0,
+      "sameNativeOverlayPointsAcrossCharts": true,
+      "exactReturnAndFocus": true,
+      "optionalJSONFormattingMs": {
+        "n": 24,
+        "median": 0.3999999985098839,
+        "p95": 0.5,
+        "max": 0.6999999955296516
+      },
+      "optionalFormattedCharacters": 192174
+    },
+    "traffic": {
+      "at-rest-context": {
+        "milliseconds": {
+          "n": 2,
+          "median": 3.4306420000000344,
+          "p95": 50.926271999999926,
+          "max": 50.926271999999926
+        },
+        "bytes": {
+          "n": 2,
+          "median": 631,
+          "p95": 6559,
+          "max": 6559
+        }
+      },
+      "at-rest-conjoint:elect": {
+        "milliseconds": {
+          "n": 1,
+          "median": 37.72848799999997,
+          "p95": 37.72848799999997,
+          "max": 37.72848799999997
+        },
+        "bytes": {
+          "n": 1,
+          "median": 83859,
+          "p95": 83859,
+          "max": 83859
+        }
+      },
+      "at-rest-conjoint:B": {
+        "milliseconds": {
+          "n": 8,
+          "median": 26.87424800000008,
+          "p95": 28.566279000000122,
+          "max": 28.566279000000122
+        },
+        "bytes": {
+          "n": 8,
+          "median": 86812,
+          "p95": 86812,
+          "max": 86812
+        }
+      },
+      "at-rest-conjoint:A": {
+        "milliseconds": {
+          "n": 8,
+          "median": 26.54578300000003,
+          "p95": 28.347564000000148,
+          "max": 28.347564000000148
+        },
+        "bytes": {
+          "n": 8,
+          "median": 83859,
+          "p95": 83859,
+          "max": 83859
+        }
+      },
+      "at-rest-conjoint:return": {
+        "milliseconds": {
+          "n": 1,
+          "median": 10.911732000000029,
+          "p95": 10.911732000000029,
+          "max": 10.911732000000029
+        },
+        "bytes": {
+          "n": 1,
+          "median": 108,
+          "p95": 108,
+          "max": 108
+        }
+      }
+    }
+  },
+  "narrow": {
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "readyMs": 618.434792,
+    "baseGeometryObjects": 240,
+    "metrics": {
+      "cameraOnlyRenderedFrames": 24,
+      "cameraDrawMs": {
+        "n": 24,
+        "median": 6.100000001490116,
+        "p95": 12.5,
+        "max": 12.600000001490116
+      },
+      "cameraOnlyConjointEvents": 0,
+      "ordinaryConjointEventsAfterCamera": 18,
+      "overlayDrawMs": {
+        "n": 17,
+        "median": 1.2000000029802322,
+        "p95": 2.2000000029802322,
+        "max": 2.2000000029802322
+      },
+      "overlayObjectsPerChart": {
+        "n": 17,
+        "median": 16,
+        "p95": 16,
+        "max": 16
+      },
+      "reusedOverlayGeometries": 0,
+      "sameNativeOverlayPointsAcrossCharts": true,
+      "exactReturnAndFocus": true,
+      "optionalJSONFormattingMs": {
+        "n": 24,
+        "median": 0.4000000059604645,
+        "p95": 0.6000000014901161,
+        "max": 0.6999999955296516
+      },
+      "optionalFormattedCharacters": 192174
+    },
+    "traffic": {
+      "at-rest-context": {
+        "milliseconds": {
+          "n": 2,
+          "median": 4.88511600000038,
+          "p95": 43.438592000000426,
+          "max": 43.438592000000426
+        },
+        "bytes": {
+          "n": 2,
+          "median": 631,
+          "p95": 6559,
+          "max": 6559
+        }
+      },
+      "at-rest-conjoint:elect": {
+        "milliseconds": {
+          "n": 1,
+          "median": 25.004234999999426,
+          "p95": 25.004234999999426,
+          "max": 25.004234999999426
+        },
+        "bytes": {
+          "n": 1,
+          "median": 83859,
+          "p95": 83859,
+          "max": 83859
+        }
+      },
+      "at-rest-conjoint:B": {
+        "milliseconds": {
+          "n": 8,
+          "median": 27.68921500000033,
+          "p95": 29.85274699999991,
+          "max": 29.85274699999991
+        },
+        "bytes": {
+          "n": 8,
+          "median": 86812,
+          "p95": 86812,
+          "max": 86812
+        }
+      },
+      "at-rest-conjoint:A": {
+        "milliseconds": {
+          "n": 8,
+          "median": 26.32029700000021,
+          "p95": 29.013530000000173,
+          "max": 29.013530000000173
+        },
+        "bytes": {
+          "n": 8,
+          "median": 83859,
+          "p95": 83859,
+          "max": 83859
+        }
+      },
+      "at-rest-conjoint:return": {
+        "milliseconds": {
+          "n": 1,
+          "median": 18.414338999999927,
+          "p95": 18.414338999999927,
+          "max": 18.414338999999927
+        },
+        "bytes": {
+          "n": 1,
+          "median": 108,
+          "p95": 108,
+          "max": 108
+        }
+      }
+    }
+  },
+  "paperTable": {
+    "viewport": {
+      "width": 1280,
+      "height": 920
+    },
+    "readyMs": 644.8445099999999,
+    "baseGeometryObjects": 240,
+    "metrics": {
+      "recreatedContours": 12,
+      "newThreeGeometriesOnEveryElection": true,
+      "electionNetworkReplies": 0,
+      "paintMs": {
+        "n": 12,
+        "median": 0.6000000014901161,
+        "p95": 1,
+        "max": 1
+      },
+      "drawMs": {
+        "n": 12,
+        "median": 0.29999999701976776,
+        "p95": 0.7000000029802322,
+        "max": 0.7000000029802322
+      },
+      "exactReturn": true
+    },
+    "traffic": {
+      "at-rest-context": {
+        "milliseconds": {
+          "n": 1,
+          "median": 43.8687230000005,
+          "p95": 43.8687230000005,
+          "max": 43.8687230000005
+        },
+        "bytes": {
+          "n": 1,
+          "median": 631,
+          "p95": 631,
+          "max": 631
+        }
+      },
+      "at-rest-native-iii:touch": {
+        "milliseconds": {
+          "n": 1,
+          "median": 6.724228000000039,
+          "p95": 6.724228000000039,
+          "max": 6.724228000000039
+        },
+        "bytes": {
+          "n": 1,
+          "median": 1824,
+          "p95": 1824,
+          "max": 1824
+        }
+      },
+      "at-rest-native-iii:swirl": {
+        "milliseconds": {
+          "n": 1,
+          "median": 14.469233000000713,
+          "p95": 14.469233000000713,
+          "max": 14.469233000000713
+        },
+        "bytes": {
+          "n": 1,
+          "median": 843,
+          "p95": 843,
+          "max": 843
+        }
+      },
+      "at-rest-regard": {
+        "milliseconds": {
+          "n": 2,
+          "median": 8.856834000000163,
+          "p95": 13.985217000000375,
+          "max": 13.985217000000375
+        },
+        "bytes": {
+          "n": 2,
+          "median": 1188,
+          "p95": 3667,
+          "max": 3667
+        }
+      },
+      "at-rest-native-iii:door": {
+        "milliseconds": {
+          "n": 1,
+          "median": 7.621546000000308,
+          "p95": 7.621546000000308,
+          "max": 7.621546000000308
+        },
+        "bytes": {
+          "n": 1,
+          "median": 3340,
+          "p95": 3340,
+          "max": 3340
+        }
+      },
+      "at-rest-native-iii:default-lock": {
+        "milliseconds": {
+          "n": 1,
+          "median": 7.628807000000052,
+          "p95": 7.628807000000052,
+          "max": 7.628807000000052
+        },
+        "bytes": {
+          "n": 1,
+          "median": 3241,
+          "p95": 3241,
+          "max": 3241
+        }
+      },
+      "at-rest-native-iii:confirm": {
+        "milliseconds": {
+          "n": 1,
+          "median": 10.96485500000017,
+          "p95": 10.96485500000017,
+          "max": 10.96485500000017
+        },
+        "bytes": {
+          "n": 1,
+          "median": 3476,
+          "p95": 3476,
+          "max": 3476
+        }
+      },
+      "at-rest-sensory:table": {
+        "milliseconds": {
+          "n": 1,
+          "median": 14.861571999999796,
+          "p95": 14.861571999999796,
+          "max": 14.861571999999796
+        },
+        "bytes": {
+          "n": 1,
+          "median": 1245,
+          "p95": 1245,
+          "max": 1245
+        }
+      }
+    }
+  }
+}
