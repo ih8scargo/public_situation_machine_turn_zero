@@ -1,0 +1,72 @@
+{
+  "build": "8c2b314ea5561a92af8418faed06af4f6a9ba247",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "served": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "ordinaryCanvases": 1,
+      "independentUpperOnlyPivot": true,
+      "exactNinthReturnAndFocus": true,
+      "signedDetailsDeferredUntilElection": true,
+      "exactToyTablePedalReturn": true,
+      "toyRailOrdinal": "THREE",
+      "gaugeUnpreparedRefused": true,
+      "materialAndLocativeStandingPreserved": true,
+      "sounding": {
+        "gestureAuthorized": true,
+        "aloneTestSignalDb": -40.06911915019201,
+        "productionPreferenceWrites": 0
+      },
+      "adverseRenderingErrors": [
+        {
+          "stage": "PRETEND Pedal",
+          "message": "Cannot read properties of null (reading 'near')",
+          "frame": "    at Aperture.standingMark (http://127.0.0.1:4402/assets/js/app.js:115580:35)"
+        }
+      ],
+      "observedEvents": [
+        "at-rest-context",
+        "at-rest-conjoint",
+        "at-rest-architecture",
+        "at-rest-bounded-furnishing"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "ordinaryCanvases": 1,
+      "independentUpperOnlyPivot": true,
+      "exactNinthReturnAndFocus": true,
+      "signedDetailsDeferredUntilElection": true,
+      "exactToyTablePedalReturn": true,
+      "toyRailOrdinal": "THREE",
+      "gaugeUnpreparedRefused": true,
+      "materialAndLocativeStandingPreserved": true,
+      "sounding": {
+        "gestureAuthorized": true,
+        "aloneTestSignalDb": -40.06911915019201,
+        "productionPreferenceWrites": 0
+      },
+      "adverseRenderingErrors": [
+        {
+          "stage": "PRETEND Pedal",
+          "message": "Cannot read properties of null (reading 'near')",
+          "frame": "    at Aperture.standingMark (http://127.0.0.1:4402/assets/js/app.js:115580:35)"
+        }
+      ],
+      "observedEvents": [
+        "at-rest-context",
+        "at-rest-conjoint",
+        "at-rest-architecture",
+        "at-rest-bounded-furnishing"
+      ]
+    }
+  ]
+}
