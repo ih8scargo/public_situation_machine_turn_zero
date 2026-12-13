@@ -199,7 +199,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioning do
     Map.merge(Map.take(cage, ~w(id index letter word interval)), %{
       source: cage["source"],
       carrier: @coil_source,
-      invariants: ~w(CI-038 CI-078 CI-081 CI-103),
+      invariants: ~w(CI-101 CI-102 CI-136 CI-142),
       native: %{anchor: anchor, edges: edges, basis: [tangent, across, normal]},
       signed: %{
         anchor: signed(anchor, chart),

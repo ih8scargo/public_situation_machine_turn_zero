@@ -453,7 +453,8 @@ export class AtRestConjoint {
     if (!this.cages.open || !this.cageLayer.children.length) return false
     const meshes = this.cageLayer.children.filter(part => part.isMesh)
     const [hit] = ray.intersectObjects(meshes, false)
-    if (!hit || ray.intersectObjects(solids, false).some(solid => solid.distance < hit.distance - .001)) return false
+    if (!hit || ray.intersectObjects(solids, false).some(solid =>
+      solid.object.parent.visible && solid.distance < hit.distance - .001)) return false
     if (!this.inspectCage(hit.object.userData.cage)) return false
     this.cages.querySelector(`[data-cage-id="${hit.object.userData.cage}"]`)?.focus({preventScroll: true})
     return true
