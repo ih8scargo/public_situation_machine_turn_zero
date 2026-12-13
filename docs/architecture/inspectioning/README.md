@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · Embodied WEDGE and Tail Inspectioning charge](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/956320d80c7455c690717774673ba8da4c09b1c0/docs/correspondencing/bill-sixteenth-embodied-wedge-tail-inspectioning-2026-12-12.md) directs read-only recovery of the embodied sections, two-Ray WEDGE, Pocketing and Tail succession. All consequential holds remain in force.
+
 [Bill Sixteenth · Voicing Boxing and the two Rays](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f1e49934fd463447c69378e1d2ec27bd02956a46/docs/engineering/hardening-appliance-hallway/one-appliance/central-ray/voicing-regarding.md) files the direct Human correction, signed body offset, native two-Ray witness and XT TOWARD YT Table comparison. This Return governs the earlier Embodied Regarding reading.
 
 [Bill Sixteenth · Embodied Regarding and Constitutional Offset](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7d7e51fffc7f998d36872704f04f62993b4ae2e5/docs/engineering/hardening-appliance-hallway/one-appliance/central-ray/embodied.md) files the inherited two ZERO,ZERO origins, the signed Letter and Glass plate, three-layout A/B Return and the candidate crosswalk for EARLINE.
