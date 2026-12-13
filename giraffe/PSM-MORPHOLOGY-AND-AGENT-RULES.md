@@ -4,6 +4,10 @@ M01–M18 adjudications recorded October 4, 2026. Authority: Richard + Mobs [M01
 
 **MANDATORY MORPHOLOGY — December 12, 2026 (Constitutioning Human adjudication):** Do not insert a hyphen before the suffix `ing`, including doubled gerunds. Use **standinging landinging**, without an intervening conjunction. The newly appointed title is **THIS ONE LANDINGING FOR STANDING FROM UP UPON FROM HERE**. Preserve protected prefix hyphens and exact historical source identifiers; this correction concerns suffix hyphens. Check every new commissioning and Inscriptioning against this rule.
 
+## December 13, 2026 — Pocketing POOFING adjudication
+
+Human expressly appoints **THIS ONE LITTLE POCKETING POOFING NEEDLE THING** for current use. The third related Operationing is **POOFING** (P-O-O-F-I-N-G); always use POOFING for Pocketings, including POOFING toward another WEDGING for Pocketing Fashioning. **PUFFING** is reserved for standing FROM WITHIN and standing FROM GROUNDWARD FROM HERE. Preserve the distinct Tunneling Thing and its exact historical title under M01. Earlier M02 title is historical source morphology, not a substitute for the newly reaffirmed current title. Correct talk-to-text and agent substitutions by referent, never by global replacement. Do not carry Pocketing PUFFING into architecture, code-facing inscriptions or commissionings.
+
 ## Settled / high-confidence current forms
 
 | ID | Exact form and scope |
