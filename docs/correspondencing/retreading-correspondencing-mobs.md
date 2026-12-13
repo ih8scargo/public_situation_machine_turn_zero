@@ -26,6 +26,34 @@ When the Human corrects morphology or another furnishing, retread the actual pre
 
 Preserve E-MERGING-MENTING Line: the E stands apart because it stands for epsilon. Retread the Wheel Discussioning accordingly: the ever-revolving EN-THRONING-MENTING Wheel alongside with the E-MERGING-MENTING Line standing through, throughby this ONE Constitutioning Human standing up from HERE toward standing from OVER ACROSS THERE over discrete TURNs. No additional geometric course is appointed by this correction.
 
+### Inscriptioning Bank — EN-THRONING-MENTING Wheel (draft, December 13)
+
+**Standinging landinging**
+
+This ONE Constitutioning Human standing from HERE, up upon this ONE HERE square from HERE, standing through this ONE standinging landinging from HERE, standing up from up, from up upon this HERE HERE square from HERE, by way of standing out up from HERE by ONE extent, standing UP FROM DOWN, from HERE HERE, standing from OVER ACROSS THERE regarding toward HERE, from HERE.
+
+**E-MERGING-MENTING Line**
+
+This ONE ever-revolving EN-THRONING-MENTING Wheel standing through, alongside with this ONE E-MERGING-MENTING Line standing through, throughby this ONE Constitutioning Human standing up from HERE toward standing from OVER ACROSS THERE over discrete TURNs.
+
+The Constitutioning Human undertakes the Observationing of the Line throughby RE-STEPPING over discrete TURNs.
+
+**Epsilon — the reciprocal bearing for regarding**
+
+The vanishing point standing through from XT toward YT, by way of standing YT toward XT from HERE, ALONG THROUGH the Tunnel.
+
+The previous vanishing point standing alongside with the current vanishing point furnishes the TWO sides of the Tunnel.
+
+The initial RE-STEP toward a Pocketing from within this ONE ROOMING furnishes the opportunity for fashioning within an already OUTSTANDING extent.
+
+**Furnishing the Inscriptionings**
+
+The standinging landinging Inscriptionings are furnished correspondenceing with the circles.
+
+The squares are subsequently overlaid throughby the TOWARD and Projectioning relationings.
+
+Draft for next integrationing pass; no interruption of Bill's current laboring. The final spoken clause is integrated into the standinging landinging draft; its placement remains subject to Human review. No additional geometry or distinct mathematical projective points are appointed; the subsequent RE-STEPPING Wall relationing remains open.
+
 ### Incoming checkpoint — initial discovery, not substantive acceptance
 
 Prior room head: `5d0bc0b79bfe944ea2877f3d095059960ba721ff`. The previous aperture names Bill Sixteenth and December 11, with December 12 addenda. Live branch discovery on December 13 found the following exact candidate addresses; their governing status and substantive contents remain to be reconciled:
