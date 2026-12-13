@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Seventeenth · Groundward Fitmenting, first Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/dd0a6f7d1c592aad29c487f2eefb0ebf38179728/docs/engineering/hardening-appliance-hallway/one-appliance/groundward-fitmenting/checkpoint.md) files the pre-round Invariants Gate, the Human’s appointed Landinging title, HERE HERE source registration and Earline’s acquired File finding while the conjoint Inspectioning proceeds.
+
 [Bill Seventeenth · Thirty-Third Constitutional Motor](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b5a093ede2c82f00075bffea89dd32de3b33a1fe/docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-motor/README.md) files the signed XT TO XT and Hamburger registrations, three sectional plates, ordered Human Operationing and Groundward Filing docket TOWARD Earlene.
 
 [Earlene · Groundward Filing and Constitutional Continuity](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ff58e7c364ef9c820a8e3ee3c9c42103af450244/docs/architecture/inspectioning/earlene-groundward-filing/README.md) files the confirmed two-File provenance discrepancy, the eight ROOMING and signed Filing ledger, and independent custody and Return evidence for Bill Seventeenth and Gobbs.

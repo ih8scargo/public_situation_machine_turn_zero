@@ -472,6 +472,8 @@ Before changing Human/HERE, Craft/Seat, Table/Crossing, JANUSITE, Footing, Galle
 
 ## Repository-first Engineering Hall working arrangement
 
+**Default conditioning for every Inspectioning.** Publish the first substantive interim witness and each later material finding while the Inspectioning is underway. Commit the evidence, push it to the appointed GitHub branch, and link the exact commit from the maintained Inspectioning index or Engineering Hallway register. Include the source, applicable scope, remaining holds and any contrary evidence. Verify that Correspondencing Mobs can independently retrieve each public checkpoint in read-only access without waiting for the completed Return or a reminder. Give them the durable link in ChatGPT. Publish repository-suitable evidence and retain private originals in their appointed custody.
+
 GitHub and ChatGPT working environments are the principal infrastructure for continued CO-BUILDINGING. Google Docs and Google Drive are retired from routine Engineering Hall correspondencing and delivery. **Gobbs constructioning remains HELD pending Human issuance.**
 
 1. Furnish publication-ready Inspectionings, recovery registers, source provenance, geometrical plates, ordered station ledgers, numerical witnesses and reproduction instructions in the repository. Use Markdown for written records, SVG for suitable geometrical plates and an executable format for interactive rehearsals. Identify the baseline, source revisions, verification, outstanding registrations and limits of the evidence.
