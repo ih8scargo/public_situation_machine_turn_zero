@@ -172,8 +172,16 @@ async function ordinaryGalleryAndDraft(page) {
   const cabinet = page.locator("#at-rest-groundward")
   await cabinet.getByRole("button", {name: "Garden Situationing", exact: true}).press("Enter")
   await cabinet.getByRole("button", {name: "Garden Notes", exact: true}).press("Enter")
-  await page.locator("#at-rest-groundward-use").press("Enter")
-  await cabinet.waitFor({state:"hidden"})
+  await cabinet.locator('[data-id="garden-notes"][aria-pressed="true"]').waitFor()
+  await cabinet.and(page.locator(":not([aria-busy])")).waitFor()
+  const use = page.locator("#at-rest-groundward-use")
+  await use.waitFor()
+  await press(use)
+  try {
+    await cabinet.waitFor({state:"hidden"})
+  } catch (error) {
+    throw new Error(await cabinet.innerText(), {cause: error})
+  }
 
   const architecture = page.locator("#at-rest-architecture")
   const arch = (type,value) => architecture.locator('[data-architecture="' + type + '"]' +
