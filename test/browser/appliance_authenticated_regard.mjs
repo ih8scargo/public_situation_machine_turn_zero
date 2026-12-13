@@ -107,9 +107,7 @@ async function credentials(page, action) {
 }
 
 async function conjoint(page) {
-  await page.locator("#at-rest-things > summary").press("Enter")
-  await page.locator('#at-rest-thing-list [data-thing="ninth-perch"]').press("Enter")
-  await page.locator('#at-rest-aperture[data-selected="ninth-perch"]').waitFor()
+  await selectThing(page, "ninth-perch")
   await page.locator("#at-rest-conjoint > summary").press("Enter")
   await page.locator('#at-rest-conjoint[data-chart="A"]').waitFor()
 }
@@ -121,6 +119,104 @@ const read = page => page.locator("#at-rest-hook").evaluate(node => {
   const app = window.liveSocket.owner(node).getHook(node).appliance
   return {standing: app.context.standing, receipt: app.context.native_iii.receipt}
 })
+
+async function ordinaryGalleryAndDraft(page) {
+  const canvas = page.locator("#at-rest-canvas")
+  const native = page.locator("#at-rest-native-iii")
+  const action = value => native.locator('[data-native-iii="' + value + '"]')
+  await canvas.evaluate(el => el.scrollIntoView({block: "center"}))
+  const winding = await canvas.evaluate(el => {
+    const box = el.getBoundingClientRect()
+    for (let index = 0; index < 12; index++) {
+      const angle = index * Math.PI / 6
+      const x = box.x + box.width * (.5 + .18 * Math.cos(angle))
+      const y = box.y + box.height * (.5 + .18 * Math.sin(angle))
+      if (document.elementFromPoint(x,y) === el)
+        return {angle, x: box.x, y: box.y, width: box.width, height: box.height}
+    }
+    return null
+  })
+  assert.ok(winding)
+  const touch = hasTouch ? await page.context().newCDPSession(page) : null
+  for (let index = 0; index <= 26; index++) {
+    const angle = winding.angle + index * Math.PI * 1.75 / 26
+    const x = winding.x + winding.width * (.5 + .18 * Math.cos(angle))
+    const y = winding.y + winding.height * (.5 + .18 * Math.sin(angle))
+    if (touch) await touch.send("Input.dispatchTouchEvent", {
+      type: index === 0 ? "touchStart" : "touchMove", touchPoints: [{x,y}]
+    })
+    else {
+      await page.mouse.move(x,y)
+      if (index === 0) await page.mouse.down()
+    }
+  }
+  if (touch) await touch.send("Input.dispatchTouchEvent", {type: "touchEnd", touchPoints: []})
+  else await page.mouse.up()
+
+  await page.locator('#at-rest-native-iii[data-phase="within"]').waitFor()
+  await native.locator('[data-native-door="ROOMING/02"]').press("Enter")
+  await page.locator('#at-rest-aperture[data-selected="ROOMING/02"]').waitFor()
+  await action("door").press("Enter")
+  await page.locator("#at-rest-native-status").getByText(/no directed receiver/).waitFor()
+  await native.locator('[data-native-door="ROOMING/01"]').press("Enter")
+  await page.locator('#at-rest-aperture[data-selected="ROOMING/01"]').waitFor()
+  await press(action("door"))
+  await page.locator('#at-rest-native-iii[data-phase="rooming"]').waitFor()
+  await press(action("default-lock"))
+  await press(action("confirm"))
+  await page.locator("#at-rest-native-status").getByText(/Pocketing 1 confirmed/).waitFor()
+  assert.ok((await read(page)).receipt)
+
+  await selectThing(page, "ninth-perch")
+  await page.locator("#at-rest-groundward-open").press("Enter")
+  const cabinet = page.locator("#at-rest-groundward")
+  await cabinet.getByRole("button", {name: "Garden Situationing", exact: true}).press("Enter")
+  await cabinet.getByRole("button", {name: "Garden Notes", exact: true}).press("Enter")
+  await page.locator("#at-rest-groundward-use").press("Enter")
+  await cabinet.waitFor({state:"hidden"})
+
+  const architecture = page.locator("#at-rest-architecture")
+  const arch = (type,value) => architecture.locator('[data-architecture="' + type + '"]' +
+    (value ? '[data-value="' + value + '"]' : "")).filter({visible:true})
+  await architecture.locator(":scope > summary").press("Enter")
+  await arch("open","framing").press("Enter")
+  await arch("framing-panel","stringing").press("Enter")
+  await page.locator("#at-rest-draft-edit").press("Enter")
+  await page.locator("#at-rest-native-string").fill("Auth antecedent fixture")
+  await page.locator("#at-rest-draft-editor-return").press("Enter")
+  await arch("stringing-save").press("Enter")
+  await page.waitForFunction(() => {
+    const reading = JSON.parse(document.querySelector("#at-rest-aperture").dataset.architectureReading || "null")
+    return reading?.material?.draft === "Auth antecedent fixture" && reading.material?.draft_source?.id === "garden-notes"
+  })
+  await arch("return").press("Enter")
+}
+
+async function selectThing(page, id) {
+  const things = page.locator("#at-rest-things")
+  if (!await things.evaluate(el => el.open)) await things.locator(":scope > summary").press("Enter")
+  await page.locator('#at-rest-thing-list [data-thing="' + id + '"]').press("Enter")
+  await page.locator('#at-rest-aperture[data-selected="' + id + '"]').waitFor()
+}
+
+async function tampingPractice(page) {
+  await selectThing(page, "pointingable")
+  const tamping = page.locator("#at-rest-tamping")
+  const action = value => tamping.locator('[data-tamping="' + value + '"]')
+  const entering = await pose(page)
+  await press(tamping.locator(":scope > summary"))
+  await press(action("elect"))
+  await tamping.and(page.locator('[data-position="square"]')).waitFor()
+  await press(action("away"))
+  await tamping.and(page.locator('[data-position="tamp"]')).waitFor()
+  await press(action("chart"))
+  await tamping.and(page.locator('[data-chart="B"]')).waitFor()
+  await press(action("toward"))
+  await tamping.and(page.locator('[data-position="square"]')).waitFor()
+  await press(action("return"))
+  await tamping.locator("#at-rest-tamping-status").getByText(/entering reliable-center Regard/).waitFor()
+  await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, entering)
+}
 
 async function toyPractice(page) {
   const panel = page.locator("[data-conjoint-toy]")
@@ -169,13 +265,18 @@ try {
   await first.locator("#at-rest-native-iii > summary").press("Enter")
   await first.locator('#at-rest-native-iii [data-native-iii="touch"]').press("Enter")
   await first.locator('#at-rest-native-iii[data-phase="seated"]').waitFor()
-  delegatedMachineFixture("locative")
+  if (practice) await ordinaryGalleryAndDraft(first)
+  else delegatedMachineFixture("locative")
   agentFixture()
   await first.reload()
   await first.locator(".phx-connected #at-rest-aperture[data-renderer=three]").waitFor()
   await credentials(first, "appoint")
   await conjoint(first)
-  if (practice) await toyPractice(first)
+  if (practice) {
+    await toyPractice(first)
+    await tampingPractice(first)
+    await conjoint(first)
+  }
   const fashion = first.locator("#at-rest-rooming-fashion")
   await fashion.locator(":scope > summary").press("Enter")
   await fashion.getByText(/ready for the current String/).waitFor()
@@ -231,7 +332,7 @@ try {
   assert.deepEqual(await read(third), afterRelinquish)
   assert.equal(afterRelinquish.standing.turn, 0)
 
-  const evidence = JSON.stringify({build, entrance, fixture: "isolated", viewport: [width, height], touch: hasTouch, twoPurchasesAndSlate: practice,
+  const evidence = JSON.stringify({build, entrance, fixture: "isolated", viewport: [width, height], touch: hasTouch, twoPurchasesAndSlate: practice, ordinaryGalleryLockAndTamping: practice,
     disconnect: true, explicitRelinquishment: true, authenticatedFormerView: true,
     laterAuthorizedDraft: true, scopedAgentDraft: true, distinctAuthorAndCustodian: true, antecedentSequence: retained.standing.sequence,
     laterSequence: machine.standing.sequence, differentDraftAtSameLocativeSequence: true, materialTurnHeld: true}, null, 2) + "\n"
