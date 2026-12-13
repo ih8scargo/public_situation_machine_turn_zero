@@ -1,0 +1,15 @@
+# Bill Sixteenth — Letter Bar and THREE Us · Resolutioning Addendum
+December 12, 2026 · Human-authorized investigation
+
+Inherit the [Central Ray and PITTONING RE-Commissioning](bill-sixteenth-central-ray-pittoning-recommissioning-2026-12-12.md), not yet furnished by the Human. Integrate EARLINE's latest completed recoveries. Test the following Human hypothesis; do not appoint its unproved correspondence.
+
+The WHAT FOR UPON WHAT FOR PITTONING Bar may stand OUT-Reading-Menting THIS ONE MACHINE FOUR EVERY ONE (26 Letters) while Regarding material OVER ACROSS THERE STAGING FOR STANDING, and THIS ONE MACHINE FOR EVERY ONE (25 Letters) upon RE-STEP through Projectioning, drawing YT TOWARD YT extent TOWARD HERE. PUFFING outward precedes the returning operation. Account for the one extent through Groundward RE-Referencing, not deletion. COB stands Projectioning UP by ONE full cubical extent TOWARD STANDING on each new discrete TURN; Human fashions THROUGH HALF an extent at the Table in Relationing to THIRD/SEAM. Do not equate these measures without derivation.
+
+Human clarifies Middle U always remains there; U in SITUATION is the high point of the whole curvature. Middle U holds material UP transversely FOR Human Bearinging/Regarding; it stands DOWN into its own existing locality while succeeding Projectioning stands UP. All THREE Us stand THROUGH ZEROETH Bearinging, through Human Regarding FROM HERE TOWARD THERE, OVER ACROSS FROM HERE, FROM THERE. Line always RE-PINNED THROUGH center of screen, XT TO XT, FROM XT TOWARD YT FROM HERE. Explore whether U of FOUR expresses Middle U and/or Inner U office, becomes available FOR NEXT when FOR stands, without moving/deleting native Letter or structural U.
+
+Recover exact native 25 Letter identities THE PUBLIC SITUATION MACHINE, particularly SITUATION S10 I11 T12 U13 A14 T15 I16 O17 N18; UAT offset, differentiated measured length I11 versus I16, curvature high point and signed THREE U offices. Verify source rather than assume equal Letter lengths or identify glyph with structure. Test ordered 26→25 Bar sections, native curvature CI085/086/139, signed A/B, actual center screen/Glass Ray and RE-PINNING, half/full extent, discrete TURN succession and conserved accounting. Distinguish letter count, measured length, support and projectioning. Compare historical Workshops and current build, positive and contrary witnesses, at least two successive TURNs in qualified or explicitly PRETEND scope. No uniform 25/26 rescaling, arbitrary alignment, or invented correspondence. Return whether logically and geometrically supported, contradicted or missing, with inspectable plate and exact residuals. Preserve EARLINE continuity and all existing holds. Publish/index/verify.
+
+Morphology: in newly furnished Machine terminology protected RE-, UN-, CO-, IN-, EN- prefixes uppercase with hyphen and capitalized following word or all capitals as appropriate; e.g. RE-Commissioning. Check register, preserve exact historical bytes and identifiers; no global renaming.
+
+THE PUBLIC SITUATION MACHINE.
+COMMON ONWARD.
