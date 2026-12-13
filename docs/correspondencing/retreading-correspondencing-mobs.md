@@ -2462,3 +2462,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## December 13 — Earline — Emergent Conjoint Closure
 
 [Complementary Human-authorized Inspectioning](earline-emergent-conjoint-closure-recommissioning-2026-12-13.md): inherited Earline findings, AT REST FOR Deformationing, ON-ON Bar, reciprocal Tuple Ship, exact Human Return and irreducible outstanding joints; complementary to Bill Sixteenth. Human furnishing pending.
+
+
+## December 13 — Gobbs — ONE continuing inherited conjoint Fitmenting
+
+[Human-issued RE-COMMISSIONING](gobbs-inherited-conjoint-fitmenting-recommissioning-2026-12-13.md): same Machine and entrance, historical RE-TREADING, appointed body offsets, Bill and Earline integration, continuing checkpoints and genuine YELLOW only. Human delivery pending.
