@@ -50,7 +50,16 @@ try {
     await panel.locator("[data-conjoint-body]").getByText(/0.0113575/).waitFor()
 
     await panel.locator("[data-conjoint-pan]").getByText(/intentional refusal -0.15/).waitFor()
+    await panel.locator("[data-conjoint-ray-line]").getByText(/intentionally misses/).waitFor()
     const packet = (await read()).packet
+    const rayLine = packet.ray_line
+    assert.equal(rayLine.closed_crossing_witness, true)
+    assert.equal(rayLine.regarding.hit.inside, true)
+    assert.equal(rayLine.projectioning.hit.inside, false)
+    assert.ok(rayLine.projectioning.hit.parameter > 0)
+    assert.ok(Math.abs(rayLine.projectioning.hit.uv[1] - 1.2174246911) < 1e-8)
+    assert.equal(rayLine.line.mounted_transfer, null)
+    assert.equal(rayLine.material_permission, null)
     const pan = packet.phase.seat_pan
     assert.equal(packet.phase.pending.phase, "pending")
     assert.equal(packet.phase.pending.opened, false)
@@ -71,7 +80,9 @@ try {
     await chart("B")
     const bPacket = (await read()).packet
     const b = bPacket.appointed_body
-    assert.deepEqual(bPacket.phase.seat_pan.closed_stock.outward, [0, 0, 1])
+    assert.deepEqual(bPacket.phase.seat_pan.closed_stock.outward.map(value => value || 0), [0, 0, 1])
+    assert.equal(bPacket.ray_line.closed_crossing_witness, true)
+    assert.equal(bPacket.ray_line.projectioning.hit.inside, false)
     assert.ok(Math.abs(b.glass.issuing_residual[2] + a.glass.issuing_residual[1]) < 1e-12)
     await press(action("A"))
     await chart("A")
@@ -83,7 +94,8 @@ try {
     assert.deepEqual(errors, [])
     cases.push({viewport: [width, height], hasTouch, exactReciprocalReturn: true,
       letter: a.letter.address, diagonal: a.letter.unit_chart.extent, monitorExtent: a.letter.stock.extent,
-      glassResidualA: a.glass.issuing_residual, glassResidualB: b.glass.issuing_residual, retiredPedal: refusal.refusal, protectedPan: pan.invariant, occupiedMargin: pan.closed_stock.refusal.margin})
+      glassResidualA: a.glass.issuing_residual, glassResidualB: b.glass.issuing_residual, retiredPedal: refusal.refusal, protectedPan: pan.invariant, occupiedMargin: pan.closed_stock.refusal.margin,
+      rayLine: {eye: rayLine.regarding.hit, light: rayLine.projectioning.hit}})
     await page.close()
   }
 } finally {

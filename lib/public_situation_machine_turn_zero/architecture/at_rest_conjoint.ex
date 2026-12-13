@@ -128,6 +128,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     {:error, missing} = ProjectioningLaw.require_integrated(ProjectioningLaw.read(phase))
     {:error, onward} = HelicalNext.onward(cards)
     needle = NeedleMixingRegarding.read(cards, chart, filing)
+    string = string_regarding(cards, reference, medium, groundward, signed_collar, chart)
 
     %{
       authority: @authority,
@@ -146,8 +147,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
           perch,
           chart
         ),
-      string_regarding:
-        string_regarding(cards, reference, medium, groundward, signed_collar, chart),
+      string_regarding: string,
+      ray_line: ConjointZero.ray_line(phase, string, chart),
       cloth_wedgings: %{
         authority: "d891792e20bd96a361e2b0507d5a7afca722431c",
         appointment: "Sail Cloth · Pointingable Thing",

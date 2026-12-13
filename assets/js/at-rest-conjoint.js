@@ -31,6 +31,7 @@ export class AtRestConjoint {
     this.zeroUpper = panel.querySelector("[data-conjoint-zero-upper]")
     this.zeroExtent = panel.querySelector("[data-conjoint-zero-extent]")
     this.bodyOffset = panel.querySelector("[data-conjoint-body]")
+    this.rayLineReading = panel.querySelector("[data-conjoint-ray-line]")
     this.panReading = panel.querySelector("[data-conjoint-pan]")
     this.zeroSupport = panel.querySelector("[data-conjoint-zero-support]")
     appliance.listen(this.zeros, "toggle", () => this.showZeroes())
@@ -177,6 +178,7 @@ export class AtRestConjoint {
     this.zeroReading = reading.conjoint_zero
     this.appointedBody = reading.appointed_body
     this.seatPan = reading.phase.seat_pan
+    this.rayLine = reading.ray_line
     this.showZeroes()
     this.stringReading = reading.string_regarding
     const geometryKey = JSON.stringify(reading.sections.map(section =>
@@ -290,6 +292,15 @@ export class AtRestConjoint {
         bodyLayer.add(stroke(detached.aperture, 0xf2cc85, {closed: true, dashed: true}))
         this.panReading.textContent = `Seat Pan · Station 24 intentional refusal ${closed.refusal.margin.toFixed(2)}. ` +
           `Detached relief margin ${detached.margin.toFixed(8)}. ${this.seatPan.conditional_opening}`
+      }
+      if (this.rayLine) {
+        const {regarding, projectioning, closed_crossing_witness: witnessed} = this.rayLine
+        for (const [ray, color] of [[regarding, 0xa6caff], [projectioning, 0x8ee5d2]]) {
+          if (ray.hit) bodyLayer.add(stroke([ray.origin, ray.hit.point], color, {dashed: !ray.hit.inside}))
+        }
+        this.rayLineReading.textContent = witnessed ?
+          "Regarding stands UP. Projectioning stands THROUGH as the Line. The independent Light intentionally misses the finite closed Crossing." :
+          "Recover the separate signed Regarding and Projectioning witnesses for this Crossing."
       }
       this.group.add(bodyLayer)
       const gap = Math.hypot(...glass.issuing_residual).toFixed(7)
@@ -451,11 +462,11 @@ export class AtRestConjoint {
     this.references.clear()
     this.workshop = this.historyLayer = this.needleReading = this.needleLayer = null
     this.stringReading = this.stringLayer = this.zeroReading = this.zeroLayer = null
-    this.appointedBody = this.bodyLayer = null
+    this.appointedBody = this.bodyLayer = this.rayLine = this.seatPan = null
     this.zeros.open = false
     delete this.zeroUpper.dataset.pose
     delete this.zeroLower.dataset.nativeOrigin
-    for (const output of [this.zeroLower,this.zeroUpper,this.zeroExtent,this.zeroSupport,this.bodyOffset,this.panReading]) output.textContent = ""
+    for (const output of [this.zeroLower,this.zeroUpper,this.zeroExtent,this.zeroSupport,this.bodyOffset,this.panReading,this.rayLineReading]) output.textContent = ""
     this.stringPanel.open = false
     this.stringStatus.textContent = ""
     this.stringPointer.hidden = true

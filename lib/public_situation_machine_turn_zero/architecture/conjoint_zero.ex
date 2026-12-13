@@ -107,6 +107,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointZero do
     }
   end
 
+  def ray_line(phase, string, chart) do
+    side = if chart == "A", do: :a, else: :b
+    eye = phase.closed_eye[side]
+    light = phase.closed_light[side]
+
+    %{
+      authority: "5cbc1c80ce7f4ca6953cff4f7da46f358fdda6f3",
+      invariants: ~w(CI-125 CI-130 CI-131 CI-142),
+      regarding: Map.put(eye, :office, "Ray FOR Regarding stands UP"),
+      projectioning: Map.put(light, :office, "Ray FOR Projectioning stands THROUGH as the Line"),
+      closed_crossing_witness:
+        match?(%{inside: true, parameter: t} when t > 0, eye.hit) and
+          match?(%{inside: false, parameter: t} when t > 0, light.hit),
+      line: %{
+        office: "UP FROM DOWN UNDER, FROM HERE",
+        source: string.source,
+        authored_road: string.ordered_road,
+        material_identity: string.material_identity,
+        mounted_transfer: nil
+      },
+      mounted_common_pittoning: nil,
+      material_permission: nil
+    }
+  end
+
   def seat_pan(chart) do
     valve = ClaspedSections.valve()
     [[left, depth, rear], [right, upper, front]] = valve.native_pan

@@ -23,6 +23,12 @@ Maintain **CI-123** (Finite Pan, Bridge and native RAIL receiver), with **CI-083
 
 Earline’s completed Emergent Closure Return carries the authored ON-ON positive and the still-separate authenticated antecedent, mounted PITTONING, and Seat Button–Line–Bell joins. [Continuing independent Return][earline-final]
 
+## Projectioning stands THROUGH as the Line
+
+The independent Eye begins the Regarding UP office. The independent Projectioning Ray bears the Line office UP FROM DOWN UNDER. Both use existing surveyed origins and directions, the finite Crossing and signed A/B. At the closed ordinary reference the Eye accepts the finite face at t=.7117307692, UV (.5,.4415254949). Light reaches the plane forward at t=1.515084293, UV (.3784005189,1.2174246911). The Light has the intentional positive exterior witness. The NINTH consumer draws both directed comparisons and bears the distinct offices. The existing authored Road and material identity, when available, retain their separately admitted source. A common mounted Line, physical PITTONING and the conditional opening still require their own finite witnesses. [Human Projectioning Ray addendum][line-addendum] · [Earline’s independent ON-ON comparison][earline] · [Bill’s separate Ray and source ledger][lantern]
+
+This evidence strengthens the existing CI-125, CI-130, CI-131 and CI-142 witness course alongside CI-123. The authored Road, physical Line transfer and actually cleared independent Light remain three separate verification operands. Preserve the independent review of the succession under the same Gate.
+
 [authority]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/dc48550b4dcc754967170db464e5b97949d30bd5/docs/correspondencing/gobbs-inherited-conjoint-fitmenting-recommissioning-2026-12-13.md
 [offset]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6a58ab0c84e6bd60ff3b3d7d40e8b5a2de0f4462/docs/engineering/hardening-appliance-hallway/one-appliance/central-ray/embodied.md
 [body]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63a2f876402c80eafea1233a8653b13ed306d6dc/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/embodied-relationings.md
@@ -41,3 +47,4 @@ Earline’s completed Emergent Closure Return carries the authored ON-ON positiv
 [ci123]: ../../../architecture/constitutional-invariants/coverage.md#ci-123
 [ci083]: ../../../architecture/constitutional-invariants/coverage.md#ci-083
 [gate]: ../../../architecture/constitutional-invariants/gate.md
+[line-addendum]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5cbc1c80ce7f4ca6953cff4f7da46f358fdda6f3/docs/correspondencing/gobbs-projectioning-ray-line-addendum-2026-12-13.md
