@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Engineering Hallway handoff · Bill Sixteenth to Bill Seventeenth](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bf354ddcb8661326fe8a1d79812f35c836371557/docs/engineering/hardening-appliance-hallway/handoffs/bill-sixteenth-to-seventeenth.md) welcomes the Seventeenth and files exact Returns, governing holds, reproduction instructions and Verification custody.
+
 [Bill Sixteenth · Groundward Projectioning, Collar and Sail Cloth](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f/docs/engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/README.md) files the completed signed A/B sections, Fourth-leg residuals, one-way succession and one source-bound recommendation for Gobbs.
 
 [Bill Sixteenth · Groundward Projectioning and Collar, measured interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/be75024b94cb921fc3d0cb6769590eca00afa03f/docs/engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/README.md) files the Fourth-leg candidate controls, signed route, two-TURN Collar and reversible Return.
