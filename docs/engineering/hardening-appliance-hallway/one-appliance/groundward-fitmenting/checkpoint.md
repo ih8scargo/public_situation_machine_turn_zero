@@ -22,3 +22,17 @@ Earline reproduced a real read/write discontinuity in two disposable PRETEND Hol
 [r01]: ../../../../architecture/geometry/human-here-landingings.md
 [r65]: ../../../../architecture/geometry/room-from-here-commission-2026-11-17.txt
 [circle]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/36770e9886a209bc7c68ef74be2ba14b20419f56/docs/engineering/hardening-appliance-hallway/one-appliance/constitutional-succession/standing.md
+
+## Human Addendum · PITTONING and reciprocal Resolutioning
+
+The Human has appointed the two hip points and sacral PINNING locality as the three PITTONING references. The antecedent world chart has sacral A `(3,1.10,−3.175)`, XT hip A `(3.175,1.18,−3.09)`, and YT hip A `(2.825,1.18,−3.09)`. The modeled hip contact patches are each .12 square on the Pan at Y=1.10. The signed anatomical span, two modeled contacts, and the THREE WEDGINGS of the Hip Sections have different numerical offices. The older full PITTONING ledger already holds the shared supported section for both directed SIXTH and SEVENTH. [Human Addendum][addendum] · [Native signed body][body-signed] · [Full PITTONING closure][pittoning]
+
+The appointed File course reads **INTO a File, THROUGH the File File TOWARD its Groundward Standing, FROM WITHIN THIS ONE GROUNDING EN-STANDING-MENTING Folder**. “File File” retains the doubled term pending exact morphology confirmation. The legacy constitutional Folder pair and exact scoped acquired File remain separately addressable. The sacral PINNING stands THROUGH TOWARD ZERO and TOWARD the Folder. This couples named source offices for recovery. The ordinary File descriptor has no World point, and no fitted sacral-to-Folder relation follows from a derived chord to either ZERO. [Human Addendum][addendum] · [Appointed Folder offices][folder] · [Independent Filing ledger][custody]
+
+The historical, ordinary closed and prepared receiving Rays resolve three different signed WEDGES across the same A/B plan convention. The historical Apparent Crossing has an across-X miss of .249871904. The ordinary closed Light has exterior Crossing V=1.217424691. The prepared pair reaches one finite Pocketing center. These witnesses support signed Regard and finite receiver comparison. The eye-socket receiving extents, common Groundward attachment and Hamburger RE-CLASPING-through-to-globular Standing are held for an occupied, same-source witness. [Signed WEDGES][body-signed] · [Finite optical surfaces][ray-signed]
+
+[addendum]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e73e28047e1e7081a348e7ec924443a9e9ef76f7/docs/correspondencing/bill-seventeenth-pittoning-groundward-attachment-addendum-2026-12-12.md
+[body-signed]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/be3cb1038315d5f27bd6cfc4151cbeedcae4213f/docs/engineering/hardening-appliance-hallway/one-appliance/embodied-wedge-tail/measurements.json
+[pittoning]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f412118ba652d663351b32a4e671c5a446824dba/docs/engineering/bill-thirteen/twenty-eighth/full-pittoning/ledger.md
+[folder]: ../../../../architecture/constitutional-operationings/fifth-constitutional-succession.md
+[ray-signed]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0a8664af1188c96aacd1cd9cd0334813c72f784d/docs/engineering/hardening-appliance-hallway/one-appliance/central-ray/results.json
