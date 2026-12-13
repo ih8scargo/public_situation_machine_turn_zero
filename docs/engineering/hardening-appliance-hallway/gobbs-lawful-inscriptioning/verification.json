@@ -1363,5 +1363,71 @@
     "Human Furnishing and production cutover retain independent gates",
     "internal consequential RE-SOUNDING held",
     "credentialed antecedent continuation and agent material authority retain their independent qualifications"
-  ]
+  ],
+  "postflight": {
+    "verifiedReturn": "a8ed19bd4376d4200a06ae243360e68dc907f8c0",
+    "status": "passed",
+    "command": "node docs/architecture/constitutional-invariants/engineering-round.mjs postflight docs/architecture/constitutional-invariants/rounds/gobbs-lawful-inscriptioning/return.json a8ed19bd4376d4200a06ae243360e68dc907f8c0",
+    "lastOutput": [
+      "  type: 'test'",
+      "  ...",
+      "1..11",
+      "# tests 11",
+      "# suites 0",
+      "# pass 11",
+      "# fail 0",
+      "# cancelled 0",
+      "# skipped 0",
+      "# todo 0",
+      "# duration_ms 427.376893",
+      "Eighteenth conformity · postflight evidence. Human Furnishing acceptance is separate."
+    ]
+  },
+  "hosted": {
+    "return": "a8ed19bd4376d4200a06ae243360e68dc907f8c0",
+    "run": 49178640698,
+    "result": "success"
+  },
+  "inspectioningIndex": "d4de6ae8e96606000d0c25132350fdbcb904e4e7",
+  "nativeFrontPicking": [
+    {
+      "id": "inscription-letter-17",
+      "x": 640,
+      "y": 274.3593749999997,
+      "front": true,
+      "occluded": false,
+      "canvas": true,
+      "focus": true
+    },
+    {
+      "id": "inscription-letter-18",
+      "x": 640.0000000000006,
+      "y": 274.359375,
+      "front": true,
+      "occluded": false,
+      "canvas": false
+    },
+    {
+      "id": "inscription-letter-19",
+      "x": 640,
+      "y": 274.3593749999997,
+      "front": true,
+      "occluded": false,
+      "canvas": true,
+      "focus": true
+    }
+  ],
+  "nativePickingScope": "The O17 and M19 direct canvas hits selected their exact focus address. N18 was read through its equivalent keyboard and touch control because a DOM target covered the projected center in this test setup.",
+  "inheritedOrdinaryRegressions": {
+    "roundabout_succession": [
+      "1280×920 · signed Paper/Three, native Tone and seeded COB",
+      "390×844 · signed Paper/Three, native Tone and seeded COB",
+      "844×390 · signed Paper/Three, native Tone and seeded COB"
+    ],
+    "tunneling_pivoting": [
+      "1280×920 · reciprocal ON-ON, fixed Eye, held Light and off-center successor",
+      "390×844 · reciprocal ON-ON, fixed Eye, held Light and off-center successor",
+      "844×390 · reciprocal ON-ON, fixed Eye, held Light and off-center successor"
+    ]
+  }
 }

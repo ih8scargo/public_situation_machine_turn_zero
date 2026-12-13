@@ -16,6 +16,22 @@ O17, N18 and M19 are the small prepared pilot on the placed helical course. The 
 
 The locality ledger reconciles all 145 registered identities and 14 adopted offices with Earline's pinned atlas. Eight contextual groups carry their protected source, applicable identities, dependencies, effects and finite refusals. The other identities retain their independently indexed locality and protected boundary. Prepared geometry and dimensional readback retain their exact scope. [Independent 145-identity atlas][atlas] · [Independent continuing appointment][earline-continuing]
 
+## The nine Consoling offices
+
+| Office | Ordinary carrier and standing |
+| --- | --- |
+| Groundward | The authenticated Folder and one authored File resolve in the current Groundward reader. A stale source or superseded election refuses. |
+| Seat | The signed Cushion address and separate Pan read identify the existing intentional refusal and the missing loaded support. |
+| Reciprocal Squares | The existing View A/B and Return use the signed HERE face, native THREE and working S-E-A-M comparisons, and the bound File. |
+| Projectioning | Storybooking’s prepared 90544 near Square and Crossing retain their finite faces, order, authority and cancellation. |
+| Slate and Keyboard | The prepared pair opens the one existing ordinary String editor. The signed Slate and native TAMP OUT are regardable in their own phases. |
+| COB and Doll | Existing native COB accompaniment passes on the ordinary course. The Doll retains her Storybooking and still needs a direct ordinary consumer. |
+| Gallery | The surveyed Floor and existing eligible Door support the current locative LOCK and exact Return. ROOMING/02 keeps its directed refusal. |
+| Footing, Needle and Line | The inherited four-wheel and Needle measurements remain regardable. Occupied support, both physical XT ties and mounted transfer require the particular receivers. |
+| Lanterning, Horn and SOUNDING | Existing prepared native Tone runs with its elected source. Bell causality and authorized internal RE-SOUNDING remain held. |
+
+The independent ledger retains the [86 native Toy Box offices][toy-ledger] and the separate Clippering proposal. The connected browser verified direct canvas picks for O17 and M19. N18 had an accessible keyboard and touch reading. A DOM overlay covered its projected center in the direct-pick test. The full historical Gate and the hosted Mandatory Invariants readback passed on the indexed Return. [Exact Verification](verification.json) · [Hosted Invariants readback](https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/49178640698)
+
 ## Mounted Fitmenting and remaining offices
 
 The executable replay recovers the posterior and sacral .213072758 and .254017716 finite candidate spans, with registered sampled reach of 0°, +1°, +2° and 0°, +1° respectively. Both first XT candidates retain the .797756074 finite lateral gap. The prepared second receiving face has .10 edge margin, and the inherited three-point support comparison remains −.027539883. The reciprocal inverse residual is at most 4.45 × 10⁻¹⁶. The next mounted check needs loaded Cushion support and stroke, the first physical XT receiver, and an attached Valve–Collar continuation carrying the four cloth purchases and terminal Camera. Neither prepared candidate is elected. Station 24 retains its intentional Pan refusal and PENDING UN-BUTTONING. The independent Light keeps its positive closed-Crossing miss. [Inherited candidate course](../gobbs-workshop-needle-collar/material-checkpoint.md) · [Pan and Projectioning Ray](../gobbs-inherited-conjoint/README.md)
@@ -30,3 +46,4 @@ The existing two-purchase Slate path, authenticated scoped draft and distinct ag
 [native]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7033da6a34139752e392449f6b134b2012820953/docs/architecture/inspectioning/earline-lawful-inscriptioning/native-placement.md
 [atlas]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7033da6a34139752e392449f6b134b2012820953/docs/architecture/inspectioning/earline-lawful-inscriptioning/invariant-localities.md
 [earline-continuing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f7f6b75b3a9b3f29cacd9117584d8eee4cf16c5d/docs/correspondencing/earline-continuing-invariants-inspectioning-2026-12-13.md
+[toy-ledger]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7033da6a34139752e392449f6b134b2012820953/docs/architecture/inspectioning/earline-lawful-inscriptioning/inventory.json
