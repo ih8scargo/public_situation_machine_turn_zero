@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Earline · recursive Pocketing preflight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/98ac2d903713b86df38e65270e31001659944f5e/docs/architecture/inspectioning/earline-recursive-pocketing/scope.md) Exact served executable, adopted Registry, and the boundary between existing recursive Folder reading and the proposed Pocketing Folder writer.
+
 [Gobbs · Conjoint Groundward Filing, Needle–Mixing and Regarding](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e669a9cda601b781c6910fd0139a087c043b3f5f/docs/engineering/hardening-appliance-hallway/gobbs-needle-mixing/README.md) files exact 4402, authored provenance and Cabinet custody, signed Needle and Mixing, delayed and reciprocal Return, and the ordered held joints.
 
 [Gobbs · Locked Groundward Filing checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3e90410e018e2e49801c56a29ffe67f4c4471a95/docs/engineering/hardening-appliance-hallway/gobbs-needle-mixing/filing-checkpoint.md) files the authored origin correction, interrupted publication and exact retry FOR the ongoing Needle–Mixing Constructioning.
