@@ -1,4 +1,52 @@
 {
+  "appointed_seventh_elevation": {
+    "Resolutioned_degrees": 35.264389683,
+    "matched_azimuth_reference": {
+      "Resolutioned_direction_A": [
+        0.5773502691896258,
+        0.5773502691896258,
+        0.5773502691896258
+      ],
+      "Resolutioned_direction_B": [
+        0.5773502691896258,
+        0.5773502691896258,
+        -0.5773502691896258
+      ],
+      "angular_comparator_error": 1.9229626863835638e-16,
+      "azimuth_degrees_from_positive_Z_toward_positive_X": 45.0,
+      "forward_rotation_degrees_about_axis": 9.735610317245346,
+      "inverse_rotation_degrees_about_axis": -9.735610317245346,
+      "prepared_direction_A": [
+        0.5,
+        0.7071067811865476,
+        0.5
+      ],
+      "prepared_direction_B": [
+        0.5,
+        0.5,
+        -0.7071067811865476
+      ],
+      "right_hand_positive_pitch_axis_A": [
+        0.7071067811865476,
+        0.0,
+        -0.7071067811865476
+      ],
+      "right_hand_positive_pitch_axis_B": [
+        0.7071067811865476,
+        -0.7071067811865476,
+        -0.0
+      ]
+    },
+    "measured_loaded_mount": null,
+    "per_TURN_accumulation": null,
+    "prepared_PRETEND_degrees": 45,
+    "prepared_cloth_width_and_height": [
+      0.96,
+      0.22
+    ],
+    "scope": "FOR Deformationing WITHIN SEVENTH, standing THROUGHBY the Sail Cloth upon RE-STEPPING",
+    "signed_elevation_difference_degrees": -9.735610317
+  },
   "cloth": {
     "archive_numbered_A": [
       [
@@ -601,6 +649,12 @@
     ]
   },
   "sources": {
+    "Human SEVENTH elevation appointment": {
+      "blob": "b57ac2b7698f5687c7cc3b71dd02ab7c8f509476",
+      "commit": "36513dcbb711cfb1cc5e28350d520916e5252a44",
+      "path": "docs/correspondencing/seventh-sail-cloth-elevation-appointmenting-2026-12-13.md",
+      "sha256": "1cd8d5e61f29275d8cddfe9d322f971ec1ab1adcf8fcdbcd823d5ba6a7b9faaf"
+    },
     "Human reciprocal RE-STEPPING addendum": {
       "blob": "e6f37958e7df56fac52bdd7c3f5934257afc9a0e",
       "commit": "c4c5c3b24465b634fcf3c82c76f1278ccd20e3bf",
@@ -630,6 +684,12 @@
       "commit": "e1c80e1743bfa9758a4ae6e977c49b9e2292129c",
       "path": "docs/architecture/inspectioning/convergence/witness.json",
       "sha256": "03adf8fb72efe0fb3a80c8b38d862c4b3b33ce444ff81aebb8e20ffd7c0e7b49"
+    },
+    "Prepared aperture and CUBICAL comparator": {
+      "blob": "7e2f963f28a01188bc398c09022068ac0162a978",
+      "commit": "e1c80e1743bfa9758a4ae6e977c49b9e2292129c",
+      "path": "docs/architecture/constitutional-invariants/round-seven-embodiment.md",
+      "sha256": "ce7da9c304afbcbbb1f8454b095a5cf42c72d7404c0014a85498a7ea9916fea3"
     },
     "R62 signed FIVE Regarding source": {
       "blob": "8fbfbdf7dd675e909d300a8072a1637dd4360232",

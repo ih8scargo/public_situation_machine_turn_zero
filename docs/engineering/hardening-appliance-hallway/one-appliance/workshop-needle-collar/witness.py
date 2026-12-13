@@ -163,6 +163,26 @@ def recover(seat):
              "native stock reverse": intersect(shaft[::-1], route[16])}
     assert [v["finite_contact"] for v in valve.values()] == [True, True, False, False]
 
+    source("Human SEVENTH elevation appointment", "36513dcbb711cfb1cc5e28350d520916e5252a44",
+           "docs/correspondencing/seventh-sail-cloth-elevation-appointmenting-2026-12-13.md")
+    source("Prepared aperture and CUBICAL comparator", GOBBS,
+           "docs/architecture/constitutional-invariants/round-seven-embodiment.md")
+    prepared = [.5, math.sqrt(.5), .5]
+    resolved = unit([1, 1, 1])
+    elevation = lambda v: math.degrees(math.atan2(v[1], math.hypot(v[0], v[2])))
+    def azimuth(v):
+        return math.degrees(math.atan2(v[0], v[2]))
+
+    prepared_el, resolved_el = map(elevation, [prepared, resolved])
+    assert round(prepared_el, 9) == 45 and round(resolved_el, 9) == 35.264389683
+    assert abs(azimuth(prepared) - azimuth(resolved)) < TOLERANCE
+    pitch = resolved_el - prepared_el
+    assert round(pitch, 9) == -9.735610317
+    pitch_axis = unit(cross(prepared, resolved))
+    angle = math.radians(-pitch)
+    transported = add(mul(prepared, math.cos(angle)), mul(cross(pitch_axis, prepared), math.sin(angle)))
+    assert math.dist(transported, resolved) < TOLERANCE
+
     original = json.loads(source("Original numbered Cloth and Cup", GOBBS,
                                  f"{INSPECTION}/convergence/witness.json"))["geometry"]["cloth"]
     points = original["four_points"]
@@ -196,6 +216,21 @@ def recover(seat):
     assert all(abs(dot(n, sub(upper, lower))) < TOLERANCE for n in normals)
 
     return {"sources": SOURCES,
+            "appointed_seventh_elevation": {
+                "prepared_PRETEND_degrees": 45, "Resolutioned_degrees": 35.264389683,
+                "signed_elevation_difference_degrees": -9.735610317,
+                "scope": "FOR Deformationing WITHIN SEVENTH, standing THROUGHBY the Sail Cloth upon RE-STEPPING",
+                "prepared_cloth_width_and_height": [.96, .22],
+                "matched_azimuth_reference": {
+                    "prepared_direction_A": prepared, "Resolutioned_direction_A": resolved,
+                    "prepared_direction_B": direction_b(prepared), "Resolutioned_direction_B": direction_b(resolved),
+                    "azimuth_degrees_from_positive_Z_toward_positive_X": azimuth(prepared),
+                    "right_hand_positive_pitch_axis_A": pitch_axis,
+                    "right_hand_positive_pitch_axis_B": direction_b(pitch_axis),
+                    "forward_rotation_degrees_about_axis": -pitch, "inverse_rotation_degrees_about_axis": pitch,
+                    "angular_comparator_error": math.dist(transported, resolved)},
+                "measured_loaded_mount": None,
+                "per_TURN_accumulation": None},
             "reciprocal_course": {
                 "workshop_A": approach, "workshop_B": list(map(point_b, approach)),
                 "workshop_jumps": jumps, "workshop_axis_rotation_A": [first["axis"], first["angle"]],
@@ -266,9 +301,9 @@ def read_seat():
 
 
 def sections(report):
-    art = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1175" aria-labelledby="title description">
+    art = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1450" aria-labelledby="title description">
 <title id="title">Workshop Needle–Collar signed sectional plates</title>
-<desc id="description">Four panels distinguish measured stock and Cushion, appointed directed Standing, finite Valve witnesses, and paired Collar and Cloth purchases. A fifth section shows the historical approach and appointed reciprocal succession.</desc>
+<desc id="description">Four panels distinguish measured stock and Cushion, appointed directed Standing, finite Valve witnesses, and paired Collar and Cloth purchases. A fifth section shows the historical approach and appointed reciprocal succession. A sixth section shows the appointed SEVENTH elevation.</desc>
 <style>
   text {font: 15px system-ui, sans-serif; fill: #c7d4df}
   .title {font-size: 29px; font-weight: 650; fill: #f4fafc}
@@ -280,7 +315,7 @@ def sections(report):
   .blue {fill: #a8c6ff}
 </style>
 <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M 0 0 L 8 4 L 0 8 z" fill="#a8c6ff"/></marker></defs>
-<rect width="1200" height="1175" fill="#121a23"/>''']
+<rect width="1200" height="1450" fill="#121a23"/>''']
 
     def text(x, y, phrase, style="label"):
         art.append(f'<text x="{x}" y="{y}" class="{style}">{escape(phrase)}</text>')
@@ -401,7 +436,7 @@ def sections(report):
         dot_at(p)
     dot_at(drawn[-1], mint)
     text(60, 1093, "AT REST")
-    text(230, 1035, ".999114 → /12")
+    text(230, 1021, ".999114 → /12")
     text(258, 977, ".616885 → /24")
     text(411, 940, "Framing 2", "mint")
     text(411, 963, "+Y up / +Z right")
@@ -411,7 +446,26 @@ def sections(report):
     text(600, 1026, "FIVE ray reads THROUGH FOUR TOWARD THREE.")
     text(600, 1053, "Terminal Wall Camera appointed. Physical transform open.", "amber")
     text(600, 1081, "Footing candidates plotted. Actual lily-pad identity open.")
-    text(40, 1143, "Read with evidence.json for signed A/B points, exact sources and finite-contact refusals.")
+    rect(40, 1127, 1120, 260, "#1a2531", radius=14)
+    text(60, 1158, "6  SEVENTH · Collar through Sail Cloth", "heading")
+    text(60, 1183, "SIGNED ELEVATION  /  COMMON AZIMUTH COMPARATOR  /  HUMAN APPOINTMENTING", "key")
+    x, y = 100, 1350
+    line((x, y), (364, y), gray, 1)
+    for deg, name, color, dash, offset in [
+            (45, "45° prepared PRETEND", blue, "6 4", -9),
+            (35.264389683, "35.264389683° Resolutioned", mint, "", 16)]:
+        a = math.radians(deg)
+        end = (x+177*math.cos(a), y-177*math.sin(a))
+        line((x, y), end, color, 3, dash)
+        dot_at(end, color)
+        text(end[0]+15, end[1]+offset, name, "blue" if dash else "mint")
+    text(292, 1370, "Horizontal run")
+    text(585, 1229, "−9.735610317° signed elevation difference", "mint")
+    text(585, 1257, "45° local azimuth gives a signed comparator and inverse.")
+    text(585, 1286, "Collar takes on Deformationing THROUGHBY the Cloth.")
+    text(585, 1314, "Four material purchases • prepared .96 × .22 stock.")
+    text(585, 1345, "Loaded axis, deformation and occupied passage remain open.", "amber")
+    text(40, 1419, "Read with evidence.json for signed A/B points, exact sources and finite-contact refusals.")
     art.append("</svg>")
     return "\n".join(art) + "\n"
 
