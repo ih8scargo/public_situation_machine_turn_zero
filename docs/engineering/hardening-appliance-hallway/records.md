@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+[Bill Seventeenth · conjoint Needle–Mixing Region, first checkpoint](one-appliance/needle-mixing-conjoint/checkpoint.md) files the original ON-ON Inscriptioning, inherited signed offices, the five station addresses and the initial scalar residual and finite-fit limits.
+
 [Bill Seventeenth · Groundward Fitmenting, conjoint Return](one-appliance/groundward-fitmenting/README.md) furnishes the signed sections, ordered circumambulationing, PITTONING Addendum and one proposed RE-Commissioning TOWARD Gobbs. The [interim checkpoint](one-appliance/groundward-fitmenting/checkpoint.md) retains the original publication and Addendum findings.
 The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md) remain the source index and acquired history. An entry is a small scoped record in `entries/<name>.json` inside this Hallway. A Return goes in `returns/<name>.json`. Create a record when there is an actual charge. The [illustrated entry](entry-example.json) points to existing shell sources and is a rehearsal for the format. It grants no authority for a new Installation.
 
