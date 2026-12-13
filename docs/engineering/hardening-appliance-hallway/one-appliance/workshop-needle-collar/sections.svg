@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1175" aria-labelledby="title description">
 <title id="title">Workshop Needle–Collar signed sectional plates</title>
-<desc id="description">Four panels distinguish measured stock and Cushion, appointed directed Standing, finite Valve witnesses, and paired Collar and Cloth purchases.</desc>
+<desc id="description">Four panels distinguish measured stock and Cushion, appointed directed Standing, finite Valve witnesses, and paired Collar and Cloth purchases. A fifth section shows the historical approach and appointed reciprocal succession.</desc>
 <style>
   text {font: 15px system-ui, sans-serif; fill: #c7d4df}
   .title {font-size: 29px; font-weight: 650; fill: #f4fafc}
@@ -12,7 +12,7 @@
   .blue {fill: #a8c6ff}
 </style>
 <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M 0 0 L 8 4 L 0 8 z" fill="#a8c6ff"/></marker></defs>
-<rect width="1200" height="900" fill="#121a23"/>
+<rect width="1200" height="1175" fill="#121a23"/>
 <text x="40" y="47" class="title">Workshop Needle–Collar</text>
 <text x="40" y="76" class="label">Signed sections • A native machine frame • B(x, y, z) = (x+3, z+5.02, .4−y)</text>
 <rect x="40.000" y="105.000" width="552.000" height="358.000" fill="#1a2531" stroke="#3c5064" rx="14"/>
@@ -27,10 +27,10 @@
 <rect x="608.000" y="479.000" width="552.000" height="358.000" fill="#1a2531" stroke="#3c5064" rx="14"/>
 <text x="628" y="512" class="heading">4  Collar and Sail Cloth</text>
 <text x="628" y="537" class="key">A ELEVATION + XZ RAIL  /  TWO PREPARED PURCHASES</text>
-<rect x="168.600" y="343.600" width="74.800" height="74.800" fill="#294640" stroke="#9aefd4" rx="2"/>
-<path d="M129.000,205.000 L168.600,343.600" stroke="#76899e" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
-<circle cx="129.000" cy="205.000" r="6" fill="#ffd18e"/>
-<circle cx="168.600" cy="343.600" r="4" fill="#9aefd4"/>
+<rect x="168.600" y="326.000" width="74.800" height="68.000" fill="#294640" stroke="#9aefd4" rx="2"/>
+<path d="M129.000,200.000 L168.600,326.000" stroke="#76899e" stroke-width="2" stroke-dasharray="5 4" fill="none"/>
+<circle cx="129.000" cy="200.000" r="6" fill="#ffd18e"/>
+<circle cx="168.600" cy="326.000" r="4" fill="#9aefd4"/>
 <text x="143" y="199" class="amber">Registered .35 shaft</text>
 <text x="164" y="273" class="label">1.310420</text>
 <text x="263" y="367" class="mint">Prepared Cushion footprint</text>
@@ -45,7 +45,7 @@
 <circle cx="735.000" cy="221.000" r="4" fill="#a8c6ff"/>
 <circle cx="735.000" cy="373.000" r="4" fill="#a8c6ff"/>
 <circle cx="735.000" cy="297.000" r="6" fill="#ffd18e"/>
-<text x="747" y="302" class="amber">C • Seat Cushion</text>
+<text x="747" y="302" class="amber">C • Cushion</text>
 <text x="677" y="263" class="label">HALF</text>
 <text x="677" y="342" class="label">HALF</text>
 <text x="906" y="200" class="mint">Elected RE-STEP</text>
@@ -53,7 +53,7 @@
 <circle cx="974.000" cy="221.000" r="4" fill="#a8c6ff"/>
 <circle cx="974.000" cy="373.000" r="4" fill="#a8c6ff"/>
 <circle cx="974.000" cy="297.000" r="6" fill="#ffd18e"/>
-<text x="986" y="302" class="amber">C • Seat Cushion</text>
+<text x="986" y="302" class="amber">C • Cushion</text>
 <text x="916" y="263" class="label">HALF</text>
 <text x="916" y="342" class="label">HALF</text>
 <path d="M1109.000,367.000 L1109.000,228.000" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="" fill="none" marker-end="url(#arrow)"/>
@@ -61,11 +61,11 @@
 <text x="1048" y="350" class="label">ONE</text>
 <text x="631" y="424" class="label">C±.5u survives either election. Reverse swaps directed ends.</text>
 <text x="631" y="446" class="label">DOWN engagement appointed. Occupied travel and C unmeasured.</text>
-<path d="M225.000,765.700 L323.000,765.700" stroke="#76899e" stroke-width="1.5" stroke-dasharray="" fill="none"/>
+<path d="M225.000,765.700 L289.000,765.700" stroke="#76899e" stroke-width="1.5" stroke-dasharray="" fill="none"/>
 <circle cx="274.000" cy="765.700" r="4" fill="#9aefd4"/>
 <path d="M225.000,694.150 L323.000,694.150" stroke="#9aefd4" stroke-width="1.5" stroke-dasharray="" fill="none"/>
 <circle cx="274.000" cy="694.150" r="4" fill="#9aefd4"/>
-<path d="M225.000,619.950 L323.000,619.950" stroke="#76899e" stroke-width="1.5" stroke-dasharray="" fill="none"/>
+<path d="M225.000,619.950 L289.000,619.950" stroke="#76899e" stroke-width="1.5" stroke-dasharray="" fill="none"/>
 <circle cx="274.000" cy="619.950" r="4" fill="#9aefd4"/>
 <path d="M274.000,765.700 L274.000,700.150" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="" fill="none" marker-end="url(#arrow)"/>
 <path d="M274.000,619.950 L274.000,688.150" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="" fill="none" marker-end="url(#arrow)"/>
@@ -104,5 +104,26 @@
 <text x="632" y="782" class="label">Edges .96 and .22 • diagonals .984886 • all four purchases.</text>
 <text x="632" y="805" class="label">Elevation uses an oblique Z component to expose the signed rail.</text>
 <text x="632" y="826" class="label">Purchased pose and inverse measured. Loaded Cloth response open.</text>
-<text x="40" y="873" class="label">Read with evidence.json for A and B coordinates, numbered sources and finite-contact refusals.</text>
+<rect x="40.000" y="853.000" width="1120.000" height="258.000" fill="#1a2531" stroke="#3c5064" rx="14"/>
+<text x="60" y="884" class="heading">5  Approach, PINNING and reciprocal Return</text>
+<text x="60" y="908" class="key">A YZ SECTION  /  HISTORICAL APPROACH AND APPOINTED MATERIAL OCCASIONS</text>
+<path d="M100.000,1070.000 L366.875,1015.901" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="" fill="none" marker-end="url(#arrow)"/>
+<circle cx="100.000" cy="1070.000" r="4" fill="#a8c6ff"/>
+<path d="M366.875,1015.901 L405.000,944.997" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="" fill="none" marker-end="url(#arrow)"/>
+<circle cx="366.875" cy="1015.901" r="4" fill="#a8c6ff"/>
+<path d="M405.000,944.997 L405.000,944.000" stroke="#a8c6ff" stroke-width="2" stroke-dasharray="" fill="none" marker-end="url(#arrow)"/>
+<circle cx="405.000" cy="944.997" r="4" fill="#a8c6ff"/>
+<circle cx="405.000" cy="944.000" r="4" fill="#9aefd4"/>
+<text x="60" y="1093" class="label">AT REST</text>
+<text x="230" y="1035" class="label">.999114 → /12</text>
+<text x="258" y="977" class="label">.616885 → /24</text>
+<text x="411" y="940" class="mint">Framing 2</text>
+<text x="411" y="963" class="label">+Y up / +Z right</text>
+<text x="600" y="942" class="blue">FIRST • open Pocketing, Head UP, INTERIM TAIL prospective</text>
+<text x="600" y="969" class="mint">SECOND • SAME Pocketing, Tail confirmed FROM DOWN UNDER</text>
+<text x="600" y="996" class="label">Discrete TURN retained • prior Regarding pose restored</text>
+<text x="600" y="1026" class="label">FIVE ray reads THROUGH FOUR TOWARD THREE.</text>
+<text x="600" y="1053" class="amber">Terminal Wall Camera appointed. Physical transform open.</text>
+<text x="600" y="1081" class="label">Footing candidates plotted. Actual lily-pad identity open.</text>
+<text x="40" y="1143" class="label">Read with evidence.json for signed A/B points, exact sources and finite-contact refusals.</text>
 </svg>

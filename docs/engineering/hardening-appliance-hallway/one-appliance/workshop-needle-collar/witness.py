@@ -115,8 +115,25 @@ def intersect(segment, face):
 def recover(seat):
     shaft = json.loads(source("Twentieth C stock", EXECUTABLE,
                               "priv/grounding/twentieth/twentieth-c-relationings.json"))["tongue"]["needle"]["shaft"]
-    route = json.loads(source("Workshop Ribbon stations", EXECUTABLE,
-                               f"{INSPECTION}/one-working-machine/operating-witness.json"))["route"]["ribbon"]
+    workshop = json.loads(source("Workshop Motor, Footings and Ribbon stations", EXECUTABLE,
+                                 f"{INSPECTION}/one-working-machine/operating-witness.json"))
+    source("Human reciprocal RE-STEPPING addendum", "c4c5c3b24465b634fcf3c82c76f1278ccd20e3bf",
+           "docs/correspondencing/bill-seventeenth-reciprocal-re-stepping-addendum-2026-12-13.md")
+    source("Native two-successor refusal and preservation", EXECUTABLE,
+           "test/public_situation_machine_turn_zero/architecture/clasped_passage_test.exs")
+    r62 = json.loads(source("R62 signed FIVE Regarding source", EXECUTABLE,
+                            "docs/architecture/geometry/diagrams/tuple-excursion-inheritance-v1.json"))
+    five = next(entry for entry in r62["entries"] if entry["id"] == "toybox:regarding-five")
+    five = five["evidence"]["registered_stand"]
+    ray = list(map(five.get, ["point", "through", "target"]))
+    assert math.hypot(*cross(unit(sub(ray[1], ray[0])), unit(sub(ray[2], ray[0])))) < TOLERANCE
+    first = workshop["assembly"]["transitions"][0]
+    footings = workshop["assembly"]["footings"][:2]
+    assert [p["station"] for p in footings] == first["footingStations"] == [12, 24]
+    approach = [workshop["poses"][0]["from"], *[p["contact"] for p in footings], first["receiver"]]
+    jumps = [math.dist(a, b) for a, b in zip(approach, approach[1:])]
+    assert jumps[0] > jumps[1] > jumps[2]
+    route = workshop["route"]["ribbon"]
     lower, flap, upper = [item["point"] for item in route[15:18]]
     pin = json.loads(source("Signed Thirty-Third XT references", MOTOR,
                             f"{HALL}/constitutional-motor/signed-registerings.json"))["XT"]
@@ -179,6 +196,17 @@ def recover(seat):
     assert all(abs(dot(n, sub(upper, lower))) < TOLERANCE for n in normals)
 
     return {"sources": SOURCES,
+            "reciprocal_course": {
+                "workshop_A": approach, "workshop_B": list(map(point_b, approach)),
+                "workshop_jumps": jumps, "workshop_axis_rotation_A": [first["axis"], first["angle"]],
+                "footing_sources": [item["section"] for item in footings],
+                "lily_pad_identity_and_bump_profile": None,
+                "historic_five_ray_A": ray, "historic_five_ray_B": list(map(point_b, ray)),
+                "historic_five_ray_direction_A": unit(sub(ray[-1], ray[0])),
+                "physical_wall_terminal_to_five_transform": None,
+                "human_second_occasion": "SAME Pocketing, second PINNING FROM DOWN UNDER, discrete TURN",
+                "clasped_fixture_second_occasion": "other Pocketing, indices 4 then 5, no material receipt",
+                "native_same_pocketing_two_occasion_receipt": None},
             "needle": {"A": shaft, "B": list(map(point_b, shaft)), "extent": stock_extent,
                        "axis_A": [0, 1, 0], "axis_B": [0, 0, -1],
                        "seat_cushion_trial_A": cushion, "seat_pan_A": pan,
@@ -238,9 +266,9 @@ def read_seat():
 
 
 def sections(report):
-    art = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" aria-labelledby="title description">
+    art = ['''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1175" aria-labelledby="title description">
 <title id="title">Workshop Needle–Collar signed sectional plates</title>
-<desc id="description">Four panels distinguish measured stock and Cushion, appointed directed Standing, finite Valve witnesses, and paired Collar and Cloth purchases.</desc>
+<desc id="description">Four panels distinguish measured stock and Cushion, appointed directed Standing, finite Valve witnesses, and paired Collar and Cloth purchases. A fifth section shows the historical approach and appointed reciprocal succession.</desc>
 <style>
   text {font: 15px system-ui, sans-serif; fill: #c7d4df}
   .title {font-size: 29px; font-weight: 650; fill: #f4fafc}
@@ -252,7 +280,7 @@ def sections(report):
   .blue {fill: #a8c6ff}
 </style>
 <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" viewBox="0 0 8 8"><path d="M 0 0 L 8 4 L 0 8 z" fill="#a8c6ff"/></marker></defs>
-<rect width="1200" height="900" fill="#121a23"/>''']
+<rect width="1200" height="1175" fill="#121a23"/>''']
 
     def text(x, y, phrase, style="label"):
         art.append(f'<text x="{x}" y="{y}" class="{style}">{escape(phrase)}</text>')
@@ -286,7 +314,7 @@ def sections(report):
     box(608, 479, "4  Collar and Sail Cloth", "A ELEVATION + XZ RAIL  /  TWO PREPARED PURCHASES")
 
     def plan(p):
-        return (107 + 110*(p[0]-2.1), 205 - 110*(p[2]+1.4))
+        return (107 + 110*(p[0]-2.1), 200 - 100*(p[2]+1.4))
 
     n = report["needle"]
     a = plan(n["seat_cushion_trial_A"][0])
@@ -313,7 +341,7 @@ def sections(report):
         dot_at((x, 221))
         dot_at((x, 373))
         dot_at((x, 297), amber, 6)
-        text(x+12, 302, "C • Seat Cushion", "amber")
+        text(x+12, 302, "C • Cushion", "amber")
         text(x-58, 263, "HALF")
         text(x-58, 342, "HALF")
         if direction:
@@ -327,7 +355,7 @@ def sections(report):
     lower, flap, upper = report["mixing"]["centers_A"]
     for val in [lower, flap, upper]:
         y = my(val[1])
-        line((225, y), (323, y), gray if val != flap else mint, 1.5)
+        line((225, y), (323 if val == flap else 289, y), gray if val != flap else mint, 1.5)
         dot_at((274, y), mint)
     line((274, my(lower[1])), (274, my(flap[1])+6), arrow=True)
     line((274, my(upper[1])), (274, my(flap[1])-6), arrow=True)
@@ -360,7 +388,30 @@ def sections(report):
     text(632, 782, "Edges .96 and .22 • diagonals .984886 • all four purchases.")
     text(632, 805, "Elevation uses an oblique Z component to expose the signed rail.")
     text(632, 826, "Purchased pose and inverse measured. Loaded Cloth response open.")
-    text(40, 873, "Read with evidence.json for A and B coordinates, numbered sources and finite-contact refusals.")
+    rect(40, 853, 1120, 258, "#1a2531", radius=14)
+    text(60, 884, "5  Approach, PINNING and reciprocal Return", "heading")
+    text(60, 908, "A YZ SECTION  /  HISTORICAL APPROACH AND APPOINTED MATERIAL OCCASIONS", "key")
+    course = report["reciprocal_course"]
+    def approach_section(p):
+        return (100 + 305*(p[2]+2.09), 1070 - 126*(p[1]-1.1))
+
+    drawn = list(map(approach_section, course["workshop_A"]))
+    for p, q in zip(drawn, drawn[1:]):
+        line(p, q, blue, 2, arrow=True)
+        dot_at(p)
+    dot_at(drawn[-1], mint)
+    text(60, 1093, "AT REST")
+    text(230, 1035, ".999114 → /12")
+    text(258, 977, ".616885 → /24")
+    text(411, 940, "Framing 2", "mint")
+    text(411, 963, "+Y up / +Z right")
+    text(600, 942, "FIRST • open Pocketing, Head UP, INTERIM TAIL prospective", "blue")
+    text(600, 969, "SECOND • SAME Pocketing, Tail confirmed FROM DOWN UNDER", "mint")
+    text(600, 996, "Discrete TURN retained • prior Regarding pose restored")
+    text(600, 1026, "FIVE ray reads THROUGH FOUR TOWARD THREE.")
+    text(600, 1053, "Terminal Wall Camera appointed. Physical transform open.", "amber")
+    text(600, 1081, "Footing candidates plotted. Actual lily-pad identity open.")
+    text(40, 1143, "Read with evidence.json for signed A/B points, exact sources and finite-contact refusals.")
     art.append("</svg>")
     return "\n".join(art) + "\n"
 

@@ -493,7 +493,120 @@
       }
     }
   },
+  "reciprocal_course": {
+    "clasped_fixture_second_occasion": "other Pocketing, indices 4 then 5, no material receipt",
+    "footing_sources": [
+      "snail:coil/12",
+      "snail:coil/24"
+    ],
+    "historic_five_ray_A": [
+      [
+        7.305752794152563,
+        3.5962937759963376,
+        -1.564749068615812
+      ],
+      [
+        6.870501862768376,
+        3.397529183997558,
+        -1.7098327124105415
+      ],
+      [
+        6,
+        3,
+        -2
+      ]
+    ],
+    "historic_five_ray_B": [
+      [
+        10.305752794152564,
+        3.4552509313841875,
+        -3.1962937759963377
+      ],
+      [
+        9.870501862768375,
+        3.310167287589458,
+        -2.997529183997558
+      ],
+      [
+        9,
+        3.0199999999999996,
+        -2.6
+      ]
+    ],
+    "historic_five_ray_direction_A": [
+      -0.8705018627683755,
+      -0.3975291839975584,
+      -0.2901672875894586
+    ],
+    "human_second_occasion": "SAME Pocketing, second PINNING FROM DOWN UNDER, discrete TURN",
+    "lily_pad_identity_and_bump_profile": null,
+    "native_same_pocketing_two_occasion_receipt": null,
+    "physical_wall_terminal_to_five_transform": null,
+    "workshop_A": [
+      [
+        4.5,
+        1.0999999999999999,
+        -2.0900000000000003
+      ],
+      [
+        4.2803300858899105,
+        1.5293595512902538,
+        -1.2150000000000007
+      ],
+      [
+        4.5,
+        2.092091101295155,
+        -1.0900000000000003
+      ],
+      [
+        4.5,
+        2.0999999999999996,
+        -1.0900000000000003
+      ]
+    ],
+    "workshop_B": [
+      [
+        7.5,
+        2.9299999999999993,
+        -0.6999999999999998
+      ],
+      [
+        7.2803300858899105,
+        3.804999999999999,
+        -1.129359551290254
+      ],
+      [
+        7.5,
+        3.9299999999999993,
+        -1.692091101295155
+      ],
+      [
+        7.5,
+        3.9299999999999993,
+        -1.6999999999999997
+      ]
+    ],
+    "workshop_axis_rotation_A": [
+      [
+        0,
+        1,
+        0
+      ],
+      -90
+    ],
+    "workshop_jumps": [
+      0.9991143555415974,
+      0.6168846476741439,
+      0.007908898704844791
+    ]
+  },
   "sources": {
+    "Human reciprocal RE-STEPPING addendum": {
+      "blob": "e6f37958e7df56fac52bdd7c3f5934257afc9a0e",
+      "commit": "c4c5c3b24465b634fcf3c82c76f1278ccd20e3bf",
+      "path": "docs/correspondencing/bill-seventeenth-reciprocal-re-stepping-addendum-2026-12-13.md",
+      "sha256": "d532b019bbce54e20105a6f575549b6fcf08e6a074d614477dafa5342d45cc15"
+    },
     "Independent Groundward paired TURNs": {
       "blob": "4fcb37147368a5b498f44aaa5d588b7b41a34eb9",
       "commit": "2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f",
@@ -506,11 +619,23 @@
       "path": "lib/public_situation_machine_turn_zero/architecture/seat_equalization.ex",
       "sha256": "46aaf9e8d7605356138a88282477dac97f26a83f11bf581492191af067847d73"
     },
+    "Native two-successor refusal and preservation": {
+      "blob": "7150f9d45d6af553814ad5ca3f2814488327d752",
+      "commit": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+      "path": "test/public_situation_machine_turn_zero/architecture/clasped_passage_test.exs",
+      "sha256": "fc454726bc2a1c27e27720c15b4693ae138568fd4f3f4fdc2315b8fa199c77da"
+    },
     "Original numbered Cloth and Cup": {
       "blob": "07369bbd8e944f92ce8f8e839b9fd65f619635a5",
       "commit": "e1c80e1743bfa9758a4ae6e977c49b9e2292129c",
       "path": "docs/architecture/inspectioning/convergence/witness.json",
       "sha256": "03adf8fb72efe0fb3a80c8b38d862c4b3b33ce444ff81aebb8e20ffd7c0e7b49"
+    },
+    "R62 signed FIVE Regarding source": {
+      "blob": "8fbfbdf7dd675e909d300a8072a1637dd4360232",
+      "commit": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
+      "path": "docs/architecture/geometry/diagrams/tuple-excursion-inheritance-v1.json",
+      "sha256": "969bc3a8801bd19088dcbe041fb6407113ededaddcbe51d28570eaf3df7c2418"
     },
     "Signed Thirty-Third XT references": {
       "blob": "0d0b74122d5d789dd400df50a508912c787d349d",
@@ -524,7 +649,7 @@
       "path": "priv/grounding/twentieth/twentieth-c-relationings.json",
       "sha256": "915312e1f1bcee59f4f1d711389828155c7e5d0b18a49c6203e69ab7bcbaa752"
     },
-    "Workshop Ribbon stations": {
+    "Workshop Motor, Footings and Ribbon stations": {
       "blob": "1196d15d06b3f5737da3b34137fed6743d51021d",
       "commit": "2d3b287e6b6fbe3f9aae5232ced46104ad6b9335",
       "path": "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
