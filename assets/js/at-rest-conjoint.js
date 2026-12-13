@@ -26,6 +26,12 @@ export class AtRestConjoint {
     this.stringPanel = panel.querySelector("[data-conjoint-string]")
     this.stringStatus = panel.querySelector("[data-conjoint-string-status]")
     this.stringPointer = panel.querySelector("[data-conjoint-string-pointer]")
+    this.zeros = panel.querySelector("[data-conjoint-zero]")
+    this.zeroLower = panel.querySelector("[data-conjoint-zero-lower]")
+    this.zeroUpper = panel.querySelector("[data-conjoint-zero-upper]")
+    this.zeroExtent = panel.querySelector("[data-conjoint-zero-extent]")
+    this.zeroSupport = panel.querySelector("[data-conjoint-zero-support]")
+    appliance.listen(this.zeros, "toggle", () => this.showZeroes())
     this.needlePanel = panel.querySelector("[data-conjoint-needle]")
     this.needleStations = panel.querySelector("[data-conjoint-needle-stations]")
     this.needleStatus = panel.querySelector("[data-conjoint-needle-status]")
@@ -166,6 +172,8 @@ export class AtRestConjoint {
     this.workshop = reading.workshop
     this.needleReading = reading.needle_mixing
     this.workshopFitment = reading.workshop_fitment
+    this.zeroReading = reading.conjoint_zero
+    this.showZeroes()
     this.stringReading = reading.string_regarding
     const geometryKey = JSON.stringify(reading.sections.map(section =>
       section.geometry.map(({kind, points}) => [kind, points])))
@@ -242,6 +250,50 @@ export class AtRestConjoint {
     this.drawString()
   }
 
+  showZeroes() {
+    if (this.zeroLayer) {
+      this.zeroLayer.removeFromParent()
+      discard(this.zeroLayer)
+      this.zeroLayer = null
+    }
+    if (!this.zeros.open || !this.zeroReading) {
+      if (this.token) this.appliance.invalidate()
+      return
+    }
+    const {lower, upper, paired_extent: pair} = this.zeroReading
+    const {left_hip, right_hip, sacral} = lower.bodily
+    const layer = this.zeroLayer = new Group()
+    layer.add(stroke([left_hip, right_hip, sacral], 0xf8c180, {closed: true}))
+    layer.add(stroke(lower.through_sacral, 0xf8c180, {dashed: true}))
+    layer.add(marker(lower.native_mouth, 0xf8c180, 0.035))
+    layer.add(stroke(upper.pretend.reference, 0xa6caff, {dashed: true}))
+    layer.add(marker(upper.native_eye, 0xa6caff, 0.035))
+    layer.add(stroke(pair.stations.map(station => station.ray_target), 0xa6caff))
+    layer.add(stroke(pair.stations.map(station => station.offset_target), 0x8ee5d2, {dashed: true}))
+    this.group.add(layer)
+    this.appliance.invalidate()
+    const folder = lower.groundward_folder?.label
+    this.zeroLower.textContent = ["Lower ZERO · Voicing Boxing TOWARD", lower.office, folder].filter(Boolean).join(" · ")
+    this.zeroLower.dataset.nativeOrigin = JSON.stringify(lower.native_mouth)
+    this.zeroExtent.textContent =
+      `${pair.stations.length} source stations · paired offset advances at the same measured rate · mounted Lanterning held.`
+    const support = this.workshopFitment?.active_fitment?.conjoint_investigation?.support
+    if (support) this.zeroSupport.textContent =
+      `Groundward through sacral toward Cushion · three-point support margin ${support.support_minimum.toFixed(6)} · actual contact held.`
+    this.updateZeroRegarding()
+  }
+
+  updateZeroRegarding() {
+    if (!this.panel.open || !this.zeros.open || !this.zeroReading) return
+    const {yaw, elevation} = this.appliance.model.view
+    const pose = JSON.stringify([yaw, elevation])
+    if (this.zeroUpper.dataset.pose === pose) return
+    this.zeroUpper.dataset.pose = pose
+    const degrees = value => (value * 180 / Math.PI).toFixed(1)
+    this.zeroUpper.textContent =
+      `Upper ZERO · Regarding TOWARD Standing · PIVOT ${degrees(yaw)}° / ${degrees(elevation)}° · 45° PRETENDING reference.`
+  }
+
   drawMeasures() {
     this.measures.textContent = this.measures.parentElement.open && this.measurement ?
       JSON.stringify(this.measurement, null, 2) : ""
@@ -302,6 +354,8 @@ export class AtRestConjoint {
       for (const [index, trial] of trials.entries())
         layer.add(stroke(trial.course.native_shaft, index === 0 ? 0xffd18b : 0x90d8f8, {dashed:true}))
       if (trials.length) layer.add(stroke(trials[0].course.native_path.slice(1), 0xb5e2bb, {dashed:true}))
+      const conjoint = fit?.active_fitment?.conjoint_investigation
+      if (conjoint) layer.add(stroke(conjoint.trial.course.native_shaft, 0xe9a8f4, {dashed:true}))
       const trialText = trials.map(trial => `${trial.name} ${trial.stock.length.toFixed(6)}.`).join(" ")
       const seat = fit ?
         ` ${fit.attachment}. Prepared Cushion miss ${fit.cushion.plan_separation.toFixed(6)}. ${trialText} ${fit.first_held}` : ""
@@ -369,7 +423,11 @@ export class AtRestConjoint {
     this.geometryKey = this.measurement = null
     this.references.clear()
     this.workshop = this.historyLayer = this.needleReading = this.needleLayer = null
-    this.stringReading = this.stringLayer = null
+    this.stringReading = this.stringLayer = this.zeroReading = this.zeroLayer = null
+    this.zeros.open = false
+    delete this.zeroUpper.dataset.pose
+    delete this.zeroLower.dataset.nativeOrigin
+    for (const output of [this.zeroLower,this.zeroUpper,this.zeroExtent,this.zeroSupport]) output.textContent = ""
     this.stringPanel.open = false
     this.stringStatus.textContent = ""
     this.stringPointer.hidden = true

@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
     AtRestNativeIII,
     CardRelationings,
     CardThreshold,
+    ConjointZero,
     FurnishingSurface,
     InauguralComingAboard,
     ProjectioningManifold,
@@ -210,7 +211,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
           "binding" => binding,
           "preparedReceiver" => draft["source"],
           "address" => draft["address"],
-          "mountedPin" => nil
+          "mountedPin" => nil,
+          "headComputation" => ConjointZero.head_comparison(frame, draft)
         }
 
         if pending == saved["pending"],
@@ -243,7 +245,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
           "address" => pending["address"],
           "predecessor" => frame["anchor"],
           "pinReference" => key([frame["anchor"], pending["address"], digest]),
-          "materialConfirmation" => nil
+          "materialConfirmation" => nil,
+          "tailComputation" => ConjointZero.tail_comparison(frame, pending)
         }
 
         if election == saved["election"],

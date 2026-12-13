@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     ClaspedSections,
     CollarRegistration,
     Computatorium,
+    ConjointZero,
     ConstitutionalAlignment,
     EighteenthFiling,
     FurnishingSurface,
@@ -136,6 +137,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       reliable_six: reliable_six,
       needle_mixing: needle,
       workshop_fitment: WorkshopNeedleCollar.read(cards, chart, needle),
+      conjoint_zero: ConjointZero.regard(medium, basis, perch, groundward, signed_collar, chart),
       string_regarding:
         string_regarding(cards, reference, medium, groundward, signed_collar, chart),
       cloth_wedgings: %{

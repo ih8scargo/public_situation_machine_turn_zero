@@ -103,6 +103,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashionTest do
              })
 
     election = elected["record"]["election"]
+    head = request["headComputation"]
+    tail = election["tailComputation"]
+    assert head["materialConfirmation"] == nil
+    assert tail["materialTailReceipt"] == nil
+    assert tail["materialTailAngle"] == nil
+    assert tail["headComparison"] == head["comparisonReceipt"]
+    refute head["comparisonReceipt"] == tail["comparisonReceipt"]
+    assert read(owner)["record"]["pending"]["headComputation"] == head
+    assert read(owner)["record"]["election"]["tailComputation"] == tail
 
     command = %{
       "election" => election["id"],

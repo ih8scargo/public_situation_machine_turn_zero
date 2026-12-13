@@ -149,7 +149,10 @@ export class AtRestRoomingFashion {
     this.road.textContent = road.text
     this.road.title = road.placement
     this.scope.textContent = `${road.wall} · ${road.purchasing} · ${road.reciprocal}. ${standing.office} · ${regarding.office}.`
-    this.pending.textContent = record.election ? "Elected at TWO · material Qualificationing held." :
+    this.pending.textContent = record.election?.tailComputation ?
+      "Elected at TWO · separate Head and Tail comparisons closed · material Qualificationing held." :
+      record.election ? "Elected at TWO · material Qualificationing held." :
+      record.pending?.headComputation ? "TWO retains a closed Head comparison and prospective Tail address." :
       record.pending ? "TWO retains the pending String and prospective Tail address." : "Elect a saved String at TWO."
     this.saved.replaceChildren(...["one", "two"].flatMap(locality => {
       const title = document.createElement("dt")

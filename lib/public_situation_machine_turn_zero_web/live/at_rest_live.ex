@@ -1175,7 +1175,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp conjoint_reply(socket, _basis, _params),
     do: {:reply, %{refusal: "Elect a registered read-only NINTH Regarding."}, socket}
 
-  @conjoint_geometry ~w(sections reliable_six workshop cloth_wedgings regarding workshop_fitment)a
+  @conjoint_geometry ~w(sections reliable_six workshop cloth_wedgings regarding workshop_fitment conjoint_zero)a
 
   defp conjoint_packet(socket, session, chart, reading, client_reference) do
     geometry = Map.take(reading, @conjoint_geometry)

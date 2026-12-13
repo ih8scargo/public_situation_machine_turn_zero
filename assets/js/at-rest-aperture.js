@@ -819,6 +819,7 @@ class Aperture {
       this.architecture.updateEye(this.camera.position.toArray())
       this.renderArchitecture(false)
     }
+    this.conjointRegard?.updateZeroRegarding()
     this.renderer.render(this.scene, this.camera)
     this.placeLabels()
     this.aperture.dataset.renderer = "three"
