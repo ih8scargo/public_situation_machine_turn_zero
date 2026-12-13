@@ -348,3 +348,5 @@ The source authority is [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md)
 - [Bill Seventeenth — Thirty-Third closing revision](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1b25cdb5e13fa477049db93d3b20c3979dd2ebf8/docs/correspondencing/bill-seventeenth-thirty-third-closing-recommissioning-2026-12-13.md) — Human-issued continued Composementing.
 
 - [Earline — Invariant Standing and Projectioning efficiency special report](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e80fbbb89b7a85e058ed9396ed330216de9f1960/docs/correspondencing/earline-invariant-projectioning-efficiency-special-report-2026-12-13.md) — Supplemental independent commissioning.
+
+- [Gobbs — Human closing issuance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6d669cc9a1e801ba8ce085215c77c01764b5f72c/docs/correspondencing/gobbs-thirty-third-closing-human-issuance-2026-12-13.md) — Continued Thirty-Third Composementing.
