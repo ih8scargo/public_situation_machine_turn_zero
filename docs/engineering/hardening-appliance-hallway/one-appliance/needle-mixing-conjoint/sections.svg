@@ -5,9 +5,9 @@
 <text x="39" y="78" fill="#182d44" font-size="15" font-weight="400" font-family="DejaVu Sans, sans-serif">A and B carry the same finite stock. The scalar reflection has no assigned physical pivot.</text>
 <rect x="38" y="104" width="530" height="336" rx="12" fill="#fffefa" stroke="#d2dbe4"></rect>
 <text x="57" y="134" fill="#152b43" font-size="18" font-weight="700" font-family="DejaVu Sans, sans-serif">A elevation · finite stations and trial ordinates</text>
-<text x="80" y="177" fill="#1464a3" font-size="14" font-weight="700" font-family="DejaVu Sans, sans-serif">Needle</text>
-<text x="252" y="177" fill="#21674b" font-size="14" font-weight="700" font-family="DejaVu Sans, sans-serif">Mixing Region</text>
-<text x="422" y="177" fill="#a73d4d" font-size="14" font-weight="700" font-family="DejaVu Sans, sans-serif">Trial image</text>
+<text x="80" y="165" fill="#1464a3" font-size="14" font-weight="700" font-family="DejaVu Sans, sans-serif">Needle</text>
+<text x="252" y="165" fill="#21674b" font-size="14" font-weight="700" font-family="DejaVu Sans, sans-serif">Mixing Region</text>
+<text x="422" y="165" fill="#a73d4d" font-size="14" font-weight="700" font-family="DejaVu Sans, sans-serif">Trial image</text>
 <polyline points="118.000,180.600 118.000,266.350" fill="none" stroke="#1464a3" stroke-width="3" stroke-dasharray="none"></polyline>
 <circle cx="118" cy="180.59999999999997" r="4.5" fill="#1464a3"></circle>
 <text x="128" y="184.59999999999997" fill="#1464a3" font-size="14" font-weight="400" font-family="DejaVu Sans, sans-serif">1.55</text>
@@ -55,7 +55,11 @@
 <text x="55" y="573" fill="#a73d4d" font-size="14" font-weight="400" font-family="DejaVu Sans, sans-serif">scalar residual re-expressed in B.</text>
 <rect x="592" y="460" width="530" height="336" rx="12" fill="#fffefa" stroke="#d2dbe4"></rect>
 <text x="611" y="490" fill="#152b43" font-size="18" font-weight="700" font-family="DejaVu Sans, sans-serif">SEAM · five inherited half-sections</text>
-<polyline points="1024.000,535.650 995.024,600.719 947.650,655.991 885.511,697.228 813.331,721.106 736.771,725.881" fill="none" stroke="#1464a3" stroke-width="3" stroke-dasharray="none"></polyline>
+<polyline points="1024.000,535.650 1020.372,547.597 1016.108,559.366 1011.218,570.929 1005.714,582.259 999.610,593.328 995.024,600.719" fill="none" stroke="#1464a3" stroke-width="3" stroke-dasharray="none"></polyline>
+<polyline points="995.024,600.719 992.920,604.110 985.661,614.578 977.849,624.707 969.503,634.473 960.645,643.852 951.294,652.822 947.650,655.991" fill="none" stroke="#21674b" stroke-width="3" stroke-dasharray="none"></polyline>
+<polyline points="947.650,655.991 941.474,661.362 931.208,669.449 920.521,677.066 909.439,684.193 897.988,690.814 886.196,696.913 885.511,697.228" fill="none" stroke="#1464a3" stroke-width="3" stroke-dasharray="none"></polyline>
+<polyline points="885.511,697.228 874.091,702.475 861.703,707.486 849.061,711.934 836.197,715.809 823.140,719.101 813.331,721.106" fill="none" stroke="#21674b" stroke-width="3" stroke-dasharray="none"></polyline>
+<polyline points="813.331,721.106 809.922,721.803 796.575,723.908 783.132,725.411 769.624,726.308 756.085,726.597 742.546,726.277 736.771,725.881" fill="none" stroke="#1464a3" stroke-width="3" stroke-dasharray="none"></polyline>
 <circle cx="1024" cy="535.65" r="4" fill="#1464a3"></circle>
 <text x="1011" y="526.65" fill="#1464a3" font-size="13" font-weight="400" font-family="DejaVu Sans, sans-serif">FROM</text>
 <circle cx="995.0242454275656" cy="600.719299965401" r="4" fill="#1464a3"></circle>

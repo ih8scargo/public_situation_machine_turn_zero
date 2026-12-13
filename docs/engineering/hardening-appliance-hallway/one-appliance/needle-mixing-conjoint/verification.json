@@ -1,0 +1,31 @@
+{
+  "scope": "Read-only source recovery and new calculations. No executable or Registry change.",
+  "preflight": {
+    "result": "passed",
+    "entry": "50c0aff71c9c7a46bf94570ec66412332b5540c5",
+    "affected_identities": 145
+  },
+  "deterministic_sections": {
+    "result": "passed",
+    "files": [
+      "registrations.json",
+      "sections.svg"
+    ]
+  },
+  "independent_ordinary": {
+    "result": "passed",
+    "fresh_read_only_layouts": 3,
+    "exact_match_to_earline": true,
+    "stable_return": "passed",
+    "delayed_first_reply": "Standing preserved; Return restores reply-time view"
+  },
+  "protected_archive": {
+    "registry_revision": "constitutional-invariants/2026-12-12.1",
+    "registry_blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "inventory": "registrations.json"
+  },
+  "isolated_precommit": {
+    "initial": "Test fixture database was absent; the run was stopped after connection failures.",
+    "retry": "Initialized a separate test database and ran the alias again."
+  }
+}

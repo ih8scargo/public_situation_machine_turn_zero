@@ -12,6 +12,7 @@ EXECUTABLE = "7da5cc0fc079b9426536b7c28b0c4153db8a8e10"
 GROUNDWARD = "b28a795b77b0c7df6f57478b6804eb451603c780"
 BODY = "be3cb1038315d5f27bd6cfc4151cbeedcae4213f"
 AUDIT = "506dadf55b653c17d82dfe93fe8b87a168e56e0f"
+TERMINAL = "6ccba7d0b14b3a35830acf408de7c81d756447d4"
 AUTHORITY = "5013a90ca54080107b76cf9b37d5638dff2cb0c9"
 HALL = "docs/engineering/hardening-appliance-hallway/one-appliance"
 ARCH = "lib/public_situation_machine_turn_zero/architecture"
@@ -133,6 +134,8 @@ def recovery():
         "docs/architecture/constitutional-invariants/twenty-fifth-closing.md", decode=bytes.decode)
     source("One versus second distinct SEAM contact",
         "docs/architecture/constitutional-invariants/twenty-fifth-three-joints.md", decode=bytes.decode)
+    terminal = source("Signed 135 degree OVER ACROSS and separately resolved 180 degree roll",
+        "docs/engineering/hardening-appliance-hallway/final-readiness/elevation-half/elevation.json", TERMINAL)
     earline = source("Earline's independent interaction and custody record",
         "docs/architecture/inspectioning/earline-fitmenting-audit/independent.json", AUDIT)
     assert "degrees: 135" in seat_reader and "a: unit([-1, 1, 0])" in seat_reader
@@ -198,7 +201,7 @@ def recovery():
     assert [row["extent"] for row in segments] == [.5, 1, 1.5, 2, 2.5]
     assert all(a["path"][-1] == b["path"][0] for a, b in zip(segments, segments[1:]))
     half_sections = [{"counter": i, "address": row["extent"], "from": station(row["path"][0]),
-                      "toward": station(row["path"][-1]), "native_spans": len(row["path"])-1,
+                      "toward": station(row["path"][-1]), "native_spans": len(row["path"])-1, "path_A": row["path"],
                       "developed_length": sum(dist(a, b) for a, b in zip(row["path"], row["path"][1:]))}
                      for i, row in enumerate(segments, 1)]
     assert sum(row["native_spans"] for row in half_sections) == 33
@@ -209,8 +212,27 @@ def recovery():
     bearing = unit([-1, 1, 0])
     assert isclose(degrees(atan2(bearing[1], bearing[0])), 135)
     cube = unit([1, 1, 1])
+    ordered = [bearing, cross(cube, bearing), cube]
+    assert abs(dot(cube, bearing)) < 1e-12
+    assert isclose(dot(cross(ordered[0], ordered[1]), cube), 1)
+    rolled = [turn(p, [0, 0, 0], cube, 180) for p in ordered]
+    assert all(dist(a, b) < 1e-12 for a,b in zip(rolled, [scale(bearing,-1), scale(ordered[1],-1), cube]))
+    historical = terminal["slice"]
+    assert all(dist(a,b) < 1e-12 for a,b in zip(rolled, historical["signed_section_end_a"]+[cube]))
+    assert all(dist(vector_b(a),b) < 1e-12 for a,b in
+               zip(rolled,historical["signed_section_end_b"]+[vector_b(cube)]))
     return {
         "source_inventory": SOURCES,
+        "signed_terminal_opening_slice": {
+            "ordered_start_A": ordered, "ordered_roll_180_A": rolled,
+            "ordered_start_B": [vector_b(v) for v in ordered],
+            "ordered_roll_180_B": [vector_b(v) for v in rolled],
+            "transverse_dot_resolved_tangent": dot(cube,bearing),
+            "body_elevation_degrees": terminal["body_elevation"]["a"]["elevation"],
+            "matched_45_pitch_delta": terminal["body_elevation"]["pitch_change_degrees"],
+            "SEVENTH_Road": terminal["seventh_order"],
+            "preserved_throat_controls": terminal["throat_controls"],
+        },
         "build": EXECUTABLE, "geometry": ground["geometry"],
         "pivot": {"inscription": INSCRIPTION, "bodily_origin": station(datum),
                   "upper_SEAM_center": station(c["seam"]["throat"]),
@@ -287,7 +309,7 @@ def draw(data):
     panel(38,104,"A elevation · finite stations and trial ordinates")
     py = lambda height: 357 - 245*(height-.83)
     for x, heads, color in ((118, "Needle", blue), (290,"Mixing Region",green),(460,"Trial image",red)):
-        label(x-38,177,heads,14,color,700)
+        label(x-38,165,heads,14,color,700)
     families = [(118,[1.55,1.20],blue), (290,[1.47,1.19,.92],green), (460,[1.18,.83],red)]
     for x, heights, color in families:
         line([(x,py(h)) for h in heights],color,width=3)
@@ -333,7 +355,9 @@ def draw(data):
     sections=data["five_inherited_half_sections"]
     trace=[sections[0]["from"]["A"]]+[row["toward"]["A"] for row in sections]
     side = lambda p: (1024+154*(p[2]+1),726-141*(p[1]-1.05))
-    line([side(p) for p in trace],blue,width=3)
+    for section in sections:
+        color = blue if section["counter"] % 2 else green
+        line([side(p) for p in section["path_A"]],color,width=3)
     for i,p in enumerate(trace):
         x,y=side(p)
         mark(x,y,blue)

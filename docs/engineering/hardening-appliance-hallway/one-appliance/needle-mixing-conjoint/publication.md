@@ -1,0 +1,12 @@
+# Public read-only locality · Needle–Mixing Region
+
+The ongoing Return is open to Correspondencing Mobs and Earline through the [public Inspectioning index](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b542f4cf61b6840c3591c2f0a29f5a1dbbfea00c/docs/architecture/inspectioning/README.md) and [Hallway register](../../records.md). The first two published checkpoints were verified through unauthenticated raw GitHub reads that matched their exact Git blobs.
+
+| Public checkpoint | Scope |
+| --- | --- |
+| [First Return · 053c1df](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/053c1df7c3d6e20b2325c3ce17dbcb2cd09c87e1/docs/engineering/hardening-appliance-hallway/one-appliance/needle-mixing-conjoint/checkpoint.md) | Exact commissioning, the original inscription, inherited Bar, scalar residuals and first independent audit reading. |
+| [Signed measurements · a8e2838](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e28380249a8b73aaea5848a40f5a2d8b79ff42/docs/engineering/hardening-appliance-hallway/one-appliance/needle-mixing-conjoint/registrations.json) | Two illustrative half-turn axes, matched finite misses, native shaft and Valve refusals, and the distinct five half-sections. |
+| [Fresh ordinary replay · a8e2838](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e28380249a8b73aaea5848a40f5a2d8b79ff42/docs/engineering/hardening-appliance-hallway/one-appliance/needle-mixing-conjoint/connected.json) | Exact structural replay of Earline’s named authorized read-only witness, including stable returns and reply-time restoration in the delayed case. |
+| [Earline’s independent Standing · 506dadf](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/506dadf55b653c17d82dfe93fe8b87a168e56e0f/docs/architecture/inspectioning/earline-fitmenting-audit/README.md) | Earline’s independent authorship, first checkpoint and interaction checkpoint retain their original custody. No updated Needle-specific audit was published under the checked Earline heads while this recovery was prepared. |
+
+Both Returns retain their exact source and distinct release recommendations. Authoritative stations and measured comparisons can be inspected while official mounted Registrationing, material advancement and Human issuance remain held.
