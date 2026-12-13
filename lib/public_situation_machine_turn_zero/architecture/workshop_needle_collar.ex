@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
     CardRelationings,
     CardThreshold,
     ClaspedSections,
+    ConjointZero,
     InauguralComingAboard,
     SeatEqualization,
     TraversalingPurchase
@@ -148,12 +149,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
         candidate(name, [x, top, z], receiver, point, chart)
       end
 
+    probe = ConjointZero.cushion_probe(air, TraversalingPurchase.medium())
+
+    third =
+      candidate(
+        "Conjoint Groundward–sacral upper-face trial",
+        probe.point,
+        receiver,
+        point,
+        chart
+      )
+
+    signed_probe = %{
+      probe
+      | point: point.(probe.point),
+        grounding_line: Enum.map(probe.grounding_line, point),
+        three_native_pittons: Enum.map(probe.three_native_pittons, point),
+        projected_support: Enum.map(probe.projected_support, point)
+    }
+
     %{
       authority: @fitment_authority,
       retained_cushion: Enum.map(cushion, point),
       native_mixing: Enum.map(receiver.origins, point),
       cloth_elevation_trials: cloth_elevation_trials(cloth, point),
       candidates: candidates,
+      conjoint_investigation: %{support: signed_probe, trial: third, elected: nil},
       standing: "Constructed finite trial assemblies · actual loaded qualification held",
       particular_choice:
         "Both source-aligned upper-face sleeves reach the finite Valve. Establish the actual loaded Cushion interface and whether a supported sleeve and sliding Valve coupling may occupy that stock before choosing an attachment.",
