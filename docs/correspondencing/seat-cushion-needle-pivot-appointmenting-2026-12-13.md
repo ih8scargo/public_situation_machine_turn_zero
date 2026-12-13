@@ -1,0 +1,5 @@
+# Human Appointmenting — Needle PIVOTING ON the Seat Cushion
+
+The Constitutioning Human appoints: **The Needle pivots ON the Seat Cushion.** Register this locality as Human authority, superseding speculative searches for the pivot locality. Recover the exact existing Seat Cushion source, finite contact, signed axis and permitted sweep conjointly with the GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING, both XT occasions and Mixing Region. Do not invent coordinates or declare a measured fit before witnessing it.
+
+TOWARD Bill Seventeenth and Gobbs: consolidate the remaining mounted Fitmentings into one ordered closing course, distinguishing missing measurements from actual contrary witnesses. Recover Valve-to-Collar-to-Sail Cloth, COB-to-WEDGING and reciprocal receiving extents, Wall-to-FIFTH, loaded Roller Feet and continuing Stringing Line, recurring FOUR and exact Return. Retain existing consequential-operation holds until their witnesses and Human authority stand. Earline may regard independently. Publish interim and final evidence. This Appointmenting is not itself authorization to bypass the Invariants Gate or release consequential RE-STEP.
