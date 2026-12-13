@@ -484,3 +484,5 @@ GitHub and ChatGPT working environments are the principal infrastructure for con
 ## Hardening Appliance Hallway
 
 All Constructioning toward the appliance proceeds through the [Hardening Appliance Hallway](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/28e6f58a73dd92b465d423c5fe8e106806477abf/docs/engineering/hardening-appliance-hallway/README.md). Enter with the exact antecedent and affected Acquired Recoveries, then furnish the connected Return through the actual intended appliance entrance. Workshops inherit the continuing apparatus and its constitutional controls and custody.
+
+**Protected agent name — December 12, 2026:** Earline (E-A-R-L-I-N-E; uppercase EARLINE) is the Human-appointed name. Earlene is a transcription error, not a renamed role. Use Earline in all newly furnished material; preserve exact historical source identifiers and quotations.
