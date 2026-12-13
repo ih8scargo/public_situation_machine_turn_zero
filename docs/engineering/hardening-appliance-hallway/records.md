@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+[Bill Sixteenth · Groundward Projectioning and Collar, measured interim](one-appliance/groundward-projectioning/README.md) files the directional controls and exact two-TURN Cloth comparison.
+
 [Bill Sixteenth · Groundward Projectioning, first Return](one-appliance/groundward-projectioning/checkpoint.md) registers the three Computer offices and the first route controls.
 
 [Bill Sixteenth · Embodied WEDGE, receiving Pocketing and Tail succession](one-appliance/embodied-wedge-tail/README.md) files the signed plates, angle and receiver readback, and one bounded development recommendation.

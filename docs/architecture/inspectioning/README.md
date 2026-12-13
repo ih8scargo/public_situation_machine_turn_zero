@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · Groundward Projectioning and Collar, measured interim](../../engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/README.md) files the directional controls and exact two-TURN Cloth comparison.
+
 [Bill Sixteenth · Groundward Projectioning, first Return](../../engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/checkpoint.md) registers the three Computer offices and the first route controls.
 
 [Bill Sixteenth · Embodied WEDGE, receiving Pocketing and Tail succession](../../engineering/hardening-appliance-hallway/one-appliance/embodied-wedge-tail/README.md) files the signed plates, angle and receiver readback, and one bounded development recommendation.
