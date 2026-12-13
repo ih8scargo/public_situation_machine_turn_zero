@@ -1,0 +1,41 @@
+{
+  "scope": "Read-only Inspectioning, same ordinary executable; independent PRETEND custody replay in two disposable Holdings.",
+  "executable": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+  "preflight": {
+    "result": "passed",
+    "entry": "bd688f2275f1c0ca2a84f11e9b3fb844beefb750",
+    "closure": 145
+  },
+  "isolated_mix_precommit": {
+    "result": "passed",
+    "tests": 559,
+    "failures": 0,
+    "inherited_skips": 1
+  },
+  "ordinary": {
+    "result": "passed",
+    "artifact": "connected.json",
+    "fresh_read_only_layouts": 3,
+    "exact_return": true
+  },
+  "independent_file_replay": {
+    "result": "passed",
+    "structural_match_to_published_native_packet": true,
+    "both_holdings": 2,
+    "contrary_result": "Acquired TURN 2 preserved authored garden-notes draft but associated current garden-log selector as acquired origin.",
+    "fixture": "Exact detached executable, isolated PostgreSQL database and private Cabinet, test-mode dev routes enabled within the replay process."
+  },
+  "deterministic_sections": {
+    "result": "passed",
+    "byte_reproducible": [
+      "registrations.json",
+      "sections.svg"
+    ]
+  },
+  "protected_archive": {
+    "registry_blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "registry_revision": "constitutional-invariants/2026-12-12.1",
+    "source_inventory": "registrations.json",
+    "scope": "Pinned public objects and inherited assurance. Private originals retain historical custody."
+  }
+}

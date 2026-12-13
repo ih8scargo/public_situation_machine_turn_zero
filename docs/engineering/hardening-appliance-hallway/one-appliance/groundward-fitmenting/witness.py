@@ -16,6 +16,9 @@ GROUNDWARD = "2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f"
 STANDING = "36770e9886a209bc7c68ef74be2ba14b20419f56"
 SQUARES = "2f9c07a70802981d419acefa84224573a6c09341"
 MORPHOLOGY = "5668827f5d53455c433bc49660805ebef468d574"
+ADDENDUM = "e73e28047e1e7081a348e7ec924443a9e9ef76f7"
+WEDGE = "be3cb1038315d5f27bd6cfc4151cbeedcae4213f"
+RAYS = "0a8664af1188c96aacd1cd9cd0334813c72f784d"
 TITLE = "THIS ONE LANDINGING FOR STANDING FROM UP UPON FROM HERE"
 BLUE, GREEN, COPPER, RED, INK = "#175d9b", "#236a57", "#9c4b2b", "#a3303d", "#17263a"
 SOURCES = {}
@@ -67,6 +70,71 @@ def line_offset(point, ends):
     foot = [x + t * d for x, d in zip(start, vector)]
     return {"unbounded_axis_parameter": t, "unbounded_axis_distance": dist(point, foot),
             "inside_drawn_segment": 0 <= t <= 1}
+
+
+def directed_span(start, stop):
+    delta = subtract(stop, start)
+    return {"start_A": start, "stop_A": stop, "forward_A": delta,
+            "forward_B": direction_b(delta), "return_A": subtract(start, stop),
+            "return_B": direction_b(subtract(start, stop)), "length": dist(start, stop)}
+
+
+def build_attachment(ground, ground_center):
+    appointment = source("Human Groundward attachment Addendum", ADDENDUM,
+                         "docs/correspondencing/bill-seventeenth-pittoning-groundward-attachment-addendum-2026-12-12.md",
+                         bytes.decode)
+    assert "THROUGH the File File" in appointment and "both directed Resolutionings" in appointment
+    wedge = source("Embodied PITTONING and three WEDGES", WEDGE,
+                   f"{HALL}/embodied-wedge-tail/measurements.json")
+    optical = source("Finite Eye and Projectioning Rays", RAYS, f"{HALL}/central-ray/results.json")
+    body = wedge["body"]
+    landmarks = wedge["landmarks"]
+    localities = {"sacral": body["pinning"], "XT hip": landmarks["Lhip"], "YT hip": landmarks["Rhip"]}
+    assert isclose(dist(localities["XT hip"]["A"], localities["YT hip"]["A"]), 0.35)
+    axial_origin = ground["groundward"]["Rail_Line_origin_to_axle_foot"]["from"]["A"]
+    candidates = {"World ZERO": axial_origin, "Groundward foot": ground_center,
+                  "REAL PRETEND source point": ground["computering"]["rp-computer"]["position"]["A"]}
+    lines = {name: directed_span(localities["sacral"]["A"], point) for name, point in candidates.items()}
+
+    optics = optical["optics"]
+    named = [("ordinary fixed Eye", "registered Crossing"),
+             ("Sixteenth seated issuance", "stock screen center"),
+             ("independent Projectioning", "registered Crossing")]
+    pairs = {}
+    for name, receiver in named:
+        ray = optics[name]
+        incidence = ray["surfaces"][receiver]
+        start, stop = ray["origin_A"], incidence["A"]["point"]
+        assert dist(point_b(start), ray["origin_B"]) < 1e-12
+        assert dist(point_b(stop), incidence["B"]["point"]) < 1e-12
+        pairs[name] = {"receiver": receiver, "chart": incidence, **directed_span(start, stop)}
+    receiver = wedge["receiver"]["prepared_and_appended_in_detached_scope"]["A"]
+    prepared = {
+        "Eye": directed_span(landmarks["eye"]["A"], receiver),
+        "Light": directed_span(ground["computering"]["main-projection"]["position"]["A"], receiver),
+    }
+    apparent = ground["projectioning"]["apparent_crossing"]
+    historical = wedge["angular_account"]["wedges"][0]
+    for name in ("eye", "light"):
+        hit = apparent["full_world_" + name]["A"]
+        ray = historical[name + "_direction"]["A"]
+        t = apparent[name + "_t"]
+        start = subtract(hit, [t * component for component in ray])
+        pairs["historical " + name] = directed_span(start, hit)
+    assert isclose(dist(pairs["historical eye"]["stop_A"], pairs["historical light"]["stop_A"]),
+                   wedge["angular_account"]["historical_X_gap_at_apparent_crossing"])
+    for name, key in (("Eye", "eye_direction"), ("Light", "light_direction")):
+        ray = wedge["angular_account"]["wedges"][2][key]["A"]
+        span = prepared[name]
+        assert dist([component / span["length"] for component in span["forward_A"]], ray) < 1e-12
+    return {"three_PITTONING_localities": localities, "modeled_contact_patches": body["contact_patches"],
+            "historical_hip_fan": body["fan_archived"], "sacral_directed_comparison_chords": lines,
+            "groundward_file_world_coordinate": None, "physical_folder_attachment": None,
+            "wedges": wedge["angular_account"], "directed_optical_comparisons": pairs,
+            "prepared_pair_to_pocketing_and_inverse": prepared,
+            "prepared_pair_extent_scope": "Detached Eye and Light each reach the appointed receiver at t=1.",
+            "mounted_eye_socket_extents": None, "mounted_sixth_to_seventh_and_return": None,
+            "consequential_re_clasping_readiness": None}
 
 
 def build():
@@ -143,8 +211,10 @@ def build():
     assert files["turn_one_bound_file"] == files["draft_origin"]["id"]
     assert files["turn_two_bound_file"] == files["different_current_selector"]["id"] != files["draft_origin"]["id"]
     assert files["verified_cabinet_turns"] == [1, 2]
+    attachment = build_attachment(ground, groundwork["center"])
     return {
         "source_inventory": SOURCES,
+        "groundward_attachment": attachment,
         "geometry": ground["geometry"],
         "here_here": {
             "grounded_HERE": {"center_A": groundwork["center"], "corners_A": corners,
@@ -211,7 +281,7 @@ def draw(data):
         element("polyline", points=" ".join(f"{x:.2f},{y:.2f}" for x,y in points),
                 fill="none", stroke=color, stroke_width=2.5, stroke_dasharray=dash)
 
-    p.append('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 760" width="1080" height="760" role="img" aria-labelledby="title">')
+    p.append('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1068" width="1080" height="1068" role="img" aria-labelledby="title">')
     element("title", "Groundward Fitmenting · signed conjoint sections", id="title")
     element("rect", width="100%", height="100%", fill="#f5f4ef")
     label(40, 48, "Groundward Fitmenting · signed conjoint sections", 30, weight=700)
@@ -263,7 +333,49 @@ def draw(data):
     line([(800,526),(930,526)],INK,"4 7")
     label(576, 610, "Measure Wall-to-Surfacing on the same bodily Landing.", 15)
     label(576, 642, "Regard FROM NINTH afterwards. Recurring FOUR stays open.", 14)
-    label(42, 728, "The plate carries named source operands and adverse controls. Its sections have independent scales.", 14)
+    panel(40, 717, "Groundward plan · three PITTONING points")
+    attachment = data["groundward_attachment"]
+    body_plan = lambda p: (253 + 62*(p[0]-3), 856 - 62*(p[2]+3))
+    element("circle", cx=253, cy=856, r=93, fill="none", stroke=GREEN, stroke_width=2)
+    hip_order = ["sacral", "XT hip", "YT hip", "sacral"]
+    landmarks = attachment["three_PITTONING_localities"]
+    line([body_plan(landmarks[key]["A"]) for key in hip_order], COPPER)
+    for key, location in landmarks.items():
+        x, y = body_plan(location["A"])
+        element("circle", cx=x, cy=y, r=3.5, fill=COPPER)
+    for label_x, label_y, key, color in ((116,879,"YT hip", COPPER),
+          (320,879,"XT hip", COPPER), (322,926,"sacral", COPPER)):
+        x, y = body_plan(landmarks[key]["A"])
+        line([(x,y),(label_x+7,label_y-9)], color, "3 5")
+        label(label_x,label_y,key,14,color)
+    x, y = body_plan(attachment["sacral_directed_comparison_chords"]["World ZERO"]["stop_A"])
+    line([body_plan(landmarks["sacral"]["A"]),(x,y)],BLUE,"4 4")
+    element("circle",cx=x,cy=y,r=3.5,fill=BLUE)
+    label(x+11,y-3,"World ZERO",14,BLUE)
+    label(65,977,"XZ plan · r1.5 circle · Folder has no World point.",14)
+
+    panel(550, 717, "Signed A plan · directed Eye and Light")
+    optical_plan = lambda p: (748 + 50*(p[0]-3), 940 - 50*(p[2]+3))
+    pairs = attachment["directed_optical_comparisons"]
+    for key, color, dash in (("Sixteenth seated issuance", BLUE, "none"),
+          ("independent Projectioning", RED, "5 5"),
+          ("historical eye", COPPER, "3 4"), ("historical light", COPPER, "none")):
+        ray = pairs[key]
+        start, stop = [optical_plan(ray[c]) for c in ("start_A", "stop_A")]
+        line([start,stop],color,dash)
+        for x, y in (start, stop):
+            element("circle",cx=x,cy=y,r=4,fill=color)
+    for key, ray in attachment["prepared_pair_to_pocketing_and_inverse"].items():
+        start, stop = [optical_plan(ray[c]) for c in ("start_A", "stop_A")]
+        line([start,stop],GREEN,"none" if key == "Eye" else "3 5")
+        for x, y in (start, stop):
+            element("circle",cx=x,cy=y,r=3,fill=GREEN)
+    label(576,806,"Issued THREE",14,BLUE)
+    label(576,837,"Closed Light exterior",14,RED)
+    label(844,871,"Prepared Pocketing",14,GREEN)
+    label(844,927,"Historical side crossing",14,COPPER)
+    label(576,977,"B preserves the signed angles and the exact inverse.",14)
+    label(42, 1038, "The plate carries named source operands and adverse controls. Its sections have independent scales.", 14)
     p.append("</svg>")
     (HERE / "sections.svg").write_text("\n".join(p) + "\n", encoding="utf-8")
 
