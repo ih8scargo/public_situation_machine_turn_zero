@@ -26,6 +26,7 @@ export class AtRestConjoint {
     this.stringPanel = panel.querySelector("[data-conjoint-string]")
     this.stringStatus = panel.querySelector("[data-conjoint-string-status]")
     this.stringPointer = panel.querySelector("[data-conjoint-string-pointer]")
+    this.agentDrafts = panel.querySelector("[data-conjoint-agent-drafts]")
     this.zeros = panel.querySelector("[data-conjoint-zero]")
     this.zeroLower = panel.querySelector("[data-conjoint-zero-lower]")
     this.zeroUpper = panel.querySelector("[data-conjoint-zero-upper]")
@@ -125,7 +126,7 @@ export class AtRestConjoint {
     appliance.sendPreference("at-rest-conjoint", {
       action, token, source: context.selected.source, revision: appliance.root.dataset.build,
       pose: {center: center.toArray(), yaw, elevation, range, zoom}
-    }, ({retained, current, refusal}) => {
+    }, ({retained, current, agent_drafts: drafts, refusal}) => {
       if (this.token !== token || context !== appliance.context || !this.panel.open) return
       if (refusal) {
         this.status.textContent = refusal
@@ -134,6 +135,15 @@ export class AtRestConjoint {
           const {center, ...pose} = retained.pose
           appliance.model.view = {...pose, center: new Vector3(...center)}
           appliance.invalidate()
+          this.agentDrafts.replaceChildren(...drafts.flatMap(draft => {
+            const title = document.createElement("dt")
+            title.textContent = "Appointed agent draft"
+            title.title = `Author ${draft.author} · Groundward custodian ${draft.custodian}`
+            const text = document.createElement("dd")
+            text.textContent = draft.text
+            return [title, text]
+          }))
+          this.agentDrafts.hidden = drafts.length === 0
           this.summary.focus({preventScroll: true})
           this.status.textContent = `Retained View ${retained.chart} · ${retained.rooming} · TURN ${retained.turn}. ` +
             `Current Machine · TURN ${current.turn}.` +
@@ -527,6 +537,8 @@ export class AtRestConjoint {
     this.group.add(this.geometry)
     this.geometryKey = this.measurement = null
     this.references.clear()
+    this.agentDrafts.replaceChildren()
+    this.agentDrafts.hidden = true
     this.workshop = this.historyLayer = this.needleReading = this.needleLayer = null
     this.stringReading = this.stringLayer = this.zeroReading = this.zeroLayer = null
     this.appointedBody = this.bodyLayer = this.rayLine = this.seatPan = null

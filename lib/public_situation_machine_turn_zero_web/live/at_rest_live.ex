@@ -1267,7 +1267,24 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           FurnishingSurface.digest(FurnishingSurface.read(cards)["text"])
         )
 
-      %{retained: retained, current: current}
+      agent_drafts =
+        case context.selected.groundward do
+          %{folder: %{"id" => holding}} ->
+            case Grounding.rooming_fashion(
+                   owner,
+                   holding,
+                   "read",
+                   Enum.take(context.receiver_revision, 3)
+                 ) do
+              {:ok, %{"record" => %{"agentDrafts" => drafts}}} -> drafts
+              _ -> []
+            end
+
+          _ ->
+            []
+        end
+
+      %{retained: retained, current: current, agent_drafts: agent_drafts}
     else
       _ -> %{refusal: "No exact former Regard stands for this authenticated NINTH and geometry."}
     end

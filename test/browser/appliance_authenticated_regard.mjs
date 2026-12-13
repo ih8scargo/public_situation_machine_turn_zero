@@ -163,6 +163,7 @@ try {
   assert.deepEqual(machine.receipt, retained.receipt)
   await act(second, "recover-regard")
   await status(second).getByText(/Retained View B.*current String has advanced/).waitFor()
+  await second.locator("[data-conjoint-agent-drafts]").getByText("Authenticated agent fixture", {exact: true}).waitFor()
   assert.equal(await pose(second), retained.pose)
   assert.deepEqual(await read(second), machine)
   assert.ok(await second.locator("#at-rest-conjoint > summary").evaluate(el => el === document.activeElement))
