@@ -1,0 +1,466 @@
+{
+  "candidate": "ca7b2926d68fe9fb3db40f76ad6ddffc1c5720e7",
+  "entry": "d0b40507f8647a055b1891eb472ee726708e189d",
+  "local": {
+    "mix_precommit": {
+      "tests": 572,
+      "failures": 0,
+      "inherited_skips": 1
+    },
+    "node_tests": 272
+  },
+  "ordinary": {
+    "isolated": {
+      "build": "ca7b2926d68fe9fb3db40f76ad6ddffc1c5720e7",
+      "entrance": "http://127.0.0.1:14554/machine/at-rest",
+      "cases": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "hasTouch": false,
+          "exactReciprocalReturn": true,
+          "letter": [
+            0,
+            0
+          ],
+          "diagonal": 1.4142135623730951,
+          "monitorExtent": 1.5,
+          "glassResidualA": [
+            0,
+            -0.01135749999999991,
+            0
+          ],
+          "glassResidualB": [
+            0,
+            0,
+            0.01135749999999991
+          ],
+          "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+          "protectedPan": "CI-123",
+          "occupiedMargin": -0.1499999999999999,
+          "rayLine": {
+            "eye": {
+              "signed": 0.5130441023431512,
+              "parameter": 0.7117307692307696,
+              "point": [
+                3,
+                1.63,
+                -2.2882692307692305
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.4415254948590475
+              ]
+            },
+            "light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            }
+          }
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "hasTouch": true,
+          "exactReciprocalReturn": true,
+          "letter": [
+            0,
+            0
+          ],
+          "diagonal": 1.4142135623730951,
+          "monitorExtent": 1.5,
+          "glassResidualA": [
+            0,
+            -0.01135749999999991,
+            0
+          ],
+          "glassResidualB": [
+            0,
+            0,
+            0.01135749999999991
+          ],
+          "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+          "protectedPan": "CI-123",
+          "occupiedMargin": -0.1499999999999999,
+          "rayLine": {
+            "eye": {
+              "signed": 0.5130441023431512,
+              "parameter": 0.7117307692307696,
+              "point": [
+                3,
+                1.63,
+                -2.2882692307692305
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.4415254948590475
+              ]
+            },
+            "light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            }
+          }
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "hasTouch": true,
+          "exactReciprocalReturn": true,
+          "letter": [
+            0,
+            0
+          ],
+          "diagonal": 1.4142135623730951,
+          "monitorExtent": 1.5,
+          "glassResidualA": [
+            0,
+            -0.01135749999999991,
+            0
+          ],
+          "glassResidualB": [
+            0,
+            0,
+            0.01135749999999991
+          ],
+          "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+          "protectedPan": "CI-123",
+          "occupiedMargin": -0.1499999999999999,
+          "rayLine": {
+            "eye": {
+              "signed": 0.5130441023431512,
+              "parameter": 0.7117307692307696,
+              "point": [
+                3,
+                1.63,
+                -2.2882692307692305
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.4415254948590475
+              ]
+            },
+            "light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "served": {
+      "build": "ca7b2926d68fe9fb3db40f76ad6ddffc1c5720e7",
+      "entrance": "http://127.0.0.1:4402/machine/at-rest",
+      "cases": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "hasTouch": false,
+          "exactReciprocalReturn": true,
+          "letter": [
+            0,
+            0
+          ],
+          "diagonal": 1.4142135623730951,
+          "monitorExtent": 1.5,
+          "glassResidualA": [
+            0,
+            -0.01135749999999991,
+            0
+          ],
+          "glassResidualB": [
+            0,
+            0,
+            0.01135749999999991
+          ],
+          "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+          "protectedPan": "CI-123",
+          "occupiedMargin": -0.1499999999999999,
+          "rayLine": {
+            "eye": {
+              "signed": 0.5130441023431512,
+              "parameter": 0.7117307692307696,
+              "point": [
+                3,
+                1.63,
+                -2.2882692307692305
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.4415254948590475
+              ]
+            },
+            "light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            }
+          }
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "hasTouch": true,
+          "exactReciprocalReturn": true,
+          "letter": [
+            0,
+            0
+          ],
+          "diagonal": 1.4142135623730951,
+          "monitorExtent": 1.5,
+          "glassResidualA": [
+            0,
+            -0.01135749999999991,
+            0
+          ],
+          "glassResidualB": [
+            0,
+            0,
+            0.01135749999999991
+          ],
+          "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+          "protectedPan": "CI-123",
+          "occupiedMargin": -0.1499999999999999,
+          "rayLine": {
+            "eye": {
+              "signed": 0.5130441023431512,
+              "parameter": 0.7117307692307696,
+              "point": [
+                3,
+                1.63,
+                -2.2882692307692305
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.4415254948590475
+              ]
+            },
+            "light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            }
+          }
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "hasTouch": true,
+          "exactReciprocalReturn": true,
+          "letter": [
+            0,
+            0
+          ],
+          "diagonal": 1.4142135623730951,
+          "monitorExtent": 1.5,
+          "glassResidualA": [
+            0,
+            -0.01135749999999991,
+            0
+          ],
+          "glassResidualB": [
+            0,
+            0,
+            0.01135749999999991
+          ],
+          "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+          "protectedPan": "CI-123",
+          "occupiedMargin": -0.1499999999999999,
+          "rayLine": {
+            "eye": {
+              "signed": 0.5130441023431512,
+              "parameter": 0.7117307692307696,
+              "point": [
+                3,
+                1.63,
+                -2.2882692307692305
+              ],
+              "inside": true,
+              "uv": [
+                0.5,
+                0.4415254948590475
+              ]
+            },
+            "light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "filing_and_exact_return": {
+      "build": "ca7b2926d68fe9fb3db40f76ad6ddffc1c5720e7",
+      "entrance": "http://127.0.0.1:14554/machine/at-rest",
+      "cases": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "touch": false,
+          "localities": [
+            "one",
+            "two"
+          ],
+          "sources": [
+            "garden-notes",
+            "garden-log"
+          ],
+          "replayedAfterReload": true,
+          "exactReturn": true,
+          "pocketingConfirmationHeld": true,
+          "correspondence": [
+            "rooming",
+            "constituted-pocketing"
+          ],
+          "finiteCandidates": [
+            0.213072758,
+            0.254017716
+          ]
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "touch": true,
+          "localities": [
+            "one",
+            "two"
+          ],
+          "sources": [
+            "garden-notes",
+            "garden-log"
+          ],
+          "replayedAfterReload": true,
+          "exactReturn": true,
+          "pocketingConfirmationHeld": true,
+          "correspondence": [
+            "rooming",
+            "constituted-pocketing"
+          ],
+          "finiteCandidates": [
+            0.213072758,
+            0.254017716
+          ]
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "touch": true,
+          "localities": [
+            "one",
+            "two"
+          ],
+          "sources": [
+            "garden-notes",
+            "garden-log"
+          ],
+          "replayedAfterReload": true,
+          "exactReturn": true,
+          "pocketingConfirmationHeld": true,
+          "correspondence": [
+            "rooming",
+            "constituted-pocketing"
+          ],
+          "finiteCandidates": [
+            0.213072758,
+            0.254017716
+          ]
+        }
+      ]
+    }
+  },
+  "legacy_recursive_workshop": {
+    "scope": "Earlier diagnostic launch profile",
+    "result": "inapplicable on the current ordinary profile",
+    "account": "The old runner requires an architecture summary which the current ordinary constitutional-succession launch does not expose. Its Pedal control branch has been replaced with direct refusal and custody assertions in the scoped witness."
+  },
+  "browser_witness": "test/browser/appliance_inherited_conjoint.mjs",
+  "holds": [
+    "mounted Needle coupling and both physical XTs held",
+    "consequential RE-STEP, RE-STOMPING and bodily Landinging held",
+    "occupied material passage and recurring FOUR readiness held",
+    "Human Furnishing and production cutover retain independent gates",
+    "internal consequential RE-SOUNDING held",
+    "credentialed antecedent continuation and agent material authority retain their independent qualifications"
+  ]
+}

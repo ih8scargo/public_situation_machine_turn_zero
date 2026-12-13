@@ -1,0 +1,100 @@
+{
+  "candidate": "ca7b2926d68fe9fb3db40f76ad6ddffc1c5720e7",
+  "authority": {
+    "commit": "dc48550b4dcc754967170db464e5b97949d30bd5",
+    "path": "docs/correspondencing/gobbs-inherited-conjoint-fitmenting-recommissioning-2026-12-13.md",
+    "section": "Gobbs — ONE continuing Constructioning: inherited conjoint Fitmenting",
+    "sha256": "9f81d26946feaa7e491fdf01eb5e2bf3751be72dfcfb07e15be202ed78e28e8a"
+  },
+  "supplemental": {
+    "seat_pan": {
+      "commit": "3a1a80bceee4adecca74e6d45af2cb435175bb03",
+      "path": "docs/correspondencing/gobbs-seat-pan-aperture-invariance-addendum-2026-12-13.md",
+      "invariants": [
+        "CI-123",
+        "CI-083"
+      ]
+    },
+    "line": {
+      "commit": "5cbc1c80ce7f4ca6953cff4f7da46f358fdda6f3",
+      "path": "docs/correspondencing/gobbs-projectioning-ray-line-addendum-2026-12-13.md",
+      "invariants": [
+        "CI-125",
+        "CI-130",
+        "CI-131",
+        "CI-142"
+      ]
+    }
+  },
+  "register": {
+    "commit": "013942b10c77cb81edd2c8deac38f082f5b4cee9",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "native_sources": {
+    "body": "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex",
+    "pan_and_line": "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
+    "pending_consumer": "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+    "archival_stock": "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+  },
+  "served_comparison": {
+    "viewport": [
+      1280,
+      920
+    ],
+    "hasTouch": false,
+    "exactReciprocalReturn": true,
+    "letter": [
+      0,
+      0
+    ],
+    "diagonal": 1.4142135623730951,
+    "monitorExtent": 1.5,
+    "glassResidualA": [
+      0,
+      -0.01135749999999991,
+      0
+    ],
+    "glassResidualB": [
+      0,
+      0,
+      0.01135749999999991
+    ],
+    "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+    "protectedPan": "CI-123",
+    "occupiedMargin": -0.1499999999999999,
+    "rayLine": {
+      "eye": {
+        "signed": 0.5130441023431512,
+        "parameter": 0.7117307692307696,
+        "point": [
+          3,
+          1.63,
+          -2.2882692307692305
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.4415254948590475
+        ]
+      },
+      "light": {
+        "signed": 0.6968493900160698,
+        "parameter": 1.5150842927500219,
+        "point": [
+          2.513602075535627,
+          3.222282026605916,
+          0.37574108297528297
+        ],
+        "inside": false,
+        "uv": [
+          0.3784005188839068,
+          1.2174246911141646
+        ]
+      }
+    }
+  },
+  "installed_moving_polygon": null,
+  "common_pittoning": null,
+  "material_permission": null
+}
