@@ -2507,3 +2507,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## December 13 — Gobbs — Lawful Operationing through Constitutional Invariants
 
 [Human RE-COMMISSIONING](gobbs-lawful-inscriptioning-recommissioning-2026-12-13.md): inherit Earline completed Return, continue Bill's charge, wire native Inscriptionings and Toy Box through registered Invariants; continuing independent Earline feedback separately issued. Human delivery pending.
+
+
+## December 13 — Earline — Continuing Constitutional Invariants Inspectioning
+
+[Human issuance](earline-continuing-invariants-inspectioning-2026-12-13.md): independent Registry stewardship, checkpoint qualification and continuing feedback toward Gobbs through existing Inspectioning doorway. Human delivery pending.
