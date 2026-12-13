@@ -10,6 +10,7 @@ assert.equal(process.env.PSM_DEV_DATABASE, "psm_thirtieth_gobbs_auth")
 assert.match(build, /^[a-f0-9]{40}$/)
 const name = "synthetic-" + randomUUID().slice(0, 12)
 const password = "fixture-only-" + randomUUID()
+const agentName = name + "-agent"
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
@@ -56,6 +57,32 @@ function delegatedMachineFixture(step) {
     stdio: ["ignore", "pipe", "pipe"]})
 }
 
+function agentFixture(grant) {
+  const variables = {
+    ...process.env, PSM_COMPOSITION_FIXTURE_DB: process.env.PSM_DEV_DATABASE,
+    PSM_AUTH_FIXTURE_AGENT: agentName, PSM_AUTH_FIXTURE_PASSWORD: password,
+    PSM_AUTH_FIXTURE_GRANT: JSON.stringify(grant || {})
+  }
+  execFileSync("mix", ["run", "-e", `
+    alias PublicSituationMachineTurnZero.Grounding
+    alias PublicSituationMachineTurnZero.Grounding.CoStewardingProfile
+    grant = Jason.decode!(System.fetch_env!("PSM_AUTH_FIXTURE_GRANT"))
+    name = System.fetch_env!("PSM_AUTH_FIXTURE_AGENT")
+    password = System.fetch_env!("PSM_AUTH_FIXTURE_PASSWORD")
+    if grant == %{} do
+      owner = Ecto.UUID.generate()
+      {:ok, _} = Grounding.open_personal(owner, :ft)
+      {:ok, _} = CoStewardingProfile.claim(owner, name, password, preserve_standing: true)
+    else
+      {:ok, entrance} = CoStewardingProfile.authenticate(name, password, preserve_standing: true)
+      command = %{"grant" => grant["receipt"], "expected" => 0, "text" => "Authenticated agent fixture"}
+      {:ok, saved} = Grounding.rooming_agent_draft(
+        entrance, grant["custodian"], grant["holding"], grant["rooming"], command)
+      true = saved["author"] == grant["author"] and saved["custodian"] == grant["custodian"]
+    end
+  `], {env: variables, stdio: ["ignore", "pipe", "pipe"]})
+}
+
 async function connect() {
   const page = await browser.newPage({viewport: {width: 1280, height: 920}})
   await page.goto(entrance)
@@ -96,10 +123,26 @@ try {
   await first.locator('#at-rest-native-iii [data-native-iii="touch"]').press("Enter")
   await first.locator('#at-rest-native-iii[data-phase="seated"]').waitFor()
   delegatedMachineFixture("locative")
+  agentFixture()
   await first.reload()
   await first.locator(".phx-connected #at-rest-aperture[data-renderer=three]").waitFor()
   await credentials(first, "appoint")
   await conjoint(first)
+  const fashion = first.locator("#at-rest-rooming-fashion")
+  await fashion.locator(":scope > summary").press("Enter")
+  await fashion.getByText(/ready for the current String/).waitFor()
+  const form = fashion.locator("#at-rest-rooming-agent-appointment")
+  await fashion.getByText("Appoint a ROOMING draft author", {exact: true}).press("Enter")
+  await form.locator('[name="agent[name]"]').fill(agentName)
+  await form.locator("button[type=submit]").press("Enter")
+  const result = fashion.locator("#at-rest-rooming-agent-result")
+  await result.getByText(/Draft appointment/).waitFor()
+  const match = (await result.textContent()).match(
+    /Draft appointment · (\S+) · ROOMING (\S+) · author (\S+) · custodian (\S+) · receipt (\S+)\./)
+  assert.ok(match)
+  const [, holding, rooming, author, custodian, receipt] = match
+  assert.notEqual(author, custodian)
+  await fashion.locator('[data-rooming-fashion="return"]').press("Enter")
   await act(first, "B")
   await first.locator('#at-rest-conjoint[data-chart="B"]').waitFor()
   const beforePivot = await pose(first)
@@ -110,6 +153,7 @@ try {
   await status(first).getByText(/retained under the authenticated Groundward Holding/).waitFor()
   await first.close()
 
+  agentFixture({holding, rooming, author, custodian, receipt})
   delegatedMachineFixture("advance")
   const second = await connect()
   await credentials(second, "return")
@@ -140,7 +184,7 @@ try {
 
   const evidence = JSON.stringify({build, entrance, fixture: "isolated",
     disconnect: true, explicitRelinquishment: true, authenticatedFormerView: true,
-    laterAuthorizedDraft: true, antecedentSequence: retained.standing.sequence,
+    laterAuthorizedDraft: true, scopedAgentDraft: true, distinctAuthorAndCustodian: true, antecedentSequence: retained.standing.sequence,
     laterSequence: machine.standing.sequence, differentDraftAtSameLocativeSequence: true, materialTurnHeld: true}, null, 2) + "\n"
   if (process.env.PSM_AUTH_EVIDENCE) await writeFile(process.env.PSM_AUTH_EVIDENCE, evidence)
   process.stdout.write(evidence)

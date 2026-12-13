@@ -73,7 +73,7 @@ export class AtRestConjoint {
         this.read(button.dataset.conjointAction)
       }
     })
-    const appointment = appliance.el.querySelector("#at-rest-rooming-agent-appointment")
+    const appointment = appliance.root.querySelector("#at-rest-rooming-agent-appointment")
     if (appointment) appliance.listen(appointment, "submit", event => this.appointDraftAuthor(event))
     const escape = event => {
       if (event.key !== "Escape" || !panel.open) return
