@@ -1,0 +1,785 @@
+{
+  "entry": {
+    "commit": "7e782d2617360fbb161368576be63133423644dc",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-workshop-needle-collar/entry.json"
+  },
+  "candidate": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+  "changedPaths": [
+    "assets/js/at-rest-aperture.js",
+    "assets/js/at-rest-conjoint.js",
+    "assets/js/at-rest-rooming-fashion.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-workshop-needle-collar/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-workshop-needle-collar.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-workshop-needle-collar/material-checkpoint.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-workshop-needle-collar/storage-checkpoint.md",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+    "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+    "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+    "lib/public_situation_machine_turn_zero/grounding.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/browser/appliance_workshop_needle_collar.mjs",
+    "test/public_situation_machine_turn_zero/architecture/rooming_fashion_test.exs",
+    "test/public_situation_machine_turn_zero/architecture/workshop_needle_collar_test.exs"
+  ],
+  "executable": {
+    "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+    "profile": "constitutional-succession",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-013": {
+      "standing": "integrated",
+      "account": "The original finite seated Bar carries its +XT direction, two bodily axes, separate 135 and 180 comparisons and held constraints."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-015": {
+      "standing": "integrated",
+      "account": "Closed independent Eye and Light outcomes and phase remain source-addressed alongside separately directed finite Valve comparisons."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-039": {
+      "standing": "integrated",
+      "account": "Native Needle and Mixing sections, exact receiving Square and forward and reciprocal comparison preserve their source roles."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "The open mounted joints retain the independently measured Needle .35 versus nominated lower .27 and both physical XT obligations."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "Prepared fitment and direction readings preserve the native Pan and finite coupling refusals. Same-acquisition loaded support remains held."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-085": {
+      "standing": "integrated",
+      "account": "The ordered 25-letter source and separate exact N18/M19 references retain their protected scope."
+    },
+    "CI-086": {
+      "standing": "integrated",
+      "account": "Readback keeps the finite closed Pan, independent Valve comparison, native Needle miss and installed Projectioning guards."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Consequential RE-STEP, bodily Landing, occupied passage and RE-SOUNDING retain their separate holds."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-096": {
+      "standing": "integrated",
+      "account": "The locked Office binds exact owner, Holding, authored File and revision before Motor clearing. TURN and Cabinet preserve the same immutable record, separate digests and historical unresolved evidence."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The mounted exact 26-to-25 correspondence, finite opening, face and assent remain unqualified."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    },
+    "CI-144": {
+      "standing": "integrated",
+      "account": "Native exact A to B to A preserves authored authority, distinct preview, reversible pose, actual entry-time focus, and current receiver after rejoin."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Inherited native identity, historical verification and continuing safeguards carry across the ordinary Regarding."
+    }
+  },
+  "witnesses": {
+    "protected-archive": {
+      "result": "passed",
+      "account": "All inherited and adopted authority, exact archive, signed stock and historical Gate preserved and verified locally.",
+      "evidence": {
+        "commit": "b466efd99ffa671527a6e9fce8723e5d01d60870",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-workshop-needle-collar/verification.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "The two finite sleeve and XT trials, reciprocal geometry, scoped authoring and local refusal controls pass exact mix precommit and the JavaScript suite.",
+      "evidence": {
+        "commit": "b466efd99ffa671527a6e9fce8723e5d01d60870",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-workshop-needle-collar/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Desktop, touch portrait and touch landscape demonstrate durable two-locality Fashioning, POOFING, distinct relationships and exact Return with material Confirmationing held.",
+      "evidence": {
+        "commit": "b466efd99ffa671527a6e9fce8723e5d01d60870",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-workshop-needle-collar/verification.json"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "This publication triggers the separate hosted structural check."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Bill’s independent exact comparative course was replayed. The active candidates still await their independent mounted loading qualification."
+    }
+  },
+  "holds": [
+    "mounted Needle coupling and both physical XTs held",
+    "consequential RE-STEP, RE-STOMPING and bodily Landinging held",
+    "occupied material passage and recurring FOUR readiness held",
+    "Human Furnishing and production cutover retain independent gates"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-workshop-needle-collar.json"
+}
