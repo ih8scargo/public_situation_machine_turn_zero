@@ -1,0 +1,1447 @@
+{
+  "served": {
+    "executable": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+    "origin": "http://127.0.0.1:4402",
+    "desktop": {
+      "readyMs": 626.4269529999999,
+      "resources": {
+        "htmlEncodedBytes": 31511,
+        "jsEncodedBytes": 7580532,
+        "jsDecodedBytes": 7580532,
+        "domNodes": 685
+      },
+      "jsHeapUsedBytes": 95924964,
+      "timings": {
+        "at-rest-context": {
+          "roundTripMs": {
+            "n": 4,
+            "min": 4.7875309999999445,
+            "p50": 5.751031999999896,
+            "p95": 50.38976899999989,
+            "max": 50.38976899999989
+          },
+          "outgoingBytes": {
+            "n": 4,
+            "min": 97,
+            "p50": 97,
+            "p95": 342,
+            "max": 342
+          },
+          "incomingBytes": {
+            "n": 4,
+            "min": 631,
+            "p50": 631,
+            "p95": 6559,
+            "max": 6559
+          }
+        },
+        "at-rest-native-basis": {
+          "roundTripMs": {
+            "n": 1,
+            "min": 12.498601999999892,
+            "p50": 12.498601999999892,
+            "p95": 12.498601999999892,
+            "max": 12.498601999999892
+          },
+          "outgoingBytes": {
+            "n": 1,
+            "min": 398,
+            "p50": 398,
+            "p95": 398,
+            "max": 398
+          },
+          "incomingBytes": {
+            "n": 1,
+            "min": 95965,
+            "p50": 95965,
+            "p95": 95965,
+            "max": 95965
+          }
+        },
+        "at-rest-roundabout-read": {
+          "roundTripMs": {
+            "n": 12,
+            "min": 6.942013999999972,
+            "p50": 15.854117000000088,
+            "p95": 28.51648,
+            "max": 28.51648
+          },
+          "outgoingBytes": {
+            "n": 12,
+            "min": 424,
+            "p50": 424,
+            "p95": 424,
+            "max": 424
+          },
+          "incomingBytes": {
+            "n": 12,
+            "min": 49886,
+            "p50": 49886,
+            "p95": 50098,
+            "max": 50098
+          }
+        },
+        "at-rest-conjoint:elect": {
+          "roundTripMs": {
+            "n": 23,
+            "min": 30.02354600000035,
+            "p50": 36.26287700000012,
+            "p95": 38.275384999999915,
+            "max": 38.34803599999941
+          },
+          "outgoingBytes": {
+            "n": 23,
+            "min": 412,
+            "p50": 412,
+            "p95": 413,
+            "max": 413
+          },
+          "incomingBytes": {
+            "n": 23,
+            "min": 83859,
+            "p50": 83859,
+            "p95": 83860,
+            "max": 83860
+          }
+        },
+        "at-rest-conjoint:B": {
+          "roundTripMs": {
+            "n": 21,
+            "min": 26.83703400000013,
+            "p50": 27.920603000000483,
+            "p95": 30.88886299999922,
+            "max": 40.886318000000756
+          },
+          "outgoingBytes": {
+            "n": 21,
+            "min": 426,
+            "p50": 426,
+            "p95": 427,
+            "max": 427
+          },
+          "incomingBytes": {
+            "n": 21,
+            "min": 86812,
+            "p50": 86812,
+            "p95": 86813,
+            "max": 86813
+          }
+        },
+        "at-rest-conjoint:A": {
+          "roundTripMs": {
+            "n": 20,
+            "min": 24.662594999999783,
+            "p50": 25.5735650000006,
+            "p95": 26.493066999999883,
+            "max": 26.574917999999798
+          },
+          "outgoingBytes": {
+            "n": 20,
+            "min": 426,
+            "p50": 426,
+            "p95": 427,
+            "max": 427
+          },
+          "incomingBytes": {
+            "n": 20,
+            "min": 83859,
+            "p50": 83859,
+            "p95": 83860,
+            "max": 83860
+          }
+        },
+        "at-rest-conjoint:return": {
+          "roundTripMs": {
+            "n": 22,
+            "min": 11.441780999999992,
+            "p50": 14.460005999999339,
+            "p95": 19.252223999999842,
+            "max": 25.96745699999974
+          },
+          "outgoingBytes": {
+            "n": 22,
+            "min": 431,
+            "p50": 431,
+            "p95": 432,
+            "max": 432
+          },
+          "incomingBytes": {
+            "n": 22,
+            "min": 108,
+            "p50": 108,
+            "p95": 109,
+            "max": 109
+          }
+        }
+      },
+      "roundaboutDeterministic": true,
+      "exactEntryUnderDelay": true,
+      "staleAfterClose": true,
+      "reloadReelection": true,
+      "pivots": {
+        "keys": 24,
+        "wallMs": 216.58075800000006,
+        "measuredReadReplies": 1
+      }
+    },
+    "mobile": {
+      "readyMs": 554.4351540000007,
+      "resources": {
+        "htmlEncodedBytes": 31515,
+        "jsEncodedBytes": 7580532,
+        "jsDecodedBytes": 7580532,
+        "domNodes": 685
+      },
+      "jsHeapUsedBytes": 61315816,
+      "timings": {
+        "at-rest-context": {
+          "roundTripMs": {
+            "n": 2,
+            "min": 2.7315340000004653,
+            "p50": 2.7315340000004653,
+            "p95": 41.78772000000026,
+            "max": 41.78772000000026
+          },
+          "outgoingBytes": {
+            "n": 2,
+            "min": 97,
+            "p50": 97,
+            "p95": 342,
+            "max": 342
+          },
+          "incomingBytes": {
+            "n": 2,
+            "min": 631,
+            "p50": 631,
+            "p95": 6559,
+            "max": 6559
+          }
+        },
+        "at-rest-native-basis": {
+          "roundTripMs": {
+            "n": 1,
+            "min": 8.784225999999762,
+            "p50": 8.784225999999762,
+            "p95": 8.784225999999762,
+            "max": 8.784225999999762
+          },
+          "outgoingBytes": {
+            "n": 1,
+            "min": 398,
+            "p50": 398,
+            "p95": 398,
+            "max": 398
+          },
+          "incomingBytes": {
+            "n": 1,
+            "min": 95965,
+            "p50": 95965,
+            "p95": 95965,
+            "max": 95965
+          }
+        },
+        "at-rest-roundabout-read": {
+          "roundTripMs": {
+            "n": 12,
+            "min": 6.890322000001106,
+            "p50": 17.46766099999877,
+            "p95": 31.2318350000005,
+            "max": 31.2318350000005
+          },
+          "outgoingBytes": {
+            "n": 12,
+            "min": 424,
+            "p50": 424,
+            "p95": 424,
+            "max": 424
+          },
+          "incomingBytes": {
+            "n": 12,
+            "min": 49886,
+            "p50": 49886,
+            "p95": 50098,
+            "max": 50098
+          }
+        },
+        "at-rest-conjoint:elect": {
+          "roundTripMs": {
+            "n": 8,
+            "min": 24.078888000000006,
+            "p50": 29.649019999998927,
+            "p95": 31.6050809999997,
+            "max": 31.6050809999997
+          },
+          "outgoingBytes": {
+            "n": 8,
+            "min": 412,
+            "p50": 412,
+            "p95": 412,
+            "max": 412
+          },
+          "incomingBytes": {
+            "n": 8,
+            "min": 83859,
+            "p50": 83859,
+            "p95": 83859,
+            "max": 83859
+          }
+        },
+        "at-rest-conjoint:B": {
+          "roundTripMs": {
+            "n": 8,
+            "min": 27.345563000000766,
+            "p50": 27.875880999999936,
+            "p95": 29.419952999998713,
+            "max": 29.419952999998713
+          },
+          "outgoingBytes": {
+            "n": 8,
+            "min": 426,
+            "p50": 426,
+            "p95": 426,
+            "max": 426
+          },
+          "incomingBytes": {
+            "n": 8,
+            "min": 86812,
+            "p50": 86812,
+            "p95": 86812,
+            "max": 86812
+          }
+        },
+        "at-rest-conjoint:A": {
+          "roundTripMs": {
+            "n": 8,
+            "min": 25.110012000001007,
+            "p50": 25.491211000000476,
+            "p95": 25.86779899999965,
+            "max": 25.86779899999965
+          },
+          "outgoingBytes": {
+            "n": 8,
+            "min": 426,
+            "p50": 426,
+            "p95": 426,
+            "max": 426
+          },
+          "incomingBytes": {
+            "n": 8,
+            "min": 83859,
+            "p50": 83859,
+            "p95": 83859,
+            "max": 83859
+          }
+        },
+        "at-rest-conjoint:return": {
+          "roundTripMs": {
+            "n": 7,
+            "min": 9.742214000001695,
+            "p50": 13.440004999998564,
+            "p95": 19.85713299999952,
+            "max": 19.85713299999952
+          },
+          "outgoingBytes": {
+            "n": 7,
+            "min": 431,
+            "p50": 431,
+            "p95": 431,
+            "max": 431
+          },
+          "incomingBytes": {
+            "n": 7,
+            "min": 108,
+            "p50": 108,
+            "p95": 108,
+            "max": 108
+          }
+        }
+      },
+      "roundaboutDeterministic": true,
+      "exactEntryUnderDelay": null,
+      "staleAfterClose": null,
+      "reloadReelection": null,
+      "pivots": null
+    },
+    "parallel": []
+  },
+  "isolated": {
+    "executable": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+    "origin": "http://127.0.0.1:4449",
+    "desktop": {
+      "readyMs": 771.97567,
+      "resources": {
+        "htmlEncodedBytes": 31481,
+        "jsEncodedBytes": 18387510,
+        "jsDecodedBytes": 18387510,
+        "domNodes": 684
+      },
+      "jsHeapUsedBytes": 89152716,
+      "timings": {
+        "at-rest-context": {
+          "roundTripMs": {
+            "n": 4,
+            "min": 3.7656910000000607,
+            "p50": 4.6315470000008645,
+            "p95": 51.93982899999992,
+            "max": 51.93982899999992
+          },
+          "outgoingBytes": {
+            "n": 4,
+            "min": 97,
+            "p50": 97,
+            "p95": 342,
+            "max": 342
+          },
+          "incomingBytes": {
+            "n": 4,
+            "min": 631,
+            "p50": 631,
+            "p95": 6559,
+            "max": 6559
+          }
+        },
+        "at-rest-native-basis": {
+          "roundTripMs": {
+            "n": 1,
+            "min": 13.124792999999954,
+            "p50": 13.124792999999954,
+            "p95": 13.124792999999954,
+            "max": 13.124792999999954
+          },
+          "outgoingBytes": {
+            "n": 1,
+            "min": 398,
+            "p50": 398,
+            "p95": 398,
+            "max": 398
+          },
+          "incomingBytes": {
+            "n": 1,
+            "min": 95965,
+            "p50": 95965,
+            "p95": 95965,
+            "max": 95965
+          }
+        },
+        "at-rest-roundabout-read": {
+          "roundTripMs": {
+            "n": 12,
+            "min": 7.222803000000113,
+            "p50": 18.024546999999984,
+            "p95": 28.965204000000085,
+            "max": 28.965204000000085
+          },
+          "outgoingBytes": {
+            "n": 12,
+            "min": 424,
+            "p50": 424,
+            "p95": 424,
+            "max": 424
+          },
+          "incomingBytes": {
+            "n": 12,
+            "min": 49886,
+            "p50": 49886,
+            "p95": 50098,
+            "max": 50098
+          }
+        },
+        "at-rest-conjoint:elect": {
+          "roundTripMs": {
+            "n": 23,
+            "min": 27.978979999999865,
+            "p50": 33.23940300000049,
+            "p95": 36.16496599999982,
+            "max": 44.65333600000031
+          },
+          "outgoingBytes": {
+            "n": 23,
+            "min": 412,
+            "p50": 412,
+            "p95": 413,
+            "max": 413
+          },
+          "incomingBytes": {
+            "n": 23,
+            "min": 83859,
+            "p50": 83859,
+            "p95": 83860,
+            "max": 83860
+          }
+        },
+        "at-rest-conjoint:B": {
+          "roundTripMs": {
+            "n": 21,
+            "min": 23.513319000000592,
+            "p50": 25.7652879999996,
+            "p95": 28.360815999999886,
+            "max": 60.097992999999406
+          },
+          "outgoingBytes": {
+            "n": 21,
+            "min": 426,
+            "p50": 426,
+            "p95": 427,
+            "max": 427
+          },
+          "incomingBytes": {
+            "n": 21,
+            "min": 86812,
+            "p50": 86812,
+            "p95": 86813,
+            "max": 86813
+          }
+        },
+        "at-rest-conjoint:A": {
+          "roundTripMs": {
+            "n": 20,
+            "min": 23.33096599999999,
+            "p50": 24.790192999999817,
+            "p95": 26.664896000000226,
+            "max": 27.484910999999556
+          },
+          "outgoingBytes": {
+            "n": 20,
+            "min": 426,
+            "p50": 426,
+            "p95": 427,
+            "max": 427
+          },
+          "incomingBytes": {
+            "n": 20,
+            "min": 83859,
+            "p50": 83859,
+            "p95": 83860,
+            "max": 83860
+          }
+        },
+        "at-rest-conjoint:return": {
+          "roundTripMs": {
+            "n": 22,
+            "min": 10.160860999999386,
+            "p50": 14.26775600000019,
+            "p95": 30.26325199999974,
+            "max": 40.67243399999961
+          },
+          "outgoingBytes": {
+            "n": 22,
+            "min": 431,
+            "p50": 431,
+            "p95": 432,
+            "max": 432
+          },
+          "incomingBytes": {
+            "n": 22,
+            "min": 108,
+            "p50": 108,
+            "p95": 109,
+            "max": 109
+          }
+        }
+      },
+      "roundaboutDeterministic": true,
+      "exactEntryUnderDelay": true,
+      "staleAfterClose": true,
+      "reloadReelection": true,
+      "pivots": {
+        "keys": 24,
+        "wallMs": 183.03716600000007,
+        "measuredReadReplies": 1
+      }
+    },
+    "mobile": {
+      "readyMs": 650.1308950000002,
+      "resources": {
+        "htmlEncodedBytes": 31477,
+        "jsEncodedBytes": 18387510,
+        "jsDecodedBytes": 18387510,
+        "domNodes": 684
+      },
+      "jsHeapUsedBytes": 62966888,
+      "timings": {
+        "at-rest-context": {
+          "roundTripMs": {
+            "n": 2,
+            "min": 4.592797999999675,
+            "p50": 4.592797999999675,
+            "p95": 42.67242500000066,
+            "max": 42.67242500000066
+          },
+          "outgoingBytes": {
+            "n": 2,
+            "min": 97,
+            "p50": 97,
+            "p95": 342,
+            "max": 342
+          },
+          "incomingBytes": {
+            "n": 2,
+            "min": 631,
+            "p50": 631,
+            "p95": 6559,
+            "max": 6559
+          }
+        },
+        "at-rest-native-basis": {
+          "roundTripMs": {
+            "n": 1,
+            "min": 13.200254999999743,
+            "p50": 13.200254999999743,
+            "p95": 13.200254999999743,
+            "max": 13.200254999999743
+          },
+          "outgoingBytes": {
+            "n": 1,
+            "min": 398,
+            "p50": 398,
+            "p95": 398,
+            "max": 398
+          },
+          "incomingBytes": {
+            "n": 1,
+            "min": 95965,
+            "p50": 95965,
+            "p95": 95965,
+            "max": 95965
+          }
+        },
+        "at-rest-roundabout-read": {
+          "roundTripMs": {
+            "n": 12,
+            "min": 6.87677900000017,
+            "p50": 14.722104999998919,
+            "p95": 23.72681300000113,
+            "max": 23.72681300000113
+          },
+          "outgoingBytes": {
+            "n": 12,
+            "min": 424,
+            "p50": 424,
+            "p95": 424,
+            "max": 424
+          },
+          "incomingBytes": {
+            "n": 12,
+            "min": 49886,
+            "p50": 49886,
+            "p95": 50098,
+            "max": 50098
+          }
+        },
+        "at-rest-conjoint:elect": {
+          "roundTripMs": {
+            "n": 8,
+            "min": 24.545507000000725,
+            "p50": 28.135732000000644,
+            "p95": 33.76896599999964,
+            "max": 33.76896599999964
+          },
+          "outgoingBytes": {
+            "n": 8,
+            "min": 412,
+            "p50": 412,
+            "p95": 412,
+            "max": 412
+          },
+          "incomingBytes": {
+            "n": 8,
+            "min": 83859,
+            "p50": 83859,
+            "p95": 83859,
+            "max": 83859
+          }
+        },
+        "at-rest-conjoint:B": {
+          "roundTripMs": {
+            "n": 8,
+            "min": 24.807560999999623,
+            "p50": 26.805875000000015,
+            "p95": 27.69138700000076,
+            "max": 27.69138700000076
+          },
+          "outgoingBytes": {
+            "n": 8,
+            "min": 426,
+            "p50": 426,
+            "p95": 426,
+            "max": 426
+          },
+          "incomingBytes": {
+            "n": 8,
+            "min": 86812,
+            "p50": 86812,
+            "p95": 86812,
+            "max": 86812
+          }
+        },
+        "at-rest-conjoint:A": {
+          "roundTripMs": {
+            "n": 8,
+            "min": 23.28494099999989,
+            "p50": 24.07190400000036,
+            "p95": 26.749243999998725,
+            "max": 26.749243999998725
+          },
+          "outgoingBytes": {
+            "n": 8,
+            "min": 426,
+            "p50": 426,
+            "p95": 426,
+            "max": 426
+          },
+          "incomingBytes": {
+            "n": 8,
+            "min": 83859,
+            "p50": 83859,
+            "p95": 83859,
+            "max": 83859
+          }
+        },
+        "at-rest-conjoint:return": {
+          "roundTripMs": {
+            "n": 8,
+            "min": 8.675321000000622,
+            "p50": 10.360969000001205,
+            "p95": 15.278979000000618,
+            "max": 15.278979000000618
+          },
+          "outgoingBytes": {
+            "n": 8,
+            "min": 431,
+            "p50": 431,
+            "p95": 431,
+            "max": 431
+          },
+          "incomingBytes": {
+            "n": 8,
+            "min": 108,
+            "p50": 108,
+            "p95": 108,
+            "max": 108
+          }
+        }
+      },
+      "roundaboutDeterministic": true,
+      "exactEntryUnderDelay": null,
+      "staleAfterClose": null,
+      "reloadReelection": null,
+      "pivots": null
+    },
+    "parallel": [
+      {
+        "readyMs": 677.4760459999998,
+        "resources": {
+          "htmlEncodedBytes": 31472,
+          "jsEncodedBytes": 18387510,
+          "jsDecodedBytes": 18387510,
+          "domNodes": 684
+        },
+        "jsHeapUsedBytes": 49508516,
+        "timings": {
+          "at-rest-context": {
+            "roundTripMs": {
+              "n": 2,
+              "min": 3.4375099999997474,
+              "p50": 3.4375099999997474,
+              "p95": 49.781621999998606,
+              "max": 49.781621999998606
+            },
+            "outgoingBytes": {
+              "n": 2,
+              "min": 97,
+              "p50": 97,
+              "p95": 342,
+              "max": 342
+            },
+            "incomingBytes": {
+              "n": 2,
+              "min": 631,
+              "p50": 631,
+              "p95": 6559,
+              "max": 6559
+            }
+          },
+          "at-rest-native-basis": {
+            "roundTripMs": {
+              "n": 1,
+              "min": 9.59241800000018,
+              "p50": 9.59241800000018,
+              "p95": 9.59241800000018,
+              "max": 9.59241800000018
+            },
+            "outgoingBytes": {
+              "n": 1,
+              "min": 398,
+              "p50": 398,
+              "p95": 398,
+              "max": 398
+            },
+            "incomingBytes": {
+              "n": 1,
+              "min": 95965,
+              "p50": 95965,
+              "p95": 95965,
+              "max": 95965
+            }
+          },
+          "at-rest-roundabout-read": {
+            "roundTripMs": {
+              "n": 12,
+              "min": 9.414690999999948,
+              "p50": 21.975979999999254,
+              "p95": 38.35841900000014,
+              "max": 38.35841900000014
+            },
+            "outgoingBytes": {
+              "n": 12,
+              "min": 424,
+              "p50": 424,
+              "p95": 424,
+              "max": 424
+            },
+            "incomingBytes": {
+              "n": 12,
+              "min": 49886,
+              "p50": 49886,
+              "p95": 50098,
+              "max": 50098
+            }
+          },
+          "at-rest-conjoint:elect": {
+            "roundTripMs": {
+              "n": 4,
+              "min": 25.273086000001058,
+              "p50": 30.682668000001286,
+              "p95": 37.840266999999585,
+              "max": 37.840266999999585
+            },
+            "outgoingBytes": {
+              "n": 4,
+              "min": 412,
+              "p50": 412,
+              "p95": 412,
+              "max": 412
+            },
+            "incomingBytes": {
+              "n": 4,
+              "min": 83859,
+              "p50": 83859,
+              "p95": 83859,
+              "max": 83859
+            }
+          },
+          "at-rest-conjoint:B": {
+            "roundTripMs": {
+              "n": 4,
+              "min": 26.011225000000195,
+              "p50": 34.63627799999995,
+              "p95": 42.48942999999963,
+              "max": 42.48942999999963
+            },
+            "outgoingBytes": {
+              "n": 4,
+              "min": 426,
+              "p50": 426,
+              "p95": 426,
+              "max": 426
+            },
+            "incomingBytes": {
+              "n": 4,
+              "min": 86812,
+              "p50": 86812,
+              "p95": 86812,
+              "max": 86812
+            }
+          },
+          "at-rest-conjoint:A": {
+            "roundTripMs": {
+              "n": 4,
+              "min": 39.01198699999986,
+              "p50": 44.17277599999943,
+              "p95": 55.830919999998514,
+              "max": 55.830919999998514
+            },
+            "outgoingBytes": {
+              "n": 4,
+              "min": 426,
+              "p50": 426,
+              "p95": 426,
+              "max": 426
+            },
+            "incomingBytes": {
+              "n": 4,
+              "min": 83859,
+              "p50": 83859,
+              "p95": 83859,
+              "max": 83859
+            }
+          },
+          "at-rest-conjoint:return": {
+            "roundTripMs": {
+              "n": 3,
+              "min": 18.281929000000673,
+              "p50": 20.620984000001044,
+              "p95": 20.980709000001298,
+              "max": 20.980709000001298
+            },
+            "outgoingBytes": {
+              "n": 3,
+              "min": 431,
+              "p50": 431,
+              "p95": 431,
+              "max": 431
+            },
+            "incomingBytes": {
+              "n": 3,
+              "min": 108,
+              "p50": 108,
+              "p95": 108,
+              "max": 108
+            }
+          }
+        },
+        "roundaboutDeterministic": true,
+        "exactEntryUnderDelay": null,
+        "staleAfterClose": null,
+        "reloadReelection": null,
+        "pivots": null
+      },
+      {
+        "readyMs": 884.5748940000012,
+        "resources": {
+          "htmlEncodedBytes": 31480,
+          "jsEncodedBytes": 18387510,
+          "jsDecodedBytes": 18387510,
+          "domNodes": 684
+        },
+        "jsHeapUsedBytes": 42553220,
+        "timings": {
+          "at-rest-context": {
+            "roundTripMs": {
+              "n": 2,
+              "min": 4.433177999999316,
+              "p50": 4.433177999999316,
+              "p95": 84.61939299999904,
+              "max": 84.61939299999904
+            },
+            "outgoingBytes": {
+              "n": 2,
+              "min": 97,
+              "p50": 97,
+              "p95": 342,
+              "max": 342
+            },
+            "incomingBytes": {
+              "n": 2,
+              "min": 631,
+              "p50": 631,
+              "p95": 6559,
+              "max": 6559
+            }
+          },
+          "at-rest-native-basis": {
+            "roundTripMs": {
+              "n": 1,
+              "min": 11.93033800000012,
+              "p50": 11.93033800000012,
+              "p95": 11.93033800000012,
+              "max": 11.93033800000012
+            },
+            "outgoingBytes": {
+              "n": 1,
+              "min": 398,
+              "p50": 398,
+              "p95": 398,
+              "max": 398
+            },
+            "incomingBytes": {
+              "n": 1,
+              "min": 95965,
+              "p50": 95965,
+              "p95": 95965,
+              "max": 95965
+            }
+          },
+          "at-rest-roundabout-read": {
+            "roundTripMs": {
+              "n": 12,
+              "min": 11.590126000000964,
+              "p50": 28.906424999999217,
+              "p95": 50.59757300000092,
+              "max": 50.59757300000092
+            },
+            "outgoingBytes": {
+              "n": 12,
+              "min": 424,
+              "p50": 424,
+              "p95": 424,
+              "max": 424
+            },
+            "incomingBytes": {
+              "n": 12,
+              "min": 49886,
+              "p50": 49886,
+              "p95": 50098,
+              "max": 50098
+            }
+          },
+          "at-rest-conjoint:elect": {
+            "roundTripMs": {
+              "n": 4,
+              "min": 34.499447000000146,
+              "p50": 36.49729400000069,
+              "p95": 44.667992999999115,
+              "max": 44.667992999999115
+            },
+            "outgoingBytes": {
+              "n": 4,
+              "min": 412,
+              "p50": 412,
+              "p95": 412,
+              "max": 412
+            },
+            "incomingBytes": {
+              "n": 4,
+              "min": 83859,
+              "p50": 83859,
+              "p95": 83859,
+              "max": 83859
+            }
+          },
+          "at-rest-conjoint:B": {
+            "roundTripMs": {
+              "n": 4,
+              "min": 38.164411000001564,
+              "p50": 39.787711999999374,
+              "p95": 248.18199599999934,
+              "max": 248.18199599999934
+            },
+            "outgoingBytes": {
+              "n": 4,
+              "min": 426,
+              "p50": 426,
+              "p95": 426,
+              "max": 426
+            },
+            "incomingBytes": {
+              "n": 4,
+              "min": 86812,
+              "p50": 86812,
+              "p95": 86812,
+              "max": 86812
+            }
+          },
+          "at-rest-conjoint:A": {
+            "roundTripMs": {
+              "n": 4,
+              "min": 29.155061999997997,
+              "p50": 40.59277699999984,
+              "p95": 374.4439489999986,
+              "max": 374.4439489999986
+            },
+            "outgoingBytes": {
+              "n": 4,
+              "min": 426,
+              "p50": 426,
+              "p95": 426,
+              "max": 426
+            },
+            "incomingBytes": {
+              "n": 4,
+              "min": 83859,
+              "p50": 83859,
+              "p95": 83859,
+              "max": 83859
+            }
+          },
+          "at-rest-conjoint:return": {
+            "roundTripMs": {
+              "n": 3,
+              "min": 19.555592000000615,
+              "p50": 125.4699870000004,
+              "p95": 145.03964199999973,
+              "max": 145.03964199999973
+            },
+            "outgoingBytes": {
+              "n": 3,
+              "min": 431,
+              "p50": 431,
+              "p95": 431,
+              "max": 431
+            },
+            "incomingBytes": {
+              "n": 3,
+              "min": 108,
+              "p50": 108,
+              "p95": 108,
+              "max": 108
+            }
+          }
+        },
+        "roundaboutDeterministic": true,
+        "exactEntryUnderDelay": null,
+        "staleAfterClose": null,
+        "reloadReelection": null,
+        "pivots": null
+      },
+      {
+        "readyMs": 910.792093,
+        "resources": {
+          "htmlEncodedBytes": 31476,
+          "jsEncodedBytes": 18387510,
+          "jsDecodedBytes": 18387510,
+          "domNodes": 684
+        },
+        "jsHeapUsedBytes": 55587572,
+        "timings": {
+          "at-rest-context": {
+            "roundTripMs": {
+              "n": 2,
+              "min": 3.2021199999999226,
+              "p50": 3.2021199999999226,
+              "p95": 108.82849799999894,
+              "max": 108.82849799999894
+            },
+            "outgoingBytes": {
+              "n": 2,
+              "min": 97,
+              "p50": 97,
+              "p95": 342,
+              "max": 342
+            },
+            "incomingBytes": {
+              "n": 2,
+              "min": 631,
+              "p50": 631,
+              "p95": 6559,
+              "max": 6559
+            }
+          },
+          "at-rest-native-basis": {
+            "roundTripMs": {
+              "n": 1,
+              "min": 15.285814999999275,
+              "p50": 15.285814999999275,
+              "p95": 15.285814999999275,
+              "max": 15.285814999999275
+            },
+            "outgoingBytes": {
+              "n": 1,
+              "min": 398,
+              "p50": 398,
+              "p95": 398,
+              "max": 398
+            },
+            "incomingBytes": {
+              "n": 1,
+              "min": 95965,
+              "p50": 95965,
+              "p95": 95965,
+              "max": 95965
+            }
+          },
+          "at-rest-roundabout-read": {
+            "roundTripMs": {
+              "n": 12,
+              "min": 23.45364900000095,
+              "p50": 31.52624199999991,
+              "p95": 48.66053699999975,
+              "max": 48.66053699999975
+            },
+            "outgoingBytes": {
+              "n": 12,
+              "min": 424,
+              "p50": 424,
+              "p95": 424,
+              "max": 424
+            },
+            "incomingBytes": {
+              "n": 12,
+              "min": 49886,
+              "p50": 49886,
+              "p95": 50098,
+              "max": 50098
+            }
+          },
+          "at-rest-conjoint:elect": {
+            "roundTripMs": {
+              "n": 4,
+              "min": 30.385637999999744,
+              "p50": 35.39146900000196,
+              "p95": 45.17288000000008,
+              "max": 45.17288000000008
+            },
+            "outgoingBytes": {
+              "n": 4,
+              "min": 412,
+              "p50": 412,
+              "p95": 412,
+              "max": 412
+            },
+            "incomingBytes": {
+              "n": 4,
+              "min": 83859,
+              "p50": 83859,
+              "p95": 83859,
+              "max": 83859
+            }
+          },
+          "at-rest-conjoint:B": {
+            "roundTripMs": {
+              "n": 4,
+              "min": 34.84573000000091,
+              "p50": 35.975374999999985,
+              "p95": 243.88408300000083,
+              "max": 243.88408300000083
+            },
+            "outgoingBytes": {
+              "n": 4,
+              "min": 426,
+              "p50": 426,
+              "p95": 426,
+              "max": 426
+            },
+            "incomingBytes": {
+              "n": 4,
+              "min": 86812,
+              "p50": 86812,
+              "p95": 86812,
+              "max": 86812
+            }
+          },
+          "at-rest-conjoint:A": {
+            "roundTripMs": {
+              "n": 4,
+              "min": 26.581990999999107,
+              "p50": 40.84434799999872,
+              "p95": 372.5010600000005,
+              "max": 372.5010600000005
+            },
+            "outgoingBytes": {
+              "n": 4,
+              "min": 426,
+              "p50": 426,
+              "p95": 426,
+              "max": 426
+            },
+            "incomingBytes": {
+              "n": 4,
+              "min": 83859,
+              "p50": 83859,
+              "p95": 83859,
+              "max": 83859
+            }
+          },
+          "at-rest-conjoint:return": {
+            "roundTripMs": {
+              "n": 3,
+              "min": 24.977292999999918,
+              "p50": 125.73089900000014,
+              "p95": 143.87881899999957,
+              "max": 143.87881899999957
+            },
+            "outgoingBytes": {
+              "n": 3,
+              "min": 431,
+              "p50": 431,
+              "p95": 431,
+              "max": 431
+            },
+            "incomingBytes": {
+              "n": 3,
+              "min": 108,
+              "p50": 108,
+              "p95": 108,
+              "max": 108
+            }
+          }
+        },
+        "roundaboutDeterministic": true,
+        "exactEntryUnderDelay": null,
+        "staleAfterClose": null,
+        "reloadReelection": null,
+        "pivots": null
+      },
+      {
+        "readyMs": 920.2743589999991,
+        "resources": {
+          "htmlEncodedBytes": 31475,
+          "jsEncodedBytes": 18387510,
+          "jsDecodedBytes": 18387510,
+          "domNodes": 684
+        },
+        "jsHeapUsedBytes": 52741572,
+        "timings": {
+          "at-rest-context": {
+            "roundTripMs": {
+              "n": 2,
+              "min": 3.6144289999992907,
+              "p50": 3.6144289999992907,
+              "p95": 100.99807099999998,
+              "max": 100.99807099999998
+            },
+            "outgoingBytes": {
+              "n": 2,
+              "min": 97,
+              "p50": 97,
+              "p95": 342,
+              "max": 342
+            },
+            "incomingBytes": {
+              "n": 2,
+              "min": 631,
+              "p50": 631,
+              "p95": 6559,
+              "max": 6559
+            }
+          },
+          "at-rest-native-basis": {
+            "roundTripMs": {
+              "n": 1,
+              "min": 14.107866000000286,
+              "p50": 14.107866000000286,
+              "p95": 14.107866000000286,
+              "max": 14.107866000000286
+            },
+            "outgoingBytes": {
+              "n": 1,
+              "min": 398,
+              "p50": 398,
+              "p95": 398,
+              "max": 398
+            },
+            "incomingBytes": {
+              "n": 1,
+              "min": 95965,
+              "p50": 95965,
+              "p95": 95965,
+              "max": 95965
+            }
+          },
+          "at-rest-roundabout-read": {
+            "roundTripMs": {
+              "n": 12,
+              "min": 13.24946699999964,
+              "p50": 29.537835999999515,
+              "p95": 47.4239439999983,
+              "max": 47.4239439999983
+            },
+            "outgoingBytes": {
+              "n": 12,
+              "min": 424,
+              "p50": 424,
+              "p95": 424,
+              "max": 424
+            },
+            "incomingBytes": {
+              "n": 12,
+              "min": 49886,
+              "p50": 49886,
+              "p95": 50098,
+              "max": 50098
+            }
+          },
+          "at-rest-conjoint:elect": {
+            "roundTripMs": {
+              "n": 4,
+              "min": 32.14949499999966,
+              "p50": 32.368937999999616,
+              "p95": 45.94082200000048,
+              "max": 45.94082200000048
+            },
+            "outgoingBytes": {
+              "n": 4,
+              "min": 412,
+              "p50": 412,
+              "p95": 412,
+              "max": 412
+            },
+            "incomingBytes": {
+              "n": 4,
+              "min": 83859,
+              "p50": 83859,
+              "p95": 83859,
+              "max": 83859
+            }
+          },
+          "at-rest-conjoint:B": {
+            "roundTripMs": {
+              "n": 4,
+              "min": 33.29882599999837,
+              "p50": 37.2074990000001,
+              "p95": 45.82834600000024,
+              "max": 45.82834600000024
+            },
+            "outgoingBytes": {
+              "n": 4,
+              "min": 426,
+              "p50": 426,
+              "p95": 426,
+              "max": 426
+            },
+            "incomingBytes": {
+              "n": 4,
+              "min": 86812,
+              "p50": 86812,
+              "p95": 86812,
+              "max": 86812
+            }
+          },
+          "at-rest-conjoint:A": {
+            "roundTripMs": {
+              "n": 4,
+              "min": 38.39089400000012,
+              "p50": 41.481831000000966,
+              "p95": 54.13320399999975,
+              "max": 54.13320399999975
+            },
+            "outgoingBytes": {
+              "n": 4,
+              "min": 426,
+              "p50": 426,
+              "p95": 426,
+              "max": 426
+            },
+            "incomingBytes": {
+              "n": 4,
+              "min": 83859,
+              "p50": 83859,
+              "p95": 83859,
+              "max": 83859
+            }
+          },
+          "at-rest-conjoint:return": {
+            "roundTripMs": {
+              "n": 4,
+              "min": 13.972893000001932,
+              "p50": 29.259852999999566,
+              "p95": 126.29522300000099,
+              "max": 126.29522300000099
+            },
+            "outgoingBytes": {
+              "n": 4,
+              "min": 431,
+              "p50": 431,
+              "p95": 431,
+              "max": 431
+            },
+            "incomingBytes": {
+              "n": 4,
+              "min": 108,
+              "p50": 108,
+              "p95": 108,
+              "max": 108
+            }
+          }
+        },
+        "roundaboutDeterministic": true,
+        "exactEntryUnderDelay": null,
+        "staleAfterClose": null,
+        "reloadReelection": null,
+        "pivots": null
+      }
+    ]
+  }
+}

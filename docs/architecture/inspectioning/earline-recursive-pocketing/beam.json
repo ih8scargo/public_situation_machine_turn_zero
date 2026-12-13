@@ -1,0 +1,1252 @@
+{
+  "acquisition_workloads": {
+    "exact_committed_retry": {
+      "reductions": {
+        "max": 123554,
+        "min": 119207,
+        "n": 16,
+        "p50": 121497,
+        "p95": 123554
+      },
+      "microseconds": {
+        "max": 1713,
+        "min": 1520,
+        "n": 16,
+        "p50": 1555,
+        "p95": 1713
+      },
+      "locks": {
+        "max": 1,
+        "min": 1,
+        "n": 16,
+        "p50": 1,
+        "p95": 1
+      },
+      "queries": {
+        "max": 4,
+        "min": 4,
+        "n": 16,
+        "p50": 4,
+        "p95": 4
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 16,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_before": {
+        "max": 5116112,
+        "min": 1583392,
+        "n": 16,
+        "p50": 3199456,
+        "p95": 5116112
+      },
+      "process_memory_bytes_after": {
+        "max": 4808848,
+        "min": 1097096,
+        "n": 16,
+        "p50": 2948248,
+        "p95": 4808848
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 16,
+        "p50": 2,
+        "p95": 2
+      },
+      "lock_query_us": {
+        "max": 1252,
+        "min": 1095,
+        "n": 16,
+        "p50": 1126,
+        "p95": 1252
+      },
+      "pool_queue_us": {
+        "max": 17,
+        "min": 12,
+        "n": 16,
+        "p50": 15,
+        "p95": 17
+      }
+    },
+    "existing_first_turn": {
+      "reductions": {
+        "max": 298441,
+        "min": 294413,
+        "n": 16,
+        "p50": 298306,
+        "p95": 298441
+      },
+      "microseconds": {
+        "max": 5087,
+        "min": 4168,
+        "n": 16,
+        "p50": 4352,
+        "p95": 5087
+      },
+      "locks": {
+        "max": 1,
+        "min": 1,
+        "n": 16,
+        "p50": 1,
+        "p95": 1
+      },
+      "queries": {
+        "max": 5,
+        "min": 5,
+        "n": 16,
+        "p50": 5,
+        "p95": 5
+      },
+      "writes": {
+        "max": 1,
+        "min": 1,
+        "n": 16,
+        "p50": 1,
+        "p95": 1
+      },
+      "process_memory_bytes_before": {
+        "max": 4763808,
+        "min": 1214192,
+        "n": 16,
+        "p50": 2951744,
+        "p95": 4763808
+      },
+      "process_memory_bytes_after": {
+        "max": 5116112,
+        "min": 1583392,
+        "n": 16,
+        "p50": 3199456,
+        "p95": 5116112
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 16,
+        "p50": 2,
+        "p95": 2
+      },
+      "lock_query_us": {
+        "max": 277,
+        "min": 203,
+        "n": 16,
+        "p50": 227,
+        "p95": 277
+      },
+      "pool_queue_us": {
+        "max": 17,
+        "min": 11,
+        "n": 16,
+        "p50": 13,
+        "p95": 17
+      }
+    },
+    "existing_second_turn": {
+      "reductions": {
+        "max": 471772,
+        "min": 461232,
+        "n": 16,
+        "p50": 466027,
+        "p95": 471772
+      },
+      "microseconds": {
+        "max": 9569,
+        "min": 8527,
+        "n": 16,
+        "p50": 8870,
+        "p95": 9569
+      },
+      "locks": {
+        "max": 1,
+        "min": 1,
+        "n": 16,
+        "p50": 1,
+        "p95": 1
+      },
+      "queries": {
+        "max": 5,
+        "min": 5,
+        "n": 16,
+        "p50": 5,
+        "p95": 5
+      },
+      "writes": {
+        "max": 1,
+        "min": 1,
+        "n": 16,
+        "p50": 1,
+        "p95": 1
+      },
+      "process_memory_bytes_before": {
+        "max": 5751728,
+        "min": 1983984,
+        "n": 16,
+        "p50": 3532224,
+        "p95": 5751728
+      },
+      "process_memory_bytes_after": {
+        "max": 5716968,
+        "min": 2592992,
+        "n": 16,
+        "p50": 3584208,
+        "p95": 5716968
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 16,
+        "p50": 2,
+        "p95": 2
+      },
+      "lock_query_us": {
+        "max": 1584,
+        "min": 1205,
+        "n": 16,
+        "p50": 1420,
+        "p95": 1584
+      },
+      "pool_queue_us": {
+        "max": 24,
+        "min": 12,
+        "n": 16,
+        "p50": 13,
+        "p95": 24
+      }
+    },
+    "simultaneous_same_owner_replay": {
+      "reductions": {
+        "max": 125391,
+        "min": 125184,
+        "n": 8,
+        "p50": 125377,
+        "p95": 125391
+      },
+      "microseconds": {
+        "max": 6988,
+        "min": 6419,
+        "n": 8,
+        "p50": 6510,
+        "p95": 6988
+      },
+      "locks": {
+        "max": 1,
+        "min": 1,
+        "n": 8,
+        "p50": 1,
+        "p95": 1
+      },
+      "queries": {
+        "max": 4,
+        "min": 4,
+        "n": 8,
+        "p50": 4,
+        "p95": 4
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 8,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_before": {
+        "max": 34448,
+        "min": 34448,
+        "n": 8,
+        "p50": 34448,
+        "p95": 34448
+      },
+      "process_memory_bytes_after": {
+        "max": 756312,
+        "min": 430856,
+        "n": 8,
+        "p50": 756312,
+        "p95": 756312
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 8,
+        "p50": 2,
+        "p95": 2
+      },
+      "lock_query_us": {
+        "max": 6250,
+        "min": 5789,
+        "n": 8,
+        "p50": 5970,
+        "p95": 6250
+      },
+      "pool_queue_us": {
+        "max": 48,
+        "min": 15,
+        "n": 8,
+        "p50": 27,
+        "p95": 48
+      }
+    },
+    "simultaneous_same_owner_writer": {
+      "reductions": {
+        "max": 305672,
+        "min": 304890,
+        "n": 8,
+        "p50": 305591,
+        "p95": 305672
+      },
+      "microseconds": {
+        "max": 5605,
+        "min": 5047,
+        "n": 8,
+        "p50": 5146,
+        "p95": 5605
+      },
+      "locks": {
+        "max": 1,
+        "min": 1,
+        "n": 8,
+        "p50": 1,
+        "p95": 1
+      },
+      "queries": {
+        "max": 5,
+        "min": 5,
+        "n": 8,
+        "p50": 5,
+        "p95": 5
+      },
+      "writes": {
+        "max": 1,
+        "min": 1,
+        "n": 8,
+        "p50": 1,
+        "p95": 1
+      },
+      "process_memory_bytes_before": {
+        "max": 34448,
+        "min": 34448,
+        "n": 8,
+        "p50": 34448,
+        "p95": 34448
+      },
+      "process_memory_bytes_after": {
+        "max": 1608016,
+        "min": 1580408,
+        "n": 8,
+        "p50": 1580408,
+        "p95": 1608016
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 8,
+        "p50": 2,
+        "p95": 2
+      },
+      "lock_query_us": {
+        "max": 493,
+        "min": 290,
+        "n": 8,
+        "p50": 311,
+        "p95": 493
+      },
+      "pool_queue_us": {
+        "max": 33,
+        "min": 16,
+        "n": 8,
+        "p50": 22,
+        "p95": 33
+      }
+    }
+  },
+  "controls": {
+    "dynamic_recursive_writer": "absent",
+    "eight_concurrent_pairs_have_one_receipt_each": true,
+    "held_row_and_empty_cabinet_after_reads": true,
+    "scope_skip_and_invalid_revision_refused": true,
+    "two_acquired_turns_bind_different_stock_file_depths": true
+  },
+  "executable": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "ordinary_stock": {
+    "conjoint_A_json_bytes": 83626,
+    "scene_json_bytes": 62586,
+    "spatial_stations": 145
+  },
+  "parallel_fashioning_and_read": {
+    "fashioning": {
+      "reductions": {
+        "max": 35012,
+        "min": 35005,
+        "n": 12,
+        "p50": 35012,
+        "p95": 35012
+      },
+      "microseconds": {
+        "max": 1325,
+        "min": 1025,
+        "n": 12,
+        "p50": 1186,
+        "p95": 1325
+      },
+      "locks": {
+        "max": 1,
+        "min": 1,
+        "n": 12,
+        "p50": 1,
+        "p95": 1
+      },
+      "queries": {
+        "max": 5,
+        "min": 5,
+        "n": 12,
+        "p50": 5,
+        "p95": 5
+      },
+      "writes": {
+        "max": 1,
+        "min": 1,
+        "n": 12,
+        "p50": 1,
+        "p95": 1
+      },
+      "process_memory_bytes_before": {
+        "max": 2832,
+        "min": 2832,
+        "n": 12,
+        "p50": 2832,
+        "p95": 2832
+      },
+      "process_memory_bytes_after": {
+        "max": 380640,
+        "min": 380640,
+        "n": 12,
+        "p50": 380640,
+        "p95": 380640
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 12,
+        "p50": 2,
+        "p95": 2
+      },
+      "lock_query_us": {
+        "max": 339,
+        "min": 245,
+        "n": 12,
+        "p50": 279,
+        "p95": 339
+      },
+      "pool_queue_us": {
+        "max": 65,
+        "min": 31,
+        "n": 12,
+        "p50": 39,
+        "p95": 65
+      }
+    },
+    "other_owner_regard": {
+      "reductions": {
+        "max": 10886,
+        "min": 10522,
+        "n": 12,
+        "p50": 10522,
+        "p95": 10886
+      },
+      "microseconds": {
+        "max": 631,
+        "min": 316,
+        "n": 12,
+        "p50": 365,
+        "p95": 631
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 12,
+        "p50": 0,
+        "p95": 0
+      },
+      "queries": {
+        "max": 2,
+        "min": 2,
+        "n": 12,
+        "p50": 2,
+        "p95": 2
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 12,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_before": {
+        "max": 4762864,
+        "min": 4731584,
+        "n": 12,
+        "p50": 4732776,
+        "p95": 4762864
+      },
+      "process_memory_bytes_after": {
+        "max": 4770024,
+        "min": 4721216,
+        "n": 12,
+        "p50": 4744120,
+        "p95": 4770024
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 12,
+        "p50": 2,
+        "p95": 2
+      },
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 12,
+        "p50": 0,
+        "p95": 0
+      },
+      "pool_queue_us": {
+        "max": 53,
+        "min": 31,
+        "n": 12,
+        "p50": 35,
+        "p95": 53
+      }
+    }
+  },
+  "read_workloads": {
+    "conjoint_geometry_A": {
+      "reductions": {
+        "max": 1755589,
+        "min": 1753778,
+        "n": 30,
+        "p50": 1754217,
+        "p95": 1755222
+      },
+      "microseconds": {
+        "max": 18104,
+        "min": 16077,
+        "n": 30,
+        "p50": 16671,
+        "p95": 17583
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "queries": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_before": {
+        "max": 2925672,
+        "min": 1158128,
+        "n": 30,
+        "p50": 1159312,
+        "p95": 1160480
+      },
+      "process_memory_bytes_after": {
+        "max": 1160480,
+        "min": 1158128,
+        "n": 30,
+        "p50": 1159312,
+        "p95": 1160480
+      },
+      "reads": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "pool_queue_us": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      }
+    },
+    "conjoint_geometry_A_and_jason": {
+      "reductions": {
+        "max": 1832423,
+        "min": 1816076,
+        "n": 30,
+        "p50": 1823178,
+        "p95": 1828850
+      },
+      "microseconds": {
+        "max": 18992,
+        "min": 17186,
+        "n": 30,
+        "p50": 17953,
+        "p95": 18876
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "queries": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_before": {
+        "max": 3171096,
+        "min": 997056,
+        "n": 30,
+        "p50": 3169336,
+        "p95": 3171096
+      },
+      "process_memory_bytes_after": {
+        "max": 3171096,
+        "min": 997056,
+        "n": 30,
+        "p50": 3169336,
+        "p95": 3171096
+      },
+      "reads": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "pool_queue_us": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      }
+    },
+    "manifest_root_descriptor": {
+      "reductions": {
+        "max": 2851,
+        "min": 2750,
+        "n": 100,
+        "p50": 2851,
+        "p95": 2851
+      },
+      "microseconds": {
+        "max": 16,
+        "min": 10,
+        "n": 100,
+        "p50": 13,
+        "p95": 14
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "queries": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_before": {
+        "max": 19216384,
+        "min": 19047688,
+        "n": 100,
+        "p50": 19131184,
+        "p95": 19207864
+      },
+      "process_memory_bytes_after": {
+        "max": 19218088,
+        "min": 19049392,
+        "n": 100,
+        "p50": 19132888,
+        "p95": 19209568
+      },
+      "reads": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "pool_queue_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      }
+    },
+    "owner_depth_1_file": {
+      "reductions": {
+        "max": 10317,
+        "min": 10007,
+        "n": 100,
+        "p50": 10007,
+        "p95": 10302
+      },
+      "microseconds": {
+        "max": 579,
+        "min": 195,
+        "n": 100,
+        "p50": 212,
+        "p95": 263
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "queries": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_before": {
+        "max": 1828960,
+        "min": 1804440,
+        "n": 100,
+        "p50": 1816264,
+        "p95": 1827984
+      },
+      "process_memory_bytes_after": {
+        "max": 1828960,
+        "min": 1804440,
+        "n": 100,
+        "p50": 1816264,
+        "p95": 1827984
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "pool_queue_us": {
+        "max": 19,
+        "min": 6,
+        "n": 100,
+        "p50": 7,
+        "p95": 15
+      }
+    },
+    "owner_depth_2_file": {
+      "reductions": {
+        "max": 10832,
+        "min": 10522,
+        "n": 100,
+        "p50": 10522,
+        "p95": 10822
+      },
+      "microseconds": {
+        "max": 580,
+        "min": 199,
+        "n": 100,
+        "p50": 213,
+        "p95": 254
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "queries": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_before": {
+        "max": 1827128,
+        "min": 1804208,
+        "n": 100,
+        "p50": 1815552,
+        "p95": 1826896
+      },
+      "process_memory_bytes_after": {
+        "max": 1827128,
+        "min": 1804208,
+        "n": 100,
+        "p50": 1815552,
+        "p95": 1826896
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "pool_queue_us": {
+        "max": 31,
+        "min": 6,
+        "n": 100,
+        "p50": 7,
+        "p95": 16
+      }
+    },
+    "owner_depth_2_rejected_skip": {
+      "reductions": {
+        "max": 10185,
+        "min": 9885,
+        "n": 100,
+        "p50": 9886,
+        "p95": 10185
+      },
+      "microseconds": {
+        "max": 344,
+        "min": 189,
+        "n": 100,
+        "p50": 203,
+        "p95": 266
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "queries": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_before": {
+        "max": 1830544,
+        "min": 1804208,
+        "n": 100,
+        "p50": 1815552,
+        "p95": 1830168
+      },
+      "process_memory_bytes_after": {
+        "max": 1830544,
+        "min": 1804208,
+        "n": 100,
+        "p50": 1815552,
+        "p95": 1830168
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "pool_queue_us": {
+        "max": 23,
+        "min": 6,
+        "n": 100,
+        "p50": 7,
+        "p95": 15
+      }
+    },
+    "owner_depth_2_same_parent_other_branch": {
+      "reductions": {
+        "max": 10886,
+        "min": 10576,
+        "n": 100,
+        "p50": 10576,
+        "p95": 10871
+      },
+      "microseconds": {
+        "max": 425,
+        "min": 201,
+        "n": 100,
+        "p50": 219,
+        "p95": 287
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "queries": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_before": {
+        "max": 1826896,
+        "min": 1804208,
+        "n": 100,
+        "p50": 1815552,
+        "p95": 1826896
+      },
+      "process_memory_bytes_after": {
+        "max": 1826896,
+        "min": 1804208,
+        "n": 100,
+        "p50": 1815552,
+        "p95": 1826896
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "pool_queue_us": {
+        "max": 14,
+        "min": 6,
+        "n": 100,
+        "p50": 7,
+        "p95": 12
+      }
+    },
+    "owner_root_folder": {
+      "reductions": {
+        "max": 12901,
+        "min": 9872,
+        "n": 100,
+        "p50": 9872,
+        "p95": 10172
+      },
+      "microseconds": {
+        "max": 536,
+        "min": 189,
+        "n": 100,
+        "p50": 210,
+        "p95": 317
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "queries": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_before": {
+        "max": 1830544,
+        "min": 625080,
+        "n": 100,
+        "p50": 1815552,
+        "p95": 1830168
+      },
+      "process_memory_bytes_after": {
+        "max": 1830544,
+        "min": 636424,
+        "n": 100,
+        "p50": 1815552,
+        "p95": 1830168
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "pool_queue_us": {
+        "max": 168,
+        "min": 6,
+        "n": 100,
+        "p50": 7,
+        "p95": 15
+      }
+    },
+    "roundabout_archive_listing": {
+      "reductions": {
+        "max": 462,
+        "min": 362,
+        "n": 100,
+        "p50": 362,
+        "p95": 362
+      },
+      "microseconds": {
+        "max": 5,
+        "min": 1,
+        "n": 100,
+        "p50": 1,
+        "p95": 2
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "queries": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_before": {
+        "max": 1804208,
+        "min": 1804208,
+        "n": 100,
+        "p50": 1804208,
+        "p95": 1804208
+      },
+      "process_memory_bytes_after": {
+        "max": 1804208,
+        "min": 1804208,
+        "n": 100,
+        "p50": 1804208,
+        "p95": 1804208
+      },
+      "reads": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "pool_queue_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      }
+    },
+    "roundabout_signed_spatial": {
+      "reductions": {
+        "max": 42056,
+        "min": 41944,
+        "n": 100,
+        "p50": 42052,
+        "p95": 42055
+      },
+      "microseconds": {
+        "max": 395,
+        "min": 82,
+        "n": 100,
+        "p50": 83,
+        "p95": 95
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "queries": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_before": {
+        "max": 1865024,
+        "min": 1863248,
+        "n": 100,
+        "p50": 1863328,
+        "p95": 1863696
+      },
+      "process_memory_bytes_after": {
+        "max": 1864176,
+        "min": 1863248,
+        "n": 100,
+        "p50": 1863328,
+        "p95": 1863696
+      },
+      "reads": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "pool_queue_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      }
+    }
+  },
+  "runtime": {
+    "elixir": "1.18.3",
+    "otp": "27",
+    "schedulers": 4,
+    "word_size": 8
+  }
+}
