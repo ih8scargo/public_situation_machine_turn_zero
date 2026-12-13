@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · Groundward Projectioning and Collar, measured interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/be75024b94cb921fc3d0cb6769590eca00afa03f/docs/engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/README.md) files the Fourth-leg candidate controls, signed route, two-TURN Collar and reversible Return.
+
 [Bill Sixteenth · Collar and Sail Cloth Addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ad9fa31e71586a8fac7a52b49ec208a620420e0f/docs/correspondencing/bill-sixteenth-collar-sail-cloth-addendum-2026-12-12.md) continues the Groundward Projectioning Inspectioning through the signed Collar, four Cloth purchases and successive TURNs.
 
 [Bill Sixteenth · Groundward Projectioning, first Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2cad6fc87713004ebc0996974de6af238af08dfd/docs/engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/checkpoint.md) registers the three Computer offices and first signed route controls.
