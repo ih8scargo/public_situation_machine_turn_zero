@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Earline · signed conjoint geometric atlas plates](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31c73b19ec1c9b5988ca75fc930c74211c45e15c/docs/architecture/inspectioning/earline-conjoint-atlas/plates-checkpoint.md) Five color-coded plates and an independent native candidate distinguish the receiving Square from coincident sample /5 and retain the supported Cloth-to-COB-to-WEDGING hold.
+
 [Earline · Conjoint atlas, first source checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1fef1bf209bd5711dce522bf2b5d356486a4eafd/docs/architecture/inspectioning/earline-conjoint-atlas/checkpoint.md) establishes the Cloth, WEDGING, HERE and Filing source distinction and records Bill’s latest checkpoints.
 
 [Bill Seventeenth · Needle–Mixing Region first checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/053c1df7c3d6e20b2325c3ce17dbcb2cd09c87e1/docs/engineering/hardening-appliance-hallway/one-appliance/needle-mixing-conjoint/checkpoint.md) files the original ON-ON Inscriptioning and signed station residuals. [Measured sections and finite controls](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a8e28380249a8b73aaea5848a40f5a2d8b79ff42/docs/engineering/hardening-appliance-hallway/one-appliance/needle-mixing-conjoint/sections.svg) files the five inherited half-sections and backed-off Valve comparison. The Inspectioning remains read-only.
