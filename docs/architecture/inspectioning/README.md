@@ -335,3 +335,5 @@ The source authority is [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md)
 - [Earline — Recursive Pocketing and Computational Efficiency Qualificationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b909416ecb62f4c324da3097375fe896a202e7a4/docs/correspondencing/earline-recursive-pocketing-and-computational-efficiency-2026-12-13.md) — Human-issued independent audit.
 
 - [Human Appointmenting — Needle PIVOTING ON the Seat Cushion](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12821bd4c151322b8133832e03c69e11844aeae3/docs/correspondencing/seat-cushion-needle-pivot-appointmenting-2026-12-13.md) — Appointed pivot locality and conjoint closing course.
+
+- [Bill Seventeenth — Thirty-Third closing revision](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1b25cdb5e13fa477049db93d3b20c3979dd2ebf8/docs/correspondencing/bill-seventeenth-thirty-third-closing-recommissioning-2026-12-13.md) — Human-issued continued Composementing.
