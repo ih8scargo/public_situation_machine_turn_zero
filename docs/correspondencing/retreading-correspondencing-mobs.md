@@ -2374,3 +2374,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## Bill Sixteenth — Central Ray FOR Regarding — December 12, 2026
 
 [Recommissioning](bill-sixteenth-central-ray-pittoning-recommissioning-2026-12-12.md): seated Human XT→YT, exploratory glass/screen central incidence, PITTONING ON-ON, exact historical recovery and integration of EARLINE's latest Return. Human furnishing pending.
+
+
+## December 12 — Letter Bar and THREE Us
+
+[Bill Sixteenth Resolutioning Addendum](bill-sixteenth-letter-bar-three-us-addendum-2026-12-12.md): Human hypothesis, 26→25, fixed Middle U, ZEROETH Bearinging, I11/UAT/I16, half/full extent and central RE-PINNING. Pending Human furnishing; no new geometric appointment.
