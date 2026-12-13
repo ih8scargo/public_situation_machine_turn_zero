@@ -1,0 +1,15 @@
+# Earline · Inscriptioning FOR Lawful Operationing preflight
+
+December 13, 2026. The [Human commissioning][authority] asks what can lawfully be done FROM HERE. This is a read-only proposal toward future Gobbs wiring. The existing port 4402 serves `e2da875baafdca514c1bd1a4196444c2a83a12a5` in the constitutional-succession presentation. The published baseline is `99ea3c8fb62c79b1245392dd601c316c85eff7b6`. Its authenticated Return and agent authorship witness follows Earline's earlier open docket. Gobbs's continuing Toy Box branch reached exact checkpoint `28c8425ec29890432edca39ae577315e1ecb21fe` at discovery. Its developing rehearsal retains a separate source identity from the ordinary entrance. [Authenticated Return and Slate][gobbs] · [Developing Toy Box commit][work] · [Human Toy Box addendum][addendum]
+
+The [pre-round declaration](../../constitutional-invariants/rounds/earline-lawful-inscriptioning/entry.json) records the served build, retained geometry `b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741`, and all 145 inherited identities and 14 adopted offices. Retreading begins with the [Geometry RE-Surfacing Table](../../geometry/README.md), [impact ledger](../../geometry/impact-ledger.md), [Circumambulationing register](../one-working-machine/circumambulationing.md), [historical 86-office inventory](../one-working-machine/architectural-accounting/toy-box-reconciliation.md) and [Earline’s integration course][prior].
+
+The Return will recover the earlier intention and lawful present relation for each inherited entry, then propose a sequence of actual geometry-registered signs, direct gestures, keyboard alternatives, reversible Tunnelings, where eligible local Buttonings, and exact Return. It will identify native CUBICAL, Rail, line, frame and Consoling dependencies. The ordinary front follows one Aperture, COB and accountable writer, with the signed Phoenix owner and scoped author kept distinct. Withdrawn Pedal, held loaded placement, consequential confirmation, internal RE-SOUNDING, public cutover and final Human Fashioning retain their current appointments and gates.
+
+COMMON ONWARD.
+
+[authority]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7dedcd41d8c1a257ec3fca9bc504059a2ac3def/docs/correspondencing/earline-lawful-operationing-inscriptioning-recommissioning-2026-12-13.md
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/99ea3c8fb62c79b1245392dd601c316c85eff7b6/docs/engineering/hardening-appliance-hallway/gobbs-authenticated-regard/README.md
+[work]: https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/28c8425ec29890432edca39ae577315e1ecb21fe
+[addendum]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0dbd1a065c00202c89a1bb66dbcd8bff600e91d7/docs/correspondencing/gobbs-toy-box-inheritance-addendum-2026-12-13.md
+[prior]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fa933c5b69e82556ea3f913a6043acaa290aab26/docs/architecture/inspectioning/earline-toy-box-sweep/integration.md
