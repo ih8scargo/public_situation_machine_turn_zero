@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" role="img" aria-labelledby="title">
+<title id="title">Seated HERE and OVER ACROSS THERE</title>
+<style>text{font-family:system-ui,Arial,sans-serif} .mono{font-family:monospace}</style>
+<rect x="0" y="0" width="1200" height="780" rx="0" fill="#f4f7fb" stroke="none"/>
+<rect x="0" y="0" width="1200" height="112" rx="0" fill="#182940" stroke="none"/>
+<text x="42" y="53" font-size="32" font-weight="720" fill="#ffffff" text-anchor="start">Seated HERE and OVER ACROSS THERE</text>
+<text x="42" y="85" font-size="16" font-weight="450" fill="#c9d8eb" text-anchor="start">Sagittal sections · labeled World coordinates in A and reciprocal B</text>
+<line x1="36.00" y1="724.00" x2="1164.00" y2="724.00" stroke="#ced9e4" stroke-width="1"/>
+<rect x="38" y="737" width="91.0" height="23" rx="7" fill="#e6f5ef" stroke="none"/>
+<text x="47" y="753" font-size="13" font-weight="690" fill="#14594d" text-anchor="start">Registered</text>
+<rect x="180" y="737" width="76.4" height="23" rx="7" fill="#e9f1fc" stroke="none"/>
+<text x="189" y="753" font-size="13" font-weight="690" fill="#24559e" text-anchor="start">Prepared</text>
+<rect x="315" y="737" width="83.7" height="23" rx="7" fill="#f0eaf9" stroke="none"/>
+<text x="324" y="753" font-size="13" font-weight="690" fill="#5e3f8c" text-anchor="start">Appointed</text>
+<rect x="461" y="737" width="47.2" height="23" rx="7" fill="#fff1d8" stroke="none"/>
+<text x="470" y="753" font-size="13" font-weight="690" fill="#82520d" text-anchor="start">Held</text>
+<rect x="570" y="737" width="69.1" height="23" rx="7" fill="#fbecee" stroke="none"/>
+<text x="579" y="753" font-size="13" font-weight="690" fill="#a1383b" text-anchor="start">Refused</text>
+<text x="1162" y="753" font-size="13" font-weight="660" fill="#42566b" text-anchor="end">EARLINE · CONJOINT ATLAS · EXACT 7da5cc0f</text>
+<rect x="48" y="168" width="526" height="346" rx="6" fill="#ffffff" stroke="#ced9e4"/>
+<text x="58" y="188" font-size="14" font-weight="640" fill="#42566b" text-anchor="start">A Y ↑</text>
+<text x="563" y="502" font-size="14" font-weight="640" fill="#42566b" text-anchor="end">A Z →</text>
+<rect x="626" y="168" width="526" height="346" rx="6" fill="#ffffff" stroke="#ced9e4"/>
+<text x="636" y="188" font-size="14" font-weight="640" fill="#42566b" text-anchor="start">−B Z ↑</text>
+<text x="1141" y="502" font-size="14" font-weight="640" fill="#42566b" text-anchor="end">B Y →</text>
+<line x1="48.00" y1="484.55" x2="468.80" y2="484.55" stroke="#14594d" stroke-width="3"/>
+<line x1="48.00" y1="307.87" x2="468.80" y2="307.87" stroke="#24559e" stroke-width="3"/>
+<line x1="468.80" y1="484.55" x2="468.80" y2="307.87" stroke="#82520d" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="626.00" y1="484.55" x2="1046.80" y2="484.55" stroke="#14594d" stroke-width="3"/>
+<line x1="626.00" y1="307.87" x2="1046.80" y2="307.87" stroke="#24559e" stroke-width="3"/>
+<line x1="1046.80" y1="484.55" x2="1046.80" y2="307.87" stroke="#82520d" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="258.40" cy="484.55" r="6" fill="#14594d" stroke="white" stroke-width="1.3"/>
+<text x="244.39999999999998" y="502.5531914893617" font-size="13" font-weight="650" fill="#14594d" text-anchor="start">Ground foot</text>
+<circle cx="836.40" cy="484.55" r="6" fill="#14594d" stroke="white" stroke-width="1.3"/>
+<text x="822.4" y="502.5531914893617" font-size="13" font-weight="650" fill="#14594d" text-anchor="start">Ground foot</text>
+<circle cx="363.60" cy="484.55" r="6" fill="#14594d" stroke="white" stroke-width="1.3"/>
+<text x="373.6" y="502.5531914893617" font-size="13" font-weight="650" fill="#14594d" text-anchor="start">World ZERO</text>
+<circle cx="941.60" cy="484.55" r="6" fill="#14594d" stroke="white" stroke-width="1.3"/>
+<text x="951.5999999999999" y="502.5531914893617" font-size="13" font-weight="650" fill="#14594d" text-anchor="start">World ZERO</text>
+<circle cx="258.40" cy="410.94" r="6" fill="#14594d" stroke="white" stroke-width="1.3"/>
+<text x="183.39999999999998" y="431.936170212766" font-size="13" font-weight="650" fill="#14594d" text-anchor="start">Seat ONE</text>
+<circle cx="836.40" cy="410.94" r="6" fill="#14594d" stroke="white" stroke-width="1.3"/>
+<text x="761.4" y="431.936170212766" font-size="13" font-weight="650" fill="#14594d" text-anchor="start">Seat ONE</text>
+<circle cx="239.99" cy="403.57" r="6" fill="#14594d" stroke="white" stroke-width="1.3"/>
+<text x="117.99000000000001" y="395.5744680851064" font-size="13" font-weight="650" fill="#14594d" text-anchor="start">Sacral PINNING</text>
+<circle cx="817.99" cy="403.57" r="6" fill="#14594d" stroke="white" stroke-width="1.3"/>
+<text x="695.99" y="395.5744680851064" font-size="13" font-weight="650" fill="#14594d" text-anchor="start">Sacral PINNING</text>
+<circle cx="258.40" cy="364.56" r="6" fill="#14594d" stroke="white" stroke-width="1.3"/>
+<text x="183.39999999999998" y="353.5574468085107" font-size="13" font-weight="650" fill="#14594d" text-anchor="start">Eye TWO</text>
+<circle cx="836.40" cy="364.56" r="6" fill="#14594d" stroke="white" stroke-width="1.3"/>
+<text x="761.4" y="353.55744680851063" font-size="13" font-weight="650" fill="#14594d" text-anchor="start">Eye TWO</text>
+<circle cx="258.40" cy="307.87" r="6" fill="#24559e" stroke="white" stroke-width="1.3"/>
+<text x="161.39999999999998" y="297.87234042553195" font-size="13" font-weight="650" fill="#24559e" text-anchor="start">Reliable HERE</text>
+<circle cx="836.40" cy="307.87" r="6" fill="#24559e" stroke="white" stroke-width="1.3"/>
+<text x="739.4" y="297.87234042553195" font-size="13" font-weight="650" fill="#24559e" text-anchor="start">Reliable HERE</text>
+<circle cx="358.32" cy="364.56" r="6" fill="#24559e" stroke="white" stroke-width="1.3"/>
+<text x="367.32492330259606" y="352.5574468085107" font-size="13" font-weight="650" fill="#24559e" text-anchor="start">Prepared NEXT receiver</text>
+<circle cx="936.32" cy="364.56" r="6" fill="#24559e" stroke="white" stroke-width="1.3"/>
+<text x="945.3249233025961" y="352.55744680851063" font-size="13" font-weight="650" fill="#24559e" text-anchor="start">Prepared NEXT receiver</text>
+<circle cx="468.80" cy="196.71" r="6" fill="#24559e" stroke="white" stroke-width="1.3"/>
+<text x="385.8" y="185.71063829787232" font-size="13" font-weight="650" fill="#24559e" text-anchor="start">NINTH Perch</text>
+<circle cx="1046.80" cy="196.71" r="6" fill="#24559e" stroke="white" stroke-width="1.3"/>
+<text x="963.8" y="185.71063829787232" font-size="13" font-weight="650" fill="#24559e" text-anchor="start">NINTH Perch</text>
+<rect x="48" y="538" width="526" height="130" rx="12" fill="#ffffff" stroke="#ced9e4"/>
+<rect x="48" y="538" width="4" height="130" rx="2" fill="#14594d" stroke="none"/>
+<rect x="62" y="548" width="91.0" height="23" rx="7" fill="#e6f5ef" stroke="none"/>
+<text x="71" y="564" font-size="13" font-weight="690" fill="#14594d" text-anchor="start">Registered</text>
+<text x="62" y="593" font-size="19" font-weight="690" fill="#182940" text-anchor="start">Three different Landinging offices</text>
+<text x="62" y="616" font-size="14" font-weight="450" fill="#42566b" text-anchor="start">The circular seated locality and the persistent HERE Square are distinct.</text>
+<text x="62" y="637" font-size="14" font-weight="450" fill="#42566b" text-anchor="start">THIS NEXT APPROACHING LANDINGING remains OVER ACROSS THERE.</text>
+<rect x="626" y="538" width="526" height="130" rx="12" fill="#ffffff" stroke="#ced9e4"/>
+<rect x="626" y="538" width="4" height="130" rx="2" fill="#82520d" stroke="none"/>
+<rect x="640" y="548" width="47.2" height="23" rx="7" fill="#fff1d8" stroke="none"/>
+<text x="649" y="564" font-size="13" font-weight="690" fill="#82520d" text-anchor="start">Held</text>
+<text x="640" y="593" font-size="19" font-weight="690" fill="#182940" text-anchor="start">Evidence for situated Human support</text>
+<text x="640" y="616" font-size="14" font-weight="450" fill="#42566b" text-anchor="start">Hip span .35, signed sacral reference and modeled Pan are separate.</text>
+<text x="640" y="637" font-size="14" font-weight="450" fill="#42566b" text-anchor="start">Actual common Seat support and acquired Footing need finite evidence.</text>
+</svg>

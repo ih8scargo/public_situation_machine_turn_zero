@@ -1,0 +1,543 @@
+{
+  "executable": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+  "waistband": {
+    "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+    "centers_a": [
+      [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      [
+        3.2132938822100416,
+        2.4085390044387966,
+        -2.7038831542627566
+      ],
+      [
+        3.454866056623527,
+        2.326445794446238,
+        -2.442896037551524
+      ],
+      [
+        3.7061958922045974,
+        2.1600183007108265,
+        -2.237044456377472
+      ],
+      [
+        3.9477805441948335,
+        1.9215560648179282,
+        -2.1028007551440044
+      ],
+      [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ]
+    ],
+    "centers_b": [
+      [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ],
+      [
+        6.213293882210042,
+        2.316116845737243,
+        -2.0085390044387967
+      ],
+      [
+        6.454866056623527,
+        2.5771039624484757,
+        -1.9264457944462379
+      ],
+      [
+        6.706195892204597,
+        2.7829555436225277,
+        -1.7600183007108265
+      ],
+      [
+        6.947780544194833,
+        2.917199244855995,
+        -1.5215560648179283
+      ],
+      [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ]
+    ],
+    "square_source_indices": [
+      0,
+      1,
+      4,
+      "receiving"
+    ],
+    "squares_a": [
+      [
+        [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        [
+          1.0,
+          2.4,
+          -5.0
+        ]
+      ],
+      [
+        [
+          2.0293682513429996,
+          0.4324907012479473,
+          -2.8587437454813447
+        ],
+        [
+          4.397219513077084,
+          1.848203338477633,
+          -4.605138697504607
+        ],
+        [
+          4.397219513077084,
+          4.384587307629646,
+          -2.5490225630441685
+        ],
+        [
+          2.0293682513429996,
+          2.9688746703999604,
+          -0.8026276110209059
+        ]
+      ],
+      [
+        [
+          3.681477310335062,
+          1.4770787769857046,
+          -2.1376339196298044
+        ],
+        [
+          4.214083778054605,
+          1.7955184185316941,
+          -2.530454727960124
+        ],
+        [
+          4.214083778054605,
+          2.3660333526501516,
+          -2.0679675906582045
+        ],
+        [
+          3.681477310335062,
+          2.047593711104162,
+          -1.675146782327885
+        ]
+      ],
+      [
+        [
+          2.8944603682904564,
+          -0.3700000000000001,
+          -0.5022287162074637
+        ],
+        [
+          5.427411529319507,
+          -0.3700000000000001,
+          -3.5980579130207477
+        ],
+        [
+          5.427411529319507,
+          3.63,
+          -3.5980579130207477
+        ],
+        [
+          2.8944603682904564,
+          3.63,
+          -0.5022287162074637
+        ]
+      ]
+    ],
+    "squares_b": [
+      [
+        [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          4.02,
+          -2.0
+        ],
+        [
+          8.0,
+          0.019999999999999574,
+          -2.0
+        ],
+        [
+          4.0,
+          0.019999999999999574,
+          -2.0
+        ]
+      ],
+      [
+        [
+          5.029368251343,
+          2.161256254518655,
+          -0.032490701247947396
+        ],
+        [
+          7.397219513077084,
+          0.41486130249539244,
+          -1.4482033384776332
+        ],
+        [
+          7.397219513077084,
+          2.470977436955831,
+          -3.984587307629646
+        ],
+        [
+          5.029368251343,
+          4.2173723889790935,
+          -2.5688746703999605
+        ]
+      ],
+      [
+        [
+          6.681477310335062,
+          2.882366080370195,
+          -1.0770787769857046
+        ],
+        [
+          7.214083778054605,
+          2.4895452720398756,
+          -1.3955184185316942
+        ],
+        [
+          7.214083778054605,
+          2.952032409341795,
+          -1.9660333526501517
+        ],
+        [
+          6.681477310335062,
+          3.3448532176721146,
+          -1.6475937111041623
+        ]
+      ],
+      [
+        [
+          5.894460368290456,
+          4.517771283792536,
+          0.77
+        ],
+        [
+          8.427411529319507,
+          1.4219420869792518,
+          0.77
+        ],
+        [
+          8.427411529319507,
+          1.4219420869792518,
+          -3.23
+        ],
+        [
+          5.894460368290456,
+          4.517771283792536,
+          -3.23
+        ]
+      ]
+    ],
+    "adjacent_index_intervals": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        4,
+        "receiving"
+      ]
+    ],
+    "sample_5_shared_center": true,
+    "sample_5_corners_a": [
+      [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ]
+    ],
+    "sample_5_max_corner_delta": 2.8284271247461903,
+    "mounted_cloth_to_cob_to_wedging": null
+  },
+  "computering": {
+    "real_real": {
+      "source": "Grounding.ordinary_resources/6",
+      "point": null,
+      "standing": "Elect a current File through the authorized Groundward Folder.",
+      "office": "REAL REAL TERRESTRIAL COMPUTER"
+    },
+    "chart": "A",
+    "door_assignment": {
+      "required": "Signed Door-to-computer face identification.",
+      "standing": "held"
+    },
+    "pretend_pretend": {
+      "point": {
+        "native": [
+          6,
+          1.5,
+          -2
+        ],
+        "signed": [
+          6,
+          1.5,
+          -2
+        ],
+        "source": "priv/grounding/eighteenth/configurationings.json#/things/pp-computer/point",
+        "inverse_residual": 0.0
+      },
+      "standing": "Reciprocal cabinet for the signed receiving plane and projected WEDGING.",
+      "office": "PRETEND PRETEND TERRESTRIAL COMPUTER"
+    },
+    "real_pretend": {
+      "point": {
+        "native": [
+          3,
+          0.46199999999999986,
+          -3.051999999999999
+        ],
+        "signed": [
+          3,
+          0.46199999999999986,
+          -3.051999999999999
+        ],
+        "source": "priv/grounding/eighteenth/configurationings.json#/things/rp-computer/point",
+        "inverse_residual": 0.0
+      },
+      "standing": "Source Filing apparatus through its little lateral Door.",
+      "office": "REAL PRETEND TERRESTRIAL COMPUTER"
+    }
+  },
+  "doors": [
+    {
+      "id": "ROOMING/01",
+      "floor": "responsive-registration.json#/floor/0",
+      "threshold": "responsive-registration.json#/doors/0/threshold",
+      "locative_pocket_count": 2
+    },
+    {
+      "id": "ROOMING/02",
+      "floor": "responsive-registration.json#/floor/1",
+      "threshold": "responsive-registration.json#/doors/1/threshold",
+      "locative_pocket_count": 0
+    },
+    {
+      "id": "ROOMING/03",
+      "floor": "responsive-registration.json#/floor/2",
+      "threshold": "responsive-registration.json#/doors/2/threshold",
+      "locative_pocket_count": 0
+    },
+    {
+      "id": "ROOMING/04",
+      "floor": "responsive-registration.json#/floor/3",
+      "threshold": "responsive-registration.json#/doors/3/threshold",
+      "locative_pocket_count": 0
+    },
+    {
+      "id": "ROOMING/05",
+      "floor": "responsive-registration.json#/floor/4",
+      "threshold": "responsive-registration.json#/doors/4/threshold",
+      "locative_pocket_count": 0
+    },
+    {
+      "id": "ROOMING/06",
+      "floor": "responsive-registration.json#/floor/5",
+      "threshold": "responsive-registration.json#/doors/5/threshold",
+      "locative_pocket_count": 0
+    },
+    {
+      "id": "ROOMING/07",
+      "floor": "responsive-registration.json#/floor/6",
+      "threshold": "responsive-registration.json#/doors/6/threshold",
+      "locative_pocket_count": 0
+    },
+    {
+      "id": "ROOMING/08",
+      "floor": "responsive-registration.json#/floor/7",
+      "threshold": "responsive-registration.json#/doors/7/threshold",
+      "locative_pocket_count": 0
+    }
+  ],
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "synthetic_in_memory": true,
+  "cloth": {
+    "source": "/piece/fittings/sail/0/0–3",
+    "native_a": [
+      [
+        2.52,
+        1.81,
+        -3.49
+      ],
+      [
+        3.48,
+        1.81,
+        -3.49
+      ],
+      [
+        3.48,
+        2.03,
+        -3.49
+      ],
+      [
+        2.52,
+        2.03,
+        -3.49
+      ]
+    ],
+    "first_a": [
+      [
+        2.100837320517178,
+        1.275,
+        -0.9268529383309536
+      ],
+      [
+        2.7087455991641503,
+        1.275,
+        -1.6698519455661418
+      ],
+      [
+        2.7087455991641503,
+        1.4949999999999997,
+        -1.6698519455661418
+      ],
+      [
+        2.100837320517178,
+        1.4949999999999997,
+        -0.9268529383309536
+      ]
+    ],
+    "second_a": [
+      [
+        2.0900057963149683,
+        1.275,
+        -0.9302254505462184
+      ],
+      [
+        2.713977847177352,
+        1.275,
+        -1.6597861949277888
+      ],
+      [
+        2.713977847177352,
+        1.4949999999999997,
+        -1.6597861949277888
+      ],
+      [
+        2.0900057963149683,
+        1.4949999999999997,
+        -0.9302254505462184
+      ]
+    ],
+    "second_b": [
+      [
+        5.090005796314968,
+        4.089774549453781,
+        -0.875
+      ],
+      [
+        5.713977847177352,
+        3.3602138050722106,
+        -0.875
+      ],
+      [
+        5.713977847177352,
+        3.3602138050722106,
+        -1.0949999999999998
+      ],
+      [
+        5.090005796314968,
+        4.089774549453781,
+        -1.0949999999999998
+      ]
+    ],
+    "turn_indices": [
+      1,
+      2
+    ],
+    "relative_bearing": -1.249999999999993,
+    "rigid_inverse_residual": 4.440892098500626e-16,
+    "approach_normals_a": [
+      [
+        0.773957299203321,
+        0.0,
+        0.6332377902572627
+      ],
+      [
+        0.7599591087308023,
+        0.0,
+        0.6499708863149831
+      ]
+    ],
+    "installed_valve": null
+  },
+  "regard": {
+    "geometric_pin_a": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "geometric_pin_b": [
+      7.1609359488049815,
+      2.969856685385894,
+      -1.23
+    ],
+    "exact_ab_return": true,
+    "source_identity_held": true,
+    "chart_inverse_residual": 9.485749680535094e-16,
+    "actual_mount": null,
+    "fitted_support": null,
+    "prior_turn_held": true,
+    "ninth_a": [
+      1.97,
+      3.91,
+      -1.0
+    ],
+    "ninth_b": [
+      4.97,
+      4.02,
+      -3.5100000000000002
+    ]
+  },
+  "pointing": {
+    "origin": [
+      3,
+      2.4,
+      -1
+    ],
+    "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer",
+    "standing": "Cross-centered OUT and reciprocal comparison. The carried COB mount, TENTH S-E-A-M and under-Table sweep remain open. The faint line uses the comparative bodily COB center and the appointed Cross. It confers no optical or material receipt."
+  }
+}

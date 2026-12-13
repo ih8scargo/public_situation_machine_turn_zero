@@ -1,0 +1,391 @@
+{
+  "coordinates": {
+    "point_A_from_B": "(X-3,.4-Z,Y-5.02)",
+    "point_B_from_A": "(x+3,z+5.02,.4-y)",
+    "vector_B_from_A": "(dx,dz,-dy)"
+  },
+  "executable": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "section": {
+    "anchored_point_max_A_B_A_error": 2.220446049250313e-16,
+    "cloth_height": 0.21999999999999975,
+    "cloth_max_corner_A_to_B_error": 1.1102230246251565e-16,
+    "cloth_transport": -1.249999999999993,
+    "cloth_width": 0.96,
+    "hips": {
+      "XT hip": {
+        "A": [
+          3.175,
+          1.18,
+          -3.09
+        ],
+        "B": [
+          6.175,
+          1.9299999999999997,
+          -0.7799999999999999
+        ],
+        "plan_XY_B": [
+          6.175,
+          1.9299999999999997
+        ],
+        "plan_XZ_A": [
+          3.175,
+          -3.09
+        ],
+        "side_YZ_A": [
+          1.18,
+          -3.09
+        ],
+        "side_ZY_B": [
+          -0.7799999999999999,
+          1.9299999999999997
+        ]
+      },
+      "YT hip": {
+        "A": [
+          2.825,
+          1.18,
+          -3.09
+        ],
+        "B": [
+          5.825,
+          1.9299999999999997,
+          -0.7799999999999999
+        ],
+        "plan_XY_B": [
+          5.825,
+          1.9299999999999997
+        ],
+        "plan_XZ_A": [
+          2.825,
+          -3.09
+        ],
+        "side_YZ_A": [
+          1.18,
+          -3.09
+        ],
+        "side_ZY_B": [
+          -0.7799999999999999,
+          1.9299999999999997
+        ]
+      },
+      "sacral": {
+        "A": [
+          3.0,
+          1.1,
+          -3.175
+        ],
+        "B": [
+          6.0,
+          1.8449999999999998,
+          -0.7000000000000001
+        ],
+        "plan_XY_B": [
+          6.0,
+          1.8449999999999998
+        ],
+        "plan_XZ_A": [
+          3.0,
+          -3.175
+        ],
+        "side_YZ_A": [
+          1.1,
+          -3.175
+        ],
+        "side_ZY_B": [
+          -0.7000000000000001,
+          1.8449999999999998
+        ]
+      }
+    },
+    "prepared_pair": {
+      "Eye": {
+        "forward_A": [
+          1.1609359488049815,
+          0.0,
+          0.9498566853858943
+        ],
+        "forward_B": [
+          1.1609359488049815,
+          0.9498566853858943,
+          -0.0
+        ],
+        "length": 1.5000000000000002,
+        "return_A": [
+          -1.1609359488049815,
+          0.0,
+          -0.9498566853858943
+        ],
+        "return_B": [
+          -1.1609359488049815,
+          -0.9498566853858943,
+          -0.0
+        ],
+        "start_A": [
+          3,
+          1.63,
+          -3
+        ],
+        "stop_A": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ]
+      },
+      "Light": {
+        "forward_A": [
+          1.1609359488049815,
+          -2.0,
+          -1.0501433146141057
+        ],
+        "forward_B": [
+          1.1609359488049815,
+          -1.0501433146141057,
+          2.0
+        ],
+        "length": 2.539797877480888,
+        "return_A": [
+          -1.1609359488049815,
+          2.0,
+          1.0501433146141057
+        ],
+        "return_B": [
+          -1.1609359488049815,
+          1.0501433146141057,
+          -2.0
+        ],
+        "start_A": [
+          3,
+          3.63,
+          -1
+        ],
+        "stop_A": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ]
+      }
+    },
+    "receiver_to_sample5_corner_max": 2.8284271247461903,
+    "three_ray_comparisons_degrees": [
+      28.843578944458386,
+      24.76556580622484,
+      84.72442732650936
+    ]
+  },
+  "signed_cases": {
+    "cloth_cob_wedging_mount": null,
+    "eye_socket_extent": null,
+    "loaded_cloth_law": null,
+    "ordinary_closed_light_inside": false,
+    "physical_folder_attachment": null,
+    "prepared_eye_return_length": 1.5000000000000002,
+    "prepared_light_return_length": 2.539797877480888
+  },
+  "source_inventory": {
+    "Bill_Needle_Mixing": {
+      "blob": "395be74da58648f47b5fdf9312bae248af2dc518",
+      "commit": "fe10484e8b8c13ca042d53c4b620afa842d22a6d",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/needle-mixing-conjoint/README.md",
+      "sha256": "2d246da0204ce668dfcaebe86fe38c43197ad080905dfa7d43171d9d1f2129e9"
+    },
+    "Human": {
+      "blob": "65b67240886b2e93729cce4a756c03bc96e4a247",
+      "commit": "d891792e20bd96a361e2b0507d5a7afca722431c",
+      "path": "docs/correspondencing/earline-conjoint-filing-and-human-furnishing-2026-12-12.md",
+      "sha256": "5a465c1a214f08b6a6979c81d73c187bd8df9b0e9a5747dfeabea4bb49c5fbbe"
+    },
+    "attachment": {
+      "blob": "984730d707c33bc2bf0a99ae12ad56c6a11d93be",
+      "commit": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+      "path": "docs/architecture/geometry/human-here-landingings.md",
+      "sha256": "34a11f15821125a22fcda5d97737ede10365937a68974faa469b3b857a5c81c6"
+    },
+    "cloth": {
+      "blob": "fa84c7d834d924331c97363d6570c08d46145737",
+      "commit": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+      "path": "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+      "sha256": "ef1f362490fb28e17b15660cb8483a22d5101421dd1d1335d534ba3e3aef2977"
+    },
+    "directions": {
+      "blob": "12c7dbdfcab3b17815670b8769c4cb06fc4e7fe1",
+      "commit": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+      "path": "docs/architecture/constitutional-operationings/prepositioning-register.md",
+      "sha256": "77372f5699e14723741e940527b669b0cee73ad982c0464b40790c53fae9f49f"
+    },
+    "grounding": {
+      "blob": "01ef5bf9ff6e4da8bd27d997a64b18b9e3040ec5",
+      "commit": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+      "path": "lib/public_situation_machine_turn_zero/grounding.ex",
+      "sha256": "bdd1eb884d8c579e3c0997f9dfc081ef6d018f05cf831297b6b7b80d75c3a383"
+    },
+    "groundward_sections": {
+      "blob": "cefd802fdd2a0a609cea3aa2815132e32d3be7aa",
+      "commit": "570513d426981c8ab9483a69a2ef75ba93033485",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/groundward-fitmenting/registrations.json",
+      "sha256": "d066edb5f3001e6003711bc67c7d4e2eaa948f9735026ed82d8abfc36f757fab"
+    },
+    "regard": {
+      "blob": "5131d9f744284e90f9467b19324d46e529fc832e",
+      "commit": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+      "path": "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex",
+      "sha256": "37601a5b14fe6ff5a71fb0c9f2be9627cd1cd8fbcdc77b657bc13c522e827498"
+    },
+    "standing": {
+      "blob": "7ad902f7bf9890d643d93be791c50d4257455e9e",
+      "commit": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+      "path": "docs/architecture/constitutional-operationings/developmental-inscriptionings.md",
+      "sha256": "801ac45f432443679ad0b70adff771bf41c589b7e9fd71c70df9586dfff755ec"
+    },
+    "waistband": {
+      "blob": "2a2e86bdf84c6334e862f4307cbed95ab160cd0d",
+      "commit": "7da5cc0fc079b9426536b7c28b0c4153db8a8e10",
+      "path": "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
+      "sha256": "edd85a3d226d81ea3ca7805815232cb2cdd0b3b0c6ac45e44b33cd286d1a3fd9"
+    }
+  },
+  "stack": {
+    "anchored_next": {
+      "A": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "B": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ]
+    },
+    "elevation": {
+      "A": [
+        3,
+        2.4,
+        -1
+      ],
+      "B": [
+        6,
+        4.02,
+        -2.0
+      ]
+    },
+    "eye": {
+      "A": [
+        3,
+        1.63,
+        -3
+      ],
+      "B": [
+        6,
+        2.0199999999999996,
+        -1.23
+      ]
+    },
+    "ground": {
+      "A": [
+        3,
+        0,
+        -3
+      ],
+      "B": [
+        6,
+        2.0199999999999996,
+        0.4
+      ]
+    },
+    "monitor": {
+      "A": [
+        3.0,
+        0.3999999999999999,
+        -1.0
+      ],
+      "B": [
+        6.0,
+        4.02,
+        1.1102230246251565e-16
+      ]
+    },
+    "perch": {
+      "A": [
+        1.97,
+        3.91,
+        -1.0
+      ],
+      "B": [
+        4.97,
+        4.02,
+        -3.5100000000000002
+      ]
+    },
+    "reliable": {
+      "A": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "B": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ]
+    },
+    "sacral": {
+      "A": [
+        3.0,
+        1.1,
+        -3.175
+      ],
+      "B": [
+        6.0,
+        1.8449999999999998,
+        -0.7000000000000001
+      ]
+    },
+    "seat": {
+      "A": [
+        3,
+        1,
+        -3
+      ],
+      "B": [
+        6,
+        2.0199999999999996,
+        -0.6
+      ]
+    },
+    "zero": {
+      "A": [
+        3,
+        0,
+        -2
+      ],
+      "B": [
+        6,
+        3.0199999999999996,
+        0.4
+      ]
+    }
+  },
+  "status": {
+    "Appointed": [
+      "#5e3f8c",
+      "#f0eaf9"
+    ],
+    "Held": [
+      "#82520d",
+      "#fff1d8"
+    ],
+    "Prepared": [
+      "#24559e",
+      "#e9f1fc"
+    ],
+    "Refused": [
+      "#a1383b",
+      "#fbecee"
+    ],
+    "Registered": [
+      "#14594d",
+      "#e6f5ef"
+    ]
+  }
+}
