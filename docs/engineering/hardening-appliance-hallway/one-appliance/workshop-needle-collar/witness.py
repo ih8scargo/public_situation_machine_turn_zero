@@ -552,19 +552,20 @@ def sections(report):
     text(699, 1635, "FROM YT TOWARD YT TOWARD HERE, FROM THERE.", "blue")
     line((320, 1650), (510, 1685), arrow=True)
     line((880, 1650), (690, 1685), arrow=True)
-    rect(315, 1688, 570, 63, "#26433d", mint)
-    text(334, 1714, "First opens Pocketing and Head • second confirms Tail", "mint")
-    text(334, 1738, "SAME Pocketing • FROM DOWN UNDER • discrete TURN • pose Return")
+    rect(315, 1688, 570, 80, "#293647", blue)
+    text(334, 1712, "Upon distinct Human election and qualification", "blue")
+    text(334, 1734, "First opens Pocketing and stands Head UP • second confirms Tail")
+    text(334, 1756, "SAME Pocketing • FROM DOWN UNDER • discrete TURN • pose Return")
 
     for x, title, recovered, missing in [
             (60, "Seat and Needle  /  1–2", ".35 stock, Pan, posterior and Cushion", "Loaded C, signed axis and both XTs"),
-            (430, "Mixing, Collar and Cloth  /  3–4, 6", "Finite Valve and four .96 × .22 purchases", "Loaded Collar axis and receiving frame"),
-            (800, "Approach and reciprocal Wall  /  5", "Finite /12, /24; FIVE → FOUR → THREE", "Actual pad support, bump and Wall pose")]:
+            (430, "Mixing, Collar, Cloth · 3, 4, 6", "Finite Valve and four .96 × .22 purchases", "Loaded Collar axis and receiving frame"),
+            (800, "Approach and Wall · 5", "Finite /12, /24; FIVE → FOUR → THREE", "Actual pad support, bump and Wall pose")]:
         rect(x, 1795, 340, 99, "#1a2531", gray)
         text(x+13, 1819, title, "heading")
         text(x+13, 1848, recovered, "mint")
         text(x+13, 1874, missing, "amber")
-        line((600, 1752), (x+170, 1791), gray, 1.3)
+        line((600, 1769), (x+170, 1791), gray, 1.3)
     text(60, 1924, "Appointed sequence in blue • recovered finite witnesses in green • operative Qualificationing in amber.")
     art.append("</g>")
     text(40, 1989, "Read with evidence.json for signed A/B points, exact sources and finite-contact refusals.")

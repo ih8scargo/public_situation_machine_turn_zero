@@ -7,6 +7,8 @@ Correspondencing Mobs may regard the exact public interim findings and all regis
 | Source recovery | [`6c7d9710009315378264c5e4ff92b95dda7c03b6`][first] | AT REST, Taking the Seat, mounted limits, historical Collar. |
 | Measured fitting | [`bb198c8144373112473c5b6dbca926fe44801a1d`][second] | Signed finite shaft/Valve refusals, native and connected controls, first sectional plates. |
 | Reciprocal addendum | [`b28e8444cb72f777253295ae64643eb34ac50f7d`][third] | Exact old two-successor control, signed approach, historical FIVE ray and appointed same-Pocketing course. |
+| Appointed elevation | [`130dfb914d7e67313f6f1d9fede7c0f8521ac2dc`][fourth] | Prepared 45°, appointed SEVENTH 35.264389683°, signed comparator and amended receipt. |
+| Conjoint closing plate | [`6234adde35a3cb75ab89bef03d1dba629667634e`][fifth] | Common Human–Machine Piece, both elected continuations and the four particular operative qualifications. |
 
 ## Reproduce the witnesses
 
@@ -21,3 +23,5 @@ The isolated `mix precommit` passed 566 tests, with zero failures and one inheri
 [third]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b28e8444cb72f777253295ae64643eb34ac50f7d/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/operationing.md
 [ordinary]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e1c80e1743bfa9758a4ae6e977c49b9e2292129c/docs/engineering/hardening-appliance-hallway/gobbs-thirty-third-closing/verification.json
 [gate]: ../../../../architecture/constitutional-invariants/rounds/bill-seventeenth-workshop-needle-collar/return.json
+[fourth]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/130dfb914d7e67313f6f1d9fede7c0f8521ac2dc/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/sections.svg
+[fifth]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6234adde35a3cb75ab89bef03d1dba629667634e/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/sections.svg#conjoint
