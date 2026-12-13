@@ -124,3 +124,5 @@ Current [R44–R47 construction and inspection return](gallery-course-v8-2026-11
 ## Compact opening reservation and explicit resolution — v15
 
 [R80–R83 and construction return](opening-slice-projection-v15-2026-11-17.md) apply the [Human's recovery](opening-slice-recovery-2026-11-17.txt). One compact appointed wedge issues straight before the same source letter is explicitly resolved into a curved unit-source Gallery chart. Separate opening and resolved-material proofs retain the earlier port/R/U and paired TC candidates. The unmodified native Snail profile is source-backed trial geometry; its revised canonical coiling correspondence remains YELLOW. No constitutional acquisition occurs.
+
+- [ROUNDABOUT Gallery — FORBEARING Inscriptioning (official draft)](roundabout-gallery-forbearing-inscriptioning-draft-2026-12-12.md) — Human-appointed wording, open to refinement; no new geometric appointment.
