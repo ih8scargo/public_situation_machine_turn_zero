@@ -1,0 +1,195 @@
+{
+  "build": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+  "entrance": "http://127.0.0.1:4402/machine/at-rest",
+  "cases": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "earlierAndLater": true,
+      "independentPivot": true,
+      "exactABAReturn": true,
+      "supersededReplyRefused": true,
+      "reconnected": true,
+      "exactFocus": true,
+      "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "needleSections": [
+        {
+          "id": "needle-upper",
+          "point": [
+            2.3,
+            1.55,
+            -1.4
+          ],
+          "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+        },
+        {
+          "id": "needle-lower",
+          "point": [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+        },
+        {
+          "id": "mixing-upstanding",
+          "point": [
+            3.18,
+            1.47,
+            -3.02
+          ],
+          "source": "/route/ribbon/17"
+        },
+        {
+          "id": "valve",
+          "point": [
+            3.18,
+            1.19,
+            -3.02
+          ],
+          "source": "/route/ribbon/16"
+        },
+        {
+          "id": "mixing-onward",
+          "point": [
+            3.18,
+            0.9199999999999999,
+            -3.02
+          ],
+          "source": "/route/ribbon/15"
+        }
+      ],
+      "clothSquares": 4,
+      "held": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "earlierAndLater": true,
+      "independentPivot": true,
+      "exactABAReturn": true,
+      "supersededReplyRefused": true,
+      "reconnected": true,
+      "exactFocus": true,
+      "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "needleSections": [
+        {
+          "id": "needle-upper",
+          "point": [
+            2.3,
+            1.55,
+            -1.4
+          ],
+          "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+        },
+        {
+          "id": "needle-lower",
+          "point": [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+        },
+        {
+          "id": "mixing-upstanding",
+          "point": [
+            3.18,
+            1.47,
+            -3.02
+          ],
+          "source": "/route/ribbon/17"
+        },
+        {
+          "id": "valve",
+          "point": [
+            3.18,
+            1.19,
+            -3.02
+          ],
+          "source": "/route/ribbon/16"
+        },
+        {
+          "id": "mixing-onward",
+          "point": [
+            3.18,
+            0.9199999999999999,
+            -3.02
+          ],
+          "source": "/route/ribbon/15"
+        }
+      ],
+      "clothSquares": 4,
+      "held": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "earlierAndLater": true,
+      "independentPivot": true,
+      "exactABAReturn": true,
+      "supersededReplyRefused": true,
+      "reconnected": true,
+      "exactFocus": true,
+      "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "needleSections": [
+        {
+          "id": "needle-upper",
+          "point": [
+            2.3,
+            1.55,
+            -1.4
+          ],
+          "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+        },
+        {
+          "id": "needle-lower",
+          "point": [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+        },
+        {
+          "id": "mixing-upstanding",
+          "point": [
+            3.18,
+            1.47,
+            -3.02
+          ],
+          "source": "/route/ribbon/17"
+        },
+        {
+          "id": "valve",
+          "point": [
+            3.18,
+            1.19,
+            -3.02
+          ],
+          "source": "/route/ribbon/16"
+        },
+        {
+          "id": "mixing-onward",
+          "point": [
+            3.18,
+            0.9199999999999999,
+            -3.02
+          ],
+          "source": "/route/ribbon/15"
+        }
+      ],
+      "clothSquares": 4,
+      "held": true
+    }
+  ]
+}

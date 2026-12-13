@@ -1,0 +1,2051 @@
+{
+  "both_XT_connections": {
+    "address_comparisons": {
+      "Confirmed Door-side Pocketing": {
+        "inside_drawn_segment": false,
+        "unbounded_axis_distance": 1.9712353829748779,
+        "unbounded_axis_parameter": 1.228571428571428
+      },
+      "Groundward axis foot": {
+        "inside_drawn_segment": false,
+        "unbounded_axis_distance": 1.7464249196572983,
+        "unbounded_axis_parameter": -3.4285714285714275
+      },
+      "Lower-door surveyed anchor": {
+        "inside_drawn_segment": false,
+        "unbounded_axis_distance": 1.3968419897676598,
+        "unbounded_axis_parameter": -1.938571428571428
+      },
+      "Surveyed Door threshold": {
+        "inside_drawn_segment": false,
+        "unbounded_axis_distance": 3.036698514865153,
+        "unbounded_axis_parameter": 1.228571428571428
+      }
+    },
+    "appointed_relative_increment_per_qualified_TURN": -0.125,
+    "mounted_axis": null,
+    "mounted_first_XT": null,
+    "mounted_second_XT": null,
+    "native_shaft_A": [
+      [
+        2.3,
+        1.2,
+        -1.4
+      ],
+      [
+        2.3,
+        1.55,
+        -1.4
+      ]
+    ],
+    "native_shaft_B": [
+      [
+        5.3,
+        3.6199999999999997,
+        -0.7999999999999999
+      ],
+      [
+        5.3,
+        3.6199999999999997,
+        -1.15
+      ]
+    ],
+    "native_shaft_axis_A": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "native_shaft_axis_B": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "native_shaft_length": 0.3500000000000001
+  },
+  "cloth": {
+    "cloth_sections": [
+      {
+        "normal_A": [
+          0.773957299203321,
+          -0.0,
+          0.6332377902572628
+        ],
+        "normal_B": [
+          0.773957299203321,
+          0.6332377902572628,
+          0.0
+        ],
+        "points_A": [
+          [
+            2.100837320517178,
+            1.275,
+            -0.9268529383309536
+          ],
+          [
+            2.7087455991641503,
+            1.275,
+            -1.6698519455661418
+          ],
+          [
+            2.7087455991641503,
+            1.4949999999999997,
+            -1.6698519455661418
+          ],
+          [
+            2.100837320517178,
+            1.4949999999999997,
+            -0.9268529383309536
+          ]
+        ],
+        "points_B": [
+          [
+            5.1008373205171775,
+            4.093147061669046,
+            -0.8749999999999999
+          ],
+          [
+            5.70874559916415,
+            3.3501480544338578,
+            -0.8749999999999999
+          ],
+          [
+            5.70874559916415,
+            3.3501480544338578,
+            -1.0949999999999998
+          ],
+          [
+            5.1008373205171775,
+            4.093147061669046,
+            -1.0949999999999998
+          ]
+        ],
+        "signed_valve_to_cloth_plane": -0.49023398720124534,
+        "turn": 1,
+        "valve_axis_dot_normal": 0.0
+      },
+      {
+        "normal_A": [
+          0.7599591087308023,
+          -0.0,
+          0.649970886314983
+        ],
+        "normal_B": [
+          0.7599591087308023,
+          0.649970886314983,
+          0.0
+        ],
+        "points_A": [
+          [
+            2.0900057963149683,
+            1.275,
+            -0.9302254505462184
+          ],
+          [
+            2.713977847177352,
+            1.275,
+            -1.6597861949277888
+          ],
+          [
+            2.713977847177352,
+            1.4949999999999997,
+            -1.6597861949277888
+          ],
+          [
+            2.0900057963149683,
+            1.4949999999999997,
+            -0.9302254505462184
+          ]
+        ],
+        "points_B": [
+          [
+            5.090005796314968,
+            4.089774549453781,
+            -0.8749999999999999
+          ],
+          [
+            5.713977847177352,
+            3.3602138050722106,
+            -0.8749999999999999
+          ],
+          [
+            5.713977847177352,
+            3.3602138050722106,
+            -1.0949999999999998
+          ],
+          [
+            5.090005796314968,
+            4.089774549453781,
+            -1.0949999999999998
+          ]
+        ],
+        "signed_valve_to_cloth_plane": -0.5299415925527512,
+        "turn": 2,
+        "valve_axis_dot_normal": 0.0
+      }
+    ],
+    "loaded_cloth_deformation": null,
+    "mixing_course_developed": 0.55,
+    "mounted_valve_to_collar": null,
+    "pan_detached_relief_margin": 0.0423678656958586,
+    "pan_native_margin": -0.1499999999999999,
+    "relative_collar_degrees": -1.2499999999999976,
+    "rigid_inverse_residual": 4.440892098500626e-16,
+    "valve_route": {
+      "addresses": [
+        "/route/ribbon/15",
+        "/route/ribbon/16",
+        "/route/ribbon/17"
+      ],
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "origin": [
+        3.18,
+        0.9199999999999999,
+        -3.02
+      ],
+      "toward": [
+        3.18,
+        1.47,
+        -3.02
+      ]
+    }
+  },
+  "cushion": {
+    "Pan_Cushion_meeting_Y": 1.1,
+    "Pan_Cushion_prepared_interface_area": 0.4623999999999996,
+    "Valve_center_A": [
+      3.18,
+      1.19,
+      -3.02
+    ],
+    "Valve_center_B": [
+      6.18,
+      1.9999999999999996,
+      -0.7899999999999999
+    ],
+    "Valve_center_inside_Cushion_trial": true,
+    "appointed_locality": "PIVOTING ON the Seat Cushion",
+    "bounds_A": [
+      [
+        2.66,
+        1.1,
+        -3.34
+      ],
+      [
+        3.34,
+        1.28,
+        -2.66
+      ]
+    ],
+    "bounds_B": [
+      [
+        5.66,
+        1.6799999999999997,
+        -0.88
+      ],
+      [
+        6.34,
+        2.3599999999999994,
+        -0.7000000000000001
+      ]
+    ],
+    "fixed_X_axis_rotation_residual_to_Valve_X": 0.8200000000000003,
+    "fixed_Y_axis_rotation_residual_to_Valve_Y": 0.010000000000000009,
+    "fixed_Z_axis_rotation_residual_to_Valve_Z": 1.6099999999999994,
+    "installed_sweep": null,
+    "loaded_contact": null,
+    "minimum_segment_to_Cushion_distance": 1.3104197800704935,
+    "mounted_axis": null,
+    "native_Pan_A": [
+      [
+        2.65,
+        1.04,
+        -3.35
+      ],
+      [
+        3.35,
+        1.1,
+        -2.65
+      ]
+    ],
+    "native_Pan_B": [
+      [
+        5.65,
+        1.6699999999999995,
+        -0.7000000000000001
+      ],
+      [
+        6.35,
+        2.3699999999999997,
+        -0.64
+      ]
+    ],
+    "native_shaft_A": [
+      [
+        2.3,
+        1.2,
+        -1.4
+      ],
+      [
+        2.3,
+        1.55,
+        -1.4
+      ]
+    ],
+    "native_shaft_B": [
+      [
+        5.3,
+        3.6199999999999997,
+        -0.7999999999999999
+      ],
+      [
+        5.3,
+        3.6199999999999997,
+        -1.15
+      ]
+    ],
+    "nearest_plan_residual_A": [
+      0.3600000000000003,
+      0,
+      -1.2600000000000002
+    ],
+    "nearest_plan_residual_B": [
+      0.3600000000000003,
+      -1.2600000000000002,
+      0
+    ],
+    "shared_vertical_interval_A_Y": [
+      1.2,
+      1.28
+    ]
+  },
+  "earline": {
+    "authorized_depth_two": {
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "microseconds": {
+        "max": 580,
+        "min": 199,
+        "n": 100,
+        "p50": 213,
+        "p95": 254
+      },
+      "pool_queue_us": {
+        "max": 31,
+        "min": 6,
+        "n": 100,
+        "p50": 7,
+        "p95": 16
+      },
+      "process_memory_bytes_after": {
+        "max": 1827128,
+        "min": 1804208,
+        "n": 100,
+        "p50": 1815552,
+        "p95": 1826896
+      },
+      "process_memory_bytes_before": {
+        "max": 1827128,
+        "min": 1804208,
+        "n": 100,
+        "p50": 1815552,
+        "p95": 1826896
+      },
+      "queries": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "reductions": {
+        "max": 10832,
+        "min": 10522,
+        "n": 100,
+        "p50": 10522,
+        "p95": 10822
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      }
+    },
+    "authorized_root": {
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "microseconds": {
+        "max": 536,
+        "min": 189,
+        "n": 100,
+        "p50": 210,
+        "p95": 317
+      },
+      "pool_queue_us": {
+        "max": 168,
+        "min": 6,
+        "n": 100,
+        "p50": 7,
+        "p95": 15
+      },
+      "process_memory_bytes_after": {
+        "max": 1830544,
+        "min": 636424,
+        "n": 100,
+        "p50": 1815552,
+        "p95": 1830168
+      },
+      "process_memory_bytes_before": {
+        "max": 1830544,
+        "min": 625080,
+        "n": 100,
+        "p50": 1815552,
+        "p95": 1830168
+      },
+      "queries": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "reads": {
+        "max": 2,
+        "min": 2,
+        "n": 100,
+        "p50": 2,
+        "p95": 2
+      },
+      "reductions": {
+        "max": 12901,
+        "min": 9872,
+        "n": 100,
+        "p50": 9872,
+        "p95": 10172
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      }
+    },
+    "conjoint_geometry": {
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "microseconds": {
+        "max": 18104,
+        "min": 16077,
+        "n": 30,
+        "p50": 16671,
+        "p95": 17583
+      },
+      "pool_queue_us": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_after": {
+        "max": 1160480,
+        "min": 1158128,
+        "n": 30,
+        "p50": 1159312,
+        "p95": 1160480
+      },
+      "process_memory_bytes_before": {
+        "max": 2925672,
+        "min": 1158128,
+        "n": 30,
+        "p50": 1159312,
+        "p95": 1160480
+      },
+      "queries": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "reads": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "reductions": {
+        "max": 1755589,
+        "min": 1753778,
+        "n": 30,
+        "p50": 1754217,
+        "p95": 1755222
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      }
+    },
+    "conjoint_geometry_plus_encoding": {
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "microseconds": {
+        "max": 18992,
+        "min": 17186,
+        "n": 30,
+        "p50": 17953,
+        "p95": 18876
+      },
+      "pool_queue_us": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_after": {
+        "max": 3171096,
+        "min": 997056,
+        "n": 30,
+        "p50": 3169336,
+        "p95": 3171096
+      },
+      "process_memory_bytes_before": {
+        "max": 3171096,
+        "min": 997056,
+        "n": 30,
+        "p50": 3169336,
+        "p95": 3171096
+      },
+      "queries": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "reads": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      },
+      "reductions": {
+        "max": 1832423,
+        "min": 1816076,
+        "n": 30,
+        "p50": 1823178,
+        "p95": 1828850
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 30,
+        "p50": 0,
+        "p95": 0
+      }
+    },
+    "controls": {
+      "dynamic_recursive_writer": "absent",
+      "eight_concurrent_pairs_have_one_receipt_each": true,
+      "held_row_and_empty_cabinet_after_reads": true,
+      "scope_skip_and_invalid_revision_refused": true,
+      "two_acquired_turns_bind_different_stock_file_depths": true
+    },
+    "current_acquisition": {
+      "exact_committed_retry": {
+        "lock_query_us": {
+          "max": 1252,
+          "min": 1095,
+          "n": 16,
+          "p50": 1126,
+          "p95": 1252
+        },
+        "locks": {
+          "max": 1,
+          "min": 1,
+          "n": 16,
+          "p50": 1,
+          "p95": 1
+        },
+        "microseconds": {
+          "max": 1713,
+          "min": 1520,
+          "n": 16,
+          "p50": 1555,
+          "p95": 1713
+        },
+        "pool_queue_us": {
+          "max": 17,
+          "min": 12,
+          "n": 16,
+          "p50": 15,
+          "p95": 17
+        },
+        "process_memory_bytes_after": {
+          "max": 4808848,
+          "min": 1097096,
+          "n": 16,
+          "p50": 2948248,
+          "p95": 4808848
+        },
+        "process_memory_bytes_before": {
+          "max": 5116112,
+          "min": 1583392,
+          "n": 16,
+          "p50": 3199456,
+          "p95": 5116112
+        },
+        "queries": {
+          "max": 4,
+          "min": 4,
+          "n": 16,
+          "p50": 4,
+          "p95": 4
+        },
+        "reads": {
+          "max": 2,
+          "min": 2,
+          "n": 16,
+          "p50": 2,
+          "p95": 2
+        },
+        "reductions": {
+          "max": 123554,
+          "min": 119207,
+          "n": 16,
+          "p50": 121497,
+          "p95": 123554
+        },
+        "writes": {
+          "max": 0,
+          "min": 0,
+          "n": 16,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "existing_first_turn": {
+        "lock_query_us": {
+          "max": 277,
+          "min": 203,
+          "n": 16,
+          "p50": 227,
+          "p95": 277
+        },
+        "locks": {
+          "max": 1,
+          "min": 1,
+          "n": 16,
+          "p50": 1,
+          "p95": 1
+        },
+        "microseconds": {
+          "max": 5087,
+          "min": 4168,
+          "n": 16,
+          "p50": 4352,
+          "p95": 5087
+        },
+        "pool_queue_us": {
+          "max": 17,
+          "min": 11,
+          "n": 16,
+          "p50": 13,
+          "p95": 17
+        },
+        "process_memory_bytes_after": {
+          "max": 5116112,
+          "min": 1583392,
+          "n": 16,
+          "p50": 3199456,
+          "p95": 5116112
+        },
+        "process_memory_bytes_before": {
+          "max": 4763808,
+          "min": 1214192,
+          "n": 16,
+          "p50": 2951744,
+          "p95": 4763808
+        },
+        "queries": {
+          "max": 5,
+          "min": 5,
+          "n": 16,
+          "p50": 5,
+          "p95": 5
+        },
+        "reads": {
+          "max": 2,
+          "min": 2,
+          "n": 16,
+          "p50": 2,
+          "p95": 2
+        },
+        "reductions": {
+          "max": 298441,
+          "min": 294413,
+          "n": 16,
+          "p50": 298306,
+          "p95": 298441
+        },
+        "writes": {
+          "max": 1,
+          "min": 1,
+          "n": 16,
+          "p50": 1,
+          "p95": 1
+        }
+      },
+      "existing_second_turn": {
+        "lock_query_us": {
+          "max": 1584,
+          "min": 1205,
+          "n": 16,
+          "p50": 1420,
+          "p95": 1584
+        },
+        "locks": {
+          "max": 1,
+          "min": 1,
+          "n": 16,
+          "p50": 1,
+          "p95": 1
+        },
+        "microseconds": {
+          "max": 9569,
+          "min": 8527,
+          "n": 16,
+          "p50": 8870,
+          "p95": 9569
+        },
+        "pool_queue_us": {
+          "max": 24,
+          "min": 12,
+          "n": 16,
+          "p50": 13,
+          "p95": 24
+        },
+        "process_memory_bytes_after": {
+          "max": 5716968,
+          "min": 2592992,
+          "n": 16,
+          "p50": 3584208,
+          "p95": 5716968
+        },
+        "process_memory_bytes_before": {
+          "max": 5751728,
+          "min": 1983984,
+          "n": 16,
+          "p50": 3532224,
+          "p95": 5751728
+        },
+        "queries": {
+          "max": 5,
+          "min": 5,
+          "n": 16,
+          "p50": 5,
+          "p95": 5
+        },
+        "reads": {
+          "max": 2,
+          "min": 2,
+          "n": 16,
+          "p50": 2,
+          "p95": 2
+        },
+        "reductions": {
+          "max": 471772,
+          "min": 461232,
+          "n": 16,
+          "p50": 466027,
+          "p95": 471772
+        },
+        "writes": {
+          "max": 1,
+          "min": 1,
+          "n": 16,
+          "p50": 1,
+          "p95": 1
+        }
+      },
+      "simultaneous_same_owner_replay": {
+        "lock_query_us": {
+          "max": 6250,
+          "min": 5789,
+          "n": 8,
+          "p50": 5970,
+          "p95": 6250
+        },
+        "locks": {
+          "max": 1,
+          "min": 1,
+          "n": 8,
+          "p50": 1,
+          "p95": 1
+        },
+        "microseconds": {
+          "max": 6988,
+          "min": 6419,
+          "n": 8,
+          "p50": 6510,
+          "p95": 6988
+        },
+        "pool_queue_us": {
+          "max": 48,
+          "min": 15,
+          "n": 8,
+          "p50": 27,
+          "p95": 48
+        },
+        "process_memory_bytes_after": {
+          "max": 756312,
+          "min": 430856,
+          "n": 8,
+          "p50": 756312,
+          "p95": 756312
+        },
+        "process_memory_bytes_before": {
+          "max": 34448,
+          "min": 34448,
+          "n": 8,
+          "p50": 34448,
+          "p95": 34448
+        },
+        "queries": {
+          "max": 4,
+          "min": 4,
+          "n": 8,
+          "p50": 4,
+          "p95": 4
+        },
+        "reads": {
+          "max": 2,
+          "min": 2,
+          "n": 8,
+          "p50": 2,
+          "p95": 2
+        },
+        "reductions": {
+          "max": 125391,
+          "min": 125184,
+          "n": 8,
+          "p50": 125377,
+          "p95": 125391
+        },
+        "writes": {
+          "max": 0,
+          "min": 0,
+          "n": 8,
+          "p50": 0,
+          "p95": 0
+        }
+      },
+      "simultaneous_same_owner_writer": {
+        "lock_query_us": {
+          "max": 493,
+          "min": 290,
+          "n": 8,
+          "p50": 311,
+          "p95": 493
+        },
+        "locks": {
+          "max": 1,
+          "min": 1,
+          "n": 8,
+          "p50": 1,
+          "p95": 1
+        },
+        "microseconds": {
+          "max": 5605,
+          "min": 5047,
+          "n": 8,
+          "p50": 5146,
+          "p95": 5605
+        },
+        "pool_queue_us": {
+          "max": 33,
+          "min": 16,
+          "n": 8,
+          "p50": 22,
+          "p95": 33
+        },
+        "process_memory_bytes_after": {
+          "max": 1608016,
+          "min": 1580408,
+          "n": 8,
+          "p50": 1580408,
+          "p95": 1608016
+        },
+        "process_memory_bytes_before": {
+          "max": 34448,
+          "min": 34448,
+          "n": 8,
+          "p50": 34448,
+          "p95": 34448
+        },
+        "queries": {
+          "max": 5,
+          "min": 5,
+          "n": 8,
+          "p50": 5,
+          "p95": 5
+        },
+        "reads": {
+          "max": 2,
+          "min": 2,
+          "n": 8,
+          "p50": 2,
+          "p95": 2
+        },
+        "reductions": {
+          "max": 305672,
+          "min": 304890,
+          "n": 8,
+          "p50": 305591,
+          "p95": 305672
+        },
+        "writes": {
+          "max": 1,
+          "min": 1,
+          "n": 8,
+          "p50": 1,
+          "p95": 1
+        }
+      }
+    },
+    "interpretation": "Independent reference timing, not a dynamic nested Pocketing writer benchmark.",
+    "isolated_parallel_contexts": 4,
+    "ordinary_stock": {
+      "conjoint_A_json_bytes": 83626,
+      "scene_json_bytes": 62586,
+      "spatial_stations": 145
+    },
+    "parallel": {
+      "fashioning": {
+        "lock_query_us": {
+          "max": 339,
+          "min": 245,
+          "n": 12,
+          "p50": 279,
+          "p95": 339
+        },
+        "locks": {
+          "max": 1,
+          "min": 1,
+          "n": 12,
+          "p50": 1,
+          "p95": 1
+        },
+        "microseconds": {
+          "max": 1325,
+          "min": 1025,
+          "n": 12,
+          "p50": 1186,
+          "p95": 1325
+        },
+        "pool_queue_us": {
+          "max": 65,
+          "min": 31,
+          "n": 12,
+          "p50": 39,
+          "p95": 65
+        },
+        "process_memory_bytes_after": {
+          "max": 380640,
+          "min": 380640,
+          "n": 12,
+          "p50": 380640,
+          "p95": 380640
+        },
+        "process_memory_bytes_before": {
+          "max": 2832,
+          "min": 2832,
+          "n": 12,
+          "p50": 2832,
+          "p95": 2832
+        },
+        "queries": {
+          "max": 5,
+          "min": 5,
+          "n": 12,
+          "p50": 5,
+          "p95": 5
+        },
+        "reads": {
+          "max": 2,
+          "min": 2,
+          "n": 12,
+          "p50": 2,
+          "p95": 2
+        },
+        "reductions": {
+          "max": 35012,
+          "min": 35005,
+          "n": 12,
+          "p50": 35012,
+          "p95": 35012
+        },
+        "writes": {
+          "max": 1,
+          "min": 1,
+          "n": 12,
+          "p50": 1,
+          "p95": 1
+        }
+      },
+      "other_owner_regard": {
+        "lock_query_us": {
+          "max": 0,
+          "min": 0,
+          "n": 12,
+          "p50": 0,
+          "p95": 0
+        },
+        "locks": {
+          "max": 0,
+          "min": 0,
+          "n": 12,
+          "p50": 0,
+          "p95": 0
+        },
+        "microseconds": {
+          "max": 631,
+          "min": 316,
+          "n": 12,
+          "p50": 365,
+          "p95": 631
+        },
+        "pool_queue_us": {
+          "max": 53,
+          "min": 31,
+          "n": 12,
+          "p50": 35,
+          "p95": 53
+        },
+        "process_memory_bytes_after": {
+          "max": 4770024,
+          "min": 4721216,
+          "n": 12,
+          "p50": 4744120,
+          "p95": 4770024
+        },
+        "process_memory_bytes_before": {
+          "max": 4762864,
+          "min": 4731584,
+          "n": 12,
+          "p50": 4732776,
+          "p95": 4762864
+        },
+        "queries": {
+          "max": 2,
+          "min": 2,
+          "n": 12,
+          "p50": 2,
+          "p95": 2
+        },
+        "reads": {
+          "max": 2,
+          "min": 2,
+          "n": 12,
+          "p50": 2,
+          "p95": 2
+        },
+        "reductions": {
+          "max": 10886,
+          "min": 10522,
+          "n": 12,
+          "p50": 10522,
+          "p95": 10886
+        },
+        "writes": {
+          "max": 0,
+          "min": 0,
+          "n": 12,
+          "p50": 0,
+          "p95": 0
+        }
+      }
+    },
+    "runtime": {
+      "elixir": "1.18.3",
+      "otp": "27",
+      "schedulers": 4,
+      "word_size": 8
+    },
+    "served_desktop": {
+      "exactEntryUnderDelay": true,
+      "jsHeapUsedBytes": 95924964,
+      "pivots": {
+        "keys": 24,
+        "measuredReadReplies": 1,
+        "wallMs": 216.58075800000006
+      },
+      "readyMs": 626.4269529999999,
+      "reloadReelection": true,
+      "resources": {
+        "domNodes": 685,
+        "htmlEncodedBytes": 31511,
+        "jsDecodedBytes": 7580532,
+        "jsEncodedBytes": 7580532
+      },
+      "roundaboutDeterministic": true,
+      "staleAfterClose": true,
+      "timings": {
+        "at-rest-conjoint:A": {
+          "incomingBytes": {
+            "max": 83860,
+            "min": 83859,
+            "n": 20,
+            "p50": 83859,
+            "p95": 83860
+          },
+          "outgoingBytes": {
+            "max": 427,
+            "min": 426,
+            "n": 20,
+            "p50": 426,
+            "p95": 427
+          },
+          "roundTripMs": {
+            "max": 26.574917999999798,
+            "min": 24.662594999999783,
+            "n": 20,
+            "p50": 25.5735650000006,
+            "p95": 26.493066999999883
+          }
+        },
+        "at-rest-conjoint:B": {
+          "incomingBytes": {
+            "max": 86813,
+            "min": 86812,
+            "n": 21,
+            "p50": 86812,
+            "p95": 86813
+          },
+          "outgoingBytes": {
+            "max": 427,
+            "min": 426,
+            "n": 21,
+            "p50": 426,
+            "p95": 427
+          },
+          "roundTripMs": {
+            "max": 40.886318000000756,
+            "min": 26.83703400000013,
+            "n": 21,
+            "p50": 27.920603000000483,
+            "p95": 30.88886299999922
+          }
+        },
+        "at-rest-conjoint:elect": {
+          "incomingBytes": {
+            "max": 83860,
+            "min": 83859,
+            "n": 23,
+            "p50": 83859,
+            "p95": 83860
+          },
+          "outgoingBytes": {
+            "max": 413,
+            "min": 412,
+            "n": 23,
+            "p50": 412,
+            "p95": 413
+          },
+          "roundTripMs": {
+            "max": 38.34803599999941,
+            "min": 30.02354600000035,
+            "n": 23,
+            "p50": 36.26287700000012,
+            "p95": 38.275384999999915
+          }
+        },
+        "at-rest-conjoint:return": {
+          "incomingBytes": {
+            "max": 109,
+            "min": 108,
+            "n": 22,
+            "p50": 108,
+            "p95": 109
+          },
+          "outgoingBytes": {
+            "max": 432,
+            "min": 431,
+            "n": 22,
+            "p50": 431,
+            "p95": 432
+          },
+          "roundTripMs": {
+            "max": 25.96745699999974,
+            "min": 11.441780999999992,
+            "n": 22,
+            "p50": 14.460005999999339,
+            "p95": 19.252223999999842
+          }
+        },
+        "at-rest-context": {
+          "incomingBytes": {
+            "max": 6559,
+            "min": 631,
+            "n": 4,
+            "p50": 631,
+            "p95": 6559
+          },
+          "outgoingBytes": {
+            "max": 342,
+            "min": 97,
+            "n": 4,
+            "p50": 97,
+            "p95": 342
+          },
+          "roundTripMs": {
+            "max": 50.38976899999989,
+            "min": 4.7875309999999445,
+            "n": 4,
+            "p50": 5.751031999999896,
+            "p95": 50.38976899999989
+          }
+        },
+        "at-rest-native-basis": {
+          "incomingBytes": {
+            "max": 95965,
+            "min": 95965,
+            "n": 1,
+            "p50": 95965,
+            "p95": 95965
+          },
+          "outgoingBytes": {
+            "max": 398,
+            "min": 398,
+            "n": 1,
+            "p50": 398,
+            "p95": 398
+          },
+          "roundTripMs": {
+            "max": 12.498601999999892,
+            "min": 12.498601999999892,
+            "n": 1,
+            "p50": 12.498601999999892,
+            "p95": 12.498601999999892
+          }
+        },
+        "at-rest-roundabout-read": {
+          "incomingBytes": {
+            "max": 50098,
+            "min": 49886,
+            "n": 12,
+            "p50": 49886,
+            "p95": 50098
+          },
+          "outgoingBytes": {
+            "max": 424,
+            "min": 424,
+            "n": 12,
+            "p50": 424,
+            "p95": 424
+          },
+          "roundTripMs": {
+            "max": 28.51648,
+            "min": 6.942013999999972,
+            "n": 12,
+            "p50": 15.854117000000088,
+            "p95": 28.51648
+          }
+        }
+      }
+    },
+    "served_mobile": {
+      "exactEntryUnderDelay": null,
+      "jsHeapUsedBytes": 61315816,
+      "pivots": null,
+      "readyMs": 554.4351540000007,
+      "reloadReelection": null,
+      "resources": {
+        "domNodes": 685,
+        "htmlEncodedBytes": 31515,
+        "jsDecodedBytes": 7580532,
+        "jsEncodedBytes": 7580532
+      },
+      "roundaboutDeterministic": true,
+      "staleAfterClose": null,
+      "timings": {
+        "at-rest-conjoint:A": {
+          "incomingBytes": {
+            "max": 83859,
+            "min": 83859,
+            "n": 8,
+            "p50": 83859,
+            "p95": 83859
+          },
+          "outgoingBytes": {
+            "max": 426,
+            "min": 426,
+            "n": 8,
+            "p50": 426,
+            "p95": 426
+          },
+          "roundTripMs": {
+            "max": 25.86779899999965,
+            "min": 25.110012000001007,
+            "n": 8,
+            "p50": 25.491211000000476,
+            "p95": 25.86779899999965
+          }
+        },
+        "at-rest-conjoint:B": {
+          "incomingBytes": {
+            "max": 86812,
+            "min": 86812,
+            "n": 8,
+            "p50": 86812,
+            "p95": 86812
+          },
+          "outgoingBytes": {
+            "max": 426,
+            "min": 426,
+            "n": 8,
+            "p50": 426,
+            "p95": 426
+          },
+          "roundTripMs": {
+            "max": 29.419952999998713,
+            "min": 27.345563000000766,
+            "n": 8,
+            "p50": 27.875880999999936,
+            "p95": 29.419952999998713
+          }
+        },
+        "at-rest-conjoint:elect": {
+          "incomingBytes": {
+            "max": 83859,
+            "min": 83859,
+            "n": 8,
+            "p50": 83859,
+            "p95": 83859
+          },
+          "outgoingBytes": {
+            "max": 412,
+            "min": 412,
+            "n": 8,
+            "p50": 412,
+            "p95": 412
+          },
+          "roundTripMs": {
+            "max": 31.6050809999997,
+            "min": 24.078888000000006,
+            "n": 8,
+            "p50": 29.649019999998927,
+            "p95": 31.6050809999997
+          }
+        },
+        "at-rest-conjoint:return": {
+          "incomingBytes": {
+            "max": 108,
+            "min": 108,
+            "n": 7,
+            "p50": 108,
+            "p95": 108
+          },
+          "outgoingBytes": {
+            "max": 431,
+            "min": 431,
+            "n": 7,
+            "p50": 431,
+            "p95": 431
+          },
+          "roundTripMs": {
+            "max": 19.85713299999952,
+            "min": 9.742214000001695,
+            "n": 7,
+            "p50": 13.440004999998564,
+            "p95": 19.85713299999952
+          }
+        },
+        "at-rest-context": {
+          "incomingBytes": {
+            "max": 6559,
+            "min": 631,
+            "n": 2,
+            "p50": 631,
+            "p95": 6559
+          },
+          "outgoingBytes": {
+            "max": 342,
+            "min": 97,
+            "n": 2,
+            "p50": 97,
+            "p95": 342
+          },
+          "roundTripMs": {
+            "max": 41.78772000000026,
+            "min": 2.7315340000004653,
+            "n": 2,
+            "p50": 2.7315340000004653,
+            "p95": 41.78772000000026
+          }
+        },
+        "at-rest-native-basis": {
+          "incomingBytes": {
+            "max": 95965,
+            "min": 95965,
+            "n": 1,
+            "p50": 95965,
+            "p95": 95965
+          },
+          "outgoingBytes": {
+            "max": 398,
+            "min": 398,
+            "n": 1,
+            "p50": 398,
+            "p95": 398
+          },
+          "roundTripMs": {
+            "max": 8.784225999999762,
+            "min": 8.784225999999762,
+            "n": 1,
+            "p50": 8.784225999999762,
+            "p95": 8.784225999999762
+          }
+        },
+        "at-rest-roundabout-read": {
+          "incomingBytes": {
+            "max": 50098,
+            "min": 49886,
+            "n": 12,
+            "p50": 49886,
+            "p95": 50098
+          },
+          "outgoingBytes": {
+            "max": 424,
+            "min": 424,
+            "n": 12,
+            "p50": 424,
+            "p95": 424
+          },
+          "roundTripMs": {
+            "max": 31.2318350000005,
+            "min": 6.890322000001106,
+            "n": 12,
+            "p50": 17.46766099999877,
+            "p95": 31.2318350000005
+          }
+        }
+      }
+    },
+    "signed_roundabout": {
+      "lock_query_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "locks": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "microseconds": {
+        "max": 395,
+        "min": 82,
+        "n": 100,
+        "p50": 83,
+        "p95": 95
+      },
+      "pool_queue_us": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "process_memory_bytes_after": {
+        "max": 1864176,
+        "min": 1863248,
+        "n": 100,
+        "p50": 1863328,
+        "p95": 1863696
+      },
+      "process_memory_bytes_before": {
+        "max": 1865024,
+        "min": 1863248,
+        "n": 100,
+        "p50": 1863328,
+        "p95": 1863696
+      },
+      "queries": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "reads": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      },
+      "reductions": {
+        "max": 42056,
+        "min": 41944,
+        "n": 100,
+        "p50": 42052,
+        "p95": 42055
+      },
+      "writes": {
+        "max": 0,
+        "min": 0,
+        "n": 100,
+        "p50": 0,
+        "p95": 0
+      }
+    }
+  },
+  "executable": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "signed_Valve": {
+    "enclosure": 0.06000000000000005,
+    "face": [
+      [
+        3.12,
+        1.19,
+        -3.0099999999999993
+      ],
+      [
+        3.24,
+        1.19,
+        -3.0099999999999993
+      ],
+      [
+        3.24,
+        1.19,
+        -3.0300000000000007
+      ],
+      [
+        3.12,
+        1.19,
+        -3.0300000000000007
+      ]
+    ],
+    "installed_actuation": null,
+    "lower_closure": 0.040000000000000036,
+    "native_lower": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "finiteContact": true,
+      "forwardInsideSection": true,
+      "intersection": [
+        3.18,
+        1.19,
+        -3.02
+      ],
+      "origin": [
+        3.18,
+        0.9199999999999999,
+        -3.02
+      ],
+      "parameter": 0.27,
+      "signedIncidence": 1.0,
+      "signedSpan": 0.27
+    },
+    "native_needle": {
+      "direction": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "finiteContact": false,
+      "forwardInsideSection": false,
+      "intersection": [
+        2.3,
+        1.19,
+        -1.4
+      ],
+      "origin": [
+        2.3,
+        1.2,
+        -1.4
+      ],
+      "parameter": -0.010000000000000009,
+      "signedIncidence": 1.0,
+      "signedSpan": 0.3500000000000001
+    },
+    "native_pan": {
+      "closureExtent": 0.040000000000000036,
+      "heightFromTongue": 0.040000000000000036,
+      "independentRelief": {
+        "extent": [
+          0.3,
+          0.3
+        ],
+        "margin": 0.0423678656958586
+      },
+      "lowerReference": [
+        3.0,
+        1.0,
+        -3.0
+      ],
+      "marginAboveClosure": 0.0,
+      "nativeStation24": {
+        "margin": -0.1499999999999999,
+        "occupiedPassageAvailable": false,
+        "point": [
+          3.18,
+          1.04,
+          -3.02
+        ],
+        "source": "operating-witness.json#/route/native/refusals/0"
+      },
+      "point": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "projectedContinuationAvailable": false,
+      "source": "ClaspedSections.references/0 · Tongue return and Pan axle underside",
+      "standing": "on the closure boundary",
+      "upperReference": [
+        3,
+        1.04,
+        -3
+      ]
+    },
+    "native_upper_reverse": {
+      "direction": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "finiteContact": true,
+      "forwardInsideSection": true,
+      "intersection": [
+        3.18,
+        1.19,
+        -3.02
+      ],
+      "origin": [
+        3.18,
+        1.47,
+        -3.02
+      ],
+      "parameter": 0.28,
+      "signedIncidence": -1.0,
+      "signedSpan": 0.28
+    },
+    "source": "ClaspedSections.valve/0 · operating-witness.json#/route/ribbon"
+  },
+  "source_inventory": {
+    "Continued Thirty-Third Human charge": {
+      "blob": "8d7de0f785d0b7470bf891053e74a131952029d5",
+      "commit": "1b25cdb5e13fa477049db93d3b20c3979dd2ebf8",
+      "path": "docs/correspondencing/bill-seventeenth-thirty-third-closing-recommissioning-2026-12-13.md",
+      "sha256": "0f0b80a12ad109adabb15fc0df5daa6345b10efc751f8abf433fa9a7f4e41650"
+    },
+    "Current authored origin transaction": {
+      "blob": "4cfdab1f3f7f5bdf6f3662706d831648cc23210e",
+      "commit": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+      "path": "lib/public_situation_machine_turn_zero/grounding.ex",
+      "sha256": "658e17e48cdae23e51ee8d642a251e9e564387ed469c405e04ed66353f344a22"
+    },
+    "Earline's independent BEAM measurements": {
+      "blob": "35ee254768dd1a63948f262aaac7620fea08756b",
+      "commit": "6574d77b92c4521442de7166f518499d40e8bad5",
+      "path": "docs/architecture/inspectioning/earline-recursive-pocketing/beam.json",
+      "sha256": "d4039d5af895e6d63bfab9448f7a1fa099040b5e77cbd8db01d4c363ecf6c9c4"
+    },
+    "Earline's independent Browser measurements": {
+      "blob": "6777b2d211a3c9ccbc3804fdfb4967e257036811",
+      "commit": "6574d77b92c4521442de7166f518499d40e8bad5",
+      "path": "docs/architecture/inspectioning/earline-recursive-pocketing/browser.json",
+      "sha256": "a2410f115aef876c505fd0956a234083d22fd46866ff38b80d2b6ce174ba420d"
+    },
+    "Earline's recursive reading scope": {
+      "blob": "5966c412268e96b7ee58387773a9fb71c4647684",
+      "commit": "6574d77b92c4521442de7166f518499d40e8bad5",
+      "path": "docs/architecture/inspectioning/earline-recursive-pocketing/scope.md",
+      "sha256": "f00fa26008da1893c903ad14ced16dfae0d85e0565d032888f6a05efee34ca62"
+    },
+    "Gobbs's completed bounded verification": {
+      "blob": "0aa5df2103936f2cbd06a8791012fc71a227710f",
+      "commit": "e669a9cda601b781c6910fd0139a087c043b3f5f",
+      "path": "docs/engineering/hardening-appliance-hallway/gobbs-needle-mixing/verification.json",
+      "sha256": "66cf28fde28c84b20e69c507794e6a679c124a17afb3e07369dd917339ecdcc7"
+    },
+    "Human Seat Cushion pivot appointment": {
+      "blob": "c5c32c3e4e0a371407c1d2c74c967ff037e2e68b",
+      "commit": "12821bd4c151322b8133832e03c69e11844aeae3",
+      "path": "docs/correspondencing/seat-cushion-needle-pivot-appointmenting-2026-12-13.md",
+      "sha256": "3af1724dfa5d304c6572c5f83e4a85c3d3b457285d1855c33116236d96ae9f3f"
+    },
+    "Native Seat Cushion and Pan trial": {
+      "blob": "d312c2ebd10313009c7e593a819e7a7cffbafefb",
+      "commit": "31ed0c90e4cab4352eebc813abe646a7154f5aad",
+      "path": "lib/public_situation_machine_turn_zero/architecture/seat_equalization.ex",
+      "sha256": "46aaf9e8d7605356138a88282477dac97f26a83f11bf581492191af067847d73"
+    },
+    "Official ROUNDABOUT Gallery FORBEARING draft": {
+      "blob": "0bf42cd69a4049de4928481108baa796a1564c6c",
+      "commit": "a67efdf52b7893e9afddded29d1d6d6109c39510",
+      "path": "docs/architecture/geometry/roundabout-gallery-forbearing-inscriptioning-draft-2026-12-12.md",
+      "sha256": "98895ac666a4e8224057185a24d09252b4d8455c369c4de1d533e71b0ac8e712"
+    },
+    "Signed XT, four Cloth purchases and Wall controls": {
+      "blob": "cefd802fdd2a0a609cea3aa2815132e32d3be7aa",
+      "commit": "b28a795b77b0c7df6f57478b6804eb451603c780",
+      "path": "docs/engineering/hardening-appliance-hallway/one-appliance/groundward-fitmenting/registrations.json",
+      "sha256": "d066edb5f3001e6003711bc67c7d4e2eaa948f9735026ed82d8abfc36f757fab"
+    }
+  },
+  "wall_to_fifth": {
+    "directed_installed_transform": null,
+    "native_table": {
+      "finished_a": [
+        6,
+        3.02,
+        -2
+      ],
+      "finished_b": [
+        9.0,
+        3.0199999999999996,
+        -2.62
+      ],
+      "normal_a": [
+        0,
+        1,
+        0
+      ],
+      "normal_b": [
+        0,
+        0,
+        -1
+      ],
+      "structural_a": [
+        6,
+        3,
+        -2
+      ]
+    },
+    "ninth": {
+      "aperture_a": [
+        [
+          [
+            2.94,
+            3.54,
+            -1
+          ],
+          [
+            4.64,
+            3.54,
+            -1
+          ],
+          [
+            4.64,
+            4.28,
+            -1
+          ],
+          [
+            2.94,
+            4.28,
+            -1
+          ]
+        ],
+        [
+          [
+            2.94,
+            3.54,
+            -0.88
+          ],
+          [
+            4.64,
+            3.54,
+            -0.88
+          ],
+          [
+            4.64,
+            4.28,
+            -0.88
+          ],
+          [
+            2.94,
+            4.28,
+            -0.88
+          ]
+        ]
+      ],
+      "aperture_b": [
+        [
+          [
+            5.9399999999999995,
+            4.02,
+            -3.14
+          ],
+          [
+            7.64,
+            4.02,
+            -3.14
+          ],
+          [
+            7.64,
+            4.02,
+            -3.8800000000000003
+          ],
+          [
+            5.9399999999999995,
+            4.02,
+            -3.8800000000000003
+          ]
+        ],
+        [
+          [
+            5.9399999999999995,
+            4.14,
+            -3.14
+          ],
+          [
+            7.64,
+            4.14,
+            -3.14
+          ],
+          [
+            7.64,
+            4.14,
+            -3.8800000000000003
+          ],
+          [
+            5.9399999999999995,
+            4.14,
+            -3.8800000000000003
+          ]
+        ]
+      ],
+      "flat_a": [
+        1.97,
+        3.91,
+        -1.0
+      ],
+      "flat_b": [
+        4.97,
+        4.02,
+        -3.5100000000000002
+      ],
+      "inherited": {
+        "down_for_regarding": [
+          [
+            4.5,
+            8.0,
+            0.0
+          ],
+          [
+            4.5,
+            6.5,
+            1.5
+          ]
+        ],
+        "elevation_degrees": -45.0,
+        "fitted_mount": null,
+        "historical_slate_refusal": [
+          3,
+          8,
+          -6.635
+        ],
+        "joining": [
+          [
+            3,
+            8,
+            -3
+          ],
+          [
+            4.5,
+            8.0,
+            0.0
+          ]
+        ],
+        "opening": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "perch": [
+          4.5,
+          8.0,
+          0.0
+        ],
+        "reciprocal": [
+          [
+            4.5,
+            6.5,
+            1.5
+          ],
+          [
+            4.5,
+            8.0,
+            0.0
+          ]
+        ],
+        "reference": "perch-plates/measurements.json#/perchTrial",
+        "signed_direction": [
+          0.0,
+          -0.7071067811865476,
+          0.7071067811865476
+        ],
+        "translation_from_rail": [
+          1.5,
+          0.0,
+          3.0
+        ],
+        "world_source": "source-world.json#/eight"
+      }
+    },
+    "qualified_bodily_landing": null,
+    "recurring_FOUR": null,
+    "stock_in_its_own_chart": {
+      "far_face": {
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "z": 0.55
+      },
+      "near_face": {
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "z": 0.45
+      },
+      "stock": {
+        "center": [
+          0,
+          0,
+          0.5
+        ],
+        "half": [
+          0.8,
+          1,
+          0.05
+        ],
+        "id": "RE-STEP-Wall-FOUR",
+        "kind": "solid_candidate",
+        "points": [
+          [
+            -0.8,
+            -1.0,
+            0.45
+          ],
+          [
+            -0.8,
+            -1.0,
+            0.55
+          ],
+          [
+            -0.8,
+            1.0,
+            0.45
+          ],
+          [
+            -0.8,
+            1.0,
+            0.55
+          ],
+          [
+            0.8,
+            -1.0,
+            0.45
+          ],
+          [
+            0.8,
+            -1.0,
+            0.55
+          ],
+          [
+            0.8,
+            1.0,
+            0.45
+          ],
+          [
+            0.8,
+            1.0,
+            0.55
+          ]
+        ],
+        "provenance": "explicit trial occupied profile in independent recovery frame; mounting unappointed"
+      }
+    }
+  }
+}
