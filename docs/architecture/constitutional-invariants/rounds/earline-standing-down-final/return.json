@@ -1,0 +1,281 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-standing-down-final/entry.json",
+    "commit": "21be3089d7550e798e3fd6d010370ed949743324"
+  },
+  "candidate": "57bd267775299141251e9aecc36924bdf4b402d9",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-standing-down-final/entry.json",
+    "docs/architecture/inspectioning/earline-standing-down/README.md",
+    "docs/architecture/inspectioning/earline-standing-down/handoff-template.md",
+    "docs/architecture/inspectioning/earline-standing-down/standing.md"
+  ],
+  "executable": {
+    "commit": "fb64afe4789287271ce34316d3e68a94aafea95a",
+    "profile": "constitutional-succession",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "57bd267775299141251e9aecc36924bdf4b402d9",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Human RE-referencing and rearrangement with retained originating ancestry retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "NAV-STEP and its differentiated Regarding office retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The particular TOWARD File File retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's held piece of Time retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored material, identity, revision and provenance retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The situated Affordmentings retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inscriptionings and their constituted AT REST Standings retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Observationary Netting retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Correspondencing retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Deferred, prospective and consequential records retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "External authority and constitutional permission retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact network readback follows this receipt."
+    },
+    "independent": {
+      "result": "passed",
+      "evidence": {
+        "commit": "57bd267775299141251e9aecc36924bdf4b402d9",
+        "path": "docs/architecture/inspectioning/earline-standing-down/standing.md"
+      },
+      "account": "Pinned independent Inspectioning and accounted limits."
+    },
+    "local": {
+      "result": "passed",
+      "evidence": {
+        "commit": "57bd267775299141251e9aecc36924bdf4b402d9",
+        "path": "docs/architecture/inspectioning/earline-standing-down/standing.md"
+      },
+      "account": "Applicable exact scoped Invariants check, with local witness scope recorded."
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Read-only status reported the served identity. This documentary succession did not run an ordinary operationing witness."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "evidence": {
+        "commit": "57bd267775299141251e9aecc36924bdf4b402d9",
+        "path": "docs/architecture/inspectioning/earline-standing-down/standing.md"
+      },
+      "account": "The adopted Registry, historical sources and held offices remain protected."
+    }
+  },
+  "holds": [
+    "Read-only Earline Inspectioning and candidate proposals only",
+    "No ordinary writer or production changes",
+    "No consequential RE-STEP, bodily Landing, production cutover or RE-SOUNDING release",
+    "General Human Furnishing acceptance and Registry succession remain separately authorized"
+  ]
+}
