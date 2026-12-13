@@ -14,3 +14,7 @@ The closing course and independent Qualificationing retain their distinct record
 ## Exact public candidate
 
 All eight files in the [revised candidate at `f3ec488b5764c1b34d0337cc12e24dc5c1976224`](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/f3ec488b5764c1b34d0337cc12e24dc5c1976224/docs/engineering/hardening-appliance-hallway/one-appliance/closing-recommissioning) and its Hallway register were retrieved without authentication and matched their Git blobs. The proposed charge is `1abfd07f047e049696b9340654e8d76723920de8`, the signed data are `c277c2eedab10d84e686b7764e0d2fba868aaa8d`, and the fresh ordinary replay is `170c0dfdd4b3a7bee5c3e158ae36a4443281b8ed`.
+
+## Reciprocal readback of Earline’s completed Return
+
+[Earline’s separate completed Qualificationing at `365c80cdde47590bc5d3c737e64c9b591a4baa5d`](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/365c80cdde47590bc5d3c737e64c9b591a4baa5d/docs/architecture/inspectioning/earline-recursive-pocketing/README.md) records her readback of our first, measured and proposed-charging checkpoints. I independently recovered her completed Filing, performance and Registry records and anonymously verified their exact blobs. Her final Return confirms existing static recursion, a separate dynamic pending publication proposal, canonical containment versus provenance, and the priority of scoped NINTH read changes. The integrated proposal carries these qualified findings. Both Returns retain their separate authority.
