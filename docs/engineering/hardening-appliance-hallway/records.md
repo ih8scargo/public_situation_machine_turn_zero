@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+[Bill Seventeenth · continued Thirty-Third, first closing checkpoint](one-appliance/closing-recommissioning/checkpoint.md) files the appointed Seat Cushion, completed Gobbs baseline, Earline’s recursive preflight and remaining finite fit.
+
 The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md) remain the source index and acquired history. An entry is a small scoped record in `entries/<name>.json` inside this Hallway. A Return goes in `returns/<name>.json`. Create a record when there is an actual charge. The [illustrated entry](entry-example.json) points to existing shell sources and is a rehearsal for the format. It grants no authority for a new Installation.
 
 ## Authority and Fitment at entry
