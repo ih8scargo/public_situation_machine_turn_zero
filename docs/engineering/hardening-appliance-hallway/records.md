@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+[Bill Sixteenth · Embodied WEDGE, receiving Pocketing and Tail succession](one-appliance/embodied-wedge-tail/README.md) files the signed plates, angle and receiver readback, and one bounded development recommendation.
+
 [Bill Sixteenth · Voicing Boxing and the two Rays](one-appliance/central-ray/voicing-regarding.md) files the Human correction, signed side view, two-Ray native replay and the Table correspondence.
 
 [Bill Sixteenth · Embodied Regarding and Constitutional Offset](one-appliance/central-ray/embodied.md) files the exact inherited origins, signed plate and ordinary A/B Return.
