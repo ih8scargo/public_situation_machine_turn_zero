@@ -69,7 +69,7 @@ try {
       const app = window.liveSocket.owner(element).getHook(element).appliance
       return new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve({
         pose: JSON.parse(app.aperture.dataset.view), context:app.context,
-        shapes: app.conjointRegard.group.children.length,
+        shapes: app.conjointRegard.geometry.children.length,
         workshop: app.conjointRegard.historyLayer?.children.length || 0
       }))))
     })
