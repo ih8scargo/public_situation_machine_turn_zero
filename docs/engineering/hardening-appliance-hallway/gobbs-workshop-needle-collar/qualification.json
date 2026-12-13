@@ -1,0 +1,2591 @@
+{
+  "executable": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+  "authority": {
+    "commit": "3139a57d7fb2c8dc515a17e4caffca5251b5becf",
+    "path": "docs/correspondencing/gobbs-mounted-joint-fitmenting-authority-addendum-2026-12-13.md",
+    "blob": "170b6ebab399cb45cc215373914f6b7d3571650c"
+  },
+  "bill": {
+    "commit": "ad10f11d38c04cfe29ba1875df2ec893e4987e68",
+    "path": "docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/evidence.json"
+  },
+  "native": {
+    "A": {
+      "chart": "A",
+      "cushion": {
+        "source": "SeatEqualization.read/1#/airCourse/cushionTrial",
+        "bounds": [
+          [
+            2.66,
+            1.1,
+            -3.34
+          ],
+          [
+            3.34,
+            1.28,
+            -2.66
+          ]
+        ],
+        "authority": "12821bd4c151322b8133832e03c69e11844aeae3",
+        "pan": [
+          [
+            2.65,
+            1.04,
+            -3.35
+          ],
+          [
+            3.35,
+            1.1,
+            -2.65
+          ]
+        ],
+        "actual_transmission": null,
+        "comparisons": [
+          {
+            "office": "Posterior at Cushion–Pan face",
+            "point": [
+              3.0000000000000004,
+              1.0999999999999999,
+              -3.0900000000000003
+            ],
+            "axis_miss": 1.829234812701749,
+            "axis_parameter": -0.28571428571428586,
+            "finite_contact": false,
+            "segment_miss": 1.8319661568926437
+          },
+          {
+            "office": "Sacral PITTONING",
+            "point": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "axis_miss": 1.9080421903092184,
+            "axis_parameter": -0.28571428571428586,
+            "finite_contact": false,
+            "segment_miss": 1.9106608804285496
+          },
+          {
+            "office": "Groundward axis foot",
+            "point": [
+              3,
+              0,
+              -3
+            ],
+            "axis_miss": 1.7464249196572983,
+            "axis_parameter": -3.4285714285714275,
+            "finite_contact": false,
+            "segment_miss": 2.118962010041709
+          }
+        ],
+        "loaded_center": null,
+        "occupied_travel": null,
+        "seat_taken": false,
+        "signed_loaded_axis": null,
+        "transmission_ratio": null,
+        "appointment": "The Needle pivots ON the Seat Cushion.",
+        "fitted_contact": null,
+        "fitted_support": null,
+        "permitted_loaded_sweep": null,
+        "plan_offset": [
+          0.3600000000000003,
+          0,
+          -1.2600000000000002
+        ],
+        "plan_separation": 1.3104197800704935,
+        "prepared_pan_interface_area": 0.4623999999999996,
+        "shaft_vertical_overlap_native": [
+          1.2,
+          1.28
+        ]
+      },
+      "cloth": {
+        "source": "36513dcbb711cfb1cc5e28350d520916e5252a44",
+        "loaded_deformation": null,
+        "appointed_seventh_elevation": 35.264389683,
+        "ordered_purchases": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "prepared_elevation": 45,
+        "signed_elevation_difference": -9.735610317000003,
+        "width_and_height": [
+          0.96,
+          0.22
+        ]
+      },
+      "active_fitment": {
+        "candidates": [
+          {
+            "name": "Posterior-aligned upper-face sleeve",
+            "down": [
+              {
+                "candidate_span": 0.21307275752662505,
+                "required_axial_change": 0.0,
+                "vertical_input": -0.0
+              },
+              {
+                "candidate_span": 0.20458800062564753,
+                "required_axial_change": -0.008484756900977525,
+                "vertical_input": -0.02250000000000002
+              },
+              {
+                "candidate_span": 0.19830532015051924,
+                "required_axial_change": -0.014767437376105808,
+                "vertical_input": -0.04500000000000004
+              }
+            ],
+            "course": {
+              "reverse": [
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ]
+              ],
+              "forward": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_path": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "center": [
+              3.0000000000000004,
+              1.28,
+              -3.0900000000000003
+            ],
+            "cushion": {
+              "axial_radius_limit": 0.15205262246998574,
+              "edge_margin": 0.24999999999999956,
+              "incidence": 0.42239092901753944
+            },
+            "first_xt": [
+              {
+                "anchor": [
+                  3,
+                  0,
+                  -3
+                ],
+                "finite_tie_span": 1.2037026210821342,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              },
+              {
+                "anchor": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "finite_tie_span": 2.2310759736055608,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              }
+            ],
+            "second_xt": [
+              {
+                "anchor": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "finite_tie_span": 1.3886890673745662,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              }
+            ],
+            "collar": {
+              "reverse": [
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              ],
+              "path": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "span": 0.6751296171847301,
+              "actual_loaded_contact": null,
+              "cloth_contact": {
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988,
+                "incidence": -0.696162615350643
+              },
+              "continued_axis": [
+                -0.26661546970875705,
+                0.666538674271892,
+                -0.696162615350643
+              ],
+              "reverse_cloth_contact": {
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988,
+                "incidence": 0.696162615350643
+              },
+              "turn_from_mixing": 48.19952316959306
+            },
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  3.0,
+                  0.6924590163934425,
+                  -2.422950819672131
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  3,
+                  0,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ]
+            },
+            "material_pressure": null,
+            "mixing": {
+              "reverse": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  0.9199999999999999,
+                  -3.02
+                ]
+              ],
+              "path": [
+                [
+                  3.18,
+                  0.9199999999999999,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              ],
+              "upper": 0.28,
+              "lower": 0.27
+            },
+            "qualified": false,
+            "reverse_cushion": {
+              "axial_radius_limit": 0.15205262246998574,
+              "edge_margin": 0.24999999999999956,
+              "incidence": -0.42239092901753944
+            },
+            "reverse_valve": {
+              "axial_radius_limit": 0.007893522173763786,
+              "edge_margin": 0.010000000000000675,
+              "incidence": 0.42239092901753944
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": -0.9889560407823949
+              },
+              "ordered_face": [
+                [
+                  4.255921617343571,
+                  1.5299999999999998,
+                  -2.1662369094946037
+                ],
+                [
+                  4.065950280266392,
+                  1.5299999999999998,
+                  -1.9340497197336075
+                ],
+                [
+                  4.065950280266392,
+                  1.73,
+                  -1.9340497197336075
+                ],
+                [
+                  4.255921617343571,
+                  1.73,
+                  -2.1662369094946037
+                ]
+              ],
+              "reverse_contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": 0.9889560407823949
+              },
+              "tie": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ]
+            },
+            "signed_inverse_residual": 0.0,
+            "stock": {
+              "length": 0.21307275752662505,
+              "axis": [
+                0.8447818580350768,
+                -0.42239092901753944,
+                0.32852627812475393
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    3.0000000000000004,
+                    1.28,
+                    -3.0900000000000003
+                  ],
+                  [
+                    3.18,
+                    1.19,
+                    -3.02
+                  ]
+                ],
+                "bore_radius": 0.007893522173763786,
+                "cushion_lateral_edge_margin": 0.1521064778262359,
+                "shaft_radius": 0.003946761086881893,
+                "simulated_radial_clearance": 0.003946761086881893
+              },
+              "maximum_radius_from_faces": 0.007893522173763786,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.003946761086881893,
+              "support_pan_centerline": null
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.08726524903505278,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.003979760985726499,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.0019899562643003405,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.001989956264300145,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.003979760985726499,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.08726524903505307,
+                "finite_reach": false
+              }
+            ],
+            "valve": {
+              "axial_radius_limit": 0.007893522173763786,
+              "edge_margin": 0.010000000000000675,
+              "incidence": -0.42239092901753944
+            }
+          },
+          {
+            "name": "Sacral-aligned upper-face sleeve",
+            "down": [
+              {
+                "candidate_span": 0.2540177159176108,
+                "required_axial_change": 0.0,
+                "vertical_input": -0.0
+              },
+              {
+                "candidate_span": 0.246943819521769,
+                "required_axial_change": -0.0070738963958418,
+                "vertical_input": -0.02250000000000002
+              },
+              {
+                "candidate_span": 0.24176434807473163,
+                "required_axial_change": -0.01225336784287917,
+                "vertical_input": -0.04500000000000004
+              }
+            ],
+            "course": {
+              "reverse": [
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ]
+              ],
+              "forward": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_path": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "center": [
+              3,
+              1.28,
+              -3.175
+            ],
+            "cushion": {
+              "axial_radius_limit": 0.08285236036877326,
+              "edge_margin": 0.16500000000000004,
+              "incidence": 0.3543059966305306
+            },
+            "first_xt": [
+              {
+                "anchor": [
+                  3,
+                  0,
+                  -3
+                ],
+                "finite_tie_span": 1.2037026210821342,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              },
+              {
+                "anchor": [
+                  3,
+                  2.4,
+                  -1
+                ],
+                "finite_tie_span": 2.2310759736055608,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              }
+            ],
+            "second_xt": [
+              {
+                "anchor": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "finite_tie_span": 1.3886890673745662,
+                "mounted_face": null,
+                "nearest_station": [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              }
+            ],
+            "collar": {
+              "reverse": [
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              ],
+              "path": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "span": 0.6751296171847301,
+              "actual_loaded_contact": null,
+              "cloth_contact": {
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988,
+                "incidence": -0.696162615350643
+              },
+              "continued_axis": [
+                -0.26661546970875705,
+                0.666538674271892,
+                -0.696162615350643
+              ],
+              "reverse_cloth_contact": {
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988,
+                "incidence": 0.696162615350643
+              },
+              "turn_from_mixing": 48.19952316959306
+            },
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  3.0,
+                  0.6924590163934425,
+                  -2.422950819672131
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  3,
+                  0,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -1
+                ]
+              ]
+            },
+            "material_pressure": null,
+            "mixing": {
+              "reverse": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  0.9199999999999999,
+                  -3.02
+                ]
+              ],
+              "path": [
+                [
+                  3.18,
+                  0.9199999999999999,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ]
+              ],
+              "upper": 0.28,
+              "lower": 0.27
+            },
+            "qualified": false,
+            "reverse_cushion": {
+              "axial_radius_limit": 0.08285236036877326,
+              "edge_margin": 0.16500000000000004,
+              "incidence": -0.3543059966305306
+            },
+            "reverse_valve": {
+              "axial_radius_limit": 0.005021355173865384,
+              "edge_margin": 0.010000000000000675,
+              "incidence": 0.3543059966305306
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": -0.9889560407823949
+              },
+              "ordered_face": [
+                [
+                  4.255921617343571,
+                  1.5299999999999998,
+                  -2.1662369094946037
+                ],
+                [
+                  4.065950280266392,
+                  1.5299999999999998,
+                  -1.9340497197336075
+                ],
+                [
+                  4.065950280266392,
+                  1.73,
+                  -1.9340497197336075
+                ],
+                [
+                  4.255921617343571,
+                  1.73,
+                  -2.1662369094946037
+                ]
+              ],
+              "reverse_contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": 0.9889560407823949
+              },
+              "tie": [
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ]
+            },
+            "signed_inverse_residual": 0.0,
+            "stock": {
+              "length": 0.2540177159176108,
+              "axis": [
+                0.7086119932610612,
+                -0.3543059966305306,
+                0.6101936608636902
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    3,
+                    1.28,
+                    -3.175
+                  ],
+                  [
+                    3.18,
+                    1.19,
+                    -3.02
+                  ]
+                ],
+                "bore_radius": 0.005021355173865384,
+                "cushion_lateral_edge_margin": 0.15497864482613433,
+                "shaft_radius": 0.002510677586932692,
+                "simulated_radial_clearance": 0.002510677586932692
+              },
+              "maximum_radius_from_faces": 0.005021355173865384,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.002510677586932692,
+              "support_pan_centerline": null
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.13718013452670288,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.006256146099884285,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.003128192161914372,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.003128192161914606,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.0062561460998845075,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.13718013452670302,
+                "finite_reach": false
+              }
+            ],
+            "valve": {
+              "axial_radius_limit": 0.005021355173865384,
+              "edge_margin": 0.010000000000000675,
+              "incidence": -0.3543059966305306
+            }
+          }
+        ],
+        "standing": "Constructed finite trial assemblies · actual loaded qualification held",
+        "authority": "3139a57d7fb2c8dc515a17e4caffca5251b5becf",
+        "cloth_elevation_trials": [
+          {
+            "source": "Lower numbered purchases /1 → /3 held",
+            "axis_points": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ]
+            ],
+            "corners_after": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                2.026831683123927,
+                -3.5272024353187397
+              ],
+              [
+                2.52,
+                2.026831683123927,
+                -3.5272024353187397
+              ]
+            ],
+            "corners_before": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ],
+              [
+                2.52,
+                2.03,
+                -3.49
+              ]
+            ],
+            "elevation_difference": -9.735610317000003,
+            "inverse_residual": 0.0,
+            "loaded_deformation": null,
+            "native_to_numbered": [
+              1,
+              3,
+              4,
+              2
+            ],
+            "nodal_displacements": [
+              0.0,
+              0.0,
+              0.037337105210128466,
+              0.037337105210128466
+            ]
+          },
+          {
+            "source": "Upper numbered purchases /2 → /4 held",
+            "axis_points": [
+              [
+                2.52,
+                2.03,
+                -3.49
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ]
+            ],
+            "corners_after": [
+              [
+                2.52,
+                1.8131683168760733,
+                -3.4527975646812608
+              ],
+              [
+                3.48,
+                1.8131683168760733,
+                -3.4527975646812608
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ],
+              [
+                2.52,
+                2.03,
+                -3.49
+              ]
+            ],
+            "corners_before": [
+              [
+                2.52,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                1.81,
+                -3.49
+              ],
+              [
+                3.48,
+                2.03,
+                -3.49
+              ],
+              [
+                2.52,
+                2.03,
+                -3.49
+              ]
+            ],
+            "elevation_difference": -9.735610317000003,
+            "inverse_residual": 0.0,
+            "loaded_deformation": null,
+            "native_to_numbered": [
+              1,
+              3,
+              4,
+              2
+            ],
+            "nodal_displacements": [
+              0.03733710521012848,
+              0.03733710521012848,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "native_mixing": [
+          [
+            3.18,
+            0.9199999999999999,
+            -3.02
+          ],
+          [
+            3.18,
+            1.19,
+            -3.02
+          ],
+          [
+            3.18,
+            1.47,
+            -3.02
+          ],
+          [
+            3.0,
+            1.92,
+            -3.49
+          ]
+        ],
+        "particular_choice": "Both source-aligned upper-face sleeves reach the finite Valve. Establish the actual loaded Cushion interface and whether a supported sleeve and sliding Valve coupling may occupy that stock before choosing an attachment.",
+        "qualified_candidate": null,
+        "retained_cushion": [
+          [
+            2.66,
+            1.1,
+            -3.34
+          ],
+          [
+            3.34,
+            1.28,
+            -2.66
+          ]
+        ]
+      },
+      "approach": {
+        "source": "operating-witness.json#/assembly/footings/0–1",
+        "comparisons": [
+          {
+            "source": "snail:coil/12",
+            "phase": -45,
+            "corners": [
+              [
+                4.1553300858899105,
+                1.5293595512902538,
+                -1.3400000000000007
+              ],
+              [
+                4.4053300858899105,
+                1.5293595512902538,
+                -1.3400000000000007
+              ],
+              [
+                4.4053300858899105,
+                1.5293595512902538,
+                -1.0900000000000007
+              ],
+              [
+                4.1553300858899105,
+                1.5293595512902538,
+                -1.0900000000000007
+              ]
+            ],
+            "center": [
+              4.2803300858899105,
+              1.5293595512902538,
+              -1.2150000000000007
+            ],
+            "prepared_margin": 0.06450179112211352,
+            "supported_receiver": null
+          },
+          {
+            "source": "snail:coil/24",
+            "phase": -45,
+            "corners": [
+              [
+                4.375,
+                2.092091101295155,
+                -1.2150000000000003
+              ],
+              [
+                4.625,
+                2.092091101295155,
+                -1.2150000000000003
+              ],
+              [
+                4.625,
+                2.092091101295155,
+                -0.9650000000000003
+              ],
+              [
+                4.375,
+                2.092091101295155,
+                -0.9650000000000003
+              ]
+            ],
+            "center": [
+              4.5,
+              2.092091101295155,
+              -1.0900000000000003
+            ],
+            "prepared_margin": 0.07125260046875193,
+            "supported_receiver": null
+          }
+        ],
+        "first_bump": null,
+        "reciprocal_office": "RE-STOMPING",
+        "terminal_wall_camera": null,
+        "wall": "RE-STEPPING Wall"
+      },
+      "attachment": "THIS ONE CONSTITUTIONING HUMAN–MACHINE PIECE",
+      "directed_extent": {
+        "source": "Seat Cushion · paired HALF–HALF and elected ONE",
+        "one": 1.0,
+        "basis": "Relative to the actual C when qualified",
+        "loaded_center": null,
+        "half": 0.5,
+        "minus": [
+          [
+            0.0,
+            0.5,
+            0.0
+          ],
+          [
+            -0.0,
+            -0.5,
+            -0.0
+          ]
+        ],
+        "plus": [
+          [
+            -0.0,
+            -0.5,
+            -0.0
+          ],
+          [
+            0.0,
+            0.5,
+            0.0
+          ]
+        ]
+      },
+      "first_held": "Recover the loaded Needle section ON the Seat Cushion, occupied pressure and travel, signed axis and permitted sweep, and both mounted XT faces.",
+      "xt": {
+        "first": {
+          "source": "InauguralComingAboard.seat",
+          "phase": "rest",
+          "mounted": null,
+          "filed_terrestrial_comparison": [
+            3,
+            2.4,
+            -1
+          ],
+          "seat_taken": false,
+          "lateral_door_reference": [
+            3,
+            0.5215,
+            -2.6087876341103406
+          ],
+          "signed_seat": [
+            3,
+            1,
+            -3
+          ]
+        },
+        "second": {
+          "source": "InauguralComingAboard · exact Door/Pocketing",
+          "receipt": null,
+          "mounted": null
+        },
+        "mounted_joint": null
+      }
+    },
+    "B": {
+      "chart": "B",
+      "cushion": {
+        "source": "SeatEqualization.read/1#/airCourse/cushionTrial",
+        "bounds": [
+          [
+            5.66,
+            1.6799999999999997,
+            -0.8800000000000001
+          ],
+          [
+            6.34,
+            2.3599999999999994,
+            -0.7000000000000002
+          ]
+        ],
+        "authority": "12821bd4c151322b8133832e03c69e11844aeae3",
+        "pan": [
+          [
+            5.65,
+            1.6699999999999995,
+            -0.6400000000000001
+          ],
+          [
+            6.35,
+            2.3699999999999997,
+            -0.7000000000000002
+          ]
+        ],
+        "actual_transmission": null,
+        "comparisons": [
+          {
+            "office": "Posterior at Cushion–Pan face",
+            "point": [
+              6.0,
+              1.9299999999999993,
+              -0.7
+            ],
+            "axis_miss": 1.8292348127017486,
+            "axis_parameter": -0.28571428571428586,
+            "finite_contact": false,
+            "segment_miss": 1.8319661568926435
+          },
+          {
+            "office": "Sacral PITTONING",
+            "point": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "axis_miss": 1.9080421903092184,
+            "axis_parameter": -0.28571428571428586,
+            "finite_contact": false,
+            "segment_miss": 1.9106608804285496
+          },
+          {
+            "office": "Groundward axis foot",
+            "point": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ],
+            "axis_miss": 1.7464249196572983,
+            "axis_parameter": -3.4285714285714275,
+            "finite_contact": false,
+            "segment_miss": 2.118962010041709
+          }
+        ],
+        "loaded_center": null,
+        "occupied_travel": null,
+        "seat_taken": false,
+        "signed_loaded_axis": null,
+        "transmission_ratio": null,
+        "appointment": "The Needle pivots ON the Seat Cushion.",
+        "fitted_contact": null,
+        "fitted_support": null,
+        "permitted_loaded_sweep": null,
+        "plan_offset": [
+          0.3600000000000003,
+          -1.2600000000000002,
+          0.0
+        ],
+        "plan_separation": 1.3104197800704935,
+        "prepared_pan_interface_area": 0.4623999999999996,
+        "shaft_vertical_overlap_native": [
+          1.2,
+          1.28
+        ]
+      },
+      "cloth": {
+        "source": "36513dcbb711cfb1cc5e28350d520916e5252a44",
+        "loaded_deformation": null,
+        "appointed_seventh_elevation": 35.264389683,
+        "ordered_purchases": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "prepared_elevation": 45,
+        "signed_elevation_difference": -9.735610317000003,
+        "width_and_height": [
+          0.96,
+          0.22
+        ]
+      },
+      "active_fitment": {
+        "candidates": [
+          {
+            "name": "Posterior-aligned upper-face sleeve",
+            "down": [
+              {
+                "candidate_span": 0.21307275752662505,
+                "required_axial_change": 0.0,
+                "vertical_input": -0.0
+              },
+              {
+                "candidate_span": 0.20458800062564753,
+                "required_axial_change": -0.008484756900977525,
+                "vertical_input": -0.02250000000000002
+              },
+              {
+                "candidate_span": 0.19830532015051924,
+                "required_axial_change": -0.014767437376105808,
+                "vertical_input": -0.04500000000000004
+              }
+            ],
+            "course": {
+              "reverse": [
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.0,
+                  1.9299999999999993,
+                  -0.8800000000000001
+                ]
+              ],
+              "forward": [
+                [
+                  6.0,
+                  1.9299999999999993,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ]
+              ],
+              "native_path": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3.0000000000000004,
+                  1.28,
+                  -3.0900000000000003
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "center": [
+              6.0,
+              1.9299999999999993,
+              -0.8800000000000001
+            ],
+            "cushion": {
+              "axial_radius_limit": 0.15205262246998574,
+              "edge_margin": 0.24999999999999956,
+              "incidence": 0.42239092901753944
+            },
+            "first_xt": [
+              {
+                "anchor": [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "finite_tie_span": 1.2037026210821342,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              },
+              {
+                "anchor": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ],
+                "finite_tie_span": 2.2310759736055608,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              }
+            ],
+            "second_xt": [
+              {
+                "anchor": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "finite_tie_span": 1.3886890673745662,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              }
+            ],
+            "collar": {
+              "reverse": [
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              ],
+              "path": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ]
+              ],
+              "span": 0.6751296171847301,
+              "actual_loaded_contact": null,
+              "cloth_contact": {
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988,
+                "incidence": -0.696162615350643
+              },
+              "continued_axis": [
+                -0.26661546970875705,
+                -0.6961626153506426,
+                -0.666538674271892
+              ],
+              "reverse_cloth_contact": {
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988,
+                "incidence": 0.696162615350643
+              },
+              "turn_from_mixing": 48.19952316959306
+            },
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  6.0,
+                  2.5970491803278684,
+                  -0.29245901639344263
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  6.0,
+                  4.02,
+                  -2.0
+                ]
+              ]
+            },
+            "material_pressure": null,
+            "mixing": {
+              "reverse": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.52
+                ]
+              ],
+              "path": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              ],
+              "upper": 0.28,
+              "lower": 0.27
+            },
+            "qualified": false,
+            "reverse_cushion": {
+              "axial_radius_limit": 0.15205262246998574,
+              "edge_margin": 0.24999999999999956,
+              "incidence": -0.42239092901753944
+            },
+            "reverse_valve": {
+              "axial_radius_limit": 0.007893522173763786,
+              "edge_margin": 0.010000000000000675,
+              "incidence": 0.42239092901753944
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": -0.9889560407823949
+              },
+              "ordered_face": [
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.33
+                ],
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.33
+                ]
+              ],
+              "reverse_contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": 0.9889560407823949
+              },
+              "tie": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ]
+            },
+            "signed_inverse_residual": 4.440892098500626e-16,
+            "stock": {
+              "length": 0.21307275752662505,
+              "axis": [
+                0.844781858035077,
+                0.32852627812475355,
+                0.4223909290175394
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  6.0,
+                  1.9299999999999993,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    6.0,
+                    1.9299999999999993,
+                    -0.8800000000000001
+                  ],
+                  [
+                    6.18,
+                    1.9999999999999996,
+                    -0.79
+                  ]
+                ],
+                "bore_radius": 0.007893522173763786,
+                "cushion_lateral_edge_margin": 0.1521064778262359,
+                "shaft_radius": 0.003946761086881893,
+                "simulated_radial_clearance": 0.003946761086881893
+              },
+              "maximum_radius_from_faces": 0.007893522173763786,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.003946761086881893,
+              "support_pan_centerline": null
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.08726524903505278,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.003979760985726499,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.0019899562643003405,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.001989956264300145,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.003979760985726499,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.08726524903505307,
+                "finite_reach": false
+              }
+            ],
+            "valve": {
+              "axial_radius_limit": 0.007893522173763786,
+              "edge_margin": 0.010000000000000675,
+              "incidence": -0.42239092901753944
+            }
+          },
+          {
+            "name": "Sacral-aligned upper-face sleeve",
+            "down": [
+              {
+                "candidate_span": 0.2540177159176108,
+                "required_axial_change": 0.0,
+                "vertical_input": -0.0
+              },
+              {
+                "candidate_span": 0.246943819521769,
+                "required_axial_change": -0.0070738963958418,
+                "vertical_input": -0.02250000000000002
+              },
+              {
+                "candidate_span": 0.24176434807473163,
+                "required_axial_change": -0.01225336784287917,
+                "vertical_input": -0.04500000000000004
+              }
+            ],
+            "course": {
+              "reverse": [
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.8800000000000001
+                ]
+              ],
+              "forward": [
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ]
+              ],
+              "native_path": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ],
+                [
+                  3.18,
+                  1.47,
+                  -3.02
+                ],
+                [
+                  3.0,
+                  1.92,
+                  -3.49
+                ]
+              ],
+              "native_shaft": [
+                [
+                  3,
+                  1.28,
+                  -3.175
+                ],
+                [
+                  3.18,
+                  1.19,
+                  -3.02
+                ]
+              ],
+              "return_requires_sliding_connection": true
+            },
+            "center": [
+              6.0,
+              1.8449999999999998,
+              -0.8800000000000001
+            ],
+            "cushion": {
+              "axial_radius_limit": 0.08285236036877326,
+              "edge_margin": 0.16500000000000004,
+              "incidence": 0.3543059966305306
+            },
+            "first_xt": [
+              {
+                "anchor": [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                "finite_tie_span": 1.2037026210821342,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              },
+              {
+                "anchor": [
+                  6.0,
+                  4.02,
+                  -2.0
+                ],
+                "finite_tie_span": 2.2310759736055608,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              }
+            ],
+            "second_xt": [
+              {
+                "anchor": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "finite_tie_span": 1.3886890673745662,
+                "mounted_face": null,
+                "nearest_station": [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              }
+            ],
+            "collar": {
+              "reverse": [
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              ],
+              "path": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.0,
+                  1.5299999999999994,
+                  -1.52
+                ]
+              ],
+              "span": 0.6751296171847301,
+              "actual_loaded_contact": null,
+              "cloth_contact": {
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988,
+                "incidence": -0.696162615350643
+              },
+              "continued_axis": [
+                -0.26661546970875705,
+                -0.6961626153506426,
+                -0.666538674271892
+              ],
+              "reverse_cloth_contact": {
+                "axial_radius_limit": 0.07945388112181076,
+                "edge_margin": 0.10999999999999988,
+                "incidence": 0.696162615350643
+              },
+              "turn_from_mixing": 48.19952316959306
+            },
+            "first_xt_axis": {
+              "closest_pair": [
+                [
+                  6.0,
+                  2.5970491803278684,
+                  -0.29245901639344263
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "finite_lateral_gap": 0.7977560743099112,
+              "mounted": null,
+              "native_axis": [
+                [
+                  6.0,
+                  2.0199999999999996,
+                  0.3999999999999999
+                ],
+                [
+                  6.0,
+                  4.02,
+                  -2.0
+                ]
+              ]
+            },
+            "material_pressure": null,
+            "mixing": {
+              "reverse": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.52
+                ]
+              ],
+              "path": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.52
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ]
+              ],
+              "upper": 0.28,
+              "lower": 0.27
+            },
+            "qualified": false,
+            "reverse_cushion": {
+              "axial_radius_limit": 0.08285236036877326,
+              "edge_margin": 0.16500000000000004,
+              "incidence": -0.3543059966305306
+            },
+            "reverse_valve": {
+              "axial_radius_limit": 0.005021355173865384,
+              "edge_margin": 0.010000000000000675,
+              "incidence": 0.3543059966305306
+            },
+            "second_xt_face": {
+              "span": 1.3886890673745662,
+              "mounted": null,
+              "contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": -0.9889560407823949
+              },
+              "ordered_face": [
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.13
+                ],
+                [
+                  7.065950280266392,
+                  3.085950280266392,
+                  -1.33
+                ],
+                [
+                  7.255921617343571,
+                  2.853763090505396,
+                  -1.33
+                ]
+              ],
+              "reverse_contact": {
+                "axial_radius_limit": 0.09932818109788843,
+                "edge_margin": 0.10000000000000009,
+                "incidence": 0.9889560407823949
+              },
+              "tie": [
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -1.07
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ]
+            },
+            "signed_inverse_residual": 4.440892098500626e-16,
+            "stock": {
+              "length": 0.2540177159176108,
+              "axis": [
+                0.7086119932610613,
+                0.6101936608636898,
+                0.35430599663053064
+              ],
+              "cushion_stock_interval": [
+                0,
+                1
+              ],
+              "ends": [
+                [
+                  6.0,
+                  1.8449999999999998,
+                  -0.8800000000000001
+                ],
+                [
+                  6.18,
+                  1.9999999999999996,
+                  -0.79
+                ]
+              ],
+              "expanded_occupied_pan_interval": null,
+              "isolated_sleeve": {
+                "installed": null,
+                "axis": [
+                  [
+                    6.0,
+                    1.8449999999999998,
+                    -0.8800000000000001
+                  ],
+                  [
+                    6.18,
+                    1.9999999999999996,
+                    -0.79
+                  ]
+                ],
+                "bore_radius": 0.005021355173865384,
+                "cushion_lateral_edge_margin": 0.15497864482613433,
+                "shaft_radius": 0.002510677586932692,
+                "simulated_radial_clearance": 0.002510677586932692
+              },
+              "maximum_radius_from_faces": 0.005021355173865384,
+              "occupied_pan_centerline": null,
+              "probe_radius": 0.002510677586932692,
+              "support_pan_centerline": null
+            },
+            "sweep": [
+              {
+                "degrees_about_native_xt": -45,
+                "endpoint_separation": 0.13718013452670288,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -2,
+                "endpoint_separation": 0.006256146099884285,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": -1,
+                "endpoint_separation": 0.003128192161914372,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 0,
+                "endpoint_separation": 0.0,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 1,
+                "endpoint_separation": 0.003128192161914606,
+                "finite_reach": true
+              },
+              {
+                "degrees_about_native_xt": 2,
+                "endpoint_separation": 0.0062561460998845075,
+                "finite_reach": false
+              },
+              {
+                "degrees_about_native_xt": 45,
+                "endpoint_separation": 0.13718013452670302,
+                "finite_reach": false
+              }
+            ],
+            "valve": {
+              "axial_radius_limit": 0.005021355173865384,
+              "edge_margin": 0.010000000000000675,
+              "incidence": -0.3543059966305306
+            }
+          }
+        ],
+        "standing": "Constructed finite trial assemblies · actual loaded qualification held",
+        "authority": "3139a57d7fb2c8dc515a17e4caffca5251b5becf",
+        "cloth_elevation_trials": [
+          {
+            "source": "Lower numbered purchases /1 → /3 held",
+            "axis_points": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ]
+            ],
+            "corners_after": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.49279756468126,
+                -1.626831683123927
+              ],
+              [
+                5.52,
+                1.49279756468126,
+                -1.626831683123927
+              ]
+            ],
+            "corners_before": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "elevation_difference": -9.735610317000003,
+            "inverse_residual": 0.0,
+            "loaded_deformation": null,
+            "native_to_numbered": [
+              1,
+              3,
+              4,
+              2
+            ],
+            "nodal_displacements": [
+              0.0,
+              0.0,
+              0.037337105210128466,
+              0.037337105210128466
+            ]
+          },
+          {
+            "source": "Upper numbered purchases /2 → /4 held",
+            "axis_points": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "corners_after": [
+              [
+                5.52,
+                1.5672024353187388,
+                -1.4131683168760734
+              ],
+              [
+                6.48,
+                1.5672024353187388,
+                -1.4131683168760734
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "corners_before": [
+              [
+                5.52,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.4100000000000001
+              ],
+              [
+                6.48,
+                1.5299999999999994,
+                -1.63
+              ],
+              [
+                5.52,
+                1.5299999999999994,
+                -1.63
+              ]
+            ],
+            "elevation_difference": -9.735610317000003,
+            "inverse_residual": 0.0,
+            "loaded_deformation": null,
+            "native_to_numbered": [
+              1,
+              3,
+              4,
+              2
+            ],
+            "nodal_displacements": [
+              0.03733710521012848,
+              0.03733710521012848,
+              0.0,
+              0.0
+            ]
+          }
+        ],
+        "native_mixing": [
+          [
+            6.18,
+            1.9999999999999996,
+            -0.52
+          ],
+          [
+            6.18,
+            1.9999999999999996,
+            -0.79
+          ],
+          [
+            6.18,
+            1.9999999999999996,
+            -1.07
+          ],
+          [
+            6.0,
+            1.5299999999999994,
+            -1.52
+          ]
+        ],
+        "particular_choice": "Both source-aligned upper-face sleeves reach the finite Valve. Establish the actual loaded Cushion interface and whether a supported sleeve and sliding Valve coupling may occupy that stock before choosing an attachment.",
+        "qualified_candidate": null,
+        "retained_cushion": [
+          [
+            5.66,
+            1.6799999999999997,
+            -0.7000000000000002
+          ],
+          [
+            6.34,
+            2.3599999999999994,
+            -0.8800000000000001
+          ]
+        ]
+      },
+      "approach": {
+        "source": "operating-witness.json#/assembly/footings/0–1",
+        "comparisons": [
+          {
+            "source": "snail:coil/12",
+            "phase": -45,
+            "corners": [
+              [
+                7.1553300858899105,
+                3.679999999999999,
+                -1.129359551290254
+              ],
+              [
+                7.4053300858899105,
+                3.679999999999999,
+                -1.129359551290254
+              ],
+              [
+                7.4053300858899105,
+                3.929999999999999,
+                -1.129359551290254
+              ],
+              [
+                7.1553300858899105,
+                3.929999999999999,
+                -1.129359551290254
+              ]
+            ],
+            "center": [
+              7.2803300858899105,
+              3.804999999999999,
+              -1.129359551290254
+            ],
+            "prepared_margin": 0.06450179112211352,
+            "supported_receiver": null
+          },
+          {
+            "source": "snail:coil/24",
+            "phase": -45,
+            "corners": [
+              [
+                7.375,
+                3.8049999999999993,
+                -1.692091101295155
+              ],
+              [
+                7.625,
+                3.8049999999999993,
+                -1.692091101295155
+              ],
+              [
+                7.625,
+                4.055,
+                -1.692091101295155
+              ],
+              [
+                7.375,
+                4.055,
+                -1.692091101295155
+              ]
+            ],
+            "center": [
+              7.5,
+              3.9299999999999993,
+              -1.692091101295155
+            ],
+            "prepared_margin": 0.07125260046875193,
+            "supported_receiver": null
+          }
+        ],
+        "first_bump": null,
+        "reciprocal_office": "RE-STOMPING",
+        "terminal_wall_camera": null,
+        "wall": "RE-STEPPING Wall"
+      },
+      "attachment": "THIS ONE CONSTITUTIONING HUMAN–MACHINE PIECE",
+      "directed_extent": {
+        "source": "Seat Cushion · paired HALF–HALF and elected ONE",
+        "one": 1.0,
+        "basis": "Relative to the actual C when qualified",
+        "loaded_center": null,
+        "half": 0.5,
+        "minus": [
+          [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          [
+            -0.0,
+            -0.0,
+            0.5
+          ]
+        ],
+        "plus": [
+          [
+            -0.0,
+            -0.0,
+            0.5
+          ],
+          [
+            0.0,
+            0.0,
+            -0.5
+          ]
+        ]
+      },
+      "first_held": "Recover the loaded Needle section ON the Seat Cushion, occupied pressure and travel, signed axis and permitted sweep, and both mounted XT faces.",
+      "xt": {
+        "first": {
+          "source": "InauguralComingAboard.seat",
+          "phase": "rest",
+          "mounted": null,
+          "filed_terrestrial_comparison": [
+            6.0,
+            4.02,
+            -2.0
+          ],
+          "seat_taken": false,
+          "lateral_door_reference": [
+            6.0,
+            2.411212365889659,
+            -0.12150000000000016
+          ],
+          "signed_seat": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        },
+        "second": {
+          "source": "InauguralComingAboard · exact Door/Pocketing",
+          "receipt": null,
+          "mounted": null
+        },
+        "mounted_joint": null
+      }
+    }
+  },
+  "dependence": [
+    {
+      "occasion": "Seated Cushion and finite Valve trial",
+      "verified": "Both candidates reach the finite Valve at neutral and reverse. Both stay within Cushion stock; the separate modeled probe is strictly inside its sleeve radius.",
+      "needed": "Actual occupied center C, support, pressure-to-travel relation, permitted loaded sweep and supported moving Valve coupling.",
+      "materialReceipt": null
+    },
+    {
+      "occasion": "First XT and second XT",
+      "verified": "Finite same-course comparison to the Cylinder–Computer, and computed incidence to the registered second Door-side face.",
+      "needed": "Mounted faces and supported continuing common relation.",
+      "materialReceipt": null
+    },
+    {
+      "occasion": "Mixing, Collar and four purchases",
+      "verified": "The signed .28 and .27 intervals, both Collar approaches, original numbered purchase plane and both reciprocal rigid controls.",
+      "needed": "Mounted Valve-to-Collar law, supported contact through three WEDGINGS, actual four-purchase loaded deformation at appointed SEVENTH.",
+      "materialReceipt": null
+    },
+    {
+      "occasion": "Framing and particular elected Pocketing",
+      "verified": "Saved two after one, deterministic POOFING, exact pending and elected receiver, independent Regarding and persistent Return evidence.",
+      "needed": "First physical opening; second physical same-Pocketing confirmation and Tail FROM DOWN UNDER.",
+      "materialReceipt": null
+    },
+    {
+      "occasion": "Wall, Roller Feet, continuing String and recurring FOUR",
+      "verified": "Prepared /12 and /24, inherited 1.60×2.00 R62 Wall stock, first and second independent historical controls and retained authored identity.",
+      "needed": "Finite supported Wall Camera mounting and reciprocal FIVE, actual same-Pocketing first and second RE-STEP and recurring FOUR.",
+      "materialReceipt": null
+    }
+  ],
+  "standing": "held"
+}
