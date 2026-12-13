@@ -110,6 +110,7 @@ try {
       await page.waitForFunction(initial =>
         document.querySelector("#at-rest-aperture").dataset.view !== JSON.stringify(initial), original)
       if (room === 1) {
+        await id("things").locator(":scope > summary").press("Enter")
         await id("thing-list").locator('[data-thing="ROOMING/02"]').press("Enter")
         await id("native-status").getByText(/Return to the Gallery first|Return to the Gallery before/).waitFor()
         assert.equal(await id("aperture").getAttribute("data-selected"),address)
