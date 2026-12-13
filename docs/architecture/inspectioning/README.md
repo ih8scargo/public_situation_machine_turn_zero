@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Earline · Recursive Pocketing and Computational Efficiency Qualificationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/365c80cdde47590bc5d3c737e64c9b591a4baa5d/docs/architecture/inspectioning/earline-recursive-pocketing/README.md) Independent source ledger, prospective two-depth and sibling acceptance witnesses, all 145 Invariants and the measured NINTH, ROUNDABOUT and filing costs. [Verification and exact Standing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/365c80cdde47590bc5d3c737e64c9b591a4baa5d/docs/architecture/inspectioning/earline-recursive-pocketing/publication.md)
+
 [Earline · measured recursive Pocketing Qualificationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6574d77b92c4521442de7166f518499d40e8bad5/docs/architecture/inspectioning/earline-recursive-pocketing/measurement-checkpoint.md) Independent BEAM reductions, query and lock counts, exact Filing retries and ordinary NINTH and ROUNDABOUT browser measurements.
 
 [Earline · recursive Pocketing preflight](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/98ac2d903713b86df38e65270e31001659944f5e/docs/architecture/inspectioning/earline-recursive-pocketing/scope.md) Exact served executable, adopted Registry, and the boundary between existing recursive Folder reading and the proposed Pocketing Folder writer.
