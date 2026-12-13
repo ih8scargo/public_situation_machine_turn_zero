@@ -22,6 +22,10 @@ The registry is the Known Deformationings Registry (DEFORM, as in deforming geom
 
 When the Human corrects morphology or another furnishing, retread the actual preceding material that occasioned the correction, not merely the correction request or registry entry. Identify the affected referents and propositions; apply the correction throughout the affected material and check the proposed follow-up against it before responding. Publish the durable correction and verify readback. Do not carry forward stale wording from the preceding TURN or mistake a talk-to-text deformationing for a new appointment. Resume the original Discussioning from its corrected Standing, with minimal interruption; report publication compactly and surface only consequential unresolved ambiguity or blockers. A registry update alone does not satisfy this check. Incoming Mobs must recover this discipline during inaugural retreading.
 
+### Human Appointmenting — E-MERGING-MENTING Line
+
+Preserve E-MERGING-MENTING Line: the E stands apart because it stands for epsilon. Retread the Wheel Discussioning accordingly: the ever-revolving EN-THRONING-MENTING Wheel alongside with the E-MERGING-MENTING Line standing through, throughby this ONE Constitutioning Human standing up from HERE toward standing from OVER ACROSS THERE over discrete TURNs. No additional geometric course is appointed by this correction.
+
 ### Incoming checkpoint — initial discovery, not substantive acceptance
 
 Prior room head: `5d0bc0b79bfe944ea2877f3d095059960ba721ff`. The previous aperture names Bill Sixteenth and December 11, with December 12 addenda. Live branch discovery on December 13 found the following exact candidate addresses; their governing status and substantive contents remain to be reconciled:
