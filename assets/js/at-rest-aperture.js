@@ -1,4 +1,5 @@
 import {AtRestConjoint} from "./at-rest-conjoint"
+import {AtRestRoomingFashion} from "./at-rest-rooming-fashion"
 import {EncompassingCards} from "./appliance-encompassing-cards"
 import * as THREE from "three"
 import {Line2} from "three/addons/lines/Line2.js"
@@ -267,6 +268,8 @@ class Aperture {
     if (this.element("ninth-draft")) this.mountNinthDraft()
     const twoOrigins = this.element("two-origins")
     if (twoOrigins) this.twoOrigins = new TwoOriginsRegarding(this, twoOrigins)
+    const roomingFashion = this.element("rooming-fashion")
+    if (roomingFashion) this.roomingFashion = new AtRestRoomingFashion(this, roomingFashion)
     const basis = this.element("native-basis")
     if (basis) {
       const roundabout = this.element("roundabout")
@@ -670,6 +673,7 @@ class Aperture {
     this.undulation?.synchronize(this.selected)
     this.tamping?.synchronize(this.selected)
     this.conjointRegard?.synchronize(packet)
+    this.roomingFashion?.sync(packet)
     const offices = this.element("inherited-offices")
     if (offices) {
       offices.open = false
@@ -3361,6 +3365,7 @@ class Aperture {
 
   destroy() {
     this.conjointRegard?.release(false, false)
+    this.roomingFashion?.reset(false)
     this.tamping?.clear()
     this.tablePlane?.destroy()
     this.undulation?.finish()

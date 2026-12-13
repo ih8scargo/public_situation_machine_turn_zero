@@ -627,6 +627,49 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-rooming-fashion", %{"action" => action} = params, socket) do
+    socket = refresh_context(socket)
+    %{context: context, holding: holding, owner: owner} = socket.assigns
+
+    with %{selected: %{id: "ninth-perch", source: source}} <- context,
+         true <- current_packet?(socket, params) and params["source"] == source,
+         true <- is_binary(holding) and holding == params["holding"] do
+      expected = Enum.take(context.receiver_revision, 3)
+
+      result =
+        case action do
+          action when action in ~w(read poof rooming pocketing) ->
+            Grounding.rooming_fashion(owner, holding, action, expected)
+
+          action when action in ~w(save pending elect confirm unbutton) ->
+            command =
+              Map.take(
+                params,
+                ~w(action frame expected locality digest draft pending receiver election pin)
+              )
+
+            Grounding.rooming_operation(owner, :ft, holding, expected, command)
+
+          _ ->
+            {:error, "Elect a registered ROOMING Framing office."}
+        end
+
+      case result do
+        {:ok, reading} ->
+          {:reply, %{reading: reading}, socket}
+
+        {:error, reason} when is_binary(reason) ->
+          {:reply, %{refusal: reason}, socket}
+
+        _ ->
+          {:reply, %{refusal: "Recover the authorized ROOMING Framing and exact File."}, socket}
+      end
+    else
+      _ ->
+        {:reply, %{refusal: "Recover the current signed NINTH and Groundward Holding."}, socket}
+    end
+  end
+
   def handle_event("at-rest-groundward", params, socket) when is_map(params) do
     socket = refresh_context(socket)
     %{context: context, groundward_reading: reading, holding: holding} = socket.assigns
@@ -1132,7 +1175,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp conjoint_reply(socket, _basis, _params),
     do: {:reply, %{refusal: "Elect a registered read-only NINTH Regarding."}, socket}
 
-  @conjoint_geometry ~w(sections reliable_six workshop cloth_wedgings regarding)a
+  @conjoint_geometry ~w(sections reliable_six workshop cloth_wedgings regarding workshop_fitment)a
 
   defp conjoint_packet(socket, session, chart, reading, client_reference) do
     geometry = Map.take(reading, @conjoint_geometry)

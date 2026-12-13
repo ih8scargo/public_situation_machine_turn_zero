@@ -1,0 +1,310 @@
+defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
+  @moduledoc "Persistent authored Fashioning in a signed ROOMING, with a separately elected and held material receiver."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestNativeIII,
+    CardRelationings,
+    CardThreshold,
+    FurnishingSurface,
+    InauguralComingAboard,
+    ProjectioningManifold,
+    ResponsiveApproach,
+    RibbonSection,
+    TheatreStanding
+  }
+
+  @road "THIS ONE LONGHOUSE GALLERY ROAD STANDING UP FROM HERE BY WAY OF STANDING OUT FROM HERE UP UPON THIS ONE ROOMING FROM HERE STANDING UP POCKETINGS TOWARD HERE FROM HERE FOR HERE."
+  @poof "THIS ONE LITTLE POCKETING POOFING NEEDLE THING"
+  @held "Consequential Confirmationing is HELD. The loaded Cushion, mounted Needle and both physical XT PINNINGS must qualify first."
+  @authority "cf32945f4f4cbc1e0430f1fe5deedda1859e0c0c"
+
+  def frame(cards, holding, owner_scope) do
+    with %{holding: ^holding, door: door, pocket: first, address: address, sequence: sequence} =
+           origin
+         when is_integer(sequence) <- AtRestNativeIII.locative_receipts(cards).first,
+         %{} = room <- ResponsiveApproach.rooming(door),
+         [%{"key" => ^first} = from, toward] <- InauguralComingAboard.pockets(door) do
+      anchor = Map.new(origin, fn {k, v} -> {Atom.to_string(k), v} end)
+      one = locality("ONE", from, address)
+      two = locality("TWO", toward, address)
+      material = TheatreStanding.current_turn(cards)
+
+      antecedent = %{
+        "turn" => (material && material["index"]) || 0,
+        "material" => get_in(cards, ["piece", "id"]),
+        "revision" => get_in(material, ["reciprocalSuccession", "revision"])
+      }
+
+      {:ok,
+       %{
+         "identity" => key([owner_scope, holding, anchor, antecedent]),
+         "holding" => holding,
+         "anchor" => anchor,
+         "antecedent" => antecedent,
+         "room" => Map.take(room, ~w(id thresholdSource floorSource tableSource)),
+         "one" => one,
+         "two" => two,
+         "offsetA" => Enum.zip_with(two["pointA"], one["pointA"], &Kernel.-/2),
+         "offsetB" => Enum.zip_with(two["pointB"], one["pointB"], &Kernel.-/2)
+       }}
+    else
+      _ -> {:error, "Recover the exact signed ROOMING and first locative receipt."}
+    end
+  end
+
+  def read(frame, saved, cards) do
+    ribbon = ProjectioningManifold.prospective_tail(frame["antecedent"]["material"])
+    text = FurnishingSurface.read(cards)["text"]
+    head = RibbonSection.head(frame["two"]["pointA"], nil)
+
+    %{
+      "frame" => frame,
+      "revision" => saved["revision"] || 0,
+      "stringRevision" => FurnishingSurface.digest(text),
+      "road" => %{
+        "text" => @road,
+        "source" => @authority,
+        "placement" => frame["room"]["floorSource"],
+        "wall" => "RE-STEPPING Wall",
+        "purchasing" => "Purchasing Surfacing · LONGHOUSE Gallery Wall",
+        "reciprocal" => "RE-STOMPING · Regarding FROM UP UPON NINTH"
+      },
+      "poofing" => @poof,
+      "fromWithin" => "PUFFING remains FROM WITHIN and FROM GROUNDWARD FROM HERE.",
+      "record" => %{
+        "one" => saved["one"],
+        "two" => saved["two"],
+        "pending" => saved["pending"],
+        "election" => saved["election"]
+      },
+      "projectioning" => %{
+        "head" => %{
+          "office" => "Head of String UP FROM HERE",
+          "reference" => Map.take(head, ~w(needle cageSource civicSource frame))
+        },
+        "tail" => %{
+          "office" => "Prospective INTERIM TAIL",
+          "reference" => Map.take(ribbon, ~w(source center edge actualPinning))
+        },
+        "reservation" => "INTERIM INTERIM TAIL PINNING",
+        "floorToDoor" => Map.take(frame["room"], ~w(floorSource thresholdSource)),
+        "firstMaterialOpening" => nil,
+        "secondMaterialConfirmation" => nil
+      },
+      "standing" => %{"office" => "Standing FOR Standing", "antecedent" => frame["antecedent"]},
+      "regarding" => %{
+        "office" => "Regarding TOWARD Standing",
+        "caging" => "CardThreshold.pocket_reference/3 · native signed CUBICAL addresses",
+        "helical" => "RoundaboutRegarding · native placed course"
+      }
+    }
+  end
+
+  def change(frame, saved, cards, %{"action" => action} = params, resolve) do
+    text = FurnishingSurface.read(cards)["text"]
+    revision = saved["revision"] || 0
+    digest = FurnishingSurface.digest(text)
+
+    with true <- frame["identity"] == params["frame"],
+         true <- params["expected"] == revision do
+      operation(action, frame, saved, params, cards, text, digest, resolve)
+    else
+      _ ->
+        {:error,
+         "The exact ROOMING Framing revision changed. Recover the current signed occasion."}
+    end
+  end
+
+  def draft_binding(cards) do
+    cards |> FurnishingSurface.read() |> Map.take(~w(text draftSource draftRegion)) |> key()
+  end
+
+  def pending_release?(saved, command) do
+    case saved["pending"] do
+      %{"digest" => digest, "turn" => turn} ->
+        command["digest"] == digest and command["turn"] == to_string(turn)
+
+      _ ->
+        false
+    end
+  end
+
+  def view("rooming", frame, saved) do
+    %{
+      "office" => "Correspondencing toward THIS ONE ROOMING",
+      "room" => frame["room"],
+      "framing" => Map.take(saved, ~w(one two)),
+      "source" => @authority
+    }
+  end
+
+  def view("pocketing", frame, _saved) do
+    %{
+      "office" => "Correspondencing toward THIS ONE POCKETING WITHIN THIS ONE ROOMING FROM HERE",
+      "room" => frame["room"],
+      "constituted" => frame["anchor"],
+      "source" => @authority
+    }
+  end
+
+  defp operation(
+         "save",
+         frame,
+         saved,
+         %{"locality" => office, "digest" => digest},
+         cards,
+         text,
+         digest,
+         resolve
+       )
+       when office in ["one", "two"] and is_binary(digest) do
+    draft = FurnishingSurface.read(cards)
+
+    with true <- String.trim(text) != "",
+         true <- office == "one" or is_map(saved["one"]),
+         {:ok, origin} <- authored(draft["draftSource"], resolve) do
+      snapshot = %{
+        "source" => frame[office]["source"],
+        "address" => frame[office]["address"],
+        "text" => text,
+        "digest" => digest,
+        "authored" => origin,
+        "draftRegion" => draft["draftRegion"],
+        "binding" => draft_binding(cards),
+        "id" => key([frame["identity"], office, digest, origin, draft["draftRegion"]])
+      }
+
+      if snapshot == saved[office] do
+        {:ok, saved}
+      else
+        next = Map.put(saved, office, snapshot)
+        next = if office == "two", do: Map.drop(next, ~w(pending election)), else: next
+        revised(next)
+      end
+    else
+      _ ->
+        {:error,
+         "Save the exact authored String and its current Groundward source at the appointed locality."}
+    end
+  end
+
+  defp operation(
+         "pending",
+         frame,
+         saved,
+         %{"locality" => "two", "draft" => id},
+         cards,
+         _text,
+         digest,
+         _resolve
+       ) do
+    binding = draft_binding(cards)
+
+    case saved["two"] do
+      %{"id" => ^id, "digest" => ^digest, "binding" => ^binding} = draft ->
+        pending = %{
+          "id" => key([frame["identity"], "pending", id]),
+          "digest" => digest,
+          "turn" => frame["antecedent"]["turn"],
+          "draft" => id,
+          "binding" => binding,
+          "preparedReceiver" => draft["source"],
+          "address" => draft["address"],
+          "mountedPin" => nil
+        }
+
+        if pending == saved["pending"],
+          do: {:ok, saved},
+          else: revised(saved |> Map.put("pending", pending) |> Map.delete("election"))
+
+      _ ->
+        {:error, "Save this exact String at locality TWO before electing PENDING UN-BUTTONING."}
+    end
+  end
+
+  defp operation(
+         "elect",
+         frame,
+         saved,
+         %{"pending" => id, "receiver" => receiver},
+         cards,
+         _text,
+         digest,
+         _resolve
+       ) do
+    binding = draft_binding(cards)
+
+    case saved["pending"] do
+      %{"id" => ^id, "preparedReceiver" => ^receiver, "digest" => ^digest, "binding" => ^binding} =
+          pending ->
+        election = %{
+          "id" => key([frame["identity"], "election", id, receiver]),
+          "receiver" => receiver,
+          "address" => pending["address"],
+          "predecessor" => frame["anchor"],
+          "pinReference" => key([frame["anchor"], pending["address"], digest]),
+          "materialConfirmation" => nil
+        }
+
+        if election == saved["election"],
+          do: {:ok, saved},
+          else: revised(Map.put(saved, "election", election))
+
+      _ ->
+        {:error, "Recover the same elected Pocketing and exact pending String."}
+    end
+  end
+
+  defp operation(
+         "confirm",
+         _frame,
+         saved,
+         %{"election" => id, "receiver" => receiver, "pin" => pin},
+         cards,
+         _text,
+         digest,
+         _resolve
+       ) do
+    binding = draft_binding(cards)
+
+    if match?(%{"id" => ^id, "receiver" => ^receiver, "pinReference" => ^pin}, saved["election"]) &&
+         match?(%{"digest" => ^digest, "binding" => ^binding}, saved["pending"]) do
+      {:error, @held}
+    else
+      {:error, "Refused substituted Pocketing, stale PINNING or changed authored revision."}
+    end
+  end
+
+  defp operation("unbutton", _frame, _saved, _params, _cards, _text, _digest, _resolve),
+    do: {:error, "UN-BUTTONING is premature before the particular Pocketing Confirmationing."}
+
+  defp operation(_, _, _, _, _, _, _, _),
+    do: {:error, "Elect a current ROOMING Fashioning office."}
+
+  defp authored(nil, _), do: {:ok, %{"kind" => "local-string"}}
+
+  defp authored(%{"path" => path, "descriptor" => descriptor}, resolve) do
+    with {:ok, ^descriptor} <- resolve.(path, descriptor) do
+      {:ok, %{"kind" => "groundward-file", "path" => path, "descriptor" => descriptor}}
+    end
+  end
+
+  defp authored(_, _), do: {:error, :authored}
+
+  defp locality(office, source, address) do
+    ref = CardThreshold.pocket_reference(source, address, "A")
+
+    %{
+      "office" => office,
+      "source" => ref["source"],
+      "address" => address,
+      "pointA" => ref["point"],
+      "pointB" => CardRelationings.point(ref["point"], "B"),
+      "inverseA" => ref["reciprocalReturn"],
+      "constituted" => nil
+    }
+  end
+
+  defp revised(saved), do: {:ok, Map.update(saved, "revision", 1, &(&1 + 1))}
+  defp key(term), do: FurnishingSurface.digest(:erlang.term_to_binary(term, [:deterministic]))
+end

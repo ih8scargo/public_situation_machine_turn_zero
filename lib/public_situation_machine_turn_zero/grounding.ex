@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     CardMotor,
     FurnishingSurface,
     NinthConjoint,
+    RoomingFashion,
     TheatreStanding
   }
 
@@ -100,6 +101,124 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       {:ok, folder, descriptor}
     else
       _ -> {:error, :resource}
+    end
+  end
+
+  def rooming_fashion(owner, holding, appearance, expected) do
+    with {:ok, id} <- owner_id(owner),
+         %Standing{} = row <- Repo.get(Standing, id, log: false),
+         true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
+         {:ok, _, _, frame, saved, cards} <- rooming_state(row, id, holding) do
+      rooming_read(appearance, frame, saved, cards)
+    else
+      {:error, reason} when is_binary(reason) -> {:error, reason}
+      _ -> {:error, "Recover the signed ROOMING Framing and its exact Holding."}
+    end
+  end
+
+  def rooming_operation(owner, :ft, holding, expected, params) when is_map(params) do
+    with {:ok, id} <- owner_id(owner) do
+      result =
+        Repo.transaction(fn ->
+          with %Standing{} = row <- locked(id),
+               {:ok, scope, lane, frame, saved, cards} <- rooming_state(row, id, holding) do
+            record_rooming(row, id, scope, lane, frame, saved, cards, expected, params)
+          else
+            {:error, reason} when is_binary(reason) -> Repo.rollback(reason)
+            _ -> Repo.rollback("Recover the authorized ROOMING Framing and Holding.")
+          end
+        end)
+
+      case result do
+        {:ok, {:updated, readback}} ->
+          notify(id)
+          {:ok, readback}
+
+        {:ok, {:unchanged, readback}} ->
+          {:ok, readback}
+
+        error ->
+          error
+      end
+    end
+  end
+
+  def rooming_operation(_, _, _, _, _), do: {:error, :unauthorized}
+
+  defp rooming_state(row, id, holding) do
+    with {:ok, scope, lane} <- filing_lane(row, holding),
+         %{} = cards <- lane["cardMotor"],
+         {:ok, frame} <-
+           RoomingFashion.frame(cards, holding, FurnishingSurface.digest(id <> ":" <> scope)) do
+      saved = get_in(lane, ["roomingFashion", frame["identity"]]) || %{}
+      {:ok, scope, lane, frame, saved, cards}
+    else
+      {:error, reason} -> {:error, reason}
+      _ -> {:error, :resource}
+    end
+  end
+
+  defp rooming_read("rooming", frame, saved, _cards),
+    do: {:ok, RoomingFashion.view("rooming", frame, saved)}
+
+  defp rooming_read("pocketing", frame, saved, _cards),
+    do: {:ok, RoomingFashion.view("pocketing", frame, saved)}
+
+  defp rooming_read("poof", frame, %{"one" => %{}} = saved, cards),
+    do: {:ok, RoomingFashion.read(frame, saved, cards)}
+
+  defp rooming_read("poof", _frame, _saved, _cards),
+    do: {:error, "Save Fashioning at locality ONE before POOFING toward locality TWO."}
+
+  defp rooming_read("read", frame, saved, cards),
+    do: {:ok, RoomingFashion.read(frame, saved, cards)}
+
+  defp rooming_read(_, _frame, _saved, _cards), do: {:error, :resource}
+
+  defp record_rooming(row, id, scope, lane, frame, saved, cards, expected, params) do
+    digest = FurnishingSurface.digest(:erlang.term_to_binary(params, [:deterministic]))
+    receipts = saved["operations"] || []
+
+    cond do
+      digest in receipts ->
+        {:unchanged, Map.put(RoomingFashion.read(frame, saved, cards), "replayed", true)}
+
+      resource_standing?(Operation.readback(row.standing, row.revision), expected) ->
+        resolve = fn path, descriptor ->
+          with %{"id" => resource_id} <- descriptor,
+               {:ok, %{} = folder} <-
+                 resource_path(scope, lane, frame["holding"], path, :canonical) do
+            resource_selection(
+              id,
+              scope,
+              lane,
+              folder,
+              resource_id,
+              frame["antecedent"]["turn"],
+              []
+            )
+          else
+            _ -> {:error, :resource}
+          end
+        end
+
+        case RoomingFashion.change(frame, saved, cards, params, resolve) do
+          {:ok, ^saved} ->
+            {:unchanged, RoomingFashion.read(frame, saved, cards)}
+
+          {:ok, changed} ->
+            changed = Map.put(changed, "operations", [digest | receipts])
+            roomings = Map.put(lane["roomingFashion"] || %{}, frame["identity"], changed)
+            standing = put_in(row.standing, ["lanes", scope, "roomingFashion"], roomings)
+            _ = save(row, id, standing, row.revision, DateTime.utc_now())
+            {:updated, RoomingFashion.read(frame, changed, cards)}
+
+          {:error, reason} ->
+            Repo.rollback(reason)
+        end
+
+      true ->
+        Repo.rollback("The signed ROOMING and authored source have changed.")
     end
   end
 
@@ -444,6 +563,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          {identity, owner_scope}
        ) do
     with :ok <- expected_motor_sequence(cards, data),
+         :ok <- rooming_release(lane, cards, holding, owner_scope, operation, data),
          {:ok, origin} <-
            acquisition_origin(cards, lane, scope, holding, identity, owner_scope, data, id),
          {:ok, evidence} <-
@@ -495,6 +615,27 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   end
 
   defp acquisition_origin(_, _, _, _, _, _, _, _), do: {:ok, nil}
+
+  defp rooming_release(lane, cards, holding, owner_scope, operation, data)
+       when operation in ["ordinary_unbutton", "ordinary_release", "surface_open"] do
+    with {:ok, frame} <- RoomingFashion.frame(cards, holding, owner_scope),
+         %{} = saved <- get_in(lane, ["roomingFashion", frame["identity"]]),
+         true <-
+           (operation == "surface_open" and
+              get_in(saved, ["pending", "binding"]) == RoomingFashion.draft_binding(cards)) or
+             RoomingFashion.pending_release?(saved, data) do
+      if operation == "surface_open",
+        do:
+          {:error,
+           "The elected ROOMING material remains held for same-Pocketing Confirmationing."},
+        else:
+          {:error, "UN-BUTTONING is premature before the particular Pocketing Confirmationing."}
+    else
+      _ -> :ok
+    end
+  end
+
+  defp rooming_release(_, _, _, _, _, _), do: :ok
 
   defp expected_motor_sequence(cards, %{"expected_sequence" => sequence}) do
     if cards["sequence"] == sequence,

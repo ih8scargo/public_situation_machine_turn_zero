@@ -363,6 +363,43 @@
       </details>
       <details
         :if={@operative_stock}
+        id="at-rest-rooming-fashion"
+        class="at-rest-conjoint"
+        phx-update="ignore"
+        hidden
+      >
+        <summary>ROOMING Framing and Fashioning</summary>
+        <p data-rooming-fashion-status role="status"></p>
+        <div class="at-rest-draft-actions">
+          <button type="button" data-rooming-fashion="one" disabled>Regard locality ONE</button>
+          <button type="button" data-rooming-fashion="poof" disabled>POOF toward locality TWO</button>
+          <button type="button" data-rooming-fashion="two" disabled>Regard locality TWO</button>
+          <button type="button" data-rooming-fashion="save" disabled>Save current String here</button>
+          <button type="button" data-rooming-fashion="return">Exact Return</button>
+        </div>
+        <dl data-rooming-fashion-saved></dl>
+        <details>
+          <summary>Particular Pocketing</summary>
+          <p data-rooming-fashion-pending></p>
+          <div class="at-rest-draft-actions">
+            <button type="button" data-rooming-fashion="pending" disabled>Appoint PENDING UN-BUTTONING at TWO</button>
+            <button type="button" data-rooming-fashion="elect" disabled>Elect the particular Pocketing</button>
+            <button type="button" data-rooming-fashion="confirm" disabled>Confirm the elected Pocketing</button>
+          </div>
+        </details>
+        <details>
+          <summary>Gallery Road, Standing and Correspondencing</summary>
+          <blockquote data-rooming-fashion-road></blockquote>
+          <p data-rooming-fashion-scope></p>
+          <div class="at-rest-draft-actions">
+            <button type="button" data-rooming-fashion="rooming" disabled>Toward the whole ROOMING</button>
+            <button type="button" data-rooming-fashion="pocketing" disabled>Toward the constituted Pocketing</button>
+          </div>
+          <p data-rooming-fashion-correspondence role="status"></p>
+        </details>
+      </details>
+      <details
+        :if={@operative_stock}
         id="at-rest-conjoint"
         class="at-rest-conjoint"
         phx-update="ignore"
