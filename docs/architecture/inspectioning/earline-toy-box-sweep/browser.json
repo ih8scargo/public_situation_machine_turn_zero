@@ -1,0 +1,181 @@
+{
+  "build": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "served": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "ordinaryCanvases": 1,
+      "exactNinthReturnAndFocus": true,
+      "signedDetailsDeferredUntilElection": true,
+      "exactToyTablePedalReturn": true,
+      "toyRailOrdinal": "THREE",
+      "gaugeUnpreparedRefused": true,
+      "materialAndLocativeStandingPreserved": true,
+      "sounding": {
+        "gestureAuthorized": true,
+        "aloneTestSignalDb": -40.06911915019201,
+        "productionPreferenceWrites": 0
+      },
+      "adverseRenderingErrors": [
+        {
+          "stage": "PRETEND Pedal",
+          "message": "Cannot read properties of null (reading 'near')",
+          "frame": "    at Aperture.standingMark (http://127.0.0.1:4402/assets/js/app.js:115526:35)"
+        }
+      ],
+      "observedEvents": [
+        "at-rest-context",
+        "at-rest-conjoint",
+        "at-rest-architecture",
+        "at-rest-bounded-furnishing"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "ordinaryCanvases": 1,
+      "exactNinthReturnAndFocus": true,
+      "signedDetailsDeferredUntilElection": true,
+      "exactToyTablePedalReturn": true,
+      "toyRailOrdinal": "THREE",
+      "gaugeUnpreparedRefused": true,
+      "materialAndLocativeStandingPreserved": true,
+      "sounding": {
+        "gestureAuthorized": true,
+        "aloneTestSignalDb": -40.06911915019201,
+        "productionPreferenceWrites": 0
+      },
+      "adverseRenderingErrors": [
+        {
+          "stage": "PRETEND Pedal",
+          "message": "Cannot read properties of null (reading 'near')",
+          "frame": "    at Aperture.standingMark (http://127.0.0.1:4402/assets/js/app.js:115526:35)"
+        }
+      ],
+      "observedEvents": [
+        "at-rest-context",
+        "at-rest-conjoint",
+        "at-rest-architecture",
+        "at-rest-bounded-furnishing"
+      ]
+    }
+  ],
+  "isolated": {
+    "workshop": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "localities": [
+          "one",
+          "two"
+        ],
+        "sources": [
+          "garden-notes",
+          "garden-log"
+        ],
+        "replayedAfterReload": true,
+        "exactReturn": true,
+        "pocketingConfirmationHeld": true,
+        "correspondence": [
+          "rooming",
+          "constituted-pocketing"
+        ],
+        "finiteCandidates": [
+          0.213072758,
+          0.254017716
+        ]
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touch": true,
+        "localities": [
+          "one",
+          "two"
+        ],
+        "sources": [
+          "garden-notes",
+          "garden-log"
+        ],
+        "replayedAfterReload": true,
+        "exactReturn": true,
+        "pocketingConfirmationHeld": true,
+        "correspondence": [
+          "rooming",
+          "constituted-pocketing"
+        ],
+        "finiteCandidates": [
+          0.213072758,
+          0.254017716
+        ]
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "touch": true,
+        "localities": [
+          "one",
+          "two"
+        ],
+        "sources": [
+          "garden-notes",
+          "garden-log"
+        ],
+        "replayedAfterReload": true,
+        "exactReturn": true,
+        "pocketingConfirmationHeld": true,
+        "correspondence": [
+          "rooming",
+          "constituted-pocketing"
+        ],
+        "finiteCandidates": [
+          0.213072758,
+          0.254017716
+        ]
+      }
+    ],
+    "monitorTwoZeroes": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "exactReturns": 2,
+        "refusedReadSubstitutions": 4
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touch": true,
+        "exactReturns": 2,
+        "refusedReadSubstitutions": 4
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "touch": true,
+        "exactReturns": 2,
+        "refusedReadSubstitutions": 4
+      }
+    ]
+  }
+}
