@@ -260,7 +260,7 @@
       "result": "passed",
       "account": "Three authorized synthetic ordinary layouts and three same-entrance read-only regressions attest exact A/B, custody, causal prepared practice and refusal.",
       "evidence": {
-        "commit": "25fbe6fcaf2c3bc53c2f3d1f627fcd9971488900",
+        "commit": "f381b97019670220d1ce7f8beb01793ed4a81d1b",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-lawful-inscriptioning/verification.json"
       },
       "served": "fb64afe4789287271ce34316d3e68a94aafea95a",
@@ -294,7 +294,7 @@
       "result": "passed",
       "account": "576 Phoenix tests with zero failures and one inherited skip, 272 Node tests and protected local Gate.",
       "evidence": {
-        "commit": "25fbe6fcaf2c3bc53c2f3d1f627fcd9971488900",
+        "commit": "f381b97019670220d1ce7f8beb01793ed4a81d1b",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-lawful-inscriptioning/verification.json"
       }
     },
