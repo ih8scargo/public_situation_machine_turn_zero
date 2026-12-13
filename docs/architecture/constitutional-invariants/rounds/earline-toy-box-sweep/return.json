@@ -1,0 +1,790 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-toy-box-sweep/entry.json",
+    "commit": "a97daf6fa3b0820c1541c2b8a9a045e1637d26c9"
+  },
+  "candidate": "5090f0b68f009fbccfc90c5b5c8eb7e164a1b362",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-toy-box-sweep/entry.json",
+    "docs/architecture/inspectioning/earline-toy-box-sweep/scope.md"
+  ],
+  "executable": {
+    "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+    "profile": "constitutional-succession",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "5090f0b68f009fbccfc90c5b5c8eb7e164a1b362",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "THIS ONE STANDINGING LANDINGING FROM HERE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "THIS NEXT APPROACHING LANDINGING FROM HERE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The ordered XT/YT Relationings and reciprocal diagonal references retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The encompassing EIGHT × EIGHT × EIGHT CUBICAL and its FOUR + FOUR division retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "THIS ONE CONSTITUTIONING HUMAN FROM HERE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "COMMON ONWARD retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "CLASPED and UN-CLASPED Standing retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The INNER FACE OF NINE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The ordered EIGHT, ZERO locality retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The ordered ZERO, EIGHT locality retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "UP OVER Regarding of the Diorama retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "The Looking THROUGHING THROUGHING Glass retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The Main Projectioning-er retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The Pretend Projectioning-er standing over the shoulder retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The differentiated Regarding ray and illumination ray retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "The hinged NINTH Plane retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The perpendicular Stage Apron retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "The reciprocal Fold DOWN and Fold UP retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "The originating circular Toy Box purchase retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The original suspended Stringing and hollow square tab retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The actual Relationing of the inaugural Pull to the HERE Square retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The particular HERE-to-THERE Pocketing Standing retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The differentiated incoming THROUGH and returning OVER ACROSS material courses retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The EIGHT Gallery Doors retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding of the encompassing Theatre retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The particular ROOMING WEDGING retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The successively furnished variable number of particular Pocketings retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The deterministic offsets of particular Pocketings retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The originating UP OVER succession of newly furnished Pocketings retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Human RE-referencing and rearrangement with retained originating ancestry retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The Snail House and its inherited curvature retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The native RE-Surfacing Table retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Its THREE extent and differentiated concentric divisions retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Its four differentiated supporting offices retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Its central bore, axle correspondence and directed PIVOTING retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-072": {
+      "standing": "held",
+      "account": "Retains the exact prepared witness and existing fitted or consequential holds."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "YT TOWARD YT as the newly furnished material retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The two reciprocal Consoling Surfaces retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Local ZERO TO ONE XT TO XT retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited six-extent RE-STEP measure retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "JANUSITE width, thickness, developed material measure and conservation retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Retains the exact prepared witness and existing fitted or consequential holds."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Retains the exact prepared witness and existing fitted or consequential holds."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The differentiated PUFFING and POOFING offices retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Retains the exact prepared witness and existing fitted or consequential holds."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "NAV-STEP and its differentiated Regarding office retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "RE-ZIPPERING and continuing material custody retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Retains the exact prepared witness and existing fitted or consequential holds."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Discrete TURN Registrationing and its supported interpolationing retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The particular TOWARD File File retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's held piece of Time retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored material, identity, revision and provenance retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The situated Affordmentings retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inscriptionings and their constituted AT REST Standings retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The ordinary default and particularized Coming Aboard pathways retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The distinction between actual qualification and expressly PRETEND AT REST retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Stringing and Chaining accounts retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Lanterning Bugs and their differentiated appointments retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "THE OBSERVATIONING CLASS BELL retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Observationary Netting retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Hailing retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "Tidings retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Correspondencing retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Situation Particularizationing retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Shadowing topology retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Lawful drifting retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "UN-FOLD and RE-FOLD retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Deferred, prospective and consequential records retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "External authority and constitutional permission retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "THREE-through-SIX WEDGING and two distinct circular localities retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Hamster Wheel and the NINE Regarding arc retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Reciprocal UP ONE THROUGHBY OUT ONE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Geometrical issuing cursor and separate caret retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Retains the exact prepared witness and existing fitted or consequential holds."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE retains its adopted source and dependency identity. Read and candidate scope are filed separately."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact network readback follows this receipt."
+    },
+    "independent": {
+      "result": "passed",
+      "evidence": {
+        "commit": "5090f0b68f009fbccfc90c5b5c8eb7e164a1b362",
+        "path": "docs/architecture/inspectioning/earline-toy-box-sweep/scope.md"
+      },
+      "account": "Pinned independent Inspectioning and accounted limits."
+    },
+    "local": {
+      "result": "passed",
+      "evidence": {
+        "commit": "5090f0b68f009fbccfc90c5b5c8eb7e164a1b362",
+        "path": "docs/architecture/inspectioning/earline-toy-box-sweep/scope.md"
+      },
+      "account": "Applicable exact scoped Invariants check, with local witness scope recorded."
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Only the served status has been elected at preflight."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "evidence": {
+        "commit": "5090f0b68f009fbccfc90c5b5c8eb7e164a1b362",
+        "path": "docs/architecture/inspectioning/earline-toy-box-sweep/scope.md"
+      },
+      "account": "The adopted Registry, historical sources and held offices remain protected."
+    }
+  },
+  "holds": [
+    "Read-only Earline Inspectioning and candidate proposals only",
+    "No ordinary writer or production changes",
+    "No consequential RE-STEP, bodily Landing, production cutover or RE-SOUNDING release",
+    "General Human Furnishing acceptance and Registry succession remain separately authorized"
+  ]
+}
