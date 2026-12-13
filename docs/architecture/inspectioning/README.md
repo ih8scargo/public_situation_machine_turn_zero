@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Bill Sixteenth · Embodied Regarding and Constitutional Offset](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7d7e51fffc7f998d36872704f04f62993b4ae2e5/docs/engineering/hardening-appliance-hallway/one-appliance/central-ray/embodied.md) files the inherited two ZERO,ZERO origins, the signed Letter and Glass plate, three-layout A/B Return and the candidate crosswalk for EARLINE.
+
 [Bill Sixteenth · Central Ray, Letter Bar and Tail succession](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2ce9f2b54da8e5b385c5fe082d570c02556a4e09/docs/engineering/hardening-appliance-hallway/one-appliance/central-ray/README.md) files the signed plate, two PRETEND TURNs, semantic controls and one successor recommendation.
 
 [Bill Sixteenth · Central Ray and Letter Bar, first Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/db34a51a976b3118e6f9154284ecfb2ac5c102f2/docs/engineering/hardening-appliance-hallway/one-appliance/central-ray/checkpoint.md) registers the earlier seated issuance, measured centers and exact EARLINE successor.
