@@ -66,6 +66,6 @@
     <text x="494" y="76" class="figure">Glass midplane A Z = −1.0295. Hit A Y = 2.3886425.</text>
     <text x="494" y="99" class="figure">Glass hit − center = −.0113575 in A Y, +.0113575 in B Z.</text>
     <text x="494" y="122" class="figure">Screen at A Z = −1 receives its exact issuing center.</text>
-    <text x="494" y="145" class="small">The normalized screen diagonal, Glass incidence and ordinary +Z are three different measurements.</text>
+    <text x="494" y="145" class="small">Screen diagonal, Glass incidence and ordinary +Z have separate measures.</text>
   </g>
 </svg>
