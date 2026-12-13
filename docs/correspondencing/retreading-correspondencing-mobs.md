@@ -4,6 +4,11 @@ Maintained record for **THIS ONE RE-STEPPING ROOM FOR CORRESPONDENCING MOBS** of
 
 ## INCOMING STANDING — December 13, 2026
 
+### Human Appointmenting — PRINT and compact furnishing
+
+PRINT a commissioning, recommissioning, addendum or other furnishing toward an agent constitutes Human authorization to compose, publish on the authorized Correspondencing branch, index, verify GitHub readback and return the exact copyable commit-addressed link with a compact bullet summary. Perform the necessary GitHub operations in one consolidated excursion wherever possible. Do not ask for additional conversational Confirmationing or print the full draft first unless requested. Platform-enforced approvals cannot be bypassed. Human delivery and agent receipt remain distinct from publication; verify receipt from actual evidence, never infer it from a published link. Incoming Mobs shall RE-TREAD and apply this standing instruction without requiring repetition.
+
+
 ### Human Appointmenting — continuous succession
 
 The Human directs that the RE-STEPPING ROOM furnish continuity even when a thread is interrupted, corrupted, exhausted, or otherwise unable to furnish a formal Standing Down. Maintain the last durable Correspondencing Standing throughout the tenure, not merely at its close.
