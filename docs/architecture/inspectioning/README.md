@@ -356,3 +356,5 @@ The source authority is [THE GEOMETRY RE-SURFACING TABLE](../geometry/README.md)
 - [Earline — Invariant Standing and Projectioning efficiency special report](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e80fbbb89b7a85e058ed9396ed330216de9f1960/docs/correspondencing/earline-invariant-projectioning-efficiency-special-report-2026-12-13.md) — Supplemental independent commissioning.
 
 - [Gobbs — Human closing issuance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6d669cc9a1e801ba8ce085215c77c01764b5f72c/docs/correspondencing/gobbs-thirty-third-closing-human-issuance-2026-12-13.md) — Continued Thirty-Third Composementing.
+
+- [Bill Seventeenth — Workshop Needle–Collar recovery](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2e7dd87a8f4b65a81799c43d28ba54ca9ff5b034/docs/correspondencing/bill-seventeenth-workshop-needle-collar-recovery-2026-12-13.md) — Supplemental Inspectioning.
