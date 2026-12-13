@@ -50,6 +50,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.NeedleMixingRegardingTest 
     assert a.valve.installed_actuation == nil
     assert a.chains.seventh_reverse.continuation_through_five == nil
     assert a.comparisons.trial_half_turn_x.fitted == false
+    assert a.comparisons.trial_half_turn_z.fitted == false
+    refute a.comparisons.trial_half_turn_z.mapped == a.comparisons.trial_half_turn_x.mapped
+    refute a.comparisons.seated_bar_out_of_range.fitted
+    [first_mate, second_mate] = a.comparisons.single_end_mates
+    same_point(first_mate.errors, [0, 0.08])
+    same_point(second_mate.errors, [-0.08, 0])
+    [opposite, forward] = a.comparisons.collar_fold
+    assert opposite.sight["parameter"] < 0
+    assert forward.sight["parameter"] > 0
+    assert forward.sight["forwardInsideSection"] == false
+
     assert a.comparisons.balanced_scalar_reflection.appointed == false
     same_point(a.comparisons.valve_scalar_reflection.errors, [-0.09, -0.01])
     same_point(b.comparisons.valve_scalar_reflection.errors, [0.09, 0.01])

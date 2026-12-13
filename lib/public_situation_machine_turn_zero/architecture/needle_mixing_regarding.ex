@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.NeedleMixingRegarding do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNativeIII,
+    CardMotor,
     CardRelationings,
     CardThreshold,
     ClaspedSections,
@@ -13,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.NeedleMixingRegarding do
     ResponsiveApproach,
     SeatEqualization,
     TheatreStanding,
+    TransverseRegarding,
     TraversalingPurchase
   }
 
@@ -268,8 +270,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.NeedleMixingRegarding do
     balanced = (high + low_receiver + low + upper_receiver) / 4
     sign = if chart == "A", do: 1, else: -1
     axis = datum["upper"]["axis"]
-    [mapped_foot, mapped_tip] = Enum.map([foot, tip], &rotate(&1, valve, axis, 180))
+
+    rigid = fn axis, pivot, degrees ->
+      mapped = Enum.map(shaft, &rotate(&1, pivot, axis, degrees))
+      [mapped_tip, mapped_foot] = mapped
+
+      %{
+        mapped: Enum.map(mapped, &CardRelationings.point(&1, chart)),
+        errors: Enum.zip_with(mapped, receiver, fn point, target -> norm(sub(point, target)) end),
+        finite_valve:
+          hit(face, mapped_foot, unit(sub(mapped_tip, mapped_foot)), norm(sub(tip, foot)), chart),
+        fitted: false
+      }
+    end
+
     [a, b] = receiver
+    collar = collar_fold_comparisons(chart)
 
     %{
       valve_scalar_reflection: %{
@@ -282,23 +298,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.NeedleMixingRegarding do
         errors: Enum.map(reflect.(balanced), &(&1 * sign)),
         appointed: false
       },
-      single_end_mates: [(high + low_receiver) / 2, (low + upper_receiver) / 2],
+      single_end_mates:
+        Enum.map([(high + low_receiver) / 2, (low + upper_receiver) / 2], fn pivot ->
+          %{pivot: pivot, errors: Enum.map(reflect.(pivot), &(&1 * sign)), appointed: false}
+        end),
       rigid_endpoint_lower_bound: abs(norm(sub(tip, foot)) - norm(sub(a, b))) / 2,
-      trial_half_turn_x: %{
-        errors: [norm(sub(mapped_tip, a)), norm(sub(mapped_foot, b))],
-        finite_valve:
-          hit(face, mapped_foot, unit(sub(mapped_tip, mapped_foot)), norm(sub(tip, foot)), chart),
-        fitted: false
-      },
-      seated_bar_limit: %{
-        mapped:
-          Enum.map(
-            shaft,
-            &CardRelationings.point(rotate(&1, bar, axis, datum["upper"]["step"]), chart)
-          ),
-        fitted: false
-      }
+      trial_half_turn_x: rigid.(axis, valve, 180),
+      trial_half_turn_z: rigid.([0, 0, 1], valve, 180),
+      seated_bar_limit: rigid.(axis, bar, datum["upper"]["step"]),
+      seated_bar_out_of_range: rigid.(axis, bar, 180),
+      collar_fold: collar
     }
+  end
+
+  defp collar_fold_comparisons(chart) do
+    reference = Computatorium.reference()
+    proposal = FurnishingSurface.ordinary_proposal(CardMotor.initial())
+
+    for scan <- [-2, 2] do
+      state = %{ResponsiveApproach.initial() | bar_scan: scan}
+      read = TransverseRegarding.read(reference, state, proposal, chart)
+      %{degrees: read["foldDegrees"], sight: get_in(read, ["valve", "prospective"])}
+    end
   end
 
   defp rotate(point, origin, axis, degrees),

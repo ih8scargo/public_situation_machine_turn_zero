@@ -90,9 +90,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.AuthoredOrigin do
 
   def request_identity(%{"token" => token} = data) when is_binary(token) do
     data
-    |> Map.take(
-      ~w(token bearing staging framing expected_holding expected_sequence ordinary_source)
-    )
+    |> Map.take(~w(token bearing staging framing expected_holding expected_sequence))
     |> :erlang.term_to_binary([:deterministic])
     |> FurnishingSurface.digest()
   end
@@ -118,8 +116,17 @@ defmodule PublicSituationMachineTurnZero.Grounding.AuthoredOrigin do
     end
   end
 
-  def replay?(cards, identity) when is_binary(identity),
-    do: get_in(read(cards), ["record", "acquisition", "identity"]) == identity
+  def replay?(cards, identity, claim) when is_binary(identity) do
+    case read(cards)["record"] do
+      %{"acquisition" => %{"identity" => ^identity}} = origin ->
+        is_nil(claim) ||
+          (origin["kind"] == "groundward-file" &&
+             claim == %{"descriptor" => origin["descriptor"], "path" => origin["folderPath"]})
 
-  def replay?(_, _), do: false
+      _ ->
+        false
+    end
+  end
+
+  def replay?(_, _, _), do: false
 end

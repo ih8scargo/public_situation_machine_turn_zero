@@ -973,7 +973,8 @@ defmodule PublicSituationMachineTurnZeroWeb.HumanApplianceLive do
         operation == "surface_open" && FurnishingSurface.ordinary?(cards) ->
           Map.merge(values, %{
             "bearing" => ordinary_bearing(socket.assigns),
-            "regarding" => socket.assigns.responsive
+            "regarding" => socket.assigns.responsive,
+            "ordinary_source" => FurnishingSurface.read(cards)["draftSource"]
           })
 
         operation == "ordinary_square" && FurnishingSurface.ordinary?(cards) ->

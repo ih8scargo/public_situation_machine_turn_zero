@@ -47,7 +47,7 @@ try {
           scope:context.scope, ...data
         }, resolve))
       }
-      if (mode === "interrupt") return window.liveSocket.socket.conn.close()
+      if (mode === "interrupt") return window.liveSocket.socket.conn.close(4001, "witness transport interruption")
       return new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve({
         pose: JSON.parse(appliance.aperture.dataset.view),
         standing: appliance.context.standing,
@@ -121,6 +121,8 @@ try {
     await chart("B")
     const reciprocal = await app("snapshot")
     await app("interrupt")
+    await page.waitForFunction(() => window.liveSocket.socket.connectionState() === "closed")
+    await page.evaluate(() => window.liveSocket.connect())
     await page.waitForFunction(({previous}) => {
       const el = document.querySelector("#at-rest-hook")
       const reg = window.liveSocket.owner(el)?.getHook(el)?.appliance.conjointRegard

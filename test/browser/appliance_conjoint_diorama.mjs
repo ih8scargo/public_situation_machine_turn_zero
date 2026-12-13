@@ -37,7 +37,9 @@ function seedFixture() {
         proposal = FurnishingSurface.ordinary_proposal(prepared, bearing)
         change.("surface_open", %{"bearing" => bearing, "token" => FurnishingSurface.token(prepared, proposal), "ordinary_source" => selected})
       end)
-    change.("ordinary_text", %{"text" => "Independent held draft", "turn" => "2", "draft_source" => selected})
+    {:ok, _, draft_file} = Grounding.ordinary_resources(owner, folder["id"], ["garden", "plans"], "garden-log", 2)
+    draft_source = %{"descriptor" => draft_file, "path" => ["garden", "plans"]}
+    change.("ordinary_text", %{"text" => "Independent held draft", "turn" => "2", "draft_source" => draft_source})
   `], {env:{...process.env, PSM_COMPOSITION_FIXTURE_DB:process.env.PSM_DEV_DATABASE}, stdio:["ignore","ignore","pipe"]})
 }
 
@@ -101,6 +103,12 @@ try {
     }
 
     await pick("ninth-perch")
+    if (signedFixture) {
+      await $("groundward-open").press("Enter")
+      for (const id of ["garden","plans","garden-bed-a"])
+        await $("groundward-entries").locator('[data-id="' + id + '"]').press("Enter")
+      await $("groundward-entries").locator('[data-id="garden-bed-a"][aria-pressed="true"]').waitFor()
+    }
     const entering = await state()
     const beginRead = events.length
     const noA = await send({action:"B",token:"unsigned"})
@@ -134,7 +142,12 @@ try {
     if (signedFixture) {
       assert.equal(a.material.identity.turn, 2)
       assert.equal(a.material.inscription, "THIS ONE MACHINE FOR EVERY ONE")
-      assert.equal(a.groundward.file.descriptor.id, "garden-notes")
+      assert.equal(a.groundward.file.descriptor.id, "garden-log")
+      assert.equal(a.groundward.comparison.descriptor.id, "garden-bed-a")
+      assert.equal(a.groundward.provenance.standing, "bound")
+      assert.deepEqual(a.groundward.provenance.record.folderPath, ["garden"])
+      assert.deepEqual(a.groundward.cabinet.file.material, a.groundward.provenance.record.material)
+      assert.notEqual(a.groundward.cabinet.file.digest, a.groundward.provenance.record.authoredRevision)
       assert.equal(a.groundward.acquired_file.descriptor.id, "garden-notes")
       assert.equal(a.groundward.cabinet.file_status, "verified")
       assert.equal(a.collar.cupToCollar.transported.length, 4)
@@ -167,7 +180,20 @@ try {
     assert.deepEqual(returned.context.native_iii, entering.context.native_iii)
     assert.equal(returned.shapes,0)
     assert.deepEqual([...new Set(events.slice(beginRead))], ["at-rest-conjoint"])
-    assert.equal(documents.length, signedFixture ? 2 : 1)
+    if (signedFixture) {
+      await page.reload()
+      await ready()
+      await pick("ninth-perch")
+      await press(panel.locator(":scope > summary"))
+      const recovered = await reading("A")
+      assert.deepEqual(recovered.groundward.provenance, a.groundward.provenance)
+      assert.deepEqual(recovered.groundward.acquired_file, a.groundward.acquired_file)
+      assert.deepEqual(recovered.groundward.file, a.groundward.file)
+      assert.deepEqual(recovered.groundward.cabinet, a.groundward.cabinet)
+      assert.equal(recovered.groundward.comparison, null)
+      assert.equal(recovered.material.material_receipt, a.material.material_receipt)
+    }
+    assert.equal(documents.length, signedFixture ? 3 : 1)
     assert.deepEqual(errors,[])
     cases.push({
       viewport:[width,height], touch, signed, exactReturn:true, readonlyEvents:events.slice(beginRead).length,
@@ -178,7 +204,9 @@ try {
       workshop: {loopCollision:a.workshop.course.loop_collision,
         stations:a.workshop.offset.events.map(station => [station.parameter_degrees,station.reference_gap]),
         measuredPerPass:a.workshop.passage.incidence.map(portion => portion.inside_opening.length)},
-      cabinet:a.groundward.cabinet?.file_status, file:a.groundward.acquired_file?.descriptor.id
+      cabinet:a.groundward.cabinet?.file_status, file:a.groundward.acquired_file?.descriptor.id,
+      draftFile:a.groundward.file?.descriptor.id, comparisonFile:a.groundward.comparison?.descriptor.id,
+      canonicalReentry:signedFixture
     })
     await page.close()
   }

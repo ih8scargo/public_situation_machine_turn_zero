@@ -281,7 +281,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
               if role == :ft and operation == "surface_open",
                 do: AuthoredOrigin.request_identity(data)
 
-            if AuthoredOrigin.replay?(cards, identity) do
+            if AuthoredOrigin.replay?(cards, identity, data["ordinary_source"]) do
               {:replayed, cards}
             else
               change_cards(row, id, scope, holding, lane, cards, role, operation, data, identity)
