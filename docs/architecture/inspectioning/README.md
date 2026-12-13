@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Conjoint Groundward Diorama from NINTH](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cf0d424ebca1148b45260d64dee3d76373c47692/docs/engineering/hardening-appliance-hallway/gobbs-conjoint-diorama/README.md) files the reinstated ordinary Regarding, signed File and Collar custody, the recovered Workshop comparisons and the held mounted joints.
+
 [Engineering Hallway handoff · Bill Sixteenth to Bill Seventeenth](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bf354ddcb8661326fe8a1d79812f35c836371557/docs/engineering/hardening-appliance-hallway/handoffs/bill-sixteenth-to-seventeenth.md) welcomes the Seventeenth and files exact Returns, governing holds, reproduction instructions and Verification custody.
 
 [Bill Sixteenth · Groundward Projectioning, Collar and Sail Cloth](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2616907bbdabf92cdf5fbf7cc8e45f71d0cf933f/docs/engineering/hardening-appliance-hallway/one-appliance/groundward-projectioning/README.md) files the completed signed A/B sections, Fourth-leg residuals, one-way succession and one source-bound recommendation for Gobbs.
