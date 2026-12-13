@@ -1,0 +1,313 @@
+{
+  "standing": "candidate only; use the established Human adoption route",
+  "baseline": {
+    "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+    "path": "docs/architecture/constitutional-invariants/register.json",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756"
+  },
+  "officeCount": 7,
+  "proposals": [
+    {
+      "office": "Ordinary PRETENDING FOR PRETENDING and one Aperture",
+      "relationStanding": "Commissioned office; ordinary reintegration and proof proposed.",
+      "candidateChange": "Add a CI cross-reference for Storybooking gesture, reached receiver, eligible phase, accessible consequence, source-bound disclosure and exact Return. Hold native material custody while optional story and Specifying read together.",
+      "dependencies": [
+        "CI-100",
+        "CI-101",
+        "CI-104",
+        "CI-105",
+        "CI-118",
+        "CI-125",
+        "CI-137",
+        "CI-138"
+      ],
+      "sourceAuthority": [
+        {
+          "commit": "bb850d8716b8047919d8d4b3edc5ceceea85778b",
+          "path": "docs/correspondencing/earline-toy-box-storybooking-invariance-sweep-2026-12-13.md",
+          "blob": "062536adb5cf74356c384697e98e8b3d0b2ce0ff"
+        }
+      ],
+      "currentEvidence": [
+        {
+          "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+          "path": "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+          "blob": "bdc7328c6dbac486f2fabe3b2d04f3ee29814be5"
+        },
+        {
+          "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+          "path": "test/public_situation_machine_turn_zero/floatationing/storybooking_test.exs",
+          "blob": "74b0a4e8fdd71a9296a83128fab824dfdbb19542"
+        }
+      ],
+      "proposedPositiveWitness": "Ordinary keyboard, touch and reduced-motion course from Rail THREE through two purchases and Slate/Ink, with exact return to current draft, caret, focus and held source.",
+      "proposedAdverseWitness": "Try wrong office/face, expired gesture or interrupted/closed inquiry, and a stroke in the occlusion ray. Refuse without unwanted acquisition or client exception.",
+      "migration": "Retain historical detached source, primitive, and prior receipts. Reference existing CIs; add no independent authorizing event or alternate writer."
+    },
+    {
+      "office": "Upper Ray ZERO, lower Voicing Boxing ZERO and the separate Monitor origins",
+      "relationStanding": "Appointed bodily offices. Three-point site and actual ranges remain finite qualifications.",
+      "candidateChange": "Record the new bodily pair as named relationships with separate scope from Monitor CENTER and lower-left XT. Upper ZERO Regard can change while lower ZERO on the open material path stays protected.",
+      "dependencies": [
+        "CI-006",
+        "CI-011",
+        "CI-012",
+        "CI-014",
+        "CI-038",
+        "CI-089",
+        "CI-096",
+        "CI-118",
+        "CI-130",
+        "CI-131"
+      ],
+      "sourceAuthority": [
+        {
+          "commit": "7953d0b8385b65b36c61ff1910e95ed0fc9b1429",
+          "path": "docs/correspondencing/gobbs-two-zero-conjoint-pittoning-addendum-2026-12-13.md",
+          "blob": "ecfef159026a44398f341ac2014c76df64dc1d15"
+        }
+      ],
+      "currentEvidence": [
+        {
+          "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+          "path": "lib/public_situation_machine_turn_zero/architecture/two_zero_localities.ex",
+          "blob": "98ab4bb144d2589b7476981a9bc37b98fdae6e7f"
+        },
+        {
+          "commit": "cb6e3bbcb71dc22db65ba0b072bbe0e14baffe31",
+          "path": "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
+          "blob": "f52a97c100765779ef7562bc1eb1fca1a2b0071e"
+        }
+      ],
+      "proposedPositiveWitness": "Trace signed A/B upper and lower ZERO from separate origins, three PITTONING sources and actual Groundward File, then pivot while the open lower Road and held draft stay identical.",
+      "proposedAdverseWitness": "Substitute the Monitor lower-left, average the contacts, make a Light clone of the Eye, or advance the lower ZERO or TURN by a view-only action.",
+      "migration": "Preserve monitor-only fixtures and prior coordinate IDs. New body evidence posture keeps a separate version and an absent support state."
+    },
+    {
+      "office": "SIXTH reference, SEVENTH elevation, closed Head/Tail Computationing",
+      "relationStanding": "45° prepared and 35.264389683° appointed. Separate prepared reads exist on the successor branch; occupied proof remains held.",
+      "candidateChange": "Add cross-references for invariant SIXTH, signed −9.735610317° elevation difference, and distinct Head Appointmenting and Tail PINNING closure records, with exact intermediate and confirming antecedents.",
+      "dependencies": [
+        "CI-006",
+        "CI-085",
+        "CI-086",
+        "CI-088",
+        "CI-092",
+        "CI-098",
+        "CI-117",
+        "CI-127",
+        "CI-129",
+        "CI-131",
+        "CI-133",
+        "CI-139",
+        "CI-141"
+      ],
+      "sourceAuthority": [
+        {
+          "commit": "7953d0b8385b65b36c61ff1910e95ed0fc9b1429",
+          "path": "docs/correspondencing/gobbs-two-zero-conjoint-pittoning-addendum-2026-12-13.md",
+          "blob": "ecfef159026a44398f341ac2014c76df64dc1d15"
+        },
+        {
+          "commit": "36513dcbb711cfb1cc5e28350d520916e5252a44",
+          "path": "docs/correspondencing/seventh-sail-cloth-elevation-appointmenting-2026-12-13.md",
+          "blob": "b57ac2b7698f5687c7cc3b71dd02ab7c8f509476"
+        }
+      ],
+      "currentEvidence": [
+        {
+          "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+          "path": "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+          "blob": "9dd5a5012522c797b6fb850040ecc9c7e799cd6a"
+        },
+        {
+          "commit": "cb6e3bbcb71dc22db65ba0b072bbe0e14baffe31",
+          "path": "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+          "blob": "2bd8764dab71d2c9651bc239a29f4d6a939cb514"
+        }
+      ],
+      "proposedPositiveWitness": "Separate records for Head, INTERIM INTERIM PINNING, and later Tail confirmation; each preserves exact file/frame input, result revision, authorized phase and signed reciprocal inverse.",
+      "proposedAdverseWitness": "Reuse the first delta for the later Tail, redraw a closed product during anonymous Regarding, cross Pocketing, relabel azimuth as elevation, or promote a prepared projection to loaded fit.",
+      "migration": "Append named resolution scope. Preserve existing rows/angles and historical records; leave unproven physical coordinates and confirmation null."
+    },
+    {
+      "office": "ROOMING Framing, two prepared localities and the current Pocketing POOFING office",
+      "relationStanding": "Appointed relation and bounded ordinary prepared result. Mounted consequence held.",
+      "candidateChange": "Record separately the persistence of locality ONE, deterministic prepared locality TWO, one eligible pending election, and continuing previously constituted ROOMING/Pocketing identity. Update the current display alias of the Little Needle under CI-077.",
+      "dependencies": [
+        "CI-050",
+        "CI-052",
+        "CI-053",
+        "CI-056",
+        "CI-058",
+        "CI-059",
+        "CI-062",
+        "CI-077",
+        "CI-088",
+        "CI-099",
+        "CI-117",
+        "CI-118"
+      ],
+      "sourceAuthority": [
+        {
+          "commit": "cf32945f4f4cbc1e0430f1fe5deedda1859e0c0c",
+          "path": "docs/correspondencing/gobbs-workshop-needle-collar-human-issuance-addendum-2026-12-13.md",
+          "blob": "6765c72bd1e9dc6af45f41d353e9f818f63a7f42"
+        },
+        {
+          "commit": "b8502944e6f10cc929f3272de63d67dbf9a4646f",
+          "path": "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md",
+          "blob": "af39532228dcae5e86add19c7ee56c2798b0c0bc"
+        }
+      ],
+      "currentEvidence": [
+        {
+          "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+          "path": "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+          "blob": "90cd3aebb988d22ff3acf1e8659b891145f6cf58"
+        },
+        {
+          "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+          "path": "test/browser/appliance_workshop_needle_collar.mjs",
+          "blob": "d3b23fe2e7d9e10c078603d90af6f8091b21bd1a"
+        }
+      ],
+      "proposedPositiveWitness": "Save ONE, pivot, POOF toward TWO, save a different authorized File, toggle ROOMING and constituted correspondence and reload with exact Return and no material confirmation. Then separate the eligible acquired witness when issued.",
+      "proposedAdverseWitness": "Attempt PENDING from ONE, replay an abolished address, substitute another Pocketing or stale PIN, and replace POOFING by PUFFING in a current inscription.",
+      "migration": "Preserve all earlier CI names as archival aliases and keep localities/current root under the existing owner record. Backfill no historical mounted fit or confirmations."
+    },
+    {
+      "office": "SOUNDING, independent Lanterning and held RE-SOUNDING",
+      "relationStanding": "Existing ordinary trusted-gesture output. Installed acoustic/mounted qualification held.",
+      "candidateChange": "Add scoped evidence for source/gesture-specific SOUNDING, silence or refusal, registered Light and Bug opposition, and distinct consequential RE-SOUNDING.",
+      "dependencies": [
+        "CI-038",
+        "CI-082",
+        "CI-091",
+        "CI-100",
+        "CI-104",
+        "CI-107",
+        "CI-108",
+        "CI-117",
+        "CI-139"
+      ],
+      "sourceAuthority": [
+        {
+          "commit": "bb850d8716b8047919d8d4b3edc5ceceea85778b",
+          "path": "docs/correspondencing/earline-toy-box-storybooking-invariance-sweep-2026-12-13.md",
+          "blob": "062536adb5cf74356c384697e98e8b3d0b2ce0ff"
+        },
+        {
+          "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+          "path": "docs/architecture/constitutional-operationings/seventh-constitutional-succession.md",
+          "blob": "999f1bb0b770237fe1255de42bbcc71771eee643"
+        }
+      ],
+      "currentEvidence": [
+        {
+          "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+          "path": "assets/js/at-rest-sounding.js",
+          "blob": "ce4cc67f0640fc6ed0fa527561d9d6f9f9e4108e"
+        },
+        {
+          "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+          "path": "lib/public_situation_machine_turn_zero/architecture/theatre_motor.ex",
+          "blob": "ecf7ed845c6449acd24ccdbfd3c570c8dd594a5b"
+        }
+      ],
+      "proposedPositiveWitness": "Measure prepared Web Audio output after an elected trusted gesture and prove source-bound selected response, mute/silence, exact return and activation scope.",
+      "proposedAdverseWitness": "Supply stale/out-of-order sounding payload, wrong ratio, wrong Lantern source and a muted or denied gesture. No sound or receipt arises through those paths.",
+      "migration": "Keep playback preferences independent of phase and consent. Retain old meter and historical Cup witnesses as their own available references."
+    },
+    {
+      "office": "Protected evidence with selective Geometry and exact refusal",
+      "relationStanding": "Existing requirement for same-source view. Proposed protection of the newly reused presentation path.",
+      "candidateChange": "Record canonical per-source reference reuse, verified changed active fields, current source/receiver stamp and optional details. Verify same connected evidence without repeated static work.",
+      "dependencies": [
+        "CI-038",
+        "CI-089",
+        "CI-096",
+        "CI-099",
+        "CI-105",
+        "CI-118",
+        "CI-125",
+        "CI-137",
+        "CI-138",
+        "CI-139",
+        "CI-142"
+      ],
+      "sourceAuthority": [
+        {
+          "commit": "bb850d8716b8047919d8d4b3edc5ceceea85778b",
+          "path": "docs/correspondencing/earline-toy-box-storybooking-invariance-sweep-2026-12-13.md",
+          "blob": "062536adb5cf74356c384697e98e8b3d0b2ce0ff"
+        },
+        {
+          "commit": "cf32945f4f4cbc1e0430f1fe5deedda1859e0c0c",
+          "path": "docs/correspondencing/gobbs-workshop-needle-collar-human-issuance-addendum-2026-12-13.md",
+          "blob": "6765c72bd1e9dc6af45f41d353e9f818f63a7f42"
+        }
+      ],
+      "currentEvidence": [
+        {
+          "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+          "blob": "68655ce2d1fe415e429cf797efc06081ded29fee"
+        },
+        {
+          "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+          "path": "assets/js/at-rest-conjoint.js",
+          "blob": "06d42c483bbd849a3208b354147b30e2a9504f40"
+        }
+      ],
+      "proposedPositiveWitness": "Cold/full and warm/reuse A→B→A with the same signed fields, refused and available acts, source/geometry/receiver/author guards, closed optional JSON and exact focus.",
+      "proposedAdverseWitness": "Drop a refusal by cache hit, serve across owners or dirty chart, use stale Turn digest or reused base after geometry changed, replace an active Rooming snapshot by a view.",
+      "migration": "Keep existing adoption and protected Gate. Add difference assertions on the ordinary path while retaining substantive historical witnesses."
+    },
+    {
+      "office": "Actual authored File through Storybooking and prepared consequence",
+      "relationStanding": "Adopted source custody; integrated evidence across Toy Box and confirmed material remains proposed.",
+      "candidateChange": "Cross-reference existing CI lineage for current holding, claimed antecedent, exact authorized preview, separate authored source, and a material-independent presentation or optional story.",
+      "dependencies": [
+        "CI-093",
+        "CI-096",
+        "CI-097",
+        "CI-098",
+        "CI-099",
+        "CI-104",
+        "CI-106",
+        "CI-118",
+        "CI-133",
+        "CI-141",
+        "CI-143"
+      ],
+      "sourceAuthority": [
+        {
+          "commit": "bb850d8716b8047919d8d4b3edc5ceceea85778b",
+          "path": "docs/correspondencing/earline-toy-box-storybooking-invariance-sweep-2026-12-13.md",
+          "blob": "062536adb5cf74356c384697e98e8b3d0b2ce0ff"
+        },
+        {
+          "commit": "cf32945f4f4cbc1e0430f1fe5deedda1859e0c0c",
+          "path": "docs/correspondencing/gobbs-workshop-needle-collar-human-issuance-addendum-2026-12-13.md",
+          "blob": "6765c72bd1e9dc6af45f41d353e9f818f63a7f42"
+        }
+      ],
+      "currentEvidence": [
+        {
+          "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+          "path": "lib/public_situation_machine_turn_zero/grounding.ex",
+          "blob": "bc05acc00d903a821c372c462b33eafa8b23babd"
+        },
+        {
+          "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+          "path": "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+          "blob": "90cd3aebb988d22ff3acf1e8659b891145f6cf58"
+        }
+      ],
+      "proposedPositiveWitness": "Hold older acquired File A and authored draft B, inspect C, POOF and Return, then recover A’s exact current receipt and B’s caret/revision through reconnect.",
+      "proposedAdverseWitness": "Use inspected C for either custody field; publish unauthorized Folder or a duplicate record; use a stale, wrong-scope or cross-address payload.",
+      "migration": "Retain historical unresolved/File-origin comparisons and current signatures. No mutation to existing acquisitions."
+    }
+  ]
+}

@@ -1,0 +1,1128 @@
+{
+  "executable": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+  "inheritedInventory": {
+    "path": "docs/architecture/inspectioning/one-working-machine/architectural-accounting/toy-box-reconciliation.md",
+    "commit": "51d70a47476f2cf09dcb2cfdd0da1142cf7143ba",
+    "blob": "dad92267d54e85ea168f4be70ddc6f405fefb9c5"
+  },
+  "dispositionScope": "Code and historical source retreading. Browser reproduction is claimed only for the named runs in interim.md and browser.json.",
+  "statusMeaning": {
+    "wired-bounded": "A current ordinary consumer or signed read within its named phase. Physical and Human acceptance remain independent.",
+    "partial": "An identity or bounded office resolves while some authored or operationing relation remains unconnected.",
+    "detached": "An implemented act survives in a parallel or earlier Storybooking surface and needs an ordinary integration witness.",
+    "archive-reference": "A historical identity or evidentiary office survives at source scope. No ordinary degree of readiness claimed.",
+    "registered-unwired": "Named architecture has a missing ordinary action in the reviewed scope, with any prepared or contrary evidence kept."
+  },
+  "rows": [
+    {
+      "id": "landing",
+      "historicalName": "THIS ONE STANDINGING LANDINGING FROM HERE",
+      "historicalHeading": "YELLOW · Incorrect extent.",
+      "sourceOffice": "Inherited circular locality and mounted SIX frame.",
+      "anchor": "toy-landing",
+      "group": "approach",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "here",
+      "historicalName": "THIS HERE APPROACHING LANDINGING",
+      "historicalHeading": "YELLOW · Split witnesses.",
+      "sourceOffice": "Mounted predecessor of the trial Framing.",
+      "anchor": "toy-here",
+      "group": "approach",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "next",
+      "historicalName": "THIS NEXT APPROACHING LANDINGING FROM HERE",
+      "historicalHeading": "YELLOW · Detached witness.",
+      "sourceOffice": "Successor Framing with signed +UP and +OUT inheritance.",
+      "anchor": "toy-next",
+      "group": "approach",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "ground",
+      "historicalName": "Groundward Standing",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Support and terrestrial correspondence. World Ground Y=0; ZERO (3,0,−2), F (3,0,−3).",
+      "anchor": "toy-ground",
+      "group": "approach",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "seat",
+      "historicalName": "THIS ONE TRAVERSALING SEAT",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Groundward axle-to-Seat ONE, support patch and quarter-depth reference.",
+      "anchor": "toy-seat",
+      "group": "approach",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "cushion",
+      "historicalName": "Seat Cushion",
+      "historicalHeading": "YELLOW · Substituted or missing.",
+      "sourceOffice": "Seat interface, source-side apparatus. Seat-center sightline first hits Y=1.10 in retained optical scope.",
+      "anchor": "toy-cushion",
+      "group": "approach",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "bag",
+      "historicalName": "Wind Bag",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Gather available Stringing-Mentings. trial box (2.21,.56,−3.26)…(2.49,.90,−2.90), inlet (2.36,.76,−3.23), outlet (2.36,.82,−2.94).",
+      "anchor": "toy-bag",
+      "group": "sounding-and-correspondencing",
+      "recoveryStanding": "registered-unwired"
+    },
+    {
+      "id": "inkwell",
+      "historicalName": "Inkwell",
+      "historicalHeading": "YELLOW · Proxy.",
+      "sourceOffice": "Source/readiness and Needle return locality. historic cb:inkwell box (2,1.15,−1.55)…(2.25,1.40,−1.30). Collar +X. Actual Cushion mount open.",
+      "anchor": "toy-inkwell",
+      "group": "filing-and-string",
+      "recoveryStanding": "detached"
+    },
+    {
+      "id": "needle",
+      "historicalName": "THIS ONE QUILLING STITCHING NEEDLE",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Human's furnishing office. Inkwell and fitted needle transfer remain YELLOW.",
+      "anchor": "toy-needle",
+      "group": "filing-and-string",
+      "recoveryStanding": "registered-unwired",
+      "note": "Independent registered Quilling and current finite prepared trial. No installed passage witness under this exact identity."
+    },
+    {
+      "id": "cage",
+      "historicalName": "CUBICAL Letter Cage",
+      "historicalHeading": "YELLOW · Proxy.",
+      "sourceOffice": "Signed lower-monitor Projectioning, ordered carrier and receiving mouth.",
+      "anchor": "toy-cage",
+      "group": "crossing-and-material",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "unvan",
+      "historicalName": "UN-VANISHING Point",
+      "historicalHeading": "YELLOW · Historical only.",
+      "sourceOffice": "Engagement locality at TWO. trial bounds (2.5,1.45,−2.5)…(3.5,2.45,−1.5); +Z gauge.",
+      "anchor": "toy-unvan",
+      "group": "crossing-and-material",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "yt_end",
+      "historicalName": "Vanishing Point",
+      "historicalHeading": "YELLOW · Historical only.",
+      "sourceOffice": "Terminal YT line address for COB. Layering ZERO trial (7.5,4,−2) +X, actual YT terminal unappointed.",
+      "anchor": "toy-yt_end",
+      "group": "crossing-and-material",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "cup",
+      "historicalName": "Rear Sounding Cup",
+      "historicalHeading": "YELLOW · Proxy.",
+      "sourceOffice": "Retained four-sided purchase and bounded Cup displacement.",
+      "anchor": "toy-cup",
+      "group": "sounding-and-correspondencing",
+      "recoveryStanding": "registered-unwired"
+    },
+    {
+      "id": "sail",
+      "historicalName": "Sail Cloth",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Retained four-point readback and separate Cup deformation.",
+      "anchor": "toy-sail",
+      "group": "crossing-and-material",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "pedal",
+      "historicalName": "RE-STEPPING Pedal",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Inheritable foot support and deliberate election. Physical hinge remains YELLOW.",
+      "anchor": "toy-pedal",
+      "group": "footing-and-sweep",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "rest",
+      "historicalName": "THIS ONE FOOT-RESTINGING THING",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Opposed interchangeable supported foot office.",
+      "anchor": "toy-rest",
+      "group": "footing-and-sweep",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "button",
+      "historicalName": "Protected RE-STEP button inscription",
+      "historicalHeading": "YELLOW · Control held.",
+      "sourceOffice": "Addressed command after eligibility. protected event/eligibility. No XYZ equivalence.",
+      "anchor": "toy-button",
+      "group": "footing-and-sweep",
+      "recoveryStanding": "registered-unwired"
+    },
+    {
+      "id": "contraption",
+      "historicalName": "THIS ONE RE-STEPPING AND MAY BE RE-STOMPING CONTRAPTION",
+      "historicalHeading": "YELLOW · Split witnesses.",
+      "sourceOffice": "Directed trial takes up the inherited signed Framing.",
+      "anchor": "toy-contraption",
+      "group": "footing-and-sweep",
+      "recoveryStanding": "archive-reference"
+    },
+    {
+      "id": "ball",
+      "historicalName": "Bug-Eyed Regarding Ball",
+      "historicalHeading": "YELLOW · Proxy.",
+      "sourceOffice": "Regard from the Crossing office. Mounted optical transfer remains YELLOW.",
+      "anchor": "toy-ball",
+      "group": "read-and-point",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "unicycle",
+      "historicalName": "Little Spooling Unicycle",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Differentiated spool and RE-STOMP affordment. historical apparatus only, no native World mount.",
+      "anchor": "toy-unicycle",
+      "group": "footing-and-sweep",
+      "recoveryStanding": "archive-reference"
+    },
+    {
+      "id": "bug",
+      "historicalName": "Little ROUNDING Footings Lanterning Bug",
+      "historicalHeading": "YELLOW · Detached witness.",
+      "sourceOffice": "Discloses appointed Footing passage. ONE default, reappoint TWO/THREE. No installed XYZ.",
+      "anchor": "toy-bug",
+      "group": "footing-and-sweep",
+      "recoveryStanding": "partial",
+      "note": "Prepared coiling and Lanterning are inspectable. Counting lights alone supplies no first Footing, acquisition or triggered material action."
+    },
+    {
+      "id": "cob",
+      "historicalName": "THIS STEWARDLY CO-CAPTAIN COB",
+      "historicalHeading": "YELLOW · Incorrect inscription.",
+      "sourceOffice": "FT/TF offices and preview receiving control.",
+      "anchor": "toy-cob",
+      "group": "characters",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "snail",
+      "historicalName": "Snail House",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Native coil and measured open trial mounted to three successive Framings.",
+      "anchor": "toy-snail",
+      "group": "characters",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "cross",
+      "historicalName": "Projection Cross",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Tuple Position 2, distinguishing across. R01 local; Flat center (3,2.4,−1), +X,+Y,+Z is functional screen comparison.",
+      "anchor": "toy-cross",
+      "group": "crossing-and-material",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "crossing",
+      "historicalName": "Projectioning Crossing",
+      "historicalHeading": "YELLOW · Proxy.",
+      "sourceOffice": "Tuple Position 3, En-Voluming. rear (3,.47,−3.06), normal −Z, distinct from Table THREE.",
+      "anchor": "toy-crossing",
+      "group": "crossing-and-material",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "glass",
+      "historicalName": "Glass CUBICALS",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Inspect the inherited Glass witness alongside the signed course.",
+      "anchor": "toy-glass",
+      "group": "crossing-and-material",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "seam",
+      "historicalName": "SEAM",
+      "historicalHeading": "YELLOW · Incorrect extent.",
+      "sourceOffice": "Ordered boundary and paired interface. S-HERE (3,1.63,−2.62) +Z; S-THERE (6,3.32,−2) axes +Z,+Y.",
+      "anchor": "toy-seam",
+      "group": "crossing-and-material",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "flat",
+      "historicalName": "Flat Presentationing",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Readable independent source pane. Z=−1 center (3,2.4,−1), U+X,V+Y.",
+      "anchor": "toy-flat",
+      "group": "read-and-point",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "up",
+      "historicalName": "45° UP-relationing screen",
+      "historicalHeading": "YELLOW · Detached witness.",
+      "sourceOffice": "Adjoining resection toward Gallery. edge center (3,3.3,−1), U+X,V=(0,1,1)/√2,N=(0,−1,1)/√2.",
+      "anchor": "toy-up",
+      "group": "read-and-point",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "floor",
+      "historicalName": "Gallery Floor",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Retained Floor, Cage and Pan route comparators.",
+      "anchor": "toy-floor",
+      "group": "gallery-and-framing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "longhouse",
+      "historicalName": "LONGHOUSE Gallery",
+      "historicalHeading": "YELLOW · Proxy.",
+      "sourceOffice": "Retained receiver at its native height and signed operative level.",
+      "anchor": "toy-longhouse",
+      "group": "gallery-and-framing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "string",
+      "historicalName": "String · Head and Tail",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Human-authored material standing through operationings. native ordered 25-letter source and independent material surveys.",
+      "anchor": "toy-string",
+      "group": "filing-and-string",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "open",
+      "historicalName": "Held-open aperture",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Exclusive operative boundary distinguished from Near LOCK. square axle stock .12, mounted working clearance open.",
+      "anchor": "toy-open",
+      "group": "loom-and-pocketing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "wedging",
+      "historicalName": "Groundward WEDGINGS",
+      "historicalHeading": "YELLOW · Proxy.",
+      "sourceOffice": "Selected whole support and boundary. A/B World stock. Independently R25.",
+      "anchor": "toy-wedging",
+      "group": "crossing-and-material",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "pitton",
+      "historicalName": "PITTONING furnishings",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Supported purchase and later distinct String offices. native unit ZERO→Footing; Cup and two trial material points separate.",
+      "anchor": "toy-pitton",
+      "group": "approach",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "ceiling",
+      "historicalName": "Ceiling and prospective next entrance",
+      "historicalHeading": "YELLOW · Proxy.",
+      "sourceOffice": "Bounded upper-facing target and differentiated receiving office. Y=6 (3,6,−3); +45 comparison end (3,7.581139,−1.418861).",
+      "anchor": "toy-ceiling",
+      "group": "gallery-and-framing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "xt",
+      "historicalName": "XT TO XT TUNNELING Regarding",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Local ONE measure in retained extent. ZERO→Footing along −Z, one extent.",
+      "anchor": "toy-xt",
+      "group": "loom-and-pocketing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "yt",
+      "historicalName": "Additional YT TOWARD YT",
+      "historicalHeading": "YELLOW · Preview only.",
+      "sourceOffice": "Prospective directed issue. JanusiteInheritance endpoint cursor, existing array empty.",
+      "anchor": "toy-yt",
+      "group": "loom-and-pocketing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "footings",
+      "historicalName": "Little ROUNDING Footings",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Eighth-TURN address and retained Framing mount.",
+      "anchor": "toy-footings",
+      "group": "footing-and-sweep",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "roundabout",
+      "historicalName": "Fixed ROUNDABOUT Coiling",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Continuously available Regarding structure. World center (3,0,−3); 145 native samples.",
+      "anchor": "toy-roundabout",
+      "group": "gallery-and-framing",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "roundline",
+      "historicalName": "Emerging Continuity Line",
+      "historicalHeading": "YELLOW · Detached witness.",
+      "sourceOffice": "Successively furnished material relation. trial one-extent chords, tick 7 .071714 overrun.",
+      "anchor": "toy-roundline",
+      "group": "gallery-and-framing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "toy",
+      "historicalName": "Toy Box of Affordmentings",
+      "historicalHeading": "YELLOW · Catalogue only.",
+      "sourceOffice": "Established opening and current accessible catalog.",
+      "anchor": "toy-toy",
+      "group": "characters",
+      "recoveryStanding": "wired-bounded",
+      "note": "Ordinary Rail THREE is wired as a bounded entrance. A complete ordinary Storybooking course across the inventory remains an integration dependency."
+    },
+    {
+      "id": "doll",
+      "historicalName": "THIS ONE CO-SITUATIONING DOLL",
+      "historicalHeading": "YELLOW · Proxy.",
+      "sourceOffice": "Stitches through the Human's fashioning and Needle office. COB handles POOFING and securing.",
+      "anchor": "toy-doll",
+      "group": "characters",
+      "recoveryStanding": "archive-reference"
+    },
+    {
+      "id": "stick",
+      "historicalName": "THIS ONE PRETENDINGING STICK FOR POINTING THINGS OUT",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Pointing labor through Square. native zeroeth trial includes finite segment and stages.",
+      "anchor": "toy-stick",
+      "group": "read-and-point",
+      "recoveryStanding": "archive-reference"
+    },
+    {
+      "id": "reg-square",
+      "historicalName": "Square FOR Regarding",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Carried HERE HERE, swept WEDGING and retained aperture.",
+      "anchor": "toy-reg-square",
+      "group": "read-and-point",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "pointing",
+      "historicalName": "THIS ONE POINTINGABLE THING",
+      "historicalHeading": "YELLOW · Proxy.",
+      "sourceOffice": "Accomplished constitutional co-labor. zeroeth-cubical-v1 accomplishment chain.",
+      "anchor": "toy-pointing",
+      "group": "read-and-point",
+      "recoveryStanding": "registered-unwired",
+      "note": "Latest Human identifies the Sail Cloth; the legacy Cross/OUT read retains historical scope. Mounted fourth-corner to COB / three-WEDGING transfer awaits finite evidence."
+    },
+    {
+      "id": "spindle",
+      "historicalName": "Spindle and Track Rail Line",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Finite measured feed / holding substrate. zeroeth preview to six increments. Distinct from physical Pedal.",
+      "anchor": "toy-spindle",
+      "group": "table-and-guides",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "fountain",
+      "historicalName": "Fountainhead / XT",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Material address along original track. zeroeth-cubical curved course.",
+      "anchor": "toy-fountain",
+      "group": "filing-and-string",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "slate",
+      "historicalName": "Slate",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Material Projectioning through lower monitor. The keyboard is an input affordment.",
+      "anchor": "toy-slate",
+      "group": "filing-and-string",
+      "recoveryStanding": "detached",
+      "note": "Detached Storybooking seals authored graphemes in that local apparatus and keeps material receipt null."
+    },
+    {
+      "id": "feather",
+      "historicalName": "Feather Quilling pen",
+      "historicalHeading": "YELLOW · Historical only.",
+      "sourceOffice": "Situated Human Quilling affordment. no metric placement. Earlier failed and later situated use.",
+      "anchor": "toy-feather",
+      "group": "filing-and-string",
+      "recoveryStanding": "detached"
+    },
+    {
+      "id": "telephone",
+      "historicalName": "COB’s old Telephone Box",
+      "historicalHeading": "YELLOW · Historical only.",
+      "sourceOffice": "Inquiry and reply relation. no single installed housing. Rear/side route trials.",
+      "anchor": "toy-telephone",
+      "group": "sounding-and-correspondencing",
+      "recoveryStanding": "archive-reference"
+    },
+    {
+      "id": "mouth",
+      "historicalName": "Mouth Cup and Mouthpiece",
+      "historicalHeading": "YELLOW · Proxy.",
+      "sourceOffice": "Terrestrial issuance branch. old Mouth YZ angle −12.34°, X offset .43. No capture.",
+      "anchor": "toy-mouth",
+      "group": "sounding-and-correspondencing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "ear",
+      "historicalName": "Ear Cup and inquiry-side PITTONING",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Receipt/inquiry-side witness. trial EAR-PITTON (3.56,1.69,−3.17) to EAR-CUP (3.36,1.64,−3.03).",
+      "anchor": "toy-ear",
+      "group": "sounding-and-correspondencing",
+      "recoveryStanding": "archive-reference"
+    },
+    {
+      "id": "wheel",
+      "historicalName": "Steering Wheel and RE-SOUND inscription",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Human Steering and separately appointed RE-SOUNDING. earlier hub (3,1.50,−2.48), housing proposal.",
+      "anchor": "toy-wheel",
+      "group": "sounding-and-correspondencing",
+      "recoveryStanding": "registered-unwired"
+    },
+    {
+      "id": "membrane",
+      "historicalName": "Correspondencing membrane exchange",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Differentiates availability, confirmation and transmission. prior placement proposals no installed unified manifest.",
+      "anchor": "toy-membrane",
+      "group": "sounding-and-correspondencing",
+      "recoveryStanding": "registered-unwired"
+    },
+    {
+      "id": "table",
+      "historicalName": "RE-Surfacing Table",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Finite supported Ribbon, native bore and ONE-UP COB.",
+      "anchor": "toy-table",
+      "group": "table-and-guides",
+      "recoveryStanding": "wired-bounded",
+      "note": "Prepared Paper/Three and reciprocal two-Table controls have distinct authorized paths. Neither confers a confirmed Table purchase."
+    },
+    {
+      "id": "foot-time",
+      "historicalName": "Piece of Time",
+      "historicalHeading": "YELLOW · Record only.",
+      "sourceOffice": "Human hold, reclaim and relinquish. addressed state boundary, no XYZ.",
+      "anchor": "toy-foot-time",
+      "group": "approach",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "pin",
+      "historicalName": "PINNING / tail of the Tail",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Machine securing operation. earlier first opens FROM UNDER. Later Tail witness distinct.",
+      "anchor": "toy-pin",
+      "group": "crossing-and-material",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "zip",
+      "historicalName": "COB RE-ZIPPERING / PENDING UN-BUTTONING",
+      "historicalHeading": "YELLOW · Preview only.",
+      "sourceOffice": "Verified terminal securing and conditional readiness. passage and source order, no unique installed endpoint.",
+      "anchor": "toy-zip",
+      "group": "loom-and-pocketing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "tablecob",
+      "historicalName": "COB on Snail House / alongside Sight",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Located native independent operating view. native reciprocal clear centerline in tested scope.",
+      "anchor": "toy-tablecob",
+      "group": "table-and-guides",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "tc",
+      "historicalName": "Terrestrial Computer / Real Pretend Terrestrial Computer",
+      "historicalHeading": "YELLOW · Split witnesses.",
+      "sourceOffice": "Human’s own apparatus versus prospective OVER ACROSS receiver. native Real-Pretend reservation. No equality to physical TC.",
+      "anchor": "toy-tc",
+      "group": "filing-and-string",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "seatfix",
+      "historicalName": "Little Square Chair / Traversaling Craft",
+      "historicalHeading": "YELLOW · Historical only.",
+      "sourceOffice": "Support of prospective TC and Human/Craft relation. historical furniture relations, World registration incomplete.",
+      "anchor": "toy-seatfix",
+      "group": "approach",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "ring",
+      "historicalName": "PULL ring and Puffer bellows",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Through the NINTH arrival activity. Preserve PULL, PUFFING and POOFING as distinct.",
+      "anchor": "toy-ring",
+      "group": "loom-and-pocketing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "smallneedle",
+      "historicalName": "THIS ONE LITTLE POCKET POOFING NEEDLE",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Human operates THROUGH the COB. Keep the Doll's work distinct.",
+      "anchor": "toy-smallneedle",
+      "group": "loom-and-pocketing",
+      "recoveryStanding": "partial",
+      "note": "Current POOFING draft prospect is connected in the synthetic ROOMING witness. This result supplies no finite mounted Pocketing Needle or constituted material."
+    },
+    {
+      "id": "shoe",
+      "historicalName": "Three Traversaling Shoes / Rocking Horse rails",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "COB’s situated purchase and support. no installed World coordinates.",
+      "anchor": "toy-shoe",
+      "group": "footing-and-sweep",
+      "recoveryStanding": "archive-reference"
+    },
+    {
+      "id": "gate",
+      "historicalName": "Gallery Door / T-H-E lock / Clasp",
+      "historicalHeading": "YELLOW · Split witnesses.",
+      "sourceOffice": "Secures a named passage with distinct local and cross-Ship roles. Door 1 center (4.34,.62,−3); Clasp distinct.",
+      "anchor": "toy-gate",
+      "group": "gallery-and-framing",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "lever",
+      "historicalName": "Leveraging / pivot trial",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Geometry control whose appointments remain separate. center ray at old ZERO first contacts leverage Y=.056569.",
+      "anchor": "toy-lever",
+      "group": "footing-and-sweep",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "doorfloor",
+      "historicalName": "Door 1 radial Floor",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Native Groundward sector and support comparison. Y=−.32 radius 1.32…1.50.",
+      "anchor": "toy-doorfloor",
+      "group": "gallery-and-framing",
+      "recoveryStanding": "wired-bounded"
+    },
+    {
+      "id": "floor7",
+      "historicalName": "Floor of SEVEN",
+      "historicalHeading": "YELLOW · Historical only.",
+      "sourceOffice": "Candidate membrane and material-availability section. prior plane Y=−.10. Other sectional addresses separately retained.",
+      "anchor": "toy-floor7",
+      "group": "gallery-and-framing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "helmet",
+      "historicalName": "Donut Helmet Thing / LOOKING-THROUGHING THROUGHING Glass",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Embodied Looking and charted front/back presentation. different frames from physical monitor/cage, installed measure open.",
+      "anchor": "toy-helmet",
+      "group": "read-and-point",
+      "recoveryStanding": "archive-reference"
+    },
+    {
+      "id": "gauge",
+      "historicalName": "Oscillationing Airiness Gauge",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "FOUR comparison, modulation/interpolationing. R35 role, geometry alone does not grant authority.",
+      "anchor": "toy-gauge",
+      "group": "table-and-guides",
+      "recoveryStanding": "wired-bounded",
+      "note": "Source-bound detailed Gauge requires the authorized signed Holding. Anonymous ordinary opening refused."
+    },
+    {
+      "id": "wall",
+      "historicalName": "RE-STEPPING Wall",
+      "historicalHeading": "YELLOW · Historical only.",
+      "sourceOffice": "Prior supported FOUR–FIVE push-off and PITON office. R62. Native and trial wall positions distinct.",
+      "anchor": "toy-wall",
+      "group": "footing-and-sweep",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "janusite",
+      "historicalName": "JANUSITE ribbonating substrationing infrastructioning",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Addressed substrate and material-provenance support. original Snail t and source transform are retained.",
+      "anchor": "toy-janusite",
+      "group": "crossing-and-material",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "surfacing",
+      "historicalName": "THIS ONE SURFACING STAND STANDING TOWARD STAGING WITHIN THIS ONE SITUATIONING FROM HERE",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Ordinary authored staging and companion Consoling. physical coordinates nil in earlier registration.",
+      "anchor": "toy-surfacing",
+      "group": "crossing-and-material",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "cabinettool",
+      "historicalName": "Toy Box cabinet and retained tool availabilities",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Furnishes already-available tools and three differentiated source registers. cb:doll-source near (5.3,2.65,−1.15). Distinct mesh source.",
+      "anchor": "toy-cabinettool",
+      "group": "characters",
+      "recoveryStanding": "archive-reference"
+    },
+    {
+      "id": "voice",
+      "historicalName": "THIS ONE VOICING BOXING THING",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Mouth, Neck, rear Cup and the Slate. Marks may issue through typed, voiced or Stage Apron input..",
+      "anchor": "toy-voice",
+      "group": "sounding-and-correspondencing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "tube",
+      "historicalName": "Pocketing · the Tube",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "The same finite authored passaging volume through Crossing, Cage, Valve, RAIL and Table..",
+      "anchor": "toy-tube",
+      "group": "loom-and-pocketing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "closure",
+      "historicalName": "Closure and the interim Tail",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "XT TOWARD YT furnishes the reliable center line FROM which YT issues..",
+      "anchor": "toy-closure",
+      "group": "filing-and-string",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "line",
+      "historicalName": "Appointed Stringing Line",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Issues FROM the inauguration bend in the Ray FOR Regarding, preserving Head and Tail..",
+      "anchor": "toy-line",
+      "group": "crossing-and-material",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "valve",
+      "historicalName": "Groundward Selectioning Valve",
+      "historicalHeading": "YELLOW · Proxy.",
+      "sourceOffice": "Refusal, Human withholding and deliberate finite preview between Seat and Mixing Chamber..",
+      "anchor": "toy-valve",
+      "group": "loom-and-pocketing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "hook",
+      "historicalName": "Hook and RE-SOUNDING",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Retain the historical reserve, alongside hold and authorized release office..",
+      "anchor": "toy-hook",
+      "group": "sounding-and-correspondencing",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "peri",
+      "historicalName": "Plump Croissant Glass Pair",
+      "historicalHeading": "YELLOW · Partial.",
+      "sourceOffice": "Read the invariant reference arc and particular COB excursion THROUGH the Square..",
+      "anchor": "toy-peri",
+      "group": "read-and-point",
+      "recoveryStanding": "archive-reference"
+    },
+    {
+      "id": "hamster",
+      "historicalName": "Hamster Wheel",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "Wheel Regarding goes UP. The independently fashioned helix turns through signed UP and OUT..",
+      "anchor": "toy-hamster",
+      "group": "footing-and-sweep",
+      "recoveryStanding": "partial"
+    },
+    {
+      "id": "airplane",
+      "historicalName": "Little RE-ZIPPERING Airplane",
+      "historicalHeading": "YELLOW · Historical only.",
+      "sourceOffice": "Historical provision for the situated COB and qualified securing at the terminal..",
+      "anchor": "toy-airplane",
+      "group": "footing-and-sweep",
+      "recoveryStanding": "archive-reference"
+    },
+    {
+      "id": "alcove",
+      "historicalName": "THIS ONE SOME SUCH QUIET ALCOVE",
+      "historicalHeading": "YELLOW · Earlier route only.",
+      "sourceOffice": "Inaugural FROM WITHIN and optional regarding of the COB at EIGHT, ZERO..",
+      "anchor": "toy-alcove",
+      "group": "sounding-and-correspondencing",
+      "recoveryStanding": "archive-reference"
+    },
+    {
+      "id": "cartridge",
+      "historicalName": "Situationing Cartridge",
+      "historicalHeading": "YELLOW · Missing.",
+      "sourceOffice": "SEVENTH furnishes particular DEFORMATIONING with invariant Looking THROUGHING THROUGHING Glass retained..",
+      "anchor": "toy-cartridge",
+      "group": "filing-and-string",
+      "recoveryStanding": "archive-reference"
+    }
+  ],
+  "additionalCommissioningLeads": [
+    {
+      "lead": "Roller Feet",
+      "scope": "Four appointed contacts remain null. Signed bodily COB and prepared refusal read exist. Qualify loaded sweep and continuing Line."
+    },
+    {
+      "lead": "Clipper",
+      "scope": "No exact Clipper identity or operative binding located in the reviewed ordinary source or the inherited 86 headings. Recover provenance before appointing a mapping."
+    },
+    {
+      "lead": "Horn",
+      "scope": "Existing Cabinet offer/consent and candidate Horn curve are separate from ordinary consequence and acoustic output."
+    },
+    {
+      "lead": "Groundward PUFFING",
+      "scope": "FROM WITHIN / FROM GROUNDWARD FROM HERE retains its own office. Distinguish recorded initiation, conditional material extent and the separate Pocketing POOFING gesture."
+    }
+  ],
+  "implementationGroups": {
+    "approach": {
+      "storybookingOffice": "Come aboard, take the seated locality and Regard toward signed HERE and NEXT.",
+      "implementationSources": [
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_coming_aboard.ex",
+          "blob": "0bf156455948bf9015b0371d707d3e6c69fb30f0"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_bodily_section.ex",
+          "blob": "c27f75cc958b442602d8793967fe219e858b97dd"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_seat_back.ex",
+          "blob": "d0ce6db78158ed46602d15a968bf3f959a4428c2"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/helical_next.ex",
+          "blob": "c3b5723c5613df5d17786fad2f56c597a70c0525"
+        }
+      ],
+      "witnesses": [
+        {
+          "path": "test/browser/appliance_operative_at_rest.mjs",
+          "blob": "90a0922a093f31f3344b32c1dcde4267ff887407"
+        },
+        {
+          "path": "test/public_situation_machine_turn_zero/architecture/helical_next_test.exs",
+          "blob": "9652339fc9006e50c149fdaf0dd5af06efcbca4b"
+        }
+      ],
+      "witnessLimitsAndDependencies": "Bounded presentation and deterministic NEXT fixtures. Need paired hip/sacral appointment, loaded Cushion contact, exact lower origin and bodily Landing."
+    },
+    "sounding-and-correspondencing": {
+      "storybookingOffice": "Choose what can be heard or read at the actual apparatus and Return along the same line.",
+      "implementationSources": [
+        {
+          "path": "assets/js/at-rest-sounding.js",
+          "blob": "ce4cc67f0640fc6ed0fa527561d9d6f9f9e4108e"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex",
+          "blob": "6901a9f3462a3862ffe5cfaf8240d97fbe807167"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_sensory.ex",
+          "blob": "73d42c097c625c8247a9386eeadcc4808d4dec0d"
+        }
+      ],
+      "witnesses": [
+        {
+          "path": "test/browser/sounding_witness.mjs",
+          "blob": "5ff673977e14e7db52fa22471d7313635e7bf467"
+        }
+      ],
+      "witnessLimitsAndDependencies": "Bounded gesture, scoped control and signal. Mouth, membrane, receiver, voice, gathered String and Horn consequences require exact source and connected fitting per item."
+    },
+    "filing-and-string": {
+      "storybookingOffice": "Hold, author and relinquish Slate and receive the exact inscription at its appointed File.",
+      "implementationSources": [
+        {
+          "path": "lib/public_situation_machine_turn_zero/floatationing/storybooking.ex",
+          "blob": "595dce574ba2be9dc0b4643301489d209b4fccee"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/floatationing/storybooking_staging.ex",
+          "blob": "158992137b970d05b9d3160a163d12012728d0f2"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_stringing.ex",
+          "blob": "4cf0eb3d550f1666c2b956676ee365c729ae905c"
+        }
+      ],
+      "witnesses": [
+        {
+          "path": "test/public_situation_machine_turn_zero/floatationing/storybooking_test.exs",
+          "blob": "74b0a4e8fdd71a9296a83128fab824dfdbb19542"
+        },
+        {
+          "path": "test/browser/diorama_at_rest.mjs",
+          "blob": "10bc175320b177e108bea09259754d897c710c98"
+        },
+        {
+          "path": "test/browser/appliance_workshop_needle_collar.mjs",
+          "blob": "d3b23fe2e7d9e10c078603d90af6f8091b21bd1a"
+        }
+      ],
+      "witnessLimitsAndDependencies": "Detached Slate/Inkwell plus bounded ordinary authored File. The same ordinary writer, grapheme order, Needle fit and cabinet identity must be qualified together."
+    },
+    "crossing-and-material": {
+      "storybookingOffice": "Take near Square then Crossing, inspect signed material and Return through the opposing direction.",
+      "implementationSources": [
+        {
+          "path": "lib/public_situation_machine_turn_zero/floatationing/storybooking.ex",
+          "blob": "595dce574ba2be9dc0b4643301489d209b4fccee"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+          "blob": "68655ce2d1fe415e429cf797efc06081ded29fee"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+          "blob": "c75b71db6ba3ecac973d10ee343148596873dffc"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_wedging_needle.ex",
+          "blob": "fe7abc3cc65b6b2ef3b8c9f0908d47b27acd010b"
+        }
+      ],
+      "witnesses": [
+        {
+          "path": "test/public_situation_machine_turn_zero/floatationing/storybooking_test.exs",
+          "blob": "74b0a4e8fdd71a9296a83128fab824dfdbb19542"
+        },
+        {
+          "path": "test/public_situation_machine_turn_zero/architecture/at_rest_conjoint_test.exs",
+          "blob": "c18fe861d51a8b7112720e34e5853a50bfbb3ce6"
+        },
+        {
+          "path": "test/browser/appliance_workshop_needle_collar.mjs",
+          "blob": "d3b23fe2e7d9e10c078603d90af6f8091b21bd1a"
+        }
+      ],
+      "witnessLimitsAndDependencies": "Detached guarded purchases, signed scope and fixture geometry. Retain each Eye and Light, mounted receiver, directed SEAM, physical bounds, held Cloth and Exact Return."
+    },
+    "footing-and-sweep": {
+      "storybookingOffice": "Regard prepared support, practice Pedal, inspect named refusal and Return.",
+      "implementationSources": [
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex",
+          "blob": "20a5154ab9e2cbdbc90d17313e801c2965440ea4"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex",
+          "blob": "3d4886b0bc1ec6cafe55ad1bd7d6f5c18c46f6e9"
+        },
+        {
+          "path": "assets/js/at-rest-aperture.js",
+          "blob": "620d962a663cd2886444a6f3ff9e7514e1728f0f"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/tunneling_reference.ex",
+          "blob": "1e94c5fc38bff2a4b91a8d54a9d617038abf88b5"
+        }
+      ],
+      "witnesses": [
+        {
+          "path": "test/browser/appliance_operative_at_rest.mjs",
+          "blob": "90a0922a093f31f3344b32c1dcde4267ff887407"
+        },
+        {
+          "path": "test/browser/appliance_workshop_needle_collar.mjs",
+          "blob": "d3b23fe2e7d9e10c078603d90af6f8091b21bd1a"
+        }
+      ],
+      "witnessLimitsAndDependencies": "Prepared Pedal and separate geometry fixtures. Independent adverse ray error is filed in interim and successor. Loaded XT, Roller Feet, Wall and actual Footing remain separately qualified."
+    },
+    "read-and-point": {
+      "storybookingOffice": "Elect NINTH, Regard from reciprocal chart and read the lawful point, ray or shape.",
+      "implementationSources": [
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+          "blob": "68655ce2d1fe415e429cf797efc06081ded29fee"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+          "blob": "9f99f5496103af906581a961cdeb41d9ff8f0674"
+        },
+        {
+          "path": "assets/js/at-rest-conjoint.js",
+          "blob": "06d42c483bbd849a3208b354147b30e2a9504f40"
+        }
+      ],
+      "witnesses": [
+        {
+          "path": "test/public_situation_machine_turn_zero/architecture/at_rest_conjoint_test.exs",
+          "blob": "c18fe861d51a8b7112720e34e5853a50bfbb3ce6"
+        },
+        {
+          "path": "test/public_situation_machine_turn_zero/architecture/at_rest_scene_test.exs",
+          "blob": "18b6e9583171b803595fbf45f83a5f4761040b8d"
+        },
+        {
+          "path": "test/browser/appliance_two_zero_localities.mjs",
+          "blob": "153ec52e5abd7e6eec41cdca0aff6894749a16d3"
+        }
+      ],
+      "witnessLimitsAndDependencies": "Bounded NINTH with election and Return. A named marker, Eye, Light and historical comparison remain independently sourced. The current Sail Cloth office retains its own WEDGINGS."
+    },
+    "characters": {
+      "storybookingOffice": "Let COB accompany the Human, elect the Toy Box and bring the appointed Doll into ordinary Storybooking.",
+      "implementationSources": [
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex",
+          "blob": "3d4886b0bc1ec6cafe55ad1bd7d6f5c18c46f6e9"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_coming_aboard.ex",
+          "blob": "0bf156455948bf9015b0371d707d3e6c69fb30f0"
+        },
+        {
+          "path": "assets/js/at-rest-civic.js",
+          "blob": "a0f53a356de861b8c78e77a0ee0fb849e8ff75f1"
+        },
+        {
+          "path": "assets/js/at-rest-bounded-furnishing.js",
+          "blob": "74d3754ca2dcdc3801a170d4d9cd02fae311e77d"
+        }
+      ],
+      "witnesses": [
+        {
+          "path": "test/browser/appliance_operative_at_rest.mjs",
+          "blob": "90a0922a093f31f3344b32c1dcde4267ff887407"
+        }
+      ],
+      "witnessLimitsAndDependencies": "The bounded Toy Box and companion registrations have distinct scopes. Individual Docent acts, Doll and Cabinet tool consequences require a joined ordinary witness."
+    },
+    "gallery-and-framing": {
+      "storybookingOffice": "Regard Gallery Floor, choose a Door and protect the contained ROOMING and Framing.",
+      "implementationSources": [
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex",
+          "blob": "fc1c46973ebe10aa244384a037f2ea548ebed95b"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+          "blob": "bd2cecd9ca38a963cb351b093539ac396ce20941"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+          "blob": "90cd3aebb988d22ff3acf1e8659b891145f6cf58"
+        },
+        {
+          "path": "assets/js/at-rest-roundabout.js",
+          "blob": "8e9a56048788758d1efc77e496b74e6bfc98ee18"
+        }
+      ],
+      "witnesses": [
+        {
+          "path": "test/browser/appliance_operative_at_rest.mjs",
+          "blob": "90a0922a093f31f3344b32c1dcde4267ff887407"
+        },
+        {
+          "path": "test/browser/appliance_workshop_needle_collar.mjs",
+          "blob": "d3b23fe2e7d9e10c078603d90af6f8091b21bd1a"
+        }
+      ],
+      "witnessLimitsAndDependencies": "Filed ordinary Door and prepared ROOMING controls. Need signed Door/Floor fit, the exact entered Seat and separate acquired and preview identities."
+    },
+    "loom-and-pocketing": {
+      "storybookingOffice": "Take a named WEDGING, preserve the thread and exact File through prepared Pocketing POOFING.",
+      "implementationSources": [
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+          "blob": "9dd5a5012522c797b6fb850040ecc9c7e799cd6a"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex",
+          "blob": "90cd3aebb988d22ff3acf1e8659b891145f6cf58"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_ribbon.ex",
+          "blob": "aab83a492f944fca1282189c06f0566096f99e11"
+        },
+        {
+          "path": "assets/js/at-rest-rooming-fashion.js",
+          "blob": "703b723f87c6a9c2424641d8fc2673fe9ba3be9d"
+        }
+      ],
+      "witnesses": [
+        {
+          "path": "test/public_situation_machine_turn_zero/architecture/rooming_fashion_test.exs",
+          "blob": "ea60badec2785be243e73ae8965f08dc39a19e43"
+        },
+        {
+          "path": "test/browser/appliance_workshop_needle_collar.mjs",
+          "blob": "d3b23fe2e7d9e10c078603d90af6f8091b21bd1a"
+        }
+      ],
+      "witnessLimitsAndDependencies": "Separate saved origins and prepared POOFING were witnessed. Retain both XT contacts, loaded sleeve, shaft, thread receiver and mounted actual consequence as distinct qualifications."
+    },
+    "table-and-guides": {
+      "storybookingOffice": "Elect Table Regard A/B, hold plane and independent Light and receive the scoped Gauge reading.",
+      "implementationSources": [
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+          "blob": "df6864c3d50f0fd2e3e7b55b3582463d71b96f90"
+        },
+        {
+          "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex",
+          "blob": "3d4886b0bc1ec6cafe55ad1bd7d6f5c18c46f6e9"
+        },
+        {
+          "path": "assets/js/at-rest-table-plane.js",
+          "blob": "c6c442884e0e5063b5760fc5a6c61c9d782d3f17"
+        }
+      ],
+      "witnesses": [
+        {
+          "path": "test/browser/thirtieth_at_rest.mjs",
+          "blob": "df35c0d6b3810712ec3c9fcfd9313029e76f415f"
+        },
+        {
+          "path": "test/browser/appliance_operative_at_rest.mjs",
+          "blob": "90a0922a093f31f3344b32c1dcde4267ff887407"
+        }
+      ],
+      "witnessLimitsAndDependencies": "Signed views and return are bounded. Connected anonymous refusal preserves Holding; after signed election actual load, Gauge result and attached receiver need their own witnesses."
+    }
+  }
+}
