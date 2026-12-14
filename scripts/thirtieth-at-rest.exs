@@ -36,6 +36,9 @@ Application.put_env(app, :private_machine,
   constitutional_shell: constitutional_shell,
   constitutional_succession: constitutional_succession,
   two_zero_localities: operative,
+  synthetic_restep:
+    operative && String.starts_with?(database, "psm_thirtieth_restep_") &&
+      System.get_env("PSM_THIRTIETH_SYNTHETIC_RESTEP") == "1",
   operative_stock: stock,
   encompassing_cards:
     constitutional_succession or

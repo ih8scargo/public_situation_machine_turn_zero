@@ -1,0 +1,158 @@
+import assert from "node:assert/strict"
+import {writeFile} from "node:fs/promises"
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const entrance = process.env.PSM_BROWSER_MACHINE_URL
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
+const build = process.env.THIRTIETH_EXPECT_BUILD
+assert.match(build, /^[a-f0-9]{40}$/)
+const isolated = process.env.PSM_TEST_SYNTHETIC_RESTEP === "1"
+const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
+const evidence = []
+
+try {
+  for (const [width, height, touch] of [[1280, 920, false], [390, 844, true], [844, 390, true]]) {
+    if (process.env.PSM_VIEWPORT_WIDTH && Number(process.env.PSM_VIEWPORT_WIDTH) !== width) continue
+    const page = await browser.newPage({viewport: {width, height}, hasTouch: touch, reducedMotion: "reduce"})
+    page.setDefaultTimeout(18000)
+    const errors = []
+    page.on("pageerror", error => errors.push(error.message))
+    const $ = name => page.locator(`#at-rest-${name}`)
+    const expose = name => $(name).locator(":scope > summary").press("Enter")
+    const canvas = $("canvas")
+    const native = $("native-iii")
+    const action = name => native.locator(`[data-native-iii="${name}"]`)
+    const phase = name => native.and(page.locator(`[data-phase="${name}"]`)).waitFor()
+    const data = async () => $("hook").evaluate(el => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      return {standing: app.context.standing, restep: app.context.restep, view: app.aperture.dataset.view}
+    })
+    const act = async name => action(name).press("Enter")
+    const arch = (name, value) => $("architecture").locator(`[data-architecture="${name}"]` +
+      (value ? `[data-value="${value}"]` : "")).filter({visible: true}).first()
+    const waitSection = section => page.waitForFunction(section =>
+      JSON.parse(document.querySelector("#at-rest-aperture").dataset.architectureReading || "null")?.section === section, section)
+    const openFile = async () => {
+      await $("groundward-open").press("Enter")
+      const folder = $("groundward")
+      await folder.getByRole("button", {name: "Garden Situationing", exact: true}).press("Enter")
+      await folder.getByRole("button", {name: "Garden Notes", exact: true}).press("Enter")
+      await $("groundward-use").press("Enter")
+      await folder.waitFor({state: "hidden"})
+    }
+    const author = async text => {
+      await openFile()
+      if (!(await $("architecture").getAttribute("open") !== null)) await expose("architecture")
+      await arch("open", "framing").press("Enter")
+      await waitSection("diorama")
+      await arch("framing-panel", "stringing").press("Enter")
+      await waitSection("stringing")
+      await $("signed-editor-link").press("Enter")
+      await $("native-string").fill(text)
+      await $("draft-editor-return").press("Enter")
+      await arch("stringing-save").press("Enter")
+      await action("material-lock").waitFor()
+      if (await $("architecture").getAttribute("open") !== null) await expose("architecture")
+    }
+
+    assert.equal((await page.goto(entrance)).status(), 200)
+    await page.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
+    assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
+    await expose("native-iii")
+    await act("touch")
+    await phase("seated")
+    await canvas.evaluate(el => el.scrollIntoView({block: "center"}))
+    let b = await canvas.boundingBox()
+    for (let i = 0; i <= 28; i++) {
+      const theta = i * Math.PI * 1.75 / 28
+      await page.mouse.move(b.x + b.width * (.5 + .18 * Math.cos(theta)), b.y + b.height * (.5 + .18 * Math.sin(theta)))
+      if (!i) await page.mouse.down()
+    }
+    await page.mouse.up()
+    await phase("within")
+    await native.locator('[data-native-door="ROOMING/01"]').press("Enter")
+    for (const step of ["door", "pocket", "lock", "confirm"]) await act(step)
+    await phase("confirmed")
+    if (await native.getAttribute("open") === null) await expose("native-iii")
+    await expose("things")
+    await $("choice-ninth-perch").press("Enter")
+    await page.locator('#at-rest-aperture[data-selected="ninth-perch"]').waitFor()
+    await author("The first signed draft.")
+    await act("material-lock")
+    await action("material-unlock").waitFor()
+    const before = await data()
+    assert.equal(before.standing.turn, 0)
+    assert.equal(before.restep.isolated, isolated)
+
+    await canvas.evaluate(el => el.scrollIntoView({block: "center"}))
+    b = await canvas.boundingBox()
+    const start = {x: b.x + b.width * .5, y: b.y + b.height * .1}
+    const finish = {x: start.x, y: start.y + b.height * .17}
+    await page.mouse.move(start.x, start.y)
+    await page.mouse.down()
+    await $("understage").locator(":scope > summary").waitFor()
+    await page.waitForFunction(() => document.querySelector("#at-rest-understage").open)
+    await page.mouse.up()
+    assert.equal((await data()).standing.turn, 0)
+    await $("understage").locator('[data-understage="return"]').press("Enter")
+    await page.waitForFunction(() => !document.querySelector("#at-rest-understage").open)
+    const returned = await data()
+    assert.equal(returned.view, before.view)
+    assert.equal(returned.restep.token, before.restep.token)
+
+    await canvas.evaluate(el => el.scrollIntoView({block: "center"}))
+    b = await canvas.boundingBox()
+    start.x = b.x + b.width * .5
+    start.y = b.y + b.height * .1
+    finish.x = start.x
+    finish.y = start.y + b.height * .17
+    await page.mouse.move(start.x, start.y)
+    await page.mouse.down()
+    await page.mouse.move(start.x, start.y - b.height * .055, {steps: 3})
+    await page.mouse.up()
+    await $("restep-status").getByText(/downward from the top/i).waitFor()
+    assert.equal((await data()).standing.turn, 0)
+    const dispatch = async () => {
+      if (touch) return act("restep-accessible")
+      await page.mouse.move(start.x, start.y)
+      await page.mouse.down()
+      await page.mouse.move(finish.x, finish.y, {steps: 4})
+      await page.mouse.up()
+    }
+    await dispatch()
+
+    if (!isolated) {
+      await $("restep-status").getByText(/Consequential RE-STEPPING is HELD/).waitFor()
+      assert.equal((await data()).standing.turn, 0)
+      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true})
+      await page.close()
+      continue
+    }
+
+    await $("restep-status").getByText(/RE-CLASPED at TURN 1/).waitFor()
+    const first = (await data()).restep.acquired
+    assert.equal(first.pocket, before.restep.prepared.pocket)
+    assert.deepEqual(first.address, before.restep.prepared.address)
+    assert.deepEqual(first.plane, before.restep.prepared.plane)
+    assert.equal(first.draft_revision, before.restep.prepared.draft_revision)
+    assert.equal(first.authored_origin.descriptor.id, "garden-notes")
+    assert.equal((await data()).restep.token, null)
+
+    await page.reload()
+    await $("restep-status").getByText(/RE-CLASPED at TURN 1/).waitFor({state: "attached"})
+    const reopened = (await data()).restep.acquired
+    assert.deepEqual(reopened, first)
+    assert.deepEqual(errors, [])
+    assert.equal(await canvas.count(), 1)
+    assert.equal(await $("cob").count(), 1)
+    evidence.push({viewport: [width, height], turn: first.turn, pocket: first.pocket,
+      samePlane: true, exactSource: first.authored_origin.descriptor.id,
+      exactProspectiveReturn: true, reconstructedReceipt: true, deliberateInput: touch ? "keyboard" : "Monitor sweep"})
+    await page.close()
+  }
+} finally {
+  await browser.close()
+}
+if (process.env.PSM_EVIDENCE) await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build, isolated, evidence}, null, 2) + "\n")
+console.log(JSON.stringify(evidence))

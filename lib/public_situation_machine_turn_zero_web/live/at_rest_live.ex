@@ -15,6 +15,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestNativeIII,
     AtRestOnOn,
     AtRestRecursive,
+    AtRestRestep,
     AtRestRibbon,
     AtRestSeatBack,
     AtRestScene,
@@ -134,6 +135,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         context: nil,
         rehearsal: AtRestComingAboard.initial(),
         native_iii: AtRestNativeIII.initial(),
+        restep_lock: nil,
+        restep_read: nil,
         on_on: nil,
         tamping_session: nil,
         conjoint_regard: nil,
@@ -698,6 +701,38 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       {:reply, %{rooming_regard: reading}, socket}
     else
       _ -> {:reply, %{refusal: "Elect the current surveyed Gallery Door first."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-native-iii", %{"action" => action} = params, socket)
+      when action in ["material-lock", "restep-sweep", "material-unlock"] do
+    socket = refresh_context(socket)
+    %{owner: owner, cards: cards, holding: holding, restep_lock: held} = socket.assigns
+
+    result =
+      if current_packet?(socket, params) do
+        case action do
+          "material-lock" ->
+            AtRestRestep.lock(owner, cards, holding)
+
+          "material-unlock" ->
+            {:ok, nil}
+
+          "restep-sweep" ->
+            with {:ok, _} <- AtRestRestep.sweep(owner, cards, holding, held, params),
+                 do: {:ok, nil}
+        end
+      else
+        {:error, "The signed native context has changed. Recover the current occasion."}
+      end
+
+    case result do
+      {:ok, next} ->
+        socket = socket |> assign(:restep_lock, next) |> refresh_context()
+        {:reply, %{context: socket.assigns.context}, socket}
+
+      {:error, reason} ->
+        {:reply, %{refusal: reason, context: socket.assigns.context}, socket}
     end
   end
 
@@ -1816,6 +1851,15 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     # LiveView scope and receiver revision identify the existing owner context.
     # Each native operation also checks its own phase, Holding and sequence.
+    holding = get_in(standing, ["folder", "id"])
+    restep_key = {holding, cards["sequence"], socket.assigns.restep_lock}
+
+    restep =
+      case socket.assigns.restep_read do
+        {^restep_key, reading} -> reading
+        _ -> AtRestRestep.read(cards, holding, socket.assigns.restep_lock)
+      end
+
     packet = %{
       scope: socket.assigns.scope,
       geometry_revision: socket.assigns.scene.geometry_revision,
@@ -1823,6 +1867,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       frame: socket.assigns.scene.frame,
       selected: elected,
       native_iii: AtRestNativeIII.read(cards, socket.assigns.native_iii),
+      restep: restep,
       ribbon_available: AtRestRibbon.available?(cards),
       standing: readback
     }
@@ -1864,6 +1909,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     assign(socket,
       context: context,
+      restep_read: {restep_key, restep},
       stage_context: if(socket.assigns.stage_registration, do: stage_context),
       encompassing_context:
         if(socket.assigns.encompassing_cards, do: Map.put(stage_context, :scope, context.scope)),

@@ -725,6 +725,7 @@ class Aperture {
     this.cancelNinthDrag()
     this.cancelOnOnDrag()
     this.cancelRehearsalGesture()
+    this.cancelRestepGesture()
     this.cancelInscription()
     const ids = [...this.contacts.keys()]
     for (const contact of this.contacts.values()) clearTimeout(contact.disclosure)
@@ -1203,6 +1204,8 @@ class Aperture {
     if (ribbon) this.ribbonAction(ribbon.dataset.ribbon)
     if (theatre) this.showTheatre(theatre.dataset.theatre)
     if (native) this.nativeAction(native.dataset.nativeIii)
+    const understage = event.target.closest("button[data-understage]")
+    if (understage) this.understageAction(understage.dataset.understage)
     if (door) {
       const id = door.dataset.nativeDoor
       if (!this.conjoint) this.select(id)
@@ -1765,7 +1768,7 @@ class Aperture {
     if (event.type === "pointerdown") this.roundabout?.release()
     if (this.purchaseOnOn(event)) return
     const purchased = !this.architecture && (this.ribbonPreview ? this.purchaseRibbon(event) : this.purchaseNinth(event))
-    if (purchased || this.rehearseGesture(event)) return
+    if (purchased || this.rehearseGesture(event) || this.restepGesture(event)) return
     const {pointerId: id, clientX: x, clientY: y} = event
     if (event.type === "pointerdown") {
       const label = event.target.closest(".at-rest-labels [data-thing]")
@@ -1776,6 +1779,15 @@ class Aperture {
           contact.moved = true
           clearTimeout(contact.disclosure)
         }
+      } else if (!this.architecture && this.element("understage") &&
+          (label ? ["projectioning-cross", "projectioning-crossing", "cob"].includes(label.dataset.thing) :
+            this.hitIds(event).some(id => ["projectioning-cross", "projectioning-crossing", "cob"].includes(id)))) {
+        const contact = this.contacts.get(id)
+        contact.disclosure = setTimeout(() => {
+          if (this.contacts.get(id) !== contact || contact.moved) return
+          contact.disclosed = true
+          this.openUnderstage(this.canvas)
+        }, 650)
       } else if (!this.architecture && this.selected && (label ? label.dataset.thing === this.selected :
         this.hitIds(event).includes(this.selected))) {
         const contact = this.contacts.get(id)
@@ -1844,6 +1856,9 @@ class Aperture {
         Math.hypot(x - contact.originX, y - contact.originY) <= 5) {
       if (this.architecture) {
         if (this.architecture.pick?.(event, this.canvas, this.camera)) this.renderArchitecture()
+      } else if (this.context?.restep?.prepared && !this.context.restep.token &&
+          (contact.thing === "projectioning-cross" || (!contact.thing && this.hitIds(event, true)[0] === "projectioning-cross"))) {
+        this.nativeAction("material-lock")
       } else if (contact.thing) this.select(contact.thing)
       else if (!this.tablePlane?.pickThree(event)) this.pick(event)
     }
@@ -2184,7 +2199,7 @@ class Aperture {
     this.renderRibbon()
   }
 
-  architectureAction(action, value, initialSection, event) {
+  architectureAction(action, value, initialSection, event, onOpen) {
     if (action === "return") return this.closeArchitecture()
     if (action === "open") {
       if (this.aperture.dataset.renderer !== "three") return
@@ -2218,6 +2233,7 @@ class Aperture {
         this.scene.add(this.architecture.group)
         this.viewFrom(...this.architecture.view())
         this.renderArchitecture()
+        onOpen?.()
       })
       return
     }
@@ -2978,7 +2994,96 @@ class Aperture {
     this.updateSelection()
   }
 
+  openUnderstage(focus) {
+    const room = this.element("understage")
+    if (!room) return
+    if (!this.understagePrior) {
+      const view = this.model.view
+      this.understagePrior = {view: {...view, center: view.center.clone()}, focus}
+    }
+    room.open = true
+    room.querySelector("summary").focus({preventScroll: true})
+  }
+
+  understageAction(action) {
+    const room = this.element("understage")
+    if (action === "return") {
+      const prior = this.understagePrior
+      this.understagePrior = null
+      this.element("architecture").open = false
+      this.closeArchitecture()
+      if (prior) this.model.view = prior.view
+      room.open = false
+      this.invalidate()
+      const returnFocus = prior?.focus ?? room.querySelector("summary")
+      returnFocus.focus({preventScroll: true})
+      return
+    }
+    if (!this.understagePrior) this.openUnderstage(room.querySelector("summary"))
+    if (action === "cross") return this.select("projectioning-crossing")
+    if (action === "draft") return this.element("draft-edit").click()
+    this.element("architecture").open = true
+    this.architectureAction("open", "framing", "diorama", undefined, () => {
+      if (action === "seat") this.architectureAction("framing-seat")
+      else this.furnishingAction("furnishing-open", action)
+    })
+  }
+
+  cancelRestepGesture() {
+    const swipe = this.restepContact
+    if (!swipe) return
+    this.restepContact = null
+    clearTimeout(swipe.timer)
+    if (this.aperture.hasPointerCapture(swipe.id)) this.aperture.releasePointerCapture(swipe.id)
+  }
+
+  restepGesture(event) {
+    const contact = this.restepContact
+    const {type, pointerId: id} = event
+    if (contact && contact.id !== id) {
+      if (type === "pointerdown") this.cancelRestepGesture()
+      return true
+    }
+
+    if (!contact && (type !== "pointerdown" || !event.isPrimary || event.button !== 0 ||
+        event.target !== this.canvas || !this.context?.restep?.token || this.architecture || this.roomingRegard))
+      return false
+
+    const rect = this.canvas.getBoundingClientRect()
+    const point = [600 * (event.clientX - rect.left) / rect.width, 600 * (event.clientY - rect.top) / rect.height]
+    if (type === "pointerdown") {
+      if (point[1] > 108) return false
+      const swipe = {id, point, context: this.context}
+      this.restepContact = swipe
+      swipe.timer = setTimeout(() => {
+        if (this.restepContact !== swipe) return
+        swipe.held = true
+        this.openUnderstage(this.canvas)
+      }, 650)
+      this.aperture.setPointerCapture(id)
+    } else if (type === "pointermove") {
+      if (Math.hypot(point[0] - contact.point[0], point[1] - contact.point[1]) > 8)
+        clearTimeout(contact.timer)
+    } else {
+      this.cancelRestepGesture()
+      if (type === "pointerup" && !contact.held && contact.context === this.context) {
+        this.nativeAction("restep-sweep", {from: contact.point, toward: point})
+      }
+    }
+    return true
+  }
+
   nativeAction(action, data = {}) {
+    if (action === "reclasp-unstaged") {
+      this.closeArchitecture()
+      this.element("restep-status").textContent = "RE-CLASPING · AT REST. Material standing retained."
+      return
+    }
+    if (action === "restep-accessible")
+      return this.nativeAction("restep-sweep", {from: [300, 0], toward: [300, 54]})
+    if (action === "restep-sweep") Object.assign(data, {
+      token: this.context?.restep?.token, face: this.reciprocalNinth ? "B" : "A"
+    })
     if (action === "regard-rooming") {
       this.readRooming()
       return
@@ -3025,7 +3130,11 @@ class Aperture {
     })
     this.sendPreference("at-rest-native-iii", params, reply => {
       if (reply.context) this.acceptReply({context:reply.context})
-      if (reply.refusal) this.element("native-status").textContent = reply.refusal
+      if (reply.refusal) {
+        const target = action.startsWith("material-") || action === "restep-sweep" ?
+          "restep-status" : "native-status"
+        this.element(target).textContent = reply.refusal
+      }
     })
   }
 
@@ -3073,6 +3182,10 @@ class Aperture {
       "default-lock": rooming && this.selected === native.door?.id && !native.prospect && !native.token,
       unlock: Boolean(native.token), confirm: Boolean(native.token), close: rooming,
       return: native.phase !== "rest"}
+    const restep = this.context?.restep
+    visible["material-lock"] = Boolean(restep?.prepared && !restep.token)
+    visible["material-unlock"] = visible["restep-accessible"] = Boolean(restep?.token)
+    visible["reclasp-unstaged"] = Boolean(restep && !restep.token && !restep.prepared && this.context.standing.holding)
     const regarding = this.roomingRegard
     if (regarding) {
       for (const office of Object.keys(visible)) visible[office] = false
@@ -3105,6 +3218,15 @@ class Aperture {
     this.element("native-status").textContent = regarding ?
       `FROM WITHIN ${regarding.reading.room.id} · ${regarding.reading.room.floorSource}` :
       succession ?? notes[native.phase]
+    const standing = this.element("restep-status")
+    if (standing) {
+      const acquired = restep?.acquired
+      standing.textContent = restep?.token
+        ? "Cross locked · sweep down from the top of the Monitor TOWARD HERE."
+        : acquired ? `COMMON ONWARD · RE-CLASPED at TURN ${acquired.turn} · ${acquired.pocket}`
+        : restep?.prepared ? "Prospective standing · elect the Projectioning Cross when ready."
+        : ""
+    }
     panel.dataset.phase = native.phase
     panel.dataset.hereOpen = String(Boolean(native.token))
     this.renderNativeCross(native.prospect || native.receipt ? native.table : null)
