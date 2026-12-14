@@ -2,7 +2,7 @@
 
 Bill Green the Eighteenth · Glorious Thirty-Third · Special Inspectioning
 
-[Groundward plan and section](groundward.svg) · [Groundward inscription and custody Return](groundward.md) · [Discrete TURN plans](turns.svg) · [Harbor and Lily Pad plan and section](harbor.svg) · [Numerical source readback](sources.json)
+[Groundward plan and section](groundward.svg) · [Groundward inscription and custody Return](groundward.md) · [Discrete TURN plans](turns.svg) · [Harbor and Lily Pad plan and section](harbor.svg) · [Numerical source readback](sources.json) · [Advancing source readback](current-readback.md)
 
 The plates use 60 SVG units per extent, with signed axes and a shared legend. Each plan declares its chart. The FROM DOWN UNDER section projects along X and preserves the distinct X localities of the section operands. Source-addressed marks and arrows carry the actual registrations. The four panels show AT REST, the prepared receiving Reservationing, acquired TURN 1 and succeeding TURN 2. The Harbor comparison draws the registered portions at the same scale and labels the proposed receiving shells as unscaled. The invariant Table Camera, represented Eye and separate Projectioning Light keep their earlier offices. [Special appointment][appointment] · [Continuing Projectioning plate][projectioning] · [Standing RE-COMMISSIONING][commissioning]
 
