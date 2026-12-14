@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Eighteenth · [Current de-confliction ledger with all advancing settlements](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0f3237c0c624851349c69d81e519f0500c9cdb44/docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/README.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-yellow-consolidated/return.json)
+
 Bill Eighteenth · [RE-STANDING, Calibrationing and constitutive SIX Framing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d940eebb3b6dd4cda2a17a130f176929230a1f64/docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/restanding-calibration-framing.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-yellow-framing/return.json)
 
 Bill Eighteenth · [Protected UN-BUTTONING and the SECOND XT Correspondencing twist](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6167f51d339917d943bf7f4957f1006118cec5b9/docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/second-xt-correspondencing.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-yellow-correspondencing/return.json)
