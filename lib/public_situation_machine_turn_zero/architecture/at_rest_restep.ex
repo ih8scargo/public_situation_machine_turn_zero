@@ -23,7 +23,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   end
 
   def upper_sweep?(from, toward),
-    do: InauguralComingAboard.upper_rooming_origin?(from) && InauguralComingAboard.downward?(from, toward)
+    do:
+      InauguralComingAboard.upper_rooming_origin?(from) &&
+        InauguralComingAboard.downward?(from, toward)
 
   def lock(owner, cards, holding) do
     with {:ok, _} <- eligibility(cards, holding),
@@ -84,16 +86,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
             if local && local.command == command(cards, holding, plan), do: local.token
 
           {%{
-            pocket: plan["pocket"],
-            address: plan["address"],
-            preceding: plan["from"],
-            draft_revision: plan["draftDigest"],
-            documented_source: FurnishingSurface.read(cards)["draftSource"],
-            plane: Map.take(plan["plane"], ~w(center basis corners)),
-            head: string["head"],
-            tail: string["tail"],
-            reservation: Map.take(road, ~w(registration interval developed))
-          }, token}
+             pocket: plan["pocket"],
+             address: plan["address"],
+             preceding: plan["from"],
+             draft_revision: plan["draftDigest"],
+             documented_source: FurnishingSurface.read(cards)["draftSource"],
+             plane: Map.take(plan["plane"], ~w(center basis corners)),
+             head: string["head"],
+             tail: string["tail"],
+             reservation: Map.take(road, ~w(registration interval developed))
+           }, token}
 
         _ ->
           {nil, nil}

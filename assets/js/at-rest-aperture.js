@@ -1766,9 +1766,9 @@ class Aperture {
 
   pointer(event) {
     if (event.type === "pointerdown") this.roundabout?.release()
-    if (this.purchaseOnOn(event)) return
+    if (this.restepGesture(event) || this.purchaseOnOn(event)) return
     const purchased = !this.architecture && (this.ribbonPreview ? this.purchaseRibbon(event) : this.purchaseNinth(event))
-    if (purchased || this.rehearseGesture(event) || this.restepGesture(event)) return
+    if (purchased || this.rehearseGesture(event)) return
     const {pointerId: id, clientX: x, clientY: y} = event
     if (event.type === "pointerdown") {
       const label = event.target.closest(".at-rest-labels [data-thing]")
@@ -2999,7 +2999,7 @@ class Aperture {
     if (!room) return
     if (!this.understagePrior) {
       const view = this.model.view
-      this.understagePrior = {view: {...view, center: view.center.clone()}, focus}
+      this.understagePrior = {view: {...view, center: view.center.clone()}, selected: this.selected, focus}
     }
     room.open = true
     room.querySelector("summary").focus({preventScroll: true})
@@ -3012,17 +3012,22 @@ class Aperture {
       this.understagePrior = null
       this.element("architecture").open = false
       this.closeArchitecture()
-      if (prior) this.model.view = prior.view
       room.open = false
-      this.invalidate()
-      const returnFocus = prior?.focus ?? room.querySelector("summary")
-      returnFocus.focus({preventScroll: true})
+      const restore = () => {
+        if (prior) this.model.view = prior.view
+        this.invalidate()
+        const returnFocus = prior?.focus ?? room.querySelector("summary")
+        returnFocus.focus({preventScroll: true})
+      }
+      if (prior?.selected && prior.selected !== this.selected) this.select(prior.selected, false, restore)
+      else restore()
       return
     }
     if (!this.understagePrior) this.openUnderstage(room.querySelector("summary"))
     if (action === "cross") return this.select("projectioning-crossing")
     if (action === "draft") return this.element("draft-edit").click()
     this.element("architecture").open = true
+    if (action === "optics") return this.architectureAction("open", "glass")
     this.architectureAction("open", "framing", "diorama", undefined, () => {
       if (action === "seat") this.architectureAction("framing-seat")
       else this.furnishingAction("furnishing-open", action)

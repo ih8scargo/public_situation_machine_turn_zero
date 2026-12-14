@@ -74,7 +74,7 @@ try {
     await act("touch")
     await phase("seated")
     await canvas.evaluate(el => el.scrollIntoView({block: "center"}))
-    let b = await canvas.boundingBox()
+    const b = await canvas.boundingBox()
     for (let i = 0; i <= 28; i++) {
       const theta = i * Math.PI * 1.75 / 28
       await page.mouse.move(b.x + b.width * (.5 + .18 * Math.cos(theta)), b.y + b.height * (.5 + .18 * Math.sin(theta)))
@@ -97,13 +97,25 @@ try {
     const before = await data()
     assert.equal(before.standing.turn, 0)
     assert.equal(before.restep.isolated, isolated)
+    assert.ok(before.restep.token)
 
     await canvas.evaluate(el => el.scrollIntoView({block: "center"}))
-    b = await canvas.boundingBox()
-    const start = {x: b.x + b.width * .5, y: b.y + b.height * .1}
-    const finish = {x: start.x, y: start.y + b.height * .17}
+    const monitorPoint = () => canvas.evaluate(el => {
+      const rect = el.getBoundingClientRect()
+      for (const y of [.13, .1, .15, .17]) {
+        for (const x of [.5, .45, .55, .4, .6, .35, .65]) {
+          const point = {x: rect.left + x * rect.width, y: rect.top + y * rect.height}
+          if (document.elementFromPoint(point.x, point.y) === el) return {...point, height: rect.height}
+        }
+      }
+      return null
+    })
+    let start = await monitorPoint()
+    assert.ok(start, "The top Monitor band has an exposed canvas hit")
+    let finish = {x: start.x, y: start.y + start.height * .17}
     await page.mouse.move(start.x, start.y)
     await page.mouse.down()
+    assert.ok(await $("hook").evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.restepContact), "The Monitor has current sweep capture")
     await $("understage").locator(":scope > summary").waitFor()
     await page.waitForFunction(() => document.querySelector("#at-rest-understage").open)
     await page.mouse.up()
@@ -115,14 +127,12 @@ try {
     assert.equal(returned.restep.token, before.restep.token)
 
     await canvas.evaluate(el => el.scrollIntoView({block: "center"}))
-    b = await canvas.boundingBox()
-    start.x = b.x + b.width * .5
-    start.y = b.y + b.height * .1
-    finish.x = start.x
-    finish.y = start.y + b.height * .17
+    start = await monitorPoint()
+    assert.ok(start)
+    finish = {x: start.x, y: start.y + start.height * .17}
     await page.mouse.move(start.x, start.y)
     await page.mouse.down()
-    await page.mouse.move(start.x, start.y - b.height * .055, {steps: 3})
+    await page.mouse.move(start.x, start.y - start.height * .055, {steps: 3})
     await page.mouse.up()
     await $("restep-status").getByText(/downward from the top/i).waitFor()
     assert.equal((await data()).standing.turn, 0)
