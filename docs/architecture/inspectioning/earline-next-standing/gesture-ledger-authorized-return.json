@@ -1,0 +1,307 @@
+{
+  "build": "fb64afe4789287271ce34316d3e68a94aafea95a",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "viewport": [
+    1280,
+    920
+  ],
+  "workshop": "loopback-only synthetic",
+  "gesture": {
+    "kind": "mouse SWIRL",
+    "driverPoints": 27,
+    "plannedTravelCssPixels": 325.435744991851,
+    "packetSampleCount": 28,
+    "packetTravelInNormalizedApertureUnits": 540.5797561035838
+  },
+  "signedCourse": [
+    {
+      "event": "at-rest-native-iii",
+      "action": "touch",
+      "signed": true,
+      "refusal": false,
+      "phase": "seated",
+      "locativeReceipt": false
+    },
+    {
+      "event": "at-rest-native-iii",
+      "action": "swirl",
+      "sampleCount": 28,
+      "normalizedSampleTravel": 540.5797561035838,
+      "signed": true,
+      "refusal": false,
+      "phase": "within",
+      "locativeReceipt": false
+    },
+    {
+      "event": "at-rest-native-iii",
+      "action": "door",
+      "signed": true,
+      "refusal": true,
+      "phase": "within",
+      "locativeReceipt": false
+    },
+    {
+      "event": "at-rest-native-iii",
+      "action": "door",
+      "signed": true,
+      "refusal": false,
+      "phase": "rooming",
+      "locativeReceipt": false
+    },
+    {
+      "event": "at-rest-native-iii",
+      "action": "default-lock",
+      "signed": true,
+      "refusal": false,
+      "phase": "rooming",
+      "locativeReceipt": false
+    },
+    {
+      "event": "at-rest-native-iii",
+      "action": "confirm",
+      "signed": true,
+      "refusal": false,
+      "phase": "confirmed",
+      "locativeReceipt": true
+    },
+    {
+      "event": "at-rest-groundward",
+      "action": "open",
+      "signed": true,
+      "holding": "personal",
+      "refusal": false,
+      "folderPath": [],
+      "file": null
+    },
+    {
+      "event": "at-rest-groundward",
+      "action": "folder",
+      "signed": true,
+      "holding": "personal",
+      "refusal": false,
+      "folderPath": [
+        "garden"
+      ],
+      "file": null
+    },
+    {
+      "event": "at-rest-groundward",
+      "action": "file",
+      "signed": true,
+      "holding": "personal",
+      "refusal": false,
+      "folderPath": [
+        "garden"
+      ],
+      "file": {
+        "id": "garden-notes",
+        "source": "priv/grounding/garden-notes.txt",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+      }
+    },
+    {
+      "event": "at-rest-groundward",
+      "action": "use-for-stringing",
+      "signed": true,
+      "holding": "personal",
+      "refusal": false
+    },
+    {
+      "event": "at-rest-fashion-string",
+      "action": null,
+      "signed": true,
+      "refusal": false,
+      "phase": "confirmed",
+      "locativeReceipt": true,
+      "saved": true
+    },
+    {
+      "event": "at-rest-conjoint",
+      "action": "elect",
+      "signed": true,
+      "refusal": false
+    },
+    {
+      "event": "at-rest-conjoint",
+      "action": "B",
+      "signed": true,
+      "refusal": false
+    },
+    {
+      "event": "at-rest-conjoint",
+      "action": "remember-regard",
+      "signed": true,
+      "refusal": false,
+      "retained": {
+        "chart": "B",
+        "turn": 0,
+        "focus": "ninth-conjoint-summary",
+        "rooming": "ROOMING/01",
+        "file": {
+          "id": "garden-notes",
+          "source": "priv/grounding/garden-notes.txt",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+        }
+      }
+    },
+    {
+      "event": "at-rest-groundward",
+      "action": "open",
+      "signed": true,
+      "holding": "personal",
+      "refusal": false,
+      "folderPath": [],
+      "file": null
+    },
+    {
+      "event": "at-rest-groundward",
+      "action": "folder",
+      "signed": true,
+      "holding": "personal",
+      "refusal": false,
+      "folderPath": [
+        "garden"
+      ],
+      "file": null
+    },
+    {
+      "event": "at-rest-groundward",
+      "action": "folder",
+      "signed": true,
+      "holding": "personal",
+      "refusal": false,
+      "folderPath": [
+        "garden",
+        "plans"
+      ],
+      "file": null
+    },
+    {
+      "event": "at-rest-groundward",
+      "action": "file",
+      "signed": true,
+      "holding": "personal",
+      "refusal": false,
+      "folderPath": [
+        "garden",
+        "plans"
+      ],
+      "file": {
+        "id": "garden-log",
+        "source": "priv/grounding/garden-log.json",
+        "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625"
+      }
+    },
+    {
+      "event": "at-rest-groundward",
+      "action": "use-for-stringing",
+      "signed": true,
+      "holding": "personal",
+      "refusal": false
+    },
+    {
+      "event": "at-rest-fashion-string",
+      "action": null,
+      "signed": true,
+      "refusal": false,
+      "phase": "confirmed",
+      "locativeReceipt": true,
+      "saved": true
+    },
+    {
+      "event": "at-rest-conjoint",
+      "action": "elect",
+      "signed": true,
+      "refusal": false
+    },
+    {
+      "event": "at-rest-conjoint",
+      "action": "recover-regard",
+      "signed": true,
+      "refusal": false,
+      "retained": {
+        "chart": "B",
+        "turn": 0,
+        "focus": "ninth-conjoint-summary",
+        "rooming": "ROOMING/01",
+        "file": {
+          "id": "garden-notes",
+          "source": "priv/grounding/garden-notes.txt",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+        }
+      },
+      "currentTurn": 0
+    },
+    {
+      "event": "at-rest-conjoint",
+      "action": "B",
+      "signed": true,
+      "refusal": false
+    }
+  ],
+  "authorizedReturn": {
+    "retainedFile": {
+      "id": "garden-notes",
+      "source": "priv/grounding/garden-notes.txt",
+      "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+    },
+    "currentDraftFile": {
+      "id": "garden-log",
+      "source": "priv/grounding/garden-log.json",
+      "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625"
+    },
+    "anonymousRecoverControlAbsent": true,
+    "explicitRelinquishmentBeforeRecovery": true,
+    "historicalAndCurrentDraftDiffer": true,
+    "chart": "B",
+    "focus": "ninth-conjoint-summary",
+    "pose": {
+      "center": [
+        3,
+        1.63,
+        -3
+      ],
+      "yaw": -0.30656797632131644,
+      "elevation": 0.7985647826693716,
+      "range": 6.79830125840272,
+      "zoom": 1,
+      "eye": [
+        1.568491856246292,
+        6.5,
+        1.5222543531259731
+      ]
+    },
+    "storedRowByteComparison": true,
+    "liveStandingAndLocativeReceiptUnchanged": true,
+    "recoveryTraffic": [
+      {
+        "event": "at-rest-conjoint",
+        "action": "recover-regard",
+        "signed": true,
+        "refusal": false,
+        "retained": {
+          "chart": "B",
+          "turn": 0,
+          "focus": "ninth-conjoint-summary",
+          "rooming": "ROOMING/01",
+          "file": {
+            "id": "garden-notes",
+            "source": "priv/grounding/garden-notes.txt",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+          }
+        },
+        "currentTurn": 0
+      },
+      {
+        "event": "at-rest-conjoint",
+        "action": "B",
+        "signed": true,
+        "refusal": false
+      }
+    ],
+    "materialTurnBefore": 0,
+    "materialTurnAfter": 0,
+    "cabinetEntriesBefore": 0,
+    "cabinetEntriesAfter": 0
+  }
+}
