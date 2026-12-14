@@ -3232,6 +3232,21 @@ class Aperture {
         : restep?.prepared ? "Prospective standing · elect the Projectioning Cross when ready."
         : ""
     }
+    const localSource = this.element("understage-source")
+    if (localSource) {
+      const prepared = restep?.prepared
+      const acquired = restep?.acquired
+      const source = prepared?.documented_source?.descriptor ?? acquired?.authored_origin?.descriptor
+      const reserve = (prepared ?? acquired)?.reservation?.interval
+      const interval = reserve?.map(value => Number(value.toFixed(6))).join("–")
+      const anchor = prepared
+        ? `Prospective · ${prepared.pocket}`
+        : acquired ? `Acquired at TURN ${acquired.turn} · Tail furnishes the next Pointingable Thing` : ""
+      localSource.textContent = [
+        anchor, source?.label,
+        interval && `Registered Road interval ${interval}`
+      ].filter(Boolean).join(" · ")
+    }
     panel.dataset.phase = native.phase
     panel.dataset.hereOpen = String(Boolean(native.token))
     this.renderNativeCross(native.prospect || native.receipt ? native.table : null)

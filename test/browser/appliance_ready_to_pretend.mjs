@@ -173,6 +173,8 @@ try {
     assert.deepEqual(first.plane, before.restep.prepared.plane)
     assert.equal(first.draft_revision, before.restep.prepared.draft_revision)
     assert.equal(first.authored_origin.descriptor.id, "garden-notes")
+    assert.deepEqual(first.reservation, before.restep.prepared.reservation)
+    assert.ok(first.pointingable.point)
     assert.equal((await data()).restep.token, null)
     const used = materialRequests.at(-1)
     assert.ok(used?.token && used?.from && used?.toward)
@@ -209,6 +211,9 @@ try {
       assert.equal(successor.authored_origin.predecessor.material, first.material)
       assert.equal(successor.authored_origin.descriptor.id, "garden-notes")
       assert.ok(successor.tail)
+      assert.equal(successor.transport.terminal.material, first.material)
+      assert.equal(successor.transport.head.material, successor.material)
+      assert.deepEqual(successor.transport.charts.A.terminal, first.pointingable.point)
     }
     evidence.push({viewport: [width, height], turn: first.turn, pocket: first.pocket,
       samePlane: true, exactSource: first.authored_origin.descriptor.id, repeatSafe: true,

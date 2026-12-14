@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     FurnishingSurface,
     HeadTailRegistration,
     InauguralComingAboard,
+    TerminalBearinging,
     TheatreStanding
   }
 
@@ -114,7 +115,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
             material: receipt["material"],
             draft_revision: receipt["revision"],
             authored_origin: receipt["authoredOrigin"],
-            tail: get_in(receipt, ["headTail", "tail"])
+            tail: get_in(receipt, ["headTail", "tail"]),
+            pointingable: get_in(receipt, ["needles", "toward"]),
+            transport: TerminalBearinging.read(cards),
+            reservation: Map.take(receipt["road"], ~w(registration interval developed))
           }
         ),
       isolated: synthetic?()
