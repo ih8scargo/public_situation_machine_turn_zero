@@ -293,8 +293,12 @@
   },
   "witnesses": {
     "hosted": {
-      "result": "unexecuted",
-      "account": "The standing Appliance and owner preview retain their own custody. Verify publication and hosted Gate by exact readback."
+      "result": "passed",
+      "account": "GitHub readback matched the published held candidate and the hosted Invariants range check passed. This witness covers Engineering publication only.",
+      "evidence": {
+        "commit": "863ce1d4c7177b88feee3fee65930f111b342e27",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-recommissioned-readying/verification.json"
+      }
     },
     "independent": {
       "result": "passed",
@@ -306,9 +310,9 @@
     },
     "local": {
       "result": "passed",
-      "account": "Complete precommit at the exact executable is running in the migrated disposable test database.",
+      "account": "Complete precommit at the exact executable reported 580 tests, 0 failures, 1 skipped. The JavaScript suite passed all 272 checks.",
       "evidence": {
-        "commit": "07bed7da2e15a1dd8d24a26d2259c9c30fb74939",
+        "commit": "863ce1d4c7177b88feee3fee65930f111b342e27",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-recommissioned-readying/verification.json"
       }
     },
