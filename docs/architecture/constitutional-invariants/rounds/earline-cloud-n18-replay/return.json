@@ -1,0 +1,224 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-cloud-n18-replay/entry.json",
+    "commit": "53b0c9a9014d142c8a2768721b94447ad7c426e6"
+  },
+  "candidate": "06db7fcc44c28ff00494c6490007bae9c5143017",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-cloud-n18-replay/entry.json",
+    "docs/architecture/inspectioning/earline-next-standing/README.md",
+    "docs/architecture/inspectioning/earline-next-standing/cloud-n18-replay.json",
+    "docs/architecture/inspectioning/earline-next-standing/cloud-n18-replay.md",
+    "docs/architecture/inspectioning/earline-next-standing/cloud-n18-replay.mjs"
+  ],
+  "executable": {
+    "commit": "fb64afe4789287271ce34316d3e68a94aafea95a",
+    "profile": "published WorkMobs Cloud locality, fresh synthetic read-only loopback Workshops",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "06db7fcc44c28ff00494c6490007bae9c5143017",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-118": {
+      "standing": "held",
+      "account": "Ordinary Cage and NINTH Return restored exact pose and focus. The authenticated scoped restore remains a separate witness."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "The standing N18 center was covered. The candidate directly picked all three signed centers and refused the controlled foreground solid through actual input. Switch qualification remains held."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "O17, N18 and M19 stayed named and ordered. The signed candidate picker and accessible choice remained in the same aperture."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Eye and forward Light retained separate incidence in both charts. Continuing carried Camera courses remain open."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The local read-only adapter returned the correct standing build and HTTP 200. Owner authentication and GitHub hosted Invariants execution follow publication."
+    },
+    "independent": {
+      "result": "passed",
+      "evidence": {
+        "commit": "06db7fcc44c28ff00494c6490007bae9c5143017",
+        "path": "docs/architecture/inspectioning/earline-next-standing/cloud-n18-replay.json"
+      },
+      "account": "Three layouts on two exact builds. The candidate refused a synthetic foreground solid through actual click or tap, with retained signed reading and pose."
+    },
+    "local": {
+      "result": "passed",
+      "evidence": {
+        "commit": "06db7fcc44c28ff00494c6490007bae9c5143017",
+        "path": "docs/architecture/inspectioning/earline-next-standing/cloud-n18-replay.md"
+      },
+      "account": "Exact ancestry and readback, formal preflight, lock-matched builds, synthetic data custody and loopback adapter read verified."
+    },
+    "ordinary": {
+      "result": "passed",
+      "evidence": {
+        "commit": "06db7fcc44c28ff00494c6490007bae9c5143017",
+        "path": "docs/architecture/inspectioning/earline-next-standing/cloud-n18-replay.json"
+      },
+      "account": "Three-layout connected ordinary read-only replay verified the standing obstruction, signed candidate picks and focus, accessible choices, independent optical incidence and exact Return."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "evidence": {
+        "commit": "06db7fcc44c28ff00494c6490007bae9c5143017",
+        "path": "docs/architecture/inspectioning/earline-next-standing/cloud-n18-replay.md"
+      },
+      "account": "The adopted Invariants blob and operative source were preserved. Publication is limited to scoped evidence and Stationing."
+    }
+  },
+  "holds": [
+    "Remain in the continued Thirty-Third under the existing Human acceptance checkpoint.",
+    "Hold the N18 switch, paired HERE/THERE ONE extent, loaded mount and terminal transfer, and occupied passage.",
+    "Preserve one COB, Aperture and authorized writer. Hold consequential material RE-STEP, internal RE-SOUNDING, Registry succession, production release and final Human Furnishing."
+  ]
+}
