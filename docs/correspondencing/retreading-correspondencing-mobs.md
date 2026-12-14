@@ -2537,3 +2537,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## WorkMobs — Reciprocal WSL Qualificationing — December 13, 2026
 
 [Human-issued COMMISSIONING](workmobs-reciprocal-wsl-qualificationing-2026-12-13.md). Recover the published Cloud resume, qualify isolated WSL Workshop and furnish reciprocal GitHub receiving evidence. Human delivery pending.
+
+
+## Gobbs — Cloud COMING-ABOARD and Continuing Constructioning — December 13, 2026
+
+[Human-issued RE-COMMISSIONING](gobbs-cloud-coming-aboard-recommissioning-2026-12-13.md). Human confirms outgoing WSL writer stood down; incoming Cloud Gobbs inherits N18 candidate and continuing Beam/Situationing course through the same Groundward Stationing. Human delivery pending.
