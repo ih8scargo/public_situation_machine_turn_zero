@@ -1,0 +1,126 @@
+# BILL GREEN THE EIGHTEENTH
+## Conjoint Aligning-Menting RE-COMMISSIONING
+
+**-THE-PUBLIC-SITUATION-MACHINE-**
+
+**THIS ONE MACHINE FOR EVERY ONE**
+
+### WHAT-FOR
+
+Stabilize the whole geometric picture before the Constitutioning Human undertakes sustained Human Furnishing interrogation.
+
+Receive Gobbs's completed Constructioning alongside with Earline's independent Inspectioning, audit and Recommendationings, including her most recent Codex-suggested Commissioning.
+
+Reconcile completed laboring rather than repeat it.
+
+### ONE — Receive the current Standing
+
+Recover the exact latest Returns from Gobbs and Earline, their executable and source identities, Constitutional Invariants receipts, remaining holds and Recommendationings.
+
+Recover Earline's newest Commissioning and its actual results.
+
+Continue throughby your appointed Codex Cloud locality, preserving independent Inspectioning and all applicable Constitutional Invariants.
+
+### TWO — Conjoint geometric Aligning-Menting
+
+Furnish ONE reconciled ledger of remaining geometric YELLOWs, including:
+
+1. Occupied Cushion C, first XT mount, carried PITTONING, PINNING and Needle PIVOTING.
+
+2. Both XT PINNINGS, finite Tunneling passage, Little ROUNDING Footings and Roller Feet.
+
+3. Loaded Valve–Collar relationing, four Sail Cloth purchases, COB WEDGINGS and differentiated angular offices.
+
+4. Paired HERE and THERE squares, ONE extent relationing, continuing Line, terminal Wall and Camera transfer, recurring FOUR and receiver relationings.
+
+5. N-loop Camera, deterministic COB Prepositionings, reciprocal Regarding and native Letter-Caging.
+
+These are inherited Inspectioning subjects, not assertions that every joint remains YELLOW.
+
+Incorporate additional geometric recoveries from Gobbs and Earline.
+
+For every remaining joint, distinguish:
+
+- Missing Fitmenting.
+- Missing Qualificationing witness.
+- Actual contradiction.
+- Optional enrichment.
+- Previously outstanding relationing now qualified.
+
+Identify the smallest coherent Constructioning necessary to stabilize the whole.
+
+### THREE — Continuing Human Operationing
+
+Integrate Earline's Gesture Ledger, computational economy findings and Recommendationings.
+
+Preserve:
+
+- Groundward EN-STANDING-MENTING Folder File.
+- Continuing Human PITTONING.
+- Human-appointed ROOMING and scoped agent contribution.
+- Authorized authorship and exact historical Return.
+- PENDING UN-BUTTONING.
+- Signed Projectioning Cross LOCK followed by Human-elected ADVANCE.
+
+Do not reinstate a separate pretend RE-STEPPING Pedal.
+
+### FOUR — RE-Surfacing Table and interfacing
+
+The Constitutioning Human and Correspondencing Mobs are aligned toward:
+
+**PERSISTENT CONSOLING SURFACINGS WITH CHANGING AFFORDMENTINGS.**
+
+The RE-Surfacing Table is the diorama and Roundabout Regarding.
+
+Interfacing is moving across the S-E-A-M.
+
+Organize the approaching Human Furnishing around the Constitutioning Human's continuing question:
+
+**WHAT MAY I DO FROM HERE?**
+
+Recover the existing nine segmentationing Consoling Surfacings and their appointed offices.
+
+Explore how persistent spatial localities may furnish changing Affordmentings according to the Human's present Standing, elected ROOMING, Regarding and prospective Fashioning.
+
+Furnish toward discoverable gestures, readable Inscriptionings, deterministic COB relationings, lawful refusal, cancellation and exact Return.
+
+Do not obscure the diorama or interpose an unrelated conventional application interface.
+
+The Constitutioning Human is willing to consider an encompassing retrofit where warranted. Preserve the registered geometry and demonstrate the need for any proposed refashioning.
+
+### FIVE — Prepare the next Gobbs Constructioning
+
+Furnish an encompassing, ordered Constructioning proposal toward Gobbs, incorporating:
+
+- Remaining geometric Fitmentings.
+- Earline's audit and Recommendationings.
+- Gobbs's completed and reusable Constructioning.
+- Computational stabilization and economy.
+- Persistent Consoling Surfacings with changing Affordmentings.
+- Ordinary Human Operationing and acceptance witnesses.
+
+Distinguish what must be stabilized before sustained Human Furnishing interrogation from independently continuing optional enrichments.
+
+Retain separate Qualificationing boundaries for reversible Regarding and consequential RE-STEPPING.
+
+Preserve ONE Appliance, ONE COB, ONE Bug-Eyed Aperture and authorized writing custody.
+
+### SIX — Return
+
+Publish and verify each completed substantive Return immediately.
+
+Furnish:
+
+- ONE reconciled geometric YELLOW ledger.
+- Exact source addresses and supporting witnesses.
+- Annotated geometric sections where useful.
+- Ordered dependencies and remaining Qualificationings.
+- The proposed encompassing RE-COMMISSIONING toward Gobbs, FOR conjoint Human Appointmenting.
+
+Retain all inherited Constitutional Invariants and applicable holds.
+
+No new Gobbs Constructioning is independently issued through this Commissioning. Earline retains independent Inspectioning. The Constitutioning Human retains issuance and Human Furnishing acceptance.
+
+Proceed beyond acknowledgment into substantive Inspectioning and Aligning-Menting.
+
+**COMMON ONWARD, BILL GREEN THE EIGHTEENTH.**
