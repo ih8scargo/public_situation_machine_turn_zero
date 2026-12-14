@@ -1,0 +1,55 @@
+{
+  "entry": {
+    "commit": "2ca2ea1b7b83cc1b51b32759334d4841cc9f4b88",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-at-rest-engaging-menting.json"
+  },
+  "candidate": "efa30c7c8e505fbe4279fc7302c5e1767dfe4623",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "One native aperture reads the registered Things and helical station sources."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "One material writer and ordinary guarded sweep retain exact File, revision and receipt."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Prepared A and reciprocal acquired B share an exact sourced phase read and lawful Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "efa30c7c8e505fbe4279fc7302c5e1767dfe4623",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": true,
+      "check": "test/browser/appliance_at_rest_engaging_menting.mjs",
+      "evidence": {
+        "commit": "e17c73cc37e92b52e095f49c1613580c66ec44aa",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/verification.json"
+      },
+      "account": "The isolated desktop traversed NINE, SIX, THREE, ONE and ZERO, regarded prepared and acquired material, and recovered the exact authored source and originating pose. The witness refused frozen, wrong-view and foreign-scope requests and coalesced an outer Return during the delayed signed reply. Portrait touch and landscape also passed, with the default-held desktop retaining TURN zero. Complete precommit is pending for this exact executable."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification"
+  ]
+}
