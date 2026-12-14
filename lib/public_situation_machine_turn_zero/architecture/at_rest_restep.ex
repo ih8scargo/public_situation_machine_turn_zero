@@ -106,19 +106,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       prepared: prepared,
       token: token,
       acquired:
-        if(receipt,
+        if(is_map(receipt),
           do: %{
             turn: turn["index"],
             pocket: turn["aperture"],
             address: turn["address"],
-            plane: Map.take(turn["plane"], ~w(center basis corners)),
+            plane: Map.take(turn["plane"] || %{}, ~w(center basis corners)),
             material: receipt["material"],
             draft_revision: receipt["revision"],
             authored_origin: receipt["authoredOrigin"],
             tail: get_in(receipt, ["headTail", "tail"]),
             pointingable: get_in(receipt, ["needles", "toward"]),
             transport: TerminalBearinging.read(cards),
-            reservation: Map.take(receipt["road"], ~w(registration interval developed))
+            reservation: Map.take(receipt["road"] || %{}, ~w(registration interval developed))
           }
         ),
       isolated: synthetic?()
