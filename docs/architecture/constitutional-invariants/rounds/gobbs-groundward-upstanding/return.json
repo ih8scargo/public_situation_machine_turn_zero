@@ -3,16 +3,20 @@
     "commit": "7dede9a03036a2ea762b4bf2bf5a2c9b47920de3",
     "path": "docs/architecture/constitutional-invariants/rounds/gobbs-groundward-upstanding/entry.json"
   },
-  "candidate": "8241a654f995724f8d6a2b339176689e89524588",
+  "candidate": "6655a3811e5a1adda34b8e18b0f5e65e50c62767",
   "changedPaths": [
     "assets/js/at-rest-docenting.js",
     "assets/js/at-rest-groundward-plate.js",
     "docs/architecture/constitutional-invariants/rounds/gobbs-groundward-upstanding/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-groundward-upstanding/return.json",
     "docs/engineering/hardening-appliance-hallway/entries/gobbs-groundward-upstanding.json",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/README.md",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/groundward-plate.mjs",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/groundward.svg",
     "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/plate.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "docs/engineering/hardening-appliance-hallway/returns/gobbs-groundward-upstanding.json",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
     "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
@@ -25,11 +29,11 @@
     "test/public_situation_machine_turn_zero/architecture/groundward_upstanding_test.exs"
   ],
   "executable": {
-    "commit": "8241a654f995724f8d6a2b339176689e89524588",
+    "commit": "6655a3811e5a1adda34b8e18b0f5e65e50c62767",
     "profile": "constitutional-succession"
   },
   "register": {
-    "commit": "8241a654f995724f8d6a2b339176689e89524588",
+    "commit": "6655a3811e5a1adda34b8e18b0f5e65e50c62767",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -301,7 +305,7 @@
       "result": "passed",
       "account": "Cross-read Bill’s filed plan and finite adverse observation, and Earline’s native frame and Storybooking returns.",
       "evidence": {
-        "commit": "808ed10fd003eaee39168859f5d1d814f89fec0b",
+        "commit": "8ae9ad8cb89be2fb83b88d2a4b947665afdfdd0e",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/README.md"
       }
     },
@@ -309,7 +313,7 @@
       "result": "passed",
       "account": "The exact candidate compiled and passed targeted native tests and the recorded browser witnesses. Exact full suite pending.",
       "evidence": {
-        "commit": "808ed10fd003eaee39168859f5d1d814f89fec0b",
+        "commit": "8ae9ad8cb89be2fb83b88d2a4b947665afdfdd0e",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/verification.json"
       }
     },
@@ -317,7 +321,7 @@
       "result": "passed",
       "account": "The isolated desktop passed through all nine ordinary native Stops, including the Groundward plate, a retained ROOMING/02 election, a refused stale source, exact Return, authenticated reconnect and the authored material receipt. This checkpoint verifies desktop. Other current viewport witnesses remain pending.",
       "evidence": {
-        "commit": "808ed10fd003eaee39168859f5d1d814f89fec0b",
+        "commit": "8ae9ad8cb89be2fb83b88d2a4b947665afdfdd0e",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/verification.json"
       }
     },
@@ -325,7 +329,7 @@
       "result": "passed",
       "account": "The adopted Register, signed custody, source and held appointments retain their existing authority.",
       "evidence": {
-        "commit": "808ed10fd003eaee39168859f5d1d814f89fec0b",
+        "commit": "8ae9ad8cb89be2fb83b88d2a4b947665afdfdd0e",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/verification.json"
       }
     }

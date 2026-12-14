@@ -3,7 +3,7 @@
     "commit": "7dede9a03036a2ea762b4bf2bf5a2c9b47920de3",
     "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-groundward-upstanding.json"
   },
-  "candidate": "8241a654f995724f8d6a2b339176689e89524588",
+  "candidate": "6655a3811e5a1adda34b8e18b0f5e65e50c62767",
   "standing": "held",
   "fitments": [
     {
@@ -27,7 +27,7 @@
       "kind": "ordinary-connected",
       "route": "/machine/at-rest",
       "profile": "constitutional-succession",
-      "served": "8241a654f995724f8d6a2b339176689e89524588",
+      "served": "6655a3811e5a1adda34b8e18b0f5e65e50c62767",
       "result": "passed",
       "covers": [
         "AC-01",
@@ -37,7 +37,7 @@
       "encompassing": false,
       "check": "test/browser/appliance_groundward_upstanding.mjs",
       "evidence": {
-        "commit": "808ed10fd003eaee39168859f5d1d814f89fec0b",
+        "commit": "8ae9ad8cb89be2fb83b88d2a4b947665afdfdd0e",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/verification.json"
       },
       "account": "The isolated desktop passed through all nine ordinary native Stops, including the Groundward plate, a retained ROOMING/02 election, a refused stale source, exact Return, authenticated reconnect and the authored material receipt. This checkpoint verifies desktop. Other current viewport witnesses remain pending."
