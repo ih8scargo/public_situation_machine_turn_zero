@@ -1,0 +1,28 @@
+{
+  "office": "Restore the byte-exact shared SOUNDING resource while the Docenting layout remains scoped to the ordinary view.",
+  "authority": {
+    "commit": "5e7e48a0bd10a45782eb9f65b5a058109928686d",
+    "path": "docs/correspondencing/gobbs-cob-docenting-issuance.md"
+  },
+  "antecedent": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Ordinary aperture and settled Coming-Aboard.",
+      "plan": "carry"
+    }
+  ]
+}
