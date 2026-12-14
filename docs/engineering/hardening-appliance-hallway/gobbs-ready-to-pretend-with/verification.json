@@ -1,0 +1,83 @@
+{
+  "executable": "9c29d98f9eaab436d11f2cc6af56ed0643ca2705",
+  "nativeGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "profile": "constitutional-succession",
+  "route": "/machine/at-rest",
+  "isolated": {
+    "build": "9c29d98f9eaab436d11f2cc6af56ed0643ca2705",
+    "isolated": true,
+    "evidence": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "turn": 1,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "samePlane": true,
+        "exactSource": "garden-notes",
+        "repeatSafe": true,
+        "exactProspectiveReturn": true,
+        "reconstructedReceipt": true,
+        "successorTurn": 2,
+        "deliberateInput": "pointer Monitor sweep"
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "turn": 1,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "samePlane": true,
+        "exactSource": "garden-notes",
+        "repeatSafe": true,
+        "exactProspectiveReturn": true,
+        "reconstructedReceipt": true,
+        "deliberateInput": "touch Monitor sweep"
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "turn": 1,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "samePlane": true,
+        "exactSource": "garden-notes",
+        "repeatSafe": true,
+        "exactProspectiveReturn": true,
+        "reconstructedReceipt": true,
+        "deliberateInput": "keyboard"
+      }
+    ]
+  },
+  "defaultHeld": {
+    "build": "9c29d98f9eaab436d11f2cc6af56ed0643ca2705",
+    "isolated": false,
+    "evidence": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "held": true,
+        "exactProspectiveReturn": true
+      }
+    ],
+    "prospectiveTableAndGauge": true,
+    "exactCameraReturn": true
+  },
+  "precommit": {
+    "source": "86f4b7a40b5809d9827ff9d8fa36268ab5091076",
+    "result": "578 tests, 0 failures, 1 skipped"
+  },
+  "exactSourceTargeted": "13 tests, 0 failures",
+  "settledAuthority": "726ac967734048e7aeeb7e1b9b8b905f08425929",
+  "comingAboard": "63a2f876402c80eafea1233a8653b13ed306d6dc",
+  "independent": {
+    "Bill": "75ab5d5336d8bab0373cdf8b1638e1be41a8678f",
+    "Earline": "24247c99660749bb90e50db6e777b02fe9f2e256"
+  },
+  "release": "The existing standing Appliance and owner preview were not switched. Positive material receipts were restricted to the disposable synthetic database and Cabinet."
+}
