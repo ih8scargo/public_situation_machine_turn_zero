@@ -16,8 +16,13 @@ try {
     if (process.env.PSM_VIEWPORT_WIDTH && Number(process.env.PSM_VIEWPORT_WIDTH) !== width) continue
     const page = await browser.newPage({viewport: {width, height}, hasTouch: touch, reducedMotion: "reduce"})
     page.setDefaultTimeout(18000)
-    const errors = []
+    const errors = [], materialRequests = []
     page.on("pageerror", error => errors.push(error.message))
+    page.on("websocket", socket => socket.on("framesent", ({payload}) => {
+      const frame = JSON.parse(payload.toString())
+      if (frame[3] === "event" && frame[4].event === "at-rest-native-iii" &&
+          frame[4].value.action === "restep-sweep") materialRequests.push(frame[4].value)
+    }))
     const $ = name => page.locator(`#at-rest-${name}`)
     const expose = name => $(name).locator(":scope > summary").press("Enter")
     const canvas = $("canvas")
@@ -137,7 +142,15 @@ try {
     await $("restep-status").getByText(/downward from the top/i).waitFor()
     assert.equal((await data()).standing.turn, 0)
     const dispatch = async () => {
-      if (touch) return act("restep-accessible")
+      if (width === 844) return act("restep-accessible")
+      if (touch) {
+        const cdp = await page.context().newCDPSession(page)
+        await cdp.send("Input.dispatchTouchEvent", {type: "touchStart", touchPoints: [{x: start.x, y: start.y}]})
+        await cdp.send("Input.dispatchTouchEvent", {type: "touchMove", touchPoints: [{x: finish.x, y: finish.y}]})
+        await cdp.send("Input.dispatchTouchEvent", {type: "touchEnd", touchPoints: []})
+        await cdp.detach()
+        return
+      }
       await page.mouse.move(start.x, start.y)
       await page.mouse.down()
       await page.mouse.move(finish.x, finish.y, {steps: 4})
@@ -161,6 +174,13 @@ try {
     assert.equal(first.draft_revision, before.restep.prepared.draft_revision)
     assert.equal(first.authored_origin.descriptor.id, "garden-notes")
     assert.equal((await data()).restep.token, null)
+    const used = materialRequests.at(-1)
+    assert.ok(used?.token && used?.from && used?.toward)
+    const replay = await $("hook").evaluate((el, values) => new Promise(resolve =>
+      window.liveSocket.owner(el).getHook(el).pushEvent("at-rest-native-iii", values, resolve)), used)
+    assert.match(replay.refusal, /signed native context has changed/i)
+    assert.equal(replay.context.standing.turn, 1)
+    assert.deepEqual(replay.context.restep.acquired, first)
 
     await page.reload()
     await $("restep-status").getByText(/RE-CLASPED at TURN 1/).waitFor({state: "attached"})
@@ -169,9 +189,32 @@ try {
     assert.deepEqual(errors, [])
     assert.equal(await canvas.count(), 1)
     assert.equal(await $("cob").count(), 1)
+    let successor
+    if (!touch) {
+      await expose("native-iii")
+      await expose("things")
+      await $("choice-ninth-perch").press("Enter")
+      await page.locator('#at-rest-aperture[data-selected="ninth-perch"]').waitFor()
+      await author("The succeeding signed draft at the same Pocketing.")
+      await act("material-lock")
+      await action("material-unlock").waitFor()
+      const prepared = (await data()).restep.prepared
+      assert.equal(prepared.preceding, 1)
+      assert.equal(prepared.pocket, first.pocket)
+      await act("restep-accessible")
+      await $("restep-status").getByText(/RE-CLASPED at TURN 2/).waitFor()
+      successor = (await data()).restep.acquired
+      assert.deepEqual(successor.plane, prepared.plane)
+      assert.equal(successor.pocket, first.pocket)
+      assert.equal(successor.authored_origin.predecessor.material, first.material)
+      assert.equal(successor.authored_origin.descriptor.id, "garden-notes")
+      assert.ok(successor.tail)
+    }
     evidence.push({viewport: [width, height], turn: first.turn, pocket: first.pocket,
-      samePlane: true, exactSource: first.authored_origin.descriptor.id,
-      exactProspectiveReturn: true, reconstructedReceipt: true, deliberateInput: touch ? "keyboard" : "Monitor sweep"})
+      samePlane: true, exactSource: first.authored_origin.descriptor.id, repeatSafe: true,
+      exactProspectiveReturn: true, reconstructedReceipt: true,
+      successorTurn: successor?.turn,
+      deliberateInput: width === 844 ? "keyboard" : touch ? "touch Monitor sweep" : "pointer Monitor sweep"})
     await page.close()
   }
 } finally {
