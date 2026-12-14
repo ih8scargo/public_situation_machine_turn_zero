@@ -2865,8 +2865,20 @@
     }
   },
   "precommit": {
-    "result": "pending",
-    "candidate": "164cf93e58f8561843cc9f8e7e5724ab8b3adcfb"
+    "result": "passed",
+    "sealedTree": "e78a11fe611d298fa17cb19e5eacf0050b9d7c45",
+    "native": {
+      "command": "mix precommit --timeout 180000 --max-cases 6",
+      "tests": 584,
+      "failures": 0,
+      "skipped": 1
+    },
+    "js": {
+      "command": "node --test test/js/*.mjs",
+      "tests": 272,
+      "passed": 272,
+      "failures": 0
+    }
   },
   "delayedSignedClear": {
     "build": "e78a11fe611d298fa17cb19e5eacf0050b9d7c45",
@@ -3131,6 +3143,7 @@
   },
   "independentAdvances": {
     "billCuppingAndRegarding": "444aecc91754debc4e4d52d66e821de05890b365",
+    "billExactHistoricalStandCrosswalk": "c0dbe5ecdddc514e828e1e96fd264a601ceac365",
     "earlineConjointIntake": "de54a52747c1ece3c40c64da835cd3ecf3645428",
     "earlineIndependentAdverse": "42e281428f61f7db4236b6de7de3489f1843607c"
   },
@@ -3157,6 +3170,7 @@
     "The first acquired reciprocal browser read exposed string keys in the persisted plane where the initial focused test used atoms. The corrected phase test uses actual receipt keys and the browser replays the exact packet.",
     "A desktop motion-independent Pause or Return had a reliable keyboard equivalent after a pointer action timed out in an earlier replay; the final desktop uses that equivalent and keeps pointer material advancement.",
     "The earlier desktop observed an unregistered finite Door contact during parallel browser startup. The default-held witness was rerun separately.",
+    "The first final precommit execution ended without a summary. The complete suite was restarted on the same sealed tree.",
     "The former Understage timing observation remains in Earline’s record. The current browser deliberately holds the actual signed Return reply while electing outer Return and then releases it."
   ]
 }
