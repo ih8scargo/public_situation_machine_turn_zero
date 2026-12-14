@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+[Bill Eighteenth · Conjoint Engineering Inspectioning Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/75a47e63061f7c2e7946b3855b5728ad90b9c2f3/docs/engineering/hardening-appliance-hallway/bill-eighteenth-conjoint-inspectioning/README.md) files the connected Cloud evidence and ordered Engineering recommendation for Human consideration. [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-conjoint-return/return.json)
+
 [Bill Eighteenth · First conjoint Inspectioning Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d5cabd8ffe9bb382f85a9974b1532892b275dd5c/docs/engineering/hardening-appliance-hallway/bill-eighteenth-conjoint-inspectioning/checkpoint.md) files the first occupied Cushion C and XT measurements and the three-layout native Letter-Cage replay. [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-conjoint-inspectioning/return.json)
 
 [Bill Eighteenth · Codex Cloud Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/78198153358af02c838af547fbe2e5abf6818668/docs/engineering/hardening-appliance-hallway/handoffs/bill-eighteenth-cloud-receiving.md) records the exact source receipt, prepared toolchain, refused local status and first connected and physical obligations. [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-cloud-receiving/return.json)
