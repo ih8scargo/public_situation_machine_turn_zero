@@ -134,7 +134,7 @@ try {
             const x = rect.left + rect.width * column / 40
             const y = rect.top + rect.height * row / 40
             if (document.elementFromPoint(x, y) === app.canvas && app.hitIds({clientX: x, clientY: y}).includes(id)) {
-              const hit = app.ray.intersectObject(app.meshes.get(id), true).find(hit => hit.object.isMesh)
+              const hit = app.ray.intersectObject(app.meshes.get(id), true).find(hit => !hit.object.material.isLineMaterial && hit.object.isMesh)
               if (!hit) continue
               return {x, y, height: rect.height, door: id, receiver: app.context.selected.door_receiver,
                 source: app.context.selected.source, contact: hit.point.toArray()}

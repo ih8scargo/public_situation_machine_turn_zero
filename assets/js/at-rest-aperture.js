@@ -3074,7 +3074,7 @@ class Aperture {
         !selected?.door_receiver || !["within", "rooming"].includes(this.native.phase) ||
         this.architecture || this.roomingRegard || !this.hitIds(event).includes(selected.id)) return false
 
-    const hit = this.ray.intersectObject(this.meshes.get(selected.id), true).find(hit => hit.object.isMesh)
+    const hit = this.ray.intersectObject(this.meshes.get(selected.id), true).find(hit => !hit.object.material.isLineMaterial && hit.object.isMesh)
     if (!hit) return false
     this.doorContact = {
       id, context, from: point(),
