@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Eighteenth · [ONE RE-STEP disposition and Projectioning witness](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340da2dc08f817fb61526d3387e5a00c5b8fabc3/docs/engineering/hardening-appliance-hallway/bill-eighteenth-ready-to-pretend/README.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-ready-to-pretend-return/return.json)
+
 Bill Eighteenth · [Exact ONE RE-STEP replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/41b241458369228f9bf605b0b813a37e69f27dd0/docs/engineering/hardening-appliance-hallway/bill-eighteenth-ready-to-pretend/replay.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-ready-to-pretend-replay/return.json)
 
 Bill Eighteenth · [ONE RE-STEPPING Pedal supplemental readiness](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/49c38cbf81af71bb76eca1d54e2efeb765395c46/docs/engineering/hardening-appliance-hallway/bill-eighteenth-at-rest-readiness/one-restepping-pedal.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-one-restepping-pedal/return.json)
