@@ -1,6 +1,6 @@
 {
   "status": "Candidate FOR independently reviewed Human succession. Carries no adopted authority.",
-  "adoption": "Preserve the exact adopted Registry and previous approvals. Review the exact affected rows and dependencies, positive and contrary witnesses, preflight/receipt, and proposed Gate succession. Admit the Registry and authorized succession enforcement only when their respective Human and independent review authority are expressed. Development integration has its own custody.",
+  "adoption": "Preserve the exact adopted Registry and previous approvals. Review the exact affected rows and dependencies, positive and contrary witnesses, preflight/receipt, and proposed Gate succession. Admit the Registry and authorized succession enforcement only when their respective Human and independent review authority are expressed. Development integration has its own custody. The proposal continues the prior review packet. Human-facing presentations and held engineering receipts do not independently amend deployed assurance.",
   "predecessor": {
     "commit": "24247c99660749bb90e50db6e777b02fe9f2e256",
     "path": "docs/architecture/constitutional-invariants/register.json",
@@ -29,6 +29,13 @@
       "headingOrLines": "Constitutional Registrationing",
       "gitBlob": "fcac13bb3f62a2101136ef0cd840e88cb6681bb8",
       "sha256": "84adfb536d3f6b5c831575192cea539d12a4ea8ffb4f0baf49160c7d4abc990f"
+    },
+    {
+      "commit": "06e2be6735548880dd63b356c2635f2e8b53383a",
+      "path": "docs/architecture/constitutional-invariants/rounds/earlene-readiness-registry/succession-proposal.json",
+      "headingOrLines": "Initial reviewed succession proposal in seven offices",
+      "gitBlob": "4204a630dd124eac0e81ac76099c387dc41e7c2d",
+      "sha256": "45aedefed9d06eb7f6cc5db2322796f81037e994e9b2cf1cd7c99dbc12f19c33"
     }
   ],
   "newCIIds": [],
@@ -36,6 +43,7 @@
     "CI-005": "a92b65e548f4806605ea64778237705e8040df2f285082c7d70c6bdb7eeb5b40",
     "CI-006": "e7ddf7594c55e90fb112932cd4844a225715013fcd0840b8fbb1872d3359f5d1",
     "CI-008": "e27f4017af1fdda755ec4a531aec7fb625bb686f7bb84643e76ac2db728c674e",
+    "CI-010": "50b16179887fb8b10eb38968fca9dfb2f373bb4dc35ddd70e45ca99450e7f3c9",
     "CI-014": "84d0be6aba3bac8ec8f8b5662f756c57b7a5faa80cc1f8b6efcc55cc61468d76",
     "CI-017": "b7cf2f6b7983c502a38d08cc7d0b5826ded4b6d7f9edac6517b6dd6e1522440e",
     "CI-020": "f95cbb6591aca2723b1a5c7710836ea28718970f7d8fb83cd9d67c60a7a705f6",
@@ -46,17 +54,25 @@
     "CI-038": "c77a7f51ff845c5da28ab2243ed02ad93e2eaf82db07ec3b4bdf43fc230d18a2",
     "CI-039": "877e2200bcd72c742f05a41218b811fe8d8355fbccc4fd9e7057dd4d5c4ac926",
     "CI-041": "30cc00c1ece7346f75e6d25920424aed16012ff0dc4122df82ab1d682e004714",
+    "CI-049": "6296e8657411c38a4c53fdf588cde1db1e2bfdd1947028246e8d1432dc1ead3a",
     "CI-050": "756d428d2c515a3695d982dd4a5948dc9fb6d45fd83316eb571aa0600594ccfa",
     "CI-053": "9b8aa222e3f61364398796b7815502828637129c940e2dd0b0cddd0af8ed7461",
+    "CI-054": "f089c8ffb1b3017e796ba153e0f2bb71dd80ea9926e1608ec9548fc087d8db2e",
     "CI-055": "c89f1e355ea7d4420deb9a248a9e2c170a0b810e926422608a9a64a9f13ccc26",
     "CI-064": "5d92523f17fb4aad21edbfc503190954de79fbc5a27dd5e2cab47f72fd9e464d",
+    "CI-071": "777173eb9e9e829693cf6da1fefbd0bdc3fda0fefd6c8c7df0ef37a1aa76ce08",
     "CI-072": "b3794a0e2d471f5833ea773b26ac0fb79a44f277586b8093b08077732b0c2fee",
     "CI-075": "a158494105ce874436dc791d68bfb51c988eff63a25ad967b4cd968966121cec",
     "CI-076": "ba2dbf9138c266b3fa5dc3c2d0108fa951136c51da057d4173a612e771b46363",
+    "CI-078": "6fbe2a99838ac07de75b2bd323185f1b02af6281b20e992d792b451a2b60c7e9",
     "CI-082": "9d3208c9fb66023a75f01556e58e14890b9f062275c37b9b3dfa1dccc5cdde7d",
     "CI-084": "433677b27841bf64c310c80700c5b074d08b10f76fd1f66011c272ace38d07f3",
     "CI-085": "b5131eb708f630b5005f909655b481b695cd57b2489823bad842ecbc5ba73b17",
+    "CI-086": "e01d4f0930ec4e3bbf6583c49aec658c72f195d05a5592105729786bb10cdd65",
     "CI-088": "846f7acde8455da8eade6976a7455edca4ff0cc1280a9eddb3c52e7bba104d24",
+    "CI-089": "5a0f24ec333e2e1661fc5c2dcafc1c1d89ca3cc74438ab6c7a48f5683810911e",
+    "CI-090": "bac43525d2aab05b491e91011f05d6f5d033c0e283313c5572465cd670205de6",
+    "CI-091": "02a4399c6ba2e188487c1753e938df9da62ec4966e1cf3e2bc72823fcdf15f28",
     "CI-092": "c97f62bccf3c8152c7f07f05ac1edb59f9064b44170b351306be52e68ed5e764",
     "CI-096": "4e0b8d369b1d6afed6a17dc43e14406215a5bab59536b3e48dc12a21ea2d814d",
     "CI-099": "e54326eef697f7b6799d109b6fe90cbd0bbdb562530a7643003b5dcc8783a113",
@@ -414,7 +430,7 @@
         "CI-133",
         "CI-136"
       ],
-      "proposedRegisteredProtection": "EVERY ONE semantical IN-Stringing-Menting that stands through as a mark stands through BY-WAY-OF being counted. Preserve accepted revision, ordered identities and independent arrival order, directed boundary addresses, staging, acquisition, and continuing Stringing Line. Resolve committed reservation over the exact appointed extent and hold the quantitative native extent map as unlocated.",
+      "proposedRegisteredProtection": "EVERY ONE semantical IN-Stringing-Menting that stands through as a mark stands through BY-WAY-OF being counted. The Pointer points TOWARD the exact File File and retains its accepted character count with the particular extent in the elected signed TERM chart. Preserve Head/interim Tail, authored order, permissible arrival order, ordered Cage preparation and SEVENTH Deformationing prepared AT REST under invariant SIXTH. The chart-specific count-to-interval and per-slot authored reservation already stand in the inherited /01 TERM 1 comparison; preserve its projected and developed measures independently of the Road and native twenty-five-letter stock. Retain authoritative prepared/acquired receipt custody.",
       "constitutionalWarrants": [
         {
           "commit": "16ded119cddaae39d74c0f2780df233872f0de11",
@@ -429,6 +445,13 @@
           "headingOrLines": "412–493",
           "gitBlob": "e52d9446dc9f95378f4d4912daf6b7a2a522acd9",
           "sha256": "cb3d4ee563f8d326e0498bf616a80ea2687ef8f498e0ac50107f39c17a183622"
+        },
+        {
+          "commit": "83a941304ff46cf4136b45926f1b54534071abd5",
+          "path": "docs/architecture/inspectioning/earline-next-standing/docenting-human-source.md",
+          "headingOrLines": "CONSTITUTIONAL STORYBOOKING AND HUMAN FURNISHING ALIGNINGMENTING",
+          "gitBlob": "3948abf9f02a0dc72b8ec8a520a5c2ef90f23dda",
+          "sha256": "965cceb17c6d72dd60026a5ce158aaf69ea3fc5c1532a2f9113db6b3fc7e7da1"
         }
       ],
       "sourceAndWitnesses": [
@@ -452,9 +475,189 @@
           "headingOrLines": "isolated.evidence, defaultHeld, precommit and javascript",
           "gitBlob": "ecf614859e9bbe45993b86e9f26e336c5355f432",
           "sha256": "9132b067a367299338f83da844f8a6888933328685bb13a98e6f64c1c9f8e0fb"
+        },
+        {
+          "commit": "bac31a45f84ca28c3290b0d40665f308e21f8758",
+          "path": "docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/pointer-readback.md",
+          "headingOrLines": "One signed comparison across two revisions",
+          "gitBlob": "763a16faceaddc7353c92f5b9c9ef0c408f1961d",
+          "sha256": "5d92a5e28ba44fc4ecde7a4b6c7c29a8867bcee1a6a95462cd6377799cc0d378"
         }
       ],
-      "engineeringStanding": "Accepted-revision count and separately authorized Road interval stand. The native address/count-to-endpoint map remains open."
+      "engineeringStanding": "Recovered computational chart qualifies the named scope. The actual accepted ordinary File, receiver and its prepared/acquired SEVENTH need the source binding. The predecessor’s general unlocated numerical correspondence is superseded only for the named inherited chart; no universal factor is appointed."
+    },
+    {
+      "office": "Constitutive SIX, LONGHOUSE and the ROUNDABOUT Gallery",
+      "existingIds": [
+        "CI-010",
+        "CI-049",
+        "CI-053",
+        "CI-055",
+        "CI-064",
+        "CI-082",
+        "CI-123"
+      ],
+      "proposedRegisteredProtection": "SIX is the constitutive Framing through which the LONGHOUSE Gallery forms. Keep Floor, Wall, Door, Road, purchasing surfacing and signed elected route in their native offices. Distinguish frame extent, indexed station correspondence, developed lengths and actual finite joining.",
+      "constitutionalWarrants": [
+        {
+          "commit": "83a941304ff46cf4136b45926f1b54534071abd5",
+          "path": "docs/architecture/inspectioning/earline-next-standing/docenting-human-source.md",
+          "headingOrLines": "CONSTITUTIONAL STORYBOOKING AND HUMAN FURNISHING ALIGNINGMENTING",
+          "gitBlob": "3948abf9f02a0dc72b8ec8a520a5c2ef90f23dda",
+          "sha256": "965cceb17c6d72dd60026a5ce158aaf69ea3fc5c1532a2f9113db6b3fc7e7da1"
+        },
+        {
+          "commit": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
+          "path": "docs/architecture/geometry/six-extent-framing.md",
+          "headingOrLines": "R03 and R04",
+          "gitBlob": "8e2c601ebbcac4beb39cbbca2ce3952edc1eb96e",
+          "sha256": "4efa4a720d47431dea4f01d35f675f96e7a02395bd0ce0ef11325f4ebb47a689"
+        }
+      ],
+      "sourceAndWitnesses": [
+        {
+          "commit": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
+          "path": "assets/js/at-rest-docenting.js",
+          "headingOrLines": "Ordinary reversible See / NAV-STEP, restore and native action dispatch",
+          "gitBlob": "33389bc3e4dad5aa059290486e1498500971454b",
+          "sha256": "2f00520955f0845a019f6460761f98a6b5b580905313f674c22794dd58702768"
+        },
+        {
+          "commit": "c6af3e3741264a4fec01f41bfa80984332f72ead",
+          "path": "docs/engineering/hardening-appliance-hallway/gobbs-cob-docenting/verification.json",
+          "headingOrLines": "Exact ordinary held and isolated browser witnesses",
+          "gitBlob": "74a47898792106ae446695990dc0ba58d6304744",
+          "sha256": "2d800da73e8c126892edd0dba75593edebe459fb899543cf2681d4ada455e4b3"
+        }
+      ],
+      "engineeringStanding": "Ordinary Gallery and signed locative read stand. The exact longitudinal anchor and finite joined receiver/occupied support remain particular."
+    },
+    {
+      "office": "Calibrationing, current TERM and continuing Line",
+      "existingIds": [
+        "CI-008",
+        "CI-024",
+        "CI-025",
+        "CI-064",
+        "CI-075",
+        "CI-076",
+        "CI-082",
+        "CI-084",
+        "CI-089",
+        "CI-090",
+        "CI-092",
+        "CI-133"
+      ],
+      "proposedRegisteredProtection": "Three WEDGINGS are Calibrationing. Large curve: XT TOWARD XT FROM HERE. Bump: XT TOWARD YT OR YT TOWARD XT FROM HERE. Little bump: FROM YT TOWARD YT TOWARD HERE, current TERM that gets RE-ZIPPERED into the established Aperture. COB passaging stands DOWN THROUGH the Foot Resting Thing, leg of the Traversaling Seat, ALONG THROUGH UPON the long YT TOWARD YT axle. Carry the registered continuing Line and ordered material custody.",
+      "constitutionalWarrants": [
+        {
+          "commit": "83a941304ff46cf4136b45926f1b54534071abd5",
+          "path": "docs/architecture/inspectioning/earline-next-standing/docenting-human-source.md",
+          "headingOrLines": "CONSTITUTIONAL STORYBOOKING AND HUMAN FURNISHING ALIGNINGMENTING",
+          "gitBlob": "3948abf9f02a0dc72b8ec8a520a5c2ef90f23dda",
+          "sha256": "965cceb17c6d72dd60026a5ce158aaf69ea3fc5c1532a2f9113db6b3fc7e7da1"
+        }
+      ],
+      "sourceAndWitnesses": [
+        {
+          "commit": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
+          "path": "assets/js/at-rest-docenting.js",
+          "headingOrLines": "Ordinary reversible See / NAV-STEP, restore and native action dispatch",
+          "gitBlob": "33389bc3e4dad5aa059290486e1498500971454b",
+          "sha256": "2f00520955f0845a019f6460761f98a6b5b580905313f674c22794dd58702768"
+        },
+        {
+          "commit": "c6af3e3741264a4fec01f41bfa80984332f72ead",
+          "path": "docs/engineering/hardening-appliance-hallway/gobbs-cob-docenting/verification.json",
+          "headingOrLines": "Exact ordinary held and isolated browser witnesses",
+          "gitBlob": "74a47898792106ae446695990dc0ba58d6304744",
+          "sha256": "2d800da73e8c126892edd0dba75593edebe459fb899543cf2681d4ada455e4b3"
+        }
+      ],
+      "engineeringStanding": "Directed WHAT-FOR recovered. Retain bounded Footing, Needle and Line reads and require source-bound ordinate, contacts and occupied sweep for actual elected transfer."
+    },
+    {
+      "office": "Originator and recipient SECOND XT presentation",
+      "existingIds": [
+        "CI-039",
+        "CI-050",
+        "CI-075",
+        "CI-084",
+        "CI-086",
+        "CI-091",
+        "CI-099",
+        "CI-118",
+        "CI-142"
+      ],
+      "proposedRegisteredProtection": "Own Tupletship adds no manual twist. In elected Correspondencing, preserve the same File File, revision and authored order and furnish the particular receiving orientation at the already-standing SECOND XT polygon. Preserve signed axis and midpoint, receiver-specific eligibility, exact Return, assent, protected UN-BUTTONING, actual opened phase and distinct incidence authority.",
+      "constitutionalWarrants": [
+        {
+          "commit": "83a941304ff46cf4136b45926f1b54534071abd5",
+          "path": "docs/architecture/inspectioning/earline-next-standing/docenting-human-source.md",
+          "headingOrLines": "CONSTITUTIONAL STORYBOOKING AND HUMAN FURNISHING ALIGNINGMENTING",
+          "gitBlob": "3948abf9f02a0dc72b8ec8a520a5c2ef90f23dda",
+          "sha256": "965cceb17c6d72dd60026a5ce158aaf69ea3fc5c1532a2f9113db6b3fc7e7da1"
+        }
+      ],
+      "sourceAndWitnesses": [
+        {
+          "commit": "2b51f4f4b6b3e145e686650234e5e72671182dd4",
+          "path": "docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/second-xt-correspondencing.md",
+          "headingOrLines": "Protected UN-BUTTONING and the SECOND XT Correspondencing twist",
+          "gitBlob": "749ad2bf8a6e38f734730ee4e6fa130bdbb4405e",
+          "sha256": "dca5f929389afdb2c8346442c000c6e938b7c5160c694e58e7da7a1ada7f0b43"
+        },
+        {
+          "commit": "c6af3e3741264a4fec01f41bfa80984332f72ead",
+          "path": "docs/engineering/hardening-appliance-hallway/gobbs-cob-docenting/verification.json",
+          "headingOrLines": "Exact ordinary held and isolated browser witnesses",
+          "gitBlob": "74a47898792106ae446695990dc0ba58d6304744",
+          "sha256": "2d800da73e8c126892edd0dba75593edebe459fb899543cf2681d4ada455e4b3"
+        }
+      ],
+      "engineeringStanding": "Scoped signed comparison stands; ordinary receiving binding, actual hand, finite supported opened section and release chronology remain specific to the elected authorized case."
+    },
+    {
+      "office": "The COB’s reversible DOCENTING and Human initiative",
+      "existingIds": [
+        "CI-054",
+        "CI-055",
+        "CI-071",
+        "CI-078",
+        "CI-089",
+        "CI-096",
+        "CI-099",
+        "CI-101",
+        "CI-105",
+        "CI-118"
+      ],
+      "proposedRegisteredProtection": "Carry the current elected Thing, its native affordment, signed locality and source, one authorized File and writer, prepared prospect and exact acquired standing through NAV-STEP. Keep interruptible native Regard and exact Return without acquiring a material TURN. Continue from actual acquired standing. The Doll is a particular Machine Piece and Stitching office.",
+      "constitutionalWarrants": [
+        {
+          "commit": "83a941304ff46cf4136b45926f1b54534071abd5",
+          "path": "docs/architecture/inspectioning/earline-next-standing/docenting-human-source.md",
+          "headingOrLines": "CONSTITUTIONAL STORYBOOKING AND HUMAN FURNISHING ALIGNINGMENTING",
+          "gitBlob": "3948abf9f02a0dc72b8ec8a520a5c2ef90f23dda",
+          "sha256": "965cceb17c6d72dd60026a5ce158aaf69ea3fc5c1532a2f9113db6b3fc7e7da1"
+        }
+      ],
+      "sourceAndWitnesses": [
+        {
+          "commit": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
+          "path": "assets/js/at-rest-docenting.js",
+          "headingOrLines": "Ordinary reversible See / NAV-STEP, restore and native action dispatch",
+          "gitBlob": "33389bc3e4dad5aa059290486e1498500971454b",
+          "sha256": "2f00520955f0845a019f6460761f98a6b5b580905313f674c22794dd58702768"
+        },
+        {
+          "commit": "c6af3e3741264a4fec01f41bfa80984332f72ead",
+          "path": "docs/engineering/hardening-appliance-hallway/gobbs-cob-docenting/verification.json",
+          "headingOrLines": "Exact ordinary held and isolated browser witnesses",
+          "gitBlob": "74a47898792106ae446695990dc0ba58d6304744",
+          "sha256": "2d800da73e8c126892edd0dba75593edebe459fb899543cf2681d4ada455e4b3"
+        }
+      ],
+      "engineeringStanding": "Responsive normally held elections and signed controls stand in named scope. Retain correct Door election, guarded Back history and exact subject source as ordinary acceptance requirements."
     }
   ],
   "holds": [

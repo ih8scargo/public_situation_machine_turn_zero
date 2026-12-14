@@ -2,7 +2,9 @@
 
 The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md) remain the source index and acquired history. An entry is a small scoped record in `entries/<name>.json` inside this Hallway. A Return goes in `returns/<name>.json`. Create a record when there is an actual charge. The [illustrated entry](entry-example.json) points to existing shell sources and is a rehearsal for the format. It grants no authority for a new Installation.
 
-## Earlene · Constitutional Storybooking and COB DOCENTING
+## Earline · Constitutional Storybooking and COB DOCENTING
+
+[Contemporary nine-Surfacing Storybooking](../../architecture/inspectioning/earline-next-standing/docenting-storybooking.md) and [Human Furnishing acceptance course](../../architecture/inspectioning/earline-next-standing/docenting-acceptance.md) carry the exact held witness, the remaining source-bound corrections and the [continued Registry succession FOR review](../../architecture/constitutional-invariants/rounds/earlene-readiness-registry/succession-proposal.json).
 
 [Immediate native DOCENTING findings toward Gobbs](../../architecture/inspectioning/earline-next-standing/docenting-native-source.md) files the Gallery election, Back while inside ROOMING, the recovered Pointer binding and the distinct own/recipient SECOND XT presentation. [Direct continuing commissioning](../../architecture/inspectioning/earline-next-standing/docenting-human-source.md)
 

@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Earline · Constitutional Storybooking through native COB DOCENTING](earline-next-standing/docenting-storybooking.md) files the current nine-Surfacing ordinary read, the Human acceptance course, the held browser witness and continued reviewable Registry succession. [Common Engineering Hallway](../../engineering/hardening-appliance-hallway/records.md#earline--constitutional-storybooking-and-cob-docenting).
+
 [Earlene · Constitutional Registrationing and Human Furnishing readiness](earline-next-standing/earlene-readiness.md) files ONE continuing Bearinging Archway, the independently witnessed ordinary hold and exact Return, and the source-addressed succession FOR review. The ordinary Engineering entry follows the [common Hallway](../../engineering/hardening-appliance-hallway/records.md#earlene--toward-settled-geometry-and-human-furnishing).
 
 [Earline · Continuing independent Inspectioning](earline-next-standing/README.md) files the Human Recoveries for reviewed Registry succession, three-layout LiveView efficiency evidence and nine-Surfacing Storybooking. Incoming participants can recover the adopted Registry, exact Returns and Gobbs’s next source-bound work through the [Engineering Hallway](../../engineering/hardening-appliance-hallway/records.md#earline-continuing-independent-inspectioning).

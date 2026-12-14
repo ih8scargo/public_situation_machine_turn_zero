@@ -1,0 +1,462 @@
+{
+  "executable": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
+  "nativeDriverBlob": "c09d7242229080e594a0cd18120af21f716f792d",
+  "entrance": "/machine/at-rest",
+  "scope": "Normally held consequential mode in a disposable loopback Workshop. Separate browser contexts. The passive repeat records event names only.",
+  "layouts": [
+    {
+      "input": "desktop pointer",
+      "baseline": {
+        "viewport": [
+          1280,
+          920
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ]
+      },
+      "passiveRepeat": {
+        "viewport": [
+          1280,
+          920
+        ],
+        "journal": [
+          {
+            "id": "groundward-cylinder",
+            "source": "priv/grounding/eighteenth/responsive-registration.json#/cylinder",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "seat",
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "ninth-perch",
+            "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ],
+              [
+                "at-rest-two-zero-read",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "projectioning-crossing",
+            "source": "CardThreshold.source/0 · historical HERE frame",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ],
+              [
+                "at-rest-two-zero-read",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "letter-cage",
+            "source": "CardThreshold.source/0 · paths/c-cage",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ],
+              [
+                "at-rest-two-zero-read",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "table",
+            "source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ],
+              [
+                "at-rest-two-zero-read",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "gallery-floor",
+            "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ],
+              [
+                "at-rest-two-zero-read",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "rail",
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post · Computatorium.vertical_rail/0",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ],
+              [
+                "at-rest-two-zero-read",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "lanterning-passages",
+            "source": "CivicInstrument.source/0 · Cross; NinthPerch.read/0 · the separate Eye and aimed Light",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ],
+              [
+                "at-rest-two-zero-read",
+                null
+              ]
+            ]
+          }
+        ],
+        "enteringTurn": 0,
+        "returnedTurn": 0,
+        "exactView": true,
+        "focusReturned": true
+      }
+    },
+    {
+      "input": "portrait touch",
+      "baseline": {
+        "viewport": [
+          390,
+          844
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ]
+      },
+      "passiveRepeat": {
+        "viewport": [
+          390,
+          844
+        ],
+        "journal": [
+          {
+            "id": "groundward-cylinder",
+            "source": "priv/grounding/eighteenth/responsive-registration.json#/cylinder",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "seat",
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "ninth-perch",
+            "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "projectioning-crossing",
+            "source": "CardThreshold.source/0 · historical HERE frame",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "letter-cage",
+            "source": "CardThreshold.source/0 · paths/c-cage",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "table",
+            "source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "gallery-floor",
+            "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "rail",
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post · Computatorium.vertical_rail/0",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "lanterning-passages",
+            "source": "CivicInstrument.source/0 · Cross; NinthPerch.read/0 · the separate Eye and aimed Light",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          }
+        ],
+        "enteringTurn": 0,
+        "returnedTurn": 0,
+        "exactView": true,
+        "focusReturned": true
+      }
+    },
+    {
+      "input": "landscape keyboard",
+      "baseline": {
+        "viewport": [
+          844,
+          390
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ]
+      },
+      "passiveRepeat": {
+        "viewport": [
+          844,
+          390
+        ],
+        "journal": [
+          {
+            "id": "groundward-cylinder",
+            "source": "priv/grounding/eighteenth/responsive-registration.json#/cylinder",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "seat",
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "ninth-perch",
+            "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "projectioning-crossing",
+            "source": "CardThreshold.source/0 · historical HERE frame",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "letter-cage",
+            "source": "CardThreshold.source/0 · paths/c-cage",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "table",
+            "source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "gallery-floor",
+            "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "rail",
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post · Computatorium.vertical_rail/0",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          },
+          {
+            "id": "lanterning-passages",
+            "source": "CivicInstrument.source/0 · Cross; NinthPerch.read/0 · the separate Eye and aimed Light",
+            "priorTurn": 0,
+            "turn": 0,
+            "events": [
+              [
+                "at-rest-regard",
+                null
+              ]
+            ]
+          }
+        ],
+        "enteringTurn": 0,
+        "returnedTurn": 0,
+        "exactView": true,
+        "focusReturned": true
+      }
+    }
+  ]
+}

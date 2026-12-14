@@ -1,4 +1,4 @@
-# Earlene · Immediate native DOCENTING findings toward Gobbs
+# Earline · Immediate native DOCENTING findings toward Gobbs
 
 The held exact executable is **084afdb9f545beb247f885b502ff6d2ea52ad1e9**. Gobbs’s final publication includes the restored signed SOUNDING stylesheet, the exact HALF office fix, and scoped Understage styling. Bill’s earlier missing HALF result remains valid on 35817d4d and is superseded as an open source defect on this candidate. Gobbs’s browser evidence separately covers ordinary held portrait, the isolated nine-stop course and continuation after acquisition. [Gobbs’s exact Return][gobbs] · [Bill’s earlier adverse scopes][bill] · [Current direct charge](docenting-human-source.md)
 
