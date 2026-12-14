@@ -1,0 +1,51 @@
+{
+  "office": "Trace AT REST readiness through the held mounted chain and the isolated material command.",
+  "authority": {
+    "commit": "1ede2b4a8da6127b14194746bf8fa1ba323f4147",
+    "path": "docs/correspondencing/gobbs-at-rest-readying-issuance.md"
+  },
+  "antecedent": "b8cb832a808e053b00f9e023beaf6145c70887c7",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "The ordinary AT REST entrance, no premature acquisition.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "The signed Human gesture, exact file, distinct custody and material operation.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/projectioning_law.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "The consequential comparison through projection, finite refusal and signed Return.",
+      "plan": "carry"
+    }
+  ]
+}
