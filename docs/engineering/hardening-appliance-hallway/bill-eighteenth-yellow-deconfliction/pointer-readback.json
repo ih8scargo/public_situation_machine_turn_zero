@@ -1,0 +1,454 @@
+{
+  "build": "35817d4d2708034debfeacf4e2611931c38ee623",
+  "steeringToTenth": [
+    {
+      "text": "ROOM",
+      "revision": 1,
+      "count": 4,
+      "pointer": {
+        "id": "rooming:pretend/01/pocketing/01/term/1/extent/1",
+        "head": {
+          "distance": 1.5,
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        },
+        "interimTail": {
+          "distance": 1.7280350850198276,
+          "point": [
+            4.3374253673305265,
+            1.63,
+            -1.905742881275023
+          ]
+        },
+        "length": 0.22803508501982758,
+        "signedRay": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "pointer": {
+          "office": "Pointer / Extenter",
+          "exactReference": "rooming:pretend/01/pocketing/01/term/1/extent/1",
+          "pocketing": "rooming:pretend/01/pocketing/01",
+          "term": "rooming:pretend/01/pocketing/01/term/1",
+          "revision": 1,
+          "world": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+          "interval": [
+            1.5,
+            1.7280350850198276
+          ]
+        }
+      },
+      "tenth": {
+        "term": "rooming:pretend/01/pocketing/01/term/1",
+        "projection": {
+          "chord": 0.2280350850198276,
+          "developed": 0.25328329713402115,
+          "head": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "map": "CI-139 · directed quarter-circle/1",
+          "path": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.179847234895658,
+              1.6500529039753058,
+              -2.0346704441762795
+            ],
+            [
+              4.2014229655562065,
+              1.6649535558797575,
+              -2.0170175736358305
+            ],
+            [
+              4.224833997557152,
+              1.6741293320170483,
+              -1.9978630929077847
+            ],
+            [
+              4.249180658067754,
+              1.677227612456057,
+              -1.9779430979445645
+            ],
+            [
+              4.273527318578357,
+              1.6741293320170483,
+              -1.958023102981344
+            ],
+            [
+              4.2969383505793015,
+              1.6649535558797575,
+              -1.9388686222532983
+            ],
+            [
+              4.318514081239851,
+              1.6500529039753058,
+              -1.9212157517128494
+            ],
+            [
+              4.337425367330527,
+              1.63,
+              -1.905742881275023
+            ]
+          ],
+          "projected": 0.2280350850198276,
+          "tail": [
+            4.337425367330527,
+            1.63,
+            -1.905742881275023
+          ]
+        },
+        "seventh": {
+          "chart": {
+            "across": [
+              0,
+              1,
+              0
+            ],
+            "axis": [
+              0.773957299203321,
+              0.0,
+              0.6332377902572627
+            ],
+            "binormal": [
+              -0.6332377902572627,
+              0,
+              0.773957299203321
+            ],
+            "center": [
+              4.249180658067754,
+              1.515982457490086,
+              -1.9779430979445645
+            ],
+            "developed": 0.25328329713402115,
+            "deviation": 0.047227612456057194,
+            "halfway": [
+              4.249180658067754,
+              1.63,
+              -1.9779430979445645
+            ],
+            "head": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "law": "CI-139 · directed quarter-circle/1",
+            "length": 0.2280350850198276,
+            "radius": 0.161245154965971,
+            "sign": 1,
+            "sweep": 1.5707963267948966,
+            "tail": [
+              4.337425367330527,
+              1.63,
+              -1.905742881275023
+            ]
+          },
+          "material": "room-string/1",
+          "profile": [
+            0.060000000000000026,
+            0.010000000000000474
+          ],
+          "reservationMeasure": 0.25328329713402115,
+          "revision": 1,
+          "signed": {
+            "across": [
+              0,
+              1,
+              0
+            ],
+            "axis": [
+              0.773957299203321,
+              0.0,
+              0.6332377902572627
+            ],
+            "binormal": [
+              -0.6332377902572627,
+              0,
+              0.773957299203321
+            ]
+          },
+          "source": "rooming:pretend/01/pocketing/01/term/1/authored-string"
+        },
+        "qualified": "qualified computational PRETEND",
+        "held": {
+          "margin": -0.15,
+          "obstacle": "cb:seat",
+          "sourceMargin": -0.1499999999999999,
+          "station": 24
+        }
+      },
+      "tailResidual": 8.881784197001252e-16
+    },
+    {
+      "text": "ROOM HERE",
+      "revision": 2,
+      "count": 9,
+      "pointer": {
+        "id": "rooming:pretend/01/pocketing/01/term/1/extent/2",
+        "head": {
+          "distance": 1.5,
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        },
+        "interimTail": {
+          "distance": 1.9285148772213165,
+          "point": [
+            4.492588165847635,
+            1.63,
+            -1.778791500670117
+          ]
+        },
+        "length": 0.42851487722131654,
+        "signedRay": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "pointer": {
+          "office": "Pointer / Extenter",
+          "exactReference": "rooming:pretend/01/pocketing/01/term/1/extent/2",
+          "pocketing": "rooming:pretend/01/pocketing/01",
+          "term": "rooming:pretend/01/pocketing/01/term/1",
+          "revision": 2,
+          "world": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+          "interval": [
+            1.5,
+            1.9285148772213165
+          ]
+        }
+      },
+      "tenth": {
+        "term": "rooming:pretend/01/pocketing/01/term/1",
+        "projection": {
+          "chord": 0.42851487722131654,
+          "developed": 0.47596035918840357,
+          "head": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "map": "CI-139 · directed quarter-circle/1",
+          "path": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.196473319892149,
+              1.667682656088478,
+              -2.0210672837246046
+            ],
+            [
+              4.237017614092146,
+              1.6956833956273014,
+              -1.987894679379153
+            ],
+            [
+              4.281010736916368,
+              1.7129261658989885,
+              -1.951900306159335
+            ],
+            [
+              4.326762057326308,
+              1.7187483369118555,
+              -1.9144674076421113
+            ],
+            [
+              4.372513377736248,
+              1.7129261658989885,
+              -1.877034509124888
+            ],
+            [
+              4.41650650056047,
+              1.6956833956273014,
+              -1.8410401359050699
+            ],
+            [
+              4.457050794760467,
+              1.667682656088478,
+              -1.807867531559618
+            ],
+            [
+              4.492588165847635,
+              1.63,
+              -1.778791500670117
+            ]
+          ],
+          "projected": 0.42851487722131654,
+          "tail": [
+            4.492588165847635,
+            1.63,
+            -1.778791500670117
+          ]
+        },
+        "seventh": {
+          "chart": {
+            "across": [
+              0,
+              1,
+              0
+            ],
+            "axis": [
+              0.773957299203321,
+              0.0,
+              0.6332377902572627
+            ],
+            "binormal": [
+              -0.6332377902572627,
+              0,
+              0.773957299203321
+            ],
+            "center": [
+              4.326762057326308,
+              1.4157425613893415,
+              -1.9144674076421113
+            ],
+            "developed": 0.47596035918840357,
+            "deviation": 0.08874833691185548,
+            "halfway": [
+              4.326762057326308,
+              1.63,
+              -1.9144674076421113
+            ],
+            "head": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "law": "CI-139 · directed quarter-circle/1",
+            "length": 0.42851487722131654,
+            "radius": 0.30300577552251373,
+            "sign": 1,
+            "sweep": 1.5707963267948966,
+            "tail": [
+              4.492588165847635,
+              1.63,
+              -1.778791500670117
+            ]
+          },
+          "material": "room-string/1",
+          "profile": [
+            0.060000000000000026,
+            0.010000000000000474
+          ],
+          "reservationMeasure": 0.47596035918840357,
+          "revision": 2,
+          "signed": {
+            "across": [
+              0,
+              1,
+              0
+            ],
+            "axis": [
+              0.773957299203321,
+              0.0,
+              0.6332377902572627
+            ],
+            "binormal": [
+              -0.6332377902572627,
+              0,
+              0.773957299203321
+            ]
+          },
+          "source": "rooming:pretend/01/pocketing/01/term/1/authored-string"
+        },
+        "qualified": "qualified computational PRETEND",
+        "held": {
+          "margin": -0.15,
+          "obstacle": "cb:seat",
+          "sourceMargin": -0.1499999999999999,
+          "station": 24
+        }
+      },
+      "tailResidual": 0.0
+    }
+  ],
+  "responsiveTargetedRetest": [
+    {
+      "build": "35817d4d2708034debfeacf4e2611931c38ee623",
+      "isolated": true,
+      "evidence": [
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "turn": 1,
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "samePlane": true,
+          "exactSource": "garden-notes",
+          "repeatSafe": true,
+          "exactProspectiveReturn": true,
+          "reconstructedReceipt": true,
+          "savedPending": false,
+          "occupiedMarkCount": 23,
+          "visited": [
+            "groundward-cylinder",
+            "seat",
+            "ninth-perch",
+            "projectioning-crossing",
+            "letter-cage",
+            "table",
+            "gallery-floor",
+            "rail",
+            "lanterning-passages"
+          ],
+          "continuedDocenting": true,
+          "finiteDoorPointer": false,
+          "mixingReadback": true,
+          "deliberateInput": "touch Monitor sweep"
+        }
+      ]
+    },
+    {
+      "build": "35817d4d2708034debfeacf4e2611931c38ee623",
+      "isolated": true,
+      "evidence": [
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "turn": 1,
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "samePlane": true,
+          "exactSource": "garden-notes",
+          "repeatSafe": true,
+          "exactProspectiveReturn": true,
+          "reconstructedReceipt": true,
+          "savedPending": false,
+          "occupiedMarkCount": 23,
+          "visited": [
+            "groundward-cylinder",
+            "seat",
+            "ninth-perch",
+            "projectioning-crossing",
+            "letter-cage",
+            "table",
+            "gallery-floor",
+            "rail",
+            "lanterning-passages"
+          ],
+          "continuedDocenting": true,
+          "finiteDoorPointer": false,
+          "mixingReadback": true,
+          "deliberateInput": "keyboard"
+        }
+      ]
+    }
+  ],
+  "qualification": "Steering and Tenth are an exact common signed chart comparison, independent of contemporary DOCENTING receipt integration. Responsive retest only adds failure state logging to the driver."
+}
