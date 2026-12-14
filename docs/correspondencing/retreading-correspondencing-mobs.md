@@ -10,6 +10,8 @@ Maintained record for **THIS ONE RE-STEPPING ROOM FOR CORRESPONDENCING MOBS** of
 
 **PRINT corrective check:** Before responding to PRINT, verify published commit, index and exact readback; return a compact summary and one copy-enabled exact commit-addressed URL. Full text only on express request. December 14 failure was application of existing training, not absence of authority. If publication or indexing fails, report the actual blocker, never substitute an unrequested full chat draft.
 
+**December 14 — Special Looming latticework RE-COMMISSIONING:** [Bill Eighteenth](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/85b7ba2e59d92fb83158d40db978f8e6596f9152/docs/correspondencing/bill-eighteenth-looming-latticework-special-recommissioning-2026-12-14.md). Human delivery pending. [Gobbs Weaving addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/686e3f6207386ecbf9008106e1edee3f9e0aa760/docs/correspondencing/gobbs-thirty-third-weaving-resounding-addendum-2026-12-14.md) Human confirms delivered. Curved Lily Pads backdrop and SEMANTICAL LOOM recovery; exact geometry remains subject to source recovery.
+
 ### First Lanterning — standing training
 
 - Read this entrance and the current Standing below before returning acceptance. Use the [protected morphology register](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) as a targeted lookup for unfamiliar or suspect wording. Recover referent and grammatical office before normalizing transcription. Never guess a correction.
