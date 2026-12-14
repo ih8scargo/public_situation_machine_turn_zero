@@ -1,0 +1,275 @@
+{
+  "entry": {
+    "commit": "a0d2a7d2128043508564d8f54ca5c4450aa989cd",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-eighteenth-conjoint-aligning-menting/entry.json"
+  },
+  "candidate": "f92034a9a51ec87b8ee30efec815108774a12718",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-eighteenth-conjoint-aligning-menting/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-eighteenth-conjoint-aligning-menting/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-eighteenth-conjoint-aligning-menting/re-commissioning.md",
+    "docs/engineering/hardening-appliance-hallway/bill-eighteenth-conjoint-aligning-menting/sections.svg",
+    "docs/engineering/hardening-appliance-hallway/handoffs/bill-eighteenth-aligning-menting-recommissioning.md"
+  ],
+  "executable": {
+    "commit": "fb64afe4789287271ce34316d3e68a94aafea95a",
+    "profile": "ordinary constitutional-succession and isolated N18 comparison"
+  },
+  "register": {
+    "commit": "f92034a9a51ec87b8ee30efec815108774a12718",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-011": {
+      "standing": "preserved",
+      "account": "HERE standing, sacral and differentiated hips retain the appointed source below the S-E-A-M."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Occupied support, loaded pressure-to-travel and first XT receiving evidence remain open in their separate appointed frames."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Four signed Cloth purchases, qualified rigid transport and the appointed SEVENTH comparison are retained."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Independent Eye and Projectioning Light preserve their registered origin, phase, finite control and closed refusal."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "The sampled N-to-M contact stands in its own model. The differentiated loops, material interval, Camera and fitted progression retain separate qualifications."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The second polygon is appointed in RE-STEPPING succession. Its prepared face is verified, and an occupied material transition retains separate authority."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Ordinary no-TURN PIVOTING and exact Return keep their observed scope."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Conditional Lanterning and ordinary SOUNDING stand; causal Bell and internal RE-SOUNDING have separate qualifications."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Authorized owner and separate draft-only agent custody retain exact signed source and revision."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Prepared Door, Floor and locative Confirmationing keep their signed offices and actual refusal."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The one authorized writer and exact origin remain in custody. The locality-TWO transaction binding remains a proposed successor."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Earline independently accounted for retained and current File, exact earlier pose and focus and unaltered TURN zero."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Appointed ONE extents retain their differentiated segmentationings. Particular signed faces and incidences are accounted for separately."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Gesture evidence is source- and unit-bound; capture and read-only restoration preserve current Standing."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Loaded transfer, occurring receiver, production cutover and final Human acceptance remain under separate gates."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Both ordinary chart read and the signed reciprocal YT office retain their exact identities; material face succession has its own witness."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Exact public incoming refs and authoritative source addresses were checked by anonymous Git transport. The new publication and hosted Gate are checked on push.",
+      "evidence": {
+        "commit": "f92034a9a51ec87b8ee30efec815108774a12718",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-eighteenth-conjoint-aligning-menting/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Reconciled Gobbs and Earline without rewriting their witnesses. The Human confirmed Earline\u2019s exact authenticated Gesture Ledger Return at b2b69a7c.",
+      "evidence": {
+        "commit": "f92034a9a51ec87b8ee30efec815108774a12718",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-eighteenth-conjoint-aligning-menting/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Recomputed the published Cushion and support operands, the discarded alignment miss, prepared polygon corners and opposite incidence, signed elevation and R62 landmarks. The annotated sections and citations passed static verification.",
+      "evidence": {
+        "commit": "f92034a9a51ec87b8ee30efec815108774a12718",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-eighteenth-conjoint-aligning-menting/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Live Cloud status verified the standing and isolated comparison SHAs. Ordinary and authenticated browser outcomes are inherited at exact scope; no new browser replay was necessary for this read-only reconciliation.",
+      "evidence": {
+        "commit": "f92034a9a51ec87b8ee30efec815108774a12718",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-eighteenth-conjoint-aligning-menting/README.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Scoped preflight verified unchanged adopted Register, application and assurance source with 137 closed dependencies.",
+      "evidence": {
+        "commit": "f92034a9a51ec87b8ee30efec815108774a12718",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-eighteenth-conjoint-aligning-menting/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Human issuance and Human Furnishing acceptance remain separate. This Return proposes Constructioning.",
+    "Candidate switch, occupied passage, consequential RE-STEP and RE-STOMPING, bodily Landinging and internal RE-SOUNDING retain separate authorities.",
+    "Registry succession and production cutover retain their separate authorities. Preserve ONE Appliance, ONE COB, ONE Bug-Eyed Aperture and authorized writing custody."
+  ]
+}
