@@ -3,11 +3,17 @@
     "commit": "4e72bf8d25bb3beaaf768ca5dd49484ef86999b1",
     "path": "docs/architecture/constitutional-invariants/rounds/gobbs-airiness-gauge/entry.json"
   },
-  "candidate": "d9555b76f79e4b74320baf1a946ec5a816c80028",
+  "candidate": "b8cb832a808e053b00f9e023beaf6145c70887c7",
   "changedPaths": [
     "assets/js/at-rest-bounded-furnishing.js",
     "docs/architecture/constitutional-invariants/rounds/gobbs-airiness-gauge/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-airiness-gauge/return.json",
+    "docs/architecture/inspectioning/README.md",
     "docs/engineering/hardening-appliance-hallway/entries/gobbs-airiness-gauge.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-airiness-gauge/README.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-airiness-gauge/browser.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-airiness-gauge/verification.md",
+    "docs/engineering/hardening-appliance-hallway/returns/gobbs-airiness-gauge.json",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
     "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
@@ -15,12 +21,12 @@
     "test/browser/appliance_constitutional_succession.mjs"
   ],
   "executable": {
-    "commit": "d9555b76f79e4b74320baf1a946ec5a816c80028",
+    "commit": "b8cb832a808e053b00f9e023beaf6145c70887c7",
     "profile": "constitutional-succession",
     "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
   },
   "register": {
-    "commit": "d9555b76f79e4b74320baf1a946ec5a816c80028",
+    "commit": "b8cb832a808e053b00f9e023beaf6145c70887c7",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -220,25 +226,25 @@
     },
     "independent": {
       "result": "passed",
-      "account": "The independent Eighteenth and Earline authority chain retains its prior tested scope through the pinned supplemental Return. No independent physical qualification is claimed for the Gauge.",
+      "account": "The ordinary reader carries Bill’s exact 68463a0b0292b716a74be571f4071d2977c7ef4f source findings, with the inherited Earline authority chain and exact physical Qualificationing boundaries.",
       "evidence": {
-        "commit": "aa03fbcbd64bd8f5d71610a3c0f59d22b380ec4b",
+        "commit": "4a9034f65810d4989aa7f69a7acb16f629fa7f0c",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-airiness-gauge/README.md"
       }
     },
     "local": {
       "result": "passed",
-      "account": "Pinned executable compilation and scoped ordinary and source checks. The standalone fixture limitation is recorded.",
+      "account": "The exact candidate passed compilation, asset build and nine scoped optical tests. Full predecessor results and the inherited standalone limitation are recorded.",
       "evidence": {
-        "commit": "aa03fbcbd64bd8f5d71610a3c0f59d22b380ec4b",
+        "commit": "4a9034f65810d4989aa7f69a7acb16f629fa7f0c",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-airiness-gauge/verification.md"
       }
     },
     "ordinary": {
       "result": "passed",
-      "account": "The existing ordinary Table Regards and Toy Box Gauge disclose the finite Bar, ordered EIGHTH registers, signed reciprocal read, and directed prospective Tail with exact nested Return in all three layouts. Physical qualification stays held.",
+      "account": "The three connected layouts read five source-bound EIGHTH terminals, the transverse frame and finite Bar, signed prior Eye projection with inverse, and exact nested Return. Actual projective and bodily Qualificationing remain held.",
       "evidence": {
-        "commit": "aa03fbcbd64bd8f5d71610a3c0f59d22b380ec4b",
+        "commit": "4a9034f65810d4989aa7f69a7acb16f629fa7f0c",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-airiness-gauge/browser.json"
       }
     },
