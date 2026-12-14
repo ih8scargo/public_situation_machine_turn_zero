@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Eighteenth · [Signed Pointer and responsive readback](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bac31a45f84ca28c3290b0d40665f308e21f8758/docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/pointer-readback.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-yellow-readback/return.json)
+
 Bill Eighteenth · [Consolidated contemporary de-confliction ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6f8584dab1be2888164352670a2d6b3728e45124/docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/README.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-yellow-ledger/return.json)
 
 Bill Eighteenth · [Immediate occupied Seat and SECOND XT de-confliction](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d7ac55bceb5525ad721d187862a06675948d7175/docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/first-xt-second-xt.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-yellow-first/return.json)
