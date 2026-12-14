@@ -33,6 +33,35 @@ try {
       const app = window.liveSocket.owner(el).getHook(el).appliance
       return {standing: app.context.standing, restep: app.context.restep, native: app.context.native_iii, view: app.aperture.dataset.view}
     })
+    const send = (event, data) => $("hook").evaluate((el, [event, data]) => new Promise(resolve => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      app.sendPreference(event, data, reply => {
+        if (reply.context) app.acceptReply({context: reply.context})
+        resolve(reply)
+      })
+    }), [event, data])
+    const savePending = async () => {
+      const operate = async (action, params, read) => {
+        const result = await send("at-rest-rooming-fashion", {action, ...params,
+          frame: read?.frame.identity, expected: read?.revision})
+        assert.ok(result.reading, result.refusal)
+        return result.reading
+      }
+      let read = await operate("read", {}, null)
+      for (const locality of ["one", "two"]) {
+        read = await operate("save", {locality, digest: read.stringRevision}, read)
+      }
+      read = await operate("pending", {locality: "two", draft: read.record.two.id}, read)
+      const pending = read.record.pending
+      read = await operate("elect", {pending: pending.id, receiver: pending.preparedReceiver}, read)
+      assert.equal(read.record.election.materialConfirmation, null)
+      return {id: pending.id, election: read.record.election.id, frame: read.frame.identity}
+    }
+    const opticalRegard = async pivot => {
+      const reply = await send("at-rest-native-iii", {action: "material-regard", pivot})
+      assert.ok(!reply.refusal, reply.refusal)
+      assert.equal(reply.context.restep.prepared.optical.pivot, pivot)
+    }
     const act = async name => {
       await action(name).waitFor()
       await action(name).press("Enter")
@@ -96,9 +125,19 @@ try {
     await expose("things")
     await $("choice-ninth-perch").press("Enter")
     await page.locator('#at-rest-aperture[data-selected="ninth-perch"]').waitFor()
+    const exercisePending = isolated && !touch
+    if (exercisePending) {
+      for (const step of ["successor", "lock", "confirm"]) await act(step)
+      await $("native-status").getByText(/Pocketing 2 confirmed/).waitFor()
+    }
     await author("The first signed draft.")
+    await opticalRegard(9)
+    const saved = exercisePending ? await savePending() : null
     await act("material-lock")
     await action("material-unlock").waitFor()
+    const settledView = () => canvas.evaluate(() => new Promise(resolve =>
+      requestAnimationFrame(() => requestAnimationFrame(resolve))))
+    await settledView()
     const before = await data()
     assert.equal(before.standing.turn, 0)
     assert.equal(before.restep.isolated, isolated)
@@ -127,6 +166,7 @@ try {
     assert.equal((await data()).standing.turn, 0)
     await $("understage").locator('[data-understage="return"]').press("Enter")
     await page.waitForFunction(() => !document.querySelector("#at-rest-understage").open)
+    await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, before.view)
     const returned = await data()
     assert.equal(returned.view, before.view)
     assert.equal(returned.restep.token, before.restep.token)
@@ -175,6 +215,11 @@ try {
     assert.equal(first.authored_origin.descriptor.id, "garden-notes")
     assert.deepEqual(first.reservation, before.restep.prepared.reservation)
     assert.ok(first.pointingable.point)
+    assert.equal(first.optical.pivot, 9)
+    assert.ok(first.optical.eye.direction)
+    assert.ok(first.marks.count)
+    assert.deepEqual(first.marks.road, first.reservation)
+    if (saved) assert.equal(first.saved_rooming.pending, saved.id)
     assert.equal((await data()).restep.token, null)
     const used = materialRequests.at(-1)
     assert.ok(used?.token && used?.from && used?.toward)
@@ -198,6 +243,7 @@ try {
       await $("choice-ninth-perch").press("Enter")
       await page.locator('#at-rest-aperture[data-selected="ninth-perch"]').waitFor()
       await author("The succeeding signed draft at the same Pocketing.")
+      await opticalRegard(17)
       await act("material-lock")
       await action("material-unlock").waitFor()
       const prepared = (await data()).restep.prepared
@@ -214,11 +260,18 @@ try {
       assert.equal(successor.transport.terminal.material, first.material)
       assert.equal(successor.transport.head.material, successor.material)
       assert.deepEqual(successor.transport.charts.A.terminal, first.pointingable.point)
+      assert.deepEqual(successor.prior_eye_to_tail.A.eye, first.optical.eye.origin)
+      assert.deepEqual(successor.prior_eye_to_tail.A.direction, first.optical.eye.direction)
+      assert.equal(successor.prior_eye_to_tail.source, first.optical.source)
+      assert.equal(successor.prior_eye_to_tail.predecessor, 1)
+      assert.ok(Math.abs(successor.prior_eye_to_tail.bearing) > 0)
+      assert.ok(successor.prior_eye_to_tail.inverseResidual < 1e-8)
     }
     evidence.push({viewport: [width, height], turn: first.turn, pocket: first.pocket,
       samePlane: true, exactSource: first.authored_origin.descriptor.id, repeatSafe: true,
       exactProspectiveReturn: true, reconstructedReceipt: true,
-      successorTurn: successor?.turn,
+      successorTurn: successor?.turn, savedPending: Boolean(saved),
+      optical: successor?.prior_eye_to_tail, occupiedMarkCount: first.marks.count,
       deliberateInput: width === 844 ? "keyboard" : touch ? "touch Monitor sweep" : "pointer Monitor sweep"})
     await page.close()
   }

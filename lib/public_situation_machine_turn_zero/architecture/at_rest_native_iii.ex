@@ -67,6 +67,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     end
   end
 
+  def operate(owner, cards, local, %{"action" => "door-sweep"} = params, selected) do
+    with [receiver | _] <- InauguralComingAboard.pockets(selected),
+         true <- params["door"] == selected && params["receiver"] == receiver["key"],
+         true <- InauguralComingAboard.upward?(params["from"], params["toward"]),
+         door when is_map(door) <-
+           Enum.find(ResponsiveApproach.source()["doors"], &(&1["id"] == selected)),
+         true <- on_door?(params["contact"], door["points"]) do
+      operate(owner, cards, local, %{"action" => "door"}, selected)
+    else
+      _ ->
+        {:error,
+         "Begin the upward approach within the elected finite Door and its signed receiver."}
+    end
+  end
+
   def operate(owner, cards, _local, %{"action" => "door"}, selected) do
     with {id, [_ | _]} <- {selected, InauguralComingAboard.pockets(selected)},
          %{"floorSource" => _, "thresholdSource" => _} <- ResponsiveApproach.rooming(id),
@@ -214,6 +229,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     do: {:error, "Confirmationing needs the current unused LOCK on the originating Face."}
 
   def operate(_, _, _, _, _), do: {:error, "This occasion has no appointed native III operation."}
+
+  defp on_door?([x, y, z] = point, [a, b, _, d])
+       when is_number(x) and is_number(y) and is_number(z) do
+    alias PublicSituationMachineTurnZero.Workshop.MaterialRibbon, as: Geometry
+    u = Geometry.sub(b, a)
+    v = Geometry.sub(d, a)
+    delta = Geometry.sub(point, a)
+    shares = Enum.map([u, v], &(Geometry.dot(delta, &1) / Geometry.dot(&1, &1)))
+    [across, up] = shares
+    reconstructed = Geometry.add(Geometry.scale(u, across), Geometry.scale(v, up))
+
+    Enum.all?(shares, &(&1 >= -1.0e-7 and &1 <= 1.0000001)) &&
+      Geometry.norm(Geometry.sub(reconstructed, delta)) < 1.0e-6
+  end
+
+  defp on_door?(_, _), do: false
 
   defp advance(owner, cards, operation, data) do
     with {:ok, %{"folder" => %{"id" => holding}}} <- Grounding.read(owner),

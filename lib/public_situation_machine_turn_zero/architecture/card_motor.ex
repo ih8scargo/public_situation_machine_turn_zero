@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   @moduledoc "Signed inherited Card faces and the non-consequential personal Theatre register."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AuthoredMarkAddresses,
     AnchoredProjectioning,
     Bearingings,
     CardRelationings,
@@ -28,6 +29,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     TwoArrows,
     TraversalingPurchase
   }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, norm: 1]
 
   @path Path.expand("../../../priv/grounding/twentieth/card-sources.json", __DIR__)
   @filing_path Path.expand("../../../priv/grounding/eighteenth/configurationings.json", __DIR__)
@@ -624,6 +627,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     witness =
       Map.merge(witness, %{
         "opticalPurchase" => proposal["opticalPurchase"],
+        "priorEyeToTail" => prior_eye_to_tail(prior, turn),
+        "authoredMarks" =>
+          AuthoredMarkAddresses.bind(
+            FurnishingSurface.read(previous)["authoredMarks"],
+            road,
+            witness["predecessor"]
+          ),
         "receivingFitment" => fitment,
         "regardingClasp" => proposal["regardingClasp"],
         "interpolation" => proposal["ordinaryInterpolation"],
@@ -651,6 +661,51 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     update_in(next, ["traversaling_purchase", "turns"], fn turns ->
       List.update_at(turns, -1, &Map.put(&1, "reciprocalSuccession", witness))
     end)
+  end
+
+  defp prior_eye_to_tail(prior, turn) do
+    optical = get_in(prior, ["reciprocalSuccession", "opticalPurchase"])
+
+    with %{
+           "source" => source,
+           "eye" => %{"origin" => origin, "direction" => direction},
+           "pocket" => pocket,
+           "address" => address
+         } <- optical,
+         %{"corners" => corners} <- turn["plane"] do
+      point = &CardRelationings.point(&1, "B")
+      vector = fn delta -> sub(point.(delta), point.([0, 0, 0])) end
+      tail = ConstitutionalAlignment.terminal(turn)
+      a = ProjectioningManifold.incidence(corners, origin, direction)
+
+      b =
+        ProjectioningManifold.incidence(
+          Enum.map(corners, point),
+          point.(origin),
+          vector.(direction)
+        )
+
+      %{
+        "source" => source,
+        "predecessor" => prior["index"],
+        "pocket" => pocket,
+        "address" => address,
+        "bearing" => prior["bearing"],
+        "successor" => turn["index"],
+        "A" => %{"eye" => origin, "direction" => direction, "tail" => tail, "incidence" => a},
+        "B" => %{
+          "eye" => point.(origin),
+          "direction" => vector.(direction),
+          "tail" => point.(tail),
+          "incidence" => b
+        },
+        "tailResidualA" => if(a && tail, do: norm(sub(a.point, tail))),
+        "inverseResidual" =>
+          if(a && b, do: norm(sub(CardRelationings.native_point(b.point, "B"), a.point)))
+      }
+    else
+      _ -> nil
+    end
   end
 
   defp ordinary_needles(prior, turn) do

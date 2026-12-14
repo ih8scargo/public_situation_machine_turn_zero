@@ -77,6 +77,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
         "two" => saved["two"],
         "pending" => saved["pending"],
         "election" => saved["election"],
+        "lastAcquisition" => saved["lastAcquisition"],
         "agentDrafts" =>
           saved
           |> Map.get("agentDrafts", %{})
@@ -125,6 +126,77 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
   def draft_binding(cards) do
     cards |> FurnishingSurface.read() |> Map.take(~w(text draftSource draftRegion)) |> key()
   end
+
+  def admit_sweep(frame, saved, cards, proposal, ticket) do
+    binding = draft_binding(cards)
+    authored = FurnishingSurface.read(cards)["draftSource"]
+    prior = frame["antecedent"]
+    pocket = proposal["pocket"]
+    address = proposal["address"]
+
+    with %{
+           "pending" => %{
+             "id" => pending,
+             "binding" => ^binding,
+             "turn" => turn,
+             "digest" => digest,
+             "preparedReceiver" => ^pocket,
+             "address" => ^address,
+             "headComputation" => %{"comparisonReceipt" => head}
+           },
+           "two" => %{
+             "binding" => ^binding,
+             "authored" => %{"path" => path, "descriptor" => descriptor}
+           },
+           "election" => %{
+             "id" => election,
+             "receiver" => ^pocket,
+             "address" => ^address,
+             "predecessor" => predecessor,
+             "pinReference" => pin,
+             "materialConfirmation" => nil,
+             "tailComputation" => %{"headComparison" => compared_head}
+           }
+         } <- saved,
+         %{"path" => ^path, "descriptor" => ^descriptor} <- authored,
+         true <-
+           ((is_binary(head) and compared_head == head and turn == prior["turn"] and
+               turn == proposal["from"]) &&
+              digest == proposal["draftDigest"]) and predecessor == frame["anchor"],
+         %{"frame" => identity, "pending" => ^pending, "election" => ^election, "pin" => ^pin} <-
+           ticket,
+         true <- identity == frame["identity"] do
+      {:ok,
+       %{
+         "frame" => identity,
+         "pending" => pending,
+         "election" => election,
+         "pin" => pin,
+         "head" => head,
+         "receiver" => pocket,
+         "address" => address,
+         "authoredRevision" => digest,
+         "holding" => frame["holding"],
+         "predecessor" => prior
+       }}
+    else
+      _ ->
+        {:error,
+         "Recover the matching saved ROOMING election, Head, File and signed material LOCK."}
+    end
+  end
+
+  def consume_sweep(lane, %{"frame" => identity, "pending" => pending} = admission, turn) do
+    update_in(lane, ["roomingFashion", identity], fn saved ->
+      saved
+      |> Map.drop(~w(pending election))
+      |> Map.update("revision", 1, &(&1 + 1))
+      |> Map.update("consumed", %{pending => turn}, &Map.put(&1, pending, turn))
+      |> Map.put("lastAcquisition", Map.put(admission, "turn", turn["index"]))
+    end)
+  end
+
+  def consume_sweep(lane, nil, _turn), do: lane
 
   def pending_release?(saved, command) do
     case saved["pending"] do

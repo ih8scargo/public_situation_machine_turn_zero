@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AnchoredProjectioning,
+    AuthoredMarkAddresses,
     Bearingings,
     CardRelationings,
     CardThreshold,
@@ -113,7 +114,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         |> bind_ordinary_draft(cards, state["text"])
         |> bind_draft_source(data)
 
-      furnished = store(cards, next)
+      ledger =
+        AuthoredMarkAddresses.revise(
+          text,
+          state["authoredMarks"],
+          next["draftRegion"],
+          next["draftSource"]
+        )
+
+      furnished = store(cards, Map.put(next, "authoredMarks", ledger))
 
       furnished =
         if get_in(cards, ["inaugural_coming_aboard", "phase"]) == "confirmed" &&
@@ -813,6 +822,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
         cards,
         Map.merge(read(cards), %{
           "text" => "",
+          "authoredMarks" => nil,
           "sourceMaterial" => nil,
           "image" => nil,
           "fourElection" => nil,

@@ -726,6 +726,7 @@ class Aperture {
     this.cancelOnOnDrag()
     this.cancelRehearsalGesture()
     this.cancelRestepGesture()
+    this.cancelDoorGesture()
     this.cancelInscription()
     const ids = [...this.contacts.keys()]
     for (const contact of this.contacts.values()) clearTimeout(contact.disclosure)
@@ -1766,7 +1767,7 @@ class Aperture {
 
   pointer(event) {
     if (event.type === "pointerdown") this.roundabout?.release()
-    if (this.restepGesture(event) || this.purchaseOnOn(event)) return
+    if (this.doorGesture(event) || this.restepGesture(event) || this.purchaseOnOn(event)) return
     const purchased = !this.architecture && (this.ribbonPreview ? this.purchaseRibbon(event) : this.purchaseNinth(event))
     if (purchased || this.rehearseGesture(event)) return
     const {pointerId: id, clientX: x, clientY: y} = event
@@ -3026,12 +3027,56 @@ class Aperture {
     if (!this.understagePrior) this.openUnderstage(room.querySelector("summary"))
     if (action === "cross") return this.select("projectioning-crossing")
     if (action === "draft") return this.element("draft-edit").click()
+    if (action === "material-regard") return this.nativeAction(action, {
+      pivot: this.element("purchase-pivot").valueAsNumber
+    })
     this.element("architecture").open = true
     if (action === "optics") return this.architectureAction("open", "glass")
     this.architectureAction("open", "framing", "diorama", undefined, () => {
       if (action === "seat") this.architectureAction("framing-seat")
       else this.furnishingAction("furnishing-open", action)
     })
+  }
+
+  cancelDoorGesture() {
+    const contact = this.doorContact
+    if (!contact) return
+    this.doorContact = null
+    if (this.aperture.hasPointerCapture(contact.id)) this.aperture.releasePointerCapture(contact.id)
+  }
+
+  doorGesture(event) {
+    const {type, pointerId: id} = event
+    const contact = this.doorContact
+    const context = this.context
+    const selected = context?.selected
+    const rect = this.canvas.getBoundingClientRect()
+    const point = () => [600 * (event.clientX - rect.left) / rect.width, 600 * (event.clientY - rect.top) / rect.height]
+
+    if (contact) {
+      if (id !== contact.id || type === "pointermove") return true
+      this.cancelDoorGesture()
+      if (type === "pointerup" && contact.context === context) {
+        const toward = point()
+        if (Math.hypot(toward[0] - contact.from[0], toward[1] - contact.from[1]) > 5) {
+          this.nativeAction("door-sweep", {...contact.binding, from: contact.from, toward})
+        }
+      }
+      return true
+    }
+
+    if (type !== "pointerdown" || !event.isPrimary || event.button !== 0 || event.target !== this.canvas ||
+        !selected?.door_receiver || !["within", "rooming"].includes(this.native.phase) ||
+        this.architecture || this.roomingRegard || !this.hitIds(event).includes(selected.id)) return false
+
+    const hit = this.ray.intersectObject(this.meshes.get(selected.id), true)[0]
+    if (!hit) return false
+    this.doorContact = {
+      id, context, from: point(),
+      binding: {door: selected.id, source: selected.source, receiver: selected.door_receiver, contact: hit.point.toArray()}
+    }
+    this.aperture.setPointerCapture(id)
+    return true
   }
 
   cancelRestepGesture() {
@@ -3244,7 +3289,9 @@ class Aperture {
         : acquired ? `Acquired at TURN ${acquired.turn} · Tail furnishes the next Pointingable Thing` : ""
       localSource.textContent = [
         anchor, source?.label,
-        interval && `Registered Road interval ${interval}`
+        interval && `Registered Road interval ${interval}`,
+        Number.isInteger(prepared?.mark_count) && `${prepared.mark_count} occupied authored addresses`,
+        acquired?.marks && `${acquired.marks.count} acquired authored addresses`
       ].filter(Boolean).join(" · ")
     }
     panel.dataset.phase = native.phase

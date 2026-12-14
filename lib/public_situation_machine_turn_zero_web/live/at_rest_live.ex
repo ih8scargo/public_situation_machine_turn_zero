@@ -705,7 +705,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   def handle_event("at-rest-native-iii", %{"action" => action} = params, socket)
-      when action in ["material-lock", "restep-sweep", "material-unlock"] do
+      when action in ["material-lock", "restep-sweep", "material-unlock", "material-regard"] do
     socket = refresh_context(socket)
     %{owner: owner, cards: cards, holding: holding, restep_lock: held} = socket.assigns
 
@@ -717,6 +717,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
           "material-unlock" ->
             {:ok, nil}
+
+          "material-regard" ->
+            with {:ok, _} <- AtRestRestep.regard(owner, cards, holding, params["pivot"]),
+                 do: {:ok, nil}
 
           "restep-sweep" ->
             with {:ok, _} <- AtRestRestep.sweep(owner, cards, holding, held, params),
@@ -740,7 +744,15 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     if current_packet?(socket, params) do
       %{owner: owner, cards: cards, native_iii: local, address: selected} = socket.assigns
 
-      case AtRestNativeIII.operate(owner, cards, local, params, selected) do
+      result =
+        if params["action"] == "door-sweep" &&
+             params["source"] != get_in(socket.assigns.context, [:selected, :source]) do
+          {:error, "Recover the signed native Door source."}
+        else
+          AtRestNativeIII.operate(owner, cards, local, params, selected)
+        end
+
+      case result do
         {:ok, next} ->
           socket = socket |> assign(:native_iii, next) |> refresh_context()
           {:reply, %{context: socket.assigns.context}, socket}
@@ -1846,7 +1858,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           |> Map.put(:groundward, perch_groundward(owner, standing, readback.turn))
 
         thing ->
-          Map.take(thing, [:id, :source, :standing, :origin, :registration])
+          reading = Map.take(thing, [:id, :source, :standing, :origin, :registration])
+
+          case InauguralComingAboard.pockets(thing.id) do
+            [receiver | _] -> Map.put(reading, :door_receiver, receiver["key"])
+            _ -> reading
+          end
       end
 
     # LiveView scope and receiver revision identify the existing owner context.

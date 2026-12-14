@@ -606,7 +606,18 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     with {:ok, id} <- owner_id(owner), do: Phoenix.PubSub.subscribe(PubSub, "card-motor:" <> id)
   end
 
-  def card_event(owner, role, operation, data, inherited) when role in [:ft, :tf] do
+  def ordinary_sweep(owner, data, cards) do
+    if PublicSituationMachineTurnZero.Architecture.AtRestRestep.synthetic?() do
+      card_event(owner, :ft, "surface_open", data, cards, :ordinary_sweep)
+    else
+      {:error, "Consequential RE-STEPPING is HELD."}
+    end
+  end
+
+  def card_event(owner, role, operation, data, inherited) when role in [:ft, :tf],
+    do: card_event(owner, role, operation, data, inherited, :ordinary)
+
+  defp card_event(owner, role, operation, data, inherited, channel) do
     with {:ok, id} <- owner_id(owner) do
       result =
         Repo.transaction(fn ->
@@ -635,7 +646,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                 role,
                 operation,
                 data,
-                {identity, owner_scope}
+                {identity, owner_scope, channel}
               )
             end
           else
@@ -667,10 +678,11 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          role,
          operation,
          data,
-         {identity, owner_scope}
+         {identity, owner_scope, channel}
        ) do
     with :ok <- expected_motor_sequence(cards, data),
-         :ok <- rooming_release(lane, cards, holding, owner_scope, operation, data),
+         {:ok, pending} <-
+           rooming_release(lane, cards, holding, owner_scope, operation, data, channel),
          {:ok, origin} <-
            acquisition_origin(cards, lane, scope, holding, identity, owner_scope, data, id),
          {:ok, evidence} <-
@@ -678,7 +690,9 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          {:ok, next} <-
            CardMotor.command(cards, role, operation, Map.put(evidence, "holding", holding)),
          {:ok, next} <- AuthoredOrigin.bind(next, origin, identity),
+         next = bind_rooming_receipt(next, pending),
          now = DateTime.utc_now(),
+         lane = RoomingFashion.consume_sweep(lane, pending, TheatreStanding.current_turn(next)),
          recorded = Continuity.motor(lane, role, operation, next, now),
          {:ok, lanes} <-
            preserve_ordinary(
@@ -723,7 +737,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   defp acquisition_origin(_, _, _, _, _, _, _, _), do: {:ok, nil}
 
-  defp rooming_release(lane, cards, holding, owner_scope, operation, data)
+  defp rooming_release(lane, cards, holding, owner_scope, operation, data, channel)
        when operation in ["ordinary_unbutton", "ordinary_release", "surface_open"] do
     with {:ok, frame} <- RoomingFashion.frame(cards, holding, owner_scope),
          %{} = saved <- get_in(lane, ["roomingFashion", frame["identity"]]),
@@ -731,18 +745,40 @@ defmodule PublicSituationMachineTurnZero.Grounding do
            (operation == "surface_open" and
               get_in(saved, ["pending", "binding"]) == RoomingFashion.draft_binding(cards)) or
              RoomingFashion.pending_release?(saved, data) do
-      if operation == "surface_open",
-        do:
+      case {operation, channel} do
+        {"surface_open", :ordinary_sweep} ->
+          RoomingFashion.admit_sweep(
+            frame,
+            saved,
+            cards,
+            FurnishingSurface.ordinary_proposal(cards),
+            data["pending_rooming"]
+          )
+
+        {"surface_open", _} ->
           {:error,
-           "The elected ROOMING material remains held for same-Pocketing Confirmationing."},
-        else:
+           "The elected ROOMING material remains held for same-Pocketing Confirmationing."}
+
+        _ ->
           {:error, "UN-BUTTONING is premature before the particular Pocketing Confirmationing."}
+      end
     else
-      _ -> :ok
+      _ ->
+        if channel == :ordinary_sweep && is_map(data["pending_rooming"]),
+          do: {:error, "The saved ROOMING election has changed."},
+          else: {:ok, nil}
     end
   end
 
-  defp rooming_release(_, _, _, _, _, _), do: :ok
+  defp rooming_release(_, _, _, _, _, _, _), do: {:ok, nil}
+
+  defp bind_rooming_receipt(cards, nil), do: cards
+
+  defp bind_rooming_receipt(cards, pending) do
+    update_in(cards, ["traversaling_purchase", "turns"], fn turns ->
+      List.update_at(turns, -1, &put_in(&1, ["reciprocalSuccession", "savedRooming"], pending))
+    end)
+  end
 
   defp expected_motor_sequence(cards, %{"expected_sequence" => sequence}) do
     if cards["sequence"] == sequence,

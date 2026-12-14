@@ -44,14 +44,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
            ),
          {:ok, prospect} <- eligibility(staged, holding),
          true <- FurnishingSurface.ordinary_ready?(staged, prospect) do
-      {:ok, %{token: Ecto.UUID.generate(), command: command(staged, holding, prospect)}}
+      {:ok,
+       %{
+         token: Ecto.UUID.generate(),
+         command: command(staged, holding, prospect),
+         pending: pending_ticket(owner, holding, staged)
+       }}
     else
       {:error, _} = error -> error
       _ -> {:error, "The signed authored prospect has no eligible material approach."}
     end
   end
 
-  def sweep(owner, cards, holding, %{token: token, command: held}, %{
+  def regard(owner, cards, holding, pivot) do
+    with {:ok, plan} <- eligibility(cards, holding) do
+      Grounding.card_event(
+        owner,
+        :ft,
+        "ordinary_regarding",
+        %{
+          "action" => "point",
+          "along" => 0,
+          "address" => plan["address"],
+          "pivot" => pivot,
+          "occasion" => FurnishingSurface.ordinary_occasion(cards),
+          "expected_holding" => holding,
+          "expected_sequence" => cards["sequence"]
+        },
+        cards
+      )
+    end
+  end
+
+  def sweep(owner, cards, holding, %{token: token, command: held, pending: pending}, %{
         "token" => token,
         "face" => "A",
         "from" => from,
@@ -61,7 +86,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       with {:ok, prospect} <- eligibility(cards, holding),
            ^held <- command(cards, holding, prospect),
            :ok <- released() do
-        Grounding.card_event(owner, :ft, "surface_open", held, cards)
+        Grounding.ordinary_sweep(owner, Map.put(held, "pending_rooming", pending), cards)
       else
         {:error, _} = error -> error
         _ -> {:error, @stale}
@@ -95,7 +120,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
              plane: Map.take(plan["plane"], ~w(center basis corners)),
              head: string["head"],
              tail: string["tail"],
-             reservation: Map.take(road, ~w(registration interval developed))
+             reservation: Map.take(road, ~w(registration interval developed)),
+             optical: plan["opticalPurchase"],
+             mark_count: get_in(FurnishingSurface.read(cards), ["authoredMarks", "count"])
            }, token}
 
         _ ->
@@ -115,6 +142,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
             material: receipt["material"],
             draft_revision: receipt["revision"],
             authored_origin: receipt["authoredOrigin"],
+            saved_rooming: receipt["savedRooming"],
+            optical: receipt["opticalPurchase"],
+            prior_eye_to_tail: receipt["priorEyeToTail"],
+            marks: receipt["authoredMarks"],
             tail: get_in(receipt, ["headTail", "tail"]),
             pointingable: get_in(receipt, ["needles", "toward"]),
             transport: TerminalBearinging.read(cards),
@@ -153,6 +184,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       "expected_sequence" => cards["sequence"],
       "ordinary_source" => FurnishingSurface.read(cards)["draftSource"]
     }
+  end
+
+  defp pending_ticket(owner, holding, cards) do
+    binding = PublicSituationMachineTurnZero.Architecture.RoomingFashion.draft_binding(cards)
+
+    case Grounding.rooming_fashion(owner, holding, "read", nil) do
+      {:ok,
+       %{
+         "frame" => %{"identity" => id},
+         "record" => %{
+           "pending" => %{"id" => pending, "binding" => ^binding},
+           "election" => %{"id" => election, "pinReference" => pin}
+         }
+       }} ->
+        %{"frame" => id, "pending" => pending, "election" => election, "pin" => pin}
+
+      _ ->
+        nil
+    end
   end
 
   defp released, do: if(synthetic?(), do: :ok, else: {:error, @held})
