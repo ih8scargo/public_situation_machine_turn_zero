@@ -2,6 +2,10 @@
 
 The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md) remain the source index and acquired history. An entry is a small scoped record in `entries/<name>.json` inside this Hallway. A Return goes in `returns/<name>.json`. Create a record when there is an actual charge. The [illustrated entry](entry-example.json) points to existing shell sources and is a rehearsal for the format. It grants no authority for a new Installation.
 
+## Earline · Continuing Thirty-Third
+
+[Independent intake toward Bill and Gobbs](../../architecture/inspectioning/earline-next-standing/thirty-third-conjoint-intake.md) pins the DOCENTING candidate, scope and first actionable Return and signed receiver questions.
+
 ## Earline · Human Furnishing and Computational Economy
 
 [Measured Human Furnishing and Computational Economy](../../architecture/inspectioning/earline-next-standing/human-furnishing-economy.md) supplies exact successor responsive witnesses, existing signed-reference savings, and the smallest native Return and constituent work toward Gobbs. [Measured evidence](../../architecture/inspectioning/earline-next-standing/economy-results.json)
