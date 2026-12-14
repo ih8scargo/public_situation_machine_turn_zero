@@ -154,7 +154,7 @@
   },
   "precommit": {
     "source": "f860a28201be422e84a5d3b267379c61a511558b",
-    "result": "running"
+    "result": "580 tests, 0 failures, 1 skipped"
   },
   "historicalRequirements": {
     "commit": "93caf75ecd1dca6981ed7a83b95364f9d067280c",
@@ -166,5 +166,17 @@
     "Bill": "72e1f1447212919d51a3905e8daea16a502d6e97",
     "Earline": "24247c99660749bb90e50db6e777b02fe9f2e256"
   },
-  "release": "The positive material receipts belong to the disposable synthetic database and Cabinet. All standing Appliance holds continue."
+  "release": "The positive material receipts belong to the disposable synthetic database and Cabinet. All standing Appliance holds continue.",
+  "javascript": {
+    "source": "f860a28201be422e84a5d3b267379c61a511558b",
+    "tests": 272,
+    "pass": 272,
+    "fail": 0,
+    "skipped": 0
+  },
+  "publishedHeldReturn": {
+    "commit": "ac7c4101ab41fe99f0b779015bfa6cedacbc2ada",
+    "hostedInvariantsRun": 49374063376,
+    "result": "success"
+  }
 }
