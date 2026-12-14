@@ -32,6 +32,20 @@
     #at-rest-docenting select { max-inline-size: 100%; }
     #at-rest-docenting button { touch-action: manipulation; }
 
+    #at-rest-docenting [data-ground-plate-image] {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #152832;
+      border: 1px solid var(--rule);
+      border-radius: .3rem;
+    }
+
+    #at-rest-docenting [data-ground-plate-details] {
+      overflow: auto;
+      max-block-size: 12rem;
+    }
+
     #at-rest-understage[open] {
       max-block-size: min(43dvh, 27rem);
       overflow-y: auto;
@@ -125,6 +139,9 @@
           <p data-docent-status role="status"></p>
           <p data-docent-source></p>
           <p data-docent-standing aria-live="polite"></p>
+          <p data-docent-material-source></p>
+          <p data-docent-receiving></p>
+          <p data-docent-handle></p>
           <div class="at-rest-theatre-controls">
             <button type="button" data-docent="next">Accompany the COB</button>
             <label>Regard a locality <select aria-label="Storybooking locality"></select></label>
@@ -134,16 +151,44 @@
           </div>
           <div class="at-rest-theatre-controls">
             <button type="button" data-docent="office" hidden></button>
+            <button type="button" data-docent="doll" hidden>Regard the Doll’s Stitching carrier</button>
             <button type="button" data-docent="gauge" hidden>Regard the Gauge from FIVE</button>
             <button type="button" data-docent="needle" hidden>Regard the Needle and signed Footings</button>
             <button type="button" data-docent="rising" hidden>Regard acquired rising material</button>
             <button type="button" data-docent="glass" hidden>Regard the filed Eye at the finite Glass</button>
             <button type="button" data-docent="file">Elect the signed File for Furnishing</button>
+            <button type="button" data-docent="plate">Regard the Groundward conjoint plate</button>
             <button type="button" data-docent="lock">LOCK the elected Projectioning Cross</button>
             <button type="button" data-docent="restep-accessible">RE-STEP · Downward Sweep TOWARD HERE</button>
             <button type="button" data-docent="reclasp-unstaged">RE-CLASP without material</button>
           </div>
           <p data-docent-geometry></p>
+          <details>
+            <summary>PENDING UN-BUTTONING</summary>
+            <p data-docent-eligible></p>
+            <button type="button" data-docent="buttoning">BUTTONING · ADVANCE through the existing RE-STEP</button>
+          </details>
+          <details data-docent-plate>
+            <summary>Groundward UPSTANDING</summary>
+            <div class="at-rest-theatre-controls">
+              <button type="button" data-ground-plate-chart="A">View A</button>
+              <button type="button" data-ground-plate-chart="B">View B</button>
+              <button type="button" data-ground-plate-close>Return to the native Regard</button>
+            </div>
+            <p data-ground-plate-status role="status"></p>
+            <svg
+              data-ground-plate-image
+              viewBox="0 0 560 372"
+              role="img"
+              aria-label="Signed Groundward plan"
+            ></svg>
+            <div data-ground-plate-localities class="at-rest-theatre-controls"></div>
+            <div data-ground-plate-offices></div>
+            <details>
+              <summary>Signed sources and receiving frames</summary>
+              <pre data-ground-plate-details tabindex="0"></pre>
+            </details>
+          </details>
           <details data-docent-pointer hidden>
             <summary>Inherited Pointer and SEVENTH reservation</summary>
             <p>

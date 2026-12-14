@@ -1121,6 +1121,36 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-groundward-plate", %{"chart" => chart} = params, socket)
+      when chart in ["A", "B"] do
+    socket = refresh_context(socket)
+
+    if socket.assigns.succession && current_packet?(socket, params) &&
+         params["source"] == get_in(socket.assigns.context, [:selected, :source]) do
+      plate = PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding.plate(chart)
+      {:reply, %{plate: plate}, socket}
+    else
+      {:reply, %{refusal: "Recover the current signed Groundward plate locality."}, socket}
+    end
+  end
+
+  def handle_event(
+        "at-rest-docenting-restore",
+        %{"address" => address, "source" => source} = params,
+        socket
+      )
+      when is_binary(address) and is_binary(source) do
+    socket = refresh_context(socket)
+
+    with true <- socket.assigns.succession && current_packet?(socket, params),
+         %{source: ^source} = native <- socket.assigns.sources[address] do
+      elect(socket, native)
+    else
+      _ ->
+        {:reply, %{refusal: "The signed prior Docenting source could not be restored."}, socket}
+    end
+  end
+
   def handle_event("at-rest-docenting-clear", params, socket) do
     if socket.assigns.succession && current_packet?(socket, params) do
       socket = socket |> assign(:address, nil) |> refresh_context()

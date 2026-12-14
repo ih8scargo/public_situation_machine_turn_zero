@@ -1,4 +1,5 @@
 import {Box3, Vector3} from "three"
+import {GroundwardPlate} from "./at-rest-groundward-plate"
 import {discard, stroke} from "./at-rest-architecture"
 
 const localities = [
@@ -35,6 +36,8 @@ export class AtRestDocenting {
   constructor(appliance, panel) {
     this.appliance = appliance
     this.panel = panel
+    this.plate = new GroundwardPlate(appliance, panel.querySelector("[data-docent-plate]"),
+      target => this.selectThing(target, true))
     this.choices = panel.querySelector("select")
     this.choices.replaceChildren(...localities.map(({id, title}) => new Option(title, id)))
     const control = event => event.target.closest("button[data-docent]:not(:disabled)")
@@ -80,20 +83,29 @@ export class AtRestDocenting {
 
   snapshot(focus = document.activeElement) {
     const {model, selected, isolated} = this.appliance
-    return {view: {...model.view, center: model.view.center.clone()}, selected, isolated, focus, index: this.index}
+    return {view: {...model.view, center: model.view.center.clone()}, selected,
+      source: this.appliance.context?.selected?.source, isolated, focus, index: this.index}
   }
 
   operate(action, button) {
     if (this.busy) return
     if (action === "return") return this.leave()
-    if (action === "back" && this.history?.length) return this.restore(this.history.pop())
+    if (action === "back" && this.history?.length) {
+      return this.restore(this.history.at(-1), () => {
+        this.history.pop()
+        this.render()
+      })
+    }
     const app = this.appliance
     if (action === "file") return this.openFile()
+    if (action === "plate") return this.plate.open()
+    if (action === "buttoning") return app.nativeAction("restep-accessible")
     if (action === "lock" || action === "restep-accessible" || action === "reclasp-unstaged") {
       return app.nativeAction(action === "lock" ? "material-lock" : action)
     }
     if (action === "office" && this.index !== undefined) return this.openOffice(localities[this.index].office)
     if (action === "gauge") return this.selectThing("gauge", true)
+    if (action === "doll") return this.selectThing("doll-source", true)
     if (action === "glass") return this.regardGlass()
     if (action === "rising") return this.regardRising()
     if (action === "needle") return this.openNeedle()
@@ -162,17 +174,24 @@ export class AtRestDocenting {
       else this.element("subject").focus({preventScroll: true})
       onRestore?.()
     }
-    if (prior.selected) this.selectThing(prior.selected, false, finish)
-    else {
-      this.busy = true
-      this.render()
-      app.sendPreference("at-rest-docenting-clear", {}, reply => {
-        this.busy = false
-        app.acceptReply(reply)
-        if (!reply.refusal && !app.selected) finish()
-        else this.render()
-      })
+    if (app.roomingRegard) {
+      this.element("status").textContent = "Return from the interior ROOMING Regard before restoring another locality."
+      return
     }
+    this.busy = true
+    this.render()
+    const event = prior.selected ? "at-rest-docenting-restore" : "at-rest-docenting-clear"
+    const packet = prior.selected ? {address: prior.selected, source: prior.source} : {}
+    app.sendPreference(event, packet, reply => {
+      this.busy = false
+      app.acceptReply(reply)
+      if (!reply.refusal && app.selected === prior.selected &&
+          app.context?.selected?.source === prior.source) finish()
+      else {
+        this.render()
+        this.element("status").textContent = reply.refusal ?? "The prior signed Regard is still available to retry."
+      }
+    })
   }
 
   leave(onReturn) {
@@ -215,7 +234,11 @@ export class AtRestDocenting {
             else this.element("status").textContent = "Elect the authorized File and signed Pocketing before furnishing on the Slate."
           })
         })
-      case "rooming": return this.selectThing("ROOMING/01", true, () => this.openDisclosure("native-iii"))
+      case "rooming": {
+        const door = this.roomingDoor
+        if (!door) return this.openDisclosure("native-iii")
+        return this.selectThing(door, true, () => this.openDisclosure("native-iii"))
+      }
       case "five": return this.selectThing("reciprocal-five", true)
       case "sounding": return this.openDisclosure("sounding")
       default: return app.understageAction(office)
@@ -272,7 +295,24 @@ export class AtRestDocenting {
   render() {
     const app = this.appliance
     const stop = localities[this.index]
-    const {selected, restep, standing} = app.context ?? {}
+    const {selected, restep, standing, native_iii: native} = app.context ?? {}
+    if (selected?.id?.startsWith("ROOMING/")) this.roomingDoor = selected.id
+    this.roomingDoor ??= native?.receipt?.door
+    this.plate.sync()
+    const coursing = restep?.prepared?.groundward ?? restep?.acquired?.groundward
+    const pointer = coursing?.pointer
+    const receiving = coursing?.receiving
+    const handle = restep?.acquired?.groundward?.handle
+    this.element("material-source").textContent = pointer?.file
+      ? `File File ${pointer.file.label ?? pointer.file.id} · ${pointer.file.source} · ${pointer.file.revision} · ${pointer.term} · ${pointer.cage.length} accepted Cage addresses · Pointer extent ${pointer.preparedSeventh.developed.toFixed(9)}`
+      : (pointer?.status ?? "")
+    this.element("receiving").textContent = receiving
+      ? `${receiving.pocket} · View ${receiving.chart} ${receiving.purpose} · ${receiving.source}`
+      : ""
+    this.element("handle").textContent = handle ? `${handle.handedness} ${handle.office} TURN ${handle.turn}.` : ""
+    this.element("eligible").textContent = restep?.pending_buttoning
+      ? "The elected PENDING UN-BUTTONING is bound to this Cross LOCK. ADVANCING-MENTING acts through the existing RE-STEP."
+      : "PENDING UN-BUTTONING requires a saved exact election and its material Cross LOCK."
     const stage = restep?.prepared
     const acquired = restep?.acquired
     this.element("subject").textContent = stop?.title ?? "Accompany the COB"
@@ -308,12 +348,12 @@ export class AtRestDocenting {
       elect: !app.context, back: !this.history?.length, return: !this.entering, office: !stop,
       lock: !stage || Boolean(restep?.token), "restep-accessible": !restep?.token,
       file: !app.native?.receipt, "reclasp-unstaged": !app.native?.receipt,
-      gauge: stop?.office !== "five", needle: stop?.office !== "five", glass: !glass, rising: !acquired
+      doll: stop?.office !== "tables", plate: !app.context?.selected, buttoning: !restep?.pending_buttoning, gauge: stop?.office !== "five", needle: stop?.office !== "five", glass: !glass, rising: !acquired
     }
     for (const [name, unavailable] of Object.entries(controls)) {
       const control = this.panel.querySelector(`[data-docent="${name}"]`)
       control.disabled = this.busy || unavailable
-      if (["gauge", "needle", "glass", "rising", "office"].includes(name)) control.hidden = unavailable
+      if (["gauge", "doll", "needle", "glass", "rising", "office"].includes(name)) control.hidden = unavailable
     }
     if (stop) this.panel.querySelector('[data-docent="office"]').textContent = officeLabels[stop.office]
   }

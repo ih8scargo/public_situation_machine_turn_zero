@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNativeIII,
     FurnishingSurface,
+    GroundwardUpstanding,
     HeadTailRegistration,
     InauguralComingAboard,
     TerminalBearinging,
@@ -124,7 +125,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
              tail: string["tail"],
              reservation: Map.take(road, ~w(registration interval developed)),
              optical: plan["opticalPurchase"],
-             mark_count: get_in(FurnishingSurface.read(cards), ["authoredMarks", "count"])
+             mark_count: get_in(FurnishingSurface.read(cards), ["authoredMarks", "count"]),
+             groundward: GroundwardUpstanding.preparation(cards, plan)
            }, token}
 
         _ ->
@@ -134,6 +136,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     %{
       prepared: prepared,
       token: token,
+      pending_buttoning: if(token && local, do: local.pending),
       acquired:
         if(is_map(receipt),
           do: %{
@@ -151,6 +154,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
             tail: get_in(receipt, ["headTail", "tail"]),
             pointingable: get_in(receipt, ["needles", "toward"]),
             transport: transport,
+            groundward: receipt["groundwardCoursing"],
             archway: TerminalBearinging.archway(receipt, transport),
             glass_comparison: TwoZeroLocalities.filed_glass(receipt["priorEyeToTail"]),
             reservation: Map.take(receipt["road"] || %{}, ~w(registration interval developed))

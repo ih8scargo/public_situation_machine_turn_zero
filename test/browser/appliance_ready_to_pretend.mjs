@@ -9,6 +9,7 @@ const build = process.env.THIRTIETH_EXPECT_BUILD
 assert.match(build, /^[a-f0-9]{40}$/)
 const isolated = process.env.PSM_TEST_SYNTHETIC_RESTEP === "1"
 const docenting = process.env.PSM_DOCENTING === "1"
+const groundwardUpstanding = process.env.PSM_GROUNDWARD_UPSTANDING === "1"
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
 const evidence = []
@@ -95,6 +96,26 @@ try {
         await elected(id)
         await $("docenting").locator("[data-docent-source]").getByText((await data()).selected.source, {exact: false}).waitFor()
         assert.equal((await data()).standing.turn, 0)
+        if (id === "groundward-cylinder" && groundwardUpstanding) {
+          await docentInput("plate")
+          const plate = $("docenting").locator("[data-docent-plate]")
+          await plate.getByText(/REAL REAL TERRESTRIAL COMPUTER/).waitFor()
+          await plate.getByText(/REAL PRETEND TERRESTRIAL COMPUTER/).waitFor()
+          await plate.getByText(/PRETEND PRETEND TERRESTRIAL COMPUTER/).waitFor()
+          await plate.getByRole("button", {name: "View B", exact: true}).press("Enter")
+          await plate.locator("[data-ground-plate-status]").getByText(/View B.*0 → 1 → 4 → 5/).waitFor()
+          assert.equal((await data()).standing.turn, 0)
+          await plate.locator("[data-ground-plate-close]").press("Enter")
+        }
+        if (id === "gallery-floor" && groundwardUpstanding && !touch) {
+          const door = await send("at-rest-regard", {address: "ROOMING/02"})
+          assert.equal(door.context.selected.id, "ROOMING/02")
+          await docentInput("office")
+          await elected("ROOMING/02")
+          const refused = await send("at-rest-docenting-restore", {address: "table", source: "superseded"})
+          assert.match(refused.refusal, /prior Docenting source/)
+          assert.equal((await data()).selected.id, "ROOMING/02")
+        }
         if (id === "seat" && !touch) {
           await docentInput("office")
           await $("two-origins").and(page.locator('[data-regard="seat"]')).waitFor()
@@ -359,6 +380,21 @@ try {
     assert.ok(first.optical.eye.direction)
     assert.ok(first.marks.count)
     assert.deepEqual(first.marks.road, first.reservation)
+    if (groundwardUpstanding) {
+      const course = first.groundward
+      assert.equal(course.receiving.chart, "B")
+      assert.equal(course.originating.chart, "A")
+      assert.equal(course.receiving.pocket, first.pocket)
+      assert.equal(course.handle.turn, 1)
+      assert.equal(course.handle.handedness, "XT TOWARD YT IS ALWAYS FROM LEFT TO RIGHT.")
+      if (first.pocket.endsWith("/01")) {
+        assert.equal(course.pointer.file.revision, first.authored_origin.descriptor.revision)
+        assert.equal(course.pointer.authoredRevision, first.draft_revision)
+        assert.equal(course.pointer.cage.length, first.marks.count)
+        assert.deepEqual(course.pointer.cage.at(-1).trailingToe, course.pointer.interimTail)
+        assert.deepEqual(course.pointer, before.restep.prepared.groundward.pointer)
+      }
+    }
     if (saved) assert.equal(first.saved_rooming.pending, saved.id)
     assert.equal((await data()).restep.token, null)
     const used = materialRequests.at(-1)
@@ -442,7 +478,7 @@ try {
       exactProspectiveReturn: true, reconstructedReceipt: true,
       successorTurn: successor?.turn, savedPending: Boolean(saved),
       optical: successor?.prior_eye_to_tail, occupiedMarkCount: first.marks.count,
-      visited, continuedDocenting: docenting, authoredThroughDocent: docenting, archway: successor?.archway, glass: successor?.glass_comparison,
+      visited, continuedDocenting: docenting, authoredThroughDocent: docenting, groundward: first.groundward, archway: successor?.archway, glass: successor?.glass_comparison,
       finiteDoorPointer: !touch, mixingReadback: true,
       deliberateInput: width === 844 ? "keyboard" : touch ? "touch Monitor sweep" : "pointer Monitor sweep"})
     await page.close()

@@ -628,6 +628,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       Map.merge(witness, %{
         "opticalPurchase" => proposal["opticalPurchase"],
         "priorEyeToTail" => prior_eye_to_tail(prior, turn),
+        "groundwardCoursing" =>
+          PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding.acquired(
+            previous,
+            proposal,
+            turn
+          ),
         "authoredMarks" =>
           AuthoredMarkAddresses.bind(
             FurnishingSurface.read(previous)["authoredMarks"],

@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
     Computatorium,
     EmbodiedRegarding,
     FurnishingSurface,
+    GroundwardUpstanding,
     NinthPerch,
     NinthInscription,
     ProjectioningManifold,
@@ -197,6 +198,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScene do
                 &Map.take(&1, [:id, :point, :office])
               )
           }
+        ),
+        thing(
+          "doll-source",
+          "THIS ONE CO-SITUATIONING DOLL",
+          GroundwardUpstanding.doll_source(),
+          "Native source housing · leading and trailing Toe Stitching · fitted attachment held",
+          nil,
+          [box(GroundwardUpstanding.doll_bounds(), false)]
         ),
         ninth_perch(perch)
       ] ++

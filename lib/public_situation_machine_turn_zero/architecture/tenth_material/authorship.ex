@@ -352,6 +352,50 @@ defmodule PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship d
       String.trim(value) != "" and String.length(value) <= length
   end
 
+  @doc "The inherited /01 TERM 1 Pointer chart, with existing Toes bound to accepted occurrence addresses."
+  def pointer_reading(marks) when is_list(marks) and marks != [] do
+    placement = projection(length(marks))
+
+    if placement["projected"] + 1.5 > @source_room["limit"] - 0.10 do
+      {:error, "The accepted marks exceed the registered Pointer span."}
+    else
+      count = length(marks)
+      head = placement["head"]
+      tail = placement["tail"]
+
+      positions =
+        Enum.with_index(marks, fn mark, index ->
+          leading = index / count
+          trailing = (index + 1) / count
+
+          %{
+            "identity" => mark["identity"],
+            "address" => mark["address"],
+            "fraction" => [leading, trailing],
+            "leadingToe" => curve_at(placement["chart"], leading),
+            "trailingToe" => curve_at(placement["chart"], trailing),
+            "physicalStitching" => nil
+          }
+        end)
+
+      {:ok,
+       %{
+         "source" => "TenthMaterial.Authorship.projection/1 · " <> @pocket <> "/term/1",
+         "term" => @pocket <> "/term/1",
+         "chart" => placement["chart"],
+         "head" => head,
+         "interimTail" => tail,
+         "pointerInterval" => [1.5, 1.5 + placement["projected"]],
+         "preparedSeventh" => %{
+           "developed" => placement["developed"],
+           "profile" => @profile,
+           "path" => placement["path"]
+         },
+         "cage" => positions
+       }}
+    end
+  end
+
   defp projection(mark_count) do
     head = @source_room["first"]
     axis = @source_room["u"]
