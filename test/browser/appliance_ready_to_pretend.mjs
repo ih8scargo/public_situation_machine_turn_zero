@@ -79,7 +79,8 @@ try {
     const docentInput = async name => {
       const control = docent(name)
       if (width === 390 || (engaging && width === 844 && name.startsWith("stand-"))) return control.tap()
-      if (width === 844) return control.press("Enter")
+      if (width === 844 || (engaging && width === 1280 &&
+          ["return", "stand-return", "stand-pause"].includes(name))) return control.press("Enter")
       return control.click()
     }
     const standPanel = $("docenting").locator("[data-docent-stand-choice]").locator("xpath=ancestor::details[1]")
