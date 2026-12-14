@@ -1,0 +1,55 @@
+{
+  "entry": {
+    "commit": "7dede9a03036a2ea762b4bf2bf5a2c9b47920de3",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-groundward-upstanding.json"
+  },
+  "candidate": "8241a654f995724f8d6a2b339176689e89524588",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "One ordinary Aperture and native Docenting carry the signed Groundward plan and the existing authored locality."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The existing transaction retains exact source, revision, LOCK, pending election, receipt and native protections."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The signed receiving chart, exact Return, chronological Bearing and adverse finite Glass retain their respective offices."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "8241a654f995724f8d6a2b339176689e89524588",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_groundward_upstanding.mjs",
+      "evidence": {
+        "commit": "808ed10fd003eaee39168859f5d1d814f89fec0b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/verification.json"
+      },
+      "account": "The isolated desktop passed through all nine ordinary native Stops, including the Groundward plate, a retained ROOMING/02 election, a refused stale source, exact Return, authenticated reconnect and the authored material receipt. This checkpoint verifies desktop. Other current viewport witnesses remain pending."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification"
+  ]
+}
