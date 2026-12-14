@@ -1,0 +1,171 @@
+{
+  "build": "790be0a3a409ccebddd5dd52e3292fa718c35340",
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "served": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "keyboard and pointer",
+      "sourceLabels": [
+        "17 · O · SITUATION",
+        "18 · N · SITUATION",
+        "19 · M · MACHINE"
+      ],
+      "authenticatedFileOffered": false,
+      "signedThereDisclosedWithOneExtentOpen": true,
+      "accessibleN18AndForwardBackward": true,
+      "frontPicks": [
+        {
+          "id": "inscription-letter-17",
+          "x": 640,
+          "y": 274.3593749999997,
+          "hit": "inscription-letter-17",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "O · SITUATION · inscription-letter-17 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.108341, 1.983182, 1.080616 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-18",
+          "x": 640.0000000000006,
+          "y": 274.359375,
+          "hit": "inscription-letter-18",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "N · SITUATION · inscription-letter-18 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.254639, 2.376649, 1.907398 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-19",
+          "x": 640,
+          "y": 274.3593749999997,
+          "hit": "inscription-letter-19",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "M · MACHINE · inscription-letter-19 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.248819, 2.985266, 2.001055 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        }
+      ],
+      "exactCageApproachReturn": true,
+      "exactNinthReturnAndFocus": true,
+      "totalAllowedEvents": 8,
+      "pageErrors": 0,
+      "materialWrites": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "sourceLabels": [
+        "17 · O · SITUATION",
+        "18 · N · SITUATION",
+        "19 · M · MACHINE"
+      ],
+      "authenticatedFileOffered": false,
+      "signedThereDisclosedWithOneExtentOpen": true,
+      "accessibleN18AndForwardBackward": true,
+      "frontPicks": [
+        {
+          "id": "inscription-letter-17",
+          "x": 207,
+          "y": 314.14062499999955,
+          "hit": "inscription-letter-17",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "O · SITUATION · inscription-letter-17 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.108341, 1.983182, 1.080616 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-18",
+          "x": 207.00000000000085,
+          "y": 314.140625,
+          "hit": "inscription-letter-18",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "N · SITUATION · inscription-letter-18 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.254639, 2.376649, 1.907398 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-19",
+          "x": 207,
+          "y": 314.14062499999955,
+          "hit": "inscription-letter-19",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "M · MACHINE · inscription-letter-19 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.248819, 2.985266, 2.001055 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        }
+      ],
+      "exactCageApproachReturn": true,
+      "exactNinthReturnAndFocus": true,
+      "totalAllowedEvents": 8,
+      "pageErrors": 0,
+      "materialWrites": 0
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "touch",
+      "sourceLabels": [
+        "17 · O · SITUATION",
+        "18 · N · SITUATION",
+        "19 · M · MACHINE"
+      ],
+      "authenticatedFileOffered": false,
+      "signedThereDisclosedWithOneExtentOpen": true,
+      "accessibleN18AndForwardBackward": true,
+      "frontPicks": [
+        {
+          "id": "inscription-letter-17",
+          "x": 422,
+          "y": 194.54687499999963,
+          "hit": "inscription-letter-17",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "O · SITUATION · inscription-letter-17 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.108341, 1.983182, 1.080616 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-18",
+          "x": 422.00000000000074,
+          "y": 194.546875,
+          "hit": "inscription-letter-18",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "N · SITUATION · inscription-letter-18 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.254639, 2.376649, 1.907398 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-19",
+          "x": 422,
+          "y": 194.54687499999963,
+          "hit": "inscription-letter-19",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "M · MACHINE · inscription-letter-19 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.248819, 2.985266, 2.001055 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        }
+      ],
+      "exactCageApproachReturn": true,
+      "exactNinthReturnAndFocus": true,
+      "totalAllowedEvents": 8,
+      "pageErrors": 0,
+      "materialWrites": 0
+    }
+  ]
+}

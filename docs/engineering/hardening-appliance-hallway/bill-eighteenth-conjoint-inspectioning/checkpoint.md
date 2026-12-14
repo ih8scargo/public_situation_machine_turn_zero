@@ -1,0 +1,30 @@
+# First Inspectioning Return · occupied Cushion C and ordinary Letter-Caging
+
+Bill Green the Eighteenth · Engineering Hallway · Codex Cloud
+
+The Human appoints the Needle pivot ON the Seat Cushion. The first two physical operands are the actual occupied Cushion contact C and the first XT finite receiver. The prepared ordinary geometry, the nominal Needle shaft and the later analytic sleeve trials furnish three exact comparisons. [Human RE-COMMISSIONING](../handoffs/bill-eighteenth-recommissioning.md) · [Inherited Workshop evidence][workshop] · [Gobbs’s measured material checkpoint][gobbs]
+
+| Question | Independent readback and consequence |
+| --- | --- |
+| Does the nominal finite stock meet the prepared Cushion? | Against Chart A shaft endpoints (2.3,1.20,−1.4) and (2.3,1.55,−1.4), and Cushion bounds (2.66,1.10,−3.34) through (3.34,1.28,−2.66), the recomputed stock length is **.35**, shared Y is 1.20–1.28, and the nearest plan gap is **1.310419780**. The prepared Cushion–Pan area is **.4624**. The loaded center and loaded axis are unset in the signed source. |
+| What does the first XT trial establish? | The two finite closest pairs independently yield **.797756074** gap. Both carry `mounted: null`. The posterior and sacral sleeve spans, **.213072758** and **.254017716**, are separate analytic alternatives. Sampled reach is 0°, +1°, +2° and 0°, +1° respectively. Permitted loaded sweep and pressure-to-travel require a supported C, the finite receiver and a measured coupling. |
+| What does the second XT trial establish? | Prepared .10 edge margin and signed incidence **−.988956041 / +.988956041** in the opposite readings. The separate support refusal **−.027539883** and intentional Station 24 Pan refusal stay in force. The finite face comparison has no occupied load result. |
+| What would the elevation change do to the prepared stock? | The diagonal gives **35.264389683°** versus prepared **45°**. Rotating a rigid **.96 × .22** plate about one numbered rail through the difference displaces each of the two opposite purchases by **.037337105**, from `2 × .22 × sin(abs(delta)/2)`. Choosing either rail gives that magnitude and different fixed purchases. The appointed SEVENTH elevation, invariant SIXTH and independently signed relative Collar Purchase keep their respective offices. The loaded rail and all four purchases need a measured relation. |
+| Does the terminal read close THIS ONE extent? | The inherited FIVE Eye → FOUR → THREE recomputes **.5 + 1 = 1.5** on its signed ray. The HERE–S-E-A-M, HERE–THREE and THREE–S-E-A-M comparisons separately recompute **2, .6, 2.088061302**. The worksheet leaves the mounted Wall-to-FIVE transform and same-Pocketing two-occasion receipt unset. Carry the historic optic and all three origins forward with their own identities. |
+
+For the local recalculation, use Euclidean distance on the pinned closest pairs and historic Camera points, and distance from shaft X/Z to the clamped Cushion X/Z rectangle. Compute the signed elevation from `atan2(1, sqrt(2))`. The pinned packets retain the source frames and operands. [Native Seat, Cloth and Camera operands][workshop] · [Gobbs’s exact XT comparisons][verification] · [Signed HERE/THERE producer][lawful]
+
+## First connected Cloud readback
+
+Restored the registered synthetic Cloud Workshop on backend 15555 and the owner-only ingress adapter on 14554. The backend and adapter status both read `fb64afe4789287271ce34316d3e68a94aafea95a`. Separately built and served Gobbs’s candidate `790be0a3a409ccebddd5dd52e3292fa718c35340` on loopback 14556 with an isolated database and Cabinet. The candidate used the inherited package locks and prepared dependency cache. Both executable checkouts were clean. The owner’s hosted authenticated receipt and the continued ordinary and profile courses belong to the next Return.
+
+The candidate’s unmodified browser driver passed in desktop 1280×920, portrait touch 390×844 and landscape touch 844×390. Each observed direct O17, N18 and M19 picks at the projected native centers, signed transverse disclosure, corresponding semantic focus, exact Cage approach Return and exact NINTH pose/focus Return. The inserted foreground control exercised the resolver directly. Earline’s proposed ordinary pointer refusal is a separate witness. No material write was forwarded by the driver. [Fresh browser readback](native-cage-witness.json) · [Gobbs’s constructioning Return][cages] · [Earline’s independent course][earline]
+
+For the Discussioning ROUND, the first candidate opportunity is the native pick and focus repair through the existing aperture and semantic choice. The physical line begins with evidence for occupied C and the finite first XT receiver. The two analytic sleeve candidates and reciprocal Face comparisons remain available as measured controls.
+
+[workshop]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9df3cb1e1013f75f449c704d8921951567470f86/docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/evidence.json
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/690e90db57199951bff7494d71363da7d11d7afd/docs/engineering/hardening-appliance-hallway/gobbs-workshop-needle-collar/material-checkpoint.md
+[verification]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/690e90db57199951bff7494d71363da7d11d7afd/docs/engineering/hardening-appliance-hallway/gobbs-lawful-inscriptioning/verification.json
+[lawful]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb64afe4789287271ce34316d3e68a94aafea95a/lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex
+[cages]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6e59fbcc4f116135ca828de70cc9aaa1887ea3db/docs/engineering/hardening-appliance-hallway/gobbs-native-cage-picking/README.md
+[earline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a78d29fcf508448515bf29921898a823f2a16d43/docs/architecture/inspectioning/earline-next-standing/cloud-receiving.md
