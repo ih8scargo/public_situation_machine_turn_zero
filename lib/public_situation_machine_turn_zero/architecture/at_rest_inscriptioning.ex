@@ -220,9 +220,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioning do
       signed: Enum.map(points, &signed(&1, chart)),
       invariants: invariants,
       limit: limit,
-      closed: Keyword.get(opts, :closed, false)
+      closed: Keyword.get(opts, :closed, false),
+      discussion: working_inscriptioning(id)
     }
   end
+
+  defp working_inscriptioning("here"),
+    do: %{
+      wording:
+        "THIS ONE CONSTITUTIONING HUMAN MACHINE PIECE STANDS UP FROM ZERO, FROM ONE, FROM HERE.",
+      what_for: "Regard the Groundward origin alongside the distinct Seat reference."
+    }
+
+  defp working_inscriptioning("seat"),
+    do: %{
+      wording:
+        "THIS ONE CONSTITUTIONING HUMAN MACHINE PIECE SITS FROM ONE UP TO THREE FROM HERE.",
+      what_for:
+        "Read seated support FROM DOWN UNDER while UPSTANDING and the Ray FOR Regarding persist."
+    }
+
+  defp working_inscriptioning("there"),
+    do: %{
+      wording:
+        "THIS ONE CONSTITUTIONING HUMAN MACHINE PIECE STANDS UP THREE EXTENTS OVER THE GROUND FROM HERE.",
+      what_for:
+        "Regard FROM TWO TOWARD FOUR through the reciprocal chart while retaining the Camera and Seat."
+    }
+
+  defp working_inscriptioning(_), do: nil
 
   @doc "Lay out a small protected specimen on the existing prepared helical course."
   def cages(%{spatial: spatial}, chart) do

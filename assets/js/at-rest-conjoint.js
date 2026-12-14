@@ -53,6 +53,7 @@ export class AtRestConjoint {
     this.stringPanel = panel.querySelector("[data-conjoint-string]")
     this.stringStatus = panel.querySelector("[data-conjoint-string-status]")
     this.stringPointer = panel.querySelector("[data-conjoint-string-pointer]")
+    this.fashioningReading = panel.querySelector("[data-conjoint-fashioning]")
     this.agentDrafts = panel.querySelector("[data-conjoint-agent-drafts]")
     this.zeros = panel.querySelector("[data-conjoint-zero]")
     this.zeroLower = panel.querySelector("[data-conjoint-zero-lower]")
@@ -60,6 +61,7 @@ export class AtRestConjoint {
     this.zeroExtent = panel.querySelector("[data-conjoint-zero-extent]")
     this.bodyOffset = panel.querySelector("[data-conjoint-body]")
     this.rayLineReading = panel.querySelector("[data-conjoint-ray-line]")
+    this.opticalOrigins = panel.querySelector("[data-conjoint-optical-origins]")
     this.panReading = panel.querySelector("[data-conjoint-pan]")
     this.zeroSupport = panel.querySelector("[data-conjoint-zero-support]")
     appliance.listen(this.zeros, "toggle", () => this.showZeroes())
@@ -402,6 +404,10 @@ export class AtRestConjoint {
     const cue = reading?.cues.find(entry => entry.id === id)
     if (!cue) return
     this.activeCue = id
+    const discussion = this.localities.querySelector("[data-locality-discussion]")
+    discussion.hidden = !cue.discussion
+    discussion.textContent = cue.discussion ?
+      `Working Inscriptioning · ${cue.discussion.wording} WHAT-FOR · ${cue.discussion.what_for}` : ""
     discard(this.localityLayer)
     if (cue.native.length > 1) {
       this.localityLayer.add(stroke(cue.native, 0xffd18b, {closed: cue.closed}))
@@ -516,7 +522,7 @@ export class AtRestConjoint {
     discard(this.localityLayer)
     discard(this.cageLayer)
     for (const selector of ["[data-locality-phrase]", "[data-locality-binding]", "[data-locality-cues]",
-      "[data-locality-witness]", "[data-native-cage-order]", "[data-native-cage-witness]",
+      "[data-locality-witness]", "[data-locality-discussion]", "[data-native-cage-order]", "[data-native-cage-witness]",
       "[data-succession-extent]", "[data-succession-offices]", "[data-succession-computatorium]"])
       this.localities.querySelector(selector).replaceChildren()
     this.appliance.invalidate()
@@ -530,6 +536,7 @@ export class AtRestConjoint {
     this.appointedBody = reading.appointed_body
     this.seatPan = reading.phase.seat_pan
     this.rayLine = reading.ray_line
+    this.originReading = reading.optical_origins
     this.showZeroes()
     this.stringReading = reading.string_regarding
     const geometryKey = JSON.stringify(reading.sections.map(section =>
@@ -669,6 +676,14 @@ export class AtRestConjoint {
     const support = this.workshopFitment?.active_fitment?.conjoint_investigation?.support
     if (support) this.zeroSupport.textContent =
       `Groundward through sacral toward Cushion · prepared projected-triangle trial ${support.support_minimum.toFixed(6)} · occupied contact and support remain to be qualified.`
+    if (this.originReading) {
+      const {source, signed, offsets, native_delta: delta, native_elevation: elevation} = this.originReading
+      const {prepared, appointed_seventh: resolutioned, sixth} = this.zeroReading.signed_resolution
+      this.opticalOrigins.textContent =
+        `${source} · Eye ${signed.eye.join(", ")} · Projectioning ${signed.projectioning.join(", ")} · WEDGING ${signed.center.join(", ")}. ` +
+        `Shared offset ${offsets.eye.toFixed(2)} / ${offsets.projectioning.toFixed(2)}. Native separation ${delta[1]} UP and ${delta[2]} forward at ${elevation.toFixed(0)}°. ` +
+        `${prepared}° PRETEND · ${resolutioned}° Resolutioned SEVENTH · ${sixth}. The signed RE-STEPPING transfer remains for Qualificationing.`
+    }
     this.updateZeroRegarding()
   }
 
@@ -711,6 +726,17 @@ export class AtRestConjoint {
     this.stringStatus.textContent = reading.draw_toward ?
       "POINTING OUT toward ZERO and DRAWING TOWARD through the entered String." :
       "ZERO and reliable HERE stand ready. DRAWING TOWARD requires the entered signed String."
+    const {authored_fashioning: fashioned, acquired_pinning: acquired, slate} = reading
+    const authored = fashioned
+      ? `Authored ${fashioned.file.label} · revision ${fashioned.authored_revision} · Pocketing ${fashioned.pocketing} at ${fashioned.address.join(", ")}. ` +
+        `Crossing target ${fashioned.crossing_target.join(", ")} · ${fashioned.directed_election ? "directed prospect elected" : "directed prospect awaiting election"}. ` +
+        "The COB stands at the tip of the through-Fashioning toward the Pocketing. LOCK, deliberate Confirmationing and acquisition retain their own phases. " +
+        `Originating PINNING ${fashioned.originating_pinning.map(point => point.join(", ")).join(" → ")}.`
+      : "Fashioning through the Pointingable Thing requires the authorized authored File and its particular Pocketing."
+    const pinning = acquired
+      ? `Acquired PINNING ${acquired.join(", ")} through the recorded material TURN.`
+      : `The prepared Tail stands at ${reading.interim_interim_tail.center.join(", ")}. Actual PINNING remains HELD.`
+    this.fashioningReading.textContent = `Slate ${slate.join(", ")}. ${authored} ${pinning}`
     const pointer = reading.pointer
     this.stringPointer.hidden = !pointer
     this.stringPointer.textContent = pointer ? `${reading.entered_file.label} · ${pointer.text}` : ""
@@ -828,7 +854,7 @@ export class AtRestConjoint {
     this.zeros.open = false
     delete this.zeroUpper.dataset.pose
     delete this.zeroLower.dataset.nativeOrigin
-    for (const output of [this.zeroLower,this.zeroUpper,this.zeroExtent,this.zeroSupport,this.bodyOffset,this.panReading,this.rayLineReading]) output.textContent = ""
+    for (const output of [this.zeroLower,this.zeroUpper,this.zeroExtent,this.zeroSupport,this.bodyOffset,this.panReading,this.rayLineReading,this.opticalOrigins,this.fashioningReading]) output.textContent = ""
     this.stringPanel.open = false
     this.stringStatus.textContent = ""
     this.stringPointer.hidden = true

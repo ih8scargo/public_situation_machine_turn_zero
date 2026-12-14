@@ -33,7 +33,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     WorkshopNeedleCollar
   }
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [dot: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [dot: 2, sub: 2]
 
   alias PublicSituationMachineTurnZero.Grounding.AuthoredOrigin
 
@@ -148,6 +148,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
           chart
         ),
       string_regarding: string,
+      optical_origins: optical_origins(medium, chart),
       ray_line: ConjointZero.ray_line(phase, string, chart),
       cloth_wedgings: %{
         authority: "d891792e20bd96a361e2b0507d5a7afca722431c",
@@ -239,6 +240,53 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     }
   end
 
+  defp optical_origins(medium, chart) do
+    eye = medium["eye"]
+    projectioning = medium["projectioning"]
+    center = medium["wedging"]["center"]
+    rail = Computatorium.vertical_rail().stations
+    seat_y = Enum.at(medium["seat"], 1)
+    table_y = Enum.at(rail, 3).elevation
+    [x, up, forward] = sub(projectioning, eye)
+    point = &CardRelationings.point(&1, chart)
+    signed_eye = point.(eye)
+    signed_projectioning = point.(projectioning)
+
+    %{
+      source: "TraversalingPurchase.medium/0 · continuing-relationings.json#/wedging",
+      native: %{eye: eye, projectioning: projectioning, center: center},
+      signed: %{eye: signed_eye, projectioning: signed_projectioning, center: point.(center)},
+      offsets: %{
+        eye: Enum.at(eye, 1) - seat_y,
+        projectioning: Enum.at(projectioning, 1) - table_y
+      },
+      native_delta: [x, up, forward],
+      signed_delta: sub(signed_projectioning, signed_eye),
+      native_elevation: :math.atan2(up, :math.sqrt(x * x + forward * forward)) * 180 / :math.pi()
+    }
+  end
+
+  defp authored_fashioning(cards, groundward, point) do
+    with {:authored, descriptor, path} <- file_origin(cards),
+         %{descriptor: authorized, path: ^path} <- groundward[:file],
+         true <- Map.take(descriptor, ~w(id label source revision folder)) == authorized,
+         %{"authoringFrame" => %{"revision" => revision, "plane" => %{"center" => target}}} =
+           proposal <-
+           FurnishingSurface.ordinary_proposal(cards) do
+      %{
+        file: Map.take(descriptor, ~w(id source revision label)),
+        authored_revision: revision,
+        pocketing: proposal["pocket"],
+        address: proposal["address"],
+        crossing_target: point.(target),
+        originating_pinning: Enum.map(proposal["pinning"], point),
+        directed_election: proposal["opticalPurchase"] != nil
+      }
+    else
+      _ -> nil
+    end
+  end
+
   defp string_regarding(cards, reference, medium, groundward, signed_collar, chart) do
     here = ProjectioningManifold.reliable()["here"]
     road = (reference || %{})["road"]
@@ -253,6 +301,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     point = &CardRelationings.point(&1, chart)
     tail = ProjectioningManifold.prospective_tail(nil)
     head = if road, do: hd(road["path"])
+    pinning = get_in(reference || %{}, ["pin", "point"])
 
     %{
       source:
@@ -265,6 +314,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       zero: point.(zero),
       entered_file: entered,
       pointer: TwoZeroLocalities.pointer(entered),
+      slate: point.(CardThreshold.source()["slate"]["center"]),
+      authored_fashioning: authored_fashioning(cards, groundward || %{}, point),
+      acquired_pinning: if(pinning, do: point.(pinning)),
       head: if(head, do: point.(head)),
       ordered_road: if(road, do: signed(road["path"], chart)),
       point_out: true,

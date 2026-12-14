@@ -264,6 +264,25 @@ async function inspectLawfulLocalities(page) {
     await reading.getByText(witness).waitFor()
   }
 
+  const discussion = source.locator("[data-locality-discussion]")
+  await discussion.getByText(/Working Inscriptioning.*THREE EXTENTS/).waitFor()
+  await press(source.locator('[data-locality-id="seat"]'))
+  await discussion.getByText(/Working Inscriptioning.*SITS FROM ONE UP TO THREE/).waitFor()
+
+  const optics = panel.locator("[data-conjoint-zero]")
+  await press(optics.locator(":scope > summary"))
+  const opticalOrigins = optics.locator("[data-conjoint-optical-origins]")
+  await opticalOrigins.getByText(/Shared offset 0\.63 \/ 0\.63.*2 UP and 2 forward at 45°/).waitFor()
+  await opticalOrigins.getByText(/45° PRETEND.*35\.264389683° Resolutioned SEVENTH/).waitFor()
+  await press(optics.locator(":scope > summary"))
+
+  const stringing = panel.locator("[data-conjoint-string]")
+  await press(stringing.locator(":scope > summary"))
+  const authored = stringing.locator("[data-conjoint-fashioning]")
+  await authored.getByText(/Authored Garden Notes.*Pocketing/).waitFor()
+  await authored.getByText(/Actual PINNING remains HELD/).waitFor()
+  await press(stringing.locator(":scope > summary"))
+
   const cages = source.locator("[data-native-cages]")
   await press(cages.locator(":scope > summary"))
   assert.deepEqual(await cages.locator("[data-cage-id]").allTextContents(), [
@@ -321,7 +340,9 @@ async function inspectLawfulLocalities(page) {
     extent: succession.extent, halfExtents: [succession.here_half, succession.across_half],
     viewA: succession.offices, viewB: b.localities.succession.offices,
     sameAuthorizedFile: true, staleAndForeignReadsRefused: true,
-    reciprocalExactReturn: true, unchangedStanding: true, turn: standing.standing.turn
+    reciprocalExactReturn: true, unchangedStanding: true, turn: standing.standing.turn,
+    workingInscriptioningAtNativeCue: true, conjointOpticalOriginsRead: true,
+    boundAuthoredFashioningRead: true, prospectivePinningHeld: true
   }
 }
 
