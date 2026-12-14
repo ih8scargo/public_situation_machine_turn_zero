@@ -277,7 +277,11 @@ try {
     await page.mouse.down()
     assert.ok(await $("hook").evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.restepContact), "The Monitor has current sweep capture")
     await $("understage").locator(":scope > summary").waitFor()
-    await page.waitForFunction(() => document.querySelector("#at-rest-understage").open)
+    await page.waitForFunction(() => {
+      const hook = document.querySelector("#at-rest-hook")
+      const app = window.liveSocket.owner(hook).getHook(hook).appliance
+      return app.restepContact?.held && app.element("understage").open
+    })
     await $("understage").getByText("STAGING FOR STANDING in THE MIXING REGION", {exact: true}).press("Enter")
     await $("mixing-lockings").getByText(/Incoming LOCKING closed.*cordon empty.*outgoing LOCKING closed/).waitFor()
     await $("mixing-sources").getByText(/nineteenth-registration.json#\/mixing/).waitFor()

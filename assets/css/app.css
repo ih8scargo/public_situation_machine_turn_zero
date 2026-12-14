@@ -7923,3 +7923,36 @@ body:has(.elementary-opening), .elementary-opening { background: #edf0e9; }
 #at-rest-docenting [data-docent-source] { color: var(--muted); }
 #at-rest-docenting select { max-inline-size: 100%; }
 #at-rest-docenting button { touch-action: manipulation; }
+
+#at-rest-understage[open] {
+  max-block-size: min(43dvh, 27rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+@media (min-width: 56rem) and (min-height: 35rem) {
+  .at-rest:has(#at-rest-understage[open]) {
+    grid-template-columns: minmax(20rem, 2fr) minmax(0, 3fr);
+    grid-template-rows: auto minmax(25rem, 1fr) auto auto;
+    block-size: auto;
+    min-block-size: 100dvh;
+  }
+
+  .at-rest:has(#at-rest-understage[open]) > .at-rest-header,
+  .at-rest:has(#at-rest-understage[open]) > #at-rest-ninth-draft,
+  .at-rest:has(#at-rest-understage[open]) > .at-rest-instruments {
+    grid-column: 1 / -1;
+  }
+
+  .at-rest:has(#at-rest-understage[open]) > .at-rest-operative-entry {
+    grid-column: 1;
+    align-content: start;
+  }
+
+  .at-rest:has(#at-rest-understage[open]) > .at-rest-staging {
+    grid-column: 2;
+    min-block-size: min(65dvh, 43rem);
+  }
+
+  #at-rest-understage[open] { max-block-size: min(63dvh, 37rem); }
+}
