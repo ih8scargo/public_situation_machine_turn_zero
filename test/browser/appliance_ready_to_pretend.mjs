@@ -123,6 +123,7 @@ try {
     await page.mouse.up()
     await phase("within")
     await native.locator('[data-native-door="ROOMING/01"]').press("Enter")
+    await page.locator('#at-rest-aperture[data-selected="ROOMING/01"]').waitFor()
     if (!touch) {
       const door = await $("hook").evaluate(el => {
         const app = window.liveSocket.owner(el).getHook(el).appliance
