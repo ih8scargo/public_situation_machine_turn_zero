@@ -1,5 +1,5 @@
 {
-  "executable": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
+  "executable": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
   "isolatedBrowser": {
     "1-1280": {
       "viewport": [
@@ -381,7 +381,7 @@
     ]
   },
   "freshBeforeSeat": {
-    "build": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
+    "build": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
     "visited": [
       "groundward-cylinder",
       "seat",
@@ -403,7 +403,7 @@
     "blob": "35371da9e1210eadec33f35db25024c7543cfc38"
   },
   "precommit": {
-    "source": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
+    "source": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
     "result": "pending"
   },
   "doorway": {
@@ -413,7 +413,54 @@
     "billReplayMs": 100300,
     "billSource": "f31e4dd670c80526ee6657b6fbcce2c5121c6f5e"
   },
-  "priorPublishedCheckpoint": "85fb538bcbb9086f5abc50807f2f561c542f968d",
+  "priorPublishedCheckpoint": "a32facb308c4896103514fdfe694bb86dddb0316",
+  "soundingSource": {
+    "focusedTests": 3,
+    "failures": 0,
+    "originalStylesheetUnchanged": true
+  },
+  "halfOffices": {
+    "A": [
+      [
+        0,
+        0,
+        -0.5
+      ],
+      [
+        0.5,
+        0,
+        0
+      ]
+    ],
+    "B": [
+      [
+        0,
+        -0.5,
+        0
+      ],
+      [
+        0.5,
+        0,
+        0
+      ]
+    ]
+  },
+  "pointerComparison": {
+    "source": "bac31a45f84ca28c3290b0d40665f308e21f8758",
+    "fileBinding": "open for ordinary receipt",
+    "projectedAndDeveloped": [
+      [
+        4,
+        0.22803508502,
+        0.253283297134
+      ],
+      [
+        9,
+        0.428514877221,
+        0.475960359188
+      ]
+    ]
+  },
   "browserAdverse": [
     "A combined Chromium run timed out on the visible Docenting Return after Slate authoring.",
     "The earlier portrait after-sweep tap emitted pointer down and up without electing the next Thing. The final native control explicitly handles a completed primary tap and preserves scroll and cancellation."
