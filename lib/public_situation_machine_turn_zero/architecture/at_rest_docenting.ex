@@ -73,8 +73,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
   defp bearing(_sources, %{acquired: nil}, "B"),
     do: {:error, "Reciprocal View B awaits an actual acquired receipt."}
 
-  defp bearing(_sources, %{acquired: acquired}, "B") do
-    %{corners: corners, center: center, basis: basis} = acquired.plane
+  defp bearing(
+         _sources,
+         %{
+           acquired:
+             %{plane: %{"corners" => corners, "center" => center, "basis" => basis}} = acquired
+         },
+         "B"
+       ) do
     reciprocal = &CardRelationings.point(&1, "B")
     zero = reciprocal.([0, 0, 0])
 
@@ -100,6 +106,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
        signed_incidence: get_in(acquired, [:prior_eye_to_tail, "B"])
      }}
   end
+
+  defp bearing(_sources, _restep, "B"),
+    do: {:error, "Recover the signed acquired receiving frame."}
 
   defp file(nil), do: nil
   defp file(descriptor), do: Map.take(descriptor, ~w(id label source revision))

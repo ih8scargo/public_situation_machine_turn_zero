@@ -366,16 +366,28 @@ try {
       assert.equal(blocked.context.standing.turn, 0)
       const foreign = await send("at-rest-docenting-stand", {view: "A", station: 1, source: "other"})
       assert.match(foreign.refusal, /signed native Regarding Stand/)
+      const stale = await $("hook").evaluate(el => new Promise(resolve => {
+        const hook = window.liveSocket.owner(el).getHook(el)
+        const context = hook.appliance.context
+        hook.pushEvent("at-rest-docenting-stand", {view:"A", station:1,
+          source:context.selected.source, geometry_revision:context.geometry_revision,
+          receiver_revision:context.receiver_revision, scope:"outside-current-scope"}, resolve)
+      }))
+      assert.match(stale.refusal, /signed native Regarding Stand/)
       await docentInput("stand-pause")
       await docentInput("stand-return")
       await elected("ninth-perch")
       await standPanel.locator("[data-docent-stand-status]").getByText(/Elect a native Regard/).waitFor()
       assert.deepEqual((await data()).restep, before.restep)
+      const wrongView = await send("at-rest-native-iii", {action:"restep-sweep",
+        token:before.restep.token, face:"B", from:[300,0], toward:[300,54]})
+      assert.match(wrongView.refusal, /originating Face/)
+      assert.equal(wrongView.context.standing.turn, 0)
       if (await $("understage").getAttribute("open") !== null) {
         await $("understage").locator('[data-understage="return"]').press("Enter")
         await page.waitForFunction(() => !document.querySelector("#at-rest-understage").open)
       }
-      frozen = {stands: readings, viewA: true, exactPrepared: true, refusedFrozenAdvance: true, coalescedUnderstageReturn: true}
+      frozen = {stands: readings, viewA: true, exactPrepared: true, refusedFrozenAdvance: true, coalescedUnderstageReturn: true, refusedForeignScope: true, refusedWrongView: true}
     }
 
     await canvas.evaluate(el => el.scrollIntoView({block: "center"}))

@@ -13,9 +13,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocentingTest do
     helix = HelicalNext.reference()
 
     plane = %{
-      center: [3.0, 1.0, -2.0],
-      corners: [[2.0, 0.0, -2.0], [4.0, 0.0, -2.0], [4.0, 2.0, -2.0], [2.0, 2.0, -2.0]],
-      basis: [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+      "center" => [3.0, 1.0, -2.0],
+      "corners" => [[2.0, 0.0, -2.0], [4.0, 0.0, -2.0], [4.0, 2.0, -2.0], [2.0, 2.0, -2.0]],
+      "basis" => [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
     }
 
     staged = %{
@@ -56,7 +56,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocentingTest do
     assert b.bearing.material.id == "acquired-material"
 
     assert Enum.map(b.bearing.material.plane.corners, &CardRelationings.native_point(&1, "B")) ==
-             plane.corners
+             plane["corners"]
 
     assert a.prepared_receiving == b.prepared_receiving
 
