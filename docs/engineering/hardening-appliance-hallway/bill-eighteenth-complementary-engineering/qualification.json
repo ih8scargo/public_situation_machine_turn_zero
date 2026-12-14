@@ -1,0 +1,169 @@
+{
+  "executable": "d15137eb66185f3d844380d266f1666acec24508",
+  "gobbsReturn": "4f85234d90ca7324e1c7eb00755c521830865e25",
+  "gobbsPrecommit": {
+    "sealedTree": "27899e77127168e5bfd34c2d93379f65790c9a48",
+    "nativeTests": 582,
+    "nativeFailures": 0,
+    "nativeSkipped": 1,
+    "javascriptPassed": 272
+  },
+  "standingStatusCloud": "no listeners at configured or inherited loopback 14554, 4310 or 4402",
+  "isolatedOrdinary": "HTTP 200 and exact executable identity; not the standing owner service",
+  "rawExecutablePrecommit": {
+    "result": "refused inherited receipt comparison",
+    "receiptCandidate": "60d3d13a1cc4c29c2e8e7605cb8a57dcff49e706",
+    "newPath": "test/browser/appliance_ready_to_pretend.mjs",
+    "logSHA256": "ddbe0436dc802e61e9a78b29a5e67df2720d1ed9c9aeddd1c41f4995759d48b4"
+  },
+  "sealedTreeIndependentGate": {
+    "result": "passed",
+    "logSHA256": "811a3035d431267418400eee705e54aceb27707e6f1fc8098cfd47b70ab90d86"
+  },
+  "isolatedExUnit": {
+    "result": "in progress at the sealed checkpoint",
+    "tests": null,
+    "failures": null,
+    "skipped": null,
+    "focusedTests": 5,
+    "focusedFailures": 0,
+    "seed": 618018,
+    "command": "mix test --timeout 180000",
+    "logSHA256": "4cc1b746d536378255be95562a082ef8fea9f5f90f6726b16ea76488a4fab634"
+  },
+  "independentJavascript": {
+    "initialFilesPassed": 59,
+    "initialFilesFailed": 2,
+    "focusedRetest": {
+      "engineering_round_test.mjs": 2,
+      "seventeenth_e_morphology_test.mjs": 1
+    }
+  },
+  "independentBrowser": [
+    {
+      "viewportWidth": 1280,
+      "input": "desktop pointer",
+      "unmodified": "page.goto timeout at 18 seconds",
+      "isolatedNative": "passed with DOMContentLoaded and 60-second timeout",
+      "diagnosticLogSHA256": "c96af8a1731b33937875ca4a08db8e8f6954bdf44c101b43d61768735bd0581c",
+      "viewport": [
+        1280,
+        920
+      ],
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "turn": 1,
+      "successorTurn": 2,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "samePlane": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "savedPending": true,
+      "occupiedMarkCount": 23,
+      "continuedDocenting": true,
+      "deliberateInput": "pointer Monitor sweep",
+      "pointer": {
+        "status": "The inherited /01 TERM 1 Pointer chart awaits its matching File and receiver."
+      },
+      "materialReceipt": "card-pretend/8",
+      "readiness": "9 stops, exact Return, repeat-safe and rebuilt receipt"
+    },
+    {
+      "viewportWidth": 390,
+      "input": "portrait touch",
+      "unmodified": "page.goto timeout at 18 seconds",
+      "isolatedNative": "passed with DOMContentLoaded and 60-second timeout",
+      "diagnosticLogSHA256": "6956cc7a9fdc61cf9ce693a9943ff845e110186fd69caf870360b37ce25ec25c",
+      "viewport": [
+        390,
+        844
+      ],
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "turn": 1,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "samePlane": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "savedPending": false,
+      "occupiedMarkCount": 23,
+      "continuedDocenting": true,
+      "deliberateInput": "touch Monitor sweep",
+      "pointer": {
+        "status": "SOURCE-BOUND PREPARED SEVENTH",
+        "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "pointerInterval": [
+          1.5,
+          2.544425679500461
+        ]
+      },
+      "materialReceipt": "card-pretend/7",
+      "readiness": "9 stops, exact Return, repeat-safe and rebuilt receipt"
+    },
+    {
+      "viewportWidth": 844,
+      "input": "landscape keyboard",
+      "unmodified": "page.goto timeout at 18 seconds",
+      "isolatedNative": "passed with DOMContentLoaded and 60-second timeout",
+      "diagnosticLogSHA256": "8c7fa070994b15d73d1a9f3347a4cb4ef30ffc2d297f9c66e0726b631bf19f00",
+      "viewport": [
+        844,
+        390
+      ],
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "turn": 1,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "samePlane": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "savedPending": false,
+      "occupiedMarkCount": 23,
+      "continuedDocenting": true,
+      "deliberateInput": "keyboard",
+      "pointer": {
+        "status": "SOURCE-BOUND PREPARED SEVENTH",
+        "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "pointerInterval": [
+          1.5,
+          2.544425679500461
+        ]
+      },
+      "materialReceipt": "card-pretend/7",
+      "readiness": "9 stops, exact Return, repeat-safe and rebuilt receipt"
+    }
+  ]
+}
