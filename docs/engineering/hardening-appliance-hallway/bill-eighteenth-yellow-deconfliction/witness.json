@@ -1,0 +1,1971 @@
+{
+  "executable": "35817d4d2708034debfeacf4e2611931c38ee623",
+  "native": {
+    "pockets": [
+      {
+        "key": "rooming:pretend/01/pocketing/01",
+        "half_spans": [
+          0.15,
+          0.1
+        ],
+        "center_a": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "center_b": [
+          7.1609359488049815,
+          2.969856685385894,
+          -1.23
+        ]
+      },
+      {
+        "key": "rooming:pretend/01/pocketing/02",
+        "half_spans": [
+          0.15,
+          0.1
+        ],
+        "center_a": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "center_b": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      }
+    ],
+    "seat": {
+      "A": {
+        "required": "Bind the appointed HALF to its exact issuing and Human receiving points. The drawn HALF is a signed comparison at the end of the registered Needle. Occupied Cushion displacement, transmission and loaded FROM-File passage remain separate.",
+        "office": "Taking the Seat BY-WAY-OF PUFFING · Cushion support FROM DOWN UNDER",
+        "half_extent": 0.5,
+        "native_comparison": {
+          "body": [
+            [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ]
+          ],
+          "needle": [
+            [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            [
+              2.3,
+              1.55,
+              -1.4
+            ]
+          ],
+          "axle": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              0.94,
+              -3
+            ],
+            [
+              3,
+              1,
+              -3
+            ]
+          ],
+          "detached_half": [
+            [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            [
+              2.3,
+              2.05,
+              -1.4
+            ]
+          ],
+          "drops": [
+            [
+              [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              [
+                3.187101451878825,
+                1,
+                -3.121679772085675
+              ]
+            ],
+            [
+              [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ],
+              [
+                2.842418738324553,
+                1,
+                -3.0609029099022496
+              ]
+            ],
+            [
+              [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              [
+                3,
+                1,
+                -3.175
+              ]
+            ]
+          ],
+          "horizontal": [
+            [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.187101451878825,
+                1,
+                -3.121679772085675
+              ]
+            ],
+            [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                2.842418738324553,
+                1,
+                -3.0609029099022496
+              ]
+            ],
+            [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3.175
+              ]
+            ]
+          ]
+        },
+        "horizontal": [
+          {
+            "native": [
+              3.187101451878825,
+              1,
+              -3.121679772085675
+            ],
+            "signed": [
+              3.187101451878825,
+              1,
+              -3.121679772085675
+            ],
+            "source": "Seat plane · horizontal comparison",
+            "inverse_residual": 0.0
+          },
+          {
+            "native": [
+              2.842418738324553,
+              1,
+              -3.0609029099022496
+            ],
+            "signed": [
+              2.842418738324553,
+              1,
+              -3.0609029099022496
+            ],
+            "source": "Seat plane · horizontal comparison",
+            "inverse_residual": 0.0
+          },
+          {
+            "native": [
+              3,
+              1,
+              -3.175
+            ],
+            "signed": [
+              3,
+              1,
+              -3.175
+            ],
+            "source": "Seat plane · horizontal comparison",
+            "inverse_residual": 0.0
+          }
+        ],
+        "axial_zero": {
+          "native": [
+            3,
+            1,
+            -3
+          ],
+          "signed": [
+            3,
+            1,
+            -3
+          ],
+          "source": "AtRestAxleSection.read/0 · axial comparison at Seat plane",
+          "inverse_residual": 0.0
+        },
+        "current_puff": false,
+        "cushion": {
+          "source": "SeatEqualization.read/1#/airCourse/cushionTrial",
+          "occupied_displacement": null,
+          "trial": [
+            [
+              2.66,
+              1.1,
+              -3.34
+            ],
+            [
+              3.34,
+              1.28,
+              -2.66
+            ]
+          ]
+        },
+        "first_xt": "Groundward ZERO TO ONE retains its own appointed datum.",
+        "half_offices": [],
+        "hip_and_sacral": [
+          {
+            "native": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "signed": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "source": "TraversalingPurchase.medium/0 · hips and sacral",
+            "inverse_residual": 0.0
+          },
+          {
+            "native": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "signed": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "source": "TraversalingPurchase.medium/0 · hips and sacral",
+            "inverse_residual": 0.0
+          },
+          {
+            "native": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "signed": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "source": "TraversalingPurchase.medium/0 · hips and sacral",
+            "inverse_residual": 0.0
+          }
+        ],
+        "needle_source": "twentieth-c-relationings.json#/tongue/needle/shaft",
+        "occupied": false,
+        "prospective_needle": "FROM XT TOWARD YT FROM HERE",
+        "signed_up": [
+          0,
+          1,
+          0
+        ]
+      },
+      "B": {
+        "required": "Bind the appointed HALF to its exact issuing and Human receiving points. The drawn HALF is a signed comparison at the end of the registered Needle. Occupied Cushion displacement, transmission and loaded FROM-File passage remain separate.",
+        "office": "Taking the Seat BY-WAY-OF PUFFING · Cushion support FROM DOWN UNDER",
+        "half_extent": 0.5,
+        "native_comparison": {
+          "body": [
+            [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ]
+          ],
+          "needle": [
+            [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            [
+              2.3,
+              1.55,
+              -1.4
+            ]
+          ],
+          "axle": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              0.94,
+              -3
+            ],
+            [
+              3,
+              1,
+              -3
+            ]
+          ],
+          "detached_half": [
+            [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            [
+              2.3,
+              2.05,
+              -1.4
+            ]
+          ],
+          "drops": [
+            [
+              [
+                3.187101451878825,
+                1.18,
+                -3.121679772085675
+              ],
+              [
+                3.187101451878825,
+                1,
+                -3.121679772085675
+              ]
+            ],
+            [
+              [
+                2.842418738324553,
+                1.18,
+                -3.0609029099022496
+              ],
+              [
+                2.842418738324553,
+                1,
+                -3.0609029099022496
+              ]
+            ],
+            [
+              [
+                3,
+                1.0999999999999999,
+                -3.175
+              ],
+              [
+                3,
+                1,
+                -3.175
+              ]
+            ]
+          ],
+          "horizontal": [
+            [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3.187101451878825,
+                1,
+                -3.121679772085675
+              ]
+            ],
+            [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                2.842418738324553,
+                1,
+                -3.0609029099022496
+              ]
+            ],
+            [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3.175
+              ]
+            ]
+          ]
+        },
+        "horizontal": [
+          {
+            "native": [
+              3.187101451878825,
+              1,
+              -3.121679772085675
+            ],
+            "signed": [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.6000000000000001
+            ],
+            "source": "Seat plane · horizontal comparison",
+            "inverse_residual": 0.0
+          },
+          {
+            "native": [
+              2.842418738324553,
+              1,
+              -3.0609029099022496
+            ],
+            "signed": [
+              5.842418738324553,
+              1.95909709009775,
+              -0.6000000000000001
+            ],
+            "source": "Seat plane · horizontal comparison",
+            "inverse_residual": 0.0
+          },
+          {
+            "native": [
+              3,
+              1,
+              -3.175
+            ],
+            "signed": [
+              6.0,
+              1.8449999999999998,
+              -0.6000000000000001
+            ],
+            "source": "Seat plane · horizontal comparison",
+            "inverse_residual": 0.0
+          }
+        ],
+        "axial_zero": {
+          "native": [
+            3,
+            1,
+            -3
+          ],
+          "signed": [
+            6.0,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          "source": "AtRestAxleSection.read/0 · axial comparison at Seat plane",
+          "inverse_residual": 0.0
+        },
+        "current_puff": false,
+        "cushion": {
+          "source": "SeatEqualization.read/1#/airCourse/cushionTrial",
+          "occupied_displacement": null,
+          "trial": [
+            [
+              2.66,
+              1.1,
+              -3.34
+            ],
+            [
+              3.34,
+              1.28,
+              -2.66
+            ]
+          ]
+        },
+        "first_xt": "Groundward ZERO TO ONE retains its own appointed datum.",
+        "half_offices": [],
+        "hip_and_sacral": [
+          {
+            "native": [
+              3.187101451878825,
+              1.18,
+              -3.121679772085675
+            ],
+            "signed": [
+              6.187101451878825,
+              1.8983202279143248,
+              -0.78
+            ],
+            "source": "TraversalingPurchase.medium/0 · hips and sacral",
+            "inverse_residual": 0.0
+          },
+          {
+            "native": [
+              2.842418738324553,
+              1.18,
+              -3.0609029099022496
+            ],
+            "signed": [
+              5.842418738324553,
+              1.95909709009775,
+              -0.78
+            ],
+            "source": "TraversalingPurchase.medium/0 · hips and sacral",
+            "inverse_residual": 0.0
+          },
+          {
+            "native": [
+              3,
+              1.0999999999999999,
+              -3.175
+            ],
+            "signed": [
+              6.0,
+              1.8449999999999998,
+              -0.7
+            ],
+            "source": "TraversalingPurchase.medium/0 · hips and sacral",
+            "inverse_residual": 0.0
+          }
+        ],
+        "needle_source": "twentieth-c-relationings.json#/tongue/needle/shaft",
+        "occupied": false,
+        "prospective_needle": "FROM XT TOWARD YT FROM HERE",
+        "signed_up": [
+          0.0,
+          0.0,
+          -1.0
+        ]
+      }
+    },
+    "registered_halves": [
+      {
+        "id": "half-here",
+        "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+        "office": "HALF FOR HERE",
+        "points": [
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            3.0,
+            1.0,
+            -3.5
+          ]
+        ]
+      },
+      {
+        "id": "half-across",
+        "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+        "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE",
+        "points": [
+          [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          [
+            3.5,
+            1.0,
+            -3.5
+          ]
+        ]
+      }
+    ],
+    "initial_road": {
+      "address": [
+        0,
+        0
+      ],
+      "addresses": [
+        "inscription-letter-1",
+        "inscription-letter-2",
+        "inscription-letter-3",
+        "inscription-letter-4",
+        "inscription-letter-5",
+        "inscription-letter-6",
+        "inscription-letter-7",
+        "inscription-letter-8",
+        "inscription-letter-9",
+        "inscription-letter-10",
+        "inscription-letter-11",
+        "inscription-letter-12",
+        "inscription-letter-13",
+        "inscription-letter-14",
+        "inscription-letter-15",
+        "inscription-letter-16",
+        "inscription-letter-17",
+        "inscription-letter-18",
+        "inscription-letter-19",
+        "inscription-letter-20",
+        "inscription-letter-21",
+        "inscription-letter-22",
+        "inscription-letter-23",
+        "inscription-letter-24",
+        "inscription-letter-25"
+      ],
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "receivingAddress": [
+        "rooming:pretend/01/pocketing/01",
+        [
+          0,
+          0
+        ]
+      ],
+      "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+    }
+  },
+  "pointerPreparedChart": {
+    "source": "TenthMaterial.Authorship.build/4, rehearse/3, qualify/2, isolated rolled-back fixture",
+    "cases": [
+      {
+        "count": 4,
+        "term": "rooming:pretend/01/pocketing/01/term/1",
+        "text": "ROOM",
+        "revision": 1,
+        "projection": {
+          "chord": 0.2280350850198276,
+          "developed": 0.25328329713402115,
+          "head": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "map": "CI-139 · directed quarter-circle/1",
+          "path": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.179847234895658,
+              1.6500529039753058,
+              -2.0346704441762795
+            ],
+            [
+              4.2014229655562065,
+              1.6649535558797575,
+              -2.0170175736358305
+            ],
+            [
+              4.224833997557152,
+              1.6741293320170483,
+              -1.9978630929077847
+            ],
+            [
+              4.249180658067754,
+              1.677227612456057,
+              -1.9779430979445645
+            ],
+            [
+              4.273527318578357,
+              1.6741293320170483,
+              -1.958023102981344
+            ],
+            [
+              4.2969383505793015,
+              1.6649535558797575,
+              -1.9388686222532983
+            ],
+            [
+              4.318514081239851,
+              1.6500529039753058,
+              -1.9212157517128494
+            ],
+            [
+              4.337425367330527,
+              1.63,
+              -1.905742881275023
+            ]
+          ],
+          "projected": 0.2280350850198276,
+          "tail": [
+            4.337425367330527,
+            1.63,
+            -1.905742881275023
+          ]
+        },
+        "reservations": [
+          {
+            "addresses": [
+              0.0,
+              0.25
+            ],
+            "allocation": "ONE-CUBICAL source address",
+            "character": "R",
+            "id": "rooming:pretend/01/pocketing/01/term/1/space/1",
+            "interval": [
+              0.0,
+              0.06332082428350529
+            ],
+            "leadingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/1/leading-toe",
+              "road": [
+                1.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "source": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ]
+            },
+            "mark": "rooming:pretend/01/pocketing/01/term/1/character/1",
+            "ordinal": 0,
+            "physicalStitching": null,
+            "roadId": "rooming:pretend/01/TURN/pocket/2/diagonal-B",
+            "trailingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/1/trailing-toe",
+              "road": [
+                1.0447745842411884,
+                2.7531168683064937,
+                -0.4092083164872119
+              ],
+              "source": [
+                4.2014229655562065,
+                1.6649535558797575,
+                -2.0170175736358305
+              ]
+            },
+            "unit": "extent"
+          },
+          {
+            "addresses": [
+              0.25,
+              0.5
+            ],
+            "allocation": "ONE-CUBICAL source address",
+            "character": "O",
+            "id": "rooming:pretend/01/pocketing/01/term/1/space/2",
+            "interval": [
+              0.06332082428350529,
+              0.12664164856701057
+            ],
+            "leadingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/2/leading-toe",
+              "road": [
+                1.0447745842411884,
+                2.7531168683064937,
+                -0.4092083164872119
+              ],
+              "source": [
+                4.2014229655562065,
+                1.6649535558797575,
+                -2.0170175736358305
+              ]
+            },
+            "mark": "rooming:pretend/01/pocketing/01/term/1/character/2",
+            "ordinal": 1,
+            "physicalStitching": null,
+            "roadId": "rooming:pretend/01/TURN/pocket/2/diagonal-B",
+            "trailingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/2/trailing-toe",
+              "road": [
+                1.0895491684823768,
+                2.7301455319266856,
+                -0.44764112927650657
+              ],
+              "source": [
+                4.249180658067754,
+                1.677227612456057,
+                -1.9779430979445645
+              ]
+            },
+            "unit": "extent"
+          },
+          {
+            "addresses": [
+              0.5,
+              0.75
+            ],
+            "allocation": "ONE-CUBICAL source address",
+            "character": "O",
+            "id": "rooming:pretend/01/pocketing/01/term/1/space/3",
+            "interval": [
+              0.12664164856701057,
+              0.18996247285051587
+            ],
+            "leadingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/3/leading-toe",
+              "road": [
+                1.0895491684823768,
+                2.7301455319266856,
+                -0.44764112927650657
+              ],
+              "source": [
+                4.249180658067754,
+                1.677227612456057,
+                -1.9779430979445645
+              ]
+            },
+            "mark": "rooming:pretend/01/pocketing/01/term/1/character/3",
+            "ordinal": 2,
+            "physicalStitching": null,
+            "roadId": "rooming:pretend/01/TURN/pocket/2/diagonal-B",
+            "trailingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/3/trailing-toe",
+              "road": [
+                1.1343237527235652,
+                2.707174195546877,
+                -0.48607394206580123
+              ],
+              "source": [
+                4.2969383505793015,
+                1.6649535558797575,
+                -1.9388686222532983
+              ]
+            },
+            "unit": "extent"
+          },
+          {
+            "addresses": [
+              0.75,
+              1.0
+            ],
+            "allocation": "ONE-CUBICAL source address",
+            "character": "M",
+            "id": "rooming:pretend/01/pocketing/01/term/1/space/4",
+            "interval": [
+              0.18996247285051587,
+              0.25328329713402115
+            ],
+            "leadingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/4/leading-toe",
+              "road": [
+                1.1343237527235652,
+                2.707174195546877,
+                -0.48607394206580123
+              ],
+              "source": [
+                4.2969383505793015,
+                1.6649535558797575,
+                -1.9388686222532983
+              ]
+            },
+            "mark": "rooming:pretend/01/pocketing/01/term/1/character/4",
+            "ordinal": 3,
+            "physicalStitching": null,
+            "roadId": "rooming:pretend/01/TURN/pocket/2/diagonal-B",
+            "trailingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/4/trailing-toe",
+              "road": [
+                1.1790983369647536,
+                2.684202859167069,
+                -0.5245067548550959
+              ],
+              "source": [
+                4.337425367330527,
+                1.63,
+                -1.905742881275023
+              ]
+            },
+            "unit": "extent"
+          }
+        ],
+        "sixth": {
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "center": [
+            3,
+            0,
+            -3
+          ],
+          "id": "AI:landinging",
+          "revision": "originating-relationings/1"
+        },
+        "seventh": {
+          "chart": {
+            "across": [
+              0,
+              1,
+              0
+            ],
+            "axis": [
+              0.773957299203321,
+              0.0,
+              0.6332377902572627
+            ],
+            "binormal": [
+              -0.6332377902572627,
+              0,
+              0.773957299203321
+            ],
+            "center": [
+              4.249180658067754,
+              1.515982457490086,
+              -1.9779430979445645
+            ],
+            "developed": 0.25328329713402115,
+            "deviation": 0.047227612456057194,
+            "halfway": [
+              4.249180658067754,
+              1.63,
+              -1.9779430979445645
+            ],
+            "head": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "law": "CI-139 · directed quarter-circle/1",
+            "length": 0.2280350850198276,
+            "radius": 0.161245154965971,
+            "sign": 1,
+            "sweep": 1.5707963267948966,
+            "tail": [
+              4.337425367330527,
+              1.63,
+              -1.905742881275023
+            ]
+          },
+          "material": "room-string/1",
+          "profile": [
+            0.060000000000000026,
+            0.010000000000000474
+          ],
+          "reservationMeasure": 0.25328329713402115,
+          "revision": 1,
+          "signed": {
+            "across": [
+              0,
+              1,
+              0
+            ],
+            "axis": [
+              0.773957299203321,
+              0.0,
+              0.6332377902572627
+            ],
+            "binormal": [
+              -0.6332377902572627,
+              0,
+              0.773957299203321
+            ]
+          },
+          "source": "rooming:pretend/01/pocketing/01/term/1/authored-string"
+        },
+        "qualified": "qualified computational PRETEND",
+        "held": {
+          "margin": -0.15,
+          "obstacle": "cb:seat",
+          "sourceMargin": -0.1499999999999999,
+          "station": 24
+        }
+      },
+      {
+        "count": 9,
+        "term": "rooming:pretend/01/pocketing/01/term/1",
+        "text": "ROOM HERE",
+        "revision": 2,
+        "projection": {
+          "chord": 0.42851487722131654,
+          "developed": 0.47596035918840357,
+          "head": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "map": "CI-139 · directed quarter-circle/1",
+          "path": [
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            [
+              4.196473319892149,
+              1.667682656088478,
+              -2.0210672837246046
+            ],
+            [
+              4.237017614092146,
+              1.6956833956273014,
+              -1.987894679379153
+            ],
+            [
+              4.281010736916368,
+              1.7129261658989885,
+              -1.951900306159335
+            ],
+            [
+              4.326762057326308,
+              1.7187483369118555,
+              -1.9144674076421113
+            ],
+            [
+              4.372513377736248,
+              1.7129261658989885,
+              -1.877034509124888
+            ],
+            [
+              4.41650650056047,
+              1.6956833956273014,
+              -1.8410401359050699
+            ],
+            [
+              4.457050794760467,
+              1.667682656088478,
+              -1.807867531559618
+            ],
+            [
+              4.492588165847635,
+              1.63,
+              -1.778791500670117
+            ]
+          ],
+          "projected": 0.42851487722131654,
+          "tail": [
+            4.492588165847635,
+            1.63,
+            -1.778791500670117
+          ]
+        },
+        "reservations": [
+          {
+            "addresses": [
+              0.0,
+              0.1111111111111111
+            ],
+            "allocation": "ONE-CUBICAL source address",
+            "character": "R",
+            "id": "rooming:pretend/01/pocketing/01/term/1/space/1",
+            "interval": [
+              0.0,
+              0.05288448435426706
+            ],
+            "leadingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/1/leading-toe",
+              "road": [
+                1.0,
+                2.7760882046863022,
+                -0.37077550369791723
+              ],
+              "source": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ]
+            },
+            "mark": "rooming:pretend/01/pocketing/01/term/1/character/1",
+            "ordinal": 0,
+            "physicalStitching": null,
+            "roadId": "rooming:pretend/01/TURN/pocket/2/diagonal-B",
+            "trailingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/1/trailing-toe",
+              "road": [
+                1.0373949775064562,
+                2.75690293201936,
+                -0.40287394065991655
+              ],
+              "source": [
+                4.192250621556989,
+                1.66395036183998,
+                -2.0245222187260996
+              ]
+            },
+            "unit": "extent"
+          },
+          {
+            "addresses": [
+              0.1111111111111111,
+              0.2222222222222222
+            ],
+            "allocation": "ONE-CUBICAL source address",
+            "character": "O",
+            "id": "rooming:pretend/01/pocketing/01/term/1/space/2",
+            "interval": [
+              0.05288448435426706,
+              0.10576896870853413
+            ],
+            "leadingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/2/leading-toe",
+              "road": [
+                1.0373949775064562,
+                2.75690293201936,
+                -0.40287394065991655
+              ],
+              "source": [
+                4.192250621556989,
+                1.66395036183998,
+                -2.0245222187260996
+              ]
+            },
+            "mark": "rooming:pretend/01/pocketing/01/term/1/character/2",
+            "ordinal": 1,
+            "physicalStitching": null,
+            "roadId": "rooming:pretend/01/TURN/pocket/2/diagonal-B",
+            "trailingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/2/trailing-toe",
+              "road": [
+                1.0747899550129123,
+                2.737717659352418,
+                -0.4349723776219158
+              ],
+              "source": [
+                4.227652356218776,
+                1.690359055262475,
+                -1.9955571630937283
+              ]
+            },
+            "unit": "extent"
+          },
+          {
+            "addresses": [
+              0.2222222222222222,
+              0.3333333333333333
+            ],
+            "allocation": "ONE-CUBICAL source address",
+            "character": "O",
+            "id": "rooming:pretend/01/pocketing/01/term/1/space/3",
+            "interval": [
+              0.10576896870853413,
+              0.15865345306280118
+            ],
+            "leadingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/3/leading-toe",
+              "road": [
+                1.0747899550129123,
+                2.737717659352418,
+                -0.4349723776219158
+              ],
+              "source": [
+                4.227652356218776,
+                1.690359055262475,
+                -1.9955571630937283
+              ]
+            },
+            "mark": "rooming:pretend/01/pocketing/01/term/1/character/3",
+            "ordinal": 2,
+            "physicalStitching": null,
+            "roadId": "rooming:pretend/01/TURN/pocket/2/diagonal-B",
+            "trailingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/3/trailing-toe",
+              "road": [
+                1.1121849325193685,
+                2.718532386685476,
+                -0.4670708145839151
+              ],
+              "source": [
+                4.266065488996787,
+                1.7084236654812857,
+                -1.9641282362753556
+              ]
+            },
+            "unit": "extent"
+          },
+          {
+            "addresses": [
+              0.3333333333333333,
+              0.4444444444444444
+            ],
+            "allocation": "ONE-CUBICAL source address",
+            "character": "M",
+            "id": "rooming:pretend/01/pocketing/01/term/1/space/4",
+            "interval": [
+              0.15865345306280118,
+              0.21153793741706825
+            ],
+            "leadingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/4/leading-toe",
+              "road": [
+                1.1121849325193685,
+                2.718532386685476,
+                -0.4670708145839151
+              ],
+              "source": [
+                4.266065488996787,
+                1.7084236654812857,
+                -1.9641282362753556
+              ]
+            },
+            "mark": "rooming:pretend/01/pocketing/01/term/1/character/4",
+            "ordinal": 3,
+            "physicalStitching": null,
+            "roadId": "rooming:pretend/01/TURN/pocket/2/diagonal-B",
+            "trailingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/4/trailing-toe",
+              "road": [
+                1.1495799100258244,
+                2.6993471140185337,
+                -0.4991692515459144
+              ],
+              "source": [
+                4.306322856289546,
+                1.7175953084560474,
+                -1.9311903903085534
+              ]
+            },
+            "unit": "extent"
+          },
+          {
+            "addresses": [
+              0.4444444444444444,
+              0.5555555555555556
+            ],
+            "allocation": "ONE-CUBICAL source address",
+            "character": " ",
+            "id": "rooming:pretend/01/pocketing/01/term/1/space/5",
+            "interval": [
+              0.21153793741706825,
+              0.26442242177133535
+            ],
+            "leadingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/5/leading-toe",
+              "road": [
+                1.1495799100258244,
+                2.6993471140185337,
+                -0.4991692515459144
+              ],
+              "source": [
+                4.306322856289546,
+                1.7175953084560474,
+                -1.9311903903085534
+              ]
+            },
+            "mark": "rooming:pretend/01/pocketing/01/term/1/character/5",
+            "ordinal": 4,
+            "physicalStitching": null,
+            "roadId": "rooming:pretend/01/TURN/pocket/2/diagonal-B",
+            "trailingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/5/trailing-toe",
+              "road": [
+                1.1869748875322805,
+                2.6801618413515915,
+                -0.5312676885079137
+              ],
+              "source": [
+                4.347201258363071,
+                1.7175953084560474,
+                -1.8977444249756692
+              ]
+            },
+            "unit": "extent"
+          },
+          {
+            "addresses": [
+              0.5555555555555556,
+              0.6666666666666666
+            ],
+            "allocation": "ONE-CUBICAL source address",
+            "character": "H",
+            "id": "rooming:pretend/01/pocketing/01/term/1/space/6",
+            "interval": [
+              0.26442242177133535,
+              0.31730690612560236
+            ],
+            "leadingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/6/leading-toe",
+              "road": [
+                1.1869748875322805,
+                2.6801618413515915,
+                -0.5312676885079137
+              ],
+              "source": [
+                4.347201258363071,
+                1.7175953084560474,
+                -1.8977444249756692
+              ]
+            },
+            "mark": "rooming:pretend/01/pocketing/01/term/1/character/6",
+            "ordinal": 5,
+            "physicalStitching": null,
+            "roadId": "rooming:pretend/01/TURN/pocket/2/diagonal-B",
+            "trailingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/6/trailing-toe",
+              "road": [
+                1.2243698650387367,
+                2.6609765686846494,
+                -0.5633661254699129
+              ],
+              "source": [
+                4.387458625655828,
+                1.7084236654812857,
+                -1.8648065790088673
+              ]
+            },
+            "unit": "extent"
+          },
+          {
+            "addresses": [
+              0.6666666666666666,
+              0.7777777777777778
+            ],
+            "allocation": "ONE-CUBICAL source address",
+            "character": "E",
+            "id": "rooming:pretend/01/pocketing/01/term/1/space/7",
+            "interval": [
+              0.31730690612560236,
+              0.37019139047986943
+            ],
+            "leadingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/7/leading-toe",
+              "road": [
+                1.2243698650387367,
+                2.6609765686846494,
+                -0.5633661254699129
+              ],
+              "source": [
+                4.387458625655828,
+                1.7084236654812857,
+                -1.8648065790088673
+              ]
+            },
+            "mark": "rooming:pretend/01/pocketing/01/term/1/character/7",
+            "ordinal": 6,
+            "physicalStitching": null,
+            "roadId": "rooming:pretend/01/TURN/pocket/2/diagonal-B",
+            "trailingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/7/trailing-toe",
+              "road": [
+                1.2617648425451928,
+                2.6417912960177077,
+                -0.5954645624319124
+              ],
+              "source": [
+                4.42587175843384,
+                1.690359055262475,
+                -1.8333776521904945
+              ]
+            },
+            "unit": "extent"
+          },
+          {
+            "addresses": [
+              0.7777777777777778,
+              0.8888888888888888
+            ],
+            "allocation": "ONE-CUBICAL source address",
+            "character": "R",
+            "id": "rooming:pretend/01/pocketing/01/term/1/space/8",
+            "interval": [
+              0.37019139047986943,
+              0.4230758748341365
+            ],
+            "leadingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/8/leading-toe",
+              "road": [
+                1.2617648425451928,
+                2.6417912960177077,
+                -0.5954645624319124
+              ],
+              "source": [
+                4.42587175843384,
+                1.690359055262475,
+                -1.8333776521904945
+              ]
+            },
+            "mark": "rooming:pretend/01/pocketing/01/term/1/character/8",
+            "ordinal": 7,
+            "physicalStitching": null,
+            "roadId": "rooming:pretend/01/TURN/pocket/2/diagonal-B",
+            "trailingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/8/trailing-toe",
+              "road": [
+                1.299159820051649,
+                2.6226060233507655,
+                -0.6275629993939116
+              ],
+              "source": [
+                4.461273493095627,
+                1.66395036183998,
+                -1.804412596558123
+              ]
+            },
+            "unit": "extent"
+          },
+          {
+            "addresses": [
+              0.8888888888888888,
+              1.0
+            ],
+            "allocation": "ONE-CUBICAL source address",
+            "character": "E",
+            "id": "rooming:pretend/01/pocketing/01/term/1/space/9",
+            "interval": [
+              0.4230758748341365,
+              0.47596035918840357
+            ],
+            "leadingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/9/leading-toe",
+              "road": [
+                1.299159820051649,
+                2.6226060233507655,
+                -0.6275629993939116
+              ],
+              "source": [
+                4.461273493095627,
+                1.66395036183998,
+                -1.804412596558123
+              ]
+            },
+            "mark": "rooming:pretend/01/pocketing/01/term/1/character/9",
+            "ordinal": 8,
+            "physicalStitching": null,
+            "roadId": "rooming:pretend/01/TURN/pocket/2/diagonal-B",
+            "trailingToe": {
+              "id": "rooming:pretend/01/pocketing/01/term/1/character/9/trailing-toe",
+              "road": [
+                1.3365547975581051,
+                2.6034207506838234,
+                -0.6596614363559109
+              ],
+              "source": [
+                4.492588165847635,
+                1.63,
+                -1.778791500670117
+              ]
+            },
+            "unit": "extent"
+          }
+        ],
+        "sixth": {
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "center": [
+            3,
+            0,
+            -3
+          ],
+          "id": "AI:landinging",
+          "revision": "originating-relationings/1"
+        },
+        "seventh": {
+          "chart": {
+            "across": [
+              0,
+              1,
+              0
+            ],
+            "axis": [
+              0.773957299203321,
+              0.0,
+              0.6332377902572627
+            ],
+            "binormal": [
+              -0.6332377902572627,
+              0,
+              0.773957299203321
+            ],
+            "center": [
+              4.326762057326308,
+              1.4157425613893415,
+              -1.9144674076421113
+            ],
+            "developed": 0.47596035918840357,
+            "deviation": 0.08874833691185548,
+            "halfway": [
+              4.326762057326308,
+              1.63,
+              -1.9144674076421113
+            ],
+            "head": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "law": "CI-139 · directed quarter-circle/1",
+            "length": 0.42851487722131654,
+            "radius": 0.30300577552251373,
+            "sign": 1,
+            "sweep": 1.5707963267948966,
+            "tail": [
+              4.492588165847635,
+              1.63,
+              -1.778791500670117
+            ]
+          },
+          "material": "room-string/1",
+          "profile": [
+            0.060000000000000026,
+            0.010000000000000474
+          ],
+          "reservationMeasure": 0.47596035918840357,
+          "revision": 2,
+          "signed": {
+            "across": [
+              0,
+              1,
+              0
+            ],
+            "axis": [
+              0.773957299203321,
+              0.0,
+              0.6332377902572627
+            ],
+            "binormal": [
+              -0.6332377902572627,
+              0,
+              0.773957299203321
+            ]
+          },
+          "source": "rooming:pretend/01/pocketing/01/term/1/authored-string"
+        },
+        "qualified": "qualified computational PRETEND",
+        "held": {
+          "margin": -0.15,
+          "obstacle": "cb:seat",
+          "sourceMargin": -0.1499999999999999,
+          "station": 24
+        }
+      }
+    ]
+  },
+  "activeDesktop": {
+    "build": "35817d4d2708034debfeacf4e2611931c38ee623",
+    "isolated": true,
+    "evidence": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "turn": 1,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "samePlane": true,
+        "exactSource": "garden-notes",
+        "repeatSafe": true,
+        "exactProspectiveReturn": true,
+        "reconstructedReceipt": true,
+        "successorTurn": 2,
+        "savedPending": true,
+        "optical": {
+          "A": {
+            "direction": [
+              0.7770005153529663,
+              0,
+              0.6294999596038309
+            ],
+            "eye": [
+              2.9726239686179596,
+              1.63,
+              -3.0021545403958507
+            ],
+            "incidence": {
+              "inside": true,
+              "parameter": 3.2506250608729492,
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891289
+              ],
+              "signed": 0.6307020348310369,
+              "uv": [
+                0.4999999999999999,
+                0.5
+              ]
+            },
+            "tail": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "B": {
+            "direction": [
+              0.7770005153529662,
+              0.6294999596038311,
+              0
+            ],
+            "eye": [
+              5.97262396861796,
+              2.017845459604149,
+              -1.23
+            ],
+            "incidence": {
+              "inside": true,
+              "parameter": 3.2506250608729492,
+              "point": [
+                8.498361316135508,
+                4.064113804110871,
+                -1.23
+              ],
+              "signed": 0.6307020348310372,
+              "uv": [
+                0.4999999999999998,
+                0.5
+              ]
+            },
+            "tail": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "address": [
+            0,
+            0
+          ],
+          "bearing": 50.98675990920441,
+          "inverseResidual": 4.440892098500626e-16,
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "predecessor": 1,
+          "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+          "successor": 2,
+          "tailResidualA": 4.440892098500626e-16
+        },
+        "occupiedMarkCount": 23,
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ],
+        "continuedDocenting": true,
+        "archway": {
+          "outgoing": {
+            "receipt": {
+              "bearing": 51.174230366952585,
+              "material": "card-pretend/11",
+              "revision": "0ac3aeedf8182c1648ae8c849f6e7d32eed237109d826c24f0c515c3619ff0a4",
+              "turn": 2
+            },
+            "frame": {
+              "address": [
+                2,
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "axis": [
+                0.9785635701011324,
+                0,
+                -0.20594499088573556
+              ],
+              "basis": [
+                [
+                  -0.20594499088573556,
+                  0,
+                  -0.9785635701011324
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0.9785635701011324,
+                  0,
+                  -0.20594499088573556
+                ]
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "reciprocal": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "inscription": "THIS ONE OTHER BEARINGING ARCHWAY FOR STANDING UP OVER ACROSS FROM HERE, FROM WITHIN FROM HERE."
+          },
+          "incoming": {
+            "address": [
+              1,
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "receipt": {
+              "bearing": 50.98675990920441,
+              "material": "card-pretend/8",
+              "revision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+              "turn": 1
+            },
+            "frame": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inscription": "THIS ONE BEARINGING ARCHWAY FOR STANDING UP FROM UNDER FROM HERE."
+          },
+          "from": {
+            "address": [
+              1,
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "axis": [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ],
+            "basis": [
+              [
+                -0.20274205695560443,
+                0,
+                -0.9792321779544473
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9792321779544473,
+                0,
+                -0.20274205695560443
+              ]
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "reciprocal": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "zeroeth": "The Human stands ALONG THROUGH for their FROM Standing and toward its succeeding standing."
+        },
+        "glass": {
+          "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+          "center": [
+            3,
+            2.4,
+            -1.025
+          ],
+          "reciprocal": {
+            "signed": 0.6294999596038311,
+            "parameter": 3.140833466677506,
+            "point": [
+              8.413053190864225,
+              3.9949999999999997,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              2.0081582442901413,
+              -0.0923076923076924
+            ]
+          },
+          "corners": [
+            [
+              2.2,
+              1.75,
+              -1.025
+            ],
+            [
+              3.8,
+              1.75,
+              -1.025
+            ],
+            [
+              3.8,
+              3.05,
+              -1.025
+            ],
+            [
+              2.2,
+              3.05,
+              -1.025
+            ]
+          ],
+          "ray": [
+            [
+              2.9726239686179596,
+              1.63,
+              -3.0021545403958507
+            ],
+            [
+              5.413053190864226,
+              1.63,
+              -1.025
+            ]
+          ],
+          "incidence": {
+            "signed": 0.6294999596038309,
+            "parameter": 3.140833466677507,
+            "point": [
+              5.413053190864226,
+              1.63,
+              -1.025
+            ],
+            "inside": false,
+            "uv": [
+              2.0081582442901422,
+              -0.0923076923076924
+            ]
+          },
+          "elected_column_cross_five_receiver": null,
+          "glass_source": "Computatorium.native_world/0#/stock/cb:glass/bounds"
+        },
+        "finiteDoorPointer": true,
+        "mixingReadback": true,
+        "deliberateInput": "pointer Monitor sweep"
+      }
+    ]
+  },
+  "ordinaryHeld": {
+    "build": "35817d4d2708034debfeacf4e2611931c38ee623",
+    "isolated": false,
+    "evidence": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ]
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ]
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ]
+      }
+    ]
+  },
+  "activeAdverse": [
+    {
+      "run": "all layouts loop",
+      "reached": "TURN 1 and duplicate refusal",
+      "failed": "DOCENTING next to table",
+      "driverLine": 347
+    },
+    {
+      "run": "fresh dedicated 390 x 844",
+      "failed": "native phase within after upward Door",
+      "driverLine": 174
+    },
+    {
+      "run": "fresh dedicated 844 x 390",
+      "failed": "ninth-perch during DOCENTING navigation with intervening navigations",
+      "driverLine": 95
+    }
+  ]
+}
