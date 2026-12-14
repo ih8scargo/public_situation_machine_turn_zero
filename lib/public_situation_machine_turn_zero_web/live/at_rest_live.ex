@@ -1852,7 +1852,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     # LiveView scope and receiver revision identify the existing owner context.
     # Each native operation also checks its own phase, Holding and sequence.
     holding = get_in(standing, ["folder", "id"])
-    restep_key = {holding, cards["sequence"], socket.assigns.restep_lock}
+    restep_key = {holding, cards["sequence"], cards["furnishing_surface"], socket.assigns.restep_lock}
 
     restep =
       case socket.assigns.restep_read do

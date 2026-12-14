@@ -22,10 +22,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       String.starts_with?(database, "psm_thirtieth_restep_") && launch[:database] == database
   end
 
-  def upper_sweep?([_, y] = from, toward) when is_number(y) and y <= 108,
-    do: InauguralComingAboard.downward?(from, toward)
-
-  def upper_sweep?(_, _), do: false
+  def upper_sweep?(from, toward),
+    do: InauguralComingAboard.upper_rooming_origin?(from) && InauguralComingAboard.downward?(from, toward)
 
   def lock(owner, cards, holding) do
     with {:ok, _} <- eligibility(cards, holding),
@@ -76,13 +74,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     turn = TheatreStanding.current_turn(cards)
     receipt = turn && turn["reciprocalSuccession"]
 
-    prepared =
+    {prepared, token} =
       case eligibility(cards, holding) do
         {:ok, plan} ->
           road = FurnishingSurface.road_registration(plan)
           string = HeadTailRegistration.read(plan, road, turn)
 
-          %{
+          token =
+            if local && local.command == command(cards, holding, plan), do: local.token
+
+          {%{
             pocket: plan["pocket"],
             address: plan["address"],
             preceding: plan["from"],
@@ -90,19 +91,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
             documented_source: FurnishingSurface.read(cards)["draftSource"],
             plane: Map.take(plan["plane"], ~w(center basis corners)),
             head: string["head"],
-            tail: string["tail"]
-          }
+            tail: string["tail"],
+            reservation: Map.take(road, ~w(registration interval developed))
+          }, token}
 
         _ ->
-          nil
+          {nil, nil}
       end
 
     %{
       prepared: prepared,
-      token:
-        if(prepared && local && local.command["expected_sequence"] == cards["sequence"],
-          do: local.token
-        ),
+      token: token,
       acquired:
         if(receipt,
           do: %{
