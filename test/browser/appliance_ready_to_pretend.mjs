@@ -26,7 +26,7 @@ try {
     const phase = name => native.and(page.locator(`[data-phase="${name}"]`)).waitFor()
     const data = async () => $("hook").evaluate(el => {
       const app = window.liveSocket.owner(el).getHook(el).appliance
-      return {standing: app.context.standing, restep: app.context.restep, view: app.aperture.dataset.view}
+      return {standing: app.context.standing, restep: app.context.restep, native: app.context.native_iii, view: app.aperture.dataset.view}
     })
     const act = async name => {
       await action(name).waitFor()
@@ -55,7 +55,13 @@ try {
       await $("native-string").fill(text)
       await $("draft-editor-return").press("Enter")
       await arch("stringing-save").press("Enter")
-      await action("material-lock").waitFor()
+      await action("material-lock").waitFor().catch(async error => {
+        const diagnostic = JSON.parse(await $("aperture").getAttribute("data-architecture-reading") || "null")
+        throw new Error(JSON.stringify({context: await data(), material: diagnostic?.material &&
+          {draft: diagnostic.material.draft, source: diagnostic.material.draft_source,
+            pocket: diagnostic.material.pocket, eligible: diagnostic.material.eligible},
+          status: await $("architecture-status").textContent()}), {cause: error})
+      })
       if (await $("architecture").getAttribute("open") !== null) await expose("architecture")
     }
 
