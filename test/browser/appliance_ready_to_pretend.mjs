@@ -150,7 +150,10 @@ try {
       await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, entering.view)
       assert.deepEqual((await data()).standing, entering.standing)
       assert.equal(await docent("next").evaluate(el => el === document.activeElement), true)
-      await $("understage").locator('[data-understage="return"]').press("Enter")
+      if (await $("understage").getAttribute("open") !== null) {
+        await $("understage").locator('[data-understage="return"]').press("Enter")
+      }
+      await page.waitForFunction(() => !document.querySelector("#at-rest-understage").open)
       visited = [...course]
     }
     const act = async name => {
@@ -203,7 +206,14 @@ try {
       if (viaDocent) {
         await docentInput("return")
         await elected("ninth-perch")
-        await $("understage").locator('[data-understage="return"]').press("Enter")
+        await page.waitForFunction(() => {
+          const el = document.querySelector("#at-rest-hook")
+          const docent = window.liveSocket.owner(el).getHook(el).appliance.docenting
+          return !docent.entering && !docent.busy
+        })
+        if (await $("understage").getAttribute("open") !== null) {
+          await $("understage").locator('[data-understage="return"]').press("Enter")
+        }
         await page.waitForFunction(() => !document.querySelector("#at-rest-understage").open)
         await elected("ninth-perch")
         await settle()
@@ -354,6 +364,9 @@ try {
     const dispatch = async () => {
       if (buttoning) {
         assert.equal(returned.restep.pending_buttoning?.pending, saved.id)
+        const control = docent("buttoning")
+        const panel = control.locator("..")
+        if (await panel.getAttribute("open") === null) await panel.locator("summary").press("Enter")
         return docentInput("buttoning")
       }
       if (width === 844) return docenting ? docentInput("restep-accessible") : act("restep-accessible")
