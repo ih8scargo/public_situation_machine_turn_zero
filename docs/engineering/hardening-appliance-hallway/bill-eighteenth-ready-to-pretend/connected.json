@@ -1,0 +1,293 @@
+{
+  "candidate": "9c29d98f9eaab436d11f2cc6af56ed0643ca2705",
+  "driver_variation": "Waited for two animation frames before taking the initial snapshot; separately waited up to 1.8 seconds on the observable exact restored Camera. Failed immediate baseline remains in replay.json.",
+  "isolated": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "turn": 1,
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "samePlane": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "successorTurn": 2,
+      "deliberateInput": "pointer Monitor sweep"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "turn": 1,
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "samePlane": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "deliberateInput": "touch Monitor sweep"
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "turn": 1,
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "samePlane": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "deliberateInput": "keyboard"
+    }
+  ],
+  "held": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "held": true,
+      "exactProspectiveReturn": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "held": true,
+      "exactProspectiveReturn": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "held": true,
+      "exactProspectiveReturn": true
+    }
+  ],
+  "extended_pointer": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "turn": 1,
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "samePlane": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "successorTurn": 2,
+      "refusals": {
+        "wrongReceiver": "The signed native context has changed. Recover the current occasion.",
+        "wrongFace": "Recover the current signed Cross LOCK on the originating Face.",
+        "short": "Sweep TOWARD HERE, downward from the top of the Monitor.",
+        "lateral": "Sweep TOWARD HERE, downward from the top of the Monitor.",
+        "outsideBand": "Sweep TOWARD HERE, downward from the top of the Monitor.",
+        "staleToken": "Recover the current signed Cross LOCK on the originating Face."
+      },
+      "staleRevision": "Recover the current signed Cross LOCK on the originating Face.",
+      "cancelledBeforeCommit": true,
+      "deliberateInput": "pointer Monitor sweep"
+    }
+  ],
+  "persisted_desktop_turns": [
+    {
+      "turn": 1,
+      "material": "card-pretend/6",
+      "draft_revision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "address": [
+        0,
+        0
+      ],
+      "source": "priv/grounding/garden-notes.txt",
+      "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "predecessor": {
+        "material": null,
+        "revision": null,
+        "turn": 0
+      },
+      "reservation": {
+        "developed": 1.825054052722123,
+        "interval": [
+          0,
+          0.22813175659026538
+        ],
+        "registration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1"
+      },
+      "plane": {
+        "basis": [
+          [
+            -0.19801980198019764,
+            0,
+            -0.9801980198019802
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.9801980198019802,
+            0,
+            -0.19801980198019764
+          ]
+        ],
+        "center": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "corners": [
+          [
+            4.556975552765377,
+            -0.3700000000000001,
+            -0.08974727501014534
+          ],
+          [
+            3.764896344844586,
+            -0.3700000000000001,
+            -4.010539354218066
+          ],
+          [
+            3.764896344844586,
+            3.63,
+            -4.010539354218066
+          ],
+          [
+            4.556975552765377,
+            3.63,
+            -0.08974727501014534
+          ]
+        ]
+      },
+      "tail": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "pointingable": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ]
+    },
+    {
+      "turn": 2,
+      "material": "card-pretend/8",
+      "draft_revision": "0ac3aeedf8182c1648ae8c849f6e7d32eed237109d826c24f0c515c3619ff0a4",
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "address": [
+        0,
+        0
+      ],
+      "source": "priv/grounding/garden-notes.txt",
+      "file_revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+      "predecessor": {
+        "material": "card-pretend/6",
+        "revision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "turn": 1
+      },
+      "reservation": {
+        "developed": 1.825054052722123,
+        "interval": [
+          0,
+          0.22813175659026538
+        ],
+        "registration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1"
+      },
+      "plane": {
+        "basis": [
+          [
+            -0.19801980198019764,
+            0,
+            -0.9801980198019802
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.9801980198019802,
+            0,
+            -0.19801980198019764
+          ]
+        ],
+        "center": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "corners": [
+          [
+            4.556975552765377,
+            -0.3700000000000001,
+            -0.08974727501014534
+          ],
+          [
+            3.764896344844586,
+            -0.3700000000000001,
+            -4.010539354218066
+          ],
+          [
+            3.764896344844586,
+            3.63,
+            -4.010539354218066
+          ],
+          [
+            4.556975552765377,
+            3.63,
+            -0.08974727501014534
+          ]
+        ]
+      },
+      "tail": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "pointingable": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ]
+    }
+  ],
+  "post_turn_controls": {
+    "unstaged_reclasp_preserved_receipt": true,
+    "understage_table_preserved_receipt_and_camera": true,
+    "native_long_press_after_turn_two": {
+      "subjectLocated": true,
+      "longPressOpened": true,
+      "tableCameraReturn": true,
+      "gaugeRetainedReceipt": true
+    }
+  },
+  "exunit": {
+    "tests": 579,
+    "failures": 0,
+    "skipped": 1
+  },
+  "legacy_pending_probe": {
+    "tests": 2,
+    "failures": 0,
+    "guard": "same-Pocketing Confirmationing held",
+    "pending_and_election_retained": true
+  },
+  "precommit": {
+    "exact_final": "failed at Hallway historic source read",
+    "missing_path_revision": "93caf75ecd1dca6981ed7a83b95364f9d067280c",
+    "missing_path": "docs/engineering/bill-fourteen/thirtieth-pinning/requirements.csv",
+    "standalone_conformity": "passed"
+  }
+}
