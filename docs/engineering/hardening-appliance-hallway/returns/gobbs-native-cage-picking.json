@@ -1,0 +1,50 @@
+{
+  "entry": {
+    "commit": "b0ac850c56341e37fdaf1c956a7efe05cc23d052",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-native-cage-picking.json"
+  },
+  "candidate": "790be0a3a409ccebddd5dd52e3292fa718c35340",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "restored",
+      "account": "One ordinary aperture exposes the three named native front hits and retains foreground refusal."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Situated disclosure, named alternative and focus Return passed. Temporary clearance preserves the Sign arrangement."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Exact A/B and Cage Return plus separate Eye and Light findings passed across three layouts."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "790be0a3a409ccebddd5dd52e3292fa718c35340",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_native_cage_picking.mjs",
+      "evidence": {
+        "commit": "c526b0a149e0b3dd879d06398fcb48f7689873fa",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-native-cage-picking/browser.json"
+      },
+      "account": "Desktop 1280×920, portrait 390×844 and landscape 844×390 exercised three signed front targets, foreground refusal and exact Return with zero material writes."
+    }
+  ],
+  "holds": [
+    "The inherited 4402 Appliance remains in service pending qualification of a later switch.",
+    "Consequential material RE-STEP, occupied passage, internal RE-SOUNDING, Registry succession, production cutover and final Human Furnishing retain independent authority."
+  ]
+}
