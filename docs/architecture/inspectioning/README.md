@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Earline · Measured Human Furnishing and Computational Economy](earline-next-standing/human-furnishing-economy.md) carries the exact ordinary responsiveness, current signed NINTH transport evidence and bounded computational witnesses through the [Engineering Hallway](../../engineering/hardening-appliance-hallway/records.md#earline--human-furnishing-and-computational-economy).
+
 [Earline · Constitutional Storybooking through native COB DOCENTING](earline-next-standing/docenting-storybooking.md) files the current nine-Surfacing ordinary read, the Human acceptance course, the held browser witness and continued reviewable Registry succession. [Common Engineering Hallway](../../engineering/hardening-appliance-hallway/records.md#earline--constitutional-storybooking-and-cob-docenting).
 
 [Earlene · Constitutional Registrationing and Human Furnishing readiness](earline-next-standing/earlene-readiness.md) files ONE continuing Bearinging Archway, the independently witnessed ordinary hold and exact Return, and the source-addressed succession FOR review. The ordinary Engineering entry follows the [common Hallway](../../engineering/hardening-appliance-hallway/records.md#earlene--toward-settled-geometry-and-human-furnishing).
