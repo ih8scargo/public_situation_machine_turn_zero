@@ -2,6 +2,10 @@
 
 The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md) remain the source index and acquired history. An entry is a small scoped record in `entries/<name>.json` inside this Hallway. A Return goes in `returns/<name>.json`. Create a record when there is an actual charge. The [illustrated entry](entry-example.json) points to existing shell sources and is a rehearsal for the format. It grants no authority for a new Installation.
 
+## Earline · Human Furnishing and Computational Economy
+
+[Immediate Looming Latticework and Groundward source Return](../../architecture/inspectioning/earline-next-standing/looming-economy-source.md) cross-reads the current held candidate, superseded DOCENTING source findings, exact File Pointer and Bill’s new signed Looming plan.
+
 ## Earline · Constitutional Storybooking and COB DOCENTING
 
 [Immediate differentiated frame Reservationing Return toward Bill](../../architecture/inspectioning/earline-next-standing/docenting-frame-addendum.md) files the exact compiled A/B face and Ribbon readback, chronological restriction, signed handedness boundary, existing Handle and Bill’s newly sealed Calibrationing.
