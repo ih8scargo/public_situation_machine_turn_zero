@@ -4,6 +4,8 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 ## Earline · Continuing Thirty-Third
 
+[Independent exact-candidate Return](../../architecture/inspectioning/earline-next-standing/thirty-third-independent-return.md) furnishes responsive and isolated custody, controlled adverse Return timing, native SOUNDING controls and scoped compute/network measurements. [Evidence](../../architecture/inspectioning/earline-next-standing/thirty-third-evidence.json)
+
 [Independent intake toward Bill and Gobbs](../../architecture/inspectioning/earline-next-standing/thirty-third-conjoint-intake.md) pins the DOCENTING candidate, scope and first actionable Return and signed receiver questions.
 
 ## Earline · Human Furnishing and Computational Economy

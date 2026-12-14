@@ -1,0 +1,6113 @@
+{
+  "candidate": "d15137eb66185f3d844380d266f1666acec24508",
+  "candidateTree": "192a16bb53df679e8067d0654c591c27cc82b1f4",
+  "registry": "fdd906f1a20ed1e527e398b93149864167841756",
+  "directDependencies": 17,
+  "closedDependencies": 138,
+  "nativePinnedDriver": "test/browser/appliance_ready_to_pretend.mjs",
+  "nativeModes": {
+    "held": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ],
+        "buttoningRefused": true,
+        "refusalMatrix": [
+          {
+            "name": "wrong-view",
+            "refusal": "Recover the current signed Cross LOCK on the originating Face.",
+            "turn": 0
+          },
+          {
+            "name": "lower-origin",
+            "refusal": "Sweep TOWARD HERE, downward from the top of the Monitor.",
+            "turn": 0
+          },
+          {
+            "name": "stale-lock",
+            "refusal": "Recover the current signed Cross LOCK on the originating Face.",
+            "turn": 0
+          },
+          {
+            "name": "foreign-scope",
+            "refusal": "The signed native context has changed. Recover the current occasion.",
+            "turn": 0
+          },
+          {
+            "name": "wrong-receiver",
+            "refusal": "The signed native context has changed. Recover the current occasion.",
+            "turn": 0
+          }
+        ]
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ],
+        "buttoningRefused": false,
+        "refusalMatrix": [
+          {
+            "name": "wrong-view",
+            "refusal": "Recover the current signed Cross LOCK on the originating Face.",
+            "turn": 0
+          },
+          {
+            "name": "lower-origin",
+            "refusal": "Sweep TOWARD HERE, downward from the top of the Monitor.",
+            "turn": 0
+          },
+          {
+            "name": "stale-lock",
+            "refusal": "Recover the current signed Cross LOCK on the originating Face.",
+            "turn": 0
+          },
+          {
+            "name": "foreign-scope",
+            "refusal": "The signed native context has changed. Recover the current occasion.",
+            "turn": 0
+          },
+          {
+            "name": "wrong-receiver",
+            "refusal": "The signed native context has changed. Recover the current occasion.",
+            "turn": 0
+          }
+        ]
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ],
+        "buttoningRefused": false,
+        "refusalMatrix": [
+          {
+            "name": "wrong-view",
+            "refusal": "Recover the current signed Cross LOCK on the originating Face.",
+            "turn": 0
+          },
+          {
+            "name": "lower-origin",
+            "refusal": "Sweep TOWARD HERE, downward from the top of the Monitor.",
+            "turn": 0
+          },
+          {
+            "name": "stale-lock",
+            "refusal": "Recover the current signed Cross LOCK on the originating Face.",
+            "turn": 0
+          },
+          {
+            "name": "foreign-scope",
+            "refusal": "The signed native context has changed. Recover the current occasion.",
+            "turn": 0
+          },
+          {
+            "name": "wrong-receiver",
+            "refusal": "The signed native context has changed. Recover the current occasion.",
+            "turn": 0
+          }
+        ]
+      }
+    ],
+    "isolatedSynthetic": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "turn": 1,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "samePlane": true,
+        "exactSource": "garden-notes",
+        "repeatSafe": true,
+        "exactProspectiveReturn": true,
+        "reconstructedReceipt": true,
+        "successorTurn": 2,
+        "savedPending": true,
+        "occupiedMarkCount": 23,
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ],
+        "continuedDocenting": true,
+        "authoredThroughDocent": true,
+        "finiteDoorPointer": true,
+        "mixingReadback": true,
+        "deliberateInput": "pointer Monitor sweep",
+        "handle": {
+          "address": [
+            0,
+            0
+          ],
+          "direction": [
+            -0.2027420569556045,
+            0,
+            -0.9792321779544475
+          ],
+          "from": [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          "handedness": "XT TOWARD YT IS ALWAYS FROM LEFT TO RIGHT.",
+          "office": "IT IS MY APERTURE AND IT IS MY HANDLE FROM HERE.",
+          "presented": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ]
+          ],
+          "source": "rooming:pretend/01/pocketing/02",
+          "toward": [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          "turn": 1
+        },
+        "originating": {
+          "chart": "A",
+          "source": "rooming:pretend/01/pocketing/02",
+          "phase": "ACQUIRED BY RE-STEP FROM DOWN UNDER FROM HERE",
+          "address": [
+            0,
+            0
+          ]
+        },
+        "receiving": {
+          "address": [
+            0,
+            0
+          ],
+          "basis": [
+            [
+              -0.20274205695560443,
+              -0.9792321779544473,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0
+            ]
+          ],
+          "center": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "chart": "B",
+          "corners": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              -3.23
+            ],
+            [
+              8.903845430046717,
+              6.022578160019765,
+              -3.23
+            ]
+          ],
+          "inverseResidual": 0,
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "predecessor": 0,
+          "purpose": "FOR RESERVATIONING",
+          "source": "FurnishingSurface.ordinary_proposal/2#/plane"
+        },
+        "pointer": {
+          "status": "The inherited /01 TERM 1 Pointer chart awaits its matching File and receiver."
+        },
+        "weaving": {
+          "address": [
+            0,
+            0
+          ],
+          "material": "card-pretend/8",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "predecessor": 0,
+          "turn": 1,
+          "file": {
+            "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "entries": [
+              {
+                "address": 1,
+                "identity": "8a72841db4a1951a004ac89385d04d038cc54f12f9b9862537dda4cd6b4e3aaa"
+              },
+              {
+                "address": 2,
+                "identity": "fe89eab657a9bac0d61bac55466dd5665272fc4c51793ccda38b5a52c4d10d3a"
+              },
+              {
+                "address": 3,
+                "identity": "b87804c0097bd6b138b479feb357b1fa207b37317b6e46300f72074e0d86eaa3"
+              },
+              {
+                "address": 4,
+                "identity": "55218cf76f595e06eefd56f183089c9b14df9c69b8e819f86bdb5f6c195e3278"
+              },
+              {
+                "address": 5,
+                "identity": "d7188509be020399dd106f5d3550ae48007329c3cd4d294c06f3974dc8d28ff0"
+              },
+              {
+                "address": 6,
+                "identity": "21451c78501ff448f7d68d807ba678b25e72d086c770f4b4966cce9ef380a08c"
+              },
+              {
+                "address": 7,
+                "identity": "d96ced98220255fc1bde89c277a4df91d1d21114c13829e2bbd4a879f24a2cd8"
+              },
+              {
+                "address": 8,
+                "identity": "2173e2f587333ad51346969996701bca145cf5cc2a8d0edb14c517febad36796"
+              },
+              {
+                "address": 9,
+                "identity": "8b861253684db23273ea5fd4178e7018958f9abb5ff14f47a2e814847500dc18"
+              },
+              {
+                "address": 10,
+                "identity": "0a1c5faeb796066560bba1f6dfaef3d6538703caab116552580bb9e03fb3f679"
+              },
+              {
+                "address": 11,
+                "identity": "d2828231b52bbc3514105b5d408203bda149c9f8feb083392320283b1e818184"
+              },
+              {
+                "address": 12,
+                "identity": "98cdc7cc90a7b6bdf091e96cb94892d5c44c5669a570a08198ee6be2be74134d"
+              },
+              {
+                "address": 13,
+                "identity": "04aec645b12a3f1e19e63752c32d372d7f13bf46360f368baad540d2d8e8692b"
+              },
+              {
+                "address": 14,
+                "identity": "db6e92676cab50c7a373ac861c9e56ea60c2917fc5e78f5ac73c6a4f471af606"
+              },
+              {
+                "address": 15,
+                "identity": "5756d753b6d1c1629280de846f402ddaa19b8e557ddcfcfd161a3d14b0891109"
+              },
+              {
+                "address": 16,
+                "identity": "e92d9170517dd0a7fed923303d92f28369ea7f216a779c201b215737a42ce89e"
+              },
+              {
+                "address": 17,
+                "identity": "43894e762f627cc4eda01306b10fe0b8c27c157e09f8dc1fedf12210d22bd4cd"
+              },
+              {
+                "address": 18,
+                "identity": "d04c097aa2472d13920ba7065f948578f0e621c7b4966200afb2522c5b12016b"
+              },
+              {
+                "address": 19,
+                "identity": "f8085c0fda630fe78160d3b9d57d6025466297dbc2f1413b6bc80d73a56bb928"
+              },
+              {
+                "address": 20,
+                "identity": "91c932cc6ebfa57b164ff8f8abfb7ccc6bcf7235018f07ca5bf9dee048e9713a"
+              },
+              {
+                "address": 21,
+                "identity": "0f85fe43fd0c4fcd123a8e0d0ec45e7bc735618fa957ec34f13ce31bec53801c"
+              },
+              {
+                "address": 22,
+                "identity": "2e1f57a9e84987529350e4a711609218b7065610187181dca0b2068ba2d52610"
+              },
+              {
+                "address": 23,
+                "identity": "3c4448adf96e70a3d739d15a325b06ef97a53e7eafb55e71b0291210202969eb"
+              }
+            ],
+            "file": {
+              "id": "garden-notes",
+              "label": "Garden Notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+              "source": "priv/grounding/garden-notes.txt"
+            },
+            "fittedSegmentPinning": null,
+            "folder": [
+              "garden"
+            ]
+          }
+        },
+        "archway": {
+          "outgoing": {
+            "receipt": {
+              "bearing": 51.174230366952585,
+              "material": "card-pretend/11",
+              "revision": "0ac3aeedf8182c1648ae8c849f6e7d32eed237109d826c24f0c515c3619ff0a4",
+              "turn": 2
+            },
+            "frame": {
+              "address": [
+                2,
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "axis": [
+                0.9785635701011324,
+                0,
+                -0.20594499088573556
+              ],
+              "basis": [
+                [
+                  -0.20594499088573556,
+                  0,
+                  -0.9785635701011324
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  0.9785635701011324,
+                  0,
+                  -0.20594499088573556
+                ]
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "reciprocal": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "inscription": "THIS ONE OTHER BEARINGING ARCHWAY FOR STANDING UP OVER ACROSS FROM HERE, FROM WITHIN FROM HERE."
+          },
+          "incoming": {
+            "address": [
+              1,
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "receipt": {
+              "bearing": 50.98675990920441,
+              "material": "card-pretend/8",
+              "revision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+              "turn": 1
+            },
+            "frame": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inscription": "THIS ONE BEARINGING ARCHWAY FOR STANDING UP FROM UNDER FROM HERE."
+          },
+          "from": {
+            "address": [
+              1,
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "axis": [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ],
+            "basis": [
+              [
+                -0.20274205695560443,
+                0,
+                -0.9792321779544473
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9792321779544473,
+                0,
+                -0.20274205695560443
+              ]
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "reciprocal": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "zeroeth": "The Human stands ALONG THROUGH for their FROM Standing and toward its succeeding standing."
+        },
+        "signedOptical": {
+          "A": {
+            "direction": [
+              0.7770005153529663,
+              0,
+              0.6294999596038309
+            ],
+            "eye": [
+              2.9726239686179596,
+              1.63,
+              -3.0021545403958507
+            ],
+            "incidence": {
+              "inside": true,
+              "parameter": 3.2506250608729492,
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891289
+              ],
+              "signed": 0.6307020348310369,
+              "uv": [
+                0.4999999999999999,
+                0.5
+              ]
+            },
+            "tail": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "B": {
+            "direction": [
+              0.7770005153529662,
+              0.6294999596038311,
+              0
+            ],
+            "eye": [
+              5.97262396861796,
+              2.017845459604149,
+              -1.23
+            ],
+            "incidence": {
+              "inside": true,
+              "parameter": 3.2506250608729492,
+              "point": [
+                8.498361316135508,
+                4.064113804110871,
+                -1.23
+              ],
+              "signed": 0.6307020348310372,
+              "uv": [
+                0.4999999999999998,
+                0.5
+              ]
+            },
+            "tail": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "address": [
+            0,
+            0
+          ],
+          "bearing": 50.98675990920441,
+          "inverseResidual": 4.440892098500626e-16,
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "predecessor": 1,
+          "source": "twentieth-c-relationings.json#/pockets \u00b7 civic-registration.json#/registration",
+          "successor": 2,
+          "tailResidualA": 4.440892098500626e-16
+        },
+        "finiteGlass": {
+          "source": "twentieth-c-relationings.json#/pockets \u00b7 civic-registration.json#/registration",
+          "center": [
+            3,
+            2.4,
+            -1.025
+          ],
+          "reciprocal": {
+            "signed": 0.6294999596038311,
+            "parameter": 3.140833466677506,
+            "point": [
+              8.413053190864225,
+              3.9949999999999997,
+              -1.23
+            ],
+            "inside": false,
+            "uv": [
+              2.0081582442901413,
+              -0.0923076923076924
+            ]
+          },
+          "corners": [
+            [
+              2.2,
+              1.75,
+              -1.025
+            ],
+            [
+              3.8,
+              1.75,
+              -1.025
+            ],
+            [
+              3.8,
+              3.05,
+              -1.025
+            ],
+            [
+              2.2,
+              3.05,
+              -1.025
+            ]
+          ],
+          "ray": [
+            [
+              2.9726239686179596,
+              1.63,
+              -3.0021545403958507
+            ],
+            [
+              5.413053190864226,
+              1.63,
+              -1.025
+            ]
+          ],
+          "incidence": {
+            "signed": 0.6294999596038309,
+            "parameter": 3.140833466677507,
+            "point": [
+              5.413053190864226,
+              1.63,
+              -1.025
+            ],
+            "inside": false,
+            "uv": [
+              2.0081582442901422,
+              -0.0923076923076924
+            ]
+          },
+          "glass_source": "Computatorium.native_world/0#/stock/cb:glass/bounds",
+          "elected_column_cross_five_receiver": null
+        }
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "turn": 1,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "samePlane": true,
+        "exactSource": "garden-notes",
+        "repeatSafe": true,
+        "exactProspectiveReturn": true,
+        "reconstructedReceipt": true,
+        "savedPending": false,
+        "occupiedMarkCount": 23,
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ],
+        "continuedDocenting": true,
+        "authoredThroughDocent": true,
+        "finiteDoorPointer": false,
+        "mixingReadback": true,
+        "deliberateInput": "touch Monitor sweep",
+        "handle": {
+          "address": [
+            0,
+            0
+          ],
+          "direction": [
+            -0.20809563510798507,
+            0,
+            -0.9781084840900853
+          ],
+          "from": [
+            4.5771272190209515,
+            -0.3700000000000001,
+            -0.09392634643393549
+          ],
+          "handedness": "XT TOWARD YT IS ALWAYS FROM LEFT TO RIGHT.",
+          "office": "IT IS MY APERTURE AND IT IS MY HANDLE FROM HERE.",
+          "presented": [
+            [
+              7.5771272190209515,
+              4.926073653566064,
+              0.77
+            ],
+            [
+              6.7447446785890115,
+              1.0136397172057237,
+              0.77
+            ]
+          ],
+          "source": "rooming:pretend/01/pocketing/01",
+          "toward": [
+            3.7447446785890115,
+            -0.3700000000000001,
+            -4.006360282794276
+          ],
+          "turn": 1
+        },
+        "originating": {
+          "chart": "A",
+          "source": "rooming:pretend/01/pocketing/01",
+          "phase": "ACQUIRED BY RE-STEP FROM DOWN UNDER FROM HERE",
+          "address": [
+            0,
+            0
+          ]
+        },
+        "receiving": {
+          "address": [
+            0,
+            0
+          ],
+          "basis": [
+            [
+              -0.208095635107985,
+              -0.9781084840900851,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0.9781084840900851,
+              -0.208095635107985,
+              0
+            ]
+          ],
+          "center": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "chart": "B",
+          "corners": [
+            [
+              7.5771272190209515,
+              4.926073653566064,
+              0.77
+            ],
+            [
+              6.7447446785890115,
+              1.0136397172057237,
+              0.77
+            ],
+            [
+              6.7447446785890115,
+              1.0136397172057237,
+              -3.23
+            ],
+            [
+              7.5771272190209515,
+              4.926073653566064,
+              -3.23
+            ]
+          ],
+          "inverseResidual": 0,
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "predecessor": 0,
+          "purpose": "FOR RESERVATIONING",
+          "source": "FurnishingSurface.ordinary_proposal/2#/plane"
+        },
+        "pointer": {
+          "status": "SOURCE-BOUND PREPARED SEVENTH",
+          "term": "rooming:pretend/01/pocketing/01/term/1",
+          "source": "TenthMaterial.Authorship.projection/1 \u00b7 rooming:pretend/01/pocketing/01/term/1",
+          "chart": {
+            "across": [
+              0,
+              1,
+              0
+            ],
+            "axis": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "binormal": [
+              -0.6332377902572627,
+              0,
+              0.773957299203321
+            ],
+            "center": [
+              4.565106387867367,
+              1.1077871602497693,
+              -1.7194584099266996
+            ],
+            "developed": 1.160065257906764,
+            "deviation": 0.21630764066991323,
+            "halfway": [
+              4.565106387867367,
+              1.63,
+              -1.7194584099266996
+            ],
+            "head": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "law": "CI-139 \u00b7 directed quarter-circle/1",
+            "length": 1.0444256795004612,
+            "radius": 0.7385204804201437,
+            "sign": 1,
+            "sweep": 1.5707963267948966,
+            "tail": [
+              4.969276826929752,
+              1.63,
+              -1.3887735052392935
+            ]
+          },
+          "pointerInterval": [
+            1.5,
+            2.544425679500461
+          ],
+          "preparedSeventh": {
+            "developed": 1.160065257906764,
+            "path": [
+              [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              [
+                4.247551711566949,
+                1.7218444977821956,
+                -1.979275872354314
+              ],
+              [
+                4.346370922452428,
+                1.7900911164503426,
+                -1.8984237907207406
+              ],
+              [
+                4.45359601460554,
+                1.8321171767221685,
+                -1.8106941698681942
+              ],
+              [
+                4.565106387867367,
+                1.846307640669913,
+                -1.7194584099266996
+              ],
+              [
+                4.6766167611291936,
+                1.8321171767221685,
+                -1.6282226499852053
+              ],
+              [
+                4.783841853282306,
+                1.7900911164503426,
+                -1.5404930291326586
+              ],
+              [
+                4.882661064167784,
+                1.7218444977821956,
+                -1.4596409474990855
+              ],
+              [
+                4.969276826929752,
+                1.63,
+                -1.3887735052392935
+              ]
+            ],
+            "profile": [
+              0.060000000000000026,
+              0.010000000000000474
+            ]
+          },
+          "interimTail": [
+            4.969276826929752,
+            1.63,
+            -1.3887735052392935
+          ],
+          "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2"
+        },
+        "weaving": {
+          "address": [
+            0,
+            0
+          ],
+          "material": "card-pretend/7",
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "predecessor": 0,
+          "turn": 1,
+          "file": {
+            "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "entries": [
+              {
+                "address": 1,
+                "identity": "50e57d9d2f1b61e0b3a39869fb19a8d16898fbebf37554fc38fb4ac0e730c274"
+              },
+              {
+                "address": 2,
+                "identity": "82d6e2da90322a7079843bc7e01f64ea2c7b9da4ffeedb2c287e3c3d30bf5eaf"
+              },
+              {
+                "address": 3,
+                "identity": "d3c5b68b3578cce567f4648b8948905c4778d5f89241153309a704ede33ec178"
+              },
+              {
+                "address": 4,
+                "identity": "3113b9dd8ce25a4235bbf6e97bd33b3083c6a89a47868f1a5640bf310657c307"
+              },
+              {
+                "address": 5,
+                "identity": "7584af2d12e7663f0cc23d2c79f2d65bb693a184bf32ac5adc057b457067f032"
+              },
+              {
+                "address": 6,
+                "identity": "e292e6a582186499cba3371856f0d809df245a2b6019beb84a358207baa36e1b"
+              },
+              {
+                "address": 7,
+                "identity": "8a7bfa0ac7913781485ea6dbc558366e002b9a7b58b76c07d155f02dc2a4ca04"
+              },
+              {
+                "address": 8,
+                "identity": "ae1d3d80cb3540adb15274dd8f190a990b5ca1c27bf18474260af54b33c0ac2d"
+              },
+              {
+                "address": 9,
+                "identity": "dc585d4e1dd6eac6085bd7f2238f7fe9c40cdc1a40aed4ab37cf913a80dde439"
+              },
+              {
+                "address": 10,
+                "identity": "f108ee49ba297c9789a3dd5a768dacba212fbe1e6fefd80efd6173d3afec3e7c"
+              },
+              {
+                "address": 11,
+                "identity": "766f4196d81f62cda9ba58b05c1604f031738bcb34ea548fdf858514f9fc6b3d"
+              },
+              {
+                "address": 12,
+                "identity": "a9be140d6edaa0d862c639a4101496726bdeb0900e14754190f66234cb8b611e"
+              },
+              {
+                "address": 13,
+                "identity": "2b6000d510e46829f74ef52790c7b5d9a388b17087900f56373e0b7274b86af2"
+              },
+              {
+                "address": 14,
+                "identity": "9620e672689a2e530910f9d1c3f93f4ffa392a515b9715516145f9209988225d"
+              },
+              {
+                "address": 15,
+                "identity": "b40832d81d67a2bf770d4656ea98a4b34c9aa1d34dffbd2b6b87bc70c62cd599"
+              },
+              {
+                "address": 16,
+                "identity": "5811f8a686df98dd87b178445754fa238a8053d0534c7ab3d5b6245fa350b581"
+              },
+              {
+                "address": 17,
+                "identity": "9fbab462b6f6b2cd8e428cf94b899e0c51238c50c199bbfe848489b914e14186"
+              },
+              {
+                "address": 18,
+                "identity": "f66a40237b02a07b1be7197ddf5d4d67d1aac5ce082b11de5d37e4ae69ad6f30"
+              },
+              {
+                "address": 19,
+                "identity": "8f18d05224423fab92aa8cdc430a5a1da14ea496290bfdf410c3d56c67f7ea51"
+              },
+              {
+                "address": 20,
+                "identity": "f28b3978fd00fc22d81965c95872d59d04a4de6fed7484a0df2841253e43d3b7"
+              },
+              {
+                "address": 21,
+                "identity": "bd5859a46e608afac540bf8b070d7a5458a96783614b9fbf25b238272d3d1ee2"
+              },
+              {
+                "address": 22,
+                "identity": "cc1555c40afd1e6ab77f5ed0a587ac31d4d14147b274f77db09ba2dc3a4bd583"
+              },
+              {
+                "address": 23,
+                "identity": "54d407c5ffb871238740515fec600bbac5b4d76e88d52c3b12b2e4b0263a1846"
+              }
+            ],
+            "file": {
+              "id": "garden-notes",
+              "label": "Garden Notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+              "source": "priv/grounding/garden-notes.txt"
+            },
+            "fittedSegmentPinning": null,
+            "folder": [
+              "garden"
+            ]
+          }
+        }
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "turn": 1,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "samePlane": true,
+        "exactSource": "garden-notes",
+        "repeatSafe": true,
+        "exactProspectiveReturn": true,
+        "reconstructedReceipt": true,
+        "savedPending": false,
+        "occupiedMarkCount": 23,
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ],
+        "continuedDocenting": true,
+        "authoredThroughDocent": true,
+        "finiteDoorPointer": false,
+        "mixingReadback": true,
+        "deliberateInput": "keyboard",
+        "handle": {
+          "address": [
+            0,
+            0
+          ],
+          "direction": [
+            -0.20809563510798507,
+            0,
+            -0.9781084840900853
+          ],
+          "from": [
+            4.5771272190209515,
+            -0.3700000000000001,
+            -0.09392634643393549
+          ],
+          "handedness": "XT TOWARD YT IS ALWAYS FROM LEFT TO RIGHT.",
+          "office": "IT IS MY APERTURE AND IT IS MY HANDLE FROM HERE.",
+          "presented": [
+            [
+              7.5771272190209515,
+              4.926073653566064,
+              0.77
+            ],
+            [
+              6.7447446785890115,
+              1.0136397172057237,
+              0.77
+            ]
+          ],
+          "source": "rooming:pretend/01/pocketing/01",
+          "toward": [
+            3.7447446785890115,
+            -0.3700000000000001,
+            -4.006360282794276
+          ],
+          "turn": 1
+        },
+        "originating": {
+          "chart": "A",
+          "source": "rooming:pretend/01/pocketing/01",
+          "phase": "ACQUIRED BY RE-STEP FROM DOWN UNDER FROM HERE",
+          "address": [
+            0,
+            0
+          ]
+        },
+        "receiving": {
+          "address": [
+            0,
+            0
+          ],
+          "basis": [
+            [
+              -0.208095635107985,
+              -0.9781084840900851,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0.9781084840900851,
+              -0.208095635107985,
+              0
+            ]
+          ],
+          "center": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "chart": "B",
+          "corners": [
+            [
+              7.5771272190209515,
+              4.926073653566064,
+              0.77
+            ],
+            [
+              6.7447446785890115,
+              1.0136397172057237,
+              0.77
+            ],
+            [
+              6.7447446785890115,
+              1.0136397172057237,
+              -3.23
+            ],
+            [
+              7.5771272190209515,
+              4.926073653566064,
+              -3.23
+            ]
+          ],
+          "inverseResidual": 0,
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "predecessor": 0,
+          "purpose": "FOR RESERVATIONING",
+          "source": "FurnishingSurface.ordinary_proposal/2#/plane"
+        },
+        "pointer": {
+          "status": "SOURCE-BOUND PREPARED SEVENTH",
+          "term": "rooming:pretend/01/pocketing/01/term/1",
+          "source": "TenthMaterial.Authorship.projection/1 \u00b7 rooming:pretend/01/pocketing/01/term/1",
+          "chart": {
+            "across": [
+              0,
+              1,
+              0
+            ],
+            "axis": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "binormal": [
+              -0.6332377902572627,
+              0,
+              0.773957299203321
+            ],
+            "center": [
+              4.565106387867367,
+              1.1077871602497693,
+              -1.7194584099266996
+            ],
+            "developed": 1.160065257906764,
+            "deviation": 0.21630764066991323,
+            "halfway": [
+              4.565106387867367,
+              1.63,
+              -1.7194584099266996
+            ],
+            "head": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "law": "CI-139 \u00b7 directed quarter-circle/1",
+            "length": 1.0444256795004612,
+            "radius": 0.7385204804201437,
+            "sign": 1,
+            "sweep": 1.5707963267948966,
+            "tail": [
+              4.969276826929752,
+              1.63,
+              -1.3887735052392935
+            ]
+          },
+          "pointerInterval": [
+            1.5,
+            2.544425679500461
+          ],
+          "preparedSeventh": {
+            "developed": 1.160065257906764,
+            "path": [
+              [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              [
+                4.247551711566949,
+                1.7218444977821956,
+                -1.979275872354314
+              ],
+              [
+                4.346370922452428,
+                1.7900911164503426,
+                -1.8984237907207406
+              ],
+              [
+                4.45359601460554,
+                1.8321171767221685,
+                -1.8106941698681942
+              ],
+              [
+                4.565106387867367,
+                1.846307640669913,
+                -1.7194584099266996
+              ],
+              [
+                4.6766167611291936,
+                1.8321171767221685,
+                -1.6282226499852053
+              ],
+              [
+                4.783841853282306,
+                1.7900911164503426,
+                -1.5404930291326586
+              ],
+              [
+                4.882661064167784,
+                1.7218444977821956,
+                -1.4596409474990855
+              ],
+              [
+                4.969276826929752,
+                1.63,
+                -1.3887735052392935
+              ]
+            ],
+            "profile": [
+              0.060000000000000026,
+              0.010000000000000474
+            ]
+          },
+          "interimTail": [
+            4.969276826929752,
+            1.63,
+            -1.3887735052392935
+          ],
+          "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2"
+        },
+        "weaving": {
+          "address": [
+            0,
+            0
+          ],
+          "material": "card-pretend/7",
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "predecessor": 0,
+          "turn": 1,
+          "file": {
+            "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "entries": [
+              {
+                "address": 1,
+                "identity": "50e57d9d2f1b61e0b3a39869fb19a8d16898fbebf37554fc38fb4ac0e730c274"
+              },
+              {
+                "address": 2,
+                "identity": "82d6e2da90322a7079843bc7e01f64ea2c7b9da4ffeedb2c287e3c3d30bf5eaf"
+              },
+              {
+                "address": 3,
+                "identity": "d3c5b68b3578cce567f4648b8948905c4778d5f89241153309a704ede33ec178"
+              },
+              {
+                "address": 4,
+                "identity": "3113b9dd8ce25a4235bbf6e97bd33b3083c6a89a47868f1a5640bf310657c307"
+              },
+              {
+                "address": 5,
+                "identity": "7584af2d12e7663f0cc23d2c79f2d65bb693a184bf32ac5adc057b457067f032"
+              },
+              {
+                "address": 6,
+                "identity": "e292e6a582186499cba3371856f0d809df245a2b6019beb84a358207baa36e1b"
+              },
+              {
+                "address": 7,
+                "identity": "8a7bfa0ac7913781485ea6dbc558366e002b9a7b58b76c07d155f02dc2a4ca04"
+              },
+              {
+                "address": 8,
+                "identity": "ae1d3d80cb3540adb15274dd8f190a990b5ca1c27bf18474260af54b33c0ac2d"
+              },
+              {
+                "address": 9,
+                "identity": "dc585d4e1dd6eac6085bd7f2238f7fe9c40cdc1a40aed4ab37cf913a80dde439"
+              },
+              {
+                "address": 10,
+                "identity": "f108ee49ba297c9789a3dd5a768dacba212fbe1e6fefd80efd6173d3afec3e7c"
+              },
+              {
+                "address": 11,
+                "identity": "766f4196d81f62cda9ba58b05c1604f031738bcb34ea548fdf858514f9fc6b3d"
+              },
+              {
+                "address": 12,
+                "identity": "a9be140d6edaa0d862c639a4101496726bdeb0900e14754190f66234cb8b611e"
+              },
+              {
+                "address": 13,
+                "identity": "2b6000d510e46829f74ef52790c7b5d9a388b17087900f56373e0b7274b86af2"
+              },
+              {
+                "address": 14,
+                "identity": "9620e672689a2e530910f9d1c3f93f4ffa392a515b9715516145f9209988225d"
+              },
+              {
+                "address": 15,
+                "identity": "b40832d81d67a2bf770d4656ea98a4b34c9aa1d34dffbd2b6b87bc70c62cd599"
+              },
+              {
+                "address": 16,
+                "identity": "5811f8a686df98dd87b178445754fa238a8053d0534c7ab3d5b6245fa350b581"
+              },
+              {
+                "address": 17,
+                "identity": "9fbab462b6f6b2cd8e428cf94b899e0c51238c50c199bbfe848489b914e14186"
+              },
+              {
+                "address": 18,
+                "identity": "f66a40237b02a07b1be7197ddf5d4d67d1aac5ce082b11de5d37e4ae69ad6f30"
+              },
+              {
+                "address": 19,
+                "identity": "8f18d05224423fab92aa8cdc430a5a1da14ea496290bfdf410c3d56c67f7ea51"
+              },
+              {
+                "address": 20,
+                "identity": "f28b3978fd00fc22d81965c95872d59d04a4de6fed7484a0df2841253e43d3b7"
+              },
+              {
+                "address": 21,
+                "identity": "bd5859a46e608afac540bf8b070d7a5458a96783614b9fbf25b238272d3d1ee2"
+              },
+              {
+                "address": 22,
+                "identity": "cc1555c40afd1e6ab77f5ed0a587ac31d4d14147b274f77db09ba2dc3a4bd583"
+              },
+              {
+                "address": 23,
+                "identity": "54d407c5ffb871238740515fec600bbac5b4d76e88d52c3b12b2e4b0263a1846"
+              }
+            ],
+            "file": {
+              "id": "garden-notes",
+              "label": "Garden Notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+              "source": "priv/grounding/garden-notes.txt"
+            },
+            "fittedSegmentPinning": null,
+            "folder": [
+              "garden"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "benchmarks": {
+    "cardReads": {
+      "build": "d15137eb66185f3d844380d266f1666acec24508",
+      "samplesAreDecodedWebSocketText": true,
+      "results": [
+        {
+          "layout": "desktop",
+          "width": 1280,
+          "height": 920,
+          "hasTouch": false,
+          "pairs": [
+            {
+              "ordinal": 0,
+              "a": "eighteenth:configuration/here/0",
+              "b": "eighteenth:configuration/across/0",
+              "thing": "rail",
+              "anchor": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0"
+            },
+            {
+              "ordinal": 1,
+              "a": "eighteenth:configuration/here/1",
+              "b": "eighteenth:configuration/across/1",
+              "thing": "seat",
+              "anchor": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat"
+            },
+            {
+              "ordinal": 2,
+              "a": "eighteenth:configuration/here/2",
+              "b": "eighteenth:configuration/across/2",
+              "thing": "projectioning-cross",
+              "anchor": "priv/grounding/eighteenth/civic-registration.json#/cross"
+            },
+            {
+              "ordinal": 3,
+              "a": "eighteenth:configuration/here/3",
+              "b": "eighteenth:configuration/across/3",
+              "thing": "working-seam",
+              "anchor": "Computatorium.reference/0 \u00b7 seam"
+            },
+            {
+              "ordinal": 4,
+              "a": "eighteenth:configuration/here/4",
+              "b": "eighteenth:configuration/across/4",
+              "thing": "here-square",
+              "anchor": "ProjectioningManifold.reliable/0 \u00b7 here"
+            },
+            {
+              "ordinal": 5,
+              "a": "eighteenth:configuration/here/5",
+              "b": "eighteenth:configuration/across/5",
+              "thing": "purchase-surface-five",
+              "anchor": "priv/grounding/eighteenth/responsive-registration.json#/table"
+            },
+            {
+              "ordinal": 6,
+              "a": "eighteenth:configuration/here/6",
+              "b": "eighteenth:configuration/across/6",
+              "thing": "six",
+              "anchor": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0"
+            },
+            {
+              "ordinal": 7,
+              "a": "eighteenth:configuration/here/7",
+              "b": "eighteenth:configuration/across/7",
+              "thing": "particular-deformationing",
+              "anchor": "eighteenth:configuration/here/7"
+            },
+            {
+              "ordinal": 8,
+              "a": "eighteenth:configuration/here/8",
+              "b": "eighteenth:configuration/across/8",
+              "thing": "bow-string",
+              "anchor": "eighteenth:configuration/here/8"
+            },
+            {
+              "ordinal": 9,
+              "a": "eighteenth:configuration/here/9",
+              "b": "eighteenth:configuration/across/9",
+              "thing": "ninth-perch",
+              "anchor": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1"
+            }
+          ],
+          "samples": [
+            {
+              "action": "open",
+              "frameBytes": 3560,
+              "explicitReplyBytes": 3469,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3457
+              },
+              "elapsedMs": 80.575
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3655,
+              "explicitReplyBytes": 3562,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3550
+              },
+              "elapsedMs": 62.613
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3560,
+              "explicitReplyBytes": 3469,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3457
+              },
+              "elapsedMs": 79.389
+            },
+            {
+              "action": "next",
+              "frameBytes": 3432,
+              "explicitReplyBytes": 3337,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3325
+              },
+              "elapsedMs": 44.104
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3519,
+              "explicitReplyBytes": 3424,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3412
+              },
+              "elapsedMs": 82.528
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3432,
+              "explicitReplyBytes": 3337,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3325
+              },
+              "elapsedMs": 64.151
+            },
+            {
+              "action": "next",
+              "frameBytes": 3625,
+              "explicitReplyBytes": 3530,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3518
+              },
+              "elapsedMs": 54.754
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3699,
+              "explicitReplyBytes": 3600,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3588
+              },
+              "elapsedMs": 133.228
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3625,
+              "explicitReplyBytes": 3530,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3518
+              },
+              "elapsedMs": 57.721
+            },
+            {
+              "action": "next",
+              "frameBytes": 3401,
+              "explicitReplyBytes": 3302,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3290
+              },
+              "elapsedMs": 55.389
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3467,
+              "explicitReplyBytes": 3366,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3354
+              },
+              "elapsedMs": 97.201
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3401,
+              "explicitReplyBytes": 3302,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3290
+              },
+              "elapsedMs": 56.956
+            },
+            {
+              "action": "next",
+              "frameBytes": 3475,
+              "explicitReplyBytes": 3356,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3344
+              },
+              "elapsedMs": 35.787
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3547,
+              "explicitReplyBytes": 3428,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3416
+              },
+              "elapsedMs": 64.22
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3475,
+              "explicitReplyBytes": 3356,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3344
+              },
+              "elapsedMs": 54.404
+            },
+            {
+              "action": "next",
+              "frameBytes": 3668,
+              "explicitReplyBytes": 3577,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3565
+              },
+              "elapsedMs": 63.663
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3688,
+              "explicitReplyBytes": 3595,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3583
+              },
+              "elapsedMs": 117.752
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3668,
+              "explicitReplyBytes": 3577,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3565
+              },
+              "elapsedMs": 58.892
+            },
+            {
+              "action": "next",
+              "frameBytes": 3603,
+              "explicitReplyBytes": 3512,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3500
+              },
+              "elapsedMs": 85.368
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3735,
+              "explicitReplyBytes": 3636,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3624
+              },
+              "elapsedMs": 88.514
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3603,
+              "explicitReplyBytes": 3512,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3500
+              },
+              "elapsedMs": 72.825
+            },
+            {
+              "action": "next",
+              "frameBytes": 3112,
+              "explicitReplyBytes": 3021,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3009
+              },
+              "elapsedMs": 44.541
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3116,
+              "explicitReplyBytes": 3025,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3013
+              },
+              "elapsedMs": 186.814
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3112,
+              "explicitReplyBytes": 3021,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3009
+              },
+              "elapsedMs": 40.832
+            },
+            {
+              "action": "next",
+              "frameBytes": 3824,
+              "explicitReplyBytes": 3733,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3721
+              },
+              "elapsedMs": 58.369
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3910,
+              "explicitReplyBytes": 3817,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3805
+              },
+              "elapsedMs": 60.626
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3824,
+              "explicitReplyBytes": 3733,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3721
+              },
+              "elapsedMs": 59.178
+            },
+            {
+              "action": "next",
+              "frameBytes": 3946,
+              "explicitReplyBytes": 3849,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3837
+              },
+              "elapsedMs": 66.489
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3908,
+              "explicitReplyBytes": 3813,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3801
+              },
+              "elapsedMs": 62.42
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3946,
+              "explicitReplyBytes": 3849,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3837
+              },
+              "elapsedMs": 64.042
+            }
+          ],
+          "exactReturn": true,
+          "focusedOpener": true,
+          "events": [
+            "at-rest-context",
+            "at-rest-encompassing-read"
+          ],
+          "blocked": [],
+          "errors": [],
+          "totalDecoded": 107536,
+          "repeatedExplicitABytes": 34686
+        },
+        {
+          "layout": "portrait",
+          "width": 390,
+          "height": 844,
+          "hasTouch": true,
+          "pairs": [
+            {
+              "ordinal": 0,
+              "a": "eighteenth:configuration/here/0",
+              "b": "eighteenth:configuration/across/0",
+              "thing": "rail",
+              "anchor": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0"
+            },
+            {
+              "ordinal": 1,
+              "a": "eighteenth:configuration/here/1",
+              "b": "eighteenth:configuration/across/1",
+              "thing": "seat",
+              "anchor": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat"
+            },
+            {
+              "ordinal": 2,
+              "a": "eighteenth:configuration/here/2",
+              "b": "eighteenth:configuration/across/2",
+              "thing": "projectioning-cross",
+              "anchor": "priv/grounding/eighteenth/civic-registration.json#/cross"
+            },
+            {
+              "ordinal": 3,
+              "a": "eighteenth:configuration/here/3",
+              "b": "eighteenth:configuration/across/3",
+              "thing": "working-seam",
+              "anchor": "Computatorium.reference/0 \u00b7 seam"
+            },
+            {
+              "ordinal": 4,
+              "a": "eighteenth:configuration/here/4",
+              "b": "eighteenth:configuration/across/4",
+              "thing": "here-square",
+              "anchor": "ProjectioningManifold.reliable/0 \u00b7 here"
+            },
+            {
+              "ordinal": 5,
+              "a": "eighteenth:configuration/here/5",
+              "b": "eighteenth:configuration/across/5",
+              "thing": "purchase-surface-five",
+              "anchor": "priv/grounding/eighteenth/responsive-registration.json#/table"
+            },
+            {
+              "ordinal": 6,
+              "a": "eighteenth:configuration/here/6",
+              "b": "eighteenth:configuration/across/6",
+              "thing": "six",
+              "anchor": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0"
+            },
+            {
+              "ordinal": 7,
+              "a": "eighteenth:configuration/here/7",
+              "b": "eighteenth:configuration/across/7",
+              "thing": "particular-deformationing",
+              "anchor": "eighteenth:configuration/here/7"
+            },
+            {
+              "ordinal": 8,
+              "a": "eighteenth:configuration/here/8",
+              "b": "eighteenth:configuration/across/8",
+              "thing": "bow-string",
+              "anchor": "eighteenth:configuration/here/8"
+            },
+            {
+              "ordinal": 9,
+              "a": "eighteenth:configuration/here/9",
+              "b": "eighteenth:configuration/across/9",
+              "thing": "ninth-perch",
+              "anchor": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1"
+            }
+          ],
+          "samples": [
+            {
+              "action": "open",
+              "frameBytes": 3560,
+              "explicitReplyBytes": 3469,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3457
+              },
+              "elapsedMs": 27.667
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3655,
+              "explicitReplyBytes": 3562,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3550
+              },
+              "elapsedMs": 14.149
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3560,
+              "explicitReplyBytes": 3469,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3457
+              },
+              "elapsedMs": 13.266
+            },
+            {
+              "action": "next",
+              "frameBytes": 3432,
+              "explicitReplyBytes": 3337,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3325
+              },
+              "elapsedMs": 24.606
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3519,
+              "explicitReplyBytes": 3424,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3412
+              },
+              "elapsedMs": 18.216
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3432,
+              "explicitReplyBytes": 3337,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3325
+              },
+              "elapsedMs": 17.369
+            },
+            {
+              "action": "next",
+              "frameBytes": 3625,
+              "explicitReplyBytes": 3530,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3518
+              },
+              "elapsedMs": 25.462
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3699,
+              "explicitReplyBytes": 3600,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3588
+              },
+              "elapsedMs": 12.639
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3625,
+              "explicitReplyBytes": 3530,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3518
+              },
+              "elapsedMs": 9.383
+            },
+            {
+              "action": "next",
+              "frameBytes": 3401,
+              "explicitReplyBytes": 3302,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3290
+              },
+              "elapsedMs": 24.237
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3467,
+              "explicitReplyBytes": 3366,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3354
+              },
+              "elapsedMs": 16.246
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3401,
+              "explicitReplyBytes": 3302,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3290
+              },
+              "elapsedMs": 21.111
+            },
+            {
+              "action": "next",
+              "frameBytes": 3475,
+              "explicitReplyBytes": 3356,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3344
+              },
+              "elapsedMs": 58.919
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3547,
+              "explicitReplyBytes": 3428,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3416
+              },
+              "elapsedMs": 11.854
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3475,
+              "explicitReplyBytes": 3356,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3344
+              },
+              "elapsedMs": 9.003
+            },
+            {
+              "action": "next",
+              "frameBytes": 3668,
+              "explicitReplyBytes": 3577,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3565
+              },
+              "elapsedMs": 15.073
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3688,
+              "explicitReplyBytes": 3595,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3583
+              },
+              "elapsedMs": 15.272
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3668,
+              "explicitReplyBytes": 3577,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3565
+              },
+              "elapsedMs": 18.126
+            },
+            {
+              "action": "next",
+              "frameBytes": 3603,
+              "explicitReplyBytes": 3512,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3500
+              },
+              "elapsedMs": 11.297
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3735,
+              "explicitReplyBytes": 3636,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3624
+              },
+              "elapsedMs": 22.518
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3603,
+              "explicitReplyBytes": 3512,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3500
+              },
+              "elapsedMs": 17.166
+            },
+            {
+              "action": "next",
+              "frameBytes": 3112,
+              "explicitReplyBytes": 3021,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3009
+              },
+              "elapsedMs": 27.939
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3116,
+              "explicitReplyBytes": 3025,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3013
+              },
+              "elapsedMs": 23.929
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3112,
+              "explicitReplyBytes": 3021,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3009
+              },
+              "elapsedMs": 9.545
+            },
+            {
+              "action": "next",
+              "frameBytes": 3824,
+              "explicitReplyBytes": 3733,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3721
+              },
+              "elapsedMs": 13.628
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3910,
+              "explicitReplyBytes": 3817,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3805
+              },
+              "elapsedMs": 23.75
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3824,
+              "explicitReplyBytes": 3733,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3721
+              },
+              "elapsedMs": 13.257
+            },
+            {
+              "action": "next",
+              "frameBytes": 3946,
+              "explicitReplyBytes": 3849,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3837
+              },
+              "elapsedMs": 20.694
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3908,
+              "explicitReplyBytes": 3813,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3801
+              },
+              "elapsedMs": 17.913
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3946,
+              "explicitReplyBytes": 3849,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3837
+              },
+              "elapsedMs": 18.81
+            }
+          ],
+          "exactReturn": true,
+          "focusedOpener": true,
+          "events": [
+            "at-rest-context",
+            "at-rest-encompassing-read"
+          ],
+          "blocked": [],
+          "errors": [],
+          "totalDecoded": 107536,
+          "repeatedExplicitABytes": 34686
+        },
+        {
+          "layout": "landscape",
+          "width": 844,
+          "height": 390,
+          "hasTouch": true,
+          "pairs": [
+            {
+              "ordinal": 0,
+              "a": "eighteenth:configuration/here/0",
+              "b": "eighteenth:configuration/across/0",
+              "thing": "rail",
+              "anchor": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0"
+            },
+            {
+              "ordinal": 1,
+              "a": "eighteenth:configuration/here/1",
+              "b": "eighteenth:configuration/across/1",
+              "thing": "seat",
+              "anchor": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat"
+            },
+            {
+              "ordinal": 2,
+              "a": "eighteenth:configuration/here/2",
+              "b": "eighteenth:configuration/across/2",
+              "thing": "projectioning-cross",
+              "anchor": "priv/grounding/eighteenth/civic-registration.json#/cross"
+            },
+            {
+              "ordinal": 3,
+              "a": "eighteenth:configuration/here/3",
+              "b": "eighteenth:configuration/across/3",
+              "thing": "working-seam",
+              "anchor": "Computatorium.reference/0 \u00b7 seam"
+            },
+            {
+              "ordinal": 4,
+              "a": "eighteenth:configuration/here/4",
+              "b": "eighteenth:configuration/across/4",
+              "thing": "here-square",
+              "anchor": "ProjectioningManifold.reliable/0 \u00b7 here"
+            },
+            {
+              "ordinal": 5,
+              "a": "eighteenth:configuration/here/5",
+              "b": "eighteenth:configuration/across/5",
+              "thing": "purchase-surface-five",
+              "anchor": "priv/grounding/eighteenth/responsive-registration.json#/table"
+            },
+            {
+              "ordinal": 6,
+              "a": "eighteenth:configuration/here/6",
+              "b": "eighteenth:configuration/across/6",
+              "thing": "six",
+              "anchor": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six \u00b7 VolumetricStanding.registration/0"
+            },
+            {
+              "ordinal": 7,
+              "a": "eighteenth:configuration/here/7",
+              "b": "eighteenth:configuration/across/7",
+              "thing": "particular-deformationing",
+              "anchor": "eighteenth:configuration/here/7"
+            },
+            {
+              "ordinal": 8,
+              "a": "eighteenth:configuration/here/8",
+              "b": "eighteenth:configuration/across/8",
+              "thing": "bow-string",
+              "anchor": "eighteenth:configuration/here/8"
+            },
+            {
+              "ordinal": 9,
+              "a": "eighteenth:configuration/here/9",
+              "b": "eighteenth:configuration/across/9",
+              "thing": "ninth-perch",
+              "anchor": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1"
+            }
+          ],
+          "samples": [
+            {
+              "action": "open",
+              "frameBytes": 3560,
+              "explicitReplyBytes": 3469,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3457
+              },
+              "elapsedMs": 18.669
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3655,
+              "explicitReplyBytes": 3562,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3550
+              },
+              "elapsedMs": 14.035
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3560,
+              "explicitReplyBytes": 3469,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3457
+              },
+              "elapsedMs": 12.503
+            },
+            {
+              "action": "next",
+              "frameBytes": 3432,
+              "explicitReplyBytes": 3337,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3325
+              },
+              "elapsedMs": 16.409
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3519,
+              "explicitReplyBytes": 3424,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3412
+              },
+              "elapsedMs": 17.425
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3432,
+              "explicitReplyBytes": 3337,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3325
+              },
+              "elapsedMs": 22.58
+            },
+            {
+              "action": "next",
+              "frameBytes": 3625,
+              "explicitReplyBytes": 3530,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3518
+              },
+              "elapsedMs": 14.941
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3699,
+              "explicitReplyBytes": 3600,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3588
+              },
+              "elapsedMs": 9.329
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3625,
+              "explicitReplyBytes": 3530,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3518
+              },
+              "elapsedMs": 21.787
+            },
+            {
+              "action": "next",
+              "frameBytes": 3401,
+              "explicitReplyBytes": 3302,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3290
+              },
+              "elapsedMs": 16.112
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3467,
+              "explicitReplyBytes": 3366,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3354
+              },
+              "elapsedMs": 23.163
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3401,
+              "explicitReplyBytes": 3302,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3290
+              },
+              "elapsedMs": 18.899
+            },
+            {
+              "action": "next",
+              "frameBytes": 3475,
+              "explicitReplyBytes": 3356,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3344
+              },
+              "elapsedMs": 14.635
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3547,
+              "explicitReplyBytes": 3428,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3416
+              },
+              "elapsedMs": 15.436
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3475,
+              "explicitReplyBytes": 3356,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3344
+              },
+              "elapsedMs": 15.262
+            },
+            {
+              "action": "next",
+              "frameBytes": 3668,
+              "explicitReplyBytes": 3577,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3565
+              },
+              "elapsedMs": 17.096
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3688,
+              "explicitReplyBytes": 3595,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3583
+              },
+              "elapsedMs": 41.793
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3668,
+              "explicitReplyBytes": 3577,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3565
+              },
+              "elapsedMs": 38.603
+            },
+            {
+              "action": "next",
+              "frameBytes": 3603,
+              "explicitReplyBytes": 3512,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3500
+              },
+              "elapsedMs": 21.412
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3735,
+              "explicitReplyBytes": 3636,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3624
+              },
+              "elapsedMs": 20.644
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3603,
+              "explicitReplyBytes": 3512,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3500
+              },
+              "elapsedMs": 27.33
+            },
+            {
+              "action": "next",
+              "frameBytes": 3112,
+              "explicitReplyBytes": 3021,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3009
+              },
+              "elapsedMs": 13.182
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3116,
+              "explicitReplyBytes": 3025,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3013
+              },
+              "elapsedMs": 12.92
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3112,
+              "explicitReplyBytes": 3021,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3009
+              },
+              "elapsedMs": 14.539
+            },
+            {
+              "action": "next",
+              "frameBytes": 3824,
+              "explicitReplyBytes": 3733,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3721
+              },
+              "elapsedMs": 15.424
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3910,
+              "explicitReplyBytes": 3817,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3805
+              },
+              "elapsedMs": 23.472
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3824,
+              "explicitReplyBytes": 3733,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3721
+              },
+              "elapsedMs": 19.813
+            },
+            {
+              "action": "next",
+              "frameBytes": 3946,
+              "explicitReplyBytes": 3849,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3837
+              },
+              "elapsedMs": 11.927
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3908,
+              "explicitReplyBytes": 3813,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3801
+              },
+              "elapsedMs": 18.781
+            },
+            {
+              "action": "reciprocal",
+              "frameBytes": 3946,
+              "explicitReplyBytes": 3849,
+              "patchBytes": 2,
+              "decodedReplyKeys": [
+                "reading"
+              ],
+              "repeatableFields": {
+                "reading": 3837
+              },
+              "elapsedMs": 16.326
+            }
+          ],
+          "exactReturn": true,
+          "focusedOpener": true,
+          "events": [
+            "at-rest-context",
+            "at-rest-encompassing-read"
+          ],
+          "blocked": [],
+          "errors": [],
+          "totalDecoded": 107536,
+          "repeatedExplicitABytes": 34686
+        }
+      ]
+    },
+    "ninthReference": {
+      "build": "d15137eb66185f3d844380d266f1666acec24508",
+      "metrics": {
+        "draws": 50,
+        "invalidates": 150,
+        "rendererDisposals": 0,
+        "mutationRecords": 2076,
+        "oneCanvas": true,
+        "selected": "ninth-perch",
+        "turn": 0
+      },
+      "after": {
+        "turn": 0,
+        "selected": "ninth-perch",
+        "focus": "SUMMARY"
+      },
+      "rejected": {
+        "staleBuild": "Recover the current signed NINTH source and receiver.",
+        "changedSource": "Recover the current signed NINTH source and receiver.",
+        "foreignToken": "Elect the current View A before reciprocal NINTH Regarding."
+      },
+      "recovery": {
+        "replies": [
+          {
+            "mode": "missing-fragment",
+            "action": "B",
+            "sentReference": true,
+            "ms": 31.199,
+            "decoded": 28125,
+            "gzipEstimate": 8640,
+            "patchKeys": [],
+            "replyKeys": [
+              "reuse",
+              "reference",
+              "token",
+              "reading"
+            ],
+            "reuse": true,
+            "refusal": null
+          },
+          {
+            "mode": "missing-fragment",
+            "action": "B",
+            "sentReference": false,
+            "ms": 25.998,
+            "decoded": 126553,
+            "gzipEstimate": 28394,
+            "patchKeys": [],
+            "replyKeys": [
+              "reuse",
+              "reference",
+              "token",
+              "reading"
+            ],
+            "reuse": false,
+            "refusal": null
+          }
+        ],
+        "exactFieldEquality": true
+      },
+      "wrongTokenRefused": true,
+      "exactFieldEquality": true,
+      "summary": {
+        "first-signed-B": {
+          "n": 1,
+          "decoded": {
+            "p50": 126553,
+            "p95": 126553
+          },
+          "gzipEstimate": {
+            "p50": 28394,
+            "p95": 28394
+          },
+          "ms": {
+            "p50": 121.26,
+            "p95": 121.26
+          },
+          "hookToTwoFramesMs": {
+            "p50": 310.567,
+            "p95": 310.567
+          }
+        },
+        "warm": {
+          "n": 24,
+          "decoded": {
+            "p50": 26305,
+            "p95": 28125
+          },
+          "gzipEstimate": {
+            "p50": 8399,
+            "p95": 8641
+          },
+          "ms": {
+            "p50": 48.152,
+            "p95": 78.163
+          },
+          "hookToTwoFramesMs": {
+            "p50": 106.748,
+            "p95": 173.872
+          }
+        },
+        "rehydrate": {
+          "n": 24,
+          "decoded": {
+            "p50": 120116,
+            "p95": 126553
+          },
+          "gzipEstimate": {
+            "p50": 24205,
+            "p95": 28394
+          },
+          "ms": {
+            "p50": 59.607,
+            "p95": 169.512
+          },
+          "hookToTwoFramesMs": {
+            "p50": 109.277,
+            "p95": 252.221
+          }
+        }
+      },
+      "samples": [
+        {
+          "mode": "first-signed-B",
+          "action": "B",
+          "sentReference": false,
+          "ms": 121.26,
+          "decoded": 126553,
+          "gzipEstimate": 28394,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 310.567
+        },
+        {
+          "mode": "warm",
+          "action": "A",
+          "sentReference": true,
+          "ms": 59.447,
+          "decoded": 26305,
+          "gzipEstimate": 8398,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 150.961
+        },
+        {
+          "mode": "warm",
+          "action": "B",
+          "sentReference": true,
+          "ms": 54.885,
+          "decoded": 28125,
+          "gzipEstimate": 8641,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 126.484
+        },
+        {
+          "mode": "rehydrate",
+          "action": "A",
+          "sentReference": false,
+          "ms": 65.249,
+          "decoded": 120116,
+          "gzipEstimate": 24204,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 109.277
+        },
+        {
+          "mode": "rehydrate",
+          "action": "B",
+          "sentReference": false,
+          "ms": 59.607,
+          "decoded": 126553,
+          "gzipEstimate": 28394,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 147.53
+        },
+        {
+          "mode": "warm",
+          "action": "A",
+          "sentReference": true,
+          "ms": 80.335,
+          "decoded": 26305,
+          "gzipEstimate": 8399,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 209.655
+        },
+        {
+          "mode": "warm",
+          "action": "B",
+          "sentReference": true,
+          "ms": 66.388,
+          "decoded": 28125,
+          "gzipEstimate": 8641,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 131.669
+        },
+        {
+          "mode": "rehydrate",
+          "action": "A",
+          "sentReference": false,
+          "ms": 74.278,
+          "decoded": 120116,
+          "gzipEstimate": 24204,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 142.34
+        },
+        {
+          "mode": "rehydrate",
+          "action": "B",
+          "sentReference": false,
+          "ms": 87.23,
+          "decoded": 126553,
+          "gzipEstimate": 28392,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 252.221
+        },
+        {
+          "mode": "warm",
+          "action": "A",
+          "sentReference": true,
+          "ms": 78.163,
+          "decoded": 26305,
+          "gzipEstimate": 8396,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 142.171
+        },
+        {
+          "mode": "warm",
+          "action": "B",
+          "sentReference": true,
+          "ms": 54.338,
+          "decoded": 28125,
+          "gzipEstimate": 8640,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 105.05
+        },
+        {
+          "mode": "rehydrate",
+          "action": "A",
+          "sentReference": false,
+          "ms": 231.201,
+          "decoded": 120116,
+          "gzipEstimate": 24204,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 442.039
+        },
+        {
+          "mode": "rehydrate",
+          "action": "B",
+          "sentReference": false,
+          "ms": 113.408,
+          "decoded": 126553,
+          "gzipEstimate": 28394,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 207.118
+        },
+        {
+          "mode": "warm",
+          "action": "A",
+          "sentReference": true,
+          "ms": 52.666,
+          "decoded": 26305,
+          "gzipEstimate": 8398,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 109.775
+        },
+        {
+          "mode": "warm",
+          "action": "B",
+          "sentReference": true,
+          "ms": 57.471,
+          "decoded": 28125,
+          "gzipEstimate": 8640,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 120.081
+        },
+        {
+          "mode": "rehydrate",
+          "action": "A",
+          "sentReference": false,
+          "ms": 83.996,
+          "decoded": 120116,
+          "gzipEstimate": 24205,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 149.815
+        },
+        {
+          "mode": "rehydrate",
+          "action": "B",
+          "sentReference": false,
+          "ms": 51.129,
+          "decoded": 126553,
+          "gzipEstimate": 28393,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 95.308
+        },
+        {
+          "mode": "warm",
+          "action": "A",
+          "sentReference": true,
+          "ms": 32.648,
+          "decoded": 26305,
+          "gzipEstimate": 8398,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 98.699
+        },
+        {
+          "mode": "warm",
+          "action": "B",
+          "sentReference": true,
+          "ms": 50.083,
+          "decoded": 28125,
+          "gzipEstimate": 8639,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 98.073
+        },
+        {
+          "mode": "rehydrate",
+          "action": "A",
+          "sentReference": false,
+          "ms": 58.944,
+          "decoded": 120116,
+          "gzipEstimate": 24202,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 112.111
+        },
+        {
+          "mode": "rehydrate",
+          "action": "B",
+          "sentReference": false,
+          "ms": 63.054,
+          "decoded": 126553,
+          "gzipEstimate": 28394,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 112.513
+        },
+        {
+          "mode": "warm",
+          "action": "A",
+          "sentReference": true,
+          "ms": 62.127,
+          "decoded": 26305,
+          "gzipEstimate": 8398,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 115.669
+        },
+        {
+          "mode": "warm",
+          "action": "B",
+          "sentReference": true,
+          "ms": 48.152,
+          "decoded": 28125,
+          "gzipEstimate": 8640,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 90.6
+        },
+        {
+          "mode": "rehydrate",
+          "action": "A",
+          "sentReference": false,
+          "ms": 52.328,
+          "decoded": 120116,
+          "gzipEstimate": 24204,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 106.351
+        },
+        {
+          "mode": "rehydrate",
+          "action": "B",
+          "sentReference": false,
+          "ms": 71.839,
+          "decoded": 126553,
+          "gzipEstimate": 28394,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 143.437
+        },
+        {
+          "mode": "warm",
+          "action": "A",
+          "sentReference": true,
+          "ms": 44.122,
+          "decoded": 26305,
+          "gzipEstimate": 8399,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 173.872
+        },
+        {
+          "mode": "warm",
+          "action": "B",
+          "sentReference": true,
+          "ms": 46.771,
+          "decoded": 28125,
+          "gzipEstimate": 8641,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 106.748
+        },
+        {
+          "mode": "rehydrate",
+          "action": "A",
+          "sentReference": false,
+          "ms": 60.944,
+          "decoded": 120116,
+          "gzipEstimate": 24204,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 107.004
+        },
+        {
+          "mode": "rehydrate",
+          "action": "B",
+          "sentReference": false,
+          "ms": 58.008,
+          "decoded": 126553,
+          "gzipEstimate": 28393,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 97.739
+        },
+        {
+          "mode": "warm",
+          "action": "A",
+          "sentReference": true,
+          "ms": 52.311,
+          "decoded": 26305,
+          "gzipEstimate": 8397,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 117.64
+        },
+        {
+          "mode": "warm",
+          "action": "B",
+          "sentReference": true,
+          "ms": 27.706,
+          "decoded": 28125,
+          "gzipEstimate": 8640,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 84.644
+        },
+        {
+          "mode": "rehydrate",
+          "action": "A",
+          "sentReference": false,
+          "ms": 83.44,
+          "decoded": 120116,
+          "gzipEstimate": 24204,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 131.097
+        },
+        {
+          "mode": "rehydrate",
+          "action": "B",
+          "sentReference": false,
+          "ms": 47.05,
+          "decoded": 126553,
+          "gzipEstimate": 28394,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 101.293
+        },
+        {
+          "mode": "warm",
+          "action": "A",
+          "sentReference": true,
+          "ms": 33.865,
+          "decoded": 26305,
+          "gzipEstimate": 8398,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 87.435
+        },
+        {
+          "mode": "warm",
+          "action": "B",
+          "sentReference": true,
+          "ms": 34.754,
+          "decoded": 28125,
+          "gzipEstimate": 8640,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 82.751
+        },
+        {
+          "mode": "rehydrate",
+          "action": "A",
+          "sentReference": false,
+          "ms": 169.512,
+          "decoded": 120116,
+          "gzipEstimate": 24205,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 211.605
+        },
+        {
+          "mode": "rehydrate",
+          "action": "B",
+          "sentReference": false,
+          "ms": 35.99,
+          "decoded": 126553,
+          "gzipEstimate": 28393,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 76.345
+        },
+        {
+          "mode": "warm",
+          "action": "A",
+          "sentReference": true,
+          "ms": 30.895,
+          "decoded": 26305,
+          "gzipEstimate": 8398,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 74.685
+        },
+        {
+          "mode": "warm",
+          "action": "B",
+          "sentReference": true,
+          "ms": 39.84,
+          "decoded": 28125,
+          "gzipEstimate": 8639,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 82.241
+        },
+        {
+          "mode": "rehydrate",
+          "action": "A",
+          "sentReference": false,
+          "ms": 48.245,
+          "decoded": 120116,
+          "gzipEstimate": 24202,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 87.56
+        },
+        {
+          "mode": "rehydrate",
+          "action": "B",
+          "sentReference": false,
+          "ms": 46.087,
+          "decoded": 126553,
+          "gzipEstimate": 28394,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 102.929
+        },
+        {
+          "mode": "warm",
+          "action": "A",
+          "sentReference": true,
+          "ms": 35.69,
+          "decoded": 26305,
+          "gzipEstimate": 8398,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 84.791
+        },
+        {
+          "mode": "warm",
+          "action": "B",
+          "sentReference": true,
+          "ms": 44.736,
+          "decoded": 28125,
+          "gzipEstimate": 8640,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 91.297
+        },
+        {
+          "mode": "rehydrate",
+          "action": "A",
+          "sentReference": false,
+          "ms": 75.568,
+          "decoded": 120116,
+          "gzipEstimate": 24204,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 161.208
+        },
+        {
+          "mode": "rehydrate",
+          "action": "B",
+          "sentReference": false,
+          "ms": 53.064,
+          "decoded": 126553,
+          "gzipEstimate": 28394,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 100.651
+        },
+        {
+          "mode": "warm",
+          "action": "A",
+          "sentReference": true,
+          "ms": 31.31,
+          "decoded": 26305,
+          "gzipEstimate": 8399,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 113.289
+        },
+        {
+          "mode": "warm",
+          "action": "B",
+          "sentReference": true,
+          "ms": 56.109,
+          "decoded": 28125,
+          "gzipEstimate": 8641,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": true,
+          "refusal": null,
+          "hookToTwoFramesMs": 114.801
+        },
+        {
+          "mode": "rehydrate",
+          "action": "A",
+          "sentReference": false,
+          "ms": 51.618,
+          "decoded": 120116,
+          "gzipEstimate": 24204,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 97.507
+        },
+        {
+          "mode": "rehydrate",
+          "action": "B",
+          "sentReference": false,
+          "ms": 28.105,
+          "decoded": 126553,
+          "gzipEstimate": 28393,
+          "patchKeys": [],
+          "replyKeys": [
+            "reuse",
+            "reference",
+            "token",
+            "reading"
+          ],
+          "reuse": false,
+          "refusal": null,
+          "hookToTwoFramesMs": 69.448
+        }
+      ]
+    },
+    "ninthProcess": {
+      "build": "d15137eb66185f3d844380d266f1666acec24508",
+      "fixture": "compiled stock, anonymous immutable TURN zero, no DB or renderer",
+      "adverse_card_guards_passed": 8,
+      "sample_results": {
+        "card_validation_incidental_derivation": {
+          "reductions": {
+            "p50": 2224,
+            "p95": 2224
+          },
+          "microseconds": {
+            "p50": 12,
+            "p95": 42
+          },
+          "n": 180,
+          "process_memory_delta_bytes": {
+            "p50": 3168,
+            "p95": 3168
+          }
+        },
+        "card_encoding": {
+          "reductions": {
+            "p50": 3250,
+            "p95": 3251
+          },
+          "microseconds": {
+            "p50": 14,
+            "p95": 76
+          },
+          "n": 180,
+          "process_memory_delta_bytes": {
+            "p50": 2672,
+            "p95": 2672
+          }
+        },
+        "ninth_a_derivation": {
+          "reductions": {
+            "p50": 1302697,
+            "p95": 1307322
+          },
+          "microseconds": {
+            "p50": 21249,
+            "p95": 26818
+          },
+          "n": 48,
+          "process_memory_delta_bytes": {
+            "p50": 0,
+            "p95": 1396936
+          }
+        },
+        "ninth_b_derivation": {
+          "reductions": {
+            "p50": 1729484,
+            "p95": 1746723
+          },
+          "microseconds": {
+            "p50": 23690,
+            "p95": 30387
+          },
+          "n": 48,
+          "process_memory_delta_bytes": {
+            "p50": 0,
+            "p95": 1877352
+          }
+        },
+        "ninth_a_encoding": {
+          "reductions": {
+            "p50": 101076,
+            "p95": 102704
+          },
+          "microseconds": {
+            "p50": 1186,
+            "p95": 2578
+          },
+          "n": 120,
+          "process_memory_delta_bytes": {
+            "p50": 66440,
+            "p95": 6620792
+          }
+        },
+        "ninth_b_encoding": {
+          "reductions": {
+            "p50": 101324,
+            "p95": 104499
+          },
+          "microseconds": {
+            "p50": 1118,
+            "p95": 3083
+          },
+          "n": 120,
+          "process_memory_delta_bytes": {
+            "p50": 66312,
+            "p95": 969576
+          }
+        }
+      }
+    },
+    "ninthLivePhases": {
+      "description": "OTP call_time attributed per function, not additive across nested callees. Handler wall time includes waiting. SQL query measurement is not lock duration.",
+      "summary": {
+        "A": {
+          "n": 24,
+          "sqlQueries": [
+            2
+          ],
+          "sqlQueryMicroseconds": {
+            "p50": 710,
+            "p95": 4127
+          },
+          "handlerWallMicroseconds": {
+            "p50": 24648,
+            "p95": 29139
+          },
+          "read/6": {
+            "calls": [
+              1
+            ],
+            "callTimeMicroseconds": {
+              "p50": 17233,
+              "p95": 23903
+            }
+          },
+          "read/1": {
+            "calls": [
+              1
+            ],
+            "callTimeMicroseconds": {
+              "p50": 607,
+              "p95": 1559
+            }
+          },
+          "conjoint_groundward/1": {
+            "calls": [
+              1
+            ],
+            "callTimeMicroseconds": {
+              "p50": 4,
+              "p95": 5
+            }
+          },
+          "conjoint_packet/5": {
+            "calls": [
+              1
+            ],
+            "callTimeMicroseconds": {
+              "p50": 49,
+              "p95": 87
+            }
+          },
+          "current_packet?/2": {
+            "calls": [
+              1
+            ],
+            "callTimeMicroseconds": {
+              "p50": 2,
+              "p95": 3
+            }
+          },
+          "refresh_context/1": {
+            "calls": [
+              1
+            ],
+            "callTimeMicroseconds": {
+              "p50": 67,
+              "p95": 273
+            }
+          }
+        },
+        "B": {
+          "n": 25,
+          "sqlQueries": [
+            2
+          ],
+          "sqlQueryMicroseconds": {
+            "p50": 660,
+            "p95": 3735
+          },
+          "handlerWallMicroseconds": {
+            "p50": 26061,
+            "p95": 37287
+          },
+          "read/6": {
+            "calls": [
+              1
+            ],
+            "callTimeMicroseconds": {
+              "p50": 19173,
+              "p95": 28145
+            }
+          },
+          "read/1": {
+            "calls": [
+              1
+            ],
+            "callTimeMicroseconds": {
+              "p50": 613,
+              "p95": 1518
+            }
+          },
+          "conjoint_groundward/1": {
+            "calls": [
+              1
+            ],
+            "callTimeMicroseconds": {
+              "p50": 3,
+              "p95": 5
+            }
+          },
+          "conjoint_packet/5": {
+            "calls": [
+              1
+            ],
+            "callTimeMicroseconds": {
+              "p50": 95,
+              "p95": 179
+            }
+          },
+          "current_packet?/2": {
+            "calls": [
+              1
+            ],
+            "callTimeMicroseconds": {
+              "p50": 2,
+              "p95": 3
+            }
+          },
+          "refresh_context/1": {
+            "calls": [
+              1
+            ],
+            "callTimeMicroseconds": {
+              "p50": 68,
+              "p95": 144
+            }
+          }
+        }
+      },
+      "samples": [
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 1183,
+          "handler_microseconds": 28338,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              18788
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              1518
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              43
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              66
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 530,
+          "handler_microseconds": 22743,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              17361
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              755
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              61
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              67
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 903,
+          "handler_microseconds": 27421,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              17861
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              891
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              124
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              74
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 3476,
+          "handler_microseconds": 20630,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              12970
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              605
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              53
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              69
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 633,
+          "handler_microseconds": 24826,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              16743
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              642
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              87
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              88
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 609,
+          "handler_microseconds": 24648,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              15664
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              684
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              48
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              1
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              67
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 522,
+          "handler_microseconds": 25327,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              17850
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              705
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              125
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              65
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 689,
+          "handler_microseconds": 21849,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              15252
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              607
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              54
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              70
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 898,
+          "handler_microseconds": 28315,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              21827
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              471
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              88
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              74
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 1237,
+          "handler_microseconds": 23606,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              16378
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              688
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              48
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              65
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 660,
+          "handler_microseconds": 23876,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              18829
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              762
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              98
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              65
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 1169,
+          "handler_microseconds": 22379,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              19582
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              410
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              43
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 636,
+          "handler_microseconds": 31074,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              20421
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              477
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              95
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              128
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 620,
+          "handler_microseconds": 26673,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              17065
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              666
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              36
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              221
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 515,
+          "handler_microseconds": 27533,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              19173
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              543
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              47
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              66
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 455,
+          "handler_microseconds": 21839,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              13540
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              661
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              49
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              1
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              66
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 1957,
+          "handler_microseconds": 26530,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              18870
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              434
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              80
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              66
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 4127,
+          "handler_microseconds": 26938,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              21150
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              4356
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              5
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              41
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              78
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 590,
+          "handler_microseconds": 25308,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              18075
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              328
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              162
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              66
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 710,
+          "handler_microseconds": 27103,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              19896
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              547
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              57
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              273
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 626,
+          "handler_microseconds": 20440,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              18033
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              345
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              82
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 507,
+          "handler_microseconds": 26999,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              19622
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              473
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              47
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              67
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 3735,
+          "handler_microseconds": 21153,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              15356
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              404
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              66
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              70
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 427,
+          "handler_microseconds": 24039,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              15568
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              653
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              5
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              73
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              328
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 562,
+          "handler_microseconds": 22500,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              20107
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              866
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              92
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              66
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 585,
+          "handler_microseconds": 22674,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              14890
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              598
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              76
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              65
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 582,
+          "handler_microseconds": 26061,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              20669
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              613
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              243
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              65
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 1206,
+          "handler_microseconds": 23790,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              16524
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              1394
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              74
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              65
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 1246,
+          "handler_microseconds": 24863,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              16836
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              1583
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              81
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              64
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 1422,
+          "handler_microseconds": 24895,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              18448
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              882
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              36
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              79
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 428,
+          "handler_microseconds": 18420,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              16466
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              510
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              73
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              1
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              79
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 7079,
+          "handler_microseconds": 27604,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              15649
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              553
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              45
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              69
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 358,
+          "handler_microseconds": 37287,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              28145
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              438
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              94
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              65
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 1314,
+          "handler_microseconds": 16895,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              14179
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              1559
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              41
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              70
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 932,
+          "handler_microseconds": 28754,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              23096
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              1165
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              114
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              1
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              84
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 860,
+          "handler_microseconds": 29139,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              22227
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              498
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              220
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              77
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 8739,
+          "handler_microseconds": 48059,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              28204
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              1261
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              5
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              99
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              144
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 557,
+          "handler_microseconds": 34805,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              32686
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              540
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              72
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              65
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 718,
+          "handler_microseconds": 25030,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              22496
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              813
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              110
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              68
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 1416,
+          "handler_microseconds": 28680,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              22580
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              319
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              5
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              48
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              132
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 646,
+          "handler_microseconds": 29947,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              23523
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              702
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              96
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              75
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 1084,
+          "handler_microseconds": 26783,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              18610
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              1329
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              56
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              1
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              66
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 1645,
+          "handler_microseconds": 33900,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              20580
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              511
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              146
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              79
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 659,
+          "handler_microseconds": 27693,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              23903
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              340
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              87
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              1
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              67
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 1900,
+          "handler_microseconds": 29931,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              24937
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              509
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              5
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              101
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              363
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 2664,
+          "handler_microseconds": 22215,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              17233
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              1013
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              50
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              41
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              69
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 839,
+          "handler_microseconds": 24977,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              21248
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              549
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              179
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              77
+            ]
+          }
+        },
+        {
+          "action": "A",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 480,
+          "handler_microseconds": 27514,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              20248
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              447
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              3
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              80
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              67
+            ]
+          }
+        },
+        {
+          "action": "B",
+          "event": "at-rest-conjoint",
+          "sql_queries": 2,
+          "sql_query_microseconds": 536,
+          "handler_microseconds": 21593,
+          "phases": {
+            "Elixir.PublicSituationMachineTurnZero.Architecture.AtRestConjoint.read/6": [
+              1,
+              16901
+            ],
+            "Elixir.PublicSituationMachineTurnZero.Grounding.read/1": [
+              1,
+              751
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_groundward/1": [
+              1,
+              4
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.conjoint_packet/5": [
+              1,
+              78
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.current_packet?/2": [
+              1,
+              2
+            ],
+            "Elixir.PublicSituationMachineTurnZeroWeb.AtRestLive.refresh_context/1": [
+              1,
+              66
+            ]
+          }
+        }
+      ]
+    },
+    "manifold": {
+      "values": [
+        {
+          "phase": "first",
+          "elapsedMs": 81.30000000074506,
+          "disposition": "qualified",
+          "message": "NINTH mounting measured. 1 connected solid \u00b7 0.263912 cubic extents \u00b7 2 Groundward contacts. Eye, aimed Light and reverse clear. Flat blocks the occupied control."
+        },
+        {
+          "phase": "repeat",
+          "elapsedMs": 6.199999999254942,
+          "disposition": "qualified",
+          "message": "NINTH mounting measured. 1 connected solid \u00b7 0.263912 cubic extents \u00b7 2 Groundward contacts. Eye, aimed Light and reverse clear. Flat blocks the occupied control."
+        }
+      ],
+      "build": "d15137eb66185f3d844380d266f1666acec24508",
+      "turn": 0,
+      "selected": "ninth-perch",
+      "canvasCount": 1,
+      "wasm": [
+        {
+          "status": 200,
+          "asset": "/assets/js/manifold-52T2UEPM.wasm"
+        }
+      ]
+    },
+    "ninthTransportControls": {
+      "rejected": {
+        "staleBuild": "Recover the current signed NINTH source and receiver.",
+        "foreignScope": "Recover the current signed NINTH source and receiver.",
+        "changedReceiver": "Recover the current signed NINTH source and receiver.",
+        "changedSource": "Recover the current signed NINTH source and receiver.",
+        "foreignToken": "Elect the current View A before reciprocal NINTH Regarding."
+      },
+      "recovery": {
+        "replies": [
+          {
+            "mode": "missing-fragment",
+            "action": "B",
+            "sentReference": true,
+            "ms": 36.051,
+            "decoded": 28125,
+            "gzipEstimate": 8655,
+            "patchKeys": [],
+            "replyKeys": [
+              "reuse",
+              "reference",
+              "token",
+              "reading"
+            ],
+            "reuse": true,
+            "refusal": null
+          },
+          {
+            "mode": "missing-fragment",
+            "action": "B",
+            "sentReference": false,
+            "ms": 28.677,
+            "decoded": 126553,
+            "gzipEstimate": 28366,
+            "patchKeys": [],
+            "replyKeys": [
+              "reuse",
+              "reference",
+              "token",
+              "reading"
+            ],
+            "reuse": false,
+            "refusal": null
+          }
+        ],
+        "exactFieldEquality": true
+      },
+      "reconnect": {
+        "resumed": false,
+        "replies": [],
+        "exactFieldEquality": false,
+        "readback": {
+          "url": "/machine/at-rest",
+          "connected": false,
+          "frame": "d15137eb66185f3d844380d266f1666acec24508",
+          "documentState": "interactive",
+          "request": false,
+          "references": []
+        }
+      }
+    }
+  },
+  "seamNativePicking": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "native pointer",
+      "thing": "working-seam",
+      "picked": true,
+      "turn": 0,
+      "probes": [
+        {
+          "x": 621,
+          "y": 452,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 637,
+          "y": 448,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 606,
+          "y": 455,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 647,
+          "y": 446,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 593,
+          "y": 458,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 580,
+          "y": 461,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        }
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "native touch",
+      "thing": "working-seam",
+      "picked": true,
+      "turn": 0,
+      "probes": [
+        {
+          "x": 178,
+          "y": 552,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 192,
+          "y": 549,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 164,
+          "y": 555,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 201,
+          "y": 547,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 153,
+          "y": 558,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 141,
+          "y": 560,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        }
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "native touch",
+      "thing": "working-seam",
+      "picked": true,
+      "turn": 0,
+      "probes": [
+        {
+          "x": 407,
+          "y": 303,
+          "clear": false,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 419,
+          "y": 300,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 395,
+          "y": 306,
+          "clear": false,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 427,
+          "y": 298,
+          "clear": true,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 385,
+          "y": 308,
+          "clear": false,
+          "target": "at-rest-canvas",
+          "nativeHit": true
+        },
+        {
+          "x": 375,
+          "y": 310,
+          "clear": false,
+          "target": "at-rest-here",
+          "nativeHit": true
+        }
+      ]
+    }
+  ],
+  "returnTiming": {
+    "build": "d15137eb66185f3d844380d266f1666acec24508",
+    "evidence": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "pending": {
+          "busy": true,
+          "entering": true,
+          "open": true,
+          "turn": 0,
+          "locality": "letter-cage",
+          "focus": ""
+        },
+        "afterFirstPress": {
+          "busy": false,
+          "entering": false,
+          "open": true,
+          "turn": 0,
+          "locality": null,
+          "focus": ""
+        },
+        "afterRepeat": {
+          "busy": false,
+          "entering": false,
+          "open": false,
+          "turn": 0,
+          "locality": null,
+          "focus": ""
+        },
+        "errors": [],
+        "materialRequests": 0,
+        "delayedEvent": "at-rest-docenting-clear",
+        "outerEnabled": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "pending": {
+          "busy": true,
+          "entering": true,
+          "open": true,
+          "turn": 0,
+          "locality": "letter-cage",
+          "focus": ""
+        },
+        "afterFirstPress": {
+          "busy": false,
+          "entering": false,
+          "open": true,
+          "turn": 0,
+          "locality": null,
+          "focus": ""
+        },
+        "afterRepeat": {
+          "busy": false,
+          "entering": false,
+          "open": false,
+          "turn": 0,
+          "locality": null,
+          "focus": ""
+        },
+        "errors": [],
+        "materialRequests": 0,
+        "delayedEvent": "at-rest-docenting-clear",
+        "outerEnabled": true
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "pending": {
+          "busy": true,
+          "entering": true,
+          "open": true,
+          "turn": 0,
+          "locality": "letter-cage",
+          "focus": ""
+        },
+        "afterFirstPress": {
+          "busy": false,
+          "entering": false,
+          "open": true,
+          "turn": 0,
+          "locality": null,
+          "focus": ""
+        },
+        "afterRepeat": {
+          "busy": false,
+          "entering": false,
+          "open": false,
+          "turn": 0,
+          "locality": null,
+          "focus": ""
+        },
+        "errors": [],
+        "materialRequests": 0,
+        "delayedEvent": "at-rest-docenting-clear",
+        "outerEnabled": true
+      }
+    ]
+  },
+  "soundPreferences": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "mouse",
+      "initialSilent": true,
+      "trustedEnable": true,
+      "simulatedBrowserAdmissionRefusal": true,
+      "mutedAccessible": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "initialSilent": true,
+      "trustedEnable": true,
+      "simulatedBrowserAdmissionRefusal": true,
+      "mutedAccessible": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "keyboard",
+      "initialSilent": true,
+      "trustedEnable": true,
+      "simulatedBrowserAdmissionRefusal": true,
+      "mutedAccessible": true
+    }
+  ],
+  "inputRawSHA256": {
+    "held/browser.json": "0c3fe35fc2a7575744e390a35e76bfc5abcac4f5a9e277f17eaca8edfc4b703d",
+    "isolated/browser.json": "1ed0f52c4ca71522a17ab819273f729b0ac85b0878cf58bf250efceb3ef2b9fe",
+    "held/guard.json": "d8fb2c63101a3b6fd9195014a884d42e4bc70298eaed69e8a5716642e2995d0d",
+    "held/race.json": "3181631e887c999fe6b01c44633bb101a6838a44369d9e6e9ecde98e7f5bd803",
+    "measured/cards.json": "53c1c4be8fa2fdd556243ba1dece73387b8121c6cc343932ff93dbe18f962b1c",
+    "measured/reference.json": "85ad5610cfd2782c2f7e96180376e4444c6d6ff32c105c0fcf36d6da4dc16797",
+    "phases/results.jsonl": "abf422ff5c8c46997cce852fe37a5b85d06130afce5de90d7ff1689f1c472ee5"
+  }
+}
