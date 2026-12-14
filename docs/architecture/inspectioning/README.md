@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · AT REST Readying-Menting and Engineering confidence](../../engineering/hardening-appliance-hallway/gobbs-at-rest-readying/README.md) traces the ordinary held entrance, inherited computational RE-STEP and exact mounted stops, with isolated positive and adverse witnesses. [Verification](../../engineering/hardening-appliance-hallway/gobbs-at-rest-readying/verification.md)
+
 [Gobbs · Oscillationing Airiness Gauge](../../engineering/hardening-appliance-hallway/gobbs-airiness-gauge/README.md) furnishes the native ON-ON Bar’s WHAT-FOR, five ordered EIGHTH S-E-A-M half-sections, transverse frame and the source-bound prior Eye projection through the ordinary Toy Box and Table Regards. [Verification](../../engineering/hardening-appliance-hallway/gobbs-airiness-gauge/verification.md)
 
 [Gobbs · Thirty-Third supplemental embodied Constructioning](../../engineering/hardening-appliance-hallway/gobbs-embodied-supplemental/README.md) furnishes the signed optical origins, source-bound authored Stringing and proposed UPSTANDING Inscriptionings beside their native NINTH cues. [Verification](../../engineering/hardening-appliance-hallway/gobbs-embodied-supplemental/verification.md)

@@ -1,0 +1,145 @@
+{
+  "sourceExecutable": "b8cb832a808e053b00f9e023beaf6145c70887c7",
+  "freshConnectedBuild": "4a57180f1aa3af30db9a2b1f9ab93c65d456d23b",
+  "route": "/machine/at-rest",
+  "profile": "constitutional-succession",
+  "sourceEquivalencePaths": [
+    "lib",
+    "assets",
+    "priv",
+    "config",
+    "test"
+  ],
+  "independent": {
+    "Bill": "d911ce36459dae19701801e270a2ceb15adac186",
+    "Earline": "24247c99660749bb90e50db6e777b02fe9f2e256"
+  },
+  "connected": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "exactReturn": true,
+      "materialTurn": 0,
+      "materialPresent": false,
+      "locativeQualification": "directed finite locative confirmation",
+      "materialReceipt": null,
+      "occupiedPassage": null,
+      "contraryReceivers": [],
+      "refusals": [
+        "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "The ON-ON election is stale. Recover the current signed source."
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "exactReturn": true,
+      "materialTurn": 0,
+      "materialPresent": false,
+      "locativeQualification": "directed finite locative confirmation",
+      "materialReceipt": null,
+      "occupiedPassage": null,
+      "contraryReceivers": [],
+      "refusals": [
+        "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "The ON-ON election is stale. Recover the current signed source."
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "exactReturn": true,
+      "materialTurn": 0,
+      "materialPresent": false,
+      "locativeQualification": "directed finite locative confirmation",
+      "materialReceipt": null,
+      "occupiedPassage": null,
+      "contraryReceivers": [],
+      "refusals": [
+        "Recover the exact first signed Pocketing and its finite FROM WITHIN receiver.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "Confirmationing needs the current unused LOCK on the originating Face.",
+        "The ON-ON election is stale. Recover the current signed source."
+      ]
+    }
+  ],
+  "separateInMemory": {
+    "scope": "In-memory Card Motor, native readbacks, and guard checks. Application and repository were never started.",
+    "initial": {
+      "pending": {
+        "return": "PENDING UN-BUTTONING",
+        "revision": "readiness fixture",
+        "phase": "pending",
+        "turn": 0,
+        "geometry_revision": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "opened": false,
+        "draft_digest": null
+      },
+      "material_turn": null,
+      "station_24_margin": -0.1499999999999999
+    },
+    "held_actions": {
+      "material_turn": null,
+      "confirmation_without_lock": "Confirmationing needs the current unused LOCK on the originating Face.",
+      "reclasp_prepared": true,
+      "successor_entry": "Successor entry remains held at the outer-stock mount. Same-Door support and forward Light require qualification before a separately issued RE-STEP."
+    },
+    "synthetic_material_receipts": [
+      {
+        "turn": 1,
+        "predecessor": 0,
+        "authored": true,
+        "head_tail": "qualified computational",
+        "stale_token_refused": true,
+        "wrong_face_refused": true,
+        "duplicate_refused": true,
+        "signedFaceCourse": [
+          "A",
+          "B",
+          "A"
+        ]
+      },
+      {
+        "turn": 2,
+        "predecessor": 1,
+        "authored": true,
+        "head_tail": "qualified computational",
+        "stale_token_refused": true,
+        "wrong_face_refused": true,
+        "duplicate_refused": true,
+        "signedFaceCourse": [
+          "A",
+          "B",
+          "A"
+        ]
+      }
+    ],
+    "acquired_read": {
+      "inverse": true,
+      "loaded_deformation": null,
+      "material_turn": 2,
+      "cloth_purchase_count": 4,
+      "inverse_residual": 4.440892098500626e-16,
+      "actual_needle_center": null,
+      "mounted_xt_joint": null,
+      "qualified_cushion_candidate": null,
+      "matched_valve_attachment": null,
+      "helical_onward": "refused"
+    },
+    "native_geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "repositoryPrecommit": "576 tests, 0 failures, 1 skipped"
+}
