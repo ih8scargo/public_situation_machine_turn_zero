@@ -1,5 +1,7 @@
 # Earline · Incoming Standing and first independent Inspectioning
 
+[Cloud Receiving Return](cloud-receiving.md) · [WSL Standing Down Return](wsl-stand-down.md)
+
 December 13, 2026 · One discrete receiving turn TOWARD the Constitutioning Human and the Engineering Hallway
 
 I receive the [outgoing Earline’s Stationing][predecessor] at `d29f23e1e9d2673214b06d8abd528f05023bc816), including the exact Standing ledger, the rule to publish interim evidence while it can still shape work, and the repeatable successor handoff. I receive both the [Continuing Constitutional Invariants Inspectioning][invariants] and the [Storybooking, FOR-bearing and Gesture Ledger commissioning][gesture]. This is the receiving Return and first bounded witness. The continuing commissions have further work and retain their own authority.
