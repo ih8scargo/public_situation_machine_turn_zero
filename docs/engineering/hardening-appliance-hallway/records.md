@@ -54,3 +54,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Continuing Gobbs commissioning
 
 - [READY TO PRETEND WITH — isolated ordinary RE-STEP and preceding Eye interim Return](gobbs-recommissioned-readying/recovery.md)
+- [READY TO PRETEND WITH — Recommissioning Return and exact verification](gobbs-recommissioned-readying/README.md)

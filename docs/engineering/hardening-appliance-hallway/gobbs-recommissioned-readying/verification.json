@@ -1,0 +1,170 @@
+{
+  "executable": "f860a28201be422e84a5d3b267379c61a511558b",
+  "nativeGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "profile": "constitutional-succession",
+  "route": "/machine/at-rest",
+  "isolated": {
+    "build": "f860a28201be422e84a5d3b267379c61a511558b",
+    "evidence": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "turn": 1,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "samePlane": true,
+        "exactSource": "garden-notes",
+        "repeatSafe": true,
+        "exactProspectiveReturn": true,
+        "reconstructedReceipt": true,
+        "successorTurn": 2,
+        "savedPending": true,
+        "optical": {
+          "A": {
+            "direction": [
+              0.7770005153529663,
+              0,
+              0.6294999596038309
+            ],
+            "eye": [
+              2.9726239686179596,
+              1.63,
+              -3.0021545403958507
+            ],
+            "incidence": {
+              "inside": true,
+              "parameter": 3.2506250608729492,
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891289
+              ],
+              "signed": 0.6307020348310369,
+              "uv": [
+                0.4999999999999999,
+                0.5
+              ]
+            },
+            "tail": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "B": {
+            "direction": [
+              0.7770005153529662,
+              0.6294999596038311,
+              0
+            ],
+            "eye": [
+              5.97262396861796,
+              2.017845459604149,
+              -1.23
+            ],
+            "incidence": {
+              "inside": true,
+              "parameter": 3.2506250608729492,
+              "point": [
+                8.498361316135508,
+                4.064113804110871,
+                -1.23
+              ],
+              "signed": 0.6307020348310372,
+              "uv": [
+                0.4999999999999998,
+                0.5
+              ]
+            },
+            "tail": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "address": [
+            0,
+            0
+          ],
+          "bearing": 50.98675990920441,
+          "inverseResidual": 4.440892098500626e-16,
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "predecessor": 1,
+          "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+          "successor": 2,
+          "tailResidualA": 4.440892098500626e-16
+        },
+        "occupiedMarkCount": 23,
+        "finiteDoorPointer": true,
+        "mixingReadback": true,
+        "deliberateInput": "pointer Monitor sweep"
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "turn": 1,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "samePlane": true,
+        "exactSource": "garden-notes",
+        "repeatSafe": true,
+        "exactProspectiveReturn": true,
+        "reconstructedReceipt": true,
+        "savedPending": false,
+        "occupiedMarkCount": 23,
+        "finiteDoorPointer": false,
+        "mixingReadback": true,
+        "deliberateInput": "touch Monitor sweep"
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "turn": 1,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "samePlane": true,
+        "exactSource": "garden-notes",
+        "repeatSafe": true,
+        "exactProspectiveReturn": true,
+        "reconstructedReceipt": true,
+        "savedPending": false,
+        "occupiedMarkCount": 23,
+        "finiteDoorPointer": false,
+        "mixingReadback": true,
+        "deliberateInput": "keyboard"
+      }
+    ]
+  },
+  "defaultHeld": {
+    "build": "f860a28201be422e84a5d3b267379c61a511558b",
+    "isolated": false,
+    "evidence": [
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "held": true,
+        "exactProspectiveReturn": true
+      }
+    ]
+  },
+  "precommit": {
+    "source": "f860a28201be422e84a5d3b267379c61a511558b",
+    "result": "running"
+  },
+  "historicalRequirements": {
+    "commit": "93caf75ecd1dca6981ed7a83b95364f9d067280c",
+    "path": "docs/engineering/bill-fourteen/thirtieth-pinning/requirements.csv",
+    "blob": "35371da9e1210eadec33f35db25024c7543cfc38"
+  },
+  "settledAuthority": "726ac967734048e7aeeb7e1b9b8b905f08425929",
+  "independent": {
+    "Bill": "72e1f1447212919d51a3905e8daea16a502d6e97",
+    "Earline": "24247c99660749bb90e50db6e777b02fe9f2e256"
+  },
+  "release": "The positive material receipts belong to the disposable synthetic database and Cabinet. All standing Appliance holds continue."
+}
