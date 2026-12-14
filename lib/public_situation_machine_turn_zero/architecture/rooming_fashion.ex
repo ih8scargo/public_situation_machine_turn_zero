@@ -187,11 +187,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
   end
 
   def consume_sweep(lane, %{"frame" => identity, "pending" => pending} = admission, turn) do
+    consumed_at = Map.take(turn, ~w(index aperture address))
+
     update_in(lane, ["roomingFashion", identity], fn saved ->
       saved
       |> Map.drop(~w(pending election))
       |> Map.update("revision", 1, &(&1 + 1))
-      |> Map.update("consumed", %{pending => turn}, &Map.put(&1, pending, turn))
+      |> Map.update("consumed", %{pending => consumed_at}, &Map.put(&1, pending, consumed_at))
       |> Map.put("lastAcquisition", Map.put(admission, "turn", turn["index"]))
     end)
   end

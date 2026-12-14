@@ -3026,6 +3026,7 @@ class Aperture {
     }
     if (!this.understagePrior) this.openUnderstage(room.querySelector("summary"))
     if (action === "cross") return this.select("projectioning-crossing")
+    if (action === "mixing") return this.select("gallery-floor")
     if (action === "draft") return this.element("draft-edit").click()
     if (action === "material-regard") return this.nativeAction(action, {
       pivot: this.element("purchase-pivot").valueAsNumber
@@ -3054,7 +3055,11 @@ class Aperture {
     const point = () => [600 * (event.clientX - rect.left) / rect.width, 600 * (event.clientY - rect.top) / rect.height]
 
     if (contact) {
-      if (id !== contact.id || type === "pointermove") return true
+      if (id !== contact.id) {
+        if (type === "pointerdown") this.cancelDoorGesture()
+        return true
+      }
+      if (type === "pointermove") return true
       this.cancelDoorGesture()
       if (type === "pointerup" && contact.context === context) {
         const toward = point()
@@ -3293,6 +3298,17 @@ class Aperture {
         Number.isInteger(prepared?.mark_count) && `${prepared.mark_count} occupied authored addresses`,
         acquired?.marks && `${acquired.marks.count} acquired authored addresses`
       ].filter(Boolean).join(" · ")
+    }
+    const mixingStatus = this.element("mixing-lockings")
+    const mixing = this.context?.mixing
+    if (mixingStatus && mixing) {
+      const locking = name => mixing.lockings[name] ? "open" : "closed"
+      mixingStatus.textContent = [
+        `Incoming LOCKING ${locking("incoming")}`,
+        mixing.cordoned ? "material cordoned under the current Holding" : "cordon empty",
+        `outgoing LOCKING ${locking("outgoing")}`
+      ].join(" · ")
+      this.element("mixing-sources").textContent = `${mixing.floor} · ${mixing.region}`
     }
     panel.dataset.phase = native.phase
     panel.dataset.hereOpen = String(Boolean(native.token))

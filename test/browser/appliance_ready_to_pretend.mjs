@@ -121,7 +121,47 @@ try {
     await page.mouse.up()
     await phase("within")
     await native.locator('[data-native-door="ROOMING/01"]').press("Enter")
-    for (const step of ["door", "pocket", "lock", "confirm"]) await act(step)
+    if (!touch) {
+      const door = await canvas.evaluate(el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const rect = el.getBoundingClientRect()
+        const id = app.context.selected.id
+        for (let row = 10; row < 34; row++) {
+          for (let column = 4; column < 37; column++) {
+            const x = rect.left + rect.width * column / 40
+            const y = rect.top + rect.height * row / 40
+            if (document.elementFromPoint(x, y) === el && app.hitIds({clientX: x, clientY: y}).includes(id)) {
+              const hit = app.ray.intersectObject(app.meshes.get(id), true)[0]
+              if (!hit) continue
+              return {x, y, height: rect.height, door: id, receiver: app.context.selected.door_receiver,
+                source: app.context.selected.source, contact: hit.point.toArray()}
+            }
+          }
+        }
+      })
+      assert.ok(door, "The elected finite Door exposes a Monitor hit")
+      const base = {...door, action: "door-sweep", from: [300, 350], toward: [300, 280]}
+      for (const invalid of [{door: "ROOMING/02"}, {receiver: "foreign"},
+        {contact: [0, 0, 0]}, {toward: [300, 410]}]) {
+        const refusal = await send("at-rest-native-iii", {...base, ...invalid})
+        assert.match(refusal.refusal, /upward approach|Door source/)
+        assert.equal(refusal.context.native_iii.phase, "within")
+      }
+      await page.mouse.move(door.x, door.y)
+      await page.mouse.down()
+      assert.ok(await $("hook").evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.doorContact))
+      await canvas.dispatchEvent("pointercancel", {pointerId: 1, bubbles: true})
+      await page.mouse.up()
+      await phase("within")
+      await page.mouse.move(door.x, door.y)
+      await page.mouse.down()
+      await page.mouse.move(door.x, door.y - door.height * .15, {steps: 4})
+      await page.mouse.up()
+      await phase("rooming")
+    } else {
+      await act("door")
+    }
+    for (const step of ["pocket", "lock", "confirm"]) await act(step)
     await phase("confirmed").catch(async error => {
       throw new Error(await $("native-status").textContent(), {cause: error})
     })
@@ -166,6 +206,8 @@ try {
     assert.ok(await $("hook").evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.restepContact), "The Monitor has current sweep capture")
     await $("understage").locator(":scope > summary").waitFor()
     await page.waitForFunction(() => document.querySelector("#at-rest-understage").open)
+    await $("mixing-lockings").getByText(/Incoming LOCKING closed.*cordon empty.*outgoing LOCKING closed/).waitFor()
+    await $("mixing-sources").getByText(/nineteenth-registration.json#\/mixing/).waitFor()
     await page.mouse.up()
     assert.equal((await data()).standing.turn, 0)
     await $("understage").locator('[data-understage="return"]').press("Enter")

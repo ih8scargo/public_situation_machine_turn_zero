@@ -1887,6 +1887,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       selected: elected,
       native_iii: AtRestNativeIII.read(cards, socket.assigns.native_iii),
       restep: restep,
+      mixing: %{
+        floor: sources["gallery-floor"].source,
+        region: sources["mixing-down-under"].source,
+        lockings: Map.take(standing["lockings"] || %{}, ~w(incoming outgoing)),
+        cordoned: is_map(get_in(standing, ["lockings", "mixing"]))
+      },
       ribbon_available: AtRestRibbon.available?(cards),
       standing: readback
     }
