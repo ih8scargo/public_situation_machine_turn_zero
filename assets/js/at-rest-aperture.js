@@ -1694,13 +1694,18 @@ class Aperture {
     this.invalidate()
   }
 
-  hitIds(event, includeOccluded = false) {
+  aimRay(event) {
     const bounds = this.canvas.getBoundingClientRect()
     const point = new THREE.Vector2(
       ((event.clientX - bounds.left) / bounds.width) * 2 - 1,
       1 - ((event.clientY - bounds.top) / bounds.height) * 2
     )
     this.ray.setFromCamera(point, this.camera)
+    return point
+  }
+
+  hitIds(event, includeOccluded = false) {
+    const point = this.aimRay(event)
     const active = [...this.meshes.values()].filter(group => group.visible)
     const hits = this.ray.intersectObjects(active, true).filter(hit => this.withinSource(hit, point))
     const front = hits.find(hit => hit.object.isMesh && !hit.object.material.transparent)
@@ -1789,7 +1794,14 @@ class Aperture {
         }, 450)
       }
       this.element("hit-choices").hidden = true
-      if (!label) this.canvas.focus({preventScroll: true})
+      if (!label) {
+        if (event.pointerType === "touch" && this.conjointRegard?.cages.open) {
+          this.aimRay(event)
+          // A compatibility mouse event would focus the canvas again after the cage pick.
+          if (this.conjointRegard.cageHit(this.ray, this.opaqueParts)) event.preventDefault()
+        }
+        this.canvas.focus({preventScroll: true})
+      }
       this.aperture.setPointerCapture(id)
       return
     }

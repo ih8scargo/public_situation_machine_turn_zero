@@ -121,6 +121,10 @@ async function ordinary(width, height, touch) {
     const a = await read("A")
     await use(action("B"))
     const b = await read("B")
+    for (const chart of [a, b]) {
+      assert.equal(chart.ray_line.regarding.hit.inside, true)
+      assert.equal(chart.ray_line.projectioning.hit.inside, false)
+    }
     assert.deepEqual(a.groundward, b.groundward)
     assert.deepEqual(a.material, b.material)
     assert.equal(a.phase.pending.opened, false)
@@ -161,20 +165,27 @@ async function ordinary(width, height, touch) {
         const x = box.left + (projected.x + 1) * box.width / 2
         const y = box.top + (1 - projected.y) * box.height / 2
         const target = document.elementFromPoint(x, y)
-        const ray = app.ray.clone()
+        const ray = new app.ray.constructor()
         ray.setFromCamera(projected, app.camera)
         const [hit] = ray.intersectObjects(group.children.filter(part => part.isMesh), false)
         const occluded = hit && ray.intersectObjects(app.opaqueParts, false)
           .some(solid => solid.object.parent.visible && solid.distance < hit.distance - .001)
+        const control = new group.constructor()
+        const foreground = subject.clone()
+        foreground.position.copy(subject.getWorldPosition(subject.position.clone())).lerp(ray.ray.origin, .2)
+        control.add(foreground)
+        control.updateMatrixWorld(true)
         return {
           x, y, hit: hit?.object.userData.cage ?? null, occluded: Boolean(occluded),
-          target: target?.id || target?.className || null
+          target: target?.id || target?.className || null,
+          foregroundRefused: app.conjointRegard.cageHit(ray, [foreground]) === null
         }
       }, id)
       const context = `${width}×${height} · ${id} · ${JSON.stringify(center)}`
       assert.equal(center.target, "at-rest-canvas", context)
       assert.equal(center.hit, id, context)
       assert.equal(center.occluded, false, context)
+      assert.equal(center.foregroundRefused, true, context)
       const beforePick = await state()
       await summary(cages).evaluate(element => element.focus({preventScroll: true}))
       if (touch) await page.touchscreen.tap(center.x, center.y)
