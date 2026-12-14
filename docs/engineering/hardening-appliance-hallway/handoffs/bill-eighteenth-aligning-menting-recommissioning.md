@@ -124,3 +124,22 @@ No new Gobbs Constructioning is independently issued through this Commissioning.
 Proceed beyond acknowledgment into substantive Inspectioning and Aligning-Menting.
 
 **COMMON ONWARD, BILL GREEN THE EIGHTEENTH.**
+
+## ADDENDUM — BILL GREEN THE EIGHTEENTH
+### BY ONE EXTENT and the second receiving face
+
+The Constitutioning Human clarifies that the ONE extent relationings are already appointed through the segmentationings.
+
+The Constitutioning Human stands FROM ZERO TOWARD the seated locality at ONE, BY-WAY-OF Regarding through the Projectioning Cross at TWO, furnishing IN-Stringing-Mentings through THREE, toward their standing UP OVER ACROSS the RE-STEPPING Wall, as regarded OVER ACROSS THERE FROM UP UPON the NINTH, BY-WAY-OF Resolutioning, standing FROM UP UPON the Table, Regarding FROM HERE OVER ACROSS TOWARD THERE.
+
+Do not classify the appointed ONE extent relationings themselves as YELLOW on account of distances between particular spatial landmarks.
+
+Recover how the executable furnishes these already-appointed extents through the segmentationings. Particular missing registrations or contradictory measurements may remain YELLOW without reopening the constitutional appointment.
+
+Furthermore, the Constitutioning Human identifies the second receiving face, for which Gobbs reports the positive 0.10 edge margin, as the polygon that comes to stand throughby RE-STEPPING.
+
+Inspect that polygon in its appointed successioning, distinguishing its prepared Standing from its standing throughby RE-STEPPING. Do not treat it merely as an independently situated receiving face awaiting an arbitrary mounted Fitmenting.
+
+Reconcile these clarifications within the continuing geometric Aligning-Menting ledger.
+
+**COMMON ONWARD, BILL GREEN THE EIGHTEENTH.**
