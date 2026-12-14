@@ -44,4 +44,4 @@ The ordinary installed Appliance, Cabinet and owner preview retain custody. Cons
 
 ## Exact candidate verification
 
-Executable `8241a654f995724f8d6a2b339176689e89524588`. The isolated desktop passed through all nine ordinary native Stops, including the Groundward plate, a retained ROOMING/02 election, a refused stale source, exact Return, authenticated reconnect and the authored material receipt. This checkpoint verifies desktop. Other current viewport witnesses remain pending. Complete exact-candidate precommit standing is **pending**. [Verification ledger](verification.json)
+Executable `6655a3811e5a1adda34b8e18b0f5e65e50c62767`. The isolated desktop passed through all nine ordinary native Stops, including the Groundward plate, a retained ROOMING/02 election, a refused stale source, exact Return, authenticated reconnect and the authored material receipt. This checkpoint verifies desktop. Other current viewport witnesses remain pending. Complete exact-candidate precommit standing is **pending**. [Verification ledger](verification.json)

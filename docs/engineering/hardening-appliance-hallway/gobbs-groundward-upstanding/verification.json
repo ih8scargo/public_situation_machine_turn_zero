@@ -1,5 +1,5 @@
 {
-  "executable": "8241a654f995724f8d6a2b339176689e89524588",
+  "executable": "6655a3811e5a1adda34b8e18b0f5e65e50c62767",
   "isolatedBrowser": {
     "1-1280": {
       "viewport": [
@@ -413,6 +413,123 @@
           "predecessor": 0,
           "purpose": "FOR RESERVATIONING",
           "source": "FurnishingSurface.ordinary_proposal/2#/plane"
+        },
+        "weaving": {
+          "address": [
+            0,
+            0
+          ],
+          "file": {
+            "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "entries": [
+              {
+                "address": 1,
+                "identity": "8a72841db4a1951a004ac89385d04d038cc54f12f9b9862537dda4cd6b4e3aaa"
+              },
+              {
+                "address": 2,
+                "identity": "fe89eab657a9bac0d61bac55466dd5665272fc4c51793ccda38b5a52c4d10d3a"
+              },
+              {
+                "address": 3,
+                "identity": "b87804c0097bd6b138b479feb357b1fa207b37317b6e46300f72074e0d86eaa3"
+              },
+              {
+                "address": 4,
+                "identity": "55218cf76f595e06eefd56f183089c9b14df9c69b8e819f86bdb5f6c195e3278"
+              },
+              {
+                "address": 5,
+                "identity": "d7188509be020399dd106f5d3550ae48007329c3cd4d294c06f3974dc8d28ff0"
+              },
+              {
+                "address": 6,
+                "identity": "21451c78501ff448f7d68d807ba678b25e72d086c770f4b4966cce9ef380a08c"
+              },
+              {
+                "address": 7,
+                "identity": "d96ced98220255fc1bde89c277a4df91d1d21114c13829e2bbd4a879f24a2cd8"
+              },
+              {
+                "address": 8,
+                "identity": "2173e2f587333ad51346969996701bca145cf5cc2a8d0edb14c517febad36796"
+              },
+              {
+                "address": 9,
+                "identity": "8b861253684db23273ea5fd4178e7018958f9abb5ff14f47a2e814847500dc18"
+              },
+              {
+                "address": 10,
+                "identity": "0a1c5faeb796066560bba1f6dfaef3d6538703caab116552580bb9e03fb3f679"
+              },
+              {
+                "address": 11,
+                "identity": "d2828231b52bbc3514105b5d408203bda149c9f8feb083392320283b1e818184"
+              },
+              {
+                "address": 12,
+                "identity": "98cdc7cc90a7b6bdf091e96cb94892d5c44c5669a570a08198ee6be2be74134d"
+              },
+              {
+                "address": 13,
+                "identity": "04aec645b12a3f1e19e63752c32d372d7f13bf46360f368baad540d2d8e8692b"
+              },
+              {
+                "address": 14,
+                "identity": "db6e92676cab50c7a373ac861c9e56ea60c2917fc5e78f5ac73c6a4f471af606"
+              },
+              {
+                "address": 15,
+                "identity": "5756d753b6d1c1629280de846f402ddaa19b8e557ddcfcfd161a3d14b0891109"
+              },
+              {
+                "address": 16,
+                "identity": "e92d9170517dd0a7fed923303d92f28369ea7f216a779c201b215737a42ce89e"
+              },
+              {
+                "address": 17,
+                "identity": "43894e762f627cc4eda01306b10fe0b8c27c157e09f8dc1fedf12210d22bd4cd"
+              },
+              {
+                "address": 18,
+                "identity": "d04c097aa2472d13920ba7065f948578f0e621c7b4966200afb2522c5b12016b"
+              },
+              {
+                "address": 19,
+                "identity": "f8085c0fda630fe78160d3b9d57d6025466297dbc2f1413b6bc80d73a56bb928"
+              },
+              {
+                "address": 20,
+                "identity": "91c932cc6ebfa57b164ff8f8abfb7ccc6bcf7235018f07ca5bf9dee048e9713a"
+              },
+              {
+                "address": 21,
+                "identity": "0f85fe43fd0c4fcd123a8e0d0ec45e7bc735618fa957ec34f13ce31bec53801c"
+              },
+              {
+                "address": 22,
+                "identity": "2e1f57a9e84987529350e4a711609218b7065610187181dca0b2068ba2d52610"
+              },
+              {
+                "address": 23,
+                "identity": "3c4448adf96e70a3d739d15a325b06ef97a53e7eafb55e71b0291210202969eb"
+              }
+            ],
+            "file": {
+              "id": "garden-notes",
+              "label": "Garden Notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+              "source": "priv/grounding/garden-notes.txt"
+            },
+            "fittedSegmentPinning": null,
+            "folder": [
+              "garden"
+            ]
+          },
+          "material": "card-pretend/8",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "predecessor": 0,
+          "turn": 1
         }
       },
       "archway": {
@@ -602,17 +719,38 @@
             -0.0923076923076924
           ]
         },
-        "elected_column_cross_five_receiver": null,
-        "glass_source": "Computatorium.native_world/0#/stock/cb:glass/bounds"
+        "glass_source": "Computatorium.native_world/0#/stock/cb:glass/bounds",
+        "elected_column_cross_five_receiver": null
       },
       "finiteDoorPointer": true,
       "mixingReadback": true,
       "deliberateInput": "pointer Monitor sweep"
     }
   },
-  "defaultHeld": {},
+  "defaultHeld": {
+    "0-390": {
+      "viewport": [
+        390,
+        844
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "buttoningRefused": false
+    }
+  },
   "precommit": {
-    "source": "8241a654f995724f8d6a2b339176689e89524588",
+    "source": "6655a3811e5a1adda34b8e18b0f5e65e50c62767",
     "result": "pending"
   },
   "independent": {
