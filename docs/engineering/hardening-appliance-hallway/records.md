@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Eighteenth · [Complementary Engineering · signed plates and transition readback](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f8ee50b4f4ca41a68063516d795e8ac142ea7935/docs/engineering/hardening-appliance-hallway/bill-eighteenth-complementary-engineering/README.md) · [Gobbs and Earline exchange](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f8ee50b4f4ca41a68063516d795e8ac142ea7935/docs/engineering/hardening-appliance-hallway/bill-eighteenth-complementary-engineering/exchange.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-complementary-engineering/return.json)
+
 Bill Eighteenth · [Looming Latticework · advancing Pointer and Seat-back carrier](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ae89261b2b45736d46411155b2724cc3c76c136d/docs/engineering/hardening-appliance-hallway/bill-eighteenth-looming-latticework/current-readback.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-looming-current-readback/return.json)
 
 Bill Eighteenth · [Looming Latticework · TURN, Harbor and source Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f95081316759a634c1b5a638097fb6dc5550ec79/docs/engineering/hardening-appliance-hallway/bill-eighteenth-looming-latticework/README.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-looming-plates/return.json)
