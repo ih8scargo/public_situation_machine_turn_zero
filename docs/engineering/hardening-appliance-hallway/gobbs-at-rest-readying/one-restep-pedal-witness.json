@@ -1,0 +1,314 @@
+{
+  "inspectedExecutable": "b8cb832a808e053b00f9e023beaf6145c70887c7",
+  "auditBuild": "e2827a22301127c1affa5bfde359e068fb779386",
+  "billCommissioningAndIndependentReturn": "75ab5d5336d8bab0373cdf8b1638e1be41a8678f",
+  "ankleComparison": {
+    "pickedSourceFrame": {
+      "axisA": [
+        0.9999999999999999,
+        0,
+        0
+      ],
+      "axisB": [
+        1,
+        0,
+        0
+      ],
+      "normalAgreement": -0.9999999999999999
+    },
+    "joints": [
+      {
+        "side": "L",
+        "knee": [
+          3.175,
+          0.7853753470121125,
+          -2.7513683664301434
+        ],
+        "ankle": [
+          3.175,
+          0.245,
+          -2.57
+        ],
+        "ankleB": [
+          6.175,
+          2.4499999999999997,
+          0.15499999999999992
+        ],
+        "toe": [
+          3.175,
+          0.21,
+          -2.4349999999999996
+        ],
+        "bend": [
+          0,
+          -0.5403753470121125,
+          0.18136836643014353
+        ],
+        "foot": [
+          0,
+          -0.035,
+          0.13500000000000023
+        ],
+        "relativeAngle": 123.08796114186296,
+        "bendNormal": [
+          -1,
+          0,
+          0
+        ],
+        "toeRadius": 0.13946325680981375,
+        "historicalExtremeToe": [
+          3.175,
+          0.10553674319018624,
+          -2.57
+        ],
+        "inverseToeResidual": 2.7755575615628914e-17,
+        "conservativeEnvelopeRadius": 0.20769997712959454,
+        "padDistance": 0.9286717665569468,
+        "allAnglePadGapAtLeast": 0.7209717894273523,
+        "allAngleAxleLateralMargin": 0.06499999999999977,
+        "kneeAnkleLength": 0.5699999999999998,
+        "hypotheticalConjointReachAboutKnee": [
+          0.3623000228704053,
+          0.7776999771295944
+        ]
+      },
+      {
+        "side": "R",
+        "knee": [
+          2.825,
+          0.7853753470121125,
+          -2.7513683664301434
+        ],
+        "ankle": [
+          2.825,
+          0.245,
+          -2.57
+        ],
+        "ankleB": [
+          5.825,
+          2.4499999999999997,
+          0.15499999999999992
+        ],
+        "toe": [
+          2.825,
+          0.21,
+          -2.4349999999999996
+        ],
+        "bend": [
+          0,
+          -0.5403753470121125,
+          0.18136836643014353
+        ],
+        "foot": [
+          0,
+          -0.035,
+          0.13500000000000023
+        ],
+        "relativeAngle": 123.08796114186296,
+        "bendNormal": [
+          -1,
+          0,
+          0
+        ],
+        "toeRadius": 0.13946325680981375,
+        "historicalExtremeToe": [
+          2.825,
+          0.10553674319018624,
+          -2.57
+        ],
+        "inverseToeResidual": 2.7755575615628914e-17,
+        "conservativeEnvelopeRadius": 0.20769997712959454,
+        "padDistance": 0.9759258424696008,
+        "allAnglePadGapAtLeast": 0.7682258653400063,
+        "allAngleAxleLateralMargin": 0.06499999999999977,
+        "kneeAnkleLength": 0.5699999999999998,
+        "hypotheticalConjointReachAboutKnee": [
+          0.3623000228704053,
+          0.7776999771295944
+        ]
+      }
+    ],
+    "inheritedWitness": {
+      "ankleExtremumDegrees": 75.4655449194599,
+      "ankleOnlyGroundGap": 0.10553674319018624,
+      "historicalSeparateStroke": 0.8452892652298954,
+      "groundPoint": [
+        3.175,
+        0,
+        -2.4644632568098137
+      ],
+      "mounted": false,
+      "receipt": null
+    },
+    "actualPinReceiver": null,
+    "installedOperatingInterval": null,
+    "coupledTransmission": null,
+    "testedToeAngles": [
+      {
+        "degreesAboutPositiveX": 0,
+        "toeA": [
+          3.175,
+          0.21,
+          -2.4349999999999996
+        ],
+        "inverseResidual": 0.0
+      },
+      {
+        "degreesAboutPositiveX": -5,
+        "toeA": [
+          3.175,
+          0.22189921083772277,
+          -2.432463264761446
+        ],
+        "inverseResidual": 0.0
+      },
+      {
+        "degreesAboutPositiveX": 5,
+        "toeA": [
+          3.175,
+          0.19836716029585502,
+          -2.438564166753782
+        ],
+        "inverseResidual": 0.0
+      },
+      {
+        "degreesAboutPositiveX": 75.4655449194599,
+        "toeA": [
+          3.175,
+          0.10553674319018624,
+          -2.57
+        ],
+        "inverseResidual": 0.0
+      }
+    ],
+    "historicalRevision": "c96de27071f2c54bcd24fe04a95596469ada1739",
+    "replayAdaptation": "Standard input disabled for the script's Git identity subprocess. No geometry changed."
+  },
+  "pureElixirControls": {
+    "scope": "Pure geometry and predicate calls without application start, Groundward, Cabinet or material acquisition.",
+    "gesture": {
+      "normalizedMonitor": [
+        600,
+        600
+      ],
+      "exactCross": [
+        300,
+        140
+      ],
+      "downwardAccepted": [
+        300,
+        197
+      ],
+      "rejectedReverse": true,
+      "rejectedPredominantlyLateral": true,
+      "rejectedTooShort": true,
+      "rejectedOutsideMonitor": true,
+      "distinctUpperOriginControl": [
+        300,
+        20
+      ],
+      "upperSampleAcceptedBySeparateRoomingPredicate": true,
+      "upperSampleRefusedByCrossOriginPredicate": true
+    },
+    "pedal": {
+      "bearing": [
+        0,
+        -0.7071067811865475,
+        0.7071067811865475
+      ],
+      "face": "seat-pan:UP",
+      "from": [
+        3.175,
+        1.2348528137423858,
+        -3.1248528137423857
+      ],
+      "halfProfile": [
+        0.05,
+        0.01,
+        0.0674999999999999
+      ],
+      "overtravel": "refused",
+      "pedal": "fifteenth:restep-pedal",
+      "point": [
+        3.175,
+        1.1,
+        -3.0
+      ],
+      "scope": "bounded computational contact",
+      "separation": 0.12485281374238574,
+      "target": "cb:seat",
+      "toward": [
+        3.175,
+        1.11,
+        -3.0
+      ],
+      "travel": 0.17656854249492387
+    },
+    "boundedBoreMargin": 0.11640710751749617,
+    "reversedStrokeRefused": true,
+    "independentNativeRibbon": {
+      "from": [
+        3.18,
+        0.92,
+        -3.02
+      ],
+      "hit": [
+        3.18,
+        1.04,
+        -3.02
+      ],
+      "id": "native-ribbon:station-24",
+      "margin": -0.15,
+      "receipt": null,
+      "solid": "cb:seat",
+      "station": 24,
+      "toward": [
+        3.18,
+        1.19,
+        -3.02
+      ]
+    }
+  },
+  "tests": {
+    "jsPassed": 29,
+    "exUnitPassed": 16,
+    "focusedSamePocketingGuards": 2
+  },
+  "isolatedBrowser": {
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession",
+    "portGuardAdaptation": "Scratch copy restricted to the separate synthetic port 14556.",
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "hasTouch": false,
+        "exactReciprocalReturn": true,
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "occupiedMargin": -0.1499999999999999
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "hasTouch": true,
+        "exactReciprocalReturn": true,
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "occupiedMargin": -0.1499999999999999
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "hasTouch": true,
+        "exactReciprocalReturn": true,
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "occupiedMargin": -0.1499999999999999
+      }
+    ]
+  }
+}
