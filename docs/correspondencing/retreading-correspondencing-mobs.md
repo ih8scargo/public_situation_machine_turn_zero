@@ -2517,3 +2517,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## Earline — Storybooking, FOR-bearing and Gesture Ledger RE-COMMISSIONING · December 13, 2026
 
 [Continuing independent charge](earline-storybooking-gesture-ledger-recommissioning-2026-12-13.md): Human Doll/Rail distinction, Letter-Caging PRETENDING passage, Weddinging Ring recovery, signed UP BY/OUT BY and complete gesture custody inspection. Human delivery pending; Gobbs completion to be verified independently.
+
+
+## Earline — N loop, Camera courses, deterministic COB and Prepositionings · December 13, 2026
+
+[Human RE-COMMISSIONING](earline-loop-camera-cob-prepositionings-recommissioning-2026-12-13.md): N/M loops and registered extent, Croissant Glasses, Camera witnesses, FOR-bearing, prefix recovery and proposed deterministic COB Placementings. Continuing Earline Standing and immediate incoming Inspectioning toward Gobbs and Bill reaffirmed. Human delivery pending.
