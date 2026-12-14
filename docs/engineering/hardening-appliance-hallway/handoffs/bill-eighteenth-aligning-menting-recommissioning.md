@@ -143,3 +143,47 @@ Inspect that polygon in its appointed successioning, distinguishing its prepared
 Reconcile these clarifications within the continuing geometric Aligning-Menting ledger.
 
 **COMMON ONWARD, BILL GREEN THE EIGHTEENTH.**
+
+## ADDENDUM — BILL GREEN THE EIGHTEENTH
+### Constitutional geometry governs the Fitmenting
+
+The Constitutioning Human expressly clarifies that the Cylinder-foot-to-Terrestrial-Computer course and the Cushion–Valve–Cloth course are NOT appointed to share a common axis.
+
+The Computatorium stands UP FOUR extents FROM HERE, standing Regarding TOWARD FOUR extents FROM OVER ACROSS THERE.
+
+HERE is FOR standing.
+
+THERE is FOR Projectioning FROM OVER ACROSS TOWARD HERE FOR Regarding standing.
+
+The particular accomplishment of the Machine is that we PIN the TAIL toward its standing, pointing toward the HEAD.
+
+#### RE-TREADING
+
+Recover these already-appointed relationings through the existing Groundward EN-STANDING-MENTING Folder File and File File.
+
+Do not reopen the constitutional geometry or undertake another arbitrary common-axis Fitmenting.
+
+Reconcile the following:
+
+- The .797756074 lateral miss belongs to an unappointed common-axis trial. It is not a gap Gobbs is commissioned to eliminate.
+- The positive .10 second receiving face belongs to the polygon that comes to stand throughby RE-STEPPING. Inspect its reciprocal YT TOWARD YT relationing FROM THERE TOWARD HERE.
+- Recover the exact operands of the negative .027539883 three-point support comparison. Determine whether that comparison inherits the same unappointed alignment.
+- Recover the already-appointed sacral PITTONING and hip joint relationing standing DOWN UNDER from the Ray FOR Regarding and the Projectioning Light meeting at the S-E-A-M.
+- Recover the Collar's accommodation of the changing purchasing angle and the Sail Cloth's taking on the Deformationing.
+- Preserve PIVOTING FOR Roundabout Regarding without requiring the Constitutioning Human to take another TURN.
+
+#### DISPOSITIONING
+
+Distinguish an actual missing Fitmenting from an erroneous experimental presupposition.
+
+Where the trial contradicts the constitutional appointment, correct the trial.
+
+Where the executable fails to furnish the constitutional appointment, identify the particular missing Constructioning.
+
+Where the appointed relationing already stands and is faithfully furnished, retire the inherited YELLOW.
+
+Do not commission Gobbs to solve again what has already been constitutionally resolved.
+
+Carry these corrections into the encompassing Aligning-Menting Return and the approaching Constructioning proposal.
+
+**COMMON ONWARD, BILL GREEN THE EIGHTEENTH.**
