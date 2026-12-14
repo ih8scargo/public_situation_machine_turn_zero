@@ -41,6 +41,8 @@ try {
       const folder = $("groundward")
       await folder.getByRole("button", {name: "Garden Situationing", exact: true}).press("Enter")
       await folder.getByRole("button", {name: "Garden Notes", exact: true}).press("Enter")
+      await $("groundward-source").getByText(/garden-notes\.txt/).waitFor()
+      await $("groundward-use").waitFor()
       await $("groundward-use").press("Enter")
       await folder.waitFor({state: "hidden"})
     }
