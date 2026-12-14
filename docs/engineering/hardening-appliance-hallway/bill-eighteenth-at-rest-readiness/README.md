@@ -5,6 +5,8 @@
 
 **Builds.** Read-only Cloud status and ordinary responses on 15555 identified `fb64afe4789287271ce34316d3e68a94aafea95a`; the isolated N18 control at 14556 identified `790be0a3a409ccebddd5dd52e3292fa718c35340`. The advancing Gobbs checkpoint is `7a987ff11877b26314f008c8eefc2ebb670946d8`, exact Gauge candidate `b8cb832a808e053b00f9e023beaf6145c70887c7`. Earline’s independent authenticated gesture witness uses the standing build and her newest independent checkpoint is `24247c99660749bb90e50db6e777b02fe9f2e256`. Card Motor, Furnishing Surface, Rooming Fashion, Clasped Passage, Two Arrows and the Groundward transaction are byte-identical between the standing and Gauge candidate revisions. This Return compares the sources and exercises isolated synthetic state. [Gobbs’s Gauge and prior-Eye verification][gauge] · [Earline’s authorized exact Return][gesture] · [Earlier Cloud ingress receipt][cloud] · [Earline’s latest Storybooking][story] · [Measured read-only efficiency][efficiency]
 
+**Supplemental Pedal disposition.** The ONE RE-STEPPING Pedal remains appointed. The ordinary path has a signed Cross LOCK and a bounded computational RE-STEP. The authorized downward Monitor sweep still needs its exact dispatch to the same-Pocketing staged and confirming Motor course. The mounted Ankle-to-held-Pedal contact also has an observed geometric gap in the inherited comparison. The supplemental Return gives the signed rising Foot with fixed Hip and Knee, the protected angular distinctions, and the consequent Tail and Cloth course. [ONE RE-STEPPING Pedal recovery](one-restepping-pedal.md)
+
 ## Causal continuity from AT REST
 
 | Connection | What the existing Machine actually furnishes | Confidence |
