@@ -2868,6 +2868,151 @@
     "result": "pending",
     "candidate": "164cf93e58f8561843cc9f8e7e5724ab8b3adcfb"
   },
+  "delayedSignedClear": {
+    "build": "e78a11fe611d298fa17cb19e5eacf0050b9d7c45",
+    "evidence": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "pending": {
+          "busy": true,
+          "entering": true,
+          "open": true,
+          "turn": 0,
+          "locality": "letter-cage",
+          "focus": "",
+          "focusedSummary": false
+        },
+        "afterFirstPress": {
+          "busy": false,
+          "entering": false,
+          "open": false,
+          "turn": 0,
+          "locality": null,
+          "focus": "",
+          "focusedSummary": true
+        },
+        "afterRepeat": {
+          "busy": false,
+          "entering": false,
+          "open": false,
+          "turn": 0,
+          "locality": null,
+          "focus": "",
+          "focusedSummary": true
+        },
+        "errors": [],
+        "materialRequests": 0,
+        "delayedEvent": "at-rest-docenting-clear",
+        "outerEnabled": true,
+        "outerPresses": 1
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "pending": {
+          "busy": true,
+          "entering": true,
+          "open": true,
+          "turn": 0,
+          "locality": "letter-cage",
+          "focus": "",
+          "focusedSummary": false
+        },
+        "afterFirstPress": {
+          "busy": false,
+          "entering": false,
+          "open": false,
+          "turn": 0,
+          "locality": null,
+          "focus": "",
+          "focusedSummary": true
+        },
+        "afterRepeat": {
+          "busy": false,
+          "entering": false,
+          "open": false,
+          "turn": 0,
+          "locality": null,
+          "focus": "",
+          "focusedSummary": true
+        },
+        "errors": [],
+        "materialRequests": 0,
+        "delayedEvent": "at-rest-docenting-clear",
+        "outerEnabled": true,
+        "outerPresses": 1
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "pending": {
+          "busy": true,
+          "entering": true,
+          "open": true,
+          "turn": 0,
+          "locality": "letter-cage",
+          "focus": "",
+          "focusedSummary": false
+        },
+        "afterFirstPress": {
+          "busy": false,
+          "entering": false,
+          "open": false,
+          "turn": 0,
+          "locality": null,
+          "focus": "",
+          "focusedSummary": true
+        },
+        "afterRepeat": {
+          "busy": false,
+          "entering": false,
+          "open": false,
+          "turn": 0,
+          "locality": null,
+          "focus": "",
+          "focusedSummary": true
+        },
+        "errors": [],
+        "materialRequests": 0,
+        "delayedEvent": "at-rest-docenting-clear",
+        "outerEnabled": true,
+        "outerPresses": 1
+      }
+    ]
+  },
+  "boundedManifold": {
+    "values": [
+      {
+        "phase": "first",
+        "elapsedMs": 165.19999999925494,
+        "disposition": "qualified",
+        "message": "NINTH mounting measured. 1 connected solid · 0.263912 cubic extents · 2 Groundward contacts. Eye, aimed Light and reverse clear. Flat blocks the occupied control."
+      },
+      {
+        "phase": "repeat",
+        "elapsedMs": 6.300000000745058,
+        "disposition": "qualified",
+        "message": "NINTH mounting measured. 1 connected solid · 0.263912 cubic extents · 2 Groundward contacts. Eye, aimed Light and reverse clear. Flat blocks the occupied control."
+      }
+    ],
+    "build": "e78a11fe611d298fa17cb19e5eacf0050b9d7c45",
+    "turn": 0,
+    "selected": "ninth-perch",
+    "canvasCount": 1,
+    "wasm": [
+      {
+        "status": 200,
+        "asset": "/assets/js/manifold-52T2UEPM.wasm"
+      }
+    ]
+  },
   "economy": {
     "stationDerivation": {
       "results": {
@@ -2986,11 +3131,12 @@
   },
   "independentAdvances": {
     "billCuppingAndRegarding": "444aecc91754debc4e4d52d66e821de05890b365",
-    "earlineConjointIntake": "de54a52747c1ece3c40c64da835cd3ecf3645428"
+    "earlineConjointIntake": "de54a52747c1ece3c40c64da835cd3ecf3645428",
+    "earlineIndependentAdverse": "42e281428f61f7db4236b6de7de3489f1843607c"
   },
   "previousHostedGate": {
-    "head": "7a93b72775cb5bec53c65c0c67d2aab9a3e44e2f",
-    "run": 49405103049,
+    "head": "e78a11fe611d298fa17cb19e5eacf0050b9d7c45",
+    "run": 49406480356,
     "result": "passed"
   },
   "inherited": {
@@ -3009,6 +3155,7 @@
   "observed": [
     "A changed disclosure introduced a second select. The native Storybooking selection is now labelled explicitly in the integration witness.",
     "The first acquired reciprocal browser read exposed string keys in the persisted plane where the initial focused test used atoms. The corrected phase test uses actual receipt keys and the browser replays the exact packet.",
+    "A desktop motion-independent Pause or Return had a reliable keyboard equivalent after a pointer action timed out in an earlier replay; the final desktop uses that equivalent and keeps pointer material advancement.",
     "The earlier desktop observed an unregistered finite Door contact during parallel browser startup. The default-held witness was rerun separately.",
     "The former Understage timing observation remains in Earline’s record. The current browser deliberately holds the actual signed Return reply while electing outer Return and then releases it."
   ]
