@@ -1,0 +1,52 @@
+{
+  "office": "Clear the native Letter-Cage center in ordinary NINTH Regarding under the Gobbs commission received in Codex.",
+  "authority": {
+    "commit": "94c62d9c9b99046110f4914c3936b0cc75b2057e",
+    "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/receiving.md"
+  },
+  "antecedent": "94c62d9c9b99046110f4914c3936b0cc75b2057e",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js",
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Retain one native aperture and the signed finite hit, with the N18 center clear of overlay controls.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js",
+        "assets/js/at-rest-inscriptioning.js"
+      ],
+      "affordmenting": "Keep the projected native target clear while preserving disclosure and the retained Sign placement on Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js",
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Keep the native NINTH pilot, returned camera, source and signed reciprocal order.",
+      "plan": "carry"
+    }
+  ]
+}
