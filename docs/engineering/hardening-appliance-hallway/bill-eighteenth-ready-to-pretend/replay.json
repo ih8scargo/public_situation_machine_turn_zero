@@ -1,0 +1,96 @@
+{
+  "executable": "9c29d98f9eaab436d11f2cc6af56ed0643ca2705",
+  "driver": "test/browser/appliance_ready_to_pretend.mjs",
+  "runtime": "isolated loopback, fresh mutually separate fixture databases and Cabinets",
+  "connected": [
+    {
+      "mode": "synthetic",
+      "viewport": [
+        1280,
+        920
+      ],
+      "testLine": 131,
+      "standingBefore": 0,
+      "result": "assertion failed before sweep",
+      "before": {
+        "center": [
+          3.8,
+          1.65,
+          -1.75
+        ],
+        "yaw": 0.5746996189421899,
+        "elevation": 0.414224055208666,
+        "range": 6.832642241475841,
+        "zoom": 1,
+        "eye": [
+          7.200000000000001,
+          4.4,
+          3.5
+        ]
+      },
+      "after": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      }
+    },
+    {
+      "mode": "held",
+      "viewport": [
+        1280,
+        920
+      ],
+      "testLine": 131,
+      "standingBefore": 0,
+      "result": "assertion failed before sweep",
+      "before": {
+        "center": [
+          3.8,
+          1.65,
+          -1.75
+        ],
+        "yaw": 0.5746996189421899,
+        "elevation": 0.414224055208666,
+        "range": 6.832642241475841,
+        "zoom": 1,
+        "eye": [
+          7.200000000000001,
+          4.4,
+          3.5
+        ]
+      },
+      "after": {
+        "center": [
+          4.5,
+          4,
+          -2.5
+        ],
+        "yaw": -0.35877067027057225,
+        "elevation": 0.48,
+        "range": 18.83887161856221,
+        "zoom": 1,
+        "eye": [
+          -1.3672669071733017,
+          12.699398604151499,
+          13.146045085795473
+        ]
+      }
+    }
+  ],
+  "precommit": {
+    "result": "halted on exact historic source path",
+    "revision": "93caf75ecd1dca6981ed7a83b95364f9d067280c",
+    "path": "docs/engineering/bill-fourteen/thirtieth-pinning/requirements.csv"
+  }
+}
