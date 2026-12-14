@@ -3014,6 +3014,7 @@ class Aperture {
     const room = this.element("understage")
     if (action === "return") {
       this.docenting?.clearGlass()
+      if (this.docenting?.standEntering) return this.docenting.leaveStand(() => this.understageAction("return"))
       if (this.docenting?.entering) return this.docenting.leave(() => this.understageAction("return"))
       const prior = this.understagePrior
       this.understagePrior = null

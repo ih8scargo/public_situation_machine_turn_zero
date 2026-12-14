@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestConjoint,
     AtRestFurnishing,
     AtRestGlass,
+    AtRestDocenting,
     AtRestHarbor,
     AtRestInheritedOffices,
     AtRestInscriptioning,
@@ -137,6 +138,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         native_iii: AtRestNativeIII.initial(),
         restep_lock: nil,
         restep_read: nil,
+        docent_pose: false,
         on_on: nil,
         tamping_session: nil,
         conjoint_regard: nil,
@@ -710,24 +712,30 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     %{owner: owner, cards: cards, holding: holding, restep_lock: held} = socket.assigns
 
     result =
-      if current_packet?(socket, params) do
-        case action do
-          "material-lock" ->
-            AtRestRestep.lock(owner, cards, holding)
+      cond do
+        not current_packet?(socket, params) ->
+          {:error, "The signed native context has changed. Recover the current occasion."}
 
-          "material-unlock" ->
-            {:ok, nil}
+        socket.assigns.docent_pose &&
+            action in ["material-lock", "restep-sweep", "material-regard"] ->
+          {:error, "Return from the frozen Regarding Stand to the originating Presentationing."}
 
-          "material-regard" ->
-            with {:ok, _} <- AtRestRestep.regard(owner, cards, holding, params["pivot"]),
-                 do: {:ok, nil}
+        true ->
+          case action do
+            "material-lock" ->
+              AtRestRestep.lock(owner, cards, holding)
 
-          "restep-sweep" ->
-            with {:ok, _} <- AtRestRestep.sweep(owner, cards, holding, held, params),
-                 do: {:ok, nil}
-        end
-      else
-        {:error, "The signed native context has changed. Recover the current occasion."}
+            "material-unlock" ->
+              {:ok, nil}
+
+            "material-regard" ->
+              with {:ok, _} <- AtRestRestep.regard(owner, cards, holding, params["pivot"]),
+                   do: {:ok, nil}
+
+            "restep-sweep" ->
+              with {:ok, _} <- AtRestRestep.sweep(owner, cards, holding, held, params),
+                   do: {:ok, nil}
+          end
       end
 
     case result do
@@ -1118,6 +1126,40 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       elect(socket, thing)
     else
       {:reply, %{refusal: "No registered Thing at this address."}, socket}
+    end
+  end
+
+  def handle_event(
+        "at-rest-docenting-stand",
+        %{"view" => view, "station" => station} = params,
+        socket
+      )
+      when view in ["A", "B"] and is_integer(station) do
+    socket = refresh_context(socket)
+    %{context: context, sources: sources, operative_stock: stock} = socket.assigns
+
+    with true <- socket.assigns.succession && socket.assigns.identity != :return_required,
+         true <- current_packet?(socket, params),
+         %{id: id, source: source} <- context.selected,
+         true <- source == params["source"],
+         %{invariant_basis: %{helical: helical}} <- stock,
+         {:ok, reading} <-
+           AtRestDocenting.read(sources, context.restep, helical, id, view, station) do
+      {:reply, %{reading: reading}, assign(socket, :docent_pose, true)}
+    else
+      {:error, refusal} -> {:reply, %{refusal: refusal}, socket}
+      _ -> {:reply, %{refusal: "Recover the current signed native Regarding Stand."}, socket}
+    end
+  end
+
+  def handle_event("at-rest-docenting-stand", %{"action" => "return"} = params, socket) do
+    socket = refresh_context(socket)
+
+    if current_packet?(socket, params) &&
+         params["source"] == get_in(socket.assigns.context, [:selected, :source]) do
+      {:reply, %{returned: true}, assign(socket, :docent_pose, false)}
+    else
+      {:reply, %{refusal: "Recover the current signed Regard before returning."}, socket}
     end
   end
 

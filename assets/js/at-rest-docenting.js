@@ -23,6 +23,8 @@ const localities = [
     regard: "The independent Eye and Projectioning Light keep their own signed passages. SOUNDING has a named silent reading and an elected test tone.", office: "sounding"}
 ]
 
+const stands = ["ninth-perch", "six", "working-seam", "seat", "groundward-cylinder"]
+
 const officeLabels = {
   file: "Elect the authorized Groundward File", seat: "Regard Cushion and Pan",
   origins: "Regard the signed origins", optics: "Regard Eye, Glass and Cross",
@@ -69,10 +71,11 @@ export class AtRestDocenting {
       if (button) this.operate(button.dataset.docent, button)
     })
     appliance.listen(appliance.root, "keydown", event => {
-      if (event.key !== "Escape" || !this.entering || !panel.contains(event.target)) return
+      if (event.key !== "Escape" || !(this.standEntering || this.entering) || !panel.contains(event.target)) return
       event.preventDefault()
       event.stopPropagation()
-      this.leave()
+      if (this.standEntering) this.leaveStand()
+      else this.leave()
     }, {capture: true})
     this.render()
   }
@@ -89,7 +92,24 @@ export class AtRestDocenting {
 
   operate(action, button) {
     if (this.busy) return
-    if (action === "return") return this.leave()
+    if (action === "return") return this.standEntering ? this.leaveStand() : this.leave()
+    if (action === "stand-return") return this.leaveStand()
+    if (action === "stand-own" || action === "stand-reciprocal") {
+      const address = this.element("stand-choice").value
+      return this.openStand(address, action === "stand-own" ? "A" : "B", button)
+    }
+    if (action === "stand-pause") {
+      this.standPaused = !this.standPaused
+      return this.renderStand()
+    }
+    if (action === "stand-next" || action === "stand-previous") {
+      const {view, stand, stations, station} = this.standReading
+      const step = action === "stand-next" ? 1 : -1
+      const next = stations[stations.indexOf(station.index) + step]
+      if (!this.standPaused && next !== undefined) this.readStand(stand.id, view, next)
+      return
+    }
+    if (this.standEntering) return
     if (action === "back" && this.history?.length) {
       return this.restore(this.history.at(-1), () => {
         this.history.pop()
@@ -245,6 +265,101 @@ export class AtRestDocenting {
     }
   }
 
+  openStand(address, view, button) {
+    if (!stands.includes(address)) return
+    if (view === "B" && !this.appliance.context?.restep?.acquired) return
+    this.standEntering ??= this.snapshot(button)
+    this.standPaused = false
+    this.selectThing(address, true, () => this.readStand(address, view, this.standReading?.station.index ?? 0))
+    this.renderStand()
+  }
+
+  readStand(address, view, station) {
+    const app = this.appliance
+    const selected = app.context?.selected
+    if (selected?.id !== address) return
+    this.busy = true
+    this.render()
+    app.sendPreference("at-rest-docenting-stand", {view, station, source: selected.source}, ({reading, refusal}) => {
+      this.busy = false
+      if (reading && app.context?.selected?.source === reading.stand.source) {
+        this.standReading = reading
+        this.drawStand()
+      }
+      this.render()
+      if (refusal) this.element("stand-status").textContent = refusal
+    })
+  }
+
+  drawStand() {
+    const app = this.appliance
+    this.clearStandRay()
+    if (!app.renderer || app.aperture.dataset.renderer === "fallback") return
+    const {fixed_eye, station} = this.standReading
+    this.standRay = stroke([fixed_eye.a, station.point.a], 0x7eacba)
+    app.scene.add(this.standRay)
+    app.invalidate()
+  }
+
+  clearStandRay() {
+    if (!this.standRay) return
+    this.appliance.scene.remove(this.standRay)
+    discard(this.standRay)
+    this.standRay = null
+  }
+
+  leaveStand(onReturn) {
+    if (!this.standEntering || this.busy) return
+    this.restore(this.standEntering, () => {
+      const app = this.appliance
+      this.busy = true
+      this.render()
+      app.sendPreference("at-rest-docenting-stand", {action: "return",
+        source: app.context?.selected?.source ?? null}, ({returned, refusal}) => {
+        this.busy = false
+        if (returned) {
+          this.clearStandRay()
+          this.standReading = this.standEntering = null
+          this.standPaused = false
+          onReturn?.()
+        }
+        this.render()
+        if (refusal) this.element("stand-status").textContent = refusal
+      })
+    })
+  }
+
+  renderStand() {
+    const {standReading: reading, standPaused: paused, busy} = this
+    const bearing = reading?.bearing
+    const material = bearing?.material
+    const current = this.appliance.context
+    const stage = current?.restep?.prepared
+    const acquired = current?.restep?.acquired
+    const frozen = Boolean(this.standEntering)
+    const currentRevision = reading?.view === "B" ? acquired?.draft_revision : stage?.draft_revision
+    const historical = material && material.revision !== currentRevision
+    this.element("stand-status").textContent = reading
+      ? [`View ${reading.view} · ${bearing.role} · ${bearing.office}`,
+        `${bearing.phase} · ${reading.stand.office} · native station ${reading.station.index}`,
+        material?.file && `${material.file.label ?? material.file.id} · ${material.revision}`,
+        historical && "Historical read · current signed occasion has changed.",
+        paused && "Paused"
+      ].filter(Boolean).join(" · ")
+      : "Elect a native Regard. View B reads acquired material through its reciprocal Bearing."
+    this.element("stand-reading").textContent = reading ? JSON.stringify(reading, null, 2) : ""
+    const indices = reading?.stations ?? []
+    const i = indices.indexOf(reading?.station.index)
+    const unavailable = {"stand-own": !current, "stand-reciprocal": !acquired,
+      "stand-return": !frozen, "stand-pause": !reading, "stand-previous": paused || i <= 0,
+      "stand-next": paused || i < 0 || i >= indices.length - 1}
+    for (const [action, unavailableNow] of Object.entries(unavailable)) {
+      const button = this.panel.querySelector(`[data-docent="${action}"]`)
+      button.disabled = busy || unavailableNow
+      if (action === "stand-pause") button.textContent = paused ? "Resume" : "Pause"
+    }
+  }
+
   openNeedle() {
     this.selectThing("ninth-perch", false, () => {
       const panel = this.appliance.element("conjoint")
@@ -299,6 +414,7 @@ export class AtRestDocenting {
     if (selected?.id?.startsWith("ROOMING/")) this.roomingDoor = selected.id
     this.roomingDoor ??= native?.receipt?.door
     this.plate.sync()
+    this.renderStand()
     const coursing = restep?.prepared?.groundward ?? restep?.acquired?.groundward
     const pointer = coursing?.pointer
     const receiving = coursing?.receiving
@@ -343,7 +459,7 @@ export class AtRestDocenting {
     this.element("pointer").hidden = stop?.office !== "draft"
     const next = this.panel.querySelector('[data-docent="next"]')
     next.textContent = stop ? "NAV-STEP with the COB" : "Accompany the COB"
-    next.disabled = !app.context || this.busy || this.index === localities.length - 1
+    next.disabled = !app.context || this.busy || Boolean(this.standEntering) || this.index === localities.length - 1
     const controls = {
       elect: !app.context, back: !this.history?.length, return: !this.entering, office: !stop,
       lock: !stage || Boolean(restep?.token), "restep-accessible": !restep?.token,
@@ -352,7 +468,7 @@ export class AtRestDocenting {
     }
     for (const [name, unavailable] of Object.entries(controls)) {
       const control = this.panel.querySelector(`[data-docent="${name}"]`)
-      control.disabled = this.busy || unavailable
+      control.disabled = this.busy || unavailable || (name !== "return" && Boolean(this.standEntering))
       if (["gauge", "doll", "needle", "glass", "rising", "office"].includes(name)) control.hidden = unavailable
     }
     if (stop) this.panel.querySelector('[data-docent="office"]').textContent = officeLabels[stop.office]

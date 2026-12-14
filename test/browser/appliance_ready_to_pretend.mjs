@@ -10,6 +10,7 @@ assert.match(build, /^[a-f0-9]{40}$/)
 const isolated = process.env.PSM_TEST_SYNTHETIC_RESTEP === "1"
 const docenting = process.env.PSM_DOCENTING === "1"
 const groundwardUpstanding = process.env.PSM_GROUNDWARD_UPSTANDING === "1"
+const engaging = process.env.PSM_AT_REST_ENGAGING_MENTING === "1"
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
 const evidence = []
@@ -81,6 +82,13 @@ try {
       if (width === 844) return control.press("Enter")
       return control.click()
     }
+    const standPanel = $("docenting").locator("[data-docent-stand-choice]").locator("../../..")
+    const openStands = async () => {
+      await openUnderstage()
+      if (await standPanel.getAttribute("open") === null) await standPanel.locator(":scope > summary").press("Enter")
+    }
+    const standReading = async () => JSON.parse(await standPanel.locator("[data-docent-stand-reading]").textContent())
+    let frozen
     const elected = id => page.locator(`#at-rest-aperture[data-selected="${id}"]`).waitFor()
     const settle = () => canvas.evaluate(() => new Promise(resolve =>
       requestAnimationFrame(() => requestAnimationFrame(resolve))))
@@ -306,6 +314,47 @@ try {
     assert.equal(before.restep.isolated, isolated)
     assert.ok(before.restep.token)
 
+    if (engaging) {
+      await openStands()
+      assert.equal(await docent("stand-reciprocal").isDisabled(), true)
+      const readings = []
+      for (const [id, number] of [["ninth-perch",9],["six",6],["working-seam",3],["seat",1],["groundward-cylinder",0]]) {
+        await standPanel.locator("select").selectOption(id)
+        await docentInput("stand-own")
+        await elected(id)
+        await page.waitForFunction(id => {
+          const el = document.querySelector("[data-docent-stand-reading]")
+          return el?.textContent && JSON.parse(el.textContent).stand.id === id
+        }, id)
+        const reading = await standReading()
+        assert.equal(reading.stand.number, number)
+        assert.ok(reading.bearing.wall.length === 4 && reading.bearing.material.file.id === "garden-notes")
+        assert.equal(reading.prepared_receiving.chart, "B")
+        assert.equal((await data()).restep.token, before.restep.token)
+        readings.push(number)
+      }
+      await docentInput("stand-next")
+      await standPanel.locator("[data-docent-stand-status]").getByText(/native station 1/).waitFor()
+      await docentInput("stand-pause")
+      assert.equal(await docent("stand-next").isDisabled(), true)
+      const blocked = await send("at-rest-native-iii", {action: "restep-sweep",
+        token: before.restep.token, face: "A", from: [300, 0], toward: [300, 54]})
+      assert.match(blocked.refusal, /frozen Regarding Stand/)
+      assert.equal(blocked.context.standing.turn, 0)
+      const foreign = await send("at-rest-docenting-stand", {view: "A", station: 1, source: "other"})
+      assert.match(foreign.refusal, /signed native Regarding Stand/)
+      await docentInput("stand-pause")
+      await docentInput("stand-return")
+      await elected("ninth-perch")
+      await standPanel.locator("[data-docent-stand-status]").getByText(/Elect a native Regard/).waitFor()
+      assert.deepEqual((await data()).restep, before.restep)
+      if (await $("understage").getAttribute("open") !== null) {
+        await $("understage").locator('[data-understage="return"]').press("Enter")
+        await page.waitForFunction(() => !document.querySelector("#at-rest-understage").open)
+      }
+      frozen = {stands: readings, viewA: true, exactPrepared: true, refusedFrozenAdvance: true}
+    }
+
     await canvas.evaluate(el => el.scrollIntoView({block: "center"}))
     const monitorPoint = () => canvas.evaluate(el => {
       const rect = el.getBoundingClientRect()
@@ -390,7 +439,7 @@ try {
       assert.equal((await data()).standing.turn, 0)
       assert.equal((await data()).restep.acquired, null)
       evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited,
-        buttoningRefused: buttoning})
+        buttoningRefused: buttoning, frozen})
       await page.close()
       continue
     }
@@ -428,6 +477,22 @@ try {
         assert.deepEqual(course.pointer.cage.at(-1).trailingToe, course.pointer.interimTail)
         assert.deepEqual(course.pointer, before.restep.prepared.groundward.pointer)
       }
+    }
+    if (engaging) {
+      await openStands()
+      await standPanel.locator("select").selectOption("six")
+      await docentInput("stand-reciprocal")
+      await standPanel.locator("[data-docent-stand-status]").getByText(/View B.*ACQUIRED/).waitFor()
+      const read = await standReading()
+      assert.equal(read.bearing.material.id, first.material)
+      assert.equal(read.bearing.material.revision, first.draft_revision)
+      assert.equal(read.bearing.material.file.id, "garden-notes")
+      assert.equal(read.bearing.phase, "ACQUIRED")
+      await docentInput("stand-return")
+      await elected("letter-cage")
+      await standPanel.locator("[data-docent-stand-status]").getByText(/Elect a native Regard/).waitFor()
+      assert.deepEqual((await data()).restep.acquired, first)
+      frozen.viewB = true
     }
     if (saved) assert.equal(first.saved_rooming.pending, saved.id)
     assert.equal((await data()).restep.token, null)
@@ -511,7 +576,7 @@ try {
       samePlane: true, exactSource: first.authored_origin.descriptor.id, repeatSafe: true,
       exactProspectiveReturn: true, reconstructedReceipt: true,
       successorTurn: successor?.turn, savedPending: Boolean(saved),
-      optical: successor?.prior_eye_to_tail, occupiedMarkCount: first.marks.count,
+      optical: successor?.prior_eye_to_tail, occupiedMarkCount: first.marks.count, frozen,
       visited, continuedDocenting: docenting, authoredThroughDocent: docenting, groundward: first.groundward, archway: successor?.archway, glass: successor?.glass_comparison,
       finiteDoorPointer: !touch, mixingReadback: true,
       deliberateInput: width === 844 ? "keyboard" : touch ? "touch Monitor sweep" : "pointer Monitor sweep"})
