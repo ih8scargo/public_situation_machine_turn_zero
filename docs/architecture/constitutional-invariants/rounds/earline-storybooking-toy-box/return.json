@@ -1,0 +1,254 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-storybooking-toy-box/entry.json",
+    "commit": "64e744d796ce89ab647f49372882d8e22fca2c0b"
+  },
+  "candidate": "7015a56cdb31fc91cf539b7e142d7b531cd9709a",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-storybooking-toy-box/entry.json",
+    "docs/architecture/inspectioning/README.md",
+    "docs/architecture/inspectioning/earline-next-standing/README.md",
+    "docs/architecture/inspectioning/earline-next-standing/continuing-storybooking.md",
+    "docs/architecture/inspectioning/earline-next-standing/heex-efficiency.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "fb64afe4789287271ce34316d3e68a94aafea95a",
+    "profile": "Independent Inspectioning at exact standing fb64afe4. Connected witness scope follows its pinned Return.",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "7015a56cdb31fc91cf539b7e142d7b531cd9709a",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Retain the ordered XT/YT reciprocal office and existing exact sign."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "NINTH Perch and actual wearer remain distinct from the representation."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Keep independent Rays and the sound/refusal authored sources."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Follow Gallery and continuing native Line."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "COB accompanies the signed office from the native Table."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "Finite Needle read, with occupied receiver and contact qualification open."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Each Consoling office keeps its frame and order."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Groundward owner, File and exact source remain retained."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Existing Inscriptionings and working dialogue remain identifiable."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "One aperture carries the existing Toy Box and Table."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Reuse exact Return and retain focus and authored revision."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Native reciprocal Regarding governs Storybooking placement."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted Verification follows this publication."
+    },
+    "independent": {
+      "result": "passed",
+      "evidence": {
+        "commit": "7015a56cdb31fc91cf539b7e142d7b531cd9709a",
+        "path": "docs/architecture/inspectioning/earline-next-standing/continuing-storybooking.md"
+      },
+      "account": "Compared all nine assigned surfacings and ordinary source controls with Bill's latest prescription, Gobbs's preceding audit and current Gauge, and Earline's independent native witnesses."
+    },
+    "local": {
+      "result": "passed",
+      "evidence": {
+        "commit": "7015a56cdb31fc91cf539b7e142d7b531cd9709a",
+        "path": "docs/architecture/inspectioning/earline-next-standing/continuing-storybooking.md"
+      },
+      "account": "Pre-round Invariants check and pinned source reads passed."
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Earlier exact connected receipts are cross-read within their reported scope."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "evidence": {
+        "commit": "7015a56cdb31fc91cf539b7e142d7b531cd9709a",
+        "path": "docs/architecture/inspectioning/earline-next-standing/continuing-storybooking.md"
+      },
+      "account": "The Invariants Register and protected operative and assurance source remain in custody."
+    }
+  },
+  "holds": [
+    "Remain in the continued Thirty-Third under the existing Human acceptance checkpoint.",
+    "Hold the N18 switch, paired HERE/THERE ONE extent, loaded mount and terminal transfer, and occupied passage.",
+    "Preserve one COB, Aperture and authorized writer. Hold consequential material RE-STEP, internal RE-SOUNDING, Registry succession, production release and final Human Furnishing.",
+    "Preserve occupied passage, consequential material RE-STEP and RE-STOMPING, bodily Landinging, internal RE-SOUNDING, Registry succession, production cutover and final Human Furnishing."
+  ]
+}
