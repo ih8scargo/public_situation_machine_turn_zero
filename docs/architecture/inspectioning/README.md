@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Earlene · Constitutional Registrationing and Human Furnishing readiness](earline-next-standing/earlene-readiness.md) files ONE continuing Bearinging Archway, the independently witnessed ordinary hold and exact Return, and the source-addressed succession FOR review. The ordinary Engineering entry follows the [common Hallway](../../engineering/hardening-appliance-hallway/records.md#earlene--toward-settled-geometry-and-human-furnishing).
+
 [Earline · Continuing independent Inspectioning](earline-next-standing/README.md) files the Human Recoveries for reviewed Registry succession, three-layout LiveView efficiency evidence and nine-Surfacing Storybooking. Incoming participants can recover the adopted Registry, exact Returns and Gobbs’s next source-bound work through the [Engineering Hallway](../../engineering/hardening-appliance-hallway/records.md#earline-continuing-independent-inspectioning).
 
 [Gobbs · Active Workshop Fitmenting and ROOMING Framing Return](../../engineering/hardening-appliance-hallway/gobbs-workshop-needle-collar/README.md) files two reciprocal Cushion–Valve candidates, both XT comparisons, the ordered Cloth trials, and exact connected storage and Return.

@@ -4,6 +4,8 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 ## Earlene · Toward settled geometry and Human Furnishing
 
+[Consolidated Constitutional Registrationing and Human Furnishing readiness](../../architecture/inspectioning/earline-next-standing/earlene-readiness.md) supplies the A–G warrant ledger, the independent held ordinary three-layout Return and the smallest remaining ordinary course. Review the [source-addressed Registry succession proposal](../../architecture/constitutional-invariants/rounds/earlene-readiness-registry/succession-proposal.json) alongside the [adopted Registry](../../architecture/constitutional-invariants/register.json) and [Mandatory Gate](../../architecture/constitutional-invariants/gate.md). [Engineering Coming-Aboard index](../../architecture/inspectioning/README.md)
+
 [Settled ordinary Operationing and exact Inscriptionings](../../architecture/inspectioning/earline-next-standing/settled-operationing.md) carries the TWO HALF captions and the Human’s staged and acquired wording toward Bill and Gobbs. It cross-reads the latest synthetic ONE RE-STEP, saved pending election, signed Eye and camera receipts. [Direct Human source](../../architecture/inspectioning/earline-next-standing/earlene-recommissioning-source.md)
 
 [ONE continuing Bearinging Archway, paired ZERO,ZERO and directed extent](../../architecture/inspectioning/earline-next-standing/continuing-bearinging.md) gives Bill and Gobbs the chronological signed carry, the exact paired origin and FIVE/SIX operands still needed, and the authored count/extent source distinction.

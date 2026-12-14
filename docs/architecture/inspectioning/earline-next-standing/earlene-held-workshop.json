@@ -1,0 +1,30 @@
+{
+  "build": "f860a28201be422e84a5d3b267379c61a511558b",
+  "isolated": false,
+  "evidence": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "held": true,
+      "exactProspectiveReturn": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "held": true,
+      "exactProspectiveReturn": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "held": true,
+      "exactProspectiveReturn": true
+    }
+  ]
+}
