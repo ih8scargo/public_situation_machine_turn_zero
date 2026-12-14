@@ -314,14 +314,18 @@
   },
   "witnesses": {
     "hosted": {
-      "result": "unexecuted",
-      "account": "Verify the published held candidate and its exact Git readback."
+      "result": "passed",
+      "account": "The exact operative candidate passed the hosted Gate at its responsive sealed publication. The verification ledger records the GitHub run.",
+      "evidence": {
+        "commit": "8b9be186d4e8eb19458949216ea74fdccc6776c3",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/verification.json"
+      }
     },
     "independent": {
       "result": "passed",
       "account": "Cross-read the Human appointment, Bill’s signed Loom plates, Earline’s measured Return and the exact parallel closing source.",
       "evidence": {
-        "commit": "aedf597546387bdf92ce2bc49a6a1d02e0469692",
+        "commit": "8b9be186d4e8eb19458949216ea74fdccc6776c3",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/README.md"
       }
     },
@@ -329,7 +333,7 @@
       "result": "passed",
       "account": "Native compile, focused phase test and scoped browser rehearsal passed. Full suite pending.",
       "evidence": {
-        "commit": "aedf597546387bdf92ce2bc49a6a1d02e0469692",
+        "commit": "8b9be186d4e8eb19458949216ea74fdccc6776c3",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/verification.json"
       }
     },
@@ -337,7 +341,7 @@
       "result": "passed",
       "account": "The isolated desktop traversed NINE, SIX, THREE, ONE and ZERO, regarded prepared and acquired material, and recovered the exact authored source and originating pose. The witness refused frozen, wrong-view and foreign-scope requests and coalesced an outer Return during the delayed signed reply. Portrait touch and landscape touch traversed all five new Stands, with the default-held desktop retaining TURN zero. Complete precommit is pending for this exact executable.",
       "evidence": {
-        "commit": "aedf597546387bdf92ce2bc49a6a1d02e0469692",
+        "commit": "8b9be186d4e8eb19458949216ea74fdccc6776c3",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/verification.json"
       }
     },
@@ -345,7 +349,7 @@
       "result": "passed",
       "account": "Adopted register, original signed sources and consequential protections retain custody.",
       "evidence": {
-        "commit": "aedf597546387bdf92ce2bc49a6a1d02e0469692",
+        "commit": "8b9be186d4e8eb19458949216ea74fdccc6776c3",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/verification.json"
       }
     }
