@@ -3,9 +3,8 @@
     "commit": "562eb93dfe6ab7a23d280bf3e98da2f2a16a0092",
     "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cob-docenting/entry.json"
   },
-  "candidate": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
+  "candidate": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
   "changedPaths": [
-    "assets/css/app.css",
     "assets/js/at-rest-aperture.js",
     "assets/js/at-rest-docenting.js",
     "assets/js/at-rest-two-origins.js",
@@ -23,11 +22,11 @@
     "test/browser/appliance_ready_to_pretend.mjs"
   ],
   "executable": {
-    "commit": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
+    "commit": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
     "profile": "constitutional-succession"
   },
   "register": {
-    "commit": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
+    "commit": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -299,7 +298,7 @@
       "result": "passed",
       "account": "Cross-read Bill’s and Earline’s advancing published sources and adverse evidence.",
       "evidence": {
-        "commit": "f443b6a5da9a2338568b7dcba4789949dea68567",
+        "commit": "81eec7a5ccc131b07b4967f240473b8b717835d2",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-cob-docenting/README.md"
       }
     },
@@ -307,7 +306,7 @@
       "result": "passed",
       "account": "Local compiled application and focused Doorway replay passed. Complete exact-candidate precommit is pending.",
       "evidence": {
-        "commit": "f443b6a5da9a2338568b7dcba4789949dea68567",
+        "commit": "81eec7a5ccc131b07b4967f240473b8b717835d2",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-cob-docenting/verification.json"
       }
     },
@@ -315,7 +314,7 @@
       "result": "passed",
       "account": "Desktop pointer, portrait touch and landscape keyboard passed the encompassing isolated course. The default-held portrait witness refused acquisition. Signed source, acquired receipt, continuing course, exact Return and existing custody were exercised.",
       "evidence": {
-        "commit": "f443b6a5da9a2338568b7dcba4789949dea68567",
+        "commit": "81eec7a5ccc131b07b4967f240473b8b717835d2",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-cob-docenting/verification.json"
       }
     },
@@ -323,7 +322,7 @@
       "result": "passed",
       "account": "The adopted Register, signed source and held appointments retain custody.",
       "evidence": {
-        "commit": "f443b6a5da9a2338568b7dcba4789949dea68567",
+        "commit": "81eec7a5ccc131b07b4967f240473b8b717835d2",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-cob-docenting/verification.json"
       }
     }

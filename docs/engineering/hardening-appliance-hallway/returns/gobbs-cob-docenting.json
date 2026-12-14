@@ -3,7 +3,7 @@
     "commit": "562eb93dfe6ab7a23d280bf3e98da2f2a16a0092",
     "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cob-docenting.json"
   },
-  "candidate": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
+  "candidate": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
   "standing": "held",
   "fitments": [
     {
@@ -27,7 +27,7 @@
       "kind": "ordinary-connected",
       "route": "/machine/at-rest",
       "profile": "constitutional-succession",
-      "served": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
+      "served": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
       "result": "passed",
       "covers": [
         "AC-01",
@@ -37,7 +37,7 @@
       "encompassing": true,
       "check": "test/browser/appliance_cob_docenting.mjs",
       "evidence": {
-        "commit": "f443b6a5da9a2338568b7dcba4789949dea68567",
+        "commit": "81eec7a5ccc131b07b4967f240473b8b717835d2",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-cob-docenting/verification.json"
       },
       "account": "Desktop pointer, portrait touch and landscape keyboard passed the encompassing isolated course. The default-held portrait witness refused acquisition. Signed source, acquired receipt, continuing course, exact Return and existing custody were exercised."
