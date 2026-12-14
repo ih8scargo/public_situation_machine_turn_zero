@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Eighteenth · [Looming Latticework · advancing Pointer and Seat-back carrier](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ae89261b2b45736d46411155b2724cc3c76c136d/docs/engineering/hardening-appliance-hallway/bill-eighteenth-looming-latticework/current-readback.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-looming-current-readback/return.json)
+
 Bill Eighteenth · [Looming Latticework · TURN, Harbor and source Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f95081316759a634c1b5a638097fb6dc5550ec79/docs/engineering/hardening-appliance-hallway/bill-eighteenth-looming-latticework/README.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-looming-plates/return.json)
 
 Bill Eighteenth · [Special Loom Inspectioning · Groundward plate](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a3b3d39ef9324c4990c9534f796a408d41a2882d/docs/engineering/hardening-appliance-hallway/bill-eighteenth-looming-latticework/groundward.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-looming-groundward/return.json)
