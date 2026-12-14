@@ -1,0 +1,98 @@
+{
+  "scope": "In-memory acquired fixture, no persistent writer or release",
+  "executable": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
+  "fixtureTurn": 1,
+  "electedAddress": [
+    0.0,
+    0.0
+  ],
+  "sameIdentity": true,
+  "exactReturnExceptAppendOnlyRegardEvents": true,
+  "regardEvents": [
+    {
+      "face": "A",
+      "interpolation": null,
+      "office": "exact Return",
+      "refusal": null,
+      "value": null,
+      "viewerSweep": 0
+    },
+    {
+      "face": "B",
+      "interpolation": null,
+      "office": "reciprocal taking-hold",
+      "refusal": null,
+      "value": null,
+      "viewerSweep": 0
+    }
+  ],
+  "faces": {
+    "b": [
+      [
+        5.0,
+        4.02,
+        -1.0
+      ],
+      [
+        7.0,
+        4.02,
+        -1.0
+      ],
+      [
+        7.0,
+        4.02,
+        -3.0
+      ],
+      [
+        5.0,
+        4.02,
+        -3.0
+      ]
+    ],
+    "a": [
+      [
+        2,
+        1.4,
+        -1
+      ],
+      [
+        4,
+        1.4,
+        -1
+      ],
+      [
+        4,
+        3.4,
+        -1
+      ],
+      [
+        2,
+        3.4,
+        -1
+      ]
+    ]
+  },
+  "originatingSample": {
+    "samePoints": true,
+    "sameNormal": true,
+    "firstPoint": [
+      3.1969439135191733,
+      2.7923396874568036,
+      -2.9602466312562994
+    ],
+    "rawNormal": [
+      0.0,
+      0.9995844842369757,
+      -0.028824622680956404
+    ],
+    "displayedSectionNormalB": [
+      0.0,
+      -0.028824622680956757,
+      -0.9995844842369759
+    ]
+  },
+  "inverseResidual": 9.485749680535094e-16,
+  "nativeMaterialHitUnchanged": true,
+  "historicalOppositeMidpointsDistinct": true,
+  "historicalEndpointToesEqual": true
+}

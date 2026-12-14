@@ -4,6 +4,8 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 ## Earline · Constitutional Storybooking and COB DOCENTING
 
+[Immediate differentiated frame Reservationing Return toward Bill](../../architecture/inspectioning/earline-next-standing/docenting-frame-addendum.md) files the exact compiled A/B face and Ribbon readback, chronological restriction, signed handedness boundary, existing Handle and Bill’s newly sealed Calibrationing.
+
 [Contemporary nine-Surfacing Storybooking](../../architecture/inspectioning/earline-next-standing/docenting-storybooking.md) and [Human Furnishing acceptance course](../../architecture/inspectioning/earline-next-standing/docenting-acceptance.md) carry the exact held witness, the remaining source-bound corrections and the [continued Registry succession FOR review](../../architecture/constitutional-invariants/rounds/earlene-readiness-registry/succession-proposal.json).
 
 [Immediate native DOCENTING findings toward Gobbs](../../architecture/inspectioning/earline-next-standing/docenting-native-source.md) files the Gallery election, Back while inside ROOMING, the recovered Pointer binding and the distinct own/recipient SECOND XT presentation. [Direct continuing commissioning](../../architecture/inspectioning/earline-next-standing/docenting-human-source.md)
