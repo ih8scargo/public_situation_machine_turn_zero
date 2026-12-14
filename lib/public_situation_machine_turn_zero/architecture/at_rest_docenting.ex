@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestHarbor,
     CardRelationings,
+    GroundwardUpstanding,
     HelicalNext,
     TheatreMotor
   }
@@ -18,7 +19,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
     {0, "groundward-cylinder", "Groundward ZERO"}
   ]
 
-  def read(sources, restep, helical, address, view, station) when view in ["A", "B"] do
+  def read(sources, restep, helical, address, view, station, cards \\ %{})
+      when view in ["A", "B"] do
     with {number, ^address, office} <- Enum.find(@stands, fn {_, id, _} -> id == address end),
          %{station: registered, stations: stations, source: course, fixed_eye: eye} <-
            HelicalNext.regarding_station(helical, view, station),
@@ -31,8 +33,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
          station: registered,
          stations: stations,
          course: course,
-         inscription: "THERE–HERE ENGAGEMENTING",
-         inscription_source: "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#observationing-harbor",
+         inscription: "THERE–HERE ENGAGING-MENTING",
+         inscription_source:
+           "docs/correspondencing/three-six-nine-at-rest-cupping-appointmenting-2026-12-14.md",
+         earlier_inscription: %{
+           wording: "THERE–HERE ENGAGEMENTING",
+           source:
+             "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#december-1-2026--observationing-harbor"
+         },
+         authored: authored(view, restep, cards),
          fixed_eye: eye,
          view: view,
          bearing: bearing,
@@ -45,6 +54,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
       _ -> {:error, "Elect a registered Regarding Stand and a native helical station."}
     end
   end
+
+  defp authored("A", %{prepared: %{draft_revision: revision}}, cards) do
+    case GroundwardUpstanding.authored_file(cards) do
+      %{"authoredRevision" => ^revision} = reading -> reading
+      _ -> nil
+    end
+  end
+
+  defp authored("B", restep, _cards),
+    do: get_in(restep, [:acquired, :groundward, "weaving", "file"])
+
+  defp authored(_, _, _), do: nil
 
   def sounding(cards, source) do
     rule = TheatreMotor.stationary_rule(cards)
@@ -127,7 +148,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
            basis: Enum.map(basis, &sub(reciprocal.(&1), zero))
          }
        },
-       signed_incidence: get_in(acquired, [:prior_eye_to_tail, "B"])
+       filed_reciprocal_incidence: get_in(acquired, [:prior_eye_to_tail, "B"])
      }}
   end
 

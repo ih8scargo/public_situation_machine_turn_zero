@@ -1136,7 +1136,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       )
       when view in ["A", "B"] and is_integer(station) do
     socket = refresh_context(socket)
-    %{context: context, sources: sources, operative_stock: stock} = socket.assigns
+    %{context: context, sources: sources, operative_stock: stock, cards: cards} = socket.assigns
 
     with true <- socket.assigns.succession && socket.assigns.identity != :return_required,
          true <- current_packet?(socket, params),
@@ -1144,7 +1144,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          true <- source == params["source"],
          %{invariant_basis: %{helical: helical}} <- stock,
          {:ok, reading} <-
-           AtRestDocenting.read(sources, context.restep, helical, id, view, station) do
+           AtRestDocenting.read(sources, context.restep, helical, id, view, station, cards) do
       {:reply, %{reading: reading}, assign(socket, :docent_pose, true)}
     else
       {:error, refusal} -> {:reply, %{refusal: refusal}, socket}

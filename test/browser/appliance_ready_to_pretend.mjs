@@ -361,6 +361,8 @@ try {
         assert.equal(reading.stand.number, number)
         assert.ok(reading.bearing.wall.length === 4 && reading.bearing.material.file.id === "garden-notes")
         assert.equal(reading.prepared_receiving.chart, "B")
+        assert.equal(reading.authored.authoredRevision, before.restep.prepared.draft_revision)
+        assert.equal(reading.authored.entries.length, before.restep.prepared.mark_count)
         assert.equal((await data()).restep.token, before.restep.token)
         readings.push(number)
       }
@@ -531,6 +533,8 @@ try {
       assert.equal(read.bearing.material.revision, first.draft_revision)
       assert.equal(read.bearing.material.file.id, "garden-notes")
       assert.equal(read.bearing.phase, "ACQUIRED")
+      assert.equal(read.authored.authoredRevision, read.bearing.material.revision)
+      assert.equal(read.authored.entries.length, first.marks.count)
       await docentInput("stand-return")
       await elected("letter-cage")
       await standPanel.locator("[data-docent-stand-status]").getByText(/Elect a native Regard/).waitFor()

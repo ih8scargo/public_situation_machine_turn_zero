@@ -216,6 +216,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
     }
   end
 
+  def authored_file(cards), do: cards |> FurnishingSurface.read() |> file_trace()
+
   def weaving(cards, restep, chart) do
     state = FurnishingSurface.read(cards)
     acquired = restep.acquired
