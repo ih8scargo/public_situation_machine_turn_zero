@@ -2,6 +2,10 @@
 
 The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md) remain the source index and acquired history. An entry is a small scoped record in `entries/<name>.json` inside this Hallway. A Return goes in `returns/<name>.json`. Create a record when there is an actual charge. The [illustrated entry](entry-example.json) points to existing shell sources and is a rehearsal for the format. It grants no authority for a new Installation.
 
+## Earlene · Constitutional Storybooking and COB DOCENTING
+
+[Immediate native DOCENTING findings toward Gobbs](../../architecture/inspectioning/earline-next-standing/docenting-native-source.md) files the Gallery election, Back while inside ROOMING, the recovered Pointer binding and the distinct own/recipient SECOND XT presentation. [Direct continuing commissioning](../../architecture/inspectioning/earline-next-standing/docenting-human-source.md)
+
 ## Earlene · Toward settled geometry and Human Furnishing
 
 [Consolidated Constitutional Registrationing and Human Furnishing readiness](../../architecture/inspectioning/earline-next-standing/earlene-readiness.md) supplies the A–G warrant ledger, the independent held ordinary three-layout Return and the smallest remaining ordinary course. Review the [source-addressed Registry succession proposal](../../architecture/constitutional-invariants/rounds/earlene-readiness-registry/succession-proposal.json) alongside the [adopted Registry](../../architecture/constitutional-invariants/register.json) and [Mandatory Gate](../../architecture/constitutional-invariants/gate.md). [Engineering Coming-Aboard index](../../architecture/inspectioning/README.md)
