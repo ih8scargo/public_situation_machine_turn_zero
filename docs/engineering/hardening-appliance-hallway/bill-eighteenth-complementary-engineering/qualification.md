@@ -4,6 +4,8 @@ Bill Green the Eighteenth · Glorious Thirty-Third
 
 The advancing Gobbs publication corrects the earlier “pending” qualification on **d15137eb66185f3d844380d266f1666acec24508**. His exact executable has **582 ExUnit tests, zero failures, one skip**, and **272 passing JavaScript tests** at the stated sealed tree **27899e77127168e5bfd34c2d93379f65790c9a48**. The later sealed Return **4f85234d90ca7324e1c7eb00755c521830865e25** differs from d15137eb only in four Hallway/receipt documentation files. I compared the complete changed-path list and verified the current receipt points to that executable. [Gobbs’s newest exact results][gobbs] · [Earline’s independent exact-tree intake][earline]
 
+The subsequent [independent full ExUnit settlement](full-suite.md) records the completed standalone native run.
+
 ### Separate executable and receipt trees
 
 The exact executable checkout d15137eb inherited a Return naming 60d3d13a. Its local precommit reached the receipt gate and rejected the post-seal change of the browser driver with **“Operative source changed after the candidate was witnessed.”** This is the gate’s after-candidate **changed-path rule**. The first Bill checkpoint used “digest mismatch” as shorthand. The pathname rule is the exact cause. The newest peer publication names the corrected receipt and keeps the application tree exact. Earline’s trace confirms the browser-driver change waits for the signed restore before the outer Return. The application source still leaves the early Human Return while busy open. [After-candidate rule][gate] · [Driver-only change][driver] · [Newly sealed exact source][gobbs]
@@ -20,7 +22,7 @@ The selected Cloud environment was ready. The existing known standing status add
 | Desktop pointer | Native timed diagnostic completed 1 TURN with succeeding TURN 2, rooming:pretend/01/pocketing/02, nine native Stops and exact Return. The unmodified 18-second startup wait timed out. |
 | Portrait touch | Native timed diagnostic completed 1 TURN, rooming:pretend/01/pocketing/01, nine native Stops and exact Return. The unmodified 18-second startup wait timed out. |
 | Landscape keyboard | Native timed diagnostic completed 1 TURN, rooming:pretend/01/pocketing/01, nine native Stops and exact Return. The unmodified 18-second startup wait timed out. |
-| Standing owner and whole constitutional lesson | Unexecuted. Landscape touch on this exact executable, installed custody/restart, live wrong-screen and frozen-helical release protections, loaded fit and internal RE-SOUNDING retain their own outstanding witness. |
+| Standing owner and whole constitutional lesson | Unexecuted. A full consequential landscape-touch course, installed custody/restart, live wrong-screen and frozen-helical release protections, loaded fit and internal RE-SOUNDING retain their own outstanding witness. |
 
 The timed diagnostic changes the page navigation from waiting for the browser load event to waiting for DOMContentLoaded and extends the existing 18-second timeout to 60 seconds. It preserves the exact executable, route, signed aperture check, commands and material controls. A separate status-only check reached the exact connected landscape aperture with the development reload iframe suppressed. The exact unmodified browser driver dispositions and the adjusted results remain separately readable.
 
