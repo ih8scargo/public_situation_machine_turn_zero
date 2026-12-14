@@ -1,0 +1,247 @@
+import {Box3, Vector3} from "three"
+import {discard, stroke} from "./at-rest-architecture"
+
+const localities = [
+  {id: "groundward-cylinder", title: "Groundward within HERE",
+    regard: "Both ZERO, ZERO localities keep their own origin. Elect the signed Folder File to continue with its exact File File.", office: "file"},
+  {id: "seat", title: "Seat, Cushion and Pan",
+    regard: "FROM DOWN UNDER FROM HERE. Regard the prepared Cushion and Pan beneath the seated contact. Occupied support remains held.", office: "seat"},
+  {id: "ninth-perch", title: "HERE/THERE Squares and NINTH",
+    regard: "The same native Square can be regarded from HERE and from THERE. Follow the signed originating references and their exact Return.", office: "origins"},
+  {id: "projectioning-crossing", title: "Projectioning near Square and Crossing",
+    regard: "Regard the receiving face and its separate Cross. A material LOCK needs a current, signed same-Pocketing prospect.", office: "optics"},
+  {id: "letter-cage", title: "Slate and CUBICAL Letter Keyboard",
+    regard: "The continuing Slate furnishes authored marks in their accepted order. Counted addresses, reserved Road and acquired extent each retain their own measure.", office: "draft"},
+  {id: "table", title: "COB, Doll and Standing-UP Table",
+    regard: "The COB stands UP BY ONE from the Table. The Doll furnishes the distinct Stitching office. The Table can be regarded both ways.", office: "tables"},
+  {id: "gallery-floor", title: "ROUNDABOUT Gallery and ROOMING",
+    regard: "The Gallery Floor also furnishes the Mixing Region. Elect a native Door to follow its signed ROOMING and receiver.", office: "rooming"},
+  {id: "rail", title: "Little ROUNDING Footings, Needle and Line",
+    regard: "The Rail Line furnishes structure. Regard the Wall at the FOUR–FIVE S-E-A-M and the push-off TOWARD FIVE. The existing Footings and Needle retain their signed comparisons.", office: "five"},
+  {id: "lanterning-passages", title: "Lanterning, Horn and SOUNDING",
+    regard: "The independent Eye and Projectioning Light keep their own signed passages. SOUNDING has a named silent reading and an elected test tone.", office: "sounding"}
+]
+
+const officeLabels = {
+  file: "Elect the authorized Groundward File", seat: "Regard Cushion and Pan",
+  origins: "Regard the signed origins", optics: "Regard Eye, Glass and Cross",
+  draft: "Continue on the signed Slate", tables: "Regard the Standing-UP Table",
+  rooming: "Elect the native ROOMING Door", five: "Regard FIVE from FOUR",
+  sounding: "Open the existing SOUNDING controls"
+}
+
+// This owns only reversible Regarding. The signed context, material Motor and writer remain native.
+export class AtRestDocenting {
+  constructor(appliance, panel) {
+    this.appliance = appliance
+    this.panel = panel
+    this.choices = panel.querySelector("select")
+    this.choices.replaceChildren(...localities.map(({id, title}) => new Option(title, id)))
+    appliance.listen(panel, "click", event => {
+      const button = event.target.closest("button[data-docent]")
+      if (button) this.operate(button.dataset.docent, button)
+    })
+    appliance.listen(appliance.root, "keydown", event => {
+      if (event.key !== "Escape" || !this.entering || !panel.contains(event.target)) return
+      event.preventDefault()
+      event.stopPropagation()
+      this.leave()
+    }, {capture: true})
+    this.render()
+  }
+
+  element(name) {
+    return this.panel.querySelector(`[data-docent-${name}]`)
+  }
+
+  snapshot(focus = document.activeElement) {
+    const {model, selected, isolated} = this.appliance
+    return {view: {...model.view, center: model.view.center.clone()}, selected, isolated, focus, index: this.index}
+  }
+
+  operate(action, button) {
+    if (this.busy) return
+    if (action === "return") return this.leave()
+    if (action === "back" && this.history?.length) return this.restore(this.history.pop())
+    const app = this.appliance
+    if (action === "file") return this.openFile()
+    if (action === "lock" || action === "restep-accessible" || action === "reclasp-unstaged") {
+      return app.nativeAction(action === "lock" ? "material-lock" : action)
+    }
+    if (action === "office" && this.index !== undefined) return this.openOffice(localities[this.index].office)
+    if (action === "gauge") return this.selectThing("gauge", true)
+    if (action === "glass") return this.regardGlass()
+    const next = this.index === undefined ? 0 : this.index + 1
+    const index = action === "elect" ? localities.findIndex(({id}) => id === this.choices.value) : next
+    if (!localities[index]) return
+    if (!this.entering) {
+      this.entering = this.snapshot(button)
+      this.history = []
+    }
+    const prior = this.snapshot()
+    this.selectThing(localities[index].id, true, () => {
+      this.history.push(prior)
+      this.index = index
+      this.choices.value = localities[index].id
+      this.element("subject").focus({preventScroll: true})
+      this.render()
+    })
+  }
+
+  selectThing(id, frame, complete = () => {}) {
+    const app = this.appliance
+    if (app.roomingRegard) {
+      this.element("status").textContent = "Return from the interior ROOMING Regard before electing another Thing."
+      return
+    }
+    this.busy = true
+    this.render()
+    const finish = () => {
+      this.busy = false
+      if (app.selected === id) {
+        this.clearGlass()
+        if (frame && app.renderer && app.aperture.dataset.renderer === "three") {
+          const thing = app.things.get(id)
+          const mesh = app.meshes.get(id)
+          const bounds = new Box3().setFromObject(mesh)
+          const view = app.model.view
+          if (thing.origin) view.center.fromArray(thing.origin)
+          else bounds.getCenter(view.center)
+          const extent = bounds.getSize(new Vector3()).length()
+          view.range = Math.min(app.model.span, Math.max(4, extent * 2.2))
+          view.zoom = 1
+          app.invalidate()
+        }
+        complete()
+      }
+      this.render()
+    }
+    if (app.selected === id) finish()
+    else app.select(id, false, finish)
+  }
+
+  restore(prior, leave = false) {
+    const app = this.appliance
+    const finish = () => {
+      app.model.view = prior.view
+      app.isolated = prior.isolated
+      app.updateSelection()
+      app.invalidate()
+      this.index = prior.index
+      if (leave) this.entering = this.history = null
+      if (this.index !== undefined) this.choices.value = localities[this.index].id
+      this.clearGlass()
+      this.render()
+      if (prior.focus?.isConnected && !prior.focus.disabled) prior.focus.focus({preventScroll: true})
+      else this.element("subject").focus({preventScroll: true})
+    }
+    if (prior.selected) this.selectThing(prior.selected, false, finish)
+    else {
+      this.busy = true
+      this.render()
+      app.sendPreference("at-rest-docenting-clear", {}, reply => {
+        this.busy = false
+        app.acceptReply(reply)
+        if (!reply.refusal && !app.selected) finish()
+        else this.render()
+      })
+    }
+  }
+
+  leave() {
+    if (this.entering && !this.busy) this.restore(this.entering, true)
+  }
+
+  openDisclosure(id) {
+    const detail = this.appliance.element(id)
+    if (!detail) return
+    detail.hidden = false
+    detail.open = true
+    ;(detail.querySelector("summary, button"))?.focus({preventScroll: true})
+  }
+
+  openFile() {
+    this.selectThing("ninth-perch", false, () => this.appliance.element("groundward-open").click())
+  }
+
+  openOffice(office) {
+    const app = this.appliance
+    switch (office) {
+      case "file": return this.openFile()
+      case "seat":
+        if (!app.twoOrigins) return app.understageAction("seat")
+        app.twoOrigins.afterRead = "seat"
+        this.openDisclosure("two-origins")
+        return app.twoOrigins.refresh()
+      case "origins": return this.openDisclosure("two-origins")
+      case "rooming": return this.selectThing("ROOMING/01", true, () => this.openDisclosure("native-iii"))
+      case "five": return this.selectThing("reciprocal-five", true)
+      case "sounding": return this.openDisclosure("sounding")
+      default: return app.understageAction(office)
+    }
+  }
+
+  regardGlass() {
+    this.selectThing("projectioning-crossing", false, () => {
+      const app = this.appliance
+      const glass = app.context?.restep?.acquired?.glass_comparison
+      if (!glass || !app.renderer || app.aperture.dataset.renderer === "fallback") return
+      const {corners, ray} = glass
+      this.glass = [stroke([...corners, corners[0]], 0x7eacba), stroke(ray, 0xffcf89)]
+      app.scene.add(...this.glass)
+      app.model.view.center.fromArray(glass.center)
+      app.model.view.range = Math.max(5, new Vector3(...ray[0]).distanceTo(new Vector3(...ray[1])) * 2)
+      app.invalidate()
+    })
+  }
+
+  clearGlass() {
+    if (!this.glass) return
+    this.appliance.scene.remove(...this.glass)
+    for (const line of this.glass) discard(line)
+    this.glass = null
+    this.appliance.invalidate()
+  }
+
+  render() {
+    const app = this.appliance
+    const stop = localities[this.index]
+    const {selected, restep, standing} = app.context ?? {}
+    const stage = restep?.prepared
+    const acquired = restep?.acquired
+    this.element("subject").textContent = stop?.title ?? "Accompany the COB"
+    this.element("status").textContent = stop?.regard ?? ""
+    this.element("source").textContent = stop && selected
+      ? `${app.things.get(selected.id)?.label ?? selected.id} · ${selected.source}`
+      : ""
+    this.element("standing").textContent = [
+      acquired ? `Acquired TURN ${acquired.turn} · ${acquired.authored_origin?.descriptor?.label ?? acquired.pocket}` :
+        standing ? `AT REST · TURN ${standing.turn}` : "",
+      stage && `STAGING FOR STANDING · ${stage.mark_count ?? "—"} counted addresses`,
+      restep?.token && "Cross LOCKED · sweep downward from the top of the Monitor TOWARD HERE"
+    ].filter(Boolean).join(" · ")
+    const glass = acquired?.glass_comparison
+    this.element("geometry").textContent = glass
+      ? `Filed Eye at the Glass plane · X = ${glass.incidence.point[0].toFixed(9)} · ${glass.incidence.inside ? "inside finite Glass" : "outside finite Glass stock"}`
+      : ""
+    const archway = acquired?.archway
+    this.element("bearinging").textContent = archway
+      ? `ZEROETH Bearinging · ${archway.zeroeth} ${archway.incoming ? `${archway.incoming.inscription} ${archway.incoming.receipt.bearing}° → ` : ""}${archway.outgoing.inscription} ${archway.outgoing.receipt.bearing}°.`
+      : "ZEROETH Bearinging · originating ALONG THROUGH for the Human’s FROM Standing and toward its succeeding standing."
+    const next = this.panel.querySelector('[data-docent="next"]')
+    next.textContent = stop ? "NAV-STEP with the COB" : "Accompany the COB"
+    next.disabled = !app.context || this.busy || this.index === localities.length - 1
+    const controls = {
+      elect: !app.context, back: !this.history?.length, return: !this.entering, office: !stop,
+      lock: !stage || Boolean(restep?.token), "restep-accessible": !restep?.token,
+      file: !app.native?.receipt, "reclasp-unstaged": !app.native?.receipt,
+      gauge: stop?.office !== "five", glass: !glass
+    }
+    for (const [name, unavailable] of Object.entries(controls)) {
+      const control = this.panel.querySelector(`[data-docent="${name}"]`)
+      control.disabled = this.busy || unavailable
+      if (name === "gauge" || name === "glass" || name === "office") control.hidden = unavailable
+    }
+    if (stop) this.panel.querySelector('[data-docent="office"]').textContent = officeLabels[stop.office]
+  }
+}

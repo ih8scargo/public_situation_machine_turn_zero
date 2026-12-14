@@ -359,7 +359,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.Computatorium do
       ),
       join(
         "half-across",
-        "HALF OVER ACROSS",
+        "HALF FOR HERE FROM OVER ACROSS FROM HERE",
         "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
         [add(seat, scale(yt, 0.5)), add(add(seat, scale(yt, 0.5)), scale(xt, 0.5))]
       ),

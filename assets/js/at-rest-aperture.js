@@ -1,3 +1,4 @@
+import {AtRestDocenting} from "./at-rest-docenting"
 import {AtRestConjoint} from "./at-rest-conjoint"
 import {AtRestRoomingFashion} from "./at-rest-rooming-fashion"
 import {EncompassingCards} from "./appliance-encompassing-cards"
@@ -266,6 +267,8 @@ class Aperture {
     }
     this.listen(this.element("on-ninth"), "click", () => this.toggleNinthInscription())
     if (this.element("ninth-draft")) this.mountNinthDraft()
+    const docenting = this.element("docenting")
+    if (docenting) this.docenting = new AtRestDocenting(this, docenting)
     const twoOrigins = this.element("two-origins")
     if (twoOrigins) this.twoOrigins = new TwoOriginsRegarding(this, twoOrigins)
     const roomingFashion = this.element("rooming-fashion")
@@ -691,6 +694,7 @@ class Aperture {
     }
     this.native = packet.native_iii
     this.renderNative()
+    this.docenting?.render()
     const ribbonPrepare = this.element("ribbon").querySelector('[data-ribbon="prepare"]')
     ribbonPrepare.disabled = !packet.ribbon_available || Boolean(this.ribbonPreview)
     if (!this.ribbonPreview) this.element("ribbon-status").textContent = packet.ribbon_available
@@ -1355,7 +1359,7 @@ class Aperture {
     this.element("ribbon-horn-status").textContent = station ?
       `PRETEND Ribbon purchase ${station.purchase} · ${Math.round(station.degrees)}° · View ${reading.chart}. ` +
         reading.consequential :
-      "Own Tuple Ship · ZERO,ZERO Regarding held. " + reading.consequential
+      "Own Tuple Ship · ZERO, ZERO Regarding held. " + reading.consequential
   }
 
   readInheritedOffices(panel) {
@@ -3009,6 +3013,8 @@ class Aperture {
   understageAction(action) {
     const room = this.element("understage")
     if (action === "return") {
+      this.docenting?.clearGlass()
+      if (this.docenting?.entering) return this.docenting.leave()
       const prior = this.understagePrior
       this.understagePrior = null
       this.element("architecture").open = false

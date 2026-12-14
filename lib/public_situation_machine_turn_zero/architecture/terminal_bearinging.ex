@@ -28,6 +28,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.TerminalBearinging do
     end
   end
 
+  def archway(%{"turn" => turn, "material" => material, "bearing" => bearing} = receipt, transfer)
+      when is_integer(turn) and is_binary(material) and is_number(bearing) do
+    %{
+      zeroeth:
+        "The Human stands ALONG THROUGH for their FROM Standing and toward its succeeding standing.",
+      from: get_in(receipt, ["needles", "from"]),
+      incoming:
+        if(transfer,
+          do: %{
+            inscription: "THIS ONE BEARINGING ARCHWAY FOR STANDING UP FROM UNDER FROM HERE.",
+            receipt: transfer.terminal,
+            address: transfer.terminal_address,
+            frame: transfer.charts["A"].terminal
+          }
+        ),
+      outgoing: %{
+        inscription:
+          "THIS ONE OTHER BEARINGING ARCHWAY FOR STANDING UP OVER ACROSS FROM HERE, FROM WITHIN FROM HERE.",
+        receipt: Map.take(receipt, ~w(turn material revision bearing)),
+        frame: get_in(receipt, ["needles", "toward"])
+      }
+    }
+  end
+
+  def archway(_, _), do: nil
+
   def between(
         ship,
         %{"ship" => ship, "index" => index} = prior,

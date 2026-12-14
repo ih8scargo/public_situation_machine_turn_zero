@@ -8,6 +8,7 @@ assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 const build = process.env.THIRTIETH_EXPECT_BUILD
 assert.match(build, /^[a-f0-9]{40}$/)
 const isolated = process.env.PSM_TEST_SYNTHETIC_RESTEP === "1"
+const docenting = process.env.PSM_DOCENTING === "1"
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
 const evidence = []
@@ -34,7 +35,7 @@ try {
     const phase = name => native.and(page.locator(`[data-phase="${name}"]`)).waitFor()
     const data = async () => $("hook").evaluate(el => {
       const app = window.liveSocket.owner(el).getHook(el).appliance
-      return {standing: app.context.standing, restep: app.context.restep, native: app.context.native_iii, view: app.aperture.dataset.view}
+      return {standing: app.context.standing, restep: app.context.restep, selected: app.context.selected, native: app.context.native_iii, view: app.aperture.dataset.view}
     })
     const send = (event, data) => $("hook").evaluate((el, [event, data]) => new Promise(resolve => {
       const app = window.liveSocket.owner(el).getHook(el).appliance
@@ -68,6 +69,55 @@ try {
       const reply = await send("at-rest-native-iii", {action: "material-regard", pivot})
       assert.ok(!reply.refusal, reply.refusal)
       assert.equal(reply.context.restep.prepared.optical.pivot, pivot)
+    }
+    const docent = name => $("docenting").locator(`[data-docent="${name}"]`)
+    const openUnderstage = async () => {
+      if (await $("understage").getAttribute("open") === null) await expose("understage")
+    }
+    const docentInput = async name => {
+      const control = docent(name)
+      if (width === 390) return control.tap()
+      if (width === 844) return control.press("Enter")
+      return control.click()
+    }
+    const elected = id => page.locator(`#at-rest-aperture[data-selected="${id}"]`).waitFor()
+    const settle = () => canvas.evaluate(() => new Promise(resolve =>
+      requestAnimationFrame(() => requestAnimationFrame(resolve))))
+    const course = ["groundward-cylinder", "seat", "ninth-perch", "projectioning-crossing", "letter-cage",
+      "table", "gallery-floor", "rail", "lanterning-passages"]
+    let visited
+    const traverse = async () => {
+      await settle()
+      const entering = await data()
+      await openUnderstage()
+      for (const id of course) {
+        await docentInput("next")
+        await elected(id)
+        await $("docenting").locator("[data-docent-source]").getByText((await data()).selected.source, {exact: false}).waitFor()
+        assert.equal((await data()).standing.turn, 0)
+        if (id === "seat" && !touch) {
+          await docentInput("office")
+          await $("two-origins").and(page.locator('[data-regard="seat"]')).waitFor()
+          await $("two-reading").getByText(/Taking the Seat BY-WAY-OF PUFFING.*Axial ZERO, ZERO/).waitFor()
+          await $("two-return").press("Enter")
+        }
+        if (id === "ninth-perch" && !touch) {
+          if (await $("two-origins").getAttribute("open") === null) await expose("two-origins")
+          await $("two-issuing").press("Enter")
+          await $("two-origins").and(page.locator('[data-regard="issuing"]')).waitFor()
+          await $("two-reading").getByText(/Voicing Boxing Thing.*Snail House Camera Eye/).waitFor()
+          await $("two-return").press("Enter")
+        }
+      }
+      await docentInput("back")
+      await elected("rail")
+      await docentInput("return")
+      await elected(entering.selected.id)
+      await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, entering.view)
+      assert.deepEqual((await data()).standing, entering.standing)
+      assert.equal(await docent("next").evaluate(el => el === document.activeElement), true)
+      await $("understage").locator('[data-understage="return"]').press("Enter")
+      visited = [...course]
     }
     const act = async name => {
       if (await native.getAttribute("open") === null) await expose("native-iii")
@@ -174,6 +224,7 @@ try {
     await expose("things")
     await $("choice-ninth-perch").press("Enter")
     await page.locator('#at-rest-aperture[data-selected="ninth-perch"]').waitFor()
+    if (docenting) await traverse()
     const exercisePending = isolated && !touch
     if (exercisePending) {
       for (const step of ["successor", "lock", "confirm"]) await act(step)
@@ -223,6 +274,15 @@ try {
     assert.equal(returned.view, before.view)
     assert.equal(returned.restep.token, before.restep.token)
 
+    if (docenting) {
+      await openUnderstage()
+      await $("docenting").locator("select").selectOption("letter-cage")
+      await docentInput("elect")
+      await elected("letter-cage")
+      assert.equal((await data()).restep.token, returned.restep.token)
+      await settle()
+    }
+
     await canvas.evaluate(el => el.scrollIntoView({block: "center"}))
     start = await monitorPoint()
     assert.ok(start)
@@ -234,7 +294,7 @@ try {
     assert.match(refused.refusal, /downward from the top/i)
     assert.equal(refused.context.standing.turn, 0)
     const dispatch = async () => {
-      if (width === 844) return act("restep-accessible")
+      if (width === 844) return docenting ? docentInput("restep-accessible") : act("restep-accessible")
       if (touch) {
         const cdp = await page.context().newCDPSession(page)
         await cdp.send("Input.dispatchTouchEvent", {type: "touchStart", touchPoints: [{x: start.x, y: start.y}]})
@@ -253,7 +313,7 @@ try {
     if (!isolated) {
       await $("restep-status").getByText(/Consequential RE-STEPPING is HELD/).waitFor()
       assert.equal((await data()).standing.turn, 0)
-      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true})
+      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited})
       await page.close()
       continue
     }
@@ -280,6 +340,16 @@ try {
     assert.match(replay.refusal, /signed native context has changed/i)
     assert.equal(replay.context.standing.turn, 1)
     assert.deepEqual(replay.context.restep.acquired, first)
+
+    if (docenting) {
+      await $("docenting").locator("[data-docent-standing]").getByText(/Acquired TURN 1.*Garden Notes/).waitFor()
+      await docentInput("next")
+      await elected("table")
+      assert.deepEqual((await data()).restep.acquired, first)
+      await docentInput("return")
+      await elected("ninth-perch")
+      assert.deepEqual((await data()).restep.acquired, first)
+    }
 
     await page.reload()
     await page.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
@@ -321,12 +391,27 @@ try {
       assert.equal(successor.prior_eye_to_tail.predecessor, 1)
       assert.ok(Math.abs(successor.prior_eye_to_tail.bearing) > 0)
       assert.ok(successor.prior_eye_to_tail.inverseResidual < 1e-8)
+      if (docenting) {
+        assert.equal(successor.archway.incoming.receipt.turn, 1)
+        assert.equal(successor.archway.outgoing.receipt.turn, 2)
+        assert.equal(successor.archway.incoming.receipt.bearing, first.archway.outgoing.receipt.bearing)
+        assert.ok(successor.archway.outgoing.receipt.bearing > successor.archway.incoming.receipt.bearing)
+        const glass = successor.glass_comparison
+        assert.ok(Math.abs(glass.incidence.point[0] - 5.413053190864) < 1e-9)
+        assert.equal(glass.incidence.inside, false)
+        assert.equal(glass.reciprocal.inside, false)
+        await openUnderstage()
+        await docentInput("glass")
+        await elected("projectioning-crossing")
+        await $("docenting").getByText(/outside finite Glass stock/).waitFor()
+      }
     }
     evidence.push({viewport: [width, height], turn: first.turn, pocket: first.pocket,
       samePlane: true, exactSource: first.authored_origin.descriptor.id, repeatSafe: true,
       exactProspectiveReturn: true, reconstructedReceipt: true,
       successorTurn: successor?.turn, savedPending: Boolean(saved),
       optical: successor?.prior_eye_to_tail, occupiedMarkCount: first.marks.count,
+      visited, continuedDocenting: docenting, archway: successor?.archway, glass: successor?.glass_comparison,
       finiteDoorPointer: !touch, mixingReadback: true,
       deliberateInput: width === 844 ? "keyboard" : touch ? "touch Monitor sweep" : "pointer Monitor sweep"})
     await page.close()

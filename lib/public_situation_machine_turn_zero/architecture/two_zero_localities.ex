@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalities do
   @moduledoc "Read-only native origins and the reversible Regarding available through NINTH."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestAxleSection,
     AtRestTableGauge,
     CardRelationings,
     CardThreshold,
@@ -10,8 +11,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalities do
     EighteenthFiling,
     NinthPerch,
     ProjectioningManifold,
+    SeatEqualization,
     StringingStanding,
     TerminalBearinging,
+    TraversalingPurchase,
     VolumetricStanding
   }
 
@@ -24,7 +27,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalities do
   @computers "priv/grounding/eighteenth/configurationings.json#/things/"
   @pointer "THE PUBLIC SITUATION MACHINE’S PINNING STANDS THROUGH THE REAL REAL TERRESTRIAL COMPUTER’S POINTER TO THIS FILE."
 
-  def read("origins", chart, _cards) when chart in ["A", "B"] do
+  def read("origins", chart, cards) when chart in ["A", "B"] do
     atlas = VolumetricStanding.registration()
     stringing = StringingStanding.read(atlas["axial"], atlas["crossing"], nil)
     landmark = stringing["unVanishing"]["chestLandmark"]
@@ -75,7 +78,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalities do
         chest_to_monitor: segment(landmark["a"], monitor, chart),
         chest_to_cage: segment(landmark["a"], cage.center.native, chart),
         chest_to_table: segment(landmark["a"], nozzle, chart)
-      }
+      },
+      issuing_comparison: issuing_comparison(chart, landmark, atlas),
+      seat_taking: seat_taking(cards, chart)
     }
   end
 
@@ -114,6 +119,154 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalities do
   end
 
   def read(_, _, _), do: %{refusal: "Elect a registered office and signed chart A or B."}
+
+  def filed_glass(%{"A" => %{"eye" => eye, "direction" => direction}, "source" => source}) do
+    {center, corners} = glass_reference()
+
+    case ProjectioningManifold.incidence(corners, eye, direction) do
+      nil ->
+        nil
+
+      incidence ->
+        %{
+          center: center,
+          corners: corners,
+          ray: [eye, incidence.point],
+          incidence: incidence,
+          reciprocal:
+            ProjectioningManifold.incidence(
+              Enum.map(corners, &CardRelationings.point(&1, "B")),
+              CardRelationings.point(eye, "B"),
+              signed_vector(direction, "B")
+            ),
+          source: source,
+          glass_source: "Computatorium.native_world/0#/stock/cb:glass/bounds",
+          elected_column_cross_five_receiver: nil
+        }
+    end
+  end
+
+  def filed_glass(_), do: nil
+
+  defp glass_reference do
+    [lower, upper] = Computatorium.native_world()["stock"]["cb:glass"]["bounds"]
+    [left, bottom, _] = lower
+    [right, top, _] = upper
+    [x, y, _] = scale(add(lower, upper), 0.5)
+    z = List.last(upper)
+    center = [x, y, z]
+    {center, [[left, bottom, z], [right, bottom, z], [right, top, z], [left, top, z]]}
+  end
+
+  defp seat_taking(cards, chart) do
+    standing = SeatEqualization.read(cards)
+    body = TraversalingPurchase.medium()
+    axle = AtRestAxleSection.read()
+    [x, _, z] = axle.origin
+    [[_, floor, _], [_, top, _]] = axle.stock["bounds"]
+    [_, horizontal_y, _] = standing["seat"]
+    origin = [x, horizontal_y, z]
+    hips = body["hips"]
+    landmarks = [hips["left"], hips["right"], body["sacral"]]
+    horizontal = Enum.map(landmarks, fn [a, _, c] -> [a, horizontal_y, c] end)
+    needle = body["needle"]
+    end_point = List.last(needle)
+    up = ProjectioningManifold.bearing_axis()
+    comparison = [end_point, add(end_point, scale(up, 0.5))]
+
+    half_offices =
+      Computatorium.registration().joins
+      |> Enum.filter(&(&1.id in ["half-here", "half-across"]))
+      |> Enum.map(fn join ->
+        [from, toward] = join.points
+
+        %{
+          office: join.office,
+          source: join.source,
+          from: point(from, chart, join.source),
+          direction: segment(from, toward, chart)
+        }
+      end)
+
+    %{
+      office: "Taking the Seat BY-WAY-OF PUFFING · Cushion support FROM DOWN UNDER",
+      occupied: standing["taken"],
+      current_puff: standing["puffed"],
+      first_xt: "Groundward ZERO TO ONE retains its own appointed datum.",
+      prospective_needle: "FROM XT TOWARD YT FROM HERE",
+      half_extent: 0.5,
+      signed_up: signed_vector(up, chart),
+      half_offices: half_offices,
+      axial_zero:
+        point(origin, chart, "AtRestAxleSection.read/0 · axial comparison at Seat plane"),
+      hip_and_sacral:
+        Enum.map(landmarks, &point(&1, chart, "TraversalingPurchase.medium/0 · hips and sacral")),
+      horizontal: Enum.map(horizontal, &point(&1, chart, "Seat plane · horizontal comparison")),
+      native_comparison: %{
+        axle: [[x, floor, z], [x, top, z], origin],
+        body: [hd(landmarks), List.last(landmarks), Enum.at(landmarks, 1)],
+        drops: Enum.zip_with(landmarks, horizontal, &[&1, &2]),
+        horizontal: Enum.map(horizontal, &[origin, &1]),
+        needle: needle,
+        detached_half: comparison
+      },
+      cushion: %{
+        source: "SeatEqualization.read/1#/airCourse/cushionTrial",
+        trial: standing["airCourse"]["cushionTrial"],
+        occupied_displacement: standing["airCourse"]["occupiedDisplacement"]
+      },
+      needle_source: "twentieth-c-relationings.json#/tongue/needle/shaft",
+      required:
+        "Bind the appointed HALF to its exact issuing and Human receiving points. The drawn HALF is a signed comparison at the end of the registered Needle. Occupied Cushion displacement, transmission and loaded FROM-File passage remain separate."
+    }
+  end
+
+  defp issuing_comparison(chart, landmark, atlas) do
+    native = ProjectioningManifold.reliable()
+    monitor = native["monitor"]
+    center = monitor["center"]
+    [seam_from, seam_toward] = native["seam"]
+    seam_center = scale(add(seam_from, seam_toward), 0.5)
+    [mouth | _] = hd(CardThreshold.source()["paths"]["c-voice"])
+    chest = landmark["a"]
+    body = TraversalingPurchase.medium()
+
+    %{
+      human_originating_from:
+        "UN-VANISHING · Voicing Boxing Thing · registered chest and Voicing references",
+      chest: point(chest, chart, landmark["source"]),
+      voicing: point(mouth, chart, "CardThreshold.source/0#/paths/c-voice/0"),
+      reliable_aperture_center:
+        point(center, chart, "ProjectioningManifold.reliable/0#/monitor/center"),
+      fourth_issuing_seam_reference:
+        point(seam_center, chart, "ProjectioningManifold.reliable/0#/seam"),
+      represented_eye: point(body["eye"], chart, "TraversalingPurchase.medium/0#/eye/origin"),
+      independent_projection:
+        point(body["projectioning"], chart, "TraversalingPurchase.medium/0#/light/origin"),
+      fourth_office:
+        "Fourth §NINE · originating String Line and Snail House Camera Eye at the FOUR-wide transverse S-E-A-M",
+      table_camera:
+        point(
+          Computatorium.registration().optics.invariant_camera,
+          chart,
+          "twentieth-c-relationings.json#/tongue/cup/centers/camera"
+        ),
+      native_comparison: %{
+        body: [chest, mouth],
+        prospect: [mouth, center],
+        aperture_outline: monitor["corners"] ++ [hd(monitor["corners"])],
+        seam: native["seam"]
+      },
+      ordered_reference_basis: Enum.map(monitor["basis"], &signed_vector(&1, chart)),
+      comparison_direction: signed_vector(unit(sub(center, mouth)), chart),
+      axial_source: "VolumetricStanding.registration/0#/axial",
+      common_mount: atlas["axial"]["commonMount"],
+      actual_issuing_point: nil,
+      actual_issuing_basis: nil,
+      actual_pupil: nil,
+      installed_receiver: nil
+    }
+  end
 
   def computering(chart, {:ok, %{"things" => things}}) when chart in ["A", "B"] do
     %{

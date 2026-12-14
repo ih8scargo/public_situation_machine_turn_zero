@@ -914,7 +914,10 @@ defmodule PublicSituationMachineTurnZeroWeb.StandingLandingingView do
   defp points(list), do: CivicInstrument.points(list)
   defp road_measure_title(:rise), do: "COB UP BY ONE FROM the Table"
   defp road_measure_title(:prospective), do: "Prospective COB HALF TOWARD the receiver"
-  defp road_measure_title(:partition), do: "RE-STEP extent · HALF FOR HERE and HALF OVER ACROSS"
+
+  defp road_measure_title(:partition),
+    do: "RE-STEP extent · HALF FOR HERE and HALF FOR HERE FROM OVER ACROSS FROM HERE"
+
   defp rounded(number), do: :erlang.float_to_binary(number / 1, decimals: 2)
   defp line(list), do: "M" <> Enum.map_join(list, "L", &Enum.join(&1, ","))
   defp at([x, y]), do: "translate(#{x} #{y})"

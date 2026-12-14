@@ -1121,6 +1121,15 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-docenting-clear", params, socket) do
+    if socket.assigns.succession && current_packet?(socket, params) do
+      socket = socket |> assign(:address, nil) |> refresh_context()
+      {:reply, %{context: socket.assigns.context}, socket}
+    else
+      {:reply, %{refusal: "Recover the current Docenting Standing."}, socket}
+    end
+  end
+
   def handle_event("at-rest-reopen", %{"address" => address} = params, socket) do
     with true <- current_packet?(socket, params),
          %{source: source} = thing <- socket.assigns.sources[address],

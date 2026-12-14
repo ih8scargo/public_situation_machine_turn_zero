@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     HeadTailRegistration,
     InauguralComingAboard,
     TerminalBearinging,
+    TwoZeroLocalities,
     TheatreStanding
   }
 
@@ -101,6 +102,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
   def read(cards, holding, local) do
     turn = TheatreStanding.current_turn(cards)
     receipt = turn && turn["reciprocalSuccession"]
+    transport = TerminalBearinging.read(cards)
 
     {prepared, token} =
       case eligibility(cards, holding) do
@@ -148,7 +150,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
             marks: receipt["authoredMarks"],
             tail: get_in(receipt, ["headTail", "tail"]),
             pointingable: get_in(receipt, ["needles", "toward"]),
-            transport: TerminalBearinging.read(cards),
+            transport: transport,
+            archway: TerminalBearinging.archway(receipt, transport),
+            glass_comparison: TwoZeroLocalities.filed_glass(receipt["priorEyeToTail"]),
             reservation: Map.take(receipt["road"] || %{}, ~w(registration interval developed))
           }
         ),
