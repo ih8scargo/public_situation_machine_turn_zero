@@ -122,15 +122,15 @@ try {
     await phase("within")
     await native.locator('[data-native-door="ROOMING/01"]').press("Enter")
     if (!touch) {
-      const door = await canvas.evaluate(el => {
+      const door = await $("hook").evaluate(el => {
         const app = window.liveSocket.owner(el).getHook(el).appliance
-        const rect = el.getBoundingClientRect()
+        const rect = app.canvas.getBoundingClientRect()
         const id = app.context.selected.id
         for (let row = 10; row < 34; row++) {
           for (let column = 4; column < 37; column++) {
             const x = rect.left + rect.width * column / 40
             const y = rect.top + rect.height * row / 40
-            if (document.elementFromPoint(x, y) === el && app.hitIds({clientX: x, clientY: y}).includes(id)) {
+            if (document.elementFromPoint(x, y) === app.canvas && app.hitIds({clientX: x, clientY: y}).includes(id)) {
               const hit = app.ray.intersectObject(app.meshes.get(id), true)[0]
               if (!hit) continue
               return {x, y, height: rect.height, door: id, receiver: app.context.selected.door_receiver,
