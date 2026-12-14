@@ -128,8 +128,9 @@ try {
       (value ? `[data-value="${value}"]` : "")).filter({visible: true}).first()
     const waitSection = section => page.waitForFunction(section =>
       JSON.parse(document.querySelector("#at-rest-aperture").dataset.architectureReading || "null")?.section === section, section)
-    const openFile = async () => {
-      await $("groundward-open").press("Enter")
+    const openFile = async viaDocent => {
+      if (viaDocent) await docentInput("file")
+      else await $("groundward-open").press("Enter")
       const folder = $("groundward")
       await folder.getByRole("button", {name: "Garden Situationing", exact: true}).press("Enter")
       await folder.getByRole("button", {name: "Garden Notes", exact: true}).press("Enter")
@@ -138,14 +139,24 @@ try {
       await $("groundward-use").press("Enter")
       await folder.waitFor({state: "hidden"})
     }
-    const author = async text => {
-      await openFile()
-      if (await $("architecture").getAttribute("open") === null) await expose("architecture")
-      await arch("open", "framing").press("Enter")
-      await waitSection("diorama")
-      await arch("framing-panel", "stringing").press("Enter")
-      await waitSection("stringing")
-      await $("signed-editor-link").press("Enter")
+    const author = async (text, viaDocent = false) => {
+      if (viaDocent) {
+        await openUnderstage()
+        await $("docenting").locator("select").selectOption("letter-cage")
+        await docentInput("elect")
+        await elected("letter-cage")
+        await openFile(true)
+        await docentInput("office")
+        await waitSection("stringing")
+      } else {
+        await openFile()
+        if (await $("architecture").getAttribute("open") === null) await expose("architecture")
+        await arch("open", "framing").press("Enter")
+        await waitSection("diorama")
+        await arch("framing-panel", "stringing").press("Enter")
+        await waitSection("stringing")
+        await $("signed-editor-link").press("Enter")
+      }
       await $("native-string").fill(text)
       await $("draft-editor-return").press("Enter")
       await arch("stringing-save").press("Enter")
@@ -155,6 +166,11 @@ try {
         return window.liveSocket.owner(hook).getHook(hook)?.appliance.context.restep.prepared?.draft_revision === digest
       }, digest)
       if (await $("architecture").getAttribute("open") !== null) await expose("architecture")
+      if (viaDocent) {
+        await docentInput("return")
+        await elected("ninth-perch")
+        await $("understage").locator('[data-understage="return"]').press("Enter")
+      }
     }
 
     assert.equal((await page.goto(entrance)).status(), 200)
@@ -230,7 +246,7 @@ try {
       for (const step of ["successor", "lock", "confirm"]) await act(step)
       await $("native-status").getByText(/Pocketing 2 confirmed/).waitFor()
     }
-    await author("The first signed draft.")
+    await author("The first signed draft.", docenting)
     await opticalRegard(9)
     const saved = exercisePending ? await savePending() : null
     await act("material-lock")
@@ -401,6 +417,9 @@ try {
         assert.equal(glass.incidence.inside, false)
         assert.equal(glass.reciprocal.inside, false)
         await openUnderstage()
+        await docentInput("rising")
+        await elected("pointingable")
+        assert.deepEqual((await data()).restep.acquired, successor)
         await docentInput("glass")
         await elected("projectioning-crossing")
         await $("docenting").getByText(/outside finite Glass stock/).waitFor()
@@ -411,7 +430,7 @@ try {
       exactProspectiveReturn: true, reconstructedReceipt: true,
       successorTurn: successor?.turn, savedPending: Boolean(saved),
       optical: successor?.prior_eye_to_tail, occupiedMarkCount: first.marks.count,
-      visited, continuedDocenting: docenting, archway: successor?.archway, glass: successor?.glass_comparison,
+      visited, continuedDocenting: docenting, authoredThroughDocent: docenting, archway: successor?.archway, glass: successor?.glass_comparison,
       finiteDoorPointer: !touch, mixingReadback: true,
       deliberateInput: width === 844 ? "keyboard" : touch ? "touch Monitor sweep" : "pointer Monitor sweep"})
     await page.close()
