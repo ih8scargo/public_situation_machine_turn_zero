@@ -218,8 +218,12 @@
   },
   "witnesses": {
     "hosted": {
-      "result": "inapplicable",
-      "account": "Issuance custody only."
+      "result": "passed",
+      "account": "Exact GitHub blob readback matched this Human recovery. The first branch push used an older fork base and refused inherited paths. This follow-up verifies the scoped push range.",
+      "evidence": {
+        "commit": "8dd93832a2d46df8f0358048070b6f1aa706fba5",
+        "path": "docs/correspondencing/gobbs-taking-the-seat-by-way-of-puffing.md"
+      }
     },
     "independent": {
       "result": "inapplicable",
