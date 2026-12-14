@@ -1,4 +1,5 @@
 import assert from "node:assert/strict"
+import {createHash} from "node:crypto"
 import {writeFile} from "node:fs/promises"
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
@@ -69,6 +70,7 @@ try {
       assert.equal(reply.context.restep.prepared.optical.pivot, pivot)
     }
     const act = async name => {
+      if (await native.getAttribute("open") === null) await expose("native-iii")
       await action(name).waitFor()
       await action(name).press("Enter")
     }
@@ -97,13 +99,11 @@ try {
       await $("native-string").fill(text)
       await $("draft-editor-return").press("Enter")
       await arch("stringing-save").press("Enter")
-      await action("material-lock").waitFor().catch(async error => {
-        const diagnostic = JSON.parse(await $("aperture").getAttribute("data-architecture-reading") || "null")
-        throw new Error(JSON.stringify({context: await data(), material: diagnostic?.material &&
-          {draft: diagnostic.material.draft, source: diagnostic.material.draft_source,
-            pocket: diagnostic.material.pocket, eligible: diagnostic.material.eligible},
-          status: await $("architecture-status").textContent()}), {cause: error})
-      })
+      const digest = createHash("sha256").update(text).digest("hex")
+      await page.waitForFunction(digest => {
+        const hook = document.querySelector("#at-rest-hook")
+        return window.liveSocket.owner(hook).getHook(hook)?.appliance.context.restep.prepared?.draft_revision === digest
+      }, digest)
       if (await $("architecture").getAttribute("open") !== null) await expose("architecture")
     }
 
@@ -293,7 +293,7 @@ try {
     assert.equal(await $("cob").count(), 1)
     let successor
     if (!touch) {
-      await expose("native-iii")
+      if (await native.getAttribute("open") === null) await expose("native-iii")
       await expose("things")
       await $("choice-ninth-perch").press("Enter")
       await page.locator('#at-rest-aperture[data-selected="ninth-perch"]').waitFor()
