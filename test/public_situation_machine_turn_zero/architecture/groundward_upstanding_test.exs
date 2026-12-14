@@ -15,9 +15,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstandingTest d
     assert a.computers.real_pretend.point != a.computers.pretend_pretend.point
     assert a.calibration.stations == [0, 1, 4, 5]
     assert length(a.receiving.corners) == 4
+    assert a.resounding.additional_roll_applied == false
+    assert Enum.all?(a.resounding.echo_cups, &is_nil(&1.shell))
+    assert a.resounding.fitted_opening_slice == nil
 
     for {path, reciprocal} <- Enum.zip(a.paths, b.paths) do
       assert path.source == reciprocal.source
+      assert path.pinning.originating.point == hd(path.points)
+      assert path.pinning.receiving.point == List.last(path.points)
+      assert reciprocal.pinning.chart == "B"
       assert path.native == reciprocal.native
       assert Enum.map(path.points, &CardRelationings.point(&1, "B")) == reciprocal.points
     end

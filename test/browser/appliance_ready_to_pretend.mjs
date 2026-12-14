@@ -104,6 +104,11 @@ try {
           await plate.locator("p").getByText(/^PRETEND PRETEND TERRESTRIAL COMPUTER/).waitFor()
           await plate.getByRole("button", {name: "View B", exact: true}).press("Enter")
           await plate.locator("[data-ground-plate-status]").getByText(/View B.*0 → 1 → 4 → 5/).waitFor()
+          const reading = JSON.parse(await plate.locator("[data-ground-plate-details]").textContent())
+          assert.ok(reading.paths.every(path => path.pinning.chart === "B"))
+          assert.equal(reading.resounding.additional_roll_applied, false)
+          assert.equal(reading.resounding.echo_cups.length, 2)
+          assert.equal(reading.weaving.acquired, null)
           assert.equal((await data()).standing.turn, 0)
           await plate.locator("[data-ground-plate-close]").press("Enter")
         }
@@ -270,7 +275,7 @@ try {
     await $("choice-ninth-perch").press("Enter")
     await page.locator('#at-rest-aperture[data-selected="ninth-perch"]').waitFor()
     if (docenting) await traverse()
-    const exercisePending = isolated && !touch
+    const exercisePending = (isolated || groundwardUpstanding) && !touch
     if (exercisePending) {
       for (const step of ["successor", "lock", "confirm"]) await act(step)
       await $("native-status").getByText(/Pocketing 2 confirmed/).waitFor()
@@ -342,7 +347,12 @@ try {
     })
     assert.match(refused.refusal, /downward from the top/i)
     assert.equal(refused.context.standing.turn, 0)
+    const buttoning = groundwardUpstanding && !isolated && !touch && Boolean(saved)
     const dispatch = async () => {
+      if (buttoning) {
+        assert.equal(returned.restep.pending_buttoning, saved.id)
+        return docentInput("buttoning")
+      }
       if (width === 844) return docenting ? docentInput("restep-accessible") : act("restep-accessible")
       if (touch) {
         const cdp = await page.context().newCDPSession(page)
@@ -362,7 +372,9 @@ try {
     if (!isolated) {
       await $("restep-status").getByText(/Consequential RE-STEPPING is HELD/).waitFor()
       assert.equal((await data()).standing.turn, 0)
-      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited})
+      assert.equal((await data()).restep.acquired, null)
+      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited,
+        buttoningRefused: buttoning})
       await page.close()
       continue
     }
@@ -386,6 +398,11 @@ try {
       assert.equal(course.originating.chart, "A")
       assert.equal(course.receiving.pocket, first.pocket)
       assert.equal(course.handle.turn, 1)
+      assert.equal(course.weaving.material, first.material)
+      assert.equal(course.weaving.predecessor, 0)
+      assert.equal(course.weaving.file.authoredRevision, first.draft_revision)
+      assert.equal(course.weaving.file.file.revision, first.authored_origin.descriptor.revision)
+      assert.equal(course.weaving.file.entries.length, first.marks.count)
       assert.equal(course.handle.handedness, "XT TOWARD YT IS ALWAYS FROM LEFT TO RIGHT.")
       if (first.pocket.endsWith("/01")) {
         assert.equal(course.pointer.file.revision, first.authored_origin.descriptor.revision)

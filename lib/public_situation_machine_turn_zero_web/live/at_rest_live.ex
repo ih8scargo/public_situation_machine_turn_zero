@@ -1127,8 +1127,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     if socket.assigns.succession && current_packet?(socket, params) &&
          params["source"] == get_in(socket.assigns.context, [:selected, :source]) do
-      plate = PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding.plate(chart)
-      {:reply, %{plate: plate}, socket}
+      %{cards: cards, context: context, sources: sources} = socket.assigns
+
+      plate =
+        PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding.plate(
+          chart,
+          sources["seat-back"]
+        )
+
+      weaving =
+        PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding.weaving(
+          cards,
+          context.restep,
+          chart
+        )
+
+      {:reply, %{plate: Map.put(plate, :weaving, weaving)}, socket}
     else
       {:reply, %{refusal: "Recover the current signed Groundward plate locality."}, socket}
     end

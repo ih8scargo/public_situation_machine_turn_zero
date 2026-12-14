@@ -632,7 +632,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
           PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding.acquired(
             previous,
             proposal,
-            turn
+            turn,
+            piece["id"]
           ),
         "authoredMarks" =>
           AuthoredMarkAddresses.bind(

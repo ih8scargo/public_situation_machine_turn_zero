@@ -5,10 +5,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
     AtRestBodilySection,
     CardRelationings,
     CardThreshold,
+    ClaspedSections,
     CivicInstrument,
     Computatorium,
     EighteenthFiling,
     FurnishingSurface,
+    HornTunneling,
     NinthPerch,
     ProjectioningManifold,
     TenthMaterial.Authorship,
@@ -23,10 +25,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
   @world "docs/architecture/inspectioning/machine-atlas/source-world.json"
   @r62 "docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.txt"
   @doll "Workshop.CoBuilding.model/1 · doll-source"
+  @weaving "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/686e3f6207386ecbf9008106e1edee3f9e0aa760/docs/correspondencing/gobbs-thirty-third-weaving-resounding-addendum-2026-12-14.md"
   @ground_fit "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b28a795b77b0c7df6f57478b6804eb451603c780/docs/engineering/hardening-appliance-hallway/one-appliance/groundward-fitmenting/registrations.json"
   @seventeenth "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/be3cb1038315d5f27bd6cfc4151cbeedcae4213f/docs/engineering/hardening-appliance-hallway/one-appliance/embodied-wedge-tail/measurements.json"
 
-  def plate(chart) when chart in ["A", "B"] do
+  def plate(chart, seat_back \\ nil) when chart in ["A", "B"] do
     anatomy = TraversalingPurchase.medium()
     body = AtRestBodilySection.read()
     datum = Computatorium.registration()
@@ -97,6 +100,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
           [[dx, dy, dz], [ex, dy, dz], [ex, dy, ez], [dx, dy, ez], [dx, dy, dz]]
         )
       ] ++
+        seat_back_paths(seat_back) ++
         Enum.map(
           Enum.filter(
             datum.inscriptions,
@@ -176,6 +180,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
         ],
         source: "d940eebb3b6dd4cda2a17a130f176929230a1f64 · Bill’s calibrated station succession"
       },
+      weaving_source: @weaving,
+      resounding: %{
+        office:
+          "Explicit originating Cup UP OVER the Harbor · RE-SOUNDINGLY TOWARD HERE FROM OVER ACROSS THERE",
+        standing: "Proposed originating course · internal RE-SOUNDING held",
+        sources: [
+          "ClaspedSections.valve/0#/flap/outline",
+          "TraversalingPurchase.medium/0#/machinePiece/fittings/collar/0",
+          "TraversalingPurchase.medium/0#/machinePiece/fittings/sail/0/0–3",
+          "docs/architecture/constitutional-invariants/twenty-fifth-horn-tail.md"
+        ],
+        appointed_reciprocal_degrees: 180,
+        additional_roll_applied: false,
+        fitted_originating_axis: nil,
+        fitted_opening_slice: nil,
+        echo_cups: [
+          %{office: "MEDIUM BUMP · XT TOWARD YT or reciprocal YT TOWARD XT", shell: nil},
+          %{office: "LITTLE BUMP · YT TOWARD YT", shell: nil}
+        ]
+      },
       filed_plan:
         @plates <> "bill-eighteenth-geometry-stabilization/projectioning-continuation.svg",
       plates: [
@@ -192,6 +216,70 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
     }
   end
 
+  def weaving(cards, restep, chart) do
+    state = FurnishingSurface.read(cards)
+    acquired = restep.acquired
+    prepared = restep.prepared
+
+    %{
+      source: @weaving,
+      frame: chart,
+      accepted: file_trace(state),
+      receiving: get_in(prepared, [:groundward, "receiving"]),
+      pointer: get_in(prepared, [:groundward, "pointer", "cage"]),
+      acquired:
+        if acquired do
+          Map.take(acquired, [
+            :turn,
+            :pocket,
+            :address,
+            :material,
+            :authored_origin,
+            :draft_revision
+          ])
+          |> Map.put(:weaving, get_in(acquired, [:groundward, "weaving"]))
+        end,
+      optics: optical_trace(acquired, chart),
+      horn: HornTunneling.read(cards, chart),
+      valve: %{
+        source: "ClaspedSections.valve/0#/flap/outline",
+        face: Enum.map(ClaspedSections.valve().flap.outline, &signed(&1, chart))
+      }
+    }
+  end
+
+  defp optical_trace(acquired, chart) do
+    transport = get_in(acquired, [:prior_eye_to_tail, chart])
+    glass = get_in(acquired, [:glass_comparison])
+
+    %{
+      predecessor: transport,
+      finite_glass:
+        if glass do
+          %{
+            source: glass.glass_source,
+            face: Enum.map(glass.corners, &signed(&1, chart)),
+            incidence: if(chart == "A", do: glass.incidence, else: glass.reciprocal),
+            elected_column_cross_five_receiver: glass.elected_column_cross_five_receiver
+          }
+        end
+    }
+  end
+
+  defp seat_back_paths(%{source: source, registration: %{corners: [first | _] = corners}}) do
+    [
+      path(
+        "seat-back",
+        "Registered Seat-back Wedge carrier and Knotting Rail",
+        source,
+        "seat-back",
+        corners ++ [first]
+      )
+    ]
+  end
+
+  defp seat_back_paths(_), do: []
+
   def doll_bounds, do: [[5.3, 2.65, -1.15], [5.55, 2.9, -0.9]]
   def doll_source, do: @doll
 
@@ -204,10 +292,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
     }
   end
 
-  def acquired(previous, plan, turn) do
+  def acquired(previous, plan, turn, material) do
     previous
     |> preparation(plan)
     |> Map.put("handle", handle(turn))
+    |> Map.put("weaving", %{
+      "file" => file_trace(FurnishingSurface.read(previous)),
+      "predecessor" => plan["from"],
+      "turn" => turn["index"],
+      "material" => material,
+      "pocket" => turn["aperture"],
+      "address" => turn["address"]
+    })
     |> Map.put("originating", %{
       "chart" => "A",
       "source" => turn["aperture"],
@@ -216,6 +312,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
       "phase" => "ACQUIRED BY RE-STEP FROM DOWN UNDER FROM HERE"
     })
   end
+
+  defp file_trace(%{
+         "draftSource" => %{"path" => path, "descriptor" => %{"id" => _, "revision" => _} = file},
+         "authoredMarks" => %{"revision" => revision, "marks" => marks}
+       }) do
+    %{
+      "file" => Map.take(file, ~w(id label source revision)),
+      "folder" => path,
+      "authoredRevision" => revision,
+      "entries" => Enum.map(marks, &Map.take(&1, ~w(identity address))),
+      "fittedSegmentPinning" => nil
+    }
+  end
+
+  defp file_trace(_), do: nil
 
   defp pointer(
          %{
@@ -295,7 +406,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
 
     Map.merge(path, %{
       points: Enum.map(path.native, &signed(&1, chart)),
-      direction: direction(unit(sub(next, start)), chart)
+      direction: direction(unit(sub(next, start)), chart),
+      pinning: %{
+        originating: %{source: path.source, point: signed(start, chart)},
+        receiving: %{native_thing: path.target, point: signed(List.last(path.native), chart)},
+        chart: chart
+      }
     })
   end
 

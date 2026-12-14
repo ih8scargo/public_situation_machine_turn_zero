@@ -130,7 +130,26 @@ export class GroundwardPlate {
     plan.target = "_blank"
     plan.rel = "noopener"
     plan.textContent = "Bill’s filed RE-STEPPING plan and Camera"
-    this.field("offices").replaceChildren(...offices, plan)
+    const weaving = document.createElement("a")
+    weaving.href = plate.weaving_source
+    weaving.target = "_blank"
+    weaving.rel = "noopener"
+    weaving.textContent = "Weaving and RE-SOUNDING source"
+    const detail = document.createElement("p")
+    const file = plate.weaving?.accepted
+    const acquired = plate.weaving?.acquired
+    detail.textContent = file
+      ? `File File · ${file.file.label ?? file.file.id} · ${file.entries.length} accepted occurrence addresses`
+      : "Elect a File File through the native writer to read its accepted occurrence addresses."
+    const cup = document.createElement("p")
+    cup.textContent = plate.resounding.standing
+    const receipt = document.createElement("p")
+    if (acquired) receipt.textContent = `Acquired TURN ${acquired.turn} · ${acquired.material}`
+    const finite = document.createElement("p")
+    const incidence = plate.weaving?.optics?.finite_glass?.incidence
+    if (incidence && !incidence.inside) finite.textContent = "The filed Ray lies outside finite Glass stock."
+    this.field("offices").replaceChildren(...offices, detail, ...(acquired ? [receipt] : []),
+      ...(incidence && !incidence.inside ? [finite] : []), cup, plan, " · ", weaving)
     this.field("details").textContent = JSON.stringify(plate, null, 2)
     this.field("status").textContent = `View ${plate.chart} · ${plate.circle.title} · ${plate.calibration.stations.join(" → ")}`
   }
