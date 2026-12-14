@@ -28,7 +28,10 @@ try {
       const app = window.liveSocket.owner(el).getHook(el).appliance
       return {standing: app.context.standing, restep: app.context.restep, view: app.aperture.dataset.view}
     })
-    const act = async name => action(name).press("Enter")
+    const act = async name => {
+      await action(name).waitFor()
+      await action(name).press("Enter")
+    }
     const arch = (name, value) => $("architecture").locator(`[data-architecture="${name}"]` +
       (value ? `[data-value="${value}"]` : "")).filter({visible: true}).first()
     const waitSection = section => page.waitForFunction(section =>
@@ -43,7 +46,7 @@ try {
     }
     const author = async text => {
       await openFile()
-      if (!(await $("architecture").getAttribute("open") !== null)) await expose("architecture")
+      if (await $("architecture").getAttribute("open") === null) await expose("architecture")
       await arch("open", "framing").press("Enter")
       await waitSection("diorama")
       await arch("framing-panel", "stringing").press("Enter")
@@ -73,7 +76,9 @@ try {
     await phase("within")
     await native.locator('[data-native-door="ROOMING/01"]').press("Enter")
     for (const step of ["door", "pocket", "lock", "confirm"]) await act(step)
-    await phase("confirmed")
+    await phase("confirmed").catch(async error => {
+      throw new Error(await $("native-status").textContent(), {cause: error})
+    })
     if (await native.getAttribute("open") === null) await expose("native-iii")
     await expose("things")
     await $("choice-ninth-perch").press("Enter")
