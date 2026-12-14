@@ -1,5 +1,5 @@
 {
-  "executable": "35817d4d2708034debfeacf4e2611931c38ee623",
+  "executable": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
   "isolatedBrowser": {
     "1-1280": {
       "viewport": [
@@ -103,6 +103,7 @@
         "lanterning-passages"
       ],
       "continuedDocenting": true,
+      "authoredThroughDocent": true,
       "archway": {
         "outgoing": {
           "receipt": {
@@ -296,15 +297,113 @@
       "finiteDoorPointer": true,
       "mixingReadback": true,
       "deliberateInput": "pointer Monitor sweep"
+    },
+    "1-390": {
+      "viewport": [
+        390,
+        844
+      ],
+      "turn": 1,
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "samePlane": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "savedPending": false,
+      "occupiedMarkCount": 23,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "continuedDocenting": true,
+      "authoredThroughDocent": true,
+      "finiteDoorPointer": false,
+      "mixingReadback": true,
+      "deliberateInput": "touch Monitor sweep"
+    },
+    "1-844": {
+      "viewport": [
+        844,
+        390
+      ],
+      "turn": 1,
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "samePlane": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "savedPending": false,
+      "occupiedMarkCount": 23,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "continuedDocenting": true,
+      "authoredThroughDocent": true,
+      "finiteDoorPointer": false,
+      "mixingReadback": true,
+      "deliberateInput": "keyboard"
     }
   },
-  "defaultHeld": null,
+  "defaultHeld": {
+    "viewport": [
+      390,
+      844
+    ],
+    "held": true,
+    "exactProspectiveReturn": true,
+    "visited": [
+      "groundward-cylinder",
+      "seat",
+      "ninth-perch",
+      "projectioning-crossing",
+      "letter-cage",
+      "table",
+      "gallery-floor",
+      "rail",
+      "lanterning-passages"
+    ]
+  },
+  "freshBeforeSeat": {
+    "build": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
+    "visited": [
+      "groundward-cylinder",
+      "seat",
+      "ninth-perch",
+      "projectioning-crossing",
+      "letter-cage",
+      "table",
+      "gallery-floor",
+      "rail",
+      "lanterning-passages"
+    ],
+    "turn": 0,
+    "material": false,
+    "unchangedReadAndCamera": true,
+    "exactFocus": true
+  },
   "historicalHallwayRequirements": {
     "commit": "93caf75ecd1dca6981ed7a83b95364f9d067280c",
     "blob": "35371da9e1210eadec33f35db25024c7543cfc38"
   },
   "precommit": {
-    "source": "35817d4d2708034debfeacf4e2611931c38ee623",
+    "source": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
     "result": "pending"
   },
   "doorway": {
@@ -314,11 +413,16 @@
     "billReplayMs": 100300,
     "billSource": "f31e4dd670c80526ee6657b6fbcce2c5121c6f5e"
   },
+  "priorPublishedCheckpoint": "85fb538bcbb9086f5abc50807f2f561c542f968d",
+  "browserAdverse": [
+    "A combined Chromium run timed out on the visible Docenting Return after Slate authoring.",
+    "The earlier portrait after-sweep tap emitted pointer down and up without electing the next Thing. The final native control explicitly handles a completed primary tap and preserves scroll and cancellation."
+  ],
   "independent": {
     "Bill": "544e66f0faafae9a8a27d0d4b9c6965b0709c033",
     "BillVerification": "f31e4dd670c80526ee6657b6fbcce2c5121c6f5e",
     "Earline": "400b3636c889e9780bce4450a916ef0779dd3ab3",
     "EarlineReview": "06e2be6735548880dd63b356c2635f2e8b53383a"
   },
-  "addendum": "14881c97f5d70c64ef5e80134480e84aa54b1be5"
+  "addendum": "2b1248646946c010f0e96e5d34d2d7a76c18eb71"
 }
