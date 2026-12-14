@@ -6,6 +6,8 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 [Settled ordinary Operationing and exact Inscriptionings](../../architecture/inspectioning/earline-next-standing/settled-operationing.md) carries the TWO HALF captions and the Human’s staged and acquired wording toward Bill and Gobbs. It cross-reads the latest synthetic ONE RE-STEP, saved pending election, signed Eye and camera receipts. [Direct Human source](../../architecture/inspectioning/earline-next-standing/earlene-recommissioning-source.md)
 
+[ONE continuing Bearinging Archway, paired ZERO,ZERO and directed extent](../../architecture/inspectioning/earline-next-standing/continuing-bearinging.md) gives Bill and Gobbs the chronological signed carry, the exact paired origin and FIVE/SIX operands still needed, and the authored count/extent source distinction.
+
 ## Earline continuing independent Inspectioning
 
 For Bill Green the Eighteenth, Gobbs and participants Coming Aboard, start with the [adopted Constitutional Invariants Registry](../../architecture/constitutional-invariants/register.json) and [mandatory Gate](../../architecture/constitutional-invariants/gate.md). Read the [December 14 Human Recoveries and source-addressed Registrationing Return](../../architecture/inspectioning/earline-next-standing/continuing-registrationing.md) before scoping work on reciprocal Regarding, reserved extent, the acquired Tail, material standing, Intentioning or protected morphology. The Return includes the separate connected Qualificationings and the reviewed succession still required for Registry admission.
