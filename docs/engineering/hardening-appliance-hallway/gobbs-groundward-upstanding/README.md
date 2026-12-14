@@ -32,16 +32,20 @@ Bill’s signed Eye-to-Tail incidence is inside at UV (.5, .5). The same filed E
 
 ## Continuing Qualificationing
 
-| Standing now | Exact remaining work |
-| --- | --- |
-| Groundward, circle, signed Rays, directed motor offices, calibration 0–1–4–5, and SIX Framing | Actual opened support, Little ROUNDING Footings, Roller Feet and signed LONGHOUSE Floor/Wall attachment need a fitted receipt. The Gallery is regarded through the constitutive SIX. |
-| Originating Seat, Foot Restinging and independent optical Offices | The occupied reaction, fitted Folder attachment and actual relative hardware support remain conditional on the named authorized material and installed source. |
-| Signed File, Pointer at /01 TERM 1, separate Road and acquired Handle | Qualify the corresponding Pointer and SEVENTH on other elected receiver charts and bind the actual recipient presentation where required. |
-| Valve, Collar, Cloth and Horn references | The exact matched outgoing Valve-to-Collar entrance, all four loaded Purchases, actual Horn clearance and continuing purchasing Surface remain particular fitted Qualificationing. |
-| Filed Camera, Eye, Light and recovered Wall | The complete elected finite Glass–Column–Cross–FIVE receiver, same-source carried Lanterning and loaded Wall support remain open. |
+| Standing now | Exact remaining work | Standing of that work |
+| --- | --- | --- |
+| Groundward, circle, signed Rays, directed motor offices, calibration 0–1–4–5, and SIX Framing | Actual opened support, Little ROUNDING Footings, Roller Feet and signed LONGHOUSE Floor/Wall attachment need a fitted receipt. The Gallery is regarded through the constitutive SIX. | Particular fitted Qualificationing |
+| Originating Seat, Foot Restinging and independent optical Offices | The occupied reaction, fitted Folder attachment and actual relative hardware support remain conditional on the named authorized material and installed source. | Particular occupied Qualificationing |
+| Signed File, Pointer at /01 TERM 1, separate Road and acquired Handle | Qualify the corresponding Pointer and SEVENTH on other elected receiver charts and bind the actual recipient presentation where required. | Constructioning and signed receiver Qualificationing |
+| Valve, Collar, Cloth and Horn references | The exact matched outgoing Valve-to-Collar entrance, all four loaded Purchases, actual Horn clearance and continuing purchasing Surface remain particular fitted Qualificationing. | Particular fitted Qualificationing |
+| Filed Camera, Eye, Light and recovered Wall | The complete elected finite Glass–Column–Cross–FIVE receiver, same-source carried Lanterning and loaded Wall support remain open. | Finite incidence and particular fitted Qualificationing |
+| Segment PINNINGS and native material ancestry | Bind other native segment endpoints only where the actual authorized File-to-geometry source supplies their relation. Recover the particular originating Cup, Copper Tunnel joint and the two echo Cup shells with their signed frames. | Source recovery and Constructioning |
+| Held pending BUTTONING and signed reciprocal Horn | Own-Tuple-Ship RE-SOUNDING, occupied passage and consequential material release require their separate authority and qualification. | Consequential hold |
+
+Bill’s concurrent Looming latticework commission is a source lead for the exact SEMANTICAL LOOM and the curved Lily Pads. Their proposed curvature and receiving frame await recovered operands. [Bill’s Looming latticework commission](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/85b7ba2e59d92fb83158d40db978f8e6596f9152/docs/correspondencing/bill-eighteenth-looming-latticework-special-recommissioning-2026-12-14.md)
 
 The ordinary installed Appliance, Cabinet and owner preview retain custody. Consequential release, occupied passage, bodily Landinging, internal RE-SOUNDING, Registry succession, production cutover and final Human Furnishing acceptance remain held.
 
 ## Exact candidate verification
 
-Executable `60d3d13a1cc4c29c2e8e7605cb8a57dcff49e706`. The isolated desktop passed through all nine ordinary native Stops, including the Groundward plate, a retained ROOMING/02 election, a refused stale source, exact Return, authenticated reconnect and the authored material receipt. This checkpoint verifies the recorded modes. Other current viewport witnesses remain pending. The portrait acquired the exact /01 TERM 1 Pointer, preserving the prepared receiving View B, accepted mark identities and signed File revision. Complete exact-candidate precommit standing is **pending**. [Verification ledger](verification.json)
+Executable `d15137eb66185f3d844380d266f1666acec24508`. The isolated desktop passed through all nine ordinary native Stops, including the Groundward plate, a retained ROOMING/02 election, a refused stale source, exact Return, authenticated reconnect and the authored material receipt. Portrait touch, landscape keyboard and the default-held portrait also passed. The default desktop refused the elected pending BUTTONING at TURN zero. The portrait acquired the exact /01 TERM 1 Pointer, preserving the prepared receiving View B, accepted mark identities and signed File revision. Complete exact-candidate precommit standing is **pending**. [Verification ledger](verification.json)
