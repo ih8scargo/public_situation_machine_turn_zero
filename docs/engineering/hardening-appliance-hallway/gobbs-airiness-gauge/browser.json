@@ -1,5 +1,5 @@
 {
-  "executable": "d9555b76f79e4b74320baf1a946ec5a816c80028",
+  "executable": "b8cb832a808e053b00f9e023beaf6145c70887c7",
   "route": "/machine/at-rest",
   "profile": "constitutional-succession",
   "fixture": "Isolated synthetic Workshop, database and Cabinet",
@@ -177,6 +177,30 @@
           "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
           "signedComparativePurchase": null,
           "standing": "held"
+        },
+        "prepared_eye_projection": {
+          "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/pockets",
+          "previous_eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "projected": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891296
+          ],
+          "returned_eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "signed_chart": [
+            -2.220446049250313e-16,
+            0,
+            3.228035085019827
+          ],
+          "successor": "rooming:pretend/01/pocketing/02"
         },
         "acquired_pinning": null,
         "directed_prospect": {
@@ -468,6 +492,30 @@
           "signedComparativePurchase": null,
           "standing": "held"
         },
+        "prepared_eye_projection": {
+          "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/pockets",
+          "previous_eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "projected": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891296
+          ],
+          "returned_eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "signed_chart": [
+            -2.220446049250313e-16,
+            0,
+            3.228035085019827
+          ],
+          "successor": "rooming:pretend/01/pocketing/02"
+        },
         "acquired_pinning": null,
         "directed_prospect": {
           "charts": {
@@ -758,6 +806,30 @@
           "signedComparativePurchase": null,
           "standing": "held"
         },
+        "prepared_eye_projection": {
+          "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/pockets",
+          "previous_eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "projected": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891296
+          ],
+          "returned_eye": [
+            3,
+            1.63,
+            -3
+          ],
+          "signed_chart": [
+            -2.220446049250313e-16,
+            0,
+            3.228035085019827
+          ],
+          "successor": "rooming:pretend/01/pocketing/02"
+        },
         "acquired_pinning": null,
         "directed_prospect": {
           "charts": {
@@ -877,8 +949,108 @@
   ],
   "legacyStandalone": {
     "check": "test/browser/thirtieth_table_gauge.mjs",
-    "result": "timeout on inherited and Gauge executables",
+    "result": "timeout on inherited and preceding Gauge executables",
     "inherited": "1dc0fdf707dd51b071fc262f7cc29af160364da2",
-    "observation": "The selector #at-rest-current[data-source=\"gauge\"] resolved to a hidden element under this profile."
+    "observation": "The selector #at-rest-current[data-source=\"gauge\"] resolved to a hidden element under this profile.",
+    "precedingGauge": "d9555b76f79e4b74320baf1a946ec5a816c80028"
+  },
+  "eighthSeam": {
+    "phase": -45,
+    "sections": [
+      {
+        "native": [
+          3,
+          1.9385156030822626,
+          -1.1881542504703533
+        ],
+        "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/seam/halfSections/0/path/6",
+        "extent": 0.5,
+        "reciprocal": [
+          6,
+          3.8318457495296463,
+          -1.5385156030822627
+        ]
+      },
+      {
+        "native": [
+          3,
+          1.5465197123293954,
+          -1.4957763820213803
+        ],
+        "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/seam/halfSections/1/path/7",
+        "extent": 1,
+        "reciprocal": [
+          6,
+          3.5242236179786195,
+          -1.1465197123293955
+        ]
+      },
+      {
+        "native": [
+          3,
+          1.2540596878826673,
+          -1.8992776993539597
+        ],
+        "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/seam/halfSections/2/path/7",
+        "extent": 1.5,
+        "reciprocal": [
+          6,
+          3.12072230064604,
+          -0.8540596878826674
+        ]
+      },
+      {
+        "native": [
+          3,
+          1.0847057747390347,
+          -2.36798054855777
+        ],
+        "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/seam/halfSections/3/path/6",
+        "extent": 2,
+        "reciprocal": [
+          6,
+          2.6520194514422295,
+          -0.6847057747390348
+        ]
+      },
+      {
+        "native": [
+          3,
+          1.0508461128085234,
+          -2.8651223171099667
+        ],
+        "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/seam/halfSections/4/path/7",
+        "extent": 2.5,
+        "reciprocal": [
+          6,
+          2.154877682890033,
+          -0.6508461128085234
+        ]
+      }
+    ]
+  },
+  "preparedEyeProjection": {
+    "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/pockets",
+    "previous_eye": [
+      3,
+      1.63,
+      -3
+    ],
+    "projected": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891296
+    ],
+    "returned_eye": [
+      3,
+      1.63,
+      -3
+    ],
+    "signed_chart": [
+      -2.220446049250313e-16,
+      0,
+      3.228035085019827
+    ],
+    "successor": "rooming:pretend/01/pocketing/02"
   }
 }
