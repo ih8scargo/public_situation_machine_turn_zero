@@ -1,0 +1,326 @@
+{
+  "entry": {
+    "commit": "79f5df7b51336c686487569e8bb559df283185f8",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-ready-to-pretend-with/entry.json"
+  },
+  "candidate": "9c29d98f9eaab436d11f2cc6af56ed0643ca2705",
+  "changedPaths": [
+    "assets/js/at-rest-aperture.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-ready-to-pretend-with/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-ready-to-pretend-with.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "scripts/thirtieth-at-rest.exs",
+    "test/browser/appliance_ready_to_pretend.mjs",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_restep_test.exs"
+  ],
+  "executable": {
+    "commit": "9c29d98f9eaab436d11f2cc6af56ed0643ca2705",
+    "profile": "constitutional-succession",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "9c29d98f9eaab436d11f2cc6af56ed0643ca2705",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "THIS ONE STANDINGING LANDINGING FROM HERE. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "CLASPED and UN-CLASPED Standing. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "Loaded Collar and Cloth Deformationing remain held; existing signed comparative transport is retained."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The differentiated Regarding ray and illumination ray. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The differentiated incoming THROUGH and returning OVER ACROSS material courses. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "Native Stitching Needle remains separate from the unqualified occupied Cushion and mounted sweep."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited six-extent RE-STEP measure. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The ordinary one-sweep connection is verified in isolation. Actual consequential authority remains HELD."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Native Station 24 finite Pan refusal remains and the actual supported passage stays held."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING. Existing native identity, authority and applicable hold are retained."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye. Existing native identity, authority and applicable hold are retained."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The standing Appliance and owner preview retain their own custody. Verify publication and hosted Gate by exact readback."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read exact Human appointment and Bill and Earline published scope for the one Pedal, exact source and situated Storybooking.",
+      "evidence": {
+        "commit": "df4c09a7c2a68f8138a344ca10f3f409483205de",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-ready-to-pretend-with/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Pinned candidate compiled and scoped ExUnit passed. Full precommit at the exact comparison revision is recorded.",
+      "evidence": {
+        "commit": "df4c09a7c2a68f8138a344ca10f3f409483205de",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-ready-to-pretend-with/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Desktop pointer, portrait touch and landscape keyboard passed the isolated authorized ordinary course. A qualified sweep preserved each exact prospect and received one same-Pocketing computational TURN. Exact repeat and Return and the normal-mode hold passed. Exercised source scope only.",
+      "evidence": {
+        "commit": "df4c09a7c2a68f8138a344ca10f3f409483205de",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-ready-to-pretend-with/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The adopted Register and protected native sources retain their custody through the existing Constitutional Invariants round.",
+      "evidence": {
+        "commit": "df4c09a7c2a68f8138a344ca10f3f409483205de",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-ready-to-pretend-with/verification.json"
+      }
+    }
+  },
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-ready-to-pretend-with.json"
+}
