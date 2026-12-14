@@ -38,6 +38,8 @@ Keep the published repository source at the November 27 pin and preserve its ins
 
 [WSL Receiving Return](wsl-receiving-2026-12-13.md) records the exact published Cloud Standing received in WSL and the read-only status of the standing WSL Machine.
 
+[WSL Workshop Qualificationing and Cloud handoff](wsl-workshop-2026-12-13.md) records the loopback WSL procedure, scope and restart witnesses, and the marker for independent Cloud receiving readback.
+
 For either WSL → GitHub → Cloud or Cloud → GitHub → WSL, the outgoing writer records the exact branch and full commit, verifies a clean tree, and pushes with an explicit branch destination and without any force option. Read the branch back through GitHub. The receiving office uses a separate clean checkout and checks the exact publication SHA before accepting work. The same procedure applies to a fresh Cloud task. Appoint one writer per active branch. If the fetched tip advanced, inspect both tips and reconcile before writing. A later commit can contain the handed-off SHA, but it cannot silently substitute for the elected executable.
 
 ```sh

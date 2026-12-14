@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[WorkMobs · WSL Workshop Qualificationing and Cloud handoff](../../engineering/hardening-appliance-hallway/computational-locality/wsl-workshop-2026-12-13.md) files isolated startup, rendering, restart, constitutional refusals and the exact receiving procedure FOR Cloud WorkMobs.
+
 [WorkMobs · WSL Receiving Return](../../engineering/hardening-appliance-hallway/computational-locality/wsl-receiving-2026-12-13.md) records the Cloud → GitHub → WSL receipt and the standing Machine's read-only executable witness.
 
 [Computational Locality Register](../../engineering/hardening-appliance-hallway/computational-locality/README.md) records the WSL and Cloud Workshop election, reciprocal handoff and office pointers. [Published Cloud resume](../../engineering/hardening-appliance-hallway/computational-locality/published-resume.md)
