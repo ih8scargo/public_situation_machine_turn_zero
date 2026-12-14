@@ -4,7 +4,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestHarbor,
     CardRelationings,
-    HelicalNext
+    HelicalNext,
+    TheatreMotor
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2]
@@ -18,19 +19,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
   ]
 
   def read(sources, restep, helical, address, view, station) when view in ["A", "B"] do
-    %{stations: stations, source: course, fixed_eye: eye} =
-      HelicalNext.regarding(helical, view)
-
     with {number, ^address, office} <- Enum.find(@stands, fn {_, id, _} -> id == address end),
-         %{index: ^station} = registered <- Enum.find(stations, &(&1.index == station)),
-         {:ok, bearing} <- bearing(sources, restep, view) do
+         %{station: registered, stations: stations, source: course, fixed_eye: eye} <-
+           HelicalNext.regarding_station(helical, view, station),
+         {:ok, bearing} <- bearing(restep, view) do
       native = sources[address]
 
       {:ok,
        %{
          stand: %{number: number, id: address, office: office, source: native.source},
          station: registered,
-         stations: Enum.map(stations, & &1.index),
+         stations: stations,
          course: course,
          inscription: "THERE–HERE ENGAGEMENTING",
          inscription_source: "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#observationing-harbor",
@@ -38,6 +37,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
          view: view,
          bearing: bearing,
          prepared_receiving: get_in(restep, [:prepared, :groundward, "receiving"]),
+         seat_back: seat_back(sources["seat-back"], view),
          holds: %{mounted_transfer: nil, internal_resounding: nil}
        }}
     else
@@ -46,15 +46,40 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
     end
   end
 
-  defp bearing(sources, %{prepared: prepared}, "A") do
-    %{harbor: %{four: wall}} = AtRestHarbor.read(sources)
+  def sounding(cards, source) do
+    rule = TheatreMotor.stationary_rule(cards)
+
+    %{
+      source: source,
+      lanterning:
+        rule && Map.take(rule, ~w(source count if then antecedent revision status result)),
+      bell: %{
+        title: "THE OBSERVATIONING CLASS BELL IS IN SESSIONING",
+        source: "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#observationing-harbor",
+        cause:
+          "Signed Hailing, then the appointed Slumbering Lanterning Bugs, then the eligible Bell occasion.",
+        qualified_session: nil,
+        refusal:
+          "A signed Hailing and eligible Bell occasion with the appointed receiver are required."
+      },
+      incoming: Map.take(cards["horn_source"] || %{}, ~w(file course toward)),
+      internal_resounding: "HELD"
+    }
+  end
+
+  defp seat_back(%{source: source, registration: %{corners: corners}}, view) do
+    %{source: source, corners: Enum.map(corners, &CardRelationings.point(&1, view))}
+  end
+
+  defp bearing(%{prepared: prepared}, "A") do
+    wall = AtRestHarbor.wall_source()
 
     {:ok,
      %{
        role: "THIS ONE FURNISHING TRAVERSALING COB",
        office: "RE-STEPPING Wall",
-       source: wall.source_id,
-       wall: wall.source_face,
+       source: wall.id,
+       wall: wall.face,
        phase: if(prepared, do: "STAGING FOR STANDING", else: "AT REST"),
        material:
          if prepared do
@@ -70,11 +95,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
      }}
   end
 
-  defp bearing(_sources, %{acquired: nil}, "B"),
+  defp bearing(%{acquired: nil}, "B"),
     do: {:error, "Reciprocal View B awaits an actual acquired receipt."}
 
   defp bearing(
-         _sources,
          %{
            acquired:
              %{plane: %{"corners" => corners, "center" => center, "basis" => basis}} = acquired
@@ -107,7 +131,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
      }}
   end
 
-  defp bearing(_sources, _restep, "B"),
+  defp bearing(_restep, "B"),
     do: {:error, "Recover the signed acquired receiving frame."}
 
   defp file(nil), do: nil

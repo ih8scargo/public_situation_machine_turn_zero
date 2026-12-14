@@ -48,6 +48,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocentingTest do
     assert {:ok, b} = AtRestDocenting.read(sources, state, helix, "six", "B", 1)
 
     assert a.stand == b.stand
+    assert a.station == Enum.at(HelicalNext.regarding(helix, "A").stations, 1)
+    assert b.station == Enum.at(HelicalNext.regarding(helix, "B").stations, 1)
+
+    for {here, there} <- Enum.zip(a.seat_back.corners, b.seat_back.corners),
+        {native, inverse} <- Enum.zip(here, CardRelationings.native_point(there, "B")) do
+      assert_in_delta native, inverse, 1.0e-12
+    end
+
     assert a.stand.number == 6
     assert a.station.point.a == b.station.point.a
     assert b.station.point.inverse == a.station.point.inverse
@@ -65,5 +73,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocentingTest do
 
     assert {:error, _} = AtRestDocenting.read(sources, state, helix, "six", "A", -1)
     assert {:error, _} = AtRestDocenting.read(sources, state, helix, "table", "A", 1)
+  end
+
+  test "the Bell caption retains its signed cause without manufacturing a qualified session" do
+    assert %{
+             lanterning: nil,
+             bell: %{
+               title: "THE OBSERVATIONING CLASS BELL IS IN SESSIONING",
+               qualified_session: nil
+             },
+             internal_resounding: "HELD"
+           } = AtRestDocenting.sounding(%{}, "signed-source")
   end
 end

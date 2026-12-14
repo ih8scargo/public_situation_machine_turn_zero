@@ -50,14 +50,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
     }
   end
 
-  defp harbor([from, four, three] = r59, world, gauge, perch, body) do
+  def wall_source do
     wall = Enum.find(RailRecovery.apparatus(), &(&1.id == "RE-STEP-Wall-FOUR"))
     [width, height, depth] = wall.half
-    basis = ProjectioningManifold.chord_basis(unit(sub(from, three)))
-    original = add(wall.center, [0, 0, depth])
-
+    origin = add(wall.center, [0, 0, depth])
     local = for {u, v} <- [{-1, -1}, {1, -1}, {1, 1}, {-1, 1}], do: [u * width, v * height, 0]
-    face = Enum.map(local, &CardThreshold.resolve(&1, four, basis))
+
+    %{
+      id: wall.id,
+      origin: origin,
+      local: local,
+      face: Enum.map(local, &add(&1, origin)),
+      half_width: width
+    }
+  end
+
+  defp harbor([from, four, three] = r59, world, gauge, perch, body) do
+    wall = wall_source()
+    basis = ProjectioningManifold.chord_basis(unit(sub(from, three)))
+    face = Enum.map(wall.local, &CardThreshold.resolve(&1, four, basis))
 
     returned =
       Enum.map(face, fn point ->
@@ -65,11 +76,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
         |> reciprocal()
         |> CardRelationings.native_point("B")
         |> CardThreshold.chart(four, basis)
-        |> add(original)
+        |> add(wall.origin)
       end)
 
-    source_face = Enum.map(local, &add(&1, original))
-    off = add(four, scale(hd(basis), width + 0.1))
+    off = add(four, scale(hd(basis), wall.half_width + 0.1))
     [g0, g1] = gauge.section
     axle = world["stock"]["cb:square-axle"]["bounds"]
 
@@ -79,12 +89,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
       reverse: Enum.reverse(r59),
       four: %{
         source_id: wall.id,
-        source_face: source_face,
+        source_face: wall.face,
         face: face,
         basis: basis,
         center: ProjectioningManifold.incidence(face, from, sub(four, from)),
         off_face: ProjectioningManifold.incidence(face, from, sub(off, from)),
-        inverse_residual: Enum.zip_with(returned, source_face, &norm(sub(&1, &2))) |> Enum.max()
+        inverse_residual: Enum.zip_with(returned, wall.face, &norm(sub(&1, &2))) |> Enum.max()
       },
       axle: axle,
       axle_top: axle |> List.last() |> Enum.at(1),

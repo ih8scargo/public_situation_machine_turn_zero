@@ -78,7 +78,7 @@ try {
     }
     const docentInput = async name => {
       const control = docent(name)
-      if (width === 390) return control.tap()
+      if (width === 390 || (engaging && width === 844 && name.startsWith("stand-"))) return control.tap()
       if (width === 844) return control.press("Enter")
       return control.click()
     }
@@ -128,6 +128,14 @@ try {
           const refused = await send("at-rest-docenting-restore", {address: "table", source: "superseded"})
           assert.match(refused.refusal, /prior Docenting source/)
           assert.equal((await data()).selected.id, "ROOMING/02")
+        }
+        if (id === "lanterning-passages" && engaging) {
+          await docentInput("office")
+          const readiness = $("docenting").locator("[data-docent-sounding-readiness]")
+          await readiness.getByText(/Lanterning awaits.*THE OBSERVATIONING CLASS BELL IS IN SESSIONING.*Internal RE-SOUNDING HELD/).waitFor()
+          const refused = await send("at-rest-docenting-sounding", {source:"someone-elses-source"})
+          assert.match(refused.refusal, /signed Lanterning locality/)
+          assert.equal((await data()).standing.turn, 0)
         }
         if (id === "seat" && !touch) {
           await docentInput("office")
@@ -387,7 +395,7 @@ try {
         await $("understage").locator('[data-understage="return"]').press("Enter")
         await page.waitForFunction(() => !document.querySelector("#at-rest-understage").open)
       }
-      frozen = {stands: readings, viewA: true, exactPrepared: true, refusedFrozenAdvance: true, coalescedUnderstageReturn: true, refusedForeignScope: true, refusedWrongView: true}
+      frozen = {stands: readings, viewA: true, exactPrepared: true, refusedFrozenAdvance: true, coalescedUnderstageReturn: true, refusedForeignScope: true, refusedWrongView: true, lawfulSoundingReadiness: true, standInput: touch ? "tap" : "pointer"}
     }
 
     await canvas.evaluate(el => el.scrollIntoView({block: "center"}))

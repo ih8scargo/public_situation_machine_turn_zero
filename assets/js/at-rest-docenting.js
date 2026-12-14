@@ -276,9 +276,31 @@ export class AtRestDocenting {
         return this.selectThing(door, true, () => this.openDisclosure("native-iii"))
       }
       case "five": return this.selectThing("reciprocal-five", true)
-      case "sounding": return this.openDisclosure("sounding")
+      case "sounding": return this.openSounding()
       default: return app.understageAction(office)
     }
+  }
+
+  openSounding() {
+    const app = this.appliance
+    const context = app.context
+    if (context?.selected?.id !== "lanterning-passages") return
+    this.openDisclosure("sounding")
+    app.sendPreference("at-rest-docenting-sounding", {source: context.selected.source}, ({reading, refusal}) => {
+      if (app.context !== context) return
+      const text = this.element("sounding-readiness")
+      if (refusal) text.textContent = refusal
+      else if (reading) {
+        const lantern = reading.lanterning
+        text.textContent = [
+          lantern ? `${lantern.count} Lanterning Bugs · ${lantern.status} · ${lantern.source}` :
+            "Lanterning awaits the signed IF–THEN appointment for the current File.",
+          reading.bell.title, reading.bell.cause, reading.bell.refusal,
+          reading.incoming.file && `Consented incoming Horn · ${reading.incoming.file}`,
+          `Internal RE-SOUNDING ${reading.internal_resounding}.`
+        ].filter(Boolean).join(" · ")
+      }
+    })
   }
 
   openStand(address, view, button) {
@@ -439,6 +461,7 @@ export class AtRestDocenting {
     const {selected, restep, standing, native_iii: native} = app.context ?? {}
     if (selected?.id?.startsWith("ROOMING/")) this.roomingDoor = selected.id
     this.roomingDoor ??= native?.receipt?.door
+    if (selected?.id !== "lanterning-passages") this.element("sounding-readiness").textContent = ""
     this.plate.sync()
     this.renderStand()
     const coursing = restep?.prepared?.groundward ?? restep?.acquired?.groundward

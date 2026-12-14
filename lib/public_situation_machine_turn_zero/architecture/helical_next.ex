@@ -89,16 +89,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.HelicalNext do
       fixed_eye: signed(reference.eye, chart),
       independent_light: signed(reference.light, chart),
       next_pitch: direction(reference.next_pitch, chart),
-      stations:
-        Enum.map(reference.stations, fn station ->
-          %{
-            station
-            | point: signed(station.point, chart),
-              basis: Enum.map(station.basis, &direction(&1, chart)),
-              ray: direction(station.ray, chart)
-          }
-        end)
+      stations: Enum.map(reference.stations, &present_station(&1, chart))
     })
+  end
+
+  def regarding_station(reference, chart, index) when chart in ["A", "B"] do
+    if station = Enum.find(reference.stations, &(&1.index == index)) do
+      %{
+        station: present_station(station, chart),
+        stations: Enum.map(reference.stations, & &1.index),
+        source: reference.source,
+        fixed_eye: signed(reference.eye, chart)
+      }
+    end
+  end
+
+  defp present_station(station, chart) do
+    %{
+      station
+      | point: signed(station.point, chart),
+        basis: Enum.map(station.basis, &direction(&1, chart)),
+        ray: direction(station.ray, chart)
+    }
   end
 
   @doc "Check the consequential predecessor before electing ordinary representative movement."

@@ -1163,6 +1163,20 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-docenting-sounding", params, socket) do
+    socket = refresh_context(socket)
+    %{context: context, cards: cards} = socket.assigns
+
+    with true <- socket.assigns.succession && socket.assigns.identity != :return_required,
+         true <- current_packet?(socket, params),
+         %{id: "lanterning-passages", source: source} <- context.selected,
+         true <- source == params["source"] do
+      {:reply, %{reading: AtRestDocenting.sounding(cards, source)}, socket}
+    else
+      _ -> {:reply, %{refusal: "Elect the current signed Lanterning locality."}, socket}
+    end
+  end
+
   def handle_event("at-rest-groundward-plate", %{"chart" => chart} = params, socket)
       when chart in ["A", "B"] do
     socket = refresh_context(socket)
