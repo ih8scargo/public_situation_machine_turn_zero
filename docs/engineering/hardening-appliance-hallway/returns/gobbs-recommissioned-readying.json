@@ -1,0 +1,55 @@
+{
+  "entry": {
+    "commit": "4563195a643481de6ed512f5d261ed5da915b41f",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-recommissioned-readying.json"
+  },
+  "candidate": "f860a28201be422e84a5d3b267379c61a511558b",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The ordinary Aperture, Cross LOCK and existing signed locative approach carry the new Understage read."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Exact Groundward File and same-Pocketing authored prospect feed the existing Motor through the qualified isolated gesture."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The acquired plane and registered Road interval retain the elected prepared source. Physical transfer remains held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "f860a28201be422e84a5d3b267379c61a511558b",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "07bed7da2e15a1dd8d24a26d2259c9c30fb74939",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-recommissioned-readying/verification.json"
+      },
+      "account": "Desktop pointer, portrait touch and landscape keyboard passed the isolated ordinary course. The desktop sweep consumed the saved ROOMING election and the successive receipt carried the preceding Eye. Exact reconnect, Camera Return and the default hold passed."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification"
+  ]
+}
