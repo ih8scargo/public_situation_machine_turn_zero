@@ -1,6 +1,6 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
-[Computational Locality Register](../../engineering/hardening-appliance-hallway/computational-locality/README.md) records the WSL and Cloud Workshop election, reciprocal handoff and office pointers.
+[Computational Locality Register](../../engineering/hardening-appliance-hallway/computational-locality/README.md) records the WSL and Cloud Workshop election, reciprocal handoff and office pointers. [Published Cloud resume](../../engineering/hardening-appliance-hallway/computational-locality/published-resume.md)
 
 [Codex Cloud · Qualificationing Return](../../engineering/hardening-appliance-hallway/codex-cloud-qualification/README.md) files the recovered repository and procedures, the ordinary Cloud witness, the WSL handoff and the outstanding private HTTP Preview. [First checkpoint](../../engineering/hardening-appliance-hallway/codex-cloud-qualification/checkpoint.md) · [Hosted HTTP and LiveView follow-up](../../engineering/hardening-appliance-hallway/codex-cloud-qualification/hosted-preview-qualification.md)
 
