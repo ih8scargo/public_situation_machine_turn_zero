@@ -3014,7 +3014,7 @@ class Aperture {
     const room = this.element("understage")
     if (action === "return") {
       this.docenting?.clearGlass()
-      if (this.docenting?.entering) return this.docenting.leave()
+      if (this.docenting?.entering) return this.docenting.leave(() => this.understageAction("return"))
       const prior = this.understagePrior
       this.understagePrior = null
       this.element("architecture").open = false

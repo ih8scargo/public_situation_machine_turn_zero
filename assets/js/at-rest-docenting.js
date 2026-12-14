@@ -71,6 +71,8 @@ export class AtRestDocenting {
     if (action === "office" && this.index !== undefined) return this.openOffice(localities[this.index].office)
     if (action === "gauge") return this.selectThing("gauge", true)
     if (action === "glass") return this.regardGlass()
+    if (action === "rising") return this.regardRising()
+    if (action === "needle") return this.openNeedle()
     const next = this.index === undefined ? 0 : this.index + 1
     const index = action === "elect" ? localities.findIndex(({id}) => id === this.choices.value) : next
     if (!localities[index]) return
@@ -108,7 +110,8 @@ export class AtRestDocenting {
           if (thing.origin) view.center.fromArray(thing.origin)
           else bounds.getCenter(view.center)
           const extent = bounds.getSize(new Vector3()).length()
-          view.range = Math.min(app.model.span, Math.max(4, extent * 2.2))
+          const fit = Math.min(1, app.camera.aspect)
+          view.range = Math.min(app.model.span, Math.max(4, extent * 2.2 / fit))
           view.zoom = 1
           app.invalidate()
         }
@@ -120,20 +123,20 @@ export class AtRestDocenting {
     else app.select(id, false, finish)
   }
 
-  restore(prior, leave = false) {
+  restore(prior, onRestore) {
     const app = this.appliance
     const finish = () => {
       app.model.view = prior.view
       app.isolated = prior.isolated
-      app.updateSelection()
+      if (app.meshes) app.updateSelection()
       app.invalidate()
       this.index = prior.index
-      if (leave) this.entering = this.history = null
       if (this.index !== undefined) this.choices.value = localities[this.index].id
       this.clearGlass()
       this.render()
       if (prior.focus?.isConnected && !prior.focus.disabled) prior.focus.focus({preventScroll: true})
       else this.element("subject").focus({preventScroll: true})
+      onRestore?.()
     }
     if (prior.selected) this.selectThing(prior.selected, false, finish)
     else {
@@ -148,8 +151,13 @@ export class AtRestDocenting {
     }
   }
 
-  leave() {
-    if (this.entering && !this.busy) this.restore(this.entering, true)
+  leave(onReturn) {
+    if (!this.entering || this.busy) return
+    this.restore(this.entering, () => {
+      this.entering = this.history = null
+      this.render()
+      onReturn?.()
+    })
   }
 
   openDisclosure(id) {
@@ -157,7 +165,8 @@ export class AtRestDocenting {
     if (!detail) return
     detail.hidden = false
     detail.open = true
-    ;(detail.querySelector("summary, button"))?.focus({preventScroll: true})
+    const target = detail.querySelector("summary, button")
+    target?.focus({preventScroll: true})
   }
 
   openFile() {
@@ -174,11 +183,44 @@ export class AtRestDocenting {
         this.openDisclosure("two-origins")
         return app.twoOrigins.refresh()
       case "origins": return this.openDisclosure("two-origins")
+      case "draft":
+        return this.selectThing("ninth-perch", false, () => {
+          app.element("architecture").open = true
+          app.architectureAction("open", "framing", "stringing", undefined, () => {
+            if (app.architecture?.read().material?.eligible) app.element("draft-edit").click()
+            else this.element("status").textContent = "Elect the authorized File and signed Pocketing before furnishing on the Slate."
+          })
+        })
       case "rooming": return this.selectThing("ROOMING/01", true, () => this.openDisclosure("native-iii"))
       case "five": return this.selectThing("reciprocal-five", true)
       case "sounding": return this.openDisclosure("sounding")
       default: return app.understageAction(office)
     }
+  }
+
+  openNeedle() {
+    this.selectThing("ninth-perch", false, () => {
+      const panel = this.appliance.element("conjoint")
+      this.openDisclosure("conjoint")
+      if (panel) panel.querySelector("[data-conjoint-needle]").open = true
+    })
+  }
+
+  regardRising() {
+    const app = this.appliance
+    const acquired = app.context?.restep?.acquired
+    const corners = acquired?.plane?.corners
+    if (!corners || !app.renderer || app.aperture.dataset.renderer === "fallback") return
+    this.selectThing("pointingable", false, () => {
+      this.glass = [
+        stroke([...corners, corners[0]], 0x7eacba),
+        stroke([corners[0], corners[3]], 0xffcf89)
+      ]
+      app.scene.add(...this.glass)
+      app.model.view.center.fromArray(acquired.plane.center)
+      app.model.view.range = 8
+      app.invalidate()
+    })
   }
 
   regardGlass() {
@@ -212,12 +254,17 @@ export class AtRestDocenting {
     this.element("subject").textContent = stop?.title ?? "Accompany the COB"
     this.element("status").textContent = stop?.regard ?? ""
     this.element("source").textContent = stop && selected
-      ? `${app.things.get(selected.id)?.label ?? selected.id} · ${selected.source}`
+      ? `COB Regarding toward ${app.things.get(selected.id)?.label ?? selected.id} · ${selected.source}`
       : ""
+    const interval = (stage ?? acquired)?.reservation?.interval
+    const tail = acquired?.pointingable?.point
+    const coordinate = values => `(${values.map(value => Number(value.toFixed(5))).join(", ")})`
     this.element("standing").textContent = [
       acquired ? `Acquired TURN ${acquired.turn} · ${acquired.authored_origin?.descriptor?.label ?? acquired.pocket}` :
         standing ? `AT REST · TURN ${standing.turn}` : "",
       stage && `STAGING FOR STANDING · ${stage.mark_count ?? "—"} counted addresses`,
+      interval && `Signed Road interval ${coordinate(interval)}`,
+      tail && `Acquired Tail ${coordinate(tail)}`,
       restep?.token && "Cross LOCKED · sweep downward from the top of the Monitor TOWARD HERE"
     ].filter(Boolean).join(" · ")
     const glass = acquired?.glass_comparison
@@ -225,8 +272,9 @@ export class AtRestDocenting {
       ? `Filed Eye at the Glass plane · X = ${glass.incidence.point[0].toFixed(9)} · ${glass.incidence.inside ? "inside finite Glass" : "outside finite Glass stock"}`
       : ""
     const archway = acquired?.archway
+    const originating = archway?.from?.point
     this.element("bearinging").textContent = archway
-      ? `ZEROETH Bearinging · ${archway.zeroeth} ${archway.incoming ? `${archway.incoming.inscription} ${archway.incoming.receipt.bearing}° → ` : ""}${archway.outgoing.inscription} ${archway.outgoing.receipt.bearing}°.`
+      ? `ZEROETH Bearinging · ${archway.zeroeth}${originating ? ` Signed FROM ${coordinate(originating)}.` : ""} ${archway.incoming ? `${archway.incoming.inscription} ${archway.incoming.receipt.bearing}° → ` : ""}${archway.outgoing.inscription} ${archway.outgoing.receipt.bearing}°.`
       : "ZEROETH Bearinging · originating ALONG THROUGH for the Human’s FROM Standing and toward its succeeding standing."
     const next = this.panel.querySelector('[data-docent="next"]')
     next.textContent = stop ? "NAV-STEP with the COB" : "Accompany the COB"
@@ -235,12 +283,12 @@ export class AtRestDocenting {
       elect: !app.context, back: !this.history?.length, return: !this.entering, office: !stop,
       lock: !stage || Boolean(restep?.token), "restep-accessible": !restep?.token,
       file: !app.native?.receipt, "reclasp-unstaged": !app.native?.receipt,
-      gauge: stop?.office !== "five", glass: !glass
+      gauge: stop?.office !== "five", needle: stop?.office !== "five", glass: !glass, rising: !acquired
     }
     for (const [name, unavailable] of Object.entries(controls)) {
       const control = this.panel.querySelector(`[data-docent="${name}"]`)
       control.disabled = this.busy || unavailable
-      if (name === "gauge" || name === "glass" || name === "office") control.hidden = unavailable
+      if (["gauge", "needle", "glass", "rising", "office"].includes(name)) control.hidden = unavailable
     }
     if (stop) this.panel.querySelector('[data-docent="office"]').textContent = officeLabels[stop.office]
   }
