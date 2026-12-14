@@ -404,7 +404,8 @@
   },
   "precommit": {
     "source": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
-    "result": "pending"
+    "result": "580 tests, 0 failures, 1 skipped",
+    "perCaseTimeoutMs": 180000
   },
   "doorway": {
     "originalThresholdMs": 60000,
@@ -417,7 +418,8 @@
   "soundingSource": {
     "focusedTests": 3,
     "failures": 0,
-    "originalStylesheetUnchanged": true
+    "originalStylesheetUnchanged": true,
+    "restorationReturn": "1dbf515b55d142ba2211438b049af1ef0a5a2c3b"
   },
   "halfOffices": {
     "A": [
@@ -469,7 +471,16 @@
     "Bill": "544e66f0faafae9a8a27d0d4b9c6965b0709c033",
     "BillVerification": "f31e4dd670c80526ee6657b6fbcce2c5121c6f5e",
     "Earline": "400b3636c889e9780bce4450a916ef0779dd3ab3",
-    "EarlineReview": "06e2be6735548880dd63b356c2635f2e8b53383a"
+    "EarlineReview": "06e2be6735548880dd63b356c2635f2e8b53383a",
+    "BillSecondXTCorrespondencing": "2b51f4f4b6b3e145e686650234e5e72671182dd4"
   },
-  "addendum": "2b1248646946c010f0e96e5d34d2d7a76c18eb71"
+  "addendum": "2b1248646946c010f0e96e5d34d2d7a76c18eb71",
+  "javascript": {
+    "source": "084afdb9f545beb247f885b502ff6d2ea52ad1e9",
+    "tests": 272,
+    "pass": 272,
+    "fail": 0,
+    "skipped": 0
+  },
+  "publishedBrowserReturn": "91aa84fb9fa10271e207e20a9277748b8de27b4d"
 }

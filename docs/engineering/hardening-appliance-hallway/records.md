@@ -60,3 +60,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - [COB DOCENTING — native course and held verification](gobbs-cob-docenting/README.md)
 - [Taking the Seat BY-WAY-OF PUFFING — Human Recovery toward Bill and Earline](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2b1248646946c010f0e96e5d34d2d7a76c18eb71/docs/correspondencing/gobbs-taking-the-seat-by-way-of-puffing.md)
+
+- [COB DOCENTING — completed exact-build verification](gobbs-cob-docenting/verification.json)
