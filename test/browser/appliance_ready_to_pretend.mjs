@@ -35,7 +35,11 @@ try {
     })
     const send = (event, data) => $("hook").evaluate((el, [event, data]) => new Promise(resolve => {
       const app = window.liveSocket.owner(el).getHook(el).appliance
-      app.sendPreference(event, data, reply => {
+      const {selected} = app.context
+      const packet = event === "at-rest-rooming-fashion"
+        ? {source: selected.source, holding: selected.groundward?.folder?.id, ...data}
+        : data
+      app.sendPreference(event, packet, reply => {
         if (reply.context) app.acceptReply({context: reply.context})
         resolve(reply)
       })
