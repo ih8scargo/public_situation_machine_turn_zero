@@ -57,3 +57,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [READY TO PRETEND WITH — Recommissioning Return and exact verification](gobbs-recommissioned-readying/README.md)
 
 - [COB DOCENTING — Human issuance and contemporary Inscriptionings](../../correspondencing/gobbs-cob-docenting-issuance.md)
+
+- [Taking the Seat BY-WAY-OF PUFFING — immediate Recovery toward Bill and Earline](../../correspondencing/gobbs-taking-the-seat-by-way-of-puffing.md)
