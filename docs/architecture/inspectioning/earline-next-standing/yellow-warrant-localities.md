@@ -23,7 +23,7 @@ COMMON ONWARD.
 [checkpoint]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a6dacc9bcac921e15ba582e2b60a5f40c8e9a7d1/docs/engineering/hardening-appliance-hallway/bill-eighteenth-conjoint-inspectioning/checkpoint.md
 [seg]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb64afe4789287271ce34316d3e68a94aafea95a/docs/architecture/inspectioning/machine-atlas/second/segmentationings.md
 [comp]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb64afe4789287271ce34316d3e68a94aafea95a/lib/public_situation_machine_turn_zero/architecture/computatorium.ex#L73
-[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/690e90db57199951bff7494d71363da7d11d7afd/docs/engineering/hardening-appliance-hallway/gobbs-lawful-inscriptioning/README.md#ordinary-lawful-inscriptioning
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/690e90db57199951bff7494d71363da7d11d7afd/docs/engineering/hardening-appliance-hallway/gobbs-lawful-inscriptioning/README.md#standing-regarding-and-return
 [inscription]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb64afe4789287271ce34316d3e68a94aafea95a/lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex#L22
 [folder]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb64afe4789287271ce34316d3e68a94aafea95a/docs/architecture/inspectioning/machine-atlas/third/reciprocal-offices/README.md#h-groundward-en-standing-menting-and-exchange
 [pointer]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb64afe4789287271ce34316d3e68a94aafea95a/lib/public_situation_machine_turn_zero/architecture/two_zero_localities.ex#L139

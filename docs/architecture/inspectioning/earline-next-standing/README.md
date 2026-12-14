@@ -1,6 +1,6 @@
 # Earline · Incoming Standing and first independent Inspectioning
 
-[Independent geometric YELLOW ledger](yellow-warrant-ledger.md) · [Extent, Computatorium and sacral warrant](yellow-warrant-localities.md) · [XT warrant and second receiving face](yellow-warrant-xt.md) · [Gesture Ledger and authorized exact Return](gesture-ledger-authorized-return.md) · [Independent Cloud N18 Return](cloud-n18-replay.md) · [Cloud Receiving Return](cloud-receiving.md) · [First Gesture Ledger and N–M Return](gesture-ledger-first-trace.md) · [WSL Standing Down Return](wsl-stand-down.md)
+[Independent geometric YELLOW ledger](yellow-warrant-ledger.md) · [Gate warrant proposal](yellow-warrant-gate-proposal.md) · [Extent, Computatorium and sacral warrant](yellow-warrant-localities.md) · [XT warrant and second receiving face](yellow-warrant-xt.md) · [Gesture Ledger and authorized exact Return](gesture-ledger-authorized-return.md) · [Independent Cloud N18 Return](cloud-n18-replay.md) · [Cloud Receiving Return](cloud-receiving.md) · [First Gesture Ledger and N–M Return](gesture-ledger-first-trace.md) · [WSL Standing Down Return](wsl-stand-down.md)
 
 December 13, 2026 · One discrete receiving turn TOWARD the Constitutioning Human and the Engineering Hallway
 
