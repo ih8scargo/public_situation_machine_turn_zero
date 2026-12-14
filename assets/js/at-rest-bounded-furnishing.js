@@ -98,6 +98,14 @@ export class BoundedFurnishing {
         stroke(gauge.half.a, stock), stroke([finite.from, finite.point], finite.interior ? mint : blocked),
         marker(finite.point, finite.interior ? mint : blocked, .045))
       for (const reading of station.readings) this.group.add(stroke([reading.from, reading.toward], gold))
+      const regarding = gauge.table_regarding
+      this.group.add(stroke(regarding.bar.endpoints, gold),
+        stroke([regarding.table, regarding.cob_up_upon], mint),
+        stroke([regarding.regarding_from_here, regarding.table], mint, comparison))
+      for (const position of regarding.eighth_seam.positions)
+        this.group.add(marker(position.native, gold, .033))
+      if (regarding.out_about)
+        this.group.add(stroke([regarding.cob_up_upon, regarding.out_about], mint, comparison))
     } else if (mode === "toy") {
       this.group.add(stroke(rail.sight, mint, comparison), marker(rail.station.point, mint, .065),
         marker(rail.table.point, gold, .055), marker(rail.seat.anchor, gold, .04),
@@ -133,8 +141,8 @@ export class BoundedFurnishing {
 
   marks() {
     const {mode, rail, tables, gauge} = this.source
-    if (mode === "gauge") return [[gauge.section[0], "Oscillationing Airiness Gauge"],
-      [gauge.perch.origin, "NINTH · EIGHTH reciprocal Bearing"]]
+    if (mode === "gauge") return [[gauge.table_regarding.bar.center, "Oscillationing Airiness Gauge"],
+      [gauge.section[0], "Prepared Seat-back comparison"]]
     if (mode === "toy") return [[rail.station.point, "RAIL LINE · THREE"], [rail.seat.anchor, rail.seat.inscription]]
     return Object.entries(tables).map(([id, table]) =>
       [table.pivots[this.pivots[id]].target, `XT TOWARD YT · ${table.label}`])
@@ -149,13 +157,31 @@ export class BoundedFurnishing {
       const extent = variance ? ` SEVENTH prospective. Chord ${number(variance.three.reliable)}, ` +
         `developed ${number(variance.four.developed)}, furnished ${number(variance.particular)}, ` +
         `remaining ${number(variance.remaining)}.` : " SEVENTH awaits a signed authored Road."
+      const regarding = gauge.table_regarding
+      const positions = regarding.eighth_seam.positions.map(position =>
+        `${position.office} ${coordinates(this.gauge.reciprocal ? position.reciprocal : position.native)}`).join(" · ")
+      const optics = regarding.optical_origins
+      const elevation = optics.elevation
+      const tail = regarding.tail
+      const tailRead = tail.directed_prospect ?
+        `Prepared Tail ${coordinates(tail.directed_prospect.point)} · comparative Point of Purchasing ${tail.point_of_purchasing ? coordinates(tail.point_of_purchasing) : "awaits finite purchase"}. ` +
+        `Signed purchase angle ${tail.signed_purchase?.[this.gauge.reciprocal ? "B" : "A"]?.toFixed(6) ?? "awaits a directed comparison"}.` :
+        `Held Tail reference ${coordinates(tail.held_tail.center)}.`
+      const closing = tail.closing.comparativeEnd ?
+        `Prepared YT closing comparison ${coordinates(tail.closing.comparativeEnd)}.` :
+        `YT closing ${tail.closing.standing}. ${tail.closing.refusal ?? ""}`
+      const recorded = tail.recorded_tail_to_eye ?
+        ` Recorded Tail ${coordinates(tail.acquired_pinning)} to prior Eye ${coordinates(tail.recorded_previous_eye)} · difference ${coordinates(tail.recorded_tail_to_eye)}.` : ""
       return {mode, held, gauge, controls: {...this.gauge}, station, finite, signed, variance,
         status: `A04 ${station.address + 1}/25 · X pivot ${this.gauge.pivot}°. ` +
           "THREE held Table · FOUR comparison · SIX Reliable Reference. " +
           `${this.gauge.reciprocal ? "B" : "A"} horizontal ${coordinates(signed.horizontal)}, ` +
           `vertical ${coordinates(signed.vertical)}. ` +
           (finite.interior ? "Finite Seat-back incidence in the prepared section." : "Refusal outside the finite Seat-back face.") +
-          extent}
+          extent + ` Gimbalizingingable Pivoting ON-ON Bar across the PIT · XT TO XT. ${regarding.what_for} EIGHTH S-E-A-M · ${positions}. ` +
+          `Shared .63 · Eye ${coordinates(optics.eye)} · Pointing Purchase ${coordinates(optics.pointing_purchase)} · Main Projectioning ${coordinates(optics.main_projectioning)}. ` +
+          `${elevation.prepared}° PRETEND · ${elevation.appointed_seventh}° Resolutioned SEVENTH. ${tailRead} ` +
+          closing + recorded + " The same-occasion Tail meeting with the prior Eye awaits Qualificationing."}
     }
     if (mode === "toy") {
       return {mode, held, rail, status: `RAIL LINE · ${rail.station.ordinal} · ${rail.station.office}. ` +

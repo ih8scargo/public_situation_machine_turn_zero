@@ -6,9 +6,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
     CardRelationings,
     CardThreshold,
     Computatorium,
+    ConjointZero,
     FurnishingSurface,
+    HeadTailRegistration,
     NinthPerch,
-    ProjectioningManifold
+    ProjectioningManifold,
+    ResponsiveApproach,
+    TheatreStanding,
+    TwoArrows,
+    UpstandingRegarding
   }
 
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
@@ -18,6 +24,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
   @gauge_file Path.expand("../../../#{@office}", __DIR__)
   @external_resource @gauge_file
   @gauge @gauge_file |> File.read!() |> Jason.decode!()
+  @eighth_source "docs/architecture/constitutional-invariants/eighth-geometry-expectations.json"
+  @eighth_file Path.expand("../../../#{@eighth_source}", __DIR__)
+  @external_resource @eighth_file
+  @eighth @eighth_file |> File.read!() |> Jason.decode!()
+  @what_for "FOR REGARDING WHAT'S STANDING OUT-ABOUT THE TABLE FROM HERE, BY-WAY-OF STANDING UP UPON THE TABLE, FOR MY REGARDING FROM HERE."
   @rise 0.5
 
   def toy_station do
@@ -29,7 +40,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
     }
   end
 
-  def toy_read(proposal) do
+  def toy_read(proposal, instrument, cards) do
     gauge = gauge()
     perch = NinthPerch.read()
     [from, toward] = gauge.section
@@ -58,8 +69,96 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
       half: signed_half(),
       road: road && Map.take(road, ~w(identity registration)),
       readings: readings,
+      table_regarding: table_regarding(instrument, proposal, road, cards),
       receipt: nil,
       mounted_gauge: nil
+    }
+  end
+
+  defp table_regarding(instrument, proposal, road, cards) do
+    centered = @eighth["frameAuthority"]["centered"]
+    [outer_from, outer_toward] = centered["outer"]
+    [inner_from, inner_toward] = centered["inner"]
+    [center_x, _] = centered["center"]
+    center = @eighth["frameAuthority"]["inner"]["center"]
+    optics = @eighth["body"]
+    frame = Computatorium.registration().optics
+    up = Computatorium.axes().up
+    stand = add(frame.finished_table, Enum.map(up, &(&1 * Computatorium.measures().cob_up)))
+    preceding = TheatreStanding.current_turn(cards)
+    approach = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+    acquired = UpstandingRegarding.source(cards, approach)
+
+    positions =
+      Enum.map(
+        [
+          {"FOUR · FROM edge", outer_from},
+          {"TWO · FROM edge", inner_from},
+          {"Cross · center", center_x},
+          {"TWO · TOWARD edge", inner_toward},
+          {"FOUR · TOWARD edge", outer_toward}
+        ],
+        fn {office, offset} ->
+          native = add(center, [offset, 0, 0])
+
+          %{
+            office: office,
+            offset: offset,
+            native: native,
+            reciprocal: CardRelationings.point(native, "B")
+          }
+        end
+      )
+
+    %{
+      what_for: @what_for,
+      bar: instrument.bar,
+      eighth_seam: %{source: @eighth_source <> "#/frameAuthority", positions: positions},
+      regarding_from_here: instrument.from_here,
+      table: frame.finished_table,
+      cob_up_upon: stand,
+      out_about: get_in(proposal, ["receiving", "point"]),
+      optical_origins: %{
+        source: @eighth_source <> "#/body",
+        eye: optics["eye"],
+        pointing_purchase: optics["pointingPurchase"],
+        main_projectioning: optics["mainProjectioning"],
+        elevation: ConjointZero.signed_resolution()
+      },
+      tail: tail_regarding(road, proposal, preceding, acquired, optics["eye"])
+    }
+  end
+
+  defp tail_regarding(road, proposal, preceding, acquired, eye) do
+    authored = if road, do: HeadTailRegistration.read(proposal, road, preceding)
+    receiving = get_in(authored || %{}, ["receiving", "finite"])
+
+    purchasing_point =
+      case receiving do
+        %{"standing" => "finite comparative contact", "contact" => %{point: point}} -> point
+        _ -> nil
+      end
+
+    held_line = TwoArrows.held(if(acquired, do: preceding))
+    closing = TwoArrows.closing_read(proposal, held_line)
+    tail_pin = get_in(acquired || %{}, ["tail", "terminal"])
+
+    previous_eye =
+      if acquired,
+        do: get_in(preceding, ["reciprocalSuccession", "opticalPurchase", "eye", "origin"])
+
+    %{
+      native_eye_reference: eye,
+      held_tail: Map.take(ProjectioningManifold.prospective_tail(nil), ~w(source center edge)),
+      directed_prospect: if(authored, do: authored["tail"]),
+      point_of_purchasing: purchasing_point,
+      signed_purchase: get_in(authored || %{}, ["receiving", "signedTailPurchase"]),
+      held_line: held_line,
+      closing: closing,
+      acquired_pinning: tail_pin,
+      recorded_previous_eye: previous_eye,
+      recorded_tail_to_eye: if(tail_pin && previous_eye, do: sub(previous_eye, tail_pin)),
+      qualified_same_occasion_meeting: nil
     }
   end
 

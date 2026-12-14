@@ -89,21 +89,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointZero do
       lower: lower,
       upper: upper,
       paired_extent: paired_extent(helical, eye, light, point, chart),
-      signed_resolution: %{
-        sixth: "invariant SIXTH",
-        prepared: @pretend,
-        appointed_seventh: @seventh,
-        difference: @seventh - @pretend,
-        reciprocal: @pretend - @seventh,
-        material_head_confirmation: nil,
-        material_tail_pinning: nil
-      },
+      signed_resolution: signed_resolution(),
       directed_invariance: %{
         source: "CollarRegistration · ordered native XT TO XT, XT TOWARD YT and YT TOWARD XT",
         signed_relations: Map.take(collar || %{}, ~w(xtToXt xtTowardYt ytToXt)),
         originating_basis:
           Enum.map(hd(helical.stations).basis, &ClaspedSections.vector(&1, chart))
       }
+    }
+  end
+
+  def signed_resolution do
+    %{
+      sixth: "invariant SIXTH",
+      prepared: @pretend,
+      appointed_seventh: @seventh,
+      difference: @seventh - @pretend,
+      reciprocal: @pretend - @seventh,
+      material_head_confirmation: nil,
+      material_tail_pinning: nil
     }
   end
 

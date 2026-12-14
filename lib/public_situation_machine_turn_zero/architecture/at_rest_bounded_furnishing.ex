@@ -48,7 +48,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
 
     case mode do
       "gauge" ->
-        Map.put(context, :gauge, AtRestTableGauge.toy_read(from))
+        Map.put(context, :gauge, AtRestTableGauge.toy_read(from, instrument, cards))
 
       "tables" ->
         fill(
