@@ -1,0 +1,292 @@
+{
+  "entry": {
+    "commit": "e2827a22301127c1affa5bfde359e068fb779386",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-one-restep-pedal/entry.json"
+  },
+  "candidate": "f94126ed48652dfbabb020e48de2b269252ddc6f",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/gobbs-one-restep-pedal/entry.json",
+    "docs/architecture/inspectioning/README.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/README.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/one-restep-pedal-witness.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/one-restep-pedal.md"
+  ],
+  "executable": {
+    "commit": "b8cb832a808e053b00f9e023beaf6145c70887c7",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "f94126ed48652dfbabb020e48de2b269252ddc6f",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line. The supplemental source recovery preserves the existing registered geometry and authority."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references. The supplemental source recovery preserves the existing registered geometry and authority."
+    },
+    "CI-020": {
+      "standing": "held",
+      "account": "The Pedal and Ankle are recovered in held standing. The mounted lift and independent assent remain unissued."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle. The supplemental source recovery preserves the existing registered geometry and authority."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "Numerical transport stands while consequential loaded Collar deformation is held."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "The four signed Cloth purchases retain the computational witness and loaded limit."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession. The supplemental source recovery preserves the existing registered geometry and authority."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The differentiated incoming THROUGH and returning OVER ACROSS material courses. The supplemental source recovery preserves the existing registered geometry and authority."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE. The supplemental source recovery preserves the existing registered geometry and authority."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE. The supplemental source recovery preserves the existing registered geometry and authority."
+    },
+    "CI-081": {
+      "standing": "held",
+      "account": "The inherited six-extent office stands. The same-Pocketing authorized Pedal advance remains held."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision. The supplemental source recovery preserves the existing registered geometry and authority."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The held matching ROOMING and physical mounted refusal keep acquisition deliberately blocked."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing. The supplemental source recovery preserves the existing registered geometry and authority."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices. The supplemental source recovery preserves the existing registered geometry and authority."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "The distinct native Pan refusal and bounded Pedal-to-upper-Pan witness both remain in custody."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry. The supplemental source recovery preserves the existing registered geometry and authority."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB. The supplemental source recovery preserves the existing registered geometry and authority."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING. The supplemental source recovery preserves the existing registered geometry and authority."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Tail succession retains the ordered authored Line and Eye. The mounted projective successor remains held."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No service or preview was switched. Publish and verify the documentation and protected Gate by exact GitHub readback."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Bill Eighteenth’s exact current supplementary and AT REST Returns, prior Ankle commissioning and archived data were cross-read. Current findings are integrated into the causal Return.",
+      "evidence": {
+        "commit": "f94126ed48652dfbabb020e48de2b269252ddc6f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/one-restep-pedal.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "29 JavaScript and 16 ExUnit cases passed, plus exact historical Ankle comparison and signed gesture controls.",
+      "evidence": {
+        "commit": "f94126ed48652dfbabb020e48de2b269252ddc6f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/one-restep-pedal-witness.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "In a byte-identical isolated source build, three connected layouts retain the separate PRETEND refusal and exact Return. The ordinary authorized same-Pocketing material dispatch remains incomplete.",
+      "evidence": {
+        "commit": "f94126ed48652dfbabb020e48de2b269252ddc6f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/one-restep-pedal-witness.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The adopted register and native Pedal, Ankle and Pan sources retain their original identity and held boundaries.",
+      "evidence": {
+        "commit": "f94126ed48652dfbabb020e48de2b269252ddc6f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/one-restep-pedal-witness.json"
+      }
+    }
+  }
+}
