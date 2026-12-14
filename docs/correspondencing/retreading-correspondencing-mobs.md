@@ -6,6 +6,10 @@ Maintained record for **THIS ONE RE-STEPPING ROOM FOR CORRESPONDENCING MOBS** of
 
 **Human Appointmenting:** recover the highlights, not the entire archive, and smooth succession. This entrance is the first read for Correspondencing Mobs. It consolidates the existing December 3 inaugural rule (independent inspection of exact Engineering witnesses, no obligatory duplicate execution), December 10 compact repository-first furnishing, December 13 continuous succession and correction-through-resumption rules. The original separately appointed compact training document has not been located; this is a consolidation, not a claim of verbatim recovery.
 
+**December 14 — current conjoint Return:** [Bill Green the Eighteenth and Gobbs](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/140cab09314a810612d655a45ebaae4419e5406f/docs/correspondencing/bill-eighteenth-gobbs-conjoint-return-2026-12-14.md). Human delivery pending; Earline's separate addendum was delivered manually by the Human. Differentiated receiving Reservationing and material RE-STEP; XT TOWARD YT acquired Handle; signed hand remains open.
+
+**PRINT corrective check:** Before responding to PRINT, verify published commit, index and exact readback; return a compact summary and one copy-enabled exact commit-addressed URL. Full text only on express request. December 14 failure was application of existing training, not absence of authority. If publication or indexing fails, report the actual blocker, never substitute an unrequested full chat draft.
+
 ### First Lanterning — standing training
 
 - Read this entrance and the current Standing below before returning acceptance. Use the [protected morphology register](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/development/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md) as a targeted lookup for unfamiliar or suspect wording. Recover referent and grammatical office before normalizing transcription. Never guess a correction.
