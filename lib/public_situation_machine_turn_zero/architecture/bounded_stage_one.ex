@@ -128,7 +128,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.BoundedStageOne do
           b: Enum.map(shell.wedging_needle.needle.route, &chart(&1, "B"))
         },
         hold:
-          "UP UPON Needle needs signed support and contact. The right-of-Seat finite face, HALF HERE/HALF FOR HERE FROM OVER ACROSS FROM HERE and opened-phase UP OVER remain unregistered."
+          "UP UPON Needle needs signed support and contact. The right-of-Seat finite face, HALF FOR HERE and HALF FOR HERE FROM OVER ACROSS FROM HERE and opened-phase UP OVER remain unregistered."
       },
       phase: phase_registration(instrument, pocket),
       alongside: alongside(),

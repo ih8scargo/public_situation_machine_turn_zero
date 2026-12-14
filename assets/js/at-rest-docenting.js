@@ -300,6 +300,7 @@ export class AtRestDocenting {
     this.element("bearinging").textContent = archway
       ? `ZEROETH Bearinging · ${archway.zeroeth}${originating ? ` Signed FROM ${coordinate(originating)}.` : ""} ${archway.incoming ? `${archway.incoming.inscription} ${archway.incoming.receipt.bearing}° → ` : ""}${archway.outgoing.inscription} ${archway.outgoing.receipt.bearing}°.`
       : "ZEROETH Bearinging · originating ALONG THROUGH for the Human’s FROM Standing and toward its succeeding standing."
+    this.element("pointer").hidden = stop?.office !== "draft"
     const next = this.panel.querySelector('[data-docent="next"]')
     next.textContent = stop ? "NAV-STEP with the COB" : "Accompany the COB"
     next.disabled = !app.context || this.busy || this.index === localities.length - 1
