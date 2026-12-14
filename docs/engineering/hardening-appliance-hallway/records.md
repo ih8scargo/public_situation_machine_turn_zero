@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Eighteenth · [Geometry stabilization for Human Furnishing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/544e66f0faafae9a8a27d0d4b9c6965b0709c033/docs/engineering/hardening-appliance-hallway/bill-eighteenth-geometry-stabilization/README.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-geometry-stabilization/return.json)
+
 Bill Eighteenth · [One Continuing Bearinging Archway](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/87c81a64cd39e4ea5dae4c66d2a7aa9353351f76/docs/engineering/hardening-appliance-hallway/bill-eighteenth-geometry-stabilization/archway.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-geometry-archway/return.json)
 
 Bill Eighteenth · [ONE RE-STEP disposition and Projectioning witness](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/340da2dc08f817fb61526d3387e5a00c5b8fabc3/docs/engineering/hardening-appliance-hallway/bill-eighteenth-ready-to-pretend/README.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-ready-to-pretend-return/return.json)
