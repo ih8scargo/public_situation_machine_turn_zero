@@ -1,0 +1,13 @@
+# Gauge verification
+
+The source round is the published supplemental Return at `41775d604ecdc691cdd80c1fbcde42b638d13aa9`. The inherited executable and separate owner preview are at `1dc0fdf707dd51b071fc262f7cc29af160364da2`. The Gauge candidate is `d9555b76f79e4b74320baf1a946ec5a816c80028`. This witness runs at `/machine/at-rest` under the existing constitutional-succession profile in a separate synthetic Workshop, with a disposable database and Cabinet.
+
+The adopted register remains `constitutional-invariants/2026-12-12.1` with 145 identities, 14 adopted offices and 137 dependencies in the declared closure. The Gauge reads the established aperture and writer through their existing scope. The connected course uses the ordinary native Door, Groundward File, Toy Box, Table, reciprocal read and signed Return. Reproduce on the pinned executable with `test/browser/appliance_constitutional_succession.mjs`, the existing isolated AT REST launcher and configured Chromium. The browser evidence retains the scope of the prepared Tail and records no acquired PINNING.
+
+The older standalone Gauge sign remained hidden in this constitutional-succession fixture on both the inherited candidate and this build. The ordinary Table Regards → Toy Box Gauge path passed instead. The standalone sign check retains its recorded timeout and independent scope. The existing owner preview retains the previously published supplemental candidate.
+
+## Witnesses
+
+- The pinned build passed the connected ordinary course in Chromium at 1280 × 920, 390 × 844 touch and 844 × 390 touch. The read kept the ordered registers, finite Bar, one document and aperture, and exact reciprocal and nested Gauge Return.
+- The authored Road read preserved the signed purchase and directed Tail prospect. The existing Two Arrows held and closing reads report the missing originating Tail ray and mounted frame. The connected fixture records no previous Eye, acquired PINNING or qualified same-occasion meeting. [Browser evidence](browser.json)
+- The operative build compiled with warnings treated as errors. The round preflight retained the adopted register and declared 137 dependencies.

@@ -1,0 +1,884 @@
+{
+  "executable": "d9555b76f79e4b74320baf1a946ec5a816c80028",
+  "route": "/machine/at-rest",
+  "profile": "constitutional-succession",
+  "fixture": "Isolated synthetic Workshop, database and Cabinet",
+  "ordinary": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "doorInput": "pointer",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "gaugeRegisters": [
+        {
+          "native": [
+            1,
+            2.4,
+            -1
+          ],
+          "offset": -2,
+          "office": "FOUR · FROM edge",
+          "reciprocal": [
+            4,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "native": [
+            2,
+            2.4,
+            -1
+          ],
+          "offset": -1,
+          "office": "TWO · FROM edge",
+          "reciprocal": [
+            5,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "native": [
+            3,
+            2.4,
+            -1
+          ],
+          "offset": 0,
+          "office": "Cross · center",
+          "reciprocal": [
+            6,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "native": [
+            4,
+            2.4,
+            -1
+          ],
+          "offset": 1,
+          "office": "TWO · TOWARD edge",
+          "reciprocal": [
+            7,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "native": [
+            5,
+            2.4,
+            -1
+          ],
+          "offset": 2,
+          "office": "FOUR · TOWARD edge",
+          "reciprocal": [
+            8,
+            4.02,
+            -2
+          ]
+        }
+      ],
+      "gaugeBar": {
+        "id": "transverse-bar",
+        "source": "Computatorium.reference/0 · bar",
+        "endpoints": [
+          [
+            1.8,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            4.2,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "center": [
+          3,
+          1.0999999999999999,
+          -1
+        ]
+      },
+      "gaugeOpticalOrigins": {
+        "source": "docs/architecture/constitutional-invariants/eighth-geometry-expectations.json#/body",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "elevation": {
+          "prepared": 45,
+          "difference": -9.735610317000003,
+          "reciprocal": 9.735610317000003,
+          "sixth": "invariant SIXTH",
+          "appointed_seventh": 35.264389683,
+          "material_head_confirmation": null,
+          "material_tail_pinning": null
+        },
+        "main_projectioning": [
+          3,
+          3.63,
+          -1
+        ],
+        "pointing_purchase": [
+          3,
+          1.63,
+          -2.5
+        ]
+      },
+      "authoredGaugeTail": {
+        "closing": {
+          "comparativeEnd": null,
+          "comparison": {
+            "A": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            },
+            "B": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            }
+          },
+          "end": null,
+          "line": {
+            "chart": "native A",
+            "domain": [
+              0,
+              1
+            ],
+            "from": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "source": "ProjectioningManifold.receiving/4 · materialTowardHERE",
+            "toward": [
+              3,
+              2.4,
+              -3
+            ]
+          },
+          "office": "YT TOWARD YT FROM THERE · Landinging DOWN",
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "signedComparativePurchase": null,
+          "standing": "held"
+        },
+        "acquired_pinning": null,
+        "directed_prospect": {
+          "charts": {
+            "A": {
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "direction": [
+                0.5840137749657793,
+                -0.7988198016367786,
+                0.1442734735257944
+              ],
+              "from": [
+                3.9477805441948335,
+                1.9215560648179282,
+                -2.1028007551440044
+              ],
+              "point": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ]
+            },
+            "B": {
+              "axis": [
+                0,
+                0,
+                -1
+              ],
+              "direction": [
+                0.5840137749657792,
+                0.14427347352579467,
+                0.7988198016367787
+              ],
+              "from": [
+                6.947780544194833,
+                2.917199244855995,
+                -1.5215560648179283
+              ],
+              "point": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ]
+            }
+          },
+          "direction": [
+            0.5840137749657793,
+            -0.7988198016367786,
+            0.1442734735257944
+          ],
+          "from": [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "precedingBendDegrees": 15.969717576977434
+        },
+        "held_line": {
+          "direction": null,
+          "landmark": [
+            3,
+            2.4,
+            -1
+          ],
+          "origin": null,
+          "predecessor": null,
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "source": "ProjectioningManifold.prospective_tail/1 · reliable HERE"
+        },
+        "held_tail": {
+          "center": [
+            3,
+            2.4,
+            -1
+          ],
+          "edge": [
+            [
+              2.94,
+              2.4,
+              -1
+            ],
+            [
+              3.06,
+              2.4,
+              -1
+            ]
+          ],
+          "source": "room-ribbon:1"
+        },
+        "native_eye_reference": [
+          3,
+          1.63,
+          -3
+        ],
+        "point_of_purchasing": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "qualified_same_occasion_meeting": null,
+        "recorded_previous_eye": null,
+        "recorded_tail_to_eye": null,
+        "signed_purchase": {
+          "A": 115.29758038113451,
+          "B": 115.29758038113451
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "doorInput": "Enter",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "gaugeRegisters": [
+        {
+          "native": [
+            1,
+            2.4,
+            -1
+          ],
+          "offset": -2,
+          "office": "FOUR · FROM edge",
+          "reciprocal": [
+            4,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "native": [
+            2,
+            2.4,
+            -1
+          ],
+          "offset": -1,
+          "office": "TWO · FROM edge",
+          "reciprocal": [
+            5,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "native": [
+            3,
+            2.4,
+            -1
+          ],
+          "offset": 0,
+          "office": "Cross · center",
+          "reciprocal": [
+            6,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "native": [
+            4,
+            2.4,
+            -1
+          ],
+          "offset": 1,
+          "office": "TWO · TOWARD edge",
+          "reciprocal": [
+            7,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "native": [
+            5,
+            2.4,
+            -1
+          ],
+          "offset": 2,
+          "office": "FOUR · TOWARD edge",
+          "reciprocal": [
+            8,
+            4.02,
+            -2
+          ]
+        }
+      ],
+      "gaugeBar": {
+        "id": "transverse-bar",
+        "source": "Computatorium.reference/0 · bar",
+        "endpoints": [
+          [
+            1.8,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            4.2,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "center": [
+          3,
+          1.0999999999999999,
+          -1
+        ]
+      },
+      "gaugeOpticalOrigins": {
+        "source": "docs/architecture/constitutional-invariants/eighth-geometry-expectations.json#/body",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "elevation": {
+          "prepared": 45,
+          "difference": -9.735610317000003,
+          "reciprocal": 9.735610317000003,
+          "sixth": "invariant SIXTH",
+          "appointed_seventh": 35.264389683,
+          "material_head_confirmation": null,
+          "material_tail_pinning": null
+        },
+        "main_projectioning": [
+          3,
+          3.63,
+          -1
+        ],
+        "pointing_purchase": [
+          3,
+          1.63,
+          -2.5
+        ]
+      },
+      "authoredGaugeTail": {
+        "closing": {
+          "comparativeEnd": null,
+          "comparison": {
+            "A": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            },
+            "B": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            }
+          },
+          "end": null,
+          "line": {
+            "chart": "native A",
+            "domain": [
+              0,
+              1
+            ],
+            "from": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "source": "ProjectioningManifold.receiving/4 · materialTowardHERE",
+            "toward": [
+              3,
+              2.4,
+              -3
+            ]
+          },
+          "office": "YT TOWARD YT FROM THERE · Landinging DOWN",
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "signedComparativePurchase": null,
+          "standing": "held"
+        },
+        "acquired_pinning": null,
+        "directed_prospect": {
+          "charts": {
+            "A": {
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "direction": [
+                0.5840137749657793,
+                -0.7988198016367786,
+                0.1442734735257944
+              ],
+              "from": [
+                3.9477805441948335,
+                1.9215560648179282,
+                -2.1028007551440044
+              ],
+              "point": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ]
+            },
+            "B": {
+              "axis": [
+                0,
+                0,
+                -1
+              ],
+              "direction": [
+                0.5840137749657792,
+                0.14427347352579467,
+                0.7988198016367787
+              ],
+              "from": [
+                6.947780544194833,
+                2.917199244855995,
+                -1.5215560648179283
+              ],
+              "point": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ]
+            }
+          },
+          "direction": [
+            0.5840137749657793,
+            -0.7988198016367786,
+            0.1442734735257944
+          ],
+          "from": [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "precedingBendDegrees": 15.969717576977434
+        },
+        "held_line": {
+          "direction": null,
+          "landmark": [
+            3,
+            2.4,
+            -1
+          ],
+          "origin": null,
+          "predecessor": null,
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "source": "ProjectioningManifold.prospective_tail/1 · reliable HERE"
+        },
+        "held_tail": {
+          "center": [
+            3,
+            2.4,
+            -1
+          ],
+          "edge": [
+            [
+              2.94,
+              2.4,
+              -1
+            ],
+            [
+              3.06,
+              2.4,
+              -1
+            ]
+          ],
+          "source": "room-ribbon:1"
+        },
+        "native_eye_reference": [
+          3,
+          1.63,
+          -3
+        ],
+        "point_of_purchasing": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "qualified_same_occasion_meeting": null,
+        "recorded_previous_eye": null,
+        "recorded_tail_to_eye": null,
+        "signed_purchase": {
+          "A": 115.29758038113451,
+          "B": 115.29758038113451
+        }
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "doorInput": "Space",
+      "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "gaugeRegisters": [
+        {
+          "native": [
+            1,
+            2.4,
+            -1
+          ],
+          "offset": -2,
+          "office": "FOUR · FROM edge",
+          "reciprocal": [
+            4,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "native": [
+            2,
+            2.4,
+            -1
+          ],
+          "offset": -1,
+          "office": "TWO · FROM edge",
+          "reciprocal": [
+            5,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "native": [
+            3,
+            2.4,
+            -1
+          ],
+          "offset": 0,
+          "office": "Cross · center",
+          "reciprocal": [
+            6,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "native": [
+            4,
+            2.4,
+            -1
+          ],
+          "offset": 1,
+          "office": "TWO · TOWARD edge",
+          "reciprocal": [
+            7,
+            4.02,
+            -2
+          ]
+        },
+        {
+          "native": [
+            5,
+            2.4,
+            -1
+          ],
+          "offset": 2,
+          "office": "FOUR · TOWARD edge",
+          "reciprocal": [
+            8,
+            4.02,
+            -2
+          ]
+        }
+      ],
+      "gaugeBar": {
+        "id": "transverse-bar",
+        "source": "Computatorium.reference/0 · bar",
+        "endpoints": [
+          [
+            1.8,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            4.2,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "center": [
+          3,
+          1.0999999999999999,
+          -1
+        ]
+      },
+      "gaugeOpticalOrigins": {
+        "source": "docs/architecture/constitutional-invariants/eighth-geometry-expectations.json#/body",
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "elevation": {
+          "prepared": 45,
+          "difference": -9.735610317000003,
+          "reciprocal": 9.735610317000003,
+          "sixth": "invariant SIXTH",
+          "appointed_seventh": 35.264389683,
+          "material_head_confirmation": null,
+          "material_tail_pinning": null
+        },
+        "main_projectioning": [
+          3,
+          3.63,
+          -1
+        ],
+        "pointing_purchase": [
+          3,
+          1.63,
+          -2.5
+        ]
+      },
+      "authoredGaugeTail": {
+        "closing": {
+          "comparativeEnd": null,
+          "comparison": {
+            "A": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            },
+            "B": {
+              "parameters": null,
+              "point": null,
+              "refusal": "An exact directed source is unavailable.",
+              "residual": null
+            }
+          },
+          "end": null,
+          "line": {
+            "chart": "native A",
+            "domain": [
+              0,
+              1
+            ],
+            "from": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "source": "ProjectioningManifold.receiving/4 · materialTowardHERE",
+            "toward": [
+              3,
+              2.4,
+              -3
+            ]
+          },
+          "office": "YT TOWARD YT FROM THERE · Landinging DOWN",
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "signedComparativePurchase": null,
+          "standing": "held"
+        },
+        "acquired_pinning": null,
+        "directed_prospect": {
+          "charts": {
+            "A": {
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "direction": [
+                0.5840137749657793,
+                -0.7988198016367786,
+                0.1442734735257944
+              ],
+              "from": [
+                3.9477805441948335,
+                1.9215560648179282,
+                -2.1028007551440044
+              ],
+              "point": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ]
+            },
+            "B": {
+              "axis": [
+                0,
+                0,
+                -1
+              ],
+              "direction": [
+                0.5840137749657792,
+                0.14427347352579467,
+                0.7988198016367787
+              ],
+              "from": [
+                6.947780544194833,
+                2.917199244855995,
+                -1.5215560648179283
+              ],
+              "point": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ]
+            }
+          },
+          "direction": [
+            0.5840137749657793,
+            -0.7988198016367786,
+            0.1442734735257944
+          ],
+          "from": [
+            3.9477805441948335,
+            1.9215560648179282,
+            -2.1028007551440044
+          ],
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "precedingBendDegrees": 15.969717576977434
+        },
+        "held_line": {
+          "direction": null,
+          "landmark": [
+            3,
+            2.4,
+            -1
+          ],
+          "origin": null,
+          "predecessor": null,
+          "refusal": "The exact originating Tail ray and its mounted frame are unregistered.",
+          "source": "ProjectioningManifold.prospective_tail/1 · reliable HERE"
+        },
+        "held_tail": {
+          "center": [
+            3,
+            2.4,
+            -1
+          ],
+          "edge": [
+            [
+              2.94,
+              2.4,
+              -1
+            ],
+            [
+              3.06,
+              2.4,
+              -1
+            ]
+          ],
+          "source": "room-ribbon:1"
+        },
+        "native_eye_reference": [
+          3,
+          1.63,
+          -3
+        ],
+        "point_of_purchasing": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "qualified_same_occasion_meeting": null,
+        "recorded_previous_eye": null,
+        "recorded_tail_to_eye": null,
+        "signed_purchase": {
+          "A": 115.29758038113451,
+          "B": 115.29758038113451
+        }
+      }
+    }
+  ],
+  "legacyStandalone": {
+    "check": "test/browser/thirtieth_table_gauge.mjs",
+    "result": "timeout on inherited and Gauge executables",
+    "inherited": "1dc0fdf707dd51b071fc262f7cc29af160364da2",
+    "observation": "The selector #at-rest-current[data-source=\"gauge\"] resolved to a hidden element under this profile."
+  }
+}

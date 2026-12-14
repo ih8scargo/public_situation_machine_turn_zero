@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Oscillationing Airiness Gauge](../../engineering/hardening-appliance-hallway/gobbs-airiness-gauge/README.md) furnishes the native ON-ON Bar's WHAT-FOR, five ordered EIGHTH S-E-A-M registers and the source-bound Tail comparison through the ordinary Toy Box and Table Regards. [Verification](../../engineering/hardening-appliance-hallway/gobbs-airiness-gauge/verification.md)
+
 [Gobbs · Thirty-Third supplemental embodied Constructioning](../../engineering/hardening-appliance-hallway/gobbs-embodied-supplemental/README.md) furnishes the signed optical origins, source-bound authored Stringing and proposed UPSTANDING Inscriptionings beside their native NINTH cues. [Verification](../../engineering/hardening-appliance-hallway/gobbs-embodied-supplemental/verification.md)
 
 [Gobbs · Embodied Groundward-to-Table Constructioning](../../engineering/hardening-appliance-hallway/gobbs-embodied-furnishing/README.md) furnishes the signed ordinary succession, incorporates Bill Eighteenth and Earline’s warrant dispositions, and records the isolated candidate and held physical work. [Verification](../../engineering/hardening-appliance-hallway/gobbs-embodied-furnishing/verification.md)
