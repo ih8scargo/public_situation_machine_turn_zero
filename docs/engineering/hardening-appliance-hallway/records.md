@@ -8,6 +8,8 @@ For Bill Green the Eighteenth, Gobbs and participants Coming Aboard, start with 
 
 The [independent HEEx and LiveView efficiency Return](../../architecture/inspectioning/earline-next-standing/heex-efficiency.md) gives the exact ordinary Card transfer measurements and the boundaries for source and signed-fragment reuse.
 
+For the same route, the [nine-Surfacing Storybooking and Toy Box Return](../../architecture/inspectioning/earline-next-standing/continuing-storybooking.md) files the native localities, the precise next Constructioning and Qualificationing toward Gobbs, and each held or proposed Inscriptioning.
+
 ## Authority and Fitment at entry
 
 From the repository root:

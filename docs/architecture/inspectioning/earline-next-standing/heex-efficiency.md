@@ -39,5 +39,5 @@ The earlier isolated performance run measured median **0.213 ms** for the author
 [three]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb64afe4789287271ce34316d3e68a94aafea95a/assets/js/at-rest-aperture.js#L794-L814
 [paper]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb64afe4789287271ce34316d3e68a94aafea95a/assets/js/at-rest-table-plane.js#L54-L88
 [controls]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fb64afe4789287271ce34316d3e68a94aafea95a/lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex
-[performance]: ../earline-recursive-pocketing/performance.md
+[performance]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/365c80cdde47590bc5d3c737e64c9b591a4baa5d/docs/architecture/inspectioning/earline-recursive-pocketing/performance.md
 [gauge]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7a987ff11877b26314f008c8eefc2ebb670946d8/docs/engineering/hardening-appliance-hallway/gobbs-airiness-gauge/verification.md
