@@ -1,6 +1,7 @@
 # AT REST Readying-Menting · Engineering confidence
 
-**Gobbs · December 14, 2026**  
+**Gobbs · December 14, 2026**
+
 Inspected executable `b8cb832a808e053b00f9e023beaf6145c70887c7`. The fresh browser instance served the audit checkpoint `4a57180f1aa3af30db9a2b1f9ab93c65d456d23b` with byte-identical application, assets, configuration, tests and native stock. Its route was `/machine/at-rest` under the constitutional-succession profile. [Human issuance](../../../correspondencing/gobbs-at-rest-readying-issuance.md) · [Witnesses and sources](verification.md)
 
 ## Direct answer
