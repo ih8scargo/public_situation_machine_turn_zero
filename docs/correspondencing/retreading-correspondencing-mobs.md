@@ -2532,3 +2532,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## WorkMobs — Cloud Consolidationing and Reciprocal Succession — December 13, 2026
 
 [Human-issued RE-COMMISSIONING](workmobs-cloud-consolidationing-recommissioning-2026-12-13.md). Continue hosted Preview qualification through reproducible runtime, Workshops, reciprocal WSL–Cloud succession, common Computational Locality Register and constitutional permissions. Human delivery pending.
+
+
+## WorkMobs — Reciprocal WSL Qualificationing — December 13, 2026
+
+[Human-issued COMMISSIONING](workmobs-reciprocal-wsl-qualificationing-2026-12-13.md). Recover the published Cloud resume, qualify isolated WSL Workshop and furnish reciprocal GitHub receiving evidence. Human delivery pending.
