@@ -50,3 +50,7 @@ node docs/engineering/hardening-appliance-hallway/check.mjs range <review-base-s
 ```
 
 The named origin job runs the range check from the reviewed base. Any appliance source, launch, asset, or test change in that range requires a ready Return. The changed source is checked against the executable and must remain byte-identical through the Return commit. A held Return can be inspected with the direct `return` command. For a docs-only range, the standing Register check suffices. The structural check has no service credentials and makes no network requests. A committed witness records a result for an independent reviewer to reproduce. Displacement authority, browser evidence, historical assertions and actual Human acceptance retain independent custody.
+
+## Continuing Gobbs commissioning
+
+- [READY TO PRETEND WITH — isolated ordinary RE-STEP and preceding Eye interim Return](gobbs-recommissioned-readying/recovery.md)
