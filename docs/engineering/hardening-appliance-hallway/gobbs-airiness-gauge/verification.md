@@ -11,3 +11,7 @@ The older standalone Gauge sign remained hidden in this constitutional-successio
 - The pinned build passed the connected ordinary course in Chromium at 1280 × 920, 390 × 844 touch and 844 × 390 touch. The read kept the ordered registers, finite Bar, one document and aperture, and exact reciprocal and nested Gauge Return.
 - The authored Road read preserved the signed purchase and directed Tail prospect. The existing Two Arrows held and closing reads report the missing originating Tail ray and mounted frame. The connected fixture records no previous Eye, acquired PINNING or qualified same-occasion meeting. [Browser evidence](browser.json)
 - The operative build compiled with warnings treated as errors. The round preflight retained the adopted register and declared 137 dependencies.
+
+## In-memory optical receipt witness
+
+A synthetic receipt built with the existing Card Motor and the same fixture course as `two_arrows_test.exs` retained the preceding Eye at `[2.9726239686179596, 1.63, -3.0021545403958507]` and recorded the Tail at `[4.122941681389546, 1.65, -2.0037058766619062]`. The Gauge read the Eye from that receipt's optical purchase and returned the signed Tail-to-Eye difference `[-1.150317712771586, -0.020000000000000018, -0.9984486637339445]`. The synthetic record leaves the qualified same-occasion meeting empty. The witness ran in memory without starting the application or filing a TURN.
