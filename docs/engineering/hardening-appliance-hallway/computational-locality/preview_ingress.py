@@ -83,6 +83,8 @@ async def forward(request):
     if request.method not in {"GET", "HEAD"}:
         raise web.HTTPMethodNotAllowed(request.method, ["GET", "HEAD"])
     path = request.path
+    if any(segment in {".", ".."} for segment in path.split("/")):
+        raise web.HTTPNotFound()
     headers = {}
     if COOKIE in request.cookies:
         headers["Cookie"] = COOKIE + "=" + request.cookies[COOKIE]

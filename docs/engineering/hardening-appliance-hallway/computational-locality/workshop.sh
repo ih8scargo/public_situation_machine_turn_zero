@@ -62,6 +62,8 @@ prepare() {
   fi
   if ! git -C "$repo" cat-file -e "$revision^{commit}" 2>/dev/null; then
     git -C "$repo" fetch --no-tags --depth=1 origin "$revision"
+  fi
+  if ! git -C "$repo" rev-parse --verify HEAD >/dev/null 2>&1; then
     git -C "$repo" switch --detach "$revision"
   fi
   validate_repo
