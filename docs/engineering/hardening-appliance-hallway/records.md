@@ -62,3 +62,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Taking the Seat BY-WAY-OF PUFFING — Human Recovery toward Bill and Earline](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2b1248646946c010f0e96e5d34d2d7a76c18eb71/docs/correspondencing/gobbs-taking-the-seat-by-way-of-puffing.md)
 
 - [COB DOCENTING — completed exact-build verification](gobbs-cob-docenting/verification.json)
+
+- [Groundward UPSTANDING — conjoint plate and native material course](gobbs-groundward-upstanding/README.md)
+
+- [Weaving, PINNING and RE-SOUNDING — Human’s continuing addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/686e3f6207386ecbf9008106e1edee3f9e0aa760/docs/correspondencing/gobbs-thirty-third-weaving-resounding-addendum-2026-12-14.md)

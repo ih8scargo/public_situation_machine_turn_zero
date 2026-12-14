@@ -33,3 +33,7 @@ The /01 TERM 1 Pointer reuses the existing signed Tenth projection and chart cap
 | Filed Camera, Eye, Light and recovered Wall | The complete elected finite Glass–Column–Cross–FIVE receiver, same-source carried Lanterning and loaded Wall support remain open. |
 
 The ordinary installed Appliance, Cabinet and owner preview retain custody. Consequential release, occupied passage, bodily Landinging, internal RE-SOUNDING, Registry succession, production cutover and final Human Furnishing acceptance remain held.
+
+## Exact candidate verification
+
+Executable `8241a654f995724f8d6a2b339176689e89524588`. The isolated desktop passed through all nine ordinary native Stops, including the Groundward plate, a retained ROOMING/02 election, a refused stale source, exact Return, authenticated reconnect and the authored material receipt. This checkpoint verifies desktop. Other current viewport witnesses remain pending. Complete exact-candidate precommit standing is **pending**. [Verification ledger](verification.json)
