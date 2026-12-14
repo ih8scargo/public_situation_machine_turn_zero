@@ -1,0 +1,301 @@
+import assert from "node:assert/strict"
+import {writeFile} from "node:fs/promises"
+
+// Based on the prior ordinary driver and Gobbs's signed Cage comparison.
+const standing = "fb64afe4789287271ce34316d3e68a94aafea95a"
+const candidate = "790be0a3a409ccebddd5dd52e3292fa718c35340"
+const inheritedCover = ["at-rest-cob-action", "at-rest-source-detail", "at-rest-office"]
+const machine = new URL(process.env.PSM_BROWSER_MACHINE_URL ?? "http://127.0.0.1:14557/machine/at-rest")
+assert.equal(machine.hostname, "127.0.0.1", "Use the private loopback candidate")
+assert.equal(machine.pathname, "/machine/at-rest")
+const origin = machine.origin
+const build = process.env.THIRTIETH_EXPECT_BUILD
+assert.ok([standing, candidate].includes(build), "Supply the appointed comparison build")
+const geometry = "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+const [output] = process.argv.slice(2)
+assert.ok(output, "Supply the path for the browser witness JSON")
+assert.equal((await (await fetch(origin + "/machine/status")).text()).trim(), "PSM private appliance " + build)
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT ?? "playwright")
+const browser = await chromium.launch({
+  executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
+})
+
+const allowed = (event, data) => {
+  switch (event) {
+    case "at-rest-context":
+      return Object.keys(data).length === 0 || (data.restore === "ninth-perch" &&
+        Object.keys(data).every(key => ["restore", "source", "scope", "geometry_revision", "receiver_revision"].includes(key)))
+    case "at-rest-conjoint":
+      return ["elect", "A", "B", "return", "inscriptioning"].includes(data.action)
+    default:
+      return false
+  }
+}
+
+async function ordinary(width, height, touch, layout) {
+  const context = await browser.newContext({viewport: {width, height}, hasTouch: touch, reducedMotion: "reduce"})
+  const refusedEvents = []
+  const observed = []
+  try {
+    await context.route("**/*", route => {
+      const request = route.request()
+      if (new URL(request.url()).origin === origin && ["GET", "HEAD"].includes(request.method())) {
+        return route.continue()
+      }
+      refusedEvents.push(request.method())
+      return route.abort()
+    })
+    await context.routeWebSocket("**/live/websocket*", socket => {
+      const server = socket.connectToServer()
+      socket.onMessage(message => {
+        const frame = JSON.parse(String(message))
+        if (frame[3] === "event") {
+          const {event, value} = frame[4]
+          if (!allowed(event, value)) {
+            refusedEvents.push(event)
+            return
+          }
+          observed.push(event)
+        }
+        server.send(message)
+      })
+      server.onMessage(message => socket.send(message))
+    })
+
+    const page = await context.newPage()
+    page.setDefaultTimeout(12000)
+    const node = suffix => page.locator("#at-rest-" + suffix)
+    const use = locator => touch ? locator.tap() : locator.press("Enter")
+    const summary = part => part.locator(":scope > summary")
+    const hook = (fn, arg) => node("hook").evaluate(fn, arg)
+    const errors = []
+    let stage = "initial"
+    page.on("pageerror", error => errors.push({stage, message: error.message,
+      frame: error.stack.split("\n").find(line => line.includes("Aperture.standingMark")) ?? null}))
+
+    assert.equal((await page.goto(origin + "/machine/at-rest")).status(), 200)
+    await page.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
+    assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
+    const state = () => hook(el => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      return new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve({
+        pose: JSON.parse(app.aperture.dataset.view), standing: app.context.standing,
+        geometry: app.context.geometry_revision, native: app.context.native_iii
+      }))))
+    })
+    const entry = await state()
+    assert.equal(entry.geometry, geometry)
+    assert.equal(await page.locator("#at-rest-aperture canvas").count(), 1)
+    await hook(el => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      app.sendPreference("at-rest-context", {restore: "ninth-perch", source: app.things.get("ninth-perch").source},
+        reply => app.acceptReply(reply))
+    })
+    await page.locator('#at-rest-aperture[data-selected="ninth-perch"]').waitFor()
+    const perch = await state()
+
+    stage = "NINTH A/B"
+    const conjoint = node("conjoint")
+    const action = name => conjoint.locator(`[data-conjoint-action="${name}"]`)
+    const read = async chart => {
+      return page.waitForFunction(chart => {
+        const panel = document.querySelector("#at-rest-conjoint")
+        const body = panel?.querySelector("[data-conjoint-measures]")?.textContent
+        return panel?.dataset.chart === chart && body ? JSON.parse(body) : false
+      }, chart).then(handle => handle.jsonValue())
+    }
+    await use(summary(conjoint))
+    try {
+      await conjoint.and(page.locator('[data-chart="A"]')).waitFor()
+    } catch (error) {
+      console.error(JSON.stringify({observed, refusedEvents, errors,
+        result: await conjoint.evaluate(panel => ({
+          open: panel.open, chart: panel.dataset.chart, status: panel.querySelector("[data-conjoint-status]").textContent
+        }))
+      }))
+      throw error
+    }
+    assert.equal(await conjoint.locator("[data-conjoint-measures]").textContent(), "")
+    const evidence = conjoint.locator("details").filter({
+      has: page.getByText("Signed sources and acquired Standing", {exact: true})
+    })
+    await use(summary(evidence))
+    const a = await read("A")
+    await use(action("B"))
+    const b = await read("B")
+    for (const chart of [a, b]) {
+      assert.equal(chart.ray_line.regarding.hit.inside, true)
+      assert.equal(chart.ray_line.projectioning.hit.inside, false)
+    }
+    assert.deepEqual(a.groundward, b.groundward)
+    assert.deepEqual(a.material, b.material)
+    assert.equal(a.phase.pending.opened, false)
+    assert.equal(a.computing.real_real.point, null)
+    const district = conjoint.locator("[data-conjoint-localities]")
+    await use(summary(district))
+    await district.locator("[data-locality-binding]").getByText(/authorized Groundward File/).waitFor()
+    const there = district.locator('[data-locality-id="there"]')
+    await use(there)
+    await district.locator("[data-locality-witness]").getByText(/BY ONE EXTENT.*35\.264389683/).waitFor()
+    const cages = district.locator("[data-native-cages]")
+    const sourceLabels = [
+      "17 · O · SITUATION", "18 · N · SITUATION", "19 · M · MACHINE"
+    ]
+    const cageStatus = cages.locator("[data-native-cage-witness]")
+    const select = index => cages.locator(`[data-cage-id="inscription-letter-${index}"]`)
+    const step = direction => cages.locator(`[data-cage-step="${direction}"]`)
+    const bEntry = await state()
+
+    stage = "Prepared Letter-Cage"
+    await use(summary(cages))
+    assert.deepEqual(await cages.locator("[data-cage-id]").allTextContents(), sourceLabels)
+    await use(select(18))
+    await cageStatus.getByText(/N · SITUATION.*View B/).waitFor()
+    await page.waitForFunction(prior =>
+      document.querySelector("#at-rest-aperture").dataset.view !== prior, JSON.stringify(bEntry.pose))
+    await node("canvas").scrollIntoViewIfNeeded()
+    await state()
+    const checkCenter = async index => {
+      const id = `inscription-letter-${index}`
+      const label = sourceLabels[index - 17].split(" · ").slice(1).join(" · ")
+      const center = await hook((el, id) => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const group = app.conjointRegard.cageLayer
+        const subject = group.children.find(part => part.userData.cage === id)
+        const projected = subject.getWorldPosition(subject.position.clone()).project(app.camera)
+        const box = app.canvas.getBoundingClientRect()
+        const x = box.left + (projected.x + 1) * box.width / 2
+        const y = box.top + (1 - projected.y) * box.height / 2
+        const target = document.elementFromPoint(x, y)
+        const ray = new app.ray.constructor()
+        ray.setFromCamera(projected, app.camera)
+        const [hit] = ray.intersectObjects(group.children.filter(part => part.isMesh), false)
+        const occluded = hit && ray.intersectObjects(app.opaqueParts, false)
+          .some(solid => solid.object.parent.visible && solid.distance < hit.distance - .001)
+        return {x, y, hit: hit?.object.userData.cage ?? null, occluded: Boolean(occluded),
+          target: target?.id || target?.className || null}
+      }, id)
+      if (build === standing) return {id, ...center}
+      const context = `${width}×${height} · ${id} · ${JSON.stringify(center)}`
+      assert.equal(center.target, "at-rest-canvas", context)
+      assert.equal(center.hit, id, context)
+      assert.equal(center.occluded, false, context)
+      const beforePick = await state()
+      await summary(cages).evaluate(element => element.focus({preventScroll: true}))
+      await input(center)
+      await page.waitForFunction(id => document.activeElement?.dataset.cageId === id, id)
+      await cageStatus.getByText(new RegExp(`${label}.*${id}.*View B.*signed transverse offset`)).waitFor()
+      assert.deepEqual(await state(), beforePick)
+      return {id, ...center, focus: true, signed: await cageStatus.textContent()}
+    }
+    const input = center => touch ? page.touchscreen.tap(center.x, center.y) : page.mouse.click(center.x, center.y)
+    const n18 = await checkCenter(18)
+    if (build === standing) assert.equal(n18.target, inheritedCover[layout])
+    await use(step(1))
+    await cageStatus.getByText(/M · MACHINE.*View B/).waitFor()
+    await node("canvas").scrollIntoViewIfNeeded()
+    await state()
+    const m19 = await checkCenter(19)
+    await use(step(-1))
+    await cageStatus.getByText(/N · SITUATION.*View B/).waitFor()
+    await use(step(-1))
+    await cageStatus.getByText(/O · SITUATION.*View B/).waitFor()
+    await node("canvas").scrollIntoViewIfNeeded()
+    await state()
+    const o17 = await checkCenter(17)
+    let foreground = null
+    if (build === candidate) {
+      const before = await state()
+      const signedBefore = await cageStatus.textContent()
+      await summary(cages).evaluate(element => element.focus({preventScroll: true}))
+      // Add a synthetic solid only to the foreground list consumed by ordinary input.
+      // Wrap the native picker to observe the result of the actual click or tap.
+      await hook((el, id) => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const regard = app.conjointRegard
+        const group = regard.cageLayer
+        const subject = group.children.find(part => part.userData.cage === id)
+        const control = new group.constructor()
+        const originalPick = regard.pickCage
+        const calls = []
+        const solid = subject.clone()
+        solid.position.copy(subject.getWorldPosition(subject.position.clone()))
+          .lerp(app.camera.position, .2)
+        control.add(solid)
+        control.updateMatrixWorld(true)
+        app.opaqueParts.push(solid)
+        regard.pickCage = function (...args) {
+          const picked = originalPick.apply(this, args)
+          calls.push(picked)
+          return picked
+        }
+        el.earlineProbe = () => {
+          app.opaqueParts.splice(app.opaqueParts.indexOf(solid), 1)
+          regard.pickCage = originalPick
+          delete el.earlineProbe
+          return calls
+        }
+      }, o17.id)
+      let calls
+      try {
+        await input(o17)
+        await state()
+      } finally {
+        calls = await hook(el => el.earlineProbe())
+      }
+      foreground = {
+        pickerCalls: calls,
+        signedReadingRetained: signedBefore === await cageStatus.textContent(),
+        poseRetained: JSON.stringify(before.pose) === JSON.stringify((await state()).pose),
+        cageFocusGranted: await select(17).evaluate(element => document.activeElement === element),
+        activeElement: await page.evaluate(() => document.activeElement?.id || document.activeElement?.tagName)
+      }
+      assert.deepEqual(foreground.pickerCalls, [false])
+      assert.equal(foreground.signedReadingRetained, true)
+      assert.equal(foreground.poseRetained, true)
+      assert.equal(foreground.cageFocusGranted, false)
+    }
+    await use(summary(cages))
+    assert.deepEqual(await state(), bEntry)
+    await use(action("A"))
+    assert.deepEqual(await read("A"), a)
+    await use(action("return"))
+    await conjoint.and(page.locator(":not([open])")).waitFor()
+    assert.deepEqual(await state(), perch)
+    assert.equal(await summary(conjoint).evaluate(el => el === document.activeElement), true)
+    assert.deepEqual(refusedEvents, [])
+    assert.deepEqual(errors, [])
+
+    return {
+      viewport: [width, height],
+      input: touch ? "touch" : "keyboard and pointer",
+      sourceLabels,
+      authenticatedFileOffered: false,
+      signedThereDisclosedWithOneExtentOpen: true,
+      accessibleN18AndForwardBackward: true,
+      projectedCenters: [o17, n18, m19],
+      foreground,
+      opticalHits: [a, b].map(chart => ({eye: chart.ray_line.regarding.hit, light: chart.ray_line.projectioning.hit})),
+      exactCageApproachReturn: true,
+      exactNinthReturnAndFocus: true,
+      totalAllowedEvents: observed.length,
+      pageErrors: errors.length,
+      materialWrites: 0
+    }
+  } finally {
+    await context.close()
+  }
+}
+
+try {
+  const served = [
+    await ordinary(1280, 920, false, 0),
+    await ordinary(390, 844, true, 1),
+    await ordinary(844, 390, true, 2)
+  ]
+  assert.equal((await (await fetch(origin + "/machine/status")).text()).trim(), "PSM private appliance " + build)
+  await writeFile(output, JSON.stringify({build, geometry, served}, null, 2) + "\n")
+} finally {
+  await browser.close()
+}
