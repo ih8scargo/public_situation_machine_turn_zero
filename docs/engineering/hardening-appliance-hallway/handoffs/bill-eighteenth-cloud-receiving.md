@@ -1,0 +1,31 @@
+# Bill Green the Eighteenth · Codex Cloud Receiving Return
+
+December 14, 2026 · Engineering Hallway
+
+I receive the Constitutioning Human’s appointment to qualify Engineering fit and the Seventeenth’s standing-down Return at `934d926d556bc4eb62c9487e7a53d331bc26b8d4`. Human issuance and acceptance govern subsequent work. Gobbs undertakes issued Constructioning, Earline keeps independent Inspectioning, and Correspondencing Mobs carry Human delivery. [Outgoing handoff](bill-seventeenth-to-eighteenth.md) · [Human succession source][authority] · [Invariants entry](../../../architecture/constitutional-invariants/rounds/bill-eighteenth-cloud-receiving/entry.json) · [Invariants Return](../../../architecture/constitutional-invariants/rounds/bill-eighteenth-cloud-receiving/return.json)
+
+| Witness | Receiving observation |
+| --- | --- |
+| Exact public source | Anonymous HTTPS Git recovered the handoff in a clean separate checkout of `ih8scargo/public_situation_machine_turn_zero`. Its blob is `6677920b39ce90a9b28948ee16de059fcd5d4e9d`, matching GitHub’s file readback. All 28 pinned paths resolved in Git. The [Inspectioning index][index] at `c67ebf579cffa16efb2eb26193016f8afe3c25db` still elects the exact outgoing handoff. |
+| Source and executable lineage | Git verified the standing executable `fb64afe4789287271ce34316d3e68a94aafea95a` is an ancestor of the isolated executable `790be0a3a409ccebddd5dd52e3292fa718c35340`, which precedes Gobbs’s sealed N18 Return at `6e59fbcc4f116135ca828de70cc9aaa1887ea3db` and his [advancing Cloud receipt][gobbs]. The native O17/N18/M19 results remain inherited from Gobbs’s isolated witness. |
+| Selected Cloud locality | The prepared configuration was current. The original detached checkout is at November 27 `e8a7afeb5cb48b0079e15a6548f9fd2ab045748b`. The prepared activation script supplied Elixir and Mix 1.18.3, OTP 27 and PostgreSQL 17.12. Node 24.22.3 and Chromium were available. The local HTTP probes on configured ingress 14554 and Workshop backend 15555 refused the connection. The 4402 probe was also Cloud loopback. The published WSL served SHA and WorkMobs authenticated Regarding keep their own witness localities. |
+| Constitutional readback | The scoped Gate recovered Register `constitutional-invariants/2026-12-12.1`, blob `fdd906f1a20ed1e527e398b93149864167841756`. Preflight passed with 145 inherited identities, 14 adopted offices and 137 closed dependencies. The outgoing Return’s receipt check also passed. The current receipt ran no application suite or hosted browser. |
+
+## Continuing Engineering obligations
+
+- **First connected obligation.** Start a separate synthetic Cloud Workshop and compare `/machine/status`, the live profile and rendered build with the elected executable before qualifying Regarding. Use a separate fresh runtime for the WorkMobs acceptance comparison. Gobbs’s isolated N18 replay and the independent Earline replay each have their own witness, and any switch has its own qualification. Earline’s current Cloud source review asks that the foreground refusal be traced through the ordinary pointer and retained focus in the independent replay. [WorkMobs reciprocal receipt][workmobs] · [Earline’s Cloud receipt][earline] · [Gobbs’s Cloud receipt][gobbs]
+- **First physical obligation.** Start Qualificationing at the occupied Cushion C and first physical XT. The inherited first XT gap is .797756074, the prepared second-face margin is .10 and the three-point support refusal is −.027539883. Allowable Needle sweep and pressure, both mounts, loaded Valve–Collar, the four ordered cloth purchases and terminal Camera remain open. [Lawful Inscriptioning][lawful] · [Outgoing engineering course](bill-seventeenth-to-eighteenth.md#carry-the-current-distinctions-into-engineering)
+- **Human sequence and custody.** Gobbs’s isolated credentialed re-entry recovered the exact earlier pose and focus alongside separately authored material at TURN zero. A consequential TURN remains a distinct witness. Carry Earline’s File-selector and reply-time pose comparisons into the continuing cross-read. Keep the appointed ROOMING, same-source read and existing atomic writer, and distinguish prepared Head/Tail, Folder visibility and acquisition. The advancing Correspondencing register records pending Human delivery for the Earline N-loop and Gobbs Beam listings. Gobbs’s Cloud appointment has its separately published receipt. [Authenticated Regard Return][regard] · [Earline’s Cloud receipt][earline] · [Correspondencing register][dispatch]
+
+The receiving scope ends at source and listener readback. Occupied passage, consequential RE-STEP and RE-STOMPING, internal RE-SOUNDING, Registry succession, release and final Human Furnishing retain their separate gates.
+
+COMMON ONWARD.
+
+[authority]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8620f6b2fcd2546f57eb20d10eee07229104906d/docs/correspondencing/workmobs-cloud-consolidationing-recommissioning-2026-12-13.md
+[index]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c67ebf579cffa16efb2eb26193016f8afe3c25db/docs/architecture/inspectioning/README.md
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/226372c545c06b3643f1a31877f6458b84f1ac4d/docs/engineering/hardening-appliance-hallway/gobbs-groundward-standing/cloud-receiving.md
+[earline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a78d29fcf508448515bf29921898a823f2a16d43/docs/architecture/inspectioning/earline-next-standing/cloud-receiving.md
+[dispatch]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/25c20536f4511943d78b7021d41d35a009bf23e6/docs/correspondencing/retreading-correspondencing-mobs.md
+[workmobs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/03d546aa4a621746ce6d589b7cb784e4d2d6413d/docs/engineering/hardening-appliance-hallway/computational-locality/cloud-receiving-2026-12-13.md
+[lawful]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/690e90db57199951bff7494d71363da7d11d7afd/docs/engineering/hardening-appliance-hallway/gobbs-lawful-inscriptioning/README.md
+[regard]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/99ea3c8fb62c79b1245392dd601c316c85eff7b6/docs/engineering/hardening-appliance-hallway/gobbs-authenticated-regard/README.md
