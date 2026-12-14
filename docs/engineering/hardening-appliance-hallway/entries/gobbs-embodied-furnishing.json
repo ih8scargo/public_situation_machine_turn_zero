@@ -1,0 +1,51 @@
+{
+  "office": "Read the embodied Groundward-to-Table succession through the existing ordinary signed Regard.",
+  "authority": {
+    "commit": "c0f6643dfb31db862ceb95c0bd9eb43078d7fe67",
+    "path": "docs/correspondencing/gobbs-continuing-embodied-human-furnishing.md"
+  },
+  "antecedent": "790be0a3a409ccebddd5dd52e3292fa718c35340",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "One native aperture for the signed ordinary Regard.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Disclose the existing signed File and appointed succession at the persistent locality.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Keep signed reciprocal order and exact Return.",
+      "plan": "carry"
+    }
+  ]
+}
