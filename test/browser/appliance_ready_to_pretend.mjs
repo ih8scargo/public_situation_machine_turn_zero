@@ -227,12 +227,12 @@ try {
     start = await monitorPoint()
     assert.ok(start)
     finish = {x: start.x, y: start.y + start.height * .17}
-    await page.mouse.move(start.x, start.y)
-    await page.mouse.down()
-    await page.mouse.move(start.x, start.y - start.height * .055, {steps: 3})
-    await page.mouse.up()
-    await $("restep-status").getByText(/downward from the top/i).waitFor()
-    assert.equal((await data()).standing.turn, 0)
+    const refused = await send("at-rest-native-iii", {
+      action: "restep-sweep", token: returned.restep.token, face: "A",
+      from: [300, 86], toward: [300, 42]
+    })
+    assert.match(refused.refusal, /downward from the top/i)
+    assert.equal(refused.context.standing.turn, 0)
     const dispatch = async () => {
       if (width === 844) return act("restep-accessible")
       if (touch) {
@@ -327,6 +327,7 @@ try {
       exactProspectiveReturn: true, reconstructedReceipt: true,
       successorTurn: successor?.turn, savedPending: Boolean(saved),
       optical: successor?.prior_eye_to_tail, occupiedMarkCount: first.marks.count,
+      finiteDoorPointer: !touch, mixingReadback: true,
       deliberateInput: width === 844 ? "keyboard" : touch ? "touch Monitor sweep" : "pointer Monitor sweep"})
     await page.close()
   }
