@@ -3,7 +3,7 @@
     "commit": "2ca2ea1b7b83cc1b51b32759334d4841cc9f4b88",
     "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-at-rest-engaging-menting.json"
   },
-  "candidate": "efa30c7c8e505fbe4279fc7302c5e1767dfe4623",
+  "candidate": "164cf93e58f8561843cc9f8e7e5724ab8b3adcfb",
   "standing": "held",
   "fitments": [
     {
@@ -27,7 +27,7 @@
       "kind": "ordinary-connected",
       "route": "/machine/at-rest",
       "profile": "constitutional-succession",
-      "served": "efa30c7c8e505fbe4279fc7302c5e1767dfe4623",
+      "served": "164cf93e58f8561843cc9f8e7e5724ab8b3adcfb",
       "result": "passed",
       "covers": [
         "AC-01",
@@ -37,10 +37,10 @@
       "encompassing": true,
       "check": "test/browser/appliance_at_rest_engaging_menting.mjs",
       "evidence": {
-        "commit": "e17c73cc37e92b52e095f49c1613580c66ec44aa",
+        "commit": "aedf597546387bdf92ce2bc49a6a1d02e0469692",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/verification.json"
       },
-      "account": "The isolated desktop traversed NINE, SIX, THREE, ONE and ZERO, regarded prepared and acquired material, and recovered the exact authored source and originating pose. The witness refused frozen, wrong-view and foreign-scope requests and coalesced an outer Return during the delayed signed reply. Portrait touch and landscape also passed, with the default-held desktop retaining TURN zero. Complete precommit is pending for this exact executable."
+      "account": "The isolated desktop traversed NINE, SIX, THREE, ONE and ZERO, regarded prepared and acquired material, and recovered the exact authored source and originating pose. The witness refused frozen, wrong-view and foreign-scope requests and coalesced an outer Return during the delayed signed reply. Portrait touch and landscape touch traversed all five new Stands, with the default-held desktop retaining TURN zero. Complete precommit is pending for this exact executable."
     }
   ],
   "holds": [

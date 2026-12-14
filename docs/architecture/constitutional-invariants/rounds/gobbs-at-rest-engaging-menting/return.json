@@ -3,14 +3,21 @@
     "commit": "2ca2ea1b7b83cc1b51b32759334d4841cc9f4b88",
     "path": "docs/architecture/constitutional-invariants/rounds/gobbs-at-rest-engaging-menting/entry.json"
   },
-  "candidate": "efa30c7c8e505fbe4279fc7302c5e1767dfe4623",
+  "candidate": "164cf93e58f8561843cc9f8e7e5724ab8b3adcfb",
   "changedPaths": [
     "assets/js/at-rest-aperture.js",
     "assets/js/at-rest-docenting.js",
     "docs/architecture/constitutional-invariants/rounds/gobbs-at-rest-engaging-menting/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-at-rest-engaging-menting/return.json",
     "docs/engineering/hardening-appliance-hallway/entries/gobbs-at-rest-engaging-menting.json",
     "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/README.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "docs/engineering/hardening-appliance-hallway/returns/gobbs-at-rest-engaging-menting.json",
     "lib/public_situation_machine_turn_zero/architecture/at_rest_docenting.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex",
+    "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex",
+    "lib/public_situation_machine_turn_zero/architecture/helical_next.ex",
     "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
     "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
     "test/browser/appliance_at_rest_engaging_menting.mjs",
@@ -18,11 +25,11 @@
     "test/public_situation_machine_turn_zero/architecture/at_rest_docenting_test.exs"
   ],
   "executable": {
-    "commit": "efa30c7c8e505fbe4279fc7302c5e1767dfe4623",
+    "commit": "164cf93e58f8561843cc9f8e7e5724ab8b3adcfb",
     "profile": "constitutional-succession"
   },
   "register": {
-    "commit": "efa30c7c8e505fbe4279fc7302c5e1767dfe4623",
+    "commit": "164cf93e58f8561843cc9f8e7e5724ab8b3adcfb",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -314,7 +321,7 @@
       "result": "passed",
       "account": "Cross-read the Human appointment, Bill’s signed Loom plates, Earline’s measured Return and the exact parallel closing source.",
       "evidence": {
-        "commit": "e17c73cc37e92b52e095f49c1613580c66ec44aa",
+        "commit": "aedf597546387bdf92ce2bc49a6a1d02e0469692",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/README.md"
       }
     },
@@ -322,15 +329,15 @@
       "result": "passed",
       "account": "Native compile, focused phase test and scoped browser rehearsal passed. Full suite pending.",
       "evidence": {
-        "commit": "e17c73cc37e92b52e095f49c1613580c66ec44aa",
+        "commit": "aedf597546387bdf92ce2bc49a6a1d02e0469692",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/verification.json"
       }
     },
     "ordinary": {
       "result": "passed",
-      "account": "The isolated desktop traversed NINE, SIX, THREE, ONE and ZERO, regarded prepared and acquired material, and recovered the exact authored source and originating pose. The witness refused frozen, wrong-view and foreign-scope requests and coalesced an outer Return during the delayed signed reply. Portrait touch and landscape also passed, with the default-held desktop retaining TURN zero. Complete precommit is pending for this exact executable.",
+      "account": "The isolated desktop traversed NINE, SIX, THREE, ONE and ZERO, regarded prepared and acquired material, and recovered the exact authored source and originating pose. The witness refused frozen, wrong-view and foreign-scope requests and coalesced an outer Return during the delayed signed reply. Portrait touch and landscape touch traversed all five new Stands, with the default-held desktop retaining TURN zero. Complete precommit is pending for this exact executable.",
       "evidence": {
-        "commit": "e17c73cc37e92b52e095f49c1613580c66ec44aa",
+        "commit": "aedf597546387bdf92ce2bc49a6a1d02e0469692",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/verification.json"
       }
     },
@@ -338,7 +345,7 @@
       "result": "passed",
       "account": "Adopted register, original signed sources and consequential protections retain custody.",
       "evidence": {
-        "commit": "e17c73cc37e92b52e095f49c1613580c66ec44aa",
+        "commit": "aedf597546387bdf92ce2bc49a6a1d02e0469692",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/verification.json"
       }
     }
