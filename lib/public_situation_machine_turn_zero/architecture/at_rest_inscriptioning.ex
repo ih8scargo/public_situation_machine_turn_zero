@@ -3,9 +3,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioning do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestBoundedFurnishing,
+    CardThreshold,
     CardRelationings,
     Computatorium,
     InscriptionResolution,
+    NinthPerch,
     ProjectioningManifold,
     SituatedCamera,
     TheatreStanding
@@ -69,7 +71,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioning do
         [here["center"], three.point, seam],
         chart,
         ~w(CI-003 CI-045 CI-080 CI-089 CI-129),
-        "THREE and working S-E-A-M are signed comparisons. BY ONE EXTENT requires the exact FROM, THROUGH and receiving TOWARD."
+        "BY ONE EXTENT is the appointed succession. The landmarks retain their own measurements."
       ),
       cue(
         "seat",
@@ -112,6 +114,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioning do
       chart: chart,
       binding: binding,
       cues: cues,
+      succession: embodied_succession(chart, three, seam),
       three: %{
         station: three.id,
         here: signed(here["center"], chart),
@@ -123,6 +126,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioning do
           norm(sub(three.point, here["center"])),
           norm(sub(seam, three.point))
         ],
+        # The appointed succession has its own office. This landmark set has no ONE-extent measurement.
         one_extent: nil
       },
       tamping: %{
@@ -130,6 +134,60 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestInscriptioning do
         square: square.center,
         tamp: tamp.center
       }
+    }
+  end
+
+  defp embodied_succession(chart, three, seam) do
+    [ground, seat | _] = Computatorium.vertical_rail().stations
+    table = get_in(CardThreshold.source(), ["tongue", "cup", "centers", "tableSurface"])
+    measures = Computatorium.measures()
+
+    %{
+      extent: measures.re_step,
+      here_half: measures.re_step_here,
+      across_half: measures.re_step_over_across,
+      computatorium: %{
+        here: "UP FOUR extents FROM HERE for standing",
+        there:
+          "Regarding TOWARD FOUR extents FROM OVER ACROSS THERE for Projectioning TOWARD HERE",
+        tail: "PIN the TAIL toward its standing, pointing toward the HEAD",
+        limit:
+          "The signed FOUR-by-FOUR read and same-occasion Tail and Head receipt remain to be qualified."
+      },
+      offices:
+        Enum.map(
+          [
+            {"zero", "FROM Groundward ZERO", ground.source, [ground.point],
+             "Groundward reference for the first XT travel."},
+            {"one", "TOWARD seated ONE", seat.source, [seat.point],
+             "Seated contact stands at the Traversaling Seat center. Occupied Cushion support remains held."},
+            {"two", "Regarding through the Projectioning Cross at TWO",
+             "TheatreStanding.referent/1 · projectioning-cross",
+             [TheatreStanding.referent("projectioning-cross")],
+             "The Cross particularizes the signed prospective LOCK."},
+            {"three", "IN-Stringing-Mentings through THREE",
+             three.source <> " · ProjectioningManifold.reliable/0 · working S-E-A-M",
+             [three.point, seam],
+             "Rail THREE and the working S-E-A-M retain distinct addresses."},
+            {"wall", "UP OVER ACROSS the RE-STEPPING Wall", "TheatreStanding.referent/1 · wall",
+             [TheatreStanding.referent("wall")],
+             "Fitted passage and same-occasion transfer remain held."},
+            {"ninth", "Regarding OVER ACROSS THERE FROM UP UPON the NINTH", "NinthPerch.origin/0",
+             [NinthPerch.origin()], "Registered NINTH origin for Regarding."},
+            {"table", "Resolutioning FROM UP UPON the Table",
+             "twentieth-c-relationings.json#/tongue/cup/centers/tableSurface", [table],
+             "Regarding FROM HERE OVER ACROSS TOWARD THERE. The mounted onward receiver remains held."}
+          ],
+          fn {id, office, source, points, limit} ->
+            %{
+              id: id,
+              office: office,
+              source: source,
+              signed: Enum.map(points, &signed(&1, chart)),
+              limit: limit
+            }
+          end
+        )
     }
   end
 

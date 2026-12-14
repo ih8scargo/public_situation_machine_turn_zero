@@ -293,6 +293,18 @@ async function inspectLawfulLocalities(page) {
   assert.deepEqual(a.localities.three.distances, b.localities.three.distances)
   assert.notDeepEqual(a.localities.three.point, b.localities.three.point)
   assert.equal(b.localities.three.one_extent, null)
+  const succession = a.localities.succession
+  assert.equal(succession.here_half + succession.across_half, succession.extent)
+  assert.deepEqual(succession.offices.map(office => office.id), ["zero", "one", "two", "three", "wall", "ninth", "table"])
+  assert.deepEqual(b.localities.succession.offices.map(office => office.source),
+    succession.offices.map(office => office.source))
+  assert.notDeepEqual(b.localities.succession.offices[0].signed, succession.offices[0].signed)
+  const embodied = source.locator("[data-locality-succession]")
+  await press(embodied.locator(":scope > summary"))
+  await embodied.getByText(/0\.5 TOWARD HERE.*0\.5 OVER ACROSS/).waitFor()
+  await embodied.getByText(/UP FOUR extents FROM HERE.*TOWARD FOUR extents/).waitFor()
+  assert.deepEqual(await embodied.locator("[data-succession-office]").evaluateAll(items =>
+    items.map(item => item.dataset.successionOffice)), succession.offices.map(office => office.id))
   assert.deepEqual(a.cages.map(cage => [cage.id, cage.interval, cage.transverse_offset]),
     b.cages.map(cage => [cage.id, cage.interval, cage.transverse_offset]))
   await act(page, "A")
@@ -305,6 +317,12 @@ async function inspectLawfulLocalities(page) {
   }
   assert.deepEqual(await read(page), standing)
   await press(source.locator(":scope > summary"))
+  return {
+    extent: succession.extent, halfExtents: [succession.here_half, succession.across_half],
+    viewA: succession.offices, viewB: b.localities.succession.offices,
+    sameAuthorizedFile: true, staleAndForeignReadsRefused: true,
+    reciprocalExactReturn: true, unchangedStanding: true, turn: standing.standing.turn
+  }
 }
 
 async function toyPractice(page) {
@@ -367,7 +385,15 @@ try {
     await tampingPractice(first)
     await conjoint(first)
   }
-  if (lawfulInscriptioning) await inspectLawfulLocalities(first)
+  if (lawfulInscriptioning) {
+    const embodied = await inspectLawfulLocalities(first)
+    if (process.env.PSM_EMBODIED_EVIDENCE) {
+      await writeFile(process.env.PSM_EMBODIED_EVIDENCE, JSON.stringify({
+        build, entrance, fixture: "isolated", viewport: [width, height], touch: hasTouch,
+        ordinaryGalleryLockAndTamping: practice, twoPurchasesAndSlate: practice, ...embodied
+      }, null, 2) + "\n")
+    }
+  }
   const fashion = first.locator("#at-rest-rooming-fashion")
   await fashion.locator(":scope > summary").press("Enter")
   await fashion.getByText(/ready for the current String/).waitFor()

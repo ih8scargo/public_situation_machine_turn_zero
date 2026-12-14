@@ -356,6 +356,7 @@ export class AtRestConjoint {
       this.fillLocalityList("[data-locality-cues]", localities.cues.map(cue => [cue.id, cue.label]), "localityId")
       this.fillLocalityList("[data-native-cage-order]", cages.map(cage =>
         [cage.id, `${cage.index} · ${cage.letter} · ${cage.word}`]), "cageId")
+      this.readSuccession(localities.succession)
       if (this.activeCue) this.highlightLocality(this.activeCue)
       this.drawCages()
     })
@@ -374,6 +375,26 @@ export class AtRestConjoint {
       row.append(button)
       return row
     }))
+  }
+
+  readSuccession({extent, here_half: here, across_half: across, computatorium, offices}) {
+    const panel = this.localities.querySelector("[data-locality-succession]")
+    panel.querySelector("[data-succession-extent]").textContent =
+      `BY ONE EXTENT · ${here} TOWARD HERE + ${across} OVER ACROSS FROM HERE = ${extent} in the signed originating frame.`
+    const readings = offices.map(({id, office, source, signed, limit}) => {
+      const item = document.createElement("li")
+      item.dataset.successionOffice = id
+      const heading = document.createElement("strong")
+      heading.textContent = office
+      const witness = document.createElement("p")
+      witness.textContent = `${source} · ${signed.map(point => point.join(", ")).join(" → ")}. ${limit}`
+      item.append(heading, witness)
+      return item
+    })
+    panel.querySelector("[data-succession-offices]").replaceChildren(...readings)
+    panel.querySelector("[data-succession-computatorium]").textContent =
+      [computatorium.here, computatorium.there, computatorium.tail, computatorium.limit].join(". ")
+    panel.hidden = false
   }
 
   highlightLocality(id) {
@@ -488,11 +509,15 @@ export class AtRestConjoint {
     this.restoreCageView()
     this.localityRequest = this.localityReading = this.cageReading = this.activeCue = this.activeCage = null
     this.cages.open = false
+    const succession = this.localities.querySelector("[data-locality-succession]")
+    succession.open = false
+    succession.hidden = true
     for (const step of this.cages.querySelectorAll("[data-cage-step]")) step.disabled = true
     discard(this.localityLayer)
     discard(this.cageLayer)
     for (const selector of ["[data-locality-phrase]", "[data-locality-binding]", "[data-locality-cues]",
-      "[data-locality-witness]", "[data-native-cage-order]", "[data-native-cage-witness]"])
+      "[data-locality-witness]", "[data-native-cage-order]", "[data-native-cage-witness]",
+      "[data-succession-extent]", "[data-succession-offices]", "[data-succession-computatorium]"])
       this.localities.querySelector(selector).replaceChildren()
     this.appliance.invalidate()
   }
@@ -643,7 +668,7 @@ export class AtRestConjoint {
       `${pair.stations.length} source stations · paired offset advances at the same measured rate · mounted Lanterning held.`
     const support = this.workshopFitment?.active_fitment?.conjoint_investigation?.support
     if (support) this.zeroSupport.textContent =
-      `Groundward through sacral toward Cushion · three-point support margin ${support.support_minimum.toFixed(6)} · actual contact held.`
+      `Groundward through sacral toward Cushion · prepared projected-triangle trial ${support.support_minimum.toFixed(6)} · occupied contact and support remain to be qualified.`
     this.updateZeroRegarding()
   }
 
