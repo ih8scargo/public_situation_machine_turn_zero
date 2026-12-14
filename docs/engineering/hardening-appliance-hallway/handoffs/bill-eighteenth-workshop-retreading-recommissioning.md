@@ -191,3 +191,22 @@ STANDING AHEAD OF OPERATIONING.
 BODY AHEAD OF THEORY.
 
 COMMON ONWARD, BILL GREEN THE EIGHTEENTH.
+
+## CLARIFICATION — TAIL RESOLUTIONING
+
+Upon RE-STEPPING, the Tail swings around to meet
+the locality from which the Eye was previously
+Regarding FROM HERE, THROUGH BY PROJECTIONING.
+
+This is a Projectioning Resolutioning through
+the successive discrete TURNINGS.
+
+Do not investigate this as the mechanical
+swinging of a Machine Piece.
+
+Recover the successive signed Projectionings
+and their Correspondencing with the preceding
+locality of the Eye.
+
+No additional mechanical articulation is
+appointed by this Recovery.
