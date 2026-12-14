@@ -1,0 +1,374 @@
+{
+  "conjoint": {
+    "build": "fb64afe4789287271ce34316d3e68a94aafea95a",
+    "entrance": "http://127.0.0.1:15555/machine/at-rest",
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "hasTouch": false,
+        "exactReciprocalReturn": true,
+        "letter": [
+          0,
+          0
+        ],
+        "diagonal": 1.4142135623730951,
+        "monitorExtent": 1.5,
+        "glassResidualA": [
+          0,
+          -0.01135749999999991,
+          0
+        ],
+        "glassResidualB": [
+          0,
+          0,
+          0.01135749999999991
+        ],
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "protectedPan": "CI-123",
+        "occupiedMargin": -0.1499999999999999,
+        "rayLine": {
+          "eye": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        }
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "hasTouch": true,
+        "exactReciprocalReturn": true,
+        "letter": [
+          0,
+          0
+        ],
+        "diagonal": 1.4142135623730951,
+        "monitorExtent": 1.5,
+        "glassResidualA": [
+          0,
+          -0.01135749999999991,
+          0
+        ],
+        "glassResidualB": [
+          0,
+          0,
+          0.01135749999999991
+        ],
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "protectedPan": "CI-123",
+        "occupiedMargin": -0.1499999999999999,
+        "rayLine": {
+          "eye": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        }
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "hasTouch": true,
+        "exactReciprocalReturn": true,
+        "letter": [
+          0,
+          0
+        ],
+        "diagonal": 1.4142135623730951,
+        "monitorExtent": 1.5,
+        "glassResidualA": [
+          0,
+          -0.01135749999999991,
+          0
+        ],
+        "glassResidualB": [
+          0,
+          0,
+          0.01135749999999991
+        ],
+        "retiredPedal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross.",
+        "protectedPan": "CI-123",
+        "occupiedMargin": -0.1499999999999999,
+        "rayLine": {
+          "eye": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          },
+          "light": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "needle": {
+    "build": "fb64afe4789287271ce34316d3e68a94aafea95a",
+    "entrance": "http://127.0.0.1:15555/machine/at-rest",
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "earlierAndLater": true,
+        "independentPivot": true,
+        "exactABAReturn": true,
+        "supersededReplyRefused": true,
+        "reconnected": true,
+        "exactFocus": true,
+        "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "needleSections": [
+          {
+            "id": "needle-upper",
+            "point": [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+          },
+          {
+            "id": "needle-lower",
+            "point": [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+          },
+          {
+            "id": "mixing-upstanding",
+            "point": [
+              3.18,
+              1.47,
+              -3.02
+            ],
+            "source": "/route/ribbon/17"
+          },
+          {
+            "id": "valve",
+            "point": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "source": "/route/ribbon/16"
+          },
+          {
+            "id": "mixing-onward",
+            "point": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "source": "/route/ribbon/15"
+          }
+        ],
+        "clothSquares": 4,
+        "held": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touch": true,
+        "earlierAndLater": true,
+        "independentPivot": true,
+        "exactABAReturn": true,
+        "supersededReplyRefused": true,
+        "reconnected": true,
+        "exactFocus": true,
+        "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "needleSections": [
+          {
+            "id": "needle-upper",
+            "point": [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+          },
+          {
+            "id": "needle-lower",
+            "point": [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+          },
+          {
+            "id": "mixing-upstanding",
+            "point": [
+              3.18,
+              1.47,
+              -3.02
+            ],
+            "source": "/route/ribbon/17"
+          },
+          {
+            "id": "valve",
+            "point": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "source": "/route/ribbon/16"
+          },
+          {
+            "id": "mixing-onward",
+            "point": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "source": "/route/ribbon/15"
+          }
+        ],
+        "clothSquares": 4,
+        "held": true
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "touch": true,
+        "earlierAndLater": true,
+        "independentPivot": true,
+        "exactABAReturn": true,
+        "supersededReplyRefused": true,
+        "reconnected": true,
+        "exactFocus": true,
+        "chartGeometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+        "needleSections": [
+          {
+            "id": "needle-upper",
+            "point": [
+              2.3,
+              1.55,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/1"
+          },
+          {
+            "id": "needle-lower",
+            "point": [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            "source": "priv/grounding/twentieth/twentieth-c-relationings.json#/tongue/needle/shaft/0"
+          },
+          {
+            "id": "mixing-upstanding",
+            "point": [
+              3.18,
+              1.47,
+              -3.02
+            ],
+            "source": "/route/ribbon/17"
+          },
+          {
+            "id": "valve",
+            "point": [
+              3.18,
+              1.19,
+              -3.02
+            ],
+            "source": "/route/ribbon/16"
+          },
+          {
+            "id": "mixing-onward",
+            "point": [
+              3.18,
+              0.9199999999999999,
+              -3.02
+            ],
+            "source": "/route/ribbon/15"
+          }
+        ],
+        "clothSquares": 4,
+        "held": true
+      }
+    ]
+  }
+}

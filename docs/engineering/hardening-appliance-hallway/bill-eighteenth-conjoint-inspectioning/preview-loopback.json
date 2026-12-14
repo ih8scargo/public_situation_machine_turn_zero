@@ -1,0 +1,20 @@
+{
+  "build": "fb64afe4789287271ce34316d3e68a94aafea95a",
+  "backendLoopbackPort": 15555,
+  "ownerAdapterPort": 14554,
+  "adapterLoopback": {
+    "statusHttp": 200,
+    "atRestHttp": 200,
+    "signedSessionCookieSecure": true,
+    "websocketUpgrade": 101,
+    "liveViewJoin": "ok",
+    "alternateHostHttp": 404,
+    "alternateOriginHttp": 403,
+    "postHttp": 405,
+    "eventOutsideAdapterAllowlistClose": 1008
+  },
+  "hostedOwnerBrowser": {
+    "result": "unexecuted",
+    "taskEgress": "CONNECT 403 before an HTTP response from the owner endpoint"
+  }
+}
