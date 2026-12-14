@@ -175,7 +175,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalities do
     comparison = [end_point, add(end_point, scale(up, 0.5))]
 
     half_offices =
-      Computatorium.registration().joins
+      Computatorium.registration().inscriptions
       |> Enum.filter(&(&1.id in ["half-here", "half-across"]))
       |> Enum.map(fn join ->
         [from, toward] = join.points
@@ -184,6 +184,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TwoZeroLocalities do
           office: join.office,
           source: join.source,
           from: point(from, chart, join.source),
+          toward: point(toward, chart, join.source),
           direction: segment(from, toward, chart)
         }
       end)

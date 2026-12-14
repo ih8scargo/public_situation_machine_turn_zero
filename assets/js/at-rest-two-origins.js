@@ -170,7 +170,8 @@ export class TwoOriginsRegarding {
     const reference = signed.native_comparison
     const lines = seat
       ? [[reference.axle, 0x7eacba], [reference.body, 0xefbb85], [reference.needle, 0xe6d7a2],
-        [reference.detached_half, 0xffcf89], ...[...reference.drops, ...reference.horizontal].map(path => [path, 0x83ad98])]
+        [reference.detached_half, 0xffcf89], ...[...reference.drops, ...reference.horizontal].map(path => [path, 0x83ad98]),
+        ...signed.half_offices.map(({from, toward}, i) => [[from.native, toward.native], [0x86bfce, 0xc4a4da][i]])]
       : [[reference.body, 0xefbb85], [reference.prospect, 0xffcf89],
         [reference.aperture_outline, 0x7eacba], [reference.seam, 0x83ad98]]
     this.comparison = lines.map(([path, color]) => stroke(path, color))
@@ -184,7 +185,8 @@ export class TwoOriginsRegarding {
     this.disclosure.dataset.regard = office
     this.leave.hidden = false
     this.reading.textContent = seat
-      ? `${signed.office}. ${signed.occupied ? "Seat taken" : "Seat available"}. Axial ZERO, ZERO and the horizontal Hip and sacral readings retain their own localities. ${signed.required}`
+      ? `${signed.office}. ${signed.occupied ? "Seat taken" : "Seat available"}. Axial ZERO, ZERO and the horizontal Hip and sacral readings retain their own localities. ${signed.half_offices.map(({office, direction}) =>
+        `${office} · (${direction.signed.join(", ")})`).join(". ")}. ${signed.required}`
       : `${signed.human_originating_from}. ${signed.fourth_office}. The registered comparison exposes the issuing direction and receiving basis. The actual issuing point, pupil and fitted transformation remain open.`
     aperture.invalidate()
   }

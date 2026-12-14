@@ -99,7 +99,15 @@ try {
           await docentInput("office")
           await $("two-origins").and(page.locator('[data-regard="seat"]')).waitFor()
           await $("two-reading").getByText(/Taking the Seat BY-WAY-OF PUFFING.*Axial ZERO, ZERO/).waitFor()
+          await $("two-reading").getByText(/HALF FOR HERE.*HALF FOR HERE FROM OVER ACROSS FROM HERE/).waitFor()
+          const halves = async () => JSON.parse(await $("two-measures").textContent()).seat_taking.half_offices
+          assert.deepEqual((await halves()).map(leg => leg.direction.signed), [[0, 0, -0.5], [0.5, 0, 0]])
           await $("two-return").press("Enter")
+          await $("two-chart").press("Enter")
+          await $("two-reading").getByText(/Chart B/).waitFor()
+          assert.deepEqual((await halves()).map(leg => leg.direction.signed), [[0, -0.5, 0], [0.5, 0, 0]])
+          await $("two-chart").press("Enter")
+          await $("two-reading").getByText(/Chart A/).waitFor()
         }
         if (id === "ninth-perch" && !touch) {
           if (await $("two-origins").getAttribute("open") === null) await expose("two-origins")
