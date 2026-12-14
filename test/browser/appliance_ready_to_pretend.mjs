@@ -204,6 +204,9 @@ try {
         await docentInput("return")
         await elected("ninth-perch")
         await $("understage").locator('[data-understage="return"]').press("Enter")
+        await page.waitForFunction(() => !document.querySelector("#at-rest-understage").open)
+        await elected("ninth-perch")
+        await settle()
       }
     }
 
@@ -350,7 +353,7 @@ try {
     const buttoning = groundwardUpstanding && !isolated && !touch && Boolean(saved)
     const dispatch = async () => {
       if (buttoning) {
-        assert.equal(returned.restep.pending_buttoning, saved.id)
+        assert.equal(returned.restep.pending_buttoning?.pending, saved.id)
         return docentInput("buttoning")
       }
       if (width === 844) return docenting ? docentInput("restep-accessible") : act("restep-accessible")
@@ -405,6 +408,7 @@ try {
       assert.equal(course.weaving.file.entries.length, first.marks.count)
       assert.equal(course.handle.handedness, "XT TOWARD YT IS ALWAYS FROM LEFT TO RIGHT.")
       if (first.pocket.endsWith("/01")) {
+        assert.ok(course.pointer.file, `${course.pointer.status} · ${first.pocket} · ${JSON.stringify(first.address)}`)
         assert.equal(course.pointer.file.revision, first.authored_origin.descriptor.revision)
         assert.equal(course.pointer.authoredRevision, first.draft_revision)
         assert.equal(course.pointer.cage.length, first.marks.count)

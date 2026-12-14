@@ -65,5 +65,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstandingTest d
     assert reading["receiving"]["chart"] == "B"
     assert reading["receiving"]["inverseResidual"] < 1.0e-12
     assert Map.keys(reading["pointer"]) == ["status"]
+
+    state = %{
+      "furnishing_surface" => %{
+        "draftSource" => source,
+        "authoredMarks" => %{"revision" => "accepted", "marks" => marks.("ROOM HERE")}
+      }
+    }
+
+    native = %{
+      plan
+      | "from" => 0,
+        "pocket" => "rooming:pretend/01/pocketing/01",
+        "address" => [0.0, 0.0]
+    }
+
+    reading = GroundwardUpstanding.preparation(state, native)
+    assert reading["pointer"]["file"]["revision"] == "sample-file"
+    assert length(reading["pointer"]["cage"]) == 9
+
+    off_center = %{native | "address" => [0.0, 0.001]}
+    assert Map.keys(GroundwardUpstanding.preparation(state, off_center)["pointer"]) == ["status"]
   end
 end

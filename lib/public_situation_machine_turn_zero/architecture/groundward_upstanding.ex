@@ -339,11 +339,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
          %{
            "from" => 0,
            "pocket" => "rooming:pretend/01/pocketing/01",
-           "address" => [0, 0],
+           "address" => [u, v],
            "draftDigest" => revision
          }
        )
-       when is_binary(id) and is_binary(file_revision) and is_list(path) and marks != [] do
+       when u == 0 and v == 0 and is_binary(id) and is_binary(file_revision) and is_list(path) and
+              marks != [] do
     case Authorship.pointer_reading(marks) do
       {:ok, pointer} ->
         Map.merge(pointer, %{
