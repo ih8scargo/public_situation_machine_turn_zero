@@ -82,7 +82,7 @@ try {
       if (width === 844) return control.press("Enter")
       return control.click()
     }
-    const standPanel = $("docenting").locator("[data-docent-stand-choice]").locator("../../..")
+    const standPanel = $("docenting").locator("[data-docent-stand-choice]").locator("xpath=ancestor::details[1]")
     const openStands = async () => {
       await openUnderstage()
       if (await standPanel.getAttribute("open") === null) await standPanel.locator(":scope > summary").press("Enter")
@@ -187,7 +187,7 @@ try {
     const author = async (text, viaDocent = false) => {
       if (viaDocent) {
         await openUnderstage()
-        await $("docenting").locator("select").selectOption("letter-cage")
+        await $("docenting").getByLabel("Storybooking locality").selectOption("letter-cage")
         await docentInput("elect")
         await elected("letter-cage")
         await openFile(true)
@@ -212,7 +212,30 @@ try {
       }, digest)
       if (await $("architecture").getAttribute("open") !== null) await expose("architecture")
       if (viaDocent) {
+        if (engaging) {
+          await $("hook").evaluate(el => {
+            const app = window.liveSocket.owner(el).getHook(el).appliance
+            const push = app.hook.pushEvent
+            app.hook.pushEvent = function(event, payload, reply) {
+              if (event !== "at-rest-docenting-restore") return push.call(this, event, payload, reply)
+              this.pushEvent = push
+              return push.call(this, event, payload, packet => {
+                window.releaseDocentRestore = () => reply(packet)
+              })
+            }
+          })
+        }
         await docentInput("return")
+        if (engaging) {
+          await page.waitForFunction(() => typeof window.releaseDocentRestore === "function")
+          await $("understage").locator('[data-understage="return"]').press("Enter")
+          assert.equal(await $("hook").evaluate(el =>
+            typeof window.liveSocket.owner(el).getHook(el).appliance.docenting.understageReturn), "function")
+          await page.evaluate(() => {
+            window.releaseDocentRestore()
+            delete window.releaseDocentRestore
+          })
+        }
         await elected("ninth-perch")
         await page.waitForFunction(() => {
           const el = document.querySelector("#at-rest-hook")
@@ -352,7 +375,7 @@ try {
         await $("understage").locator('[data-understage="return"]').press("Enter")
         await page.waitForFunction(() => !document.querySelector("#at-rest-understage").open)
       }
-      frozen = {stands: readings, viewA: true, exactPrepared: true, refusedFrozenAdvance: true}
+      frozen = {stands: readings, viewA: true, exactPrepared: true, refusedFrozenAdvance: true, coalescedUnderstageReturn: true}
     }
 
     await canvas.evaluate(el => el.scrollIntoView({block: "center"}))
@@ -392,7 +415,7 @@ try {
 
     if (docenting) {
       await openUnderstage()
-      await $("docenting").locator("select").selectOption("letter-cage")
+      await $("docenting").getByLabel("Storybooking locality").selectOption("letter-cage")
       await docentInput("elect")
       await elected("letter-cage")
       assert.equal((await data()).restep.token, returned.restep.token)

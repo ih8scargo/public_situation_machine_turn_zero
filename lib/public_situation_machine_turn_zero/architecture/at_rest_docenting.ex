@@ -32,6 +32,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
          station: registered,
          stations: Enum.map(stations, & &1.index),
          course: course,
+         inscription: "THERE–HERE ENGAGEMENTING",
+         inscription_source: "giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md#observationing-harbor",
          fixed_eye: eye,
          view: view,
          bearing: bearing,
@@ -49,7 +51,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
 
     {:ok,
      %{
-       role: "Furnishing Traversaling COB",
+       role: "THIS ONE FURNISHING TRAVERSALING COB",
        office: "RE-STEPPING Wall",
        source: wall.source_id,
        wall: wall.source_face,
@@ -78,7 +80,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
 
     {:ok,
      %{
-       role: "Traversaling Furnishing COB",
+       role: "THIS ONE TRAVERSALING FURNISHING COB",
        office: "Purchasing Surfacing · reciprocal Regard",
        source: "AtRestRestep.read/3#/acquired/plane",
        phase: "ACQUIRED",

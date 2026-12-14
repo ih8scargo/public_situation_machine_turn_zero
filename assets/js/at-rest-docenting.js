@@ -40,7 +40,7 @@ export class AtRestDocenting {
     this.panel = panel
     this.plate = new GroundwardPlate(appliance, panel.querySelector("[data-docent-plate]"),
       target => this.selectThing(target, true))
-    this.choices = panel.querySelector("select")
+    this.choices = panel.querySelector('select[aria-label="Storybooking locality"]')
     this.choices.replaceChildren(...localities.map(({id, title}) => new Option(title, id)))
     const control = event => event.target.closest("button[data-docent]:not(:disabled)")
     appliance.listen(panel, "pointerdown", event => {
@@ -174,6 +174,7 @@ export class AtRestDocenting {
         complete()
       }
       this.render()
+      this.resumeUnderstageReturn()
     }
     if (app.selected === id) finish()
     else app.select(id, false, finish)
@@ -210,12 +211,27 @@ export class AtRestDocenting {
       else {
         this.render()
         this.element("status").textContent = reply.refusal ?? "The prior signed Regard is still available to retry."
+        this.understageReturn = null
       }
+      this.resumeUnderstageReturn()
     })
   }
 
+  resumeUnderstageReturn() {
+    if (this.busy || !this.understageReturn) return
+    const complete = this.understageReturn
+    this.understageReturn = null
+    if (this.standEntering) this.leaveStand(complete)
+    else if (this.entering) this.leave(complete)
+    else complete()
+  }
+
   leave(onReturn) {
-    if (!this.entering || this.busy) return
+    if (!this.entering) return
+    if (this.busy) {
+      if (onReturn) this.understageReturn = onReturn
+      return
+    }
     this.restore(this.entering, () => {
       this.entering = this.history = null
       this.render()
@@ -266,7 +282,7 @@ export class AtRestDocenting {
   }
 
   openStand(address, view, button) {
-    if (!stands.includes(address)) return
+    if (!stands.includes(address) || this.appliance.roomingRegard) return
     if (view === "B" && !this.appliance.context?.restep?.acquired) return
     this.standEntering ??= this.snapshot(button)
     this.standPaused = false
@@ -288,6 +304,7 @@ export class AtRestDocenting {
       }
       this.render()
       if (refusal) this.element("stand-status").textContent = refusal
+      this.resumeUnderstageReturn()
     })
   }
 
@@ -309,7 +326,11 @@ export class AtRestDocenting {
   }
 
   leaveStand(onReturn) {
-    if (!this.standEntering || this.busy) return
+    if (!this.standEntering) return
+    if (this.busy) {
+      if (onReturn) this.understageReturn = onReturn
+      return
+    }
     this.restore(this.standEntering, () => {
       const app = this.appliance
       this.busy = true
@@ -324,7 +345,11 @@ export class AtRestDocenting {
           onReturn?.()
         }
         this.render()
-        if (refusal) this.element("stand-status").textContent = refusal
+        if (refusal) {
+          this.understageReturn = null
+          this.element("stand-status").textContent = refusal
+        }
+        this.resumeUnderstageReturn()
       })
     })
   }
@@ -337,8 +362,9 @@ export class AtRestDocenting {
     const stage = current?.restep?.prepared
     const acquired = current?.restep?.acquired
     const frozen = Boolean(this.standEntering)
-    const currentRevision = reading?.view === "B" ? acquired?.draft_revision : stage?.draft_revision
-    const historical = material && material.revision !== currentRevision
+    const currentMaterial = reading?.view === "B" ? acquired : stage
+    const historical = material && (material.revision !== currentMaterial?.draft_revision ||
+      material.turn !== currentMaterial?.turn || material.pocket !== currentMaterial?.pocket)
     this.element("stand-status").textContent = reading
       ? [`View ${reading.view} · ${bearing.role} · ${bearing.office}`,
         `${bearing.phase} · ${reading.stand.office} · native station ${reading.station.index}`,
