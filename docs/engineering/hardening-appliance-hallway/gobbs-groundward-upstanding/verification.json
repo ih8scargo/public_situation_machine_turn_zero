@@ -2817,7 +2817,25 @@
   },
   "precommit": {
     "source": "d15137eb66185f3d844380d266f1666acec24508",
-    "result": "pending"
+    "sealedTree": "27899e77127168e5bfd34c2d93379f65790c9a48",
+    "result": "passed",
+    "native": {
+      "command": "mix precommit --timeout 180000 --max-cases 6",
+      "tests": 582,
+      "failures": 0,
+      "skipped": 1,
+      "excluded": 0,
+      "status": 0,
+      "logSHA256": "f2610e7fe5dcd9e3ff4679f179e11296c5f3487455a45bb61ae4a42abc02efb2"
+    },
+    "javascript": {
+      "command": "node --test test/js/*.mjs",
+      "tests": 272,
+      "passed": 272,
+      "failed": 0,
+      "status": 0,
+      "logSHA256": "2aeb1f19fc9b2534facf6b20e65a82b70a4009f9eb84b11a5c937554e168560a"
+    }
   },
   "hostedGate": {
     "head": "27899e77127168e5bfd34c2d93379f65790c9a48",
