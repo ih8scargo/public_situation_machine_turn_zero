@@ -3,7 +3,7 @@
     "commit": "562eb93dfe6ab7a23d280bf3e98da2f2a16a0092",
     "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cob-docenting.json"
   },
-  "candidate": "35817d4d2708034debfeacf4e2611931c38ee623",
+  "candidate": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
   "standing": "held",
   "fitments": [
     {
@@ -27,20 +27,20 @@
       "kind": "ordinary-connected",
       "route": "/machine/at-rest",
       "profile": "constitutional-succession",
-      "served": "35817d4d2708034debfeacf4e2611931c38ee623",
+      "served": "ffe7a881d38d63b381b9840270d96d78f0be67d4",
       "result": "passed",
       "covers": [
         "AC-01",
         "AC-05",
         "AC-06"
       ],
-      "encompassing": false,
+      "encompassing": true,
       "check": "test/browser/appliance_cob_docenting.mjs",
       "evidence": {
-        "commit": "c7eac478666df3e2db6f1d60f8e7c7b68436d6c9",
+        "commit": "f443b6a5da9a2338568b7dcba4789949dea68567",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-cob-docenting/verification.json"
       },
-      "account": "The desktop browser passed the encompassing isolated course. Portrait touch, landscape keyboard and the exact default-held rerun are pending for this checkpoint. Signed source, acquired receipt, continuing course, exact Return and existing custody were exercised."
+      "account": "Desktop pointer, portrait touch and landscape keyboard passed the encompassing isolated course. The default-held portrait witness refused acquisition. Signed source, acquired receipt, continuing course, exact Return and existing custody were exercised."
     }
   ],
   "holds": [
