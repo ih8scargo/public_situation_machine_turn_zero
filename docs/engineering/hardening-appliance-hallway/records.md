@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Eighteenth · [Protected UN-BUTTONING and the SECOND XT Correspondencing twist](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6167f51d339917d943bf7f4957f1006118cec5b9/docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/second-xt-correspondencing.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-yellow-correspondencing/return.json)
+
 Bill Eighteenth · [Exact candidate precommit and responsive DOCENTING verification](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/032d57bb468ed3e71c8e07a71b2731e08f762464/docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/candidate-verification.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-yellow-candidate/return.json)
 
 Bill Eighteenth · [Signed Pointer and responsive readback](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/bac31a45f84ca28c3290b0d40665f308e21f8758/docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/pointer-readback.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-yellow-readback/return.json)
