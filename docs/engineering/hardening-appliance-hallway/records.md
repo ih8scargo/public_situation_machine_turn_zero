@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+[Bill Eighteenth · Codex Cloud Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/78198153358af02c838af547fbe2e5abf6818668/docs/engineering/hardening-appliance-hallway/handoffs/bill-eighteenth-cloud-receiving.md) records the exact source receipt, prepared toolchain, refused local status and first connected and physical obligations. [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-cloud-receiving/return.json)
+
 [Bill Seventeenth → Bill Eighteenth · Codex Cloud groundwork Standing](handoffs/bill-seventeenth-to-eighteenth.md) is the outgoing handoff with exact public Returns, separate served and candidate identities, unresolved fitment and the Cloud receiving procedure.
 
 The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md) remain the source index and acquired history. An entry is a small scoped record in `entries/<name>.json` inside this Hallway. A Return goes in `returns/<name>.json`. Create a record when there is an actual charge. The [illustrated entry](entry-example.json) points to existing shell sources and is a rehearsal for the format. It grants no authority for a new Installation.
