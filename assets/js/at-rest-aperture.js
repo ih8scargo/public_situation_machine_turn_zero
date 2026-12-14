@@ -972,12 +972,16 @@ class Aperture {
       .flatMap(([id]) => [id, ...(relatedFootprints[id] ?? [])]))
     const footprints = new Map([...protectedIds].filter(id => this.meshes.get(id)?.visible)
       .map(id => [id, screenFootprint([this.things.get(id)], this.camera, viewport)]))
-    this.protectedFootprint = [...footprints.values()].flat()
+    const cageCenters = this.conjointRegard?.cageCenters() ?? []
+    const cageTargets = screenFootprint([{shapes: cageCenters.map(point =>
+      ({kind: "line", points: [point, point]}))}], this.camera, viewport)
+    this.protectedFootprint = [...footprints.values()].flat().concat(cageTargets)
     if (this.theatreMode === "machine" && this.comparisonPaths?.length)
       this.protectedFootprint.push(...screenFootprint([{shapes: this.comparisonPaths}], this.camera, viewport))
     for (const [id, panel] of entries) {
       panel.toggleAttribute("data-active", id === active?.id)
-      const placement = this.placeSign(this.things.get(id), panel, viewport, obstacles, footprints.get(id))
+      const placement = this.placeSign(this.things.get(id), panel, viewport, obstacles, footprints.get(id),
+        cageTargets.length > 0)
       if (placement) {
         this.placements.set(id, placement)
         placement.obstacle = screenBox(panel.getBoundingClientRect(), viewport)
@@ -1013,7 +1017,7 @@ class Aperture {
     return panel
   }
 
-  placeSign(thing, readback, viewport, obstacles, subject) {
+  placeSign(thing, readback, viewport, obstacles, subject, temporaryPlacement) {
     const details = this.field(readback, "readback-details")
     const state = this.offsets.get(thing.id) ?? {}
     this.field(readback, "move-inscription").hidden = false
@@ -1056,9 +1060,11 @@ class Aperture {
     }
 
     const {left, top, offset} = box
-    state[details.open ? "expanded" : "compact"] = offset
-    state.point = point
-    this.offsets.set(thing.id, state)
+    if (!temporaryPlacement) {
+      state[details.open ? "expanded" : "compact"] = offset
+      state.point = point
+      this.offsets.set(thing.id, state)
+    }
     readback.style.setProperty("--at-rest-context-x", `${left}px`)
     readback.style.setProperty("--at-rest-context-y", `${top}px`)
     return {anchor, point, viewport, footprint, box}

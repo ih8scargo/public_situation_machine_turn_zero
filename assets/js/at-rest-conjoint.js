@@ -404,6 +404,7 @@ export class AtRestConjoint {
   drawCages() {
     if (!this.cages.open || !this.cageReading) {
       discard(this.cageLayer)
+      this.appliance.invalidate()
       return
     }
     if (!this.cageLayer.children.length) {
@@ -452,6 +453,11 @@ export class AtRestConjoint {
       this.appliance.invalidate()
     }
     return true
+  }
+
+  cageCenters() {
+    return this.cageLayer.children.filter(part => part.isMesh)
+      .map(part => part.getWorldPosition(new Vector3()).toArray())
   }
 
   pickCage(ray, solids) {
