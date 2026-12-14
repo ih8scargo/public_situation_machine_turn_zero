@@ -1,0 +1,502 @@
+{
+  "executable": "5c40dd6313976f403d46c468ab83fe81e957afdb",
+  "route": "/machine/at-rest",
+  "fixture": "isolated synthetic database and Cabinet",
+  "signedSuccession": {
+    "viewA": [
+      {
+        "id": "zero",
+        "signed": [
+          [
+            3,
+            0,
+            -3
+          ]
+        ],
+        "limit": "Groundward reference for the first XT travel.",
+        "source": "source-world.json#/fixed/post/0",
+        "office": "FROM Groundward ZERO"
+      },
+      {
+        "id": "one",
+        "signed": [
+          [
+            3,
+            1,
+            -3
+          ]
+        ],
+        "limit": "Seated contact stands at the Traversaling Seat center. Occupied Cushion support remains held.",
+        "source": "source-world.json#/fixed/zero_one/2",
+        "office": "TOWARD seated ONE"
+      },
+      {
+        "id": "two",
+        "signed": [
+          [
+            3,
+            2.4,
+            -1
+          ]
+        ],
+        "limit": "The Cross particularizes the signed prospective LOCK.",
+        "source": "TheatreStanding.referent/1 · projectioning-cross",
+        "office": "Regarding through the Projectioning Cross at TWO"
+      },
+      {
+        "id": "three",
+        "signed": [
+          [
+            3,
+            3,
+            -3
+          ],
+          [
+            3,
+            2.4,
+            -1
+          ]
+        ],
+        "limit": "Rail THREE and the working S-E-A-M retain distinct addresses.",
+        "source": "twentieth-c-relationings.json#/tongue/cup/centers/table · ProjectioningManifold.reliable/0 · working S-E-A-M",
+        "office": "IN-Stringing-Mentings through THREE"
+      },
+      {
+        "id": "wall",
+        "signed": [
+          [
+            2.91,
+            3.5545584412271576,
+            -0.7454415587728429
+          ]
+        ],
+        "limit": "Fitted passage and same-occasion transfer remain held.",
+        "source": "TheatreStanding.referent/1 · wall",
+        "office": "UP OVER ACROSS the RE-STEPPING Wall"
+      },
+      {
+        "id": "ninth",
+        "signed": [
+          [
+            1.97,
+            3.91,
+            -1
+          ]
+        ],
+        "limit": "Registered NINTH origin for Regarding.",
+        "source": "NinthPerch.origin/0",
+        "office": "Regarding OVER ACROSS THERE FROM UP UPON the NINTH"
+      },
+      {
+        "id": "table",
+        "signed": [
+          [
+            6,
+            3.02,
+            -2
+          ]
+        ],
+        "limit": "Regarding FROM HERE OVER ACROSS TOWARD THERE. The mounted onward receiver remains held.",
+        "source": "twentieth-c-relationings.json#/tongue/cup/centers/tableSurface",
+        "office": "Resolutioning FROM UP UPON the Table"
+      }
+    ],
+    "viewB": [
+      {
+        "id": "zero",
+        "signed": [
+          [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        ],
+        "limit": "Groundward reference for the first XT travel.",
+        "source": "source-world.json#/fixed/post/0",
+        "office": "FROM Groundward ZERO"
+      },
+      {
+        "id": "one",
+        "signed": [
+          [
+            6,
+            2.0199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "limit": "Seated contact stands at the Traversaling Seat center. Occupied Cushion support remains held.",
+        "source": "source-world.json#/fixed/zero_one/2",
+        "office": "TOWARD seated ONE"
+      },
+      {
+        "id": "two",
+        "signed": [
+          [
+            6,
+            4.02,
+            -2
+          ]
+        ],
+        "limit": "The Cross particularizes the signed prospective LOCK.",
+        "source": "TheatreStanding.referent/1 · projectioning-cross",
+        "office": "Regarding through the Projectioning Cross at TWO"
+      },
+      {
+        "id": "three",
+        "signed": [
+          [
+            6,
+            2.0199999999999996,
+            -2.6
+          ],
+          [
+            6,
+            4.02,
+            -2
+          ]
+        ],
+        "limit": "Rail THREE and the working S-E-A-M retain distinct addresses.",
+        "source": "twentieth-c-relationings.json#/tongue/cup/centers/table · ProjectioningManifold.reliable/0 · working S-E-A-M",
+        "office": "IN-Stringing-Mentings through THREE"
+      },
+      {
+        "id": "wall",
+        "signed": [
+          [
+            5.91,
+            4.274558441227157,
+            -3.1545584412271577
+          ]
+        ],
+        "limit": "Fitted passage and same-occasion transfer remain held.",
+        "source": "TheatreStanding.referent/1 · wall",
+        "office": "UP OVER ACROSS the RE-STEPPING Wall"
+      },
+      {
+        "id": "ninth",
+        "signed": [
+          [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ]
+        ],
+        "limit": "Registered NINTH origin for Regarding.",
+        "source": "NinthPerch.origin/0",
+        "office": "Regarding OVER ACROSS THERE FROM UP UPON the NINTH"
+      },
+      {
+        "id": "table",
+        "signed": [
+          [
+            9,
+            3.0199999999999996,
+            -2.62
+          ]
+        ],
+        "limit": "Regarding FROM HERE OVER ACROSS TOWARD THERE. The mounted onward receiver remains held.",
+        "source": "twentieth-c-relationings.json#/tongue/cup/centers/tableSurface",
+        "office": "Resolutioning FROM UP UPON the Table"
+      }
+    ]
+  },
+  "embodiedRegarding": [
+    {
+      "layout": "desktop",
+      "fixture": "isolated",
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "ordinaryGalleryLockAndTamping": true,
+      "twoPurchasesAndSlate": true,
+      "extent": 1,
+      "halfExtents": [
+        0.5,
+        0.5
+      ],
+      "sameAuthorizedFile": true,
+      "staleAndForeignReadsRefused": true,
+      "reciprocalExactReturn": true,
+      "unchangedStanding": true,
+      "turn": 0
+    },
+    {
+      "layout": "portrait",
+      "fixture": "isolated",
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "ordinaryGalleryLockAndTamping": true,
+      "twoPurchasesAndSlate": true,
+      "extent": 1,
+      "halfExtents": [
+        0.5,
+        0.5
+      ],
+      "sameAuthorizedFile": true,
+      "staleAndForeignReadsRefused": true,
+      "reciprocalExactReturn": true,
+      "unchangedStanding": true,
+      "turn": 0
+    },
+    {
+      "layout": "landscape",
+      "fixture": "isolated",
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "ordinaryGalleryLockAndTamping": true,
+      "twoPurchasesAndSlate": true,
+      "extent": 1,
+      "halfExtents": [
+        0.5,
+        0.5
+      ],
+      "sameAuthorizedFile": true,
+      "staleAndForeignReadsRefused": true,
+      "reciprocalExactReturn": true,
+      "unchangedStanding": true,
+      "turn": 0
+    }
+  ],
+  "continuingAuthenticatedCourse": [
+    {
+      "layout": "desktop",
+      "result": "passed",
+      "fixture": "isolated",
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "twoPurchasesAndSlate": true,
+      "ordinaryGalleryLockAndTamping": true,
+      "disconnect": true,
+      "explicitRelinquishment": true,
+      "authenticatedFormerView": true,
+      "lawfulInscriptioning": true,
+      "laterAuthorizedDraft": true,
+      "scopedAgentDraft": true,
+      "distinctAuthorAndCustodian": true,
+      "antecedentSequence": 4,
+      "laterSequence": 4,
+      "differentDraftAtSameLocativeSequence": true,
+      "materialTurnHeld": true
+    },
+    {
+      "layout": "portrait",
+      "result": "passed",
+      "fixture": "isolated",
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "twoPurchasesAndSlate": true,
+      "ordinaryGalleryLockAndTamping": true,
+      "disconnect": true,
+      "explicitRelinquishment": true,
+      "authenticatedFormerView": true,
+      "lawfulInscriptioning": true,
+      "laterAuthorizedDraft": true,
+      "scopedAgentDraft": true,
+      "distinctAuthorAndCustodian": true,
+      "antecedentSequence": 4,
+      "laterSequence": 4,
+      "differentDraftAtSameLocativeSequence": true,
+      "materialTurnHeld": true
+    },
+    {
+      "layout": "landscape",
+      "result": "passed",
+      "fixture": "isolated",
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "twoPurchasesAndSlate": true,
+      "ordinaryGalleryLockAndTamping": true,
+      "disconnect": true,
+      "explicitRelinquishment": true,
+      "authenticatedFormerView": true,
+      "lawfulInscriptioning": true,
+      "laterAuthorizedDraft": true,
+      "scopedAgentDraft": true,
+      "distinctAuthorAndCustodian": true,
+      "antecedentSequence": 4,
+      "laterSequence": 4,
+      "differentDraftAtSameLocativeSequence": true,
+      "materialTurnHeld": true
+    }
+  ],
+  "inheritedDesktopControl": {
+    "build": "790be0a3a409ccebddd5dd52e3292fa718c35340",
+    "fixture": "isolated",
+    "viewport": [
+      1280,
+      920
+    ],
+    "touch": false,
+    "twoPurchasesAndSlate": true,
+    "ordinaryGalleryLockAndTamping": true,
+    "disconnect": true,
+    "explicitRelinquishment": true,
+    "authenticatedFormerView": true,
+    "lawfulInscriptioning": true,
+    "laterAuthorizedDraft": true,
+    "scopedAgentDraft": true,
+    "distinctAuthorAndCustodian": true,
+    "antecedentSequence": 4,
+    "laterSequence": 4,
+    "differentDraftAtSameLocativeSequence": true,
+    "materialTurnHeld": true
+  },
+  "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741",
+  "nativeLetterCages": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "keyboard and pointer",
+      "frontPicks": [
+        {
+          "id": "inscription-letter-17",
+          "x": 640,
+          "y": 274.3593749999997,
+          "hit": "inscription-letter-17",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "O · SITUATION · inscription-letter-17 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.108341, 1.983182, 1.080616 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-18",
+          "x": 640.0000000000006,
+          "y": 274.359375,
+          "hit": "inscription-letter-18",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "N · SITUATION · inscription-letter-18 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.254639, 2.376649, 1.907398 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-19",
+          "x": 640,
+          "y": 274.3593749999997,
+          "hit": "inscription-letter-19",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "M · MACHINE · inscription-letter-19 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.248819, 2.985266, 2.001055 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        }
+      ],
+      "exactCageApproachReturn": true,
+      "exactNinthReturnAndFocus": true,
+      "pageErrors": 0,
+      "materialWrites": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "frontPicks": [
+        {
+          "id": "inscription-letter-17",
+          "x": 207,
+          "y": 314.14062499999955,
+          "hit": "inscription-letter-17",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "O · SITUATION · inscription-letter-17 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.108341, 1.983182, 1.080616 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-18",
+          "x": 207.00000000000085,
+          "y": 314.140625,
+          "hit": "inscription-letter-18",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "N · SITUATION · inscription-letter-18 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.254639, 2.376649, 1.907398 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-19",
+          "x": 207,
+          "y": 314.14062499999955,
+          "hit": "inscription-letter-19",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "M · MACHINE · inscription-letter-19 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.248819, 2.985266, 2.001055 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        }
+      ],
+      "exactCageApproachReturn": true,
+      "exactNinthReturnAndFocus": true,
+      "pageErrors": 0,
+      "materialWrites": 0
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "touch",
+      "frontPicks": [
+        {
+          "id": "inscription-letter-17",
+          "x": 422,
+          "y": 194.54687499999963,
+          "hit": "inscription-letter-17",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "O · SITUATION · inscription-letter-17 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.108341, 1.983182, 1.080616 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-18",
+          "x": 422.00000000000074,
+          "y": 194.546875,
+          "hit": "inscription-letter-18",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "N · SITUATION · inscription-letter-18 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.254639, 2.376649, 1.907398 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-19",
+          "x": 422,
+          "y": 194.54687499999963,
+          "hit": "inscription-letter-19",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "M · MACHINE · inscription-letter-19 · operating-witness.json#/assembly/coil · civic-registration.json#/registration/inscription/letters · CI-101, CI-102, CI-136, CI-142. View B · 7.248819, 2.985266, 2.001055 · signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        }
+      ],
+      "exactCageApproachReturn": true,
+      "exactNinthReturnAndFocus": true,
+      "pageErrors": 0,
+      "materialWrites": 0
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Embodied Groundward-to-Table Constructioning](../../engineering/hardening-appliance-hallway/gobbs-embodied-furnishing/README.md) furnishes the signed ordinary succession, incorporates Bill Eighteenth and Earline’s warrant dispositions, and records the isolated candidate and held physical work. [Verification](../../engineering/hardening-appliance-hallway/gobbs-embodied-furnishing/verification.md)
+
 [Gobbs · Cloud Receiving Return](../../engineering/hardening-appliance-hallway/gobbs-groundward-standing/cloud-receiving.md) records the Human appointment, exact source ancestry, detached N18 candidate and Cloud runtime preparation findings.
 
 [Gobbs · Active Workshop Fitmenting and ROOMING Framing Return](../../engineering/hardening-appliance-hallway/gobbs-workshop-needle-collar/README.md) files two reciprocal Cushion–Valve candidates, both XT comparisons, the ordered Cloth trials, and exact connected storage and Return.
