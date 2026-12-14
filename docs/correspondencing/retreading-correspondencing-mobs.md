@@ -2522,3 +2522,8 @@ Integrate into the current ONE successor proposal; no separate Gobbs charge. EAR
 ## Earline — N loop, Camera courses, deterministic COB and Prepositionings · December 13, 2026
 
 [Human RE-COMMISSIONING](earline-loop-camera-cob-prepositionings-recommissioning-2026-12-13.md): N/M loops and registered extent, Croissant Glasses, Camera witnesses, FOR-bearing, prefix recovery and proposed deterministic COB Placementings. Continuing Earline Standing and immediate incoming Inspectioning toward Gobbs and Bill reaffirmed. Human delivery pending.
+
+
+## Gobbs — Continuing Beam and Situationing — December 13, 2026
+
+[Human-issued RE-COMMISSIONING](gobbs-continuing-beam-situationing-recommissioning-2026-12-13.md). Earline incoming receipt verified at `ae2dd8063019a3892f23ce2079f47120664e0cde`; continue inherited Constructioning and cross-read advancing Returns. Human delivery pending.
