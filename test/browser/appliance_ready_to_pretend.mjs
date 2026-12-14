@@ -16,10 +16,12 @@ try {
     if (process.env.PSM_VIEWPORT_WIDTH && Number(process.env.PSM_VIEWPORT_WIDTH) !== width) continue
     const page = await browser.newPage({viewport: {width, height}, hasTouch: touch, reducedMotion: "reduce"})
     page.setDefaultTimeout(18000)
-    const errors = [], materialRequests = []
+    const errors = [], materialRequests = [], doorRequests = []
     page.on("pageerror", error => errors.push(error.message))
     page.on("websocket", socket => socket.on("framesent", ({payload}) => {
       const frame = JSON.parse(payload.toString())
+      if (frame[3] === "event" && frame[4].event === "at-rest-native-iii" &&
+          frame[4].value.action === "door-sweep") doorRequests.push(frame[4].value)
       if (frame[3] === "event" && frame[4].event === "at-rest-native-iii" &&
           frame[4].value.action === "restep-sweep") materialRequests.push(frame[4].value)
     }))
@@ -157,7 +159,9 @@ try {
       await page.mouse.down()
       await page.mouse.move(door.x, door.y - door.height * .15, {steps: 4})
       await page.mouse.up()
-      await phase("rooming")
+      await phase("rooming").catch(async error => {
+        throw new Error(JSON.stringify({door, doorRequests, status: await $("native-status").textContent()}), {cause: error})
+      })
     } else {
       await act("door")
     }
@@ -206,6 +210,7 @@ try {
     assert.ok(await $("hook").evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.restepContact), "The Monitor has current sweep capture")
     await $("understage").locator(":scope > summary").waitFor()
     await page.waitForFunction(() => document.querySelector("#at-rest-understage").open)
+    await $("understage").getByText("STAGING FOR STANDING in THE MIXING REGION", {exact: true}).press("Enter")
     await $("mixing-lockings").getByText(/Incoming LOCKING closed.*cordon empty.*outgoing LOCKING closed/).waitFor()
     await $("mixing-sources").getByText(/nineteenth-registration.json#\/mixing/).waitFor()
     await page.mouse.up()
