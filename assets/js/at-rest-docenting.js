@@ -37,8 +37,32 @@ export class AtRestDocenting {
     this.panel = panel
     this.choices = panel.querySelector("select")
     this.choices.replaceChildren(...localities.map(({id, title}) => new Option(title, id)))
+    const control = event => event.target.closest("button[data-docent]:not(:disabled)")
+    appliance.listen(panel, "pointerdown", event => {
+      this.touchHandled = null
+      const button = control(event)
+      if (event.pointerType === "touch" && event.isPrimary && button) {
+        this.touch = {id: event.pointerId, button, x: event.clientX, y: event.clientY}
+      } else this.touch = null
+    })
+    appliance.listen(panel, "pointercancel", () => { this.touch = null })
+    appliance.listen(panel, "pointerup", event => {
+      const contact = this.touch
+      this.touch = null
+      if (!contact || contact.id !== event.pointerId || contact.button !== control(event) ||
+          Math.hypot(event.clientX - contact.x, event.clientY - contact.y) > 10) return
+      const {button} = contact
+      this.touchHandled = button
+      event.preventDefault()
+      button.focus({preventScroll: true})
+      this.operate(button.dataset.docent, button)
+    })
     appliance.listen(panel, "click", event => {
-      const button = event.target.closest("button[data-docent]")
+      const button = control(event)
+      if (event.detail !== 0 && button === this.touchHandled) {
+        this.touchHandled = null
+        return
+      }
       if (button) this.operate(button.dataset.docent, button)
     })
     appliance.listen(appliance.root, "keydown", event => {

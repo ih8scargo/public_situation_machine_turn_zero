@@ -7922,3 +7922,4 @@ body:has(.elementary-opening), .elementary-opening { background: #edf0e9; }
 #at-rest-docenting [data-docent-subject] { font-weight: 650; }
 #at-rest-docenting [data-docent-source] { color: var(--muted); }
 #at-rest-docenting select { max-inline-size: 100%; }
+#at-rest-docenting button { touch-action: manipulation; }
