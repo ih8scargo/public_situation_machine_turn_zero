@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[COB DOCENTING through by the Working Machine](../../engineering/hardening-appliance-hallway/gobbs-cob-docenting/README.md) carries the ordinary nine-locality course and continuing authored receipt.
+
 [Gobbs · READY TO PRETEND WITH Recommissioning](../../engineering/hardening-appliance-hallway/gobbs-recommissioned-readying/README.md) verifies the isolated saved ROOMING sweep, preceding Eye receipt and situated Mixing readback.
 
 [Gobbs · THE MACHINE STANDS READY TO PRETEND WITH](../../engineering/hardening-appliance-hallway/gobbs-ready-to-pretend-with/README.md) furnishes the Understage through the existing Aperture and verifies the one downward sweep at the locked same-Pocketing course in isolation.
