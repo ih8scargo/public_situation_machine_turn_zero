@@ -1,6 +1,6 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
-[Codex Cloud · Qualificationing Return](../../engineering/hardening-appliance-hallway/codex-cloud-qualification/README.md) files the recovered repository and procedures, the ordinary Cloud witness, the WSL handoff and the outstanding private HTTP Preview. [First checkpoint](../../engineering/hardening-appliance-hallway/codex-cloud-qualification/checkpoint.md)
+[Codex Cloud · Qualificationing Return](../../engineering/hardening-appliance-hallway/codex-cloud-qualification/README.md) files the recovered repository and procedures, the ordinary Cloud witness, the WSL handoff and the outstanding private HTTP Preview. [First checkpoint](../../engineering/hardening-appliance-hallway/codex-cloud-qualification/checkpoint.md) · [Hosted HTTP and LiveView follow-up](../../engineering/hardening-appliance-hallway/codex-cloud-qualification/hosted-preview-qualification.md)
 
 [Gobbs · Active Workshop Fitmenting and ROOMING Framing Return](../../engineering/hardening-appliance-hallway/gobbs-workshop-needle-collar/README.md) files two reciprocal Cushion–Valve candidates, both XT comparisons, the ordered Cloth trials, and exact connected storage and Return.
 
