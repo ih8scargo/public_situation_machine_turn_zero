@@ -1,0 +1,779 @@
+{
+  "entry": {
+    "commit": "c2ff4bed57b90b650f25d2ad46b8660656ff1a6e",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-at-rest-readying/entry.json"
+  },
+  "candidate": "4a57180f1aa3af30db9a2b1f9ab93c65d456d23b",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/gobbs-at-rest-readying/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-at-rest-readying.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/README.md"
+  ],
+  "executable": {
+    "commit": "4a57180f1aa3af30db9a2b1f9ab93c65d456d23b",
+    "profile": "constitutional-succession",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "4a57180f1aa3af30db9a2b1f9ab93c65d456d23b",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "THIS NEXT APPROACHING LANDINGING FROM HERE. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The ordered XT/YT Relationings and reciprocal diagonal references. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The encompassing EIGHT × EIGHT × EIGHT CUBICAL and its FOUR + FOUR division. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "THIS ONE CONSTITUTIONING HUMAN FROM HERE. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "COMMON ONWARD. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-020": {
+      "standing": "held",
+      "account": "Prepared RE-CLASPING is witnessed. Installed release retains its separately issued gate."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "Signed comparative Collar transport is present. Actual loaded deformation remains held."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "Four computational Cloth purchases return exactly within numerical tolerance. Loaded Sail Cloth transfer is held."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The INNER FACE OF NINE. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The ordered EIGHT, ZERO locality. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The ordered ZERO, EIGHT locality. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "UP OVER Regarding of the Diorama. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "The Looking THROUGHING THROUGHING Glass. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The Main Projectioning-er. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The Pretend Projectioning-er standing over the shoulder. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The differentiated Regarding ray and illumination ray. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "The hinged NINTH Plane. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The perpendicular Stage Apron. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "The originating circular Toy Box purchase. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The original suspended Stringing and hollow square tab. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The actual Relationing of the inaugural Pull to the HERE Square. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The particular HERE-to-THERE Pocketing Standing. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The differentiated incoming THROUGH and returning OVER ACROSS material courses. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The EIGHT Gallery Doors. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding of the encompassing Theatre. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The particular ROOMING WEDGING. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The successively furnished variable number of particular Pocketings. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The deterministic offsets of particular Pocketings. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The originating UP OVER succession of newly furnished Pocketings. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The Snail House and its inherited curvature. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-064": {
+      "standing": "held",
+      "account": "The signed Gallery regard stands. Mounted Wall-to-FIFTH and sustained load remain held."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Its THREE extent and differentiated concentric divisions. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Its four differentiated supporting offices. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Its central bore, axle correspondence and directed PIVOTING. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "The Pointing-able Thing. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "YT TOWARD YT as the newly furnished material. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "The native segment and prepared Cushion have a finite mismatch. The loaded supported Needle remains held."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The two reciprocal Consoling Surfaces. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Local ZERO TO ONE XT TO XT. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited six-extent RE-STEP measure. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "Native prepared Footing choices stand with their explicit held successor entry."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "JANUSITE width, thickness, developed material measure and conservation. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The N-to-M RETURN interval and inherited half-twist. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The differentiated PUFFING and POOFING offices. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The separately guarded Motor and computational receipts are furnished. Ordinary consequential dispatch and release remain held."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "NAV-STEP and its differentiated Regarding office. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "RE-ZIPPERING and continuing material custody. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "RE-SOUNDING. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Discrete TURN Registrationing and its supported interpolationing. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The particular TOWARD File File. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's held piece of Time. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored material, identity, revision and provenance. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The situated Affordmentings. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inscriptionings and their constituted AT REST Standings. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The ordinary default and particularized Coming Aboard pathways. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The distinction between actual qualification and expressly PRETEND AT REST. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Stringing and Chaining accounts. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Lanterning Bugs and their differentiated appointments. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "THE OBSERVATIONING CLASS BELL. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Observationary Netting. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Hailing. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "Tidings. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Correspondencing. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Situation Particularizationing. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Shadowing topology. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Lawful drifting. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "UN-FOLD and RE-FOLD. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Deferred, prospective and consequential records. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "External authority and constitutional permission. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "THREE-through-SIX WEDGING and two distinct circular localities. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Native Station 24 refusal is reproduced, with same-source opened Pan and independently assenting finite receiver held."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Hamster Wheel and the NINE Regarding arc. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Reciprocal UP ONE THROUGHBY OUT ONE. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "The retained Line and authored identity are witnessed. Same-frame loaded transfer remains held."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Geometrical issuing cursor and separate caret. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Where mounted Ribbon closure is required, the native finite report retains its first unclosed predecessor."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye. The existing registered scope and source are preserved within this read-only audit."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE. The existing registered scope and source are preserved within this read-only audit."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The standing service and owner-only preview were kept in custody. Exact publication and hosted Gate readback follow the push."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Independent Bill and Earline publications were cross-read against exact source and witness boundaries.",
+      "evidence": {
+        "commit": "e4d408ef58a09380d10a303fbfc8f89bb6ea97ec",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Repository precommit, pure in-memory Motor and adverse controls passed at byte-identical application source.",
+      "evidence": {
+        "commit": "e4d408ef58a09380d10a303fbfc8f89bb6ea97ec",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/verification.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Three isolated ordinary layouts retain exact source and material TURN zero through both native Pocketings, signed ON-ON and exact Return. Protected adverse controls refuse. The material and mounted qualification boundary is recorded.",
+      "evidence": {
+        "commit": "e4d408ef58a09380d10a303fbfc8f89bb6ea97ec",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/synthetic.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The adopted Register and all 145 closed inherited dependencies retain their source and holds.",
+      "evidence": {
+        "commit": "e4d408ef58a09380d10a303fbfc8f89bb6ea97ec",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/verification.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-at-rest-readying.json"
+}

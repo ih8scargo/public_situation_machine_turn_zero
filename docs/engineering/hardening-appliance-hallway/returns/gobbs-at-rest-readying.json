@@ -1,0 +1,55 @@
+{
+  "entry": {
+    "commit": "c2ff4bed57b90b650f25d2ad46b8660656ff1a6e",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-at-rest-readying.json"
+  },
+  "candidate": "4a57180f1aa3af30db9a2b1f9ab93c65d456d23b",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The ordinary signed Aperture and held AT REST gestures were exercised in all three layouts."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Locative confirmation, authenticated draft and separate computational material transaction have their own exact witnesses. Full ordinary dispatch remains held and incomplete."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The signed opposite chart and exact Return were witnessed. Finite and mounted refusals retain their stated source."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "4a57180f1aa3af30db9a2b1f9ab93c65d456d23b",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_tunneling_pivoting.mjs",
+      "evidence": {
+        "commit": "e4d408ef58a09380d10a303fbfc8f89bb6ea97ec",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/synthetic.json"
+      },
+      "account": "Three isolated ordinary layouts retain exact source and material TURN zero through both native Pocketings, signed ON-ON and exact Return. Protected adverse controls refuse. The material and mounted qualification boundary is recorded."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification"
+  ]
+}
