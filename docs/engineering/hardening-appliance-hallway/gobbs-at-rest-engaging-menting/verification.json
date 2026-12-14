@@ -1,5 +1,5 @@
 {
-  "executable": "efa30c7c8e505fbe4279fc7302c5e1767dfe4623",
+  "executable": "164cf93e58f8561843cc9f8e7e5724ab8b3adcfb",
   "ordinary": {
     "1-1280": {
       "viewport": [
@@ -105,6 +105,8 @@
         "coalescedUnderstageReturn": true,
         "refusedForeignScope": true,
         "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "pointer",
         "viewB": true
       },
       "visited": [
@@ -770,6 +772,8 @@
         "coalescedUnderstageReturn": true,
         "refusedForeignScope": true,
         "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "tap",
         "viewB": true
       },
       "visited": [
@@ -1809,6 +1813,8 @@
         "coalescedUnderstageReturn": true,
         "refusedForeignScope": true,
         "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "tap",
         "viewB": true
       },
       "visited": [
@@ -2852,13 +2858,140 @@
         "refusedFrozenAdvance": true,
         "coalescedUnderstageReturn": true,
         "refusedForeignScope": true,
-        "refusedWrongView": true
+        "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "pointer"
       }
     }
   },
   "precommit": {
     "result": "pending",
-    "candidate": "efa30c7c8e505fbe4279fc7302c5e1767dfe4623"
+    "candidate": "164cf93e58f8561843cc9f8e7e5724ab8b3adcfb"
+  },
+  "economy": {
+    "stationDerivation": {
+      "results": {
+        "full-chart-then-select": {
+          "reductions": [
+            1715,
+            41892
+          ],
+          "microseconds": [
+            56,
+            231
+          ],
+          "samples": 204,
+          "selected_bytes": [
+            676,
+            752
+          ]
+        },
+        "signed-selected-station": {
+          "reductions": [
+            250,
+            2795
+          ],
+          "microseconds": [
+            2,
+            19
+          ],
+          "samples": 204,
+          "selected_bytes": [
+            676,
+            752
+          ]
+        }
+      },
+      "candidate": "faa83e47c37b8519b0820277404e29e5eace5101",
+      "exact_field_equality": true,
+      "workload": "Compiled immutable helical stock; 17 stations x two charts x six warm repeats per lane; same returned fields. Derivation only, encoding bytes measured separately.",
+      "percentile_order": [
+        "p50",
+        "p95"
+      ]
+    },
+    "existingNinthReference": {
+      "build": "faa83e47c37b8519b0820277404e29e5eace5101",
+      "summary": {
+        "first-signed-B": {
+          "n": 1,
+          "decoded": {
+            "p50": 126553,
+            "p95": 126553
+          },
+          "gzipEstimate": {
+            "p50": 28574,
+            "p95": 28574
+          },
+          "ms": {
+            "p50": 114.968,
+            "p95": 114.968
+          },
+          "hookToTwoFramesMs": {
+            "p50": 466.598,
+            "p95": 466.598
+          }
+        },
+        "warm": {
+          "n": 24,
+          "decoded": {
+            "p50": 26305,
+            "p95": 28125
+          },
+          "gzipEstimate": {
+            "p50": 8396,
+            "p95": 8640
+          },
+          "ms": {
+            "p50": 88.818,
+            "p95": 148.645
+          },
+          "hookToTwoFramesMs": {
+            "p50": 195.346,
+            "p95": 446.036
+          }
+        },
+        "rehydrate": {
+          "n": 24,
+          "decoded": {
+            "p50": 120116,
+            "p95": 126553
+          },
+          "gzipEstimate": {
+            "p50": 24438,
+            "p95": 28574
+          },
+          "ms": {
+            "p50": 98.018,
+            "p95": 163.297
+          },
+          "hookToTwoFramesMs": {
+            "p50": 211.04,
+            "p95": 446.817
+          }
+        }
+      },
+      "metrics": {
+        "draws": 49,
+        "invalidates": 147,
+        "rendererDisposals": 0,
+        "mutationRecords": 1975,
+        "oneCanvas": true,
+        "selected": "ninth-perch",
+        "turn": 0
+      },
+      "exactFieldEquality": true,
+      "wrongTokenRefused": true
+    }
+  },
+  "independentAdvances": {
+    "billCuppingAndRegarding": "444aecc91754debc4e4d52d66e821de05890b365",
+    "earlineConjointIntake": "de54a52747c1ece3c40c64da835cd3ecf3645428"
+  },
+  "previousHostedGate": {
+    "head": "7a93b72775cb5bec53c65c0c67d2aab9a3e44e2f",
+    "run": 49405103049,
+    "result": "passed"
   },
   "inherited": {
     "executable": "d15137eb66185f3d844380d266f1666acec24508",
@@ -2876,6 +3009,7 @@
   "observed": [
     "A changed disclosure introduced a second select. The native Storybooking selection is now labelled explicitly in the integration witness.",
     "The first acquired reciprocal browser read exposed string keys in the persisted plane where the initial focused test used atoms. The corrected phase test uses actual receipt keys and the browser replays the exact packet.",
+    "The earlier desktop observed an unregistered finite Door contact during parallel browser startup. The default-held witness was rerun separately.",
     "The former Understage timing observation remains in Earline’s record. The current browser deliberately holds the actual signed Return reply while electing outer Return and then releases it."
   ]
 }
