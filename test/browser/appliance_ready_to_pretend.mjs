@@ -99,7 +99,7 @@ try {
         if (id === "groundward-cylinder" && groundwardUpstanding) {
           await docentInput("plate")
           const plate = $("docenting").locator("[data-docent-plate]")
-          await plate.getByText(/REAL REAL TERRESTRIAL COMPUTER/).waitFor()
+          await plate.locator("p").getByText(/REAL REAL TERRESTRIAL COMPUTER/).waitFor()
           await plate.getByText(/REAL PRETEND TERRESTRIAL COMPUTER/).waitFor()
           await plate.getByText(/PRETEND PRETEND TERRESTRIAL COMPUTER/).waitFor()
           await plate.getByRole("button", {name: "View B", exact: true}).press("Enter")
