@@ -102,8 +102,10 @@ export class BoundedFurnishing {
       this.group.add(stroke(regarding.bar.endpoints, gold),
         stroke([regarding.table, regarding.cob_up_upon], mint),
         stroke([regarding.regarding_from_here, regarding.table], mint, comparison))
-      for (const position of regarding.eighth_seam.positions)
+      for (const position of regarding.transverse_frame.positions)
         this.group.add(marker(position.native, gold, .033))
+      for (const section of regarding.eighth_seam.sections)
+        this.group.add(stroke(section.path, mint, comparison), marker(section.native, mint, .034))
       if (regarding.out_about)
         this.group.add(stroke([regarding.cob_up_upon, regarding.out_about], mint, comparison))
     } else if (mode === "toy") {
@@ -158,11 +160,14 @@ export class BoundedFurnishing {
         `developed ${number(variance.four.developed)}, furnished ${number(variance.particular)}, ` +
         `remaining ${number(variance.remaining)}.` : " SEVENTH awaits a signed authored Road."
       const regarding = gauge.table_regarding
-      const positions = regarding.eighth_seam.positions.map(position =>
+      const positions = regarding.transverse_frame.positions.map(position =>
         `${position.office} ${coordinates(this.gauge.reciprocal ? position.reciprocal : position.native)}`).join(" · ")
+      const sections = regarding.eighth_seam.sections.map(section =>
+        `${section.extent} ${coordinates(this.gauge.reciprocal ? section.reciprocal : section.native)}`).join(" · ")
       const optics = regarding.optical_origins
       const elevation = optics.elevation
       const tail = regarding.tail
+      const priorEye = tail.prepared_eye_projection
       const tailRead = tail.directed_prospect ?
         `Prepared Tail ${coordinates(tail.directed_prospect.point)} · comparative Point of Purchasing ${tail.point_of_purchasing ? coordinates(tail.point_of_purchasing) : "awaits finite purchase"}. ` +
         `Signed purchase angle ${tail.signed_purchase?.[this.gauge.reciprocal ? "B" : "A"]?.toFixed(6) ?? "awaits a directed comparison"}.` :
@@ -178,10 +183,12 @@ export class BoundedFurnishing {
           `${this.gauge.reciprocal ? "B" : "A"} horizontal ${coordinates(signed.horizontal)}, ` +
           `vertical ${coordinates(signed.vertical)}. ` +
           (finite.interior ? "Finite Seat-back incidence in the prepared section." : "Refusal outside the finite Seat-back face.") +
-          extent + ` Gimbalizingingable Pivoting ON-ON Bar across the PIT · XT TO XT. ${regarding.what_for} EIGHTH S-E-A-M · ${positions}. ` +
+          extent + ` Gimbalizingingable Pivoting ON-ON Bar across the PIT · XT TO XT. ${regarding.what_for} Transverse frame · ${positions}. ` +
+          `EIGHTH S-E-A-M ${regarding.eighth_seam.phase}° · ${sections}. ` +
           `Shared .63 · Eye ${coordinates(optics.eye)} · Pointing Purchase ${coordinates(optics.pointing_purchase)} · Main Projectioning ${coordinates(optics.main_projectioning)}. ` +
           `${elevation.prepared}° PRETEND · ${elevation.appointed_seventh}° Resolutioned SEVENTH. ${tailRead} ` +
-          closing + recorded + " The same-occasion Tail meeting with the prior Eye awaits Qualificationing."}
+          closing + recorded + ` Prepared prior Eye in successor chart ${coordinates(priorEye.signed_chart)} · receiver projection ${coordinates(priorEye.projected)}.` +
+          " The same-occasion Tail projection to the prior Eye awaits Qualificationing."}
     }
     if (mode === "toy") {
       return {mode, held, rail, status: `RAIL LINE · ${rail.station.ordinal} · ${rail.station.office}. ` +

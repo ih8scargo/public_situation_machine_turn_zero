@@ -188,8 +188,16 @@ try {
     const tableRegarding = gauge.gauge.table_regarding
     assert.equal(tableRegarding.bar.id, "transverse-bar")
     assert.deepEqual(tableRegarding.bar.endpoints.map(point => point[0]), [1.8, 4.2])
-    assert.deepEqual(tableRegarding.eighth_seam.positions.map(position => position.native[0]), [1, 2, 3, 4, 5])
-    assert.deepEqual(tableRegarding.eighth_seam.positions.map(position => position.offset), [-2, -1, 0, 1, 2])
+    assert.deepEqual(tableRegarding.transverse_frame.positions.map(position => position.native[0]), [1, 2, 3, 4, 5])
+    assert.deepEqual(tableRegarding.transverse_frame.positions.map(position => position.offset), [-2, -1, 0, 1, 2])
+    assert.equal(tableRegarding.eighth_seam.phase, -45)
+    assert.deepEqual(tableRegarding.eighth_seam.sections.map(section => section.extent), [.5, 1, 1.5, 2, 2.5])
+    assert.ok(tableRegarding.eighth_seam.sections.every(section => section.path.every(point => point[0] === 3)))
+    assert.ok(tableRegarding.eighth_seam.sections.every(section => section.reciprocal[0] === 6))
+    const projectedEye = tableRegarding.tail.prepared_eye_projection
+    assert.ok(Math.abs(projectedEye.signed_chart[0]) < 1e-12 && Math.abs(projectedEye.signed_chart[1]) < 1e-12)
+    assert.ok(Math.abs(projectedEye.signed_chart[2] - 3.228035085020) < 1e-12)
+    assert.ok(projectedEye.returned_eye.every((value, i) => Math.abs(value - projectedEye.previous_eye[i]) < 1e-12))
     assert.deepEqual(tableRegarding.optical_origins.eye, [3, 1.63, -3])
     assert.deepEqual(tableRegarding.optical_origins.pointing_purchase, [3, 1.63, -2.5])
     assert.deepEqual(tableRegarding.optical_origins.main_projectioning, [3, 3.63, -1])
@@ -273,7 +281,8 @@ try {
     cases.push({viewport: [width, height], touch, doorInput, nativeHit: seam.id, source: fileSource,
       geometry: scene.geometry_revision, sameDocument: true, oneAperture: true, oneEditor: true,
       canceledSwirl: true, nativeRegistration: "G17", gaugeReturn: true, reciprocalReturn: true,
-      gaugeRegisters: tableRegarding.eighth_seam.positions, gaugeBar: tableRegarding.bar,
+      gaugeRegisters: tableRegarding.transverse_frame.positions, gaugeSeam: tableRegarding.eighth_seam,
+      gaugePreparedEye: projectedEye, gaugeBar: tableRegarding.bar,
       gaugeOpticalOrigins: tableRegarding.optical_origins, authoredGaugeTail: authoredGauge.gauge.table_regarding.tail,
       signedSave: true, reconnectSameReceipt: true})
     console.log(`Connected ${width}×${height}`)

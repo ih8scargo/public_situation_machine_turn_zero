@@ -28,6 +28,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
   @eighth_file Path.expand("../../../#{@eighth_source}", __DIR__)
   @external_resource @eighth_file
   @eighth @eighth_file |> File.read!() |> Jason.decode!()
+  @sections_source "priv/grounding/twentieth/twentieth-c-relationings.json"
   @what_for "FOR REGARDING WHAT'S STANDING OUT-ABOUT THE TABLE FROM HERE, BY-WAY-OF STANDING UP UPON THE TABLE, FOR MY REGARDING FROM HERE."
   @rise 0.5
 
@@ -113,7 +114,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
     %{
       what_for: @what_for,
       bar: instrument.bar,
-      eighth_seam: %{source: @eighth_source <> "#/frameAuthority", positions: positions},
+      transverse_frame: %{source: @eighth_source <> "#/frameAuthority", positions: positions},
+      eighth_seam: eighth_seam(),
       regarding_from_here: instrument.from_here,
       table: frame.finished_table,
       cob_up_upon: stand,
@@ -126,6 +128,43 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
         elevation: ConjointZero.signed_resolution()
       },
       tail: tail_regarding(road, proposal, preceding, acquired, optics["eye"])
+    }
+  end
+
+  defp eighth_seam do
+    seam = CardThreshold.source()["seam"]
+
+    sections =
+      for {%{"extent" => extent, "path" => path}, index} <-
+            Enum.with_index(seam["halfSections"]) do
+        terminal = List.last(path)
+
+        %{
+          extent: extent,
+          source: "#{@sections_source}#/seam/halfSections/#{index}/path/#{length(path) - 1}",
+          path: path,
+          native: terminal,
+          reciprocal: CardRelationings.point(terminal, "B")
+        }
+      end
+
+    %{phase: seam["eighth"], sections: sections}
+  end
+
+  defp prepared_eye_projection do
+    [preceding, successor] = CardThreshold.source()["pockets"]
+    eye = preceding["sourceEye"]
+    center = successor["center"]
+    basis = successor["basis"]
+    [u, v, depth] = CardThreshold.chart(eye, center, basis)
+
+    %{
+      source: @sections_source <> "#/pockets",
+      successor: successor["key"],
+      previous_eye: eye,
+      signed_chart: [u, v, depth],
+      projected: CardThreshold.resolve([u, v, 0], center, basis),
+      returned_eye: CardThreshold.resolve([u, v, depth], center, basis)
     }
   end
 
@@ -149,6 +188,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
 
     %{
       native_eye_reference: eye,
+      prepared_eye_projection: prepared_eye_projection(),
       held_tail: Map.take(ProjectioningManifold.prospective_tail(nil), ~w(source center edge)),
       directed_prospect: if(authored, do: authored["tail"]),
       point_of_purchasing: purchasing_point,
