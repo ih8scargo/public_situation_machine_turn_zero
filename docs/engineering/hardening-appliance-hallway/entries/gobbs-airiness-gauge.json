@@ -1,0 +1,54 @@
+{
+  "office": "Read the native ON-ON Gauge, ordered EIGHTH X registers and the source-bound Tail comparison.",
+  "authority": {
+    "commit": "7b66cb932e8bf80f8f424df68d1124f0fcbff6c6",
+    "path": "docs/correspondencing/gobbs-airiness-gauge-addendum.md"
+  },
+  "antecedent": "1dc0fdf707dd51b071fc262f7cc29af160364da2",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-bounded-furnishing.js"
+      ],
+      "affordmenting": "Retain one ordinary aperture and the native Gauge read in its Toy Box.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-bounded-furnishing.js"
+      ],
+      "affordmenting": "Disclose native Bar and EIGHTH X correspondence alongside the held Road.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-bounded-furnishing.js"
+      ],
+      "affordmenting": "Keep signed reciprocal view and exact Gauge Return.",
+      "plan": "carry"
+    }
+  ]
+}
