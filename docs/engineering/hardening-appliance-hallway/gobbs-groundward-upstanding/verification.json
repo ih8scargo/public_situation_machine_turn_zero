@@ -2819,6 +2819,11 @@
     "source": "d15137eb66185f3d844380d266f1666acec24508",
     "result": "pending"
   },
+  "hostedGate": {
+    "head": "27899e77127168e5bfd34c2d93379f65790c9a48",
+    "run": 49397204761,
+    "conclusion": "success"
+  },
   "signedPlate": {
     "paths": 15,
     "reciprocalTolerance": 1e-12,
@@ -2828,7 +2833,9 @@
     "billRecommissioning": "f92034a9a51ec87b8ee30efec815108774a12718",
     "billPlan": "02664b21d2647f2509b894b9b01bbc9a7d33c4a1",
     "earline": "62551c304a060a91e0c134aacbf4219a63fe7b0c",
-    "billLoomingCommission": "85b7ba2e59d92fb83158d40db978f8e6596f9152"
+    "billLoomingCommission": "85b7ba2e59d92fb83158d40db978f8e6596f9152",
+    "billSignedLoomPlan": "32a595d6267e78417b71836b94c841c2de9b99f3",
+    "earlineLoomingSource": "18a2e4cf3a9a017a05a1048f4b7ab7667352defb"
   },
   "authority": {
     "groundward": {
