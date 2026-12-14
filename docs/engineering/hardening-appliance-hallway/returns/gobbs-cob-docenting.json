@@ -1,0 +1,55 @@
+{
+  "entry": {
+    "commit": "562eb93dfe6ab7a23d280bf3e98da2f2a16a0092",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cob-docenting.json"
+  },
+  "candidate": "35817d4d2708034debfeacf4e2611931c38ee623",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "One ordinary Aperture and native source election carry the nine situated Stops."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The existing writer, LOCK and one sweep retain the source, pending election, exact receipt and consequential hold."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Return and chronological Bearing retain their exact operands. The filed finite Glass miss remains adverse."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "35817d4d2708034debfeacf4e2611931c38ee623",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_cob_docenting.mjs",
+      "evidence": {
+        "commit": "c7eac478666df3e2db6f1d60f8e7c7b68436d6c9",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cob-docenting/verification.json"
+      },
+      "account": "The desktop browser passed the encompassing isolated course. Portrait touch, landscape keyboard and the exact default-held rerun are pending for this checkpoint. Signed source, acquired receipt, continuing course, exact Return and existing custody were exercised."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification"
+  ]
+}
