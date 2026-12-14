@@ -29,16 +29,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestepTest do
 
   test "a historical material receipt retains its identity before Road filing existed" do
     cards =
-      put_in(CardMotor.initial(), ["traversaling_purchase", "turns"], [
-        %{
-          "index" => 1,
-          "aperture" => "historic-pocket",
-          "reciprocalSuccession" => %{
-            "material" => "earlier-material",
-            "revision" => "earlier-draft"
+      Map.put(CardMotor.initial(), "traversaling_purchase", %{
+        "turns" => [
+          %{
+            "index" => 1,
+            "aperture" => "historic-pocket",
+            "reciprocalSuccession" => %{
+              "material" => "earlier-material",
+              "revision" => "earlier-draft"
+            }
           }
-        }
-      ])
+        ]
+      })
 
     assert %{acquired: %{turn: 1, material: "earlier-material", reservation: %{}}} =
              AtRestRestep.read(cards, nil, nil)
