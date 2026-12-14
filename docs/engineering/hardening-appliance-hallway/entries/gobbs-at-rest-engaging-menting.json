@@ -1,0 +1,54 @@
+{
+  "office": "The continuing Thirty-Third AT REST, signed Regarding Stands and embodied THERE–HERE custody.",
+  "authority": {
+    "commit": "eeec4c6d4aa52e0dff1a815cb8ad8b456c1bfea0",
+    "path": "docs/correspondencing/gobbs-thirty-third-at-rest-docenting-recommissioning-2026-12-14.md"
+  },
+  "antecedent": "d15137eb66185f3d844380d266f1666acec24508",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Ordinary aperture and settled Coming-Aboard.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "One exact authored source and same-Pocketing operation.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Signed prospective and acquired correspondence and Return.",
+      "plan": "carry"
+    }
+  ]
+}
