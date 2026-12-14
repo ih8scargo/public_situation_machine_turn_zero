@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Eighteenth · [Immediate occupied Seat and SECOND XT de-confliction](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d7ac55bceb5525ad721d187862a06675948d7175/docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/first-xt-second-xt.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-yellow-first/return.json)
+
 Bill Eighteenth · [Exact-build precommit and normal held-mode verification](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/35befcfabdefa4c234ac2e4f4e786b233a4aa618/docs/engineering/hardening-appliance-hallway/bill-eighteenth-geometry-stabilization/verification.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-geometry-suite/return.json)
 
 Bill Eighteenth · [Independent Archway cross-read and plate refinement](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c6493738aa2877820d2799eccea9cf95ab7b673f/docs/engineering/hardening-appliance-hallway/bill-eighteenth-geometry-stabilization/independent-cross-read.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-geometry-verification/return.json)

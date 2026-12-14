@@ -1,0 +1,305 @@
+{
+  "entry": {
+    "commit": "eff02aacaaf63d211f504b5017b6f1a88d1aaaf4",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-eighteenth-yellow-first/entry.json"
+  },
+  "candidate": "d7ac55bceb5525ad721d187862a06675948d7175",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-eighteenth-yellow-first/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/first-xt-second-xt.md",
+    "docs/engineering/hardening-appliance-hallway/handoffs/bill-eighteenth-yellow-deconfliction.md"
+  ],
+  "executable": {
+    "commit": "fb64afe4789287271ce34316d3e68a94aafea95a",
+    "profile": "ordinary constitutional-succession and isolated N18 comparison"
+  },
+  "register": {
+    "commit": "d7ac55bceb5525ad721d187862a06675948d7175",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The appointed Seat and originating bodily source continue from exact native evidence."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Occupied Cushion C, supported Needle and the first and second finite XT receivers remain unqualified."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "All four ordered Sail Cloth purchases, prepared stock and signed elevation retain their distinct source identities."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Independent Eye, Light and signed native Cage refusals retain their scope."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Signed Cross and inherited discrete TURN succession retain distinct operands."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Exact Groundward, seated and UPSTANDING datums remain source-addressable."
+    },
+    "CI-050": {
+      "standing": "held",
+      "account": "The separated prepared charts and acquired course retain their scope. The same-Pocketing conjoint witness is held."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The distinct THROUGH and OVER ACROSS course and exact signed Return retain their separate authorities."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "The native directed division and the matched Gauge radii retain separate measures."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Bounded Camera Return and inherited half-twist retain their scope."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Material passage and consequential RE-STEP await loaded and authored acquisition evidence."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Exact optical Return and authenticated retained pose retain their respective witness scopes."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Seat Buttoning through Line and Bell causality and internal RE-SOUNDING await their own witness."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Public evidence excludes private credentials, Cabinet and profile material."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Exact TOWARD File File retains its originating authorship."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Human-appointed ROOMING, existing authorized writer and exact File provenance retain separate custody."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Exact prior pose and focus are distinct from the subsequent scoped authored draft."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Finite support and fitted receiver operation retain separate Qualificationing."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The shared invariant Aperture and native pick retain one source and authority."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Prepared 45 degrees, appointed SEVENTH elevation, invariant SIXTH and relative Collar Purchase retain their distinct offices."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Fixed Table, terminal transfer and the particular Camera preserve differentiated offices."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Signed 45 degree PRETEND and the appointed SEVENTH preserve differentiated offices."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One COB retains its one directed continuing String."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Loaded passaging, terminal transfer and release remain separately gated."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "The proper inverse and directed reciprocal presentation retain their source addresses."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Reciprocal Regarding and native Cage focus and Return are bounded to exact Cloud builds and profiles."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Published disposition is an Engineering source comparison, separate from hosted owner operation."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Independently compared exact contemporary read paths and historical finite operands against Human provenance. No promoted historical trial.",
+      "evidence": {
+        "commit": "d7ac55bceb5525ad721d187862a06675948d7175",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/first-xt-second-xt.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Exact source candidate and the first-pocket versus elected /02 finite receiver distinguished. Invariants preflight passed.",
+      "evidence": {
+        "commit": "d7ac55bceb5525ad721d187862a06675948d7175",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/first-xt-second-xt.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Ordinary live route recertification on the isolated current candidate proceeds separately. The private standing status had no listener in this check."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact Human authority and independent historical adverse witnesses retained.",
+      "evidence": {
+        "commit": "d7ac55bceb5525ad721d187862a06675948d7175",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/first-xt-second-xt.md"
+      }
+    }
+  },
+  "holds": [
+    "Gobbs continues the already-appointed round. This Retreading issues no additional Constructioning.",
+    "Occupied passage, consequential RE-STEP and RE-STOMPING, bodily Landinging and internal RE-SOUNDING retain their separate authorities.",
+    "Human Furnishing acceptance, candidate switch, Registry succession and production cutover remain separately appointed. Preserve ONE Appliance, ONE COB, ONE Bug-Eyed Aperture and existing authorized writing custody."
+  ]
+}
