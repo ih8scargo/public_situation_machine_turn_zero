@@ -737,7 +737,7 @@
       "result": "passed",
       "account": "Independent Bill and Earline publications were cross-read against exact source and witness boundaries.",
       "evidence": {
-        "commit": "e4d408ef58a09380d10a303fbfc8f89bb6ea97ec",
+        "commit": "25b08d7cd3bba73fc9667ab0bf5f44a0d31695c9",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-at-rest-readying/README.md"
       }
     },
