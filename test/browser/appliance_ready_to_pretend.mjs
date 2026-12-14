@@ -282,6 +282,9 @@ try {
     assert.deepEqual(replay.context.restep.acquired, first)
 
     await page.reload()
+    await page.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
+    await canvas.waitFor({state: "attached"})
+    await $("cob").waitFor({state: "attached"})
     await $("restep-status").getByText(/RE-CLASPED at TURN 1/).waitFor({state: "attached"})
     const reopened = (await data()).restep.acquired
     assert.deepEqual(reopened, first)
