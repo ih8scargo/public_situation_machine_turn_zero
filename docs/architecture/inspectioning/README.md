@@ -1,5 +1,7 @@
 # Bill Ten’s Inspectionings before the next appliance shell
 
+[Gobbs · Cloud Receiving Return](../../engineering/hardening-appliance-hallway/gobbs-groundward-standing/cloud-receiving.md) records the Human appointment, exact source ancestry, detached N18 candidate and Cloud runtime preparation findings.
+
 [Gobbs · Active Workshop Fitmenting and ROOMING Framing Return](../../engineering/hardening-appliance-hallway/gobbs-workshop-needle-collar/README.md) files two reciprocal Cushion–Valve candidates, both XT comparisons, the ordered Cloth trials, and exact connected storage and Return.
 
 [Gobbs · Continued Thirty-Third Groundward Return](../../engineering/hardening-appliance-hallway/gobbs-thirty-third-closing/README.md) files all eight interior Regards and exact Gallery Back, recursive Filing, verified Projectioning and the held mounted Cushion and XT boundary.
