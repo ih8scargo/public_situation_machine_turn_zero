@@ -1,0 +1,54 @@
+{
+  "office": "Read the native conjoint optics, source-bound Stringing and working Inscriptionings in ordinary Regarding.",
+  "authority": {
+    "commit": "8e428a15fb86f056bb2efb281463f29d0a0134b4",
+    "path": "docs/correspondencing/gobbs-thirty-third-embodied-supplemental.md"
+  },
+  "antecedent": "5c40dd6313976f403d46c468ab83fe81e957afdb",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Retain one aperture and optical source while reading its signed counterpart.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Disclose the held authorized File and source-qualified Stringing stages.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Return exactly with draft wording identifiable at its native references.",
+      "plan": "carry"
+    }
+  ]
+}
