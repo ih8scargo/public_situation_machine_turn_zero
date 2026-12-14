@@ -1,0 +1,55 @@
+{
+  "entry": {
+    "commit": "fe79626ee7d1802f9383af58ea1434ef0dec24bf",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-embodied-supplemental.json"
+  },
+  "candidate": "1dc0fdf707dd51b071fc262f7cc29af160364da2",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "One ordinary signed aperture. Native centers, foreground refusal and focus pass."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The same authorized File and bound authored occasion disclose through the existing NINTH carrier."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The paired charts retain their signed source, exact read-only Return and held material TURN."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "1dc0fdf707dd51b071fc262f7cc29af160364da2",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_authenticated_regard.mjs",
+      "evidence": {
+        "commit": "e600625c83a39b9368d3bdcde824b6e16ae3fc3c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-embodied-supplemental/browser.json"
+      },
+      "account": "The authored File, signed optical origins and working native cues were read in ordinary authenticated Regarding on desktop and both touch layouts. Exact reciprocal Return and TURN zero passed."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Independent occupied Cushion and first XT qualification"
+  ]
+}
