@@ -1,0 +1,55 @@
+{
+  "entry": {
+    "commit": "4e72bf8d25bb3beaaf768ca5dd49484ef86999b1",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-airiness-gauge.json"
+  },
+  "candidate": "d9555b76f79e4b74320baf1a946ec5a816c80028",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "One ordinary native Aperture carries the existing Toy Box Gauge."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The Gauge discloses the native Bar and EIGHTH registers alongside the held authored Road."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The signed reciprocal read and exact nested Return retain their native addresses."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "d9555b76f79e4b74320baf1a946ec5a816c80028",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_constitutional_succession.mjs",
+      "evidence": {
+        "commit": "aa03fbcbd64bd8f5d71610a3c0f59d22b380ec4b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-airiness-gauge/browser.json"
+      },
+      "account": "The existing ordinary Table Regards and Toy Box Gauge disclose the finite Bar, ordered EIGHTH registers, signed reciprocal read, and directed prospective Tail with exact nested Return in all three layouts. Physical qualification stays held."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Independent occupied Cushion and first XT qualification"
+  ]
+}
