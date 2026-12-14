@@ -3,7 +3,7 @@
     "commit": "7dede9a03036a2ea762b4bf2bf5a2c9b47920de3",
     "path": "docs/architecture/constitutional-invariants/rounds/gobbs-groundward-upstanding/entry.json"
   },
-  "candidate": "60d3d13a1cc4c29c2e8e7605cb8a57dcff49e706",
+  "candidate": "d15137eb66185f3d844380d266f1666acec24508",
   "changedPaths": [
     "assets/js/at-rest-docenting.js",
     "assets/js/at-rest-groundward-plate.js",
@@ -29,11 +29,11 @@
     "test/public_situation_machine_turn_zero/architecture/groundward_upstanding_test.exs"
   ],
   "executable": {
-    "commit": "60d3d13a1cc4c29c2e8e7605cb8a57dcff49e706",
+    "commit": "d15137eb66185f3d844380d266f1666acec24508",
     "profile": "constitutional-succession"
   },
   "register": {
-    "commit": "60d3d13a1cc4c29c2e8e7605cb8a57dcff49e706",
+    "commit": "d15137eb66185f3d844380d266f1666acec24508",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -305,7 +305,7 @@
       "result": "passed",
       "account": "Cross-read Bill’s filed plan and finite adverse observation, and Earline’s native frame and Storybooking returns.",
       "evidence": {
-        "commit": "38403b979932814710dff9e19024ae95f0aec080",
+        "commit": "aa6c9a82b6d171ed21757d2ccf037eb0530438f7",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/README.md"
       }
     },
@@ -313,15 +313,15 @@
       "result": "passed",
       "account": "The exact candidate compiled and passed targeted native tests and the recorded browser witnesses. Exact full suite pending.",
       "evidence": {
-        "commit": "38403b979932814710dff9e19024ae95f0aec080",
+        "commit": "aa6c9a82b6d171ed21757d2ccf037eb0530438f7",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/verification.json"
       }
     },
     "ordinary": {
       "result": "passed",
-      "account": "The isolated desktop passed through all nine ordinary native Stops, including the Groundward plate, a retained ROOMING/02 election, a refused stale source, exact Return, authenticated reconnect and the authored material receipt. This checkpoint verifies the recorded modes. Other current viewport witnesses remain pending. The portrait acquired the exact /01 TERM 1 Pointer, preserving the prepared receiving View B, accepted mark identities and signed File revision.",
+      "account": "The isolated desktop passed through all nine ordinary native Stops, including the Groundward plate, a retained ROOMING/02 election, a refused stale source, exact Return, authenticated reconnect and the authored material receipt. Portrait touch, landscape keyboard and the default-held portrait also passed. The default desktop refused the elected pending BUTTONING at TURN zero. The portrait acquired the exact /01 TERM 1 Pointer, preserving the prepared receiving View B, accepted mark identities and signed File revision.",
       "evidence": {
-        "commit": "38403b979932814710dff9e19024ae95f0aec080",
+        "commit": "aa6c9a82b6d171ed21757d2ccf037eb0530438f7",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/verification.json"
       }
     },
@@ -329,7 +329,7 @@
       "result": "passed",
       "account": "The adopted Register, signed custody, source and held appointments retain their existing authority.",
       "evidence": {
-        "commit": "38403b979932814710dff9e19024ae95f0aec080",
+        "commit": "aa6c9a82b6d171ed21757d2ccf037eb0530438f7",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/verification.json"
       }
     }
