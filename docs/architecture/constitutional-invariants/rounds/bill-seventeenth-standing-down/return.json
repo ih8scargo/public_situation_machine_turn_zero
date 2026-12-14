@@ -1,0 +1,263 @@
+{
+  "entry": {
+    "commit": "40be27cc76812403eb563508acf7ff02e2347f6f",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-seventeenth-standing-down/entry.json"
+  },
+  "candidate": "d48fa1c274ef01b0eb16afb614bb1b4833c1b2b9",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-seventeenth-standing-down/entry.json",
+    "docs/engineering/hardening-appliance-hallway/handoffs/bill-seventeenth-to-eighteenth-verification.md",
+    "docs/engineering/hardening-appliance-hallway/handoffs/bill-seventeenth-to-eighteenth.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "fb64afe4789287271ce34316d3e68a94aafea95a",
+    "profile": "constitutional-succession",
+    "geometry": "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+  },
+  "register": {
+    "commit": "d48fa1c274ef01b0eb16afb614bb1b4833c1b2b9",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Originating Seat and continuing bodily source retain their published native identities."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Loaded Seat, PITTONING and both physical XTs retain their qualifications."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "The four ordered Sail Cloth purchases and future loaded response remain source-addressed."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Independent Eye and Light and the N18 contrary controls keep their surveyed scopes."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Consequential material RE-STEP and supported passage remain held."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Scoped ordinary and isolated authenticated Return keep their antecedent and exact evidence."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Ordinary SOUNDING and the held internal RE-SOUNDING retain distinct witnesses."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Authenticated custody remains local. The handoff publishes only repo-suitable evidence."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The authorized writer, ROOMING grant, authored File and recursive Filing bridge retain separate custody and scopes."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Signed prior pose and independent subsequent authored material retain their exact historical receipt."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Prepared 45 degree and appointed 35.264389683 degree elevation and loaded fitment retain separate scopes."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Mounted support, passage, internal RE-SOUNDING and consequential acceptance retain their release boundaries."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Exact A/B and independent reciprocal Regarding remain bounded to their verified sources and profiles."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Anonymous GitHub readback and clean anonymous HTTPS fetching matched the outgoing checkpoint. The final exact packet and public index are verified on publication.",
+      "evidence": {
+        "commit": "d48fa1c274ef01b0eb16afb614bb1b4833c1b2b9",
+        "path": "docs/engineering/hardening-appliance-hallway/handoffs/bill-seventeenth-to-eighteenth-verification.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "The 28 pinned public source files, distinct published builds, independent receiving scopes and open witnesses reproduce from their signed sources.",
+      "evidence": {
+        "commit": "d48fa1c274ef01b0eb16afb614bb1b4833c1b2b9",
+        "path": "docs/engineering/hardening-appliance-hallway/handoffs/bill-seventeenth-to-eighteenth-verification.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Separate test database and exact candidate lineage. Mix precommit passed 576 tests, zero failures and one inherited skip.",
+      "evidence": {
+        "commit": "d48fa1c274ef01b0eb16afb614bb1b4833c1b2b9",
+        "path": "docs/engineering/hardening-appliance-hallway/handoffs/bill-seventeenth-to-eighteenth-verification.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Read-only WSL status matched the observed standing build. The isolated N18 witness and prior actual Cloud ingress keep their published scope. A fresh Cloud runtime was not exercised by this outgoing turn.",
+      "evidence": {
+        "commit": "d48fa1c274ef01b0eb16afb614bb1b4833c1b2b9",
+        "path": "docs/engineering/hardening-appliance-hallway/handoffs/bill-seventeenth-to-eighteenth-verification.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The adopted register and executable/assurance source remain unchanged, and the applicable preflight, local historical checks, receipt and exact range passed.",
+      "evidence": {
+        "commit": "d48fa1c274ef01b0eb16afb614bb1b4833c1b2b9",
+        "path": "docs/engineering/hardening-appliance-hallway/handoffs/bill-seventeenth-to-eighteenth-verification.md"
+      }
+    }
+  },
+  "holds": [
+    "WSL runtime, service, database and Cabinet remain in their existing custody. Bill Eighteenth's Cloud receiving witness has its own scope.",
+    "Mounted PITTONING and physical XTs, supported material passage, consequential RE-STEP and RE-STOMPING, internal RE-SOUNDING, adoption, production and final Human Furnishing retain their own gates.",
+    "Published role appointments and scoped Constructioning do not imply new delivery, cutover or release."
+  ]
+}
