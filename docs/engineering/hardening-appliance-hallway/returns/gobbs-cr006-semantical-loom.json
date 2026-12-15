@@ -1,0 +1,56 @@
+{
+  "entry": {
+    "commit": "c28edaff6482eeefb09a91eb44379ce30628e197",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr006-semantical-loom.json"
+  },
+  "candidate": "b647190f903d855456669932986c885f9d8c063d",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The native Groundward plate presents the exact prepared receiving polygon."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "One authorized writer retains the File revision, authored revision and occupied occurrence addresses."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "A and B retain signed receiving custody and exact Return; the /02 count-dependent Pointer fit remains held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "b647190f903d855456669932986c885f9d8c063d",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_at_rest_engaging_menting.mjs",
+      "evidence": {
+        "commit": "87922543f885dbfe5438e4fd48fa4eeb24d90fb5",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr006-semantical-loom/verification.json"
+      },
+      "account": "The desktop selected /02 through the ordinary controls. The Groundward plate retained the exact File revision, authored revision and accepted occurrence addresses across A and B. It drew the prepared receiver and signed Road terminal segment, refused a foreign source, preserved the selected Thing and material LOCK, and remained held at TURN zero. The complete exact-candidate suite is pending."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
