@@ -1,0 +1,30 @@
+# Gobbs · CR-018 originating RE-STEP echo
+
+Gobbs receives CR-018 in Codex Cloud. The role branch resumed at `2e368098432a0e1a868c56baf07b1b66a4eedc56`. CR-016 resolved to the appointed held executable `cd260779fb16940173cfbdb7a62874ecf84a407d`, tree `0aa8fd3bf851f6705615f39ed9dcb9472e1d1971`, with Register blob `fdd906f1a20ed1e527e398b93149864167841756`. The separate CR-018 worktree recovered the Gate's historical objects and both locked npm trees, including Manifold. The preflight passed with 138 dependencies across 145 inherited records and 14 adopted offices. [CR-018][authority] · [Invariants entry](../../../architecture/constitutional-invariants/rounds/gobbs-cr018-originating-echo/entry.json)
+
+The ordinary synthetic sweep still reads the signed context, checks the same-Material and same-Holding conditions in the existing row transaction, and reconstructs the reply from persisted state. The tracked publication carries a server-generated reference and the committed owner, scope, authored source, Holding, revision and sequence. The socket retains that reference only when its reply readback matches those values. An exact applied self echo, including an exact duplicate, makes no subsequent Grounding read. Novel peers, legacy notifications and unmatched receipts take the existing refresh path. A new LiveView starts without an applied receipt. [Candidate source and browser trace](verification.json)
+
+## Reciprocal Regarding
+
+- **CR-002 and CR-016 received.** The continuing entrance, exact held executable and source custody govern this round. The common ref remains at the appointed executable. [Live Conjoined Regarding][live]
+- **CR-013 and CR-015 integrated within the echo scope.** Earline's four isolated acquisitions and its adverse, peer and recovery acceptance bar govern the comparison. Her independently witnessed held nine-locality course supplies the baseline for formative Human Furnishing. Independent qualification of this candidate remains open. [Earline CR-013][ear13] · [Earline CR-015][ear15]
+- **CR-014 and CR-017 received.** The existing `CardMotor` and `EncompassingCards` serve the native twenty-face read path, with stale source, scope and revision guards. Bill retains the Flag and the signed Card recoveries. No face, bearing or Needle endpoint has been added by this round. The positive /02 Road receiver and adverse Table extrapolation retain their exact witnesses. The longitudinal attachment and finite Table receiving, the /02 count chart, File-wall crossing, PINNING, interim Tail and reserved extent remain open. [Bill's handoff][bill] · [CR-012 receipt][cr12]
+
+The formative Human course uses the single native Aperture. Existing bodily COB, native SWIRL, HERE and reciprocal Squares, and finite Door and Return provide the approach evidence. The existing active Sign uses a source-attached Chaining and clear-placement check. The registered Roller Feet comparison still awaits loaded contacts and continuing Line transfer. Human Furnishing acceptance, occupied passage, bodily Landinging, RE-SOUNDING, Registry succession, standing service switch and consequential operation beyond the isolated fixture retain their holds.
+
+## Reproduce
+
+Use the exact candidate in a clean checkout with the locked Mix and npm dependencies and built assets. Use a disposable migrated `psm_thirtieth_restep_*` database, an empty Cabinet and the isolated synthetic launch configuration. Run `mix run --no-start --no-halt test/browser/support/cr018_echo_trace.exs` with `PSM_CR018_TRACE` set to a private output path. Run `test/browser/appliance_ready_to_pretend.mjs` with `PSM_TEST_SYNTHETIC_RESTEP=1 PSM_DOCENTING=1 PSM_CR018_PEER=1`, the exact build SHA, Chromium and the loopback entrance. The trace records counts and callback elapsed time. The browser keeps the actual transaction, input controls and same-owner peer connected.
+
+[authority]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/092e0e7ce111cbd4104850f305a9d93ff3c56e8a/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-018--gobbs-from-here--furnish-the-machine
+[live]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md
+[ear13]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d5f6bb7598cd2bd003cd464aa9e82502df35b46e/docs/architecture/inspectioning/earline-next-standing/one-job-return.md
+[ear15]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4f950a538df4da07c45f778c09475a8783cd6a43/docs/architecture/inspectioning/earline-cr015/held-inspectioning.md
+[bill]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ab3f2b8188b6bd419131a28e6d2eea22134e037a/docs/engineering/hardening-appliance-hallway/handoffs/bill-eighteenth-to-nineteenth.md
+[cr12]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2e368098432a0e1a868c56baf07b1b66a4eedc56/docs/engineering/hardening-appliance-hallway/gobbs-cr012-table-pivot/README.md
+
+## Connected reading
+
+All four successful synthetic sweeps kept two guarded Grounding reads. Each originating notification and its injected duplicate used zero Grounding reads and zero SQL events. The second connected tab received each acquired TURN. The ordinary suite also recovered the exact acquired receipt on reload and refused stale repeat, wrong-view and foreign controls. The separate held Return test ran six cases on `97d265fe`, which carries identical operative source. Those cases preserved pose, selection and focus at TURN zero with no material event. [Measured cases](verification.json)
+
+The browser did not drop a reply between commit and delivery. The desktop successor used a replacement LiveView, so the trace does not qualify reordered notifications across two sweeps in the same originating LiveView. The callback trace measures query events and elapsed intervals. Scheduler reductions, HEEx evaluation, transport and rendering cost remain unmeasured.

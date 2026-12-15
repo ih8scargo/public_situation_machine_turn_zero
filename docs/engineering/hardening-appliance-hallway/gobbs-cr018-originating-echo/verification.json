@@ -1,0 +1,237 @@
+{
+  "candidate": "02ac49bb6e26c5eff5e31565b3af31d0c20ea500",
+  "baseline": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+  "baseline_origin_grounding_reads_per_success": 1,
+  "cases": [
+    {
+      "case": "desktop pointer",
+      "sweep": {
+        "office": "sweep",
+        "turn": 1,
+        "reads": 2,
+        "sql": 10,
+        "refused": false,
+        "elapsed_us": 70405
+      },
+      "original_and_duplicate": [
+        {
+          "office": "origin",
+          "turn": 1,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 2004
+        },
+        {
+          "office": "origin",
+          "turn": 1,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 2414
+        }
+      ]
+    },
+    {
+      "case": "desktop successor",
+      "sweep": {
+        "office": "sweep",
+        "turn": 2,
+        "reads": 2,
+        "sql": 14,
+        "refused": false,
+        "elapsed_us": 161553
+      },
+      "original_and_duplicate": [
+        {
+          "office": "origin",
+          "turn": 2,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 2434
+        },
+        {
+          "office": "origin",
+          "turn": 2,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 1424
+        }
+      ]
+    },
+    {
+      "case": "portrait touch",
+      "sweep": {
+        "office": "sweep",
+        "turn": 1,
+        "reads": 2,
+        "sql": 10,
+        "refused": false,
+        "elapsed_us": 59691
+      },
+      "original_and_duplicate": [
+        {
+          "office": "origin",
+          "turn": 1,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 1770
+        },
+        {
+          "office": "origin",
+          "turn": 1,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 2072
+        }
+      ]
+    },
+    {
+      "case": "landscape keyboard",
+      "sweep": {
+        "office": "sweep",
+        "turn": 1,
+        "reads": 2,
+        "sql": 10,
+        "refused": false,
+        "elapsed_us": 60023
+      },
+      "original_and_duplicate": [
+        {
+          "office": "origin",
+          "turn": 1,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 1628
+        },
+        {
+          "office": "origin",
+          "turn": 1,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 1636
+        }
+      ]
+    }
+  ],
+  "peer_notifications": [
+    {
+      "office": "peer",
+      "turn": 1,
+      "reads": 1,
+      "sql": 2,
+      "refused": false,
+      "elapsed_us": 13451
+    },
+    {
+      "office": "peer",
+      "turn": 2,
+      "reads": 1,
+      "sql": 2,
+      "refused": false,
+      "elapsed_us": 32465
+    },
+    {
+      "office": "peer",
+      "turn": 1,
+      "reads": 1,
+      "sql": 2,
+      "refused": false,
+      "elapsed_us": 15520
+    },
+    {
+      "office": "peer",
+      "turn": 1,
+      "reads": 1,
+      "sql": 2,
+      "refused": false,
+      "elapsed_us": 18025
+    }
+  ],
+  "browser": {
+    "exit": 0,
+    "layouts": [
+      [
+        1280,
+        920
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "peer_final_turns": [
+      2,
+      1,
+      1
+    ],
+    "exact_reconnect_after_reply": true,
+    "exact_prospective_return": true,
+    "stale_repeat_refused": true,
+    "localities_per_layout": 9
+  },
+  "held_return": {
+    "build": "97d265feba0b1a07d102c724bf0decd72f28335a",
+    "same_operative_source_as_candidate": true,
+    "cases": [
+      {
+        "input": "pointer",
+        "variant": "signed-success",
+        "turn": 0,
+        "material_events": 0,
+        "focus": "Understage summary"
+      },
+      {
+        "input": "touch",
+        "variant": "signed-success",
+        "turn": 0,
+        "material_events": 0,
+        "focus": "Understage summary"
+      },
+      {
+        "input": "keyboard",
+        "variant": "signed-success",
+        "turn": 0,
+        "material_events": 0,
+        "focus": "Understage summary"
+      },
+      {
+        "input": "pointer",
+        "variant": "signed-refusal-then-retry",
+        "turn": 0,
+        "material_events": 0,
+        "focus": "Understage summary"
+      },
+      {
+        "input": "touch",
+        "variant": "signed-refusal-then-retry",
+        "turn": 0,
+        "material_events": 0,
+        "focus": "Understage summary"
+      },
+      {
+        "input": "keyboard",
+        "variant": "signed-refusal-then-retry",
+        "turn": 0,
+        "material_events": 0,
+        "focus": "Understage summary"
+      }
+    ]
+  },
+  "limitations": [
+    "Disconnect between commit and reply was not induced.",
+    "Injected duplicate and legacy paths were measured. Exact reordered arrival within the same originating LiveView through a successor was not observed because the desktop successor used a replacement socket.",
+    "SQL shows callback query events, not overall throughput. Scheduler reductions, HEEx evaluations and transport or renderer cost were not measured.",
+    "The isolated test database was initially missing. The Gate completed; the unit suite was rerun after migration."
+  ]
+}
