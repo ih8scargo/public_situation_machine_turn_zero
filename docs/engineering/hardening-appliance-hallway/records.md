@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Eighteenth · [CR-008 Toy Box and Groundward RE-REFERENCING fitment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/914dd0509ac15dd8a6bc3d0e159a4282308cc665/docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr008/fitment.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-cr008-fitment/return.json)
+
 Bill Eighteenth · [CR-007 Rail Line, HEEx and BEAM comparative Engineering model](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7eb411a817d6257d9e2902a1378cc0bbb747c3df/docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr007/model.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-cr007-model/return.json)
 
 Bill Eighteenth · [CR-007 Standing and reciprocal CR-006 receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/249ca2baec1c3c70508d12572260041bf008b390/docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr007/receipt.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-cr007-reciprocal/return.json)
