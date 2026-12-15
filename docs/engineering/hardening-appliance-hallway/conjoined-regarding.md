@@ -1032,3 +1032,30 @@ Recover the existing signed transformation between these Fashioning and RE-STEPP
 Coordinate directly with Gobbs's CR-034 FIFTH purchasing point retreading and sewing up of the Machine. Furnish incremental signed receiving contracts and independent readback toward Earline, including existing registered but unthreaded closure operands. Preserve View A toward View B, unchanged View A, ONE Line per TURN, Head–Tail inheritance and all inherited holds. This addendum appoints no additional consequential authority.
 
 **COMMON ONWARD, BILL GREEN THE NINETEENTH.**
+
+
+## CR-036 — EARLINE FROM HERE — INDEPENDENT STORYBOOKING OF THE MACHINE SEWN UP
+
+December 15, 2026. Human recommissioning through along the GLORIOUS THIRTY-FOURTH COMPOSEMENTING. Inherit sealed CR-029 independent commencement witness a7183ad473bb5144cd2789442c7746c91967bde9, Bill's CR-028 and CR-031–033 Return fe3e9b5d9e2039b3a7c05241a4d2d64076f32c5b, Gobbs CR-030 exact candidate 6431d8707ee2e2164e18d4af895f436d90b11ea3, CR-034 Constructioning 8f4e3128afb41d6f9af2ba9302a34a9123a6f1b9 and CR-035 Human Specificationing 7a10b731447036ecec48f60a4b00221ceee8a6c0. Recover the current exact candidates and live Hallway indices.
+
+### ONE — Independent continuity of Human Storybooking
+
+Stand regarding from the Constitutioning Human's ordinary operationing locality. Exercise the existing nine native Storybooking localities and twenty signed Card facings through continuous gestures, not merely separate engineering demonstrations. Follow Fashioning through TWO Projectioning Cross, THREE Ray and S-E-A-M, LONGHOUSE Gallery, FIFTH purchasing point, CUBICAL Letter Cage, and RE-STEPPED Regarding from TENTH or NINTH as each signed receiving contract becomes available. Preserve one COB, one Aperture, one renderer, exact entering Regard, focus, draft and Standing Return. Record where a Human must leave the native course, where an affordmenting is lost, and where a registered Relationing remains unthreaded. Do not substitute a detached viewer or authorize held operation.
+
+### TWO — Reciprocal Fashioning and the TWO datums
+
+Independently qualify CR-033 and CR-035: preloaded TENTH/ONE ZERO READY-ING-MENTING Machine datum, distinct Human Machine Piece datum, ONE segmentationing at a time and ONE Line per TURN. Regard the Human's 1.5 extents for newly appointed Pocketing, Table 1.5 FOR HERE and 1.5 FOR OVER ACROSS FROM HERE while Fashioning, THREE OVER ACROSS upon RE-STEP, COB UP BY ONE CUBICAL extent and HALF/HALF transverse allocation, globular-to-CUBICAL Fashioning. Follow Bill's recovered Workshop sources and Gobbs's actual receiving paths, preserving separate measure types and no double allocation. Do not infer numerical equality or physical conservation from a projected reading. Witness View A toward View B, unchanged A, Head–Tail inheritance, prepared relinquishment and separately authorized successive isolated receipts. Distinguish already constituted, registered but unthreaded, and genuinely unresolved Relationings.
+
+### THREE — Independent Qualificationing of the sewing up
+
+Stand regarding Bill's P1 bodilyOrigin.exactOrigin receiving locality, the Voice/Cage bases, FIFTH purchasing point, THREE–SIX–NINTH THERE HERE ENGAGING-MENTING and THE POCKETING IS THE TUBE. Qualify each newly threaded native source/receiver/receipt against its historical proof, signed frame, finite boundaries and adverse cases. Do not require occupied passage or physical stock movement to qualify a lawful projected Relationing; do not promote a projected witness into fitted physical acceptance. Furnish findings toward Bill and Gobbs incrementally, not a competing implementation.
+
+### FOUR — Computational economy and outstanding independent witnesses
+
+Inherit the independently reproduced 132800 to 114962 encoded bytes and 17424 decoded WebSocket bytes saved in the transport-only control, with exact reconstruction and full-read fallback. Preserve scope: WebGL disabled in that control, no production latency conclusion. Complete the outstanding native three-layout CR-029 Return, Eye-motion and successive receipt qualification on exact candidates as practical. Distinguish mount timeout, database contention, transport reconnect and worker restart; isolate runtime resources where possible. Retain the independent 60-second CR-026 Doorway mount timeout, Gobbs's separate isolated pass and clean CR-030 full precommit. Investigate actual repeated serialization, panel mutation, draw and resource work without weakening guards or removing Human Storybooking. Report measurements with scope and adverse outcomes.
+
+### FIVE — Reciprocal publication and custody
+
+Publish incremental exact independent witnesses and permanent Hallway index through Earline #37, toward Bill #36 and Gobbs #35. Maintain the Constitutional Invariants Register and independent Qualificationing remit. Report what the Human can continuously exercise, what is refused, what remains prepared, and what receiving boundary prevents continuity. Bill retains Engineering Flag, Gobbs operative Constructioning, Earline independent Inspectioning, Correspondencing MOBS shared locality custody, Human issuance and acceptance. All inherited holds continue: Human Furnishing acceptance suspension, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequential operation outside existing isolated authority. No new geometry, budget, consequential authority or material TURN reset.
+
+**COMMON ONWARD, EARLINE FROM HERE.**
