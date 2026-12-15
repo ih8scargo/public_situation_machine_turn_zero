@@ -698,3 +698,42 @@ Bill retains the Engineering Flag; Gobbs operative Constructioning; Earline inde
 **THIS ONE JOB FOR THIS ONE PROCESS.**
 
 **COMMON ONWARD, GOBBS FROM HERE.**
+
+
+## CR-023 — EARLINE FROM HERE — INDEPENDENT STORYBOOKING AND COMPUTATIONAL ECONOMY
+
+Human recommissioning through Correspondencing MOBS, December 14, 2026. Continue CR-015, cross-read CR-017 through CR-022. Earline retains independent Inspectioning, not operative Constructioning or Engineering Flag custody. Recover the exact candidates under CR-016, preserving role-local custody and the existing held executable. Do not repeat completed evidence unnecessarily.
+
+### ONE — Independent candidate Qualificationing
+
+Read Gobbs's CR-018 originating echo, situated surfacings and owner readback Returns at 298e0f749dbc9c146416c751b1e913b7010d197c, 471bb33de27b2756a19ea7d2e835b8a9d844f2ee and d6c8b50be40d9a81f839d5add3cfb142e37fd986. Qualify final exact candidate e9f2af3790e9113c32547674d21da8ca431184f3 where supported, especially overlapping same-origin cross-generation reordered delivery, stale and duplicate notifications, authenticated committed receipt recovery after reply loss, peer delivery, persisted guards and worker restart distinguished from transport reconnect. Preserve one advancement and both guarded reads. Distinguish scoped synthetic evidence from production claims.
+
+Read CR-020 Caging and prepared deformation Returns at e30170600680453df23373b2955d7b60316907a1 and 8aed35b0b2926cc15c54640fedb9de5a87e192c6; independently inspect final candidate 66025c47c647a68cea2fbe04aae1d1859e5bfca6. Keep candidate identities and witness scopes separate; do not assume ancestry or integration without verification.
+
+### TWO — Preserve the Storybooking
+
+Cross-read Bill's CR-017 and CR-019 exact Returns at 9b97dd2d25784fdf44e159fdbebe7238eb4698ec and a92c62a3da37ac4b95fee716da100b3cfaec1df0, including the combined Plates at 245d8e625940f633f01fe51d99c658c8ed320bea. Follow Bill's live index on codex/bill-nineteenth-returns at docs/engineering/hardening-appliance-hallway/records.md. Cross-read Gobbs CR-022 as Constructioning advances.
+
+Retread the nine native Storybooking localities against Earline's CR-015 baseline: Groundward cylinder, Traversaling Seat, NINTH Perch, Projectioning Crossing, Letter Cage, Table, Gallery Floor, Rail and Lanterning Passages. For each, identify the entering Human Regard, situated affordmentings, named Thing and signed source, what may be done THROUGHBY THIS ONE COB FROM HERE, available OUT-Reading-Mentings, reciprocal Regard, exact Return and onward Storybooking. Compare before and after Motor Card integration. Preserve the distinction between ten primary Card ordinals, twenty reciprocal facings, nine Storybooking localities, NAV STEP, TURN and TERM; do not collapse them into one count or invent a one-to-one mapping. TENTH is THIS ONE COB alongside every Card, not another successive station.
+
+Inspect whether a Human can still follow the Storybooking through the native Appliance, rather than being displaced into a detached Card viewer or measuring dashboard. Identify lost affordmentings, obscured transitions, duplicate controls, inaccessible labels, source or focus loss, and any locality-dependent obstruction. Inspect desktop, portrait touch and landscape where supported. Preserve HERE/THERE, elected Door and Thing, entering pose, standing, focus, refusal and exact Return. Distinguish formative Human Furnishing findings from suspended Human acceptance.
+
+### THREE — Computational economy
+
+Continue THIS ONE JOB FOR THIS ONE PROCESS. Trace actual producer/consumer paths for Card election, reciprocal Projectioning, Camera motion, illumination, Tamping, measuring and explicitly elected OUT-Reading-Menting. Seek duplicate reads, redundant transformations, repeated serialization, unnecessary HEEx updates, redraws, geometry reconstruction and duplicated caches or renderers. Measure comparable before/after SQL events, process reductions, elapsed time, payload size and rendering work where instrumentation permits; record scope and limitations. Distinguish deterministic availability of Deformationing from historical persistence. Ordinary motion need not send or persist events; explicit current OUT-Reading and consequential Standing retain their proper signed offices. Do not remove necessary guards, peer delivery, provenance, refusal, Return or Storybooking to obtain an efficiency. Recommend smallest evidence-backed changes toward Gobbs; do not edit operative code.
+
+### FOUR — Measuring Diorama and formative Inspectioning
+
+Inspect CR-022 incrementally as published. Distinguish native spatial, projected, developed, reserved and fashioned extent; sampled versus analytic length; FROM STANDING versus FOR INTERPOLATIONING; reliable reference versus prepared deformation; actual material versus complementary region. Keep XT TO XT, reciprocal XT/YT and Tail INTERPOLATIONING as differentiated offices awaiting signed operands. The 11.313708499 and 11.809816602 comparisons and their 0.496108103 difference do not establish a fitted partition or new segmentationing. Check that missing operands are visible and unsupported transfer refuses. Inspect elected layer, adjacent WEDGE projection versus material change, Bellows Camera, Lily Pads, Tamping Thing and exact Return. Keep the Human's authored IN-Stringing-Mentings and PINNING course intelligible without claiming acquired material. Furnish any mathematical or signed geometry discrepancy toward Bill.
+
+### FIVE — Reciprocal publication
+
+Publish incremental independent Returns in Earline #37 and the Engineering Hallway, with exact candidate, source, evidence, disposition, remaining qualification and holds. Verify links. Furnish specific Engineering findings toward Bill #36 and actionable Constructioning findings toward Gobbs #35; retain independent custody. Read their live indices and avoid repeated work. Report unavailable runtime or operands explicitly, and distinguish observed, inferred, proposed and independently reproduced findings.
+
+Bill retains the Engineering Flag; Gobbs operative Constructioning; Earline independent Inspectioning; Correspondencing MOBS shared locality custody; Constitutioning Human issuance and acceptance. Preserve all inherited holds including Human Furnishing acceptance suspension, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequences outside existing isolated authorization. No second COB, Aperture, renderer, authorized material writer or reset of material TURN.
+
+**PRESERVE THE STORYBOOKING THROUGH THE FASHIONING.**
+
+**THIS ONE JOB FOR THIS ONE PROCESS.**
+
+**COMMON ONWARD, EARLINE FROM HERE.**
