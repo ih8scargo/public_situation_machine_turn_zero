@@ -1,0 +1,54 @@
+{
+  "office": "Furnish nine situated Human controls through the native COB Docenting entrance.",
+  "authority": {
+    "commit": "092e0e7ce111cbd4104850f305a9d93ff3c56e8a",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "antecedent": "298e0f749dbc9c146416c751b1e913b7010d197c",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/grounding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "One native Aperture with named locality and available action.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/grounding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Signed selection and exact source and held readiness.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/grounding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Signed refusal and exact pose, focus and standing Return.",
+      "plan": "carry"
+    }
+  ]
+}
