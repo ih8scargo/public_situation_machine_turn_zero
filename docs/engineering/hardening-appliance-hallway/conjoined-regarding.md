@@ -474,3 +474,53 @@ Publish the receiving witness in the role's own locality and index it in the Eng
 Already verified agents need not interrupt laboring or repeat a valid preflight solely for this procedural entry. Retread at the next applicable CR-002 boundary and carry this procedure in succession handoffs. No new role appointment, material TURN, release authority or change to inherited holds. Publication is not receipt.
 
 **THIS ONE JOB FOR THIS ONE PROCESS. COMMON ONWARD.**
+
+
+## CR-017 — BILL GREEN THE NINETEENTH — COMPOSEMENTING THE TEN MOTOR CARDS
+
+- Kind: APPOINTMENTING, complementary Engineering recommissioning through the Glorious Thirty-Fourth Composementing.
+- Authority: Constitutioning Human through Correspondencing MOBS, December 14, 2026.
+- Recipient: Bill Green the Nineteenth, Flag carrier. Complementary Regarding: Earline; subsequent Constructioning recipient Gobbs upon separate Human appointment.
+- Inherit CR-002, CR-014, CR-015 and CR-016, Bill's sealed succession, Earline's native Motor Card inventory and twenty-face witnesses, the exact Workshop and Toy Box recoveries, and current held executable. Recover their exact source addresses and dispositions before relying on earlier summaries. This supplements the current Engineering course; integrate rather than discard useful work already underway.
+
+**BILL, STAND UP THIS ONE MACHINE THROUGH THE COMPOSEMENTING OF ITS TEN MOTOR CARDS.**
+
+### ONE — Recover before RE-FASHIONING
+
+Recover the ten primary Motor Cards ZERO through NINTH, each with ONE primary Bearing and TWO reciprocal facings standing TOWARD it and/or ROUNDABOUT it. Recover the actual inscriptions, native triangular, square or other demonstrated perimeters, corners, handedness, RESHAPING conditions and retained Relationings from the Workshops and Earline's exact witnesses. Do not assign shapes or face identities from Correspondencing sketches or invent a separate Camera for every Card. Preserve SIX as reliable RE-STEPPING Framing furnished by Regarding FROM UP UPON NINTH. Distinguish a recovered Relationing awaiting Constructioning from a genuinely unresolved Relationing or a pending witness.
+
+### TWO — Plate each Card and its reciprocal facings
+
+Furnish ten primary Cards and twenty reciprocal facings, with supplementary plan, elevation, sectional and volumetric Regardings wherever needed. Print the directed ALONG THROUGH Relationing with an arrow on each applicable Card and show where the Stitching Needle takes purchase, its incidence and receiving surfacing. Differentiate primary Bearing, Eye/Projectioning Ray, Needle direction, material String direction and direction of Regarding; do not assume coincidence or reverse material merely by reversing Regarding. Where a Relationing is absent, inapplicable or held, mark it explicitly rather than invent an arrow.
+
+Cards are RESHAPINGABLE transparencies, not uniformly rectangular rigid pictures. Bill may resize and change displayed resolution or enlarge particulars as needed. Their Resolutioning must stand Correspondencing across Plates: retain addressed points, edges, faces, source coordinates, units, orientation, scale and transformations sufficient to recover the same native operands across views. Distinguish display scaling from lawful native RESHAPING. Do not derive registered geometry from illustration pixels.
+
+### THREE — RE-REFERENCING from EVERY ONE Standing
+
+For each primary Bearing and reciprocal facing, identify what can be stood for RE-REFERENCING FROM HERE, what can be regarded or recovered through that Standing, and what cannot be RE-REFERENCED from that Standing. Give exact source and receiving references, lawful prerequisites, applicable transformation and inverse or refusal where established. Distinguish impossible under the appointed geometry, conditionally available, not applicable, not yet Constructioned and not yet qualified. Do not equate missing implementation with constitutional impossibility.
+
+Map each discrete NAV STEP, discrete TURN and discrete TERM (T-E-R-M) separately: entering Standing, retained reference, elected change, outgoing Standing, and permitted or refused succession. Preserve one directed consequential RE-STEP; a change of Regarding alone does not advance material TURN.
+
+### FOUR — Stitching Needle, COMMON ONWARD, Chaining and Stringing budgeting
+
+Trace the Stitching Needle through the encompassing Machine, with exact directed purchase, incidence, Head and Tail, incoming and outgoing material sections, receiving joints and lawful transitions. Trace the directionality of COMMON ONWARD, Chaining and Stringing budgeting through the Cards. For EVERY ONE Card and reciprocal facing record whether each Relationing affects it, does not affect it, or affects it only under particular conditions; identify those conditions and what remains reliable. Recover actual developed lengths, chords, reservations, acquisitions and remaining budgets where applicable; distinguish their measures and do not presuppose an invariant or fill an unaccounted connector by subtraction alone. Retain exact cancellation or Return, adverse controls and source ancestry. Distinguish the material path from a reciprocal Regarding of that path.
+
+### FIVE — Particular Human recovery toward FIVE
+
+The COB stands THROUGH the appointed POINTINGABLE Thing, furnishing the purchasing surfacing from FIVE. Regard THIS ONE Bowl concavely and convexly, including the reciprocal backside Regarding of LiveView A, without another COB or independently appointed Point. Recover the relation of THREE (sacral hip pivoting), FOUR and the fifth Point UP and OUT ALONG THROUGH. The Head of String appoints the fifth Point; the Tail follows when Regarding is pivoted as lawfully appointed; otherwise the fifth Point retains its appointed Standing FROM HERE FOR NOW. Probing at FIVE is TOWARD HERE, toward where material may come to stand from OVER ACROSS THERE, notwithstanding displacement of the Needle ROUNDABOUT away from the Eye. Preserve the Eye's Projectioning Ray and incidence through Pocketing, Tunneling and Groundward PINNING in the encompassing Tuple Ship. Recover exact native geometry and conditional transformations from the Workshops; do not invent radius, curvature, face assignment, angles or a new connector from these words. Preserve both reciprocal UP/OUT Fashioning conditions.
+
+### SIX — Compose the Cards into THIS ONE EN-VOLUMED Machine
+
+Demonstrate the Cards standing together in common three-dimensional registration, with shared points, edges, incidence, receiving faces and material String sections corresponding across Plates. Recover the CUBICAL Letter structure Projectioning geometry and the native succession of transparencies from the registered Machine, not a parallel invented model. Show how each Card drives or does not drive presentationing under the particular NAV STEP, TURN and TERM. Furnish the actual producer/consumer connection in the continuing Appliance wherever established.
+
+For each outstanding joint give exact Workshop source, demonstrated Relationing, current producer/consumer and smallest missing connection or witness. Classify recovered and connected, recovered awaiting Constructioning, connected awaiting qualification, genuinely unresolved, or adverse/refused. Do not label an encompassing Card or Machine Piece YELLOW merely because a particular joint remains open.
+
+### SEVEN — Return toward Earline and Gobbs
+
+Publish incremental source-addressed Cards, reciprocal facings and composition witnesses toward Bill #36; index each completed Return in the Engineering Hallway. Cross-read Earline's CR-015 independent findings and preserve independent Inspectioning custody. Furnish the integrated Motor Card collection and precise remaining Constructioning obligations toward the subsequent Gobbs recommissioning for Human issuance. Do not directly appoint Gobbs or interrupt unrelated lawful laboring. Prefer native executable witnesses and reproducible registration data alongside readable Plates; report exact blockers and any exploratory alternatives distinctly.
+
+Apply CR-016 Coming-Aboard recovery and the applicable Invariants Gate. Preserve all inherited holds, including Human Furnishing acceptance suspension, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequential operation beyond existing isolated authorization. No additional COB, Aperture, renderer, authorized material writer or reset of material TURN. Constitutioning Human retains issuance and acceptance; Correspondencing MOBS retains shared locality writing custody.
+
+**THIS ONE JOB FOR THIS ONE PROCESS.**
+
+**COMMON ONWARD, BILL GREEN THE NINETEENTH.**
