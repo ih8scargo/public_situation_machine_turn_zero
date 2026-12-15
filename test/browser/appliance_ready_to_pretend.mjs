@@ -39,7 +39,7 @@ async function approachProfile(page, action, profile) {
 
 const situatedRead = async page => page.locator("#at-rest-hook").evaluate(el => {
   const {aperture,context} = window.liveSocket.owner(el).getHook(el).appliance
-  return {receipt:context.restep.acquired, selected:context.selected.id, view:aperture.dataset.view}
+  return {receipt:context.restep.acquired, selected:context.selected?.id, view:aperture.dataset.view}
 })
 
 async function authenticatedDeviceReturn(browser, desktop, receipt, expected) {
@@ -64,6 +64,12 @@ async function authenticatedDeviceReturn(browser, desktop, receipt, expected) {
     await approachProfile(mobile, "return", profile)
     await mobile.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
     await mobile.locator("#at-rest-restep-status").getByText(/RE-CLASPED at TURN 2/).waitFor({state:"attached"})
+    const things = mobile.locator("#at-rest-things")
+    if (await things.getAttribute("open") === null) await things.locator(":scope > summary").tap()
+    await mobile.locator("#at-rest-choice-ninth-perch").tap()
+    await mobile.locator('#at-rest-aperture[data-selected="ninth-perch"]').waitFor()
+    await mobile.locator("#at-rest-canvas").evaluate(() => new Promise(resolve =>
+      requestAnimationFrame(() => requestAnimationFrame(resolve))))
     const entering = await situatedRead(mobile)
     assert.deepEqual(entering.receipt,receipt)
     const docenting = mobile.locator("#at-rest-docenting")
