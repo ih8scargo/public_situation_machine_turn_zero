@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Eighteenth · [CR-007 Standing and reciprocal CR-006 receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/249ca2baec1c3c70508d12572260041bf008b390/docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr007/receipt.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-cr007-reciprocal/return.json)
+
 Bill Eighteenth · [Bill’s reciprocal CR-003 and inaugural CR-004 Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8d2ca160cb430c550ae8f9b25465121639f1d51f/docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr003-reciprocal-receipt.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-cr003-reciprocal-receipt/return.json)
 
 Bill Eighteenth · [Bill’s CR-001 and CR-002 dispositions and succession handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/61aae82c8862f61ebf7b75c2102e1f09baf1cfbb/docs/engineering/hardening-appliance-hallway/bill-eighteenth-conjoined-regarding-receipt.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-conjoined-regarding-receipt/return.json)
