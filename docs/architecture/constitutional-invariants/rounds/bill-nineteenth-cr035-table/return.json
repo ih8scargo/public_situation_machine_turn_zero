@@ -1,0 +1,298 @@
+{
+  "entry": {
+    "commit": "8043913a498e216e4f85f650bca16fed587be223",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-nineteenth-cr035-table/entry.json"
+  },
+  "candidate": "1de5a4b399e560592ec27098861019c0c3e314fa",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-nineteenth-cr035-table/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr035/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr035/extent-witness.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr035/extent-witness.json"
+  ],
+  "executable": {
+    "commit": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+    "profile": "Common held executable with separately elected exact CR-030 peer 6431d8707ee2e2164e18d4af895f436d90b11ea3 and original Workshop sources."
+  },
+  "register": {
+    "commit": "1de5a4b399e560592ec27098861019c0c3e314fa",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The transverse Table and all checked receiver coordinates retain their proper A/B inverse."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "TWO Cross, THROUGH THREE Regarding, working SEAM and finite EYE/Light readings retain distinct registered offices."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The /01 prepared and /02 acquired Pocketing frames and current source revisions remain explicitly bound."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Incoming THROUGH and returning OVER ACROSS keep independent ordered addresses and disposition."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "The existing projected Tube receiver retains its native counterpart and adverse occupied Pan control."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Structural Table, UP ONE COB and finished-face Gauge are all read at their original separate ordinates."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The COB’s transversely ordered halves are read around the held center and preserve the exact one-COB office."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The prepared FIFTH Tail read and structural FIVE compare their distinct finite receiving frames."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "The exact directed Tail purchase and signed originating frame retain their available and held offices."
+    },
+    "CI-083": {
+      "standing": "held",
+      "account": "The Workshop strip, developed Road, projected incidence and actual stock retain separate source units and qualification."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The already earned /02 receipts retain their exact Head source, preceding Tail and one Line per TURN."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The original ordered Letter identity is preserved in the native cage and the original Workshop proof."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "The N-to-M half-turn retains its original authored ordering and unqualified physical installation."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "One received authored Line stays tied to its material writer while actual securing and RE-ZIPPERING retain their holds."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "No new TURN was issued. The two exact prior receipts retain discrete, A-origin continuity."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The signed same-Pocketing revisions and predecessor are preserved without a new allocation."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Prepared, Workshop and inherited isolated computational outcomes preserve their distinct scopes."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "A/B source, returned historical Stringing trial and retained ordinary readback keep exact source and custody."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "The native Table and generated Road retain the original SIX reference basis."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The particular SEVENTH comparison keeps projected, developed and reserved measures separate from actual stock."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The one continuing COB keeps the filed transverse through-line and differentiated Tube and Table supports."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "The two budget offices use the same ordered source and receipt without deriving a new quantitative issue."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "A reserved Globular wedge and resolved same CUBICAL Letter keep their provenance, finite adverse controls and separate qualification."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Exact CR-030 replay, deterministic signed inverse, 21 focused ExUnit and eight Workshop JavaScript tests.",
+      "evidence": {
+        "commit": "1de5a4b399e560592ec27098861019c0c3e314fa",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr035/extent-witness.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read Earline’s sealed CR-029 scoped qualification and pinned original Workshop proofs.",
+      "evidence": {
+        "commit": "1de5a4b399e560592ec27098861019c0c3e314fa",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr035/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Cross-read exact CR-030 connected and retained isolated /02 receipts at earlier sealed CR-028 plus supplements.",
+      "evidence": {
+        "commit": "1de5a4b399e560592ec27098861019c0c3e314fa",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr035/extent-witness.json"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "This round carries an Engineering Hallway publication. Standing Appliance and owner preview remain held."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Preserved exact Human issuance, adopted Register, historical Workshop sources and prior signed receipt identities.",
+      "evidence": {
+        "commit": "1de5a4b399e560592ec27098861019c0c3e314fa",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr035/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing acceptance is suspended. Formative Storybooking and independent Inspectioning continue.",
+    "One Appliance, COB, Bug-Eyed Aperture, renderer and authorized material writer with the existing material TURN. Operative custody stays with Gobbs and the shared File stays with Correspondencing MOBS.",
+    "Occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance and owner preview, production cutover and material consequences beyond existing isolated authorization retain separate holds."
+  ]
+}
