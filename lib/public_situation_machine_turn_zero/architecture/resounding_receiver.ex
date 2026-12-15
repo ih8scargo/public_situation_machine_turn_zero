@@ -71,15 +71,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReceiver do
          %{head: %{}} = transfer,
          %{
            "aperture" => @pocket,
-           "address" => @address,
+           "address" => address,
            "plane" => %{"center" => center, "basis" => [_, _, normal], "corners" => corners}
          },
          %{
            "pocket" => @pocket,
-           "address" => @address,
+           "address" => earlier_address,
            "A" => %{"eye" => prior_eye, "direction" => prior_direction}
          }
-       ) do
+       )
+       when address == @address and earlier_address == @address do
     direction = unit(sub(center, @seventh))
     a = ProjectioningManifold.incidence(corners, @seventh, direction)
     prior = ProjectioningManifold.incidence(corners, prior_eye, prior_direction)

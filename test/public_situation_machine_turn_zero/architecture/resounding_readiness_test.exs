@@ -78,13 +78,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
 
     turn = %{
       "aperture" => pocket,
-      "address" => [0, 0],
+      "address" => [0.0, 0.0],
       "plane" => ProjectioningManifold.square(center, basis, 4.0)
     }
 
     eye = %{
       "pocket" => pocket,
-      "address" => [0, 0],
+      "address" => [0.0, 0.0],
       "A" => %{
         "eye" => [2.9726239686179596, 1.63, -3.0021545403958507],
         "direction" => [0.7770005153529663, 0, 0.6294999596038309]
