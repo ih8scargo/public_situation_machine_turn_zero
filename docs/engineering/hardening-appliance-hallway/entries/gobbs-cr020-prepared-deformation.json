@@ -1,0 +1,54 @@
+{
+  "office": "Illuminate the reference and elected signed Tamping and Bellows comparisons through the existing Aperture.",
+  "authority": {
+    "commit": "42723cc1af692ad8c1bee387e12942224d324ed6",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "antecedent": "e30170600680453df23373b2955d7b60316907a1",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-roundabout.js",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex"
+      ],
+      "affordmenting": "One native Aperture with named locality and available action.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-roundabout.js",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex"
+      ],
+      "affordmenting": "Signed selection and exact source and held readiness.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-roundabout.js",
+        "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex"
+      ],
+      "affordmenting": "Signed refusal and exact pose, focus and standing Return.",
+      "plan": "carry"
+    }
+  ]
+}
