@@ -1,0 +1,297 @@
+{
+  "entry": {
+    "commit": "e889b7d3075271c113bae14b802c1c7cefdfc843",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr006-prepared-operationing/entry.json"
+  },
+  "candidate": "bb7b1e1804afee689b683da7a992711ec41d744a",
+  "changedPaths": [
+    "assets/js/at-rest-docenting.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr006-prepared-operationing/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr006-prepared-operationing.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_docenting.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/browser/appliance_ready_to_pretend.mjs",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_docenting_test.exs"
+  ],
+  "executable": {
+    "commit": "bb7b1e1804afee689b683da7a992711ec41d744a",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "bb7b1e1804afee689b683da7a992711ec41d744a",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ],
+  "dispositions": {
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "YT TOWARD YT as the newly furnished material. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Qualified RE-STEP and consequential Standing. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "NAV-STEP and its differentiated Regarding office. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "RE-SOUNDING. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Lanterning Bugs and their differentiated appointments. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "THE OBSERVATIONING CLASS BELL. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama. Existing signed sources, fitted qualification and release authority retain their scopes."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye. Existing signed sources, fitted qualification and release authority retain their scopes."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted Invariants Gate at the exact sealed checkpoint; see verification ledger.",
+      "evidence": {
+        "commit": "ddc019c8bcd586839dac914841f47fbf220fd082",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr006-prepared-operationing/verification.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Exact Bill and Earline source and reciprocal CR-003 receipt readback completed.",
+      "evidence": {
+        "commit": "ddc019c8bcd586839dac914841f47fbf220fd082",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr006-prepared-operationing/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Warnings-as-errors, focused tests and scoped browser rehearsal passed. Complete suite unexecuted.",
+      "evidence": {
+        "commit": "ddc019c8bcd586839dac914841f47fbf220fd082",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr006-prepared-operationing/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "The isolated desktop followed all nine native Storybooking localities and read the prepared receiving frame, prospective String segment and far reference through the native Stand. It elected the prepared Lanterning locality, preserved the scoped refusal and exact Return, and separately read the acquired terminal through View B. The existing test recovered the signed File after reconnect and exercised two controlled same-Pocketing TURNINGS. The complete exact-candidate suite is pending.",
+      "evidence": {
+        "commit": "ddc019c8bcd586839dac914841f47fbf220fd082",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr006-prepared-operationing/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Signed sources, register and release protections retain their existing custody.",
+      "evidence": {
+        "commit": "ddc019c8bcd586839dac914841f47fbf220fd082",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr006-prepared-operationing/verification.json"
+      }
+    }
+  },
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr006-prepared-operationing.json"
+}
