@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 740" role="img" aria-labelledby="title desc">
+<title id="title">CR-040 fitment comparisons in signed World A</title>
+<desc id="desc">Plan, elevation and transverse section overlay the acquired ROAD and Eye, physical Glass, the separate historical upper trial and finite S-E-A-M. Inset distinguishes the 0.12 by 0.02 material section and the 0.32 Table bore.</desc>
+<style>text{font:14px system-ui,sans-serif;fill:#e7ebf0}.small{font-size:12px;fill:#b8c7d3}.title{font-size:25px;font-weight:700}.sub{font-size:17px;font-weight:600}.grid{stroke:#2b3d4a;stroke-width:1}polyline{fill:none;stroke-linecap:round;stroke-linejoin:round}</style>
+<rect width="1140" height="740" fill="#111c25"/>
+<text class="title" x="30" y="40">CR-040 · Signed RE-STEPPING and upper fitment</text>
+<text class="small" x="30" y="65">World A · dimensions in extents · historical trial 165f287 · acquired source f860a28 and exact CR-034 19a1b58</text>
+<text class="sub" x="30" y="101">Plan · X horizontal, Z vertical</text>
+<path class="grid" d="M79.35 129 V429"/><text class="small" x="71.35" y="450">1</text>
+<path class="grid" d="M131.11 129 V429"/><text class="small" x="123.11" y="450">2</text>
+<path class="grid" d="M182.86 129 V429"/><text class="small" x="174.86" y="450">3</text>
+<path class="grid" d="M234.61 129 V429"/><text class="small" x="226.61" y="450">4</text>
+<path class="grid" d="M286.37 129 V429"/><text class="small" x="278.37" y="450">5</text>
+<path class="grid" d="M338.12 129 V429"/><text class="small" x="330.12" y="450">6</text>
+<path class="grid" d="M69 391.50 H364"/><text class="small" x="38" y="395.50">-3</text>
+<path class="grid" d="M69 329.00 H364"/><text class="small" x="38" y="333.00">-2</text>
+<path class="grid" d="M69 266.50 H364"/><text class="small" x="38" y="270.50">-1</text>
+<path class="grid" d="M69 204.00 H364"/><text class="small" x="38" y="208.00">0</text>
+<path class="grid" d="M69 141.50 H364"/><text class="small" x="38" y="145.50">1</text>
+<polyline points="141.46,268.06 224.26,268.06 224.26,268.06 141.46,268.06 141.46,268.06" stroke="#d7c8a9" stroke-width="1.4" stroke-dasharray="3 4"/>
+<polyline points="333.48,141.42 290.84,386.06 290.84,386.06 333.48,141.42 333.48,141.42" stroke="#c8abff" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polyline points="79.35,266.50 286.37,266.50" stroke="#d7c8a9" stroke-width="3"/>
+<polyline points="182.86,391.50 206.62,359.65 233.52,328.71 261.51,301.04 288.42,278.82 312.16,263.74" stroke="#bff17d" stroke-width="2.7"/>
+<polyline points="181.44,391.63 312.16,263.74" stroke="#65d6ff" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="338.12,329.00 338.12,328.88 338.12,328.52 338.12,327.95 338.12,327.17 338.12,326.22 338.12,325.14 338.12,323.97 338.12,322.75 338.12,266.50" stroke="#ffad7c" stroke-width="2.7"/>
+<polyline points="338.12,266.50 286.37,266.50" stroke="#ffad7c" stroke-width="1.7" stroke-dasharray="4 5"/>
+<circle cx="338.12" cy="266.50" r="4" fill="#ffad7c"/>
+<circle cx="338.12" cy="329.00" r="4" fill="#ffad7c"/>
+<circle cx="312.16" cy="263.74" r="4" fill="#c8abff"/>
+<circle cx="307.75" cy="268.06" r="4" fill="#65d6ff"/>
+<circle cx="192.18" cy="392.75" r="4" fill="#f9859b"/>
+<text class="sub" x="405" y="101">Elevation · X horizontal, Y vertical</text>
+<path class="grid" d="M454.35 129 V429"/><text class="small" x="446.35" y="450">1</text>
+<path class="grid" d="M506.11 129 V429"/><text class="small" x="498.11" y="450">2</text>
+<path class="grid" d="M557.86 129 V429"/><text class="small" x="549.86" y="450">3</text>
+<path class="grid" d="M609.61 129 V429"/><text class="small" x="601.61" y="450">4</text>
+<path class="grid" d="M661.37 129 V429"/><text class="small" x="653.37" y="450">5</text>
+<path class="grid" d="M713.12 129 V429"/><text class="small" x="705.12" y="450">6</text>
+<path class="grid" d="M444 393.71 H739"/><text class="small" x="413" y="397.71">0</text>
+<path class="grid" d="M444 334.88 H739"/><text class="small" x="413" y="338.88">1</text>
+<path class="grid" d="M444 276.06 H739"/><text class="small" x="413" y="280.06">2</text>
+<path class="grid" d="M444 217.24 H739"/><text class="small" x="413" y="221.24">3</text>
+<path class="grid" d="M444 158.41 H739"/><text class="small" x="413" y="162.41">4</text>
+<polyline points="516.46,290.76 599.26,290.76 599.26,214.29 516.46,214.29 516.46,290.76" stroke="#d7c8a9" stroke-width="1.4" stroke-dasharray="3 4"/>
+<polyline points="708.48,415.47 665.84,415.47 665.84,180.18 708.48,180.18 708.48,415.47" stroke="#c8abff" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polyline points="454.35,252.53 661.37,252.53" stroke="#d7c8a9" stroke-width="3"/>
+<polyline points="557.86,252.53 581.62,239.93 608.52,238.46 636.51,248.22 663.42,268.56 687.16,297.82" stroke="#bff17d" stroke-width="2.7"/>
+<polyline points="556.44,297.82 687.16,297.82" stroke="#65d6ff" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="713.12,158.41 713.12,157.26 713.12,156.16 713.12,155.14 713.12,154.25 713.12,153.52 713.12,152.98 713.12,152.64 713.12,152.53 713.12,152.53" stroke="#ffad7c" stroke-width="2.7"/>
+<polyline points="713.12,152.53 661.37,252.53" stroke="#ffad7c" stroke-width="1.7" stroke-dasharray="4 5"/>
+<circle cx="713.12" cy="152.53" r="4" fill="#ffad7c"/>
+<circle cx="713.12" cy="158.41" r="4" fill="#ffad7c"/>
+<circle cx="687.16" cy="297.82" r="4" fill="#c8abff"/>
+<circle cx="682.75" cy="297.82" r="4" fill="#65d6ff"/>
+<circle cx="567.18" cy="332.53" r="4" fill="#f9859b"/>
+<text class="sub" x="780" y="101">Transverse section · Z horizontal, Y vertical</text>
+<path class="grid" d="M855.88 129 V429"/><text class="small" x="847.88" y="450">-3</text>
+<path class="grid" d="M917.33 129 V429"/><text class="small" x="909.33" y="450">-2</text>
+<path class="grid" d="M978.79 129 V429"/><text class="small" x="970.79" y="450">-1</text>
+<path class="grid" d="M1040.25 129 V429"/><text class="small" x="1032.25" y="450">0</text>
+<path class="grid" d="M1101.71 129 V429"/><text class="small" x="1093.71" y="450">1</text>
+<path class="grid" d="M819 393.71 H1114"/><text class="small" x="788" y="397.71">0</text>
+<path class="grid" d="M819 334.88 H1114"/><text class="small" x="788" y="338.88">1</text>
+<path class="grid" d="M819 276.06 H1114"/><text class="small" x="788" y="280.06">2</text>
+<path class="grid" d="M819 217.24 H1114"/><text class="small" x="788" y="221.24">3</text>
+<path class="grid" d="M819 158.41 H1114"/><text class="small" x="788" y="162.41">4</text>
+<polyline points="977.26,290.76 977.26,290.76 977.26,214.29 977.26,214.29 977.26,290.76" stroke="#d7c8a9" stroke-width="1.4" stroke-dasharray="3 4"/>
+<polyline points="1101.78,415.47 861.22,415.47 861.22,180.18 1101.78,180.18 1101.78,415.47" stroke="#c8abff" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polyline points="978.79,252.53 978.79,252.53" stroke="#d7c8a9" stroke-width="3"/>
+<polyline points="855.88,252.53 887.19,239.93 917.62,238.46 944.83,248.22 966.68,268.56 981.50,297.82" stroke="#bff17d" stroke-width="2.7"/>
+<polyline points="855.74,297.82 981.50,297.82" stroke="#65d6ff" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="917.33,158.41 917.45,157.26 917.80,156.16 918.37,155.14 919.13,154.25 920.06,153.52 921.13,152.98 922.28,152.64 923.48,152.53 978.79,152.53" stroke="#ffad7c" stroke-width="2.7"/>
+<polyline points="978.79,152.53 978.79,252.53" stroke="#ffad7c" stroke-width="1.7" stroke-dasharray="4 5"/>
+<circle cx="978.79" cy="152.53" r="4" fill="#ffad7c"/>
+<circle cx="917.33" cy="158.41" r="4" fill="#ffad7c"/>
+<circle cx="981.50" cy="297.82" r="4" fill="#c8abff"/>
+<circle cx="977.26" cy="297.82" r="4" fill="#65d6ff"/>
+<circle cx="854.65" cy="332.53" r="4" fill="#f9859b"/>
+<path d="M30 475 H1110" class="grid"/>
+<g transform="translate(30 504)">
+<text class="sub">Finite positions in World A</text>
+<text y="29" fill="#bff17d">Acquired Road terminal and successor FROM [5.498361, 1.63, −.955886]</text>
+<text y="53" fill="#65d6ff">Prior Eye [2.972624, 1.63, −3.002155] · Glass cut [5.413053, 1.63, −1.025]</text>
+<text y="77">Reliable S-E-A-M [1, 2.4, −1] → [5, 2.4, −1] · finite Glass X ≤ 3.8</text>
+<text y="101">Upper COB [6, 4, −2] → pickup [6, 4.1, −1] · miss [+1, +1.70, 0]</text>
+<text y="125">Seat Pan /24 [3.18, 1.04, −3.02] · −.15 · Human refusal</text>
+<text class="small" y="152">Purple dashed · successor finite face. Orange dashed · residual, with no material on that interval.</text>
+<text class="small" y="173">Acquired face axes U [−.205945, 0, −.978564], V [0, 1, 0], N [.978564, 0, −.205945].</text>
+<text class="small" y="194">B maps points to [X+3, Z+5.02, .4−Y] and vectors to [X, Z, −Y].</text>
+</g>
+<g transform="translate(800 504)">
+<text class="sub">Isolated bore · XZ at Y = 3</text>
+<circle cx="64" cy="88" r="49.92" fill="#192b37" stroke="#b8c7d3" stroke-width="1.6"/>
+<rect x="54.64" y="86.44" width="18.72" height="3.12" fill="#ffad7c"/>
+<text class="small" x="126" y="70">Radius .32 · 32-sided source</text>
+<text class="small" x="126" y="93">Stock .12 × .02</text>
+<text class="small" x="126" y="116">Margin +.257631487</text>
+<text class="small" y="169">Separate lower THREE occupies .20 of the approach.</text>
+</g>
+</svg>
