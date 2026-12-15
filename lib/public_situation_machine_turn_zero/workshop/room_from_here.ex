@@ -297,8 +297,45 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomFromHere do
     end
   end
 
+  def retained_room(state, previous) do
+    inputs =
+      state
+      |> Map.take([
+        :selection,
+        :appointment,
+        :seam,
+        :pivot,
+        :seat_angle,
+        :table_angle,
+        :follow,
+        :gear
+      ])
+      |> Map.merge(T.geometry_inputs(state))
+
+    case previous do
+      {^inputs, _, _} ->
+        previous
+
+      {_, prior_base, _} ->
+        base = retained_base(state, prior_base)
+        {inputs, base, room(state, elem(base, 1))}
+
+      prior_base ->
+        base = retained_base(state, prior_base)
+        {inputs, base, room(state, elem(base, 1))}
+    end
+  end
+
   def model(s, previous \\ nil) do
-    {_, base} = retained_base(s, previous)
+    {_, _, room} = retained_room(s, previous)
+
+    room
+    |> OneCubicalDoorway.decorate(s.doorway)
+    |> LetterTransformInspection.decorate(s.letter_inspection)
+    |> OpeningSliceProjection.decorate(s.opening_projection)
+  end
+
+  defp room(s, base) do
     parts = Enum.map(base.pieces, &pose(&1, s, base))
     sectors = sectors(base)
     wheel = wheel(base, s)
@@ -371,9 +408,6 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomFromHere do
       pose_clearance: pivot_clearance(pieces),
       control_ledger: controls()
     })
-    |> OneCubicalDoorway.decorate(s.doorway)
-    |> LetterTransformInspection.decorate(s.letter_inspection)
-    |> OpeningSliceProjection.decorate(s.opening_projection)
   end
 
   def gear_observations(m) do

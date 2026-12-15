@@ -13,7 +13,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
          lab: A.new(),
          co_building: CB.new(),
          room_toy_box: RTB.new(),
-         room_toy_base: nil,
+         retained_room: nil,
          layering_zero_model:
            Jason.encode!(PublicSituationMachineTurnZero.Workshop.LayeringZero.model()),
          record: nil,
@@ -464,7 +464,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
       {:noreply,
        assign(socket,
          room_toy_box: state,
-         room_toy_base: RTB.retained_base(state, socket.assigns.room_toy_base)
+         retained_room: RTB.retained_room(state, socket.assigns.retained_room)
        )}
     else
       error ->
@@ -537,7 +537,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
       />
       <PublicSituationMachineTurnZeroWeb.RoomToyBoxPanel.panel
         state={@room_toy_box}
-        geometry_base={@room_toy_base}
+        retained_room={@retained_room}
         standing_digest={CB.digest(@lab.standing)}
       />
       <details id="room-historical" class="rtb-history" open>

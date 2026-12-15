@@ -320,11 +320,13 @@ export class AtRestDocenting {
       if (refusal) text.textContent = refusal
       else if (reading) {
         const lantern = reading.lanterning
-        const {bar, cloth, twist, continuity, steering_column: column} = reading.readiness
+        const {bar, cloth, twist, continuity, centered_receiver: receiving, steering_column: column} = reading.readiness
         const tail = continuity?.charts.A
         const receiver = continuity?.eye?.A?.incidence
         const glass = continuity?.glass?.incidence
         const regards = cloth.receiving
+        const gauge = receiving.gauge
+        const five = receiving.five_comparison
         text.textContent = [
           reading.prepared_locality && `Prepared Lanterning locality · Cross ${coordinate(reading.prepared_locality.crossing)} · separate Eye and Light passages.`,
           lantern ? `${lantern.count} Lanterning Bugs · ${lantern.status} · ${lantern.source}` :
@@ -339,6 +341,12 @@ export class AtRestDocenting {
           tail && `TURN ${continuity.terminal.turn} Tail ${coordinate(tail.terminal)} → TURN ${continuity.head.turn} FROM ${coordinate(tail.head)}.`,
           receiver && `Preceding Eye · finite successor receiver UV ${coordinate(receiver.uv)}.`,
           glass && `Same Eye ray · finite Glass ${glass.inside ? "contact" : "refusal"} at ${coordinate(glass.point)}.`,
+          `${receiving.presentation} · ${receiving.motion} · ${receiving.regarding}. Filed rear Cup ${coordinate(receiving.original_cup)}.`,
+          `AT FIVE ${coordinate(receiving.five.a)} · THROUGHBY SEVEN historical candidate ${coordinate(receiving.seventh.a)} · directed Projectioning awaits signed receipt.`,
+          five.four && `SEVENTH toward AT FIVE · finite FOUR ${five.four.inside ? "contact" : "refusal"} at UV ${coordinate(five.four.uv)}.`,
+          five.glass && `SEVENTH toward AT FIVE · finite Glass ${five.glass.inside ? "contact" : "refusal"}.`,
+          gauge ? `Appointed /02 Gauge · opposite-side finite UV ${coordinate(gauge.a.uv)} · signed incidence ${gauge.a.signed.toFixed(6)}. Fixed Gauge normal and rolled material presentation · mounting YELLOW.` :
+            "Appointed /02 Gauge · awaits the matching retained receipt.",
           `PENDING UN-BUTTONING · ${reading.readiness.pending_unbuttoning}.`,
           `Internal RE-SOUNDING ${reading.internal_resounding}.`
         ].filter(Boolean).join(" · ")

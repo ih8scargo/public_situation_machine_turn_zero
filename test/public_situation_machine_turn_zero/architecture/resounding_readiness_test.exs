@@ -4,6 +4,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardMotor,
     ProjectioningLaw,
+    CardRelationings,
+    ProjectioningManifold,
+    ResoundingReceiver,
     ResoundingReadiness
   }
 
@@ -38,9 +41,70 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
     assert reading.continuity == nil
     assert reading.twist.degrees == 180
     assert reading.twist.receiving_axis == nil
+    assert reading.centered_receiver.gauge == nil
+    assert reading.centered_receiver.five.a != reading.centered_receiver.seventh.a
+    assert reading.centered_receiver.mounting == nil
+    assert reading.centered_receiver.five_comparison.directed_projection == nil
     refute reading.twist.applied
     assert reading.twist.supported_cup == nil
     assert {:error, refusal} = ProjectioningLaw.horn_release(%{}, %{"already_rolled" => true})
     assert refusal =~ "duplicate roll"
+  end
+
+  test "the appointed Gauge retains both signed sides and rejects other occurrences" do
+    center = [5.498361316135508, 1.63, -0.9558861958891294]
+
+    basis = [
+      [-0.20594499088573556, 0, -0.9785635701011324],
+      [0, 1, 0],
+      [0.9785635701011324, 0, -0.20594499088573556]
+    ]
+
+    point_b = &CardRelationings.point(&1, "B")
+
+    {b_basis, reciprocal} =
+      {Enum.map(basis, fn [x, y, z] -> [x, z, -y] end), point_b.(center)}
+
+    transfer = %{
+      charts: %{
+        "A" => %{head: center, head_basis: basis},
+        "B" => %{head: reciprocal, head_basis: b_basis}
+      },
+      terminal: %{turn: 1},
+      head: %{turn: 2}
+    }
+
+    pocket = "rooming:pretend/01/pocketing/02"
+
+    turn = %{
+      "aperture" => pocket,
+      "address" => [0, 0],
+      "plane" => ProjectioningManifold.square(center, basis, 4.0)
+    }
+
+    eye = %{
+      "pocket" => pocket,
+      "address" => [0, 0],
+      "A" => %{
+        "eye" => [2.9726239686179596, 1.63, -3.0021545403958507],
+        "direction" => [0.7770005153529663, 0, 0.6294999596038309]
+      }
+    }
+
+    reading = ResoundingReceiver.read(transfer, turn, eye)
+    assert_in_delta reading.gauge.a.signed, -0.198337116880, 1.0e-9
+    assert_in_delta reading.gauge.b.signed, reading.gauge.a.signed, 1.0e-9
+    assert_in_delta reading.gauge.prior_eye_signed, 0.630702034831, 1.0e-9
+    assert reading.gauge.inverse_residual < 1.0e-9
+    assert reading.gauge.fixed_normal.a == List.last(basis)
+    assert reading.gauge.material_presentation.a.rolled_normal != reading.gauge.fixed_normal.a
+    assert reading.mounting == nil
+    assert reading.original_cup == [3, 1.81, -3.69]
+    refute reading.five_comparison.glass.inside
+    refute reading.five_comparison.four.inside
+    assert_in_delta hd(reading.five_comparison.four.uv), -0.020456860, 1.0e-9
+    assert_in_delta reading.gauge.material_presentation.a.positive_mark_depth, -0.32, 1.0e-9
+    assert_in_delta reading.gauge.material_presentation.a.negative_mark_depth, 0.32, 1.0e-9
+    assert ResoundingReceiver.read(transfer, %{turn | "address" => [1, 0]}, eye).gauge == nil
   end
 end

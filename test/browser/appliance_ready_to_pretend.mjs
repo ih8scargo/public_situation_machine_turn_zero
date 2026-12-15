@@ -1,5 +1,5 @@
 import assert from "node:assert/strict"
-import {createHash} from "node:crypto"
+import {createHash, randomBytes} from "node:crypto"
 import {writeFile} from "node:fs/promises"
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
@@ -18,9 +18,86 @@ const tenthDatum = process.env.PSM_CR034 === "1"
 const interpolationing = process.env.PSM_CR030 === "1"
 const exercising = process.env.PSM_CR026 === "1"
 const situated = process.env.PSM_CR018_SURFACINGS === "1"
+const conjointReceiving = process.env.PSM_CR044 === "1"
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
 const evidence = []
+
+async function approachProfile(page, action, profile) {
+  const form = page.locator("#steward-credentials")
+  const panel = page.locator("#steward-profile")
+  if (await panel.getAttribute("open") === null) await panel.locator(":scope > summary").press("Enter")
+  await form.locator("#profile_name").fill(profile.name)
+  await form.locator("#profile_password").fill(profile.passphrase)
+  await Promise.all([
+    page.waitForURL(new URL("/machine", entrance).href),
+    form.locator(`[name="profile[action]"][value="${action}"]`).click()
+  ])
+  assert.equal((await page.goto(entrance)).status(), 200)
+  await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
+}
+
+const situatedRead = async page => page.locator("#at-rest-hook").evaluate(el => {
+  const {aperture,context} = window.liveSocket.owner(el).getHook(el).appliance
+  return {receipt:context.restep.acquired, selected:context.selected.id, view:aperture.dataset.view}
+})
+
+async function authenticatedDeviceReturn(browser, desktop, receipt, expected) {
+  const profile = {
+    name: `cr044-${randomBytes(8).toString("hex")}`,
+    passphrase: randomBytes(24).toString("base64url")
+  }
+  await approachProfile(desktop, "appoint", profile)
+  await desktop.locator("#at-rest-restep-status").getByText(/RE-CLASPED at TURN 2/).waitFor({state:"attached"})
+  assert.deepEqual((await situatedRead(desktop)).receipt, receipt)
+
+  const viewport = {width:390,height:844}
+  const mobileContext = await browser.newContext({viewport, hasTouch:true, isMobile:true, reducedMotion:"reduce"})
+  try {
+    const mobile = await mobileContext.newPage()
+    const errors = []
+    mobile.on("pageerror", error => errors.push(error.message))
+    mobile.setDefaultTimeout(18000)
+    assert.equal((await mobile.goto(entrance)).status(), 200)
+    await mobile.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
+    assert.equal((await situatedRead(mobile)).receipt ?? null,null)
+    await approachProfile(mobile, "return", profile)
+    await mobile.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
+    await mobile.locator("#at-rest-restep-status").getByText(/RE-CLASPED at TURN 2/).waitFor({state:"attached"})
+    const entering = await situatedRead(mobile)
+    assert.deepEqual(entering.receipt,receipt)
+    const docenting = mobile.locator("#at-rest-docenting")
+    const under = mobile.locator("#at-rest-understage")
+    if (await under.getAttribute("open") === null) await under.locator(":scope > summary").tap()
+    await docenting.getByLabel("Storybooking locality").selectOption("lanterning-passages")
+    await docenting.locator('[data-docent="elect"]').tap()
+    await mobile.locator('#at-rest-aperture[data-selected="lanterning-passages"]').waitFor()
+    await docenting.locator('[data-docent="office"]').tap()
+    await docenting.locator("[data-docent-sounding-readiness]").getByText(/Appointed \/02 Gauge · opposite-side finite UV/).waitFor()
+    const reread = await mobile.locator("#at-rest-hook").evaluate(el => new Promise(resolve => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      app.sendPreference("at-rest-docenting-sounding", {source:app.context.selected.source}, resolve)
+    }))
+    assert.deepEqual(reread.reading.readiness.centered_receiver,expected)
+    await docenting.locator('[data-docent="return"]').tap()
+    await mobile.waitForFunction(selection => document.querySelector("#at-rest-aperture").dataset.selected === selection,entering.selected)
+    await mobile.waitForFunction(pose => document.querySelector("#at-rest-aperture").dataset.view === pose,entering.view)
+    assert.deepEqual(await situatedRead(mobile),entering)
+    assert.equal(await mobile.locator("#at-rest-canvas").count(),1)
+    assert.deepEqual(errors,[])
+
+    await desktop.reload()
+    await desktop.locator(".phx-connected #groundward-identity-expired").waitFor({state:"attached"})
+    assert.equal((await situatedRead(desktop)).receipt ?? null,null)
+    await approachProfile(desktop,"return",profile)
+    await desktop.locator("#at-rest-restep-status").getByText(/RE-CLASPED at TURN 2/).waitFor({state:"attached"})
+    assert.deepEqual((await situatedRead(desktop)).receipt,receipt)
+    return {viewport,independentAuthentication:true,unauthenticatedRefused:true,supersededDesktopRefused:true,desktopRecovered:true,
+      exactCustody:true,exactDeviceReturn:true,centeredReceiving:expected}
+  } finally {
+    await mobileContext.close()
+  }
+}
 
 try {
   for (const [width, height, touch] of [[1280, 920, false], [390, 844, true], [844, 390, true]]) {
@@ -242,10 +319,15 @@ try {
           await docentInput("office")
           const readiness = $("docenting").locator("[data-docent-sounding-readiness]")
           await readiness.getByText(/Prepared Lanterning locality.*Lanterning awaits.*THE OBSERVATIONING CLASS BELL IS IN SESSIONING.*Internal RE-SOUNDING HELD/).waitFor()
-          if (process.env.PSM_CR042 === "1") {
+          if (process.env.PSM_CR042 === "1" || conjointReceiving) {
             await readiness.getByText(/PITTONING BAR.*25 Letter addresses and 26 Bar extents.*middle U13.*four source purchases.*180° appointed/).waitFor()
             const packet = await send("at-rest-docenting-sounding", {source:(await data()).selected.source})
             const fit = packet.reading.readiness
+            if (conjointReceiving) {
+              await readiness.getByText(/Appointed \/02 Gauge · awaits the matching retained receipt/).waitFor()
+              assert.equal(fit.centered_receiver.gauge,null)
+              assert.equal(fit.centered_receiver.mounting,null)
+            }
             assert.equal(fit.bar.middle.id,"inscription-letter-13")
             assert.equal(fit.bar.mounting,null)
             assert.equal(fit.cloth.receiving.purchases.length,4)
@@ -919,7 +1001,7 @@ try {
       await $("restep-status").getByText(/RE-CLASPED at TURN 2/).waitFor()
       successor = (await data()).restep.acquired
       if (peer) await peerTurn(2)
-      if (process.env.PSM_CR042 === "1" && docenting) {
+      if ((process.env.PSM_CR042 === "1" || conjointReceiving) && docenting) {
         await openUnderstage()
         await $("docenting").getByLabel("Storybooking locality").selectOption("lanterning-passages")
         await docentInput("elect")
@@ -934,6 +1016,19 @@ try {
         assert.deepEqual(twist.receiving_axis.a.direction,[0,1,0])
         assert.deepEqual(twist.receiving_axis.b.direction,[0,0,-1])
         assert.equal(twist.applied,false)
+        if (conjointReceiving) {
+          centeredReceiving = packet.reading.readiness.centered_receiver
+          const {gauge,five,seventh,mounting} = centeredReceiving
+          await $("docenting").locator("[data-docent-sounding-readiness]").getByText(/Cup UP OVER the Horn.*opposite-side finite UV/).waitFor()
+          assert.notDeepEqual(five.a,seventh.a)
+          assert.equal(mounting,null)
+          assert.ok(gauge.a.uv.every(value => Math.abs(value - .5) < 1e-9))
+          assert.ok(Math.abs(gauge.a.signed + .198337116880) < 1e-9)
+          assert.ok(Math.abs(gauge.b.signed - gauge.a.signed) < 1e-9)
+          assert.ok(Math.abs(gauge.prior_eye_signed - .630702034831) < 1e-9)
+          assert.ok(gauge.inverse_residual < 1e-9)
+          assert.equal(centeredReceiving.five_comparison.directed_projection,null)
+        }
         await docentInput("return")
         await elected("ninth-perch")
         assert.deepEqual((await data()).restep.acquired,successor)
@@ -991,6 +1086,7 @@ try {
       }
     }
     if (peer) await peer.close()
+    if (conjointReceiving && successor) deviceReturn = await authenticatedDeviceReturn(browser,page,successor,centeredReceiving)
     evidence.push({viewport: [width, height], turn: first.turn, pocket: first.pocket,
       peerTurn: peer ? successor?.turn ?? first.turn : undefined,
       droppedReply,
@@ -998,7 +1094,7 @@ try {
       exactProspectiveReturn: true, reconstructedReceipt: true,
       successorTurn: successor?.turn, savedPending: Boolean(saved),
       stringingCustody: operativeStringing ? [first.stringing_custody,successor?.stringing_custody] : undefined,
-      reorderedRefusal,
+      reorderedRefusal, centeredReceiving, deviceReturn,
       optical: successor?.prior_eye_to_tail, occupiedMarkCount: first.marks.count, frozen, loom: loomEvidence,
       visited, continuedDocenting: docenting, authoredThroughDocent: docenting, groundward: first.groundward, archway: successor?.archway, glass: successor?.glass_comparison,
       finiteDoorPointer: !touch, mixingReadback: true,

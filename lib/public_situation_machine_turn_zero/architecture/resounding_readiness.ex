@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadiness do
     FurnishingSurface,
     ProjectioningLaw,
     ProjectioningManifold,
+    ResoundingReceiver,
     TerminalBearinging,
     TheatreStanding,
     TraversalingPurchase,
@@ -59,6 +60,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadiness do
       source: @workshop,
       bar: bar(middle),
       continuity: continuity(carried, eye, glass),
+      centered_receiver: ResoundingReceiver.read(carried, current, eye),
       cloth: %{
         disposition: cloth_disposition(retained, collar),
         valve: valve.flap.outline,
