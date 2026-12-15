@@ -1,0 +1,11 @@
+# Gobbs · Semantical Loom through the File File and /02 Pointer
+
+The native Groundward plate binds the current prepared receiver to the exact elected File File, folder and authored revision. It presents the accepted occurrence identities and addresses in authored order, the already-signed Road interval and terminal segment, and the prepared Pocketing polygon in both A and B. B retains its Reservationing office. Other File or revision custody yields no material trace. The plate remains a read, with no material transition or new writing custody.
+
+The /01 TERM 1 Pointer retains its own chart. The /02 reading carries exact material custody, address and predecessor, with the Pointer chart, Pointer extent and INTERIM Tail placement unqualified. Its signed Road interval and terminal are registered Road operands. The survey through the File File wall and Pocketing side, and fitted Segment PINNING toward HERE, require their own signed witness. The plate draws only the sourced receiver and Road segment. [Bill’s complementary Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c5d0d3ec93b037661137f29fa5161fbd2779db28/docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr003-reciprocal-receipt.md) · [Earline’s independent Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7720488526)
+
+## Exact candidate evidence
+
+Executable `b647190f903d855456669932986c885f9d8c063d`. The desktop selected /02 through the ordinary controls. The Groundward plate retained the exact File revision, authored revision and accepted occurrence addresses across A and B. It drew the prepared receiver and signed Road terminal segment, refused a foreign source, preserved the selected Thing and material LOCK, and remained held at TURN zero. The complete exact-candidate suite is pending. [Verification ledger](verification.json)
+
+The standing Appliance, owner preview, production cutover, Registry succession, occupied passage, bodily Landinging, internal RE-SOUNDING and consequential Operationing remain held. Human Furnishing acceptance remains suspended. [Publication thread #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35) · [Engineering Hallway](../records.md)
