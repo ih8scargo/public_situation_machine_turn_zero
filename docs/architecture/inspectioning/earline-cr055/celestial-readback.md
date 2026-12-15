@@ -1,0 +1,19 @@
+# CR-055 · Exact celestial result readback correction
+
+The exact clean CR-053 review executable **ae624c253d422648f35742d084031c4caff70b2b** has tree **57859cd1d91f3b9fa1b9e7905660051acb3463b4**. The committed independent Invariants preflight passed with 138 dependencies. This checkpoint independently replays the remedy for the CR-050 observation-time readback objection. The preceding exact CR-053 checkpoint qualifies the relabeled step presentation, signed source-chain check, corrected historical Table comparison, late reply and process-restart observations. [CR-055][authority] · [Preflight][entry] · [Exact correction][build] · [Prior step and Sounding Return][earlier]
+
+The native portrait-touch course elected private synthetic Placementing, the signed −40° reciprocal Guide and an observation at 12:00 UTC. It displayed the positions with **UTC 2025-03-20 12:00 · geometric topocentric horizon**. Editing the field to 18:00 kept the earlier result visibly anchored to the earlier elected time. A fresh election updated the sky positions and labeled the result 18:00. The UI thereby gives the Human the actual result provenance when the input fields contain a prospective election. [Earlier contrary result][contrary] · [Independent native replacement witness][witness] · [Exact result producer][controller]
+
+The targeted browser observed no celestial worker before election. Its two elected workers terminated after their outputs. The only requests in the measured window were two same-origin static worker fetches without a posted body. Manual locality and time traveled into the local worker, and no geolocation call occurred. Full local Return cleared the visible result, elected time and coordinate fields. The existing code handles reused, superseded and cleared worker ownership. Both exact JavaScript numerical tests passed. [Worker source][worker] · [Independent targeted browser witness][witness]
+
+The unmodified exact browser course passed in desktop pointer, emulated portrait touch and emulated landscape keyboard. Each exercised nine localities and twenty signed Card Facings, maintained TURN 0, repeated the changed-clock control with both local worker fetches, and emitted zero outgoing application frames in its measured configuration window. Each also retained independent Cartridge withdrawal, exact camera and terminal Ask focus. The qualified presentation is the elected local time and stated geometric topocentric horizon. All inherited occupied passage, mounting, release, private locality, Registry and final Human Furnishing boundaries continue. [Exact baseline qualification][baseline]
+
+[authority]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6949166e9a4697b7ac818d3885d0dc749c505de9/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-055--earline-from-here--holding-the-earline-through-one-continuing-human-undertaking
+[entry]: ../../constitutional-invariants/rounds/earline-cr055-celestial-readback/entry.json
+[build]: https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/ae624c253d422648f35742d084031c4caff70b2b
+[earlier]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/12b81628998b7cf98b448daa982929f81446a144/docs/architecture/inspectioning/earline-cr055/cr053-readback.md
+[baseline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4b9607f8b2a34aa70f36ed7e728296922f066724/docs/architecture/inspectioning/earline-cr055/qualification.md
+[contrary]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7749448686
+[witness]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7749628933
+[controller]: ../../../../assets/js/at-rest-en-furnishing.js#L171
+[worker]: ../../../../assets/celestial-service/celestial-engine.js
