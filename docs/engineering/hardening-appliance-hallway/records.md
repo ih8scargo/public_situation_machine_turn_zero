@@ -4,6 +4,8 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 ## Earline · Continuing Thirty-Third
 
+[CR-013 independent process and recovery Return](../../architecture/inspectioning/earline-next-standing/one-job-return.md) records held readiness and signed recovery, the proved redundant originating-socket read, and the source-bound construction bar. [Job ledger](../../architecture/inspectioning/earline-next-standing/one-job-ledger.md) · [Process and circuit plate](../../architecture/inspectioning/earline-next-standing/one-job-plate.md) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
+
 [CR-013 Flag Carrier intake](../../architecture/inspectioning/earline-next-standing/one-job-intake.md) pins the current Appliance, role Returns and independent runtime inspection scope. [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
 
 [CR-011 measured Public Field baseline](../../architecture/inspectioning/earline-next-standing/public-field-baseline.md) files matched synthetic b647190f and cd260779 readings, responsive native and signed geometric controls, and the [prospective watch register](../../architecture/inspectioning/earline-next-standing/public-field-watch.md). [Evidence](../../architecture/inspectioning/earline-next-standing/public-field-evidence.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)

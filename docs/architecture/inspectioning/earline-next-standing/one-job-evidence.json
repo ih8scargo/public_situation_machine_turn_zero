@@ -1,0 +1,1158 @@
+{
+  "build": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+  "tree": "0aa8fd3bf851f6705615f39ed9dcb9472e1d1971",
+  "registryBlob": "fdd906f1a20ed1e527e398b93149864167841756",
+  "authorityCommit": "486cccb4e5cbd5501469b3535665fd7e03a90faf",
+  "readiness": {
+    "held": {
+      "port": 14764,
+      "build": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+      "strategy": "one_for_one",
+      "max_restarts": 3,
+      "children": {
+        "Elixir.DNSCluster": {
+          "alive": false,
+          "modules": [
+            "Elixir.DNSCluster"
+          ],
+          "kind": "worker",
+          "linked_to_root": false
+        },
+        "Elixir.Phoenix.PubSub.Supervisor": {
+          "alive": true,
+          "modules": [
+            "Elixir.Phoenix.PubSub.Supervisor"
+          ],
+          "kind": "supervisor",
+          "linked_to_root": true
+        },
+        "Elixir.Place": {
+          "alive": true,
+          "modules": [
+            "Elixir.Place"
+          ],
+          "kind": "worker",
+          "linked_to_root": true
+        },
+        "Elixir.PublicSituationMachineTurnZero.Architecture.HistoricalGallery": {
+          "alive": true,
+          "modules": [
+            "Elixir.PublicSituationMachineTurnZero.Architecture.HistoricalGallery"
+          ],
+          "kind": "worker",
+          "linked_to_root": true
+        },
+        "Elixir.PublicSituationMachineTurnZero.Grounding.Continuing": {
+          "alive": true,
+          "modules": [
+            "Elixir.PublicSituationMachineTurnZero.Grounding.Continuing"
+          ],
+          "kind": "worker",
+          "linked_to_root": true
+        },
+        "Elixir.PublicSituationMachineTurnZero.Refolding.MemoryStore": {
+          "alive": true,
+          "modules": [
+            "Elixir.PublicSituationMachineTurnZero.Refolding.MemoryStore"
+          ],
+          "kind": "worker",
+          "linked_to_root": true
+        },
+        "Elixir.PublicSituationMachineTurnZero.Repo": {
+          "alive": true,
+          "modules": [
+            "Elixir.PublicSituationMachineTurnZero.Repo"
+          ],
+          "kind": "supervisor",
+          "linked_to_root": true
+        },
+        "Elixir.PublicSituationMachineTurnZeroWeb.Endpoint": {
+          "alive": true,
+          "modules": [
+            "Elixir.PublicSituationMachineTurnZeroWeb.Endpoint"
+          ],
+          "kind": "supervisor",
+          "linked_to_root": true
+        },
+        "Elixir.PublicSituationMachineTurnZeroWeb.Telemetry": {
+          "alive": true,
+          "modules": [
+            "Elixir.PublicSituationMachineTurnZeroWeb.Telemetry"
+          ],
+          "kind": "supervisor",
+          "linked_to_root": true
+        }
+      },
+      "declared_count": 9,
+      "running_count": 8,
+      "interval_seconds": 5,
+      "select_one": true,
+      "configured_pool_size": 10,
+      "authorized_isolated_profile": false,
+      "scheduler_count": 4,
+      "ground_polling_enabled": true
+    },
+    "isolated": {
+      "port": 14765,
+      "build": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+      "strategy": "one_for_one",
+      "max_restarts": 3,
+      "children": {
+        "Elixir.DNSCluster": {
+          "alive": false,
+          "modules": [
+            "Elixir.DNSCluster"
+          ],
+          "kind": "worker",
+          "linked_to_root": false
+        },
+        "Elixir.Phoenix.PubSub.Supervisor": {
+          "alive": true,
+          "modules": [
+            "Elixir.Phoenix.PubSub.Supervisor"
+          ],
+          "kind": "supervisor",
+          "linked_to_root": true
+        },
+        "Elixir.Place": {
+          "alive": true,
+          "modules": [
+            "Elixir.Place"
+          ],
+          "kind": "worker",
+          "linked_to_root": true
+        },
+        "Elixir.PublicSituationMachineTurnZero.Architecture.HistoricalGallery": {
+          "alive": true,
+          "modules": [
+            "Elixir.PublicSituationMachineTurnZero.Architecture.HistoricalGallery"
+          ],
+          "kind": "worker",
+          "linked_to_root": true
+        },
+        "Elixir.PublicSituationMachineTurnZero.Grounding.Continuing": {
+          "alive": true,
+          "modules": [
+            "Elixir.PublicSituationMachineTurnZero.Grounding.Continuing"
+          ],
+          "kind": "worker",
+          "linked_to_root": true
+        },
+        "Elixir.PublicSituationMachineTurnZero.Refolding.MemoryStore": {
+          "alive": true,
+          "modules": [
+            "Elixir.PublicSituationMachineTurnZero.Refolding.MemoryStore"
+          ],
+          "kind": "worker",
+          "linked_to_root": true
+        },
+        "Elixir.PublicSituationMachineTurnZero.Repo": {
+          "alive": true,
+          "modules": [
+            "Elixir.PublicSituationMachineTurnZero.Repo"
+          ],
+          "kind": "supervisor",
+          "linked_to_root": true
+        },
+        "Elixir.PublicSituationMachineTurnZeroWeb.Endpoint": {
+          "alive": true,
+          "modules": [
+            "Elixir.PublicSituationMachineTurnZeroWeb.Endpoint"
+          ],
+          "kind": "supervisor",
+          "linked_to_root": true
+        },
+        "Elixir.PublicSituationMachineTurnZeroWeb.Telemetry": {
+          "alive": true,
+          "modules": [
+            "Elixir.PublicSituationMachineTurnZeroWeb.Telemetry"
+          ],
+          "kind": "supervisor",
+          "linked_to_root": true
+        }
+      },
+      "declared_count": 9,
+      "running_count": 8,
+      "interval_seconds": 5,
+      "select_one": true,
+      "configured_pool_size": 10,
+      "authorized_isolated_profile": true,
+      "scheduler_count": 4,
+      "ground_polling_enabled": true
+    }
+  },
+  "workerRestart": {
+    "descendant": "Grounding.Continuing",
+    "old_worker_down": true,
+    "appeared_with_new_pid": true,
+    "due_call_resumed": true,
+    "registration_observed_us": 25942,
+    "first_due_observed_us": 416512,
+    "supervisor_unchanged": true,
+    "repo_unchanged": true,
+    "endpoint_unchanged": true,
+    "memory_store_unchanged": true,
+    "query_after_restart": true
+  },
+  "transportAndWorkerReadback": [
+    {
+      "build": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+      "connects": 2,
+      "fullDocumentNavigations": 2,
+      "actions": [
+        [
+          1,
+          "elect",
+          false
+        ],
+        [
+          1,
+          "B",
+          false
+        ],
+        [
+          1,
+          "A",
+          true
+        ],
+        [
+          1,
+          "B",
+          true
+        ],
+        [
+          2,
+          "elect",
+          false
+        ],
+        [
+          2,
+          "B",
+          false
+        ]
+      ],
+      "before": {
+        "build": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+        "connected": true,
+        "selected": "ninth-perch",
+        "turn": 0,
+        "chart": "B",
+        "open": true,
+        "canvas": 1
+      },
+      "afterWorker": {
+        "build": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+        "connected": true,
+        "selected": "ninth-perch",
+        "turn": 0,
+        "chart": "B",
+        "open": true,
+        "canvas": 1
+      },
+      "after": {
+        "build": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+        "connected": true,
+        "selected": "ninth-perch",
+        "turn": 0,
+        "chart": "B",
+        "open": true,
+        "canvas": 1
+      },
+      "resumed": true,
+      "equal": true,
+      "milliseconds": 269.991
+    }
+  ],
+  "transportNavigationNote": "The driver counted two main-frame navigation notifications. It did not mark a document sentinel, so the count does not establish document identity or loader disposal.",
+  "heldReturn": [
+    {
+      "variant": "signed-success",
+      "input": "pointer",
+      "viewport": [
+        1280,
+        920
+      ],
+      "signedClears": 1,
+      "materialEvents": 0,
+      "errors": [],
+      "releaseToTwoFramesMs": 739.34,
+      "replyRefusal": null,
+      "exactEnteringPose": true,
+      "feedback": "Entering Regard recovered.",
+      "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+      "focus": "Understage summary",
+      "canvasCount": 1,
+      "renderer": "three",
+      "standing": {
+        "identity": "session_holding",
+        "revision": 1,
+        "holding": true,
+        "turn": 0,
+        "sequence": 1,
+        "material_present": false
+      }
+    },
+    {
+      "variant": "signed-success",
+      "input": "touch",
+      "viewport": [
+        390,
+        844
+      ],
+      "signedClears": 1,
+      "materialEvents": 0,
+      "errors": [],
+      "releaseToTwoFramesMs": 74.258,
+      "replyRefusal": null,
+      "exactEnteringPose": true,
+      "feedback": "Entering Regard recovered.",
+      "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+      "focus": "Understage summary",
+      "canvasCount": 1,
+      "renderer": "three",
+      "standing": {
+        "identity": "session_holding",
+        "revision": 1,
+        "holding": true,
+        "turn": 0,
+        "sequence": 1,
+        "material_present": false
+      }
+    },
+    {
+      "variant": "signed-success",
+      "input": "keyboard",
+      "viewport": [
+        844,
+        390
+      ],
+      "signedClears": 1,
+      "materialEvents": 0,
+      "errors": [],
+      "releaseToTwoFramesMs": 113.987,
+      "replyRefusal": null,
+      "exactEnteringPose": true,
+      "feedback": "Entering Regard recovered.",
+      "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+      "focus": "Understage summary",
+      "canvasCount": 1,
+      "renderer": "three",
+      "standing": {
+        "identity": "session_holding",
+        "revision": 1,
+        "holding": true,
+        "turn": 0,
+        "sequence": 1,
+        "material_present": false
+      }
+    },
+    {
+      "variant": "signed-refusal-then-retry",
+      "input": "pointer",
+      "viewport": [
+        1280,
+        920
+      ],
+      "signedClears": 2,
+      "materialEvents": 0,
+      "errors": [],
+      "releaseToTwoFramesMs": 228.425,
+      "replyRefusal": "Recover the current Docenting Standing.",
+      "exactEnteringPose": true,
+      "feedback": "Entering Regard recovered.",
+      "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+      "focus": "Understage summary",
+      "canvasCount": 1,
+      "renderer": "three",
+      "standing": {
+        "identity": "session_holding",
+        "revision": 1,
+        "holding": true,
+        "turn": 0,
+        "sequence": 1,
+        "material_present": false
+      }
+    },
+    {
+      "variant": "signed-refusal-then-retry",
+      "input": "touch",
+      "viewport": [
+        390,
+        844
+      ],
+      "signedClears": 2,
+      "materialEvents": 0,
+      "errors": [],
+      "releaseToTwoFramesMs": 39.568,
+      "replyRefusal": "Recover the current Docenting Standing.",
+      "exactEnteringPose": true,
+      "feedback": "Entering Regard recovered.",
+      "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+      "focus": "Understage summary",
+      "canvasCount": 1,
+      "renderer": "three",
+      "standing": {
+        "identity": "session_holding",
+        "revision": 1,
+        "holding": true,
+        "turn": 0,
+        "sequence": 1,
+        "material_present": false
+      }
+    },
+    {
+      "variant": "signed-refusal-then-retry",
+      "input": "keyboard",
+      "viewport": [
+        844,
+        390
+      ],
+      "signedClears": 2,
+      "materialEvents": 0,
+      "errors": [],
+      "releaseToTwoFramesMs": 74.979,
+      "replyRefusal": "Recover the current Docenting Standing.",
+      "exactEnteringPose": true,
+      "feedback": "Entering Regard recovered.",
+      "view": "{\"center\":[4.5,4,-2.5],\"yaw\":-0.35877067027057225,\"elevation\":0.48,\"range\":18.83887161856221,\"zoom\":1,\"eye\":[-1.3672669071733017,12.699398604151499,13.146045085795473]}",
+      "focus": "Understage summary",
+      "canvasCount": 1,
+      "renderer": "three",
+      "standing": {
+        "identity": "session_holding",
+        "revision": 1,
+        "holding": true,
+        "turn": 0,
+        "sequence": 1,
+        "material_present": false
+      }
+    }
+  ],
+  "isolatedNative": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "turn": 1,
+      "successorTurn": 2,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "deliberateInput": "pointer Monitor sweep",
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "occupiedMarkCount": 23,
+      "frozen": {
+        "stands": [
+          9,
+          3,
+          1,
+          0
+        ],
+        "viewA": true,
+        "exactPrepared": true,
+        "signedStringOffices": true,
+        "refusedFrozenAdvance": true,
+        "coalescedUnderstageReturn": true,
+        "refusedForeignScope": true,
+        "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "pointer",
+        "viewB": true
+      },
+      "pointer": {
+        "status": "/02 count-dependent Pointer chart awaits its signed source.",
+        "chart_source": null,
+        "exact_file_wall_crossing": null,
+        "fitted_segment_pinning": null,
+        "interim_tail": null,
+        "reserved_extent": null
+      },
+      "exactReadReturn": true,
+      "sourceRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+      "incidence": {
+        "source": "HeadTailRegistration.read/3 \u00b7 signed Road tail and elected receiving face",
+        "direction": [
+          0.45871541642877034,
+          0.24117921668430187,
+          0.4974600404068963
+        ],
+        "incidence": {
+          "signed": 0.40029172580530936,
+          "parameter": 1,
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        },
+        "within_segment": true
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "turn": 1,
+      "successorTurn": null,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "deliberateInput": "touch Monitor sweep",
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "occupiedMarkCount": 23,
+      "frozen": {
+        "stands": [
+          9,
+          3,
+          1,
+          0
+        ],
+        "viewA": true,
+        "exactPrepared": true,
+        "signedStringOffices": true,
+        "refusedFrozenAdvance": true,
+        "coalescedUnderstageReturn": true,
+        "refusedForeignScope": true,
+        "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "tap",
+        "viewB": true
+      },
+      "pointer": {
+        "status": "SOURCE-BOUND PREPARED SEVENTH",
+        "chart_source": "TenthMaterial.Authorship.projection/1 \u00b7 rooming:pretend/01/pocketing/01/term/1",
+        "exact_file_wall_crossing": null,
+        "fitted_segment_pinning": null,
+        "interim_tail": [
+          4.969276826929752,
+          1.63,
+          -1.3887735052392935
+        ],
+        "reserved_extent": 1.160065257906764
+      },
+      "exactReadReturn": true,
+      "sourceRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+      "incidence": {
+        "source": "HeadTailRegistration.read/3 \u00b7 signed Road tail and elected receiving face",
+        "direction": [
+          0.21315540461014848,
+          0.052657440529898736,
+          0.2915560648179283
+        ],
+        "incidence": {
+          "signed": 0.1975313261486109,
+          "parameter": 1,
+          "point": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        },
+        "within_segment": true
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "turn": 1,
+      "successorTurn": null,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "deliberateInput": "keyboard",
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "occupiedMarkCount": 23,
+      "frozen": {
+        "stands": [
+          9,
+          3,
+          1,
+          0
+        ],
+        "viewA": true,
+        "exactPrepared": true,
+        "signedStringOffices": true,
+        "refusedFrozenAdvance": true,
+        "coalescedUnderstageReturn": true,
+        "refusedForeignScope": true,
+        "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "tap",
+        "viewB": true
+      },
+      "pointer": {
+        "status": "SOURCE-BOUND PREPARED SEVENTH",
+        "chart_source": "TenthMaterial.Authorship.projection/1 \u00b7 rooming:pretend/01/pocketing/01/term/1",
+        "exact_file_wall_crossing": null,
+        "fitted_segment_pinning": null,
+        "interim_tail": [
+          4.969276826929752,
+          1.63,
+          -1.3887735052392935
+        ],
+        "reserved_extent": 1.160065257906764
+      },
+      "exactReadReturn": true,
+      "sourceRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+      "incidence": {
+        "source": "HeadTailRegistration.read/3 \u00b7 signed Road tail and elected receiving face",
+        "direction": [
+          0.21315540461014848,
+          0.052657440529898736,
+          0.2915560648179283
+        ],
+        "incidence": {
+          "signed": 0.1975313261486109,
+          "parameter": 1,
+          "point": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        },
+        "within_segment": true
+      }
+    }
+  ],
+  "isolatedSweepTrace": [
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 1,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 2,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 4,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 7,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 23,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 26,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 27,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 28,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_event",
+      "turn": 0,
+      "refusal": true,
+      "generation": 31,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_event",
+      "turn": 0,
+      "refusal": true,
+      "generation": 32,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_event",
+      "turn": 0,
+      "refusal": true,
+      "generation": 33,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_event",
+      "turn": 1,
+      "refusal": false,
+      "generation": 34,
+      "context_reads": 2,
+      "grounding_reads": 2,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_info",
+      "turn": 1,
+      "generation": 34,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_event",
+      "turn": 1,
+      "refusal": true,
+      "generation": 36,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_info",
+      "turn": 1,
+      "generation": 2,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 1,
+      "generation": 3,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 1,
+      "generation": 4,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_event",
+      "turn": 2,
+      "refusal": false,
+      "generation": 5,
+      "context_reads": 2,
+      "grounding_reads": 2,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_info",
+      "turn": 2,
+      "generation": 5,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 1,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 2,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 4,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 7,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 22,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 23,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 24,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_event",
+      "turn": 0,
+      "refusal": true,
+      "generation": 27,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_event",
+      "turn": 0,
+      "refusal": true,
+      "generation": 28,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_event",
+      "turn": 0,
+      "refusal": true,
+      "generation": 29,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_event",
+      "turn": 1,
+      "refusal": false,
+      "generation": 30,
+      "context_reads": 2,
+      "grounding_reads": 2,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_info",
+      "turn": 1,
+      "generation": 30,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_event",
+      "turn": 1,
+      "refusal": true,
+      "generation": 32,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 1,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 2,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 4,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 7,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 22,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 23,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_info",
+      "turn": 0,
+      "generation": 24,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_event",
+      "turn": 0,
+      "refusal": true,
+      "generation": 27,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_event",
+      "turn": 0,
+      "refusal": true,
+      "generation": 28,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_event",
+      "turn": 0,
+      "refusal": true,
+      "generation": 29,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_event",
+      "turn": 1,
+      "refusal": false,
+      "generation": 30,
+      "context_reads": 2,
+      "grounding_reads": 2,
+      "reply_kind": "reply"
+    },
+    {
+      "office": "handle_info",
+      "turn": 1,
+      "generation": 30,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "noreply",
+      "pushed_context": false
+    },
+    {
+      "office": "handle_event",
+      "turn": 1,
+      "refusal": true,
+      "generation": 32,
+      "context_reads": 1,
+      "grounding_reads": 1,
+      "reply_kind": "reply"
+    }
+  ],
+  "matchedEventAndEcho": [
+    [
+      {
+        "office": "handle_event",
+        "turn": 1,
+        "refusal": false,
+        "generation": 34,
+        "context_reads": 2,
+        "grounding_reads": 2,
+        "reply_kind": "reply"
+      },
+      {
+        "office": "handle_info",
+        "turn": 1,
+        "generation": 34,
+        "context_reads": 1,
+        "grounding_reads": 1,
+        "reply_kind": "noreply",
+        "pushed_context": false
+      }
+    ],
+    [
+      {
+        "office": "handle_event",
+        "turn": 2,
+        "refusal": false,
+        "generation": 5,
+        "context_reads": 2,
+        "grounding_reads": 2,
+        "reply_kind": "reply"
+      },
+      {
+        "office": "handle_info",
+        "turn": 2,
+        "generation": 5,
+        "context_reads": 1,
+        "grounding_reads": 1,
+        "reply_kind": "noreply",
+        "pushed_context": false
+      }
+    ],
+    [
+      {
+        "office": "handle_event",
+        "turn": 1,
+        "refusal": false,
+        "generation": 30,
+        "context_reads": 2,
+        "grounding_reads": 2,
+        "reply_kind": "reply"
+      },
+      {
+        "office": "handle_info",
+        "turn": 1,
+        "generation": 30,
+        "context_reads": 1,
+        "grounding_reads": 1,
+        "reply_kind": "noreply",
+        "pushed_context": false
+      }
+    ],
+    [
+      {
+        "office": "handle_event",
+        "turn": 1,
+        "refusal": false,
+        "generation": 30,
+        "context_reads": 2,
+        "grounding_reads": 2,
+        "reply_kind": "reply"
+      },
+      {
+        "office": "handle_info",
+        "turn": 1,
+        "generation": 30,
+        "context_reads": 1,
+        "grounding_reads": 1,
+        "reply_kind": "noreply",
+        "pushed_context": false
+      }
+    ]
+  ]
+}
