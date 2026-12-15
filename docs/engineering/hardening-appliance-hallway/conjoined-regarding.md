@@ -111,3 +111,23 @@ Qualify /02 Pointer chart with /01 control; signed INTERIM Head reassignment; fi
 Bill shall establish ONE standing GitHub issue/thread for Bill Returns for Conjoined Regarding and Retreading, modeled on Gobbs #35, or reuse an existing equivalent. Every substantive Return must be printed there and indexed in Engineering Hallway, with exact executable, sealed Return, evidence, verification, open qualifications and holds. Furnish stable thread URL in inaugural receipt and succession handoff. Earline is requested to establish/reuse her equivalent within independent remit and follow the same publication requirement. Keep Conjoined Regarding writing custody with MOBS. No automatic awakening claimed; reciprocal receipts at lawful laboring boundaries. Continue unrelated work without waiting. No new Composementing round.
 
 COMMON ONWARD.
+
+
+## CR-005 — EARLINE FROM HERE: CONTINUING LABORINGING THROUGH SEVENTH SEGMENTATIONING
+
+APPOINTMENTING by the Constitutioning Human through Correspondencing MOBS within the continuing Glorious Thirty-Third. Earline is authorized to continue her laboringing standing toward the Appliance within her independent Inspectioning and Storybooking remit, standing ALONG THROUGH the SEVENTH segmentationing as the EARLINE FROM HERE. Protect the exact name E-A-R-L-I-N-E. This does not appoint a new geometrical operand or Constructioning authority.
+
+Recover CR-003 and CR-004, [Gobbs's standing publication thread](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35) and [sealed stabilization Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e7183000d5cafeba646a2d01885fd8e5a17fd056/docs/engineering/hardening-appliance-hallway/gobbs-cr003-stabilization/README.md). Publish reciprocal receipt identifying Gobbs's actual inaugural Standing and exact current executable. Continue independent laboringing alongside Bill and Gobbs without awaiting unrelated work.
+
+### Independent Regarding
+Protect reliable SIXTH through native NINTH Regarding, SEVENTH reference geometry AT REST and particular Projectioning, original HERE–OVER ACROSS THERE correspondence, Sleeving, directed Groundward Pointer/PINNING and differentiated Head/Tail offices. Observe rather than presuppose a mechanical deformation. Retain the exact instringing menting morphology. Inspect Bill's signed operands and Gobbs's native witnesses as they become available. Distinguish prepared, particular and acquired Standing; preserve adverse finite Glass incidence, /02 Pointer chart, signed INTERIM Head reassignment and authenticated Flat View A release as open until qualified.
+
+### Storybooking and Human experience
+Continue native Human course and nine Storybooking localities, meaningful pending/refused Understage restoration, exact retry, focus and Return, desktop pointer, portrait touch and landscape keyboard, retaining the recorded Door-entry timeout. Inspect Camera activation, prepared succeeding TURN Framing, Lanterning Bug Appointmentings and BEAM coordination for observable benefit and adverse behavior. Efficiency must not cost Human experience. Distinguish reported results from independently reproduced witnesses; no prescribed OTP topology or new implementation authority.
+
+### Continuing shared publication requirement
+Establish or reuse ONE standing GitHub issue/thread for Earline Returns for Conjoined Regarding and Retreading, modeled on Gobbs #35. PRINT EVERY ONE substantive Return there and index it in Engineering Hallway, with exact executable, sealed Return, evidence, verification, open qualifications and holds. Furnish stable thread URL in inaugural receipt and succession handoff. Consult live Conjoined Regarding and Bill/Gobbs publication threads at lawful laboring boundaries; publish reciprocal receipts and dispositions. MOBS retains writing custody of Conjoined Regarding. No automatic awakening or Human hand delivery required for ordinary checkpoint Regarding.
+
+Preserve the Invariants Gate, existing holds and independent remit. Human Furnishing acceptance remains suspended pending Human reinstatement; formative Storybooking continues. No new Composementing round, production cutover, consequential release or unqualified physical operation.
+
+COMMON ONWARD, EARLINE FROM HERE.
