@@ -50,5 +50,16 @@
         "wrongSource": true
       }
     }
+  },
+  "doorway": {
+    "candidate": "999abdc156146c8806389234e0cbb805ed81bef3",
+    "test": "test/public_situation_machine_turn_zero_web/live/one_cubical_doorway_live_test.exs",
+    "command": "mix test test/public_situation_machine_turn_zero_web/live/one_cubical_doorway_live_test.exs --timeout 60000 --max-cases 1",
+    "timeoutMs": 60000,
+    "wallSecondsReportedByExUnit": 62.9,
+    "testCount": 1,
+    "failures": 1,
+    "boundary": "LiveViewTest.start_proxy during mount before four-passage assertions",
+    "scope": "Disposable test database; ordinary/isolated browser probes shared the Cloud CPU allocation during this run."
   }
 }
