@@ -91,3 +91,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-020 · Elected Letter-Caging and OUT-Reading-Menting](gobbs-cr020-cage-illumination/README.md) furnishes the signed prepared layer, reversible center Regard, local current read and exact Return through both charts, with the native Bellows, Table and Manifold dependencies accounted for.
 
 - [Gobbs CR-020 · Signed prepared deformation comparisons](gobbs-cr020-prepared-deformation/README.md) illuminates the held and prepared Tamping and native Bellows outlines with independent refusal, signed A/B scope and exact Return.
+
+- [Gobbs CR-022 · The Measuring Diorama](gobbs-cr022-measuring-diorama/README.md) furnishes all twenty signed Motor Card facings, separate live measures, source-bound Tail Inspectioning and prepared Bellows and Tamping measurements with exact Return.
