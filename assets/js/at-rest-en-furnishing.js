@@ -15,6 +15,11 @@ export class AtRestEnFurnishing {
     this.openFile = openFile
     this.drawn = new Map()
     this.active = new Set()
+    const dependencies = this.element("dependencies")
+    appliance.listen(dependencies, "toggle", () => {
+      if (!dependencies.open) this.leaveDependencies(true)
+    })
+    appliance.listen(this.element("purpose"), "change", () => this.leaveDependencies())
     const harbor = this.element("harbor")
     appliance.listen(harbor, "toggle", () => {
       if (!harbor.open) this.clearHarbor()
@@ -51,6 +56,11 @@ export class AtRestEnFurnishing {
 
   operate(action) {
     switch (action) {
+      case "prepare": return this.dependencies("prepare")
+      case "measure": return this.dependencies("confirm")
+      case "leave":
+        this.leaveDependencies(true)
+        return this.element("dependencies").querySelector("summary").focus()
       case "ask": return this.ask()
       case "harbor-list": return this.harbor(false)
       case "harbor-read": return this.harbor(true)
@@ -207,6 +217,70 @@ export class AtRestEnFurnishing {
     this.element("harbor-chart").value = "A"
     this.element("harbor-read").disabled = true
     for (const key of ["harbor-status", "harbor-screens", "harbor-result"]) this.element(key).textContent = ""
+  }
+
+  leaveDependencies(close = false) {
+    if (this.dependencyRequest || this.dependencyTicket) {
+      this.appliance.sendPreference("ninth-dependencies", {action: "return"}, () => {})
+    }
+    this.dependencyRequest = this.dependencyTicket = null
+    this.element("packages").replaceChildren()
+    this.element("dependency-status").textContent = ""
+    this.element("measure").hidden = true
+    if (close) {
+      this.element("dependencies").open = false
+      this.element("purpose").value = "solid"
+    }
+  }
+
+  dependencies(action) {
+    const panel = this.element("dependencies")
+    if (!panel.open || !this.source) return
+    const purpose = this.element("purpose").value
+    const status = this.element("dependency-status")
+    const ticket = this.dependencyTicket
+    const source = this.source
+    if (action === "prepare") this.leaveDependencies()
+    if (action === "confirm" && !ticket) return
+    this.dependencyTicket = null
+    const request = this.dependencyRequest = {}
+    const current = () => this.dependencyRequest === request && panel.open &&
+      this.source === source && this.element("purpose").value === purpose
+    this.element("measure").hidden = true
+    status.textContent = "Checking this signed NINTH election…"
+    const app = this.appliance
+    app.sendPreference("ninth-dependencies", {source, purpose, action, ticket}, async reply => {
+      if (!current()) return
+      if (reply.refusal) {
+        this.element("packages").replaceChildren()
+        status.textContent = reply.refusal
+        return
+      }
+      if (reply.plate) {
+        const {packages, effect, state} = reply.plate
+        this.element("packages").replaceChildren(...packages.map(row => {
+          const item = document.createElement("li")
+          item.textContent = `${row.name} ${row.version} · ${row.license} · ${row.consumer} · ${row.source}/package.json (lock ${row.locked})`
+          return item
+        }))
+        this.dependencyTicket = reply.ticket
+        this.element("measure").hidden = !reply.ticket
+        status.textContent = (state === "prepare" ? "Prepared for this ROOMING only. " :
+          state === "optional" ? "Independent election. " : "Refused. ") + effect
+      } else if (reply.approved) {
+        status.textContent = "Confirmed. Checking the local section adapter and WASM…"
+        try {
+          const {readNinthPerch} = await import("../manifold-service/read-axle-section")
+          if (!current()) return
+          const result = await readNinthPerch(app.context.selected.registration.perch)
+          if (current()) status.textContent = result.qualified ?
+            `Measured here · ${result.components} connected solid · ${result.supportContacts.length} Groundward contacts. Occupied passage remains blocked.` :
+            "The adapter ran. The finite solid failed its mounting check. Regard the source section."
+        } catch {
+          if (current()) status.textContent = "Section unavailable. Check the local Paper.js adapter and matching Manifold WASM. Signed surfaces remain available."
+        }
+      }
+    })
   }
 
   ask() {
@@ -401,8 +475,15 @@ export class AtRestEnFurnishing {
       const {chart, reference, excursion, acquired, framing, limits} = reply.arcs
       status.textContent = `Chart ${chart} · invariant reference and retained Traversaling comparison. ${acquired
         ? `Acquired Road · TURN ${acquired.turn}.` : "Acquired Traversaling is unavailable in this Standing."} ${limits.region} ${limits.receiving_pan}`
+      const perch = app.context.selected.registration.perch
+      const {eye, aimed_light, reciprocal_eye} = perch.optics
+      const passage = ray => ray.through ? "clear" : "limited"
+      status.textContent += ` Eye ${passage(eye)} · aimed Light ${passage(aimed_light)} · reverse Eye ${passage(reciprocal_eye)}. These rays share one mounting. A second independently appointed HERE and supported Tail remain open.`
       this.element("helmet-arc-evidence").hidden = false
-      this.element("helmet-arc-reading").textContent = JSON.stringify(reply.arcs, null, 2)
+      this.element("helmet-arc-reading").textContent = JSON.stringify({...reply.arcs,
+        mounting: {source: perch.source, eye, aimed_light, reciprocal_eye,
+          seat: perch.groundward.seat, eighth: perch.eighth_reference}
+      }, null, 2)
       this.showHelmetFraming(framing)
       if (app.renderer && app.aperture.dataset.renderer === "three") {
         const arcs = [
@@ -685,6 +766,7 @@ export class AtRestEnFurnishing {
   }
 
   clear() {
+    this.leaveDependencies(true)
     this.clearHelmet()
     this.element("helmet").open = false
     this.element("helmet-reference").value = ""

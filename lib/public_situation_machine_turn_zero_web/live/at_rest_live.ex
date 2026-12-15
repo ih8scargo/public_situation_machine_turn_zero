@@ -1316,6 +1316,37 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("ninth-dependencies", %{"action" => "return"}, socket) do
+    {:reply, %{returned: true}, assign(socket, :ninth_preparation, nil)}
+  end
+
+  def handle_event("ninth-dependencies", params, socket) do
+    alias PublicSituationMachineTurnZero.Architecture.NinthDependencies
+    socket = refresh_context(socket)
+    %{owner: owner, context: context, holding: holding} = socket.assigns
+
+    {reply, preparation} =
+      with true <- socket.assigns.succession && socket.assigns.identity == :recognized,
+           true <- current_packet?(socket, params),
+           %{id: "ninth-perch", source: source} <- context.selected,
+           true <- source == params["source"] do
+        binding =
+          {owner, holding, source, context.scope, context.geometry_revision,
+           context.receiver_revision, socket.assigns.build}
+
+        NinthDependencies.reply(
+          params["action"],
+          params,
+          binding,
+          socket.assigns[:ninth_preparation]
+        )
+      else
+        _ -> NinthDependencies.refused()
+      end
+
+    {:reply, reply, assign(socket, :ninth_preparation, preparation)}
+  end
+
   def handle_event("at-rest-en-furnishing", params, socket) do
     socket = refresh_context(socket)
 

@@ -92,6 +92,43 @@ try {
     const actor = await approach(fixture.teacher,layout)
     try {
       const entering = await actor.snapshot()
+      const plate = actor.part("dependencies")
+      const status = actor.part("dependency-status")
+      const prepare = async (purpose, message) => {
+        await actor.part("purpose").selectOption(purpose)
+        await actor.button(actor.control("prepare"))
+        await status.getByText(message).waitFor()
+      }
+      await actor.open(plate)
+      for (const [purpose,message] of [["sky",/position and time/],["sound",/audio context/],
+        ["missing",/WASM absent/],["incompatible",/incompatible binary/],["cycle",/independent adapter/]]) {
+        await prepare(purpose,message)
+        assert.equal(await actor.control("measure").isVisible(),false)
+      }
+      await prepare("solid",/Prepared for this ROOMING/)
+      assert.match(await actor.part("packages").textContent(),/0.184.0.*0.12.19.*3.5.5/)
+      await actor.button(actor.control("measure"))
+      await status.getByText(/Measured here/).waitFor()
+      await actor.hook.evaluate(el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const original = app.sendPreference.bind(app)
+        app.sendPreference = (event, params, respond) => original(event,params,result => {
+          if (event === "ninth-dependencies" && params.action === "prepare") {
+            window.delayedPlate = () => {
+              app.sendPreference = original
+              respond(result)
+              return new Promise(resolve => original(event,{...params,action:"confirm",ticket:result.ticket},resolve))
+            }
+          } else respond(result)
+        })
+      })
+      await actor.button(actor.control("prepare"))
+      await actor.page.waitForFunction(() => !!window.delayedPlate)
+      await actor.button(actor.control("leave"))
+      assert.ok((await actor.page.evaluate(() => window.delayedPlate())).refusal)
+      assert.equal(await status.textContent(),"")
+      assert.ok(await plate.locator("summary").evaluate(el => el === document.activeElement))
+      assert.deepEqual(await actor.snapshot(),entering)
       assert.equal(entering.standing.turn,0)
       await actor.open(actor.conditioning)
       const read = await actor.inspect("preview","pupil",fixture.pupil,/Prepared locally/)
@@ -164,6 +201,9 @@ try {
       assert.deepEqual(a.reference.points.at(-1), a.excursion.points.at(-1))
       assert.notDeepEqual(a.reference.points[2], a.excursion.points[2])
       assert.equal(a.acquired, null)
+      assert.deepEqual(a.mounting,b.mounting)
+      for (const ray of ["eye","aimed_light","reciprocal_eye"]) assert.ok(a.mounting[ray].through)
+      assert.notDeepEqual(a.mounting.eye.from,a.mounting.aimed_light.from)
       await actor.hook.evaluate(el => {
         const app = window.liveSocket.owner(el).getHook(el).appliance
         const original = app.sendPreference.bind(app)
