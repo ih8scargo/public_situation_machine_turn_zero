@@ -49,10 +49,10 @@ async function approach(profile, [width,height,input]) {
   })
   const panel = page.locator("[data-docent-furnishing]")
   const control = key => panel.locator(`[data-docent="furnishing-${key}"]`)
-  const read = key => panel.locator(`[data-en-conditioning-${key}"]`)
+  const read = key => panel.locator(`[data-en-conditioning-${key}]`)
   const harbor = panel.locator("[data-en-harbor]")
   const conditioning = panel.locator("[data-en-conditioning]")
-  const part = key => panel.locator(`[data-en-${key}"]`)
+  const part = key => panel.locator(`[data-en-${key}]`)
   const inspect = async (name, key, value, expected) => {
     await read(key).fill(value)
     await button(control(`conditioning-${name}`))
