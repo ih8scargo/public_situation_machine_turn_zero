@@ -19,7 +19,8 @@ const evidence = []
 try {
   for (const [width, height, touch] of [[1280, 920, false], [390, 844, true], [844, 390, true]]) {
     if (process.env.PSM_VIEWPORT_WIDTH && Number(process.env.PSM_VIEWPORT_WIDTH) !== width) continue
-    const page = await browser.newPage({viewport: {width, height}, hasTouch: touch, reducedMotion: "reduce"})
+    const browserContext = await browser.newContext({viewport: {width, height}, hasTouch: touch, reducedMotion: "reduce"})
+    const page = await browserContext.newPage()
     page.setDefaultTimeout(18000)
     const errors = [], materialRequests = [], doorRequests = []
     page.on("pageerror", error => errors.push(error.message))
@@ -348,7 +349,7 @@ try {
     assert.equal(before.restep.isolated, isolated)
     assert.ok(before.restep.token)
 
-    const peer = observePeer && isolated ? await page.context().newPage() : null
+    const peer = observePeer && isolated ? await browserContext.newPage() : null
     const peerTurn = turn => peer.waitForFunction(expected => {
       const hook = document.querySelector("#at-rest-hook")
       const appliance = window.liveSocket?.owner(hook)?.getHook(hook)?.appliance
@@ -712,7 +713,7 @@ try {
       visited, continuedDocenting: docenting, authoredThroughDocent: docenting, groundward: first.groundward, archway: successor?.archway, glass: successor?.glass_comparison,
       finiteDoorPointer: !touch, mixingReadback: true,
       deliberateInput: width === 844 ? "keyboard" : touch ? "touch Monitor sweep" : "pointer Monitor sweep"})
-    await page.close()
+    await browserContext.close()
   }
 } finally {
   await browser.close()
