@@ -1,0 +1,56 @@
+{
+  "entry": {
+    "commit": "f650a137bfad7ddbb362c5c566cc9a38ebbf7db9",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr018-originating-echo.json"
+  },
+  "candidate": "02ac49bb6e26c5eff5e31565b3af31d0c20ea500",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Ordinary Aperture and held Human-facing native operations."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "One signed material advancement in the existing transaction."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Exact acquired reply, peer delivery and native Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "02ac49bb6e26c5eff5e31565b3af31d0c20ea500",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "08137fddb9d93e29aa98f38012f1bdfe095d2a02",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr018-originating-echo/verification.json"
+      },
+      "account": "Four isolated successful sweeps retained two guarded reads, zero originating echo reads, exact reply and same-owner peer delivery. Separate held controls recovered exact Return."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
