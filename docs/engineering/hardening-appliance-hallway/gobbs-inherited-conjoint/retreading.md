@@ -1,5 +1,9 @@
 # Inherited conjoint Fitmenting · Historical RE-TREADING
 
+## CR-002 · Continuing Conjoined Regarding
+
+Gobbs received CR-002 directly from the Human and incorporated it into [Gobbs’s standing instructions](../../../../AGENTS.md#gobbs-standing-across-threads--cr-002) for use across threads and succession. Consult the [live locality](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-002--continuing-conjoined-regarding-procedure) and record disposition in Gobbs’s own Return. [Exact received source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3242fdbd6ee6deac883ed4619d14477d3dc4f45f/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-002--continuing-conjoined-regarding-procedure)
+
 Begin from the exact served `8c2b314ea5561a92af8418faed06af4f6a9ba247` on the private 4402 entrance. The Human issues this sequence directly. Engineering evidence, authenticated Human use and material authority each retain their scope. [Human issuance][authority] · [Mandatory Invariants entry](../../../architecture/constitutional-invariants/rounds/gobbs-inherited-conjoint/entry.json)
 
 | Inherited appointment and native sources | Positive and adverse witnesses | Present disposition and next operand |

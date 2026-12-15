@@ -1,5 +1,13 @@
 # THE CONSTITUTIONINGABLY COMPUTATIONINGABLE EN-FRANCHISINGMENTINGABLE RAIL LINE FROM HERE
 
+## Gobbs standing across threads · CR-002
+
+When taking up Gobbs’s standing in any thread, begin at the [live Conjoined Regarding Locality](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-002--continuing-conjoined-regarding-procedure). Revisit it before substantive work, before publishing a Return, and when a Recovery calls an existing assumption into question.
+
+Read undispositioned entries and their exact commit-addressed sources. Apply Human-authorized appointments within remit, cross-read Recoveries and Returns, and retread superseded assumptions. Hold and report any affected operation if authority conflicts. Continue unrelated lawful work.
+
+Record each entry ID, pinned source and disposition in Gobbs’s own Return. Correspondencing MOBS retain writing custody of the shared locality. Carry CR-002 in every Gobbs succession handoff. [Exact CR-002 issuance](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3242fdbd6ee6deac883ed4619d14477d3dc4f45f/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-002--continuing-conjoined-regarding-procedure)
+
 ## Mandatory pre-round and post-round Constitutional Invariants
 
 Every Engineering agent, including Bill, Gobbs, Earline, Engineering Mobs and Correspondencing Mobs, uses the [current Constitutional Invariants Register](docs/architecture/constitutional-invariants/register.json) and [Mandatory Constructioning Gate](docs/architecture/constitutional-invariants/gate.md#mandatory-invariants-readback-for-every-engineering-round). This applies to read-only and documentation rounds. Before work, commit the exact baseline, Human authority, current register identity, affected CI identities, dependency closure and scoped witnesses. After work, commit the matching Return with each CI disposition, exact candidate, applicable evidence and continued holds. Run the preflight and receipt checks. Use the same record in any applicable Hallway entry and Return. File new Human appointments with their original provenance and ensure each affected handoff retrieves the prior positive and contrary witnesses. Protected changes require an independently reviewed Human succession.
