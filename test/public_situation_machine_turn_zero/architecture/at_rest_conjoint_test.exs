@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     CardRelationings,
     FurnishingSurface,
     HelicalNext,
+    NinthPerch,
     TheatreStanding
   }
 
@@ -41,6 +42,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
 
     assert a.sections == read(cards, "A").sections
 
+    for {chart, expected} <- [{"A", a}, {"B", b}] do
+      assert read(cards, chart, true) == expected
+    end
+
     Enum.zip(a.sections, b.sections)
     |> Enum.each(fn {here, across} ->
       assert here.id == across.id
@@ -68,6 +73,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     b = read(second, "B")
     returned = read(second, "A")
     assert a == returned
+    assert a == read(second, "A", true)
+    assert b == read(second, "B", true)
     assert a.material.identity["turn"] == 2
     assert a.material.identity == b.material.identity
     assert a.material.material_receipt == b.material.material_receipt
@@ -91,7 +98,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     assert {:error, _} = HelicalNext.onward(second)
   end
 
-  defp read(cards, chart) do
+  defp read(cards, chart, reuse \\ false) do
     scene = AtRestScene.read()
     sources = Map.new(scene.things, &{&1.id, &1})
     turn = get_in(TheatreStanding.current_turn(cards), ["index"]) || 0
@@ -99,12 +106,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjointTest do
     context =
       BoundedStageOne.context("fixture", scene.geometry_revision, @holding, %{turn: turn}, cards)
 
+    basis = HelicalNext.reference()
+
+    basis =
+      if reuse do
+        Map.put(
+          basis,
+          :conjoint_references,
+          AtRestConjoint.reference_reads(basis.roundabout, NinthPerch.read())
+        )
+      else
+        basis
+      end
+
     AtRestConjoint.read(
       cards,
       sources,
       chart,
       %{folder: nil, file: nil},
-      HelicalNext.reference(),
+      basis,
       context
     )
   end

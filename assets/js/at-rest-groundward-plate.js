@@ -126,6 +126,12 @@ export class GroundwardPlate {
       tail.append(svg("title", {}, "Signed prospective Road terminal segment"))
       material.push(tail)
     }
+    if (loom?.receiving_comparison?.within_segment) {
+      const [x, y] = xy(loom.receiving_comparison.incidence.point)
+      const hit = svg("circle", {cx: x, cy: y, r: 5, fill: "#a8ded3", "data-ground-plate-receiver-incidence": ""})
+      hit.append(svg("title", {}, "Signed Road segment meets the finite prepared receiver"))
+      material.push(hit)
+    }
     image.replaceChildren(defs, svg("text", {x: 16, y: 23, fill: "#dee9e5", "font-size": 13},
       plate.chart === "A" ? "World A · X/Z plan" : "View B · X/Y plan"), circle, ...wedges, face, ...paths, ...material, ...points)
     const targets = new Map(plate.paths.filter(item => this.appliance.things.has(item.target))
@@ -186,6 +192,9 @@ export class GroundwardPlate {
         loom.pocket, `Predecessor TURN ${loom.predecessor}`,
         `View ${loom.receiver.chart} prepared receiver`,
         loom.road?.interval && `Signed Road interval ${loom.road.interval.join(" → ")}`,
+        loom.receiving_comparison && (loom.receiving_comparison.within_segment
+          ? "Signed Road segment meets the finite prepared receiver."
+          : "Signed Road segment has no finite receiver hit within its bounds."),
         loom.pointer.status,
         "Fitted File wall crossing and Segment PINNING await qualification."
       ].filter(Boolean).join(" · ")

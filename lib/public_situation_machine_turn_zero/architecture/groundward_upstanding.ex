@@ -264,6 +264,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
          chart
        ) do
     if file == Map.take(descriptor, ~w(id label source revision)) do
+      face = if chart == "B", do: receiving["corners"], else: corners
+      road_tail = get_in(tail, ["charts", chart])
+
       %{
         source: @weaving,
         phase: "STAGING FOR STANDING",
@@ -275,10 +278,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
           source: receiving["source"],
           chart: chart,
           purpose: receiving["purpose"],
-          corners: if(chart == "B", do: receiving["corners"], else: corners)
+          corners: face
         },
         road: road,
-        road_tail: get_in(tail, ["charts", chart]),
+        road_tail: road_tail,
+        receiving_comparison: receiving_comparison(face, road_tail),
         pointer: %{
           status: pointer_status(prepared.pocket, pointer),
           chart_source: pointer["source"],
@@ -292,6 +296,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
   end
 
   defp loom(_, _, _), do: nil
+
+  defp receiving_comparison(face, %{"from" => from, "point" => toward}) do
+    direction = sub(toward, from)
+    hit = ProjectioningManifold.incidence(face, from, direction)
+
+    within_segment =
+      case hit do
+        %{inside: true, parameter: t} -> t >= -1.0e-9 and t <= 1 + 1.0e-9
+        _ -> false
+      end
+
+    %{
+      source: "HeadTailRegistration.read/3 · signed Road tail and elected receiving face",
+      direction: direction,
+      incidence: hit,
+      within_segment: within_segment
+    }
+  end
+
+  defp receiving_comparison(_, _), do: nil
 
   defp pointer_status("rooming:pretend/01/pocketing/02", _pointer),
     do: "/02 count-dependent Pointer chart awaits its signed source."

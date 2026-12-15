@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     ApplianceShell,
+    AtRestConjoint,
     AtRestOnOn,
     AtRestScene,
     AtRestWedgingNeedle,
@@ -30,6 +31,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
 
     sources = Map.new(scene.things, &{&1.id, &1})
     perch = NinthPerch.read()
+    helical = HelicalNext.reference()
+    references = AtRestConjoint.reference_reads(helical.roundabout, perch)
 
     %{
       build: build,
@@ -44,7 +47,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
         arc: SnailBody.reference_arc(),
         letter: InscriptionResolution.curved_cage("inscription-letter-18"),
         cell: CageCensus.resolve("EIGHT/0/0/0"),
-        helical: HelicalNext.reference(),
+        helical: Map.put(helical, :conjoint_references, references),
         horn_trials: ProjectioningLaw.horn_trials()
       }
     }

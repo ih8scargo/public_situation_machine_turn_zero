@@ -105,13 +105,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     AnchoredProjectioning.tongue(seam, seat)
   end
 
+  def reference_reads(roundabout, perch) do
+    fixed = fixed_references(perch)
+    Map.new(["A", "B"], &{&1, Map.put(fixed, :placed, RoundaboutRegarding.read(roundabout, &1))})
+  end
+
+  defp fixed_references(perch) do
+    body = AtRestBodilySection.read()
+    %{body: body, reliable_six: reliable_six(body.seat), perch: perch}
+  end
+
   def read(cards, sources, chart, groundward, basis, phase_context) when chart in ["A", "B"] do
     current = TheatreStanding.current_turn(cards)
     approach = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
     reference = UpstandingRegarding.source(cards, approach)
-    body = AtRestBodilySection.read()
+
+    %{body: body, reliable_six: reliable_six, perch: perch, placed: placed} =
+      basis
+      |> Map.get(:conjoint_references, %{})
+      |> Map.get_lazy(chart, fn ->
+        Map.put(
+          fixed_references(NinthPerch.read()),
+          :placed,
+          RoundaboutRegarding.read(basis.roundabout, chart)
+        )
+      end)
+
     medium = TraversalingPurchase.medium()
-    reliable_six = reliable_six(body.seat)
     phase = BoundedStageOne.phase_registration(sources)
     valve = ClaspedSections.valve()
     waistband = AtRestBodilySection.waistband()
@@ -126,9 +146,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     native_collar = collar(cards, current, "A")
     signed_collar = if(chart == "A", do: native_collar, else: collar(cards, current, "B"))
     tunnel = TunnelingReference.read(AtRestNativeIII.locative_receipts(cards), chart)
-    perch = NinthPerch.read()
     %{from: reciprocal_from, toward: reciprocal_toward} = perch.optics.reciprocal_eye
-    placed = RoundaboutRegarding.read(basis.roundabout, chart)
     {:error, missing} = ProjectioningLaw.require_integrated(ProjectioningLaw.read(phase))
     {:error, onward} = HelicalNext.onward(cards)
     needle = NeedleMixingRegarding.read(cards, chart, filing)

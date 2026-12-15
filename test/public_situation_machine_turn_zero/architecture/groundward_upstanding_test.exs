@@ -73,7 +73,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstandingTest d
       }
     }
 
-    road_tail = %{"from" => [2, 0, -1], "point" => [3, 1, -1]}
+    road_tail = %{"from" => [3, 1, -2], "point" => [3, 1, -1]}
 
     prepared = %{
       draft_revision: "accepted",
@@ -102,6 +102,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstandingTest d
 
     assert a.loom.road == prepared.reservation
     assert a.loom.road_tail == road_tail
+    assert a.loom.receiving_comparison.within_segment
+    assert a.loom.receiving_comparison.incidence.point == road_tail["point"]
+    assert a.loom.receiving_comparison.incidence.uv == [0.5, 0.5]
+    assert a.loom.receiving_comparison.incidence.parameter == 1
+    short = put_in(restep, [:prepared, :tail, "charts", "A", "point"], [3, 1, -1.5])
+    rejected = GroundwardUpstanding.weaving(state, short, "A").loom.receiving_comparison
+    assert rejected.incidence.parameter == 2
+    refute rejected.within_segment
     assert a.loom.pointer.status =~ "/02 count-dependent"
     assert a.loom.pointer.chart_source == nil
     assert a.loom.pointer.reserved_extent == nil

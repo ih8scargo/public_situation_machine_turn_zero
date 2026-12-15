@@ -371,6 +371,13 @@ try {
       assert.equal(await plate.locator("[data-ground-plate-occurrences] li").count(), b.weaving.accepted.entries.length)
       assert.equal(b.weaving.loom.pointer.fitted_segment_pinning, null)
       if (pocket.endsWith("/02")) {
+        for (const reading of [a, b]) {
+          const {within_segment, incidence} = reading.weaving.loom.receiving_comparison
+          assert.ok(within_segment)
+          assert.ok(Math.abs(incidence.parameter - 1) < 1e-12)
+          assert.ok(incidence.uv.every(value => Math.abs(value - 0.5) < 1e-12))
+        }
+        assert.equal(await plate.locator("[data-ground-plate-receiver-incidence]").count(), 1)
         assert.equal(b.weaving.loom.pointer.chart_source, null)
         assert.equal(b.weaving.loom.pointer.reserved_extent, null)
         await plate.locator("[data-ground-plate-loom]").getByText(/\/02 count-dependent Pointer chart awaits/).waitFor()
@@ -385,7 +392,7 @@ try {
       assert.equal(afterPlate.restep.token, before.restep.token)
       loomEvidence = {pocket, file: b.weaving.accepted.file.id, authoredRevision: b.weaving.accepted.authoredRevision,
         acceptedOccurrences: b.weaving.accepted.entries.length, readA: true, readB: true, refusedWrongSource: true,
-        pointer: b.weaving.loom.pointer, exactReturn: true}
+        pointer: b.weaving.loom.pointer, incidence: b.weaving.loom.receiving_comparison, exactReturn: true}
     }
 
     if (engaging) {
