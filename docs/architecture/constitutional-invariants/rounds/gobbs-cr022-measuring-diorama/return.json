@@ -1,0 +1,300 @@
+{
+  "entry": {
+    "commit": "e7fb346de2db50811cb1fefe8eccbc1509298550",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr022-measuring-diorama/entry.json"
+  },
+  "candidate": "3480968a63073c5edb5446de094645f8283b2868",
+  "executable": {
+    "commit": "3480968a63073c5edb5446de094645f8283b2868",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "3480968a63073c5edb5446de094645f8283b2868",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/css/encompassing-cards.css",
+    "assets/js/appliance-encompassing-cards.js",
+    "assets/js/at-rest-aperture.js",
+    "assets/js/at-rest-architecture.js",
+    "assets/js/at-rest-groundward-plate.js",
+    "assets/js/at-rest-harbor.js",
+    "assets/js/at-rest-roundabout.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr022-measuring-diorama/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr022-measuring-diorama.json",
+    "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+    "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex",
+    "lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex",
+    "test/browser/appliance_encompassing_cards.mjs",
+    "test/browser/appliance_ready_to_pretend.mjs",
+    "test/browser/appliance_roundabout_succession.mjs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Existing signed source, one ordinary renderer and a non-consequential measure election retain the adopted scope and holds."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact hosted readback follows publication."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent Earline qualification requested through the published Return."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Passed the asset build and 16 targeted Elixir tests, with the exact candidate also served and exercised locally.",
+      "evidence": {
+        "commit": "6dd71dc289a85d68f850f2b56d11d1789a7d3739",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr022-measuring-diorama/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Ordinary desktop, portrait and landscape elected twenty native Card facings with exact Return; the held Tail, signed Bellows comparison and prepared Tamping measures returned exactly at TURN zero.",
+      "evidence": {
+        "commit": "6dd71dc289a85d68f850f2b56d11d1789a7d3739",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr022-measuring-diorama/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Protected Register and Gate retain their exact adopted source and scope.",
+      "evidence": {
+        "commit": "6dd71dc289a85d68f850f2b56d11d1789a7d3739",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr022-measuring-diorama/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr022-measuring-diorama.json"
+}

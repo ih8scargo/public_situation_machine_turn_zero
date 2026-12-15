@@ -1,0 +1,56 @@
+{
+  "entry": {
+    "commit": "e7fb346de2db50811cb1fefe8eccbc1509298550",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr022-measuring-diorama.json"
+  },
+  "candidate": "3480968a63073c5edb5446de094645f8283b2868",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "One native Aperture with named locality and available action."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Signed selection and exact source and held readiness."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Signed refusal and exact pose, focus and standing Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "3480968a63073c5edb5446de094645f8283b2868",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_encompassing_cards.mjs",
+      "evidence": {
+        "commit": "6dd71dc289a85d68f850f2b56d11d1789a7d3739",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr022-measuring-diorama/verification.json"
+      },
+      "account": "Ordinary desktop, portrait and landscape elected twenty native Card facings with exact Return; the held Tail, signed Bellows comparison and prepared Tamping measures returned exactly at TURN zero."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
