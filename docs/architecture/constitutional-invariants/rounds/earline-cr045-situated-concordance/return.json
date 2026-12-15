@@ -1,0 +1,426 @@
+{
+  "entry": {
+    "commit": "7ca4fc4f3e140ae80b9d0bee5118421a181618f2",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-cr045-situated-concordance/entry.json"
+  },
+  "candidate": "c9ebc1f145e9612bf27e707475ce20c14ebfe4b6",
+  "executable": {
+    "commit": "b568a9e275df633fc13dfba166767c2a9c6eaf7f",
+    "tree": "7cf9fa7b1bfb78e773daa628089edc2843586c79",
+    "profile": "Exact held CR-042 for source-grounded and disposable native qualification. Previously sealed CR-041 evidence retains its own exact scope."
+  },
+  "register": {
+    "commit": "c9ebc1f145e9612bf27e707475ce20c14ebfe4b6",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-cr045-situated-concordance/entry.json",
+    "docs/architecture/inspectioning/earline-cr045/concordance.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Retained the native Cross, finite signed receiver and separately scoped contrary readings."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Retained one particular elected Pocketing and the Human’s protected optional Buttoning."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Read helical interval addresses and separate developed and chord extents from the exact native producer."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Preserved ordered material identity and the historical Tube witness without claiming physical release."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Kept the separate NINTH Regard, TENTH datum and exact appointed Gauge receiver under their source frames."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "No material TURN or RE-SOUNDING consequence was undertaken by implication."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Existing Return and correct Human election remain protected."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The source concordance retains the one native Aperture and existing receiver controls."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Kept finite Cage source and mounted receiving boundaries in their existing scope."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Exact registered source and held scope were retained in the published independent concordance."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "failed",
+      "account": "The incremental source concordance was published before the Invariants Return. The final range triggers the separate hosted readback.",
+      "evidence": {
+        "commit": "c9ebc1f145e9612bf27e707475ce20c14ebfe4b6",
+        "path": "docs/architecture/inspectioning/earline-cr045/concordance.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Source-pinned concordance, separate optional Buttoning and Horn guards, exact signed receiver replay, and equal retained models were independently checked in the filed scope.",
+      "evidence": {
+        "commit": "c9ebc1f145e9612bf27e707475ce20c14ebfe4b6",
+        "path": "docs/architecture/inspectioning/earline-cr045/concordance.md"
+      }
+    },
+    "local": {
+      "result": "failed",
+      "account": "Nineteen exact focused tests passed and the committed preflight passed. The unchanged isolated Doorway reached its standard 60-second cap after mounting. The truncated run and direct retained-model comparison are filed.",
+      "evidence": {
+        "commit": "c9ebc1f145e9612bf27e707475ce20c14ebfe4b6",
+        "path": "docs/architecture/inspectioning/earline-cr045/concordance.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Earlier CR-041 three-layout, Eye and /02 receipt witnesses retain their exact source scope. CR-045 has not rerun the full course, cross-device paired Standing, current CR-042 Eye browser probe or the two explicitly requested fitted RE-SOUNDING placements."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Sealed CR-041 and CR-042 exact evidence, CR-043-C signed custody, appointed morphology, historical identifiers and holds were preserved.",
+      "evidence": {
+        "commit": "c9ebc1f145e9612bf27e707475ce20c14ebfe4b6",
+        "path": "docs/architecture/inspectioning/earline-cr045/concordance.md"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing acceptance, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance and owner preview, and production cutover remain held.",
+    "No consequential operation outside existing isolated authorization. Preserve one COB, Aperture, renderer and authorized material writer and no reset of material TURN.",
+    "Bill retains the Flag, Gobbs operative Constructioning, Earline independent Inspectioning, Correspondencing MOBS the shared locality and the Constitutioning Human issuance and acceptance."
+  ]
+}
