@@ -1,0 +1,250 @@
+{
+  "candidate": "e9f2af3790e9113c32547674d21da8ca431184f3",
+  "prior_candidate": "02ac49bb6e26c5eff5e31565b3af31d0c20ea500",
+  "cases": [
+    {
+      "case": "desktop pointer",
+      "prior_candidate_sweep_sql_events": 10,
+      "sweep": {
+        "office": "sweep",
+        "turn": 1,
+        "reads": 2,
+        "sql": 9,
+        "refused": false,
+        "elapsed_us": 63257
+      },
+      "original_and_duplicate": [
+        {
+          "office": "origin",
+          "turn": 1,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 1411
+        },
+        {
+          "office": "origin",
+          "turn": 1,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 1762
+        }
+      ]
+    },
+    {
+      "case": "desktop successor",
+      "prior_candidate_sweep_sql_events": 14,
+      "sweep": {
+        "office": "sweep",
+        "turn": 2,
+        "reads": 2,
+        "sql": 13,
+        "refused": false,
+        "elapsed_us": 112450
+      },
+      "original_and_duplicate": [
+        {
+          "office": "origin",
+          "turn": 2,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 2014
+        },
+        {
+          "office": "origin",
+          "turn": 2,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 1516
+        }
+      ]
+    },
+    {
+      "case": "portrait touch",
+      "prior_candidate_sweep_sql_events": 10,
+      "sweep": {
+        "office": "sweep",
+        "turn": 1,
+        "reads": 2,
+        "sql": 9,
+        "refused": false,
+        "elapsed_us": 41826
+      },
+      "original_and_duplicate": [
+        {
+          "office": "origin",
+          "turn": 1,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 1930
+        },
+        {
+          "office": "origin",
+          "turn": 1,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 2173
+        }
+      ]
+    },
+    {
+      "case": "landscape keyboard",
+      "prior_candidate_sweep_sql_events": 10,
+      "sweep": {
+        "office": "sweep",
+        "turn": 1,
+        "reads": 2,
+        "sql": 9,
+        "refused": false,
+        "elapsed_us": 41910
+      },
+      "original_and_duplicate": [
+        {
+          "office": "origin",
+          "turn": 1,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 1427
+        },
+        {
+          "office": "origin",
+          "turn": 1,
+          "reads": 0,
+          "sql": 0,
+          "refused": false,
+          "elapsed_us": 1022
+        }
+      ]
+    }
+  ],
+  "peer_notifications": [
+    {
+      "office": "peer",
+      "turn": 1,
+      "reads": 1,
+      "sql": 2,
+      "refused": false,
+      "elapsed_us": 10601
+    },
+    {
+      "office": "peer",
+      "turn": 2,
+      "reads": 1,
+      "sql": 2,
+      "refused": false,
+      "elapsed_us": 15622
+    },
+    {
+      "office": "peer",
+      "turn": 1,
+      "reads": 1,
+      "sql": 2,
+      "refused": false,
+      "elapsed_us": 14135
+    },
+    {
+      "office": "peer",
+      "turn": 1,
+      "reads": 1,
+      "sql": 2,
+      "refused": false,
+      "elapsed_us": 11466
+    }
+  ],
+  "browser": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "turn": 1,
+      "peerTurn": 2,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "reconstructedReceipt": true,
+      "successorTurn": 2,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "exactProspectiveReturn": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "turn": 1,
+      "peerTurn": 1,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "reconstructedReceipt": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "exactProspectiveReturn": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "turn": 1,
+      "peerTurn": 1,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "reconstructedReceipt": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "exactProspectiveReturn": true
+    }
+  ],
+  "local_tests": {
+    "earlier_full_suite": {
+      "tests": 584,
+      "failures": 0,
+      "skipped": 1
+    },
+    "exact_refinement_targeted": {
+      "tests": 19,
+      "failures": 0
+    }
+  },
+  "limits": [
+    "The test measured callback elapsed time, SQL events and Repo-backed Grounding reads. Scheduler reductions, HEEx evaluation and transport or rendering cost were outside the recorded measurement.",
+    "Same-origin cross-generation notification reordering under overlapping writes and independent qualification remain open."
+  ]
+}
