@@ -1177,6 +1177,33 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-undertaking", %{"action" => action} = params, socket) do
+    socket = refresh_context(socket)
+    %{context: context, holding: holding, owner: owner} = socket.assigns
+
+    with true <- socket.assigns.succession && socket.assigns.identity == :recognized,
+         true <- current_packet?(socket, params),
+         %{id: "ninth-perch", source: source} <- context.selected,
+         true <- source == params["source"],
+         {:ok, result, session} <-
+           undertaking_reply(action, params, socket.assigns[:undertaking_course], fn ->
+             Grounding.continuing_undertaking(
+               owner,
+               holding,
+               Enum.take(context.receiver_revision, 3)
+             )
+           end) do
+      {:reply, result, assign(socket, :undertaking_course, session)}
+    else
+      {:error, reason} ->
+        {:reply, %{refusal: reason}, assign(socket, :undertaking_course, nil)}
+
+      _ ->
+        {:reply, %{refusal: "Elect the authenticated signed NINTH in this ROOMING."},
+         assign(socket, :undertaking_course, nil)}
+    end
+  end
+
   def handle_event("at-rest-situation-pathway", %{"action" => action} = params, socket) do
     socket = refresh_context(socket)
     %{owner: owner, holding: holding, context: context} = socket.assigns
@@ -1214,7 +1241,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         socket.assigns[:en_furnishing_reference] ||
           PublicSituationMachineTurnZero.Architecture.EnFurnishing.reference()
 
-      {:reply, %{reading: reference}, assign(socket, :en_furnishing_reference, reference)}
+      {:reply, %{reading: reference},
+       assign(socket, en_furnishing_reference: reference, undertaking_course: nil)}
     else
       _ -> {:reply, %{refusal: "Elect the current signed NINTH Consoling Surfacing."}, socket}
     end
@@ -1488,6 +1516,58 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       </details>
     </section>
     """
+  end
+
+  defp undertaking_reply("start", %{"limit" => limit}, _, read)
+       when is_integer(limit) and limit in 1..6 do
+    with {:ok, course} <- read.() do
+      ticket = Base.url_encode64(:crypto.strong_rand_bytes(18), padding: false)
+      advance_undertaking(%{ticket: ticket, course: course, limit: limit, index: 0})
+    end
+  end
+
+  defp undertaking_reply("next", %{"ticket" => ticket}, %{ticket: ticket} = session, read) do
+    with {:ok, course} <- read.(),
+         true <- course == session.course do
+      advance_undertaking(session)
+    else
+      _ ->
+        {:error,
+         "The saved String, File revision or signed ROOMING changed. Elect the current source again."}
+    end
+  end
+
+  defp undertaking_reply("cancel", _, _, _) do
+    {:ok, %{cancelled: true}, nil}
+  end
+
+  defp undertaking_reply(_, _, _, _),
+    do: {:error, "Elect a current undertaking and a bound from one to six source reads."}
+
+  defp advance_undertaking(session) do
+    %{course: course, index: index, limit: limit, ticket: ticket} = session
+    used = index + 1
+    available = length(course.steps)
+
+    stopping =
+      cond do
+        used == available -> course.stopping
+        used == limit -> "The elected source read limit was reached."
+        true -> nil
+      end
+
+    reply = %{
+      ticket: if(stopping, do: nil, else: ticket),
+      progress: used,
+      limit: limit,
+      stopping: stopping,
+      frame: course.frame,
+      holding: course.holding,
+      turn: course.turn,
+      step: Enum.at(course.steps, index)
+    }
+
+    {:ok, reply, if(stopping, do: nil, else: %{session | index: used})}
   end
 
   defp conjoint_reply(socket, basis, %{"action" => "elect"}) do
@@ -1988,7 +2068,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   defp elect(socket, thing, reopen \\ false) do
     AtRestArrangement.elect(socket.assigns.owner, thing.id, thing.source, reopen)
-    socket = socket |> assign(:address, thing.id) |> refresh_context()
+    socket = socket |> assign(address: thing.id, undertaking_course: nil) |> refresh_context()
 
     {:reply,
      %{

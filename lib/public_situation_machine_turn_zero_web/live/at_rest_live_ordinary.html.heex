@@ -247,6 +247,32 @@
                 <button type="button" data-docent="furnishing-inquiry-next">Continue to the next source</button>
               </details>
               <details>
+                <summary>Continue the File-backed undertaking</summary>
+                <label>
+                  Maximum source reads
+                  <select data-en-undertaking-limit>
+                    <option :for={limit <- 1..6} value={limit} selected={limit == 4}>
+                      {limit}
+                    </option>
+                  </select>
+                </label>
+                <button type="button" data-docent="furnishing-undertaking-start">Read the retained ROOMING String</button>
+                <button
+                  type="button"
+                  data-docent="furnishing-undertaking-next"
+                  data-en-undertaking-next
+                  disabled
+                >Continue to the addressed source</button>
+                <button
+                  type="button"
+                  data-docent="furnishing-undertaking-cancel"
+                  data-en-undertaking-cancel
+                  disabled
+                >Relinquish inquiry</button>
+                <p data-en-undertaking-status role="status"></p>
+                <ol data-en-undertaking-result></ol>
+              </details>
+              <details>
                 <summary>Situation Cartridge · authorized Pathway</summary>
                 <label>Receiving profile <input data-en-pupil autocomplete="off" maxlength="40" /></label>
                 <label>Private invitation <textarea

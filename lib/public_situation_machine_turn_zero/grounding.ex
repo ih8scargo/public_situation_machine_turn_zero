@@ -224,6 +224,100 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   def rooming_agent_draft(_, _, _, _, _), do: {:error, :unauthorized}
 
+  @doc "Read the current saved File-backed undertaking and its authorized source addresses."
+  def continuing_undertaking(entrance, holding, expected) do
+    with true <- enabled?(),
+         %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %Standing{} = row <- Repo.get(Standing, owner, log: false),
+         true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
+         {:ok, scope, lane, frame, saved, cards} <- rooming_state(row, owner, holding),
+         {:ok, draft} <- pathway_draft(saved, cards),
+         %{"path" => path, "descriptor" => %{"id" => id} = descriptor} <- draft["authored"],
+         {:ok, folder} <- resource_path(scope, lane, holding, path, :descend),
+         {:ok, ^descriptor} <-
+           resource_selection(owner, scope, lane, folder, id, frame["antecedent"]["turn"], []),
+         {:ok, folders, stopping} <- undertaking_folders(scope, lane, folder, holding) do
+      steps = [
+        %{
+          operation: "Recovering",
+          id: draft["id"],
+          revision: draft["digest"],
+          result: "Saved locality TWO String",
+          text: draft["text"]
+        },
+        %{
+          operation: "Correspondencing",
+          id: id,
+          revision: descriptor["revision"],
+          result: descriptor["label"],
+          source: descriptor["source"]
+        }
+        | folders
+      ]
+
+      {:ok,
+       %{
+         frame: frame["identity"],
+         scope: scope,
+         turn: frame["antecedent"]["turn"],
+         holding: holding,
+         standing: expected,
+         stopping: stopping,
+         steps: steps
+       }}
+    else
+      _ ->
+        {:error,
+         "Recover the authenticated ROOMING and save its exact File-backed String at locality TWO."}
+    end
+  end
+
+  defp undertaking_folders(scope, lane, folder, holding) do
+    walk_undertaking_folders(scope, lane, folder, holding, MapSet.new(), [])
+  end
+
+  defp walk_undertaking_folders(scope, lane, %{"id" => id} = folder, holding, visited, steps) do
+    source = Map.take(folder, ~w(id label parent scope kind))
+    revision = FurnishingSurface.digest(Jason.encode!(source))
+    address = {id, revision}
+
+    cond do
+      MapSet.member?(visited, address) ->
+        {:ok, Enum.reverse(steps), "A Folder address and revision were already visited."}
+
+      length(steps) == 4 ->
+        {:ok, Enum.reverse(steps), "The authorized Folder address bound was reached."}
+
+      true ->
+        next = [
+          %{
+            operation: "Recursioning",
+            id: id,
+            revision: revision,
+            result: folder["label"],
+            source: folder["parent"]
+          }
+          | steps
+        ]
+
+        if id == holding do
+          {:ok, Enum.reverse(next), "Reached the current Groundward Holding."}
+        else
+          walk_undertaking_folders(
+            scope,
+            lane,
+            Pocketing.folder(scope, lane, folder["parent"]),
+            holding,
+            MapSet.put(visited, address),
+            next
+          )
+        end
+    end
+  end
+
+  defp walk_undertaking_folders(_, _, _, _, _, steps),
+    do: {:ok, Enum.reverse(steps), "The next Folder address is unavailable in this Holding."}
+
   @pathway_salt "current ROOMING Situation Cartridge"
   @pathway_age 3600
 

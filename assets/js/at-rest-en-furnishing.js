@@ -53,6 +53,9 @@ export class AtRestEnFurnishing {
       case "celestial": return this.observe()
       case "inquiry": return this.inquire(false)
       case "inquiry-next": return this.inquire(true)
+      case "undertaking-start": return this.undertake("start")
+      case "undertaking-next": return this.undertake("next")
+      case "undertaking-cancel": return this.cancelUndertaking(true)
       case "pathway-offer": return this.pathway("offer")
       case "pathway-receive": return this.pathway("receive")
       case "pathway-revoke": return this.pathway("revoke")
@@ -201,6 +204,59 @@ export class AtRestEnFurnishing {
     this.status(course[index].answer)
   }
 
+  undertake(action) {
+    if (!this.reading || this.element("controls").hidden || this.undertakingRequest) return
+    const ticket = this.undertakingTicket
+    if (action === "next" && !ticket) return
+
+    const request = {}
+    this.undertakingRequest = request
+    this.undertakingControls()
+    this.element("undertaking-status").textContent = "Reading the current signed source."
+    const packet = action === "start" ? {limit: Number(this.element("undertaking-limit").value)} : {ticket}
+    this.appliance.sendPreference("at-rest-undertaking", {source: this.source, action, ...packet}, reply => {
+      if (this.undertakingRequest !== request) return
+      this.undertakingRequest = null
+      this.undertakingTicket = reply.ticket
+      this.undertakingControls()
+      if (reply.refusal) {
+        this.element("undertaking-result").textContent = ""
+        this.element("undertaking-status").textContent = reply.refusal
+        return
+      }
+
+      const {step} = reply
+      const item = document.createElement("li")
+      item.textContent = [step.operation, step.result, step.id, step.revision, step.source, step.text]
+        .filter(Boolean).join(" · ")
+      if (action === "start") this.element("undertaking-result").replaceChildren()
+      this.element("undertaking-result").append(item)
+      this.element("undertaking-status").textContent = [
+        `TURN ${reply.turn} · ${reply.holding} · signed ROOMING ${reply.frame}`,
+        `Read ${reply.progress} of at most ${reply.limit}`,
+        reply.stopping || "Continue to the addressed source, or relinquish this inquiry."
+      ].join(" · ")
+    })
+  }
+
+  undertakingControls() {
+    this.element("undertaking-next").disabled = !this.undertakingTicket || Boolean(this.undertakingRequest)
+    this.element("undertaking-cancel").disabled = !(this.undertakingTicket || this.undertakingRequest)
+  }
+
+  cancelUndertaking(elected = false) {
+    const active = this.undertakingTicket || this.undertakingRequest
+    this.undertakingRequest = this.undertakingTicket = null
+    this.element("undertaking-result").replaceChildren()
+    this.element("undertaking-status").textContent = elected ? "The inquiry was relinquished." : ""
+    this.undertakingControls()
+    if (active && elected) this.abandonUndertaking()
+  }
+
+  abandonUndertaking() {
+    this.appliance.sendPreference("at-rest-undertaking", {source: this.source, action: "cancel"}, () => {})
+  }
+
   pathway(action) {
     const {source, reading} = this
     if (!reading || this.element("controls").hidden) return
@@ -277,6 +333,7 @@ export class AtRestEnFurnishing {
   }
 
   reset(message) {
+    if (this.undertakingTicket || this.undertakingRequest) this.abandonUndertaking()
     const entering = this.entering
     this.clear()
     const app = this.appliance
@@ -288,6 +345,7 @@ export class AtRestEnFurnishing {
   }
 
   clear() {
+    this.cancelUndertaking()
     this.request = this.reading = this.entering = this.placementReading = null
     this.stopCelestial()
     for (const mesh of this.drawn.values()) {
