@@ -2,6 +2,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocentingTest do
   use ExUnit.Case, async: true
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBodilySection,
+    AtRestConjoint,
     AtRestDocenting,
     AtRestScene,
     CardRelationings,
@@ -44,8 +46,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocentingTest do
 
     state = %{prepared: staged, acquired: acquired}
 
-    assert {:ok, a} = AtRestDocenting.read(sources, state, helix, "six", "A", 1)
-    assert {:ok, b} = AtRestDocenting.read(sources, state, helix, "six", "B", 1)
+    assert {:ok, a} = AtRestDocenting.read(sources, state, helix, "ninth-perch", "A", 1)
+    assert {:ok, b} = AtRestDocenting.read(sources, state, helix, "ninth-perch", "B", 1)
 
     assert a.stand == b.stand
     assert a.station == Enum.at(HelicalNext.regarding(helix, "A").stations, 1)
@@ -56,7 +58,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocentingTest do
       assert_in_delta native, inverse, 1.0e-12
     end
 
-    assert a.stand.number == 6
+    assert a.stand.number == 9
+    assert a.reliable_six == b.reliable_six
+    assert a.reliable_six.source == sources["six"].source
+    assert a.reliable_six.framing == AtRestConjoint.reliable_six(AtRestBodilySection.read().seat)
+    assert {:error, _} = AtRestDocenting.read(sources, state, helix, "six", "A", 1)
     assert a.station.point.a == b.station.point.a
     assert b.station.point.inverse == a.station.point.inverse
     assert a.bearing.material.file["id"] == "draft-file"
@@ -69,9 +75,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocentingTest do
     assert a.prepared_receiving == b.prepared_receiving
 
     assert {:error, _} =
-             AtRestDocenting.read(sources, %{state | acquired: nil}, helix, "six", "B", 1)
+             AtRestDocenting.read(sources, %{state | acquired: nil}, helix, "ninth-perch", "B", 1)
 
-    assert {:error, _} = AtRestDocenting.read(sources, state, helix, "six", "A", -1)
+    assert {:error, _} = AtRestDocenting.read(sources, state, helix, "ninth-perch", "A", -1)
     assert {:error, _} = AtRestDocenting.read(sources, state, helix, "table", "A", 1)
   end
 

@@ -23,7 +23,7 @@ const localities = [
     regard: "The independent Eye and Projectioning Light keep their own signed passages. SOUNDING has a named silent reading and an elected test tone.", office: "sounding"}
 ]
 
-const stands = ["ninth-perch", "six", "working-seam", "seat", "groundward-cylinder"]
+const stands = ["ninth-perch", "working-seam", "seat", "groundward-cylinder"]
 
 const officeLabels = {
   file: "Elect the authorized Groundward File", seat: "Regard Cushion and Pan",
@@ -196,25 +196,42 @@ export class AtRestDocenting {
       onRestore?.()
     }
     if (app.roomingRegard) {
-      this.element("status").textContent = "Return from the interior ROOMING Regard before restoring another locality."
+      const refusal = "Return from the interior ROOMING Regard before restoring another locality."
+      this.element("status").textContent = refusal
+      this.returnFeedback(refusal)
       return
     }
     this.busy = true
     this.render()
+    this.returnFeedback("Return pending. Recovering the signed entering Regard.")
     const event = prior.selected ? "at-rest-docenting-restore" : "at-rest-docenting-clear"
     const packet = prior.selected ? {address: prior.selected, source: prior.source} : {}
     app.sendPreference(event, packet, reply => {
       this.busy = false
       app.acceptReply(reply)
       if (!reply.refusal && app.selected === prior.selected &&
-          app.context?.selected?.source === prior.source) finish()
-      else {
+          app.context?.selected?.source === prior.source) {
+        this.returnFeedback("Entering Regard recovered.")
+        finish()
+      } else {
         this.render()
-        this.element("status").textContent = reply.refusal ?? "The prior signed Regard is still available to retry."
+        const refusal = reply.refusal ?? "The prior signed Regard is still available to retry."
+        this.element("status").textContent = refusal
+        this.returnFeedback(refusal)
         this.understageReturn = null
       }
       this.resumeUnderstageReturn()
     })
+  }
+
+  returnFeedback(message) {
+    this.appliance.element("understage-return-status").textContent = message
+  }
+
+  queueUnderstageReturn(complete) {
+    if (!complete) return
+    this.understageReturn = complete
+    this.returnFeedback("Return pending. Waiting for the signed restore to finish.")
   }
 
   resumeUnderstageReturn() {
@@ -229,7 +246,7 @@ export class AtRestDocenting {
   leave(onReturn) {
     if (!this.entering) return
     if (this.busy) {
-      if (onReturn) this.understageReturn = onReturn
+      this.queueUnderstageReturn(onReturn)
       return
     }
     this.restore(this.entering, () => {
@@ -350,17 +367,19 @@ export class AtRestDocenting {
   leaveStand(onReturn) {
     if (!this.standEntering) return
     if (this.busy) {
-      if (onReturn) this.understageReturn = onReturn
+      this.queueUnderstageReturn(onReturn)
       return
     }
     this.restore(this.standEntering, () => {
       const app = this.appliance
       this.busy = true
       this.render()
+      this.returnFeedback("Return pending. Recovering the signed originating Presentationing.")
       app.sendPreference("at-rest-docenting-stand", {action: "return",
         source: app.context?.selected?.source ?? null}, ({returned, refusal}) => {
         this.busy = false
         if (returned) {
+          this.returnFeedback("Entering Regard recovered.")
           this.clearStandRay()
           this.standReading = this.standEntering = null
           this.standPaused = false
@@ -370,6 +389,7 @@ export class AtRestDocenting {
         if (refusal) {
           this.understageReturn = null
           this.element("stand-status").textContent = refusal
+          this.returnFeedback(refusal)
         }
         this.resumeUnderstageReturn()
       })

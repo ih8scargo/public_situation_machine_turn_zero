@@ -2,6 +2,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
   @moduledoc "Read-only native Regarding Stands and separately sourced staged and acquired views."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBodilySection,
+    AtRestConjoint,
     AtRestHarbor,
     CardRelationings,
     GroundwardUpstanding,
@@ -12,8 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2]
 
   @stands [
-    {9, "ninth-perch", "Encompassing NINE"},
-    {6, "six", "RE-STEPPING Framing"},
+    {9, "ninth-perch", "FROM UP UPON NINTH · SIX RE-STEPPING Framing"},
     {3, "working-seam", "UPSTANDING ZERO TOWARD THREE"},
     {1, "seat", "Seated locality"},
     {0, "groundward-cylinder", "Groundward ZERO"}
@@ -30,6 +31,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
       {:ok,
        %{
          stand: %{number: number, id: address, office: office, source: native.source},
+         reliable_six: if(number == 9, do: reliable_six(sources["six"])),
          station: registered,
          stations: stations,
          course: course,
@@ -53,6 +55,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
       {:error, _} = refusal -> refusal
       _ -> {:error, "Elect a registered Regarding Stand and a native helical station."}
     end
+  end
+
+  defp reliable_six(native) do
+    %{
+      source: native.source,
+      regard: "FROM UP UPON NINTH",
+      chart: "A",
+      framing: AtRestConjoint.reliable_six(AtRestBodilySection.read().seat)
+    }
   end
 
   defp authored("A", %{prepared: %{draft_revision: revision}}, cards) do

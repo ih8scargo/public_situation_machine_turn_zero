@@ -238,6 +238,7 @@ try {
         if (engaging) {
           await page.waitForFunction(() => typeof window.releaseDocentRestore === "function")
           await $("understage").locator('[data-understage="return"]').press("Enter")
+          await $("understage-return-status").getByText(/Return pending.*signed restore/).waitFor()
           assert.equal(await $("hook").evaluate(el =>
             typeof window.liveSocket.owner(el).getHook(el).appliance.docenting.understageReturn), "function")
           await page.evaluate(() => {
@@ -350,7 +351,7 @@ try {
       await openStands()
       assert.equal(await docent("stand-reciprocal").isDisabled(), true)
       const readings = []
-      for (const [id, number] of [["ninth-perch",9],["six",6],["working-seam",3],["seat",1],["groundward-cylinder",0]]) {
+      for (const [id, number] of [["ninth-perch",9],["working-seam",3],["seat",1],["groundward-cylinder",0]]) {
         await standPanel.locator("select").selectOption(id)
         await docentInput("stand-own")
         await elected(id)
@@ -360,6 +361,10 @@ try {
         }, id)
         const reading = await standReading()
         assert.equal(reading.stand.number, number)
+        if (number === 9) {
+          assert.equal(reading.reliable_six.regard, "FROM UP UPON NINTH")
+          assert.ok(reading.reliable_six.framing.path.length > 1)
+        } else assert.equal(reading.reliable_six, null)
         assert.ok(reading.bearing.wall.length === 4 && reading.bearing.material.file.id === "garden-notes")
         assert.equal(reading.prepared_receiving.chart, "B")
         assert.equal(reading.authored.authoredRevision, before.restep.prepared.draft_revision)
@@ -526,7 +531,7 @@ try {
     }
     if (engaging) {
       await openStands()
-      await standPanel.locator("select").selectOption("six")
+      await standPanel.locator("select").selectOption("ninth-perch")
       await docentInput("stand-reciprocal")
       await standPanel.locator("[data-docent-stand-status]").getByText(/View B.*ACQUIRED/).waitFor()
       const read = await standReading()

@@ -100,14 +100,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
 
   def acquired_file_origin(_), do: nil
 
+  def reliable_six(seat) do
+    [seam | _] = hd(CardThreshold.source()["seam"]["halfSections"])["path"]
+    AnchoredProjectioning.tongue(seam, seat)
+  end
+
   def read(cards, sources, chart, groundward, basis, phase_context) when chart in ["A", "B"] do
     current = TheatreStanding.current_turn(cards)
     approach = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
     reference = UpstandingRegarding.source(cards, approach)
     body = AtRestBodilySection.read()
     medium = TraversalingPurchase.medium()
-    [seam | _] = hd(CardThreshold.source()["seam"]["halfSections"])["path"]
-    reliable_six = AnchoredProjectioning.tongue(seam, body.seat)
+    reliable_six = reliable_six(body.seat)
     phase = BoundedStageOne.phase_registration(sources)
     valve = ClaspedSections.valve()
     waistband = AtRestBodilySection.waistband()
