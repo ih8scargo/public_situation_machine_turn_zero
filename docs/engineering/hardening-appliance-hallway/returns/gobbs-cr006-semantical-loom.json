@@ -34,13 +34,13 @@
         "AC-05",
         "AC-06"
       ],
-      "encompassing": false,
+      "encompassing": true,
       "check": "test/browser/appliance_at_rest_engaging_menting.mjs",
       "evidence": {
-        "commit": "87922543f885dbfe5438e4fd48fa4eeb24d90fb5",
+        "commit": "4c4576a1880005f9b462b34fef050f5356dbc73e",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr006-semantical-loom/verification.json"
       },
-      "account": "The desktop selected /02 through the ordinary controls. The Groundward plate retained the exact File revision, authored revision and accepted occurrence addresses across A and B. It drew the prepared receiver and signed Road terminal segment, refused a foreign source, preserved the selected Thing and material LOCK, and remained held at TURN zero. The complete exact-candidate suite is pending."
+      "account": "The desktop selected /02 through the ordinary controls. The Groundward plate retained the exact File revision, authored revision and accepted occurrence addresses across A and B. It drew the prepared receiver and signed Road terminal segment, refused a foreign source, preserved the selected Thing and material LOCK, and remained held at TURN zero. Portrait touch confirmed the independently source-bound /01 control with release held. Landscape confirmed the same control with release held. The supplemental held capture files the signed /02 polygon and Road endpoints in both charts, the File revision, all 23 accepted occurrence identities, and predecessor TURN zero. The observed Road interval was [0, 0.44901407140482286]. Exact precommit ran 584 Elixir tests with 0 failures and 1 skipped. All 272 JavaScript tests passed."
     }
   ],
   "holds": [
