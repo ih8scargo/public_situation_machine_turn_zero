@@ -18,7 +18,7 @@
   "local": {
     "assets": "passed",
     "targeted": "16 tests, 0 failures",
-    "precommit": "still running",
+    "precommit": "584 tests, 1 failure, 1 skipped",
     "precommitDoorwayTimeout": true,
     "doorwayRetry": "1 test, 0 failures"
   },
