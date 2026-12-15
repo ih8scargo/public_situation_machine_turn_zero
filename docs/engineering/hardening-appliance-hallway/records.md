@@ -2,6 +2,11 @@
 
 The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md) remain the source index and acquired history. An entry is a small scoped record in `entries/<name>.json` inside this Hallway. A Return goes in `returns/<name>.json`. Create a record when there is an actual charge. The [illustrated entry](entry-example.json) points to existing shell sources and is a rehearsal for the format. It grants no authority for a new Installation.
 
+## Earline · CR-027 independent Regarding
+
+[CR-027 commencement and first independent witness](../../architecture/inspectioning/earline-cr027/commencement.md) records candidate standing, the finite Rail crossings and the receiving boundary for Gobbs and Bill. [Numerical witness](../../architecture/inspectioning/earline-cr027/rail-witness.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
+
+
 ## Authority and Fitment at entry
 
 From the repository root:

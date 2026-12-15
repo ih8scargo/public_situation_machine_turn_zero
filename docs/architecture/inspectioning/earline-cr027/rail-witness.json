@@ -1,0 +1,111 @@
+{
+  "sources": {
+    "rail": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+    "world": "docs/architecture/inspectioning/machine-atlas/source-world.json",
+    "reciprocal": "priv/grounding/twentieth/lawful-relationings.json"
+  },
+  "sampleEndpoints": [
+    "flick-to-approach-v2/040",
+    "flick-to-approach-v2/168"
+  ],
+  "worldBounds": [
+    [
+      0.5,
+      0,
+      -6.5
+    ],
+    [
+      8.5,
+      8,
+      1.5
+    ]
+  ],
+  "a": {
+    "from": [
+      4.622222222222222,
+      1.3362962962962963,
+      -1.12
+    ],
+    "toward": [
+      11.6,
+      0.45999999999999996,
+      -2.62
+    ],
+    "vector": [
+      6.977777777777778,
+      -0.8762962962962964,
+      -1.5
+    ],
+    "positiveXFaceHit": {
+      "t": 0.5557324840764332,
+      "point": [
+        8.5,
+        0.8493099787685774,
+        -1.95359872611465
+      ],
+      "uv": [
+        0.10616374734607217,
+        0.5683001592356688
+      ],
+      "finite": true
+    },
+    "oppositeFaceControl": {
+      "t": -0.590764331210191,
+      "point": [
+        0.5,
+        1.8539808917197451,
+        -0.23385350318471354
+      ],
+      "uv": [
+        0.23174761146496814,
+        0.7832683121019108
+      ],
+      "finite": false
+    },
+    "endpointBeyondFace": 3.0999999999999996
+  },
+  "b": {
+    "from": [
+      7.622222222222222,
+      3.8999999999999995,
+      -0.9362962962962964
+    ],
+    "toward": [
+      14.6,
+      2.3999999999999995,
+      -0.06000000000000005
+    ],
+    "vector": [
+      6.977777777777778,
+      -1.5,
+      0.8762962962962964
+    ],
+    "hit": [
+      11.5,
+      3.06640127388535,
+      -0.44930997876857753
+    ],
+    "t": 0.5557324840764332,
+    "hitTransformResidual": 5.551115123125783e-17,
+    "maxRoundTripResidual": 2.220446049250313e-16
+  },
+  "scalarEightMinusChord": 0.8092227183042313,
+  "chord": 7.190777281695769,
+  "sampledPathFinitePositiveXCrossings": [
+    {
+      "from": "flick-to-approach-v2/110",
+      "toward": "flick-to-approach-v2/111",
+      "t": 0.7866963467330068,
+      "point": [
+        8.5,
+        0.5445926219938021,
+        -4.754463794683776
+      ],
+      "uv": [
+        0.06807407774922526,
+        0.218192025664528
+      ],
+      "finite": true
+    }
+  ]
+}
