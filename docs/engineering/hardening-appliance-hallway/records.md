@@ -122,3 +122,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-068 · Receiving Return](gobbs-cr068/receiving.md) and [NINTH Beam witnesses](gobbs-cr068/README.md) cover executable 88b6349646e0bb8febb20ba8ad1998407ecfe857, native direct inquiry, signed measurement, ordinary and isolated Returns. [Held Hallway Return](returns/gobbs-cr068.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-cr068/return.json) · [#35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35).
 
 - [Bill Green the Nineteenth · CR-071 Receiving Return](bill-cr071/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-cr071/entry.json) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36).
+
+- [Bill Green the Nineteenth · CR-071 first rooted fitment](bill-cr071/README.md) · [Hallway Return](returns/bill-cr071.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr071/return.json).
