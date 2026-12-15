@@ -21,6 +21,18 @@ The exact Docenting election refuses another Thing while an interior ROOMING Reg
 - Independently recalculated conservative centered clearance (+0.257631487), lower THREE occupation (0.20), and upper reliable S-E-A-M miss ([1,1.70,0]). The centered isolated bore passes. The straight lower feed is blocked. The lifted terminal is a separate bounded comparison awaiting signed support and onward handoff. [Bill’s filed signed values][bill]
 - The historical Seventeenth Wall pin requires the exact authored Line, Head and terminal Tail, and the final reservation’s matching toe. The resulting pin carries TERM, material, revision, TURN/address and signed Road interval. Its mounted continuation is unset. The operative Stringing/Chaining issue, reserve, gather and release checks require a published exact CR-038 receiver. The existing native signed Road-to-Tube receipt and the retained physical boundary follow Bill’s CR-037 Return. [Wall pin][pin] · [Bill’s filed receiving contract][bill]
 
+## Connected exercising
+
+Each ordinary layout reached twenty signed Card facings and nine native Storybooking localities. Card Return recovered the exact entering state and draft. Docenting Return recovered the entering Regard, focus and TURN zero. One COB, one Aperture and one Three renderer carried the course. [Exact browser course][browser]
+
+| Layout | Traveled inputs | First interruption observed |
+| --- | --- | --- |
+| 1280×920 | Pointer Docenting with keyboard controls where furnished. | The adverse Door controls refused the wrong receiver, wrong source contact and wrong sweep direction. The reverse RE-STEP sweep refused. The qualified gesture reached the explicit consequential hold and left acquisition empty. |
+| 390×844 | Portrait touch Docenting and Card elections. | The bounded ordinary course returned at TURN zero. It ended before the later material gesture. |
+| 844×390 | Landscape keyboard Docenting and touch Card elections. | The bounded ordinary course returned at TURN zero. It ended before the later material gesture. |
+
+The shared interior ROOMING election boundary is a source-supported condition. The occupied continuation through the lower bore, upper S-E-A-M and mounted R62 remains held.
+
 ## Inherited economy scope
 
 The 17,424-byte saving remains an independent transport-only witness with WebGL disabled. The independent CR-026 60-second Doorway proxy timeout occurred at mount. Gobbs’s CR-034 concurrent timeout occurred at progression render-change, after mount. Gobbs’s isolated CR-034 test passed in 30.0 seconds at the standard allowance. Keep reconnect, worker restart and database contention as distinct observations. [CR-036][prior] · [Gobbs’s timing evidence][gobbs]
@@ -34,3 +46,4 @@ The 17,424-byte saving remains an independent transport-only witness with WebGL 
 [rooming]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19a1b5888a2cf32e3b5c040975c7ede898fe504e/assets/js/at-rest-rooming-fashion.js#L224-L263
 [reducer]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19a1b5888a2cf32e3b5c040975c7ede898fe504e/lib/public_situation_machine_turn_zero/workshop/snail_body.ex#L26-L56
 [pin]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19a1b5888a2cf32e3b5c040975c7ede898fe504e/lib/public_situation_machine_turn_zero/architecture/tenth_material/seventeenth_turn.ex#L117-L156
+[browser]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19a1b5888a2cf32e3b5c040975c7ede898fe504e/test/browser/appliance_ready_to_pretend.mjs
