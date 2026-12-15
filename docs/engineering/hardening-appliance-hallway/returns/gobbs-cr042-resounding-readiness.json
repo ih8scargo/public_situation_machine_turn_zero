@@ -1,0 +1,56 @@
+{
+  "entry": {
+    "commit": "e17d2a62b474cd72e09baa8c4a245d642b6dce07",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr042-resounding-readiness.json"
+  },
+  "candidate": "b568a9e275df633fc13dfba166767c2a9c6eaf7f",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "One native Aperture with named locality and available action."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Signed selection and exact source and held readiness."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Signed refusal and exact pose, focus and standing Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "b568a9e275df633fc13dfba166767c2a9c6eaf7f",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "e9703469bb173297046dd7156a3f4ebc861e89ef",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr042-resounding-readiness/verification.json"
+      },
+      "account": "Passed exact held browser exercising on desktop, portrait and landscape, twenty Card facings, nine localities, one COB and one Aperture, signed readiness and exact Return. The distinct isolated lane retained two native A-origin TURN receipts with exact peer delivery, stale refusal and reconstruction."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
