@@ -1,0 +1,60 @@
+{
+  "office": "Bind the exact prepared Situation Cartridge and furnish bounded reciprocal Helmet Regarding through the existing Consoling Surfacing.",
+  "authority": {
+    "commit": "2c24921a3ea888a4e8a9e49aa231509d530ed461",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "antecedent": "6475a4418e35d2d4d47b1f927f42b5e2ada944f7",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_docenting.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "The existing Consoling Surfacing retains the one COB and Aperture.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_docenting.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "The filed Harbor occasion and optional appointed Pathway carry their exact native sources and distinct authority.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_docenting.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Exact Return keeps current Standing and refuses missing or unbound observation.",
+      "plan": "carry"
+    }
+  ]
+}
