@@ -93,3 +93,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-020 · Signed prepared deformation comparisons](gobbs-cr020-prepared-deformation/README.md) illuminates the held and prepared Tamping and native Bellows outlines with independent refusal, signed A/B scope and exact Return.
 
 - [Gobbs CR-022 · The Measuring Diorama](gobbs-cr022-measuring-diorama/README.md) furnishes all twenty signed Motor Card facings, separate live measures, source-bound Tail Inspectioning and prepared Bellows and Tamping measurements with exact Return.
+
+- [Gobbs CR-026 · Exercising through along the Glorious Thirty-Fourth](gobbs-cr026-exercising/README.md) furnishes chart-scoped Card comparison economy, Bill's prepared signed receiving operands, and the native Bow, Gauge and Footing exercises. [Held Hallway Return](returns/gobbs-cr026-exercising.json) · [Measured readbacks and ordinary witnesses](gobbs-cr026-exercising/verification.json)
