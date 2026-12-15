@@ -57,6 +57,46 @@ defmodule PublicSituationMachineTurnZero.Grounding.Cabinet do
     }
   end
 
+  @doc "List or read local signed Mouthing appointments in the elected ROOMING."
+  def harbor_observation(owner, lane, frame, reference, face) do
+    cards = lane["cardMotor"]
+
+    filed =
+      for entry <- local_entries(lane),
+          is_nil(reference) or entry["reference"] == reference,
+          %{} = event <- [HarborMouthing.filed_event(cards, entry)],
+          %{status: :verified, material: material} <- [inspect_file(owner, entry)],
+          material["id"] == entry["material"],
+          material["turn"] == entry["turn"],
+          get_in(material, ["ordinaryTable", "door"]) == frame["anchor"]["door"],
+          is_binary(material["text"]),
+          FurnishingSurface.digest(material["text"]) == event["reading"]["digest"] do
+        {entry, event}
+      end
+
+    case {reference, filed} do
+      {nil, entries} ->
+        current = TheatreStanding.current_turn(cards)
+        present = (current && current["index"]) || 0
+
+        observations =
+          for {entry, event} <- entries, entry["turn"] <= present do
+            Map.take(entry, ~w(reference material turn))
+            |> Map.put("occasion", event["occasion"])
+          end
+
+        {:ok, %{observations: observations, currentTurn: present, rooming: frame["identity"]}}
+
+      {_, [{entry, event}]} ->
+        with {:ok, reading} <- HarborMouthing.observation(cards, entry, event, face) do
+          {:ok, %{reading: Map.put(reading, "rooming", frame["identity"])}}
+        end
+
+      _ ->
+        {:error, "The exact filed observation is unavailable in this authenticated ROOMING."}
+    end
+  end
+
   def mouthing_source(owner, lane, material) when is_binary(material) do
     with %{} = entry <- Enum.find(local_entries(lane), &(&1["material"] == material)),
          %{status: :verified, material: %{"id" => ^material, "text" => text}} <-

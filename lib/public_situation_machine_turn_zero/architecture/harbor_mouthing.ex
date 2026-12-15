@@ -150,17 +150,87 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
   end
 
   def filed_appointment(cards, entry) do
-    Enum.find_value(cards["events"] || [], fn
-      %{"operation" => @operation, "reading" => %{"file" => file} = reading} ->
-        if file == Map.take(entry, ~w(reference digest)) &&
-             reading["material"] == entry["material"] && reading["turn"] == entry["turn"] &&
-             reading["holding"] == entry["holding"] do
-          reading
-        end
+    case filed_event(cards, entry) do
+      nil -> nil
+      event -> event["reading"]
+    end
+  end
+
+  def filed_event(cards, entry) do
+    expected_file = Map.take(entry, ~w(reference digest))
+
+    Enum.find(cards["events"] || [], fn
+      %{"operation" => @operation, "reading" => %{"file" => ^expected_file} = reading} ->
+        reading["material"] == entry["material"] && reading["turn"] == entry["turn"] &&
+          reading["holding"] == entry["holding"]
 
       _ ->
-        nil
+        false
     end)
+  end
+
+  @doc "Read a filed local appointment in its retained signed TURN."
+  def observation(cards, entry, event, face) when face in ["A", "B"] do
+    course = TraversalingPurchase.course(cards)
+    current = TraversalingPurchase.current(course)
+    appointment = event["reading"]
+    needle = appointment["needlePurchase"]
+
+    with %{"index" => present} <- current,
+         %{
+           "index" => observed,
+           "aperture" => aperture,
+           "address" => address,
+           "plane" => plane,
+           "reciprocalSuccession" => %{"revision" => revision} = receipt
+         } = turn <-
+           Enum.find(course["turns"], &(&1["index"] == entry["turn"])),
+         true <- observed <= present and aperture == appointment["aperture"],
+         true <- receipt["material"] == entry["material"],
+         true <- turn["succession"]["pin"] == needle["from"],
+         true <- ConstitutionalAlignment.terminal(turn) == needle["toward"] do
+      project = &CardRelationings.point(&1, face)
+      collar = CollarRegistration.acquired(course["turns"], turn, face)
+      road = FurnishingSurface.acquired_road(turn) || %{}
+
+      {:ok,
+       %{
+         "file" => Map.take(entry, ~w(reference digest authoredOrigin)),
+         "currentTurn" => present,
+         "observedTurn" => observed,
+         "phase" =>
+           if(observed == present, do: "Present observation", else: "Retained observation"),
+         "occasion" => event["occasion"],
+         "material" => entry["material"],
+         "term" => revision,
+         "frame" => %{"chart" => face, "pocket" => aperture, "address" => address},
+         "office" => appointment["office"],
+         "inletSource" => @source,
+         "inlet" => project.(@inlet["point"]),
+         "outerPhase" => CardThreshold.source()["seam"]["eighth"],
+         "needle" => projected_needle(event, face),
+         "purchaseDegrees" => appointment["purchaseDegrees"],
+         "tailPinning" =>
+           project_tail(elected(cards, entry["material"], @pinning)["reading"], face),
+         "secondXT" => %{
+           "source" => "Acquired TURN · elected finite Pocketing polygon",
+           "corners" => Enum.map(plane["corners"], project),
+           "nativeCorners" => plane["corners"]
+         },
+         "secondYT" => %{
+           "reference" => collar["ytTowardYt"],
+           "source" => "CollarRegistration.acquired/3 · retained YT reference",
+           "contact" => nil,
+           "status" => "The distinct same-pose directed WEDGING contact is YELLOW."
+         },
+         "road" => Map.take(road, ~w(registration interval developed chord receivingAddress)),
+         "inscription" => Map.take(receipt["authoredMarks"] || %{}, ~w(count digest revision)),
+         "netting" => nil,
+         "lanterning" => nil
+       }}
+    else
+      _ -> {:error, "The filed appointment has no matching retained signed TURN."}
+    end
   end
 
   defp allowed?(cards, material, @operation) do

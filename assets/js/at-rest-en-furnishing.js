@@ -15,6 +15,10 @@ export class AtRestEnFurnishing {
     this.openFile = openFile
     this.drawn = new Map()
     this.active = new Set()
+    const harbor = this.element("harbor")
+    appliance.listen(harbor, "toggle", () => {
+      if (!harbor.open) this.clearHarbor()
+    })
   }
 
   element(key) {
@@ -34,6 +38,12 @@ export class AtRestEnFurnishing {
   operate(action) {
     switch (action) {
       case "ask": return this.ask()
+      case "harbor-list": return this.harbor(false)
+      case "harbor-read": return this.harbor(true)
+      case "harbor-return":
+        this.clearHarbor()
+        this.element("harbor").open = false
+        return this.element("harbor").querySelector("summary").focus({preventScroll: true})
       case "no": return this.reset("Confirmation declined. The originating Regard continues.")
       case "yes":
         if (!this.reading) return
@@ -83,6 +93,74 @@ export class AtRestEnFurnishing {
         this.reset("")
         return this.openFile()
     }
+  }
+
+  harbor(read) {
+    if (!this.source || !this.element("harbor").open || this.harborRequest) return
+    const input = this.element("harbor-source")
+    if (read && !input.value) return
+
+    const request = {}
+    this.harborRequest = request
+    const receive = this.element("harbor-read")
+    const status = this.element("harbor-status")
+    const screens = this.element("harbor-screens")
+    const result = this.element("harbor-result")
+    receive.disabled = true
+    status.textContent = "Checking the signed ROOMING and File."
+    const packet = {source: this.source, chart: this.element("harbor-chart").value}
+    if (read) packet.reference = input.value
+    this.appliance.sendPreference("at-rest-harbor-observation", packet, reply => {
+      if (this.harborRequest !== request) return
+      this.harborRequest = null
+      this.removeHarborDrawing()
+
+      if (reply.refusal) {
+        result.textContent = screens.textContent = ""
+        status.textContent = reply.refusal
+      } else if (reply.observations) {
+        input.replaceChildren(...reply.observations.map(entry =>
+          new Option(`TURN ${entry.turn} · occasion ${entry.occasion}`, entry.reference)))
+        const current = reply.current
+        status.textContent = reply.observations.length
+          ? `Current signed TURN ${reply.currentTurn}. Elect an appointed File for Regarding.`
+          : `Current signed TURN ${reply.currentTurn}. No verified local observations in this ROOMING.`
+        screens.textContent = [current.phase, current.plane?.corners ? "SECOND XT · finite Pocketing polygon" : null,
+          current.secondYT].filter(Boolean).join(" · ")
+        result.textContent = JSON.stringify(current, null, 2)
+      } else if (reply.reading) {
+        const data = reply.reading
+        status.textContent = `${data.phase} · TURN ${data.observedTurn} · current TURN ${data.currentTurn} · chart ${data.frame.chart} · ${data.office}. Netting and Lanterning receipts unavailable.`
+        screens.textContent = `SECOND XT · ${data.secondXT.source}. SECOND YT · ${data.secondYT.status} Filed outer EIGHTH reference · ${data.outerPhase}.`
+        result.textContent = JSON.stringify(data, null, 2)
+        const corners = data.secondXT.nativeCorners
+        const app = this.appliance
+        if (corners.length && app.renderer && app.aperture.dataset.renderer === "three") {
+          this.harborDrawing = stroke([...corners, corners[0]], 0x7eacba)
+          app.scene.add(this.harborDrawing)
+          app.invalidate()
+        }
+      }
+
+      receive.disabled = !input.value
+    })
+  }
+
+  removeHarborDrawing() {
+    if (!this.harborDrawing) return
+    this.appliance.scene.remove(this.harborDrawing)
+    discard(this.harborDrawing)
+    this.harborDrawing = null
+    this.appliance.invalidate()
+  }
+
+  clearHarbor() {
+    this.harborRequest = null
+    this.removeHarborDrawing()
+    this.element("harbor-source").replaceChildren()
+    this.element("harbor-chart").value = "A"
+    this.element("harbor-read").disabled = true
+    for (const key of ["harbor-status", "harbor-screens", "harbor-result"]) this.element(key).textContent = ""
   }
 
   ask() {
@@ -347,6 +425,8 @@ export class AtRestEnFurnishing {
   }
 
   clear() {
+    this.clearHarbor()
+    this.element("harbor").open = false
     this.cancelUndertaking()
     this.request = this.reading = this.entering = this.placementReading = null
     this.stopCelestial()

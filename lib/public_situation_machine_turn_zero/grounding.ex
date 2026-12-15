@@ -224,6 +224,30 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   def rooming_agent_draft(_, _, _, _, _), do: {:error, :unauthorized}
 
+  @doc "Read an authorized local observation without changing the current signed Standing."
+  def harbor_observation(
+        entrance,
+        holding,
+        [_scope, _revision, _sequence] = expected,
+        reference,
+        face
+      )
+      when face in ["A", "B"] and
+             (is_nil(reference) or (is_binary(reference) and byte_size(reference) <= 64)) do
+    with true <- enabled?() and Cabinet.enabled?(),
+         %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %Standing{} = row <- Repo.get(Standing, owner, log: false),
+         true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
+         {:ok, _, lane, frame, _, _} <- rooming_state(row, owner, holding) do
+      Cabinet.harbor_observation(owner, lane, frame, reference, face)
+    else
+      _ -> {:error, "Recover the current signed ROOMING and its authorized Harbor File."}
+    end
+  end
+
+  def harbor_observation(_, _, _, _, _),
+    do: {:error, "Elect the current signed ROOMING and a registered Harbor chart."}
+
   @doc "Read the current saved File-backed undertaking and its authorized source addresses."
   def continuing_undertaking(entrance, holding, expected) do
     with true <- enabled?(),

@@ -1177,6 +1177,36 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-harbor-observation", params, socket) do
+    socket = refresh_context(socket)
+    %{owner: owner, holding: holding, context: context} = socket.assigns
+
+    with true <- socket.assigns.succession && socket.assigns.identity == :recognized,
+         true <- current_packet?(socket, params),
+         %{id: "ninth-perch", source: source} <- context.selected,
+         true <- source == params["source"],
+         {:ok, reading} <-
+           Grounding.harbor_observation(
+             owner,
+             holding,
+             Enum.take(context.receiver_revision, 3),
+             params["reference"],
+             params["chart"]
+           ) do
+      reply =
+        if Map.has_key?(reading, :observations) do
+          Map.put(reading, :current, current_screen_read(context.restep))
+        else
+          reading
+        end
+
+      {:reply, reply, socket}
+    else
+      {:error, reason} -> {:reply, %{refusal: reason}, socket}
+      _ -> {:reply, %{refusal: "Elect the authenticated signed NINTH in this ROOMING."}, socket}
+    end
+  end
+
   def handle_event("at-rest-undertaking", %{"action" => action} = params, socket) do
     socket = refresh_context(socket)
     %{context: context, holding: holding, owner: owner} = socket.assigns
@@ -1517,6 +1547,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     </section>
     """
   end
+
+  defp current_screen_read(%{prepared: %{} = prepared}) do
+    prepared
+    |> Map.take([:pocket, :address, :plane, :tail, :reservation, :mark_count, :draft_revision])
+    |> Map.put(:phase, "Prepared Pocketing")
+    |> Map.put(:secondYT, "Distinct directed contact awaits an acquired receipt.")
+  end
+
+  defp current_screen_read(%{acquired: %{} = acquired}) do
+    acquired
+    |> Map.take([:turn, :pocket, :address, :plane, :tail, :reservation, :marks, :draft_revision])
+    |> Map.put(:phase, "Acquired Pocketing")
+    |> Map.put(:secondYT, "The separate same-pose directed contact is YELLOW.")
+  end
+
+  defp current_screen_read(_), do: %{phase: "No prepared or acquired Screen is available."}
 
   defp undertaking_reply("start", %{"limit" => limit}, _, read)
        when is_integer(limit) and limit in 1..6 do
