@@ -8,7 +8,8 @@ assert.equal(machine.pathname, "/machine/at-rest")
 const origin = machine.origin
 const build = process.env.THIRTIETH_EXPECT_BUILD
 assert.match(build, /^[a-f0-9]{40}$/, "Supply the exact candidate commit")
-const geometry = "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+const geometry = process.env.THIRTIETH_EXPECT_GEOMETRY ?? "b4953629968702c9e07a7a1db1a5f37f847b26b29c78a46261069303cc6b4741"
+assert.match(geometry, /^[a-f0-9]{64}$/, "Supply the exact native geometry digest")
 const [output] = process.argv.slice(2)
 assert.ok(output, "Supply the path for the browser witness JSON")
 assert.equal((await (await fetch(origin + "/machine/status")).text()).trim(), "PSM private appliance " + build)
@@ -159,7 +160,7 @@ async function ordinary(width, height, touch) {
       const center = await hook((el, id) => {
         const app = window.liveSocket.owner(el).getHook(el).appliance
         const group = app.conjointRegard.cageLayer
-        const subject = group.children.find(part => part.userData.cage === id)
+        const subject = group.children.find(part => part.isMesh && part.userData.cage === id)
         const projected = subject.getWorldPosition(subject.position.clone()).project(app.camera)
         const box = app.canvas.getBoundingClientRect()
         const x = box.left + (projected.x + 1) * box.width / 2
