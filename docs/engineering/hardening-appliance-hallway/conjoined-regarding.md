@@ -1281,3 +1281,14 @@ Bill and Gobbs: RE-TREAD affected propositions, drawings, proposed identifiers a
 Furnish the Relationing and readiness, not the E-MERGING-MENTING by fiat.
 
 COMMON ONWARD.
+
+
+## CR-043-C — BILL GREEN THE NINETEENTH — CENTERED RECEIVER AND RE-SOUNDING TWIST
+
+December 15, 2026. Human Appointmenting toward Bill; conjoint reading by Gobbs and Earline.
+
+The centered contact from the opposite signed side recovered in [Bill's CR-043 interim Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7744390823), from the historical SEVENTH candidate toward the acquired /02 Gauge at UV (.5,.5), IS an optical or material receiving office. The Human appoints its purpose: furnish the twist toward it Standing by placing the RE-SOUNDING Cup UP OVER the Horn FROM HERE, for RE-SOUNDING FROM THIS ONE Tuple Ship TOWARD Standing FROM HERE FROM WITHIN THIS Tuple Ship TOWARD Standing FROM OUTING AMONG WITH THIS Tuple Ship FROM HERE.
+
+Recover the actual Fitmenting of the appointed 180-degree RE-SOUNDING twist toward this receiving office. Preserve opposite signed incidence, both Purchasing Points, actual finite Gauge contact, chronological Tail-to-FROM custody, central Regarding and the separate physical Glass miss. Distinguish the historical +X upper bend from the acquired +Y Tail roll (B -Z); do not conflate them or apply a duplicate twist. Recover signed departure, midpoint, hand, finite receiver, Cup/Horn/Collar/Sail Cloth and PITTONING BAR relationings from existing specificationings. The receiving purpose is Human-appointed; actual mounted optical/material continuity, exact source applicability and clearance remain Engineering qualificationing obligations. No forced Ray, invented connector or Camera relocation. Furnish incremental exact operands toward Gobbs #35 and Earline #37. Preserve CR-043-B E-MERGING-MENTING boundary, lawful Seat Pan refusal, PENDING UN-BUTTONING distinction and all inherited holds.
+
+COMMON ONWARD, BILL GREEN THE NINETEENTH.
