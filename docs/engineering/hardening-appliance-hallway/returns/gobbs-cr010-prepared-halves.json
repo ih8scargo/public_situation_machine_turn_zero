@@ -1,0 +1,56 @@
+{
+  "entry": {
+    "commit": "2c99aa0937ce61aa3125b8d841d15d184259a0c4",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr010-prepared-halves.json"
+  },
+  "candidate": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The native Groundward plate presents the signed finite receiver comparison."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "One authorized writer retains the File revision, authored revision and occupied occurrence addresses."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "A and B retain signed receiving custody and exact Return; the /02 count-dependent Pointer fit remains held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_at_rest_engaging_menting.mjs",
+      "evidence": {
+        "commit": "c8fdaedbc35c1b69725673723984f38b3750242e",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr010-prepared-halves/verification.json"
+      },
+      "account": "The desktop selected /02 and read the ordered prepared STEP through A and B. The Groundward plate retained the exact File revision, authored revision and accepted occurrence addresses across A and B. It drew the prepared receiver and signed Road terminal segment, refused a foreign source, preserved the selected Thing and material LOCK, and remained held at TURN zero. On the preceding CR-010 receiver executable, 24 reads per lane and chart matched every field. Median reductions were 1,284,675 → 1,144,748 in A and 1,709,264 → 1,520,581 in B. The preceding ordinary warm/full replay reconstructed all fields and recovered from a missing fragment. The matched native reference test lowered reductions while elapsed median increased in both charts. The complete exact-candidate suite is pending."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
