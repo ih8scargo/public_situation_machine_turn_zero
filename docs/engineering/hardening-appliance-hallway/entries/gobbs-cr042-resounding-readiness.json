@@ -1,0 +1,60 @@
+{
+  "office": "Furnish read-only, chronological Human readiness and retained Workshop fitments through the existing Appliance. Retain rendering and geometry sources while avoiding unchanged presentation work.",
+  "authority": {
+    "commit": "1296698c6d2c0c11f80b5d4e6e3ef5ecb502cc92",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "antecedent": "ca1918e8cffc374a0a50ac61f1e1b5887e19c33c",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_docenting.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "One native Aperture with named locality and available action.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_docenting.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Signed selection and exact source and held readiness.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_docenting.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "lib/public_situation_machine_turn_zero/architecture/collar_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/terminal_bearinging.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-docenting.js",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Signed refusal and exact pose, focus and standing Return.",
+      "plan": "carry"
+    }
+  ]
+}
