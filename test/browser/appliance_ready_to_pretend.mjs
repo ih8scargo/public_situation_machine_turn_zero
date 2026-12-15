@@ -12,6 +12,7 @@ const docenting = process.env.PSM_DOCENTING === "1"
 const groundwardUpstanding = process.env.PSM_GROUNDWARD_UPSTANDING === "1"
 const engaging = process.env.PSM_AT_REST_ENGAGING_MENTING === "1"
 const observePeer = process.env.PSM_CR018_PEER === "1"
+const dropCommittedReply = process.env.PSM_CR018_REPLY_LOSS === "1"
 const situated = process.env.PSM_CR018_SURFACINGS === "1"
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
@@ -23,6 +24,30 @@ try {
     const browserContext = await browser.newContext({viewport: {width, height}, hasTouch: touch, reducedMotion: "reduce"})
     const page = await browserContext.newPage()
     page.setDefaultTimeout(18000)
+    let droppedReply = false
+    let lostReply
+    if (dropCommittedReply && isolated) await page.routeWebSocket("**/live/websocket*", socket => {
+      const server = socket.connectToServer()
+      const sweepRefs = new Set()
+      socket.onMessage(message => {
+        const frame = JSON.parse(String(message))
+        if (frame[3] === "event" && frame[4].event === "at-rest-native-iii" &&
+            frame[4].value.action === "restep-sweep") sweepRefs.add(frame[1])
+        server.send(message)
+      })
+      server.onMessage(message => {
+        const frame = JSON.parse(String(message))
+        const reply = frame[4]?.response?.diff?.r
+        if (!droppedReply && frame[3] === "phx_reply" && sweepRefs.has(frame[1]) &&
+            reply?.context?.standing?.turn === 1 && !reply.refusal) {
+          droppedReply = true
+          lostReply = reply.context.restep.acquired
+          socket.close({code:1012, reason:"Controlled loss after commit before browser receipt"})
+          return
+        }
+        socket.send(message)
+      })
+    })
     const errors = [], materialRequests = [], doorRequests = []
     page.on("pageerror", error => errors.push(error.message))
     page.on("websocket", socket => socket.on("framesent", ({payload}) => {
@@ -664,6 +689,10 @@ try {
     await $("cob").waitFor({state: "attached"})
     await $("restep-status").getByText(/RE-CLASPED at TURN 1/).waitFor({state: "attached"})
     const reopened = (await data()).restep.acquired
+    if (dropCommittedReply) {
+      assert.equal(droppedReply, true)
+      assert.deepEqual(reopened, lostReply)
+    }
     assert.deepEqual(reopened, first)
     if (peer) await peerTurn(1)
     assert.deepEqual(errors, [])
@@ -721,6 +750,7 @@ try {
     if (peer) await peer.close()
     evidence.push({viewport: [width, height], turn: first.turn, pocket: first.pocket,
       peerTurn: peer ? successor?.turn ?? first.turn : undefined,
+      droppedReply,
       samePlane: true, exactSource: first.authored_origin.descriptor.id, repeatSafe: true,
       exactProspectiveReturn: true, reconstructedReceipt: true,
       successorTurn: successor?.turn, savedPending: Boolean(saved),

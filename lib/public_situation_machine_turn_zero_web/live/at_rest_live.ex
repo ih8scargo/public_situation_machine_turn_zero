@@ -2066,7 +2066,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     assign(socket,
       applied_sweep_echo:
-        if(sweep_echo && Grounding.applied_sweep?(owner, standing, sweep_echo), do: sweep_echo),
+        if(sweep_echo && Grounding.applied_sweep?(standing, sweep_echo), do: sweep_echo),
       context: context,
       restep_read: {restep_key, restep},
       stage_context: if(socket.assigns.stage_registration, do: stage_context),

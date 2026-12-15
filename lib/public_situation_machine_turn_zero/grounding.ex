@@ -663,7 +663,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
             :track_origin ->
               scope = row.standing["scope"]
               holding = get_in(row.standing, ["lanes", scope, "folder", "id"])
-              receipt = sweep_commit_identity(id, scope, holding, row.revision, next)
+              receipt = sweep_commit_identity(scope, holding, row.revision, next)
               echo = if receipt, do: {self(), make_ref(), receipt}
               publish_cards(id, echo)
               {:ok, next, echo}
@@ -728,31 +728,33 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     do: Phoenix.PubSub.broadcast(PubSub, "card-motor:" <> id, {:card_motor_changed, echo})
 
   @doc false
-  def applied_sweep?(owner, standing, {_pid, _reference, receipt}) do
-    with {:ok, id} <- owner_id(owner) do
-      sweep_commit_identity(
-        id,
-        standing["scope"],
-        get_in(standing, ["folder", "id"]),
-        standing["revision"],
-        standing["cardMotor"]
-      ) == receipt
-    else
-      _ -> false
-    end
+  def applied_sweep?(standing, {_pid, _reference, receipt}) do
+    # read/1 already authenticated the owner whose authored origin is in this row.
+    sweep_commit_identity(
+      standing["scope"],
+      get_in(standing, ["folder", "id"]),
+      standing["revision"],
+      standing["cardMotor"]
+    ) == receipt
   end
 
-  defp sweep_commit_identity(id, scope, holding, revision, %{"sequence" => sequence} = cards) do
+  defp sweep_commit_identity(scope, holding, revision, %{"sequence" => sequence} = cards) do
     case AuthoredOrigin.read(cards)["record"] do
-      %{"acquisition" => %{"identity" => identity}} = source when is_binary(identity) ->
-        {id, scope, holding, revision, sequence, source}
+      %{
+        "acquisition" => %{"identity" => identity},
+        "ownerScope" => owner_scope,
+        "scope" => ^scope,
+        "holding" => ^holding
+      } = source
+      when is_binary(identity) and is_binary(owner_scope) ->
+        {revision, sequence, source}
 
       _ ->
         nil
     end
   end
 
-  defp sweep_commit_identity(_, _, _, _, _), do: nil
+  defp sweep_commit_identity(_, _, _, _), do: nil
 
   defp acquisition_origin(
          %{"ordinary_aboard" => true} = cards,
