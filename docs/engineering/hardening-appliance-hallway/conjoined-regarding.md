@@ -663,3 +663,38 @@ All inherited holds remain, including Human Furnishing acceptance suspension, oc
 **WHAT MAY I DO THROUGHBY THE COB FROM HERE — AND HOW MAY I ILLUMINATE WHAT I AM DOING?**
 
 **COMMON ONWARD, BILL GREEN THE NINETEENTH.**
+
+
+## CR-022 — GOBBS FROM HERE — THE MEASURING DIORAMA
+
+Complementary Human recommissioning through Correspondencing MOBS, December 14, 2026. Continue CR-018 and CR-020, inheriting the final prepared Deformationing candidate 66025c47c647a68cea2fbe04aae1d1859e5bfca6 and its sealed Return 8aed35b0b2926cc15c54640fedb9de5a87e192c6. Cross-read Bill's CR-017 and CR-019 published Returns at 9b97dd2d25784fdf44e159fdbebe7238eb4698ec and a92c62a3da37ac4b95fee716da100b3cfaec1df0, and CR-021. Bill's permanent index is on codex/bill-nineteenth-returns at docs/engineering/hardening-appliance-hallway/records.md. Do not repeat completed work. Recover exact candidate and Gate standing under CR-016 as needed.
+
+**THE CONSTITUTIONING HUMAN FASHIONS. THE MACHINE FURNISHES THE MATHEMATICS FOR OUT-READING-MENTING.**
+
+### ONE — Motor Card Regarding
+
+Furnish direct Human Regarding of the ten primary Motor Cards ZERO through NINTH and twenty reciprocal facings through the existing CardMotor receiving path, THIS ONE COB (TENTH), Aperture and renderer. Retain native perimeters, primary Bearing, reciprocal chart, source, directed ALONG THROUGH arrow, display resolution and exact Return. TENTH accompanies every Card; no additional primary ordinal or segmentationing. Distinguish NAV STEP, TURN and TERM. Use Bill's existing source-addressed Plates, not a reconstructed parallel model.
+
+### TWO — Differentiated extent illumination
+
+Furnish independently electable illumination of XT TO XT (large Relationing), XT TOWARD YT standing through for YT TOWARD XT FROM HERE (medium Relationing), and the particular Tail INTERPOLATIONING (small remainder), as exact signed operands become available from Bill. These are differentiated offices, not appointed curves or solved lengths. Show unavailable operands explicitly and preserve their source addresses. The World EIGHT planar diagonal 11.313708499, signed OUT reading of the same magnitude, and archived developed Rail remainder 11.809816602 are separate comparisons. Subtracting TEN gives 1.313708499 and 1.809816602; their comparative difference is 0.496108103. Neither subtraction nor proximity to HALF proves an actual material interval, a connector, a budget or a partition. Do not assign the difference to the Tail or add ELEVENTH/TWELFTH Segmentationings. Carry the Human's hypothesis that helical curvature and differentiated XT/YT Relationings participate in the account toward Bill for exact recovery.
+
+### THREE — Live measuring OUT-Reading-Menting
+
+Within the existing Diorama and consoling surfacings, furnish native spatial distance, projected distance, developed arc length, reserved extent and fashioned extent as distinct readbacks. Show units, endpoints, signed chart, source, elected interval, measure type and qualification. Use exact existing native geometry and ordered Rail samples; distinguish sampled polyline length from an analytically qualified arc length. Do not imply unlike measures are additive. Where lawful prepared controls change geometry, recompute the applicable measures from that geometry; do not fabricate Bar coupling or animate unbound material. Preserve fixed reference beside prepared comparison and reciprocal readback. Current deterministic OUT-Reading-Menting is available without unsolicited motion-history persistence. Use existing Three.js, Paper.js and Manifold offices where verified and appropriate.
+
+### FOUR — PINNING the Tail
+
+Furnish a prepared non-consequential Inspectioning course for Regarding the Constitutioning Human's elected IN-Stringing-Mentings particularizing the available extent during the discrete TURN. Distinguish reliable reference, available reservationing, elected authored revision and ordered occurrences, prepared Tail, actual acquired material and the signed fitted PINNING receiver. Where the latter operands remain open, show the boundary and refuse unsupported transfer rather than simulate acquisition. Preserve one directed consequential RE-STEP, exact cancellation and Return, and no material TURN advance on this prepared course. Do not infer TERM-dependent length from the /02 Road comparison. Carry the actual Tail endpoints, curvature, signed longitudinal attachment and finite receiving dependencies toward Bill.
+
+### FIVE — Bellows Camera integration and Human witness
+
+Continue CR-020's existing elected Caging, Tamping Thing, Bar, Bellows Camera and two Lily Pad offices. Preserve FROM STANDING versus FOR INTERPOLATIONING and the held Square versus prepared TAMP OUT, reliable 0-degree reference and refused 12-degree comparison in their actual scopes. Integrate measuring and illumination into the existing Appliance, not a parallel Diorama, Camera or renderer. Await signed Bar-to-station coupling, mounted EIGHT rim WEDGING, finite SIX/FOUR receiver, Lily Pad boundaries and Snail-to-Harbor map/inverse, Caging/Pocketing and adjacent WEDGE correspondence, and reciprocal Gallery hinge as necessary; continue independent eligible work.
+
+Pretend to be the Constitutioning Human: elect a Card and reciprocal facing, illuminate available differentiated Relationings, inspect the native spatial and developed measures, elect a prepared Fashioning and regard the actual changed measures where supported, identify the Tail and unavailable operands, refuse unsupported consequence, cancel and Return exactly. Furnish connected desktop, portrait and landscape witnesses where supported, readable distinctions not dependent on color alone, one renderer, no unsolicited motion-history writes and held material TURN. Measure computational cost where appropriate without claiming independent qualification. Publish incremental completed Returns in Gobbs #35 and the Engineering Hallway, verify exact links, and furnish reciprocal signed operand requests toward Bill #36 and candidate evidence toward Earline #37. Earline retains independent Qualificationing.
+
+Bill retains the Engineering Flag; Gobbs operative Constructioning; Earline independent Inspectioning; Correspondencing MOBS shared locality custody; Constitutioning Human issuance and acceptance. Preserve all inherited holds, including Human Furnishing acceptance suspension, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequences outside existing isolated authorization. No second COB, Aperture, renderer, authorized material writer or reset of material TURN. The Correspondencing measuring sketch is illustrative only, not appointed geometry.
+
+**THIS ONE JOB FOR THIS ONE PROCESS.**
+
+**COMMON ONWARD, GOBBS FROM HERE.**
