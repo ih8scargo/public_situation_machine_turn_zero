@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Eighteenth · [Bill’s CR-001 and CR-002 dispositions and succession handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/61aae82c8862f61ebf7b75c2102e1f09baf1cfbb/docs/engineering/hardening-appliance-hallway/bill-eighteenth-conjoined-regarding-receipt.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-conjoined-regarding-receipt/return.json)
+
 Bill Eighteenth · [SIX through NINTH · advancing native comparison](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9a57e5876d0a61f3543cc5c8b27bf17d4d104d7b/docs/engineering/hardening-appliance-hallway/bill-eighteenth-reference-geometry/advancing.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-reference-advancing/return.json)
 
 Bill Eighteenth · [Reference geometry and one Pointer · signed and measured Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/70c55fa884d255c775d1251b96297139b333b401/docs/engineering/hardening-appliance-hallway/bill-eighteenth-reference-geometry/witness.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-reference-witness/return.json)
