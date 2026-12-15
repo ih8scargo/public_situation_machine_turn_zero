@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Nineteenth · [CR-024 Standing Ready for Exercising and CR-022 signed receiving operands](bill-nineteenth-cr024/README.md) · [Native witness](bill-nineteenth-cr024/ready-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr024-ready/return.json)
+
 Bill Nineteenth’s Plates · [PDF reading copy](bill-nineteenth-cr017/motor-card-plates.pdf) · [Full HTML plates and exact coordinates](bill-nineteenth-cr017/plates.html) · [Standing publication thread #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
 
 Bill Nineteenth · [CR-019 corresponding TENTH COB and nearly TWELVE Plan recovery](bill-nineteenth-cr017/tenth.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr019-tenth/return.json)
