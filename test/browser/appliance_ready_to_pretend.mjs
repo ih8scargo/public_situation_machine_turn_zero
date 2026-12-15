@@ -383,6 +383,8 @@ try {
           await piece("status").getByText(/declined/).waitFor()
           assert.deepEqual(await data(),prior)
           await docentInput("furnishing-ask")
+          await piece("status").getByText(/through U13/).waitFor()
+          await panel.locator('[data-docent="furnishing-yes"]').waitFor()
           await docentInput("furnishing-yes")
           await piece("controls").waitFor()
           if (porting) {

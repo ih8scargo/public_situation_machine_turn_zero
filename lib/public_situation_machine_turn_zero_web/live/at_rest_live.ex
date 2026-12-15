@@ -1548,21 +1548,39 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     """
   end
 
-  defp current_screen_read(%{prepared: %{} = prepared}) do
+  defp current_screen_read(%{prepared: prepared, acquired: acquired}) do
+    %{chart: "A", prepared: prepared_screen(prepared), acquired: acquired_screen(acquired)}
+  end
+
+  defp prepared_screen(nil), do: nil
+
+  defp prepared_screen(prepared) do
     prepared
     |> Map.take([:pocket, :address, :plane, :tail, :reservation, :mark_count, :draft_revision])
+    |> Map.put(:pointer, get_in(prepared, [:groundward, "pointer"]))
     |> Map.put(:phase, "Prepared Pocketing")
     |> Map.put(:secondYT, "Distinct directed contact awaits an acquired receipt.")
   end
 
-  defp current_screen_read(%{acquired: %{} = acquired}) do
+  defp acquired_screen(nil), do: nil
+
+  defp acquired_screen(acquired) do
     acquired
-    |> Map.take([:turn, :pocket, :address, :plane, :tail, :reservation, :marks, :draft_revision])
+    |> Map.take([
+      :turn,
+      :pocket,
+      :address,
+      :plane,
+      :tail,
+      :reservation,
+      :marks,
+      :draft_revision,
+      :material
+    ])
+    |> Map.put(:pointer, get_in(acquired, [:groundward, "pointer"]))
     |> Map.put(:phase, "Acquired Pocketing")
     |> Map.put(:secondYT, "The separate same-pose directed contact is YELLOW.")
   end
-
-  defp current_screen_read(_), do: %{phase: "No prepared or acquired Screen is available."}
 
   defp undertaking_reply("start", %{"limit" => limit}, _, read)
        when is_integer(limit) and limit in 1..6 do

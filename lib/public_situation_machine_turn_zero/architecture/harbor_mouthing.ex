@@ -192,6 +192,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
       project = &CardRelationings.point(&1, face)
       collar = CollarRegistration.acquired(course["turns"], turn, face)
       road = FurnishingSurface.acquired_road(turn) || %{}
+      groundward = receipt["groundwardCoursing"] || %{}
 
       {:ok,
        %{
@@ -210,8 +211,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
          "outerPhase" => CardThreshold.source()["seam"]["eighth"],
          "needle" => projected_needle(event, face),
          "purchaseDegrees" => appointment["purchaseDegrees"],
-         "tailPinning" =>
-           project_tail(elected(cards, entry["material"], @pinning)["reading"], face),
+         "tailPinning" => project_tail(elected(cards, entry["material"], @pinning), face),
          "secondXT" => %{
            "source" => "Acquired TURN · elected finite Pocketing polygon",
            "corners" => Enum.map(plane["corners"], project),
@@ -225,6 +225,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
          },
          "road" => Map.take(road, ~w(registration interval developed chord receivingAddress)),
          "inscription" => Map.take(receipt["authoredMarks"] || %{}, ~w(count digest revision)),
+         "pointer" => groundward["pointer"],
+         "fileToSegmentationingPinning" =>
+           get_in(groundward, ["weaving", "file", "fittedSegmentPinning"]),
          "netting" => nil,
          "lanterning" => nil
        }}
@@ -247,10 +250,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
 
   defp project_tail(nil, _), do: nil
 
-  defp project_tail(%{"tail" => tail, "appointedDirection" => direction} = reading, face) do
+  defp project_tail(
+         %{"reading" => %{"tail" => tail, "appointedDirection" => direction} = reading} = event,
+         face
+       ) do
     project = &CardRelationings.point(&1, face)
 
     Map.merge(reading, %{
+      "occasion" => event["occasion"],
       "regardedTail" => Enum.map(tail, project),
       "regardedDirection" => sub(project.(direction), project.([0, 0, 0]))
     })

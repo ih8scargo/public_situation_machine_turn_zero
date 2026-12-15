@@ -125,8 +125,10 @@ export class AtRestEnFurnishing {
         status.textContent = reply.observations.length
           ? `Current signed TURN ${reply.currentTurn}. Elect an appointed File for Regarding.`
           : `Current signed TURN ${reply.currentTurn}. No verified local observations in this ROOMING.`
-        screens.textContent = [current.phase, current.plane?.corners ? "SECOND XT · finite Pocketing polygon" : null,
-          current.secondYT].filter(Boolean).join(" · ")
+        const states = [current.prepared, current.acquired].filter(Boolean)
+        screens.textContent = states.length ? states.map(state =>
+          `${state.phase} · chart ${current.chart}. SECOND XT · finite Pocketing polygon. SECOND YT · ${state.secondYT}`
+        ).join(" · ") : "No prepared or acquired Screen is available."
         result.textContent = JSON.stringify(current, null, 2)
       } else if (reply.reading) {
         const data = reply.reading

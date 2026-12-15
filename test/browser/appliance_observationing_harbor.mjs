@@ -62,12 +62,41 @@ try {
     try {
       const entering = await snapshot(page)
       assert.equal(entering.standing.turn,2)
+      await page.locator("#at-rest-hook").evaluate(el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const preference = app.sendPreference.bind(app)
+        window.harborSamples = []
+        app.sendPreference = (event, packet, receive) => {
+          if (event !== "at-rest-harbor-observation") return preference(event, packet, receive)
+          const start = performance.now()
+          return preference(event, packet, reply => {
+            if (window.holdHarborReply) {
+              window.releaseHarborReply = () => receive(reply)
+              return
+            }
+            const received = performance.now()
+            receive(reply)
+            const updated = performance.now()
+            window.harborSamples.push({
+              reading: !!packet.reference,
+              replyMs: received - start,
+              updateMs: updated - received,
+              replyBytes: new TextEncoder().encode(JSON.stringify(reply)).byteLength
+            })
+          })
+        }
+      })
       const source = part(harbor,"source")
       const status = part(harbor,"status")
       const result = part(harbor,"result")
       await act(control(harbor,"list"))
       await status.getByText(/Current signed TURN 2/).waitFor()
       assert.equal(await source.locator("option").count(),1)
+      const current = JSON.parse(await result.textContent())
+      assert.equal(current.chart,"A")
+      assert.equal(current.acquired.turn,2)
+      assert.equal(current.acquired.material,entering.material)
+      assert.equal(current.acquired.plane.corners.length,4)
       const reference = await source.inputValue()
       await act(control(harbor,"read"))
       await status.getByText(/Retained observation · TURN 1 · current TURN 2 · chart A/).waitFor()
@@ -86,12 +115,20 @@ try {
       assert.equal(a.netting,null)
       assert.equal(a.lanterning,null)
       assert.equal(a.secondXT.corners.length,4)
+      assert.ok(a.road.developed > 0)
+      assert.ok(a.road.chord > 0)
+      assert.ok(Number.isInteger(a.inscription.count))
+      assert.equal(a.fileToSegmentationingPinning,null)
       for (const [point, image] of a.secondXT.corners.map((point,i) => [point,b.secondXT.corners[i]])) {
         assert.ok(reciprocal(point).every((component,i) => Math.abs(component-image[i]) < 1e-9))
       }
       assert.equal(await page.locator("#at-rest-canvas").count(),1)
       assert.equal(await page.locator("#at-rest-cob").count(),1)
+      await page.evaluate(() => { window.holdHarborReply = true })
+      await act(control(harbor,"read"))
+      await page.waitForFunction(() => typeof window.releaseHarborReply === "function")
       await act(control(harbor,"return"))
+      await page.evaluate(() => window.releaseHarborReply())
       assert.equal(await result.textContent(),"")
       assert.ok(await harbor.locator(":scope > summary").evaluate(el => el === document.activeElement))
       assert.deepEqual(await snapshot(page),entering)
@@ -99,7 +136,9 @@ try {
       evidence.push({viewport:[width,height],input,currentTurn:2,observedTurn:1,
         exactStandingAndView:true,exactFocus:true,sourceReceipt:a.file,occasion:a.occasion,
         rooming:a.rooming,term:a.term,screenA:a.secondXT.corners,screenB:b.secondXT.corners,
-        secondContact:a.secondYT.contact,heldLanterning:a.lanterning})
+        secondContact:a.secondYT.contact,heldLanterning:a.lanterning,lateReplyDiscarded:true,
+        currentAcquiredTurn:current.acquired.turn,road:a.road,inscription:a.inscription,pointer:a.pointer,
+        timings:await page.evaluate(() => window.harborSamples)})
       exactFile = a.file
     } finally {
       await context.close()
