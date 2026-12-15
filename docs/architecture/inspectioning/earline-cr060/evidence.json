@@ -1,0 +1,242 @@
+{
+  "executable": "26c9644f367de13e1fa40dd6cf45f5bf4248ec36",
+  "tree": "d99b0fdd696b06fcb9d4e653eb27273d47b8d26a",
+  "ordinary": {
+    "courses": [
+      {
+        "input": "pointer",
+        "viewport": [
+          1280,
+          920
+        ],
+        "turn": 0
+      },
+      {
+        "input": "touch",
+        "viewport": [
+          390,
+          844
+        ],
+        "turn": 0
+      },
+      {
+        "input": "keyboard",
+        "viewport": [
+          844,
+          390
+        ],
+        "turn": 0
+      }
+    ],
+    "relinquishment": true,
+    "supersededRefusal": true
+  },
+  "authority": {
+    "pathway": {
+      "passive_read_no_acceptance": true,
+      "named_receipt": true,
+      "exact_source": true,
+      "wrong_recipient_refused": true,
+      "revoked_refused": true,
+      "replay_refused": true,
+      "onward_furnishing_refused": true,
+      "recipient_material_unchanged": true
+    },
+    "separate_adult_frames": 5,
+    "authoring": {
+      "replacement": true,
+      "bounded_drafts": true,
+      "separate_contribution": true,
+      "same_revision_conflict": [
+        "one accepted",
+        "one stale"
+      ],
+      "wrong_room_and_excess_scope_refused": true,
+      "delegate_signout_and_renewal": true
+    },
+    "original_course_unchanged": true,
+    "mother_turn": 0
+  },
+  "nativeDraftAndCartridge": {
+    "build": "26c9644f367de13e1fa40dd6cf45f5bf4248ec36",
+    "input": "desktop pointer",
+    "three_private_contexts": true,
+    "native_draft_appointment": true,
+    "invitation_requires_separate_acceptance": true,
+    "wrong_profile_refused": true,
+    "withdrawn_invitation_refused": true,
+    "current_content_receipt": true,
+    "replay_refused": true,
+    "source_view_standing_and_focus_return": true,
+    "turn": 0
+  },
+  "isolatedHarbor": {
+    "lanes": [
+      {
+        "input": "pointer",
+        "viewport": [
+          1280,
+          920
+        ],
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "exactFocus": true,
+        "exactStandingAndView": true,
+        "lateReplyDiscarded": true,
+        "currentAcquiredTurn": 2,
+        "timings": [
+          {
+            "reading": false,
+            "replyMs": 106,
+            "updateMs": 0.5,
+            "replyBytes": 7291
+          },
+          {
+            "reading": true,
+            "replyMs": 99.1,
+            "updateMs": 0.6,
+            "replyBytes": 2665
+          },
+          {
+            "reading": true,
+            "replyMs": 82.6,
+            "updateMs": 0.6,
+            "replyBytes": 2671
+          }
+        ]
+      },
+      {
+        "input": "touch",
+        "viewport": [
+          390,
+          844
+        ],
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "exactFocus": true,
+        "exactStandingAndView": true,
+        "lateReplyDiscarded": true,
+        "currentAcquiredTurn": 2,
+        "timings": [
+          {
+            "reading": false,
+            "replyMs": 64.1,
+            "updateMs": 0.4,
+            "replyBytes": 7291
+          },
+          {
+            "reading": true,
+            "replyMs": 55.1,
+            "updateMs": 0.7,
+            "replyBytes": 2665
+          },
+          {
+            "reading": true,
+            "replyMs": 53.7,
+            "updateMs": 0.7,
+            "replyBytes": 2671
+          }
+        ]
+      },
+      {
+        "input": "keyboard",
+        "viewport": [
+          844,
+          390
+        ],
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "exactFocus": true,
+        "exactStandingAndView": true,
+        "lateReplyDiscarded": true,
+        "currentAcquiredTurn": 2,
+        "timings": [
+          {
+            "reading": false,
+            "replyMs": 75.1,
+            "updateMs": 0.4,
+            "replyBytes": 7291
+          },
+          {
+            "reading": true,
+            "replyMs": 66,
+            "updateMs": 0.7,
+            "replyBytes": 2665
+          },
+          {
+            "reading": true,
+            "replyMs": 70,
+            "updateMs": 0.7,
+            "replyBytes": 2671
+          }
+        ]
+      }
+    ],
+    "foreignReferenceRefused": true
+  },
+  "protectedPrecommit": {
+    "exUnit": {
+      "tests": 595,
+      "failures": 0,
+      "skipped": 1
+    },
+    "constitutionalNodeGate": "passed",
+    "javaScript": {
+      "tests": 274,
+      "failures": 0,
+      "skipped": 0
+    }
+  },
+  "cr059Candidate": {
+    "executable": "75915387af094232b916e28fae5b8c40c0a9d650",
+    "tree": "40356d8243cc9e900b3d2bda34107bdabb6070ca",
+    "authorityBoundary": {
+      "preview_read_only_for_both": true,
+      "shared_admin_purpose_refused": true,
+      "hailing_limited_and_read_only": true,
+      "operative_receive_separate": true,
+      "old_preview_did_not_bind_later_offer": true,
+      "guarded_current_term_matches_received": true
+    },
+    "native": {
+      "evidence": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "turn": 0,
+          "exactReturn": true,
+          "lateReplyDiscarded": true
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "turn": 0,
+          "exactReturn": true,
+          "lateReplyDiscarded": true
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "turn": 0,
+          "exactReturn": true,
+          "lateReplyDiscarded": true
+        }
+      ],
+      "foreignRefused": true,
+      "withdrawRefused": true,
+      "replayRefused": true,
+      "optionalRegardPreservedStanding": true,
+      "separatelyElectedReceive": true,
+      "harborReturnClearsHailing": true
+    }
+  }
+}
