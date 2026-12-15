@@ -1,0 +1,346 @@
+{
+  "entry": {
+    "commit": "c97f10128d4cf789b5cfb021355955f27bdc3cc1",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-cr036-storybooking/entry.json"
+  },
+  "candidate": "69a025950f0c4cb5799a5a595512badfd8b8cae0",
+  "executable": {
+    "commit": "6431d8707ee2e2164e18d4af895f436d90b11ea3",
+    "tree": "734c261cd57a851e20dab673ad008008e2735927",
+    "profile": "Exact CR-030 static trace and private ordinary native CR-036 witnesses. Consequential controls require the separately authorized isolated scope."
+  },
+  "register": {
+    "commit": "69a025950f0c4cb5799a5a595512badfd8b8cae0",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-cr036-storybooking/entry.json",
+    "docs/architecture/inspectioning/earline-cr036/commencement.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Tube and Pocketing retain their registered identity and receipt scope."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Native Table stock and the Gauge's Eighth chart retain separate addresses."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Structural COB rise retains its independent vertical extent."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Prepared signed contact and an authorized material RE-STEP retain separate qualifications."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Bill’s prepared settings stood at TURN zero with no acquisition."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "The native ROOMING Return remains a precondition for another election."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Native single-Aperture custody continues into the pending ordinary witness."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "The mounted shared Cage point remains unregistered in the CR-030 producer."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Exact executable and registered protection were preserved in this independent commencement checkpoint."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "failed",
+      "account": "Interim push run 49595575993 required the Return before range acceptance. The final Return triggers a fresh readback.",
+      "evidence": {
+        "commit": "69a025950f0c4cb5799a5a595512badfd8b8cae0",
+        "path": "docs/architecture/inspectioning/earline-cr036/commencement.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Exact CR-030 source readback and reproduction of Bill’s signed prepared /02 chord and developed-minus-chord comparison with distinct datum and custody scopes.",
+      "evidence": {
+        "commit": "69a025950f0c4cb5799a5a595512badfd8b8cae0",
+        "path": "docs/architecture/inspectioning/earline-cr036/commencement.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "The committed local Invariants preflight closed 137 dependencies. The same focused CR-030 tests passed 11/11 on the migrated private database.",
+      "evidence": {
+        "commit": "69a025950f0c4cb5799a5a595512badfd8b8cae0",
+        "path": "docs/architecture/inspectioning/earline-cr036/commencement.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Native three-layout gesture continuity, independent Eye motion and successive isolated receipt witnessing remain open under CR-036."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact CR-029 seal and CR-030 and CR-034 candidates were checked, together with the clean held executable. The Register blob matches between CR-030 and CR-034.",
+      "evidence": {
+        "commit": "69a025950f0c4cb5799a5a595512badfd8b8cae0",
+        "path": "docs/architecture/inspectioning/earline-cr036/commencement.md"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing acceptance, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance and owner preview, and production cutover remain held.",
+    "No consequential operation outside existing isolated authorization. Preserve one COB, Aperture, renderer and authorized material writer and no reset of material TURN.",
+    "Bill retains the Flag, Gobbs operative Constructioning, Earline independent Inspectioning, Correspondencing MOBS the shared locality and the Constitutioning Human issuance and acceptance."
+  ]
+}
