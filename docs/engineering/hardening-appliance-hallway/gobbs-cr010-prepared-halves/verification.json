@@ -148,13 +148,336 @@
         "lawfulSoundingReadiness": true,
         "standInput": "pointer"
       }
+    },
+    "0-390": {
+      "viewport": [
+        390,
+        844
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "loom": {
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "file": "garden-notes",
+        "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "acceptedOccurrences": 23,
+        "readA": true,
+        "readB": true,
+        "refusedWrongSource": true,
+        "pointer": {
+          "status": "SOURCE-BOUND PREPARED SEVENTH",
+          "chart_source": "TenthMaterial.Authorship.projection/1 · rooming:pretend/01/pocketing/01/term/1",
+          "exact_file_wall_crossing": null,
+          "fitted_segment_pinning": null,
+          "interim_tail": [
+            4.969276826929752,
+            1.63,
+            -1.3887735052392935
+          ],
+          "reserved_extent": 1.160065257906764
+        },
+        "incidence": {
+          "source": "HeadTailRegistration.read/3 · signed Road tail and elected receiving face",
+          "direction": [
+            0.21315540461014848,
+            0.052657440529898736,
+            0.2915560648179283
+          ],
+          "incidence": {
+            "signed": 0.1975313261486109,
+            "parameter": 1,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "within_segment": true
+        },
+        "preparedStep": {
+          "A": {
+            "chart": "A",
+            "chord": 0.7071067811865476,
+            "points": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3.5
+              ],
+              [
+                3.5,
+                1,
+                -3.5
+              ]
+            ],
+            "developed": 1,
+            "order": [
+              {
+                "id": "half-here",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE"
+              },
+              {
+                "id": "half-across",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+              }
+            ]
+          },
+          "B": {
+            "chart": "B",
+            "chord": 0.7071067811865476,
+            "points": [
+              [
+                6,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6,
+                1.5199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.5,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "developed": 1,
+            "order": [
+              {
+                "id": "half-here",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE"
+              },
+              {
+                "id": "half-across",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+              }
+            ]
+          }
+        },
+        "exactReturn": true
+      },
+      "buttoningRefused": false,
+      "frozen": {
+        "stands": [
+          9,
+          3,
+          1,
+          0
+        ],
+        "viewA": true,
+        "exactPrepared": true,
+        "signedStringOffices": true,
+        "refusedFrozenAdvance": true,
+        "coalescedUnderstageReturn": true,
+        "refusedForeignScope": true,
+        "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "tap"
+      }
+    },
+    "0-844": {
+      "viewport": [
+        844,
+        390
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "loom": {
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "file": "garden-notes",
+        "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "acceptedOccurrences": 23,
+        "readA": true,
+        "readB": true,
+        "refusedWrongSource": true,
+        "pointer": {
+          "status": "SOURCE-BOUND PREPARED SEVENTH",
+          "chart_source": "TenthMaterial.Authorship.projection/1 · rooming:pretend/01/pocketing/01/term/1",
+          "exact_file_wall_crossing": null,
+          "fitted_segment_pinning": null,
+          "interim_tail": [
+            4.969276826929752,
+            1.63,
+            -1.3887735052392935
+          ],
+          "reserved_extent": 1.160065257906764
+        },
+        "incidence": {
+          "source": "HeadTailRegistration.read/3 · signed Road tail and elected receiving face",
+          "direction": [
+            0.21315540461014848,
+            0.052657440529898736,
+            0.2915560648179283
+          ],
+          "incidence": {
+            "signed": 0.1975313261486109,
+            "parameter": 1,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "within_segment": true
+        },
+        "preparedStep": {
+          "A": {
+            "chart": "A",
+            "chord": 0.7071067811865476,
+            "points": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3.5
+              ],
+              [
+                3.5,
+                1,
+                -3.5
+              ]
+            ],
+            "developed": 1,
+            "order": [
+              {
+                "id": "half-here",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE"
+              },
+              {
+                "id": "half-across",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+              }
+            ]
+          },
+          "B": {
+            "chart": "B",
+            "chord": 0.7071067811865476,
+            "points": [
+              [
+                6,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6,
+                1.5199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.5,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "developed": 1,
+            "order": [
+              {
+                "id": "half-here",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE"
+              },
+              {
+                "id": "half-across",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+              }
+            ]
+          }
+        },
+        "exactReturn": true
+      },
+      "buttoningRefused": false,
+      "frozen": {
+        "stands": [
+          9,
+          3,
+          1,
+          0
+        ],
+        "viewA": true,
+        "exactPrepared": true,
+        "signedStringOffices": true,
+        "refusedFrozenAdvance": true,
+        "coalescedUnderstageReturn": true,
+        "refusedForeignScope": true,
+        "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "tap"
+      }
     }
   },
   "precommit": {
-    "result": "unexecuted"
+    "result": "passed",
+    "candidate": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+    "sealedTree": "22664cbbdb19a0afe6f0ac3e0bc725866150cd80",
+    "native": {
+      "command": "mix precommit --timeout 180000 --max-cases 6",
+      "tests": 584,
+      "failures": 0,
+      "skipped": 1,
+      "durationSeconds": 226.4,
+      "seed": 96396
+    },
+    "js": {
+      "command": "node --test test/js/*.mjs",
+      "tests": 272,
+      "failures": 0,
+      "skipped": 0
+    }
   },
   "hosted": {
-    "result": "unexecuted"
+    "result": "passed",
+    "checkpoint": "22664cbbdb19a0afe6f0ac3e0bc725866150cd80",
+    "run": 49450463996,
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/49450463996"
   },
   "authority": {
     "commit": "b17cd879331e2d6a302a153decda60a46310ff4a",
@@ -756,6 +1079,20 @@
     "EarlineCR011": "8e1f7d50e26013f4d54283909b89b0a0c5d23873",
     "BillSignedControl": "d1d01a6cf17b1d05676c5a15f8b17dade97a5fac",
     "Earline": "f05602284f24efa511a44f3bd990c0fd82d544be"
+  },
+  "precedingReceiverSuite": {
+    "candidate": "e884ebe572bfcc5470ccac8f21b6c5032484d404",
+    "native": {
+      "tests": 584,
+      "failures": 0,
+      "skipped": 1,
+      "durationSeconds": 250.1
+    },
+    "js": {
+      "tests": 272,
+      "failures": 0
+    },
+    "hostedRun": 49449923534
   },
   "antecedentSeal": "7c6bfd600bc55bdc71ed0876b1c325594d32da9a"
 }
