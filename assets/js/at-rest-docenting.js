@@ -1,4 +1,5 @@
 import {Box3, Vector3} from "three"
+import {AtRestEnFurnishing} from "./at-rest-en-furnishing"
 import {GroundwardPlate} from "./at-rest-groundward-plate"
 import {discard, stroke} from "./at-rest-architecture"
 
@@ -39,6 +40,11 @@ export class AtRestDocenting {
   constructor(appliance, panel) {
     this.appliance = appliance
     this.panel = panel
+    this.furnishing = new AtRestEnFurnishing(appliance, this.element("furnishing"), () => this.openFile())
+    const under = panel.closest("details")
+    appliance.listen(under, "toggle", () => {
+      if (!under.open) this.furnishing.clear()
+    })
     this.plate = new GroundwardPlate(appliance, panel.querySelector("[data-docent-plate]"),
       target => this.selectThing(target, true))
     this.choices = panel.querySelector('select[aria-label="Storybooking locality"]')
@@ -94,6 +100,7 @@ export class AtRestDocenting {
 
   operate(action, button) {
     if (this.busy) return
+    if (action.startsWith("furnishing-")) return this.furnishing.operate(action.slice("furnishing-".length))
     if (action === "return") return this.standEntering ? this.leaveStand() : this.leave()
     if (action === "stand-return") return this.leaveStand()
     if (action === "stand-own" || action === "stand-reciprocal") {
@@ -261,6 +268,7 @@ export class AtRestDocenting {
       return
     }
     this.restore(this.entering, () => {
+      this.furnishing.clear()
       this.entering = this.history = null
       this.render()
       onReturn?.()
@@ -327,6 +335,7 @@ export class AtRestDocenting {
         const regards = cloth.receiving
         const gauge = receiving.gauge
         const five = receiving.five_comparison
+        const out = gauge?.intermediate_contacts?.hands[0]
         text.textContent = [
           reading.prepared_locality && `Prepared Lanterning locality · Cross ${coordinate(reading.prepared_locality.crossing)} · separate Eye and Light passages.`,
           lantern ? `${lantern.count} Lanterning Bugs · ${lantern.status} · ${lantern.source}` :
@@ -347,6 +356,8 @@ export class AtRestDocenting {
           five.glass && `SEVENTH toward AT FIVE · finite Glass ${five.glass.inside ? "contact" : "refusal"}.`,
           gauge ? `Appointed /02 Gauge · opposite-side finite UV ${coordinate(gauge.a.uv)} · signed incidence ${gauge.a.signed.toFixed(6)}. Fixed Gauge normal and rolled material presentation · mounting YELLOW.` :
             "Appointed /02 Gauge · awaits the matching retained receipt.",
+          out?.out.within_native_one && out.up.parallel &&
+            `CR-046 · OUT crosses both midpoint planes at ${coordinate(out.out.a)} with opposite signed incidence. Table UP is parallel and offset. Bump-to-hand Fitmenting YELLOW.`,
           `PENDING UN-BUTTONING · ${reading.readiness.pending_unbuttoning}.`,
           `Internal RE-SOUNDING ${reading.internal_resounding}.`
         ].filter(Boolean).join(" · ")
@@ -547,6 +558,7 @@ export class AtRestDocenting {
     const app = this.appliance
     const stop = localities[this.index]
     const {selected, restep, standing, native_iii: native} = app.context ?? {}
+    this.furnishing.sync(selected)
     if (selected?.id?.startsWith("ROOMING/")) this.roomingDoor = selected.id
     this.roomingDoor ??= native?.receipt?.door
     if (selected?.id !== "lanterning-passages") this.element("sounding-readiness").textContent = ""

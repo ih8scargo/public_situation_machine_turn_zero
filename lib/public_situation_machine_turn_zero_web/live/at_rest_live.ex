@@ -1177,6 +1177,23 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-en-furnishing", params, socket) do
+    socket = refresh_context(socket)
+
+    with true <- socket.assigns.succession && socket.assigns.identity != :return_required,
+         true <- current_packet?(socket, params),
+         %{id: "ninth-perch", source: source} <- socket.assigns.context.selected,
+         true <- source == params["source"] do
+      reference =
+        socket.assigns[:en_furnishing_reference] ||
+          PublicSituationMachineTurnZero.Architecture.EnFurnishing.reference()
+
+      {:reply, %{reading: reference}, assign(socket, :en_furnishing_reference, reference)}
+    else
+      _ -> {:reply, %{refusal: "Elect the current signed NINTH Consoling Surfacing."}, socket}
+    end
+  end
+
   def handle_event("at-rest-docenting-sounding", params, socket) do
     socket = refresh_context(socket)
     %{context: context, cards: cards} = socket.assigns

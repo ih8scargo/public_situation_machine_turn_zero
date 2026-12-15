@@ -99,6 +99,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
     assert reading.gauge.fixed_normal.a == List.last(basis)
     assert reading.gauge.material_presentation.a.rolled_normal != reading.gauge.fixed_normal.a
     assert reading.mounting == nil
+    assert reading.gauge.intermediate_contacts.bump_assignment == nil
+    [positive, negative] = reading.gauge.intermediate_contacts.hands
+    assert positive.up.parallel and negative.up.parallel
+    assert positive.out.within_native_one and negative.out.within_native_one
+    assert positive.out.a == negative.out.a
+    assert_in_delta positive.out.parameter, 0.805974445386, 1.0e-9
+    assert_in_delta positive.out.incidence, -negative.out.incidence, 1.0e-9
     assert reading.original_cup == [3, 1.81, -3.69]
     refute reading.five_comparison.glass.inside
     refute reading.five_comparison.four.inside

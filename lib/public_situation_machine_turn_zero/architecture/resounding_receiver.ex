@@ -113,6 +113,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReceiver do
               vector_b(ProjectioningManifold.bearing_axis())
             )
         },
+        intermediate_contacts: intermediate_contacts(center, hd(transfer.charts["A"].head_basis)),
         inverse_residual: norm(sub(CardRelationings.native_point(b.point, "B"), a.point))
       }
     end
@@ -126,6 +127,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReceiver do
   end
 
   defp centered?(_, _), do: false
+
+  defp intermediate_contacts(center, u) do
+    directions = CardThreshold.source()["direction"]
+    table = Computatorium.registration().optics.structural_table
+    %{"from" => out, "bearing" => direction} = directions["out"]
+
+    %{
+      source: "035e9a8e2a0c9d1a1a45be3dc3b221401f2464d8 · CR-046 transverse-witness.json",
+      hands:
+        for {degrees, sign} <- [{90, 1}, {-90, -1}] do
+          normal = scale(u, sign)
+          incidence = dot(direction, normal)
+          t = if abs(incidence) > @tolerance, do: dot(sub(center, out), normal) / incidence
+          hit = if t, do: add(out, scale(direction, t))
+
+          %{
+            hand: degrees,
+            normal_a: normal,
+            normal_b: vector_b(normal),
+            up: %{
+              signed_offset: dot(sub(table, center), normal),
+              parallel: abs(dot(directions["up"]["bearing"], normal)) <= @tolerance
+            },
+            out: %{
+              incidence: incidence,
+              parameter: t,
+              within_native_one: not is_nil(t) and t >= 0 and t <= 1,
+              a: hit,
+              b: if(hit, do: CardRelationings.point(hit, "B"))
+            }
+          }
+        end,
+      bump_assignment: nil
+    }
+  end
 
   defp orientation([u, _, normal], axis) do
     %{

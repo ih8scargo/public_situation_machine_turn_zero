@@ -6,7 +6,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.RailContinuity do
     CardMotor,
     CardRelationings,
     CardThreshold,
-    ProjectioningManifold,
     TraversalingPurchase
   }
 
@@ -16,7 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RailContinuity do
     current = List.last(turns)
     turn = Enum.find(turns, &(&1["index"] == selected)) || current
     chain = turn && turn["anchored"]
-    guide = ProjectioningManifold.reliable()["guide"]
+    zeroeth = Bearingings.zeroeth(face)
     pocket = if turn, do: turn["aperture"]
 
     string =
@@ -33,7 +32,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RailContinuity do
       strings: Enum.filter(cards["versions"], &get_in(&1, ["furnishing", "via"])),
       string: string,
       needle: cards["needle_from"],
-      seam: CardRelationings.point(guide["origin"], face),
+      seam: zeroeth["from"],
       pittoning: CardRelationings.point(CardRelationings.source()["pivot"], face),
       needle_from:
         if(cards["needle_from"],
@@ -45,7 +44,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RailContinuity do
         chain &&
           (get_in(chain, ["wordStanding", face]) ||
              Bearingings.word_standing(turn["precedingOrigin"], turn["origin"], face)),
-      zeroeth: Bearingings.zeroeth(face),
+      zeroeth: zeroeth,
       cards: Enum.map(0..9, &CardMotor.face(&1, face))
     }
   end

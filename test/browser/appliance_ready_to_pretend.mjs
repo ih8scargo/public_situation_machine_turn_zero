@@ -18,6 +18,7 @@ const tenthDatum = process.env.PSM_CR034 === "1"
 const interpolationing = process.env.PSM_CR030 === "1"
 const exercising = process.env.PSM_CR026 === "1"
 const situated = process.env.PSM_CR018_SURFACINGS === "1"
+const enFurnishing = process.env.PSM_CR047 === "1"
 const conjointReceiving = process.env.PSM_CR044 === "1"
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
@@ -136,9 +137,11 @@ try {
       })
     })
     const errors = [], materialRequests = [], doorRequests = []
+    let privacyFrames, furnishingWitness
     page.on("pageerror", error => errors.push(error.message))
     page.on("websocket", socket => socket.on("framesent", ({payload}) => {
       const frame = JSON.parse(payload.toString())
+      if (privacyFrames) privacyFrames.push(payload.toString())
       if (frame[3] === "event" && frame[4].event === "at-rest-native-iii" &&
           frame[4].value.action === "door-sweep") doorRequests.push(frame[4].value)
       if (frame[3] === "event" && frame[4].event === "at-rest-native-iii" &&
@@ -358,6 +361,57 @@ try {
           assert.deepEqual((await halves()).map(leg => leg.direction.signed), [[0, -0.5, 0], [0.5, 0, 0]])
           await $("two-chart").press("Enter")
           await $("two-reading").getByText(/Chart A/).waitFor()
+        }
+        if (id === "ninth-perch" && enFurnishing) {
+          await settle()
+          const prior = await data()
+          const panel = $("docenting").locator("[data-docent-furnishing]")
+          const piece = name => panel.locator(`[data-en-${name}]`)
+          const stale = await send("at-rest-en-furnishing", {source:"stale-source"})
+          assert.match(stale.refusal,/signed NINTH/)
+          await docentInput("furnishing-ask")
+          await piece("status").getByText(/through U13/).waitFor()
+          assert.equal(await piece("controls").isVisible(),false)
+          await docentInput("furnishing-no")
+          await piece("status").getByText(/declined/).waitFor()
+          assert.deepEqual(await data(),prior)
+          await docentInput("furnishing-ask")
+          await docentInput("furnishing-yes")
+          await piece("controls").waitFor()
+          privacyFrames = []
+          await piece("zero").fill("330")
+          await piece("direction").fill("10")
+          await docentInput("furnishing-reference")
+          await piece("reference").getByText(/Relative azimuth 40°/).waitFor()
+          await panel.getByText(/FROM WITHIN the Snail House/, {exact:false}).first().click()
+          await piece("latitude").fill("12.456789")
+          await piece("longitude").fill("-76.123456")
+          await docentInput("furnishing-placement")
+          await piece("placement").getByText(/12.456789.*-76.123456/).waitFor()
+          await piece("ephemeris").getByText(/ephemeris unavailable/).waitFor()
+          await docentInput("furnishing-guide")
+          await docentInput("furnishing-wedging")
+          await piece("overlay-status").getByText(/guide \+ wedging.*4 displayed paths/).waitFor()
+          await docentInput("furnishing-partial")
+          await piece("overlay-status").getByText(/Partial.*3 displayed paths/).waitFor()
+          await docentInput("furnishing-cartridge")
+          await piece("overlay-status").getByText(/its own filed chart.*receiving floor/).waitFor()
+          await piece("subtract").selectOption("wedging")
+          await docentInput("furnishing-subtract")
+          await piece("overlay-status").getByText(/guide \+ cartridge.*2 displayed paths/).waitFor()
+          assert.equal(await piece("cards").locator("li").count(),10)
+          assert.equal(await piece("cards").locator("li").filter({hasText:"unchanged"}).count(),7)
+          await docentInput("furnishing-return")
+          assert.equal(await piece("latitude").inputValue(),"")
+          assert.equal(await piece("longitude").inputValue(),"")
+          assert.ok(privacyFrames.every(frame => !frame.includes("12.456789") && !frame.includes("-76.123456")))
+          const frameCount = privacyFrames.length
+          privacyFrames = null
+          await settle()
+          assert.deepEqual(await data(),prior)
+          furnishingWitness = {confirmed:true,declined:true,staleRefused:true,azimuth:40,privateFrames:frameCount,
+            exactReturn:true,localPlacementCleared:true,affectedCards:3,unchangedCards:7,partialAndSubtracted:true,
+            ephemeris:"unavailable"}
         }
         if (id === "ninth-perch" && !touch) {
           if (await $("two-origins").getAttribute("open") === null) await expose("two-origins")
@@ -882,7 +936,7 @@ try {
       await $("restep-status").getByText(/Consequential RE-STEPPING is HELD/).waitFor()
       assert.equal((await data()).standing.turn, 0)
       assert.equal((await data()).restep.acquired, null)
-      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited, exercisedCards, datumReadings, interpolation:interpolationEvidence, loom: loomEvidence,
+      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited, exercisedCards, datumReadings, furnishingWitness, interpolation:interpolationEvidence, loom: loomEvidence,
         buttoningRefused: buttoning, frozen})
       await page.close()
       continue
