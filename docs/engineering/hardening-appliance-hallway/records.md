@@ -1,5 +1,9 @@
 # File an entry and an exact Return
 
+Bill Nineteenth · [CR-040 Historical fitments and discrete TURN de-confliction](bill-nineteenth-cr040/README.md) · [Signed section](bill-nineteenth-cr040/section.svg) · [Reproducible witness](bill-nineteenth-cr040/fitment-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr040-fitment/return.json)
+
+Bill Nineteenth · [CR-040 interim Tail and Regarding recovery](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7743658826) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr040-fitment/entry.json)
+
 Bill Nineteenth · [CR-037 Threading the Stringing joint through FIFTH](bill-nineteenth-cr037/README.md) · [Signed ordered witness](bill-nineteenth-cr037/joint-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr037-stringing/return.json)
 
 Bill Nineteenth · [CR-037 interim Stringing joint and receiving handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7742901231) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr037-stringing/entry.json)
