@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReceiver do
     CardThreshold,
     Computatorium,
     NinthPerch,
+    ProjectioningLaw,
     ProjectioningManifold,
     TwoZeroLocalities
   }
@@ -58,12 +59,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReceiver do
         directed_projection: nil
       },
       gauge: gauge(transfer, turn, eye),
+      historical_fitment: historical_fitment(),
       presentation: "RE-SOUNDING Cup UP OVER the Horn FROM HERE",
       motion: "FROM THIS ONE Tuple Ship TOWARD Standing FROM HERE",
       regarding:
         "FROM WITHIN THIS Tuple Ship TOWARD Standing FROM OUTING AMONG WITH THIS Tuple Ship FROM HERE",
       original_cup: CardThreshold.source()["tongue"]["cup"]["center"],
       mounting: nil
+    }
+  end
+
+  defp historical_fitment do
+    stock = [0.12, 0.02]
+    corner_radius = norm([0.06, 0.01, 0])
+    horn_radius = ProjectioningLaw.steering_column("A").bore_radius
+
+    %{
+      source: "8c9c31b6feedec42094ec0d18a1829efcd23bf4c · CR-049 standing-witness.json",
+      comparison: "Unchanged historical stock, centered and perpendicular",
+      stock: stock,
+      lower_three_occupied: 0.20,
+      table_radius: 0.32,
+      table_margin: 0.32 - corner_radius,
+      horn_radius: horn_radius,
+      horn_margin: horn_radius - corner_radius
     }
   end
 

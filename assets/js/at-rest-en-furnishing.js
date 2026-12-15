@@ -6,6 +6,7 @@ export function localAzimuth(direction, zero) {
 
 const vector = xyz => xyz.map(value => Number(value.toFixed(6))).join(", ")
 const wrap = angle => localAzimuth(angle, 0)
+const signedAzimuth = (direction, zero) => localAzimuth(direction + 180, zero) - 180
 
 export class AtRestEnFurnishing {
   constructor(appliance, panel, openFile) {
@@ -20,12 +21,14 @@ export class AtRestEnFurnishing {
     return this.panel.querySelector(`[data-en-${key}]`)
   }
 
-  sync(source) {
-    const entering = source?.id === "ninth-perch" ? source.source : null
-    if (this.source === entering && entering) return
-    if (this.source) this.clear()
-    this.source = entering
-    this.panel.hidden = !entering
+  sync(context) {
+    const source = context?.selected?.id === "ninth-perch" ? context.selected.source : null
+    const occasion = source ? JSON.stringify([source, context.scope, context.receiver_revision]) : null
+    if (this.occasion === occasion) return
+    this.clear()
+    this.occasion = occasion
+    this.source = source
+    this.panel.hidden = !source
   }
 
   operate(action) {
@@ -47,6 +50,13 @@ export class AtRestEnFurnishing {
         return this.panel.querySelector('[data-docent="furnishing-ask"]').focus({preventScroll: true})
       case "reference": return this.reference()
       case "placement": return this.placement()
+      case "celestial": return this.observe()
+      case "inquiry": return this.inquire(false)
+      case "inquiry-next": return this.inquire(true)
+      case "pathway-offer": return this.pathway("offer")
+      case "pathway-receive": return this.pathway("receive")
+      case "pathway-revoke": return this.pathway("revoke")
+      case "pathway-read": return this.pathway("read")
       case "cartridge": return this.select("cartridge")
       case "origin":
         this.element("zero").value = "0"
@@ -56,9 +66,16 @@ export class AtRestEnFurnishing {
       case "partial":
         this.partial = !this.partial
         return this.renderOverlays()
-      case "subtract":
-        this.active.delete(this.element("subtract").value)
+      case "subtract": {
+        const layer = this.element("subtract").value
+        if (layer === "local") {
+          this.localZero = undefined
+          this.element("zero").value = this.element("direction").value = "0"
+          this.element("reference").textContent = ""
+          this.clearCelestial()
+        } else this.active.delete(layer)
         return this.renderOverlays()
+      }
       case "file":
         this.reset("")
         return this.openFile()
@@ -82,8 +99,14 @@ export class AtRestEnFurnishing {
       this.element("folder").textContent = reading.folder
       this.element("celestial").textContent = reading.celestial.title
       this.element("groundward").textContent = `${reading.groundward.alongside} · ${reading.groundward.through}`
-      this.element("ephemeris").textContent =
-        "Celestial ephemeris unavailable. A source, version, observation time and frame are required for Sun, Moon, planets or stars."
+      this.element("terrestrial-computer").textContent = reading.terrestrial_computer
+      this.element("ephemeris").textContent = Object.values(reading.celestial.ephemeris).join(" · ")
+      this.element("offices").replaceChildren(...reading.offices.map(({label, office}) => {
+        const item = document.createElement("li")
+        item.textContent = `${label} · ${office}`
+        return item
+      }))
+      this.element("question").replaceChildren(...reading.inquiry.map(({id, question}) => new Option(question, id)))
       this.element("resources").textContent = reading.resources
         .map(resource => `${resource.id} ${resource.version} · ${resource.office} · ${resource.license}`).join(" / ")
       this.element("cartridge").textContent =
@@ -114,7 +137,8 @@ export class AtRestEnFurnishing {
     const {a, b, u, u_pivot: pivot, convention} = this.reading.guide
     this.element("reference").textContent =
       `${u.glyph}${u.index} at A [${vector(pivot.a)}] · originating ZERO A [${vector(a.from)}] and B [${vector(b.from)}]. ` +
-      `Elected local zero ${wrap(zero)}°. Relative azimuth ${localAzimuth(direction, zero)}°. ${convention}`
+      `Elected local zero ${wrap(zero)}°. Relative azimuth ${signedAzimuth(direction, zero)}°. ${convention}`
+    if (this.localZero !== wrap(zero)) this.clearCelestial()
     this.localZero = wrap(zero)
     this.renderOverlays()
   }
@@ -123,8 +147,83 @@ export class AtRestEnFurnishing {
     const inputs = [this.element("latitude"), this.element("longitude")]
     if (inputs.some(input => input.value === "" || !input.validity.valid))
       return this.status("Enter a valid latitude and longitude to Regard FROM WITHIN.")
+    this.clearCelestial()
+    this.placementReading = {latitude: inputs[0].valueAsNumber, longitude: inputs[1].valueAsNumber}
     this.element("placement").textContent =
       `FROM WITHIN the Snail House · ${inputs[0].valueAsNumber}° latitude, ${inputs[1].valueAsNumber}° longitude. Private to this Regard.`
+  }
+
+  observe() {
+    if (this.element("controls").hidden || !this.placementReading || this.localZero === undefined)
+      return this.status("Elect a private placement and Guide reference first.")
+    const utc = this.element("observation-time").value
+    const alignment = this.element("horizon-alignment")
+    if (!utc || (alignment.value && !alignment.validity.valid))
+      return this.status("Elect a UTC minute and a valid horizon bearing.")
+    const horizon = alignment.value === "" ? undefined : alignment.valueAsNumber + this.localZero
+    this.stopCelestial()
+    this.element("positions").textContent = "Calculating the elected local horizon."
+    const worker = new Worker("/assets/js/celestial-engine.js")
+    this.worker = worker
+    worker.onmessage = ({data}) => {
+      if (this.worker !== worker) return
+      this.stopCelestial()
+      this.element("positions").textContent = data.refusal || data.positions.map(position => {
+        const offset = horizon === undefined ? "" :
+          ` · U/V bearing ${signedAzimuth(position.azimuth, horizon).toFixed(2)}°`
+        return `${position.body} ${position.altitude.toFixed(2)}° altitude, ${position.azimuth.toFixed(2)}° horizon azimuth${offset}`
+      }).join(" / ")
+    }
+    worker.onerror = () => {
+      if (this.worker !== worker) return
+      this.stopCelestial()
+      this.element("positions").textContent = "Celestial calculation unavailable."
+    }
+    worker.postMessage({...this.placementReading, utc})
+  }
+
+  clearCelestial() {
+    this.stopCelestial()
+    this.element("positions").textContent = ""
+  }
+
+  stopCelestial() {
+    this.worker?.terminate()
+    this.worker = null
+  }
+
+  inquire(next) {
+    const question = this.element("question")
+    const course = this.reading?.inquiry ?? []
+    const index = question.selectedIndex + Number(next)
+    if (!course[index]) return this.status("End of this inquiry. Elect a question to revisit it.")
+    question.selectedIndex = index
+    this.status(course[index].answer)
+  }
+
+  pathway(action) {
+    const {source, reading} = this
+    if (!reading || this.element("controls").hidden) return
+    const pupil = this.element("pupil")
+    const invitation = this.element("invitation")
+    const packet = {source, action}
+    if (action === "offer") packet.pupil = pupil.value
+    if (action === "receive" || action === "revoke") packet.invitation = invitation.value
+    this.appliance.sendPreference("at-rest-situation-pathway", packet, reply => {
+      if (reading !== this.reading) return
+      if (reply.refusal) return this.status(reply.refusal)
+      if (reply.invitation) invitation.value = reply.invitation
+      if (reply.received) this.element("received").textContent =
+        `Received in this ROOMING · ${reply.received.text} · signed source ${reply.received.digest}`
+      if (reply.receipts) {
+        this.element("received").textContent = reply.receipts.map(receipt =>
+          `${receipt.text} · signed source ${receipt.digest}`).join(" / ")
+        return this.status(reply.receipts.length ? "Signed Pathways in this ROOMING." : "This ROOMING has no received Pathways.")
+      }
+      if (reply.revoked || reply.received) invitation.value = ""
+      this.status(reply.received ? "The signed Pathway is in your ROOMING." :
+        reply.revoked ? "The Pathway offer is withdrawn." : "Invitation ready to give to the elected profile.")
+    })
   }
 
   select(id) {
@@ -136,12 +235,15 @@ export class AtRestEnFurnishing {
   renderOverlays() {
     if (!this.reading || this.element("controls").hidden) return
     const desired = new Map()
+    const selections = this.reading.overlays.filter(layer => this.active.has(layer.id))
+      .map(({id, label}) => [id, label])
     for (const layer of this.reading.overlays) {
       if (!this.active.has(layer.id)) continue
       const paths = this.partial ? layer.paths.slice(0, 1) : layer.paths
       paths.forEach((path, index) => desired.set(`${layer.id}/${index}`, {path, color: layer.id === "guide" ? 0x7eacba : 0xffcf89}))
     }
     if (this.localZero !== undefined && this.localZero !== 0) {
+      selections.push(["local", "Private reference line"])
       const [x, y, z] = this.reading.guide.u_pivot.a
       const radians = this.localZero * Math.PI / 180
       desired.set(`local/${this.localZero}`, {path:[[x,y,z], [x + Math.cos(radians),y,z - Math.sin(radians)]], color:0xeebc83})
@@ -163,8 +265,14 @@ export class AtRestEnFurnishing {
     }
     const cartridge = this.active.has("cartridge")
       ? ` · Cartridge (its own filed chart): ${this.partial ? this.reading.cartridge.parts[0] : this.reading.cartridge.parts.join(", ")}.` : ""
-    this.element("overlay-status").textContent = this.active.size
-      ? `${this.partial ? "Partial" : "Full"} Regarding · ${[...this.active].join(" + ")} · ${desired.size} displayed paths${cartridge}`
+    if (this.active.has("cartridge")) selections.push(["cartridge", "Situation Cartridge"])
+    const subtract = this.element("subtract")
+    const prior = subtract.value
+    subtract.replaceChildren(...selections.map(([id, label]) => new Option(label, id)))
+    if (selections.some(([id]) => id === prior)) subtract.value = prior
+    this.element("withdraw").disabled = !selections.length
+    this.element("overlay-status").textContent = selections.length
+      ? `${this.partial ? "Partial" : "Full"} Regarding · ${selections.map(([id]) => id).join(" + ")} · ${desired.size} displayed paths${cartridge}`
       : "Overlay Bank at its entering selection."
   }
 
@@ -180,7 +288,8 @@ export class AtRestEnFurnishing {
   }
 
   clear() {
-    this.request = this.reading = this.entering = null
+    this.request = this.reading = this.entering = this.placementReading = null
+    this.stopCelestial()
     for (const mesh of this.drawn.values()) {
       this.appliance.scene.remove(mesh)
       discard(mesh)
@@ -190,9 +299,11 @@ export class AtRestEnFurnishing {
     this.active.clear()
     this.partial = false
     this.localZero = undefined
-    for (const key of ["latitude", "longitude"]) this.element(key).value = ""
+    for (const key of ["latitude", "longitude", "observation-time", "horizon-alignment", "pupil", "invitation"]) this.element(key).value = ""
     for (const key of ["zero", "direction"]) this.element(key).value = "0"
-    for (const key of ["overlay-status", "reference", "placement", "status"]) this.element(key).textContent = ""
+    for (const key of ["overlay-status", "reference", "placement", "positions", "received", "status"]) this.element(key).textContent = ""
+    this.element("subtract").replaceChildren()
+    this.element("withdraw").disabled = true
     this.element("controls").hidden = this.element("intent").hidden = true
   }
 }

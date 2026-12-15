@@ -10,11 +10,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.EnFurnishing do
     ResoundingReadiness
   }
 
-  @authority "294740802d19f359abce5d2a65c3f9d88f2429ae"
+  @authority "328a9e19fba4af57ceec87394b14f18dac2bf907"
   @cartridge "LayeringZeroSecuring.specimens/3 · securing:cartridge-floor, cartridge-left, cartridge-right, cartridge-stop, string-key"
   @lockfile Path.expand("../../../assets/package-lock.json", __DIR__)
   @external_resource @lockfile
   @versions @lockfile |> File.read!() |> Jason.decode!() |> Map.fetch!("packages")
+
+  @calculation_lockfile Path.expand("../../../assets/manifold-service/package-lock.json", __DIR__)
+  @external_resource @calculation_lockfile
+  @calculation_packages @calculation_lockfile
+                        |> File.read!()
+                        |> Jason.decode!()
+                        |> Map.fetch!("packages")
+  @manifold get_in(@calculation_packages, ["node_modules/manifold-3d", "version"])
+  @astronomy get_in(@calculation_packages, ["node_modules/astronomy-engine", "version"])
 
   def reference do
     guide = Bearingings.zeroeth("A")
@@ -31,9 +40,48 @@ defmodule PublicSituationMachineTurnZero.Architecture.EnFurnishing do
       celestial: %{
         title:
           "THIS ONE FOLDER FOR EN-FURNISHING-MENTING STANDS FROM HERE TOWARD CELESTIAL REGARDING BY WAY OF REFERENCING RE-REFERENCING-ABLY THE CELESTIAL PLACEMENTING OF THIS ONE COMPUTATORIUM FROM HERE FOR REGARDING OUTWARD FROM WITHIN THIS ONE COMPUTATORIUM FROM HERE",
-        ephemeris: nil,
+        ephemeris: %{
+          engine: "Astronomy Engine #{@astronomy} · MIT",
+          frame: "Topocentric horizon · azimuth north through east · geometric altitude",
+          star: "Polaris · SIMBAD α UMi · ICRS J2000 · fixed catalogue direction"
+        },
         bodies: ["Sun", "Moon", "planets", "stars"]
       },
+      offices: [
+        %{
+          label: "Human-carried",
+          office: "Authenticated scoped Standing, signed File and retained Regard"
+        },
+        %{
+          label: "Particular terrestrial computer",
+          office: "Private placement, local Guide, display and input"
+        },
+        %{
+          label: "Common Appliance",
+          office: "Reliable geometry, native rendering and source-backed calculations"
+        }
+      ],
+      terrestrial_computer:
+        "Real Real · computering and authored Folder File. " <>
+          "Real Pretend · Groundward selection and situated staging. " <>
+          "Pretend Pretend · the NINTH’s registered WEDGING and Main Projectioning.",
+      inquiry: [
+        %{
+          id: "frame",
+          question: "Which frame carries this Guide?",
+          answer: "A and B carry the same signed ZERO; the local reference is elected at U13."
+        },
+        %{
+          id: "source",
+          question: "Which source qualifies the frame?",
+          answer: "Bearingings.zeroeth/1 uses the reliable Guide origin and direction."
+        },
+        %{
+          id: "return",
+          question: "What carries through Return?",
+          answer: "The signed NINTH selection, original ZERO, and the entering camera."
+        }
+      ],
       groundward: %{
         alongside: "Groundward EN-STANDING-MENTING Folder",
         through: "WEDGING → signed Pocketing → File File",
@@ -45,7 +93,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.EnFurnishing do
         b: Bearingings.zeroeth("B"),
         u: u,
         u_pivot: %{a: pivot, b: CardRelationings.point(pivot, "B")},
-        convention: "A: +X toward −Z about +Y. Azimuth is relative to the elected local zero."
+        convention:
+          "A: +X toward −Z about +Y. B: +X toward −Y about −Z. Signed azimuth is relative to the elected local zero."
       },
       overlays: [
         %{id: "guide", label: "Guide Meridian", paths: [[guide["from"], guide["toward"]]]},
@@ -67,19 +116,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EnFurnishing do
 
           Map.put(card, :status, status)
         end),
-      resources:
-        for {id, office} <- [
-              {"three", "one spatial renderer"},
-              {"paper", "planar paths and comparisons"},
-              {"tone", "elected audio"}
-            ] do
-          %{
-            id: id,
-            version: @versions["node_modules/#{id}"]["version"],
-            office: office,
-            license: "MIT"
-          }
-        end,
+      resources: resources(),
       cartridge: %{
         source: @cartridge,
         parts: [
@@ -94,6 +131,38 @@ defmodule PublicSituationMachineTurnZero.Architecture.EnFurnishing do
         authority: "Content comparison"
       }
     }
+  end
+
+  defp resources do
+    bundled =
+      for {id, office} <- [
+            {"three", "native renderer · canvas when the Aperture is open"},
+            {"paper", "planar paths · elected comparisons"},
+            {"tone", "audio · user-elected SOUNDING"}
+          ] do
+        %{
+          id: id,
+          version: @versions["node_modules/#{id}"]["version"],
+          office: office,
+          license: "MIT"
+        }
+      end
+
+    bundled ++
+      [
+        %{
+          id: "manifold-3d",
+          version: @manifold,
+          office: "separate manifest · WASM on NINTH / axle request",
+          license: "Apache-2.0"
+        },
+        %{
+          id: "astronomy-engine",
+          version: @astronomy,
+          office: "private worker · loads on elected sky computation",
+          license: "MIT"
+        }
+      ]
   end
 
   defp perimeter([start | _] = path), do: path ++ [start]

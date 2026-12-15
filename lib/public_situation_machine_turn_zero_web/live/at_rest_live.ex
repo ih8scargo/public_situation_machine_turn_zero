@@ -1177,6 +1177,32 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-situation-pathway", %{"action" => action} = params, socket) do
+    socket = refresh_context(socket)
+    %{owner: owner, holding: holding, context: context} = socket.assigns
+
+    with true <- socket.assigns.succession && current_packet?(socket, params),
+         %{id: "ninth-perch", source: source} <- context.selected,
+         true <- source == params["source"] && is_binary(holding),
+         {:ok, reading} <-
+           Grounding.situation_pathway(
+             owner,
+             holding,
+             Enum.take(context.receiver_revision, 3),
+             action,
+             Map.take(params, ~w(pupil invitation))
+           ) do
+      {:reply, reading, socket}
+    else
+      _ ->
+        {:reply,
+         %{
+           refusal:
+             "Recover the authenticated ROOMING, exact authored File and current recipient invitation."
+         }, socket}
+    end
+  end
+
   def handle_event("at-rest-en-furnishing", params, socket) do
     socket = refresh_context(socket)
 
