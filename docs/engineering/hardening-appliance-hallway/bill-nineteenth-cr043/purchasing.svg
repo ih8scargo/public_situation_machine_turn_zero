@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 700" role="img" aria-labelledby="title desc">
+<title id="title">CR-043 TWO Purchasing Points</title>
+<desc id="desc">Signed plan and elevation with the structural FIVE comparison, separate finite Gauge receiver and historical SEVENTH candidate at the upper terminal. The reverse Tail to Eye misses Glass, and the candidate misses the finite SEAM.</desc>
+<style>text{font:15px system-ui,sans-serif;fill:#eef3f5}.small{font-size:13px;fill:#c4d1d9}.label{font-size:14px;font-weight:650}.title{font-size:27px;font-weight:700}.sub{font-size:18px;font-weight:650}.grid{stroke:#2c3f4d;stroke-width:1}polyline{fill:none;stroke-linecap:round;stroke-linejoin:round}</style>
+<rect width="1060" height="700" fill="#101c25"/>
+<text class="title" x="30" y="41">CR-043 · TWO Purchasing Points</text>
+<text class="small" x="30" y="65">World A · structural FIVE, acquired /02 Gauge and historical upper terminal · signed sources below</text>
+<text class="sub" x="30" y="106">Plan · X / Z</text>
+<path class="grid" d="M83.99 142 V437"/><text class="small" x="79.99" y="458">1</text>
+<path class="grid" d="M147.30 142 V437"/><text class="small" x="143.30" y="458">2</text>
+<path class="grid" d="M210.61 142 V437"/><text class="small" x="206.61" y="458">3</text>
+<path class="grid" d="M273.92 142 V437"/><text class="small" x="269.92" y="458">4</text>
+<path class="grid" d="M337.23 142 V437"/><text class="small" x="333.23" y="458">5</text>
+<path class="grid" d="M400.54 142 V437"/><text class="small" x="396.54" y="458">6</text>
+<path class="grid" d="M463.85 142 V437"/><text class="small" x="459.85" y="458">7</text>
+<path class="grid" d="M65 399.07 H505"/><text class="small" x="33" y="403.07">-3</text>
+<path class="grid" d="M65 314.79 H505"/><text class="small" x="33" y="318.79">-2</text>
+<path class="grid" d="M65 230.50 H505"/><text class="small" x="33" y="234.50">-1</text>
+<path class="grid" d="M65 146.21 H505"/><text class="small" x="33" y="150.21">0</text>
+<polyline points="83.99,230.50 337.23,230.50" stroke="#ddd2b7" stroke-width="2.8"/>
+<polyline points="400.54,314.79 455.65,290.33 483.21,278.10" stroke="#c2e776" stroke-width="2.8"/>
+<polyline points="368.78,226.78 208.88,399.25" stroke="#65d6ff" stroke-width="2.2" stroke-dasharray="6 5"/>
+<polyline points="400.54,306.36 400.54,230.50" stroke="#ffb27c" stroke-width="2.8"/>
+<polyline points="400.54,230.50 337.23,230.50" stroke="#ffb27c" stroke-width="1.6" stroke-dasharray="4 5"/>
+<circle cx="483.21" cy="278.10" r="4" fill="#c2e776"/>
+<text class="label" x="438.21" y="267.10">FIVE</text>
+<circle cx="455.65" cy="290.33" r="4" fill="#c2e776"/>
+<text class="label" x="438.65" y="311.33">FOUR</text>
+<circle cx="400.54" cy="314.79" r="4" fill="#c2e776"/>
+<text class="label" x="390.54" y="334.79">THREE</text>
+<circle cx="400.54" cy="230.50" r="4" fill="#ffb27c"/>
+<text class="label" x="268.54" y="218.50">SEVENTH candidate</text>
+<circle cx="368.78" cy="226.78" r="4" fill="#65d6ff"/>
+<text class="label" x="364.78" y="249.78">Tail /02</text>
+<circle cx="363.38" cy="232.61" r="4" fill="#65d6ff"/>
+<circle cx="208.88" cy="399.25" r="4" fill="#65d6ff"/>
+<text class="label" x="155.88" y="418.25">Prior Eye</text>
+<circle cx="305.58" cy="356.93" r="4" fill="#c2abea"/>
+<text class="label" x="274.58" y="346.93">Center</text>
+<path d="M359.38 228.61 l8 8 m0 -8 l-8 8" stroke="#101c25" stroke-width="1"/>
+<text class="sub" x="550" y="106">Elevation · X / Y</text>
+<path class="grid" d="M603.99 142 V437"/><text class="small" x="599.99" y="458">1</text>
+<path class="grid" d="M667.30 142 V437"/><text class="small" x="663.30" y="458">2</text>
+<path class="grid" d="M730.61 142 V437"/><text class="small" x="726.61" y="458">3</text>
+<path class="grid" d="M793.92 142 V437"/><text class="small" x="789.92" y="458">4</text>
+<path class="grid" d="M857.23 142 V437"/><text class="small" x="853.23" y="458">5</text>
+<path class="grid" d="M920.54 142 V437"/><text class="small" x="916.54" y="458">6</text>
+<path class="grid" d="M983.85 142 V437"/><text class="small" x="979.85" y="458">7</text>
+<path class="grid" d="M585 414.31 H1025"/><text class="small" x="553" y="418.31">1</text>
+<path class="grid" d="M585 338.67 H1025"/><text class="small" x="553" y="342.67">2</text>
+<path class="grid" d="M585 263.03 H1025"/><text class="small" x="553" y="267.03">3</text>
+<path class="grid" d="M585 187.38 H1025"/><text class="small" x="553" y="191.38">4</text>
+<polyline points="603.99,308.41 857.23,308.41" stroke="#ddd2b7" stroke-width="2.8"/>
+<polyline points="920.54,263.03 975.65,232.96 1003.21,217.92" stroke="#c2e776" stroke-width="2.8"/>
+<polyline points="888.78,366.65 728.88,366.65" stroke="#65d6ff" stroke-width="2.2" stroke-dasharray="6 5"/>
+<polyline points="920.54,179.82 920.54,179.82" stroke="#ffb27c" stroke-width="2.8"/>
+<polyline points="920.54,179.82 857.23,308.41" stroke="#ffb27c" stroke-width="1.6" stroke-dasharray="4 5"/>
+<circle cx="1003.21" cy="217.92" r="4" fill="#c2e776"/>
+<text class="label" x="958.21" y="206.92">FIVE</text>
+<circle cx="975.65" cy="232.96" r="4" fill="#c2e776"/>
+<text class="label" x="958.65" y="253.96">FOUR</text>
+<circle cx="920.54" cy="263.03" r="4" fill="#c2e776"/>
+<text class="label" x="910.54" y="283.03">THREE</text>
+<circle cx="920.54" cy="179.82" r="4" fill="#ffb27c"/>
+<text class="label" x="788.54" y="167.82">SEVENTH candidate</text>
+<circle cx="888.78" cy="366.65" r="4" fill="#65d6ff"/>
+<text class="label" x="899.78" y="391.65">Tail /02</text>
+<circle cx="883.38" cy="366.65" r="4" fill="#65d6ff"/>
+<circle cx="728.88" cy="366.65" r="4" fill="#65d6ff"/>
+<text class="label" x="675.88" y="385.65">Prior Eye</text>
+<circle cx="825.58" cy="263.03" r="4" fill="#c2abea"/>
+<text class="label" x="794.58" y="253.03">Center</text>
+<path d="M879.38 362.65 l8 8 m0 -8 l-8 8" stroke="#101c25" stroke-width="1"/>
+<path class="grid" d="M30 479 H1030"/>
+<text class="label" x="30" y="510">FIVE · structural R59 [7.305753, 3.596294, −1.564749]</text>
+<text class="small" x="30" y="535">FOUR finite center UV (.5,.5) in both directions. Off-face U=1.0625.</text>
+<text class="small" x="30" y="558">R62 material purchase has a named office and no mounted point.</text>
+<text class="label" x="30" y="592">Separate Gauge /02 [5.498361, 1.63, −.955886]</text>
+<text class="small" x="30" y="616">Eye → Tail UV (.5,.5). Reverse Glass cut X=5.413053, beyond X=3.8.</text>
+<text class="label" x="550" y="510">SEVENTH · historical candidate [6, 4.10, −1]</text>
+<text class="small" x="550" y="535">+X quarter bend · outgoing +Z · section .12 × .02.</text>
+<text class="small" x="550" y="558">Reliable S-E-A-M [1, 2.4, −1] → [5, 2.4, −1].</text>
+<text class="small" x="550" y="582">SEAM residual [+1, +1.70, 0] · separate from Gauge.</text>
+<text class="small" x="550" y="604">CR-043-C · opposite-side /02 center appointed, UV (.5,.5).</text>
+<text class="small" x="550" y="626">Blue dashed · filed optical segment. Orange dashed · unfitted distance.</text>
+<text class="small" x="30" y="665">FIVE · CR-035 2a812d8   /   upper course and Eye · CR-040 9e2f7e4   /   retained Gauge receipt · CR-038 f1069862</text>
+</svg>
