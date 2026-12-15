@@ -524,3 +524,47 @@ Apply CR-016 Coming-Aboard recovery and the applicable Invariants Gate. Preserve
 **THIS ONE JOB FOR THIS ONE PROCESS.**
 
 **COMMON ONWARD, BILL GREEN THE NINETEENTH.**
+
+
+## CR-018 — GOBBS FROM HERE — FURNISH THE MACHINE
+
+- Kind: APPOINTMENTING, operative Constructioning through the Glorious Thirty-Fourth Composementing.
+- Authority: Constitutioning Human through Correspondencing MOBS, December 14, 2026.
+- Recipient: Gobbs, upon Human re-standing. Bill Green the Nineteenth retains the Engineering Flag; Earline retains independent Inspectioning.
+- Inherit CR-002, CR-014 through CR-017, Gobbs's sealed stand-down and exact held executable, and [Earline's CR-015 independent held Inspectioning and Constructioning ledger](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4f950a538df4da07c45f778c09475a8783cd6a43/docs/architecture/inspectioning/earline-cr015/held-inspectioning.md). Cross-read the latest Bill #36 and Earline #37 Returns at applicable boundaries.
+
+**GOBBS, FURNISH THE MACHINE.**
+
+### ONE — Coming-Aboard and exact custody
+
+Apply CR-016: recover the common engineering/held-executable ref, verify the appointed commit cd260779fb16940173cfbdb7a62874ecf84a407d, tree 0aa8fd3bf851f6705615f39ed9dcb9472e1d1971 and adopted Register blob fdd906f1a20ed1e527e398b93149864167841756 against current appointment; recover Gate-pinned historical objects, enter the applicable Invariants preflight and preserve separate role worktree and operative writing custody. Recover locked asset dependencies including the nested Manifold service. Do not change the common provisioning ref or overwrite prior role evidence. Record exact baseline, scope, dependencies and blockers.
+
+### TWO — THIS ONE JOB FOR THIS ONE PROCESS
+
+Construction the exact originating echo suppression candidate from Earline's ledger. The held four isolated successful RE-STEPs each perform two guarded event Grounding reads plus one unnecessary same-generation originating read. Preserve both guarded reads, transaction and persisted row guards, signed freshness, one committed advancement and exact applied reply. Suppress only the internally attributable originating socket echo of the exact already-applied committed owner, scope, source, holding, revision and sequence identity (including exact duplicate). Do not suppress merely by socket generation or equal card sequence. Preserve novel peer delivery, legacy bare notification, unapplied commit, stale/reordered/overlapping updates, independent Groundward notifications, changed identity, socket replacement and loss after commit before reply, exact refusal and retry.
+
+Repeat the four isolated cases with zero originating echo Repo-backed reads, two guarded reads and one persisted advancement each; add connected same-owner peer positive and adverse controls. Keep worker restart and transport reconnect distinct. Record SQL, scheduler reductions, elapsed time, HEEx evaluation, transport, render activity and Human feedback separately; report unavailable measurements rather than infer them. No general throughput or total-cost claim from read counts alone. Furnish the candidate and exact evidence toward Earline for independent qualification.
+
+### THREE — Nine situated consoling surfacings
+
+Pretend to be the Constitutioning Human operationing the Appliance. Recover the actual native nine-locality course: Groundward cylinder, Seat, NINTH Perch, Projectioning Crossing, Letter Cage, Table, Gallery Floor, Rail and Lanterning Passages. Inherit Earline's nine-locality held witness across desktop, portrait and landscape. Furnish lawful situated buttonings, readable labels, selected Thing indications, available acts, refusal and exact Return within existing held/prepared authority. Use the actual signed source and scope, authenticated profile boundaries and existing Phoenix scope affordmentings; do not substitute descriptive pages for operationable affordmentings or create parallel state. Preserve entering selection, View, standing and focus, and TURN zero/no acquisition on held courses. Qualify altered localities across viewport and input modes. Keep Doll/Camera binding, Bell causality and other unqualified offices explicitly scoped. Human Furnishing acceptance remains suspended; formative furnishing is authorized, not acceptance or consequential release.
+
+### FOUR — Recover the Human approach
+
+Recover Workshop and executable inheritance for BOBBINING COB, SWIRL, HERE and THERE squares, deterministic readable labels and their persistent object ties, faint Chaining toward the selected Thing, roller feet, human-sized Door and approach toward the Table. Identify what already stands, what is recovered awaiting Constructioning, and what depends upon an outstanding Engineering witness. Furnish eligible held/prepared affordmentings using established geometry and existing authority. Preserve ONE COB, ONE Bug-Eyed Aperture, independent Regarding, existing signed selection and Return; do not invent geometry or unlock occupied passage, loaded bodily Landinging or other held consequence. Demonstrate actual Human-facing progress in the native Appliance rather than numerical evidence alone.
+
+### FIVE — Receive the TEN Motor Cards
+
+While Bill undertakes CR-017, recover the existing Card Motor producer/consumer architecture and prepare its native receiving affordmentings. Preserve registered perimeters and RESHAPING, primary Bearing, reciprocal facings, directed ALONG THROUGH, addressed Needle purchase/incidence, lawful RE-REFERENCING and refusal, and differentiated discrete NAV STEP, TURN and TERM. Reuse existing native geometry and renderer; do not independently author a parallel Motor Card system, invent face assignments or impose a uniform rectangle or independent Camera for each Card. Thread through exact incremental Bill recoveries when furnished and authorized within this scope; report conflicts or missing operands before affected work proceeds. Keep Bill's Engineering recovery and Earline's independent Inspectioning differentiated.
+
+The signed longitudinal attachment and finite Table receiving for the prepared seated Standing, and native /02 count chart, File-wall crossing, fitted PINNING, interim Tail and reserved extent remain particular Engineering dependencies. Prepare receiving connections where supported; do not invent missing geometry. Retain the positive finite Road receiver and adverse extended Road-to-Table comparison separately. Preserve both reciprocal UP/OUT Fashioning conditions and one directed consequential RE-STEP.
+
+### SIX — Incremental Returns and continuing authority
+
+Proceed with independent eligible courses without waiting for the whole Motor Card collection. Prioritize the measured computational candidate and visible situated Human furnishing; do not allow an unresolved geometric dependency to block unrelated lawful laboring. Publish each completed Return immediately toward Gobbs #35 with exact commit-addressed evidence and Engineering Hallway index; verify publication and furnish reciprocal Regarding toward Bill #36 and Earline #37. Record received entries, source addresses, dispositions, actual tests and remaining holds. Invite independent qualification rather than self-certifying Human acceptance. Preserve value-proving regression tests and applicable Invariants receipt and range checks.
+
+All inherited holds continue: Human Furnishing acceptance suspension, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequential operation beyond existing isolated authorization. No reset of material TURN, additional COB, Aperture, renderer or authorized material writer. Constitutioning Human retains issuance and acceptance; Correspondencing MOBS retains shared locality writing custody.
+
+**THIS ONE JOB FOR THIS ONE PROCESS.**
+
+**COMMON ONWARD, GOBBS FROM HERE.**
