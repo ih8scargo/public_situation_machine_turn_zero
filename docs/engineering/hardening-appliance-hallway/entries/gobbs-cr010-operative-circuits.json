@@ -1,0 +1,54 @@
+{
+  "office": "CR-010 prepared receiver incidence and stable native NINTH reference reuse.",
+  "authority": {
+    "commit": "b17cd879331e2d6a302a153decda60a46310ff4a",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "antecedent": "b647190f903d855456669932986c885f9d8c063d",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Ordinary aperture and settled Coming-Aboard.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "One exact authored source and same-Pocketing operation.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Signed prospective and acquired correspondence and Return.",
+      "plan": "carry"
+    }
+  ]
+}
