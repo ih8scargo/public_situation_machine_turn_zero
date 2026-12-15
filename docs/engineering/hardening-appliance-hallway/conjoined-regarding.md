@@ -51,3 +51,39 @@ In each agent's own Return, record entry identity, exact source, and disposition
 Initial receipt of this procedure requires furnishing the live entrance to the agents through their existing channels; publication alone does not establish receipt. Carry this procedural Appointmenting in subsequent succession handoffs.
 
 COMMON ONWARD, BILL GREEN THE EIGHTEENTH, EARLINE AND GOBBS.
+
+
+## CR-003 — GOBBS: THIS ONE ENCOMPASSING AT REST STABILIZATIONING
+### RE-COMMISSIONING THROUGH the continuing Glorious Thirty-Third Composementing
+
+- Kind: APPOINTMENTING.
+- Authority: Constitutioning Human through Correspondencing MOBS, BY WAY OF Bill Green the Eighteenth's continuing Thirty-Third commissioning.
+- Constructioning recipient: Gobbs. Complementary Regarding: Bill Green the Eighteenth and Earline.
+- Antecedents: [Bill's complementary commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e73cdb58f47b47327dc6d6b3cde073a1176e6ce0/docs/correspondencing/bill-eighteenth-thirty-third-complementary-engineering-recommissioning-2026-12-14.md), [reference geometry stabilizationing](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19828f36ff5245b0bb16bcbdb9773eb94c4d575c/docs/correspondencing/bill-eighteenth-thirty-third-reference-geometry-stabilization-recommissioning-2026-12-14.md), CR-001 and CR-002, [Earline's formative Storybooking](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/497fd2857988b11ca53b0a790c0107eeb695e1ae/docs/architecture/inspectioning/earline-next-standing/stabilization-storybooking-intake.md), [Gobbs's preceding Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ef6e14c605cfef3d6d2937a47bbd0923c92d66a2/docs/engineering/hardening-appliance-hallway/gobbs-at-rest-engaging-menting/README.md).
+- Before Constructioning recover actual latest Bill and Earline Returns and exact Gobbs executable baseline; enter the existing Invariants Gate with affected identities, dependency closure, authority and witness scope. Do not assume later numerical qualification from these antecedents.
+
+### ONE — Reliable geometry AT REST twice
+Consolidate SIXTH reliable RE-STEPPING Framing and SEVENTH signed RE-REFERENCING/particular Deformationing. Regarding FROM UP UPON NINTH furnishes SIX; no separate SIX pose or Camera merely to complete a numerical crosswalk. Particular Deformationing stands FROM THREE OVER ACROSS TOWARD HERE FROM THERE THROUGHBY SEVENTH. Preserve prepared B Reservationing, originating A and acquired B as distinct phases. Integrate Bill's qualified operands and keep unresolved finite incidence, support and mount explicitly held.
+
+### TWO — Particular Pointer and Head/Tail custody
+Resolve ONE Pointer at a time. Recover native INTERIM Head RE-APPOINTMENTING on eligible Human pivot, INTERIM INTERIM Tail far YT framing reference, particular projected Tail and acquired terminal as distinct signed offices. Mere Regard does not advance or reappoint material. Preserve prepared succeeding locality without pretending exact subsequent Reservationing. Qualify /02 against /01 only with matching count-dependent chart, exact File File/revision, accepted addresses, predecessor and extent. Authorized isolated acquisition alone advances terminal to succeeding FROM.
+
+### THREE — Semantical Loom
+Furnish native diorama trace of the three terrestrial offices, Groundward EN-STANDING-MENTING Folder File, PINNINGS, Pointers, Sleeving and corresponding File File entries THROUGHBY segmentationing. Differentiate COB, Doll, Camera and Light. No invented surveyed File locality, loaded support or second authority. Retain Taking the Seat BY-WAY-OF PUFFING as appointed, potential issuing Needle distinct from actual emission.
+
+### FOUR — DOCENTING and lawful Operationing
+Recover native frozen View A staging through RE-STEPPING Wall and View B acquired result through purchasing Surfacing, with distinct prepared B. RE-STANDING COB and read-only coil selection are not RE-STEPPING material. Preserve exact native Motor Card/source pose and Return, one Aperture and nine persistent Consoling Surfacings. Free Regarding; consequential advancement only through authorized Flat View A, exact current signed LOCK and ONE elected RE-STEP, once. Refuse stale, wrong-screen, wrong-receiver and foreign-scope actions. No additional pretend pedal.
+
+### FIVE — Human course and prepared affordmentings
+Teacher Takes Seat, elects ROOMING, furnishes material, regards own Furnishing Traversaling (A), opens for Correspondencing and regards Traversaling Furnishing (B). Preserve continuing Human Standing through Phoenix scope and bounded agent labor. Differentiate Lanterning Bugs, Observationing Class Bell IS IN SESSIONING, PENDING UN-BUTTONING and own-Tuple-Ship RE-SOUNDING. Furnish prepared AT REST Cups, Lily Pads, Seat-back Wedge and related apparatus only where supported by qualified geometry; preserve actual Harbor obstruction and other adverse controls. No unqualified emission, occupied passage or loaded transfer.
+
+### SIX — Economy in service of Human Furnishing
+Reuse stable reference geometry without caching authority or particular material as stable. Measure incremental versus full derivation, payload and native responsiveness with Earline; no mandated optimization technology. Complete independent delayed Understage Return repeat and meaningful pending feedback, exact pose/focus and once-only closure; preserve refusal and retry. Native desktop, portrait touch and landscape witnesses within declared scope. Efficiency must not cost the Human experience.
+
+### SEVEN — Reciprocal Standing receipts (continuing extension of CR-002)
+Gobbs publishes an inaugural receipt identifying CR-003 exact commit, executable baseline, session/laboring identity, gate and holds in Gobbs's own branch and indexes it in the existing Hallway records. Bill and Earline consult this locality AND the respective current role branch/Hallway records at their next lawful laboring boundary to recover Gobbs's actual published receipt. Each publishes a reciprocal receipt naming the exact Gobbs receipt commit and path, CR-003, own Standing and complementary laboring/disposition. If not yet available record pending and revisit at the next boundary; never infer receipt from publication. Correspondencing MOBS may append a pointer to the receipt in this locality when recovered; agents need not await that pointer or Human hand delivery. Apply this same procedure whenever any of the three enters a new commissioned Standing; successors inherit it. No automatic awakening is claimed. Bill supplies signed geometrical qualification and adverse controls; Earline independently protects Storybooking, Human experience and exact witness scope. Exchange findings directly through published role Returns and shared Regarding; no shared writing custody.
+
+### RETURN
+Publish exact executable and evidence identities, native positive/adverse witnesses, tests, remaining YELLOWS, receipt dispositions and exact source links. Preserve all existing holds, including occupied passage, consequential material RE-STEP/RE-STOMPING outside authorized isolated witnesses, bodily Landinging, internal RE-SOUNDING, Registry succession, production cutover and final Human Furnishing. Human Furnishing acceptance gate remains suspended during stabilizationing; Human reinstatement required. No new Composementing round.
+
+COMMON ONWARD, GOBBS, BILL GREEN THE EIGHTEENTH AND EARLINE.
