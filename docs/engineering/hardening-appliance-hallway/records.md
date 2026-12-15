@@ -1,5 +1,9 @@
 # File an entry and an exact Return
 
+Bill Nineteenth · [CR-049 Full AT REST Standing and Engineering PRETENDING](bill-nineteenth-cr049/README.md) · [Integrated plate](bill-nineteenth-cr049/standing.svg) · [Signed and measured witness](bill-nineteenth-cr049/standing-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr049-at-rest/return.json)
+
+[Bill first recovery](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7745917937) · [Bill fitment comparison](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7746117221) · [Gobbs first handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7745917473) · [Gobbs fitment comparison](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7746116809) · [Earline first handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7745918258) · [Earline fitment comparison](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7746117638)
+
 Bill Nineteenth · [CR-046 Transverse Regarding and intermediate hands](bill-nineteenth-cr046/README.md) · [Paired A/B plates](bill-nineteenth-cr046/transverse.svg) · [Signed witness](bill-nineteenth-cr046/transverse-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr046-transverse/return.json)
 
 Bill Nineteenth · [CR-046 interim BAR and Tail frames](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7745006534) · [Intermediate plane and NINTH comparisons](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7745116528) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr046-transverse/entry.json)
