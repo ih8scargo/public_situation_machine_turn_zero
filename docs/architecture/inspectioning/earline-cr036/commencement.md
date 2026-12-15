@@ -1,0 +1,23 @@
+# Earline · CR-036 commencement
+
+## Exact provisioning
+
+| Item | Readback |
+| --- | --- |
+| Executable HEAD | `6431d8707ee2e2164e18d4af895f436d90b11ea3` |
+| Executable tree | `734c261cd57a851e20dab673ad008008e2735927` |
+| Working tree | Clean in a dedicated detached worktree, including untracked files |
+| Invariants Register blob | `fdd906f1a20ed1e527e398b93149864167841756` |
+| CR-036 authority | `86231e33df09c6c04a1d969b305559ddd26681f8` |
+| Invariants preflight | Passed locally on the dedicated record worktree, with 137 dependencies |
+
+Authenticated Git transport was unavailable. The public authority archive and commit metadata reproduced the exact object hash locally. The whole-file SHA-256 matched the pinned raw source. The entry published through GitHub contains the same bytes as the locally checked entry. [Published entry](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c97f10128d4cf789b5cfb021355955f27bdc3cc1/docs/architecture/constitutional-invariants/rounds/earline-cr036-storybooking/entry.json) · [Human appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/86231e33df09c6c04a1d969b305559ddd26681f8/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-036--earline-from-here--independent-storybooking-of-the-machine-sewn-up)
+
+## First independent readback
+
+- **FIFTH and NINTH.** `NinthPerch.read/0` constructs a structural FIVE optical control 1.5 extents beyond the structural Table along the Eye–Table direction. Its direct NINTH cast is the adverse control. Separately, the native Table gauge exposes `point_of_purchasing` only when the elected Road receives finite comparative contact from `HeadTailRegistration.read/3`. The condition requires incidence inside the face and within the directed unit segment, with the existing tolerance. Otherwise the gauge carries `nil`. The registered R62 Wall and material Purchase Surface still require their mounted signed correspondence. The directed mounted SIXTH and SEVENTH legs and shared Cage point are also explicitly unregistered in this exact producer. [NINTH source](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6431d8707ee2e2164e18d4af895f436d90b11ea3/lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex#L82-L105) · [Table receiver](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6431d8707ee2e2164e18d4af895f436d90b11ea3/lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L171-L195) · [Finite contact and closure boundary](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6431d8707ee2e2164e18d4af895f436d90b11ea3/lib/public_situation_machine_turn_zero/architecture/head_tail_registration.ex#L201-L219) · [R62](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6431d8707ee2e2164e18d4af895f436d90b11ea3/docs/architecture/geometry/re-step-wall-canonical-inheritance-2026-11-16.md#re-step-wall-and-cob-excursioning--canonical-inheritance)
+- **Native Storybooking.** The Docenting controller contains nine localities and routes their elections through the existing Appliance. It requires Return from an interior ROOMING Regard before another Thing can be elected. This is a named native control boundary to exercise through the ordinary gesture course. The 20 signed Card facings, three-layout continuity, Eye motion and successive material receipts await independent runtime qualification under CR-036. [Native locality list and election path](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6431d8707ee2e2164e18d4af895f436d90b11ea3/assets/js/at-rest-docenting.js#L5-L24) · [ROOMING boundary](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6431d8707ee2e2164e18d4af895f436d90b11ea3/assets/js/at-rest-docenting.js#L151-L168)
+
+Bill’s Return governs the distinct preloaded TENTH/ONE ZERO Machine datum and Human Machine Piece datum, including one segmentationing at a time and one Line per TURN. CR-035 appoints separate transverse, vertical, projected, developed and stock measures. The prepared FIFTH readback establishes no signed equality between the budgets and no material installation. [Bill’s Engineering Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7742179780) · [FIFTH handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7742524614)
+
+The inherited transport witness remains scoped to WebGL disabled. The independent CR-026 60-second mount timeout and Gobbs’s separate isolated pass retain their respective scopes. [CR-029 witness](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7742137536)
