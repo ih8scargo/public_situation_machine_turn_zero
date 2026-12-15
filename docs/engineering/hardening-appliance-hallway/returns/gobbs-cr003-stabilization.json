@@ -1,0 +1,56 @@
+{
+  "entry": {
+    "commit": "4076c910b28cb726412e805ae3ac303292482473",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr003-stabilization.json"
+  },
+  "candidate": "a6f4ce2b8db5e7fdc993667ec6a1f8879dcea5af",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The registered NINTH Regard reads native SIX Framing."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "One authorized writer retains File, revision and the exact guarded receipt."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Originating A, prepared B and acquired B retain their signed offices and Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "a6f4ce2b8db5e7fdc993667ec6a1f8879dcea5af",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_at_rest_engaging_menting.mjs",
+      "evidence": {
+        "commit": "8f0a767decab65d5716924eb721f0ef1b6fc10f6",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr003-stabilization/verification.json"
+      },
+      "account": "The isolated desktop followed all nine native Storybooking localities, read SIX through NINTH, and exercised prepared and acquired readings, signed Return, two controlled same-Pocketing TURNINGS, exact File custody and reconnect. It refused frozen, wrong-view and foreign-scope requests and displayed pending feedback while waiting for the delayed signed reply. The complete exact-candidate suite is pending."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
