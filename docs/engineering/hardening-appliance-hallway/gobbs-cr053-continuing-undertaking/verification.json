@@ -1,0 +1,386 @@
+{
+  "build": "ae624c253d422648f35742d084031c4caff70b2b",
+  "tree": "57859cd1d91f3b9fa1b9e7905660051acb3463b4",
+  "authority": {
+    "CR002": "3242fdbd6ee6deac883ed4619d14477d3dc4f45f",
+    "CR050": "23fab6abb490b851c42cba0df7080de1fd042649",
+    "CR051": "9254a096e2ba99fbac453232ba32368a8425cde2",
+    "CR052First": "e8b2901bd32cba3186dd0de955b57e6099d84481",
+    "CR053": "5954711a5a2b6345b86a1664a2ab48741fb38841",
+    "CR054First": "b87bc3999fb204556f3568699c19cec493a282a2",
+    "CR054Seal": "71dc360e4eb3420fc98b4d54c4fa9405c55ba3e3",
+    "CR055ExactReview": "15863b7645daca66a26a83ba4d78c1a0b2695491",
+    "CR055SealedReview": "e790db08c9e795c1385a826f57ebc415b65adfff",
+    "CR055Update": "12b81628998b7cf98b448daa982929f81446a144",
+    "CR055UpdateFinding": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7749567583",
+    "CR055CelestialSeal": "c0e3969e9c7c02adff3fbb4c120348b0cc68ae58",
+    "CR055ExactCR050Seal": "4b9607f8b2a34aa70f36ed7e728296922f066724",
+    "CR055CelestialFinding": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7749448686",
+    "CR055Entry": "0369fb5fb2422ba92c287e6e5e76b4dba7e736",
+    "CR055FirstFinding": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7749239976"
+  },
+  "continuing": {
+    "ordinaryTurn": 0,
+    "syntheticRooming": "Prepared through native Card Motor operations; actual browser chose the File, authored and saved the String.",
+    "signedSource": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+    "signedFraming": "TURN 0 · personal · signed ROOMING c4b3b24c3026781336fbd64826dae6d6cd8bc5043ee12991a71edf3ffb5cf99f · Step 4 of at most 6 · Reached the current Groundward Holding.",
+    "sourceChainDigest": "1ec45c9f273671cb6195df75a84741cdc33b4921491f48a3db62347a2c6a4e2d",
+    "sourceCourse": [
+      "Saved locality TWO String",
+      "Garden Notes",
+      "Garden Situationing",
+      "My personal Folder"
+    ],
+    "courses": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "input": "pointer",
+        "turn": 0
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "input": "touch",
+        "turn": 0
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "input": "keyboard",
+        "turn": 0
+      }
+    ],
+    "exactStop": true,
+    "presentedStepBound": 2,
+    "lateReplyDiscarded": true,
+    "exactViewAndFocusReturn": true,
+    "relinquishment": true,
+    "supersededSessionRefused": true,
+    "applicationProcessRestart": {
+      "recovered": true,
+      "before": 145629,
+      "after": 145739,
+      "database": "Same disposable ordinary test database"
+    },
+    "resumedBrowserIncludesPhysicalDevice": false
+  },
+  "ordinary": {
+    "scope": "Earline’s separately sealed exact broad browser matrix",
+    "evidence": {
+      "commit": "c0e3969e9c7c02adff3fbb4c120348b0cc68ae58",
+      "path": "docs/architecture/inspectioning/earline-cr055/celestial-readback.md"
+    },
+    "layouts": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "input": "pointer",
+        "localities": 9,
+        "cardFacings": 20,
+        "turn": 0,
+        "exactCameraAndAskFocus": true,
+        "independentCartridgeWithdrawal": true,
+        "utcLabelReelection": true,
+        "privateApplicationFrames": 0
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "input": "emulated portrait touch",
+        "localities": 9,
+        "cardFacings": 20,
+        "turn": 0,
+        "exactCameraAndAskFocus": true,
+        "independentCartridgeWithdrawal": true,
+        "utcLabelReelection": true,
+        "privateApplicationFrames": 0
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "input": "emulated landscape keyboard",
+        "localities": 9,
+        "cardFacings": 20,
+        "turn": 0,
+        "exactCameraAndAskFocus": true,
+        "independentCartridgeWithdrawal": true,
+        "utcLabelReelection": true,
+        "privateApplicationFrames": 0
+      }
+    ]
+  },
+  "isolated": {
+    "turns": [
+      1,
+      2
+    ],
+    "peer": 2,
+    "reload": true,
+    "device": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "independentAuthentication": true,
+      "unauthenticatedRefused": true,
+      "supersededDesktopRefused": true,
+      "desktopRecovered": true,
+      "exactCustody": true,
+      "exactDeviceReturn": true
+    },
+    "historicalFitment": {
+      "source": "8c9c31b6feedec42094ec0d18a1829efcd23bf4c · CR-049 standing-witness.json",
+      "comparison": "Unchanged historical stock, centered and perpendicular",
+      "stock": [
+        0.12,
+        0.02
+      ],
+      "table_source": "CR-037 · 165f2877aa0771c3a9e296a051338bfd151bd373 · ordered Workshop Stringing joint",
+      "horn_margin": -0.020827625302982197,
+      "horn_radius": 0.04,
+      "lower_three_occupied": 0.20000000000000018,
+      "table_margin": 0.2576314872321211
+    }
+  },
+  "qualifications": {
+    "wrongHoldingAndProfile": true,
+    "staleStandingRefused": true,
+    "delegatedGrant": "Custodian sign-out allowed an already-appointed active author. Author session expiry refused and renewal restored the same grant. Custodian replacement retired the old receipt. Dedicated revocation and grant lifetime remain Human qualifications.",
+    "antecedentEarlineTimeout": "CR-052 first comparator retry stopped at TURN 1. The isolated CR-053 exact run is distinct.",
+    "physical": "Actual mounted departure, occupied passage, full workstation restart and physical mobile devices remain open.",
+    "economy": "Retained CR-049 261.5→50.8 ms model median and CR-051 35.3 ms fresh versus 39.7 ms recomposition. Current direct model, HEEx and serialization, and the native inquiry wire/browser sample are separately recorded. No production optimization or end-to-end speed gain is inferred."
+  },
+  "measurements": {
+    "projectedRail": {
+      "labels": 62,
+      "faces": 2582,
+      "records": 82,
+      "changedPieces": [
+        "doorway:letter-R"
+      ],
+      "equalCamera": true,
+      "exactFaceOrder": false,
+      "changedFaceGroups": [
+        "doorway:letter-R"
+      ],
+      "changedLabelGroups": [
+        "doorway:letter-R"
+      ],
+      "cameraChange": true,
+      "regardChangedFaceGroups": 50,
+      "regardChangedLabelGroups": 62,
+      "recomposedExact": true,
+      "projectionUs": [
+        {
+          "full": 15422,
+          "recomposed": 1312
+        },
+        {
+          "full": 18081,
+          "recomposed": 1761
+        },
+        {
+          "full": 41254,
+          "recomposed": 854
+        },
+        {
+          "full": 32580,
+          "recomposed": 3650
+        },
+        {
+          "full": 30228,
+          "recomposed": 825
+        },
+        {
+          "full": 38440,
+          "recomposed": 3844
+        },
+        {
+          "full": 45116,
+          "recomposed": 825
+        },
+        {
+          "full": 46361,
+          "recomposed": 6033
+        }
+      ],
+      "separatePhasesUs": [
+        {
+          "derive_us": 444,
+          "depth_us": 3107
+        },
+        {
+          "derive_us": 481,
+          "depth_us": 233
+        },
+        {
+          "derive_us": 2915,
+          "depth_us": 660
+        },
+        {
+          "derive_us": 2952,
+          "depth_us": 417
+        },
+        {
+          "derive_us": 448,
+          "depth_us": 2692
+        },
+        {
+          "derive_us": 788,
+          "depth_us": 394
+        },
+        {
+          "derive_us": 3179,
+          "depth_us": 444
+        },
+        {
+          "derive_us": 479,
+          "depth_us": 3303
+        }
+      ],
+      "renderedEventRevision": 6,
+      "revisionBearingControls": 2712
+    },
+    "heexAndSerialization": {
+      "scope": "Private direct synthetic open-to-passed Doorway. Manifest JSON is the measured 82 ID/digest rows, not a LiveView frame.",
+      "samples": [
+        {
+          "path": "base-only",
+          "modelUs": 106052,
+          "htmlBinaryUs": 8339,
+          "manifestJsonUs": 73,
+          "componentEntryUs": 128301,
+          "htmlExpandUs": 38667,
+          "manifestBytes": 7180
+        },
+        {
+          "path": "retained-room",
+          "modelUs": 31683,
+          "htmlBinaryUs": 1592,
+          "manifestJsonUs": 64,
+          "componentEntryUs": 34884,
+          "htmlExpandUs": 14574,
+          "manifestBytes": 7180
+        },
+        {
+          "path": "retained-room",
+          "modelUs": 24189,
+          "htmlBinaryUs": 1617,
+          "manifestJsonUs": 110,
+          "componentEntryUs": 36893,
+          "htmlExpandUs": 14035,
+          "manifestBytes": 7180
+        },
+        {
+          "path": "base-only",
+          "modelUs": 100113,
+          "htmlBinaryUs": 4672,
+          "manifestJsonUs": 64,
+          "componentEntryUs": 141307,
+          "htmlExpandUs": 30952,
+          "manifestBytes": 7180
+        },
+        {
+          "path": "base-only",
+          "modelUs": 107543,
+          "htmlBinaryUs": 1180,
+          "manifestJsonUs": 79,
+          "componentEntryUs": 110910,
+          "htmlExpandUs": 11973,
+          "manifestBytes": 7180
+        },
+        {
+          "path": "retained-room",
+          "modelUs": 25856,
+          "htmlBinaryUs": 1300,
+          "manifestJsonUs": 125,
+          "componentEntryUs": 36873,
+          "htmlExpandUs": 12528,
+          "manifestBytes": 7180
+        },
+        {
+          "path": "retained-room",
+          "modelUs": 23148,
+          "htmlBinaryUs": 7054,
+          "manifestJsonUs": 59,
+          "componentEntryUs": 53712,
+          "htmlExpandUs": 32307,
+          "manifestBytes": 7180
+        },
+        {
+          "path": "base-only",
+          "modelUs": 244276,
+          "htmlBinaryUs": 1832,
+          "manifestJsonUs": 78,
+          "componentEntryUs": 115139,
+          "htmlExpandUs": 16728,
+          "manifestBytes": 7180
+        }
+      ],
+      "htmlBytes": 1204996,
+      "modelRecords": 82,
+      "changedPieces": [
+        "doorway:letter-R"
+      ]
+    },
+    "browserAndWire": {
+      "scope": "Four explicit next-source elections. Reply time includes server work and loopback transport. Browser callback update is timed separately. Wire counts are uncompressed Phoenix frame payloads.",
+      "timing": [
+        {
+          "replyMs": 58.900000002235174,
+          "updateMs": 0.09999999776482582
+        },
+        {
+          "replyMs": 61,
+          "updateMs": 0.09999999776482582
+        },
+        {
+          "replyMs": 7.5,
+          "updateMs": 0.09999999776482582
+        },
+        {
+          "replyMs": 53.899999998509884,
+          "updateMs": 0.5
+        }
+      ],
+      "wire": [
+        {
+          "requestBytes": 389,
+          "replyBytes": 495
+        },
+        {
+          "requestBytes": 389,
+          "replyBytes": 484
+        },
+        {
+          "requestBytes": 389,
+          "replyBytes": 451
+        },
+        {
+          "requestBytes": 389,
+          "replyBytes": 461
+        }
+      ]
+    }
+  },
+  "verification": {
+    "exUnit": "594 tests, 0 failures, 1 skipped",
+    "javascript": "ℹ tests 274\nℹ suites 0\nℹ pass 274\nℹ fail 0",
+    "assetBuild": true,
+    "ordinaryReplaySynchronization": "The local ordinary attempt missed the asynchronous signed confirmation during keyboard input. The retry awaited its visibility, then the Cloud environment restarted before the local matrix completed. The separately sealed independent exact unmodified ordinary replay supplies that matrix.",
+    "adverse": "The initial concurrent exact suite hit the inherited OpeningSliceProjection test's 60 second cap while browsers were active. Reran the full exact suite by itself with the original timeout and expectations."
+  }
+}
