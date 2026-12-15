@@ -147,11 +147,64 @@ def facing(row, account, chart, bounds, color):
     )
 
 
+def tenth_plate(witness, world_paths):
+    groups = (
+        ("Seated support and one COB", "#86ead3", "strand",
+         ("ground_to_seat", "table_to_cob")),
+        ("S-E-A-M, Bar and retained NINTH", "#f3c477", "strand",
+         ("working_seam", "transverse_bar", "ninth", "reliable_seam")),
+        ("Needle and prepared receiver", "#ffa98c", "strand",
+         ("needle_shaft", "translated_half", "pocket_receiver", "tail_course")),
+        ("Eye, Light and Pointingable comparisons", "#7bc9ff", "across",
+         ("eye", "light", "point_out", "cob_to_cross_comparison")),
+        ("Historical Cloth, column and material", "#d7b6ff", "across",
+         ("historical_cloth", "historical_cup_connector", "historical_wheel_cap",
+          "historical_material")),
+    )
+    polygons = {"pocket_receiver", "historical_cloth"}
+    panels = []
+    both = [witness["pathsA"], witness["pathsB"]]
+    bounds = [paths[name] for paths in both for _, _, _, names in groups for name in names]
+    for side, paths in zip(("A", "B"), both):
+        lines = []
+        for _, color, css, names in groups:
+            for name in names:
+                path = paths[name]
+                lines.append((path + [path[0]] if name in polygons else path, color, css))
+        diagrams = "".join(picture(f"TENTH · {side} · {view}", lines, bounds, view)
+                           for view in PROJECTIONS)
+        panels.append(f'<article><h3>{side} · This one corresponding COB</h3>'
+                      f'<div class="drawings">{diagrams}</div></article>')
+    plan = witness["plan"]
+    axis = witness["pathsA"]["historical_plan_axis"]
+    plan_geometry = [(path, "#658198", "context") for path in world_paths]
+    plan_geometry += [(plan["corners"], "#f3c477", "strand"), (axis, "#7bc9ff", "across")]
+    plan_panel = picture("World EIGHT floor diagonal and separate historical center ray",
+                         plan_geometry, world_paths + [axis], "Plan X/Z")
+    key = "".join(f'<li style="color:{color}">{label}</li>' for label, color, _, _ in groups)
+    return f'''<section id="tenth" style="--card:#86ead3">
+<h2>TENTH · This one corresponding COB</h2>
+<p>The companion stands alongside all ten primary Cards and their twenty facings. These are two readings
+of source geometry. Solid lines mark held source operands, including prepared comparison geometry.
+Dashed lines keep optical and historical comparisons distinct. The Return identifies the finite joints that still require fitting.</p>
+<ul class="key">{key}</ul>
+<div class="facings">{''.join(panels)}</div>
+<h3>Earlier Groundward plan · World EIGHT</h3>
+<p>The floor diagonal is {plan["extent"]:.9f} source extents. The dashed historical center ray runs
+through Structural THREE and leaves the finite Monitor. These measure the World footprint and the historical optical direction, respectively.</p>
+<div class="plan-panel">{plan_panel}</div>
+<p><a href="tenth.md">TENTH source Return and receiving boundaries</a> ·
+<a href="tenth-witness.json">Addressed A/B operands and offline witness</a></p></section>'''
+
+
 def render(repo):
     filing = source(repo, FILED)
     relation = source(repo, RELATIONS)
     registered = source(repo, VOLUME)
     chart = relation["chart"]
+    witness = json.loads(Path(__file__).with_name("tenth-witness.json").read_text())
+    assert witness["held"] == HELD
+    assert len(witness["cards"]) == 20
     pairs, accounts, residual = read_pairs(filing, relation)
     volume = registered["volume"]["paths"]
     cage = filing["things"]["cage"]["paths"]
@@ -159,13 +212,14 @@ def render(repo):
     overlays = [(path, "#658198", "context") for path in volume + cage]
     overlays += [(a["paths"][0], COLORS[i], "strand") for i, (a, _) in enumerate(pairs)]
     overlays += [(b["across"][0], COLORS[i], "across") for i, (_, b) in enumerate(pairs)]
+    tenth = tenth_plate(witness, registered["computatorium"]["paths"])
     anchors = " ".join(f'<a style="--card:{color}" href="#card-{i}">{name}</a>'
                        for i, (name, color) in enumerate(zip(NAMES, COLORS)))
     drawings = "".join(picture(f"Common registration · {name}", overlays, bounds, name)
                        for name in PROJECTIONS)
     sections = "".join(
         f'<section id="card-{i}" style="--card:{COLORS[i]}"><h2>{NAMES[i]} · {a["register"]}</h2>'
-        '<div class="facings">'
+        '<p><a href="#tenth">Regard TENTH alongside this Card</a></p><div class="facings">'
         + facing(a, accounts[a["id"]], chart, bounds, COLORS[i])
         + facing(b, accounts[b["id"]], chart, bounds, COLORS[i])
         + '</div></section>'
@@ -183,6 +237,7 @@ h1{{font-size:clamp(2rem,5vw,4rem);line-height:1.08;margin:.25rem 0 1rem}}
 h2{{font-size:clamp(1.4rem,3vw,2.25rem);border-bottom:1px solid #364656;padding-bottom:.45rem}}
 h3{{margin:.15rem 0;color:var(--card,#e9edf3)}} p{{max-width:80ch}} .meta,figcaption{{color:var(--muted)}}
 nav{{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.5rem 0}}
+.key{{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding-left:1.25rem}} .plan-panel{{max-width:32rem}}
 nav a{{border:1px solid #405160;padding:.35rem .65rem;border-radius:.35rem;color:var(--card)}}
 section{{margin:3rem 0}} .facings,.drawings{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}}
 article{{min-width:0;background:var(--surface);padding:1rem;border:1px solid #283b4a;border-radius:.6rem}}
@@ -195,7 +250,7 @@ pre{{white-space:pre-wrap;max-height:22rem;overflow:auto}} summary{{cursor:point
 @media(max-width:57rem){{.facings{{grid-template-columns:1fr}}}}
 @media print{{:root{{color-scheme:dark}}body{{print-color-adjust:exact}}section,article{{break-inside:avoid}}}}
 </style></head>
-<body><main><header><p class="meta">Glorious Thirty-Fourth Composementing · CR-017</p>
+<body><main><header><p class="meta">Glorious Thirty-Fourth Composementing · CR-017 and CR-019</p>
 <h1>Ten Motor Cards</h1>
 <p>Twenty reciprocal facings read from held <code>{HELD[:8]}</code>.
 The plates retain source coordinates; each panel has its own scale bar. White arrows mark the filed Bearings.
@@ -204,12 +259,13 @@ A filed Bearing, including THREE’s ALONG THROUGH, grants no Stitching Needle o
 <a href="{BASE_URL}/{FILED}">Filed configurations</a> ·
 <a href="{BASE_URL}/{RELATIONS}">Signed Relationings</a> ·
 <a href="{BASE_URL}/{VOLUME}">CUBICAL source</a></p></header>
-<nav aria-label="Motor Cards">{anchors}</nav>
+<nav aria-label="Motor Cards">{anchors} <a style="--card:#86ead3" href="#tenth">TENTH · alongside</a></nav>
 <section><h2>Common three-dimensional registration</h2>
 <p>Solid paths show native A strands and dashed paths their filed B chart images. Muted lines show
 the CUBICAL source volume and Letter Cage. Coincidence in projection alone carries no fitment.
 Every paired path sample passed the signed A/B inverse; maximum residual {residual:.3g} source units.</p>
 <div class="drawings">{drawings}</div></section>
+{tenth}
 {sections}
 </main></body></html>
 '''
