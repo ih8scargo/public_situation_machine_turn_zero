@@ -1,0 +1,132 @@
+{
+  "entry": {
+    "commit": "58d833eedecea871b9c4ec7786f23f758433a68c",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr064-at-rest-reciprocal.json"
+  },
+  "candidate": "daaea82415f5295285f9f896c26381adecbb3278",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The existing NINTH Consoling Surfacing draws the signed Glass comparison and exact acquired Road through its one Aperture."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Prepared confirmation retains exact purpose and custody. The Cabinet Bearing requires the exact elected File and receiving frame. The earlier Harbor binds the unavailable joined encounter to the exact filed TURN."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Return removes the paired arcs and retires the reciprocal preparation, restores focus and discards a delayed result. Local finite and missing source readings retain their explicit refusal."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "daaea82415f5295285f9f896c26381adecbb3278",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_harbor_conditioning.mjs",
+      "evidence": {
+        "commit": "377c0096da5064fde17cecdc0d397d59ce1a7db6",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr064-at-rest-reciprocal/verification.json"
+      },
+      "account": "Three layouts read the paired arcs in their signed charts, returned exactly and discarded delayed responses. The unappointed Helmet and cancelled Cartridge preparation refused."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "daaea82415f5295285f9f896c26381adecbb3278",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "377c0096da5064fde17cecdc0d397d59ce1a7db6",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr064-at-rest-reciprocal/verification.json"
+      },
+      "account": "All twenty signed Card facings and nine ordinary localities passed across three layouts."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "daaea82415f5295285f9f896c26381adecbb3278",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "377c0096da5064fde17cecdc0d397d59ce1a7db6",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr064-at-rest-reciprocal/verification.json"
+      },
+      "account": "The separate isolated course reconstructed the exact signed TURN 1 receipt after a dropped reply and reload across three layouts. The desktop peer also matched the elected TURN 2."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "daaea82415f5295285f9f896c26381adecbb3278",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_continuing_undertaking.mjs",
+      "evidence": {
+        "commit": "377c0096da5064fde17cecdc0d397d59ce1a7db6",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr064-at-rest-reciprocal/verification.json"
+      },
+      "account": "The authenticated undertaking was recovered with the exact source and Standing after a controlled restart."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "daaea82415f5295285f9f896c26381adecbb3278",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_observationing_harbor.mjs",
+      "evidence": {
+        "commit": "377c0096da5064fde17cecdc0d397d59ce1a7db6",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr064-at-rest-reciprocal/verification.json"
+      },
+      "account": "The legacy Observationing Harbor retained earlier TURN 1 while current TURN 2 furnished its own acquired Road. All three layouts passed exact Return and the filed outer EIGHTH refusal."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
