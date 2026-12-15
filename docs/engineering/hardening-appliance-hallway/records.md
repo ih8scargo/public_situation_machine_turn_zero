@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Eighteenth · [Reference Geometry AT REST Twice · source Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/8ebe81ca4cb9faaf79f83120ad910078f70b4a1a/docs/engineering/hardening-appliance-hallway/bill-eighteenth-reference-geometry/README.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-reference-geometry/return.json)
+
 Bill Eighteenth · [Complementary Engineering · independent full ExUnit settlement](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ed6ef17a197b7c233db68cea4659f803ac59f070/docs/engineering/hardening-appliance-hallway/bill-eighteenth-complementary-engineering/full-suite.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-complementary-full-suite/return.json)
 
 Bill Eighteenth · [Complementary Engineering · exact candidate qualification](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/276130ab43f59700cc8e91b3bc869401d8f7b69a/docs/engineering/hardening-appliance-hallway/bill-eighteenth-complementary-engineering/qualification.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-complementary-qualification/return.json)
