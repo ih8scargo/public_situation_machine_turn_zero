@@ -33,9 +33,19 @@ Each ordinary layout reached twenty signed Card facings and nine native Storyboo
 
 The shared interior ROOMING election boundary is a source-supported condition. The occupied continuation through the lower bore, upper S-E-A-M and mounted R62 remains held.
 
+## Authorized isolated desktop receipt witness
+
+In the separate disposable database and Cabinet, the A-origin Monitor gesture acquired TURN 1 from the `garden-notes` source in `rooming:pretend/01/pocketing/02`. Exact prospective Return kept the prior prepared context. The acquired TURN was visible through reciprocal View B, and Return preserved the same receipt. Replay refused at TURN 1. Reload independently reconstructed the receipt and the same-owner peer received TURN 1.
+
+With the second LOCK in place, delivering the old TURN 1 gesture again refused and retained TURN 1, its receipt and the second LOCK. The next lawful operation acquired TURN 2 and the peer received it. The second Head inherited the first terminal and retained its material predecessor. The carried Eye-to-Tail inverse and A terminal residual both measured (4.440892098500626 	imes 10^{-16}) at the registered [0,0] address. The authorized isolated CR-034 witness establishes computational receipt continuity. The emerging CR-038 issue, reserve, gather and release path has no separately published exact executable at the final Hallway check. Physical settlement also remains open.
+
 ## Inherited economy scope
 
-The 17,424-byte saving remains an independent transport-only witness with WebGL disabled. The independent CR-026 60-second Doorway proxy timeout occurred at mount. Gobbs’s CR-034 concurrent timeout occurred at progression render-change, after mount. Gobbs’s isolated CR-034 test passed in 30.0 seconds at the standard allowance. Keep reconnect, worker restart and database contention as distinct observations. [CR-036][prior] · [Gobbs’s timing evidence][gobbs]
+On exact CR-034 at 1280×920, the independent Eye probe applied eight controlled yaw frames in the native Civic Letter Regard. Four frames changed glyph colour. Eight reading serializations produced five equal packets and three changed packets, with changes in exposure and status. The panel registered 179 mutations, including 168 attribute records whose final value matched the recorded old value and 11 child-list records. No geometry disposal was observed. Exact Return restored the entering pose and TURN zero. The measured enrichment candidate is a guard on unchanged panel writes while retaining frame-driven glyph updates. [Frame call][draw] · [Panel writes][panel] · [Published probe result][eye]
+
+The 17,424-byte saving remains an independent transport-only witness with WebGL disabled. The independent CR-026 60-second Doorway proxy timeout occurred at mount. Gobbs’s CR-034 concurrent timeout occurred at progression render-change, after mount. Gobbs’s isolated CR-034 test passed in 30.0 seconds at the standard allowance. This checkpoint’s exact receipt reload and Eye counters leave the distinct reconnect, worker restart and database contention inquiries open. [CR-036][prior] · [Gobbs’s timing evidence][gobbs]
+
+The interim documentation push preceded the Invariants Return. [Interim hosted result](https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/49601175351)
 
 [appointment]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/867d174401a69ec448637b4f855a9e4a5083d52b/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-039--earline-from-here--independent-human-exercising-and-receipt-continuity
 [prior]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7020b461083cc5ceaafef7b8db78fa815391a42a/docs/architecture/constitutional-invariants/rounds/earline-cr036-storybooking/return.json
@@ -47,3 +57,6 @@ The 17,424-byte saving remains an independent transport-only witness with WebGL 
 [reducer]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19a1b5888a2cf32e3b5c040975c7ede898fe504e/lib/public_situation_machine_turn_zero/workshop/snail_body.ex#L26-L56
 [pin]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19a1b5888a2cf32e3b5c040975c7ede898fe504e/lib/public_situation_machine_turn_zero/architecture/tenth_material/seventeenth_turn.ex#L117-L156
 [browser]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19a1b5888a2cf32e3b5c040975c7ede898fe504e/test/browser/appliance_ready_to_pretend.mjs
+[draw]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19a1b5888a2cf32e3b5c040975c7ede898fe504e/assets/js/at-rest-aperture.js#L806-L823
+[panel]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/19a1b5888a2cf32e3b5c040975c7ede898fe504e/assets/js/at-rest-aperture.js#L2643-L2679
+[eye]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7743577607
