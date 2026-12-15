@@ -455,3 +455,22 @@ All inherited holds continue: Human Furnishing acceptance suspension, occupied p
 **THIS ONE JOB FOR THIS ONE PROCESS.**
 
 **COMMON ONWARD, EARLINE FROM HERE.**
+
+
+## CR-016 — Common Engineering Coming-Aboard executable recovery
+
+- Kind: APPOINTMENTING (continuing procedural Retreading).
+- Authority: Constitutioning Human, December 14, 2026, through Correspondencing MOBS.
+- Recipients: Bill, Earline, Gobbs and their duly appointed successors.
+- Supplements CR-002; does not supersede role remits, existing gates or holds.
+- Exact demonstrated source: [Earline CR-015 provisioning witness](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b2c6162e053c237938b0f164cbc386a2e8850399/docs/architecture/inspectioning/earline-cr015/provisioning.md).
+
+Upon Coming-Aboard, recover the live Appointmenting and exact appointed executable identity. The common GitHub entry ref is [engineering/held-executable](https://github.com/ih8scargo/public_situation_machine_turn_zero/tree/engineering/held-executable). At this issuance it resolves to commit cd260779fb16940173cfbdb7a62874ecf84a407d, tree 0aa8fd3bf851f6705615f39ed9dcb9472e1d1971, adopted Register blob fdd906f1a20ed1e527e398b93149864167841756. Verify against the current Human Appointmenting; do not assume a mutable ref overrides a pinned identity. The common ref is a provisioning entrance, not an operative development or evidence branch. Advance it only under explicit Human-authorized baseline succession.
+
+Use direct provisioning where available or recover the exact ref into a separate clean worktree using authorized Git transport. Preserve existing worktrees and role branches. Verify local HEAD, tree, adopted Register and working-tree standing. Recover the exact historical Git objects addressed by the applicable Invariants Gate; an exact current tree alone is insufficient. Run the applicable committed preflight with affected CIs, dependencies, authority and witness scope. Earline's demonstrated 21 CIs and 138 dependencies are particular to her entry, not universal required counts. Do not edit assurance requirements to make a missing-object failure pass.
+
+Publish the receiving witness in the role's own locality and index it in the Engineering Hallway under existing custody. Distinguish connector read access, actual local checkout, Gate preflight and connected runtime evidence. If provisioning or dependency retrieval fails, report the exact blocker and hold affected executable laboring; continue unrelated lawful source Regarding. Do not substitute another revision, bypass the Gate, or repeatedly retry an unchanged failing path.
+
+Already verified agents need not interrupt laboring or repeat a valid preflight solely for this procedural entry. Retread at the next applicable CR-002 boundary and carry this procedure in succession handoffs. No new role appointment, material TURN, release authority or change to inherited holds. Publication is not receipt.
+
+**THIS ONE JOB FOR THIS ONE PROCESS. COMMON ONWARD.**
