@@ -61,5 +61,39 @@
     "failures": 1,
     "boundary": "LiveViewTest.start_proxy during mount before four-passage assertions",
     "scope": "Disposable test database; ordinary/isolated browser probes shared the Cloud CPU allocation during this run."
+  },
+  "wireTransportControl": {
+    "build": "999abdc156146c8806389234e0cbb805ed81bef3",
+    "full": {
+      "sent": 9640,
+      "received": 134860,
+      "replies": 20
+    },
+    "reference": {
+      "sent": 10054,
+      "received": 117022,
+      "replies": 20
+    },
+    "reconstructedExact": true,
+    "viewport": [
+      1280,
+      900
+    ],
+    "renderer": "WebGL disabled for transport measurement",
+    "combinedSavingsBytes": 17424,
+    "missingReference": {
+      "calls": [
+        "A",
+        "full"
+      ],
+      "exactCurrentRead": true,
+      "returned": true
+    }
+  },
+  "connectedQualificationLimits": {
+    "combined": "Custom cache test used wrong hook first. Later custom scope assertion compared the post-reconnect signed scope with the pre-reconnect scope. Both are witness harness defects.",
+    "held": "Held retry timed out waiting for the held Monitor capture and opened Understage after mouse down. No comprehensive held Return was recorded.",
+    "isolated": "The desktop trial reached the first receipt then timed out waiting for the reloaded document. No successor or independent recovery claim.",
+    "eye": "The attempted prepared Eye motion probe timed out waiting for browser load. Source trace and Gobbs\u2019s reported counts are kept distinct."
   }
 }
