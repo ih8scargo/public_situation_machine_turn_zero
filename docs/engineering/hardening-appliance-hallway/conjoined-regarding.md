@@ -803,3 +803,32 @@ All inherited holds continue: Human Furnishing acceptance suspension, occupied p
 **RECOVER WHAT CONNECTS FROM HERE.**
 
 **COMMON ONWARD, BILL GREEN THE NINETEENTH.**
+
+
+## CR-026 — GOBBS FROM HERE — EXERCISING THROUGH ALONG THE GLORIOUS THIRTY-FOURTH
+
+Complementary Human recommissioning, December 15, 2026. Continue the GLORIOUS THIRTY-FOURTH COMPOSEMENTING, THIS ONE RE-REFERENCINGABLE HELICAL STRUCTURE — THE RECIPROCAL FASHIONING CONDITIONS. Inherit CR-018, CR-020 and CR-022; receive Bill CR-024 (2a89f687608d443d34cdf05a50060c137608f9b6), Earline CR-023 (6e0f64bdf54248f889b2099aab19ec3251d09717 and 9478a13b125b84d005f4880c92d9515e6b9ecb70), and Bill's continuing CR-025 attachment Inspectioning. Recover the latest exact candidate from the live Hallway indices; the common inspected CR-022 executable is 3480968a63073c5edb5446de094645f8283b2868. Continue without awaiting all bodily fitments.
+
+### ONE — Computational economy
+
+Retread Earline's measured CR-023 findings. Qualify chart-scoped references for repeated comparison subobjects (14,510 bytes in the measured twenty-face batch), preserving signed source, election, revision, TURN and exact Return. Measure before and after encoded bytes, read and encode reductions, actual connected payload and rendering work where available. Investigate equal serialization, panel mutations and geometry disposal during Eye motion before changing those paths. Preserve current live OUT-Reading-Menting, guards, peer delivery and authenticated recovery. Do not introduce a parallel renderer or remove necessary readings. Distinguish offline measures from connected and production evidence.
+
+### TWO — Receive the signed operands already standing
+
+Carry Bill's two ordered HALF vectors in A and B, common endpoint, one developed extent and .707106781 chord, filed EIGHT rim and Monitor refusal, finite /12 and /24 trial surfaces and inverses, and /12–/24 and /36–/48 Snail intervals into the ordinary Measuring Diorama. Keep source addresses, chart and measure distinctions visible. Distinguish registered references, prepared comparisons and fitted joints. Receive CR-025 incremental operands as published; do not invent the Bar coupling, mounted receiver, Lily Pad transform, Gallery hinge, fitted Tail, /02 Pointer or Table attachment. The .809222718 scalar comparison is not an appointed body translation.
+
+### THREE — FOUR–SIX–EIGHT live inquiry
+
+THE POCKETING IS THE TUBE. Furnish the existing EIGHT Bow String inquiry as formative live staging for Standing, through FOUR OVER ACROSS, SIX THROUGHBY and EIGHT ROUNDABOUT, with THIS ONE COB and the existing Tunneling. Recover native source relations for upshifting and downshifting for Regarding through the Oscillationing Airiness Gauge, and distinguish the Lanterning Bug Appointmentings of the RE-STEPPING Contraption as a whole from those of the Little ROUNDING Footings. Retain inaugural TWO, voluntary ONE/TWO/THREE and independence of Footing acquisition and light counts in the established Footing scope. Recover the whole-Contraption configuration before assigning any new gesture, threshold or coupling. Furnish scanning Regarding what the Strings are saying the COB is doing, FINDINGING, OUTING-AMONG-WITH and Correspondencing, and live OUT-Reading-Menting of prepared particularizationalizing before confirmationing. Distinguish reliable FROM STANDING and prepared FOR INTERPOLATIONING, actual acquired receipt and prospective terminal. Allow relinquishment and exact AT REST Return without acquisition. Where a fitted operand is absent, disclose it and retain the refusal; no fabricated arc, loaded response, additional Tunneling or automatic retention of motion.
+
+### FOUR — Exercise as the Constitutioning Human
+
+Pretend to be the Constitutioning Human exercising the ordinary Appliance. Regard, elect inquiry, fashion toward Standing, read what is being fashioned, change one's mind and Return through existing ordinary gestures and situated affordmentings. Prefer native controls and accessible equivalents over detached Engineering buttons; do not remove existing affordmentings. Preserve all twenty signed Card facings, TENTH accompaniment, nine native Storybooking localities, elected Thing, HERE/THERE, focus, View, draft, and exact Return. Distinguish NAV STEP, TERM and material TURN. Witness desktop, portrait touch and landscape through one connected course, including refusal and cancellation, one canvas and one COB, no material advancement in formative trials. Preserve explicit OUT-Reading-Menting and deterministic availability without unsolicited motion history.
+
+Publish incremental exact candidate and Return links through Gobbs #35 and the live Hallway index, with reciprocal notices toward Bill #36 and Earline #37. Bill retains Engineering Flag and bodily attachment Inspectioning; Earline independently qualifies Storybooking and economy. All inherited holds continue, including Human Furnishing acceptance suspension, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequences outside existing isolated authorization. No new material writer, reset of material TURN or speculative geometry appointment.
+
+**STANDING READY FOR EXERCISING FROM HERE.**
+
+**THE POCKETING IS THE TUBE.**
+
+**COMMON ONWARD, GOBBS.**
