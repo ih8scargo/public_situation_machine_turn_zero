@@ -200,3 +200,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 - [Seventh Gobs correction · prepared EIGHT and the signed ordinary reference](gobs-seventh-constituted-reference.md) · directed local cage charts, THREE and FOUR, unchanged-Bearing material succession and open mounted qualification.
 
 - [Sounding alongside with Envisionizing-Menting](gobs-sounding-alongside.md) · signed native SEVEN, bounded Table-plane proposals, quiet Undulationing, Lanterning and exact Jacket Return.
+
+[Earline CR-057 · Holding the Earline through the Observationing Harbor](earline-cr057/qualification.md) follows the ordinary and isolated Human course and exact signed Harbor Return. [Baseline Ledger](earline-cr057/baseline-ledger.md) · [Public Field Watch Register](earline-cr057/public-field-watch.md) · [Invariants Return](../constitutional-invariants/rounds/earline-cr057-observationing-harbor/return.json)
