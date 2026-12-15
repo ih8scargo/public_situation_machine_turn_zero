@@ -18,7 +18,8 @@ const tenthDatum = process.env.PSM_CR034 === "1"
 const interpolationing = process.env.PSM_CR030 === "1"
 const exercising = process.env.PSM_CR026 === "1"
 const situated = process.env.PSM_CR018_SURFACINGS === "1"
-const enFurnishing = process.env.PSM_CR047 === "1"
+const porting = process.env.PSM_CR050 === "1"
+const enFurnishing = porting || process.env.PSM_CR047 === "1"
 const conjointReceiving = process.env.PSM_CR044 === "1"
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
@@ -137,14 +138,17 @@ try {
       })
     })
     const errors = [], materialRequests = [], doorRequests = []
-    let privacyFrames, privacyRequests, furnishingWitness
+    let privacyFrames, privacyRequests, furnishingWitness, privacyHeartbeats
     page.on("request", request => {
       if (privacyRequests) privacyRequests.push(request.url() + (request.postData() ?? ""))
     })
     page.on("pageerror", error => errors.push(error.message))
     page.on("websocket", socket => socket.on("framesent", ({payload}) => {
       const frame = JSON.parse(payload.toString())
-      if (privacyFrames) privacyFrames.push(payload.toString())
+      if (privacyFrames) {
+        if (porting && frame[2] === "phoenix" && frame[3] === "heartbeat" && Object.keys(frame[4]).length === 0) privacyHeartbeats++
+        else privacyFrames.push(payload.toString())
+      }
       if (frame[3] === "event" && frame[4].event === "at-rest-native-iii" &&
           frame[4].value.action === "door-sweep") doorRequests.push(frame[4].value)
       if (frame[3] === "event" && frame[4].event === "at-rest-native-iii" &&
@@ -381,28 +385,74 @@ try {
           await docentInput("furnishing-ask")
           await docentInput("furnishing-yes")
           await piece("controls").waitFor()
+          if (porting) {
+            await panel.getByText("Source-backed inquiry", {exact:true}).click()
+            await docentInput("furnishing-inquiry")
+            await piece("status").getByText(/same signed ZERO/).waitFor()
+            await docentInput("furnishing-inquiry-next")
+            await piece("status").getByText(/Bearingings.zeroeth/).waitFor()
+            await docentInput("furnishing-inquiry-next")
+            await piece("status").getByText(/entering camera/).waitFor()
+            await docentInput("furnishing-inquiry-next")
+            await piece("status").getByText(/End of this inquiry/).waitFor()
+            const unauthorized = await send("at-rest-situation-pathway", {source:prior.selected.source, action:"read"})
+            assert.match(unauthorized.refusal, /ROOMING/)
+          }
           privacyFrames = []
           privacyRequests = []
+          privacyHeartbeats = 0
           await piece("zero").fill("330")
           await piece("direction").fill("10")
           await docentInput("furnishing-reference")
           await piece("reference").getByText(/Relative azimuth 40°/).waitFor()
+          if (porting) {
+            await piece("zero").fill("10")
+            await piece("direction").fill("330")
+            await docentInput("furnishing-reference")
+            await piece("reference").getByText(/Relative azimuth -40°/).waitFor()
+            await piece("zero").fill("330")
+            await piece("direction").fill("10")
+            await docentInput("furnishing-reference")
+          }
           await panel.getByText(/FROM WITHIN the Snail House/, {exact:false}).first().click()
           await piece("latitude").fill("12.456789")
           await piece("longitude").fill("-76.123456")
           await docentInput("furnishing-placement")
           await piece("placement").getByText(/12.456789.*-76.123456/).waitFor()
-          await piece("ephemeris").getByText(/ephemeris unavailable/).waitFor()
+          if (porting) {
+            assert.deepEqual(privacyFrames, [])
+            assert.deepEqual(privacyRequests, [])
+            const localOnly = piece("overlay-status")
+            await localOnly.getByText(/local · 1 displayed paths/).waitFor()
+            await piece("observation-time").fill("2025-03-20T12:00")
+            await piece("horizon-alignment").fill("35")
+            await docentInput("furnishing-celestial")
+            await piece("positions").getByText(/Sun.*U\/V bearing.*Moon.*Polaris/).waitFor()
+            assert.ok(privacyRequests.every(url => url === new URL("/assets/js/celestial-engine.js", entrance).href))
+          } else {
+            await piece("ephemeris").getByText(/ephemeris unavailable/).waitFor()
+          }
           await docentInput("furnishing-guide")
           await docentInput("furnishing-wedging")
-          await piece("overlay-status").getByText(/guide \+ wedging.*4 displayed paths/).waitFor()
+          await piece("overlay-status").getByText(porting ? /guide \+ wedging \+ local.*4 displayed paths/ : /guide \+ wedging.*4 displayed paths/).waitFor()
           await docentInput("furnishing-partial")
           await piece("overlay-status").getByText(/Partial.*3 displayed paths/).waitFor()
           await docentInput("furnishing-cartridge")
           await piece("overlay-status").getByText(/its own filed chart.*receiving floor/).waitFor()
+          if (porting) {
+            await piece("subtract").selectOption("cartridge")
+            await docentInput("furnishing-subtract")
+            await piece("overlay-status").getByText(/guide \+ wedging \+ local.*3 displayed paths/).waitFor()
+            assert.deepEqual(await piece("subtract").locator("option").evaluateAll(options => options.map(option => option.value)), ["guide", "wedging", "local"])
+          }
           await piece("subtract").selectOption("wedging")
           await docentInput("furnishing-subtract")
-          await piece("overlay-status").getByText(/guide \+ cartridge.*2 displayed paths/).waitFor()
+          await piece("overlay-status").getByText(porting ? /guide \+ local.*2 displayed paths/ : /guide \+ cartridge.*2 displayed paths/).waitFor()
+          if (porting) {
+            await piece("subtract").selectOption("guide")
+            await docentInput("furnishing-subtract")
+            await piece("overlay-status").getByText(/local · 1 displayed paths/).waitFor()
+          }
           assert.equal(await piece("cards").locator("li").count(),10)
           assert.equal(await piece("cards").locator("li").filter({hasText:"unchanged"}).count(),7)
           await docentInput("furnishing-return")
@@ -414,9 +464,15 @@ try {
           privacyFrames = privacyRequests = null
           await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, prior.view)
           assert.deepEqual(await data(),prior)
-          furnishingWitness = {confirmed:true,declined:true,staleRefused:true,azimuth:40,privateFrames:frameCount,privateRequests:requestCount,
+          if (porting) {
+            assert.ok(await docent("furnishing-ask").evaluate(el => document.activeElement === el))
+            assert.equal(await piece("subtract").locator("option").count(), 0)
+            assert.equal(await piece("positions").textContent(), "")
+            assert.equal(frameCount, 0)
+          }
+          furnishingWitness = {confirmed:true,declined:true,staleRefused:true,azimuth:40,privateFrames:frameCount,privateRequests:requestCount,transportHeartbeats:privacyHeartbeats,reverseAzimuth:porting ? -40 : undefined,
             exactReturn:true,localPlacementCleared:true,affectedCards:3,unchangedCards:7,partialAndSubtracted:true,
-            ephemeris:"unavailable"}
+            ephemeris:porting ? "local UTC worker" : "unavailable", exactFocus:porting, independentCartridgeWithdrawal:porting}
         }
         if (id === "ninth-perch" && !touch) {
           if (await $("two-origins").getAttribute("open") === null) await expose("two-origins")

@@ -224,6 +224,193 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   def rooming_agent_draft(_, _, _, _, _), do: {:error, :unauthorized}
 
+  @pathway_salt "current ROOMING Situation Cartridge"
+  @pathway_age 3600
+
+  @doc "Elect a content-only transfer through the two exact authenticated ROOMINGs."
+  def situation_pathway(entrance, holding, expected, "offer", %{"pupil" => name})
+      when is_binary(name) and byte_size(name) <= 40 do
+    with true <- enabled?(),
+         %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %CoStewardingProfile{owner_id: recipient} when recipient != owner <-
+           Repo.get_by(CoStewardingProfile, [name: String.downcase(String.trim(name))],
+             log: false
+           ) do
+      with_pathway_rows(owner, recipient, fn teacher, pupil ->
+        with %CoStewardingProfile{owner_id: ^owner} <- CoStewardingProfile.active(entrance),
+             {:ok, scope, lane, frame, saved, cards} <- rooming_state(teacher, owner, holding),
+             true <-
+               resource_standing?(
+                 Operation.readback(teacher.standing, teacher.revision),
+                 expected
+               ),
+             {:ok, draft} <- pathway_draft(saved, cards),
+             {:ok, _, _, pupil_frame, _, _} <- current_pathway_room(pupil, recipient) do
+          grant = %{
+            "teacher" => owner,
+            "recipient" => recipient,
+            "frame" => frame["identity"],
+            "recipientFrame" => pupil_frame["identity"],
+            "draft" => draft["id"],
+            "nonce" => Base.url_encode64(:crypto.strong_rand_bytes(24), padding: false)
+          }
+
+          next =
+            Map.update(
+              saved,
+              "pathwayOffers",
+              %{recipient => grant},
+              &Map.put(&1, recipient, grant)
+            )
+
+          store_pathway_room(teacher, scope, lane, frame, next)
+          {:ok, %{invitation: Phoenix.Token.encrypt(pathway_endpoint(), @pathway_salt, grant)}}
+        end
+      end)
+    else
+      _ -> {:error, :unauthorized_pathway}
+    end
+  end
+
+  def situation_pathway(entrance, holding, expected, action, %{"invitation" => token})
+      when action in ["receive", "revoke"] and is_binary(token) and byte_size(token) <= 2048 do
+    with true <- enabled?(),
+         %CoStewardingProfile{owner_id: caller} <- CoStewardingProfile.active(entrance),
+         {:ok, %{"teacher" => teacher, "recipient" => pupil} = grant} <-
+           Phoenix.Token.decrypt(pathway_endpoint(), @pathway_salt, token, max_age: @pathway_age),
+         true <- caller == grant[if(action == "receive", do: "recipient", else: "teacher")] do
+      with_pathway_rows(teacher, pupil, fn origin, receiver ->
+        with %CoStewardingProfile{owner_id: ^caller} <- CoStewardingProfile.active(entrance),
+             {:ok, scope, lane, frame, saved, cards} <- current_pathway_room(origin, teacher),
+             true <- frame["identity"] == grant["frame"],
+             ^grant <- get_in(saved, ["pathwayOffers", pupil]) do
+          act_on_pathway(
+            action,
+            grant,
+            holding,
+            expected,
+            {origin, scope, lane, frame, saved, cards},
+            receiver
+          )
+        end
+      end)
+    else
+      _ -> {:error, :unauthorized_pathway}
+    end
+  end
+
+  def situation_pathway(entrance, holding, expected, "read", _) do
+    with true <- enabled?(),
+         %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %Standing{} = row <- Repo.get(Standing, owner, log: false),
+         {:ok, _, _, _, saved, _} <- rooming_state(row, owner, holding),
+         true <- resource_standing?(Operation.readback(row.standing, row.revision), expected) do
+      {:ok,
+       %{
+         receipts:
+           saved |> Map.get("pathwayReceipts", %{}) |> Map.values() |> Enum.sort_by(& &1["id"])
+       }}
+    else
+      _ -> {:error, :unauthorized_pathway}
+    end
+  end
+
+  def situation_pathway(_, _, _, _, _), do: {:error, :unauthorized_pathway}
+
+  defp act_on_pathway(
+         "revoke",
+         grant,
+         holding,
+         expected,
+         {origin, scope, lane, frame, saved, _},
+         _
+       ) do
+    if holding == frame["holding"] and
+         resource_standing?(Operation.readback(origin.standing, origin.revision), expected) do
+      store_pathway_room(origin, scope, lane, frame, delete_pathway_offer(saved, grant))
+      {:ok, %{revoked: true}}
+    end
+  end
+
+  defp act_on_pathway(
+         "receive",
+         grant,
+         holding,
+         expected,
+         {origin, scope, lane, frame, saved, cards},
+         receiver
+       ) do
+    with {:ok, draft} <- pathway_draft(saved, cards),
+         true <- draft["id"] == grant["draft"],
+         {:ok, receiver_scope, receiver_lane, receiver_frame, receiver_saved, _} <-
+           rooming_state(receiver, grant["recipient"], holding),
+         true <- receiver_frame["identity"] == grant["recipientFrame"],
+         true <-
+           resource_standing?(Operation.readback(receiver.standing, receiver.revision), expected) do
+      receipt =
+        draft
+        |> Map.take(~w(id text digest source))
+        |> Map.put("file", Map.take(draft["authored"]["descriptor"], ~w(id source revision)))
+        |> Map.put("from", frame["identity"])
+        |> Map.put("toward", receiver_frame["identity"])
+
+      next =
+        Map.update(
+          receiver_saved,
+          "pathwayReceipts",
+          %{receipt["id"] => receipt},
+          &Map.put(&1, receipt["id"], receipt)
+        )
+
+      store_pathway_room(receiver, receiver_scope, receiver_lane, receiver_frame, next)
+      store_pathway_room(origin, scope, lane, frame, delete_pathway_offer(saved, grant))
+      {:ok, %{received: receipt}}
+    end
+  end
+
+  defp pathway_draft(saved, cards) do
+    case saved["two"] do
+      %{"authored" => %{"kind" => "groundward-file", "descriptor" => %{}}, "binding" => binding} =
+          draft ->
+        if binding == RoomingFashion.draft_binding(cards),
+          do: {:ok, draft},
+          else: {:error, :stale}
+
+      _ ->
+        {:error, :resource}
+    end
+  end
+
+  defp current_pathway_room(row, owner) do
+    holding = get_in(row.standing, ["lanes", row.standing["scope"], "folder", "id"])
+    rooming_state(row, owner, holding)
+  end
+
+  defp store_pathway_room(row, scope, lane, frame, saved) do
+    roomings = Map.put(lane["roomingFashion"] || %{}, frame["identity"], saved)
+    standing = put_in(row.standing, ["lanes", scope, "roomingFashion"], roomings)
+    save(row, row.id, standing, row.revision, DateTime.utc_now())
+  end
+
+  defp delete_pathway_offer(saved, grant),
+    do: update_in(saved, ["pathwayOffers"], &Map.delete(&1, grant["recipient"]))
+
+  defp with_pathway_rows(teacher, pupil, change) do
+    Repo.transaction(fn ->
+      rows = [teacher, pupil] |> Enum.sort() |> Map.new(&{&1, locked(&1)})
+
+      with %Standing{} = origin <- rows[teacher],
+           %Standing{} = receiver <- rows[pupil],
+           {:ok, result} <- change.(origin, receiver) do
+        result
+      else
+        _ -> Repo.rollback(:unauthorized_pathway)
+      end
+    end)
+  end
+
+  defp pathway_endpoint, do: PublicSituationMachineTurnZeroWeb.Endpoint
+
   defp rooming_agent_change(custodian, holding, frame_id, change) do
     with {:ok, owner} <- Ecto.UUID.cast(custodian) do
       result =

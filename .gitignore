@@ -35,6 +35,7 @@ public_situation_machine_turn_zero-*.tar
 npm-debug.log
 /assets/node_modules/
 /assets/manifold-service/node_modules/
+/assets/celestial-service/node_modules/
 
 # Local worktrees and environment settings
 /.worktrees/

@@ -179,7 +179,8 @@
             </div>
             <div data-en-controls hidden>
               <h3>EN-FURNISHING-MENTING</h3>
-              <p data-en-folder></p><p data-en-groundward></p>
+              <p data-en-folder></p><ul data-en-offices></ul><p data-en-groundward></p><p data-en-terrestrial-computer>
+              </p>
               <button type="button" data-docent="furnishing-file">Open the existing Groundward File office</button>
               <fieldset>
                 <legend>GUIDE MERIDIAN · private RE-Referencing through U</legend>
@@ -215,6 +216,12 @@
                 <button type="button" data-docent="furnishing-placement">Regard this private placement</button>
                 <p data-en-placement role="status"></p>
                 <p data-en-ephemeris></p>
+                <label>Observation minute in UTC
+                <input data-en-observation-time type="datetime-local" /></label>
+                <label>Native +X bearing on the horizon (optional)
+                <input data-en-horizon-alignment type="number" min="0" max="360" step="any" /></label>
+                <button type="button" data-docent="furnishing-celestial">Calculate private celestial Regarding</button>
+                <p data-en-positions role="status"></p>
               </details>
               <fieldset>
                 <legend>Projectioning Overlay Bank</legend>
@@ -222,11 +229,8 @@
                 <button type="button" data-docent="furnishing-wedging">Add WEDGING</button>
                 <button type="button" data-docent="furnishing-cartridge">Regard the Situation Cartridge in its filed chart</button>
                 <button type="button" data-docent="furnishing-partial">Toggle partial Regarding</button>
-                <label>Overlay to withdraw
-                <select data-en-subtract><option value="guide">Guide Meridian</option><option value="wedging">
-                  WEDGING
-                </option></select></label>
-                <button type="button" data-docent="furnishing-subtract">Withdraw selected overlay</button>
+                <label>Overlay to withdraw <select data-en-subtract></select></label>
+                <button type="button" data-docent="furnishing-subtract" data-en-withdraw disabled>Withdraw selected overlay</button>
                 <p data-en-overlay-status role="status"></p>
               </fieldset>
               <details>
@@ -235,6 +239,27 @@
               <details>
                 <summary>Particular Furnishings</summary><p data-en-resources></p><p data-en-cartridge>
                 </p>
+              </details>
+              <details>
+                <summary>Source-backed inquiry</summary>
+                <label>Question <select data-en-question></select></label>
+                <button type="button" data-docent="furnishing-inquiry">Read elected question</button>
+                <button type="button" data-docent="furnishing-inquiry-next">Continue to the next source</button>
+              </details>
+              <details>
+                <summary>Situation Cartridge · authorized Pathway</summary>
+                <label>Receiving profile <input data-en-pupil autocomplete="off" maxlength="40" /></label>
+                <label>Private invitation <textarea
+                  data-en-invitation
+                  autocomplete="off"
+                  spellcheck="false"
+                  maxlength="2048"
+                ></textarea></label>
+                <button type="button" data-docent="furnishing-pathway-offer">Offer current ROOMING String</button>
+                <button type="button" data-docent="furnishing-pathway-receive">Receive in my current ROOMING</button>
+                <button type="button" data-docent="furnishing-pathway-revoke">Withdraw my invitation</button>
+                <button type="button" data-docent="furnishing-pathway-read">Read received Pathways</button>
+                <p data-en-received role="status"></p>
               </details>
               <button type="button" data-docent="furnishing-return">Return from EN-Furnishing</button>
             </div>

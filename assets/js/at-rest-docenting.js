@@ -53,13 +53,21 @@ export class AtRestDocenting {
     const control = event => event.target.closest("button[data-docent]:not(:disabled)")
     // Return can hide a pressed control before Chromium dispatches its touch click.
     appliance.listen(appliance.root, "pointerdown", () => { this.furnishingTouch = null }, {capture: true})
-    appliance.listen(appliance.root, "click", event => {
+    const compatibilityTouch = event => {
       const touch = this.furnishingTouch
-      if (!touch || event.detail === 0 || !(event.pointerType === "touch" || event.sourceCapabilities?.firesTouchEvents)
-          || Math.hypot(event.clientX - touch.x, event.clientY - touch.y) > 10) return
+      return touch && event.detail !== 0 && (event.pointerType === "touch" || event.sourceCapabilities?.firesTouchEvents)
+        && Math.hypot(event.clientX - touch.x, event.clientY - touch.y) <= 10
+    }
+    appliance.listen(appliance.root, "mousedown", event => {
+      if (compatibilityTouch(event)) event.preventDefault()
+    }, {capture: true})
+    appliance.listen(appliance.root, "click", event => {
+      if (!compatibilityTouch(event)) return
+      const {focus} = this.furnishingTouch
       this.furnishingTouch = null
       event.preventDefault()
       event.stopImmediatePropagation()
+      focus?.focus({preventScroll: true})
     }, {capture: true})
     appliance.listen(panel, "pointerdown", event => {
       this.touchHandled = null
@@ -81,6 +89,7 @@ export class AtRestDocenting {
       event.preventDefault()
       button.focus({preventScroll: true})
       this.operate(button.dataset.docent, button)
+      if (this.furnishingTouch) this.furnishingTouch.focus = document.activeElement
     })
     appliance.listen(panel, "click", event => {
       const button = control(event)
@@ -347,6 +356,7 @@ export class AtRestDocenting {
         const regards = cloth.receiving
         const gauge = receiving.gauge
         const five = receiving.five_comparison
+        const fitment = receiving.historical_fitment
         const out = gauge?.intermediate_contacts?.hands[0]
         text.textContent = [
           reading.prepared_locality && `Prepared Lanterning locality · Cross ${coordinate(reading.prepared_locality.crossing)} · separate Eye and Light passages.`,
@@ -358,6 +368,8 @@ export class AtRestDocenting {
           `Valve → Collar → Sail Cloth · ${cloth.disposition} · four source purchases${regards ? " at " + regards.sailclothSource : ""}. Supported Cup receives only with the signed Cloth, opened Horn and receiver.`,
           `${twist.own_ship} · ${twist.degrees}° appointed · ${twist.reciprocal} · ${twist.direction}.`,
           `Horn through the Steering Column · ${column.source} · mount YELLOW.`,
+          `${fitment.comparison} · ${fitment.stock.join(" × ")}. Lower THREE occupied ${fitment.lower_three_occupied.toFixed(2)}. ` +
+            `Table clearance +${fitment.table_margin.toFixed(9)} · Horn interference ${(-fitment.horn_margin).toFixed(9)}. ${fitment.source}`,
           twist.receiving_axis && `Prepared recipient comparison · Tail axis ${coordinate(twist.receiving_axis.a.direction)} · intermediate hands retain their separate directions.`,
           tail && `TURN ${continuity.terminal.turn} Tail ${coordinate(tail.terminal)} → TURN ${continuity.head.turn} FROM ${coordinate(tail.head)}.`,
           receiver && `Preceding Eye · finite successor receiver UV ${coordinate(receiver.uv)}.`,
@@ -570,7 +582,7 @@ export class AtRestDocenting {
     const app = this.appliance
     const stop = localities[this.index]
     const {selected, restep, standing, native_iii: native} = app.context ?? {}
-    this.furnishing.sync(selected)
+    this.furnishing.sync(app.context)
     if (selected?.id?.startsWith("ROOMING/")) this.roomingDoor = selected.id
     this.roomingDoor ??= native?.receipt?.door
     if (selected?.id !== "lanterning-passages") this.element("sounding-readiness").textContent = ""
