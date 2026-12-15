@@ -4,7 +4,7 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 ## Earline · CR-023 independent Inspectioning
 
-[CR-023 independent Inspectioning](../../architecture/inspectioning/earline-cr023/inspectioning.md) carries the recomputed sampled Rail length and comparison scope toward Bill.
+[CR-023 independent Inspectioning](../../architecture/inspectioning/earline-cr023/inspectioning.md) records independent CR-018 recovery and ordering, CR-020 responsive Storybooking and prepared comparisons, matched economy, and the sampled Rail comparison toward Bill. [Evidence](../../architecture/inspectioning/earline-cr023/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-cr023-independent/return.json).
 
 [CR-023 exact recovery and first finding](../../architecture/inspectioning/earline-cr023/intake.md) pins both candidates, their actual ancestry, the committed Invariants declaration and the open connected witnesses. [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
 
