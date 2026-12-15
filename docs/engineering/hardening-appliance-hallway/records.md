@@ -5,7 +5,7 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 ## Earline · CR-023 Measuring Diorama
 
-[Independent CR-022 receiving witness](../../architecture/inspectioning/earline-cr023/measuring.md) records the exact candidate and matched Card read/encoding economy. [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
+[Independent CR-022 receiving witness](../../architecture/inspectioning/earline-cr023/measuring.md) records the exact candidate, matched Card economy and connected twenty-facing to nine-locality held witness. [Evidence](../../architecture/inspectioning/earline-cr023/measuring-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-cr023-measuring/return.json). [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
 
 ## Authority and Fitment at entry
 
