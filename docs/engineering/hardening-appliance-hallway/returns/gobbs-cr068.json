@@ -1,0 +1,94 @@
+{
+  "entry": {
+    "commit": "777fba70a505a6b5d13da3369dae74ba1dd78319",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr068.json"
+  },
+  "candidate": "88b6349646e0bb8febb20ba8ad1998407ecfe857",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "NINTH uses the existing one Aperture and local solid adapter."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Prepared elections remain private to the current scope. Independent common placement stays held."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Cancellation clears the local reading and retires the one-use preparation."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "88b6349646e0bb8febb20ba8ad1998407ecfe857",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_harbor_conditioning.mjs",
+      "evidence": {
+        "commit": "3eb3a379ed495c1949b5d232f21ed1273f00ad19",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr068/README.md"
+      },
+      "account": "Three layouts exercised measurement and refusal, delayed cancellation, exact Plating, private Hailing and Return."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "88b6349646e0bb8febb20ba8ad1998407ecfe857",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "3eb3a379ed495c1949b5d232f21ed1273f00ad19",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr068/README.md"
+      },
+      "account": "Ordinary three-layout Card and locality witnesses passed. Isolated peer and lost reply passed separately."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "88b6349646e0bb8febb20ba8ad1998407ecfe857",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_observationing_harbor.mjs",
+      "evidence": {
+        "commit": "3eb3a379ed495c1949b5d232f21ed1273f00ad19",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr068/README.md"
+      },
+      "account": "Retained TURN 1 with current TURN 2 and held outer encounter."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
