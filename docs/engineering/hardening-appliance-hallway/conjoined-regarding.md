@@ -1251,3 +1251,18 @@ Cross-read [Gobbs CR-042](https://github.com/ih8scargo/public_situation_machine_
 
 ### Immediate Human morphology correction — December 15
 PITTONING (P-I-T-T-O-N-I-N-G) is canonical. PITTENING is a known Deformationing. This correction supersedes the affected wording in the original CR-042 and CR-043 pinned issuances; Gobbs, Bill and Earline must RE-TREAD affected prose, labels and proposed build identifiers before consumption. Preserve existing source identifiers as historical evidence; no blind code rename or geometric change. All other authority and holds unchanged.
+
+
+## CR-043-A — BILL GREEN THE NINETEENTH AND GOBBS — STEWARDLY CO-OCCUPANCYING SHIP
+
+December 15, 2026. Addendum toward Human issuance; conjoint reading by Gobbs and Earline.
+
+Human recovery: appoint into Standing THIS ONE Stewardly CO-OCCUPANCYING Ship, standing FOR THIS ONE Constitutioning Human FROM HERE: the AT REST geometry, reference geometry, together with the ENABLING-MENTING standing toward particularizationalizing FROM HERE. Recover existing native producers and custody before proposing new structure. The enclosing readiness does not prescribe the particular material Deformationing or particularizationalize on the Human's behalf.
+
+Inherit [Bill's second recovery](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7744270298): finite FOUR contact in reverse, same-ray Glass miss X 5.413053190864, historical SEVENTH candidate at 1.25 of finite S-E-A-M interval. Preserve these adverse and positive witnesses. The Purchasing Point read THROUGHBY SEVEN need not itself lie on the finite S-E-A-M; investigate the directed Projectioning FROM that candidate in Relationing with the distinct Purchasing Point AT FIVE, TOWARD HERE, through the actual finite receiving office. Do not force material or point onto S-E-A-M, conflate reversing material order with reciprocal Projectioning, or appoint a transform merely to pass a test. Exact candidate applicability and signed receiving geometry remain to be qualified.
+
+Recover the existing Phoenix profile/scope, Holding, receipt, Return, AT REST and reference geometry offices as possible native custody for THIS ONE Stewardly CO-OCCUPANCYING Ship. Distinguish constituted reference Standing, particular acquired Fashioning, and device-local interfacing. Desktop-to-mobile recovery should retain the same Human's two purchasing references, material identity, predecessor, Instringingmentings, CUBICAL Letter Caging and Chaining budget without a new TURN or duplicated ledger. The precise persistence implementation and relation of the Ship to the encompassing PINNING remain Engineering questions, not newly appointed geometry.
+
+Gobbs: cross-read within CR-042; consume qualified existing operands incrementally, do not construct a competing enclosing apparatus. Bill: furnish source-addressed Fitmentings and actual missing operands toward #35 and #37. Earline: independently distinguish same-Human Standing recovery from independent layout exercises. Preserve PITTONING morphology, all existing signed custody, lawful refusals and inherited holds. No expansion of consequential authority. Continuing Bearinging Archway stands E-MERGING-MENTING; furnish readiness, not a prescribed object.
+
+COMMON ONWARD.
