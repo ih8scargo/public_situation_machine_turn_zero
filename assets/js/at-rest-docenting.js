@@ -369,7 +369,7 @@ export class AtRestDocenting {
           `${twist.own_ship} · ${twist.degrees}° appointed · ${twist.reciprocal} · ${twist.direction}.`,
           `Horn through the Steering Column · ${column.source} · mount YELLOW.`,
           `${fitment.comparison} · ${fitment.stock.join(" × ")}. Lower THREE occupied ${fitment.lower_three_occupied.toFixed(2)}. ` +
-            `Table clearance +${fitment.table_margin.toFixed(9)} · Horn interference ${(-fitment.horn_margin).toFixed(9)}. ${fitment.source}`,
+            `32-sided Table clearance +${fitment.table_margin.toFixed(9)} · Horn interference ${(-fitment.horn_margin).toFixed(9)}. ${fitment.source}`,
           twist.receiving_axis && `Prepared recipient comparison · Tail axis ${coordinate(twist.receiving_axis.a.direction)} · intermediate hands retain their separate directions.`,
           tail && `TURN ${continuity.terminal.turn} Tail ${coordinate(tail.terminal)} → TURN ${continuity.head.turn} FROM ${coordinate(tail.head)}.`,
           receiver && `Preceding Eye · finite successor receiver UV ${coordinate(receiver.uv)}.`,

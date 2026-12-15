@@ -44,6 +44,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadinessTest do
     assert reading.centered_receiver.gauge == nil
     assert reading.centered_receiver.five.a != reading.centered_receiver.seventh.a
     assert reading.centered_receiver.mounting == nil
+    fitment = reading.centered_receiver.historical_fitment
+    assert_in_delta fitment.table_margin, 0.257631487, 1.0e-9
+    assert_in_delta fitment.lower_three_occupied, 0.20, 1.0e-9
+    assert_in_delta fitment.horn_margin, -0.020827625303, 1.0e-12
     assert reading.centered_receiver.five_comparison.directed_projection == nil
     refute reading.twist.applied
     assert reading.twist.supported_cup == nil
