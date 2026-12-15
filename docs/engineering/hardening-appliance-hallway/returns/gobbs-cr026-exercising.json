@@ -1,0 +1,56 @@
+{
+  "entry": {
+    "commit": "f89e163cb15d8987bf0c7f85697cd6dabadbed55",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr026-exercising.json"
+  },
+  "candidate": "999abdc156146c8806389234e0cbb805ed81bef3",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "One native Aperture with named locality and available action."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Signed selection and exact source and held readiness."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Signed refusal and exact pose, focus and standing Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "999abdc156146c8806389234e0cbb805ed81bef3",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_encompassing_cards.mjs",
+      "evidence": {
+        "commit": "40c7f2181b4bc251a7db476c913fcf050eb9b206",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr026-exercising/verification.json"
+      },
+      "account": "Desktop, portrait and landscape completed twenty native facings and nine signed Storybooking localities through the ordinary Machine. Prepared Bow, Gauge, Footings, String and Bellows trials retained lawful refusal and exact TURN-zero Return."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
