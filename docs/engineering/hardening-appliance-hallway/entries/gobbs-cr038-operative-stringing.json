@@ -1,0 +1,60 @@
+{
+  "office": "Thread the existing Stringing and Chaining custody through the guarded native receipt and carry Bill’s qualified FIFTH operands.",
+  "authority": {
+    "commit": "9b04a2526be8ab4b415d34382a04d8a05505266f",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "antecedent": "9335001f25d9d726a9764ad53bb47c0a9ea047ea",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/head_tail_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "One native Aperture with named locality and available action.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/head_tail_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Signed selection and exact source and held readiness.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/head_tail_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "assets/js/at-rest-rooming-fashion.js"
+      ],
+      "affordmenting": "Signed refusal and exact pose, focus and standing Return.",
+      "plan": "carry"
+    }
+  ]
+}
