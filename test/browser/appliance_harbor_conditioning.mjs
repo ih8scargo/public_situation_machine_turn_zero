@@ -169,10 +169,14 @@ try {
     await pupil.part("received").getByText(fixture.text,{exact:false}).waitFor()
     await pupil.button(pupil.control("harbor-hailing"))
     assert.equal(await pupil.inspect("regard","invitation",next,/Recover the authenticated ROOMING/),null)
+    await pupil.button(pupil.control("harbor-return"))
+    assert.equal(await pupil.conditioning.getAttribute("open"),null)
+    assert.equal(await pupil.read("invitation").inputValue(),"")
+    assert.ok(await pupil.harbor.locator(":scope > summary").evaluate(el => el === document.activeElement))
     assert.deepEqual(errors,[])
     await writeFile(process.env.PSM_EVIDENCE,JSON.stringify({build, evidence, source:prepared.source,
       term:prepared.term, foreignRefused:true, withdrawRefused:true, replayRefused:true,
-      optionalRegardPreservedStanding:true, separatelyElectedReceive:true},null,2)+"\n")
+      optionalRegardPreservedStanding:true, separatelyElectedReceive:true, harborReturnClearsHailing:true},null,2)+"\n")
   } finally {
     await teacher.context.close()
     await pupil.context.close()

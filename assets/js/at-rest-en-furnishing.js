@@ -179,6 +179,10 @@ export class AtRestEnFurnishing {
   }
 
   clearHarbor() {
+    if (this.conditioningEntry) {
+      this.clearConditioning(true)
+      this.element("conditioning").open = false
+    }
     this.harborRequest = null
     this.removeHarborDrawing()
     this.element("harbor-source").replaceChildren()
