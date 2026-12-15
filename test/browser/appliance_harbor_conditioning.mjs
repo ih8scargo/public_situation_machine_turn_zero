@@ -26,7 +26,9 @@ async function approach(profile, [width,height,input]) {
   }
 
   assert.equal((await page.goto(entrance)).status(),200)
-  await open(page.locator("#steward-profile"))
+  const profilePanel = page.locator(".phx-connected #steward-profile")
+  await profilePanel.waitFor()
+  await open(profilePanel)
   const form = page.locator("#steward-credentials")
   await form.locator("#profile_name").fill(profile)
   await form.locator("#profile_password").fill("synthetic-private-passphrase")
