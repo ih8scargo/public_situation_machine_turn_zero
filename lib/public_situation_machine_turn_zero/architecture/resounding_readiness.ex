@@ -1,0 +1,144 @@
+defmodule PublicSituationMachineTurnZero.Architecture.ResoundingReadiness do
+  @moduledoc "Read-only issued and receiving references for the current Human Fashioning."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
+    ClaspedSections,
+    CollarRegistration,
+    Computatorium,
+    FurnishingSurface,
+    ProjectioningLaw,
+    ProjectioningManifold,
+    TerminalBearinging,
+    TheatreStanding,
+    TraversalingPurchase,
+    TwoZeroLocalities
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+
+  @workshop "686e3f6207386ecbf9008106e1edee3f9e0aa760 · Weaving, PINNING and RE-SOUNDING"
+  @receiving "6167f51d339917d943bf7f4957f1006118cec5b9 · SECOND XT Correspondencing"
+
+  def bar(pivot) do
+    law = ProjectioningLaw.read(%{opened_yt_toward_yt: nil})
+    catalogue = law.catalogue
+    letters = catalogue.letters
+
+    %{
+      pivot: pivot,
+      source: catalogue.source,
+      middle: Enum.at(letters, div(length(letters), 2)),
+      extents: law.extent_correspondence,
+      opening: Map.take(law.opening, [:address, :registered_boundary, :signed_open_faces]),
+      mounting: nil
+    }
+  end
+
+  def read(cards) do
+    current = TheatreStanding.current_turn(cards)
+    turns = get_in(cards, ["traversaling_purchase", "turns"]) || []
+    medium = TraversalingPurchase.medium()
+    valve = ClaspedSections.valve()
+
+    retained = CollarRegistration.acquired(turns, current, "A")
+
+    collar = retained || prospective_collar(cards)
+
+    cup = collar && collar["cupToCollar"]
+    receipt = current && current["reciprocalSuccession"]
+    eye = receipt && receipt["priorEyeToTail"]
+    carried = TerminalBearinging.read(cards)
+    glass = TwoZeroLocalities.filed_glass(eye)
+    [left, right] = Computatorium.reference().bar
+    middle = Enum.zip_with(left, right, &((&1 + &2) / 2))
+
+    %{
+      source: @workshop,
+      bar: bar(middle),
+      continuity: continuity(carried, eye, glass),
+      cloth: %{
+        disposition: cloth_disposition(retained, collar),
+        valve: valve.flap.outline,
+        native_through: get_in(collar || %{}, ["valve", "nativeThrough"]),
+        seat_pan_margin: valve.native_margin,
+        receiving: cup,
+        pinning: get_in(collar || %{}, ["pinning"]),
+        sacral: medium["sacral"],
+        groundward: medium["groundward"],
+        fitted_support: nil
+      },
+      steering_column: ProjectioningLaw.steering_column("A"),
+      twist: %{
+        degrees: 180,
+        own_ship: "Furnish UP OVER the Observationing Harbor · XT TO XT Regarding",
+        reciprocal: "Read the elected approaching presentation · YT TOWARD YT TOWARD HERE",
+        direction: "XT TOWARD YT FROM LEFT TO RIGHT",
+        recipient_source: @receiving,
+        receiving_axis: carried && axis(carried),
+        midpoint_comparisons: carried && orientations(carried),
+        applied: false,
+        signed_intermediate_handoff: nil,
+        supported_cup: nil
+      },
+      pending_unbuttoning: "Retain the separate existing Buttoning office"
+    }
+  end
+
+  defp cloth_disposition(nil, nil), do: "filed source comparison"
+  defp cloth_disposition(nil, _), do: "prepared comparison"
+  defp cloth_disposition(_, _), do: "retained signed comparison"
+
+  defp prospective_collar(%{"views" => %{"A" => %{}}} = cards) do
+    CollarRegistration.prospective(
+      FurnishingSurface.ordinary_proposal(cards),
+      %{"nativePin" => Computatorium.reference().ground, "collar" => nil},
+      "A"
+    )
+  end
+
+  defp prospective_collar(_), do: nil
+
+  defp axis(transfer) do
+    native = ProjectioningManifold.bearing_axis()
+
+    %{
+      a: %{origin: transfer.charts["A"].head, direction: native},
+      b: %{
+        origin: transfer.charts["B"].head,
+        direction:
+          sub(CardRelationings.point(native, "B"), CardRelationings.point([0, 0, 0], "B"))
+      }
+    }
+  end
+
+  defp orientations(transfer) do
+    axes = axis(transfer)
+
+    for {chart, selected} <- [{"A", axes.a}, {"B", axes.b}], into: %{} do
+      [u | _] = transfer.charts[chart].head_basis
+
+      {chart,
+       %{
+         original: u,
+         positive_midpoint: RoomRibbon.rotate(u, selected.direction, :math.pi() / 2),
+         negative_midpoint: RoomRibbon.rotate(u, selected.direction, -:math.pi() / 2),
+         inverse_residual:
+           u
+           |> RoomRibbon.rotate(selected.direction, :math.pi())
+           |> RoomRibbon.rotate(selected.direction, -:math.pi())
+           |> sub(u)
+           |> norm()
+       }}
+    end
+  end
+
+  defp continuity(nil, _eye, _glass), do: nil
+
+  defp continuity(transfer, eye, glass) do
+    Map.take(transfer, [:terminal, :head, :terminal_address, :head_address, :road, :charts])
+    |> Map.merge(%{eye: eye, glass: glass})
+  end
+end

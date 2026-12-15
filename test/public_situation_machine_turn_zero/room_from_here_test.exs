@@ -17,6 +17,24 @@ defmodule PublicSituationMachineTurnZero.RoomFromHereTest do
     {:ok, s: s, m: R.model(s)}
   end
 
+  test "retained base keeps Doorway presentation exact and follows signed base inputs", %{s: s} do
+    base = R.retained_base(s, nil)
+    {:ok, traced} = R.change(s, s.revision, {:doorway, :trace})
+
+    assert R.retained_base(traced, base) == base
+    assert R.model(traced, base) == R.model(traced)
+
+    for changed <- [
+          %{s | door: 0.5},
+          %{s | pins: [1]},
+          %{s | travel: 0.2},
+          %{s | projection?: true}
+        ] do
+      assert R.retained_base(changed, base) != base
+      assert R.model(changed, base) == R.model(changed)
+    end
+  end
+
   test "eight sectors partition the inherited circle without changing radius, ROOM or source material",
        %{s: s, m: m} do
     old = RoomToyBox.model(s)

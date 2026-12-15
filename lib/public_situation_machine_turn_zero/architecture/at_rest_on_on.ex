@@ -17,6 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
     InauguralComingAboard,
     NinthPerch,
     ProjectioningManifold,
+    ResoundingReadiness,
     ResponsiveApproach,
     RibbonSection,
     SensoryRegarding,
@@ -46,7 +47,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
         id: bar.id,
         source: bar.source,
         endpoints: [left, right],
-        center: midpoint(left, right)
+        center: midpoint(left, right),
+        what_for: ResoundingReadiness.bar(midpoint(left, right))
       },
       from_here: NinthPerch.read().groundward.here["center"],
       crossing: %{source: crossing.source, corners: corners},

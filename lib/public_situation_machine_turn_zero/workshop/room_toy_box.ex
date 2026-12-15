@@ -117,8 +117,10 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomToyBox do
           Enum.at(point, i) <= Enum.at(@maximum, i) + 1.0e-8
       end)
 
-  def model(s) do
-    old = C.model(%{C.new() | door: s.door})
+  def geometry_inputs(state), do: Map.take(state, [:door, :pins, :travel, :projection?])
+
+  def model(%{door: door, pins: pins, travel: travel, projection?: projection?}) do
+    old = C.model(%{C.new() | door: door})
 
     inherited =
       Enum.filter(old.parts, fn p ->
@@ -272,10 +274,10 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomToyBox do
       end)
 
     r = get.("cb:R").source_geometry
-    rposed = if 1 in s.pins, do: G.translate(r, [0, -1.7, -0.96]), else: get.("cb:R").geometry
+    rposed = if 1 in pins, do: G.translate(r, [0, -1.7, -0.96]), else: get.("cb:R").geometry
     msource_anchor = [3.55, 2.4, -1.04]
     msource = G.translate(m_glyph(), msource_anchor)
-    f = RoomRibbon.frame_at(ribbon, s.travel)
+    f = RoomRibbon.frame_at(ribbon, travel)
 
     posed =
       G.transform(msource, fn point ->
@@ -484,7 +486,7 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomToyBox do
           movement: "pinning",
           source_identity: ribbon.source_M,
           source_geometry: msource,
-          display_geometry: if(s.projection?, do: projected, else: posed),
+          display_geometry: if(projection?, do: projected, else: posed),
           affordment: :source_continuous_pose_rehearsal,
           evidence: %{
             source_hash: C.digest(msource),
@@ -493,9 +495,9 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomToyBox do
               "Gallery / monitor plane Z=-1.04; glyph rigidly posed in material frame",
             parent_material: ribbon.id,
             address: 1,
-            pose_parameter: s.travel,
+            pose_parameter: travel,
             material_normal: f.v,
-            projection_only: s.projection?,
+            projection_only: projection?,
             projection_basis: %{
               source_point: f.point,
               x_axis: f.tangent,

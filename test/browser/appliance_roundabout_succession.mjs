@@ -344,7 +344,7 @@ try {
         const app = window.liveSocket.owner(element).getHook(element).appliance
         const view = app.model.view
         const yaw = view.yaw
-        const counts = {frames:0, reads:0, equal:0, changes:0, panelMutations:0, disposals:0}
+        const counts = {frames:0, reads:0, equal:0, changes:0, glyphChanges:0, panelMutations:0, disposals:0}
         const panel = element.querySelector("#at-rest-architecture") ?? document.querySelector("#at-rest-architecture")
         const observer = new MutationObserver(records => counts.panelMutations += records.length)
         observer.observe(panel, {subtree:true, childList:true, attributes:true, characterData:true})
@@ -365,12 +365,17 @@ try {
         while (!Object.hasOwn(prototype, "dispose")) prototype = Object.getPrototypeOf(prototype)
         const dispose = prototype.dispose
         prototype.dispose = function (...args) { counts.disposals++; return dispose.apply(this, args) }
+        const glyphs = () => app.architecture.illuminated.map(({plane}) => plane.material.color.getHex())
+        let previousGlyphs = glyphs()
         try {
           for (let i = 0; i < 8; i++) {
             view.yaw = yaw + Math.floor(i / 2) * .04
             app.invalidate()
             await new Promise(resolve => requestAnimationFrame(resolve))
             counts.frames++
+            const currentGlyphs = glyphs()
+            if (currentGlyphs.some((colour, index) => colour !== previousGlyphs[index])) counts.glyphChanges++
+            previousGlyphs = currentGlyphs
           }
           counts.panelMutations += observer.takeRecords().length
         } finally {
@@ -384,6 +389,11 @@ try {
       })
       assert.equal(eye.frames, 8)
       assert.ok(eye.reads >= 8)
+      if (process.env.PSM_CR042 === "1") {
+        assert.ok(eye.glyphChanges > 0)
+        assert.ok(eye.panelMutations < 30)
+        assert.equal(eye.disposals, 0)
+      }
       await arch("return").press("Enter")
       assert.equal(await hook("pose"), beforeExercise)
       assert.equal((await hook("receiver")).standing.turn, 0)

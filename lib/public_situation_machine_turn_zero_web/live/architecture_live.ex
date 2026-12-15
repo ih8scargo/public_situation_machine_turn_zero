@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
          lab: A.new(),
          co_building: CB.new(),
          room_toy_box: RTB.new(),
+         room_toy_base: nil,
          layering_zero_model:
            Jason.encode!(PublicSituationMachineTurnZero.Workshop.LayeringZero.model()),
          record: nil,
@@ -460,7 +461,11 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
     with true <- is_binary(revision),
          {r, ""} <- Integer.parse(revision),
          {:ok, state} <- RTB.change(socket.assigns.room_toy_box, r, command) do
-      {:noreply, assign(socket, :room_toy_box, state)}
+      {:noreply,
+       assign(socket,
+         room_toy_box: state,
+         room_toy_base: RTB.retained_base(state, socket.assigns.room_toy_base)
+       )}
     else
       error ->
         notice =
@@ -532,6 +537,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
       />
       <PublicSituationMachineTurnZeroWeb.RoomToyBoxPanel.panel
         state={@room_toy_box}
+        geometry_base={@room_toy_base}
         standing_digest={CB.digest(@lab.standing)}
       />
       <details id="room-historical" class="rtb-history" open>

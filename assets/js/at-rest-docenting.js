@@ -320,12 +320,26 @@ export class AtRestDocenting {
       if (refusal) text.textContent = refusal
       else if (reading) {
         const lantern = reading.lanterning
+        const {bar, cloth, twist, continuity, steering_column: column} = reading.readiness
+        const tail = continuity?.charts.A
+        const receiver = continuity?.eye?.A?.incidence
+        const glass = continuity?.glass?.incidence
+        const regards = cloth.receiving
         text.textContent = [
           reading.prepared_locality && `Prepared Lanterning locality · Cross ${coordinate(reading.prepared_locality.crossing)} · separate Eye and Light passages.`,
           lantern ? `${lantern.count} Lanterning Bugs · ${lantern.status} · ${lantern.source}` :
             "Lanterning awaits the signed IF–THEN appointment for the current File.",
           reading.bell.title, reading.bell.cause, reading.bell.refusal,
           reading.incoming.file && `Consented incoming Horn · ${reading.incoming.file}`,
+          `What-FOR upon What-FOUR Bar · ${bar.extents.letter_extents} Letter addresses and ${bar.extents.bar_extents} Bar extents · middle ${bar.middle.glyph}${bar.middle.index} · pivot ${coordinate(bar.pivot)} · mounted measure YELLOW.`,
+          `Valve → Collar → Sail Cloth · ${cloth.disposition} · four source purchases${regards ? " at " + regards.sailclothSource : ""}. Supported Cup receives only with the signed Cloth, opened Horn and receiver.`,
+          `${twist.own_ship} · ${twist.degrees}° appointed · ${twist.reciprocal} · ${twist.direction}.`,
+          `Horn through the Steering Column · ${column.source} · mount YELLOW.`,
+          twist.receiving_axis && `Prepared recipient comparison · Tail axis ${coordinate(twist.receiving_axis.a.direction)} · intermediate hands retain their separate directions.`,
+          tail && `TURN ${continuity.terminal.turn} Tail ${coordinate(tail.terminal)} → TURN ${continuity.head.turn} FROM ${coordinate(tail.head)}.`,
+          receiver && `Preceding Eye · finite successor receiver UV ${coordinate(receiver.uv)}.`,
+          glass && `Same Eye ray · finite Glass ${glass.inside ? "contact" : "refusal"} at ${coordinate(glass.point)}.`,
+          `PENDING UN-BUTTONING · ${reading.readiness.pending_unbuttoning}.`,
           `Internal RE-SOUNDING ${reading.internal_resounding}.`
         ].filter(Boolean).join(" · ")
       }

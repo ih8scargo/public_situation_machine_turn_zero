@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
     GroundwardUpstanding,
     HelicalNext,
     ProjectioningManifold,
+    ResoundingReadiness,
     TheatreMotor
   }
 
@@ -58,6 +59,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
          },
          string_offices: string_offices(restep, view),
          seat_back: seat_back(sources["seat-back"], view),
+         retained_continuity: get_in(restep, [:acquired, :transport]),
          holds: %{mounted_transfer: nil, internal_resounding: nil}
        }}
     else
@@ -143,6 +145,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
           "A signed Hailing and eligible Bell occasion with the appointed receiver are required."
       },
       incoming: Map.take(cards["horn_source"] || %{}, ~w(file course toward)),
+      readiness: ResoundingReadiness.read(cards),
       internal_resounding: "HELD"
     }
   end

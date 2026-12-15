@@ -151,10 +151,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
     end)
   end
 
+  def steering_column(chart) when chart in ["A", "B"] do
+    %{
+      source: @steering_source,
+      endpoints:
+        Enum.map([@steering["wheel"], @steering["horn"]], &CardRelationings.point(&1, chart)),
+      bore_radius: @steering["bore"],
+      mount: nil,
+      signed_ribbon_to_column: nil
+    }
+  end
+
   def horn_regarding(trials, phase, cards, chart, %{"ship" => ship, "hand" => hand})
       when ship in ["own", "approaching"] and hand in [-1, 1] and chart in ["A", "B"] do
     reference = &CardRelationings.point(&1, chart)
-    column = Enum.map([@steering["wheel"], @steering["horn"]], reference)
     retained = AtRestNativeIII.locative_receipts(cards)
     earlier = retained.first
     later = retained.successor
@@ -165,13 +175,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningLaw do
        authority: @horn_authority,
        chart: chart,
        ship: ship,
-       steering_column: %{
-         source: @steering_source,
-         endpoints: column,
-         bore_radius: @steering["bore"],
-         mount: nil,
-         signed_ribbon_to_column: nil
-       },
+       steering_column: steering_column(chart),
        ribbon: if(ship == "approaching", do: trials[hand]),
        n18_m19: [18, 19],
        receiving: %{

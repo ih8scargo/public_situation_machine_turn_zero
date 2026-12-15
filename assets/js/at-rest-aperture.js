@@ -2640,7 +2640,14 @@ class Aperture {
         source: mouthing.source, gauge: mouthing.gauge.source, ...signed
       }, null, 2)
     }
-    this.aperture.dataset.architectureReading = JSON.stringify(reading)
+    const encoded = JSON.stringify(reading)
+    if (this.aperture.dataset.architectureReading !== encoded)
+      this.aperture.dataset.architectureReading = encoded
+    if (!redraw && !furnishing && reading.mode === "civic" && reading.section === "letters") {
+      const status = this.element("architecture-status")
+      if (status.textContent !== reading.status) status.textContent = reading.status
+      return
+    }
     if (furnishing) this.aperture.dataset.furnishingReading = JSON.stringify(furnishing)
     const panel = this.element("architecture")
     for (const tools of panel.querySelectorAll("[data-architecture-tools]"))
@@ -2712,6 +2719,7 @@ class Aperture {
       if (reading.section === "on-on") {
         this.renderClosure(reading)
         const {bar, eye, light, half, piton} = reading.instrument
+        const appointed = bar.what_for
         const hit = sight => sight.hit ? `${sight.hit.inside ? "within face" : "outside face"} ` +
           `at ${formatValue(sight.hit.point)} · t ${formatValue(sight.hit.parameter)}` : "parallel"
         const receivers = reading.readback?.receivers.map(receiver =>
@@ -2722,7 +2730,9 @@ class Aperture {
           (receivers ? `View ${reading.readback.side} · Bar purchase ${reading.readback.purchase_side}. ` +
             `${receivers.join(". ")}. Mounted passage held. ` : "") +
           (projection ? `Successor ${projection.source} · Tail ${projection.finite ? "finite hit" : "finite refusal"}. ` : "") +
-          `Footing ${reading.occupied.segment_a} meets ${reading.occupied.segment_b}. ${piton.refusal}`
+          `Footing ${reading.occupied.segment_a} meets ${reading.occupied.segment_b}. ${piton.refusal} ` +
+          `What-FOR upon What-FOUR · ${appointed.extents.letter_extents}/${appointed.extents.bar_extents} · middle ${appointed.middle.glyph}${appointed.middle.index} at ${formatValue(appointed.pivot)} · ` +
+          "ordered Bar-to-Letter measure and PITON mount remain YELLOW."
       }
       const list = this.element("framing-history")
       const seventhReading = this.element("seventh-reading")

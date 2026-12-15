@@ -9,10 +9,11 @@ defmodule PublicSituationMachineTurnZeroWeb.RoomToyBoxPanel do
 
   alias RoomFromHere, as: T
   attr :state, :map, required: true
+  attr :geometry_base, :any, default: nil
   attr :standing_digest, :string, required: true
 
   def panel(assigns) do
-    m = T.model(assigns.state)
+    m = T.model(assigns.state, assigns.geometry_base)
     selected = Enum.find(m.pieces, &(&1.id == assigns.state.selected)) || hd(m.pieces)
 
     assigns =

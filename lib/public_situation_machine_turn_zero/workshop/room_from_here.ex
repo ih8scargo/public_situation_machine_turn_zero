@@ -288,8 +288,17 @@ defmodule PublicSituationMachineTurnZero.Workshop.RoomFromHere do
 
   defp update(_, _), do: :delegate
 
-  def model(s) do
-    base = T.model(s)
+  def retained_base(state, previous) do
+    inputs = T.geometry_inputs(state)
+
+    case previous do
+      {^inputs, _} -> previous
+      _ -> {inputs, T.model(inputs)}
+    end
+  end
+
+  def model(s, previous \\ nil) do
+    {_, base} = retained_base(s, previous)
     parts = Enum.map(base.pieces, &pose(&1, s, base))
     sectors = sectors(base)
     wheel = wheel(base, s)
