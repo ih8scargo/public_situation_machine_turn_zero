@@ -243,7 +243,7 @@ try {
           const readiness = $("docenting").locator("[data-docent-sounding-readiness]")
           await readiness.getByText(/Prepared Lanterning locality.*Lanterning awaits.*THE OBSERVATIONING CLASS BELL IS IN SESSIONING.*Internal RE-SOUNDING HELD/).waitFor()
           if (process.env.PSM_CR042 === "1") {
-            await readiness.getByText(/25 Letter addresses and 26 Bar extents.*middle U13.*four source purchases.*180° appointed/).waitFor()
+            await readiness.getByText(/PITTONING BAR.*25 Letter addresses and 26 Bar extents.*middle U13.*four source purchases.*180° appointed/).waitFor()
             const packet = await send("at-rest-docenting-sounding", {source:(await data()).selected.source})
             const fit = packet.reading.readiness
             assert.equal(fit.bar.middle.id,"inscription-letter-13")

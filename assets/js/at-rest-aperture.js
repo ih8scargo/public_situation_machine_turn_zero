@@ -2731,7 +2731,7 @@ class Aperture {
             `${receivers.join(". ")}. Mounted passage held. ` : "") +
           (projection ? `Successor ${projection.source} · Tail ${projection.finite ? "finite hit" : "finite refusal"}. ` : "") +
           `Footing ${reading.occupied.segment_a} meets ${reading.occupied.segment_b}. ${piton.refusal} ` +
-          `What-FOR upon What-FOUR · ${appointed.extents.letter_extents}/${appointed.extents.bar_extents} · middle ${appointed.middle.glyph}${appointed.middle.index} at ${formatValue(appointed.pivot)} · ` +
+          `PITTONING PIVOTING ON-ON BAR · What-FOR upon What-FOUR · ${appointed.extents.letter_extents}/${appointed.extents.bar_extents} · middle ${appointed.middle.glyph}${appointed.middle.index} at ${formatValue(appointed.pivot)} · ` +
           "ordered Bar-to-Letter measure and PITON mount remain YELLOW."
       }
       const list = this.element("framing-history")
