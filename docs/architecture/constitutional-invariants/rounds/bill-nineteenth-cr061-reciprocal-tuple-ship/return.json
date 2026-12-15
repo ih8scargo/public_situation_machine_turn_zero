@@ -1,0 +1,637 @@
+{
+  "entry": {
+    "commit": "2d25f039022ca50ab68e9ac9190ce2b7c445ecc2",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-nineteenth-cr061-reciprocal-tuple-ship/entry.json"
+  },
+  "candidate": "ff5a34a6e3412b4b7c15d41b6d1d9becd94d151a",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-nineteenth-cr061-reciprocal-tuple-ship/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr061-addendum/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr061-addendum/reciprocal-witness.json",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr061-addendum/reciprocal-witness.mjs"
+  ],
+  "executable": {
+    "commit": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+    "profile": "Held common baseline. Replays the sealed CR-059 executable 75915387af094232b916e28fae5b8c40c0a9d650 and pinned CR-056, CR-058 and CR-060 sources separately."
+  },
+  "register": {
+    "commit": "ff5a34a6e3412b4b7c15d41b6d1d9becd94d151a",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-002": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-003": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-004": {
+      "standing": "integrated",
+      "account": "Keep the native 180-degree Regarding, 135-degree signed OVER ACROSS bearing, independent diagonal trial and actual acquired Tail roll in their exact source offices. Both signed charts, inverse, intermediate hands and originating two HALF offices retain scope."
+    },
+    "CI-005": {
+      "standing": "integrated",
+      "account": "Keep the native 180-degree Regarding, 135-degree signed OVER ACROSS bearing, independent diagonal trial and actual acquired Tail roll in their exact source offices. Both signed charts, inverse, intermediate hands and originating two HALF offices retain scope."
+    },
+    "CI-008": {
+      "standing": "integrated",
+      "account": "Keep the native 180-degree Regarding, 135-degree signed OVER ACROSS bearing, independent diagonal trial and actual acquired Tail roll in their exact source offices. Both signed charts, inverse, intermediate hands and originating two HALF offices retain scope."
+    },
+    "CI-009": {
+      "standing": "integrated",
+      "account": "Keep the native 180-degree Regarding, 135-degree signed OVER ACROSS bearing, independent diagonal trial and actual acquired Tail roll in their exact source offices. Both signed charts, inverse, intermediate hands and originating two HALF offices retain scope."
+    },
+    "CI-010": {
+      "standing": "integrated",
+      "account": "The Groundward scoped Folder, File, Pointer, signed receipt and election stay in the existing Holding. Same-Human device Return keeps the current exact TURN and the independent session, Seat and draft lifetimes."
+    },
+    "CI-013": {
+      "standing": "integrated",
+      "account": "Keep the native 180-degree Regarding, 135-degree signed OVER ACROSS bearing, independent diagonal trial and actual acquired Tail roll in their exact source offices. Both signed charts, inverse, intermediate hands and originating two HALF offices retain scope."
+    },
+    "CI-016": {
+      "standing": "integrated",
+      "account": "Keep the native 180-degree Regarding, 135-degree signed OVER ACROSS bearing, independent diagonal trial and actual acquired Tail roll in their exact source offices. Both signed charts, inverse, intermediate hands and originating two HALF offices retain scope."
+    },
+    "CI-017": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-019": {
+      "standing": "integrated",
+      "account": "Keep the native 180-degree Regarding, 135-degree signed OVER ACROSS bearing, independent diagonal trial and actual acquired Tail roll in their exact source offices. Both signed charts, inverse, intermediate hands and originating two HALF offices retain scope."
+    },
+    "CI-022": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The ordered Collar source and four purchase transport retain exact A and B custody."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-026": {
+      "standing": "integrated",
+      "account": "The Screen and Bar orders are aligned to the originating retained frame, reciprocal transforms and exact Ward sources. Both HALF offices, Tamping direction, signed prospective WEDGING, prepared path, predecessor and current material have separate native readbacks. Eleven discrete Bar poses retain one finite contact each."
+    },
+    "CI-027": {
+      "standing": "integrated",
+      "account": "M07 and the existing Workshop PRETEND control preserve the registered Groundward direction and signed Regard. Exact native separate receiver reads its own eye/basis; merely transporting the first Eye is a chart comparison. Committed independent receiving Eye, Light and successive supported sacral relation retain their required source binding."
+    },
+    "CI-028": {
+      "standing": "integrated",
+      "account": "M07 and the existing Workshop PRETEND control preserve the registered Groundward direction and signed Regard. Exact native separate receiver reads its own eye/basis; merely transporting the first Eye is a chart comparison. Committed independent receiving Eye, Light and successive supported sacral relation retain their required source binding."
+    },
+    "CI-029": {
+      "standing": "integrated",
+      "account": "The Screen and Bar orders are aligned to the originating retained frame, reciprocal transforms and exact Ward sources. Both HALF offices, Tamping direction, signed prospective WEDGING, prepared path, predecessor and current material have separate native readbacks. Eleven discrete Bar poses retain one finite contact each."
+    },
+    "CI-030": {
+      "standing": "integrated",
+      "account": "M07 and the existing Workshop PRETEND control preserve the registered Groundward direction and signed Regard. Exact native separate receiver reads its own eye/basis; merely transporting the first Eye is a chart comparison. Committed independent receiving Eye, Light and successive supported sacral relation retain their required source binding."
+    },
+    "CI-031": {
+      "standing": "integrated",
+      "account": "M07 and the existing Workshop PRETEND control preserve the registered Groundward direction and signed Regard. Exact native separate receiver reads its own eye/basis; merely transporting the first Eye is a chart comparison. Committed independent receiving Eye, Light and successive supported sacral relation retain their required source binding."
+    },
+    "CI-032": {
+      "standing": "integrated",
+      "account": "M07 and the existing Workshop PRETEND control preserve the registered Groundward direction and signed Regard. Exact native separate receiver reads its own eye/basis; merely transporting the first Eye is a chart comparison. Committed independent receiving Eye, Light and successive supported sacral relation retain their required source binding."
+    },
+    "CI-033": {
+      "standing": "integrated",
+      "account": "M07 and the existing Workshop PRETEND control preserve the registered Groundward direction and signed Regard. Exact native separate receiver reads its own eye/basis; merely transporting the first Eye is a chart comparison. Committed independent receiving Eye, Light and successive supported sacral relation retain their required source binding."
+    },
+    "CI-034": {
+      "standing": "integrated",
+      "account": "M07 and the existing Workshop PRETEND control preserve the registered Groundward direction and signed Regard. Exact native separate receiver reads its own eye/basis; merely transporting the first Eye is a chart comparison. Committed independent receiving Eye, Light and successive supported sacral relation retain their required source binding."
+    },
+    "CI-037": {
+      "standing": "integrated",
+      "account": "M07 and the existing Workshop PRETEND control preserve the registered Groundward direction and signed Regard. Exact native separate receiver reads its own eye/basis; merely transporting the first Eye is a chart comparison. Committed independent receiving Eye, Light and successive supported sacral relation retain their required source binding."
+    },
+    "CI-039": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-040": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-041": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The perpendicular finite reference planes preserve their boundaries and native orientations."
+    },
+    "CI-047": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-048": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-050": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-051": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-055": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-056": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-057": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-062": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-067": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-068": {
+      "standing": "integrated",
+      "account": "The Screen and Bar orders are aligned to the originating retained frame, reciprocal transforms and exact Ward sources. Both HALF offices, Tamping direction, signed prospective WEDGING, prepared path, predecessor and current material have separate native readbacks. Eleven discrete Bar poses retain one finite contact each."
+    },
+    "CI-069": {
+      "standing": "integrated",
+      "account": "Keep the native 180-degree Regarding, 135-degree signed OVER ACROSS bearing, independent diagonal trial and actual acquired Tail roll in their exact source offices. Both signed charts, inverse, intermediate hands and originating two HALF offices retain scope."
+    },
+    "CI-070": {
+      "standing": "integrated",
+      "account": "Keep the native 180-degree Regarding, 135-degree signed OVER ACROSS bearing, independent diagonal trial and actual acquired Tail roll in their exact source offices. Both signed charts, inverse, intermediate hands and originating two HALF offices retain scope."
+    },
+    "CI-071": {
+      "standing": "integrated",
+      "account": "Keep the native 180-degree Regarding, 135-degree signed OVER ACROSS bearing, independent diagonal trial and actual acquired Tail roll in their exact source offices. Both signed charts, inverse, intermediate hands and originating two HALF offices retain scope."
+    },
+    "CI-073": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-074": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE. The documented AT REST course retains the existing native object and its exact Return; the read-only candidate changes no operative source."
+    },
+    "CI-077": {
+      "standing": "integrated",
+      "account": "The Screen and Bar orders are aligned to the originating retained frame, reciprocal transforms and exact Ward sources. Both HALF offices, Tamping direction, signed prospective WEDGING, prepared path, predecessor and current material have separate native readbacks. Eleven discrete Bar poses retain one finite contact each."
+    },
+    "CI-078": {
+      "standing": "integrated",
+      "account": "The Screen and Bar orders are aligned to the originating retained frame, reciprocal transforms and exact Ward sources. Both HALF offices, Tamping direction, signed prospective WEDGING, prepared path, predecessor and current material have separate native readbacks. Eleven discrete Bar poses retain one finite contact each."
+    },
+    "CI-079": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-081": {
+      "standing": "integrated",
+      "account": "The Screen and Bar orders are aligned to the originating retained frame, reciprocal transforms and exact Ward sources. Both HALF offices, Tamping direction, signed prospective WEDGING, prepared path, predecessor and current material have separate native readbacks. Eleven discrete Bar poses retain one finite contact each."
+    },
+    "CI-082": {
+      "standing": "integrated",
+      "account": "The Screen and Bar orders are aligned to the originating retained frame, reciprocal transforms and exact Ward sources. Both HALF offices, Tamping direction, signed prospective WEDGING, prepared path, predecessor and current material have separate native readbacks. Eleven discrete Bar poses retain one finite contact each."
+    },
+    "CI-083": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-084": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-085": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-086": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The differentiated PUFFING and POOFING offices. The documented AT REST course retains the existing native object and its exact Return; the read-only candidate changes no operative source."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-089": {
+      "standing": "integrated",
+      "account": "Keep the native 180-degree Regarding, 135-degree signed OVER ACROSS bearing, independent diagonal trial and actual acquired Tail roll in their exact source offices. Both signed charts, inverse, intermediate hands and originating two HALF offices retain scope."
+    },
+    "CI-090": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-092": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-093": {
+      "standing": "integrated",
+      "account": "Each authorized receiving and originating relation retains its own profile, ROOMING/Holding and elected File source. The published comparison preserves original authorship, Head/Tail identity, TERM, mark order and the exact received revision; it grants no editing or onward authority."
+    },
+    "CI-094": {
+      "standing": "integrated",
+      "account": "Each authorized receiving and originating relation retains its own profile, ROOMING/Holding and elected File source. The published comparison preserves original authorship, Head/Tail identity, TERM, mark order and the exact received revision; it grants no editing or onward authority."
+    },
+    "CI-095": {
+      "standing": "integrated",
+      "account": "Each authorized receiving and originating relation retains its own profile, ROOMING/Holding and elected File source. The published comparison preserves original authorship, Head/Tail identity, TERM, mark order and the exact received revision; it grants no editing or onward authority."
+    },
+    "CI-096": {
+      "standing": "integrated",
+      "account": "Each authorized receiving and originating relation retains its own profile, ROOMING/Holding and elected File source. The published comparison preserves original authorship, Head/Tail identity, TERM, mark order and the exact received revision; it grants no editing or onward authority."
+    },
+    "CI-097": {
+      "standing": "integrated",
+      "account": "Each authorized receiving and originating relation retains its own profile, ROOMING/Holding and elected File source. The published comparison preserves original authorship, Head/Tail identity, TERM, mark order and the exact received revision; it grants no editing or onward authority."
+    },
+    "CI-098": {
+      "standing": "integrated",
+      "account": "Each authorized receiving and originating relation retains its own profile, ROOMING/Holding and elected File source. The published comparison preserves original authorship, Head/Tail identity, TERM, mark order and the exact received revision; it grants no editing or onward authority."
+    },
+    "CI-099": {
+      "standing": "integrated",
+      "account": "Each authorized receiving and originating relation retains its own profile, ROOMING/Holding and elected File source. The published comparison preserves original authorship, Head/Tail identity, TERM, mark order and the exact received revision; it grants no editing or onward authority."
+    },
+    "CI-100": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-101": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-102": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-103": {
+      "standing": "integrated",
+      "account": "The exact CR-053 TURN 0 course retains saved locality TWO String, authenticated ROOMING, File/revision and Folder addresses across relinquishment, superseded refusal, independent browser contexts and controlled Appliance service restart. Signed isolated material and Aperture-private Placementing retain separate evidence."
+    },
+    "CI-104": {
+      "standing": "held",
+      "account": "The exact candidate’s limited Hailing and separate content election retain their authority. Earline’s A-preview/B-offer interruption needs an exact prepared/confirmed source and recipient guard requiring fresh election on change. Joined Harbor encounter and public or physical release await independent qualification."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-107": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-113": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Shadowing topology. The documented AT REST course retains the existing native object and its exact Return; the read-only candidate changes no operative source."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Lawful drifting. The documented AT REST course retains the existing native object and its exact Return; the read-only candidate changes no operative source."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "UN-FOLD and RE-FOLD. The documented AT REST course retains the existing native object and its exact Return; the read-only candidate changes no operative source."
+    },
+    "CI-118": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-119": {
+      "standing": "held",
+      "account": "The exact candidate’s limited Hailing and separate content election retain their authority. Earline’s A-preview/B-offer interruption needs an exact prepared/confirmed source and recipient guard requiring fresh election on change. Joined Harbor encounter and public or physical release await independent qualification."
+    },
+    "CI-120": {
+      "standing": "held",
+      "account": "The exact candidate’s limited Hailing and separate content election retain their authority. Earline’s A-preview/B-offer interruption needs an exact prepared/confirmed source and recipient guard requiring fresh election on change. Joined Harbor encounter and public or physical release await independent qualification."
+    },
+    "CI-121": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-122": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver. The documented AT REST course retains the existing native object and its exact Return; the read-only candidate changes no operative source."
+    },
+    "CI-125": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-126": {
+      "standing": "integrated",
+      "account": "Keep the native 180-degree Regarding, 135-degree signed OVER ACROSS bearing, independent diagonal trial and actual acquired Tail roll in their exact source offices. Both signed charts, inverse, intermediate hands and originating two HALF offices retain scope."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-128": {
+      "standing": "integrated",
+      "account": "The exact CR-053 TURN 0 course retains saved locality TWO String, authenticated ROOMING, File/revision and Folder addresses across relinquishment, superseded refusal, independent browser contexts and controlled Appliance service restart. Signed isolated material and Aperture-private Placementing retain separate evidence."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-130": {
+      "standing": "integrated",
+      "account": "M07 and the existing Workshop PRETEND control preserve the registered Groundward direction and signed Regard. Exact native separate receiver reads its own eye/basis; merely transporting the first Eye is a chart comparison. Committed independent receiving Eye, Light and successive supported sacral relation retain their required source binding."
+    },
+    "CI-131": {
+      "standing": "integrated",
+      "account": "M07 and the existing Workshop PRETEND control preserve the registered Groundward direction and signed Regard. Exact native separate receiver reads its own eye/basis; merely transporting the first Eye is a chart comparison. Committed independent receiving Eye, Light and successive supported sacral relation retain their required source binding."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "One COB retains its course through the existing aperture and signed authored receipt."
+    },
+    "CI-133": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-134": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-135": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-136": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-137": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-138": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-139": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "The exact candidate’s limited Hailing and separate content election retain their authority. Earline’s A-preview/B-offer interruption needs an exact prepared/confirmed source and recipient guard requiring fresh election on change. Joined Harbor encounter and public or physical release await independent qualification."
+    },
+    "CI-141": {
+      "standing": "integrated",
+      "account": "The chronological Screen comparison retains the same exact source File, authored TERM per TURN, original Letter, separate mark counts and Road reservations, and existing SECOND XT polygon. Both native fitted Segment PINNING and a measured mounted same-source second YT contact remain unset."
+    },
+    "CI-142": {
+      "standing": "integrated",
+      "account": "Native scope-bound synthetic Projectioning retained exact File and shape through yaw and Return and refused unauthorized, stale and missing receiver conditions. A finite intervening pane blocks visibility. The current native Harbor and NINTH Hailing read and separate authority remain protected."
+    },
+    "CI-143": {
+      "standing": "integrated",
+      "account": "The Groundward scoped Folder, File, Pointer, signed receipt and election stay in the existing Holding. Same-Human device Return keeps the current exact TURN and the independent session, Seat and draft lifetimes."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Recipient-local PRETEND preserves the native body and Seat Pan shape. The independently signed common placement and finite moving Seat Pan receiver, second YT contact, Bump hands, actual section mounting and occupied or consequential passage remain unset."
+    },
+    "CI-145": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Exact sealed CR-059 precommit 596 tests zero failures one inherited skip and exact JS 274 passed. Eleven separate Phoenix Cabinet, Pathway and finite geometry tests passed. Exact signed local body and prototype controller, Cabinet/Projectioning receiver, inverse/occlusion and refusals reproduced.",
+      "evidence": {
+        "commit": "ff5a34a6e3412b4b7c15d41b6d1d9becd94d151a",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr061-addendum/reciprocal-witness.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read Earline CR-060 exact CR-059 checked read-only scopes and separately identified earlier preview failing to bind the later changed offer. Proposition retains the fresh-preview condition.",
+      "evidence": {
+        "commit": "ff5a34a6e3412b4b7c15d41b6d1d9becd94d151a",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr061-addendum/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Retain the sealed CR-059 ordinary three-layout and private authenticated receiving runs and separate isolated signed TURN 1/2 custody. The exact read-only receiver replay has no new acquisition. A joined finite two-Tuple Ship course remains open.",
+      "evidence": {
+        "commit": "ff5a34a6e3412b4b7c15d41b6d1d9becd94d151a",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr061-addendum/README.md"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Standing owner Appliance, hosted preview, public contribution and production cutover retain independent holds. The read-only Engineering is published in the Hallway."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Reopened exact addendum, corrected CR-061, M07, signed body, two Screen and original material roll evidence; preserved independent earlier source, scope, and positive and adverse control.",
+      "evidence": {
+        "commit": "ff5a34a6e3412b4b7c15d41b6d1d9becd94d151a",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr061-addendum/reciprocal-witness.json"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing acceptance is suspended. Formative Storybooking and independent Inspectioning continue.",
+    "One Appliance, COB, Bug-Eyed Aperture, renderer and authorized material writer with the existing material TURN. Operative custody stays with Gobbs and the shared File stays with Correspondencing MOBS.",
+    "Occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance and owner preview, production cutover and material consequences beyond existing isolated authorization retain separate holds."
+  ]
+}
