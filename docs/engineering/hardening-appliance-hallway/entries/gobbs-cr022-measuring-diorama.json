@@ -1,0 +1,54 @@
+{
+  "office": "Furnish distinct live Card, Groundward Tail and Bellows measures through the existing Diorama.",
+  "authority": {
+    "commit": "e86f3e51ad2295d4d794628c6713d6a70cd86b72",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "antecedent": "8aed35b0b2926cc15c54640fedb9de5a87e192c6",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "assets/js/at-rest-groundward-plate.js"
+      ],
+      "affordmenting": "One native Aperture with named locality and available action.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "assets/js/at-rest-groundward-plate.js"
+      ],
+      "affordmenting": "Signed selection and exact source and held readiness.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "assets/js/at-rest-groundward-plate.js"
+      ],
+      "affordmenting": "Signed refusal and exact pose, focus and standing Return.",
+      "plan": "carry"
+    }
+  ]
+}
