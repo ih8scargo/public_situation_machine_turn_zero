@@ -238,3 +238,34 @@ PRINT EVERY ONE substantive Return through [Bill #36](https://github.com/ih8scar
 **LOOK FOR WHAT CONNECTS. WEAVE THE TOYBOX AFFORDMENTINGS THROUGH THIS ONE APPLIANCE.**
 
 COMMON ONWARD, BILL GREEN.
+
+
+## CR-009 — BILL: THE CIRCUITS STANDING THROUGH RELIABLE FRAMING
+
+Supplemental Human Appointmenting toward Bill Green through Correspondencing MOBS, within continuing CR-008 Toybox fitmenting and CR-007 Rail Line Engineering, Glorious Thirty-Third. Human confirms Bill is still laboringing through CR-008 and furnishes this as complementary direction, not a restart or new round. Gobbs and EARLINE FROM HERE regard through their continuing remits.
+
+### 1. Recover what connects as circuits
+
+The Human recovers that the Appliance stands through more than one circuit, each with its own operative opening and closing. In particular, the reliable CUBICAL Letter Cage has an opening and a closing. Retread actual Workshop and Toybox sources for the directed circuit Relationings and their respective reliable Framing, opening, closing, Selectioning, return and continuing Standing. Distinguish geometrical circuit, computational dependency and actual fitted or physical operation; do not infer an electrical circuit, arbitrary cycle, or a process per circuit. Recover the exact circuit inventory and boundaries rather than prescribing their number. Carry forward CR-008's constructive distinction between unconstructed wiring and a true YELLOW joint.
+
+### 2. Give Projectioning its responsibility
+
+Use the reliable CUBICAL Letter Cage Framing already standing rather than refashioning the Cage for every particular operation. Projectioning is responsible for lighting up the particular material the Constitutioning Human is Selectioning toward at the given Regarding locality at that moment. Recover the native Selectioning, source-addressed material, elected Regard, Cross, Eye and Light relations and their opening/closing conditions. Distinguish prepared framing, particular illumination, authored material and acquired consequence. Retain Groundward EN-STANDING-MENTING Folder, File File and addressed Pointer Line, the native Semantical Loom, UP BY / OUT BY particularizationizing and exact staging/Return from CR-008. No unqualified physical illumination or consequential authority is implied by this computational office.
+
+### 3. ONE full STEP of prepared Projectioning through two HALFs
+
+Human recovers that the COB already stands UP and OUT through reliable geometry, so Projectioning can stand prepared ONE full STEP ahead: ONE HALF for HERE and ONE HALF for OVER ACROSS FROM HERE. Recover the actual signed native HALF offices, directed localities, ordering and framing correspondence from prior Workshops, including Oscillationing Airiness Gauge and other Toybox affordmentings. Determine how the two HALFs furnish the prepared full STEP, with exact source, finite geometry and inverse where applicable. Do not equate this preparedness with an acquired material TURN, a new RE-STEP gesture, two authorized advances, or a prescribed translation/rotation. No numerical half-length, angle or surveyed circuit path is appointed by this addendum. Keep original HERE–OVER ACROSS THERE correspondence, reliable SIXTH and prepared SEVENTH, and distinguish present from succeeding particular material.
+
+### 4. EN-VOLUMING THROUGH HEEx and supervised Operationing
+
+Read Bill's [CR-007 signed model](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5eacab790e20dd6d66f5c44f5ef45238ef839ca7/docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr007/model.md) and dependency plate through these circuits. Investigate whether reliable Framing and prepared HALF localities can remain stable while only selected material and particular Camera/Projectioning operands undertake Operationing. Recover the actual opening and closing dependencies, native event/election triggers, fresh signed checks, and what continues Standing when particular Operationing ceases. Compare actual BEAM coordination and HEEx/Three.js boundaries without prescribing new workers or topology. Preserve one COB, one aperture, one renderer and one authorized material writer. Distinguish lifecycle supervision from lawful transition coordination and retain meaningful Human-facing feedback, exact Return, refusal, retry and reconnect. Measure actual savings within exact scope; preparedness is not a performance result.
+
+### 5. Return toward fitmenting
+
+Integrate this direction into ongoing CR-008 laboringing without unnecessary interruption or duplication. Furnish source-addressed circuit plan/section and dependency plates showing opening/closing, reliable Cage Framing, particular Projectioning responsibility, HERE and OVER ACROSS HALF offices, and actual versus prepared connections. Furnish construction-ready supported operands toward Gobbs and independent witness opportunities toward Earline. Where a connection is established but missing implementation, fashion the connection; where two actual Toybox pieces cannot yet join, identify the exact incompatible operands and propose bounded fitmenting. Preserve adverse controls, signed /02 Pointer and Head/Tail qualifications, finite Glass and authenticated Flat View A holds, occupied passage, bodily Landinging, internal RE-SOUNDING and all inherited consequential holds. Human Furnishing acceptance remains suspended pending Human reinstatement; formative Storybooking continues. No new authority, ordinary cutover or new Composementing round.
+
+PRINT substantive Returns through [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36) and Engineering Hallway; regard [Gobbs #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35) and [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37) at lawful laboring boundaries. MOBS retains shared locality writing custody. Continue unrelated laboringing.
+
+**LOOK FOR WHAT CONNECTS — THE CIRCUITS STANDING THROUGH RELIABLE FRAMING.**
+
+COMMON ONWARD, BILL GREEN.
