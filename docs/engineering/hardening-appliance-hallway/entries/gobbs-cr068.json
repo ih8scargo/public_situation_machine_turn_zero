@@ -1,0 +1,60 @@
+{
+  "office": "CR-068 · NINTH dependency OUT-Reading-Menting, native inquiry comparison and reciprocal AT REST Regarding",
+  "authority": {
+    "commit": "89b949186f43f3ec4858d15986df526688b6db98",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "antecedent": "733759893b038b369fc6d9414d2142f730145627",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-en-furnishing.js",
+        "assets/js/at-rest-architecture.js"
+      ],
+      "affordmenting": "The existing Consoling Surfacing retains the one COB and Aperture.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-en-furnishing.js",
+        "assets/js/at-rest-architecture.js"
+      ],
+      "affordmenting": "The filed Harbor occasion and optional appointed Pathway carry their exact native sources and distinct authority.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-en-furnishing.js",
+        "assets/js/at-rest-architecture.js"
+      ],
+      "affordmenting": "Exact Return keeps current Standing and refuses missing or unbound observation.",
+      "plan": "carry"
+    }
+  ]
+}
