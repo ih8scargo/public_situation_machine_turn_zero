@@ -1,0 +1,56 @@
+{
+  "entry": {
+    "commit": "76550d56ea902d613e133a16fe4d0aed2c117e87",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr020-cage-illumination.json"
+  },
+  "candidate": "ee2d5af22a615a82a915e85885f7b0a39474f513",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "One native Aperture with named locality and available action."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Signed selection and exact source and held readiness."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Signed refusal and exact pose, focus and standing Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "ee2d5af22a615a82a915e85885f7b0a39474f513",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_native_cage_picking.mjs",
+      "evidence": {
+        "commit": "f3f9e7724f7f68068ede6fc72e0d4894601206dc",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr020-cage-illumination/verification.json"
+      },
+      "account": "Desktop pointer, portrait touch and landscape touch exercised native illumination, both signed charts, lawful foreground refusal, elected OUT-Reading and exact Return with zero material writes or motion history events."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
