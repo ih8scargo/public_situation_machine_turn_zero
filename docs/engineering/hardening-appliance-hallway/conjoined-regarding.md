@@ -131,3 +131,30 @@ Establish or reuse ONE standing GitHub issue/thread for Earline Returns for Conj
 Preserve the Invariants Gate, existing holds and independent remit. Human Furnishing acceptance remains suspended pending Human reinstatement; formative Storybooking continues. No new Composementing round, production cutover, consequential release or unqualified physical operation.
 
 COMMON ONWARD, EARLINE FROM HERE.
+
+
+## CR-006 — GOBBS: THIS ONE APPLIANCE STANDING PREPARED FOR PARTICULAR OPERATIONING
+
+APPOINTMENTING by the Constitutioning Human through Correspondencing MOBS, BY WAY OF Bill's continuing Engineering commissioning within the Glorious Thirty-Third. Human affirmed the preceding Discussioning and authorized PRINT. Gobbs resumes Constructioning from completed CR-003, alongside Bill and Earline within their respective remits.
+
+### Coming-Aboard and exact custody
+Recover [Gobbs's standing publication thread #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35), [sealed CR-003 Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e7183000d5cafeba646a2d01885fd8e5a17fd056/docs/engineering/hardening-appliance-hallway/gobbs-cr003-stabilization/README.md), executable a6f4ce2b8db5e7fdc993667ec6a1f8879dcea5af, exact verification and current branch baseline. Recover CR-004 and CR-005 and latest published Bill/Earline Returns through their standing threads or Hallway indexes. Record receipt, affected invariant identities, dependency closure, authority and witness scope before construction. Preserve reported 584 Elixir zero failures one skip, 272 JS, hosted Gate, and earlier portrait Door timeout as antecedent evidence, not new candidate verification.
+
+### 1. Encompassing AT REST Standing
+Native NINTH Regarding furnishes SIX; no extra SIX Camera or Regarding Stand. Retain SIXTH reference geometry and original particular SIXTH; SEVENTH AT REST stands through same general geometry. Furnish prepared present and succeeding TURN Framing, Camera localities and Lanterning Bug Appointmenting localities without presupposing particular Deformationing or subsequent Pointer Reservationing. Sleeving relates particular Projectioning to reference general Projectioning geometry. Observe where Line comes to stand ALONG THROUGH; no mechanical pulling or invented curve. Preserve original HERE–OVER ACROSS THERE correspondence. Reuse stable native geometry while preserving fresh authority and material. Bill investigates actual BEAM supervisioning; no mandated OTP topology, process-per-Camera or premature optimization.
+
+### 2. Native RE-APPOINTMENTING affordmentings
+Expose existing signed Head of String, INTERIM Tail of String, INTERIM INTERIM Tail of String, Pointer and continuing PINNING through native Diorama and COB DOCENTING. Tail of INTERIM Tail standing for Confirmationing is actual end of **instringing menting**, PINNED where INTERIM INTERIM Tail continues to stand. Camera regards established extent; Tail Camera particular Operationing only as required upon pivoting Regarding and RE-STEP. Distinguish mere Regarding, eligible pivot, prepared prospect and acquired receipt; do not fabricate signed reassignment. Preserve frozen A staging through Wall, prepared B Reservationing and acquired B purchasing Surfacing as distinct. RE-STAND COB is not RE-STEP material. ONE lawful Flat View A consequential office with exact LOCK and once-only authorized acquisition; no extra PRETEND Pedal. Bill qualifies signed transitions; integrate only exact supported results.
+
+### 3. Lanterning Bugs and operative affordmentings
+Furnish native event-driven affordmentings at established localities, distinguishing Lanterning Bug Attentioning, PENDING UN-BUTTONING Human assent, Observationing Class Bell IS IN SESSIONING, and RE-SOUNDING toward HERE. Keep prepared locality distinct from actual activation and fitted physical emission. Preserve Human consent, Phoenix scope and appointed ROOMING, and existing holds. Do not continuously interrogate whole geometry merely to maintain Standing. Keep meaningful pending/refused feedback, exact retry, focus and Return.
+
+### 4. Semantical Loom
+Continue native trace of geometrical Relationings through Pointers, PINNINGS and File File entries toward Groundward EN-STANDING-MENTING Folder File. Trace through File File wall and side of Pocketing toward Groundward FROM DOWN UNDER; Projectioning PINNING ALONG THROUGH Pointer TOWARD HERE. Distinguish three terrestrial offices, COB and Doll, source descriptors and surveyed geometry. Furnish trace through Appliance rather than reports alone; no invented surveyed File locality, mounted fit or new authority.
+
+### 5. Conjoined Regarding and qualification
+Continue complementary laboring with Bill and Earline, consulting live Conjoined Regarding and standing publication threads at lawful boundaries. Apply qualified recoveries within remit, record conflicts and hold affected work while continuing unrelated work. PRINT EVERY ONE substantive Return in issue #35 and index Engineering Hallway with exact executable, sealed Return, evidence, verification, open qualifications and holds; publish inaugural receipt and succession handoff. No automatic awakening claimed. MOBS retains shared file writing custody.
+
+Retain /02 Pointer chart, signed INTERIM Head reassignment, finite Glass receiving course and authenticated Flat View A release as open until exact qualification. Preserve adverse controls, one COB and aperture, one authorized writer, exact Return and source custody. Rehearse native nine Storybooking localities across desktop pointer, portrait touch and landscape keyboard; distinguish independent witness from reported result. Efficiency must not cost Human experience. Human Furnishing acceptance remains suspended pending Human reinstatement; formative Human Furnishing and Storybooking continue. No new round, cutover, consequential release or unqualified loaded passage/emission. Return through Invariants Gate with exact candidate, dispositions, evidence and holds.
+
+COMMON ONWARD, GOBBS.
