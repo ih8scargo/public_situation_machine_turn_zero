@@ -11,6 +11,7 @@ const isolated = process.env.PSM_TEST_SYNTHETIC_RESTEP === "1"
 const docenting = process.env.PSM_DOCENTING === "1"
 const groundwardUpstanding = process.env.PSM_GROUNDWARD_UPSTANDING === "1"
 const engaging = process.env.PSM_AT_REST_ENGAGING_MENTING === "1"
+const observePeer = process.env.PSM_CR018_PEER === "1"
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
 const evidence = []
@@ -347,6 +348,18 @@ try {
     assert.equal(before.restep.isolated, isolated)
     assert.ok(before.restep.token)
 
+    const peer = observePeer && isolated ? await page.context().newPage() : null
+    const peerTurn = turn => peer.waitForFunction(expected => {
+      const hook = document.querySelector("#at-rest-hook")
+      const appliance = window.liveSocket?.owner(hook)?.getHook(hook)?.appliance
+      return appliance?.context?.standing?.turn === expected
+    }, turn)
+    if (peer) {
+      assert.equal((await peer.goto(entrance)).status(), 200)
+      await peer.locator(".phx-connected #at-rest-aperture[data-renderer=three]").waitFor()
+      await peerTurn(0)
+    }
+
     if (groundwardUpstanding) {
       await openUnderstage()
       await docentInput("plate")
@@ -635,6 +648,7 @@ try {
     await $("restep-status").getByText(/RE-CLASPED at TURN 1/).waitFor({state: "attached"})
     const reopened = (await data()).restep.acquired
     assert.deepEqual(reopened, first)
+    if (peer) await peerTurn(1)
     assert.deepEqual(errors, [])
     assert.equal(await canvas.count(), 1)
     assert.equal(await $("cob").count(), 1)
@@ -654,6 +668,7 @@ try {
       await act("restep-accessible")
       await $("restep-status").getByText(/RE-CLASPED at TURN 2/).waitFor()
       successor = (await data()).restep.acquired
+      if (peer) await peerTurn(2)
       assert.deepEqual(successor.plane, prepared.plane)
       assert.equal(successor.pocket, first.pocket)
       assert.equal(successor.authored_origin.predecessor.material, first.material)
@@ -686,7 +701,9 @@ try {
         await $("docenting").getByText(/outside finite Glass stock/).waitFor()
       }
     }
+    if (peer) await peer.close()
     evidence.push({viewport: [width, height], turn: first.turn, pocket: first.pocket,
+      peerTurn: peer ? successor?.turn ?? first.turn : undefined,
       samePlane: true, exactSource: first.authored_origin.descriptor.id, repeatSafe: true,
       exactProspectiveReturn: true, reconstructedReceipt: true,
       successorTurn: successor?.turn, savedPending: Boolean(saved),

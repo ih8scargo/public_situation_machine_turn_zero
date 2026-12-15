@@ -78,17 +78,31 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     end
   end
 
-  def sweep(owner, cards, holding, %{token: token, command: held, pending: pending}, %{
-        "token" => token,
-        "face" => "A",
-        "from" => from,
-        "toward" => toward
-      }) do
+  def sweep(owner, cards, holding, lock, params, notification \\ :legacy)
+
+  def sweep(
+        owner,
+        cards,
+        holding,
+        %{token: token, command: held, pending: pending},
+        %{
+          "token" => token,
+          "face" => "A",
+          "from" => from,
+          "toward" => toward
+        },
+        notification
+      ) do
     if upper_sweep?(from, toward) do
       with {:ok, prospect} <- eligibility(cards, holding),
            ^held <- command(cards, holding, prospect),
            :ok <- released() do
-        Grounding.ordinary_sweep(owner, Map.put(held, "pending_rooming", pending), cards)
+        Grounding.ordinary_sweep(
+          owner,
+          Map.put(held, "pending_rooming", pending),
+          cards,
+          notification
+        )
       else
         {:error, _} = error -> error
         _ -> {:error, @stale}
@@ -98,7 +112,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     end
   end
 
-  def sweep(_, _, _, _, _), do: {:error, @stale}
+  def sweep(_, _, _, _, _, _), do: {:error, @stale}
 
   def read(cards, holding, local) do
     turn = TheatreStanding.current_turn(cards)

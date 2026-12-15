@@ -138,6 +138,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         native_iii: AtRestNativeIII.initial(),
         restep_lock: nil,
         restep_read: nil,
+        applied_sweep_echo: nil,
         docent_pose: false,
         on_on: nil,
         tamping_session: nil,
@@ -733,12 +734,17 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                    do: {:ok, nil}
 
             "restep-sweep" ->
-              with {:ok, _} <- AtRestRestep.sweep(owner, cards, holding, held, params),
+              with {:ok, _} <-
+                     AtRestRestep.sweep(owner, cards, holding, held, params, :track_origin),
                    do: {:ok, nil}
           end
       end
 
     case result do
+      {:ok, _cards, echo} ->
+        socket = socket |> assign(:restep_lock, nil) |> refresh_context(echo)
+        {:reply, %{context: socket.assigns.context}, socket}
+
       {:ok, next} ->
         socket = socket |> assign(:restep_lock, next) |> refresh_context()
         {:reply, %{context: socket.assigns.context}, socket}
@@ -1312,7 +1318,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   def handle_event(_event, _params, socket), do: {:noreply, socket}
 
   @impl true
+  def handle_info({:card_motor_changed, {origin, _, _} = echo}, socket) do
+    if origin == self() and socket.assigns.applied_sweep_echo == echo do
+      {:noreply, socket}
+    else
+      refresh_after_notification(socket)
+    end
+  end
+
   def handle_info(change, socket) when change in [:grounding_changed, :card_motor_changed] do
+    refresh_after_notification(socket)
+  end
+
+  defp refresh_after_notification(socket) do
     previous = socket.assigns.context
     socket = refresh_context(socket)
 
@@ -1928,7 +1946,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
      }, socket}
   end
 
-  defp refresh_context(socket) do
+  defp refresh_context(socket, sweep_echo \\ nil) do
     %{owner: owner, sources: sources, address: address, context: previous} = socket.assigns
 
     {standing, identity} =
@@ -2044,7 +2062,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         )
       end
 
+    sweep_echo = sweep_echo || socket.assigns.applied_sweep_echo
+
     assign(socket,
+      applied_sweep_echo:
+        if(sweep_echo && Grounding.applied_sweep?(owner, standing, sweep_echo), do: sweep_echo),
       context: context,
       restep_read: {restep_key, restep},
       stage_context: if(socket.assigns.stage_registration, do: stage_context),

@@ -606,9 +606,9 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     with {:ok, id} <- owner_id(owner), do: Phoenix.PubSub.subscribe(PubSub, "card-motor:" <> id)
   end
 
-  def ordinary_sweep(owner, data, cards) do
+  def ordinary_sweep(owner, data, cards, notification \\ :legacy) do
     if PublicSituationMachineTurnZero.Architecture.AtRestRestep.synthetic?() do
-      card_event(owner, :ft, "surface_open", data, cards, :ordinary_sweep)
+      card_event(owner, :ft, "surface_open", data, cards, :ordinary_sweep, notification)
     else
       {:error, "Consequential RE-STEPPING is HELD."}
     end
@@ -617,7 +617,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   def card_event(owner, role, operation, data, inherited) when role in [:ft, :tf],
     do: card_event(owner, role, operation, data, inherited, :ordinary)
 
-  defp card_event(owner, role, operation, data, inherited, channel) do
+  defp card_event(owner, role, operation, data, inherited, channel, notification \\ :legacy) do
     with {:ok, id} <- owner_id(owner) do
       result =
         Repo.transaction(fn ->
@@ -658,9 +658,20 @@ defmodule PublicSituationMachineTurnZero.Grounding do
         {:ok, {:replayed, cards}} ->
           {:ok, cards}
 
-        {:ok, _} ->
-          Phoenix.PubSub.broadcast(PubSub, "card-motor:" <> id, :card_motor_changed)
-          result
+        {:ok, {:committed, next, row}} ->
+          case notification do
+            :track_origin ->
+              scope = row.standing["scope"]
+              holding = get_in(row.standing, ["lanes", scope, "folder", "id"])
+              receipt = sweep_commit_identity(id, scope, holding, row.revision, next)
+              echo = if receipt, do: {self(), make_ref(), receipt}
+              publish_cards(id, echo)
+              {:ok, next, echo}
+
+            :legacy ->
+              publish_cards(id, nil)
+              {:ok, next}
+          end
 
         error ->
           error
@@ -704,12 +715,44 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              now
            ) do
       saved = %{row.standing | "lanes" => lanes}
-      _ = save(row, id, saved, row.revision, now)
-      next
+      {:committed, next, save(row, id, saved, row.revision, now)}
     else
       {:error, reason} -> Repo.rollback(reason)
     end
   end
+
+  defp publish_cards(id, nil),
+    do: Phoenix.PubSub.broadcast(PubSub, "card-motor:" <> id, :card_motor_changed)
+
+  defp publish_cards(id, echo),
+    do: Phoenix.PubSub.broadcast(PubSub, "card-motor:" <> id, {:card_motor_changed, echo})
+
+  @doc false
+  def applied_sweep?(owner, standing, {_pid, _reference, receipt}) do
+    with {:ok, id} <- owner_id(owner) do
+      sweep_commit_identity(
+        id,
+        standing["scope"],
+        get_in(standing, ["folder", "id"]),
+        standing["revision"],
+        standing["cardMotor"]
+      ) == receipt
+    else
+      _ -> false
+    end
+  end
+
+  defp sweep_commit_identity(id, scope, holding, revision, %{"sequence" => sequence} = cards) do
+    case AuthoredOrigin.read(cards)["record"] do
+      %{"acquisition" => %{"identity" => identity}} = source when is_binary(identity) ->
+        {id, scope, holding, revision, sequence, source}
+
+      _ ->
+        nil
+    end
+  end
+
+  defp sweep_commit_identity(_, _, _, _, _), do: nil
 
   defp acquisition_origin(
          %{"ordinary_aboard" => true} = cards,
