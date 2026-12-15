@@ -2,14 +2,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
   @moduledoc "The common read-only NINTH crosswalk for native Things and their authored Cards."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestHarbor,
     AtRestTableGauge,
     CardMotor,
     CardRelationings,
+    CardThreshold,
     ClosingFraming,
     ClaspedSections,
     Computatorium,
     ProjectioningManifold,
-    RoundaboutRegarding
+    RoundaboutRegarding,
+    TraversalingPurchase
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
@@ -56,6 +59,70 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
       }
     end)
   end
+
+  @doc "Existing AT REST datum and prepared FIFTH references, shared across signed Card elections."
+  def reference(sources, body \\ TraversalingPurchase.medium()) do
+    [zero | _] = Computatorium.native_world()["fixed"]["zero_one"]
+    through = Computatorium.stringing_sections()["cob-table-through"] |> hd()
+    voice = CardThreshold.source()["paths"]["c-voice"] |> hd() |> hd()
+    structural = sources["reciprocal-five"]
+    path = structural.registration.reciprocal_five
+    direct = structural.registration.direct_miss
+    wall = AtRestHarbor.four_reference(path)
+    gallery = sources["gallery-floor"]
+
+    charts =
+      Map.new(["A", "B"], fn chart ->
+        sign = &CardRelationings.point(&1, chart)
+
+        {chart,
+         %{
+           tenth: %{
+             zero: sign.(zero),
+             human:
+               Map.new(Map.take(body, ~w(groundward seat sacral)), fn {key, point} ->
+                 {key, sign.(point)}
+               end),
+             voice: sign.(voice),
+             through: Enum.map(through, sign)
+           },
+           fifth: %{
+             structural: Enum.map(path, sign),
+             gallery: sign.(gallery.origin),
+             wall: %{
+               face: Enum.map(wall.face, sign),
+               contact: signed_hit(wall.center, sign),
+               outside: signed_hit(wall.off_face, sign)
+             },
+             direct: %{
+               ray: Enum.map([direct.from, direct.toward], sign),
+               hits: Enum.map(direct.hits, &signed_hit(&1, sign)),
+               through: direct.through
+             }
+           }
+         }}
+      end)
+
+    %{
+      charts: charts,
+      source: %{
+        zero: "source-world.json#/fixed/zero_one/0",
+        human:
+          "TraversalingPurchase.medium/0 · Groundward, Seat ONE and sacral; twentieth-c-relationings.json#/paths/c-voice/0",
+        through:
+          "Computatorium.stringing_sections/0 · composition.json#/things/cob-table-through",
+        fifth: structural.source,
+        wall: wall.source_id,
+        gallery: gallery.source,
+        purchase: "canonical_position_five/1 · tuple:purchase-surface-five · R62"
+      },
+      wall_inverse_residual: wall.inverse_residual
+    }
+  end
+
+  defp signed_hit(nil, _sign), do: nil
+
+  defp signed_hit(%{point: point} = hit, sign), do: %{hit | point: sign.(point)}
 
   def read(params, current, things) when is_map(current) do
     ordinal = params["ordinal"]

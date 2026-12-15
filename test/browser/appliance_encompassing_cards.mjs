@@ -9,6 +9,7 @@ const browser = await chromium.launch({executablePath: process.env.STEERING_CHRO
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
 const result = {}
 const economy = process.env.PSM_CR026 === "1"
+const datumWitness = process.env.PSM_CR034 === "1"
 const measuring = process.env.PSM_CR022 === "1"
 
 try {
@@ -84,6 +85,40 @@ try {
     const startChart = shell ? "B" : "A"
     const otherChart = shell ? "A" : "B"
     await at(0, startChart)
+    let datum
+    if (datumWitness) {
+      const initialCount = sent.length
+      const reference = JSON.parse(await course.getAttribute("data-card-reference"))
+      assert.equal(await q("card").locator("option").count(), 10)
+      const disclose = name => {
+        const summary = q(name).locator(":scope > summary")
+        return touch ? summary.tap() : summary.press("Enter")
+      }
+      await disclose("datum")
+      await q("datum-reading").getByText(/World ZERO · \[3, 0, -2\]/).waitFor()
+      await q("datum-reading").getByText(/Groundward \[3, 0, -3\].*Seat ONE/).waitFor()
+      assert.equal(sent.length, initialCount)
+      await disclose("datum")
+      await q("card").selectOption("5")
+      await at(5, startChart)
+      const count = sent.length
+      await disclose("fifth")
+      await q("fifth-reading").getByText(/Prepared FOUR Wall center.*within face/).waitFor()
+      await q("fifth-reading").getByText(/Off-face refusal.*outside finite face/).waitFor()
+      await q("fifth-reading").getByText(/Direct FIVE toward NINTH · finite passage refused/).waitFor()
+      assert.equal(sent.length, count)
+      await act("reciprocal")
+      await at(5, otherChart)
+      await q("fifth-reading").getByText(/signed reciprocal reading/).waitFor()
+      assert.equal(reference.charts.A.fifth.wall.contact.inside, true)
+      assert.equal(reference.charts.B.fifth.wall.outside.inside, false)
+      assert.ok(reference.wall_inverse_residual < 1e-10)
+      assert.notDeepEqual(reference.charts.B.tenth.zero, reference.charts.B.tenth.human.groundward)
+      await disclose("fifth")
+      await act("reciprocal")
+      await at(5, startChart)
+      datum = {reference, localReadsSent:0, retainedTen:true, physicalPurchaseHeld:true}
+    }
     if (measuring) {
       await q("card").selectOption("5")
       await at(5, startChart)
@@ -298,7 +333,7 @@ try {
       assert.ok(reference.counts.received < full.counts.received)
       connected = {full:full.counts, reference:reference.counts}
     }
-    result[name] = {startChart, rows, needle, measuring, connected, returnExact: true, guardRefusals: guards.map(([, reason]) => reason)}
+    result[name] = {startChart, rows, needle, measuring, connected, datum, returnExact: true, guardRefusals: guards.map(([, reason]) => reason)}
     await page.close()
   }
   const evidence = {build, entrance, viewports: result}

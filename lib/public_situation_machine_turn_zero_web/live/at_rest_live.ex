@@ -113,6 +113,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         two_zero_localities: succession && launch[:two_zero_localities] == true,
         ninth_preview: ninth_preview,
         encompassing_cards: if(launch[:encompassing_cards], do: EncompassingCards.index()),
+        encompassing_reference:
+          if(launch[:encompassing_cards],
+            do: if(stock, do: stock.card_reference, else: EncompassingCards.reference(sources))
+          ),
         stage_registration: stage_registration,
         shell: if(shell_packet && !succession, do: Jason.encode!(shell_packet)),
         shell_packet: shell_packet,

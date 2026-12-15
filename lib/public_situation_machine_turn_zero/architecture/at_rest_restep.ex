@@ -246,6 +246,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
            purchase: string["receiving"]["signedTailPurchase"],
            preceding: string["predecessor"]
          },
+         purchasing: %{
+           source:
+             "HeadTailRegistration.read/3 · signed terminal Road segment against the elected finite face",
+           receiver: string["receiving"]["pocket"],
+           address: string["receiving"]["address"],
+           contact: match?(%{"standing" => "finite comparative contact"}, finite)
+         },
+         accounts: %{
+           source: "human-apparatus-inspectioning.md#f--taking-on-reserving-and-holding-extent",
+           stringing: "ONE-AND-A-HALF extents for a newly appointed Pocketing",
+           chaining: "Globular reservations FOR Projectioning",
+           balance: nil,
+           material: get_in(viewed, ["piece", "id"])
+         },
          projection: %{
            source: "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
            condition: projection["seven"],

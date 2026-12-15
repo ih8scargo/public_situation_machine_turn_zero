@@ -17,6 +17,7 @@ export class EncompassingCards {
     this.view = view
     this.scroll = scroll
     this.cards = JSON.parse(root.dataset.ninthCourse)
+    this.reference = JSON.parse(root.dataset.cardReference)
     this.token = 0
     this.comparisons = new Map()
     this.item = name => root.querySelector(`#ninth-course-${name}`)
@@ -25,9 +26,7 @@ export class EncompassingCards {
       new Option(`${ordinals[card.ordinal]} · ${card.title}`, card.ordinal)))
     on("card", "change", () => this.elect({ordinal: Number(this.item("card").value)}))
     for (const name of measures) on(name, "click", () => this.measure(name))
-    on("inquiry", "toggle", () => {
-      if (this.reading?.bow) this.measure(this.electedMeasure)
-    })
+    for (const name of ["datum", "fifth", "inquiry"]) on(name, "toggle", () => this.regardReference(name))
     if (view) {
       this.item("center").hidden = false
       on("center", "click", () => this.view.center(this.reading.measuring.native.perimeter))
@@ -86,7 +85,8 @@ export class EncompassingCards {
     this.item("sign").hidden = true
     this.item("open").setAttribute("aria-expanded", "false")
     this.item("source").open = false
-    this.item("inquiry").open = false
+    for (const name of ["datum", "fifth", "inquiry"]) this.item(name).open = false
+    this.referenceElection = null
     this.clearReading()
     const {focus, top, left, view} = this.entry
     if (view) this.view.restore(view)
@@ -155,7 +155,10 @@ export class EncompassingCards {
     const state = {...this.state, ...change}
     const card = this.cards[state.ordinal]
     if (!card) return
-    if (state.ordinal !== this.state.ordinal) this.item("inquiry").open = false
+    if (state.ordinal !== this.state.ordinal) {
+      for (const name of ["fifth", "inquiry"]) this.item(name).open = false
+      if (this.referenceElection !== "datum") this.referenceElection = null
+    }
     this.state = state
     this.clearReading()
     this.item("thing").textContent = card.title
@@ -227,7 +230,8 @@ export class EncompassingCards {
     }))
     const bow = this.item("bow")
     this.item("inquiry").hidden = !reading.bow
-    this.item("inquiry").open &&= Boolean(reading.bow)
+    this.item("fifth").hidden = reading.ordinal !== 5
+    this.showReferences(reading.chart)
     bow.hidden = !reading.bow
     bow.textContent = reading.bow ?
       `View ${reading.chart} · ${reading.bow.points.length} ordered Bow samples · ${point(reading.bow.points[0])} → ${point(reading.bow.points.at(-1))} · developed ${extent(reading.bow.developed)} · spatial chord ${extent(reading.bow.chord)} · comparative remainder ${extent(reading.bow.remainder)} source extents · ${reading.bow.source} @ ${reading.bow.revision}` : ""
@@ -251,6 +255,49 @@ export class EncompassingCards {
     this.measure(this.electedMeasure)
   }
 
+  regardReference(name) {
+    if (this.item(name).open) {
+      this.referenceElection = name
+      for (const other of ["datum", "fifth", "inquiry"]) {
+        if (other !== name) this.item(other).open = false
+      }
+    } else if (this.referenceElection === name) {
+      this.referenceElection = null
+    }
+    if (this.reading) this.measure(this.electedMeasure)
+  }
+
+  showReferences(chart) {
+    const {tenth, fifth} = this.reference.charts[chart]
+    const source = this.reference.source
+    const world = `World ZERO · ${point(tenth.zero)} · ${source.zero}`
+    const human = `Human datum references · Groundward ${point(tenth.human.groundward)} · Seat ONE ${point(tenth.human.seat)} · sacral ${point(tenth.human.sacral)} · Voice ${point(tenth.voice)} · ${source.human}`
+    const through = `COB / Table THROUGH comparison · ${tenth.through.map(point).join(" → ")} · ${source.through}`
+    const describe = hit => hit ? `${point(hit.point)} · t ${Number(hit.parameter.toFixed(6))} · ${hit.inside ? "within face" : "outside finite face"}` : "No signed incidence"
+    const fill = (id, texts) => {
+      const list = this.item(id)
+      list.replaceChildren(...texts.map(text => {
+        const item = document.createElement("li")
+        item.textContent = text
+        return item
+      }))
+    }
+
+    fill("datum-reading", [
+      `View ${chart} · ${this.root.dataset.referenceGeometry}`, world, human, through,
+      "NINTH Perch is the tenth locality counting ZERO. The TENTH datum accompanies each Card."
+    ])
+    if (this.reading.ordinal === 5) fill("fifth-reading", [
+      `View ${chart} · ${chart === "A" ? "originating reference" : "signed reciprocal reading"}`,
+      `Structural FIVE → FOUR → THREE · ${fifth.structural.map(point).join(" → ")} · ${source.fifth}`,
+      `Prepared FOUR Wall center · ${describe(fifth.wall.contact)} · ${source.wall}`,
+      `Off-face refusal · ${describe(fifth.wall.outside)}`,
+      `Direct FIVE toward NINTH · ${fifth.direct.through ? "finite passage" : "finite passage refused"} · ${fifth.direct.hits.map(describe).join(" / ")}`,
+      `Gallery reference · ${point(fifth.gallery)} · ${source.gallery}. SIX retains the calibrated return office.`,
+      `FIFTH receiving office · ${source.purchase}. The authored Head and Tail comparison reads through the signed ROOMING and Gauge.`
+    ])
+  }
+
   measure(name) {
     if (!this.reading) return
     this.electedMeasure = name
@@ -261,6 +308,8 @@ export class EncompassingCards {
       developed: `Sampled polyline · ${measuring.samples} ordered points`}[name]
     this.item("measurement").textContent =
       `${kind} · ${extent(measuring[name])} ${measuring.unit} · View ${chart} · ${point(from)} → ${point(toward)} · ${source.path} · ${source.entry}.`
-    this.changed(this.reading, this.item("inquiry").open ? "bow" : name)
+    const selected = this.referenceElection
+    const mode = selected === "inquiry" ? "bow" : selected ?? name
+    this.changed(this.reading, mode, this.reference.charts.A)
   }
 }

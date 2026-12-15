@@ -65,7 +65,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
     }
   end
 
-  defp harbor([from, four, three] = r59, world, gauge, perch, body) do
+  def four_reference([from, four, three]) do
     wall = wall_source()
     basis = ProjectioningManifold.chord_basis(unit(sub(from, three)))
     face = Enum.map(wall.local, &CardThreshold.resolve(&1, four, basis))
@@ -80,6 +80,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
       end)
 
     off = add(four, scale(hd(basis), wall.half_width + 0.1))
+
+    %{
+      source_id: wall.id,
+      source_face: wall.face,
+      face: face,
+      basis: basis,
+      center: ProjectioningManifold.incidence(face, from, sub(four, from)),
+      off_face: ProjectioningManifold.incidence(face, from, sub(off, from)),
+      inverse_residual: Enum.zip_with(returned, wall.face, &norm(sub(&1, &2))) |> Enum.max()
+    }
+  end
+
+  defp harbor(r59, world, gauge, perch, body) do
     [g0, g1] = gauge.section
     axle = world["stock"]["cb:square-axle"]["bounds"]
 
@@ -87,15 +100,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
       r59: r59,
       b: Enum.map(r59, &reciprocal/1),
       reverse: Enum.reverse(r59),
-      four: %{
-        source_id: wall.id,
-        source_face: wall.face,
-        face: face,
-        basis: basis,
-        center: ProjectioningManifold.incidence(face, from, sub(four, from)),
-        off_face: ProjectioningManifold.incidence(face, from, sub(off, from)),
-        inverse_residual: Enum.zip_with(returned, wall.face, &norm(sub(&1, &2))) |> Enum.max()
-      },
+      four: four_reference(r59),
       axle: axle,
       axle_top: axle |> List.last() |> Enum.at(1),
       screen_mount: nil,

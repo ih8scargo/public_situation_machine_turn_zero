@@ -13,6 +13,7 @@ const groundwardUpstanding = process.env.PSM_GROUNDWARD_UPSTANDING === "1"
 const engaging = process.env.PSM_AT_REST_ENGAGING_MENTING === "1"
 const observePeer = process.env.PSM_CR018_PEER === "1"
 const dropCommittedReply = process.env.PSM_CR018_REPLY_LOSS === "1"
+const tenthDatum = process.env.PSM_CR034 === "1"
 const interpolationing = process.env.PSM_CR030 === "1"
 const exercising = process.env.PSM_CR026 === "1"
 const situated = process.env.PSM_CR018_SURFACINGS === "1"
@@ -125,7 +126,7 @@ try {
       requestAnimationFrame(() => requestAnimationFrame(resolve))))
     const course = ["groundward-cylinder", "seat", "ninth-perch", "projectioning-crossing", "letter-cage",
       "table", "gallery-floor", "rail", "lanterning-passages"]
-    let visited, exercisedCards
+    let visited, exercisedCards, datumReadings
     const exerciseCards = async () => {
       const entering = await data()
       const editor = $("native-string")
@@ -145,12 +146,24 @@ try {
         await at(initial.ordinal, "A")
       }
       const addressed = []
+      datumReadings = []
       for (let ordinal = 0; ordinal < 10; ordinal++) {
         await button("card").selectOption(String(ordinal))
         for (const chart of ["A", "B"]) {
           await at(ordinal, chart)
           const reading = JSON.parse(await page.locator("[data-ninth-course]").getAttribute("data-reading"))
           addressed.push(reading.card)
+          if (tenthDatum && [0,5].includes(ordinal)) {
+            const reference = button(ordinal === 0 ? "datum" : "fifth")
+            const label = reference.locator(":scope > summary")
+            if (await reference.getAttribute("open") === null)
+              await (touch ? label.tap() : label.press("Enter"))
+            await reference.getByText(new RegExp(`^View ${chart} ·`)).waitFor()
+            const text = await reference.textContent()
+            assert.match(text, ordinal === 0 ? /World ZERO.*Human datum references/s : /finite passage refused/)
+            datumReadings.push({ordinal,chart})
+            await (touch ? label.tap() : label.press("Enter"))
+          }
           if (ordinal === 8) {
             const disclosure = button("inquiry").locator(":scope > summary")
             if (await button("inquiry").getAttribute("open") === null)
@@ -470,6 +483,12 @@ try {
       assert.ok(current.head.reciprocal_residual < 1e-10)
       for (const label of ["FROM STANDING · Road spatial chord","Developed String","Projected incidence",
         "Prepared Fashioning","Reserved Road interval","Actual material and fashioned extent"]) await read(label)
+      if (tenthDatum) {
+        await read("FIFTH purchase inquiry")
+        await read("Stringing and Chaining · common signed occurrence")
+        assert.equal(current.purchasing.contact, true)
+        assert.equal(current.accounts.balance, null)
+      }
       await chart.selectOption("B")
       await measureStatus.getByText(/View B/).waitFor()
       await panel.locator("[data-rooming-measure-extent]").selectOption("tail")
@@ -745,7 +764,7 @@ try {
       await $("restep-status").getByText(/Consequential RE-STEPPING is HELD/).waitFor()
       assert.equal((await data()).standing.turn, 0)
       assert.equal((await data()).restep.acquired, null)
-      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited, exercisedCards, interpolation:interpolationEvidence, loom: loomEvidence,
+      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited, exercisedCards, datumReadings, interpolation:interpolationEvidence, loom: loomEvidence,
         buttoningRefused: buttoning, frozen})
       await page.close()
       continue

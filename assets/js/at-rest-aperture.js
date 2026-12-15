@@ -8,7 +8,7 @@ import {LineGeometry} from "three/addons/lines/LineGeometry.js"
 import {LineMaterial} from "three/addons/lines/LineMaterial.js"
 import {attachmentPoints, clearsConnection, clearsFootprint, inscriptionBox, placeInscription, screenFootprint} from "./at-rest-inscriptioning"
 import {NinthInscription} from "./at-rest-ninth-inscription"
-import {discard, GlassRegarding, stroke} from "./at-rest-architecture"
+import {discard, GlassRegarding, marker, stroke} from "./at-rest-architecture"
 import {HarborRegarding} from "./at-rest-harbor"
 import {CivicRegarding} from "./at-rest-civic"
 import {RecursiveRegarding} from "./at-rest-recursive"
@@ -3560,33 +3560,49 @@ class Aperture {
     event.preventDefault()
   }
 
-  drawCardMeasure(reading, measure) {
+  drawCardMeasure(reading, measure, references) {
     if (!this.scene) return
     this.cardMeasure?.removeFromParent()
     if (this.cardMeasure) discard(this.cardMeasure)
     this.cardMeasure = null
     if (reading) {
-      const {perimeter, path, projected} = reading.measuring.native
-      const start = vector(path[0])
-      const delta = vector(path.at(-1)).sub(start)
-      const length = delta.length()
-      const endpoints = [path[0], path.at(-1)]
-      const nativeBow = measure === "bow" && reading.bow?.native
-      const points = nativeBow || {developed: path, projected}[measure] || endpoints
       const group = new THREE.Group()
-      group.add(stroke(perimeter, 0x82cbbf, {closed: true}),
-        stroke(points, accent, {dashed: measure === "projected"}))
-      if (length > 0) {
-        const tip = Math.min(length / 4, .2)
-        const arrow = new THREE.ArrowHelper(delta.normalize(), start, length, 0xf8b370, tip, tip / 2)
-        arrow.line.geometry = arrow.line.geometry.clone()
-        arrow.cone.geometry = arrow.cone.geometry.clone()
-        group.add(arrow)
+      if (measure === "datum") {
+        const {zero, human, through} = references.tenth
+        group.add(marker(zero, 0x82cbbf), stroke(through, 0xf8b370),
+          ...Object.values(human).map(coordinate => marker(coordinate, accent)))
+      } else if (measure === "fifth") {
+        const {structural, wall, direct} = references.fifth
+        group.add(stroke(structural, accent), stroke(wall.face, 0x82cbbf, {closed: true}),
+          stroke(direct.ray, 0xf18c79, {dashed: true}))
+        if (wall.contact) group.add(marker(wall.contact.point, 0xf8b370))
+        if (wall.outside) group.add(marker(wall.outside.point, 0xf18c79))
+      } else {
+        this.drawBearingMeasure(group, reading, measure)
       }
       this.cardMeasure = group
       this.scene.add(group)
     }
     this.invalidate()
+  }
+
+  drawBearingMeasure(group, reading, measure) {
+    const {perimeter, path, projected} = reading.measuring.native
+    const start = vector(path[0])
+    const delta = vector(path.at(-1)).sub(start)
+    const length = delta.length()
+    const endpoints = [path[0], path.at(-1)]
+    const nativeBow = measure === "bow" && reading.bow?.native
+    const points = nativeBow || {developed: path, projected}[measure] || endpoints
+    group.add(stroke(perimeter, 0x82cbbf, {closed: true}),
+      stroke(points, accent, {dashed: measure === "projected"}))
+    if (length > 0) {
+      const tip = Math.min(length / 4, .2)
+      const arrow = new THREE.ArrowHelper(delta.normalize(), start, length, 0xf8b370, tip, tip / 2)
+      arrow.line.geometry = arrow.line.geometry.clone()
+      arrow.cone.geometry = arrow.cone.geometry.clone()
+      group.add(arrow)
+    }
   }
 
   destroy() {
@@ -3629,7 +3645,7 @@ export const AtRestAperture = {
         {chart: () => this.appliance.reciprocalNinth ? "B" : "A",
           selected: () => ({rail: 0, seat: 1, "projectioning-cross": 2, table: 3, "working-seam": 3,
             here: 4, "reciprocal-five": 5, six: 6, "ninth-perch": 9})[this.appliance.selected],
-          changed: (reading, measure) => this.appliance.drawCardMeasure(reading, measure),
+          changed: (reading, measure, references) => this.appliance.drawCardMeasure(reading, measure, references),
           view: {
             capture: () => {
               const current = this.appliance.model.view

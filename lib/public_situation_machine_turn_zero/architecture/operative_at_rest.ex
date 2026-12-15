@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
     CardRelationings,
     ClaspedSections,
     ConjointDiorama,
+    EncompassingCards,
     HelicalNext,
     InscriptionResolution,
     NinthPerch,
@@ -31,6 +32,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
 
     sources = Map.new(scene.things, &{&1.id, &1})
     perch = NinthPerch.read()
+    body = TraversalingPurchase.medium()
     helical = HelicalNext.reference()
     references = AtRestConjoint.reference_reads(helical.roundabout, perch)
 
@@ -38,11 +40,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
       build: build,
       scene: scene,
       sources: sources,
+      card_reference: EncompassingCards.reference(sources, body),
       json: Jason.encode!(scene),
       census: Map.take(CageCensus.summary(), ["sourceDigest"]),
       invariant_basis: %{
         bar: AtRestOnOn.instrument(sources),
-        body: TraversalingPurchase.medium(),
+        body: body,
         needle: AtRestWedgingNeedle.read(scene, perch),
         arc: SnailBody.reference_arc(),
         letter: InscriptionResolution.curved_cage("inscription-letter-18"),

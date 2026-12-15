@@ -255,6 +255,8 @@ export class AtRestRoomingFashion {
       ["Registered Groundward ZERO", `${point(places.zero)} · ${reading.zero_source} · signed chart inverse residual ${extent(reading.head.reciprocal_residual)}.`],
       ["Head comparison", `${extent(reading.head.chord)} source extents · ${pair(places.head)} · ${reading.head.source} · chart inverse residual ${extent(reading.head.reciprocal_residual)}`],
       ["Tail following the registered Head", `${pair(places.tail)} · ${reading.tail.source} · signed purchase ${extent(reading.tail.purchase?.[chart])}° · ${tailFrom ? `preceding TURN ${tailFrom.turn} · material ${tailFrom.material ?? "YELLOW"}.` : "Preceding acquired Head awaits its receipt."} Fitted PINNING YELLOW.`],
+      ["FIFTH purchase inquiry", `${reading.purchasing.contact ? "Prepared Tail meets the finite receiver" : "Prepared finite Tail purchase refused"} · ${point(places.incidence)} · ${reading.purchasing.receiver} / ${reading.purchasing.address?.join(", ")} · ${reading.purchasing.source}. R62 mounted purchase · YELLOW.`],
+      ["Stringing and Chaining · common signed occurrence", `TURN ${reading.turn} · TERM ${reading.term} · ${reading.pocket} · ${reading.accounts.stringing}. ${reading.accounts.chaining}. Paid-out and secured balance · YELLOW. ${reading.accounts.source}`],
       ["Regarding bearing", `${degrees}° · ${reading.bearing_source}. NAV STEP elects a locality.`],
       ["Actual material and fashioned extent", material]
     ]

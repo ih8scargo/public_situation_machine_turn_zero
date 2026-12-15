@@ -8,6 +8,8 @@
   class="ninth-course"
   data-ninth-course={Jason.encode!(@cards)}
   data-start-mode={@mode}
+  data-card-reference={Jason.encode!(@reference)}
+  data-reference-geometry={@geometry}
 >
   <button
     id="ninth-course-open"
@@ -46,9 +48,19 @@
     <div id="ninth-course-reading" hidden>
       <p id="ninth-course-office"></p>
       <p id="ninth-course-standing"></p>
-      <p>
-        TENTH · THIS ONE COB accompanies each elected Card. NINTH Perch is the tenth locality counting ZERO.
-      </p>
+      <details id="ninth-course-datum">
+        <summary>TENTH datum · THIS ONE COB</summary>
+        <p>ONE ZERO · READY-ING-MENTING through the ordinary Card course.</p>
+        <ul id="ninth-course-datum-reading"></ul>
+        <p>
+          AT REST reference Deformationings are available for OUT-Reading-Menting. A signed material TURN carries one elected Line.
+        </p>
+      </details>
+      <details id="ninth-course-fifth" hidden>
+        <summary>FIFTH · Purchase and finite receiving</summary>
+        <ul id="ninth-course-fifth-reading"></ul>
+        <p>The R62 material Purchase Surface and mounted transfer remain YELLOW.</p>
+      </details>
       <details open>
         <summary>Measure the elected Bearing</summary>
         <div class="ninth-course-actions" role="group" aria-label="Illuminate a measure">
