@@ -1,0 +1,369 @@
+{
+  "build": "4dc0cd340e612a30078a8a8072af158f4b93267f",
+  "authority": {
+    "CR002": "3242fdbd6ee6deac883ed4619d14477d3dc4f45f",
+    "CR047Executable": "c928bbf1b8e8ee8af87ca58652fd21b3c5d85c71",
+    "CR047Seal": "cd5a317dfdc35275351eff4ee7e79fd44a1998ba",
+    "CR048Seal": "d508cfbf570e96d62263e017e2443d36ef734efa",
+    "CR048Touch": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7746325134",
+    "CR049Seal": "8c9c31b6feedec42094ec0d18a1829efcd23bf4c",
+    "CR050": "328a9e19fba4af57ceec87394b14f18dac2bf907",
+    "CR051": "7dc9dea8e3b19663c7904b2000ba18f51eece63f",
+    "CR051Seal": "9254a096e2ba99fbac453232ba32368a8425cde2",
+    "CR052Entry": "3c61d41f9662d9c5d05f1554b3da7c2716d7b7bf",
+    "CR052FirstSeal": "e8b2901bd32cba3186dd0de955b57e6099d84481"
+  },
+  "ordinary": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "cardFacings": 20,
+      "oneAperture": true,
+      "oneCOB": true,
+      "held": true,
+      "exactProspectiveReturn": true,
+      "furnishingWitness": {
+        "confirmed": true,
+        "declined": true,
+        "staleRefused": true,
+        "azimuth": 40,
+        "privateFrames": 0,
+        "privateRequests": 1,
+        "transportHeartbeats": 0,
+        "reverseAzimuth": -40,
+        "exactReturn": true,
+        "localPlacementCleared": true,
+        "affectedCards": 3,
+        "unchangedCards": 7,
+        "partialAndSubtracted": true,
+        "ephemeris": "local UTC worker",
+        "exactFocus": true,
+        "independentCartridgeWithdrawal": true
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "cardFacings": 20,
+      "oneAperture": true,
+      "oneCOB": true,
+      "held": true,
+      "exactProspectiveReturn": true,
+      "furnishingWitness": {
+        "confirmed": true,
+        "declined": true,
+        "staleRefused": true,
+        "azimuth": 40,
+        "privateFrames": 0,
+        "privateRequests": 1,
+        "transportHeartbeats": 0,
+        "reverseAzimuth": -40,
+        "exactReturn": true,
+        "localPlacementCleared": true,
+        "affectedCards": 3,
+        "unchangedCards": 7,
+        "partialAndSubtracted": true,
+        "ephemeris": "local UTC worker",
+        "exactFocus": true,
+        "independentCartridgeWithdrawal": true
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "cardFacings": 20,
+      "oneAperture": true,
+      "oneCOB": true,
+      "held": true,
+      "exactProspectiveReturn": true,
+      "furnishingWitness": {
+        "confirmed": true,
+        "declined": true,
+        "staleRefused": true,
+        "azimuth": 40,
+        "privateFrames": 0,
+        "privateRequests": 1,
+        "transportHeartbeats": 0,
+        "reverseAzimuth": -40,
+        "exactReturn": true,
+        "localPlacementCleared": true,
+        "affectedCards": 3,
+        "unchangedCards": 7,
+        "partialAndSubtracted": true,
+        "ephemeris": "local UTC worker",
+        "exactFocus": true,
+        "independentCartridgeWithdrawal": true
+      }
+    }
+  ],
+  "focusedFurnishing": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "pointer",
+      "signedGuide": [
+        40,
+        -40
+      ],
+      "exactCameraAndFocus": true,
+      "privateStateCleared": true,
+      "cartridgeWithdrawal": true,
+      "conjointPartial": true,
+      "sourceBackedInquiry": true,
+      "affectedCards": 3,
+      "unchangedCards": 7,
+      "privateApplicationFrames": 0,
+      "assetRequests": 1,
+      "transportHeartbeats": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "signedGuide": [
+        40,
+        -40
+      ],
+      "exactCameraAndFocus": true,
+      "privateStateCleared": true,
+      "cartridgeWithdrawal": true,
+      "conjointPartial": true,
+      "sourceBackedInquiry": true,
+      "affectedCards": 3,
+      "unchangedCards": 7,
+      "privateApplicationFrames": 0,
+      "assetRequests": 1,
+      "transportHeartbeats": 0
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "keyboard",
+      "signedGuide": [
+        40,
+        -40
+      ],
+      "exactCameraAndFocus": true,
+      "privateStateCleared": true,
+      "cartridgeWithdrawal": true,
+      "conjointPartial": true,
+      "sourceBackedInquiry": true,
+      "affectedCards": 3,
+      "unchangedCards": 7,
+      "privateApplicationFrames": 0,
+      "assetRequests": 1,
+      "transportHeartbeats": 0
+    }
+  ],
+  "portedPathwayDisplay": {
+    "independentAuthentication": true,
+    "sameStandingAndSignedSource": true,
+    "desktopSupersessionRefused": true,
+    "desktopRecovery": true,
+    "receivedContentContinues": true,
+    "privateGuideDeviceLocal": true
+  },
+  "isolated": {
+    "turns": [
+      1,
+      2
+    ],
+    "peerTurn": 2,
+    "exactReload": true,
+    "staleRefusal": "Recover the current signed Cross LOCK on the originating Face.",
+    "portability": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "independentAuthentication": true,
+      "unauthenticatedRefused": true,
+      "supersededDesktopRefused": true,
+      "desktopRecovered": true,
+      "exactCustody": true,
+      "exactDeviceReturn": true
+    },
+    "historicalFitment": {
+      "source": "8c9c31b6feedec42094ec0d18a1829efcd23bf4c · CR-049 standing-witness.json",
+      "comparison": "Unchanged historical stock, centered and perpendicular",
+      "stock": [
+        0.12,
+        0.02
+      ],
+      "table_radius": 0.32,
+      "horn_margin": -0.020827625302982197,
+      "horn_radius": 0.04,
+      "lower_three_occupied": 0.2,
+      "table_margin": 0.2591723746970178
+    },
+    "mounted": null,
+    "intermediateHands": {
+      "source": "035e9a8e2a0c9d1a1a45be3dc3b221401f2464d8 · CR-046 transverse-witness.json",
+      "bump_assignment": null,
+      "hands": [
+        {
+          "out": {
+            "a": [
+              3,
+              3.869909995795817,
+              -0.430090004204182
+            ],
+            "b": [
+              6,
+              4.589909995795818,
+              -3.4699099957958173
+            ],
+            "parameter": 0.8059744453864388,
+            "incidence": -0.6919489362406287,
+            "within_native_one": true
+          },
+          "up": {
+            "parallel": true,
+            "signed_offset": 0.9184217575662028
+          },
+          "hand": 90,
+          "normal_a": [
+            -0.20594499088573556,
+            0,
+            -0.9785635701011324
+          ],
+          "normal_b": [
+            -0.20594499088573537,
+            -0.9785635701011319,
+            0
+          ]
+        },
+        {
+          "out": {
+            "a": [
+              3,
+              3.869909995795817,
+              -0.430090004204182
+            ],
+            "b": [
+              6,
+              4.589909995795818,
+              -3.4699099957958173
+            ],
+            "parameter": 0.8059744453864388,
+            "incidence": 0.6919489362406287,
+            "within_native_one": true
+          },
+          "up": {
+            "parallel": true,
+            "signed_offset": -0.9184217575662028
+          },
+          "hand": -90,
+          "normal_a": [
+            0.20594499088573556,
+            0,
+            0.9785635701011324
+          ],
+          "normal_b": [
+            0.20594499088573537,
+            0.9785635701011319,
+            0
+          ]
+        }
+      ]
+    }
+  },
+  "pathway": {
+    "phoenixTest": "test/public_situation_machine_turn_zero/grounding/situation_pathway_test.exs",
+    "refuse": [
+      "wrong profile",
+      "wrong ROOMING",
+      "withdrawn invitation",
+      "stale authored content",
+      "replay"
+    ],
+    "exactAuthoringAndReceiving": true,
+    "nativeBrowser": {
+      "desktopTeacher": true,
+      "emulatedPortraitLearner": true,
+      "independentProfileDenied": true,
+      "withdrawnDenied": true,
+      "received": true,
+      "replayDenied": true,
+      "sourceCustodyReadable": true,
+      "standingEqual": true,
+      "privateInputsCleared": true
+    }
+  },
+  "verification": {
+    "exUnit": "592 tests, 0 failures, 1 skipped",
+    "javascript": "ℹ tests 274\nℹ suites 0\nℹ pass 274\nℹ fail 0",
+    "assets": "mix assets.build on the served candidate",
+    "soundingManifestCustody": {
+      "source": "b0506d092e62b946159d22449be087922e24e9ec",
+      "appManifestBlob": "425bc4b698b2222a6780cc17b1db2aae177ebb49",
+      "appLockBlob": "7bbfb6b83e4baf082f972df69c16f55be9168647",
+      "numericalServiceLock": "assets/manifold-service/package-lock.json"
+    },
+    "privacyScope": "Synthetic latitude/longitude before and during its explicit local celestial calculation. Zero outgoing HTTP before the worker election; any observed HTTP during the calculation was the same-origin static worker asset without observation inputs. Zero WebSocket application frames in the private interval. Empty protocol heartbeats are accounted for separately. Scanned the local ordinary and isolated service logs for the synthetic observation and authored-text markers.",
+    "inheritedRail": {
+      "matchedRoomMedianMs": [
+        261.5,
+        50.8
+      ],
+      "identicalHTML": true,
+      "unchangedRecords": 81,
+      "totalRecords": 82,
+      "compare": "Bill CR-049; no new speed claim. CR-051 retained group replay verified order without a demonstrated speed gain."
+    },
+    "hosted": "Exact sealed range follows publication.",
+    "independent": "Earline CR-052 continues separately."
+  },
+  "qualifications": [
+    "Physical device and full workstation restart",
+    "Elected supported departure through lower THREE",
+    "Actual Collar–Cloth–Horn section and Cup support",
+    "Advanced public curvature Correspondencing",
+    "Consequential release, public cutover and Human acceptance"
+  ]
+}
