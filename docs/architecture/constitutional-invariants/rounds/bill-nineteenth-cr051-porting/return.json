@@ -1,0 +1,552 @@
+{
+  "entry": {
+    "commit": "286f82c1ae39fb9c7c3c44f08d2e754b16f69426",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-nineteenth-cr051-porting/entry.json"
+  },
+  "candidate": "b607879072345d569248ac2d1cda0f7b570778b7",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-nineteenth-cr051-porting/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr051/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr051/porting-witness.json",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr051/porting-witness.mjs"
+  ],
+  "executable": {
+    "commit": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+    "profile": "Inherited held baseline. Independently inspect exact CR-047 c928bbf1b8e8ee8af87ca58652fd21b3c5d85c71 and source-pin CR-049/048 and CR-050."
+  },
+  "register": {
+    "commit": "b607879072345d569248ac2d1cda0f7b570778b7",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "The elected File requires its actual signed supported departure and finite mounted receiving sections. The historical centered perpendicular Horn stock trial is adverse within its own dimensions. Keep the lower THREE, FOUR/Glass, lawful Pan, opposite SEVENTH receiving, and optional Buttoning controls."
+    },
+    "CI-002": {
+      "standing": "held",
+      "account": "The elected File requires its actual signed supported departure and finite mounted receiving sections. The historical centered perpendicular Horn stock trial is adverse within its own dimensions. Keep the lower THREE, FOUR/Glass, lawful Pan, opposite SEVENTH receiving, and optional Buttoning controls."
+    },
+    "CI-004": {
+      "standing": "integrated",
+      "account": "The integrated plate retains the exact A/B ZERO and signed UP, OUT and NINTH frames. Both intermediate planes meet the native OUT line at the shared station; the Table UP reference is parallel and offset."
+    },
+    "CI-005": {
+      "standing": "integrated",
+      "account": "The exact CR-047 native bearing replay keeps originating ZERO from U13 and elected reference, retains signed A and B with +40 degrees and negative inverse, and carries the distinct Table UP, native OUT and optical offices. Finite elected physical mounting remains held."
+    },
+    "CI-008": {
+      "standing": "integrated",
+      "account": "The exact CR-047 native bearing replay keeps originating ZERO from U13 and elected reference, retains signed A and B with +40 degrees and negative inverse, and carries the distinct Table UP, native OUT and optical offices. Finite elected physical mounting remains held."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The existing FOUR planes and EIGHTH stock keep their source dimensions, including the original negative aperture controls."
+    },
+    "CI-010": {
+      "standing": "integrated",
+      "account": "The Groundward scoped Folder, File, Pointer, signed receipt and election stay in the existing Holding. Same-Human device Return keeps the current exact TURN and the independent session, Seat and draft lifetimes."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Native PITTONING and BAR contact retain their distinct axes, signed scope and protected mounting boundary."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The native BAR midpoint, station folds and current exact Return are verified separately from the Tail roll."
+    },
+    "CI-017": {
+      "standing": "integrated",
+      "account": "The integrated plate retains the exact A/B ZERO and signed UP, OUT and NINTH frames. Both intermediate planes meet the native OUT line at the shared station; the Table UP reference is parallel and offset."
+    },
+    "CI-022": {
+      "standing": "held",
+      "account": "The elected File requires its actual signed supported departure and finite mounted receiving sections. The historical centered perpendicular Horn stock trial is adverse within its own dimensions. Keep the lower THREE, FOUR/Glass, lawful Pan, opposite SEVENTH receiving, and optional Buttoning controls."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The ordered Collar source and four purchase transport retain exact A and B custody."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "The elected File requires its actual signed supported departure and finite mounted receiving sections. The historical centered perpendicular Horn stock trial is adverse within its own dimensions. Keep the lower THREE, FOUR/Glass, lawful Pan, opposite SEVENTH receiving, and optional Buttoning controls."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "The elected File requires its actual signed supported departure and finite mounted receiving sections. The historical centered perpendicular Horn stock trial is adverse within its own dimensions. Keep the lower THREE, FOUR/Glass, lawful Pan, opposite SEVENTH receiving, and optional Buttoning controls."
+    },
+    "CI-026": {
+      "standing": "integrated",
+      "account": "The integrated plate retains the exact A/B ZERO and signed UP, OUT and NINTH frames. Both intermediate planes meet the native OUT line at the shared station; the Table UP reference is parallel and offset."
+    },
+    "CI-029": {
+      "standing": "integrated",
+      "account": "TENTH/ONE ZERO, Eye, fixed Table camera, situated camera and NINTH finite aperture retain their independent source registrations."
+    },
+    "CI-031": {
+      "standing": "integrated",
+      "account": "TENTH/ONE ZERO, Eye, fixed Table camera, situated camera and NINTH finite aperture retain their independent source registrations."
+    },
+    "CI-037": {
+      "standing": "integrated",
+      "account": "TENTH/ONE ZERO, Eye, fixed Table camera, situated camera and NINTH finite aperture retain their independent source registrations."
+    },
+    "CI-039": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-040": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-041": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The perpendicular finite reference planes preserve their boundaries and native orientations."
+    },
+    "CI-047": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-048": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-050": {
+      "standing": "integrated",
+      "account": "The Groundward scoped Folder, File, Pointer, signed receipt and election stay in the existing Holding. Same-Human device Return keeps the current exact TURN and the independent session, Seat and draft lifetimes."
+    },
+    "CI-051": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-055": {
+      "standing": "integrated",
+      "account": "The same COB and Aperture preserve signed NINTH receiving, current source and authorization. Readback records the independent withdrawal selector, local-only status and portrait compatibility-focus objections while preserving one renderer and exact entering view custody."
+    },
+    "CI-062": {
+      "standing": "integrated",
+      "account": "The Groundward scoped Folder, File, Pointer, signed receipt and election stay in the existing Holding. Same-Human device Return keeps the current exact TURN and the independent session, Seat and draft lifetimes."
+    },
+    "CI-067": {
+      "standing": "held",
+      "account": "The elected File requires its actual signed supported departure and finite mounted receiving sections. The historical centered perpendicular Horn stock trial is adverse within its own dimensions. Keep the lower THREE, FOUR/Glass, lawful Pan, opposite SEVENTH receiving, and optional Buttoning controls."
+    },
+    "CI-069": {
+      "standing": "integrated",
+      "account": "The existing one COB and Bug-Eyed Aperture retain ordinary ROUNDABOUT and exact Return. The first CR-047 protected Guide course independently distinguishes its election, confirmation, applicable controls, partial Regard and withdrawal."
+    },
+    "CI-070": {
+      "standing": "integrated",
+      "account": "The same COB and Aperture preserve signed NINTH receiving, current source and authorization. Readback records the independent withdrawal selector, local-only status and portrait compatibility-focus objections while preserving one renderer and exact entering view custody."
+    },
+    "CI-073": {
+      "standing": "held",
+      "account": "The published signed controls and ordered course remain. Physical and material qualification requires the elected departure, supported section and receiving registration with applicable Human election. The conditional Horn trial supplies an adverse bound for historical stock."
+    },
+    "CI-074": {
+      "standing": "held",
+      "account": "The elected File requires its actual signed supported departure and finite mounted receiving sections. The historical centered perpendicular Horn stock trial is adverse within its own dimensions. Keep the lower THREE, FOUR/Glass, lawful Pan, opposite SEVENTH receiving, and optional Buttoning controls."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE. The documented AT REST course retains the existing native object and its exact Return; the read-only candidate changes no operative source."
+    },
+    "CI-079": {
+      "standing": "integrated",
+      "account": "The same COB and Aperture preserve signed NINTH receiving, current source and authorization. Readback records the independent withdrawal selector, local-only status and portrait compatibility-focus objections while preserving one renderer and exact entering view custody."
+    },
+    "CI-083": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-084": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-085": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-086": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The differentiated PUFFING and POOFING offices. The documented AT REST course retains the existing native object and its exact Return; the read-only candidate changes no operative source."
+    },
+    "CI-090": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "The elected File requires its actual signed supported departure and finite mounted receiving sections. The historical centered perpendicular Horn stock trial is adverse within its own dimensions. Keep the lower THREE, FOUR/Glass, lawful Pan, opposite SEVENTH receiving, and optional Buttoning controls."
+    },
+    "CI-092": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-093": {
+      "standing": "integrated",
+      "account": "The original three Terrestrial Computer offices retain their separate source, Folder File and Pointer. The porting crosswalk preserves the same authenticated Human, authored File/revision and receipt across independently authenticated context Return. Device-local placement, scope, session, draft, held time and material TURN remain differentiated."
+    },
+    "CI-094": {
+      "standing": "integrated",
+      "account": "The original three Terrestrial Computer offices retain their separate source, Folder File and Pointer. The porting crosswalk preserves the same authenticated Human, authored File/revision and receipt across independently authenticated context Return. Device-local placement, scope, session, draft, held time and material TURN remain differentiated."
+    },
+    "CI-095": {
+      "standing": "integrated",
+      "account": "The original three Terrestrial Computer offices retain their separate source, Folder File and Pointer. The porting crosswalk preserves the same authenticated Human, authored File/revision and receipt across independently authenticated context Return. Device-local placement, scope, session, draft, held time and material TURN remain differentiated."
+    },
+    "CI-096": {
+      "standing": "integrated",
+      "account": "The original three Terrestrial Computer offices retain their separate source, Folder File and Pointer. The porting crosswalk preserves the same authenticated Human, authored File/revision and receipt across independently authenticated context Return. Device-local placement, scope, session, draft, held time and material TURN remain differentiated."
+    },
+    "CI-097": {
+      "standing": "integrated",
+      "account": "The original three Terrestrial Computer offices retain their separate source, Folder File and Pointer. The porting crosswalk preserves the same authenticated Human, authored File/revision and receipt across independently authenticated context Return. Device-local placement, scope, session, draft, held time and material TURN remain differentiated."
+    },
+    "CI-098": {
+      "standing": "integrated",
+      "account": "The original three Terrestrial Computer offices retain their separate source, Folder File and Pointer. The porting crosswalk preserves the same authenticated Human, authored File/revision and receipt across independently authenticated context Return. Device-local placement, scope, session, draft, held time and material TURN remain differentiated."
+    },
+    "CI-099": {
+      "standing": "integrated",
+      "account": "The original three Terrestrial Computer offices retain their separate source, Folder File and Pointer. The porting crosswalk preserves the same authenticated Human, authored File/revision and receipt across independently authenticated context Return. Device-local placement, scope, session, draft, held time and material TURN remain differentiated."
+    },
+    "CI-100": {
+      "standing": "integrated",
+      "account": "The same COB and Aperture preserve signed NINTH receiving, current source and authorization. Readback records the independent withdrawal selector, local-only status and portrait compatibility-focus objections while preserving one renderer and exact entering view custody."
+    },
+    "CI-102": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-104": {
+      "standing": "held",
+      "account": "The source-backed private Guide course and exact ROOMING draft-only delegation stand within their scopes. Qualified celestial frame, authored cross-profile Pathway reception and consequential authorization require separate witnesses."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "The same COB and Aperture preserve signed NINTH receiving, current source and authorization. Readback records the independent withdrawal selector, local-only status and portrait compatibility-focus objections while preserving one renderer and exact entering view custody."
+    },
+    "CI-107": {
+      "standing": "integrated",
+      "account": "The existing one COB and Bug-Eyed Aperture retain ordinary ROUNDABOUT and exact Return. The first CR-047 protected Guide course independently distinguishes its election, confirmation, applicable controls, partial Regard and withdrawal."
+    },
+    "CI-113": {
+      "standing": "integrated",
+      "account": "The same COB and Aperture preserve signed NINTH receiving, current source and authorization. Readback records the independent withdrawal selector, local-only status and portrait compatibility-focus objections while preserving one renderer and exact entering view custody."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Shadowing topology. The documented AT REST course retains the existing native object and its exact Return; the read-only candidate changes no operative source."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Lawful drifting. The documented AT REST course retains the existing native object and its exact Return; the read-only candidate changes no operative source."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "UN-FOLD and RE-FOLD. The documented AT REST course retains the existing native object and its exact Return; the read-only candidate changes no operative source."
+    },
+    "CI-118": {
+      "standing": "integrated",
+      "account": "The Groundward scoped Folder, File, Pointer, signed receipt and election stay in the existing Holding. Same-Human device Return keeps the current exact TURN and the independent session, Seat and draft lifetimes."
+    },
+    "CI-119": {
+      "standing": "integrated",
+      "account": "The original three Terrestrial Computer offices retain their separate source, Folder File and Pointer. The porting crosswalk preserves the same authenticated Human, authored File/revision and receipt across independently authenticated context Return. Device-local placement, scope, session, draft, held time and material TURN remain differentiated."
+    },
+    "CI-120": {
+      "standing": "held",
+      "account": "The source-backed private Guide course and exact ROOMING draft-only delegation stand within their scopes. Qualified celestial frame, authored cross-profile Pathway reception and consequential authorization require separate witnesses."
+    },
+    "CI-121": {
+      "standing": "integrated",
+      "account": "The same COB and Aperture preserve signed NINTH receiving, current source and authorization. Readback records the independent withdrawal selector, local-only status and portrait compatibility-focus objections while preserving one renderer and exact entering view custody."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver. The documented AT REST course retains the existing native object and its exact Return; the read-only candidate changes no operative source."
+    },
+    "CI-125": {
+      "standing": "integrated",
+      "account": "The same COB and Aperture preserve signed NINTH receiving, current source and authorization. Readback records the independent withdrawal selector, local-only status and portrait compatibility-focus objections while preserving one renderer and exact entering view custody."
+    },
+    "CI-126": {
+      "standing": "integrated",
+      "account": "The exact CR-047 native bearing replay keeps originating ZERO from U13 and elected reference, retains signed A and B with +40 degrees and negative inverse, and carries the distinct Table UP, native OUT and optical offices. Finite elected physical mounting remains held."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "The elected File requires its actual signed supported departure and finite mounted receiving sections. The historical centered perpendicular Horn stock trial is adverse within its own dimensions. Keep the lower THREE, FOUR/Glass, lawful Pan, opposite SEVENTH receiving, and optional Buttoning controls."
+    },
+    "CI-128": {
+      "standing": "integrated",
+      "account": "The original three Terrestrial Computer offices retain their separate source, Folder File and Pointer. The porting crosswalk preserves the same authenticated Human, authored File/revision and receipt across independently authenticated context Return. Device-local placement, scope, session, draft, held time and material TURN remain differentiated."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "The elected File requires its actual signed supported departure and finite mounted receiving sections. The historical centered perpendicular Horn stock trial is adverse within its own dimensions. Keep the lower THREE, FOUR/Glass, lawful Pan, opposite SEVENTH receiving, and optional Buttoning controls."
+    },
+    "CI-130": {
+      "standing": "integrated",
+      "account": "The exact CR-047 native bearing replay keeps originating ZERO from U13 and elected reference, retains signed A and B with +40 degrees and negative inverse, and carries the distinct Table UP, native OUT and optical offices. Finite elected physical mounting remains held."
+    },
+    "CI-131": {
+      "standing": "integrated",
+      "account": "The exact CR-047 native bearing replay keeps originating ZERO from U13 and elected reference, retains signed A and B with +40 degrees and negative inverse, and carries the distinct Table UP, native OUT and optical offices. Finite elected physical mounting remains held."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "One COB retains its course through the existing aperture and signed authored receipt."
+    },
+    "CI-133": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-134": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-135": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-136": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-137": {
+      "standing": "integrated",
+      "account": "The existing one COB and Bug-Eyed Aperture retain ordinary ROUNDABOUT and exact Return. The first CR-047 protected Guide course independently distinguishes its election, confirmation, applicable controls, partial Regard and withdrawal."
+    },
+    "CI-138": {
+      "standing": "integrated",
+      "account": "The same COB and Aperture preserve signed NINTH receiving, current source and authorization. Readback records the independent withdrawal selector, local-only status and portrait compatibility-focus objections while preserving one renderer and exact entering view custody."
+    },
+    "CI-139": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "The source-backed private Guide course and exact ROOMING draft-only delegation stand within their scopes. Qualified celestial frame, authored cross-profile Pathway reception and consequential authorization require separate witnesses."
+    },
+    "CI-141": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    },
+    "CI-142": {
+      "standing": "integrated",
+      "account": "The existing one COB and Bug-Eyed Aperture retain ordinary ROUNDABOUT and exact Return. The first CR-047 protected Guide course independently distinguishes its election, confirmation, applicable controls, partial Regard and withdrawal."
+    },
+    "CI-143": {
+      "standing": "integrated",
+      "account": "The Groundward scoped Folder, File, Pointer, signed receipt and election stay in the existing Holding. Same-Human device Return keeps the current exact TURN and the independent session, Seat and draft lifetimes."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "The elected File requires its actual signed supported departure and finite mounted receiving sections. The historical centered perpendicular Horn stock trial is adverse within its own dimensions. Keep the lower THREE, FOUR/Glass, lawful Pan, opposite SEVENTH receiving, and optional Buttoning controls."
+    },
+    "CI-145": {
+      "standing": "integrated",
+      "account": "The signed native material witness retains the exact isolated original Letter, prior File chain, separate Road and TERM, native Caging and developed/chord measures. No physical issue, gathering, securing or same-occurrence fitment is granted."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Exact served CR-047 mix precommit passed 591 Elixir tests, zero failures and one inherited skip. JavaScript independently passed 272 tests. Signed replay, scoped controller and exact ordered projection recomposition reproduced.",
+      "evidence": {
+        "commit": "b607879072345d569248ac2d1cda0f7b570778b7",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr051/porting-witness.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read Earline’s exact native CR-047 sealed checkpoint, with its independent geometry and Rail measurements, verified custody and three observed adverse controls.",
+      "evidence": {
+        "commit": "b607879072345d569248ac2d1cda0f7b570778b7",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr051/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "failed",
+      "account": "Exact independent native CR-047 browser course preserves returning view, signed source, held Standing and TURN 0 in three layouts. Cartridge unilateral withdrawal, local-only status and portrait focus after Return remain adverse. Gobbs’s separate isolated authenticated TURN 2 witness retains exact scope.",
+      "evidence": {
+        "commit": "b607879072345d569248ac2d1cda0f7b570778b7",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr051/porting-witness.json"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The standing owner appliance, preview and production cutover remain held. The read-only Engineering record is furnished through the public Hallway."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Preserved the appointed source, CR-049 and CR-046 originals, opposed receiving comparisons, exact terms and Earline’s separate authority.",
+      "evidence": {
+        "commit": "b607879072345d569248ac2d1cda0f7b570778b7",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr051/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing acceptance is suspended. Formative Storybooking and independent Inspectioning continue.",
+    "One Appliance, COB, Bug-Eyed Aperture, renderer and authorized material writer with the existing material TURN. Operative custody stays with Gobbs and the shared File stays with Correspondencing MOBS.",
+    "Occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance and owner preview, production cutover and material consequences beyond existing isolated authorization retain separate holds."
+  ]
+}
