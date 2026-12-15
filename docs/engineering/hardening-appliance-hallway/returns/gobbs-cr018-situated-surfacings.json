@@ -1,0 +1,56 @@
+{
+  "entry": {
+    "commit": "acb7d3641f6628e341ebf86d0799215ff7f82985",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr018-situated-surfacings.json"
+  },
+  "candidate": "23a7cd5607a59c12bd2eaae619e01e625a2bd31f",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "One native Aperture with named locality and available action."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Signed selection and exact source and held readiness."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Signed refusal and exact pose, focus and standing Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "23a7cd5607a59c12bd2eaae619e01e625a2bd31f",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "3fd5eb5d052b073502a4a9002af4c276e6d1aaa2",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr018-situated-surfacings/verification.json"
+      },
+      "account": "All nine signed elections, situated control labels and exact held Return passed in three layouts. Six additional signed success and refusal-retry controls retained one canvas and TURN zero."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
