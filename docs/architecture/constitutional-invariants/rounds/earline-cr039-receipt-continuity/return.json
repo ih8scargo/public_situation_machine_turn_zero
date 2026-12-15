@@ -347,7 +347,7 @@
     },
     "ordinary": {
       "result": "passed",
-      "account": "All three exact ordinary layout courses passed. The desktop Eye probe returned exactly. The separate authorized desktop receipt control acquired TURNs 1 and 2, reproduced TURN 1 on reload, refused replay and reordered delivery, and verified peer receipt through TURN 2.",
+      "account": "All three exact ordinary layout courses passed. The desktop Eye probe returned exactly. The separate authorized desktop receipt control acquired TURNs 1 and 2, reproduced TURN 1 on reload, refused replay and reordered delivery, and verified peer receipt through TURN 2. The carried Eye-to-Tail inverse and A terminal residual were both 4.440892098500626e-16.",
       "evidence": {
         "commit": "76e8e7960c1ba4e581ecc1306403ab3a8ee10468",
         "path": "docs/architecture/inspectioning/earline-cr039/continuity.md"
