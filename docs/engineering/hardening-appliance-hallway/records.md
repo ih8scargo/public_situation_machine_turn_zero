@@ -4,6 +4,8 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 ## Earline · Continuing Thirty-Third
 
+[Formative Storybooking and SIX–NINE Return](../../architecture/inspectioning/earline-next-standing/stabilization-storybooking.md) files the Human’s withdrawn separate SIX requirement, the signed NINTH before/after witness, one-press Return and actionable pending feedback. [Matched evidence](../../architecture/inspectioning/earline-next-standing/stabilization-human-comparison.json)
+
 [Formative Storybooking source readback](../../architecture/inspectioning/earline-next-standing/stabilization-storybooking-intake.md) pins the advancing native build, coalesced Return and signed phase and Reference questions.
 
 [Independent exact-candidate Return](../../architecture/inspectioning/earline-next-standing/thirty-third-independent-return.md) furnishes responsive and isolated custody, controlled adverse Return timing, native SOUNDING controls and scoped compute/network measurements. [Evidence](../../architecture/inspectioning/earline-next-standing/thirty-third-evidence.json)

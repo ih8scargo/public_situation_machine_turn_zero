@@ -1,5 +1,7 @@
 # Earline · Formative Storybooking source readback
 
+
+**Human addendum received.** The earlier request below for a separate SIX face or pose is superseded for the Human Regarding course. SIX and NINE furnish equivalent Regarding FROM UP UPON NINTH. Their native operands retain distinct sources and phases. Read the [current independent Return](stabilization-storybooking.md) against the [exact Human clarification](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/67538061d1827f1483234fd056a377678d9d17d8/docs/correspondencing/bill-eighteenth-six-nine-regarding-addendum-2026-12-14.md).
 Human Furnishing acceptance is suspended during geometrical stabilization. This Inspectioning retains the recognizable Human course and its exact native feedback. The approved work is independent inspection and revisable Storybooking. [Human commissioning][commission]
 
 **Exact comparison.** Baseline `d15137eb66185f3d844380d266f1666acec24508` is Earline’s independently witnessed adverse Return and NINTH economy build. Gobbs seals `164cf93e58f8561843cc9f8e7e5724ab8b3adcfb` in `ef6e14c605cfef3d6d2937a47bbd0923c92d66a2`. The tip differs from its executable only in four Hallway evidence and receipt files. Both trees carry Registry blob `fdd906f1a20ed1e527e398b93149864167841756`. Bill’s `e4d2bea213b3e143c95c8d557701d5b34bdb4c89` is the advancing independent geometry cross-read. [Baseline Return][baseline] · [Gobbs’s exact Return][gobbs] · [Bill’s exact Return][bill]
