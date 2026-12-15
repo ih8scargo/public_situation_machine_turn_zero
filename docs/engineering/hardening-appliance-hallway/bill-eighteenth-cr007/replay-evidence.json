@@ -1,0 +1,1732 @@
+{
+  "build": "b647190f903d855456669932986c885f9d8c063d",
+  "extensions": [
+    null,
+    null
+  ],
+  "metrics": {
+    "draws": 50,
+    "invalidates": 150,
+    "rendererDisposals": 0,
+    "mutationRecords": 2108,
+    "oneCanvas": true,
+    "selected": "ninth-perch",
+    "turn": 0
+  },
+  "after": {
+    "turn": 0,
+    "selected": "ninth-perch",
+    "focus": "SUMMARY"
+  },
+  "guards": {
+    "foreignScope": "Recover the current signed NINTH source and receiver.",
+    "receiver": "Recover the current signed NINTH source and receiver.",
+    "build": "Recover the current signed NINTH source and receiver.",
+    "source": "Recover the current signed NINTH source and receiver.",
+    "session": "Elect the current View A before reciprocal NINTH Regarding."
+  },
+  "missing": [
+    true,
+    false
+  ],
+  "referenceProbe": {
+    "A": {
+      "reliableSix": {
+        "developed": 2.6513702592001986,
+        "engagement": null,
+        "office": "Return ALONG THROUGH SIX · PRETEND",
+        "oneTenth": {
+          "extent": 0.09999999999999988,
+          "groundward": [
+            [
+              3,
+              0.94,
+              -3
+            ],
+            [
+              3,
+              1.04,
+              -3
+            ]
+          ],
+          "groundwardRefusal": {
+            "margin": -0.15,
+            "obstacle": "cb:seat",
+            "sourceMargin": -0.1499999999999999,
+            "station": 24
+          },
+          "historicalSeparation": 2.856211724425843,
+          "mapped": [
+            [
+              3,
+              0.94,
+              -3
+            ],
+            [
+              3,
+              1.0399999999999998,
+              -3
+            ]
+          ],
+          "projected": [
+            [
+              3,
+              3.936396103067893,
+              -0.3636038969321074
+            ],
+            [
+              3,
+              4.007106781186548,
+              -0.29289321881345265
+            ]
+          ]
+        },
+        "path": [
+          [
+            3,
+            2.4,
+            -1
+          ],
+          [
+            3,
+            2.3105400078436094,
+            -1.026376804197243
+          ],
+          [
+            3,
+            2.222482022603805,
+            -1.0571114301391256
+          ],
+          [
+            3,
+            2.136038183679997,
+            -1.0921298354197193
+          ],
+          [
+            3,
+            2.0514167418517393,
+            -1.1313476576334525
+          ],
+          [
+            3,
+            1.9688215575843597,
+            -1.1746704176115368
+          ],
+          [
+            3,
+            1.913726495558366,
+            -1.2071114213088638
+          ],
+          [
+            3,
+            1.8884516099112416,
+            -1.2219937470305597
+          ],
+          [
+            3,
+            1.8105005170759052,
+            -1.2732036398449167
+          ],
+          [
+            3,
+            1.735156070088701,
+            -1.3281767269373608
+          ],
+          [
+            3,
+            1.662599780321814,
+            -1.3867805733260128
+          ],
+          [
+            3,
+            1.5930064422324746,
+            -1.4488739972118319
+          ],
+          [
+            3,
+            1.5265437122677952,
+            -1.5143074100979348
+          ],
+          [
+            3,
+            1.5031045978413773,
+            -1.5397663575707603
+          ],
+          [
+            3,
+            1.463371704965709,
+            -1.5829231771613896
+          ],
+          [
+            3,
+            1.403642607225021,
+            -1.654555997009309
+          ],
+          [
+            3,
+            1.3475003116738389,
+            -1.7290332999043851
+          ],
+          [
+            3,
+            1.295080070019631,
+            -1.8061756635005026
+          ],
+          [
+            3,
+            1.2465081672160125,
+            -1.8857972450868847
+          ],
+          [
+            3,
+            1.201901617231234,
+            -1.967706229299464
+          ],
+          [
+            3,
+            1.1996092477540692,
+            -1.9724567631014058
+          ],
+          [
+            3,
+            1.1613678811512804,
+            -2.0517052902208923
+          ],
+          [
+            3,
+            1.1250046082967051,
+            -2.137592066755961
+          ],
+          [
+            3,
+            1.09289940097686,
+            -2.2251596501372037
+          ],
+          [
+            3,
+            1.0651296034482645,
+            -2.3141970823862414
+          ],
+          [
+            3,
+            1.0417621155855104,
+            -2.404489864530027
+          ],
+          [
+            3,
+            1.027730347032394,
+            -2.4722638258820604
+          ],
+          [
+            3,
+            1.0228532317136096,
+            -2.4958204733476634
+          ],
+          [
+            3,
+            1.0084485049900334,
+            -2.5879688854028924
+          ],
+          [
+            3,
+            0.9985826376631619,
+            -2.680713107099825
+          ],
+          [
+            3,
+            0.9932793974715348,
+            -2.773829709484958
+          ],
+          [
+            3,
+            0.992551560385283,
+            -2.8670943665070956
+          ],
+          [
+            3,
+            0.9964008798276973,
+            -2.9602823954384525
+          ],
+          [
+            3,
+            1.0000000000000002,
+            -3
+          ]
+        ],
+        "predecessor": [
+          3,
+          2.4,
+          -1
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "seatResidual": 2.220446049250313e-16
+      },
+      "signedRegarding": {
+        "reciprocal_from": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "reciprocal_toward": [
+          3,
+          1.63,
+          -3
+        ]
+      },
+      "routeSource": "operating-witness.json#/assembly/coil",
+      "framingTail": {
+        "width": 0.12,
+        "source": "room-ribbon:1",
+        "edge": [
+          [
+            2.94,
+            2.4,
+            -1
+          ],
+          [
+            3.06,
+            2.4,
+            -1
+          ]
+        ],
+        "center": [
+          3,
+          2.4,
+          -1
+        ],
+        "retained_source": "CollarRegistration · YT TOWARD YT FROM THERE",
+        "retained_yt_from_there": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1609359488049815,
+            7.63,
+            -2.0501433146141057
+          ]
+        ]
+      },
+      "materialIdentity": null,
+      "fittedPinning": null
+    },
+    "B": {
+      "reliableSix": {
+        "developed": 2.6513702592001986,
+        "engagement": null,
+        "office": "Return ALONG THROUGH SIX · PRETEND",
+        "oneTenth": {
+          "extent": 0.09999999999999988,
+          "groundward": [
+            [
+              3,
+              0.94,
+              -3
+            ],
+            [
+              3,
+              1.04,
+              -3
+            ]
+          ],
+          "groundwardRefusal": {
+            "margin": -0.15,
+            "obstacle": "cb:seat",
+            "sourceMargin": -0.1499999999999999,
+            "station": 24
+          },
+          "historicalSeparation": 2.856211724425843,
+          "mapped": [
+            [
+              3,
+              0.94,
+              -3
+            ],
+            [
+              3,
+              1.0399999999999998,
+              -3
+            ]
+          ],
+          "projected": [
+            [
+              3,
+              3.936396103067893,
+              -0.3636038969321074
+            ],
+            [
+              3,
+              4.007106781186548,
+              -0.29289321881345265
+            ]
+          ]
+        },
+        "path": [
+          [
+            3,
+            2.4,
+            -1
+          ],
+          [
+            3,
+            2.3105400078436094,
+            -1.026376804197243
+          ],
+          [
+            3,
+            2.222482022603805,
+            -1.0571114301391256
+          ],
+          [
+            3,
+            2.136038183679997,
+            -1.0921298354197193
+          ],
+          [
+            3,
+            2.0514167418517393,
+            -1.1313476576334525
+          ],
+          [
+            3,
+            1.9688215575843597,
+            -1.1746704176115368
+          ],
+          [
+            3,
+            1.913726495558366,
+            -1.2071114213088638
+          ],
+          [
+            3,
+            1.8884516099112416,
+            -1.2219937470305597
+          ],
+          [
+            3,
+            1.8105005170759052,
+            -1.2732036398449167
+          ],
+          [
+            3,
+            1.735156070088701,
+            -1.3281767269373608
+          ],
+          [
+            3,
+            1.662599780321814,
+            -1.3867805733260128
+          ],
+          [
+            3,
+            1.5930064422324746,
+            -1.4488739972118319
+          ],
+          [
+            3,
+            1.5265437122677952,
+            -1.5143074100979348
+          ],
+          [
+            3,
+            1.5031045978413773,
+            -1.5397663575707603
+          ],
+          [
+            3,
+            1.463371704965709,
+            -1.5829231771613896
+          ],
+          [
+            3,
+            1.403642607225021,
+            -1.654555997009309
+          ],
+          [
+            3,
+            1.3475003116738389,
+            -1.7290332999043851
+          ],
+          [
+            3,
+            1.295080070019631,
+            -1.8061756635005026
+          ],
+          [
+            3,
+            1.2465081672160125,
+            -1.8857972450868847
+          ],
+          [
+            3,
+            1.201901617231234,
+            -1.967706229299464
+          ],
+          [
+            3,
+            1.1996092477540692,
+            -1.9724567631014058
+          ],
+          [
+            3,
+            1.1613678811512804,
+            -2.0517052902208923
+          ],
+          [
+            3,
+            1.1250046082967051,
+            -2.137592066755961
+          ],
+          [
+            3,
+            1.09289940097686,
+            -2.2251596501372037
+          ],
+          [
+            3,
+            1.0651296034482645,
+            -2.3141970823862414
+          ],
+          [
+            3,
+            1.0417621155855104,
+            -2.404489864530027
+          ],
+          [
+            3,
+            1.027730347032394,
+            -2.4722638258820604
+          ],
+          [
+            3,
+            1.0228532317136096,
+            -2.4958204733476634
+          ],
+          [
+            3,
+            1.0084485049900334,
+            -2.5879688854028924
+          ],
+          [
+            3,
+            0.9985826376631619,
+            -2.680713107099825
+          ],
+          [
+            3,
+            0.9932793974715348,
+            -2.773829709484958
+          ],
+          [
+            3,
+            0.992551560385283,
+            -2.8670943665070956
+          ],
+          [
+            3,
+            0.9964008798276973,
+            -2.9602823954384525
+          ],
+          [
+            3,
+            1.0000000000000002,
+            -3
+          ]
+        ],
+        "predecessor": [
+          3,
+          2.4,
+          -1
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "seatResidual": 2.220446049250313e-16
+      },
+      "signedRegarding": {
+        "reciprocal_from": [
+          4.5,
+          6.5,
+          1.5
+        ],
+        "reciprocal_toward": [
+          3,
+          1.63,
+          -3
+        ]
+      },
+      "routeSource": "operating-witness.json#/assembly/coil",
+      "framingTail": {
+        "width": 0.12,
+        "source": "room-ribbon:1",
+        "edge": [
+          [
+            5.9399999999999995,
+            4.02,
+            -2
+          ],
+          [
+            6.0600000000000005,
+            4.02,
+            -2
+          ]
+        ],
+        "center": [
+          6,
+          4.02,
+          -2
+        ],
+        "retained_source": "CollarRegistration · YT TOWARD YT FROM THERE",
+        "retained_yt_from_there": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -7.23
+          ]
+        ]
+      },
+      "materialIdentity": null,
+      "fittedPinning": null
+    }
+  },
+  "wrongTokenRefused": true,
+  "exactFieldEquality": true,
+  "summary": {
+    "first-signed-B": {
+      "n": 1,
+      "decoded": {
+        "p50": 126553,
+        "p95": 126553
+      },
+      "gzipEstimate": {
+        "p50": 28391,
+        "p95": 28391
+      },
+      "ms": {
+        "p50": 65.301,
+        "p95": 65.301
+      },
+      "hookToTwoFramesMs": {
+        "p50": 101.39,
+        "p95": 101.39
+      },
+      "patchJsonBytes": {
+        "p50": 2,
+        "p95": 2
+      },
+      "draws": {
+        "p50": 1,
+        "p95": 1
+      },
+      "invalidates": {
+        "p50": 3,
+        "p95": 3
+      }
+    },
+    "warm": {
+      "n": 24,
+      "decoded": {
+        "p50": 26305,
+        "p95": 28125
+      },
+      "gzipEstimate": {
+        "p50": 8404,
+        "p95": 8649
+      },
+      "ms": {
+        "p50": 45.266,
+        "p95": 53.737
+      },
+      "hookToTwoFramesMs": {
+        "p50": 108.893,
+        "p95": 128.529
+      },
+      "patchJsonBytes": {
+        "p50": 2,
+        "p95": 2
+      },
+      "draws": {
+        "p50": 1,
+        "p95": 1
+      },
+      "invalidates": {
+        "p50": 3,
+        "p95": 3
+      }
+    },
+    "rehydrate": {
+      "n": 24,
+      "decoded": {
+        "p50": 120116,
+        "p95": 126553
+      },
+      "gzipEstimate": {
+        "p50": 24204,
+        "p95": 28391
+      },
+      "ms": {
+        "p50": 56.385,
+        "p95": 71.092
+      },
+      "hookToTwoFramesMs": {
+        "p50": 105.982,
+        "p95": 147.868
+      },
+      "patchJsonBytes": {
+        "p50": 2,
+        "p95": 2
+      },
+      "draws": {
+        "p50": 1,
+        "p95": 1
+      },
+      "invalidates": {
+        "p50": 3,
+        "p95": 3
+      }
+    }
+  },
+  "samples": [
+    {
+      "mode": "first-signed-B",
+      "action": "B",
+      "sentReference": false,
+      "ms": 65.301,
+      "decoded": 126553,
+      "gzipEstimate": 28391,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 101.39,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "A",
+      "sentReference": true,
+      "ms": 45.266,
+      "decoded": 26305,
+      "gzipEstimate": 8402,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 101.787,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "B",
+      "sentReference": true,
+      "ms": 42.598,
+      "decoded": 28125,
+      "gzipEstimate": 8650,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 104.556,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "A",
+      "sentReference": false,
+      "ms": 65.182,
+      "decoded": 120116,
+      "gzipEstimate": 24204,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 126.629,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "B",
+      "sentReference": false,
+      "ms": 56.385,
+      "decoded": 126553,
+      "gzipEstimate": 28391,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 85.877,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "A",
+      "sentReference": true,
+      "ms": 38.477,
+      "decoded": 26305,
+      "gzipEstimate": 8404,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 108.893,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "B",
+      "sentReference": true,
+      "ms": 47.723,
+      "decoded": 28125,
+      "gzipEstimate": 8649,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 126.979,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "A",
+      "sentReference": false,
+      "ms": 57.577,
+      "decoded": 120116,
+      "gzipEstimate": 24204,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 105.982,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "B",
+      "sentReference": false,
+      "ms": 61.69,
+      "decoded": 126553,
+      "gzipEstimate": 28389,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 134.755,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "A",
+      "sentReference": true,
+      "ms": 51.211,
+      "decoded": 26305,
+      "gzipEstimate": 8400,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 122.337,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "B",
+      "sentReference": true,
+      "ms": 52.892,
+      "decoded": 28125,
+      "gzipEstimate": 8649,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 118.944,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "A",
+      "sentReference": false,
+      "ms": 55.905,
+      "decoded": 120116,
+      "gzipEstimate": 24204,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 92.392,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "B",
+      "sentReference": false,
+      "ms": 54.959,
+      "decoded": 126553,
+      "gzipEstimate": 28391,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 86.737,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "A",
+      "sentReference": true,
+      "ms": 49.738,
+      "decoded": 26305,
+      "gzipEstimate": 8402,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 111.013,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "B",
+      "sentReference": true,
+      "ms": 49.372,
+      "decoded": 28125,
+      "gzipEstimate": 8648,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 119.337,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "A",
+      "sentReference": false,
+      "ms": 78.641,
+      "decoded": 120116,
+      "gzipEstimate": 24201,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 147.868,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "B",
+      "sentReference": false,
+      "ms": 60.4,
+      "decoded": 126553,
+      "gzipEstimate": 28390,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 116.454,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "A",
+      "sentReference": true,
+      "ms": 52.553,
+      "decoded": 26305,
+      "gzipEstimate": 8402,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 107.822,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "B",
+      "sentReference": true,
+      "ms": 57.986,
+      "decoded": 28125,
+      "gzipEstimate": 8647,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 129.419,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "A",
+      "sentReference": false,
+      "ms": 64.516,
+      "decoded": 120116,
+      "gzipEstimate": 24199,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 112.638,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "B",
+      "sentReference": false,
+      "ms": 60.185,
+      "decoded": 126553,
+      "gzipEstimate": 28391,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 126.192,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "A",
+      "sentReference": true,
+      "ms": 42.463,
+      "decoded": 26305,
+      "gzipEstimate": 8402,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 82.779,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "B",
+      "sentReference": true,
+      "ms": 40.494,
+      "decoded": 28125,
+      "gzipEstimate": 8648,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 110.039,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "A",
+      "sentReference": false,
+      "ms": 43.292,
+      "decoded": 120116,
+      "gzipEstimate": 24204,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 106.151,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "B",
+      "sentReference": false,
+      "ms": 53.819,
+      "decoded": 126553,
+      "gzipEstimate": 28391,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 107.789,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "A",
+      "sentReference": true,
+      "ms": 40.636,
+      "decoded": 26305,
+      "gzipEstimate": 8404,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 98.529,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "B",
+      "sentReference": true,
+      "ms": 41.999,
+      "decoded": 28125,
+      "gzipEstimate": 8649,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 88.064,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "A",
+      "sentReference": false,
+      "ms": 64.39,
+      "decoded": 120116,
+      "gzipEstimate": 24204,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 104.096,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "B",
+      "sentReference": false,
+      "ms": 57.532,
+      "decoded": 126553,
+      "gzipEstimate": 28390,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 97.889,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "A",
+      "sentReference": true,
+      "ms": 41.902,
+      "decoded": 26305,
+      "gzipEstimate": 8401,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 94.467,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "B",
+      "sentReference": true,
+      "ms": 42.492,
+      "decoded": 28125,
+      "gzipEstimate": 8649,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 104.694,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "A",
+      "sentReference": false,
+      "ms": 53.865,
+      "decoded": 120116,
+      "gzipEstimate": 24204,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 86.83,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "B",
+      "sentReference": false,
+      "ms": 48.128,
+      "decoded": 126553,
+      "gzipEstimate": 28391,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 99.219,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "A",
+      "sentReference": true,
+      "ms": 48.747,
+      "decoded": 26305,
+      "gzipEstimate": 8402,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 101.518,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "B",
+      "sentReference": true,
+      "ms": 49.469,
+      "decoded": 28125,
+      "gzipEstimate": 8648,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 102.248,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "A",
+      "sentReference": false,
+      "ms": 71.092,
+      "decoded": 120116,
+      "gzipEstimate": 24201,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 151.785,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "B",
+      "sentReference": false,
+      "ms": 51.738,
+      "decoded": 126553,
+      "gzipEstimate": 28390,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 118.583,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "A",
+      "sentReference": true,
+      "ms": 36.89,
+      "decoded": 26305,
+      "gzipEstimate": 8402,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 110.738,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "B",
+      "sentReference": true,
+      "ms": 53.737,
+      "decoded": 28125,
+      "gzipEstimate": 8647,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 114.509,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "A",
+      "sentReference": false,
+      "ms": 60.436,
+      "decoded": 120116,
+      "gzipEstimate": 24199,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 89.691,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "B",
+      "sentReference": false,
+      "ms": 47.399,
+      "decoded": 126553,
+      "gzipEstimate": 28391,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 83.33,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "A",
+      "sentReference": true,
+      "ms": 48.286,
+      "decoded": 26305,
+      "gzipEstimate": 8402,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 128.529,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "B",
+      "sentReference": true,
+      "ms": 42.665,
+      "decoded": 28125,
+      "gzipEstimate": 8648,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 112.607,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "A",
+      "sentReference": false,
+      "ms": 54.576,
+      "decoded": 120116,
+      "gzipEstimate": 24204,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 101.14,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "B",
+      "sentReference": false,
+      "ms": 52.285,
+      "decoded": 126553,
+      "gzipEstimate": 28391,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 114.389,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "A",
+      "sentReference": true,
+      "ms": 42.554,
+      "decoded": 26305,
+      "gzipEstimate": 8404,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 88.084,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "warm",
+      "action": "B",
+      "sentReference": true,
+      "ms": 47.885,
+      "decoded": 28125,
+      "gzipEstimate": 8649,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": true,
+      "refusal": null,
+      "hookToTwoFramesMs": 114.507,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "A",
+      "sentReference": false,
+      "ms": 54.326,
+      "decoded": 120116,
+      "gzipEstimate": 24204,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 110.991,
+      "draws": 1,
+      "invalidates": 3
+    },
+    {
+      "mode": "rehydrate",
+      "action": "B",
+      "sentReference": false,
+      "ms": 61.022,
+      "decoded": 126553,
+      "gzipEstimate": 28390,
+      "patchKeys": [],
+      "patchJsonBytes": 2,
+      "replyKeys": [
+        "reuse",
+        "reference",
+        "token",
+        "reading"
+      ],
+      "reuse": false,
+      "refusal": null,
+      "hookToTwoFramesMs": 97.931,
+      "draws": 1,
+      "invalidates": 3
+    }
+  ]
+}

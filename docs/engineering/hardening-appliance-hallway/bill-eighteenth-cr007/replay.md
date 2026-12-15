@@ -1,0 +1,25 @@
+# Bill Green the Eighteenth · CR-007 held ordinary replay
+
+The exact held native NINTH course on `b647190f903d855456669932986c885f9d8c063d` passed independent browser parity. 24 warm and 24 full signed reads reconstructed every returned field across A and B. The actual reply text was smaller with a retained reference. Both paths used the same median one renderer draw per sample. The warm path had a faster reply median and a slightly slower two-frame median. This separates transfer economy from camera work and experienced response.
+
+| Exact desktop sample | Retained reference | Full rehydration |
+| --- | ---: | ---: |
+| A WebSocket application text payload | 26,305 bytes | 120,116 bytes |
+| B WebSocket application text payload | 28,125 bytes | 126,553 bytes |
+| Reply latency, p50 / p95 | 45.266 / 53.737 ms | 56.385 / 71.092 ms |
+| Hook to two frames, p50 / p95 | 108.893 / 128.529 ms | 105.982 / 147.868 ms |
+| Renderer calls, p50 / p95 | 1 / 1 | 1 / 1 |
+| Client invalidations, p50 / p95 | 3 / 3 | 3 / 3 |
+| Nonreply LiveView diff object, p50 / p95 | 2 / 2 bytes | 2 / 2 bytes |
+
+Chromium’s two observed WebSocket handshakes advertised no negotiated compression extension. Byte counts are actual decoded application text message sizes, excluding WebSocket framing, TCP headers, TLS and handshakes. The gzip value in the raw sample is a local encoding estimate. The empty nonreply diff object is `{}`; this places the observed savings on the reply/fragment lane. Server HEEx CPU and physical paint remain uninstrumented. Across the 49 cold/matched actions and one recovered missing-fragment course the existing renderer registered 50 draw calls, 150 invalidations, 2,108 DOM mutation records, one canvas and zero disposals. These measurements are for the existing ordinary runtime and carry no performance claim for the separate offline prototype. [Raw replay evidence](replay-evidence.json) · [Earlier comparative model](model.md)
+
+The genuine client fragment loss after a warm request produced a warm response followed by one full fallback and recovered exact signed fields. Foreign scope, receiver, build, source and session refused, as did an invalid election token. The NINTH close/Return retained elected Ninth Perch and TURN 0 and restored SUMMARY focus. The driver tested this same held ordinary course without calling the consequential motor or a protected release. Broader cancellation, interrupted acquisition, exact full pose comparison, Tail activation, same-receiver Flat View A and successive consequential receipt qualification retain their recorded scopes and holds. The idle held replay has its own purpose alongside Gobbs’s signed `/02` and responsive `/01` Loom qualifications. [Gobbs’s independent lane](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7c6bfd600bc55bdc71ed0876b1c325594d32da9a/docs/engineering/hardening-appliance-hallway/gobbs-cr006-semantical-loom/verification.json)
+
+## Run and identity
+
+The exact executable tree is `d22e9a3e62a4cb94cefc630fbbc099d4087f81de`. The isolated checkout built the development and test modules with OTP 27 and Elixir 1.18.3 and rebuilt assets from the candidate’s packaged dependencies. An initial asset build lacked the separately installed lock-matched `manifold-3d` subpackage. After restoring that dependency in the isolated checkout the full asset build passed. The test lane used PostgreSQL 17, a separate migrated test database and the app’s full ExUnit suite. Results were **584 tests, zero failures, one skipped**. The complete JavaScript repeat was **272 tests passing**. An initial sandboxed JavaScript invocation could not access the linked checkout Git metadata in two source-bound modules. The exact rerun with access to that metadata passed all modules.
+
+For browser reproduction, start the exact pristine checkout’s `scripts/thirtieth-at-rest.exs` with a separate migrated `psm_thirtieth_` database and Cabinet, `PSM_CONSTITUTIONAL_SUCCESSION=1` and `PSM_TWO_ZERO_LOCALITIES=1`. Keep protected acquisition disabled and set `EARLINE_ORIGIN` to its loopback origin and `THIRTIETH_EXPECT_BUILD` to the full executable. The [browser driver](replay.mjs) is derived from [Earline’s independently published CR-005 method](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f05602284f24efa511a44f3bd990c0fd82d544be/docs/architecture/inspectioning/earline-next-standing/seventh-economy.mjs). This replay adds handshake and explicit per-case client counters and uses DOMContentLoaded for the initial navigation. The production listener, held Appliance, authorized writer and all material authorities were left in their existing standing.
+
+The next supported ordinary boundary is to fit the CR-008 Groundward binding to the same named Surfacing and test ordered staging, reciprocal read, guarded refusal and exact Return under this existing scope. [CR-008 fitment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7a1911ae5539c30d716bbf5dfd34d72f1ee0009/docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr008/fitment.md)
