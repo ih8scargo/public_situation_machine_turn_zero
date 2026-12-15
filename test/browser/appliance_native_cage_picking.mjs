@@ -244,6 +244,12 @@ async function ordinary(width, height, touch) {
     const o17 = await checkCenter(17)
     const beforeMotion = await state()
     const eventsBeforeMotion = observed.length
+    const outRead = cages.locator("[data-cage-read-view]")
+    const viewRead = cages.locator("[data-cage-out-reading]")
+    await use(outRead)
+    const readingBeforeMotion = await viewRead.textContent()
+    assert.match(readingBeforeMotion, /View B · inscription-letter-17 · native Regard center/)
+    await node("canvas").scrollIntoViewIfNeeded()
     if (touch) {
       await node("canvas").press("ArrowRight")
     } else {
@@ -255,6 +261,9 @@ async function ordinary(width, height, touch) {
     const moved = await state()
     assert.notDeepEqual(moved.pose, beforeMotion.pose)
     assert.deepEqual(moved.standing, beforeMotion.standing)
+    assert.equal(await viewRead.textContent(), readingBeforeMotion)
+    await use(outRead)
+    assert.notEqual(await viewRead.textContent(), readingBeforeMotion)
     assert.equal(observed.length, eventsBeforeMotion)
     await use(cages.locator("[data-cage-return]"))
     assert.deepEqual(await state(), bEntry)
@@ -287,6 +296,7 @@ async function ordinary(width, height, touch) {
       frontPicks: [o17, n18, m19],
       electedNativeLayerIlluminationInBothCharts: true,
       localMotionChangedViewWithoutSendingEvent: true,
+      currentRegardReadOnlyWhenElected: true,
       exactCageApproachReturn: true,
       exactNinthReturnAndFocus: true,
       totalAllowedEvents: observed.length,

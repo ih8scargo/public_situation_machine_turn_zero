@@ -32,6 +32,13 @@
     #at-rest-docenting select { max-inline-size: 100%; }
     #at-rest-docenting button { touch-action: manipulation; }
 
+    #at-rest-conjoint [data-native-cages] button { color: #fff5dc; }
+    #at-rest-conjoint [data-native-cages] button[aria-pressed="true"] {
+      border-color: #ffd18b;
+    }
+    #at-rest-conjoint [data-cage-out-reading] { overflow-wrap: anywhere; }
+    #at-rest-conjoint [data-cage-out-reading]:empty { display: none; }
+
     #at-rest-docenting [data-ground-plate-image] {
       display: block;
       width: 100%;
@@ -674,10 +681,12 @@
               </button>
               <button type="button" data-cage-step="-1" disabled>Read backward</button>
               <button type="button" data-cage-step="1" disabled>Read forward</button>
+              <button type="button" data-cage-read-view disabled>OUT-Read this Regard</button>
               <button type="button" data-cage-return>Return from Letter-Caging</button>
             </div>
             <p data-cage-layer-status role="status"></p>
             <p data-native-cage-witness role="status"></p>
+            <p data-cage-out-reading role="status"></p>
           </details>
           <details data-locality-succession hidden>
             <summary>Groundward to Table</summary>

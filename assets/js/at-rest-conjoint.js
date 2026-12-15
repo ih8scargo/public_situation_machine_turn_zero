@@ -27,6 +27,8 @@ export class AtRestConjoint {
     this.cages = this.localities.querySelector("[data-native-cages]")
     this.cageLight = this.cages.querySelector("[data-cage-illuminate]")
     this.cageLayerStatus = this.cages.querySelector("[data-cage-layer-status]")
+    this.cageViewReading = this.cages.querySelector("[data-cage-out-reading]")
+    this.cageViewControl = this.cages.querySelector("[data-cage-read-view]")
     this.localityLayer = new Group()
     this.cageLayer = new Group()
     appliance.listen(this.localities, "toggle", () => {
@@ -40,12 +42,21 @@ export class AtRestConjoint {
       if (!this.cages.open) {
         this.restoreCageView()
         this.illuminatedCage = false
+        this.cageViewReading.textContent = ""
       }
       this.drawCages()
     })
     appliance.listen(this.cageLight, "click", () => {
       this.illuminatedCage = !this.illuminatedCage
       this.presentCageLayer()
+    })
+    appliance.listen(this.cageViewControl, "click", () => {
+      if (this.localityReading?.chart !== this.chart) return
+      const {center, yaw, elevation, range, zoom} = appliance.model.view
+      const coordinates = center.toArray().map(value => value.toFixed(6)).join(", ")
+      this.cageViewReading.textContent =
+        `View ${this.localityReading.chart} · ${this.activeCage} · native Regard center (${coordinates}) · ` +
+        `yaw ${yaw.toFixed(6)} rad · elevation ${elevation.toFixed(6)} rad · range ${range.toFixed(6)} · zoom ${zoom.toFixed(6)}.`
     })
     appliance.listen(this.cages.querySelector("[data-cage-return]"), "click", () => {
       this.restoreCageView()
@@ -362,6 +373,7 @@ export class AtRestConjoint {
         status.textContent = refusal
         return
       }
+      if (this.localityReading?.chart !== localities.chart) this.cageViewReading.textContent = ""
       this.localityReading = localities
       if (JSON.stringify(this.cageReading?.map(cage => cage.native)) !==
           JSON.stringify(cages.map(cage => cage.native))) discard(this.cageLayer)
@@ -483,6 +495,7 @@ export class AtRestConjoint {
   inspectCage(id, approach = false) {
     const cage = this.cageReading?.find(entry => entry.id === id)
     if (!cage) return false
+    if (approach || id !== this.activeCage) this.cageViewReading.textContent = ""
     this.activeCage = id
     const index = this.cageReading.indexOf(cage)
     for (const step of this.cages.querySelectorAll("[data-cage-step]"))
@@ -505,6 +518,7 @@ export class AtRestConjoint {
     const elected = this.cageReading?.find(cage => cage.id === this.activeCage)
     const isolated = Boolean(elected && this.illuminatedCage)
     this.cageLight.disabled = !elected
+    this.cageViewControl.disabled = !elected
     this.cageLight.setAttribute("aria-pressed", String(isolated))
     for (const button of this.cages.querySelectorAll("[data-cage-id]"))
       button.setAttribute("aria-pressed", String(button.dataset.cageId === elected?.id))
@@ -557,6 +571,8 @@ export class AtRestConjoint {
     this.cageLight.disabled = true
     this.cageLight.setAttribute("aria-pressed", "false")
     this.cageLayerStatus.textContent = ""
+    this.cageViewControl.disabled = true
+    this.cageViewReading.textContent = ""
     this.cages.open = false
     const succession = this.localities.querySelector("[data-locality-succession]")
     succession.open = false
