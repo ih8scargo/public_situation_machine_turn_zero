@@ -1,0 +1,54 @@
+{
+  "offline": {
+    "build": "999abdc156146c8806389234e0cbb805ed81bef3",
+    "offline": {
+      "full": {
+        "read_us": 21940,
+        "encode_us": 27649,
+        "read_reductions": 213069,
+        "encode_reductions": 108408,
+        "reading_bytes": 132800
+      },
+      "reference": {
+        "read_us": 28412,
+        "encode_us": 14629,
+        "read_reductions": 194734,
+        "encode_reductions": 88311,
+        "reading_bytes": 114962
+      }
+    },
+    "batches": 7,
+    "readings_per_batch": 20
+  },
+  "guards": {
+    "build": "999abdc156146c8806389234e0cbb805ed81bef3",
+    "controls": {
+      "A": {
+        "matchingRefExact": true,
+        "wrongChartFull": true,
+        "staleContextRefusals": [
+          "stale_revision",
+          "stale_geometry_revision",
+          "foreign_receiver",
+          "foreign_owner",
+          "stale_turn",
+          "stale_draft"
+        ],
+        "wrongSource": true
+      },
+      "B": {
+        "matchingRefExact": true,
+        "wrongChartFull": true,
+        "staleContextRefusals": [
+          "stale_revision",
+          "stale_geometry_revision",
+          "foreign_receiver",
+          "foreign_owner",
+          "stale_turn",
+          "stale_draft"
+        ],
+        "wrongSource": true
+      }
+    }
+  }
+}
