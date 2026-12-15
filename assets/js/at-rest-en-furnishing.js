@@ -398,21 +398,40 @@ export class AtRestEnFurnishing {
         status.textContent = reply.refusal || "The paired arcs are unavailable in this ROOMING."
         return
       }
-      const {chart, reference, excursion, acquired, limits} = reply.arcs
+      const {chart, reference, excursion, acquired, framing, limits} = reply.arcs
       status.textContent = `Chart ${chart} · invariant reference and retained Traversaling comparison. ${acquired
         ? `Acquired Road · TURN ${acquired.turn}.` : "Acquired Traversaling is unavailable in this Standing."} ${limits.region} ${limits.receiving_pan}`
       this.element("helmet-arc-evidence").hidden = false
       this.element("helmet-arc-reading").textContent = JSON.stringify(reply.arcs, null, 2)
+      this.showHelmetFraming(framing)
       if (app.renderer && app.aperture.dataset.renderer === "three") {
-        this.helmetArcDrawing = [
+        const arcs = [
           stroke(reference.native, 0x76c9c6),
           stroke(excursion.native, 0xa1b4d3, {dashed: true})
         ]
-        if (acquired) this.helmetArcDrawing.push(stroke(acquired.native, 0xf3ca83))
-        app.scene.add(...this.helmetArcDrawing)
-        app.invalidate()
+        if (acquired) arcs.push(stroke(acquired.native, 0xf3ca83))
+        this.addHelmetDrawing(arcs)
       }
     })
+  }
+
+  showHelmetFraming(framing, bearing) {
+    this.element("helmet-inscription").textContent = framing.inscription
+    this.element("helmet-framing-source").textContent = `${framing.locality} · chart ${framing.chart}`
+    this.element("helmet-framing").hidden = false
+    const app = this.appliance
+    if (app.renderer && app.aperture.dataset.renderer === "three") {
+      const lines = [stroke(framing.native_boundary, 0x76c9c6, {closed: true})]
+      if (bearing) lines.push(stroke(bearing, 0xf3ca83))
+      this.addHelmetDrawing(lines)
+    }
+  }
+
+  addHelmetDrawing(lines) {
+    this.helmetDrawing ??= []
+    this.helmetDrawing.push(...lines)
+    this.appliance.scene.add(...lines)
+    this.appliance.invalidate()
   }
 
   helmet(action, yaw) {
@@ -442,7 +461,7 @@ export class AtRestEnFurnishing {
       if (reply.prepared) this.helmetPrepared = reply.election
       part("controls").hidden = false
       part("result").hidden = false
-      const {file, revision, receiverFrame, bearing} = read
+      const {file, revision, receiverFrame, bearing, framing, nativeBearing} = read
       const source = `File ${file.reference} · TURN ${file.turn} · revision ${revision} · receiving frame ${receiverFrame.source}`
       part("source").textContent = bearing
         ? `${source}. ${bearing.office} · [${vector(bearing.from)}] → [${vector(bearing.toward)}].`
@@ -450,6 +469,7 @@ export class AtRestEnFurnishing {
       part("status").textContent = reply.prepared
         ? "The authorized receiver is prepared for Regarding."
         : "Read of the acquired section from the elected receiver."
+      if (framing) this.showHelmetFraming(framing, nativeBearing)
       part("points").replaceChildren(...(read.points || []).map((point, index) => {
         const item = document.createElement("li")
         const office = ["Face corner 1", "Face corner 2", "Face corner 3", "Face corner 4", "Leading Toe", "Trailing Toe"][index]
@@ -470,18 +490,21 @@ export class AtRestEnFurnishing {
     }
     this.helmetRequest = null
     this.helmetArcRequest = null
-    if (this.helmetArcDrawing) {
-      for (const line of this.helmetArcDrawing) {
+    if (this.helmetDrawing) {
+      for (const line of this.helmetDrawing) {
         this.appliance.scene.remove(line)
         discard(line)
       }
-      this.helmetArcDrawing = null
+      this.helmetDrawing = null
       this.appliance.invalidate()
     }
     this.element("helmet-arcs-status").textContent = ""
     this.element("helmet-arc-evidence").hidden = true
     this.element("helmet-arc-evidence").open = false
     this.element("helmet-arc-reading").textContent = ""
+    this.element("helmet-framing").hidden = true
+    this.element("helmet-inscription").textContent = ""
+    this.element("helmet-framing-source").textContent = ""
     this.element("helmet-controls").hidden = true
     this.element("helmet-result").hidden = true
     this.element("helmet-source").textContent = ""

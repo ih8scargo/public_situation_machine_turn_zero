@@ -14,6 +14,7 @@ const browser = await chromium.launch({
 })
 const errors = []
 const layouts = [[1280,920,"pointer"], [390,844,"touch"], [844,390,"keyboard"]]
+const framingInscription = "This regarding framing stands up from here for your regarding from there, by way of standing up, up from here, here from up upon this one regarding framing plating, standing up here, over across from there for your regarding, up here over across toward there."
 
 async function approach(profile, [width,height,input]) {
   const context = await browser.newContext({viewport:{width,height}, hasTouch:input === "touch", reducedMotion:"reduce"})
@@ -143,6 +144,15 @@ try {
       }
       const a = await regardArcs("A")
       const b = await regardArcs("B")
+      assert.equal(await actor.part("helmet-inscription").textContent(), framingInscription)
+      assert.equal(await actor.part("helmet-framing-source").textContent(), "NINTH · finite Glass face · chart B")
+      assert.equal(a.framing.inscription, framingInscription)
+      assert.equal(b.framing.inscription, framingInscription)
+      assert.equal(a.framing.authority, "ed12a5fc67972742296f0a01d6c3a3d42bd41214")
+      assert.deepEqual(a.framing.native_boundary, b.framing.native_boundary)
+      assert.deepEqual(a.framing.signed_boundary, a.framing.native_boundary)
+      assert.notDeepEqual(a.framing.signed_boundary, b.framing.signed_boundary)
+      assert.equal(a.framing.native_boundary.length,4)
       for (const name of ["reference", "excursion"]) {
         assert.equal(a[name].source, b[name].source)
         assert.equal(a[name].points.length, 5)
@@ -172,6 +182,8 @@ try {
       await actor.button(actor.control("helmet-return"))
       await actor.page.evaluate(() => window.releaseArcs())
       assert.equal(await actor.part("helmet-arc-reading").textContent(), "")
+      assert.equal(await actor.part("helmet-inscription").textContent(), "")
+      assert.equal(await actor.part("helmet-framing").isVisible(), false)
       await actor.open(helmet)
       await actor.part("helmet-reference").fill("unappointed-synthetic-reference")
       await actor.button(actor.control("helmet-preview"))
@@ -182,6 +194,9 @@ try {
       assert.deepEqual(await actor.snapshot(),entering)
       evidence.push({layout,turn:0,exactReturn:true,lateReplyDiscarded:true,cancelledConfirmationRefused:true,
         helmetUnappointedRefused:true,helmetExactReturn:true,arcReplyDiscarded:true,
+        framing: {inscription: b.framing.inscription, authority: b.framing.authority,
+          locality: b.framing.locality, nativeBoundary: b.framing.native_boundary,
+          signedA: a.framing.signed_boundary, signedB: b.framing.signed_boundary, clearedOnReturn: true},
         pairedArcs:{stations:a.reference.points.length, charts:[a.chart,b.chart],
           exactEndFixing:true, source:[a.reference.source,a.excursion.source],
           residuals:[a.reference.inverse_residual,a.excursion.inverse_residual,

@@ -20,6 +20,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @source "af3e49c5d8dace7fe781a0bd90dc013ab8966f00"
+  @framing_authority "ed12a5fc67972742296f0a01d6c3a3d42bd41214"
+  @framing_inscription "This regarding framing stands up from here for your regarding from there, by way of standing up, up from here, here from up upon this one regarding framing plating, standing up here, over across from there for your regarding, up here over across toward there."
   @composition Path.expand(
                  "../../../docs/architecture/inspectioning/one-working-machine/composition.json",
                  __DIR__
@@ -45,12 +47,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
       reference: paired_arc(reference.source, reference.path, chart),
       excursion: paired_arc(excursion.source, excursion.path, chart),
       acquired: acquired_arc(turn, FurnishingSurface.acquired_road(turn), chart),
+      framing: regarding_framing(chart),
       limits: %{
         region:
           "Two signed WEDGINGS in a common frame are required for a Correspondencing Region.",
         receiving_pan:
           "The other Seat Pan, independent Light and second directed YT await a common signed placement."
       }
+    }
+  end
+
+  def regarding_framing(chart) when chart in ["A", "B"] do
+    world = Computatorium.native_world()
+    [_, _, z] = origin(world)
+    boundary = face_at(world["stock"]["cb:glass"]["bounds"], z)
+
+    %{
+      authority: @framing_authority,
+      inscription: @framing_inscription,
+      locality: "NINTH · finite Glass face",
+      geometry_source: "Computatorium.native_world/0#/stock/cb:glass/bounds",
+      chart: chart,
+      native_boundary: boundary,
+      signed_boundary: Enum.map(boundary, &CardRelationings.point(&1, chart))
     }
   end
 

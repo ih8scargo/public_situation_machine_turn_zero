@@ -24,6 +24,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestStringing,
     AtRestTableGauge,
     BoundedStageOne,
+    CardRelationings,
     SituatedCamera,
     FurnishingSurface,
     HelicalNext,
@@ -1710,11 +1711,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
            reading
            |> Map.take(~w(file revision receiverFrame bearing))
            |> Map.put("points", points)
+           |> Map.put("framing", AtRestGlass.regarding_framing(face))
+           |> Map.put("nativeBearing", native_helmet_bearing(reading))
        }, socket}
     else
       _ -> helmet_refusal(socket, "The source or receiving frame needs fresh Regarding.")
     end
   end
+
+  defp native_helmet_bearing(%{
+         "cap" => %{"visible" => true},
+         "bearing" => %{"from" => from, "toward" => toward}
+       }) do
+    Enum.map([from, toward], &CardRelationings.native_point(&1, "B"))
+  end
+
+  defp native_helmet_bearing(_), do: nil
 
   defp helmet_binding(reading), do: Map.take(reading, ~w(file revision identity receiverBinding))
 
