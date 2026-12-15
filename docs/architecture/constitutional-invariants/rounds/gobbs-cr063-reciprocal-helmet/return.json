@@ -1,0 +1,726 @@
+{
+  "entry": {
+    "commit": "b3464ce302cbd29b01699194ab8ac2e9aa70bd7b",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr063-reciprocal-helmet/entry.json"
+  },
+  "candidate": "fb780c7e2b9fa4d55d35494bd322293035e9a709",
+  "executable": {
+    "commit": "fb780c7e2b9fa4d55d35494bd322293035e9a709",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "fb780c7e2b9fa4d55d35494bd322293035e9a709",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-en-furnishing.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr063-reciprocal-helmet/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr063-reciprocal-helmet.json",
+    "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+    "lib/public_situation_machine_turn_zero/grounding.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/browser/appliance_harbor_conditioning.mjs",
+    "test/public_situation_machine_turn_zero/architecture/ribbon_section_test.exs",
+    "test/public_situation_machine_turn_zero/grounding/situation_pathway_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-032": {
+      "standing": "integrated",
+      "account": "The native NINTH Regard carries its existing source and exact Return for the reciprocal comparison."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-057": {
+      "standing": "integrated",
+      "account": "The private ROOMING retains the scope of the signed receiver. A changed office requires fresh Regarding."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-075": {
+      "standing": "held",
+      "account": "The independently signed second reciprocal YT and supported common placement require one matched same-pose witness."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-099": {
+      "standing": "integrated",
+      "account": "The exact original File and authored TERM remain bound. Conditioning and presentation carry the recorded revision and provenance."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-102": {
+      "standing": "integrated",
+      "account": "The existing finite signed Cabinet comparison supplies its own presentational read and inverse without transferring original material."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-105": {
+      "standing": "integrated",
+      "account": "NINTH furnishes bounded PRETEND, available native read and refusals through the existing ordinary Surfacing."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-118": {
+      "standing": "integrated",
+      "account": "Current Standing and authorized earlier source survive Return. Cancelled preparations require another election."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-120": {
+      "standing": "integrated",
+      "account": "Existing source and recipient permission are checked against the exact prepared office before Offer or read."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-122": {
+      "standing": "held",
+      "account": "Each CUBICAL office retains its own source and count. A continuous global course remains unqualified."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The ordinary Appliance uses its one Aperture for the exact entered context and Return."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The signed native source and exact Return retain their existing custody, scope and holds."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact Git source is published on the public review branch. Hosted operation remains held."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "The CR-060 and CR-062 findings informed the implementation. Independent review of this exact successor is furnished through Earline's public thread."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Passed 597 ExUnit with zero failures and 1 inherited skip, and 274 JavaScript checks. Exact binding, native authorization, and positive and adverse private optics retained their measured scopes.",
+      "evidence": {
+        "commit": "8232e9e36712a710c1b0e796cff86758aa6c1ee5",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr063-reciprocal-helmet/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Three layouts passed exact Return, cancellation with a late reply, cancelled confirmation refusal and unappointed Helmet refusal. Separate receipt, foreign/withdrawn/replayed refusal and Harbor exit passed. All twenty signed Card facings and nine ordinary localities passed across three layouts. The separate isolated course reconstructed the exact signed TURN 1 receipt after a dropped reply and reload across three layouts. The desktop peer also matched the elected TURN 2. The authenticated undertaking was recovered with the exact source and Standing after a controlled restart. The legacy Observationing Harbor retained its earlier signed source and exact Return across the recorded ordinary layouts.",
+      "evidence": {
+        "commit": "8232e9e36712a710c1b0e796cff86758aa6c1ee5",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr063-reciprocal-helmet/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The exact adopted Register and Gate retain their source and scope through the full verification lane.",
+      "evidence": {
+        "commit": "8232e9e36712a710c1b0e796cff86758aa6c1ee5",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr063-reciprocal-helmet/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr063-reciprocal-helmet.json"
+}
