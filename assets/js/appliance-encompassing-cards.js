@@ -18,12 +18,16 @@ export class EncompassingCards {
     this.scroll = scroll
     this.cards = JSON.parse(root.dataset.ninthCourse)
     this.token = 0
+    this.comparisons = new Map()
     this.item = name => root.querySelector(`#ninth-course-${name}`)
     const on = (name, event, callback) => this.item(name).addEventListener(event, callback, {signal})
     this.item("card").replaceChildren(...this.cards.map(card =>
       new Option(`${ordinals[card.ordinal]} · ${card.title}`, card.ordinal)))
     on("card", "change", () => this.elect({ordinal: Number(this.item("card").value)}))
     for (const name of measures) on(name, "click", () => this.measure(name))
+    on("inquiry", "toggle", () => {
+      if (this.reading?.bow) this.measure(this.electedMeasure)
+    })
     if (view) {
       this.item("center").hidden = false
       on("center", "click", () => this.view.center(this.reading.measuring.native.perimeter))
@@ -82,6 +86,7 @@ export class EncompassingCards {
     this.item("sign").hidden = true
     this.item("open").setAttribute("aria-expanded", "false")
     this.item("source").open = false
+    this.item("inquiry").open = false
     this.clearReading()
     const {focus, top, left, view} = this.entry
     if (view) this.view.restore(view)
@@ -117,6 +122,8 @@ export class EncompassingCards {
   }
 
   disconnected() {
+    this.comparisons.clear()
+    this.comparisonScope = null
     if (!this.entry) return
     this.invalidate()
     this.clearReading()
@@ -148,6 +155,7 @@ export class EncompassingCards {
     const state = {...this.state, ...change}
     const card = this.cards[state.ordinal]
     if (!card) return
+    if (state.ordinal !== this.state.ordinal) this.item("inquiry").open = false
     this.state = state
     this.clearReading()
     this.item("thing").textContent = card.title
@@ -159,18 +167,45 @@ export class EncompassingCards {
     this.item("reciprocal").textContent = state.chart === "A" ? "Regard OVER ACROSS · B" : "Regard FROM HERE · A"
     const context = JSON.parse(this.root.closest("main").dataset.encompassingContext || "null")
     if (!context) return
+    const scope = JSON.stringify(context)
+    if (scope !== this.comparisonScope) {
+      this.comparisonScope = scope
+      this.comparisons.clear()
+    }
     const token = ++this.token
+    const signed = {...context, ...state, source: card.charts[state.chart], elected: true}
     this.item("status").textContent = "Reading the native source…"
-    this.read({...context, ...state, source: card.charts[state.chart], elected: true}, reply => {
+    const receive = (reply, retry) => {
       if (token !== this.token) return
-      this.item("status").textContent = reply.reading ?
-        (state.mode === "pretending" ? "PRETENDING FOR PRETENDING" : "Native Thing · UP UPON NINTH") :
-        `Source election refused · ${reply.refusal}`
-      if (reply.reading) {
-        this.show(reply.reading)
-        this.setUnderside(underside)
+      const current = this.root.closest("main").dataset.encompassingContext
+      if (JSON.stringify(JSON.parse(current || "null")) !== scope) {
+        this.item("status").textContent = "The signed context changed. Elect the current Thing."
+        return
       }
-    })
+      const reading = reply.reading
+      if (!reading) {
+        this.item("status").textContent = `Source election refused · ${reply.refusal}`
+        return
+      }
+      const measure = reading.measuring
+      if (measure.comparison) this.comparisons.set(reading.chart, measure.comparison)
+      else if (measure.comparison_ref === reading.chart && this.comparisons.has(reading.chart)) {
+        measure.comparison = this.comparisons.get(reading.chart)
+        delete measure.comparison_ref
+      } else if (retry) {
+        this.read(signed, response => receive(response, false))
+        return
+      } else {
+        this.item("status").textContent = "The signed chart comparison is unavailable. Elect the Thing again."
+        return
+      }
+      this.item("status").textContent =
+        state.mode === "pretending" ? "PRETENDING FOR PRETENDING" : "Native Thing · " + reading.title
+      this.show(reading)
+      this.setUnderside(underside)
+    }
+    const request = this.comparisons.has(state.chart) ? {...signed, comparison_chart: state.chart} : signed
+    this.read(request, reply => receive(reply, true))
   }
 
   show(reading) {
@@ -191,19 +226,22 @@ export class EncompassingCards {
       return row
     }))
     const bow = this.item("bow")
+    this.item("inquiry").hidden = !reading.bow
+    this.item("inquiry").open &&= Boolean(reading.bow)
     bow.hidden = !reading.bow
     bow.textContent = reading.bow ?
-      `${reading.bow.points.length} Bow samples · developed ${reading.bow.developed.toFixed(9)} · chord ${reading.bow.chord.toFixed(9)} · remainder ${reading.bow.remainder.toFixed(9)} · ${reading.bow.source}` : ""
+      `View ${reading.chart} · ${reading.bow.points.length} ordered Bow samples · ${point(reading.bow.points[0])} → ${point(reading.bow.points.at(-1))} · developed ${extent(reading.bow.developed)} · spatial chord ${extent(reading.bow.chord)} · comparative remainder ${extent(reading.bow.remainder)} source extents · ${reading.bow.source} @ ${reading.bow.revision}` : ""
     this.item("rail-link").href = sourceURL(reading.rail_source)
     this.item("story-link").href = sourceURL(reading.story_source)
     this.item("correction-link").href = sourceURL(reading.correction)
     const {comparison, native} = reading.measuring
     this.item("extent").textContent = `${native.perimeter.length} filed perimeter points · ${reading.measuring.samples} ordered Bearing samples. Card Regarding carries no reserved or fashioned extent.`
-    const {plan, out, rail, relative_to_ten: relative} = comparison
+    const {plan, out, rail, world_edge: edge, relative_to_ten: relative} = comparison
     this.item("comparisons").replaceChildren(...[
       `World EIGHT X/Z diagonal · ${extent(plan.extent)} spatial extents · ${point(plan.from)} → ${point(plan.toward)} · ${plan.source}.`,
       `Signed OUT comparison · ${extent(out.extent)} directional extents · vector ${point(out.vector)} · ${out.source}.`,
       `Archived Rail remainder · ${extent(rail.developed)} developed extents along ordered samples · ${rail.interval.join(" → ")} · ${point(rail.from)} → ${point(rail.toward)} · ${rail.source}.`,
+      `World +X edge · ${extent(edge.extent)} spatial extents · ${point(edge.from)} → ${point(edge.toward)} · ${edge.source}. Rail endpoint chord ${extent(rail.spatial_chord)}, projected chord ${extent(rail.projected_chord)}. Scalar difference ${extent(edge.difference_from_rail_chord)} · bodily attachment refused.`,
       `Relative to TEN · plan ${extent(relative.plan)} · Rail ${extent(relative.rail)} · comparative difference ${extent(relative.difference)}. These comparisons leave the material partition open.`
     ].map(text => {
       const row = document.createElement("li")
@@ -223,6 +261,6 @@ export class EncompassingCards {
       developed: `Sampled polyline · ${measuring.samples} ordered points`}[name]
     this.item("measurement").textContent =
       `${kind} · ${extent(measuring[name])} ${measuring.unit} · View ${chart} · ${point(from)} → ${point(toward)} · ${source.path} · ${source.entry}.`
-    this.changed(this.reading, name)
+    this.changed(this.reading, this.item("inquiry").open ? "bow" : name)
   }
 }

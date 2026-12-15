@@ -304,11 +304,96 @@ try {
     await arch("return").press("Enter")
     assert.equal(await hook("pose"), beforeBellows)
     assert.deepEqual((await hook("receiver")).standing, first.standing)
+    let exercising
+    if (process.env.PSM_CR026 === "1") {
+      const reading = kind => $("aperture").getAttribute(`data-${kind}-reading`).then(JSON.parse)
+      const beforeExercise = await hook("pose")
+      await arch("open", "framing").press("Enter")
+      await press(arch("framing-panel", "coiling"))
+      const footing = await reading("architecture")
+      assert.deepEqual(footing.footings.map(f => [f.present, f.awake, f.acquired]), [[2,false,false],[2,false,false]])
+      assert.match(footing.appointments.contraption, /YELLOW/)
+      assert.ok(footing.filed_trial.inverse_residual < 1e-10)
+      assert.deepEqual(footing.signed_intervals.map(i => [i.first, i.last]), [[12,24],[36,48]])
+      await press(arch("coiling-source"))
+      assert.equal((await reading("architecture")).nativeCoil, true)
+      await press(arch("coiling-unclasp"))
+      await press(arch("coiling-count", "1"))
+      await press(arch("coiling-footing", "1"))
+      await press(arch("coiling-count", "3"))
+      const voluntary = await reading("architecture")
+      assert.deepEqual(voluntary.footings.map(f => [f.present, f.awake, f.acquired]), [[1,false,false],[3,false,false]])
+      assert.equal(voluntary.filed_trial.source, "snail:coil/24")
+      await press(arch("coiling-cancel"))
+      assert.deepEqual((await reading("architecture")).footings, footing.footings)
+      await arch("furnishing-open", "gauge").press("Enter")
+      await status("A04 13/25", "architecture-status")
+      const gauge = await reading("furnishing")
+      await press(arch("furnishing-gauge", "down"))
+      const down = await reading("furnishing")
+      assert.equal(down.controls.address, gauge.controls.address - 1)
+      await press(arch("furnishing-gauge", "up"))
+      assert.deepEqual(await reading("furnishing"), gauge)
+      await arch("furnishing-return").press("Enter")
+      await arch("return").press("Enter")
+      assert.equal(await hook("pose"), beforeExercise)
+
+      await arch("open", "civic").press("Enter")
+      await arch("civic-panel", "letters").press("Enter")
+      const eye = await $("hook").evaluate(async element => {
+        const app = window.liveSocket.owner(element).getHook(element).appliance
+        const view = app.model.view
+        const yaw = view.yaw
+        const counts = {frames:0, reads:0, equal:0, changes:0, panelMutations:0, disposals:0}
+        const panel = element.querySelector("#at-rest-architecture") ?? document.querySelector("#at-rest-architecture")
+        const observer = new MutationObserver(records => counts.panelMutations += records.length)
+        observer.observe(panel, {subtree:true, childList:true, attributes:true, characterData:true})
+        const packet = JSON.stringify
+        let prior = app.aperture.dataset.architectureReading
+        JSON.stringify = (value, ...params) => {
+          const encoded = packet(value, ...params)
+          if (value?.mode === "civic" && value?.section === "letters") {
+            counts.reads++
+            if (encoded === prior) counts.equal++
+            else counts.changes++
+            prior = encoded
+          }
+          return encoded
+        }
+        const child = app.architecture.group.children.find(item => item.geometry)
+        let prototype = Object.getPrototypeOf(child.geometry)
+        while (!Object.hasOwn(prototype, "dispose")) prototype = Object.getPrototypeOf(prototype)
+        const dispose = prototype.dispose
+        prototype.dispose = function (...args) { counts.disposals++; return dispose.apply(this, args) }
+        try {
+          for (let i = 0; i < 8; i++) {
+            view.yaw = yaw + Math.floor(i / 2) * .04
+            app.invalidate()
+            await new Promise(resolve => requestAnimationFrame(resolve))
+            counts.frames++
+          }
+          counts.panelMutations += observer.takeRecords().length
+        } finally {
+          observer.disconnect()
+          prototype.dispose = dispose
+          JSON.stringify = packet
+          view.yaw = yaw
+          app.invalidate()
+        }
+        return counts
+      })
+      assert.equal(eye.frames, 8)
+      assert.ok(eye.reads >= 8)
+      await arch("return").press("Enter")
+      assert.equal(await hook("pose"), beforeExercise)
+      assert.equal((await hook("receiver")).standing.turn, 0)
+      exercising = {footing, voluntary:voluntary.footings, gauge:{entering:gauge.controls.address, down:down.controls.address}, eye, exactReturn:true}
+    }
     assert.deepEqual(documents,[entrance])
     assert.deepEqual(errors,[])
     cases.push({viewport:[width,height],touch, paperToThree:true, threeToPaper:true,
       zeroDepth:lift.towardLocal, paperReturn:true, seed, phaseZero, hearing:heard,
-      source:authored.draft_source.id, turn:first.standing.turn, onwardRefused:true,
+      source:authored.draft_source.id, turn:first.standing.turn, onwardRefused:true, exercising,
       tamping:{square:square.center,toward:awayB.interval.from,away:awayA.center,awayB:awayB.center,scope:square.locative,
         outlineMeasures:awayA.outline_measures, signedReferenceAndPreparedOutline:true,exactReturn:true,boundedRefusal:true,authoredSource:square.authored.source,stale:staleTamp.refusal},
       bellows:{clearOpening:clear.opening_comparison.elected,electedOpening:blocked.opening_comparison.elected,

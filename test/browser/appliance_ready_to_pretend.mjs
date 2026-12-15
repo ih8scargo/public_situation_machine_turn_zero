@@ -13,6 +13,7 @@ const groundwardUpstanding = process.env.PSM_GROUNDWARD_UPSTANDING === "1"
 const engaging = process.env.PSM_AT_REST_ENGAGING_MENTING === "1"
 const observePeer = process.env.PSM_CR018_PEER === "1"
 const dropCommittedReply = process.env.PSM_CR018_REPLY_LOSS === "1"
+const exercising = process.env.PSM_CR026 === "1"
 const situated = process.env.PSM_CR018_SURFACINGS === "1"
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
@@ -123,10 +124,61 @@ try {
       requestAnimationFrame(() => requestAnimationFrame(resolve))))
     const course = ["groundward-cylinder", "seat", "ninth-perch", "projectioning-crossing", "letter-cage",
       "table", "gallery-floor", "rail", "lanterning-passages"]
-    let visited
+    let visited, exercisedCards
+    const exerciseCards = async () => {
+      const entering = await data()
+      const editor = $("native-string")
+      const draft = await editor.inputValue()
+      const button = name => page.locator(`#ninth-course-${name}`)
+      const press = name => touch ? button(name).tap() : button(name).press("Enter")
+      const at = (ordinal, chart) => page.waitForFunction(([ordinal, chart]) => {
+        const reading = JSON.parse(document.querySelector("[data-ninth-course]").dataset.reading ?? "null")
+        return reading?.ordinal === ordinal && reading.chart === chart && reading.measuring.comparison
+      }, [ordinal, chart])
+      await press("open")
+      const initial = await page.waitForFunction(() => JSON.parse(
+        document.querySelector("[data-ninth-course]").dataset.reading ?? "null"
+      )).then(handle => handle.jsonValue())
+      if (initial.chart === "B") {
+        await press("reciprocal")
+        await at(initial.ordinal, "A")
+      }
+      const addressed = []
+      for (let ordinal = 0; ordinal < 10; ordinal++) {
+        await button("card").selectOption(String(ordinal))
+        for (const chart of ["A", "B"]) {
+          await at(ordinal, chart)
+          const reading = JSON.parse(await page.locator("[data-ninth-course]").getAttribute("data-reading"))
+          addressed.push(reading.card)
+          if (ordinal === 8) {
+            const disclosure = button("inquiry").locator(":scope > summary")
+            if (await button("inquiry").getAttribute("open") === null)
+              await (touch ? disclosure.tap() : disclosure.press("Enter"))
+            await button("bow").getByText(/ordered Bow samples.*developed.*spatial chord/).waitFor()
+            await page.waitForFunction(() => {
+              const el = document.querySelector("#at-rest-hook")
+              const mark = window.liveSocket.owner(el).getHook(el).appliance.cardMeasure
+              return mark?.children[1].geometry.attributes.position.count === 17
+            })
+          }
+          await press("reciprocal")
+        }
+        await at(ordinal, "A")
+      }
+      assert.equal(new Set(addressed).size, 20)
+      await press("return")
+      await button("sign").waitFor({state:"hidden"})
+      await settle()
+      assert.deepEqual(await data(), entering)
+      assert.equal(await editor.inputValue(), draft)
+      assert.equal(await $("aperture").locator("canvas").count(), 1)
+      assert.equal(await $("cob").count(), 1)
+      return addressed
+    }
     const traverse = async () => {
       await settle()
       const entering = await data()
+      if (exercising) exercisedCards = await exerciseCards()
       await openUnderstage()
       for (const id of course) {
         const title = situated
@@ -428,7 +480,10 @@ try {
       assert.deepEqual(a.prepared_step.order, b.prepared_step.order)
       assert.deepEqual(a.prepared_step.order.map(half => half.id), ["half-here", "half-across"])
       assert.ok(Math.abs(b.prepared_step.developed - 1) < 1e-12)
-      await plate.locator("[data-ground-plate-prepared-step]").getByText(/Prepared Projectioning STEP.*Developed extent 1.*View B/).waitFor()
+      const halfReadout = plate.locator("[data-ground-plate-prepared-step]")
+      await halfReadout.getByText(exercising
+        ? /Prepared Projectioning STEP · View B.*\[0\.000000, -0\.500000, 0\.000000\].*\[0\.500000, 0\.000000, 0\.000000\].*Developed 1.000000000 · chord 0.707106781/
+        : /Prepared Projectioning STEP.*(?:Developed extent 1.*View B|View B.*Developed 1.000000000)/).waitFor()
       if (process.env.PSM_CR022 === "1") {
         const measure = name => plate.locator(`[data-ground-plate-measure="${name}"]`)
         const current = plate.locator("[data-ground-plate-current-measure]")
@@ -621,7 +676,7 @@ try {
       await $("restep-status").getByText(/Consequential RE-STEPPING is HELD/).waitFor()
       assert.equal((await data()).standing.turn, 0)
       assert.equal((await data()).restep.acquired, null)
-      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited, loom: loomEvidence,
+      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited, exercisedCards, loom: loomEvidence,
         buttoningRefused: buttoning, frozen})
       await page.close()
       continue

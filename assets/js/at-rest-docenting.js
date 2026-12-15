@@ -439,11 +439,15 @@ export class AtRestDocenting {
     const string = offices?.material
     this.element("stand-string-offices").textContent = reading ? [
       reading.framing.succeeding && "Prepared SEVENTH receiving frame · View B Reservationing",
+      reading.view === "A" && "FROM STANDING · reliable reference",
+      string?.phase === "STAGING FOR STANDING" && "FOR INTERPOLATIONING · prepared particularization before confirmation",
+      string?.phase === "STAGING FOR STANDING" && !acquired && "Acquired material receipt awaits confirmationing",
       string?.head?.source && `Head of String · ${string.head.source}`,
-      string?.interim_tail?.point && `INTERIM Tail of String · signed instringing menting end ${coordinate(string.interim_tail.point)}`,
+      string?.interim_tail?.point && `INTERIM Tail of String · prepared terminus of the elected IN-Stringing-Mentings ${coordinate(string.interim_tail.point)}`,
       offices?.interim_interim_tail && `INTERIM INTERIM Tail of String · ${offices.interim_interim_tail.source} far reference`,
       string?.terminal?.reciprocal && `Acquired terminal · ${coordinate(string.terminal.reciprocal)}`,
       string?.pointer?.status,
+      string?.source && `${string.source} · ${string.revision}`,
       "Signed INTERIM Head reappointment awaits qualification."
     ].filter(Boolean).join(" · ") : ""
     const indices = reading?.stations ?? []

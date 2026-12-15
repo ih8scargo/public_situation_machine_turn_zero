@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFootings do
   @moduledoc "Two prepared Footing references, their ordered native course and Lanterning."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
     ClaspedPassage,
     FurnishingSurface,
     SeventhStaging,
@@ -15,6 +16,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFootings do
     SnailBody
   }
 
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+
+  @trials_path Path.expand("../../../priv/grounding/twentieth/cr026-footing-trials.json", __DIR__)
+  @external_resource @trials_path
+  @filed_trials @trials_path |> File.read!() |> Jason.decode!()
+
   def read(cards) do
     [first, second] = trials = Enum.map([1, 2], &GeometryExploration.coil/1)
     arc = SnailBody.reference_arc()
@@ -27,6 +34,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFootings do
 
     %{
       source: arc.version,
+      filed_trials: Enum.map(@filed_trials["sections"], &signed_trial/1),
+      signed_intervals: Enum.map([{12, 24}, {36, 48}], &signed_interval(arc.samples, &1)),
       native:
         Enum.with_index(arc.samples, fn sample, index -> Map.put(sample, :index, index) end),
       reverse: ruler.references,
@@ -67,5 +76,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFootings do
       native_presence: current && Map.take(current, ~w(status presence entry materialCourse)),
       descent: arc.length
     }
+  end
+
+  defp signed_interval(samples, {first, last}) do
+    from = Enum.at(samples, first)
+    toward = Enum.at(samples, last)
+
+    %{
+      first: first,
+      last: last,
+      from: from,
+      toward: toward,
+      developed: toward.address - from.address,
+      chord: norm(sub(toward.point, from.point))
+    }
+  end
+
+  defp signed_trial(trial) do
+    residual =
+      Enum.zip_with(trial["corners_A"], trial["corners_B"], fn a, b ->
+        max(
+          norm(sub(CardRelationings.point(a, "B"), b)),
+          norm(sub(CardRelationings.native_point(b, "B"), a))
+        )
+      end)
+      |> Enum.max()
+
+    Map.merge(trial, %{"filing" => @filed_trials["source"], "inverse_residual" => residual})
   end
 end

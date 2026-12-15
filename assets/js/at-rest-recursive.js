@@ -304,9 +304,13 @@ export class RecursiveRegarding {
         relations: this.stations.map(index => coiling.native[index]),
         objective: coiling.native[this.stations[2]], progress: foot.native,
         interference: coiling.interference, nativePresence: coiling.native_presence, nativeCoil: this.nativeCoil,
+        appointments: {footings, contraption: "YELLOW · signed whole-Contraption Lanterning configuration required"},
+        filed_trial: coiling.filed_trials[this.footing],
+        signed_intervals: coiling.signed_intervals,
+        chart: this.side,
         status: this.refusal ?? `${foot.id} · ${appointment.label} present · sleeping · ${appointment.inscription} ` +
           `Prepared sample ${foot.station} toward source station ${this.stations[2]}. Holding ${this.hold.toUpperCase()}. ` +
-          `Framing extent ${this.dimension} comparison. Trial common aperture refused.`}
+          `Framing extent ${this.dimension} comparison. Trial common aperture refused. Little ROUNDING Footing counts are voluntary. Whole-Contraption Lanterning · YELLOW.`}
     }
     if (this.section === "successor") {
       const successor = this.source.successor

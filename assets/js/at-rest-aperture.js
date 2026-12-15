@@ -2678,6 +2678,21 @@ class Aperture {
       if (reading.section === "gallery" && this.element("gallery-draft").value !== reading.draft)
         this.element("gallery-draft").value = reading.draft
     }
+    if (reading.section === "coiling") {
+      const trial = reading.filed_trial
+      const intervals = reading.signed_intervals.map(({first, last, from, toward, developed, chord}) =>
+        `/${first} → /${last} · local Snail ${from.point.map(x => x.toFixed(6)).join(", ")} to ${toward.point.map(x => x.toFixed(6)).join(", ")} · analytic developed ${developed.toFixed(9)} · spatial chord ${chord.toFixed(9)} source extents`)
+      const trialPoints = trial[`corners_${reading.chart}`].map(corner => `[${corner.map(x => x.toFixed(6)).join(", ")}]`)
+      const text = [
+        ...intervals, reading.reference,
+        `${trial.source} · finite prepared trial · View ${reading.chart} · ${trialPoints.join(" → ")} · ordered normal [${trial[`ordered_normal_${reading.chart}`]}]`,
+        `Footprint margin ${trial.prepared_footprint_margin.toFixed(9)} source extents · A↔B inverse residual ${trial.inverse_residual.toExponential(2)}`,
+        "FROM STANDING and FOR INTERPOLATIONING mounting · YELLOW. Snail-to-Harbor fit and inverse await signed operands."
+      ].join(" · ")
+      const output = this.element("coiling-measure")
+      if (output.textContent !== text) output.textContent = text
+      this.element("coiling-measure-source").href = trial.filing
+    }
     if (reading.mode === "framing") {
       this.element("seat-receivers").hidden = !reading.seat || !this.context?.native_iii.receipt
       for (const choice of panel.querySelectorAll('[data-architecture="seat-receiver"]')) {
@@ -3555,7 +3570,9 @@ class Aperture {
       const start = vector(path[0])
       const delta = vector(path.at(-1)).sub(start)
       const length = delta.length()
-      const points = measure === "developed" ? path : measure === "projected" ? projected : [path[0], path.at(-1)]
+      const endpoints = [path[0], path.at(-1)]
+      const nativeBow = measure === "bow" && reading.bow?.native
+      const points = nativeBow || {developed: path, projected}[measure] || endpoints
       const group = new THREE.Group()
       group.add(stroke(perimeter, 0x82cbbf, {closed: true}),
         stroke(points, accent, {dashed: measure === "projected"}))

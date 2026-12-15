@@ -232,8 +232,13 @@ export class GroundwardPlate {
     const prepared = plate.prepared_step
     if (prepared) {
       step.dataset.groundPlatePreparedStep = ""
-      const order = prepared.order.map(half => half.office).join(" → ")
-      step.textContent = `Prepared Projectioning STEP · ${order} · Developed extent ${Number(prepared.developed.toFixed(6))} · View ${prepared.chart}`
+      const vectors = prepared.order.map((half, index) => {
+        const from = prepared.points[index]
+        const toward = prepared.points[index + 1]
+        const vector = toward.map((value, axis) => value - from[axis])
+        return `${half.office} ${pointText(vector)} · ${half.source}`
+      })
+      step.textContent = `Prepared Projectioning STEP · View ${prepared.chart} · ${prepared.points.map(pointText).join(" → ")} · ${vectors.join(" → ")} · Developed ${prepared.developed.toFixed(9)} · chord ${prepared.chord.toFixed(9)} source extents · Fitted receiver YELLOW.`
     }
     const receipt = document.createElement("p")
     if (acquired) receipt.textContent = `Acquired TURN ${acquired.turn} · ${acquired.material}`

@@ -96,7 +96,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
         {:error, :wrong_source}
 
       true ->
-        {:ok, reading(ordinal, chart, things)}
+        reading = reading(ordinal, chart, things)
+
+        if params["comparison_chart"] == chart do
+          {:ok, put_in(reading.measuring[:comparison_ref], chart)}
+        else
+          {:ok, put_in(reading.measuring[:comparison], comparisons(chart))}
+        end
     end
   end
 
@@ -134,7 +140,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
         developed: developed(path),
         samples: length(path),
         plan: plan,
-        comparison: comparisons(chart),
         native: %{
           perimeter: face["face"],
           path: Enum.map(path, native_point),
@@ -164,6 +169,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     toward = [x1, y0, z1]
     space = norm(sub(toward, from))
     rail = RoundaboutRegarding.archived_remainder(chart)
+    rail_chord = norm(sub(rail.toward, rail.from))
+    [rail_from, rail_to] = plan_chord(rail.from, rail.toward, chart)
+    world_edge = abs(x1 - x0)
 
     %{
       plan: %{
@@ -177,7 +185,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
         vector: [0, 8, 8],
         extent: norm([0, 8, 8])
       },
-      rail: rail,
+      rail:
+        Map.merge(rail, %{
+          spatial_chord: rail_chord,
+          projected_chord: norm(sub(rail_to, rail_from))
+        }),
+      world_edge: %{
+        source: "source-world.json#/eight · +X lower edge",
+        from: CardRelationings.point(from, chart),
+        toward: CardRelationings.point([x1, y0, z0], chart),
+        extent: world_edge,
+        difference_from_rail_chord: world_edge - rail_chord
+      },
       relative_to_ten: %{
         plan: space - 10,
         rail: rail.developed - 10,
@@ -350,6 +369,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
       source: source["path"] <> "#/composition/closure/bow",
       revision: source["revision"],
       points: points,
+      native: if(chart == "B", do: Enum.reverse(native), else: native),
       developed: developed,
       chord: chord,
       remainder: developed - chord

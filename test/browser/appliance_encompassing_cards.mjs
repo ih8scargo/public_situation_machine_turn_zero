@@ -8,6 +8,7 @@ assert.match(build, /^[a-f0-9]{40}$/)
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
 const result = {}
+const economy = process.env.PSM_CR026 === "1"
 const measuring = process.env.PSM_CR022 === "1"
 
 try {
@@ -22,10 +23,26 @@ try {
     const page = await browser.newPage({viewport: {width, height}, hasTouch: touch})
     const errors = [], sent = []
     page.on("pageerror", error => errors.push(error.message))
-    page.on("websocket", socket => socket.on("framesent", ({payload}) => {
-      const frame = JSON.parse(payload.toString())
-      if (frame[3] === "event") sent.push(frame[4].event)
-    }))
+    let accounting
+    page.on("websocket", socket => {
+      const pending = new Map()
+      socket.on("framesent", ({payload}) => {
+        const frame = JSON.parse(payload.toString())
+        if (frame[3] === "event") sent.push(frame[4].event)
+        if (accounting && frame[3] === "event" && frame[4].event === "at-rest-encompassing-read") {
+          accounting.sent += Buffer.byteLength(payload)
+          pending.set(frame[1], accounting)
+        }
+      })
+      socket.on("framereceived", ({payload}) => {
+        const frame = JSON.parse(payload.toString())
+        const account = pending.get(frame[1])
+        if (!account || frame[3] !== "phx_reply") return
+        pending.delete(frame[1])
+        account.received += Buffer.byteLength(payload)
+        account.replies++
+      })
+    })
     const q = id => page.locator(`#ninth-course-${id}`)
     const act = id => touch ? q(id).tap() : q(id).click()
     const course = page.locator("[data-ninth-course]")
@@ -242,7 +259,46 @@ try {
     assert.deepEqual(errors, [])
     assert.ok(sent.includes("at-rest-encompassing-read"))
     assert.ok(sent.every(event => ["at-rest-encompassing-read", "at-rest-context"].includes(event)), JSON.stringify(sent))
-    result[name] = {startChart, rows, needle, measuring, returnExact: true, guardRefusals: guards.map(([, reason]) => reason)}
+    let connected
+    if (economy) {
+      const batch = async referenced => {
+        accounting = {sent:0, received:0, replies:0}
+        const render = await view.getAttribute("data-draws")
+        const readbacks = await hook.evaluate(async (el, referenced) => {
+          const live = window.liveSocket.owner(el).getHook(el)
+          const course = document.querySelector("[data-ninth-course]")
+          const cards = JSON.parse(course.dataset.ninthCourse)
+          const context = JSON.parse(course.closest("main").dataset.encompassingContext)
+          const comparisons = {}
+          const readings = []
+          for (const card of cards) for (const chart of ["A", "B"]) {
+            const value = {...context, ordinal:card.ordinal, chart, mode:"thing",
+              source:card.charts[chart], elected:true}
+            if (referenced && comparisons[chart]) value.comparison_chart = chart
+            const reply = await new Promise(resolve => live.pushEvent("at-rest-encompassing-read", value, resolve))
+            if (!reply.reading) throw new Error(reply.refusal)
+            const measure = reply.reading.measuring
+            if (measure.comparison) comparisons[chart] = measure.comparison
+            else if (measure.comparison_ref === chart && comparisons[chart]) {
+              delete measure.comparison_ref
+              measure.comparison = comparisons[chart]
+            } else throw new Error("Missing signed chart comparison")
+            readings.push(reply.reading)
+          }
+          return readings
+        }, referenced)
+        const counts = {...accounting, draws:Number(await view.getAttribute("data-draws")) - Number(render)}
+        accounting = null
+        assert.equal(counts.replies, 20)
+        return {counts, readbacks}
+      }
+      const full = await batch(false)
+      const reference = await batch(true)
+      assert.deepEqual(reference.readbacks, full.readbacks)
+      assert.ok(reference.counts.received < full.counts.received)
+      connected = {full:full.counts, reference:reference.counts}
+    }
+    result[name] = {startChart, rows, needle, measuring, connected, returnExact: true, guardRefusals: guards.map(([, reason]) => reason)}
     await page.close()
   }
   const evidence = {build, entrance, viewports: result}

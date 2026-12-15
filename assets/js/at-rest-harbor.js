@@ -80,11 +80,13 @@ export class HarborRegarding {
     if (this.section === "bellows") {
       const sample = bellows[this.station]
       const blocked = sample.nativeOcclusion
+      const rim = this.side === "A" ? bellows.outer_rim.endpoints : bellows.outer_rim.reciprocal
+      const monitor = blocked ? ` Monitor A [${blocked.map(value => value.toFixed(6)).join(", ")}].` : ""
       const referenceMeasure = measureSampledOutline(bellows.clear.opening)
       const electedMeasure = measureSampledOutline(sample.opening)
       return {mode, source, section: this.section, hold: this.hold, station: sample.index,
         from: sample.sight[0], through: sample.reference, receiver: this.receiver,
-        angle: sample.angle, clear: !blocked, blocked, outer_rim: bellows.outer_rim, four_join: bellows.four_join,
+        angle: sample.angle, side: this.side, clear: !blocked, blocked, rim, outer_rim: bellows.outer_rim, four_join: bellows.four_join,
         opening_comparison: {source: bellows.source, clear: bellows.clear.opening, elected: sample.opening,
           reference_measure: referenceMeasure, elected_measure: electedMeasure},
         status: `Bellows ${sample.angle}° · holding ${this.hold.toUpperCase()} · ` +
@@ -93,7 +95,8 @@ export class HarborRegarding {
           `Elected opening · ${describeSampledOutline(electedMeasure)}. ` +
           (blocked ? `0° reference · ${describeSampledOutline(referenceMeasure)}. ` : "") +
           (this.receiver === "six-four" ? "SIX and the source FOUR comparison retain separate frames. " : "EIGHT/SIX are prepared sections. ") +
-          "Outer-rim WEDGING and SIX/FOUR fit remain open."}
+          `Filed EIGHT rim · View ${this.side} · ${rim.map(point => `[${point.map(value => value.toFixed(6)).join(", ")}]`).join(" → ")} · ${bellows.outer_rim.source}.${monitor} ` +
+          "Outer-rim WEDGING, Bar coupling and SIX/FOUR fit · YELLOW."}
     }
     if (this.section === "rail") {
       return {mode, source, section: this.section, side: this.side, rail,
