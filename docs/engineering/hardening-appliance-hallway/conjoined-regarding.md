@@ -944,3 +944,18 @@ Preserve CR-026 chart-reference economy and per-election signed custody checks. 
 **STANDING READY FOR EXERCISING FROM HERE.**
 
 **COMMON ONWARD, GOBBS FROM HERE.**
+
+
+## CR-031 — BILL GREEN THE NINETEENTH — RECOVER AND USE THE EXISTING DATUMS
+
+December 15, 2026. Supplemental Human direction to CR-028, not a replacement or interruption of its dynamic Inspectioning. The Constitutioning Human reiterates: THE DATUMS ARE ALREADY THERE. Pick them up and use them.
+
+Retread the registered geometry, constitutional inscriptions, historical Workshop proofs, native configurationings and signed reciprocal witnesses before declaring any closure operand missing. An unset current field is not evidence that its datum was never constituted. Recover the exact source address, constitutional office, signed value, reference frame, occurrence and lawful transform into the current operationing. Trace the producer through its actual consumer and receipt. Where an existing datum is not threaded, furnish the exact receiving contract toward Gobbs and independent readback toward Earline; do not invent replacement datums or ask the Human to reappoint already constituted geometry.
+
+Apply this directly to the registered ZERO inverse, prepared Road reservation, installed closure, Head length and inherited Tail, pivoting Regarding upon RE-STEP, FOUR FOR HERE / FOUR FOR OVER ACROSS FROM HERE, encompassing TENTH PINNING, THREE–SIX–NINTH THERE HERE ENGAGING-MENTING and reserved INTERPOLATIONING ROOMING. Retread the ten primary Motor Cards and their reciprocal facings through successive authorized isolated material TURNs. Recompute closure and available Fashioning extent; do not append projected configurations as stock.
+
+For each apparently missing operand distinguish (1) registered and consumed, (2) registered but unthreaded, (3) recovered historical datum whose applicability or transform requires Qualificationing, and (4) genuinely unresolved after documented source retreading. Publish exact source and receiving addresses, signed witnesses and remaining adverse cases. Escalate only a specifically demonstrated unresolved constitutional question, not a blank implementation field. Preserve all CR-028 authority and inherited holds; no new numerical maximum, geometry, stock or consequential authorization. Bill retains Engineering Flag, Gobbs operative Constructioning and Earline independent Inspectioning.
+
+**RECOVER THE DATUMS. USE THE DATUMS. EXERCISE THE MACHINE ALREADY CONSTITUTED.**
+
+**COMMON ONWARD, BILL GREEN THE NINETEENTH.**
