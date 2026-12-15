@@ -200,3 +200,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 - [Seventh Gobs correction · prepared EIGHT and the signed ordinary reference](gobs-seventh-constituted-reference.md) · directed local cage charts, THREE and FOUR, unchanged-Bearing material succession and open mounted qualification.
 
 - [Sounding alongside with Envisionizing-Menting](gobs-sounding-alongside.md) · signed native SEVEN, bounded Table-plane proposals, quiet Undulationing, Lanterning and exact Jacket Return.
+
+[Earline CR-065/066 · Special Gauge Report and subtractive Aligning-Menting](earline-cr065-cr066/special-gauge-report.md) carries qualified contemporary scope, independent signed contrasts and the restricted antique custody boundary. [Disposition and Plating ledger](earline-cr065-cr066/subtractive-ledger.md) · [Public evidence](earline-cr065-cr066/public-evidence.json) · [Invariants Return](../constitutional-invariants/rounds/earline-cr065-cr066-portal-gauge/return.json)

@@ -1,0 +1,192 @@
+{
+  "executable": "fb780c7e2b9fa4d55d35494bd322293035e9a709",
+  "tree": "5254b02c30a761c73018fce291229c22009b50cc",
+  "focusedPublicChecks": {
+    "pass": 10,
+    "fail": 0
+  },
+  "preparedGaugeNative": {
+    "title": "THIS ONE OSCILLATIONING AIRINESS GAUGE",
+    "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+    "table": [
+      {
+        "b": [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        "a": [
+          6,
+          3.02,
+          -2
+        ],
+        "return_residual": 0.0
+      }
+    ],
+    "mountedSensorOrStationTransfer": null
+  },
+  "publicRecursion": {
+    "samples": 145,
+    "purchases": 6,
+    "developedExtent": 8.150282364316192,
+    "sharedTransform": null
+  },
+  "harborReceiptControl": {
+    "gauge": {
+      "delta": 1,
+      "previous": 7,
+      "reading": "above",
+      "receipt": "current",
+      "reference": 8,
+      "referenceArc": "Reliable Reference Arc · explicitly appointed",
+      "successiveDelta": 2,
+      "value": 9
+    },
+    "reference_bounds": [
+      -100,
+      100
+    ],
+    "invalid_and_other_scope_refused": true,
+    "change_only_to_comparison": true,
+    "same_resource_predecessor": true
+  },
+  "olderTableFollow": {
+    "status": "Gauge sign visibility timed out",
+    "exactRuntime": "fb780c7e2b9fa4d55d35494bd322293035e9a709"
+  },
+  "currentRecursiveFraming": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "pointer",
+      "addresses": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "pivotLimit": 90,
+      "reciprocalFiniteHit": true,
+      "raisedControlMiss": true,
+      "exactGaugeReset": true,
+      "exactReturn": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "addresses": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "pivotLimit": 90,
+      "reciprocalFiniteHit": true,
+      "raisedControlMiss": true,
+      "exactGaugeReset": true,
+      "exactReturn": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "keyboard",
+      "addresses": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "pivotLimit": 90,
+      "reciprocalFiniteHit": true,
+      "raisedControlMiss": true,
+      "exactGaugeReset": true,
+      "exactReturn": true
+    }
+  ],
+  "restrictedAntique": {
+    "pinnedTreeAndParentVerified": true,
+    "editedSpecimenDistinct": true,
+    "privateSourcesPublished": false,
+    "focusedPureTests": {
+      "pass": 95,
+      "fail": 0
+    },
+    "fullAntiqueBrowserReplay": false,
+    "originalSignedShadowOrDriftChartRecovered": false
+  },
+  "plating": {
+    "publicHumanSource": "ed12a5fc67972742296f0a01d6c3a3d42bd41214",
+    "publicCandidate": "34907711895b1de5398e7fb3fd00acbf5353ff62",
+    "exactSourceToProducerTextVerified": true
+  }
+}
