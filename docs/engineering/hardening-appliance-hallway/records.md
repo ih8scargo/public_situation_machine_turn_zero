@@ -4,7 +4,7 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 ## Earline · CR-041 independent operative receipt and Human Furnishing
 
-[Independent qualification and interim findings](../../architecture/inspectioning/earline-cr041/qualification.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-cr041-operative-receipts/entry.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37) · [Gobbs #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
+[Independent qualification and interim findings](../../architecture/inspectioning/earline-cr041/qualification.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-cr041-operative-receipts/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-cr041-operative-receipts/return.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37) · [Gobbs #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
 
 ## Authority and Fitment at entry
 
