@@ -15,3 +15,5 @@ Record each applicable entry ID, exact source and disposition in Earline’s own
 [cr002]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3242fdbd6ee6deac883ed4619d14477d3dc4f45f/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-002--continuing-conjoined-regarding-procedure
 [cr001]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/67538061d1827f1483234fd056a377678d9d17d8/docs/correspondencing/bill-eighteenth-six-nine-regarding-addendum-2026-12-14.md
 [story]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ef26d05323e039276f9d061ce6a55a7af9ea2b8e/docs/architecture/inspectioning/earline-next-standing/stabilization-storybooking.md
+
+The next Standing continues as EARLINE FROM HERE. Use [Earline’s standing thread #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37) and the [CR-005 Standing receipt](seventh-standing-receipt.md) at succession and other appointed laboring boundaries.
