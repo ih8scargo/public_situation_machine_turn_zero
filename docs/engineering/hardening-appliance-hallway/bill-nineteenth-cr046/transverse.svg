@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 750" role="img" aria-labelledby="title desc">
+<title id="title">CR-046 paired signed transverse Regarding plates</title>
+<desc id="desc">A plan and its mapped View B show the opposing normals, fixed Gauge, shared midpoint plane, and the registered OUT line. Table UP is parallel to the midpoint plane and appears at its projected reference point. The optical Ninth-to-Eighth test and separate material fitment remain in the witness.</desc>
+<style>text{font:14px system-ui,sans-serif;fill:#edf4f8}.small{font-size:14px;fill:#c2d1de}.title{font-size:27px;font-weight:700}.sub{font-size:18px;font-weight:650}.grid{stroke:#314452;stroke-width:1}polyline{fill:none;stroke-linecap:round;stroke-linejoin:round}</style>
+<rect width="1180" height="750" fill="#12212d"/>
+<text class="title" x="35" y="42">CR-046 · Transverse Regarding and intermediate hands</text>
+<text class="small" x="35" y="68">Fixed /02 Gauge and material midpoints · equal scale, native A and signed B · A/B shown without rotating the receiver</text>
+<text class="sub" x="35" y="115">Plan A · X / Z</text>
+<path class="grid" d="M115.50 161 V448"/>
+<text class="small" x="110.5" y="470">3</text>
+<path class="grid" d="M206.50 161 V448"/>
+<text class="small" x="201.5" y="470">4</text>
+<path class="grid" d="M297.50 161 V448"/>
+<text class="small" x="292.5" y="470">5</text>
+<path class="grid" d="M388.50 161 V448"/>
+<text class="small" x="383.5" y="470">6</text>
+<path class="grid" d="M479.50 161 V448"/>
+<text class="small" x="474.5" y="470">7</text>
+<path class="grid" d="M70 388.85 H520"/>
+<text class="small" x="37" y="392.85">-2</text>
+<path class="grid" d="M70 297.85 H520"/>
+<text class="small" x="37" y="301.85">-1</text>
+<path class="grid" d="M70 206.85 H520"/>
+<text class="small" x="37" y="210.85">0</text>
+<polyline points="92.62,241.18 498.69,326.63" stroke="#bec8d0" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="362.53,200.33 323.17,387.34" stroke="#718b9c" stroke-width="1.5" stroke-dasharray="2 5"/>
+<polyline points="342.85,293.84 328.23,363.29" stroke="#f4a575" stroke-width="3.5"/>
+<polyline points="342.85,293.84 357.47,224.38" stroke="#b6a7f5" stroke-width="3.5"/>
+<polyline points="115.50,297.85 115.50,233.50" stroke="#69d8f5" stroke-width="3.5"/>
+<circle cx="342.85" cy="293.84" r="4.5" fill="#f3f6f8"/>
+<text class="small" x="358.85087976833125" y="284.8356438259108">fixed Tail /02</text>
+<circle cx="328.23" cy="363.29" r="4.5" fill="#f4a575"/>
+<text class="small" x="255.2329043152617" y="384.2940860316892">+90° → +U</text>
+<circle cx="357.47" cy="224.38" r="4.5" fill="#b6a7f5"/>
+<text class="small" x="362.46885522140076" y="219.37720162013238">−90° → −U</text>
+<circle cx="388.50" cy="388.85" r="4.5" fill="#b8e87b"/>
+<text class="small" x="396.5" y="406.85">Table UP</text>
+<circle cx="115.50" cy="245.99" r="4.5" fill="#69d8f5"/>
+<text class="small" x="78.5" y="229.9881903825806">OUT meets plane</text>
+<circle cx="115.50" cy="297.85" r="4.5" fill="#bec8d0"/>
+<text class="small" x="90.5" y="317.85">BAR / guide</text>
+<text class="small" x="35" y="500">Table UP is parallel to the midpoint plane. Its plotted point represents the full +Y line.</text>
+<text class="sub" x="625" y="115">Paired B · X / Y</text>
+<path class="grid" d="M705.50 161 V448"/>
+<text class="small" x="700.5" y="470">6</text>
+<path class="grid" d="M796.50 161 V448"/>
+<text class="small" x="791.5" y="470">7</text>
+<path class="grid" d="M887.50 161 V448"/>
+<text class="small" x="882.5" y="470">8</text>
+<path class="grid" d="M978.50 161 V448"/>
+<text class="small" x="973.5" y="470">9</text>
+<path class="grid" d="M1069.50 161 V448"/>
+<text class="small" x="1064.5" y="470">10</text>
+<path class="grid" d="M660 390.67 H1110"/>
+<text class="small" x="627" y="394.67">3</text>
+<path class="grid" d="M660 299.67 H1110"/>
+<text class="small" x="627" y="303.67">4</text>
+<path class="grid" d="M660 208.67 H1110"/>
+<text class="small" x="627" y="212.67000000000002">5</text>
+<polyline points="682.62,241.18 1088.69,326.63" stroke="#bec8d0" stroke-width="1.8" stroke-dasharray="5 4"/>
+<polyline points="952.53,200.33 913.17,387.34" stroke="#718b9c" stroke-width="1.5" stroke-dasharray="2 5"/>
+<polyline points="932.85,293.84 918.23,363.29" stroke="#f4a575" stroke-width="3.5"/>
+<polyline points="932.85,293.84 947.47,224.38" stroke="#b6a7f5" stroke-width="3.5"/>
+<polyline points="705.50,297.85 705.50,233.50" stroke="#69d8f5" stroke-width="3.5"/>
+<circle cx="932.85" cy="293.84" r="4.5" fill="#f3f6f8"/>
+<text class="small" x="948.8508797683312" y="284.83564382591084">fixed Tail /02</text>
+<circle cx="918.23" cy="363.29" r="4.5" fill="#f4a575"/>
+<text class="small" x="845.2329043152617" y="384.2940860316892">+90° → +U</text>
+<circle cx="947.47" cy="224.38" r="4.5" fill="#b6a7f5"/>
+<text class="small" x="952.4688552214006" y="219.37720162013247">−90° → −U</text>
+<circle cx="978.50" cy="388.85" r="4.5" fill="#b8e87b"/>
+<text class="small" x="986.5" y="406.85">Table UP</text>
+<circle cx="705.50" cy="245.99" r="4.5" fill="#69d8f5"/>
+<text class="small" x="668.5" y="229.9881903825806">OUT meets plane</text>
+<circle cx="705.50" cy="297.85" r="4.5" fill="#bec8d0"/>
+<text class="small" x="680.5" y="317.85">BAR / guide</text>
+<text class="small" x="625" y="500">In B, UP follows −Z. Coordinates preserve the signed dot products and return.</text>
+<path class="grid" d="M35 522 H1145"/>
+<text class="sub" x="35" y="552">+90° normal +U · OUT incidence −.691948936 · mark depth −.32</text>
+<text class="sub" x="625" y="552">−90° normal −U · OUT incidence +.691948936 · mark depth +.32</text>
+<text class="small" x="35" y="581">UP offset +.918421758, parallel · OUT at t=.805974445</text>
+<text class="small" x="625" y="581">UP offset −.918421758, parallel · same OUT contact</text>
+<text class="small" x="35" y="611">Both orientations share a geometric plane. Finite moving edges and the Bump-to-hand pairing remain unqualified.</text>
+<text class="small" x="35" y="640">Working BAR center A [3,1.10,−1] · reliable guide A [3,2.40,−1]. They overlap only in this plan.</text>
+<text class="small" x="35" y="669">Dark dashed · fixed Gauge center trace. Light dashed · midpoint plane. Cyan · native OUT. No new support or Cup surface is drawn.</text>
+<text class="small" x="35" y="709">Sources · CR-043 seal 8bdf283 · native references b568a9e · Lily Pad controls 50d23cb · CR-046 appointment 9d01898</text>
+</svg>
