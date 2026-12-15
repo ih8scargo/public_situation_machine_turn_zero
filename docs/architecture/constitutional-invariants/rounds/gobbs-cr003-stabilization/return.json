@@ -253,10 +253,10 @@
   },
   "witnesses": {
     "hosted": {
-      "result": "unexecuted",
+      "result": "passed",
       "account": "Hosted Invariants Gate at the exact sealed checkpoint; see verification ledger.",
       "evidence": {
-        "commit": "8f0a767decab65d5716924eb721f0ef1b6fc10f6",
+        "commit": "37161a3d0c2bb761920fddd43d8669c2a0d50fdd",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr003-stabilization/verification.json"
       }
     },
@@ -264,23 +264,23 @@
       "result": "passed",
       "account": "Exact Bill and Earline source readback completed. Reciprocal CR-003 receipts remain pending.",
       "evidence": {
-        "commit": "8f0a767decab65d5716924eb721f0ef1b6fc10f6",
+        "commit": "37161a3d0c2bb761920fddd43d8669c2a0d50fdd",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr003-stabilization/README.md"
       }
     },
     "local": {
       "result": "passed",
-      "account": "Warnings-as-errors, focused tests and scoped browser rehearsal passed. Complete suite unexecuted.",
+      "account": "Warnings-as-errors, focused tests and scoped browser rehearsal passed. Complete suite passed.",
       "evidence": {
-        "commit": "8f0a767decab65d5716924eb721f0ef1b6fc10f6",
+        "commit": "37161a3d0c2bb761920fddd43d8669c2a0d50fdd",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr003-stabilization/verification.json"
       }
     },
     "ordinary": {
       "result": "passed",
-      "account": "The isolated desktop followed all nine native Storybooking localities, read SIX through NINTH, and exercised prepared and acquired readings, signed Return, two controlled same-Pocketing TURNINGS, exact File custody and reconnect. It refused frozen, wrong-view and foreign-scope requests and displayed pending feedback while waiting for the delayed signed reply. The complete exact-candidate suite is pending.",
+      "account": "The isolated desktop followed all nine native Storybooking localities, read SIX through NINTH, and exercised prepared and acquired readings, signed Return, two controlled same-Pocketing TURNINGS, exact File custody and reconnect. It refused frozen, wrong-view and foreign-scope requests and displayed pending feedback while waiting for the delayed signed reply. Portrait touch also passed the isolated course. Landscape touch also passed the isolated course. The default-held desktop stayed at TURN zero. A delayed server refusal preserved the elected Thing, and the next signed Return restored the original pose and focus once. Exact precommit ran 584 Elixir tests with 0 failures and 1 skipped. All 272 JavaScript tests passed.",
       "evidence": {
-        "commit": "8f0a767decab65d5716924eb721f0ef1b6fc10f6",
+        "commit": "37161a3d0c2bb761920fddd43d8669c2a0d50fdd",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr003-stabilization/verification.json"
       }
     },
@@ -288,7 +288,7 @@
       "result": "passed",
       "account": "Signed sources, register and release protections retain their existing custody.",
       "evidence": {
-        "commit": "8f0a767decab65d5716924eb721f0ef1b6fc10f6",
+        "commit": "37161a3d0c2bb761920fddd43d8669c2a0d50fdd",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr003-stabilization/verification.json"
       }
     }
