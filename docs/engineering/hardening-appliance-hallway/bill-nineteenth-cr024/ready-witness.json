@@ -1,0 +1,5200 @@
+{
+  "bellows": {
+    "blocked": {
+      "angle": 12,
+      "basis": [
+        [
+          0.9781476007338057,
+          0,
+          -0.20791169081775931
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0.20791169081775931,
+          0,
+          0.9781476007338057
+        ]
+      ],
+      "comparator": [
+        [
+          2.988480405716911,
+          2.4,
+          -0.9946016183740873
+        ],
+        [
+          3.0508539129622387,
+          2.4,
+          -0.7011573381539458
+        ]
+      ],
+      "index": 1,
+      "nativeOcclusion": [
+        3.0181856205033464,
+        2.3419954410192547,
+        -1.01
+      ],
+      "occlusions": [
+        {
+          "distance": 2.113614966077146,
+          "hit": [
+            3.0181856205033464,
+            2.3419954410192547,
+            -1.01
+          ],
+          "id": "cb:monitor"
+        }
+      ],
+      "opening": [
+        [
+          2.9281856205033465,
+          2.271995441019255,
+          -1.01
+        ],
+        [
+          3.1081856205033462,
+          2.271995441019255,
+          -1.01
+        ],
+        [
+          3.1081856205033462,
+          2.4119954410192546,
+          -1.01
+        ],
+        [
+          2.9281856205033465,
+          2.4119954410192546,
+          -1.01
+        ],
+        [
+          2.9281856205033465,
+          2.271995441019255,
+          -1.01
+        ]
+      ],
+      "rayFits": true,
+      "reference": [
+        3.019667159339575,
+        2.4,
+        -0.8478794782640166
+      ],
+      "section": [
+        [
+          2.7164414031120954,
+          2.09,
+          -0.7834268541105112
+        ],
+        [
+          3.3228929155670546,
+          2.09,
+          -0.9123321024175219
+        ],
+        [
+          3.3228929155670546,
+          2.71,
+          -0.9123321024175219
+        ],
+        [
+          2.7164414031120954,
+          2.71,
+          -0.7834268541105112
+        ],
+        [
+          2.7164414031120954,
+          2.09,
+          -0.7834268541105112
+        ]
+      ],
+      "sight": [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          3.019667159339575,
+          2.4,
+          -0.8478794782640166
+        ]
+      ]
+    },
+    "clear": {
+      "angle": 0,
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "comparator": [
+        [
+          3,
+          2.4,
+          -1.1849999999999998
+        ],
+        [
+          3,
+          2.4,
+          -0.8849999999999999
+        ]
+      ],
+      "index": 0,
+      "nativeOcclusion": null,
+      "occlusions": [],
+      "opening": [
+        [
+          2.91,
+          2.339796437659033,
+          -1.0100000000000002
+        ],
+        [
+          3.09,
+          2.339796437659033,
+          -1.0100000000000002
+        ],
+        [
+          3.09,
+          2.4797964376590325,
+          -1.0100000000000002
+        ],
+        [
+          2.91,
+          2.4797964376590325,
+          -1.0100000000000002
+        ],
+        [
+          2.91,
+          2.339796437659033,
+          -1.0100000000000002
+        ]
+      ],
+      "rayFits": true,
+      "reference": [
+        3,
+        2.4,
+        -1.035
+      ],
+      "section": [
+        [
+          2.69,
+          2.09,
+          -1.035
+        ],
+        [
+          3.31,
+          2.09,
+          -1.035
+        ],
+        [
+          3.31,
+          2.71,
+          -1.035
+        ],
+        [
+          2.69,
+          2.71,
+          -1.035
+        ],
+        [
+          2.69,
+          2.09,
+          -1.035
+        ]
+      ],
+      "sight": [
+        [
+          3,
+          1.63,
+          -3
+        ],
+        [
+          3,
+          2.4,
+          -1.035
+        ]
+      ]
+    },
+    "four_join": null,
+    "outer_rim": {
+      "endpoints": [
+        [
+          0.5,
+          0,
+          -1.035
+        ],
+        [
+          0.5,
+          8,
+          -1.035
+        ]
+      ],
+      "mounted_wedging": null,
+      "reciprocal": [
+        [
+          3.5,
+          3.9849999999999994,
+          0.3999999999999999
+        ],
+        [
+          3.5,
+          3.9849999999999994,
+          -7.6
+        ]
+      ],
+      "source": "source-world.json#/eight"
+    },
+    "source": "twentieth-c-relationings.json#/bellows"
+  },
+  "comparison": {
+    "card_facings": 20,
+    "equal_common_offline_readbacks": true,
+    "held_executable": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+    "measuring_executable": "3480968a63073c5edb5446de094645f8283b2868",
+    "prepared_executable": "66025c47c647a68cea2fbe04aae1d1859e5bfca6",
+    "reciprocal_card_measures": [
+      "spatial",
+      "projected",
+      "developed"
+    ]
+  },
+  "executable": "3480968a63073c5edb5446de094645f8283b2868",
+  "facings": [
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "originate_rooming",
+        "elect_pocket",
+        "particularize",
+        "fashion",
+        "next"
+      ],
+      "address": "eighteenth:configuration/here/0",
+      "bearing": "FROM HERE",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      "counterpart": "eighteenth:configuration/across/0",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              0.5,
+              0,
+              -6.5
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              8.5,
+              0,
+              1.5
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              4.622222222222222,
+              1.3362962962962963,
+              -1.12
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              11.6,
+              0.45999999999999996,
+              -2.62
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.6,
+        "plane": "X/Z through FROM",
+        "projected": 0.49149122657339517,
+        "samples": 9,
+        "spatial": 0.6000000000000001,
+        "unit": "source extents"
+      },
+      "ordinal": 0,
+      "ordinary_consumer": {
+        "anchor_source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post · Computatorium.vertical_rail/0",
+        "direction": {
+          "from": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          "tangent": [
+            0.6339887038347868,
+            0.573576436351046,
+            0.5187180304102811
+          ],
+          "toward": [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/across/0",
+        "observations": [
+          {
+            "label": "Axle foot",
+            "limit": null,
+            "points": [
+              [
+                3,
+                0,
+                -3
+              ]
+            ],
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post · Computatorium.vertical_rail/0"
+          },
+          {
+            "label": "PRETEND Needle FOR",
+            "limit": "UP UPON awaits signed support and contact.",
+            "points": [
+              [
+                3.18,
+                0.9199999999999999,
+                -3.02
+              ],
+              [
+                3.18,
+                1.04,
+                -3.02
+              ]
+            ],
+            "source": "ClaspedSections.valve/0 · Station 24"
+          }
+        ],
+        "standing": "Origin retained; fitted departure YELLOW",
+        "story_digest": "44c89fecb66af76e7aa60a584093f6cd12cb04d340177edb94e16d11015abdd9",
+        "thing": "rail"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          3.3169943519173923,
+          1.386788218175523,
+          -2.9156409847948583
+        ],
+        "upon": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "side": "A",
+      "subject": {
+        "id": "sacral",
+        "name": "Sacral PITTONING",
+        "point": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "next"
+      ],
+      "address": "eighteenth:configuration/across/0",
+      "bearing": "FROM HERE",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      },
+      "counterpart": "eighteenth:configuration/here/0",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              3.5,
+              -1.4800000000000004,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              11.5,
+              6.52,
+              0.3999999999999999
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              7.622222222222222,
+              3.8999999999999995,
+              -0.9362962962962964
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              14.6,
+              2.3999999999999995,
+              -0.06000000000000005
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.6000000000000003,
+        "plane": "X/Y through FROM",
+        "projected": 0.4914912265733955,
+        "samples": 9,
+        "spatial": 0.6000000000000003,
+        "unit": "source extents"
+      },
+      "ordinal": 0,
+      "ordinary_consumer": {
+        "anchor_source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post · Computatorium.vertical_rail/0",
+        "direction": {
+          "from": [
+            6,
+            1.8449999999999998,
+            -0.7
+          ],
+          "tangent": [
+            0.6339887038347873,
+            0.518718030410281,
+            -0.5735764363510458
+          ],
+          "toward": [
+            6.380393222300873,
+            2.1562308182461685,
+            -1.0441458618106276
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/here/0",
+        "observations": [
+          {
+            "label": "Axle foot",
+            "limit": null,
+            "points": [
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post · Computatorium.vertical_rail/0"
+          },
+          {
+            "label": "PRETEND Needle FOR",
+            "limit": "UP UPON awaits signed support and contact.",
+            "points": [
+              [
+                6.18,
+                1.9999999999999996,
+                -0.52
+              ],
+              [
+                6.18,
+                1.9999999999999996,
+                -0.6400000000000001
+              ]
+            ],
+            "source": "ClaspedSections.valve/0 · Station 24"
+          }
+        ],
+        "standing": "Origin retained; fitted departure YELLOW",
+        "story_digest": "44c89fecb66af76e7aa60a584093f6cd12cb04d340177edb94e16d11015abdd9",
+        "thing": "rail"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          3.3169943519173923,
+          1.386788218175523,
+          -2.9156409847948583
+        ],
+        "upon": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      },
+      "side": "B",
+      "subject": {
+        "id": "sacral",
+        "name": "Sacral PITTONING",
+        "point": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "originate_rooming",
+        "elect_pocket",
+        "particularize",
+        "next"
+      ],
+      "address": "eighteenth:configuration/here/1",
+      "bearing": "UP UPON",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      "counterpart": "eighteenth:configuration/across/1",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              0.5,
+              0,
+              -6.5
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              8.5,
+              0,
+              1.5
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              4.622222222222222,
+              1.3362962962962963,
+              -1.12
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              11.6,
+              0.45999999999999996,
+              -2.62
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.5999999999999996,
+        "plane": "X/Z through FROM",
+        "projected": 0.4914912265733949,
+        "samples": 9,
+        "spatial": 0.5999999999999998,
+        "unit": "source extents"
+      },
+      "ordinal": 1,
+      "ordinary_consumer": {
+        "anchor_source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+        "direction": {
+          "from": [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ],
+          "tangent": [
+            0.6339887038347871,
+            0.5735764363510459,
+            0.5187180304102806
+          ],
+          "toward": [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/across/1",
+        "observations": [
+          {
+            "label": "Physical Seat ONE",
+            "limit": null,
+            "points": [
+              [
+                3,
+                1,
+                -3
+              ]
+            ],
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat"
+          },
+          {
+            "label": "Seated Eye TWO",
+            "limit": null,
+            "points": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ]
+            ],
+            "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+          }
+        ],
+        "standing": "Signed seats and Pan registered; pivot mounting YELLOW",
+        "story_digest": "70127419ccac40c3efdf17fe3595263957161b18b37e00695cbac62f98d2a770",
+        "thing": "seat"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          3.6973875742182676,
+          1.7309340799861506,
+          -2.6044101665486927
+        ],
+        "upon": [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ]
+      },
+      "side": "A",
+      "subject": {
+        "id": "seat",
+        "name": "Traversaling Craft Seat",
+        "point": [
+          2.9999999999999996,
+          1.227777777777778,
+          -3.2061111111111127
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "next"
+      ],
+      "address": "eighteenth:configuration/across/1",
+      "bearing": "UP UPON",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      },
+      "counterpart": "eighteenth:configuration/here/1",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              3.5,
+              -1.4800000000000004,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              11.5,
+              6.52,
+              0.3999999999999999
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              7.622222222222222,
+              3.8999999999999995,
+              -0.9362962962962964
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              14.6,
+              2.3999999999999995,
+              -0.06000000000000005
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.5999999999999993,
+        "plane": "X/Y through FROM",
+        "projected": 0.49149122657339456,
+        "samples": 9,
+        "spatial": 0.5999999999999994,
+        "unit": "source extents"
+      },
+      "ordinal": 1,
+      "ordinary_consumer": {
+        "anchor_source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+        "direction": {
+          "from": [
+            6.380393222300873,
+            2.1562308182461685,
+            -1.0441458618106276
+          ],
+          "tangent": [
+            0.6339887038347868,
+            0.518718030410281,
+            -0.5735764363510463
+          ],
+          "toward": [
+            6.760786444601744,
+            2.4674616364923367,
+            -1.388291723621255
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/here/1",
+        "observations": [
+          {
+            "label": "Physical Seat ONE",
+            "limit": null,
+            "points": [
+              [
+                6.0,
+                2.0199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat"
+          },
+          {
+            "label": "Seated Eye TWO",
+            "limit": null,
+            "points": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ]
+            ],
+            "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+          }
+        ],
+        "standing": "Signed seats and Pan registered; pivot mounting YELLOW",
+        "story_digest": "70127419ccac40c3efdf17fe3595263957161b18b37e00695cbac62f98d2a770",
+        "thing": "seat"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          3.6973875742182676,
+          1.7309340799861506,
+          -2.6044101665486927
+        ],
+        "upon": [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ]
+      },
+      "side": "B",
+      "subject": {
+        "id": "seat",
+        "name": "Traversaling Craft Seat",
+        "point": [
+          2.9999999999999996,
+          1.227777777777778,
+          -3.2061111111111127
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "originate_rooming",
+        "elect_pocket",
+        "particularize",
+        "fashion",
+        "next"
+      ],
+      "address": "eighteenth:configuration/here/2",
+      "bearing": "TOWARD",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      "counterpart": "eighteenth:configuration/across/2",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              0.5,
+              0,
+              -6.5
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              8.5,
+              0,
+              1.5
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              4.622222222222222,
+              1.3362962962962963,
+              -1.12
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              11.6,
+              0.45999999999999996,
+              -2.62
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.6000000000000004,
+        "plane": "X/Z through FROM",
+        "projected": 0.4914912265733955,
+        "samples": 9,
+        "spatial": 0.6000000000000004,
+        "unit": "source extents"
+      },
+      "ordinal": 2,
+      "ordinary_consumer": {
+        "anchor_source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+        "direction": {
+          "from": [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ],
+          "tangent": [
+            0.6339887038347872,
+            0.573576436351046,
+            0.5187180304102809
+          ],
+          "toward": [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/across/2",
+        "observations": [
+          {
+            "label": "Originating Eye",
+            "limit": null,
+            "points": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ]
+            ],
+            "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+          },
+          {
+            "label": "Civic X",
+            "limit": null,
+            "points": [
+              [
+                3,
+                2.4,
+                -1
+              ]
+            ],
+            "source": "priv/grounding/eighteenth/civic-registration.json#/cross"
+          },
+          {
+            "label": "FOUR Projectioning Crossing",
+            "limit": null,
+            "points": [
+              [
+                3,
+                1.75,
+                -2.0875
+              ]
+            ],
+            "source": "CardThreshold.source/0 · historical HERE frame"
+          }
+        ],
+        "standing": "Cross and aperture charts retained",
+        "story_digest": "766ed6d0f9c627589dbde3469bb6cc5d683b834a83954b448de92668c9558ec6",
+        "thing": "projectioning-cross"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          4.077780796519138,
+          2.075079941796777,
+          -2.2931793483025222
+        ],
+        "upon": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ]
+      },
+      "side": "A",
+      "subject": {
+        "id": "cross",
+        "name": "TWO Projectioning Cross",
+        "point": [
+          3,
+          2.4,
+          -1
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "next"
+      ],
+      "address": "eighteenth:configuration/across/2",
+      "bearing": "TOWARD",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      },
+      "counterpart": "eighteenth:configuration/here/2",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              3.5,
+              -1.4800000000000004,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              11.5,
+              6.52,
+              0.3999999999999999
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              7.622222222222222,
+              3.8999999999999995,
+              -0.9362962962962964
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              14.6,
+              2.3999999999999995,
+              -0.06000000000000005
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.6000000000000004,
+        "plane": "X/Y through FROM",
+        "projected": 0.4914912265733955,
+        "samples": 9,
+        "spatial": 0.6000000000000004,
+        "unit": "source extents"
+      },
+      "ordinal": 2,
+      "ordinary_consumer": {
+        "anchor_source": "priv/grounding/eighteenth/civic-registration.json#/cross",
+        "direction": {
+          "from": [
+            6.760786444601744,
+            2.4674616364923367,
+            -1.388291723621255
+          ],
+          "tangent": [
+            0.6339887038347872,
+            0.5187180304102809,
+            -0.573576436351046
+          ],
+          "toward": [
+            7.141179666902617,
+            2.7786924547385055,
+            -1.732437585431883
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/here/2",
+        "observations": [
+          {
+            "label": "Originating Eye",
+            "limit": null,
+            "points": [
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ]
+            ],
+            "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing"
+          },
+          {
+            "label": "Civic X",
+            "limit": null,
+            "points": [
+              [
+                6.0,
+                4.02,
+                -2.0
+              ]
+            ],
+            "source": "priv/grounding/eighteenth/civic-registration.json#/cross"
+          },
+          {
+            "label": "FOUR Projectioning Crossing",
+            "limit": null,
+            "points": [
+              [
+                6.0,
+                2.9324999999999997,
+                -1.35
+              ]
+            ],
+            "source": "CardThreshold.source/0 · historical HERE frame"
+          }
+        ],
+        "standing": "Cross and aperture charts retained",
+        "story_digest": "766ed6d0f9c627589dbde3469bb6cc5d683b834a83954b448de92668c9558ec6",
+        "thing": "projectioning-cross"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          4.077780796519138,
+          2.075079941796777,
+          -2.2931793483025222
+        ],
+        "upon": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ]
+      },
+      "side": "B",
+      "subject": {
+        "id": "cross",
+        "name": "TWO Projectioning Cross",
+        "point": [
+          3,
+          2.4,
+          -1
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "originate_rooming",
+        "elect_pocket",
+        "particularize",
+        "fashion",
+        "next"
+      ],
+      "address": "eighteenth:configuration/here/3",
+      "bearing": "ALONG THROUGH",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      "counterpart": "eighteenth:configuration/across/3",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              0.5,
+              0,
+              -6.5
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              8.5,
+              0,
+              1.5
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              4.622222222222222,
+              1.3362962962962963,
+              -1.12
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              11.6,
+              0.45999999999999996,
+              -2.62
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.5999999999999994,
+        "plane": "X/Z through FROM",
+        "projected": 0.49149122657339456,
+        "samples": 9,
+        "spatial": 0.5999999999999994,
+        "unit": "source extents"
+      },
+      "ordinal": 3,
+      "ordinary_consumer": {
+        "anchor_source": "Computatorium.reference/0 · seam",
+        "direction": {
+          "from": [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ],
+          "tangent": [
+            0.6339887038347868,
+            0.5735764363510463,
+            0.518718030410281
+          ],
+          "toward": [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/across/3",
+        "observations": [
+          {
+            "label": "Structural Table → finished Table",
+            "limit": null,
+            "points": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                6,
+                3.02,
+                -2
+              ]
+            ],
+            "source": "priv/grounding/eighteenth/responsive-registration.json#/table"
+          },
+          {
+            "label": "Working S-E-A-M",
+            "limit": null,
+            "points": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "source": "Computatorium.reference/0 · seam"
+          }
+        ],
+        "standing": "Tuple address and World Table kept separately",
+        "story_digest": "f1696dc5a937788eda5f0bb03260c193f10a11e9857a3b84100ebb619996e549",
+        "thing": "working-seam"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          4.458174018820014,
+          2.4192258036074037,
+          -1.9819485300563549
+        ],
+        "upon": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ]
+      },
+      "side": "A",
+      "subject": {
+        "id": "seam",
+        "name": "SEAM",
+        "point": [
+          3,
+          2.4,
+          -1
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "next"
+      ],
+      "address": "eighteenth:configuration/across/3",
+      "bearing": "ALONG THROUGH",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      },
+      "counterpart": "eighteenth:configuration/here/3",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              3.5,
+              -1.4800000000000004,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              11.5,
+              6.52,
+              0.3999999999999999
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              7.622222222222222,
+              3.8999999999999995,
+              -0.9362962962962964
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              14.6,
+              2.3999999999999995,
+              -0.06000000000000005
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.5999999999999994,
+        "plane": "X/Y through FROM",
+        "projected": 0.49149122657339456,
+        "samples": 9,
+        "spatial": 0.5999999999999994,
+        "unit": "source extents"
+      },
+      "ordinal": 3,
+      "ordinary_consumer": {
+        "anchor_source": "Computatorium.reference/0 · seam",
+        "direction": {
+          "from": [
+            7.141179666902617,
+            2.7786924547385055,
+            -1.732437585431883
+          ],
+          "tangent": [
+            0.6339887038347868,
+            0.518718030410281,
+            -0.5735764363510463
+          ],
+          "toward": [
+            7.5215728892034885,
+            3.0899232729846737,
+            -2.0765834472425104
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/here/3",
+        "observations": [
+          {
+            "label": "Structural Table → finished Table",
+            "limit": null,
+            "points": [
+              [
+                9.0,
+                3.0199999999999996,
+                -2.6
+              ],
+              [
+                9.0,
+                3.0199999999999996,
+                -2.62
+              ]
+            ],
+            "source": "priv/grounding/eighteenth/responsive-registration.json#/table"
+          },
+          {
+            "label": "Working S-E-A-M",
+            "limit": null,
+            "points": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "source": "Computatorium.reference/0 · seam"
+          }
+        ],
+        "standing": "Tuple address and World Table kept separately",
+        "story_digest": "f1696dc5a937788eda5f0bb03260c193f10a11e9857a3b84100ebb619996e549",
+        "thing": "working-seam"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          4.458174018820014,
+          2.4192258036074037,
+          -1.9819485300563549
+        ],
+        "upon": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ]
+      },
+      "side": "B",
+      "subject": {
+        "id": "seam",
+        "name": "SEAM",
+        "point": [
+          3,
+          2.4,
+          -1
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "originate_rooming",
+        "elect_pocket",
+        "particularize",
+        "next"
+      ],
+      "address": "eighteenth:configuration/here/4",
+      "bearing": "OVER ACROSS",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      "counterpart": "eighteenth:configuration/across/4",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              0.5,
+              0,
+              -6.5
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              8.5,
+              0,
+              1.5
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              4.622222222222222,
+              1.3362962962962963,
+              -1.12
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              11.6,
+              0.45999999999999996,
+              -2.62
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.6000000000000002,
+        "plane": "X/Z through FROM",
+        "projected": 0.4914912265733955,
+        "samples": 9,
+        "spatial": 0.6000000000000002,
+        "unit": "source extents"
+      },
+      "ordinal": 4,
+      "ordinary_consumer": {
+        "anchor_source": "ProjectioningManifold.reliable/0 · here",
+        "direction": {
+          "from": [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ],
+          "tangent": [
+            0.6339887038347874,
+            0.5735764363510456,
+            0.518718030410281
+          ],
+          "toward": [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/across/4",
+        "observations": [
+          {
+            "label": "Finite HERE Square",
+            "limit": null,
+            "points": [
+              [
+                1.0,
+                2.4,
+                -1.0
+              ],
+              [
+                5.0,
+                2.4,
+                -1.0
+              ],
+              [
+                5.0,
+                2.4,
+                -5.0
+              ],
+              [
+                1.0,
+                2.4,
+                -5.0
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 · HERE"
+          },
+          {
+            "label": "Shared S-E-A-M",
+            "limit": "180° FOR Regarding, 135° FOR Projectioning. The 45° interchange refuses.",
+            "points": [
+              [
+                1.0,
+                2.4,
+                -1.0
+              ],
+              [
+                5.0,
+                2.4,
+                -1.0
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 · seam"
+          }
+        ],
+        "standing": "Perpendicular FOURs stay differentiated",
+        "story_digest": "186a1ba2e51bf9823d361a4b6cd9bf21e326980a7ca8eb05a702a55304eb195d",
+        "thing": "here-square"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          4.838567241120882,
+          2.7633716654180343,
+          -1.6707177118101861
+        ],
+        "upon": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ]
+      },
+      "side": "A",
+      "subject": {
+        "id": "here-square",
+        "name": "HERE Square",
+        "point": [
+          3,
+          1.75,
+          -2.0875
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "next"
+      ],
+      "address": "eighteenth:configuration/across/4",
+      "bearing": "OVER ACROSS",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      },
+      "counterpart": "eighteenth:configuration/here/4",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              3.5,
+              -1.4800000000000004,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              11.5,
+              6.52,
+              0.3999999999999999
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              7.622222222222222,
+              3.8999999999999995,
+              -0.9362962962962964
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              14.6,
+              2.3999999999999995,
+              -0.06000000000000005
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.6000000000000002,
+        "plane": "X/Y through FROM",
+        "projected": 0.4914912265733955,
+        "samples": 9,
+        "spatial": 0.6000000000000002,
+        "unit": "source extents"
+      },
+      "ordinal": 4,
+      "ordinary_consumer": {
+        "anchor_source": "ProjectioningManifold.reliable/0 · here",
+        "direction": {
+          "from": [
+            7.5215728892034885,
+            3.0899232729846737,
+            -2.0765834472425104
+          ],
+          "tangent": [
+            0.6339887038347874,
+            0.518718030410281,
+            -0.5735764363510456
+          ],
+          "toward": [
+            7.901966111504361,
+            3.4011540912308424,
+            -2.420729309053138
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/here/4",
+        "observations": [
+          {
+            "label": "Finite HERE Square",
+            "limit": null,
+            "points": [
+              [
+                4.0,
+                4.02,
+                -2.0
+              ],
+              [
+                8.0,
+                4.02,
+                -2.0
+              ],
+              [
+                8.0,
+                0.019999999999999574,
+                -2.0
+              ],
+              [
+                4.0,
+                0.019999999999999574,
+                -2.0
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 · HERE"
+          },
+          {
+            "label": "Shared S-E-A-M",
+            "limit": "180° FOR Regarding, 135° FOR Projectioning. The 45° interchange refuses.",
+            "points": [
+              [
+                4.0,
+                4.02,
+                -2.0
+              ],
+              [
+                8.0,
+                4.02,
+                -2.0
+              ]
+            ],
+            "source": "ProjectioningManifold.reliable/0 · seam"
+          }
+        ],
+        "standing": "Perpendicular FOURs stay differentiated",
+        "story_digest": "186a1ba2e51bf9823d361a4b6cd9bf21e326980a7ca8eb05a702a55304eb195d",
+        "thing": "here-square"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          4.838567241120882,
+          2.7633716654180343,
+          -1.6707177118101861
+        ],
+        "upon": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ]
+      },
+      "side": "B",
+      "subject": {
+        "id": "here-square",
+        "name": "HERE Square",
+        "point": [
+          3,
+          1.75,
+          -2.0875
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "originate_rooming",
+        "elect_pocket",
+        "particularize",
+        "fashion",
+        "next"
+      ],
+      "address": "eighteenth:configuration/here/5",
+      "bearing": "BY WAY OF THERE OVER ACROSS ENGAGING-MENTING",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      "counterpart": "eighteenth:configuration/across/5",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              0.5,
+              0,
+              -6.5
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              8.5,
+              0,
+              1.5
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              4.622222222222222,
+              1.3362962962962963,
+              -1.12
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              11.6,
+              0.45999999999999996,
+              -2.62
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.6000000000000006,
+        "plane": "X/Z through FROM",
+        "projected": 0.49149122657339533,
+        "samples": 9,
+        "spatial": 0.6000000000000006,
+        "unit": "source extents"
+      },
+      "ordinal": 5,
+      "ordinary_consumer": {
+        "anchor_source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+        "direction": {
+          "from": [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ],
+          "tangent": [
+            0.633988703834787,
+            0.5735764363510466,
+            0.5187180304102803
+          ],
+          "toward": [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/across/5",
+        "observations": [
+          {
+            "label": "Structural FIVE → FOUR → THREE",
+            "limit": "Plane 1 finite miss at t=0.184272531, UV 2.263958603, 0.799144692 · Plane 2 finite miss at t=0.22342745, UV 2.199335649, 0.952785747 · Plane 3 finite hit at t=1.0, UV 0.450980392, 0.43126177",
+            "points": [
+              [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+              ],
+              [
+                6.870501862768376,
+                3.3975291839975585,
+                -1.7098327124105415
+              ],
+              [
+                6,
+                3,
+                -2
+              ]
+            ],
+            "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative"
+          }
+        ],
+        "standing": "A/B bound readbacks; fitted purchase YELLOW",
+        "story_digest": "6cf92f4ecc6739c1c4f53c7f50a16ced43b59f9135c0933ef1909e0f4c41283f",
+        "thing": "purchase-surface-five"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          5.218960463421755,
+          3.107517527228662,
+          -1.3594868935640185
+        ],
+        "upon": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ]
+      },
+      "side": "A",
+      "subject": {
+        "id": "five",
+        "name": "FIVE reciprocal confirmation",
+        "point": [
+          1,
+          2.7760882046863022,
+          -0.37077550369791723
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "next"
+      ],
+      "address": "eighteenth:configuration/across/5",
+      "bearing": "BY WAY OF THERE OVER ACROSS ENGAGING-MENTING",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      },
+      "counterpart": "eighteenth:configuration/here/5",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              3.5,
+              -1.4800000000000004,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              11.5,
+              6.52,
+              0.3999999999999999
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              7.622222222222222,
+              3.8999999999999995,
+              -0.9362962962962964
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              14.6,
+              2.3999999999999995,
+              -0.06000000000000005
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.6000000000000008,
+        "plane": "X/Y through FROM",
+        "projected": 0.4914912265733955,
+        "samples": 9,
+        "spatial": 0.6000000000000008,
+        "unit": "source extents"
+      },
+      "ordinal": 5,
+      "ordinary_consumer": {
+        "anchor_source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+        "direction": {
+          "from": [
+            7.901966111504361,
+            3.4011540912308424,
+            -2.420729309053138
+          ],
+          "tangent": [
+            0.6339887038347868,
+            0.5187180304102805,
+            -0.5735764363510465
+          ],
+          "toward": [
+            8.282359333805234,
+            3.712384909477011,
+            -2.764875170863766
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/here/5",
+        "observations": [
+          {
+            "label": "Structural FIVE → FOUR → THREE",
+            "limit": "Plane 1 finite miss at t=0.184272531, UV 2.263958603, 0.799144692 · Plane 2 finite miss at t=0.22342745, UV 2.199335649, 0.952785747 · Plane 3 finite hit at t=1.0, UV 0.450980392, 0.43126177",
+            "points": [
+              [
+                10.305752794152564,
+                3.4552509313841875,
+                -3.1962937759963377
+              ],
+              [
+                9.870501862768375,
+                3.310167287589458,
+                -2.9975291839975586
+              ],
+              [
+                9.0,
+                3.0199999999999996,
+                -2.6
+              ]
+            ],
+            "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative"
+          }
+        ],
+        "standing": "A/B bound readbacks; fitted purchase YELLOW",
+        "story_digest": "6cf92f4ecc6739c1c4f53c7f50a16ced43b59f9135c0933ef1909e0f4c41283f",
+        "thing": "purchase-surface-five"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          5.218960463421755,
+          3.107517527228662,
+          -1.3594868935640185
+        ],
+        "upon": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ]
+      },
+      "side": "B",
+      "subject": {
+        "id": "five",
+        "name": "FIVE reciprocal confirmation",
+        "point": [
+          1,
+          2.7760882046863022,
+          -0.37077550369791723
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "originate_rooming",
+        "elect_pocket",
+        "particularize",
+        "next"
+      ],
+      "address": "eighteenth:configuration/here/6",
+      "bearing": "THROUGHBY",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      "counterpart": "eighteenth:configuration/across/6",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              0.5,
+              0,
+              -6.5
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              8.5,
+              0,
+              1.5
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              4.622222222222222,
+              1.3362962962962963,
+              -1.12
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              11.6,
+              0.45999999999999996,
+              -2.62
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.6000000000000002,
+        "plane": "X/Z through FROM",
+        "projected": 0.49149122657339533,
+        "samples": 9,
+        "spatial": 0.6000000000000001,
+        "unit": "source extents"
+      },
+      "ordinal": 6,
+      "ordinary_consumer": {
+        "anchor_source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six · VolumetricStanding.registration/0",
+        "direction": {
+          "from": [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ],
+          "tangent": [
+            0.6339887038347876,
+            0.5735764363510457,
+            0.5187180304102808
+          ],
+          "toward": [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/across/6",
+        "observations": [
+          {
+            "label": "Grounding Flooring FROM HERE",
+            "limit": "Computed framing · outward normal [0, 1, 0].",
+            "points": [
+              [
+                3,
+                0,
+                -2
+              ]
+            ],
+            "source": "six-frame"
+          },
+          {
+            "label": "Acquired Ceiling FROM HERE",
+            "limit": "Computed framing · outward normal [0, -1, 0].",
+            "points": [
+              [
+                3,
+                6,
+                -2
+              ]
+            ],
+            "source": "six-frame"
+          },
+          {
+            "label": "Approaching Flooring FROM HERE",
+            "limit": "Computed framing · outward normal [0, 1, 0].",
+            "points": [
+              [
+                3,
+                6,
+                -2
+              ]
+            ],
+            "source": "six-frame"
+          },
+          {
+            "label": "THIS NEXT APPROACHING CEILING FROM HERE",
+            "limit": "Computed framing · outward normal [0, -1, 0].",
+            "points": [
+              [
+                3,
+                12,
+                -2
+              ]
+            ],
+            "source": "six-frame"
+          }
+        ],
+        "standing": "Reliable framing remains present",
+        "story_digest": "de167d4f24846bfea9ef9367727f97f95fccbd9a19ce4c0ff8f9b49e95b7f300",
+        "thing": "six"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          5.599353685722626,
+          3.4516633890392887,
+          -1.0482560753178463
+        ],
+        "upon": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ]
+      },
+      "side": "A",
+      "subject": {
+        "id": "six",
+        "name": "Reliable SIX",
+        "point": [
+          4.5,
+          2.6666666666666665,
+          -2.833333333333333
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "next"
+      ],
+      "address": "eighteenth:configuration/across/6",
+      "bearing": "THROUGHBY",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      },
+      "counterpart": "eighteenth:configuration/here/6",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              3.5,
+              -1.4800000000000004,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              11.5,
+              6.52,
+              0.3999999999999999
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              7.622222222222222,
+              3.8999999999999995,
+              -0.9362962962962964
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              14.6,
+              2.3999999999999995,
+              -0.06000000000000005
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.5999999999999999,
+        "plane": "X/Y through FROM",
+        "projected": 0.49149122657339495,
+        "samples": 9,
+        "spatial": 0.5999999999999998,
+        "unit": "source extents"
+      },
+      "ordinal": 6,
+      "ordinary_consumer": {
+        "anchor_source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/six · VolumetricStanding.registration/0",
+        "direction": {
+          "from": [
+            8.282359333805234,
+            3.712384909477011,
+            -2.764875170863766
+          ],
+          "tangent": [
+            0.6339887038347879,
+            0.51871803041028,
+            -0.5735764363510459
+          ],
+          "toward": [
+            8.662752556106106,
+            4.023615727723179,
+            -3.1090210326743937
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/here/6",
+        "observations": [
+          {
+            "label": "Grounding Flooring FROM HERE",
+            "limit": "Computed framing · outward normal [0.0, 0.0, -1.0].",
+            "points": [
+              [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "source": "six-frame"
+          },
+          {
+            "label": "Acquired Ceiling FROM HERE",
+            "limit": "Computed framing · outward normal [0.0, 0.0, 1.0].",
+            "points": [
+              [
+                6.0,
+                3.0199999999999996,
+                -5.6
+              ]
+            ],
+            "source": "six-frame"
+          },
+          {
+            "label": "Approaching Flooring FROM HERE",
+            "limit": "Computed framing · outward normal [0.0, 0.0, -1.0].",
+            "points": [
+              [
+                6.0,
+                3.0199999999999996,
+                -5.6
+              ]
+            ],
+            "source": "six-frame"
+          },
+          {
+            "label": "THIS NEXT APPROACHING CEILING FROM HERE",
+            "limit": "Computed framing · outward normal [0.0, 0.0, 1.0].",
+            "points": [
+              [
+                6.0,
+                3.0199999999999996,
+                -11.6
+              ]
+            ],
+            "source": "six-frame"
+          }
+        ],
+        "standing": "Reliable framing remains present",
+        "story_digest": "de167d4f24846bfea9ef9367727f97f95fccbd9a19ce4c0ff8f9b49e95b7f300",
+        "thing": "six"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          5.599353685722626,
+          3.4516633890392887,
+          -1.0482560753178463
+        ],
+        "upon": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ]
+      },
+      "side": "B",
+      "subject": {
+        "id": "six",
+        "name": "Reliable SIX",
+        "point": [
+          4.5,
+          2.6666666666666665,
+          -2.833333333333333
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "originate_rooming",
+        "elect_pocket",
+        "particularize",
+        "next"
+      ],
+      "address": "eighteenth:configuration/here/7",
+      "bearing": "UP OVER ACROSS",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      "counterpart": "eighteenth:configuration/across/7",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              0.5,
+              0,
+              -6.5
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              8.5,
+              0,
+              1.5
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              4.622222222222222,
+              1.3362962962962963,
+              -1.12
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              11.6,
+              0.45999999999999996,
+              -2.62
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.5999999999999994,
+        "plane": "X/Z through FROM",
+        "projected": 0.49149122657339456,
+        "samples": 9,
+        "spatial": 0.5999999999999994,
+        "unit": "source extents"
+      },
+      "ordinal": 7,
+      "ordinary_consumer": {
+        "anchor_source": "eighteenth:configuration/here/7",
+        "direction": {
+          "from": [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ],
+          "tangent": [
+            0.6339887038347868,
+            0.5735764363510463,
+            0.518718030410281
+          ],
+          "toward": [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/across/7",
+        "observations": [],
+        "standing": "Exact inherited interpolation; loaded law YELLOW",
+        "story_digest": "2384664b51d2aec4c682eaef9dc4fe4e9dcf2c9da37138cb8e4b3ee60e0ff87a",
+        "thing": "particular-deformationing"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          5.979746908023499,
+          3.7958092508499157,
+          -0.7370252570716767
+        ],
+        "upon": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ]
+      },
+      "side": "A",
+      "subject": {
+        "id": "seven",
+        "name": "Particular SEVEN",
+        "point": [
+          4.5,
+          1.5999999999999996,
+          -1.5900000000000003
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "next"
+      ],
+      "address": "eighteenth:configuration/across/7",
+      "bearing": "UP OVER ACROSS",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      },
+      "counterpart": "eighteenth:configuration/here/7",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              3.5,
+              -1.4800000000000004,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              11.5,
+              6.52,
+              0.3999999999999999
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              7.622222222222222,
+              3.8999999999999995,
+              -0.9362962962962964
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              14.6,
+              2.3999999999999995,
+              -0.06000000000000005
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.5999999999999991,
+        "plane": "X/Y through FROM",
+        "projected": 0.49149122657339406,
+        "samples": 9,
+        "spatial": 0.5999999999999991,
+        "unit": "source extents"
+      },
+      "ordinal": 7,
+      "ordinary_consumer": {
+        "anchor_source": "eighteenth:configuration/across/7",
+        "direction": {
+          "from": [
+            8.662752556106106,
+            4.023615727723179,
+            -3.1090210326743937
+          ],
+          "tangent": [
+            0.6339887038347857,
+            0.518718030410282,
+            -0.5735764363510466
+          ],
+          "toward": [
+            9.043145778406977,
+            4.334846545969348,
+            -3.453166894485021
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/here/7",
+        "observations": [],
+        "standing": "Exact inherited interpolation; loaded law YELLOW",
+        "story_digest": "2384664b51d2aec4c682eaef9dc4fe4e9dcf2c9da37138cb8e4b3ee60e0ff87a",
+        "thing": "particular-deformationing"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          5.979746908023499,
+          3.7958092508499157,
+          -0.7370252570716767
+        ],
+        "upon": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ]
+      },
+      "side": "B",
+      "subject": {
+        "id": "seven",
+        "name": "Particular SEVEN",
+        "point": [
+          4.5,
+          1.5999999999999996,
+          -1.5900000000000003
+        ]
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "originate_rooming",
+        "elect_pocket",
+        "particularize",
+        "slice",
+        "next"
+      ],
+      "address": "eighteenth:configuration/here/8",
+      "bearing": "ROUNDABOUT",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      "counterpart": "eighteenth:configuration/across/8",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              0.5,
+              0,
+              -6.5
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              8.5,
+              0,
+              1.5
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              4.622222222222222,
+              1.3362962962962963,
+              -1.12
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              11.6,
+              0.45999999999999996,
+              -2.62
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.6000000000000002,
+        "plane": "X/Z through FROM",
+        "projected": 0.4914912265733955,
+        "samples": 9,
+        "spatial": 0.6000000000000002,
+        "unit": "source extents"
+      },
+      "ordinal": 8,
+      "ordinary_consumer": {
+        "anchor_source": "eighteenth:configuration/here/8",
+        "direction": {
+          "from": [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ],
+          "tangent": [
+            0.6339887038347874,
+            0.5735764363510456,
+            0.518718030410281
+          ],
+          "toward": [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/across/8",
+        "observations": [],
+        "standing": "Native Closure Bow; loaded transfer YELLOW",
+        "story_digest": "7fb22da09dd4a0687b6b0793bf36eabab7a77e591f730cad55e650e4c7faabbe",
+        "thing": "bow-string"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          6.360140130324373,
+          4.139955112660541,
+          -0.42579443882551044
+        ],
+        "upon": [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ]
+      },
+      "side": "A",
+      "subject": {
+        "id": "bow-string",
+        "name": "Bow String",
+        "point": [
+          3,
+          1.63,
+          -2.59
+        ],
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "slice",
+        "next"
+      ],
+      "address": "eighteenth:configuration/across/8",
+      "bearing": "ROUNDABOUT",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      },
+      "counterpart": "eighteenth:configuration/here/8",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              3.5,
+              -1.4800000000000004,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              11.5,
+              6.52,
+              0.3999999999999999
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              7.622222222222222,
+              3.8999999999999995,
+              -0.9362962962962964
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              14.6,
+              2.3999999999999995,
+              -0.06000000000000005
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.6000000000000013,
+        "plane": "X/Y through FROM",
+        "projected": 0.49149122657339683,
+        "samples": 9,
+        "spatial": 0.6000000000000013,
+        "unit": "source extents"
+      },
+      "ordinal": 8,
+      "ordinary_consumer": {
+        "anchor_source": "eighteenth:configuration/across/8",
+        "direction": {
+          "from": [
+            9.043145778406977,
+            4.334846545969348,
+            -3.453166894485021
+          ],
+          "tangent": [
+            0.6339887038347892,
+            0.5187180304102801,
+            -0.5735764363510445
+          ],
+          "toward": [
+            9.423539000707851,
+            4.646077364215516,
+            -3.7973127562956486
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/here/8",
+        "observations": [],
+        "standing": "Native Closure Bow; loaded transfer YELLOW",
+        "story_digest": "7fb22da09dd4a0687b6b0793bf36eabab7a77e591f730cad55e650e4c7faabbe",
+        "thing": "bow-string"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          6.360140130324373,
+          4.139955112660541,
+          -0.42579443882551044
+        ],
+        "upon": [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ]
+      },
+      "side": "B",
+      "subject": {
+        "id": "bow-string",
+        "name": "Bow String",
+        "point": [
+          3,
+          1.63,
+          -2.59
+        ],
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "originate_rooming",
+        "elect_pocket",
+        "particularize",
+        "slice",
+        "apron",
+        "file"
+      ],
+      "address": "eighteenth:configuration/here/9",
+      "bearing": "DOWN UNDER",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          3,
+          2.4,
+          -1
+        ]
+      },
+      "counterpart": "eighteenth:configuration/across/9",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              0.5,
+              0,
+              -6.5
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              8.5,
+              0,
+              1.5
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              4.622222222222222,
+              1.3362962962962963,
+              -1.12
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              11.6,
+              0.45999999999999996,
+              -2.62
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.5999999999999996,
+        "plane": "X/Z through FROM",
+        "projected": 0.49149122657339483,
+        "samples": 9,
+        "spatial": 0.5999999999999996,
+        "unit": "source extents"
+      },
+      "ordinal": 9,
+      "ordinary_consumer": {
+        "anchor_source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+        "direction": {
+          "from": [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ],
+          "tangent": [
+            0.6339887038347866,
+            0.573576436351046,
+            0.5187180304102815
+          ],
+          "toward": [
+            6.803932223008722,
+            4.541458618106276,
+            -0.06269181753831443
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/across/9",
+        "observations": [
+          {
+            "label": "NINTH Flat",
+            "limit": null,
+            "points": [
+              [
+                2.82,
+                3.54,
+                -1
+              ],
+              [
+                1.12,
+                3.54,
+                -1
+              ],
+              [
+                1.12,
+                4.28,
+                -1
+              ],
+              [
+                2.82,
+                4.28,
+                -1
+              ]
+            ],
+            "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+          },
+          {
+            "label": "NINTH / EIGHTH · signed Eye course",
+            "limit": "Plane 1 finite hit at t=0.444444444, UV 0.42745098, 0.343843844 · Plane 2 finite hit at t=0.471111111, UV 0.450980392, 0.519339339 · Plane 3 finite hit at t=1.0, UV 0.450980392, 0.43126177",
+            "points": [
+              [
+                3.0,
+                1.63,
+                -3.0
+              ],
+              [
+                4.5,
+                6.5,
+                1.5
+              ]
+            ],
+            "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+          },
+          {
+            "label": "NINTH and TENTH Regard",
+            "limit": "The finite TENTH corner remains HELD.",
+            "points": [],
+            "source": "docs/engineering/hardening-appliance-hallway/one-appliance/encompassing-integrationing/regarding.md"
+          }
+        ],
+        "standing": "Read-only resource and NINTH references; mounted Door YELLOW",
+        "story_digest": "3b5eceda9d079e568e0f9f63155f9e180a3405519d14c70fd53da76d5063944a",
+        "thing": "ninth-perch"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          6.740533352625247,
+          4.484100974471169,
+          -0.11456362057934383
+        ],
+        "upon": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ]
+      },
+      "side": "A",
+      "subject": {
+        "id": "ninth-perch",
+        "name": "NINTH PERCH",
+        "point": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+      }
+    },
+    {
+      "accepted": [
+        "card",
+        "chamber",
+        "waist",
+        "cross",
+        "distance",
+        "eye",
+        "hold",
+        "volume",
+        "tunnel",
+        "return",
+        "observe",
+        "history",
+        "square",
+        "machine",
+        "pose",
+        "reciprocal",
+        "regard",
+        "re_reference",
+        "return_reference",
+        "joint",
+        "interpolate",
+        "regard_pocket",
+        "seam_half",
+        "ready_threshold",
+        "tongue_sample",
+        "preview_aperture",
+        "slice",
+        "apron"
+      ],
+      "address": "eighteenth:configuration/across/9",
+      "bearing": "DOWN UNDER",
+      "chart_reference": {
+        "commonSacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "originatingHere": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "wedgingCenter": [
+          3,
+          2.4,
+          -1
+        ],
+        "wedgingChart": [
+          6.0,
+          4.02,
+          -2.0
+        ]
+      },
+      "counterpart": "eighteenth:configuration/here/9",
+      "measuring": {
+        "comparison": {
+          "out": {
+            "extent": 11.313708498984761,
+            "source": "twenty-sixth-computatorium.md · signed OUT",
+            "vector": [
+              0,
+              8,
+              8
+            ]
+          },
+          "plan": {
+            "extent": 11.313708498984761,
+            "from": [
+              3.5,
+              -1.4800000000000004,
+              0.3999999999999999
+            ],
+            "source": "source-world.json#/eight",
+            "toward": [
+              11.5,
+              6.52,
+              0.3999999999999999
+            ]
+          },
+          "rail": {
+            "developed": 11.809816601557163,
+            "from": [
+              7.622222222222222,
+              3.8999999999999995,
+              -0.9362962962962964
+            ],
+            "interval": [
+              "flick-to-approach-v2/040",
+              "flick-to-approach-v2/168"
+            ],
+            "revision": "44db1a057572527a0482b80b56c6060b867f099fbf948241d99d5face11f8296",
+            "source": "docs/architecture/inspectioning/machine-atlas/third/rail-source.json",
+            "toward": [
+              14.6,
+              2.3999999999999995,
+              -0.06000000000000005
+            ]
+          },
+          "relative_to_ten": {
+            "difference": 0.4961081025724017,
+            "plan": 1.3137084989847612,
+            "rail": 1.8098166015571628
+          }
+        },
+        "developed": 0.5999999999999989,
+        "plane": "X/Y through FROM",
+        "projected": 0.49149122657339406,
+        "samples": 9,
+        "spatial": 0.5999999999999988,
+        "unit": "source extents"
+      },
+      "ordinal": 9,
+      "ordinary_consumer": {
+        "anchor_source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+        "direction": {
+          "from": [
+            9.423539000707851,
+            4.646077364215516,
+            -3.7973127562956486
+          ],
+          "tangent": [
+            0.633988703834786,
+            0.5187180304102823,
+            -0.5735764363510462
+          ],
+          "toward": [
+            9.803932223008722,
+            4.957308182461685,
+            -4.141458618106276
+          ]
+        },
+        "native_return_to": "eighteenth:configuration/here/9",
+        "observations": [
+          {
+            "label": "NINTH Flat",
+            "limit": null,
+            "points": [
+              [
+                5.82,
+                4.02,
+                -3.14
+              ],
+              [
+                4.12,
+                4.02,
+                -3.14
+              ],
+              [
+                4.12,
+                4.02,
+                -3.8800000000000003
+              ],
+              [
+                5.82,
+                4.02,
+                -3.8800000000000003
+              ]
+            ],
+            "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+          },
+          {
+            "label": "NINTH / EIGHTH · signed Eye course",
+            "limit": "Plane 1 finite hit at t=0.528888889, UV 0.450980392, 0.519339339 · Plane 2 finite hit at t=0.555555556, UV 0.42745098, 0.343843844",
+            "points": [
+              [
+                7.5,
+                6.52,
+                -6.1
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -1.23
+              ]
+            ],
+            "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+          },
+          {
+            "label": "NINTH and TENTH Regard",
+            "limit": "The finite TENTH corner remains HELD.",
+            "points": [],
+            "source": "docs/engineering/hardening-appliance-hallway/one-appliance/encompassing-integrationing/regarding.md"
+          }
+        ],
+        "standing": "Read-only resource and NINTH references; mounted Door YELLOW",
+        "story_digest": "3b5eceda9d079e568e0f9f63155f9e180a3405519d14c70fd53da76d5063944a",
+        "thing": "ninth-perch"
+      },
+      "refused": [
+        "qualified mechanical passage",
+        "consequential RE-STEP",
+        "receipt",
+        "another Human's private ROOMING"
+      ],
+      "regard": {
+        "account_turn_after": 1,
+        "account_turn_before": 0,
+        "entering": 25,
+        "exact_pose_and_selection": true,
+        "exercised": 40,
+        "material_turn_count": 0,
+        "refusal": "This Affordmenting has no appointed consequential operation. RE-STEP and receipt are HELD.",
+        "returned": 25
+      },
+      "rendered_cob_reference": {
+        "toward": [
+          6.740533352625247,
+          4.484100974471169,
+          -0.11456362057934383
+        ],
+        "upon": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ]
+      },
+      "side": "B",
+      "subject": {
+        "id": "ninth-perch",
+        "name": "NINTH PERCH",
+        "point": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+      }
+    }
+  ],
+  "ground_relations": {
+    "a": [
+      {
+        "id": "xt-to-xt",
+        "points": [
+          [
+            3,
+            0,
+            -2
+          ],
+          [
+            3,
+            0,
+            -3
+          ]
+        ],
+        "source": "source-world.json#/fixed/zero_one/0–1"
+      },
+      {
+        "id": "xt-toward-yt",
+        "points": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.0,
+            8.4,
+            -3.0
+          ]
+        ],
+        "source": "CollarRegistration.prospective/3 · xtTowardYt"
+      },
+      {
+        "id": "yt-toward-yt",
+        "points": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1609359488049815,
+            7.63,
+            -2.0501433146141057
+          ]
+        ],
+        "source": "CollarRegistration.prospective/3 · ytTowardYt"
+      },
+      {
+        "id": "yt-to-xt",
+        "points": [
+          [
+            3.0,
+            8.4,
+            -3.0
+          ],
+          [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        ],
+        "source": "CollarRegistration.prospective/3 · ytToXt"
+      }
+    ],
+    "b": [
+      {
+        "id": "xt-to-xt",
+        "points": [
+          [
+            6.0,
+            3.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        ],
+        "source": "source-world.json#/fixed/zero_one/0–1"
+      },
+      {
+        "id": "xt-toward-yt",
+        "points": [
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ]
+        ],
+        "source": "CollarRegistration.prospective/3 · xtTowardYt"
+      },
+      {
+        "id": "yt-toward-yt",
+        "points": [
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          [
+            7.1609359488049815,
+            2.969856685385894,
+            -7.23
+          ]
+        ],
+        "source": "CollarRegistration.prospective/3 · ytTowardYt"
+      },
+      {
+        "id": "yt-to-xt",
+        "points": [
+          [
+            6.0,
+            2.0199999999999996,
+            -8.0
+          ],
+          [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ]
+        ],
+        "source": "CollarRegistration.prospective/3 · ytToXt"
+      }
+    ]
+  },
+  "half": {
+    "a": {
+      "chart": "A",
+      "chord": 0.7071067811865476,
+      "developed": 1.0,
+      "order": [
+        {
+          "id": "half-here",
+          "office": "HALF FOR HERE",
+          "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+        },
+        {
+          "id": "half-across",
+          "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE",
+          "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+        }
+      ],
+      "points": [
+        [
+          3,
+          1,
+          -3
+        ],
+        [
+          3.0,
+          1.0,
+          -3.5
+        ],
+        [
+          3.5,
+          1.0,
+          -3.5
+        ]
+      ]
+    },
+    "b": {
+      "chart": "B",
+      "chord": 0.7071067811865476,
+      "developed": 1.0,
+      "order": [
+        {
+          "id": "half-here",
+          "office": "HALF FOR HERE",
+          "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+        },
+        {
+          "id": "half-across",
+          "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE",
+          "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition"
+        }
+      ],
+      "points": [
+        [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        [
+          6.0,
+          1.5199999999999996,
+          -0.6000000000000001
+        ],
+        [
+          6.5,
+          1.5199999999999996,
+          -0.6000000000000001
+        ]
+      ]
+    }
+  },
+  "native_snail": {
+    "curvature": 1.136621509783861,
+    "from_toward": [
+      {
+        "chord": 0.6624618488527765,
+        "developed": 0.6791901970263493,
+        "from": {
+          "address": 0.6791901970263493,
+          "binormal": [
+            -0.13013784361921438,
+            0.9829182485416995,
+            0.1301378436192144
+          ],
+          "point": [
+            0.6010407640085654,
+            -0.675,
+            0.6010407640085653
+          ],
+          "radial": [
+            0.7071067811865476,
+            0,
+            0.7071067811865475
+          ],
+          "tangent": [
+            -0.6950281588958399,
+            -0.18404270342428194,
+            0.69502815889584
+          ]
+        },
+        "stations": [
+          12,
+          24
+        ],
+        "toward": {
+          "address": 1.3583803940526986,
+          "binormal": [
+            -0.1840427034242819,
+            0.9829182485416993,
+            1.1269365382748623e-17
+          ],
+          "point": [
+            5.204748896376251e-17,
+            -0.8,
+            0.85
+          ],
+          "radial": [
+            6.123233995736766e-17,
+            0,
+            1.0
+          ],
+          "tangent": [
+            -0.9829182485416993,
+            -0.1840427034242819,
+            6.018638434500573e-17
+          ]
+        }
+      },
+      {
+        "chord": 0.6624618488527764,
+        "developed": 0.6791901970263492,
+        "from": {
+          "address": 2.037570591079048,
+          "binormal": [
+            -0.1301378436192144,
+            0.9829182485416995,
+            -0.13013784361921438
+          ],
+          "point": [
+            -0.6010407640085653,
+            -0.925,
+            0.6010407640085654
+          ],
+          "radial": [
+            -0.7071067811865475,
+            0,
+            0.7071067811865476
+          ],
+          "tangent": [
+            -0.69502815889584,
+            -0.18404270342428194,
+            -0.6950281588958399
+          ]
+        },
+        "stations": [
+          36,
+          48
+        ],
+        "toward": {
+          "address": 2.7167607881053972,
+          "binormal": [
+            -2.2538730765497245e-17,
+            0.9829182485416993,
+            -0.1840427034242819
+          ],
+          "point": [
+            -0.85,
+            -1.05,
+            1.0409497792752501e-16
+          ],
+          "radial": [
+            -1.0,
+            0,
+            1.2246467991473532e-16
+          ],
+          "tangent": [
+            -1.2037276869001146e-16,
+            -0.1840427034242819,
+            -0.9829182485416993
+          ]
+        }
+      }
+    ],
+    "radius": 0.85,
+    "source": "snail-radial-arc-v1"
+  },
+  "nav_station_ids": [
+    "crossing",
+    "here",
+    "seam",
+    "upper",
+    "housing",
+    "upward"
+  ],
+  "scope": "Offline native producer exercise. No connected runtime or material operation.",
+  "tamping": {
+    "refusal": "TAMPING refuses beyond the registered Square–TAMP OUT interval.",
+    "views": {
+      "A": {
+        "square": {
+          "center": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "displacement": [
+            0,
+            0.0,
+            0.0
+          ],
+          "interval": {
+            "a": [
+              [
+                3,
+                1.75,
+                -2.0875
+              ],
+              [
+                3,
+                2.263044102343151,
+                -1.2291377518489586
+              ]
+            ],
+            "extent": 0.9999999999999998,
+            "from": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "toward": [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ]
+          },
+          "inverse_residual": 0.0,
+          "joint": null,
+          "refusal": "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered."
+        },
+        "tamp": {
+          "center": [
+            3,
+            2.263044102343151,
+            -1.2291377518489586
+          ],
+          "displacement": [
+            0,
+            0.5130441023431511,
+            0.8583622481510413
+          ],
+          "interval": {
+            "a": [
+              [
+                3,
+                1.75,
+                -2.0875
+              ],
+              [
+                3,
+                2.263044102343151,
+                -1.2291377518489586
+              ]
+            ],
+            "extent": 0.9999999999999998,
+            "from": [
+              3,
+              1.75,
+              -2.0875
+            ],
+            "toward": [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ]
+          },
+          "inverse_residual": 0.0,
+          "joint": null,
+          "refusal": "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered."
+        }
+      },
+      "B": {
+        "square": {
+          "center": [
+            6.0,
+            2.9324999999999997,
+            -1.35
+          ],
+          "displacement": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "interval": {
+            "a": [
+              [
+                3,
+                1.75,
+                -2.0875
+              ],
+              [
+                3,
+                2.263044102343151,
+                -1.2291377518489586
+              ]
+            ],
+            "extent": 0.9999999999999998,
+            "from": [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "toward": [
+              6.0,
+              3.790862248151041,
+              -1.8630441023431512
+            ]
+          },
+          "inverse_residual": 0.0,
+          "joint": null,
+          "refusal": "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered."
+        },
+        "tamp": {
+          "center": [
+            6.0,
+            3.790862248151041,
+            -1.8630441023431512
+          ],
+          "displacement": [
+            0.0,
+            0.8583622481510411,
+            -0.5130441023431511
+          ],
+          "interval": {
+            "a": [
+              [
+                3,
+                1.75,
+                -2.0875
+              ],
+              [
+                3,
+                2.263044102343151,
+                -1.2291377518489586
+              ]
+            ],
+            "extent": 0.9999999999999998,
+            "from": [
+              6.0,
+              2.9324999999999997,
+              -1.35
+            ],
+            "toward": [
+              6.0,
+              3.790862248151041,
+              -1.8630441023431512
+            ]
+          },
+          "inverse_residual": 2.220446049250313e-16,
+          "joint": null,
+          "refusal": "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered."
+        }
+      }
+    }
+  },
+  "workshop_footings": {
+    "finite_sections": [
+      {
+        "center_A": [
+          4.2803300858899105,
+          1.5293595512902538,
+          -1.2150000000000007
+        ],
+        "center_B": [
+          7.2803300858899105,
+          3.804999999999999,
+          -1.129359551290254
+        ],
+        "corners_A": [
+          [
+            4.1553300858899105,
+            1.5293595512902538,
+            -1.3400000000000007
+          ],
+          [
+            4.4053300858899105,
+            1.5293595512902538,
+            -1.3400000000000007
+          ],
+          [
+            4.4053300858899105,
+            1.5293595512902538,
+            -1.0900000000000007
+          ],
+          [
+            4.1553300858899105,
+            1.5293595512902538,
+            -1.0900000000000007
+          ]
+        ],
+        "corners_B": [
+          [
+            7.1553300858899105,
+            3.679999999999999,
+            -1.129359551290254
+          ],
+          [
+            7.4053300858899105,
+            3.679999999999999,
+            -1.129359551290254
+          ],
+          [
+            7.4053300858899105,
+            3.929999999999999,
+            -1.129359551290254
+          ],
+          [
+            7.1553300858899105,
+            3.929999999999999,
+            -1.129359551290254
+          ]
+        ],
+        "mounted_support": null,
+        "ordered_normal_A": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "ordered_normal_B": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "phase_degrees": -45,
+        "prepared_footprint_margin": 0.06450179112211352,
+        "source": "snail:coil/12",
+        "upward_support_normal_A": [
+          -0.0,
+          1.0,
+          -0.0
+        ]
+      },
+      {
+        "center_A": [
+          4.5,
+          2.092091101295155,
+          -1.0900000000000003
+        ],
+        "center_B": [
+          7.5,
+          3.9299999999999993,
+          -1.692091101295155
+        ],
+        "corners_A": [
+          [
+            4.375,
+            2.092091101295155,
+            -1.2150000000000003
+          ],
+          [
+            4.625,
+            2.092091101295155,
+            -1.2150000000000003
+          ],
+          [
+            4.625,
+            2.092091101295155,
+            -0.9650000000000003
+          ],
+          [
+            4.375,
+            2.092091101295155,
+            -0.9650000000000003
+          ]
+        ],
+        "corners_B": [
+          [
+            7.375,
+            3.8049999999999993,
+            -1.692091101295155
+          ],
+          [
+            7.625,
+            3.8049999999999993,
+            -1.692091101295155
+          ],
+          [
+            7.625,
+            4.055,
+            -1.692091101295155
+          ],
+          [
+            7.375,
+            4.055,
+            -1.692091101295155
+          ]
+        ],
+        "mounted_support": null,
+        "ordered_normal_A": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "ordered_normal_B": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "phase_degrees": -45,
+        "prepared_footprint_margin": 0.07125260046875193,
+        "source": "snail:coil/24",
+        "upward_support_normal_A": [
+          -0.0,
+          1.0,
+          -0.0
+        ]
+      }
+    ],
+    "lily_identity_and_bump": null,
+    "mounted_map": null,
+    "source": "9df3cb1e1013f75f449c704d8921951567470f86:docs/engineering/hardening-appliance-hallway/one-appliance/workshop-needle-collar/evidence.json"
+  }
+}
