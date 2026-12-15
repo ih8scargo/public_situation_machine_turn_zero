@@ -1,0 +1,56 @@
+{
+  "entry": {
+    "commit": "f24c8a3828a0193f2986d044798a9c0e72d01676",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr047-en-furnishing.json"
+  },
+  "candidate": "c928bbf1b8e8ee8af87ca58652fd21b3c5d85c71",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The existing Consoling Surfacing retains the one COB and Aperture."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Guide Meridian and signed reference overlays use their exact native frames."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Exact Return and private placementing preserve custody and lawful refusals."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "c928bbf1b8e8ee8af87ca58652fd21b3c5d85c71",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "cacd6fb787664b8befa35c7f630f5b39f716de66",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr047-en-furnishing/verification.json"
+      },
+      "account": "Passed exact ordinary connected GUIDE MERIDIAN, private Placementing, Confirmationing, partial and conjoint Regarding, exact Return, all 20 Card Facings and nine Storybooking localities in three layouts. The isolated authorized course retained both TURNs, exact peer and reload as well as independently authenticated device Return."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
