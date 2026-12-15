@@ -50,6 +50,8 @@ In each agent's own Return, record entry identity, exact source, and disposition
 
 Initial receipt of this procedure requires furnishing the live entrance to the agents through their existing channels; publication alone does not establish receipt. Carry this procedural Appointmenting in subsequent succession handoffs.
 
+**Continuing universal lifecycle correction:** [CR-069 — Universal Office Standing-Down and Coming-Aboard continuity guard](#cr-069--universal-office-standing-down-and-coming-aboard-continuity-guard) applies to every Office, including agents on older checkouts. A Human instruction to stand down initiates publication and verified readback of the outgoing handoff before final confirmationing. No second Human request is required.
+
 COMMON ONWARD, BILL GREEN THE EIGHTEENTH, EARLINE AND GOBBS.
 
 
@@ -2096,3 +2098,22 @@ Continue directly wiring the complete AT REST reciprocal Regarding through two i
 Publish first actual NINTH dependency OUT-Reading-Menting and matched performance comparison as soon as available, then exact connected successor, native positive/refusal and Return, current inherited and unresolved AT REST offices, consumed Bill/Earline evidence and actual economy. Verify mandatory Invariants entry/Return and exact GitHub readback; requalify protected suite, desktop pointer, portrait touch, landscape keyboard, current unaffected Cards, ordinary private undertaking and separately authorized isolated TURN peer/reload and controlled restart where affected. Publish incremental exact Returns through [Gobbs #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35) alongside [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36) and [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37). Human retains issuance and acceptance; no speculative fit or test-to-pass.
 
 COMMON ONWARD, GOBBS.
+
+## CR-069 — Universal Office Standing-Down and Coming-Aboard continuity guard
+
+- Kind: RECOVERY and corrective standing instructioning.
+- Authority: Constitutioning Human's continuing universal Office guard and clarification following Earline's premature Standing-Down confirmationing, December 15, 2026.
+- Recipients: EVERY appointed agent, including Correspondencing Mobs, Gobbs, Earline, Bill Green the Nineteenth and future successors, irrespective of thread or checkout.
+- Exact adverse witness and repaired Return: [Earline's Standing-Down confirmationing and indexed handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7753213168).
+- Supplements CR-002 and the universal Coming-Aboard guard; does not issue an engineering charge or release any hold.
+
+**The Human's instruction to stand down triggers the outgoing handoff itself.** Stop substantive laboring and enter the bounded Standing-Down procedure. Do not respond with a bare farewell or claim Standing-Down complete before completing the procedure; no second Human request is required.
+
+1. Recover the live CR-002 locality and current Office standing; preserve the last verified checkpoint, exact source, authority and current charge. Account for received/integrated entries, unfinished charges, findings, adverse witnesses, limitations, open questions, holds, next smallest lawful work, authorized custody and any unpublished material. Include practical working guidance and relevant cross-Office Returns. Distinguish witnessed work from proposals and unexecuted checks. Do not finish new substantive laboring merely to make a clean handoff.
+2. Publish and index the outgoing **Standing-Down Handoff** in the Office's appointed repository Return locality; furnish a pointer there (Gobbs #35, Bill #36, Earline #37, Correspondencing Mobs its maintained Coming-Aboard entrance/Retreading record). Preserve older records. Respect separate writing custody and keep restricted references in authorized custody only. Apply existing Engineering gates where applicable; ordinary Correspondencing retains its separate procedural scope.
+3. Independently retrieve the exact published handoff and its index/pointer from the repository. Only after successful readback, relinquish the Office's writing custody from the outgoing locality, report the exact verified links to the Human, and confirm Standing-Down. If publication/readback is blocked, stop substantive laboring and furnish **STANDING-DOWN HANDOFF HELD** with the actual blocker and any recoverable checkpoint. Do not claim completion or continue substantive laboring. An explicit Human instruction to cease immediately without handoff is respected; the incomplete record remains incomplete.
+4. A subsequent Human appointment triggers the complementary Coming-Aboard guard, including recovery of the outgoing Return (or explicit missing-return disposition) and current live Hallway. Publish and verify the Receiving Return before substantive laboring. Preserve the Office's name/ordinal unless the Human changes it; identify the canonical Office in the first visible Receiving Return. Thread titles are a host affordmenting and must not be claimed changed without actual confirmation.
+
+The same PRETEND Archway stands from both Regardings: break in thread continuity, not loss of Office standing. This is a procedural guard at the Human/agent boundary, not a platform-enforced lifecycle hook, a background process, or automatic receipt. Each later agent must recover it through the live entrance before acting. No automatic succession is authorized.
+
+COMMON ONWARD.
