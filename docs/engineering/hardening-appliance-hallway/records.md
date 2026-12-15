@@ -4,7 +4,7 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 ## Earline · CR-045 situated morphological concordance
 
-[Source-grounded concordance and qualification](../../architecture/inspectioning/earline-cr045/concordance.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-cr045-situated-concordance/entry.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37) · [Gobbs #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
+[Source-grounded concordance and qualification](../../architecture/inspectioning/earline-cr045/concordance.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-cr045-situated-concordance/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-cr045-situated-concordance/return.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37) · [Gobbs #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36)
 
 ## Authority and Fitment at entry
 
