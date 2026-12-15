@@ -21,6 +21,9 @@ const sources = {
   law: [executable, lawPath],
   bar: [executable, invariant + '/twenty-fifth-seven-at-rest.md'],
   bellows: [executable, invariant + '/round-eight-geometry.md'],
+  nativeSteering: [executable, 'docs/architecture/inspectioning/machine-atlas/third/standing-witness.json'],
+  nativeCup: [executable, 'priv/grounding/twentieth/twentieth-c-relationings.json'],
+  nativeCollar: [executable, 'priv/grounding/twentieth/lawful-relationings.json'],
   historicalShip: ['54f6add83043ad1ca9605e83c0c208bf2ca15936', 'docs/architecture/constitutional-operationings/twenty-fourth-supplemental-commissioning.md'],
   middleU: [executable, invariant + '/helical-next-enrichment/proposal.json']
 }
@@ -40,6 +43,9 @@ assert.match(read(sources.law).toString(), /bar_extents: 26, letter_extents: 25,
 assert.match(read(sources.bellows).toString(), /\*\*0, 2, 5, 7, 10\*\*/)
 assert.match(read(sources.bar).toString(), /0\.202915533136/)
 const [first, second] = operative.isolated.custody
+const steering = json(sources.nativeSteering)
+const rearCup = json(sources.nativeCup).tongue.cup.center
+const [nativeCollar] = json(sources.nativeCollar).piece.fittings.collar
 
 const sum = (a, b) => a.map((x, i) => x + b[i])
 const scale = (v, s) => v.map(x => x * s)
@@ -261,7 +267,10 @@ const result = {
     centeredReceiver: {point: paired(tail), uv: candidateToGaugeReceiver.A.uv, gaugeBasisA: [gaugeU, gaugeV, gaugeN],
       axisLineA: sealedTurn.material.twist.axisLineA, candidateDirectionA: candidateDirection,
       candidateDirectionB: vectorB(candidateDirection), candidateIncidence, eyeIncidence, twistControl,
-      cupAppointment: 'UP OVER the Horn FROM HERE', installedCupSection: null, appointedPhysicalHand: null},
+      cupAppointment: 'UP OVER the Horn FROM HERE',
+      originalSectionReferences: {wheelA: steering.wheel, hornA: steering.horn, boreRadius: steering.bore,
+        rearSoundingCupA: rearCup, hornToRearCupA: sub(rearCup, steering.horn), nativeCollarA: nativeCollar},
+      installedCupSection: null, appointedPhysicalHand: null},
     barExtents: 26, cageExtents: 25, orderedSignedMeasure: null,
     stations: [{station: 1, fold: 9, signedNormal: .372703348565, grip: [3.4, 1.1, -1], valveT: 1.496529876684,
       collarT: .200325127876, finiteMatched: false},

@@ -51,6 +51,18 @@
       "f10698624a39eaf98a6661afefaff179538e7c41",
       "docs/architecture/constitutional-invariants/round-eight-geometry.md"
     ],
+    "nativeSteering": [
+      "f10698624a39eaf98a6661afefaff179538e7c41",
+      "docs/architecture/inspectioning/machine-atlas/third/standing-witness.json"
+    ],
+    "nativeCup": [
+      "f10698624a39eaf98a6661afefaff179538e7c41",
+      "priv/grounding/twentieth/twentieth-c-relationings.json"
+    ],
+    "nativeCollar": [
+      "f10698624a39eaf98a6661afefaff179538e7c41",
+      "priv/grounding/twentieth/lawful-relationings.json"
+    ],
     "historicalShip": [
       "54f6add83043ad1ca9605e83c0c208bf2ca15936",
       "docs/architecture/constitutional-operationings/twenty-fourth-supplemental-commissioning.md"
@@ -2304,6 +2316,41 @@
         }
       ],
       "cupAppointment": "UP OVER the Horn FROM HERE",
+      "originalSectionReferences": {
+        "wheelA": [
+          3,
+          1.5,
+          -2.48
+        ],
+        "hornA": [
+          3,
+          1.5,
+          -2.36
+        ],
+        "boreRadius": 0.04,
+        "rearSoundingCupA": [
+          3,
+          1.81,
+          -3.69
+        ],
+        "hornToRearCupA": [
+          0,
+          0.31000000000000005,
+          -1.33
+        ],
+        "nativeCollarA": [
+          [
+            2.25,
+            1.275,
+            -1.425
+          ],
+          [
+            2.0629171306613032,
+            1.5556243040080455,
+            -1.518541434669349
+          ]
+        ]
+      },
       "installedCupSection": null,
       "appointedPhysicalHand": null
     },
