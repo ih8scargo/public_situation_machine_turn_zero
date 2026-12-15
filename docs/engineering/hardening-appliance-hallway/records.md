@@ -4,6 +4,8 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 ## Earline · Continuing Thirty-Third
 
+[CR-011 Public Field baseline intake and reciprocal CR-010 Standing](../../architecture/inspectioning/earline-next-standing/public-field-intake.md) pins the current candidate and bounded synthetic scope.
+
 [Independent /02 signed Pointer trace](../../architecture/inspectioning/earline-next-standing/pointer-02-receipt-trace.md) follows two exact isolated receipts, retains the /01 control and identifies the missing /02 count-dependent chart. [Evidence](../../architecture/inspectioning/earline-next-standing/pointer-02-signed-evidence.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
 
 [EARLINE FROM HERE · independent native Return and reciprocal CR-006 receipt](../../architecture/inspectioning/earline-next-standing/seventh-independent-return.md) carries exact delayed Return, native responsive and BEAM witnesses. [Evidence](../../architecture/inspectioning/earline-next-standing/seventh-native-evidence.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
