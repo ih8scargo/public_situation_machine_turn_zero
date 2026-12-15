@@ -370,6 +370,10 @@ try {
       assert.deepEqual(a.weaving.accepted, b.weaving.accepted)
       assert.equal(await plate.locator("[data-ground-plate-occurrences] li").count(), b.weaving.accepted.entries.length)
       assert.equal(b.weaving.loom.pointer.fitted_segment_pinning, null)
+      assert.deepEqual(a.prepared_step.order, b.prepared_step.order)
+      assert.deepEqual(a.prepared_step.order.map(half => half.id), ["half-here", "half-across"])
+      assert.ok(Math.abs(b.prepared_step.developed - 1) < 1e-12)
+      await plate.locator("[data-ground-plate-prepared-step]").getByText(/Prepared Projectioning STEP.*Developed extent 1.*View B/).waitFor()
       if (pocket.endsWith("/02")) {
         for (const reading of [a, b]) {
           const {within_segment, incidence} = reading.weaving.loom.receiving_comparison
@@ -392,7 +396,8 @@ try {
       assert.equal(afterPlate.restep.token, before.restep.token)
       loomEvidence = {pocket, file: b.weaving.accepted.file.id, authoredRevision: b.weaving.accepted.authoredRevision,
         acceptedOccurrences: b.weaving.accepted.entries.length, readA: true, readB: true, refusedWrongSource: true,
-        pointer: b.weaving.loom.pointer, incidence: b.weaving.loom.receiving_comparison, exactReturn: true}
+        pointer: b.weaving.loom.pointer, incidence: b.weaving.loom.receiving_comparison,
+        preparedStep: {A: a.prepared_step, B: b.prepared_step}, exactReturn: true}
     }
 
     if (engaging) {

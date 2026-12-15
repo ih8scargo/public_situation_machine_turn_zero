@@ -18,6 +18,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstandingTest d
     assert a.resounding.additional_roll_applied == false
     assert Enum.all?(a.resounding.echo_cups, &is_nil(&1.shell))
     assert a.resounding.fitted_opening_slice == nil
+    assert Enum.map(a.prepared_step.order, & &1.id) == ["half-here", "half-across"]
+    assert a.prepared_step.order == b.prepared_step.order
+    assert a.prepared_step.points == [[3, 1, -3], [3, 1, -3.5], [3.5, 1, -3.5]]
+
+    assert b.prepared_step.points ==
+             Enum.map(a.prepared_step.points, &CardRelationings.point(&1, "B"))
+
+    assert_in_delta a.prepared_step.developed, 1, 1.0e-12
+    assert_in_delta b.prepared_step.developed, 1, 1.0e-12
+    assert_in_delta b.prepared_step.chord, :math.sqrt(0.5), 1.0e-12
 
     for {path, reciprocal} <- Enum.zip(a.paths, b.paths) do
       assert path.source == reciprocal.source

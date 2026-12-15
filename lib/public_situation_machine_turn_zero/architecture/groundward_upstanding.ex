@@ -109,9 +109,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
           &path(&1.id, &1.office, &1.source, "working-seam", &1.points)
         )
 
+    presented_paths = Enum.map(paths, &present(&1, chart))
+
     %{
       chart: chart,
-      paths: Enum.map(paths, &present(&1, chart)),
+      paths: presented_paths,
+      prepared_step: prepared_step(presented_paths, chart),
       points:
         [
           landmark(
@@ -214,6 +217,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
         "The Doll source housing has its signed carrier. Actual two-Toe attachment remains for Qualificationing."
       ]
     }
+  end
+
+  defp prepared_step(paths, chart) do
+    with %{points: [from, joint]} = here <- Enum.find(paths, &(&1.id == "half-here")),
+         %{points: [^joint, toward]} = across <- Enum.find(paths, &(&1.id == "half-across")) do
+      %{
+        chart: chart,
+        order: [
+          Map.take(here, [:id, :office, :source]),
+          Map.take(across, [:id, :office, :source])
+        ],
+        points: [from, joint, toward],
+        developed: norm(sub(joint, from)) + norm(sub(toward, joint)),
+        chord: norm(sub(toward, from))
+      }
+    end
   end
 
   def authored_file(cards), do: cards |> FurnishingSurface.read() |> file_trace()

@@ -201,12 +201,19 @@ export class GroundwardPlate {
     }
     const cup = document.createElement("p")
     cup.textContent = plate.resounding.standing
+    const step = document.createElement("p")
+    const prepared = plate.prepared_step
+    if (prepared) {
+      step.dataset.groundPlatePreparedStep = ""
+      const order = prepared.order.map(half => half.office).join(" → ")
+      step.textContent = `Prepared Projectioning STEP · ${order} · Developed extent ${Number(prepared.developed.toFixed(6))} · View ${prepared.chart}`
+    }
     const receipt = document.createElement("p")
     if (acquired) receipt.textContent = `Acquired TURN ${acquired.turn} · ${acquired.material}`
     const finite = document.createElement("p")
     const incidence = plate.weaving?.optics?.finite_glass?.incidence
     if (incidence && !incidence.inside) finite.textContent = "The filed Ray lies outside finite Glass stock."
-    this.field("offices").replaceChildren(...offices, detail, ...(file ? [occurrences] : []),
+    this.field("offices").replaceChildren(...offices, ...(prepared ? [step] : []), detail, ...(file ? [occurrences] : []),
       ...(loom ? [loomDetail] : []), ...(acquired ? [receipt] : []),
       ...(incidence && !incidence.inside ? [finite] : []), cup, plan, " · ", weaving)
     this.field("details").textContent = JSON.stringify(plate, null, 2)
