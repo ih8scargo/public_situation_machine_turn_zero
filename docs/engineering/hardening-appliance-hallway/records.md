@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Nineteenth · [CR-025 Human Body Model Attachment Inspectioning](bill-nineteenth-cr025/README.md) · [Four Plates](bill-nineteenth-cr025/attachment-plates.pdf) · [Exact witness](bill-nineteenth-cr025/attachment-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr025-body/return.json)
+
 Bill Nineteenth · [CR-025 interim body attachment Inspectioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7740970804) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr025-body/entry.json)
 
 Bill Nineteenth · [CR-024 Standing Ready for Exercising and CR-022 signed receiving operands](bill-nineteenth-cr024/README.md) · [Native witness](bill-nineteenth-cr024/ready-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr024-ready/return.json)
