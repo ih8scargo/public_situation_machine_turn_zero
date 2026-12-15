@@ -1,0 +1,4431 @@
+{
+  "sources": {
+    "commissioning": [
+      "697feee36445d78ad47d96c85437d34b6e15f10e",
+      "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+    ],
+    "served": [
+      "275768d9cbbf434e0e6c6100f3356a07626a8e2a",
+      "docs/engineering/hardening-appliance-hallway/gobbs-cr053-continuing-undertaking/verification.json"
+    ],
+    "chronological": [
+      "544e66f0faafae9a8a27d0d4b9c6965b0709c033",
+      "docs/engineering/hardening-appliance-hallway/bill-eighteenth-geometry-stabilization/evidence.json"
+    ],
+    "twoScreens": [
+      "6167f51d339917d943bf7f4957f1006118cec5b9",
+      "docs/engineering/hardening-appliance-hallway/bill-eighteenth-yellow-deconfliction/second-xt-correspondencing.json"
+    ],
+    "groundward": [
+      "a7606b92d1715c720ce7d2bb33d630ee0df04de1",
+      "docs/engineering/hardening-appliance-hallway/gobbs-groundward-upstanding/plate.json"
+    ],
+    "prior": [
+      "71dc360e4eb3420fc98b4d54c4fa9405c55ba3e3",
+      "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr054/undertaking-witness.json"
+    ],
+    "purchases": [
+      "8bdf283b603b51015daf4bdc0f449924dfbb0239",
+      "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr043/purchasing-witness.json"
+    ],
+    "weaving": [
+      "ae624c253d422648f35742d084031c4caff70b2b",
+      "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex"
+    ],
+    "harbor": [
+      "ae624c253d422648f35742d084031c4caff70b2b",
+      "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex"
+    ],
+    "cards": [
+      "ae624c253d422648f35742d084031c4caff70b2b",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_docenting.ex"
+    ],
+    "appliance": [
+      "ae624c253d422648f35742d084031c4caff70b2b",
+      "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+    ]
+  },
+  "build": "ae624c253d422648f35742d084031c4caff70b2b",
+  "tree": "57859cd1d91f3b9fa1b9e7905660051acb3463b4",
+  "native": {
+    "closed": {
+      "light": {
+        "b": {
+          "origin": [
+            6,
+            4.02,
+            -3.23
+          ],
+          "direction": [
+            -0.3210368735204261,
+            0.9080294011088865,
+            0.2691058017993422
+          ],
+          "hit": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              5.513602075535627,
+              5.395741082975283,
+              -2.822282026605916
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        },
+        "a": {
+          "origin": [
+            3,
+            3.63,
+            -1
+          ],
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+          "direction": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "hit": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ],
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ]
+          }
+        }
+      },
+      "eye": {
+        "b": {
+          "origin": [
+            6,
+            2.0199999999999996,
+            -1.23
+          ],
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "hit": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              6,
+              2.731730769230769,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          }
+        },
+        "a": {
+          "origin": [
+            3,
+            1.63,
+            -3
+          ],
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "hit": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "point": [
+              3,
+              1.63,
+              -2.2882692307692305
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ]
+          }
+        }
+      },
+      "panMargin": -0.1499999999999999
+    },
+    "folds": [
+      {
+        "station": -5,
+        "degrees": -45,
+        "charts": {
+          "A": {
+            "bar": [
+              [
+                1,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                5,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                1,
+                1.0234287511613878,
+                -0.9567476260309288
+              ],
+              "point": [
+                1,
+                1.0234287511613878,
+                -0.9567476260309288
+              ],
+              "toward": [
+                1,
+                0.944827442345625,
+                -0.9173045245413907
+              ],
+              "residual": 0.08794273138051288,
+              "closest": [
+                1,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  1,
+                  1.0999999999999999,
+                  -1
+                ],
+                "point": [
+                  1,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  1,
+                  1.0234287511613878,
+                  -0.9567476260309288
+                ],
+                "residual": 0,
+                "closest": [
+                  1,
+                  1.0999999999999999,
+                  -1
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666665,
+                "from": [
+                  1,
+                  0.9691852454804887,
+                  -1.1308147545195113
+                ],
+                "point": [
+                  1,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  1,
+                  1.1813172798364528,
+                  -0.918682720163547
+                ],
+                "residual": 0,
+                "closest": [
+                  1,
+                  1.0999999999999999,
+                  -1
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "B": {
+            "bar": [
+              [
+                4,
+                4.02,
+                -0.7
+              ],
+              [
+                8,
+                4.02,
+                -0.7
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                4,
+                4.063252373969071,
+                -0.6234287511613879
+              ],
+              "point": [
+                4,
+                4.063252373969071,
+                -0.6234287511613879
+              ],
+              "toward": [
+                4,
+                4.102695475458609,
+                -0.5448274423456252
+              ],
+              "residual": 0.08794273138051288,
+              "closest": [
+                4,
+                4.02,
+                -0.7
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  4,
+                  4.02,
+                  -0.7
+                ],
+                "point": [
+                  4,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  4,
+                  4.063252373969071,
+                  -0.6234287511613879
+                ],
+                "residual": 0,
+                "closest": [
+                  4,
+                  4.02,
+                  -0.7
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666665,
+                "from": [
+                  4,
+                  3.8891852454804883,
+                  -0.5691852454804889
+                ],
+                "point": [
+                  4,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  4,
+                  4.101317279836453,
+                  -0.7813172798364529
+                ],
+                "residual": 0,
+                "closest": [
+                  4,
+                  4.02,
+                  -0.7
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          }
+        }
+      },
+      {
+        "station": -4,
+        "degrees": -36,
+        "charts": {
+          "A": {
+            "bar": [
+              [
+                1,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                5,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                1.4,
+                1.0176053083137222,
+                -0.9692585168772184
+              ],
+              "point": [
+                1.4,
+                1.0176053083137222,
+                -0.9692585168772184
+              ],
+              "toward": [
+                1.4,
+                0.933801451559832,
+                -0.9425969791151467
+              ],
+              "residual": 0.08794273138051273,
+              "closest": [
+                1.4,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  1.4,
+                  1.0999999999999999,
+                  -1
+                ],
+                "point": [
+                  1.4,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  1.4,
+                  1.0176053083137222,
+                  -0.9692585168772184
+                ],
+                "residual": 0,
+                "closest": [
+                  1.4,
+                  1.0999999999999999,
+                  -1
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  1.4,
+                  0.9912597283258924,
+                  -1.1496681439593652
+                ],
+                "point": [
+                  1.4,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  1.4,
+                  1.1675953040136344,
+                  -0.9069630456468809
+                ],
+                "residual": 0,
+                "closest": [
+                  1.4,
+                  1.0999999999999999,
+                  -1
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "B": {
+            "bar": [
+              [
+                4,
+                4.02,
+                -0.7
+              ],
+              [
+                8,
+                4.02,
+                -0.7
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                4.4,
+                4.050741483122781,
+                -0.6176053083137223
+              ],
+              "point": [
+                4.4,
+                4.050741483122781,
+                -0.6176053083137223
+              ],
+              "toward": [
+                4.4,
+                4.077403020884853,
+                -0.5338014515598322
+              ],
+              "residual": 0.08794273138051273,
+              "closest": [
+                4.4,
+                4.02,
+                -0.7
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  4.4,
+                  4.02,
+                  -0.7
+                ],
+                "point": [
+                  4.4,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  4.4,
+                  4.050741483122781,
+                  -0.6176053083137223
+                ],
+                "residual": 0,
+                "closest": [
+                  4.4,
+                  4.02,
+                  -0.7
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  4.4,
+                  3.870331856040634,
+                  -0.5912597283258925
+                ],
+                "point": [
+                  4.4,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  4.4,
+                  4.1130369543531184,
+                  -0.7675953040136345
+                ],
+                "residual": 0,
+                "closest": [
+                  4.4,
+                  4.02,
+                  -0.7
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          }
+        }
+      },
+      {
+        "station": -3,
+        "degrees": -27,
+        "charts": {
+          "A": {
+            "bar": [
+              [
+                1,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                5,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                1.8,
+                1.0138106962276765,
+                -0.9825263650631241
+              ],
+              "point": [
+                1.8,
+                1.0138106962276765,
+                -0.9825263650631241
+              ],
+              "toward": [
+                1.8,
+                0.9268678206179946,
+                -0.9693028865727917
+              ],
+              "residual": 0.0879427313805129,
+              "closest": [
+                1.8,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ],
+                "point": [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  1.8,
+                  1.0138106962276765,
+                  -0.9825263650631241
+                ],
+                "residual": 0,
+                "closest": [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  1.8,
+                  1.0160117575481837,
+                  -1.164836206974848
+                ],
+                "point": [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  1.8,
+                  1.152208907470048,
+                  -0.8975342497183376
+                ],
+                "residual": 0,
+                "closest": [
+                  1.8,
+                  1.0999999999999999,
+                  -1
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "B": {
+            "bar": [
+              [
+                4,
+                4.02,
+                -0.7
+              ],
+              [
+                8,
+                4.02,
+                -0.7
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                4.8,
+                4.037473634936876,
+                -0.6138106962276766
+              ],
+              "point": [
+                4.8,
+                4.037473634936876,
+                -0.6138106962276766
+              ],
+              "toward": [
+                4.8,
+                4.050697113427208,
+                -0.5268678206179946
+              ],
+              "residual": 0.0879427313805129,
+              "closest": [
+                4.8,
+                4.02,
+                -0.7
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  4.8,
+                  4.02,
+                  -0.7
+                ],
+                "point": [
+                  4.8,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  4.8,
+                  4.037473634936876,
+                  -0.6138106962276766
+                ],
+                "residual": 0,
+                "closest": [
+                  4.8,
+                  4.02,
+                  -0.7
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  4.8,
+                  3.8551637930251514,
+                  -0.6160117575481838
+                ],
+                "point": [
+                  4.8,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  4.8,
+                  4.122465750281662,
+                  -0.752208907470048
+                ],
+                "residual": 0,
+                "closest": [
+                  4.8,
+                  4.02,
+                  -0.7
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          }
+        }
+      },
+      {
+        "station": -2,
+        "degrees": -18,
+        "charts": {
+          "A": {
+            "bar": [
+              [
+                1,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                5,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                2.2,
+                1.0121383508464052,
+                -0.9962244721328452
+              ],
+              "point": [
+                2.2,
+                1.0121383508464052,
+                -0.9962244721328452
+              ],
+              "toward": [
+                2.2,
+                0.9241972785253028,
+                -0.9967646588408933
+              ],
+              "residual": 0.08794273138051273,
+              "closest": [
+                2.2,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  2.2,
+                  1.0999999999999999,
+                  -1
+                ],
+                "point": [
+                  2.2,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  2.2,
+                  1.0121383508464052,
+                  -0.9962244721328452
+                ],
+                "residual": 0,
+                "closest": [
+                  2.2,
+                  1.0999999999999999,
+                  -1
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  2.2,
+                  1.0428318560406347,
+                  -1.1759454555146032
+                ],
+                "point": [
+                  2.2,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  2.2,
+                  1.1355369543531189,
+                  -0.8906285006260573
+                ],
+                "residual": 0,
+                "closest": [
+                  2.2,
+                  1.0999999999999999,
+                  -1
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "B": {
+            "bar": [
+              [
+                4,
+                4.02,
+                -0.7
+              ],
+              [
+                8,
+                4.02,
+                -0.7
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                5.2,
+                4.023775527867154,
+                -0.6121383508464053
+              ],
+              "point": [
+                5.2,
+                4.023775527867154,
+                -0.6121383508464053
+              ],
+              "toward": [
+                5.2,
+                4.023235341159106,
+                -0.5241972785253028
+              ],
+              "residual": 0.08794273138051273,
+              "closest": [
+                5.2,
+                4.02,
+                -0.7
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  5.2,
+                  4.02,
+                  -0.7
+                ],
+                "point": [
+                  5.2,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  5.2,
+                  4.023775527867154,
+                  -0.6121383508464053
+                ],
+                "residual": 0,
+                "closest": [
+                  5.2,
+                  4.02,
+                  -0.7
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  5.2,
+                  3.844054544485396,
+                  -0.6428318560406348
+                ],
+                "point": [
+                  5.2,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  5.2,
+                  4.129371499373942,
+                  -0.7355369543531189
+                ],
+                "residual": 0,
+                "closest": [
+                  5.2,
+                  4.02,
+                  -0.7
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          }
+        }
+      },
+      {
+        "station": -1,
+        "degrees": -9,
+        "charts": {
+          "A": {
+            "bar": [
+              [
+                1,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                5,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                2.6,
+                1.0126294508633908,
+                -1.0100155452289141
+              ],
+              "point": [
+                2.6,
+                1.0126294508633908,
+                -1.0100155452289141
+              ],
+              "toward": [
+                2.6,
+                0.9258555828910995,
+                -1.0243060959458137
+              ],
+              "residual": 0.08794273138051283,
+              "closest": [
+                2.6,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  2.6,
+                  1.0999999999999999,
+                  -1
+                ],
+                "point": [
+                  2.6,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  2.6,
+                  1.0126294508633908,
+                  -1.0100155452289141
+                ],
+                "residual": 0,
+                "closest": [
+                  2.6,
+                  1.0999999999999999,
+                  -1
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  2.6,
+                  1.0710596239675572,
+                  -1.1827223430101004
+                ],
+                "point": [
+                  2.6,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  2.6,
+                  1.1179899634796264,
+                  -0.886415840831559
+                ],
+                "residual": 0,
+                "closest": [
+                  2.6,
+                  1.0999999999999999,
+                  -1
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "B": {
+            "bar": [
+              [
+                4,
+                4.02,
+                -0.7
+              ],
+              [
+                8,
+                4.02,
+                -0.7
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                5.6,
+                4.009984454771086,
+                -0.6126294508633909
+              ],
+              "point": [
+                5.6,
+                4.009984454771086,
+                -0.6126294508633909
+              ],
+              "toward": [
+                5.6,
+                3.995693904054186,
+                -0.5258555828910996
+              ],
+              "residual": 0.08794273138051283,
+              "closest": [
+                5.6,
+                4.02,
+                -0.7
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  5.6,
+                  4.02,
+                  -0.7
+                ],
+                "point": [
+                  5.6,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  5.6,
+                  4.009984454771086,
+                  -0.6126294508633909
+                ],
+                "residual": 0,
+                "closest": [
+                  5.6,
+                  4.02,
+                  -0.7
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  5.6,
+                  3.837277656989899,
+                  -0.6710596239675573
+                ],
+                "point": [
+                  5.6,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  5.6,
+                  4.133584159168441,
+                  -0.7179899634796265
+                ],
+                "residual": 0,
+                "closest": [
+                  5.6,
+                  4.02,
+                  -0.7
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          }
+        }
+      },
+      {
+        "station": 0,
+        "degrees": 0,
+        "charts": {
+          "A": {
+            "bar": [
+              [
+                1,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                5,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                3,
+                1.015271903766348,
+                -1.0235600023617584
+              ],
+              "point": [
+                3,
+                1.015271903766348,
+                -1.0235600023617584
+              ],
+              "toward": [
+                3,
+                0.9318019007583025,
+                -1.0512490363012406
+              ],
+              "residual": 0.0879427313805128,
+              "closest": [
+                3,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "point": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  3,
+                  1.015271903766348,
+                  -1.0235600023617584
+                ],
+                "residual": 0,
+                "closest": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  3,
+                  1.0999999999999999,
+                  -1.1849999999999998
+                ],
+                "point": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  3,
+                  1.0999999999999999,
+                  -0.8849999999999999
+                ],
+                "residual": 0,
+                "closest": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "B": {
+            "bar": [
+              [
+                4,
+                4.02,
+                -0.7
+              ],
+              [
+                8,
+                4.02,
+                -0.7
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                6,
+                3.996439997638241,
+                -0.6152719037663481
+              ],
+              "point": [
+                6,
+                3.996439997638241,
+                -0.6152719037663481
+              ],
+              "toward": [
+                6,
+                3.968750963698759,
+                -0.5318019007583026
+              ],
+              "residual": 0.0879427313805128,
+              "closest": [
+                6,
+                4.02,
+                -0.7
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "point": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  6,
+                  3.996439997638241,
+                  -0.6152719037663481
+                ],
+                "residual": 0,
+                "closest": [
+                  6,
+                  4.02,
+                  -0.7
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  6,
+                  3.835,
+                  -0.7
+                ],
+                "point": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  6,
+                  4.135,
+                  -0.7
+                ],
+                "residual": 0,
+                "closest": [
+                  6,
+                  4.02,
+                  -0.7
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          }
+        }
+      },
+      {
+        "station": 1,
+        "degrees": 9,
+        "charts": {
+          "A": {
+            "bar": [
+              [
+                1,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                5,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                3.4,
+                1.0200006435950073,
+                -1.0365243340452912
+              ],
+              "point": [
+                3.4,
+                1.0200006435950073,
+                -1.0365243340452912
+              ],
+              "toward": [
+                3.4,
+                0.9418898140463234,
+                -1.0769300552971308
+              ],
+              "residual": 0.08794273138051287,
+              "closest": [
+                3.4,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  3.4,
+                  1.0999999999999999,
+                  -1
+                ],
+                "point": [
+                  3.4,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  3.4,
+                  1.0200006435950073,
+                  -1.0365243340452912
+                ],
+                "residual": 0,
+                "closest": [
+                  3.4,
+                  1.0999999999999999,
+                  -1
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  3.4,
+                  1.1289403760324426,
+                  -1.1827223430101004
+                ],
+                "point": [
+                  3.4,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  3.4,
+                  1.0820100365203733,
+                  -0.886415840831559
+                ],
+                "residual": 0,
+                "closest": [
+                  3.4,
+                  1.0999999999999999,
+                  -1
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "B": {
+            "bar": [
+              [
+                4,
+                4.02,
+                -0.7
+              ],
+              [
+                8,
+                4.02,
+                -0.7
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                6.4,
+                3.9834756659547086,
+                -0.6200006435950074
+              ],
+              "point": [
+                6.4,
+                3.9834756659547086,
+                -0.6200006435950074
+              ],
+              "toward": [
+                6.4,
+                3.9430699447028688,
+                -0.5418898140463235
+              ],
+              "residual": 0.08794273138051287,
+              "closest": [
+                6.4,
+                4.02,
+                -0.7
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  6.4,
+                  4.02,
+                  -0.7
+                ],
+                "point": [
+                  6.4,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  6.4,
+                  3.9834756659547086,
+                  -0.6200006435950074
+                ],
+                "residual": 0,
+                "closest": [
+                  6.4,
+                  4.02,
+                  -0.7
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  6.4,
+                  3.837277656989899,
+                  -0.7289403760324427
+                ],
+                "point": [
+                  6.4,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  6.4,
+                  4.133584159168441,
+                  -0.6820100365203734
+                ],
+                "residual": 0,
+                "closest": [
+                  6.4,
+                  4.02,
+                  -0.7
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          }
+        }
+      },
+      {
+        "station": 2,
+        "degrees": 18,
+        "charts": {
+          "A": {
+            "bar": [
+              [
+                1,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                5,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                3.8,
+                1.0266992330809996,
+                -1.0485893154073138
+              ],
+              "point": [
+                3.8,
+                1.0266992330809996,
+                -1.0485893154073138
+              ],
+              "toward": [
+                3.8,
+                0.9558709248501466,
+                -1.1007168010153903
+              ],
+              "residual": 0.08794273138051276,
+              "closest": [
+                3.8,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  3.8,
+                  1.0999999999999999,
+                  -1
+                ],
+                "point": [
+                  3.8,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  3.8,
+                  1.0266992330809996,
+                  -1.0485893154073138
+                ],
+                "residual": 0,
+                "closest": [
+                  3.8,
+                  1.0999999999999999,
+                  -1
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  3.8,
+                  1.157168143959365,
+                  -1.1759454555146032
+                ],
+                "point": [
+                  3.8,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  3.8,
+                  1.0644630456468809,
+                  -0.8906285006260573
+                ],
+                "residual": 0,
+                "closest": [
+                  3.8,
+                  1.0999999999999999,
+                  -1
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "B": {
+            "bar": [
+              [
+                4,
+                4.02,
+                -0.7
+              ],
+              [
+                8,
+                4.02,
+                -0.7
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                6.8,
+                3.9714106845926858,
+                -0.6266992330809997
+              ],
+              "point": [
+                6.8,
+                3.9714106845926858,
+                -0.6266992330809997
+              ],
+              "toward": [
+                6.8,
+                3.9192831989846093,
+                -0.5558709248501468
+              ],
+              "residual": 0.08794273138051276,
+              "closest": [
+                6.8,
+                4.02,
+                -0.7
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  6.8,
+                  4.02,
+                  -0.7
+                ],
+                "point": [
+                  6.8,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  6.8,
+                  3.9714106845926858,
+                  -0.6266992330809997
+                ],
+                "residual": 0,
+                "closest": [
+                  6.8,
+                  4.02,
+                  -0.7
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  6.8,
+                  3.844054544485396,
+                  -0.7571681439593652
+                ],
+                "point": [
+                  6.8,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  6.8,
+                  4.129371499373942,
+                  -0.664463045646881
+                ],
+                "residual": 0,
+                "closest": [
+                  6.8,
+                  4.02,
+                  -0.7
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          }
+        }
+      },
+      {
+        "station": 3,
+        "degrees": 27,
+        "charts": {
+          "A": {
+            "bar": [
+              [
+                1,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                5,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                4.2,
+                1.0352027307198357,
+                -1.059457866565316
+              ],
+              "point": [
+                4.2,
+                1.0352027307198357,
+                -1.059457866565316
+              ],
+              "toward": [
+                4.2,
+                0.9734009718211354,
+                -1.122023564832752
+              ],
+              "residual": 0.08794273138051281,
+              "closest": [
+                4.2,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ],
+                "point": [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  4.2,
+                  1.0352027307198357,
+                  -1.059457866565316
+                ],
+                "residual": 0,
+                "closest": [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  4.2,
+                  1.183988242451816,
+                  -1.164836206974848
+                ],
+                "point": [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  4.2,
+                  1.0477910925299518,
+                  -0.8975342497183376
+                ],
+                "residual": 0,
+                "closest": [
+                  4.2,
+                  1.0999999999999999,
+                  -1
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "B": {
+            "bar": [
+              [
+                4,
+                4.02,
+                -0.7
+              ],
+              [
+                8,
+                4.02,
+                -0.7
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                7.2,
+                3.9605421334346835,
+                -0.6352027307198358
+              ],
+              "point": [
+                7.2,
+                3.9605421334346835,
+                -0.6352027307198358
+              ],
+              "toward": [
+                7.2,
+                3.897976435167248,
+                -0.5734009718211355
+              ],
+              "residual": 0.08794273138051281,
+              "closest": [
+                7.2,
+                4.02,
+                -0.7
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  7.2,
+                  4.02,
+                  -0.7
+                ],
+                "point": [
+                  7.2,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  7.2,
+                  3.9605421334346835,
+                  -0.6352027307198358
+                ],
+                "residual": 0,
+                "closest": [
+                  7.2,
+                  4.02,
+                  -0.7
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  7.2,
+                  3.8551637930251514,
+                  -0.7839882424518161
+                ],
+                "point": [
+                  7.2,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  7.2,
+                  4.122465750281662,
+                  -0.6477910925299519
+                ],
+                "residual": 0,
+                "closest": [
+                  7.2,
+                  4.02,
+                  -0.7
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          }
+        }
+      },
+      {
+        "station": 4,
+        "degrees": 36,
+        "charts": {
+          "A": {
+            "bar": [
+              [
+                1,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                5,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                4.6,
+                1.045301752178157,
+                -1.0688623677191345
+              ],
+              "point": [
+                4.6,
+                1.045301752178157,
+                -1.0688623677191345
+              ],
+              "toward": [
+                4.6,
+                0.9940483070239735,
+                -1.1403257035109378
+              ],
+              "residual": 0.08794273138051284,
+              "closest": [
+                4.6,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  4.6,
+                  1.0999999999999999,
+                  -1
+                ],
+                "point": [
+                  4.6,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  4.6,
+                  1.045301752178157,
+                  -1.0688623677191345
+                ],
+                "residual": 0,
+                "closest": [
+                  4.6,
+                  1.0999999999999999,
+                  -1
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  4.6,
+                  1.2087402716741074,
+                  -1.1496681439593652
+                ],
+                "point": [
+                  4.6,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  4.6,
+                  1.0324046959863653,
+                  -0.9069630456468809
+                ],
+                "residual": 0,
+                "closest": [
+                  4.6,
+                  1.0999999999999999,
+                  -1
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "B": {
+            "bar": [
+              [
+                4,
+                4.02,
+                -0.7
+              ],
+              [
+                8,
+                4.02,
+                -0.7
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                7.6,
+                3.951137632280865,
+                -0.645301752178157
+              ],
+              "point": [
+                7.6,
+                3.951137632280865,
+                -0.645301752178157
+              ],
+              "toward": [
+                7.6,
+                3.879674296489062,
+                -0.5940483070239737
+              ],
+              "residual": 0.08794273138051284,
+              "closest": [
+                7.6,
+                4.02,
+                -0.7
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  7.6,
+                  4.02,
+                  -0.7
+                ],
+                "point": [
+                  7.6,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  7.6,
+                  3.951137632280865,
+                  -0.645301752178157
+                ],
+                "residual": 0,
+                "closest": [
+                  7.6,
+                  4.02,
+                  -0.7
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666663,
+                "from": [
+                  7.6,
+                  3.870331856040634,
+                  -0.8087402716741074
+                ],
+                "point": [
+                  7.6,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  7.6,
+                  4.1130369543531184,
+                  -0.6324046959863654
+                ],
+                "residual": 0,
+                "closest": [
+                  7.6,
+                  4.02,
+                  -0.7
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          }
+        }
+      },
+      {
+        "station": 5,
+        "degrees": 45,
+        "charts": {
+          "A": {
+            "bar": [
+              [
+                1,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                5,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                5,
+                1.0567476260309288,
+                -1.076571248838612
+              ],
+              "point": [
+                5,
+                1.0567476260309288,
+                -1.076571248838612
+              ],
+              "toward": [
+                5,
+                1.0173045245413905,
+                -1.1551725576543748
+              ],
+              "residual": 0.08794273138051283,
+              "closest": [
+                5,
+                1.0999999999999999,
+                -1
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  5,
+                  1.0999999999999999,
+                  -1
+                ],
+                "point": [
+                  5,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  5,
+                  1.0567476260309288,
+                  -1.076571248838612
+                ],
+                "residual": 0,
+                "closest": [
+                  5,
+                  1.0999999999999999,
+                  -1
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666664,
+                "from": [
+                  5,
+                  1.230814754519511,
+                  -1.1308147545195113
+                ],
+                "point": [
+                  5,
+                  1.0999999999999999,
+                  -1
+                ],
+                "toward": [
+                  5,
+                  1.0186827201635469,
+                  -0.918682720163547
+                ],
+                "residual": 0,
+                "closest": [
+                  5,
+                  1.0999999999999999,
+                  -1
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "B": {
+            "bar": [
+              [
+                4,
+                4.02,
+                -0.7
+              ],
+              [
+                8,
+                4.02,
+                -0.7
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1→2",
+              "parameter": 0,
+              "from": [
+                8,
+                3.9434287511613872,
+                -0.6567476260309288
+              ],
+              "point": [
+                8,
+                3.9434287511613872,
+                -0.6567476260309288
+              ],
+              "toward": [
+                8,
+                3.864827442345625,
+                -0.6173045245413906
+              ],
+              "residual": 0.08794273138051283,
+              "closest": [
+                8,
+                4.02,
+                -0.7
+              ]
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0→1",
+                "parameter": 0,
+                "from": [
+                  8,
+                  4.02,
+                  -0.7
+                ],
+                "point": [
+                  8,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  8,
+                  3.9434287511613872,
+                  -0.6567476260309288
+                ],
+                "residual": 0,
+                "closest": [
+                  8,
+                  4.02,
+                  -0.7
+                ]
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "parameter": 0.6166666666666664,
+                "from": [
+                  8,
+                  3.8891852454804883,
+                  -0.830814754519511
+                ],
+                "point": [
+                  8,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  8,
+                  4.101317279836453,
+                  -0.618682720163547
+                ],
+                "residual": 0,
+                "closest": [
+                  8,
+                  4.02,
+                  -0.7
+                ]
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          }
+        }
+      }
+    ],
+    "harbor": {
+      "initial": {
+        "A": {
+          "appointment": null,
+          "eighthPhase": -45,
+          "face": "A",
+          "inlet": [
+            3.42,
+            1.55,
+            -2.18
+          ],
+          "occasion": null,
+          "regardedNeedle": null,
+          "source": "machine-atlas/third/measurements.json#/reinspection/localities/15",
+          "tailPinning": null
+        },
+        "B": {
+          "appointment": null,
+          "eighthPhase": -45,
+          "face": "B",
+          "inlet": [
+            6.42,
+            2.8399999999999994,
+            -1.1500000000000001
+          ],
+          "occasion": null,
+          "regardedNeedle": null,
+          "source": "machine-atlas/third/measurements.json#/reinspection/localities/15",
+          "tailPinning": null
+        }
+      },
+      "charts": {
+        "A": {
+          "chart": "A",
+          "regarding": {
+            "available": true,
+            "from": [
+              3,
+              1.5,
+              -2.48
+            ],
+            "inverse_residual": 0,
+            "appointment_occasion": null,
+            "finite_four": {
+              "source": "RE-STEP-Wall-FOUR",
+              "point": [
+                6.870501862768376,
+                3.3975291839975585,
+                -1.7098327124105415
+              ],
+              "exterior_uv": [
+                1.0625000000000002,
+                0.5
+              ],
+              "forward_parameter": 0.9999999999999999
+            },
+            "mouth": [
+              3.42,
+              1.55,
+              -2.18
+            ]
+          },
+          "passage": {
+            "interval": [
+              0.18367346938775564,
+              0.30612244897959245
+            ],
+            "closed_light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                2.513602075535627,
+                3.222282026605916,
+                0.37574108297528297
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            },
+            "extent": 0.06690018798194812,
+            "standing": "REFUSED",
+            "gauge_section": [
+              [
+                3.22,
+                1.73,
+                -3.49
+              ],
+              [
+                3,
+                1.63,
+                -3
+              ]
+            ],
+            "opened_polygon": null,
+            "seat_pan_margin": -0.1499999999999999,
+            "signed_block": [
+              [
+                3.179591836734694,
+                1.7116326530612245,
+                -3.4
+              ],
+              [
+                3.15265306122449,
+                1.6993877551020407,
+                -3.34
+              ]
+            ]
+          }
+        },
+        "B": {
+          "chart": "B",
+          "regarding": {
+            "available": true,
+            "from": [
+              6,
+              2.5399999999999996,
+              -1.1
+            ],
+            "inverse_residual": 0,
+            "appointment_occasion": null,
+            "finite_four": {
+              "source": "RE-STEP-Wall-FOUR",
+              "point": [
+                9.870501862768375,
+                3.310167287589458,
+                -2.9975291839975586
+              ],
+              "exterior_uv": [
+                1.0625000000000002,
+                0.5
+              ],
+              "forward_parameter": 0.9999999999999999
+            },
+            "mouth": [
+              6.42,
+              2.8399999999999994,
+              -1.1500000000000001
+            ]
+          },
+          "passage": {
+            "interval": [
+              0.18367346938775564,
+              0.30612244897959245
+            ],
+            "closed_light": {
+              "signed": 0.6968493900160698,
+              "parameter": 1.5150842927500219,
+              "point": [
+                5.513602075535627,
+                5.395741082975283,
+                -2.822282026605916
+              ],
+              "inside": false,
+              "uv": [
+                0.3784005188839068,
+                1.2174246911141646
+              ]
+            },
+            "extent": 0.06690018798194812,
+            "standing": "REFUSED",
+            "gauge_section": [
+              [
+                6.220000000000001,
+                1.5299999999999994,
+                -1.33
+              ],
+              [
+                6,
+                2.0199999999999996,
+                -1.23
+              ]
+            ],
+            "opened_polygon": null,
+            "seat_pan_margin": -0.1499999999999999,
+            "signed_block": [
+              [
+                6.179591836734694,
+                1.6199999999999997,
+                -1.3116326530612246
+              ],
+              [
+                6.152653061224489,
+                1.6799999999999997,
+                -1.2993877551020407
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "halves": {
+      "A": {
+        "chart": "A",
+        "chord": 0.7071067811865476,
+        "points": [
+          [
+            3,
+            1,
+            -3
+          ],
+          [
+            3,
+            1,
+            -3.5
+          ],
+          [
+            3.5,
+            1,
+            -3.5
+          ]
+        ],
+        "developed": 1,
+        "order": [
+          {
+            "id": "half-here",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "office": "HALF FOR HERE"
+          },
+          {
+            "id": "half-across",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+          }
+        ]
+      },
+      "B": {
+        "chart": "B",
+        "chord": 0.7071067811865476,
+        "points": [
+          [
+            6,
+            2.0199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6,
+            1.5199999999999996,
+            -0.6000000000000001
+          ],
+          [
+            6.5,
+            1.5199999999999996,
+            -0.6000000000000001
+          ]
+        ],
+        "developed": 1,
+        "order": [
+          {
+            "id": "half-here",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "office": "HALF FOR HERE"
+          },
+          {
+            "id": "half-across",
+            "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+            "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+          }
+        ]
+      }
+    },
+    "openReference": {
+      "paired": {
+        "offset": [
+          0,
+          2,
+          2
+        ],
+        "source": "HelicalNext.reference/0 · signed Snail Shell stations; NinthPerch.read/0 · independent Eye and aimed Light origins",
+        "stations": [
+          {
+            "index": 0,
+            "degrees": 0,
+            "ray_target": [
+              4.5,
+              -1,
+              -3.0000000000000004
+            ],
+            "offset_target": [
+              4.5,
+              1,
+              -1.0000000000000004
+            ],
+            "native_sample": 96,
+            "offset_extent": 3.027688887584059,
+            "regarding_extent": 3.027688887584059,
+            "same_target_optical_extent": 5.261834280932838,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              0.8607053638634657,
+              0.49089659535939023,
+              1.9999999999999998
+            ]
+          },
+          {
+            "index": 1,
+            "degrees": 45,
+            "ray_target": [
+              4.060660171779821,
+              -0.875,
+              -4.060660171779822
+            ],
+            "offset_target": [
+              4.060660171779821,
+              1.125,
+              -2.060660171779822
+            ],
+            "native_sample": 84,
+            "offset_extent": 2.9197645453015557,
+            "regarding_extent": 2.9197645453015557,
+            "same_target_optical_extent": 5.548663414473731,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              0.8872592702797825,
+              -0.09547273592944316,
+              1.1127407297202168
+            ]
+          },
+          {
+            "index": 2,
+            "degrees": 90,
+            "ray_target": [
+              2.9999999999999996,
+              -0.75,
+              -4.5
+            ],
+            "offset_target": [
+              2.9999999999999996,
+              1.25,
+              -2.5
+            ],
+            "native_sample": 72,
+            "offset_extent": 2.813254343282882,
+            "regarding_extent": 2.813254343282882,
+            "same_target_optical_extent": 5.606638921849703,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              -4.35425587339089e-16,
+              -0.3335691903366014,
+              0.5292631153340746
+            ]
+          },
+          {
+            "index": 3,
+            "degrees": 135,
+            "ray_target": [
+              1.9393398282201784,
+              -0.625,
+              -4.060660171779821
+            ],
+            "offset_target": [
+              1.9393398282201784,
+              1.375,
+              -2.060660171779821
+            ],
+            "native_sample": 60,
+            "offset_extent": 2.708325128192699,
+            "regarding_extent": 2.708325128192699,
+            "same_target_optical_extent": 5.347678532514766,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              -0.9589029859785065,
+              -0.03866072368219475,
+              1.041097014021494
+            ]
+          },
+          {
+            "index": 4,
+            "degrees": 180,
+            "ray_target": [
+              1.5,
+              -0.5,
+              -3
+            ],
+            "offset_target": [
+              1.5,
+              1.5,
+              -1
+            ],
+            "native_sample": 48,
+            "offset_extent": 2.6051679408437374,
+            "regarding_extent": 2.6051679408437374,
+            "same_target_optical_extent": 4.827722030109024,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              -0.941519692348495,
+              0.6630420368651373,
+              2
+            ]
+          },
+          {
+            "index": 5,
+            "degrees": 225,
+            "ray_target": [
+              1.9393398282201788,
+              -0.375,
+              -1.9393398282201786
+            ],
+            "offset_target": [
+              1.9393398282201788,
+              1.625,
+              0.060660171779821415
+            ],
+            "native_sample": 36,
+            "offset_extent": 2.5040017971239554,
+            "regarding_extent": 2.5040017971239554,
+            "same_target_optical_extent": 4.2482213116645315,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              -0.3194959013460207,
+              1.3960466328024341,
+              2.319495901346021
+            ]
+          },
+          {
+            "index": 6,
+            "degrees": 270,
+            "ray_target": [
+              3,
+              -0.25,
+              -1.5
+            ],
+            "offset_target": [
+              3,
+              1.75,
+              0.5
+            ],
+            "native_sample": 24,
+            "offset_extent": 2.405077961314352,
+            "regarding_extent": 2.405077961314352,
+            "same_target_optical_extent": 3.91208384368229,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              0,
+              1.7529908028490424,
+              2.1970818062374664
+            ]
+          },
+          {
+            "index": 7,
+            "degrees": 315,
+            "ray_target": [
+              4.060660171779821,
+              -0.125,
+              -1.9393398282201788
+            ],
+            "offset_target": [
+              4.060660171779821,
+              1.875,
+              0.06066017177982119
+            ],
+            "native_sample": 12,
+            "offset_extent": 2.3086846904677127,
+            "regarding_extent": 2.3086846904677127,
+            "same_target_optical_extent": 4.013400592126422,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              0.2763433948146909,
+              1.5427539651215842,
+              2.276343394814691
+            ]
+          },
+          {
+            "index": 8,
+            "degrees": 360,
+            "ray_target": [
+              4.5,
+              0,
+              -3
+            ],
+            "offset_target": [
+              4.5,
+              2,
+              -1
+            ],
+            "native_sample": 96,
+            "offset_extent": 2.2151523649627354,
+            "regarding_extent": 2.2151523649627354,
+            "same_target_optical_extent": 4.407595716487618,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              0.9965558703050806,
+              0.9170759542684792,
+              2
+            ]
+          },
+          {
+            "index": 9,
+            "degrees": 405,
+            "ray_target": [
+              4.060660171779821,
+              0.125,
+              -4.060660171779821
+            ],
+            "offset_target": [
+              4.060660171779821,
+              2.125,
+              -2.060660171779821
+            ],
+            "native_sample": 84,
+            "offset_extent": 2.124858818839501,
+            "regarding_extent": 2.124858818839501,
+            "same_target_optical_extent": 4.772595277950906,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              1.205438976984017,
+              0.2895693563031738,
+              0.794561023015983
+            ]
+          },
+          {
+            "index": 10,
+            "degrees": 450,
+            "ray_target": [
+              2.9999999999999996,
+              0.25,
+              -4.5
+            ],
+            "offset_target": [
+              2.9999999999999996,
+              2.25,
+              -2.5
+            ],
+            "native_sample": 72,
+            "offset_extent": 2.0382345301755636,
+            "regarding_extent": 2.0382345301755636,
+            "same_target_optical_extent": 4.865634593760612,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              -6.157216081110052e-16,
+              0.08665511265164705,
+              -0.07972270363951406
+            ]
+          },
+          {
+            "index": 11,
+            "degrees": 495,
+            "ray_target": [
+              1.9393398282201784,
+              0.375,
+              -4.060660171779821
+            ],
+            "offset_target": [
+              1.9393398282201784,
+              2.375,
+              -2.060660171779821
+            ],
+            "native_sample": 60,
+            "offset_extent": 1.955767112925258,
+            "regarding_extent": 1.955767112925258,
+            "same_target_optical_extent": 4.592130843858794,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              -1.2842418104894355,
+              0.4804525379135167,
+              0.7157581895105656
+            ]
+          },
+          {
+            "index": 12,
+            "degrees": 540,
+            "ray_target": [
+              1.5,
+              0.5,
+              -2.9999999999999996
+            ],
+            "offset_target": [
+              1.5,
+              2.5,
+              -0.9999999999999996
+            ],
+            "native_sample": 48,
+            "offset_extent": 1.8780042598460738,
+            "regarding_extent": 1.8780042598460738,
+            "same_target_optical_extent": 4.005858210171698,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              -0.9611840426436811,
+              1.2759080212084268,
+              2.0000000000000004
+            ]
+          },
+          {
+            "index": 13,
+            "degrees": 585,
+            "ray_target": [
+              1.9393398282201788,
+              0.625,
+              -1.9393398282201781
+            ],
+            "offset_target": [
+              1.9393398282201788,
+              2.625,
+              0.06066017177982186
+            ],
+            "native_sample": 36,
+            "offset_extent": 1.8055539316232014,
+            "regarding_extent": 1.8055539316232014,
+            "same_target_optical_extent": 3.3222559071932904,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              0.03621845069364818,
+              2.034317818199996,
+              1.9637815493063517
+            ]
+          },
+          {
+            "index": 14,
+            "degrees": 630,
+            "ray_target": [
+              3,
+              0.75,
+              -1.4999999999999996
+            ],
+            "offset_target": [
+              3,
+              2.75,
+              0.5000000000000004
+            ],
+            "native_sample": 24,
+            "offset_extent": 1.7390802166662702,
+            "regarding_extent": 1.7390802166662702,
+            "same_target_optical_extent": 2.9230805667993485,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              0,
+              2.360798836132787,
+              1.385001983864568
+            ]
+          },
+          {
+            "index": 15,
+            "degrees": 675,
+            "ray_target": [
+              4.060660171779821,
+              0.875,
+              -1.9393398282201784
+            ],
+            "offset_target": [
+              4.060660171779821,
+              2.875,
+              0.06066017177982164
+            ],
+            "native_sample": 12,
+            "offset_extent": 1.6792930059998463,
+            "regarding_extent": 1.6792930059998463,
+            "same_target_optical_extent": 3.097964543515744,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              -0.22992815333639616,
+              2.163667648119265,
+              1.7700718466636036
+            ]
+          },
+          {
+            "index": 16,
+            "degrees": 720,
+            "ray_target": [
+              4.5,
+              1,
+              -2.9999999999999996
+            ],
+            "offset_target": [
+              4.5,
+              3,
+              -0.9999999999999996
+            ],
+            "native_sample": 96,
+            "offset_extent": 1.62692962355475,
+            "regarding_extent": 1.62692962355475,
+            "same_target_optical_extent": 3.6286223281019474,
+            "toward_ray": [
+              0,
+              -2,
+              -2
+            ],
+            "transverse": [
+              0.7140428425705536,
+              1.7001020061203675,
+              2
+            ]
+          }
+        ],
+        "installed_transverse_section": null,
+        "intervals": [
+          {
+            "to": 1,
+            "residual": 0,
+            "lantern_step": 1.1548352629966478,
+            "ray_step": 1.1548352629966478
+          },
+          {
+            "to": 2,
+            "residual": 0,
+            "lantern_step": 1.1548352629966474,
+            "ray_step": 1.1548352629966474
+          },
+          {
+            "to": 3,
+            "residual": 0,
+            "lantern_step": 1.1548352629966476,
+            "ray_step": 1.1548352629966476
+          },
+          {
+            "to": 4,
+            "residual": 0,
+            "lantern_step": 1.1548352629966472,
+            "ray_step": 1.1548352629966472
+          },
+          {
+            "to": 5,
+            "residual": 0,
+            "lantern_step": 1.1548352629966476,
+            "ray_step": 1.1548352629966476
+          },
+          {
+            "to": 6,
+            "residual": 0,
+            "lantern_step": 1.1548352629966474,
+            "ray_step": 1.1548352629966474
+          },
+          {
+            "to": 7,
+            "residual": 0,
+            "lantern_step": 1.1548352629966474,
+            "ray_step": 1.1548352629966474
+          },
+          {
+            "to": 8,
+            "residual": 0,
+            "lantern_step": 1.1548352629966476,
+            "ray_step": 1.1548352629966476
+          },
+          {
+            "to": 9,
+            "residual": 0,
+            "lantern_step": 1.1548352629966474,
+            "ray_step": 1.1548352629966474
+          },
+          {
+            "to": 10,
+            "residual": 0,
+            "lantern_step": 1.1548352629966478,
+            "ray_step": 1.1548352629966478
+          },
+          {
+            "to": 11,
+            "residual": 0,
+            "lantern_step": 1.1548352629966476,
+            "ray_step": 1.1548352629966476
+          },
+          {
+            "to": 12,
+            "residual": 0,
+            "lantern_step": 1.1548352629966474,
+            "ray_step": 1.1548352629966474
+          },
+          {
+            "to": 13,
+            "residual": 0,
+            "lantern_step": 1.1548352629966476,
+            "ray_step": 1.1548352629966476
+          },
+          {
+            "to": 14,
+            "residual": 0,
+            "lantern_step": 1.1548352629966474,
+            "ray_step": 1.1548352629966474
+          },
+          {
+            "to": 15,
+            "residual": 0,
+            "lantern_step": 1.1548352629966474,
+            "ray_step": 1.1548352629966474
+          },
+          {
+            "to": 16,
+            "residual": 0,
+            "lantern_step": 1.1548352629966476,
+            "ray_step": 1.1548352629966476
+          }
+        ],
+        "lantern_reference_origin": [
+          3,
+          3.63,
+          -1
+        ],
+        "max_rate_residual": 0,
+        "mounted_lanterning": null,
+        "qualification": "Matched-rate offset comparison. Mounted Lanterning and same-target finite range require their own evidence.",
+        "ray_origin": [
+          3,
+          1.63,
+          -3
+        ]
+      },
+      "optics": {
+        "eye": {
+          "from": [
+            3,
+            1.63,
+            -3
+          ],
+          "toward": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "through": true,
+          "hits": [
+            {
+              "signed": 4.5,
+              "parameter": 0.4444444444444444,
+              "point": [
+                3.6666666666666665,
+                3.7944444444444443,
+                -1
+              ],
+              "inside": true,
+              "uv": [
+                0.42745098039215684,
+                0.34384384384384353
+              ]
+            },
+            {
+              "signed": 4.5,
+              "parameter": 0.47111111111111115,
+              "point": [
+                3.706666666666667,
+                3.9243111111111113,
+                -0.8799999999999999
+              ],
+              "inside": true,
+              "uv": [
+                0.450980392156863,
+                0.5193393393393394
+              ]
+            },
+            {
+              "signed": 4.5,
+              "parameter": 1,
+              "point": [
+                4.5,
+                6.5,
+                1.5
+              ],
+              "inside": true,
+              "uv": [
+                0.45098039215686286,
+                0.43126177024482076
+              ]
+            }
+          ]
+        },
+        "five_control": {
+          "from": [
+            7.305752794152563,
+            3.5962937759963376,
+            -1.564749068615812
+          ],
+          "toward": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "through": false,
+          "hits": [
+            {
+              "signed": 3.064749068615812,
+              "parameter": 0.18427253128129015,
+              "point": [
+                6.7887296246245175,
+                4.131367071990729,
+                -1
+              ],
+              "inside": false,
+              "uv": [
+                2.2639586027203045,
+                0.7991446918793631
+              ]
+            },
+            {
+              "signed": 3.064749068615812,
+              "parameter": 0.22342744977978823,
+              "point": [
+                6.678870602642541,
+                4.245061452535174,
+                -0.88
+              ],
+              "inside": false,
+              "uv": [
+                2.1993356486132596,
+                0.9527857466691543
+              ]
+            },
+            {
+              "signed": 3.064749068615812,
+              "parameter": 1,
+              "point": [
+                4.5,
+                6.5,
+                1.5
+              ],
+              "inside": true,
+              "uv": [
+                0.45098039215686286,
+                0.43126177024482076
+              ]
+            }
+          ]
+        },
+        "aimed_light": {
+          "from": [
+            3,
+            3.63,
+            -1
+          ],
+          "toward": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "through": true,
+          "hits": [
+            {
+              "signed": 2.5,
+              "parameter": 0,
+              "point": [
+                3,
+                3.63,
+                -1
+              ],
+              "inside": true,
+              "uv": [
+                0.03529411764705886,
+                0.12162162162162139
+              ]
+            },
+            {
+              "signed": 2.5,
+              "parameter": 0.048,
+              "point": [
+                3.072,
+                3.76776,
+                -0.88
+              ],
+              "inside": true,
+              "uv": [
+                0.07764705882352949,
+                0.3077837837837836
+              ]
+            },
+            {
+              "signed": 2.5,
+              "parameter": 1,
+              "point": [
+                4.5,
+                6.5,
+                1.5
+              ],
+              "inside": true,
+              "uv": [
+                0.45098039215686286,
+                0.43126177024482076
+              ]
+            }
+          ]
+        },
+        "reciprocal_eye": {
+          "from": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "toward": [
+            3,
+            1.63,
+            -3
+          ],
+          "through": true,
+          "hits": [
+            {
+              "signed": -4.5,
+              "parameter": 0.5288888888888889,
+              "point": [
+                3.706666666666667,
+                3.9243111111111113,
+                -0.8799999999999999
+              ],
+              "inside": true,
+              "uv": [
+                0.450980392156863,
+                0.5193393393393394
+              ]
+            },
+            {
+              "signed": -4.5,
+              "parameter": 0.5555555555555556,
+              "point": [
+                3.6666666666666665,
+                3.7944444444444443,
+                -1
+              ],
+              "inside": true,
+              "uv": [
+                0.42745098039215684,
+                0.34384384384384353
+              ]
+            }
+          ]
+        },
+        "upper_inherited": {
+          "from": [
+            4.5,
+            8,
+            0
+          ],
+          "toward": [
+            4.5,
+            6.5,
+            1.5
+          ],
+          "through": false,
+          "hits": [
+            {
+              "signed": 1.5,
+              "parameter": -0.6666666666666666,
+              "point": [
+                4.5,
+                9,
+                -1
+              ],
+              "inside": false,
+              "uv": [
+                0.9176470588235296,
+                7.378378378378375
+              ]
+            },
+            {
+              "signed": 1.5,
+              "parameter": -0.5866666666666667,
+              "point": [
+                4.5,
+                8.88,
+                -0.88
+              ],
+              "inside": false,
+              "uv": [
+                0.9176470588235296,
+                7.216216216216216
+              ]
+            },
+            {
+              "signed": 1.5,
+              "parameter": 1,
+              "point": [
+                4.5,
+                6.5,
+                1.5
+              ],
+              "inside": true,
+              "uv": [
+                0.45098039215686286,
+                0.43126177024482076
+              ]
+            }
+          ]
+        }
+      },
+      "eighthReference": [
+        4.5,
+        6.5,
+        1.5
+      ]
+    },
+    "tamping": {
+      "A": {
+        "source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · Square and TAMP OUT",
+        "interval": {
+          "a": [
+            [
+              3,
+              1.75,
+              -2.0875
+            ],
+            [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ]
+          ],
+          "from": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "toward": [
+            3,
+            2.263044102343151,
+            -1.2291377518489586
+          ],
+          "extent": 0.9999999999999998
+        },
+        "center": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "held_here": [
+          3,
+          2.4,
+          -3
+        ],
+        "axis": [
+          0,
+          0.5130441023431511,
+          0.8583622481510413
+        ],
+        "inverse_residual": 0,
+        "joint": null
+      },
+      "B": {
+        "source": "nineteenth-registration.json#/planes/1 · constitutional:HERE · Square and TAMP OUT",
+        "interval": {
+          "a": [
+            [
+              3,
+              1.75,
+              -2.0875
+            ],
+            [
+              3,
+              2.263044102343151,
+              -1.2291377518489586
+            ]
+          ],
+          "from": [
+            6,
+            2.9324999999999997,
+            -1.35
+          ],
+          "toward": [
+            6,
+            3.790862248151041,
+            -1.8630441023431512
+          ],
+          "extent": 0.9999999999999998
+        },
+        "center": [
+          6,
+          3.790862248151041,
+          -1.8630441023431512
+        ],
+        "held_here": [
+          6,
+          2.0199999999999996,
+          -2
+        ],
+        "axis": [
+          0,
+          0.8583622481510411,
+          -0.5130441023431511
+        ],
+        "inverse_residual": 2.220446049250313e-16,
+        "joint": null
+      }
+    }
+  },
+  "continuity": {
+    "chronology": [
+      {
+        "turn": 1,
+        "bearing": 50.98675990920441,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "address": [
+          0,
+          0
+        ],
+        "authoredFile": {
+          "id": "garden-notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+        },
+        "draft": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "material": "card-pretend/8",
+        "predecessor": {
+          "tail": null,
+          "turn": 0,
+          "material": null
+        },
+        "compiledMarks": {
+          "count": 23,
+          "reservedMarkAddresses": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ],
+          "extentPerMark": null,
+          "markDerivedExtent": null
+        },
+        "road": {
+          "identity": "ribbon-source-25",
+          "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "developed": 3.592112571238583
+        },
+        "savedPendingConsumed": true,
+        "terminal": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "basis": [
+          [
+            -0.20274205695560443,
+            0,
+            -0.9792321779544473
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.9792321779544473,
+            0,
+            -0.20274205695560443
+          ]
+        ]
+      },
+      {
+        "turn": 2,
+        "bearing": 51.174230366952585,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "address": [
+          0,
+          0
+        ],
+        "authoredFile": {
+          "id": "garden-notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
+        },
+        "draft": "0ac3aeedf8182c1648ae8c849f6e7d32eed237109d826c24f0c515c3619ff0a4",
+        "material": "card-pretend/11",
+        "predecessor": {
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "turn": 1,
+          "material": "card-pretend/8"
+        },
+        "compiledMarks": {
+          "count": 50,
+          "reservedMarkAddresses": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50
+          ],
+          "extentPerMark": null,
+          "markDerivedExtent": null
+        },
+        "road": {
+          "identity": "ribbon-source-25",
+          "registration": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+          "interval": [
+            0,
+            0.44901407140482286
+          ],
+          "developed": 3.592112571238583
+        },
+        "savedPendingConsumed": false,
+        "terminal": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "basis": [
+          [
+            -0.20594499088573556,
+            0,
+            -0.9785635701011324
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0.9785635701011324,
+            0,
+            -0.20594499088573556
+          ]
+        ]
+      }
+    ],
+    "custody": [
+      {
+        "origin": "A",
+        "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "authoredSource": {
+          "descriptor": {
+            "audience": "Only this signed private Human session",
+            "authority": "Personal originating Standing",
+            "folder": "garden",
+            "id": "garden-notes",
+            "kind": "text",
+            "label": "Garden Notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "scope": "personal",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "path": [
+            "garden"
+          ]
+        },
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "preceding": null,
+        "result": {
+          "material": "card-pretend/8",
+          "revision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+          "turn": 1
+        },
+        "letter": {
+          "cage": "inscription-letter-1",
+          "developedInterval": [
+            0,
+            0.14368450284954332
+          ],
+          "road": "ribbon-source-25",
+          "roadRegistration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+          "sourceInterval": [
+            0,
+            0.04
+          ],
+          "sourcePurchase": [
+            0,
+            1
+          ]
+        },
+        "head": {
+          "authoredPredecessor": null,
+          "originating": "civic-registration.json#/registration/inscription/letters",
+          "projected": {
+            "direction": [
+              0.47089314768550505,
+              0.43671457971834265,
+              0.7665115911219273
+            ],
+            "point": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+        },
+        "tail": {
+          "charts": {
+            "A": {
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "direction": [
+                0.6385514145359777,
+                -0.6924855827823999,
+                0.3357317510046103
+              ],
+              "from": [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "B": {
+              "axis": [
+                0,
+                0,
+                -1
+              ],
+              "direction": [
+                0.6385514145359776,
+                0.3357317510046105,
+                0.6924855827824001
+              ],
+              "from": [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              "point": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            }
+          },
+          "direction": [
+            0.6385514145359777,
+            -0.6924855827823999,
+            0.3357317510046103
+          ],
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "seventh": {
+          "available": 0.2735118856906871,
+          "four": {
+            "developed": 3.592112571238583,
+            "return": 3.318600685547896
+          },
+          "humanFraction": null,
+          "particular": null,
+          "reciprocalResidual": 0,
+          "remaining": 0.2735118856906871,
+          "three": {
+            "projected": 3.318600685547896,
+            "reliable": 3.318600685547896
+          }
+        },
+        "stringing": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5,
+          "occasion": "newly appointed Pocketing",
+          "physicalGather": null,
+          "physicalIssue": null,
+          "scope": "Human apparatus · taking on, reserving and holding extent"
+        },
+        "chaining": {
+          "disposition": "retained computational reservation",
+          "physicalSecuring": null,
+          "road": {
+            "developed": 3.592112571238583,
+            "identity": "ribbon-source-25",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          },
+          "source": "Globular reservations FOR Projectioning",
+          "terminal": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "v15": {
+          "contract": "opening-slice-projection-2026-11-17.v15",
+          "disposition": "same-occurrence native correspondence unqualified",
+          "ordinaryCorrespondence": null,
+          "originalLetter": "doorway:letter-R",
+          "source": "opening-slice-projection-v15-witness.json#/resolved_material/0",
+          "workshopReservation": "ROOM/wedge-1"
+        }
+      },
+      {
+        "origin": "A",
+        "term": "0ac3aeedf8182c1648ae8c849f6e7d32eed237109d826c24f0c515c3619ff0a4",
+        "authoredSource": {
+          "descriptor": {
+            "audience": "Only this signed private Human session",
+            "authority": "Personal originating Standing",
+            "folder": "garden",
+            "id": "garden-notes",
+            "kind": "text",
+            "label": "Garden Notes",
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "scope": "personal",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "path": [
+            "garden"
+          ]
+        },
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "preceding": {
+          "material": "card-pretend/8",
+          "revision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+          "turn": 1
+        },
+        "result": {
+          "material": "card-pretend/11",
+          "revision": "0ac3aeedf8182c1648ae8c849f6e7d32eed237109d826c24f0c515c3619ff0a4",
+          "turn": 2
+        },
+        "letter": {
+          "cage": "inscription-letter-1",
+          "developedInterval": [
+            0,
+            0.14368450284954332
+          ],
+          "road": "ribbon-source-25",
+          "roadRegistration": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+          "sourceInterval": [
+            0,
+            0.04
+          ],
+          "sourcePurchase": [
+            0,
+            1
+          ]
+        },
+        "head": {
+          "authoredPredecessor": {
+            "character": "T",
+            "revision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2"
+          },
+          "originating": "civic-registration.json#/registration/inscription/letters",
+          "projected": {
+            "direction": [
+              0.47089314768550505,
+              0.43671457971834265,
+              0.7665115911219273
+            ],
+            "point": [
+              4.27512825676143,
+              0.49555216603213137,
+              -2.9470434749072902
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "source": "twentieth-c-relationings.json#/paths/c-cage/0"
+        },
+        "tail": {
+          "charts": {
+            "A": {
+              "axis": [
+                0,
+                1,
+                0
+              ],
+              "direction": [
+                0.6385514145359777,
+                -0.6924855827823999,
+                0.3357317510046103
+              ],
+              "from": [
+                5.039645899706738,
+                2.127460040406896,
+                -1.1970654125734312
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "B": {
+              "axis": [
+                0,
+                0,
+                -1
+              ],
+              "direction": [
+                0.6385514145359776,
+                0.3357317510046105,
+                0.6924855827824001
+              ],
+              "from": [
+                8.039645899706738,
+                3.8229345874265683,
+                -1.7274600404068963
+              ],
+              "point": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            }
+          },
+          "direction": [
+            0.6385514145359777,
+            -0.6924855827823999,
+            0.3357317510046103
+          ],
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "seventh": {
+          "available": 0.2735118856906871,
+          "four": {
+            "developed": 3.592112571238583,
+            "return": 3.318600685547896
+          },
+          "humanFraction": null,
+          "particular": null,
+          "reciprocalResidual": 0,
+          "remaining": 0.2735118856906871,
+          "three": {
+            "projected": 3.318600685547896,
+            "reliable": 3.318600685547896
+          }
+        },
+        "stringing": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5,
+          "occasion": "newly appointed Pocketing",
+          "physicalGather": null,
+          "physicalIssue": null,
+          "scope": "Human apparatus · taking on, reserving and holding extent"
+        },
+        "chaining": {
+          "disposition": "retained computational reservation",
+          "physicalSecuring": null,
+          "road": {
+            "developed": 3.592112571238583,
+            "identity": "ribbon-source-25",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "registration": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+          },
+          "source": "Globular reservations FOR Projectioning",
+          "terminal": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "v15": {
+          "contract": "opening-slice-projection-2026-11-17.v15",
+          "disposition": "same-occurrence native correspondence unqualified",
+          "ordinaryCorrespondence": null,
+          "originalLetter": "doorway:letter-R",
+          "source": "opening-slice-projection-v15-witness.json#/resolved_material/0",
+          "workshopReservation": "ROOM/wedge-1"
+        }
+      }
+    ],
+    "incidence": {
+      "eyeA": [
+        2.9726239686179596,
+        1.63,
+        -3.0021545403958507
+      ],
+      "directionA": [
+        0.7770005153529663,
+        0,
+        0.6294999596038309
+      ],
+      "A": {
+        "point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "signed": 0.6307020348310369,
+        "parameter": 3.2506250608729483,
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "inside": true
+      },
+      "B": {
+        "point": [
+          8.498361316135508,
+          4.064113804110869,
+          -1.23
+        ],
+        "signed": 0.6307020348310373,
+        "parameter": 3.250625060872948,
+        "uv": [
+          0.5000000000000002,
+          0.5
+        ],
+        "inside": true
+      },
+      "tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "tailResidual": 0,
+      "inverseResidual": 8.881784197001252e-16,
+      "successorCorners": [
+        [
+          5.910251297906979,
+          -0.3700000000000001,
+          1.0012409443131354
+        ],
+        [
+          5.086471334364037,
+          -0.3700000000000001,
+          -2.913013336091394
+        ],
+        [
+          5.086471334364037,
+          3.63,
+          -2.913013336091394
+        ],
+        [
+          5.910251297906979,
+          3.63,
+          1.0012409443131354
+        ]
+      ],
+      "planeVerticalA": [
+        0,
+        4,
+        0
+      ],
+      "planeVerticalB": [
+        0,
+        0,
+        -4
+      ],
+      "nativeGlassControl": {
+        "z": -1.025,
+        "t": 3.140833466677507,
+        "point": [
+          5.413053190864226,
+          1.63,
+          -1.025
+        ],
+        "nearestXEdge": 3.8,
+        "finiteHit": false
+      }
+    },
+    "sacral": {
+      "A": [
+        3,
+        1.1,
+        -3.175
+      ],
+      "B": [
+        6,
+        1.8449999999999998,
+        -0.7000000000000001
+      ]
+    },
+    "staticLightToEighthClosestParameter": -0.7587187591489464,
+    "staticScope": "unchanging Groundward landmarks and one aimed comparison; no successive-TURN Light/sacral or B viewer receipt",
+    "signedHandComparison": [
+      {
+        "degrees": 90,
+        "markedDepth": -0.31999999999999984,
+        "normalA": [
+          -0.2059449908857355,
+          0,
+          -0.9785635701011324
+        ],
+        "normalB": [
+          -0.2059449908857355,
+          -0.9785635701011324,
+          0
+        ],
+        "up": {
+          "incidence": 0,
+          "signedOriginOffset": 0.9184217575662028,
+          "parameter": null,
+          "point": null,
+          "withinNativeInterval": false
+        },
+        "out": {
+          "incidence": -0.6919489362406287,
+          "signedOriginOffset": 0.5576931601222769,
+          "parameter": 0.8059744453864386,
+          "point": [
+            3,
+            3.8699099957958167,
+            -0.4300900042041822
+          ],
+          "withinNativeInterval": true
+        },
+        "outB": {
+          "incidence": -0.6919489362406287,
+          "signedOriginOffset": 0.5576931601222769,
+          "parameter": 0.8059744453864386,
+          "point": [
+            6,
+            4.589909995795818,
+            -3.469909995795817
+          ],
+          "withinNativeInterval": true
+        }
+      },
+      {
+        "degrees": -90,
+        "markedDepth": 0.31999999999999984,
+        "normalA": [
+          0.20594499088573562,
+          0,
+          0.9785635701011324
+        ],
+        "normalB": [
+          0.20594499088573562,
+          0.9785635701011324,
+          0
+        ],
+        "up": {
+          "incidence": 0,
+          "signedOriginOffset": -0.9184217575662028,
+          "parameter": null,
+          "point": null,
+          "withinNativeInterval": false
+        },
+        "out": {
+          "incidence": 0.6919489362406287,
+          "signedOriginOffset": -0.5576931601222772,
+          "parameter": 0.805974445386439,
+          "point": [
+            3,
+            3.869909995795817,
+            -0.43009000420418186
+          ],
+          "withinNativeInterval": true
+        },
+        "outB": {
+          "incidence": 0.6919489362406287,
+          "signedOriginOffset": -0.5576931601222772,
+          "parameter": 0.805974445386439,
+          "point": [
+            6,
+            4.589909995795818,
+            -3.4699099957958173
+          ],
+          "withinNativeInterval": true
+        }
+      }
+    ],
+    "supportedMountedSecondContact": null,
+    "committedBViewerOwnRay": null,
+    "fittedSegmentPinning": null
+  },
+  "separateMaterialRefusals": {
+    "lowerThree": 0.20000000000000018,
+    "table": 0.2576314872321211,
+    "horn": {
+      "nativeBoreRadius": 0.04,
+      "trialHalfDiagonal": 0.060827625302982184,
+      "margin": -0.020827625302982183,
+      "scope": "same unscaled .12 by .02 trial section, perpendicular and centered in circular Horn reference; the actual carried Horn section remains unqualified"
+    },
+    "valve": {
+      "addresses": [
+        "/route/ribbon/15",
+        "/route/ribbon/16",
+        "/route/ribbon/17"
+      ],
+      "A": [
+        [
+          3.18,
+          0.9199999999999999,
+          -3.02
+        ],
+        [
+          3.18,
+          1.19,
+          -3.02
+        ],
+        [
+          3.18,
+          1.47,
+          -3.02
+        ]
+      ],
+      "B": [
+        [
+          6.18,
+          1.9999999999999996,
+          -0.5199999999999999
+        ],
+        [
+          6.18,
+          1.9999999999999996,
+          -0.7899999999999999
+        ],
+        [
+          6.18,
+          1.9999999999999996,
+          -1.0699999999999998
+        ]
+      ]
+    },
+    "cloth": {
+      "source": "/piece/fittings/sail/0/0–3",
+      "A": [
+        [
+          2.5445663096453797,
+          1.275,
+          -0.9964784845286035
+        ],
+        [
+          2.346859118395073,
+          1.275,
+          -1.9358995118256908
+        ],
+        [
+          2.346859118395073,
+          1.4949999999999997,
+          -1.9358995118256908
+        ],
+        [
+          2.5445663096453797,
+          1.4949999999999997,
+          -0.9964784845286035
+        ]
+      ],
+      "B": [
+        [
+          5.544566309645379,
+          4.023521515471396,
+          -0.8749999999999999
+        ],
+        [
+          5.3468591183950736,
+          3.084100488174309,
+          -0.8749999999999999
+        ],
+        [
+          5.3468591183950736,
+          3.084100488174309,
+          -1.0949999999999998
+        ],
+        [
+          5.544566309645379,
+          4.023521515471396,
+          -1.0949999999999998
+        ]
+      ]
+    },
+    "cup": {
+      "wheelA": [
+        3,
+        1.5,
+        -2.48
+      ],
+      "hornA": [
+        3,
+        1.5,
+        -2.36
+      ],
+      "boreRadius": 0.04,
+      "rearSoundingCupA": [
+        3,
+        1.81,
+        -3.69
+      ],
+      "hornToRearCupA": [
+        0,
+        0.31000000000000005,
+        -1.33
+      ],
+      "nativeCollarA": [
+        [
+          2.25,
+          1.275,
+          -1.425
+        ],
+        [
+          2.0629171306613032,
+          1.5556243040080455,
+          -1.518541434669349
+        ]
+      ]
+    }
+  }
+}
