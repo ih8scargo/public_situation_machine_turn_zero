@@ -1552,7 +1552,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     stopping =
       cond do
         used == available -> course.stopping
-        used == limit -> "The elected source read limit was reached."
+        used == limit -> "The elected step limit was reached."
         true -> nil
       end
 

@@ -1,4 +1,5 @@
 import assert from "node:assert/strict"
+import {createHash} from "node:crypto"
 import {readFile, writeFile} from "node:fs/promises"
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
@@ -29,6 +30,22 @@ async function approach(width, height, input) {
   page.setDefaultTimeout(18000)
   page.on("pageerror", error => errors.push(error.message))
   const button = control => input === "touch" ? control.tap() : input === "keyboard" ? control.press("Enter") : control.click()
+  const wire = []
+  const receipts = new Map()
+  page.on("websocket", socket => {
+    socket.on("framesent", ({payload}) => {
+      const [, ref, , type, packet] = JSON.parse(String(payload))
+      if (type === "event" && packet?.event === "at-rest-undertaking" && packet.value?.action === "next")
+        receipts.set(ref, Buffer.byteLength(payload))
+    })
+    socket.on("framereceived", ({payload}) => {
+      const [, ref, , type] = JSON.parse(String(payload))
+      if (type === "phx_reply" && receipts.has(ref)) {
+        wire.push({requestBytes: receipts.get(ref), replyBytes: Buffer.byteLength(payload)})
+        receipts.delete(ref)
+      }
+    })
+  })
   const id = name => page.locator(`#at-rest-${name}`)
   const open = async details => {
     if (await details.getAttribute("open") === null) await button(details.locator(":scope > summary"))
@@ -57,7 +74,7 @@ async function approach(width, height, input) {
     return {standing: app.context.standing, selected: app.context.selected.source,
       receiver: app.context.receiver_revision, view: app.aperture.dataset.view}
   })
-  return {page, context, id, open, button, snapshot, input, viewport: [width, height]}
+  return {page, context, id, open, button, snapshot, wire, input, viewport: [width, height]}
 }
 
 async function author(actor) {
@@ -78,11 +95,11 @@ async function author(actor) {
   await id("native-string").fill(content)
   await button(id("draft-editor-return"))
   await button(arch("stringing-save"))
-  await page.waitForFunction(text => {
+  await page.waitForFunction(digest => {
     const el = document.querySelector("#at-rest-hook")
     const app = window.liveSocket.owner(el).getHook(el).appliance
-    return app.context.restep.prepared?.text === text || document.querySelector("#at-rest-native-string")?.value === text
-  }, content)
+    return app.context.restep.prepared?.draft_revision === digest
+  }, createHash("sha256").update(content).digest("hex"))
 
   const panel = id("rooming-fashion")
   const status = panel.locator("[data-rooming-fashion-status]")
@@ -99,7 +116,7 @@ async function author(actor) {
   await action("return")
 }
 
-async function follow(actor, full = true) {
+async function follow(actor) {
   const {button, id, open, page, snapshot} = actor
   await open(id("understage"))
   const furnishing = id("docenting").locator("[data-docent-furnishing]")
@@ -126,30 +143,47 @@ async function follow(actor, full = true) {
   await action("undertaking-start")
   await result.getByText(content, {exact: false}).waitFor()
   await action("undertaking-next")
-  await status.getByText(/elected source read limit was reached/).waitFor()
+  await status.getByText(/elected step limit was reached/).waitFor()
   assert.equal(await piece("undertaking-next").isDisabled(), true)
 
   await piece("undertaking-limit").selectOption("6")
   await action("undertaking-start")
   await result.getByText(content, {exact: false}).waitFor()
+  await status.getByText(/Step 1 of at most 6/).waitFor()
   assert.equal(await result.locator("li").count(), 1)
-  if (full) {
-    for (const label of ["Garden Notes", "Garden Situationing", "My personal Folder"]) {
-      await action("undertaking-next")
-      await result.getByText(label, {exact: false}).waitFor()
-    }
-    await status.getByText(/Reached the current Groundward Holding/).waitFor()
+  for (const [index, label] of ["Garden Notes", "Garden Situationing", "My personal Folder"].entries()) {
+    await action("undertaking-next")
+    await result.locator("li").nth(index + 1).filter({hasText: label}).waitFor()
   }
+  await status.getByText(/Reached the current Groundward Holding/).waitFor()
   const rows = await result.locator("li").allTextContents()
   const standing = await status.textContent()
   await action("undertaking-start")
   await result.getByText(content, {exact: false}).waitFor()
-  await status.getByText(/Read 1 of at most 6/).waitFor()
+  await status.getByText(/Step 1 of at most 6/).waitFor()
   await action("undertaking-cancel")
   await status.getByText(/inquiry was relinquished/).waitFor()
   assert.equal(await result.locator("li").count(), 0)
   assert.equal(await piece("undertaking-next").isDisabled(), true)
+  await id("hook").evaluate(el => {
+    const hook = window.liveSocket.owner(el).getHook(el)
+    const push = hook.pushEvent
+    hook.pushEvent = function(event, packet, reply) {
+      if (event !== "at-rest-undertaking" || packet.action !== "start") return push.call(this, event, packet, reply)
+      this.pushEvent = push
+      return push.call(this, event, packet, result => {
+        window.deliverUndertaking = () => reply(result)
+      })
+    }
+  })
+  await action("undertaking-start")
+  await page.waitForFunction(() => typeof window.deliverUndertaking === "function")
   await action("return")
+  await page.evaluate(() => {
+    window.deliverUndertaking()
+    delete window.deliverUndertaking
+  })
+  assert.equal(await result.locator("li").count(), 0)
   await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, entering.view)
   assert.deepEqual(await snapshot(), entering)
   assert.ok(await control("ask").evaluate(el => el === document.activeElement))
@@ -161,9 +195,28 @@ try {
   if (resume) {
     const prior = JSON.parse(await readFile(evidencePath, "utf8"))
     const desktop = await approach(1280, 920, "pointer")
+    await desktop.id("hook").evaluate(el => {
+      const hook = window.liveSocket.owner(el).getHook(el)
+      const push = hook.pushEvent
+      window.undertakingTimings = []
+      hook.pushEvent = function(event, packet, reply) {
+        if (event !== "at-rest-undertaking" || packet.action !== "next") return push.call(this, event, packet, reply)
+        const sent = performance.now()
+        return push.call(this, event, packet, result => {
+          const received = performance.now()
+          reply(result)
+          const updated = performance.now()
+          window.undertakingTimings.push({replyMs: received - sent, updateMs: updated - received})
+        })
+      }
+    })
     const recovered = await follow(desktop)
     assert.deepEqual(recovered, prior.courses[0])
-    await writeFile(evidencePath, JSON.stringify({...prior, restartedProcess: true, recovered}, null, 2) + "\n")
+    const timing = await desktop.page.evaluate(() => window.undertakingTimings)
+    assert.equal(timing.length, 4)
+    assert.equal(desktop.wire.length, 4)
+    await writeFile(evidencePath, JSON.stringify({...prior, restartedProcess: true, recovered,
+      measurements: {timing, wire: desktop.wire}}, null, 2) + "\n")
   } else {
     const desktop = await approach(1280, 920, "pointer")
     await author(desktop)

@@ -212,7 +212,7 @@ export class AtRestEnFurnishing {
     const request = {}
     this.undertakingRequest = request
     this.undertakingControls()
-    this.element("undertaking-status").textContent = "Reading the current signed source."
+    this.element("undertaking-status").textContent = "Checking the signed source chain."
     const packet = action === "start" ? {limit: Number(this.element("undertaking-limit").value)} : {ticket}
     this.appliance.sendPreference("at-rest-undertaking", {source: this.source, action, ...packet}, reply => {
       if (this.undertakingRequest !== request) return
@@ -233,7 +233,7 @@ export class AtRestEnFurnishing {
       this.element("undertaking-result").append(item)
       this.element("undertaking-status").textContent = [
         `TURN ${reply.turn} · ${reply.holding} · signed ROOMING ${reply.frame}`,
-        `Read ${reply.progress} of at most ${reply.limit}`,
+        `Step ${reply.progress} of at most ${reply.limit}`,
         reply.stopping || "Continue to the addressed source, or relinquish this inquiry."
       ].join(" · ")
     })
