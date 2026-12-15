@@ -1,0 +1,113 @@
+{
+  "entry": {
+    "commit": "513fdc9abc2d0de01be406cf8692ecfcf80de85d",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr059-harbor-conditioning.json"
+  },
+  "candidate": "75915387af094232b916e28fae5b8c40c0a9d650",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The existing Consoling Surfacing retains the one COB and Aperture."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The filed Harbor occasion and optional appointed Pathway carry their exact native sources and distinct authority."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Exact Return keeps current Standing and refuses missing or unbound observation."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "75915387af094232b916e28fae5b8c40c0a9d650",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_harbor_conditioning.mjs",
+      "evidence": {
+        "commit": "2cf65d19bc1a89f79300281ba275f42ffd9dcd41",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr059-harbor-conditioning/verification.json"
+      },
+      "account": "Passed three layouts for the authored Conditioning preview and cancellation. Passed local optional private Hailing, separate native receipt election, foreign, withdrawn and replay refusal, and exact Return."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "75915387af094232b916e28fae5b8c40c0a9d650",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_observationing_harbor.mjs",
+      "evidence": {
+        "commit": "2cf65d19bc1a89f79300281ba275f42ffd9dcd41",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr059-harbor-conditioning/verification.json"
+      },
+      "account": "Passed all three retained Harbor layout lanes, earlier TURN 1 on current TURN 2, exact signed A/B and cancellation."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "75915387af094232b916e28fae5b8c40c0a9d650",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "2cf65d19bc1a89f79300281ba275f42ffd9dcd41",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr059-harbor-conditioning/verification.json"
+      },
+      "account": "Passed all ordinary nine-locality and twenty-facing lanes, and the separate isolated signed peer, reload and device Return."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "75915387af094232b916e28fae5b8c40c0a9d650",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_continuing_undertaking.mjs",
+      "evidence": {
+        "commit": "2cf65d19bc1a89f79300281ba275f42ffd9dcd41",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr059-harbor-conditioning/verification.json"
+      },
+      "account": "Passed the authenticated continuing TURN 0 course and exact source recovery after a controlled process restart."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}

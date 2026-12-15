@@ -1,0 +1,703 @@
+{
+  "entry": {
+    "commit": "513fdc9abc2d0de01be406cf8692ecfcf80de85d",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr059-harbor-conditioning/entry.json"
+  },
+  "candidate": "75915387af094232b916e28fae5b8c40c0a9d650",
+  "executable": {
+    "commit": "75915387af094232b916e28fae5b8c40c0a9d650",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "75915387af094232b916e28fae5b8c40c0a9d650",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-en-furnishing.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr059-harbor-conditioning/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr059-harbor-conditioning.json",
+    "lib/public_situation_machine_turn_zero/grounding.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/browser/appliance_harbor_conditioning.mjs",
+    "test/public_situation_machine_turn_zero/grounding/situation_pathway_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Preserve the signed earlier Harbor, current Standing, private custody and the expressly elected native Situation Cartridge. A joined EIGHTH Netting/activation/Bell receipt, same-pose second YT, fitted PINNING, mounted and consequential conditions remain held."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact hosted readback follows publication."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent Earline qualification requested through the published Return."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Passed 596 ExUnit with zero failures and one inherited skip and all 274 JS. The exact local File and recipient scope, stale, withdrawal and replay, private read and unchanged persisted Standing, legacy Harbor, and finite Bill optics and Bar replay passed.",
+      "evidence": {
+        "commit": "2cf65d19bc1a89f79300281ba275f42ffd9dcd41",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr059-harbor-conditioning/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Passed authenticated native NINTH Conditioning and exact Return across desktop pointer, portrait touch and landscape keyboard, recipient Hailing and optional distinct election, foreign/withdrawn/replayed refusal, earlier Harbor with retained current TURN, the broad ordinary course, separate authorized isolated TURN 1/2 peer/reload, and the exact same authenticated undertaking after a controlled process restart.",
+      "evidence": {
+        "commit": "2cf65d19bc1a89f79300281ba275f42ffd9dcd41",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr059-harbor-conditioning/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Protected Register and Gate retain their exact adopted source and scope.",
+      "evidence": {
+        "commit": "2cf65d19bc1a89f79300281ba275f42ffd9dcd41",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr059-harbor-conditioning/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr059-harbor-conditioning.json"
+}
