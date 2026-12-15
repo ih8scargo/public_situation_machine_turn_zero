@@ -1,0 +1,337 @@
+{
+  "entry": {
+    "commit": "f0534cbcbcb0d8bb67ee0cbd64866f2202607e29",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-nineteenth-cr028-closure/entry.json"
+  },
+  "candidate": "2a34aa4351e5aa1b84961f752b30a861b4e3389b",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-nineteenth-cr028-closure/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr028/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr028/compose_plates.py",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr028/encompassing-plates.pdf",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr028/turn-witness.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr028/turn-witness.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+    "profile": "Common held executable; CR-026 exact peer 999abdc156146c8806389234e0cbb805ed81bef3 elected separately in isolated custody."
+  },
+  "supplementalAuthorities": [
+    {
+      "commit": "452f00d5f3bab30e252f81cc5570de7b0a88a1b2",
+      "heading": "CR-031 — BILL GREEN THE NINETEENTH — RECOVER AND USE THE EXISTING DATUMS",
+      "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md",
+      "sha256": "b36cba65184be25f400c70d50f96ac3bdb6e842dfa049ba6aea2d331369c7597"
+    },
+    {
+      "commit": "244700f964c611bdd918cbcebc506cf587c89c4d",
+      "heading": "CR-032 — BILL GREEN THE NINETEENTH — TWO DATUMS, ONE DIRECTIONALITY",
+      "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md",
+      "sha256": "cc1716fec81aae64c44004ed20ec117c54f942d4cc7ed4b0e989f1d6a69b5f43"
+    },
+    {
+      "commit": "00ec614591de98a1c907d53d4ce5689d77b969ab",
+      "heading": "CR-033 — BILL GREEN THE NINETEENTH — TENTH DATUM AND READY-ING-MENTING",
+      "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md",
+      "sha256": "124e7c6ef7605abc73ec0f335469ed372fb6af171c4f56c2fc83d9a6b74c8d5b"
+    }
+  ],
+  "register": {
+    "commit": "2a34aa4351e5aa1b84961f752b30a861b4e3389b",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Native XT/YT, prepared HALF and the same ordered A/B inverse retain their signed addresses."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The seam quarter reaches the finite Crossing. The separate Cage mouth refuses the same ray."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Both elected /01 and /02 addresses retain the signed draft and source in their own runs."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Incoming THROUGHBY and returning OVER ACROSS keep their source order and different material offices."
+    },
+    "CI-056": {
+      "standing": "held",
+      "account": "The native quarter opening and finite World boxes retain their readings. The particular fitted ROOMING enclosure awaits qualification."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The successive /02 acts share the confirmed Pocketing and have separate draft and receipt identities."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "The persisted projected THROUGHBY receiver carries the native Tube and bridge. Occupied passage remains held."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The structural and finished Table and the COB through-section retain their source coordinates."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The same TENTH COB accompanies all twenty facings and NINTH keeps its own locality."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "The originating XT TOWARD YT and reciprocal opening keep their separate signed Needle and framing references."
+    },
+    "CI-075": {
+      "standing": "held",
+      "account": "The computational successor retains new authored material and receives the prior terminal. Loaded transport remains held."
+    },
+    "CI-083": {
+      "standing": "held",
+      "account": "Developed, projected, chord and reserved extents retain separate units and offices. Physical payment and mounted carrier remain held."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The two isolated /02 receipts retain the source-bound prepared Head, directed Tail and predecessor with a signed inverse."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The native registered Bar extent and Letter count remain with the exact ordering requirements for installed correspondence."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "N18/M19 keeps its native boundary while the signed moving half-turn and occupied transfer await their receiving conditions."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "The exact computational receipt retains custody while mounted RE-ZIPPERING and actual securing keep their gates."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Twenty AT REST readings retain TURN zero. The isolated authorized course records two consecutive TURNs and refuses stale/reordered input."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Material identity, draft origin, Road registration and Tail match the receipt and re-entry. Authored predecessor continuity is retained."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "TENTH is preloaded encompassing reference and the same signed Card readings keep their AT REST Standing."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Prepared, isolated computational acquisition and loaded qualification each retain their separate scope."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Relinquishment and exact Return preserve the entering draft and same acquired receipt on re-entry."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Registered SIX and ordered ZERO retain their finite frames, positive inverse and adverse controls."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Five CR-030 settings recompute the particular projection while holding the original signed Road, reserve and material TURN."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "One continuing COB and the native Tube, section and Table references remain registered in their own signed frames."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Stringing and Chaining use the paired datum and carried SIXTH–SEVENTH account. Their mounted balances and actual transfer retain qualification."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "The connected Return and twenty-faced local read keep the current draft and single A-origin material writer."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Straight source reservation and the signed projected length stay bounded by their registered Road. The installed maximum retains its conditions."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Twenty native facings, sixteen focused ExUnit tests, ordered ZERO controls and byte-reproducible Plates.",
+      "evidence": {
+        "commit": "2a34aa4351e5aa1b84961f752b30a861b4e3389b",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr028/turn-witness.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read Earline’s CR-027 and CR-029 exact scope and the registered historical closure datum.",
+      "evidence": {
+        "commit": "2a34aa4351e5aa1b84961f752b30a861b4e3389b",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr028/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact CR-026 desktop, portrait and landscape with disposable native acquisition. Exact CR-030 desktop exercised all five settings and two successive TURNs.",
+      "evidence": {
+        "commit": "2a34aa4351e5aa1b84961f752b30a861b4e3389b",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr028/turn-witness.json"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The candidate was exercised in disposable local custody. Standing Appliance and owner preview retain their holds."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Preserved the exact adopted Register, held and candidate executable identities and all four Human authority sources.",
+      "evidence": {
+        "commit": "2a34aa4351e5aa1b84961f752b30a861b4e3389b",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr028/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing acceptance is suspended. Formative Storybooking and independent Inspectioning continue.",
+    "One Appliance, COB, Bug-Eyed Aperture, renderer and authorized material writer with the existing material TURN. Operative custody stays with Gobbs and the shared File stays with Correspondencing MOBS.",
+    "Occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance and owner preview, production cutover and material consequences beyond existing isolated authorization retain separate holds."
+  ]
+}
