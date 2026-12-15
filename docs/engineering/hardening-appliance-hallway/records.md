@@ -75,3 +75,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs · CR-006 inaugural Standing receipt](gobbs-cr006-prepared-operationing/receipt.md)
 - [Gobbs CR-006 native prepared operationing checkpoint](gobbs-cr006-prepared-operationing/README.md)
 - [Gobbs CR-006 Semantical Loom through the File File and /02 Pointer](gobbs-cr006-semantical-loom/README.md)
+
+- [Gobbs · CR-010 inaugural Standing receipt](gobbs-cr010-operative-circuits/receipt.md)
