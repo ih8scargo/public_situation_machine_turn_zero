@@ -23,6 +23,13 @@ export class AtRestEnFurnishing {
     appliance.listen(conditioning, "toggle", () => {
       if (!conditioning.open) this.clearConditioning(true)
     })
+    const helmet = this.element("helmet")
+    appliance.listen(helmet, "toggle", () => {
+      if (!helmet.open) this.clearHelmet()
+    })
+    for (const name of ["reference", "face"]) {
+      appliance.listen(this.element(`helmet-${name}`), "input", () => this.clearHelmet())
+    }
     for (const name of ["pupil", "invitation"]) {
       appliance.listen(this.element(`conditioning-${name}`), "input", () => this.clearConditioning())
     }
@@ -52,6 +59,16 @@ export class AtRestEnFurnishing {
         this.conditioningEntry = this.panel.querySelector('[data-docent="furnishing-harbor-hailing"]')
         conditioning.open = true
         return conditioning.querySelector("summary").focus()
+      }
+      case "helmet-preview": return this.helmet("preview")
+      case "helmet-regard": return this.helmet("regard", 0)
+      case "helmet-left": return this.helmet("regard", -24)
+      case "helmet-right": return this.helmet("regard", 24)
+      case "helmet-return": {
+        const helmet = this.element("helmet")
+        this.clearHelmet()
+        helmet.open = false
+        return helmet.querySelector("summary").focus({preventScroll: true})
       }
       case "conditioning-preview": return this.conditioning("preview")
       case "conditioning-offer": return this.confirmConditioning()
@@ -365,6 +382,63 @@ export class AtRestEnFurnishing {
     this.appliance.sendPreference("at-rest-undertaking", {source: this.source, action: "cancel"}, () => {})
   }
 
+  helmet(action, yaw) {
+    if (!this.source || !this.element("helmet").open) return
+    this.clearHelmet(action === "preview")
+    const request = {}
+    this.helmetRequest = request
+    const part = key => this.element(`helmet-${key}`)
+    part("status").textContent = "Checking the exact File and receiving frame."
+    const packet = {source: this.source, action}
+    if (action === "preview") {
+      packet.reference = part("reference").value.trim()
+      packet.face = part("face").value
+    } else {
+      packet.yaw = yaw
+    }
+    this.appliance.sendPreference("at-rest-reciprocal-helmet", packet, reply => {
+      if (request !== this.helmetRequest) return
+      this.helmetRequest = null
+      const read = reply.prepared || reply.reading
+      if (!read) {
+        this.clearHelmet()
+        part("status").textContent = reply.refusal || "The appointed receiver is unavailable."
+        return
+      }
+      this.helmetPrepared = true
+      part("controls").hidden = false
+      part("result").hidden = false
+      const {file, revision, receiverFrame} = read
+      part("source").textContent = `File ${file.reference} · TURN ${file.turn} · revision ${revision} · receiving frame ${receiverFrame.source}`
+      part("status").textContent = reply.prepared
+        ? "The authorized receiver is prepared for Regarding."
+        : "Read of the acquired section from the elected receiver."
+      part("points").replaceChildren(...(read.points || []).map((point, index) => {
+        const item = document.createElement("li")
+        const office = ["Face corner 1", "Face corner 2", "Face corner 3", "Face corner 4", "Leading Toe", "Trailing Toe"][index]
+        item.textContent = point.projection
+          ? `${office} · projected [${point.projection.map(n => n.toFixed(3)).join(", ")}]`
+          : `${office} · ${point.limitation}`
+        return item
+      }))
+    })
+  }
+
+  clearHelmet(cancel = true) {
+    if (cancel && this.source && (this.helmetRequest || this.helmetPrepared)) {
+      this.appliance.sendPreference("at-rest-reciprocal-helmet", {
+        source: this.source, action: "return"
+      }, () => {})
+      this.helmetPrepared = false
+    }
+    this.helmetRequest = null
+    this.element("helmet-controls").hidden = true
+    this.element("helmet-result").hidden = true
+    this.element("helmet-source").textContent = ""
+    this.element("helmet-status").textContent = ""
+    this.element("helmet-points").replaceChildren()
+  }
+
   conditioning(action) {
     if (!this.source || !this.element("conditioning").open) return
     this.clearConditioning()
@@ -538,6 +612,10 @@ export class AtRestEnFurnishing {
   }
 
   clear() {
+    this.clearHelmet()
+    this.element("helmet").open = false
+    this.element("helmet-reference").value = ""
+    this.element("helmet-face").value = "A"
     this.clearHarbor()
     this.element("harbor").open = false
     this.clearConditioning(true)

@@ -376,6 +376,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   def situation_pathway(entrance, holding, expected, "offer", %{
         "pupil" => name,
+        "purpose" => "situation-pathway",
         "prepared" => prepared
       })
       when is_binary(name) and byte_size(name) <= 40 and is_map(prepared) do

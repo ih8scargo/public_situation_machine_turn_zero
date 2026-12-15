@@ -224,6 +224,19 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
     save_source(teacher.token, "First prepared String")
     first = preview(teacher.token, pupil.name)
 
+    assert {:error, :fresh_pathway_preview} =
+             Grounding.situation_pathway(
+               teacher.token,
+               "personal",
+               guard(teacher.token),
+               "offer",
+               %{
+                 "pupil" => pupil.name,
+                 "purpose" => "public-curvature",
+                 "prepared" => first
+               }
+             )
+
     assert {:error, :fresh_pathway_preview} = confirm(teacher.token, other.name, first)
     save_source(teacher.token, "Second prepared String")
     assert {:error, :fresh_pathway_preview} = confirm(teacher.token, pupil.name, first)
@@ -254,6 +267,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
   defp confirm(token, pupil, prepared) do
     Grounding.situation_pathway(token, "personal", guard(token), "offer", %{
       "pupil" => pupil,
+      "purpose" => "situation-pathway",
       "prepared" => prepared
     })
   end

@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OutingProjection do
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
     CardThreshold,
+    FurnishingSurface,
     ProjectioningManifold,
     RibbonOrientation,
     RibbonSection
@@ -59,6 +60,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.OutingProjection do
          "face" => face,
          "common" => CardRelationings.source()["chart"],
          "receiverFrame" => %{"source" => frame_source, "eye" => eye, "basis" => regarding},
+         "receiverBinding" =>
+           FurnishingSurface.digest(
+             :erlang.term_to_binary({frame_source, eye, basis, occluders}, [:deterministic])
+           ),
          "points" => points,
          "cap" => %{
            "normal" => normal,
@@ -110,7 +115,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.OutingProjection do
         end
       end)
 
-    visible = facing && depth > @epsilon && !occluded
+    limitation =
+      cond do
+        !facing -> "opposite face"
+        depth <= @epsilon -> "behind the receiver"
+        occluded -> "finite obstruction"
+        true -> nil
+      end
+
+    visible = is_nil(limitation)
 
     inverse =
       local
@@ -125,6 +138,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OutingProjection do
       "inverse" => inverse,
       "inverseResidual" => norm(sub(inverse, source)),
       "occluded" => occluded,
+      "limitation" => limitation,
       "visible" => visible
     }
   end

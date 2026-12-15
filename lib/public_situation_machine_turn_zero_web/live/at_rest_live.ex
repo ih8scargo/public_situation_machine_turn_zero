@@ -1234,6 +1234,33 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-reciprocal-helmet", %{"action" => "return"}, socket) do
+    {:reply, %{returned: true}, assign(socket, :helmet_regard, nil)}
+  end
+
+  def handle_event("at-rest-reciprocal-helmet", %{"action" => action} = params, socket) do
+    socket = refresh_context(socket)
+    %{owner: owner, context: context, holding: holding} = socket.assigns
+
+    with true <- socket.assigns.succession && socket.assigns.identity == :recognized,
+         true <- current_packet?(socket, params),
+         %{id: "ninth-perch", source: source} <- context.selected,
+         true <- source == params["source"] do
+      helmet_regarding(
+        action,
+        params,
+        socket,
+        {owner, holding, source, context.geometry_revision, context.receiver_revision}
+      )
+    else
+      _ ->
+        helmet_refusal(
+          socket,
+          "Elect the signed NINTH from your authenticated receiving ROOMING."
+        )
+    end
+  end
+
   def handle_event("at-rest-situation-pathway", %{"action" => "cancel-preview"}, socket) do
     {:reply, %{cancelled: true}, assign(socket, :pathway_preview, nil)}
   end
@@ -1610,13 +1637,65 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     |> Map.put(:secondYT, "The separate same-pose directed contact is YELLOW.")
   end
 
+  defp helmet_regarding(
+         "preview",
+         %{"reference" => reference, "face" => face},
+         socket,
+         {owner, holding, _, _, _} = occasion
+       )
+       when is_binary(reference) and byte_size(reference) in 1..128 and face in ["A", "B"] do
+    case Grounding.outing_projection(owner, holding, reference, face, 0) do
+      {:ok, reading} ->
+        prepared = %{
+          reference: reference,
+          face: face,
+          occasion: occasion,
+          binding: helmet_binding(reading)
+        }
+
+        {:reply, %{prepared: Map.take(reading, ~w(file revision receiverFrame))},
+         assign(socket, :helmet_regard, prepared)}
+
+      {:error, reason} ->
+        helmet_refusal(socket, reason)
+    end
+  end
+
+  defp helmet_regarding("regard", %{"yaw" => yaw}, socket, {owner, holding, _, _, _} = occasion)
+       when yaw in [-24, 0, 24] do
+    with %{reference: reference, face: face, occasion: ^occasion, binding: binding} <-
+           socket.assigns[:helmet_regard],
+         {:ok, reading} <- Grounding.outing_projection(owner, holding, reference, face, yaw),
+         ^binding <- helmet_binding(reading) do
+      points =
+        Enum.map(reading["points"], fn point ->
+          Map.take(point, ~w(local projection inverseResidual limitation))
+        end)
+
+      {:reply,
+       %{
+         reading: Map.take(reading, ~w(file revision receiverFrame)) |> Map.put("points", points)
+       }, socket}
+    else
+      _ -> helmet_refusal(socket, "The source or receiving frame needs fresh Regarding.")
+    end
+  end
+
+  defp helmet_regarding(_, _, socket, _),
+    do: helmet_refusal(socket, "Prepare an authorized Cabinet reference and signed face.")
+
+  defp helmet_binding(reading), do: Map.take(reading, ~w(file revision identity receiverBinding))
+
+  defp helmet_refusal(socket, reason),
+    do: {:reply, %{refusal: reason}, assign(socket, :helmet_regard, nil)}
+
   defp pathway_confirmation(
          "offer",
          %{"preview" => reference, "purpose" => "situation-pathway"},
          %{reference: reference, occasion: occasion, pupil: pupil, prepared: prepared},
          occasion
        ),
-       do: {:ok, %{"pupil" => pupil, "prepared" => prepared}}
+       do: {:ok, %{"pupil" => pupil, "purpose" => "situation-pathway", "prepared" => prepared}}
 
   defp pathway_confirmation("offer", _, _, _), do: {:error, :fresh_pathway_preview}
 
@@ -2176,7 +2255,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     socket =
       socket
-      |> assign(address: thing.id, undertaking_course: nil, pathway_preview: nil)
+      |> assign(
+        address: thing.id,
+        undertaking_course: nil,
+        pathway_preview: nil,
+        helmet_regard: nil
+      )
       |> refresh_context()
 
     {:reply,

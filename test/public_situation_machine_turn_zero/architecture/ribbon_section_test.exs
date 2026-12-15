@@ -60,6 +60,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSectionTest do
     assert {:ok, first} = OutingProjection.read(file, receipt, grant, "receiver", "A", 0)
     assert {:ok, second} = OutingProjection.read(file, receipt, grant, "receiver", "A", 24)
     assert first["file"] == second["file"]
+    assert first["receiverBinding"] == second["receiverBinding"]
     assert first["receipt"] == nil
     assert Enum.map(first["points"], & &1["origin"]) == Enum.map(second["points"], & &1["origin"])
     assert Enum.map(first["points"], & &1["local"]) != Enum.map(second["points"], & &1["local"])
@@ -74,7 +75,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSectionTest do
 
     obstructed = put_in(grant, ["comparison", "occluders"], [pane])
     assert {:ok, blocked} = OutingProjection.read(file, receipt, obstructed, "receiver", "A", 0)
-    assert Enum.any?(blocked["points"], & &1["occluded"])
+    refute blocked["receiverBinding"] == first["receiverBinding"]
+
+    assert Enum.any?(
+             blocked["points"],
+             &(&1["occluded"] && &1["limitation"] == "finite obstruction")
+           )
+
     refute Enum.any?(blocked["points"], & &1["visible"])
 
     assert {:error, _} = OutingProjection.read(file, receipt, grant, "other", "A", 0)

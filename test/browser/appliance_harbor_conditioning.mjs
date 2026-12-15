@@ -109,6 +109,7 @@ try {
             if (event === "at-rest-situation-pathway" && params.action === "preview")
               window.releaseConditioning = () => {
                 app.sendPreference = original
+                window.returnedPreview = result.preview
                 respond(result)
               }
             else respond(result)
@@ -124,7 +125,25 @@ try {
       assert.deepEqual(await actor.snapshot(),entering)
       assert.equal(await actor.page.locator("#at-rest-canvas").count(),1)
       assert.equal(await actor.page.locator("#at-rest-cob").count(),1)
-      evidence.push({layout,turn:0,exactReturn:true,lateReplyDiscarded:true})
+      const cancelled = await actor.hook.evaluate(el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        return new Promise(resolve => app.sendPreference("at-rest-situation-pathway",
+          {source:app.context.selected.source,action:"offer",purpose:"situation-pathway",preview:window.returnedPreview}, resolve))
+      })
+      assert.match(cancelled.refusal,/Read what would be furnished again/)
+      assert.equal(cancelled.invitation,undefined)
+
+      const helmet = actor.part("helmet")
+      await actor.open(helmet)
+      await actor.part("helmet-reference").fill("unappointed-synthetic-reference")
+      await actor.button(actor.control("helmet-preview"))
+      await actor.part("helmet-status").getByText(/No current verified File is appointed/).waitFor()
+      assert.equal(await actor.part("helmet-result").isVisible(),false)
+      await actor.button(actor.control("helmet-return"))
+      assert.ok(await helmet.locator(":scope > summary").evaluate(el => el === document.activeElement))
+      assert.deepEqual(await actor.snapshot(),entering)
+      evidence.push({layout,turn:0,exactReturn:true,lateReplyDiscarded:true,cancelledConfirmationRefused:true,
+        helmetUnappointedRefused:true,helmetExactReturn:true})
       assert.equal(await actor.control("conditioning-offer").isVisible(),false)
       invitation = await offer(actor)
     } finally {
