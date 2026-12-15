@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Nineteenth · [CR-019 corresponding TENTH COB and nearly TWELVE Plan recovery](bill-nineteenth-cr017/tenth.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr019-tenth/return.json)
+
 Bill Nineteenth · [CR-017 opening Return and ten Motor Card plates](bill-nineteenth-cr017/README.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr017-cards/return.json)
 
 Bill Nineteenth · [CR-014 opening Return and first Groundward-to-Table fitment Inspectioning](bill-nineteenth-cr014/README.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr014-opening/return.json)
