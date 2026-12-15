@@ -1,0 +1,777 @@
+{
+  "executable": "bb7b1e1804afee689b683da7a992711ec41d744a",
+  "ordinary": {
+    "1-1280": {
+      "viewport": [
+        1280,
+        920
+      ],
+      "turn": 1,
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "samePlane": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "successorTurn": 2,
+      "savedPending": true,
+      "optical": {
+        "A": {
+          "direction": [
+            0.7770005153529663,
+            0,
+            0.6294999596038309
+          ],
+          "eye": [
+            2.9726239686179596,
+            1.63,
+            -3.0021545403958507
+          ],
+          "incidence": {
+            "inside": true,
+            "parameter": 3.2506250608729492,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891289
+            ],
+            "signed": 0.6307020348310369,
+            "uv": [
+              0.4999999999999999,
+              0.5
+            ]
+          },
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "B": {
+          "direction": [
+            0.7770005153529662,
+            0.6294999596038311,
+            0
+          ],
+          "eye": [
+            5.97262396861796,
+            2.017845459604149,
+            -1.23
+          ],
+          "incidence": {
+            "inside": true,
+            "parameter": 3.2506250608729492,
+            "point": [
+              8.498361316135508,
+              4.064113804110871,
+              -1.23
+            ],
+            "signed": 0.6307020348310372,
+            "uv": [
+              0.4999999999999998,
+              0.5
+            ]
+          },
+          "tail": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        },
+        "address": [
+          0,
+          0
+        ],
+        "bearing": 50.98675990920441,
+        "inverseResidual": 4.440892098500626e-16,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "predecessor": 1,
+        "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+        "successor": 2,
+        "tailResidualA": 4.440892098500626e-16
+      },
+      "occupiedMarkCount": 23,
+      "frozen": {
+        "stands": [
+          9,
+          3,
+          1,
+          0
+        ],
+        "viewA": true,
+        "exactPrepared": true,
+        "signedStringOffices": true,
+        "refusedFrozenAdvance": true,
+        "coalescedUnderstageReturn": true,
+        "refusedForeignScope": true,
+        "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "pointer",
+        "viewB": true
+      },
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "continuedDocenting": true,
+      "authoredThroughDocent": true,
+      "groundward": {
+        "handle": {
+          "address": [
+            0,
+            0
+          ],
+          "direction": [
+            -0.2027420569556045,
+            0,
+            -0.9792321779544475
+          ],
+          "from": [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          "handedness": "XT TOWARD YT IS ALWAYS FROM LEFT TO RIGHT.",
+          "office": "IT IS MY APERTURE AND IT IS MY HANDLE FROM HERE.",
+          "presented": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ]
+          ],
+          "source": "rooming:pretend/01/pocketing/02",
+          "toward": [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          "turn": 1
+        },
+        "originating": {
+          "address": [
+            0,
+            0
+          ],
+          "chart": "A",
+          "phase": "ACQUIRED BY RE-STEP FROM DOWN UNDER FROM HERE",
+          "plane": {
+            "basis": [
+              [
+                -0.20274205695560443,
+                0,
+                -0.9792321779544473
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9792321779544473,
+                0,
+                -0.20274205695560443
+              ]
+            ],
+            "basisFromPreceding": [
+              [
+                -0.20274205695560443,
+                0.9792321779544473,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0.9792321779544473,
+                0.20274205695560443,
+                0
+              ]
+            ],
+            "bearing": 50.98675990920441,
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "corners": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ],
+            "extent": 4,
+            "from": [
+              3,
+              2.4,
+              -3
+            ],
+            "guide": {
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "degrees": 0,
+              "origin": [
+                3,
+                2.4,
+                -1
+              ],
+              "width": 0
+            },
+            "materialTowardHERE": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "pocket": {
+              "cross": [
+                3,
+                2.4,
+                -1
+              ],
+              "crossing": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "cupBearing": [
+                0,
+                1,
+                0
+              ],
+              "hereToPocketAxes": [
+                [
+                  -0.6332377902572627,
+                  0,
+                  -0.773957299203321
+                ],
+                [
+                  0.6643357273170708,
+                  0.5130441023431512,
+                  -0.5435474132594216
+                ],
+                [
+                  0.39707422782169755,
+                  -0.8583622481510413,
+                  -0.324878913672298
+                ]
+              ],
+              "hereToPocketOrigin": [
+                0.7062360355230303,
+                0.1200000000000001,
+                2.6502056014100748
+              ],
+              "inHereBasis": [
+                2.498361316135508,
+                0.9097692766541807,
+                0.6835712581073051
+              ],
+              "localView": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "nativeOrdinates": [
+                0,
+                0,
+                0
+              ],
+              "pocketBasis": [
+                [
+                  -0.6332377902572627,
+                  0,
+                  0.773957299203321
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  -0.773957299203321,
+                  0,
+                  -0.6332377902572627
+                ]
+              ],
+              "pocketCenter": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "reciprocal": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "reciprocalReturn": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "recoveredPoint": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891298
+              ],
+              "road": "rooming:pretend/01/road/1",
+              "signedApproach": [
+                0.773957299203321,
+                0,
+                0.6332377902572627
+              ],
+              "source": "rooming:pretend/01/pocketing/02",
+              "sourceAddress": [
+                0,
+                0
+              ],
+              "sourceTurn": 0
+            }
+          },
+          "source": "rooming:pretend/01/pocketing/02"
+        },
+        "pointer": {
+          "status": "The inherited /01 TERM 1 Pointer chart awaits its matching File and receiver."
+        },
+        "receiving": {
+          "address": [
+            0,
+            0
+          ],
+          "basis": [
+            [
+              -0.20274205695560443,
+              -0.9792321779544473,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0
+            ]
+          ],
+          "center": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "chart": "B",
+          "corners": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              -3.23
+            ],
+            [
+              8.903845430046717,
+              6.022578160019765,
+              -3.23
+            ]
+          ],
+          "inverseResidual": 0,
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "predecessor": 0,
+          "purpose": "FOR RESERVATIONING",
+          "source": "FurnishingSurface.ordinary_proposal/2#/plane"
+        },
+        "weaving": {
+          "address": [
+            0,
+            0
+          ],
+          "file": {
+            "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "entries": [
+              {
+                "address": 1,
+                "identity": "8a72841db4a1951a004ac89385d04d038cc54f12f9b9862537dda4cd6b4e3aaa"
+              },
+              {
+                "address": 2,
+                "identity": "fe89eab657a9bac0d61bac55466dd5665272fc4c51793ccda38b5a52c4d10d3a"
+              },
+              {
+                "address": 3,
+                "identity": "b87804c0097bd6b138b479feb357b1fa207b37317b6e46300f72074e0d86eaa3"
+              },
+              {
+                "address": 4,
+                "identity": "55218cf76f595e06eefd56f183089c9b14df9c69b8e819f86bdb5f6c195e3278"
+              },
+              {
+                "address": 5,
+                "identity": "d7188509be020399dd106f5d3550ae48007329c3cd4d294c06f3974dc8d28ff0"
+              },
+              {
+                "address": 6,
+                "identity": "21451c78501ff448f7d68d807ba678b25e72d086c770f4b4966cce9ef380a08c"
+              },
+              {
+                "address": 7,
+                "identity": "d96ced98220255fc1bde89c277a4df91d1d21114c13829e2bbd4a879f24a2cd8"
+              },
+              {
+                "address": 8,
+                "identity": "2173e2f587333ad51346969996701bca145cf5cc2a8d0edb14c517febad36796"
+              },
+              {
+                "address": 9,
+                "identity": "8b861253684db23273ea5fd4178e7018958f9abb5ff14f47a2e814847500dc18"
+              },
+              {
+                "address": 10,
+                "identity": "0a1c5faeb796066560bba1f6dfaef3d6538703caab116552580bb9e03fb3f679"
+              },
+              {
+                "address": 11,
+                "identity": "d2828231b52bbc3514105b5d408203bda149c9f8feb083392320283b1e818184"
+              },
+              {
+                "address": 12,
+                "identity": "98cdc7cc90a7b6bdf091e96cb94892d5c44c5669a570a08198ee6be2be74134d"
+              },
+              {
+                "address": 13,
+                "identity": "04aec645b12a3f1e19e63752c32d372d7f13bf46360f368baad540d2d8e8692b"
+              },
+              {
+                "address": 14,
+                "identity": "db6e92676cab50c7a373ac861c9e56ea60c2917fc5e78f5ac73c6a4f471af606"
+              },
+              {
+                "address": 15,
+                "identity": "5756d753b6d1c1629280de846f402ddaa19b8e557ddcfcfd161a3d14b0891109"
+              },
+              {
+                "address": 16,
+                "identity": "e92d9170517dd0a7fed923303d92f28369ea7f216a779c201b215737a42ce89e"
+              },
+              {
+                "address": 17,
+                "identity": "43894e762f627cc4eda01306b10fe0b8c27c157e09f8dc1fedf12210d22bd4cd"
+              },
+              {
+                "address": 18,
+                "identity": "d04c097aa2472d13920ba7065f948578f0e621c7b4966200afb2522c5b12016b"
+              },
+              {
+                "address": 19,
+                "identity": "f8085c0fda630fe78160d3b9d57d6025466297dbc2f1413b6bc80d73a56bb928"
+              },
+              {
+                "address": 20,
+                "identity": "91c932cc6ebfa57b164ff8f8abfb7ccc6bcf7235018f07ca5bf9dee048e9713a"
+              },
+              {
+                "address": 21,
+                "identity": "0f85fe43fd0c4fcd123a8e0d0ec45e7bc735618fa957ec34f13ce31bec53801c"
+              },
+              {
+                "address": 22,
+                "identity": "2e1f57a9e84987529350e4a711609218b7065610187181dca0b2068ba2d52610"
+              },
+              {
+                "address": 23,
+                "identity": "3c4448adf96e70a3d739d15a325b06ef97a53e7eafb55e71b0291210202969eb"
+              }
+            ],
+            "file": {
+              "id": "garden-notes",
+              "label": "Garden Notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+              "source": "priv/grounding/garden-notes.txt"
+            },
+            "fittedSegmentPinning": null,
+            "folder": [
+              "garden"
+            ]
+          },
+          "material": "card-pretend/8",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "predecessor": 0,
+          "turn": 1
+        }
+      },
+      "archway": {
+        "outgoing": {
+          "frame": {
+            "address": [
+              2,
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "axis": [
+              0.9785635701011324,
+              0,
+              -0.20594499088573556
+            ],
+            "basis": [
+              [
+                -0.20594499088573556,
+                0,
+                -0.9785635701011324
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9785635701011324,
+                0,
+                -0.20594499088573556
+              ]
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "reciprocal": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "inscription": "THIS ONE OTHER BEARINGING ARCHWAY FOR STANDING UP OVER ACROSS FROM HERE, FROM WITHIN FROM HERE.",
+          "receipt": {
+            "bearing": 51.174230366952585,
+            "material": "card-pretend/11",
+            "revision": "0ac3aeedf8182c1648ae8c849f6e7d32eed237109d826c24f0c515c3619ff0a4",
+            "turn": 2
+          }
+        },
+        "incoming": {
+          "address": [
+            1,
+            "rooming:pretend/01/pocketing/02",
+            [
+              0,
+              0
+            ]
+          ],
+          "frame": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "inscription": "THIS ONE BEARINGING ARCHWAY FOR STANDING UP FROM UNDER FROM HERE.",
+          "receipt": {
+            "bearing": 50.98675990920441,
+            "material": "card-pretend/8",
+            "revision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "turn": 1
+          }
+        },
+        "from": {
+          "address": [
+            1,
+            "rooming:pretend/01/pocketing/02",
+            [
+              0,
+              0
+            ]
+          ],
+          "axis": [
+            0.9792321779544473,
+            0,
+            -0.20274205695560443
+          ],
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "reciprocal": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        },
+        "zeroeth": "The Human stands ALONG THROUGH for their FROM Standing and toward its succeeding standing."
+      },
+      "glass": {
+        "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+        "center": [
+          3,
+          2.4,
+          -1.025
+        ],
+        "reciprocal": {
+          "signed": 0.6294999596038311,
+          "parameter": 3.140833466677506,
+          "point": [
+            8.413053190864225,
+            3.9949999999999997,
+            -1.23
+          ],
+          "inside": false,
+          "uv": [
+            2.0081582442901413,
+            -0.0923076923076924
+          ]
+        },
+        "corners": [
+          [
+            2.2,
+            1.75,
+            -1.025
+          ],
+          [
+            3.8,
+            1.75,
+            -1.025
+          ],
+          [
+            3.8,
+            3.05,
+            -1.025
+          ],
+          [
+            2.2,
+            3.05,
+            -1.025
+          ]
+        ],
+        "ray": [
+          [
+            2.9726239686179596,
+            1.63,
+            -3.0021545403958507
+          ],
+          [
+            5.413053190864226,
+            1.63,
+            -1.025
+          ]
+        ],
+        "incidence": {
+          "signed": 0.6294999596038309,
+          "parameter": 3.140833466677507,
+          "point": [
+            5.413053190864226,
+            1.63,
+            -1.025
+          ],
+          "inside": false,
+          "uv": [
+            2.0081582442901422,
+            -0.0923076923076924
+          ]
+        },
+        "glass_source": "Computatorium.native_world/0#/stock/cb:glass/bounds",
+        "elected_column_cross_five_receiver": null
+      },
+      "finiteDoorPointer": true,
+      "mixingReadback": true,
+      "deliberateInput": "pointer Monitor sweep"
+    }
+  },
+  "refusalAndRetry": null,
+  "precommit": {
+    "result": "unexecuted"
+  },
+  "hosted": {
+    "result": "unexecuted"
+  },
+  "authority": {
+    "commit": "c794198e86ac6573cd49ad3b60cee0a1e792fa05",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md",
+    "section": "CR-006 — GOBBS: THIS ONE APPLIANCE STANDING PREPARED FOR PARTICULAR OPERATIONING",
+    "sha256": "f00c884c24dd16a8764f2cf3ac99c1763fe5f2aa52acd6f15219628e93f11144"
+  },
+  "inauguralReceipt": {
+    "commit": "e9da5b259036a54ad17d237cd405e11850280469",
+    "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr006-prepared-operationing/receipt.md"
+  },
+  "reciprocalCR003Receipts": {
+    "Bill": "c5d0d3ec93b037661137f29fa5161fbd2779db28",
+    "Earline": "4b0c2671a8d8a146a5f670a6fa3337b4e5a13cff"
+  },
+  "antecedents": {
+    "CR003": "e7183000d5cafeba646a2d01885fd8e5a17fd056",
+    "CR003PortraitDoorTimeoutRetained": true
+  },
+  "independentSources": {
+    "Bill": "321bdc99337fbd9c4806abf561a38c68dbbbb0f0",
+    "Earline": "ef26d05323e039276f9d061ce6a55a7af9ea2b8e"
+  }
+}

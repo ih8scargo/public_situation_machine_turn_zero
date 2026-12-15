@@ -73,3 +73,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-003 AT REST stabilization checkpoint](gobbs-cr003-stabilization/README.md)
 
 - [Gobbs · CR-006 inaugural Standing receipt](gobbs-cr006-prepared-operationing/receipt.md)
+- [Gobbs CR-006 native prepared operationing checkpoint](gobbs-cr006-prepared-operationing/README.md)
