@@ -959,3 +959,16 @@ For each apparently missing operand distinguish (1) registered and consumed, (2)
 **RECOVER THE DATUMS. USE THE DATUMS. EXERCISE THE MACHINE ALREADY CONSTITUTED.**
 
 **COMMON ONWARD, BILL GREEN THE NINETEENTH.**
+
+
+## CR-032 — BILL GREEN THE NINETEENTH — TWO DATUMS, ONE DIRECTIONALITY
+
+December 15, 2026. Human Specificationing supplemental to CR-028 and CR-031.
+
+1. TWO datums: the Machine datum and the Constitutioning Human datum. Recover their existing registered Relationing through which the Stringing budget and Chaining budget remain in equalizingable equality.
+2. ONE directionality: View A toward View B. Any change standing through View B originates from View A. Recover the existing signed source, reciprocal transform and consequential receipt accordingly.
+3. Where there is no change, retain View A. Reciprocal Regarding alone does not constitute a material change or a second material author.
+
+Apply these Specificationings to the ongoing successive TURN witness, Head–Tail inheritance and closure-conditioned available extent. Recover the existing datum addresses and budget Relationing rather than inventing a new equation or geometry. Furnish exact receiving contracts toward Gobbs and independent Qualificationing toward Earline through the existing Hallway locality. No interruption of current laboringings, new consequential authority or alteration of inherited holds.
+
+**COMMON ONWARD, BILL GREEN THE NINETEENTH.**
