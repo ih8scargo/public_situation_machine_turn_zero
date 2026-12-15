@@ -1,0 +1,293 @@
+{
+  "executable": "75915387af094232b916e28fae5b8c40c0a9d650",
+  "tree": "40356d8243cc9e900b3d2bda34107bdabb6070ca",
+  "ordinary": {
+    "layouts": [
+      {
+        "input": "pointer",
+        "viewport": [
+          1280,
+          920
+        ],
+        "turn": 0
+      },
+      {
+        "input": "touch",
+        "viewport": [
+          390,
+          844
+        ],
+        "turn": 0
+      },
+      {
+        "input": "keyboard",
+        "viewport": [
+          844,
+          390
+        ],
+        "turn": 0
+      }
+    ],
+    "relinquishment": true,
+    "supersededRefusal": true
+  },
+  "harbor": {
+    "lanes": [
+      {
+        "input": "pointer",
+        "viewport": [
+          1280,
+          920
+        ],
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "exactFocus": true,
+        "exactStandingAndView": true,
+        "lateReplyDiscarded": true,
+        "currentAcquiredTurn": 2,
+        "heldLanterning": null
+      },
+      {
+        "input": "touch",
+        "viewport": [
+          390,
+          844
+        ],
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "exactFocus": true,
+        "exactStandingAndView": true,
+        "lateReplyDiscarded": true,
+        "currentAcquiredTurn": 2,
+        "heldLanterning": null
+      },
+      {
+        "input": "keyboard",
+        "viewport": [
+          844,
+          390
+        ],
+        "currentTurn": 2,
+        "observedTurn": 1,
+        "exactFocus": true,
+        "exactStandingAndView": true,
+        "lateReplyDiscarded": true,
+        "currentAcquiredTurn": 2,
+        "heldLanterning": null
+      }
+    ],
+    "foreignReferenceRefused": true,
+    "historicalVerifier": "Harbor passed: signed corners and ABOUT, both ZERO references, finite encounter/miss/refusal, governed branches, Bugs and Bell, retained TERMs, eight executive gates and explicit whole-SIX succession.",
+    "readSamples": {
+      "n": 6,
+      "payloadBytes": [
+        2665,
+        2671
+      ],
+      "elapsedMs": [
+        42,
+        54.4,
+        95.3
+      ],
+      "callbackMs": [
+        0.5,
+        1
+      ]
+    },
+    "catalogueSamples": {
+      "n": 3,
+      "payloadBytes": [
+        7291
+      ],
+      "elapsedMs": [
+        53.4,
+        62.6,
+        125.8
+      ],
+      "callbackMs": [
+        0.4,
+        0.6
+      ]
+    },
+    "sampleBoundary": "SendPreference through callback on local Chromium, re-encoded decoded JSON, excludes paint and transport framing"
+  },
+  "currentConditioning": {
+    "evidence": [
+      {
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true
+      },
+      {
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true
+      },
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true
+      }
+    ],
+    "foreignRefused": true,
+    "withdrawRefused": true,
+    "replayRefused": true,
+    "optionalRegardPreservedStanding": true,
+    "separatelyElectedReceive": true,
+    "harborReturnClearsHailing": true
+  },
+  "separateCr059SourceChange": {
+    "preview_read_only_for_both": true,
+    "shared_admin_purpose_refused": true,
+    "hailing_limited_and_read_only": true,
+    "operative_receive_separate": true,
+    "old_preview_did_not_bind_later_offer": true,
+    "guarded_current_term_matches_received": true
+  },
+  "finiteControls": {
+    "eye": {
+      "inside": true,
+      "parameter": 0.7117307692307696,
+      "uv": [
+        0.5,
+        0.4415254948590475
+      ]
+    },
+    "light": {
+      "inside": false,
+      "parameter": 1.5150842927500219,
+      "uv": [
+        0.3784005188839068,
+        1.2174246911141646
+      ]
+    },
+    "openLight": [
+      {
+        "inside": true,
+        "parameter": 0.0
+      },
+      {
+        "inside": true,
+        "parameter": 0.048
+      },
+      {
+        "inside": true,
+        "parameter": 1.0
+      }
+    ],
+    "panMargin": -0.15,
+    "foldPoses": 11,
+    "standingAngles": {
+      "regarding_degrees": 180,
+      "projection_degrees": 135,
+      "swap_residual": 45
+    },
+    "receiver": {
+      "obstructed": 6,
+      "visibleThroughObstruction": 0,
+      "exactReturn": true,
+      "refusals": {
+        "missing": "The addressed Tuple Ships lack a registered common receiver correspondence.",
+        "foreign": "The receiver has no scoped appointment for this Presentationing.",
+        "stale": "The scoped reference no longer addresses the exact acquired material revision."
+      }
+    },
+    "syntheticReceiverKeepsAuthoredOrigin": true,
+    "maximumSignedInverseResidual": 6.280369834735101e-16,
+    "commonMountedTailSection": null
+  },
+  "javaScript": {
+    "passed": 274,
+    "failed": 0
+  },
+  "cr063Candidate": {
+    "executable": "fb780c7e2b9fa4d55d35494bd322293035e9a709",
+    "tree": "5254b02c30a761c73018fce291229c22009b50cc",
+    "authorityControls": {
+      "preview_read_only_for_both": true,
+      "shared_admin_purpose_refused": true,
+      "hailing_limited_and_read_only": true,
+      "operative_receive_separate": true,
+      "stale_source_receipt_and_changed_recipient_refused": true,
+      "refused_writes_preserved_both": true,
+      "altered_purpose_and_replay_refused": true,
+      "guarded_current_term_matches_received": true
+    },
+    "nativeConditioningAndHelmet": {
+      "evidence": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "turn": 0,
+          "exactReturn": true,
+          "lateReplyDiscarded": true,
+          "cancelledConfirmationRefused": true,
+          "helmetUnappointedRefused": true,
+          "helmetExactReturn": true
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "turn": 0,
+          "exactReturn": true,
+          "lateReplyDiscarded": true,
+          "cancelledConfirmationRefused": true,
+          "helmetUnappointedRefused": true,
+          "helmetExactReturn": true
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "turn": 0,
+          "exactReturn": true,
+          "lateReplyDiscarded": true,
+          "cancelledConfirmationRefused": true,
+          "helmetUnappointedRefused": true,
+          "helmetExactReturn": true
+        }
+      ],
+      "foreignRefused": true,
+      "withdrawRefused": true,
+      "replayRefused": true,
+      "optionalRegardPreservedStanding": true,
+      "separatelyElectedReceive": true,
+      "harborReturnClearsHailing": true
+    },
+    "nativeSyntheticReceiver": {
+      "finiteOutreading": {
+        "finite obstruction": 6
+      },
+      "exactReturn": true,
+      "bindingStableForYawChangesForOccluder": true
+    }
+  },
+  "historicCustody": {
+    "priorRecordsIdentifyBaselineAndWorkingSpecimen": true,
+    "originalTreeIndependentlyOpened": false,
+    "originalShadowingChartIndependentlyOpened": false
+  }
+}
