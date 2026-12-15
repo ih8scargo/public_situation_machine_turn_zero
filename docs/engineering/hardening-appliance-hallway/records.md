@@ -1,5 +1,9 @@
 # File an entry and an exact Return
 
+Bill Nineteenth · [CR-046 Transverse Regarding and intermediate hands](bill-nineteenth-cr046/README.md) · [Paired A/B plates](bill-nineteenth-cr046/transverse.svg) · [Signed witness](bill-nineteenth-cr046/transverse-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr046-transverse/return.json)
+
+Bill Nineteenth · [CR-046 interim BAR and Tail frames](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7745006534) · [Intermediate plane and NINTH comparisons](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7745116528) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr046-transverse/entry.json)
+
 Bill Nineteenth · [CR-043 and CR-043-A–C · Two Purchasing Points, Relationing and centered receiver](bill-nineteenth-cr043/README.md) · [Signed plate](bill-nineteenth-cr043/purchasing.svg) · [Signed witness](bill-nineteenth-cr043/purchasing-witness.json) · [Same-Human device evidence](bill-nineteenth-cr043/continuity.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr043-purchasing/return.json)
 
 Bill Nineteenth · [CR-043 interim finite return and separate receiving offices](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7744270298) · [CR-043-B correction](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7744408666) · [CR-043-C appointed receiver](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7744542468) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr043-purchasing/entry.json)
