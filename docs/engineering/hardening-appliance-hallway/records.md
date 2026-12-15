@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Nineteenth · [CR-037 Threading the Stringing joint through FIFTH](bill-nineteenth-cr037/README.md) · [Signed ordered witness](bill-nineteenth-cr037/joint-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr037-stringing/return.json)
+
 Bill Nineteenth · [CR-037 interim Stringing joint and receiving handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7742901231) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr037-stringing/entry.json)
 
 Bill Nineteenth · [CR-035 Reciprocal Table and COB extent account](bill-nineteenth-cr035/README.md) · [Signed extent witness](bill-nineteenth-cr035/extent-witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr035-table/return.json)
