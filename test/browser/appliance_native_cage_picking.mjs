@@ -196,11 +196,44 @@ async function ordinary(width, height, touch) {
       return {id, ...center, focus: true, signed: await cageStatus.textContent()}
     }
     const n18 = await checkCenter(18)
+    const light = cages.locator("[data-cage-illuminate]")
+    const layerStatus = cages.locator("[data-cage-layer-status]")
+    const readLayers = () => hook(el => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      const regard = app.conjointRegard
+      return regard.cageLayer.children.filter(part => part.visible).map(part => {
+        const cage = regard.cageReading.find(entry => entry.id === part.userData.cage)
+        if (part.isMesh) return {id: cage.id, glyph: true, centered: part.position.toArray()
+          .every((value, axis) => value === cage.native.anchor[axis])}
+        const {array} = part.geometry.attributes.position
+        const pairs = cage.native.edges
+        const boundary = pairs.map(([left]) => left).concat(pairs.map(([, right]) => right).reverse()).flat()
+        return {id: cage.id, glyph: false, nativeBoundary: array.length === boundary.length &&
+          array.every((value, axis) => Math.abs(value - boundary[axis]) < 1e-5)}
+      })
+    })
+    const observedBeforeLight = observed.length
+    await use(light)
+    await layerStatus.getByText(/N · layer 18 · Elected layer illuminated.*bound Pocketing/).waitFor()
+    assert.equal(await light.getAttribute("aria-pressed"), "true")
+    assert.equal(await select(18).getAttribute("aria-pressed"), "true")
+    assert.deepEqual(await readLayers(), [
+      {id: "inscription-letter-18", glyph: false, nativeBoundary: true},
+      {id: "inscription-letter-18", glyph: true, centered: true}
+    ])
+    assert.equal(observed.length, observedBeforeLight)
+    if (width === 1280 && process.env.PSM_CR020_CAPTURE) {
+      await cages.screenshot({path: process.env.PSM_CR020_CAPTURE})
+    }
     await use(step(1))
     await cageStatus.getByText(/M · MACHINE.*View B/).waitFor()
+    await layerStatus.getByText(/M · layer 19 · Elected layer illuminated/).waitFor()
     await node("canvas").scrollIntoViewIfNeeded()
     await state()
     const m19 = await checkCenter(19)
+    await use(light)
+    assert.equal(await light.getAttribute("aria-pressed"), "false")
+    assert.equal((await readLayers()).length, 6)
     await use(step(-1))
     await cageStatus.getByText(/N · SITUATION.*View B/).waitFor()
     await use(step(-1))
@@ -208,10 +241,34 @@ async function ordinary(width, height, touch) {
     await node("canvas").scrollIntoViewIfNeeded()
     await state()
     const o17 = await checkCenter(17)
-    await use(summary(cages))
+    const beforeMotion = await state()
+    const eventsBeforeMotion = observed.length
+    if (touch) {
+      await node("canvas").press("ArrowRight")
+    } else {
+      await page.mouse.move(o17.x, o17.y)
+      await page.mouse.down()
+      await page.mouse.move(o17.x + 22, o17.y + 10, {steps: 4})
+      await page.mouse.up()
+    }
+    const moved = await state()
+    assert.notDeepEqual(moved.pose, beforeMotion.pose)
+    assert.deepEqual(moved.standing, beforeMotion.standing)
+    assert.equal(observed.length, eventsBeforeMotion)
+    await use(cages.locator("[data-cage-return]"))
     assert.deepEqual(await state(), bEntry)
+    assert.equal(await summary(cages).evaluate(el => el === document.activeElement), true)
     await use(action("A"))
     assert.deepEqual(await read("A"), a)
+    const aEntry = await state()
+    await use(summary(cages))
+    await use(select(18))
+    await cageStatus.getByText(/N · SITUATION.*View A/).waitFor()
+    assert.equal(await light.getAttribute("aria-pressed"), "false")
+    await use(light)
+    assert.equal((await readLayers()).length, 2)
+    await use(cages.locator("[data-cage-return]"))
+    assert.deepEqual(await state(), aEntry)
     await use(action("return"))
     await conjoint.and(page.locator(":not([open])")).waitFor()
     assert.deepEqual(await state(), perch)
@@ -227,6 +284,8 @@ async function ordinary(width, height, touch) {
       signedThereDisclosedWithOneExtentOpen: true,
       accessibleN18AndForwardBackward: true,
       frontPicks: [o17, n18, m19],
+      electedNativeLayerIlluminationInBothCharts: true,
+      localMotionChangedViewWithoutSendingEvent: true,
       exactCageApproachReturn: true,
       exactNinthReturnAndFocus: true,
       totalAllowedEvents: observed.length,

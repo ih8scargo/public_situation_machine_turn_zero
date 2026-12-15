@@ -25,6 +25,8 @@ export class AtRestConjoint {
     this.held = panel.querySelector("[data-conjoint-held]")
     this.localities = panel.querySelector("[data-conjoint-localities]")
     this.cages = this.localities.querySelector("[data-native-cages]")
+    this.cageLight = this.cages.querySelector("[data-cage-illuminate]")
+    this.cageLayerStatus = this.cages.querySelector("[data-cage-layer-status]")
     this.localityLayer = new Group()
     this.cageLayer = new Group()
     appliance.listen(this.localities, "toggle", () => {
@@ -35,8 +37,20 @@ export class AtRestConjoint {
       if (this.cages.open) this.restoreCageView()
     })
     appliance.listen(this.cages, "toggle", () => {
-      if (!this.cages.open) this.restoreCageView()
+      if (!this.cages.open) {
+        this.restoreCageView()
+        this.illuminatedCage = false
+      }
       this.drawCages()
+    })
+    appliance.listen(this.cageLight, "click", () => {
+      this.illuminatedCage = !this.illuminatedCage
+      this.presentCageLayer()
+    })
+    appliance.listen(this.cages.querySelector("[data-cage-return]"), "click", () => {
+      this.restoreCageView()
+      this.cages.open = false
+      this.cages.querySelector(":scope > summary").focus({preventScroll: true})
     })
     appliance.listen(this.localities, "click", event => {
       const cue = event.target.closest("[data-locality-id]")
@@ -349,6 +363,8 @@ export class AtRestConjoint {
         return
       }
       this.localityReading = localities
+      if (JSON.stringify(this.cageReading?.map(cage => cage.native)) !==
+          JSON.stringify(cages.map(cage => cage.native))) discard(this.cageLayer)
       this.cageReading = cages
       this.localities.querySelector("[data-locality-phrase]").textContent = localities.phrase
       const file = localities.binding
@@ -437,7 +453,10 @@ export class AtRestConjoint {
     if (!this.cageLayer.children.length) {
       for (const cage of this.cageReading) {
         const {anchor, basis, edges} = cage.native
-        for (const edge of [0, 1]) this.cageLayer.add(stroke(edges.map(pair => pair[edge]), 0x87d0c6))
+        const boundary = edges.map(([left]) => left).concat(edges.map(([, right]) => right).reverse())
+        const outline = stroke(boundary, 0x87d0c6, {closed: true})
+        outline.userData.cage = cage.id
+        this.cageLayer.add(outline)
         const bitmap = document.createElement("canvas")
         bitmap.width = bitmap.height = 128
         const ink = bitmap.getContext("2d")
@@ -458,7 +477,7 @@ export class AtRestConjoint {
       if (!this.cageLayer.parent) this.group.add(this.cageLayer)
     }
     if (this.activeCage) this.inspectCage(this.activeCage)
-    this.appliance.invalidate()
+    else this.presentCageLayer()
   }
 
   inspectCage(id, approach = false) {
@@ -477,19 +496,39 @@ export class AtRestConjoint {
       const {anchor, basis} = cage.native
       const eye = new Vector3(...anchor).addScaledVector(new Vector3(...basis[2]), 0.48)
       this.appliance.viewFrom(eye.toArray(), anchor)
-      this.appliance.invalidate()
     }
+    this.presentCageLayer()
     return true
   }
 
+  presentCageLayer() {
+    const elected = this.cageReading?.find(cage => cage.id === this.activeCage)
+    const isolated = Boolean(elected && this.illuminatedCage)
+    this.cageLight.disabled = !elected
+    this.cageLight.setAttribute("aria-pressed", String(isolated))
+    for (const button of this.cages.querySelectorAll("[data-cage-id]"))
+      button.setAttribute("aria-pressed", String(button.dataset.cageId === elected?.id))
+    for (const part of this.cageLayer.children) {
+      const selected = part.userData.cage === elected?.id
+      part.visible = !isolated || selected
+      part.material.color.setHex(part.isMesh ?
+        (isolated ? 0xffd18b : 0xffffff) : (selected ? 0xffd18b : 0x87d0c6))
+    }
+    this.cageLayerStatus.textContent = elected
+      ? `${elected.letter} · layer ${elected.index} · ${isolated ? "Elected layer illuminated" : "Prepared layers visible"}. ` +
+        "The outline follows the signed prepared face. Acquired material and complementary volume require a bound Pocketing."
+      : "Elect a prepared letter to illuminate its signed layer."
+    this.appliance.invalidate()
+  }
+
   cageCenters() {
-    return this.cageLayer.children.filter(part => part.isMesh)
+    return this.cageLayer.children.filter(part => part.isMesh && part.visible)
       .map(part => part.getWorldPosition(new Vector3()).toArray())
   }
 
   cageHit(ray, solids) {
     if (!this.cages.open || !this.cageLayer.children.length) return null
-    const meshes = this.cageLayer.children.filter(part => part.isMesh)
+    const meshes = this.cageLayer.children.filter(part => part.isMesh && part.visible)
     const [hit] = ray.intersectObjects(meshes, false)
     if (!hit || ray.intersectObjects(solids, false).some(solid =>
       solid.object.parent.visible && solid.distance < hit.distance - .001)) return null
@@ -514,6 +553,10 @@ export class AtRestConjoint {
   clearLocalities() {
     this.restoreCageView()
     this.localityRequest = this.localityReading = this.cageReading = this.activeCue = this.activeCage = null
+    this.illuminatedCage = false
+    this.cageLight.disabled = true
+    this.cageLight.setAttribute("aria-pressed", "false")
+    this.cageLayerStatus.textContent = ""
     this.cages.open = false
     const succession = this.localities.querySelector("[data-locality-succession]")
     succession.open = false

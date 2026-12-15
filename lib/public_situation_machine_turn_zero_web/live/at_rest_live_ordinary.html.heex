@@ -669,9 +669,14 @@
             <summary>Read the prepared Letter-Caging</summary>
             <ol data-native-cage-order aria-label="Native glyph order"></ol>
             <div class="at-rest-draft-actions">
+              <button type="button" data-cage-illuminate aria-pressed="false" disabled>
+                Illuminate elected layer
+              </button>
               <button type="button" data-cage-step="-1" disabled>Read backward</button>
               <button type="button" data-cage-step="1" disabled>Read forward</button>
+              <button type="button" data-cage-return>Return from Letter-Caging</button>
             </div>
+            <p data-cage-layer-status role="status"></p>
             <p data-native-cage-witness role="status"></p>
           </details>
           <details data-locality-succession hidden>
