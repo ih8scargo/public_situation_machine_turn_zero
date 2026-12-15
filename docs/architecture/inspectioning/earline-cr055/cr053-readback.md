@@ -1,0 +1,23 @@
+# CR-055 · Exact CR-053 readback revision
+
+The clean review executable is **9b10962df7feda2bac01e0ac40c091303a6ebac1**, tree **11010b4f6f14434ff3b764d95cc8bd36667175e1**. Committed independent preflight passed with 138 dependencies. This checkpoint follows the separate exact CR-050 and original CR-053 Returns. [Preflight][entry] · [Exact review tip][build] · [Prior independent native Return][prior] · [CR-050 independent Return][prior50]
+
+The native selector now says **Maximum steps to show** and tells the Human each step rechecks the eligible File and Folder chain in the signed ROOMING. The progress shows **Step** and the elected limit stops display with a specific reason. The retained authority still constructs and compares the complete source chain. This resolves the earlier misleading native limit readback. A Human-appointed limit on actual source work remains a distinct operation. The exact browser witness also waits for the current row, compares the four addressable rows after renewed authentication, and suppresses an intercepted late reply after full Return. [Native readback][label] · [Source integrity walk][source] · [First independent finding][adverse]
+
+Eight focused Phoenix cases passed, including the exact Sounding signed receiving and corrected Table comparison, the retained authored undertaking, independent draft delegation and recipient Pathway controls. The Sounding producer now obtains historical lower THREE occupation and Table clearance from the registered operative Stringing joint. The independent signed calculation gives the .257631487232 conservative 32-sided Table result, .020827625303 Horn interference under the unchanged centered perpendicular trial, and 3.104088431162 transverse Valve-to-Tail offset. Those are separately registered historical operands. Actual lower THREE departure, moving Bump-to-hand, supported Collar–Cloth–Horn sweep and mounted Cup remain held. [Exact correction][table] · [Bill’s sealed geometry][bill]
+
+The exact native replay passed all three layouts at TURN 0, with four equal source rows after independent authentication, superseded-session refusal and late reply discarded after Return. A second run recovered the same course after a controlled Phoenix process restart. For four elected Next steps in the restart witness, the outgoing WebSocket application frames were each 389 bytes and the replies were 495, 484, 451 and 461 bytes. Client send-to-reply timings were 67.2, 65.3, 8.3 and 61.6 ms. The synchronous reply callback took 0.1–0.2 ms. These measures cover the sampled frame and client callback paths. They leave rendering/paint and in-process model and HEEx timing in separate scopes. An independent scratch execution of the exact Folder traversal body and existing resolver, with only an exposed test entry, produced the repeated-visit, four-Folder limit and unavailable-next refusals on synthetic folders. This last witness did not require storing a deliberately malformed Holding. [Three-layout replay][ordinary]
+
+The authenticated undertaking, local sensing and consequential material retain independent authority. The exact-CR-050 stale celestial timestamp remains open. All inherited release, bodily and final acceptance holds continue. [Celestial readback witness][celestial]
+
+[entry]: ../../constitutional-invariants/rounds/earline-cr055-cr053-readback/entry.json
+[build]: https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/9b10962df7feda2bac01e0ac40c091303a6ebac1
+[prior]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e790db08c9e795c1385a826f57ebc415b65adfff/docs/architecture/inspectioning/earline-cr055/native-cr053.md
+[prior50]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4b9607f8b2a34aa70f36ed7e728296922f066724/docs/architecture/inspectioning/earline-cr055/qualification.md
+[label]: ../../../../lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex#L249
+[source]: ../../../../lib/public_situation_machine_turn_zero/grounding.ex#L227
+[adverse]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7749342426
+[table]: ../../../../lib/public_situation_machine_turn_zero/architecture/resounding_receiver.ex#L74
+[bill]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/71dc360e4eb3420fc98b4d54c4fa9405c55ba3e3/docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr054/README.md
+[celestial]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7749448686
+[ordinary]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7749567583
