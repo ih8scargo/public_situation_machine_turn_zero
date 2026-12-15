@@ -78,3 +78,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 - [Gobbs · CR-010 inaugural Standing receipt](gobbs-cr010-operative-circuits/receipt.md)
 - [Gobbs CR-010 receiver and reference reuse through the File File and /02 Pointer](gobbs-cr010-operative-circuits/README.md)
+- [Gobbs CR-010 prepared HALF offices through the File File and /02 Pointer](gobbs-cr010-prepared-halves/README.md)
