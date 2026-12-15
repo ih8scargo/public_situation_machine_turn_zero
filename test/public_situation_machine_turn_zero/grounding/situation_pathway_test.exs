@@ -69,6 +69,90 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
     assert cards(pupil.token) == before
   end
 
+  test "Conditioning and Hailing are scoped reads and leave the native invitation for an optional response" do
+    teacher = profile("conditioning-teacher")
+    pupil = profile("conditioning-pupil")
+    other = profile("conditioning-other")
+    save_source(teacher.token, "A particular authored Pathway for one pupil")
+    origin = standing(teacher)
+    receiver = standing(pupil)
+    request = %{"pupil" => pupil.name, "purpose" => "situation-pathway"}
+    entered = guard(teacher.token)
+
+    assert {:ok, %{conditioning: prepared}} =
+             Grounding.situation_pathway(teacher.token, "personal", entered, "preview", request)
+
+    assert prepared.state == "Prepared locally"
+    assert prepared.audience == pupil.name
+    assert prepared.derivative["text"] == "A particular authored Pathway for one pupil"
+    assert prepared.source["id"] == "garden-notes"
+    assert prepared.term == prepared.derivative["digest"]
+    assert prepared.originating.rooming == prepared.derivative["from"]
+    assert prepared.receiving.rooming == prepared.derivative["toward"]
+    assert is_binary(prepared.originating.pocketing)
+    assert standing(teacher) == origin
+    assert standing(pupil) == receiver
+
+    assert {:error, :unauthorized_pathway} =
+             Grounding.situation_pathway(teacher.token, "personal", entered, "preview", %{
+               request
+               | "purpose" => "public-curvature"
+             })
+
+    assert {:error, :unauthorized_pathway} =
+             Grounding.situation_pathway(teacher.token, "work", entered, "preview", request)
+
+    assert {:error, :unauthorized_pathway} =
+             Grounding.situation_pathway(
+               teacher.token,
+               "personal",
+               ["personal", -1, -1],
+               "preview",
+               request
+             )
+
+    revoked = offer(teacher.token, pupil.name)
+    assert {:ok, %{revoked: true}} = operate(teacher.token, "revoke", revoked)
+    assert {:error, :unauthorized_pathway} = operate(pupil.token, "regard", revoked)
+
+    invitation = offer(teacher.token, pupil.name)
+    issued = standing(teacher)
+    assert {:error, :unauthorized_pathway} = operate(other.token, "regard", invitation)
+
+    assert {:error, :unauthorized_pathway} =
+             Grounding.situation_pathway(pupil.token, "work", guard(pupil.token), "regard", %{
+               "invitation" => invitation
+             })
+
+    for _ <- 1..2 do
+      assert {:ok, %{hailing: hailing}} = operate(pupil.token, "regard", invitation)
+      assert hailing.state == "Available private Hailing"
+      assert hailing.term == prepared.term
+      assert hailing.originating == prepared.originating
+      assert hailing.receiving == prepared.receiving
+      refute Map.has_key?(hailing, :derivative)
+    end
+
+    assert standing(teacher) == issued
+    assert standing(pupil) == receiver
+
+    assert {:ok, %{receipts: []}} =
+             Grounding.situation_pathway(pupil.token, "personal", guard(pupil.token), "read", %{})
+
+    assert {:ok, %{received: receipt}} = operate(pupil.token, "receive", invitation)
+    assert receipt == prepared.derivative
+    assert {:error, :unauthorized_pathway} = operate(pupil.token, "regard", invitation)
+    assert {:error, :unauthorized_pathway} = operate(pupil.token, "receive", invitation)
+
+    stale = offer(teacher.token, pupil.name)
+    save_source(teacher.token, "A different signed TERM")
+    assert {:error, :unauthorized_pathway} = operate(pupil.token, "regard", stale)
+  end
+
+  defp standing(profile) do
+    Repo.get!(Grounding.Standing, profile.owner)
+  end
+
   defp profile(role) do
     owner = Ecto.UUID.generate()
     name = role <> "-" <> String.slice(owner, 0, 8)
@@ -94,7 +178,7 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
                preserve_standing: true
              )
 
-    %{name: name, token: token}
+    %{name: name, token: token, owner: owner}
   end
 
   defp save_source(token, text) do

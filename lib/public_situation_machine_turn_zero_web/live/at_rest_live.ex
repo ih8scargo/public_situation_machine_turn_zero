@@ -1247,7 +1247,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
              holding,
              Enum.take(context.receiver_revision, 3),
              action,
-             Map.take(params, ~w(pupil invitation))
+             Map.take(params, ~w(pupil invitation purpose))
            ) do
       {:reply, reading, socket}
     else

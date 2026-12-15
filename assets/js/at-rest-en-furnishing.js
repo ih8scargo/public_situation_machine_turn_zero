@@ -19,6 +19,13 @@ export class AtRestEnFurnishing {
     appliance.listen(harbor, "toggle", () => {
       if (!harbor.open) this.clearHarbor()
     })
+    const conditioning = this.element("conditioning")
+    appliance.listen(conditioning, "toggle", () => {
+      if (!conditioning.open) this.clearConditioning(true)
+    })
+    for (const name of ["pupil", "invitation"]) {
+      appliance.listen(this.element(`conditioning-${name}`), "input", () => this.clearConditioning())
+    }
   }
 
   element(key) {
@@ -40,6 +47,21 @@ export class AtRestEnFurnishing {
       case "ask": return this.ask()
       case "harbor-list": return this.harbor(false)
       case "harbor-read": return this.harbor(true)
+      case "harbor-hailing": {
+        const conditioning = this.element("conditioning")
+        this.conditioningEntry = this.panel.querySelector('[data-docent="furnishing-harbor-hailing"]')
+        conditioning.open = true
+        return conditioning.querySelector("summary").focus()
+      }
+      case "conditioning-preview": return this.conditioning("preview")
+      case "conditioning-regard": return this.conditioning("regard")
+      case "conditioning-return": {
+        const conditioning = this.element("conditioning")
+        const entering = this.conditioningEntry || conditioning.querySelector("summary")
+        this.clearConditioning(true)
+        conditioning.open = false
+        return entering.focus({preventScroll: true})
+      }
       case "harbor-return":
         this.clearHarbor()
         this.element("harbor").open = false
@@ -339,6 +361,55 @@ export class AtRestEnFurnishing {
     this.appliance.sendPreference("at-rest-undertaking", {source: this.source, action: "cancel"}, () => {})
   }
 
+  conditioning(action) {
+    if (!this.source || !this.element("conditioning").open) return
+    this.clearConditioning()
+    const request = {}
+    this.conditioningRequest = request
+    const part = key => this.element(`conditioning-${key}`)
+    const status = part("status")
+    status.textContent = "Checking the authenticated ROOMING and File."
+    const packet = {source: this.source, action}
+    if (action === "preview") {
+      packet.purpose = "situation-pathway"
+      packet.pupil = part("pupil").value
+    } else {
+      packet.invitation = part("invitation").value
+    }
+    this.appliance.sendPreference("at-rest-situation-pathway", packet, reply => {
+      if (request !== this.conditioningRequest) return
+      this.conditioningRequest = null
+      const reading = reply.conditioning || reply.hailing
+      if (!reading) {
+        status.textContent = reply.refusal || "This source is unavailable."
+        return
+      }
+      part("reading").hidden = false
+      part("purpose").textContent = reading.purpose
+      part("source").textContent = `${reading.source.label} · revision ${reading.source.revision} · TERM ${reading.term}`
+      part("audience").textContent = `${reading.audience || "Your authenticated receiving ROOMING"} · ${reading.scope} · TURN ${reading.receiving.turn}`
+      part("authority").textContent = `${reading.permission} ${reading.withdrawal}`
+      part("excluded").textContent = reading.excluded.join(", ")
+      part("derivative").hidden = !reading.derivative
+      part("string").textContent = reading.derivative?.text || ""
+      part("result").textContent = JSON.stringify(reading, null, 2)
+      status.textContent = [reading.state, reading.response, reading.disclosure].filter(Boolean).join(". ")
+    })
+  }
+
+  clearConditioning(clearInputs = false) {
+    this.conditioningRequest = null
+    this.element("conditioning-reading").hidden = true
+    for (const key of ["status", "purpose", "source", "audience", "authority", "excluded", "string", "result"]) {
+      this.element(`conditioning-${key}`).textContent = ""
+    }
+    if (clearInputs) {
+      this.conditioningEntry = null
+      this.element("conditioning-pupil").value = ""
+      this.element("conditioning-invitation").value = ""
+    }
+  }
+
   pathway(action) {
     const {source, reading} = this
     if (!reading || this.element("controls").hidden) return
@@ -429,6 +500,8 @@ export class AtRestEnFurnishing {
   clear() {
     this.clearHarbor()
     this.element("harbor").open = false
+    this.clearConditioning(true)
+    this.element("conditioning").open = false
     this.cancelUndertaking()
     this.request = this.reading = this.entering = this.placementReading = null
     this.stopCelestial()
