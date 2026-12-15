@@ -104,7 +104,9 @@ try {
       const entering = await data()
       await openUnderstage()
       for (const id of course) {
-        const title = await $("docenting").locator(`option[value="${id}"]`).textContent()
+        const title = situated
+          ? await $("docenting").getByLabel("Storybooking locality").locator(`option[value="${id}"]`).textContent()
+          : null
         if (situated) assert.equal(await docent("next").textContent(), `Accompany the COB to ${title}`)
         await docentInput("next")
         await elected(id)
