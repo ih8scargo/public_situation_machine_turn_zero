@@ -1,3 +1,4 @@
+import {Group} from "three"
 import {discard, stroke} from "./at-rest-architecture"
 
 const [MIN_INDEX, LAST_INDEX] = [0, 144]
@@ -227,15 +228,21 @@ export class AtRestTamping {
 
   paint(reading) {
     this.clearMark()
-    this.marking = stroke(reading.native_boundary,0x83dfd3,{closed:true})
+    const prepared = reading.position === "tamp"
+    this.marking = new Group()
+    this.marking.add(stroke(reading.native_reference_boundary, 0x83dfd3, {closed: true}))
+    if (prepared) {
+      const boundary = reading.native_boundary
+      this.marking.add(stroke([...boundary, boundary[0]], 0xffce8b, {dashed: true}))
+    }
     this.app.scene.add(this.marking)
     this.app.invalidate()
     this.panel.dataset.position = reading.position
     this.panel.dataset.chart = reading.chart
     this.measures.textContent = JSON.stringify(reading,null,2)
-    const position = reading.position === "square" ? "Held Square" : "Registered TAMP OUT"
+    const position = prepared ? "Held Square (solid) · prepared TAMP OUT (dashed)" : "Held Square (solid)"
     this.output.textContent = "View " + reading.chart + " · " + position +
-      " · Independent finite Ray meeting remains held."
+      " · Independent finite Ray meeting remains held. Cutting requires signed material and complementary volume operands."
     this.panel.querySelector('[data-tamping="elect"]').disabled = true
     for (const button of this.panel.querySelectorAll("[data-tamping-move]")) button.disabled = false
   }

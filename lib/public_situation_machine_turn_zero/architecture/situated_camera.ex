@@ -121,7 +121,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
   def tamping_comparison(reference, position, chart) do
     frame = reference.frames[position]
     project = &CardRelationings.point(&1, chart)
-    native = reference.frames["square"].where
+    square = reference.frames["square"]
     face = Enum.take(frame.boundary, 4)
 
     [[p, q], [r, s]] =
@@ -140,10 +140,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
       native_center: frame.where,
       boundary: Enum.map(face, project),
       native_boundary: face,
+      native_reference_boundary: Enum.take(square.boundary, 4),
       held_here: project.(reference.here),
       interval: %{from: q, toward: s, a: [p, r], extent: norm(reference.axis)},
       axis: sub(project.(r), project.(p)),
-      displacement: sub(project.(frame.where), project.(native)),
+      displacement: sub(project.(frame.where), project.(square.where)),
       inverse_residual:
         norm(sub(frame.where, CardRelationings.native_point(project.(frame.where), chart))),
       regarding: tamp_ray(reference.optics.eye, face),

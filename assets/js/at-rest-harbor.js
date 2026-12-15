@@ -40,6 +40,8 @@ export class HarborRegarding {
       const station = bellows[this.station]
       group.add(stroke(station.sight, ink.sight), stroke(station.section, ink.reference),
         stroke(station.opening, station.nativeOcclusion ? ink.blocked : ink.light))
+      if (this.station === "blocked")
+        group.add(stroke(bellows.clear.opening, ink.reference, comparison))
       for (const name of this.receiver === "both" ? ["eight","six"] : ["six"])
         group.add(stroke(bellows.sections[name], name === "eight" ? ink.reference : ink.sight, outline))
       if (this.receiver === "six-four") group.add(stroke(harbor.four.face, ink.light, comparison))
@@ -81,8 +83,10 @@ export class HarborRegarding {
       return {mode, source, section: this.section, hold: this.hold, station: sample.index,
         from: sample.sight[0], through: sample.reference, receiver: this.receiver,
         angle: sample.angle, clear: !blocked, blocked, outer_rim: bellows.outer_rim, four_join: bellows.four_join,
+        opening_comparison: {source: bellows.source, clear: bellows.clear.opening, elected: sample.opening},
         status: `Bellows ${sample.angle}° · holding ${this.hold.toUpperCase()} · ` +
-          (blocked ? "Monitor refusal. " : "Clear sampled Sight. ") +
+          (blocked ? "Monitor refusal. Elected 12° opening (solid) and 0° reference (dashed). " :
+            "Clear 0° opening (solid). ") +
           (this.receiver === "six-four" ? "SIX and the source FOUR comparison retain separate frames. " : "EIGHT/SIX are prepared sections. ") +
           "Outer-rim WEDGING and SIX/FOUR fit remain open."}
     }

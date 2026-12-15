@@ -194,11 +194,32 @@ try {
     await press(tamp("elect"))
     await tamping.and(page.locator('[data-position="square"]')).waitFor()
     const square = await tampReading()
+    const visibleTamping = () => $("hook").evaluate(el => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      return app.tamping.marking?.children.map(part => ({
+        points: Array.from(part.geometry.attributes.position.array),
+        dashed: part.material.isLineDashedMaterial === true
+      })) ?? []
+    })
+    const matchesContour = (actual, expected) =>
+      actual.length === expected.length &&
+      actual.every((value, i) => Math.abs(value - expected[i]) < 1e-5)
+    const heldMarks = await visibleTamping()
+    assert.equal(heldMarks.length, 1)
+    assert.equal(heldMarks[0].dashed, false)
+    assert.ok(matchesContour(heldMarks[0].points, square.native_boundary.flat()))
     assert.ok(square.authored.source)
     assert.equal(square.authored.file.id,"garden-notes")
     await press(tamp("away"))
     await tamping.and(page.locator('[data-position="tamp"]')).waitFor()
     const awayA = await tampReading()
+    assert.deepEqual(awayA.native_reference_boundary, square.native_boundary)
+    const compared = await visibleTamping()
+    assert.equal(compared.length, 2)
+    assert.deepEqual(compared[0], heldMarks[0])
+    assert.ok(compared[1].dashed)
+    assert.ok(matchesContour(compared[1].points, [...awayA.native_boundary, awayA.native_boundary[0]].flat()))
+    await status("prepared TAMP OUT (dashed)", "tamping-status")
     assert.notDeepEqual(awayA.center,square.center)
     assert.deepEqual(awayA.held_here,square.held_here)
     assert.deepEqual(awayA.regarding.origin_a,square.regarding.origin_a)
@@ -213,6 +234,7 @@ try {
     await press(tamp("chart"))
     await tamping.and(page.locator('[data-chart="B"]')).waitFor()
     const awayB = await tampReading()
+    assert.deepEqual(await visibleTamping(), compared)
     assert.deepEqual(awayB.native_center,awayA.native_center)
     assert.ok(awayB.inverse_residual < 1e-10)
     await press(tamp("toward"))
@@ -220,6 +242,7 @@ try {
     assert.deepEqual((await tampReading()).native_center,square.native_center)
     await tamp("return").press("Enter")
     await status("entering reliable-center Regard","tamping-status")
+    assert.deepEqual(await visibleTamping(), [])
     assert.equal(await hook("pose"),beforeTamp)
     assert.deepEqual((await hook("receiver")).native_iii,first.native_iii)
 
@@ -247,13 +270,37 @@ try {
     const retained = await material()
     assert.equal(retained.draft,authored.draft)
     assert.deepEqual(retained.draft_source,authored.draft_source)
+    await arch("return").press("Enter")
+    const beforeBellows = await hook("pose")
+    await arch("open", "harbor").press("Enter")
+    await arch("harbor-panel", "bellows").press("Enter")
+    const bellowsReading = angle => page.waitForFunction(expected => {
+      const packet = JSON.parse(document.querySelector("#at-rest-aperture").dataset.architectureReading ?? "null")
+      return packet?.section === "bellows" && packet.angle === expected ? packet : false
+    }, angle).then(handle => handle.jsonValue())
+    const clear = await bellowsReading(0)
+    assert.equal(clear.clear, true)
+    assert.deepEqual(clear.opening_comparison.elected, clear.opening_comparison.clear)
+    await press(arch("bellows-station", "blocked"))
+    const blocked = await bellowsReading(12)
+    assert.equal(blocked.clear, false)
+    assert.match(blocked.status, /Monitor refusal.*reference \(dashed\)/)
+    assert.deepEqual(blocked.opening_comparison.clear, clear.opening_comparison.elected)
+    assert.notDeepEqual(blocked.opening_comparison.elected, clear.opening_comparison.elected)
+    await press(arch("bellows-hold", "through"))
+    assert.equal(await arch("bellows-station", "clear").isDisabled(), true)
+    await arch("return").press("Enter")
+    assert.equal(await hook("pose"), beforeBellows)
+    assert.deepEqual((await hook("receiver")).standing, first.standing)
     assert.deepEqual(documents,[entrance])
     assert.deepEqual(errors,[])
     cases.push({viewport:[width,height],touch, paperToThree:true, threeToPaper:true,
       zeroDepth:lift.towardLocal, paperReturn:true, seed, phaseZero, hearing:heard,
       source:authored.draft_source.id, turn:first.standing.turn, onwardRefused:true,
       tamping:{square:square.center,toward:awayB.interval.from,away:awayA.center,awayB:awayB.center,scope:square.locative,
-        exactReturn:true,boundedRefusal:true,authoredSource:square.authored.source,stale:staleTamp.refusal}})
+        signedReferenceAndPreparedOutline:true,exactReturn:true,boundedRefusal:true,authoredSource:square.authored.source,stale:staleTamp.refusal},
+      bellows:{clearOpening:clear.opening_comparison.elected,electedOpening:blocked.opening_comparison.elected,
+        source:blocked.opening_comparison.source,monitorRefusal:true,holdThroughBlockedStationChange:true,exactReturn:true}})
     console.log(width+"×"+height+" · signed Paper/Three, native Tone and seeded COB")
     await page.close()
   }
