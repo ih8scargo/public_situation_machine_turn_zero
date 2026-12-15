@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Nineteenth · [CR-017 opening Return and ten Motor Card plates](bill-nineteenth-cr017/README.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr017-cards/return.json)
+
 Bill Nineteenth · [CR-014 opening Return and first Groundward-to-Table fitment Inspectioning](bill-nineteenth-cr014/README.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-nineteenth-cr014-opening/return.json)
 
 Bill Eighteenth · [Bill the Eighteenth to Bill the Nineteenth · CR-014 Standing handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/524159deb9eb634d0485ee3ec52aa51783b0dfdf/docs/engineering/hardening-appliance-hallway/handoffs/bill-eighteenth-to-nineteenth.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-to-nineteenth/return.json)

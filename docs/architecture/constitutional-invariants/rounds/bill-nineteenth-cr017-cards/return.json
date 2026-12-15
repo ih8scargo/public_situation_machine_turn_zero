@@ -1,0 +1,291 @@
+{
+  "entry": {
+    "commit": "2244e08a09376b565e7755cb1aa90aea7919158f",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-nineteenth-cr017-cards/entry.json"
+  },
+  "candidate": "0f0c0c5cc1f16c09903184aae56e9aa386d3c169",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-nineteenth-cr017-cards/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr017/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr017/compose_cards.py",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr017/plates.html"
+  ],
+  "executable": {
+    "commit": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+    "profile": "Clean detached CR-016 held executable; source registration, native offline Card reads and comparison only"
+  },
+  "register": {
+    "commit": "0f0c0c5cc1f16c09903184aae56e9aa386d3c169",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Both chart origins and ordered axes retain exact paths and inverse."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Reliable SIX and the differentiated CUBICAL and Groundward framing remain readable."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "World ZERO, sacral purchase, Seat and Eye retain separate addresses."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Prepared seated longitudinal attachment and finite receiver need an operative witness."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Structural FIVE and the Cross-centered Pointingable comparison retain separate offices."
+    },
+    "CI-040": {
+      "standing": "held",
+      "account": "The native finite transverse SEAM supports Regarding. Mounted longitudinal attachment is open."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The Groundward Line retains its reference, election and TURN."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The finite Pocketing Road receiver stands in both recorded charts."
+    },
+    "CI-051": {
+      "standing": "held",
+      "account": "Directed THROUGH and OVER ACROSS are retained. Actual supported exchange requires a signed receiver and receipt."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Ten native Rail identities and historical navigation remain distinct from ordinary stops."
+    },
+    "CI-065": {
+      "standing": "held",
+      "account": "Table survey and its exact adverse finite comparison remain in force."
+    },
+    "CI-075": {
+      "standing": "held",
+      "account": "Material path and reciprocal Regarding keep different directed offices and receipt scope."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "The filed Bearing does not establish Needle purchase, incidence or receiving surfacing."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Developed sample, chord, probe interval and unappointed stock are separately recorded."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Groundward Folder File remains the exact addressed source."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Garden Notes /02 [0,0] retains its signed predecessor and positive control."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Authored revision and occurrences survive the paired readback."
+    },
+    "CI-106": {
+      "standing": "held",
+      "account": "No payout is assigned. Chaining and Stringing require separate measured receipts."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "CUBICAL source volume and distinct archived and ordinary Crossing offices retain their sources."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "One Aperture governs and the inherited finite adverse optical controls remain visible."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "SIX remains reliable AT REST and sourced through seated NINTH Regarding."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "All twenty native local Returns restored the entering state and emitted no consequential event."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Pinned GitHub authority, live ref and prior evidence were independently retrieved. No hosted Verification for this local report was executed."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cross-read Earline CR-015 and replayed her twenty-face study on the held source within its stated scope.",
+      "evidence": {
+        "commit": "0f0c0c5cc1f16c09903184aae56e9aa386d3c169",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr017/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Compiled the exact held source and exercised all twenty native local reference and Return pairs offline. Recomputed the signed path inverse and confirmed repeatable plates.",
+      "evidence": {
+        "commit": "0f0c0c5cc1f16c09903184aae56e9aa386d3c169",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr017/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "No connected Appliance was started. The signed CR-015 connected tests keep their independent scope."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Verified held tree, adopted Register, authority digest and the documentation-only path boundary.",
+      "evidence": {
+        "commit": "0f0c0c5cc1f16c09903184aae56e9aa386d3c169",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr017/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing acceptance is suspended. Formative Storybooking and independent Inspectioning continue.",
+    "One Appliance, COB, Bug-Eyed Aperture, renderer and authorized material writer with the existing material TURN. Operative custody stays with Gobbs and the shared File stays with Correspondencing MOBS.",
+    "Occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance and owner preview, production cutover and material consequences beyond existing isolated authorization retain separate holds."
+  ]
+}
