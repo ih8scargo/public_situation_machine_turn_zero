@@ -1,0 +1,56 @@
+{
+  "entry": {
+    "commit": "36d3dd722b253a68f134520cfc28ed478bcf3e0b",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr038-operative-stringing.json"
+  },
+  "candidate": "f10698624a39eaf98a6661afefaff179538e7c41",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "One native Aperture with named locality and available action."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Signed selection and exact source and held readiness."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Signed refusal and exact pose, focus and standing Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "f10698624a39eaf98a6661afefaff179538e7c41",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "e6b54f2be3879ac59010ee75ad1ab8d5f75dbfde",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr038-operative-stringing/verification.json"
+      },
+      "account": "Passed all twenty signed Card facings and nine native Storybooking localities across three ordinary layouts with one COB, one Aperture and exact TURN-zero Return. The native Cross through Gallery and FIFTH circuit passed the interior Return and refusal. Two authorized isolated A-origin receipts, reordered refusal, peer delivery and reconstruction passed."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
