@@ -95,3 +95,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-022 · The Measuring Diorama](gobbs-cr022-measuring-diorama/README.md) furnishes all twenty signed Motor Card facings, separate live measures, source-bound Tail Inspectioning and prepared Bellows and Tamping measurements with exact Return.
 
 - [Gobbs CR-026 · Exercising through along the Glorious Thirty-Fourth](gobbs-cr026-exercising/README.md) furnishes chart-scoped Card comparison economy, Bill's prepared signed receiving operands, and the native Bow, Gauge and Footing exercises. [Held Hallway Return](returns/gobbs-cr026-exercising.json) · [Measured readbacks and ordinary witnesses](gobbs-cr026-exercising/verification.json)
+
+- [Gobbs CR-030 · Furnishing the INTERPOLATIONING ROOMING](gobbs-cr030-interpolationing-rooming/README.md) receives Bill’s registered ZERO, HALF, Road and closure distinctions through the signed ROOMING. [Evidence](gobbs-cr030-interpolationing-rooming/verification.json) · [Held Hallway Return](returns/gobbs-cr030-interpolationing-rooming.json)

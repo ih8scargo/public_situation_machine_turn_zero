@@ -1,0 +1,4537 @@
+{
+  "build": "6431d8707ee2e2164e18d4af895f436d90b11ea3",
+  "route": "/machine/at-rest",
+  "scope": "Isolated ordinary Appliance; native prepared ROOMING; no material acquisition on the ordinary trial.",
+  "upstream": {
+    "CR002": "3242fdbd6ee6deac883ed4619d14477d3dc4f45f",
+    "CR026": "999abdc156146c8806389234e0cbb805ed81bef3",
+    "CR028Interim": "f460b7432c0d0193069e7526b8750d4d2936ef87",
+    "BillCR024": "2a89f687608d443d34cdf05a50060c137608f9b6",
+    "BillCR025": "a871396175198f19116c3cd88e04f204aeb3c5d4",
+    "EarlineCR029": "1111570ca091754379892aa812d7bdc12370ef48",
+    "CR030": "3ee9597fcd8cbf27ccf625cdef1fe311837218d3",
+    "CR031": "452f00d5f3bab30e252f81cc5570de7b0a88a1b2",
+    "held": "cd260779fb16940173cfbdb7a62874ecf84a407d"
+  },
+  "local": {
+    "assetBuild": "passed",
+    "unit": "18 tests, 0 failures",
+    "fullPrecommit": "See the published scope of the ordinary and targeted verification.",
+    "inherited": {
+      "exactVerification": "a38680cbbef8e2869dea1f7560d97078eef6369b",
+      "fullPrecommit": "584 tests, 1 failure, 1 skipped",
+      "failure": "Cubical Doorway timed out at 60 seconds",
+      "isolatedRetry": "1 test, 0 failures in 39.6 seconds"
+    }
+  },
+  "ordinary": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "exercisedCardCount": 20,
+      "interpolation": {
+        "current": {
+          "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+          "acquired": null,
+          "address": [
+            0,
+            0
+          ],
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "originating": "civic-registration.json#/registration/inscription/letters",
+            "chord": 2.597687108819509,
+            "predecessor": null,
+            "reciprocal_residual": 4.440892098500626e-16
+          },
+          "tail": {
+            "source": "HeadTailRegistration.read/3 · terminal signed Road segment",
+            "purchase": {
+              "A": 129.43144043187002,
+              "B": 129.43144043186996
+            },
+            "preceding": null,
+            "bend": 15.969717576977446
+          },
+          "projection": {
+            "source": "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
+            "parameter": 1,
+            "incidence": "finite comparative contact",
+            "condition": {
+              "available": 0.2735118856906871,
+              "four": {
+                "developed": 3.592112571238583,
+                "return": 3.318600685547896
+              },
+              "humanFraction": null,
+              "particular": null,
+              "reciprocalResidual": 0,
+              "remaining": 0.2735118856906871,
+              "three": {
+                "projected": 3.318600685547896,
+                "reliable": 3.318600685547896
+              }
+            },
+            "presented": 3.592112571238583
+          },
+          "turn": 0,
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "opening_degrees": 90,
+          "bearing": 50.98675990920441,
+          "road": {
+            "chord": 3.318600685547896,
+            "developed": 3.592112571238583,
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+            "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+          },
+          "charts": {
+            "A": {
+              "zero": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "head": [
+                [
+                  4.27512825676143,
+                  0.49555216603213137,
+                  -2.9470434749072902
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "tail": [
+                [
+                  5.039645899706738,
+                  2.127460040406896,
+                  -1.1970654125734312
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "half": [
+                [
+                  3,
+                  2.4,
+                  -2.5
+                ],
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -3.5
+                ]
+              ],
+              "opening": {
+                "origin": [
+                  3,
+                  2.4,
+                  -3
+                ],
+                "from": [
+                  0,
+                  0,
+                  -1
+                ],
+                "toward": [
+                  0,
+                  1,
+                  -6.123233995736766e-17
+                ],
+                "axis": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "incidence": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "road": [
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ]
+              ]
+            },
+            "B": {
+              "zero": [
+                6,
+                4.02,
+                -0.7
+              ],
+              "head": [
+                [
+                  7.27512825676143,
+                  2.0729565250927093,
+                  -0.09555216603213146
+                ],
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              ],
+              "tail": [
+                [
+                  8.039645899706738,
+                  3.8229345874265683,
+                  -1.7274600404068963
+                ],
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              ],
+              "half": [
+                [
+                  6,
+                  2.5199999999999996,
+                  -2
+                ],
+                [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                [
+                  6,
+                  1.5199999999999996,
+                  -2
+                ]
+              ],
+              "opening": {
+                "origin": [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                "from": [
+                  0,
+                  -1,
+                  0
+                ],
+                "toward": [
+                  0,
+                  0,
+                  -1
+                ],
+                "axis": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "incidence": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "road": [
+                [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ]
+              ]
+            }
+          },
+          "bearing_source": "directed optical election",
+          "fitted_room": null,
+          "formation": null,
+          "half_source": "Atlas II L13 detached comparison · signed originating frame",
+          "opening_source": "Computatorium.ordinary_road_measures/1 · registered originating frame",
+          "reservation_fraction": 0.125,
+          "zero_source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+        },
+        "prepared": [
+          {
+            "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "acquired": null,
+            "address": [
+              0,
+              0
+            ],
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "originating": "civic-registration.json#/registration/inscription/letters",
+              "chord": 2.597687108819509,
+              "predecessor": null,
+              "reciprocal_residual": 4.440892098500626e-16
+            },
+            "tail": {
+              "source": "HeadTailRegistration.read/3 · terminal signed Road segment",
+              "purchase": {
+                "A": 129.43144043187002,
+                "B": 129.43144043186996
+              },
+              "preceding": null,
+              "bend": 15.969717576977446
+            },
+            "projection": {
+              "source": "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
+              "parameter": 1,
+              "incidence": "finite comparative contact",
+              "condition": {
+                "available": 0.2735118856906871,
+                "four": {
+                  "developed": 3.592112571238583,
+                  "return": 3.318600685547896
+                },
+                "humanFraction": 0,
+                "particular": 0,
+                "reciprocalResidual": 0,
+                "remaining": 0.2735118856906871,
+                "three": {
+                  "projected": 3.318600685547896,
+                  "reliable": 3.318600685547896
+                }
+              },
+              "presented": 3.318600685547896
+            },
+            "turn": 0,
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "opening_degrees": 90,
+            "bearing": 50.98675990920441,
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "5191bcbd0ca72fb23e4782e340bbaab6a8ca0aa83c5cb3d864b939dffcb9d67e",
+              "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+            },
+            "charts": {
+              "A": {
+                "zero": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "head": [
+                  [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ]
+                ],
+                "tail": [
+                  [
+                    5.039645899706738,
+                    2.127460040406896,
+                    -1.1970654125734312
+                  ],
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ]
+                ],
+                "half": [
+                  [
+                    3,
+                    2.4,
+                    -2.5
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3.5
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "from": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "toward": [
+                    0,
+                    1,
+                    -6.123233995736766e-17
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "road": [
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ]
+                ]
+              },
+              "B": {
+                "zero": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "head": [
+                  [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ]
+                ],
+                "tail": [
+                  [
+                    8.039645899706738,
+                    3.8229345874265683,
+                    -1.7274600404068963
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ]
+                ],
+                "half": [
+                  [
+                    6,
+                    2.5199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    1.5199999999999996,
+                    -2
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "from": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "toward": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "road": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ]
+                ]
+              }
+            },
+            "bearing_source": "directed optical election",
+            "fitted_room": null,
+            "formation": 0,
+            "half_source": "Atlas II L13 detached comparison · signed originating frame",
+            "opening_source": "Computatorium.ordinary_road_measures/1 · registered originating frame",
+            "reservation_fraction": 0.125,
+            "zero_source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+          },
+          {
+            "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "acquired": null,
+            "address": [
+              0,
+              0
+            ],
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "originating": "civic-registration.json#/registration/inscription/letters",
+              "chord": 2.597687108819509,
+              "predecessor": null,
+              "reciprocal_residual": 4.440892098500626e-16
+            },
+            "tail": {
+              "source": "HeadTailRegistration.read/3 · terminal signed Road segment",
+              "purchase": {
+                "A": 129.43144043187002,
+                "B": 129.43144043186996
+              },
+              "preceding": null,
+              "bend": 15.969717576977446
+            },
+            "projection": {
+              "source": "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
+              "parameter": 1,
+              "incidence": "finite comparative contact",
+              "condition": {
+                "available": 0.2735118856906871,
+                "four": {
+                  "developed": 3.592112571238583,
+                  "return": 3.4553566283932393
+                },
+                "humanFraction": 0.5,
+                "particular": 0.13675594284534354,
+                "reciprocalResidual": 0,
+                "remaining": 0.13675594284534354,
+                "three": {
+                  "projected": 3.4553566283932393,
+                  "reliable": 3.318600685547896
+                }
+              },
+              "presented": 3.455356628393333
+            },
+            "turn": 0,
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "opening_degrees": 90,
+            "bearing": 50.98675990920441,
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "6a3406855f391f221afcd556f61a990021fb3256ed32907b4f46fb4e94b8f2b1",
+              "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+            },
+            "charts": {
+              "A": {
+                "zero": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "head": [
+                  [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ]
+                ],
+                "tail": [
+                  [
+                    5.039645899706738,
+                    2.127460040406896,
+                    -1.1970654125734312
+                  ],
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ]
+                ],
+                "half": [
+                  [
+                    3,
+                    2.4,
+                    -2.5
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3.5
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "from": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "toward": [
+                    0,
+                    1,
+                    -6.123233995736766e-17
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "road": [
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ]
+                ]
+              },
+              "B": {
+                "zero": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "head": [
+                  [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ]
+                ],
+                "tail": [
+                  [
+                    8.039645899706738,
+                    3.8229345874265683,
+                    -1.7274600404068963
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ]
+                ],
+                "half": [
+                  [
+                    6,
+                    2.5199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    1.5199999999999996,
+                    -2
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "from": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "toward": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "road": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ]
+                ]
+              }
+            },
+            "bearing_source": "directed optical election",
+            "fitted_room": null,
+            "formation": 2,
+            "half_source": "Atlas II L13 detached comparison · signed originating frame",
+            "opening_source": "Computatorium.ordinary_road_measures/1 · registered originating frame",
+            "reservation_fraction": 0.125,
+            "zero_source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+          },
+          {
+            "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "acquired": null,
+            "address": [
+              0,
+              0
+            ],
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "originating": "civic-registration.json#/registration/inscription/letters",
+              "chord": 2.597687108819509,
+              "predecessor": null,
+              "reciprocal_residual": 4.440892098500626e-16
+            },
+            "tail": {
+              "source": "HeadTailRegistration.read/3 · terminal signed Road segment",
+              "purchase": {
+                "A": 129.43144043187002,
+                "B": 129.43144043186996
+              },
+              "preceding": null,
+              "bend": 15.969717576977446
+            },
+            "projection": {
+              "source": "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
+              "parameter": 1,
+              "incidence": "finite comparative contact",
+              "condition": {
+                "available": 0.2735118856906871,
+                "four": {
+                  "developed": 3.592112571238583,
+                  "return": 3.592112571238583
+                },
+                "humanFraction": 1,
+                "particular": 0.2735118856906871,
+                "reciprocalResidual": 0,
+                "remaining": 0,
+                "three": {
+                  "projected": 3.592112571238583,
+                  "reliable": 3.318600685547896
+                }
+              },
+              "presented": 3.592112571238583
+            },
+            "turn": 0,
+            "pocket": "rooming:pretend/01/pocketing/02",
+            "opening_degrees": 90,
+            "bearing": 50.98675990920441,
+            "road": {
+              "chord": 3.318600685547896,
+              "developed": 3.592112571238583,
+              "interval": [
+                0,
+                0.44901407140482286
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/02",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "b14ab25073d1be56baca77deaf910d49fdf68415a43d8477bb36188f901fb6c8",
+              "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+            },
+            "charts": {
+              "A": {
+                "zero": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "head": [
+                  [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ]
+                ],
+                "tail": [
+                  [
+                    5.039645899706738,
+                    2.127460040406896,
+                    -1.1970654125734312
+                  ],
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ]
+                ],
+                "half": [
+                  [
+                    3,
+                    2.4,
+                    -2.5
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3.5
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "from": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "toward": [
+                    0,
+                    1,
+                    -6.123233995736766e-17
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                "road": [
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    5.498361316135508,
+                    1.63,
+                    -0.9558861958891294
+                  ]
+                ]
+              },
+              "B": {
+                "zero": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "head": [
+                  [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ]
+                ],
+                "tail": [
+                  [
+                    8.039645899706738,
+                    3.8229345874265683,
+                    -1.7274600404068963
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ]
+                ],
+                "half": [
+                  [
+                    6,
+                    2.5199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    1.5199999999999996,
+                    -2
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "from": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "toward": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  8.498361316135508,
+                  4.06411380411087,
+                  -1.23
+                ],
+                "road": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    8.498361316135508,
+                    4.06411380411087,
+                    -1.23
+                  ]
+                ]
+              }
+            },
+            "bearing_source": "directed optical election",
+            "fitted_room": null,
+            "formation": 4,
+            "half_source": "Atlas II L13 detached comparison · signed originating frame",
+            "opening_source": "Computatorium.ordinary_road_measures/1 · registered originating frame",
+            "reservation_fraction": 0.125,
+            "zero_source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+          }
+        ],
+        "exactReturn": true,
+        "staleSourceRefused": true,
+        "oneCanvas": true,
+        "oneCob": true
+      },
+      "loom": {
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "file": "garden-notes",
+        "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "acceptedOccurrences": 23,
+        "readA": true,
+        "readB": true,
+        "refusedWrongSource": true,
+        "pointer": {
+          "status": "/02 count-dependent Pointer chart awaits its signed source.",
+          "chart_source": null,
+          "exact_file_wall_crossing": null,
+          "fitted_segment_pinning": null,
+          "interim_tail": null,
+          "measuring": null,
+          "reserved_extent": null
+        },
+        "incidence": {
+          "source": "HeadTailRegistration.read/3 · signed Road tail and elected receiving face",
+          "direction": [
+            0.45871541642877034,
+            0.24117921668430187,
+            0.4974600404068963
+          ],
+          "incidence": {
+            "signed": 0.40029172580530936,
+            "parameter": 1,
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "within_segment": true
+        },
+        "preparedStep": {
+          "A": {
+            "chart": "A",
+            "chord": 0.7071067811865476,
+            "points": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3.5
+              ],
+              [
+                3.5,
+                1,
+                -3.5
+              ]
+            ],
+            "developed": 1,
+            "order": [
+              {
+                "id": "half-here",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE"
+              },
+              {
+                "id": "half-across",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+              }
+            ]
+          },
+          "B": {
+            "chart": "B",
+            "chord": 0.7071067811865476,
+            "points": [
+              [
+                6,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6,
+                1.5199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.5,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "developed": 1,
+            "order": [
+              {
+                "id": "half-here",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE"
+              },
+              {
+                "id": "half-across",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+              }
+            ]
+          }
+        },
+        "exactReturn": true
+      },
+      "frozen": {
+        "stands": [
+          9,
+          3,
+          1,
+          0
+        ],
+        "viewA": true,
+        "exactPrepared": true,
+        "signedStringOffices": true,
+        "refusedFrozenAdvance": true,
+        "coalescedUnderstageReturn": true,
+        "refusedForeignScope": true,
+        "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "pointer"
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "exercisedCardCount": 20,
+      "interpolation": {
+        "current": {
+          "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+          "acquired": null,
+          "address": [
+            0,
+            0
+          ],
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "originating": "civic-registration.json#/registration/inscription/letters",
+            "chord": 1.450669386429847,
+            "predecessor": null,
+            "reciprocal_residual": 4.440892098500626e-16
+          },
+          "tail": {
+            "source": "HeadTailRegistration.read/3 · terminal signed Road segment",
+            "purchase": {
+              "A": 115.88716900574697,
+              "B": 115.88716900574696
+            },
+            "preceding": null,
+            "bend": 15.969717576977434
+          },
+          "projection": {
+            "source": "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
+            "parameter": 1,
+            "incidence": "finite comparative contact",
+            "condition": {
+              "available": 0.13896390092121758,
+              "four": {
+                "developed": 1.825054052722123,
+                "return": 1.6860901518009055
+              },
+              "humanFraction": null,
+              "particular": null,
+              "reciprocalResidual": 0,
+              "remaining": 0.13896390092121758,
+              "three": {
+                "projected": 1.6860901518009055,
+                "reliable": 1.6860901518009055
+              }
+            },
+            "presented": 1.825054052722123
+          },
+          "turn": 0,
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "opening_degrees": 90,
+          "bearing": 51.30018176211208,
+          "road": {
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "interval": [
+              0,
+              0.22813175659026538
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/01",
+              [
+                0,
+                0
+              ]
+            ],
+            "registration": "018f644f8bfc3b0a294f0db4840eba592ed1728fb477bbaeb8cf897a41e52e8c",
+            "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+          },
+          "charts": {
+            "A": {
+              "zero": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "head": [
+                [
+                  4.27512825676143,
+                  0.49555216603213137,
+                  -2.9470434749072902
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ],
+              "tail": [
+                [
+                  3.9477805441948335,
+                  1.9215560648179282,
+                  -2.1028007551440044
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ],
+              "half": [
+                [
+                  3,
+                  2.4,
+                  -2.5
+                ],
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -3.5
+                ]
+              ],
+              "opening": {
+                "origin": [
+                  3,
+                  2.4,
+                  -3
+                ],
+                "from": [
+                  0,
+                  0,
+                  -1
+                ],
+                "toward": [
+                  0,
+                  1,
+                  -6.123233995736766e-17
+                ],
+                "axis": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "incidence": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              "road": [
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ]
+            },
+            "B": {
+              "zero": [
+                6,
+                4.02,
+                -0.7
+              ],
+              "head": [
+                [
+                  7.27512825676143,
+                  2.0729565250927093,
+                  -0.09555216603213146
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ],
+              "tail": [
+                [
+                  6.947780544194833,
+                  2.917199244855995,
+                  -1.5215560648179283
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ],
+              "half": [
+                [
+                  6,
+                  2.5199999999999996,
+                  -2
+                ],
+                [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                [
+                  6,
+                  1.5199999999999996,
+                  -2
+                ]
+              ],
+              "opening": {
+                "origin": [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                "from": [
+                  0,
+                  -1,
+                  0
+                ],
+                "toward": [
+                  0,
+                  0,
+                  -1
+                ],
+                "axis": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "incidence": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ],
+              "road": [
+                [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ]
+            }
+          },
+          "bearing_source": "directed optical election",
+          "fitted_room": null,
+          "formation": null,
+          "half_source": "Atlas II L13 detached comparison · signed originating frame",
+          "opening_source": "Computatorium.ordinary_road_measures/1 · registered originating frame",
+          "reservation_fraction": 0.125,
+          "zero_source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+        },
+        "prepared": [
+          {
+            "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "acquired": null,
+            "address": [
+              0,
+              0
+            ],
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "originating": "civic-registration.json#/registration/inscription/letters",
+              "chord": 1.450669386429847,
+              "predecessor": null,
+              "reciprocal_residual": 4.440892098500626e-16
+            },
+            "tail": {
+              "source": "HeadTailRegistration.read/3 · terminal signed Road segment",
+              "purchase": {
+                "A": 115.88716900574697,
+                "B": 115.88716900574696
+              },
+              "preceding": null,
+              "bend": 15.969717576977434
+            },
+            "projection": {
+              "source": "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
+              "parameter": 1,
+              "incidence": "finite comparative contact",
+              "condition": {
+                "available": 0.13896390092121758,
+                "four": {
+                  "developed": 1.825054052722123,
+                  "return": 1.6860901518009055
+                },
+                "humanFraction": 0,
+                "particular": 0,
+                "reciprocalResidual": 0,
+                "remaining": 0.13896390092121758,
+                "three": {
+                  "projected": 1.6860901518009055,
+                  "reliable": 1.6860901518009055
+                }
+              },
+              "presented": 1.6860901518009055
+            },
+            "turn": 0,
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "opening_degrees": 90,
+            "bearing": 51.30018176211208,
+            "road": {
+              "chord": 1.6860901518009055,
+              "developed": 1.825054052722123,
+              "interval": [
+                0,
+                0.22813175659026538
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/01",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "159134bb4ce714eacb644904d36d1fba1850eed4f415b8899414093668a06d64",
+              "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+            },
+            "charts": {
+              "A": {
+                "zero": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "head": [
+                  [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ],
+                "tail": [
+                  [
+                    3.9477805441948335,
+                    1.9215560648179282,
+                    -2.1028007551440044
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ],
+                "half": [
+                  [
+                    3,
+                    2.4,
+                    -2.5
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3.5
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "from": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "toward": [
+                    0,
+                    1,
+                    -6.123233995736766e-17
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "road": [
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ]
+              },
+              "B": {
+                "zero": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "head": [
+                  [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ],
+                "tail": [
+                  [
+                    6.947780544194833,
+                    2.917199244855995,
+                    -1.5215560648179283
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ],
+                "half": [
+                  [
+                    6,
+                    2.5199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    1.5199999999999996,
+                    -2
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "from": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "toward": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "road": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ]
+              }
+            },
+            "bearing_source": "directed optical election",
+            "fitted_room": null,
+            "formation": 0,
+            "half_source": "Atlas II L13 detached comparison · signed originating frame",
+            "opening_source": "Computatorium.ordinary_road_measures/1 · registered originating frame",
+            "reservation_fraction": 0.125,
+            "zero_source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+          },
+          {
+            "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "acquired": null,
+            "address": [
+              0,
+              0
+            ],
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "originating": "civic-registration.json#/registration/inscription/letters",
+              "chord": 1.450669386429847,
+              "predecessor": null,
+              "reciprocal_residual": 4.440892098500626e-16
+            },
+            "tail": {
+              "source": "HeadTailRegistration.read/3 · terminal signed Road segment",
+              "purchase": {
+                "A": 115.88716900574697,
+                "B": 115.88716900574696
+              },
+              "preceding": null,
+              "bend": 15.969717576977434
+            },
+            "projection": {
+              "source": "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
+              "parameter": 1,
+              "incidence": "finite comparative contact",
+              "condition": {
+                "available": 0.13896390092121758,
+                "four": {
+                  "developed": 1.825054052722123,
+                  "return": 1.7555721022615143
+                },
+                "humanFraction": 0.5,
+                "particular": 0.06948195046060879,
+                "reciprocalResidual": 0,
+                "remaining": 0.06948195046060879,
+                "three": {
+                  "projected": 1.7555721022615143,
+                  "reliable": 1.6860901518009055
+                }
+              },
+              "presented": 1.7555721022615622
+            },
+            "turn": 0,
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "opening_degrees": 90,
+            "bearing": 51.30018176211208,
+            "road": {
+              "chord": 1.6860901518009055,
+              "developed": 1.825054052722123,
+              "interval": [
+                0,
+                0.22813175659026538
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/01",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "13936b25be5d55830fdb3ea246173eab5c869d184a1bf69ca96f4ef041bd2695",
+              "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+            },
+            "charts": {
+              "A": {
+                "zero": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "head": [
+                  [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ],
+                "tail": [
+                  [
+                    3.9477805441948335,
+                    1.9215560648179282,
+                    -2.1028007551440044
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ],
+                "half": [
+                  [
+                    3,
+                    2.4,
+                    -2.5
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3.5
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "from": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "toward": [
+                    0,
+                    1,
+                    -6.123233995736766e-17
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "road": [
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ]
+              },
+              "B": {
+                "zero": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "head": [
+                  [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ],
+                "tail": [
+                  [
+                    6.947780544194833,
+                    2.917199244855995,
+                    -1.5215560648179283
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ],
+                "half": [
+                  [
+                    6,
+                    2.5199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    1.5199999999999996,
+                    -2
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "from": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "toward": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "road": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ]
+              }
+            },
+            "bearing_source": "directed optical election",
+            "fitted_room": null,
+            "formation": 2,
+            "half_source": "Atlas II L13 detached comparison · signed originating frame",
+            "opening_source": "Computatorium.ordinary_road_measures/1 · registered originating frame",
+            "reservation_fraction": 0.125,
+            "zero_source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+          },
+          {
+            "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "acquired": null,
+            "address": [
+              0,
+              0
+            ],
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "originating": "civic-registration.json#/registration/inscription/letters",
+              "chord": 1.450669386429847,
+              "predecessor": null,
+              "reciprocal_residual": 4.440892098500626e-16
+            },
+            "tail": {
+              "source": "HeadTailRegistration.read/3 · terminal signed Road segment",
+              "purchase": {
+                "A": 115.88716900574697,
+                "B": 115.88716900574696
+              },
+              "preceding": null,
+              "bend": 15.969717576977434
+            },
+            "projection": {
+              "source": "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
+              "parameter": 1,
+              "incidence": "finite comparative contact",
+              "condition": {
+                "available": 0.13896390092121758,
+                "four": {
+                  "developed": 1.825054052722123,
+                  "return": 1.825054052722123
+                },
+                "humanFraction": 1,
+                "particular": 0.13896390092121758,
+                "reciprocalResidual": 0,
+                "remaining": 0,
+                "three": {
+                  "projected": 1.825054052722123,
+                  "reliable": 1.6860901518009055
+                }
+              },
+              "presented": 1.825054052722123
+            },
+            "turn": 0,
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "opening_degrees": 90,
+            "bearing": 51.30018176211208,
+            "road": {
+              "chord": 1.6860901518009055,
+              "developed": 1.825054052722123,
+              "interval": [
+                0,
+                0.22813175659026538
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/01",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "93efdb58c5eb23667058b20145729c9cf67b8ca9866901a9840593228fcb241e",
+              "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+            },
+            "charts": {
+              "A": {
+                "zero": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "head": [
+                  [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ],
+                "tail": [
+                  [
+                    3.9477805441948335,
+                    1.9215560648179282,
+                    -2.1028007551440044
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ],
+                "half": [
+                  [
+                    3,
+                    2.4,
+                    -2.5
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3.5
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "from": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "toward": [
+                    0,
+                    1,
+                    -6.123233995736766e-17
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "road": [
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ]
+              },
+              "B": {
+                "zero": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "head": [
+                  [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ],
+                "tail": [
+                  [
+                    6.947780544194833,
+                    2.917199244855995,
+                    -1.5215560648179283
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ],
+                "half": [
+                  [
+                    6,
+                    2.5199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    1.5199999999999996,
+                    -2
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "from": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "toward": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "road": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ]
+              }
+            },
+            "bearing_source": "directed optical election",
+            "fitted_room": null,
+            "formation": 4,
+            "half_source": "Atlas II L13 detached comparison · signed originating frame",
+            "opening_source": "Computatorium.ordinary_road_measures/1 · registered originating frame",
+            "reservation_fraction": 0.125,
+            "zero_source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+          }
+        ],
+        "exactReturn": true,
+        "staleSourceRefused": true,
+        "oneCanvas": true,
+        "oneCob": true
+      },
+      "loom": {
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "file": "garden-notes",
+        "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "acceptedOccurrences": 23,
+        "readA": true,
+        "readB": true,
+        "refusedWrongSource": true,
+        "pointer": {
+          "status": "SOURCE-BOUND PREPARED SEVENTH",
+          "chart_source": "TenthMaterial.Authorship.projection/1 · rooming:pretend/01/pocketing/01/term/1",
+          "exact_file_wall_crossing": null,
+          "fitted_segment_pinning": null,
+          "interim_tail": [
+            4.969276826929752,
+            1.63,
+            -1.3887735052392935
+          ],
+          "measuring": {
+            "head": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "source": "TenthMaterial.Authorship.projection/1 · rooming:pretend/01/pocketing/01/term/1",
+            "interval": [
+              1.5,
+              2.544425679500461
+            ],
+            "reserved": 1.160065257906764,
+            "projected": 1.0444256795004612,
+            "interim_tail": [
+              7.969276826929752,
+              3.631226494760706,
+              -1.23
+            ]
+          },
+          "reserved_extent": 1.160065257906764
+        },
+        "incidence": {
+          "source": "HeadTailRegistration.read/3 · signed Road tail and elected receiving face",
+          "direction": [
+            0.21315540461014848,
+            0.052657440529898736,
+            0.2915560648179283
+          ],
+          "incidence": {
+            "signed": 0.1975313261486109,
+            "parameter": 1,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "within_segment": true
+        },
+        "preparedStep": {
+          "A": {
+            "chart": "A",
+            "chord": 0.7071067811865476,
+            "points": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3.5
+              ],
+              [
+                3.5,
+                1,
+                -3.5
+              ]
+            ],
+            "developed": 1,
+            "order": [
+              {
+                "id": "half-here",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE"
+              },
+              {
+                "id": "half-across",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+              }
+            ]
+          },
+          "B": {
+            "chart": "B",
+            "chord": 0.7071067811865476,
+            "points": [
+              [
+                6,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6,
+                1.5199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.5,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "developed": 1,
+            "order": [
+              {
+                "id": "half-here",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE"
+              },
+              {
+                "id": "half-across",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+              }
+            ]
+          }
+        },
+        "exactReturn": true
+      },
+      "frozen": {
+        "stands": [
+          9,
+          3,
+          1,
+          0
+        ],
+        "viewA": true,
+        "exactPrepared": true,
+        "signedStringOffices": true,
+        "refusedFrozenAdvance": true,
+        "coalescedUnderstageReturn": true,
+        "refusedForeignScope": true,
+        "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "tap"
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "exercisedCardCount": 20,
+      "interpolation": {
+        "current": {
+          "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+          "acquired": null,
+          "address": [
+            0,
+            0
+          ],
+          "head": {
+            "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+            "originating": "civic-registration.json#/registration/inscription/letters",
+            "chord": 1.450669386429847,
+            "predecessor": null,
+            "reciprocal_residual": 4.440892098500626e-16
+          },
+          "tail": {
+            "source": "HeadTailRegistration.read/3 · terminal signed Road segment",
+            "purchase": {
+              "A": 115.88716900574697,
+              "B": 115.88716900574696
+            },
+            "preceding": null,
+            "bend": 15.969717576977434
+          },
+          "projection": {
+            "source": "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
+            "parameter": 1,
+            "incidence": "finite comparative contact",
+            "condition": {
+              "available": 0.13896390092121758,
+              "four": {
+                "developed": 1.825054052722123,
+                "return": 1.6860901518009055
+              },
+              "humanFraction": null,
+              "particular": null,
+              "reciprocalResidual": 0,
+              "remaining": 0.13896390092121758,
+              "three": {
+                "projected": 1.6860901518009055,
+                "reliable": 1.6860901518009055
+              }
+            },
+            "presented": 1.825054052722123
+          },
+          "turn": 0,
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "opening_degrees": 90,
+          "bearing": 51.30018176211208,
+          "road": {
+            "chord": 1.6860901518009055,
+            "developed": 1.825054052722123,
+            "interval": [
+              0,
+              0.22813175659026538
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/01",
+              [
+                0,
+                0
+              ]
+            ],
+            "registration": "018f644f8bfc3b0a294f0db4840eba592ed1728fb477bbaeb8cf897a41e52e8c",
+            "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+          },
+          "charts": {
+            "A": {
+              "zero": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "head": [
+                [
+                  4.27512825676143,
+                  0.49555216603213137,
+                  -2.9470434749072902
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ],
+              "tail": [
+                [
+                  3.9477805441948335,
+                  1.9215560648179282,
+                  -2.1028007551440044
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ],
+              "half": [
+                [
+                  3,
+                  2.4,
+                  -2.5
+                ],
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -3.5
+                ]
+              ],
+              "opening": {
+                "origin": [
+                  3,
+                  2.4,
+                  -3
+                ],
+                "from": [
+                  0,
+                  0,
+                  -1
+                ],
+                "toward": [
+                  0,
+                  1,
+                  -6.123233995736766e-17
+                ],
+                "axis": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "incidence": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              "road": [
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ]
+              ]
+            },
+            "B": {
+              "zero": [
+                6,
+                4.02,
+                -0.7
+              ],
+              "head": [
+                [
+                  7.27512825676143,
+                  2.0729565250927093,
+                  -0.09555216603213146
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ],
+              "tail": [
+                [
+                  6.947780544194833,
+                  2.917199244855995,
+                  -1.5215560648179283
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ],
+              "half": [
+                [
+                  6,
+                  2.5199999999999996,
+                  -2
+                ],
+                [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                [
+                  6,
+                  1.5199999999999996,
+                  -2
+                ]
+              ],
+              "opening": {
+                "origin": [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                "from": [
+                  0,
+                  -1,
+                  0
+                ],
+                "toward": [
+                  0,
+                  0,
+                  -1
+                ],
+                "axis": [
+                  1,
+                  0,
+                  0
+                ]
+              },
+              "incidence": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ],
+              "road": [
+                [
+                  6,
+                  2.0199999999999996,
+                  -2
+                ],
+                [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ]
+              ]
+            }
+          },
+          "bearing_source": "directed optical election",
+          "fitted_room": null,
+          "formation": null,
+          "half_source": "Atlas II L13 detached comparison · signed originating frame",
+          "opening_source": "Computatorium.ordinary_road_measures/1 · registered originating frame",
+          "reservation_fraction": 0.125,
+          "zero_source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+        },
+        "prepared": [
+          {
+            "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "acquired": null,
+            "address": [
+              0,
+              0
+            ],
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "originating": "civic-registration.json#/registration/inscription/letters",
+              "chord": 1.450669386429847,
+              "predecessor": null,
+              "reciprocal_residual": 4.440892098500626e-16
+            },
+            "tail": {
+              "source": "HeadTailRegistration.read/3 · terminal signed Road segment",
+              "purchase": {
+                "A": 115.88716900574697,
+                "B": 115.88716900574696
+              },
+              "preceding": null,
+              "bend": 15.969717576977434
+            },
+            "projection": {
+              "source": "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
+              "parameter": 1,
+              "incidence": "finite comparative contact",
+              "condition": {
+                "available": 0.13896390092121758,
+                "four": {
+                  "developed": 1.825054052722123,
+                  "return": 1.6860901518009055
+                },
+                "humanFraction": 0,
+                "particular": 0,
+                "reciprocalResidual": 0,
+                "remaining": 0.13896390092121758,
+                "three": {
+                  "projected": 1.6860901518009055,
+                  "reliable": 1.6860901518009055
+                }
+              },
+              "presented": 1.6860901518009055
+            },
+            "turn": 0,
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "opening_degrees": 90,
+            "bearing": 51.30018176211208,
+            "road": {
+              "chord": 1.6860901518009055,
+              "developed": 1.825054052722123,
+              "interval": [
+                0,
+                0.22813175659026538
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/01",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "159134bb4ce714eacb644904d36d1fba1850eed4f415b8899414093668a06d64",
+              "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+            },
+            "charts": {
+              "A": {
+                "zero": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "head": [
+                  [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ],
+                "tail": [
+                  [
+                    3.9477805441948335,
+                    1.9215560648179282,
+                    -2.1028007551440044
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ],
+                "half": [
+                  [
+                    3,
+                    2.4,
+                    -2.5
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3.5
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "from": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "toward": [
+                    0,
+                    1,
+                    -6.123233995736766e-17
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "road": [
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ]
+              },
+              "B": {
+                "zero": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "head": [
+                  [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ],
+                "tail": [
+                  [
+                    6.947780544194833,
+                    2.917199244855995,
+                    -1.5215560648179283
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ],
+                "half": [
+                  [
+                    6,
+                    2.5199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    1.5199999999999996,
+                    -2
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "from": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "toward": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "road": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ]
+              }
+            },
+            "bearing_source": "directed optical election",
+            "fitted_room": null,
+            "formation": 0,
+            "half_source": "Atlas II L13 detached comparison · signed originating frame",
+            "opening_source": "Computatorium.ordinary_road_measures/1 · registered originating frame",
+            "reservation_fraction": 0.125,
+            "zero_source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+          },
+          {
+            "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "acquired": null,
+            "address": [
+              0,
+              0
+            ],
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "originating": "civic-registration.json#/registration/inscription/letters",
+              "chord": 1.450669386429847,
+              "predecessor": null,
+              "reciprocal_residual": 4.440892098500626e-16
+            },
+            "tail": {
+              "source": "HeadTailRegistration.read/3 · terminal signed Road segment",
+              "purchase": {
+                "A": 115.88716900574697,
+                "B": 115.88716900574696
+              },
+              "preceding": null,
+              "bend": 15.969717576977434
+            },
+            "projection": {
+              "source": "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
+              "parameter": 1,
+              "incidence": "finite comparative contact",
+              "condition": {
+                "available": 0.13896390092121758,
+                "four": {
+                  "developed": 1.825054052722123,
+                  "return": 1.7555721022615143
+                },
+                "humanFraction": 0.5,
+                "particular": 0.06948195046060879,
+                "reciprocalResidual": 0,
+                "remaining": 0.06948195046060879,
+                "three": {
+                  "projected": 1.7555721022615143,
+                  "reliable": 1.6860901518009055
+                }
+              },
+              "presented": 1.7555721022615622
+            },
+            "turn": 0,
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "opening_degrees": 90,
+            "bearing": 51.30018176211208,
+            "road": {
+              "chord": 1.6860901518009055,
+              "developed": 1.825054052722123,
+              "interval": [
+                0,
+                0.22813175659026538
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/01",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "13936b25be5d55830fdb3ea246173eab5c869d184a1bf69ca96f4ef041bd2695",
+              "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+            },
+            "charts": {
+              "A": {
+                "zero": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "head": [
+                  [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ],
+                "tail": [
+                  [
+                    3.9477805441948335,
+                    1.9215560648179282,
+                    -2.1028007551440044
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ],
+                "half": [
+                  [
+                    3,
+                    2.4,
+                    -2.5
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3.5
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "from": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "toward": [
+                    0,
+                    1,
+                    -6.123233995736766e-17
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "road": [
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ]
+              },
+              "B": {
+                "zero": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "head": [
+                  [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ],
+                "tail": [
+                  [
+                    6.947780544194833,
+                    2.917199244855995,
+                    -1.5215560648179283
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ],
+                "half": [
+                  [
+                    6,
+                    2.5199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    1.5199999999999996,
+                    -2
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "from": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "toward": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "road": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ]
+              }
+            },
+            "bearing_source": "directed optical election",
+            "fitted_room": null,
+            "formation": 2,
+            "half_source": "Atlas II L13 detached comparison · signed originating frame",
+            "opening_source": "Computatorium.ordinary_road_measures/1 · registered originating frame",
+            "reservation_fraction": 0.125,
+            "zero_source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+          },
+          {
+            "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "acquired": null,
+            "address": [
+              0,
+              0
+            ],
+            "head": {
+              "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+              "originating": "civic-registration.json#/registration/inscription/letters",
+              "chord": 1.450669386429847,
+              "predecessor": null,
+              "reciprocal_residual": 4.440892098500626e-16
+            },
+            "tail": {
+              "source": "HeadTailRegistration.read/3 · terminal signed Road segment",
+              "purchase": {
+                "A": 115.88716900574697,
+                "B": 115.88716900574696
+              },
+              "preceding": null,
+              "bend": 15.969717576977434
+            },
+            "projection": {
+              "source": "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
+              "parameter": 1,
+              "incidence": "finite comparative contact",
+              "condition": {
+                "available": 0.13896390092121758,
+                "four": {
+                  "developed": 1.825054052722123,
+                  "return": 1.825054052722123
+                },
+                "humanFraction": 1,
+                "particular": 0.13896390092121758,
+                "reciprocalResidual": 0,
+                "remaining": 0,
+                "three": {
+                  "projected": 1.825054052722123,
+                  "reliable": 1.6860901518009055
+                }
+              },
+              "presented": 1.825054052722123
+            },
+            "turn": 0,
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "opening_degrees": 90,
+            "bearing": 51.30018176211208,
+            "road": {
+              "chord": 1.6860901518009055,
+              "developed": 1.825054052722123,
+              "interval": [
+                0,
+                0.22813175659026538
+              ],
+              "receivingAddress": [
+                "rooming:pretend/01/pocketing/01",
+                [
+                  0,
+                  0
+                ]
+              ],
+              "registration": "93efdb58c5eb23667058b20145729c9cf67b8ca9866901a9840593228fcb241e",
+              "source": "InscriptionResolution · twenty-five inherited JANUSITE addresses"
+            },
+            "charts": {
+              "A": {
+                "zero": [
+                  3,
+                  1.0999999999999999,
+                  -1
+                ],
+                "head": [
+                  [
+                    4.27512825676143,
+                    0.49555216603213137,
+                    -2.9470434749072902
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ],
+                "tail": [
+                  [
+                    3.9477805441948335,
+                    1.9215560648179282,
+                    -2.1028007551440044
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ],
+                "half": [
+                  [
+                    3,
+                    2.4,
+                    -2.5
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    3,
+                    2.4,
+                    -3.5
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  "from": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "toward": [
+                    0,
+                    1,
+                    -6.123233995736766e-17
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  4.1609359488049815,
+                  1.63,
+                  -2.0501433146141057
+                ],
+                "road": [
+                  [
+                    3,
+                    2.4,
+                    -3
+                  ],
+                  [
+                    4.1609359488049815,
+                    1.63,
+                    -2.0501433146141057
+                  ]
+                ]
+              },
+              "B": {
+                "zero": [
+                  6,
+                  4.02,
+                  -0.7
+                ],
+                "head": [
+                  [
+                    7.27512825676143,
+                    2.0729565250927093,
+                    -0.09555216603213146
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ],
+                "tail": [
+                  [
+                    6.947780544194833,
+                    2.917199244855995,
+                    -1.5215560648179283
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ],
+                "half": [
+                  [
+                    6,
+                    2.5199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    6,
+                    1.5199999999999996,
+                    -2
+                  ]
+                ],
+                "opening": {
+                  "origin": [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  "from": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "toward": [
+                    0,
+                    0,
+                    -1
+                  ],
+                  "axis": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                "incidence": [
+                  7.1609359488049815,
+                  2.969856685385894,
+                  -1.23
+                ],
+                "road": [
+                  [
+                    6,
+                    2.0199999999999996,
+                    -2
+                  ],
+                  [
+                    7.1609359488049815,
+                    2.969856685385894,
+                    -1.23
+                  ]
+                ]
+              }
+            },
+            "bearing_source": "directed optical election",
+            "fitted_room": null,
+            "formation": 4,
+            "half_source": "Atlas II L13 detached comparison · signed originating frame",
+            "opening_source": "Computatorium.ordinary_road_measures/1 · registered originating frame",
+            "reservation_fraction": 0.125,
+            "zero_source": "civic-registration.json · seated sacral, Transverse Bar and Monitor normal"
+          }
+        ],
+        "exactReturn": true,
+        "staleSourceRefused": true,
+        "oneCanvas": true,
+        "oneCob": true
+      },
+      "loom": {
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "file": "garden-notes",
+        "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "acceptedOccurrences": 23,
+        "readA": true,
+        "readB": true,
+        "refusedWrongSource": true,
+        "pointer": {
+          "status": "SOURCE-BOUND PREPARED SEVENTH",
+          "chart_source": "TenthMaterial.Authorship.projection/1 · rooming:pretend/01/pocketing/01/term/1",
+          "exact_file_wall_crossing": null,
+          "fitted_segment_pinning": null,
+          "interim_tail": [
+            4.969276826929752,
+            1.63,
+            -1.3887735052392935
+          ],
+          "measuring": {
+            "head": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "source": "TenthMaterial.Authorship.projection/1 · rooming:pretend/01/pocketing/01/term/1",
+            "interval": [
+              1.5,
+              2.544425679500461
+            ],
+            "reserved": 1.160065257906764,
+            "projected": 1.0444256795004612,
+            "interim_tail": [
+              7.969276826929752,
+              3.631226494760706,
+              -1.23
+            ]
+          },
+          "reserved_extent": 1.160065257906764
+        },
+        "incidence": {
+          "source": "HeadTailRegistration.read/3 · signed Road tail and elected receiving face",
+          "direction": [
+            0.21315540461014848,
+            0.052657440529898736,
+            0.2915560648179283
+          ],
+          "incidence": {
+            "signed": 0.1975313261486109,
+            "parameter": 1,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "within_segment": true
+        },
+        "preparedStep": {
+          "A": {
+            "chart": "A",
+            "chord": 0.7071067811865476,
+            "points": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3.5
+              ],
+              [
+                3.5,
+                1,
+                -3.5
+              ]
+            ],
+            "developed": 1,
+            "order": [
+              {
+                "id": "half-here",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE"
+              },
+              {
+                "id": "half-across",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+              }
+            ]
+          },
+          "B": {
+            "chart": "B",
+            "chord": 0.7071067811865476,
+            "points": [
+              [
+                6,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6,
+                1.5199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.5,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "developed": 1,
+            "order": [
+              {
+                "id": "half-here",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE"
+              },
+              {
+                "id": "half-across",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+              }
+            ]
+          }
+        },
+        "exactReturn": true
+      },
+      "frozen": {
+        "stands": [
+          9,
+          3,
+          1,
+          0
+        ],
+        "viewA": true,
+        "exactPrepared": true,
+        "signedStringOffices": true,
+        "refusedFrozenAdvance": true,
+        "coalescedUnderstageReturn": true,
+        "refusedForeignScope": true,
+        "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "tap"
+      }
+    }
+  ],
+  "connectedCardEconomy": [
+    {
+      "layout": "flat",
+      "faces": 20,
+      "guards": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "foreign_receiver",
+        "foreign_owner",
+        "stale_turn",
+        "stale_draft",
+        "wrong_source",
+        "unregistered_chart",
+        "unregistered_ordinal",
+        "unregistered_mode",
+        "missing_election"
+      ],
+      "exactReturn": true,
+      "comparison": {
+        "full": {
+          "sent": 9660,
+          "received": 134880,
+          "replies": 20,
+          "draws": 0
+        },
+        "reference": {
+          "sent": 10093,
+          "received": 117061,
+          "replies": 20,
+          "draws": 0
+        }
+      }
+    },
+    {
+      "layout": "portrait",
+      "faces": 20,
+      "guards": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "foreign_receiver",
+        "foreign_owner",
+        "stale_turn",
+        "stale_draft",
+        "wrong_source",
+        "unregistered_chart",
+        "unregistered_ordinal",
+        "unregistered_mode",
+        "missing_election"
+      ],
+      "exactReturn": true,
+      "comparison": {
+        "full": {
+          "sent": 9640,
+          "received": 134860,
+          "replies": 20,
+          "draws": 0
+        },
+        "reference": {
+          "sent": 10062,
+          "received": 117030,
+          "replies": 20,
+          "draws": 0
+        }
+      }
+    },
+    {
+      "layout": "landscape",
+      "faces": 20,
+      "guards": [
+        "stale_revision",
+        "stale_geometry_revision",
+        "foreign_receiver",
+        "foreign_owner",
+        "stale_turn",
+        "stale_draft",
+        "wrong_source",
+        "unregistered_chart",
+        "unregistered_ordinal",
+        "unregistered_mode",
+        "missing_election"
+      ],
+      "exactReturn": true,
+      "comparison": {
+        "full": {
+          "sent": 9640,
+          "received": 134860,
+          "replies": 20,
+          "draws": 0
+        },
+        "reference": {
+          "sent": 10060,
+          "received": 117028,
+          "replies": 20,
+          "draws": 0
+        }
+      }
+    }
+  ],
+  "preparedRelations": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "turn": 0,
+      "tamping": true,
+      "bellows": true,
+      "monitorRefusal": true,
+      "eye": {
+        "frames": 8,
+        "reads": 8,
+        "equal": 5,
+        "changes": 3,
+        "panelMutations": 179,
+        "disposals": 0
+      },
+      "gauge": {
+        "entering": 12,
+        "down": 11
+      },
+      "exactReturn": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "turn": 0,
+      "tamping": true,
+      "bellows": true,
+      "monitorRefusal": true,
+      "eye": {
+        "frames": 8,
+        "reads": 8,
+        "equal": 5,
+        "changes": 3,
+        "panelMutations": 179,
+        "disposals": 0
+      },
+      "gauge": {
+        "entering": 12,
+        "down": 11
+      },
+      "exactReturn": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "turn": 0,
+      "tamping": true,
+      "bellows": true,
+      "monitorRefusal": true,
+      "eye": {
+        "frames": 8,
+        "reads": 8,
+        "equal": 5,
+        "changes": 3,
+        "panelMutations": 179,
+        "disposals": 0
+      },
+      "gauge": {
+        "entering": 12,
+        "down": 11
+      },
+      "exactReturn": true
+    }
+  ],
+  "isolatedAcquisition": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "turn": 1,
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "peerTurn": 2,
+      "droppedReply": false,
+      "samePlane": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "successorTurn": 2,
+      "savedPending": true,
+      "optical": {
+        "A": {
+          "direction": [
+            0.7770005153529663,
+            0,
+            0.6294999596038309
+          ],
+          "eye": [
+            2.9726239686179596,
+            1.63,
+            -3.0021545403958507
+          ],
+          "incidence": {
+            "inside": true,
+            "parameter": 3.2506250608729492,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891289
+            ],
+            "signed": 0.6307020348310369,
+            "uv": [
+              0.4999999999999999,
+              0.5
+            ]
+          },
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "B": {
+          "direction": [
+            0.7770005153529662,
+            0.6294999596038311,
+            0
+          ],
+          "eye": [
+            5.97262396861796,
+            2.017845459604149,
+            -1.23
+          ],
+          "incidence": {
+            "inside": true,
+            "parameter": 3.2506250608729492,
+            "point": [
+              8.498361316135508,
+              4.064113804110871,
+              -1.23
+            ],
+            "signed": 0.6307020348310372,
+            "uv": [
+              0.4999999999999998,
+              0.5
+            ]
+          },
+          "tail": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        },
+        "address": [
+          0,
+          0
+        ],
+        "bearing": 50.98675990920441,
+        "inverseResidual": 4.440892098500626e-16,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "predecessor": 1,
+        "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+        "successor": 2,
+        "tailResidualA": 4.440892098500626e-16
+      },
+      "occupiedMarkCount": 23,
+      "loom": {
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "file": "garden-notes",
+        "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "acceptedOccurrences": 23,
+        "readA": true,
+        "readB": true,
+        "refusedWrongSource": true,
+        "pointer": {
+          "status": "/02 count-dependent Pointer chart awaits its signed source.",
+          "chart_source": null,
+          "exact_file_wall_crossing": null,
+          "fitted_segment_pinning": null,
+          "interim_tail": null,
+          "measuring": null,
+          "reserved_extent": null
+        },
+        "incidence": {
+          "source": "HeadTailRegistration.read/3 · signed Road tail and elected receiving face",
+          "direction": [
+            0.45871541642877034,
+            0.24117921668430187,
+            0.4974600404068963
+          ],
+          "incidence": {
+            "signed": 0.40029172580530936,
+            "parameter": 1,
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "within_segment": true
+        },
+        "preparedStep": {
+          "A": {
+            "chart": "A",
+            "chord": 0.7071067811865476,
+            "points": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -3.5
+              ],
+              [
+                3.5,
+                1,
+                -3.5
+              ]
+            ],
+            "developed": 1,
+            "order": [
+              {
+                "id": "half-here",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE"
+              },
+              {
+                "id": "half-across",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+              }
+            ]
+          },
+          "B": {
+            "chart": "B",
+            "chord": 0.7071067811865476,
+            "points": [
+              [
+                6,
+                2.0199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6,
+                1.5199999999999996,
+                -0.6000000000000001
+              ],
+              [
+                6.5,
+                1.5199999999999996,
+                -0.6000000000000001
+              ]
+            ],
+            "developed": 1,
+            "order": [
+              {
+                "id": "half-here",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE"
+              },
+              {
+                "id": "half-across",
+                "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+                "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE"
+              }
+            ]
+          }
+        },
+        "exactReturn": true
+      },
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "continuedDocenting": true,
+      "authoredThroughDocent": true,
+      "groundward": {
+        "handle": {
+          "address": [
+            0,
+            0
+          ],
+          "direction": [
+            -0.2027420569556045,
+            0,
+            -0.9792321779544475
+          ],
+          "from": [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          "handedness": "XT TOWARD YT IS ALWAYS FROM LEFT TO RIGHT.",
+          "office": "IT IS MY APERTURE AND IT IS MY HANDLE FROM HERE.",
+          "presented": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ]
+          ],
+          "source": "rooming:pretend/01/pocketing/02",
+          "toward": [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          "turn": 1
+        },
+        "originating": {
+          "address": [
+            0,
+            0
+          ],
+          "chart": "A",
+          "phase": "ACQUIRED BY RE-STEP FROM DOWN UNDER FROM HERE",
+          "plane": {
+            "basis": [
+              [
+                -0.20274205695560443,
+                0,
+                -0.9792321779544473
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9792321779544473,
+                0,
+                -0.20274205695560443
+              ]
+            ],
+            "basisFromPreceding": [
+              [
+                -0.20274205695560443,
+                0.9792321779544473,
+                0
+              ],
+              [
+                0,
+                0,
+                1
+              ],
+              [
+                0.9792321779544473,
+                0.20274205695560443,
+                0
+              ]
+            ],
+            "bearing": 50.98675990920441,
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "corners": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ],
+            "extent": 4,
+            "from": [
+              3,
+              2.4,
+              -3
+            ],
+            "guide": {
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "degrees": 0,
+              "origin": [
+                3,
+                2.4,
+                -1
+              ],
+              "width": 0
+            },
+            "materialTowardHERE": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "pocket": {
+              "cross": [
+                3,
+                2.4,
+                -1
+              ],
+              "crossing": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "cupBearing": [
+                0,
+                1,
+                0
+              ],
+              "hereToPocketAxes": [
+                [
+                  -0.6332377902572627,
+                  0,
+                  -0.773957299203321
+                ],
+                [
+                  0.6643357273170708,
+                  0.5130441023431512,
+                  -0.5435474132594216
+                ],
+                [
+                  0.39707422782169755,
+                  -0.8583622481510413,
+                  -0.324878913672298
+                ]
+              ],
+              "hereToPocketOrigin": [
+                0.7062360355230303,
+                0.1200000000000001,
+                2.6502056014100748
+              ],
+              "inHereBasis": [
+                2.498361316135508,
+                0.9097692766541807,
+                0.6835712581073051
+              ],
+              "localView": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "nativeOrdinates": [
+                0,
+                0,
+                0
+              ],
+              "pocketBasis": [
+                [
+                  -0.6332377902572627,
+                  0,
+                  0.773957299203321
+                ],
+                [
+                  0,
+                  1,
+                  0
+                ],
+                [
+                  -0.773957299203321,
+                  0,
+                  -0.6332377902572627
+                ]
+              ],
+              "pocketCenter": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "reciprocal": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "reciprocalReturn": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "recoveredPoint": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891298
+              ],
+              "road": "rooming:pretend/01/road/1",
+              "signedApproach": [
+                0.773957299203321,
+                0,
+                0.6332377902572627
+              ],
+              "source": "rooming:pretend/01/pocketing/02",
+              "sourceAddress": [
+                0,
+                0
+              ],
+              "sourceTurn": 0
+            }
+          },
+          "source": "rooming:pretend/01/pocketing/02"
+        },
+        "pointer": {
+          "status": "The inherited /01 TERM 1 Pointer chart awaits its matching File and receiver."
+        },
+        "receiving": {
+          "address": [
+            0,
+            0
+          ],
+          "basis": [
+            [
+              -0.20274205695560443,
+              -0.9792321779544473,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0.9792321779544473,
+              -0.20274205695560443,
+              0
+            ]
+          ],
+          "center": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "chart": "B",
+          "corners": [
+            [
+              8.903845430046717,
+              6.022578160019765,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              0.77
+            ],
+            [
+              8.0928772022243,
+              2.1056494482019756,
+              -3.23
+            ],
+            [
+              8.903845430046717,
+              6.022578160019765,
+              -3.23
+            ]
+          ],
+          "inverseResidual": 0,
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "predecessor": 0,
+          "purpose": "FOR RESERVATIONING",
+          "source": "FurnishingSurface.ordinary_proposal/2#/plane"
+        },
+        "weaving": {
+          "address": [
+            0,
+            0
+          ],
+          "file": {
+            "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "entries": [
+              {
+                "address": 1,
+                "identity": "8a72841db4a1951a004ac89385d04d038cc54f12f9b9862537dda4cd6b4e3aaa"
+              },
+              {
+                "address": 2,
+                "identity": "fe89eab657a9bac0d61bac55466dd5665272fc4c51793ccda38b5a52c4d10d3a"
+              },
+              {
+                "address": 3,
+                "identity": "b87804c0097bd6b138b479feb357b1fa207b37317b6e46300f72074e0d86eaa3"
+              },
+              {
+                "address": 4,
+                "identity": "55218cf76f595e06eefd56f183089c9b14df9c69b8e819f86bdb5f6c195e3278"
+              },
+              {
+                "address": 5,
+                "identity": "d7188509be020399dd106f5d3550ae48007329c3cd4d294c06f3974dc8d28ff0"
+              },
+              {
+                "address": 6,
+                "identity": "21451c78501ff448f7d68d807ba678b25e72d086c770f4b4966cce9ef380a08c"
+              },
+              {
+                "address": 7,
+                "identity": "d96ced98220255fc1bde89c277a4df91d1d21114c13829e2bbd4a879f24a2cd8"
+              },
+              {
+                "address": 8,
+                "identity": "2173e2f587333ad51346969996701bca145cf5cc2a8d0edb14c517febad36796"
+              },
+              {
+                "address": 9,
+                "identity": "8b861253684db23273ea5fd4178e7018958f9abb5ff14f47a2e814847500dc18"
+              },
+              {
+                "address": 10,
+                "identity": "0a1c5faeb796066560bba1f6dfaef3d6538703caab116552580bb9e03fb3f679"
+              },
+              {
+                "address": 11,
+                "identity": "d2828231b52bbc3514105b5d408203bda149c9f8feb083392320283b1e818184"
+              },
+              {
+                "address": 12,
+                "identity": "98cdc7cc90a7b6bdf091e96cb94892d5c44c5669a570a08198ee6be2be74134d"
+              },
+              {
+                "address": 13,
+                "identity": "04aec645b12a3f1e19e63752c32d372d7f13bf46360f368baad540d2d8e8692b"
+              },
+              {
+                "address": 14,
+                "identity": "db6e92676cab50c7a373ac861c9e56ea60c2917fc5e78f5ac73c6a4f471af606"
+              },
+              {
+                "address": 15,
+                "identity": "5756d753b6d1c1629280de846f402ddaa19b8e557ddcfcfd161a3d14b0891109"
+              },
+              {
+                "address": 16,
+                "identity": "e92d9170517dd0a7fed923303d92f28369ea7f216a779c201b215737a42ce89e"
+              },
+              {
+                "address": 17,
+                "identity": "43894e762f627cc4eda01306b10fe0b8c27c157e09f8dc1fedf12210d22bd4cd"
+              },
+              {
+                "address": 18,
+                "identity": "d04c097aa2472d13920ba7065f948578f0e621c7b4966200afb2522c5b12016b"
+              },
+              {
+                "address": 19,
+                "identity": "f8085c0fda630fe78160d3b9d57d6025466297dbc2f1413b6bc80d73a56bb928"
+              },
+              {
+                "address": 20,
+                "identity": "91c932cc6ebfa57b164ff8f8abfb7ccc6bcf7235018f07ca5bf9dee048e9713a"
+              },
+              {
+                "address": 21,
+                "identity": "0f85fe43fd0c4fcd123a8e0d0ec45e7bc735618fa957ec34f13ce31bec53801c"
+              },
+              {
+                "address": 22,
+                "identity": "2e1f57a9e84987529350e4a711609218b7065610187181dca0b2068ba2d52610"
+              },
+              {
+                "address": 23,
+                "identity": "3c4448adf96e70a3d739d15a325b06ef97a53e7eafb55e71b0291210202969eb"
+              }
+            ],
+            "file": {
+              "id": "garden-notes",
+              "label": "Garden Notes",
+              "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+              "source": "priv/grounding/garden-notes.txt"
+            },
+            "fittedSegmentPinning": null,
+            "folder": [
+              "garden"
+            ]
+          },
+          "material": "card-pretend/8",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "predecessor": 0,
+          "turn": 1
+        }
+      },
+      "archway": {
+        "outgoing": {
+          "receipt": {
+            "bearing": 51.174230366952585,
+            "material": "card-pretend/11",
+            "revision": "0ac3aeedf8182c1648ae8c849f6e7d32eed237109d826c24f0c515c3619ff0a4",
+            "turn": 2
+          },
+          "frame": {
+            "address": [
+              2,
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "axis": [
+              0.9785635701011324,
+              0,
+              -0.20594499088573556
+            ],
+            "basis": [
+              [
+                -0.20594499088573556,
+                0,
+                -0.9785635701011324
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9785635701011324,
+                0,
+                -0.20594499088573556
+              ]
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "reciprocal": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ]
+          },
+          "inscription": "THIS ONE OTHER BEARINGING ARCHWAY FOR STANDING UP OVER ACROSS FROM HERE, FROM WITHIN FROM HERE."
+        },
+        "incoming": {
+          "address": [
+            1,
+            "rooming:pretend/01/pocketing/02",
+            [
+              0,
+              0
+            ]
+          ],
+          "receipt": {
+            "bearing": 50.98675990920441,
+            "material": "card-pretend/8",
+            "revision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+            "turn": 1
+          },
+          "frame": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "inscription": "THIS ONE BEARINGING ARCHWAY FOR STANDING UP FROM UNDER FROM HERE."
+        },
+        "from": {
+          "address": [
+            1,
+            "rooming:pretend/01/pocketing/02",
+            [
+              0,
+              0
+            ]
+          ],
+          "axis": [
+            0.9792321779544473,
+            0,
+            -0.20274205695560443
+          ],
+          "basis": [
+            [
+              -0.20274205695560443,
+              0,
+              -0.9792321779544473
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0.9792321779544473,
+              0,
+              -0.20274205695560443
+            ]
+          ],
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "reciprocal": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        },
+        "zeroeth": "The Human stands ALONG THROUGH for their FROM Standing and toward its succeeding standing."
+      },
+      "glass": {
+        "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+        "center": [
+          3,
+          2.4,
+          -1.025
+        ],
+        "reciprocal": {
+          "signed": 0.6294999596038311,
+          "parameter": 3.140833466677506,
+          "point": [
+            8.413053190864225,
+            3.9949999999999997,
+            -1.23
+          ],
+          "inside": false,
+          "uv": [
+            2.0081582442901413,
+            -0.0923076923076924
+          ]
+        },
+        "corners": [
+          [
+            2.2,
+            1.75,
+            -1.025
+          ],
+          [
+            3.8,
+            1.75,
+            -1.025
+          ],
+          [
+            3.8,
+            3.05,
+            -1.025
+          ],
+          [
+            2.2,
+            3.05,
+            -1.025
+          ]
+        ],
+        "ray": [
+          [
+            2.9726239686179596,
+            1.63,
+            -3.0021545403958507
+          ],
+          [
+            5.413053190864226,
+            1.63,
+            -1.025
+          ]
+        ],
+        "incidence": {
+          "signed": 0.6294999596038309,
+          "parameter": 3.140833466677507,
+          "point": [
+            5.413053190864226,
+            1.63,
+            -1.025
+          ],
+          "inside": false,
+          "uv": [
+            2.0081582442901422,
+            -0.0923076923076924
+          ]
+        },
+        "glass_source": "Computatorium.native_world/0#/stock/cb:glass/bounds",
+        "elected_column_cross_five_receiver": null
+      },
+      "finiteDoorPointer": true,
+      "mixingReadback": true,
+      "deliberateInput": "pointer Monitor sweep"
+    }
+  ],
+  "independentQualification": "pending"
+}
