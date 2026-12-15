@@ -33,3 +33,21 @@ SIX is the reliable RE-STEPPING Framing. Regarding FROM UP UPON NINTH furnishes 
 Published here for conjoint availability. Human reports prior hand delivery toward Bill and Earline; integration is not inferred. Gobbs's receipt is not established. Human Furnishing gate remains suspended under the existing bounded appointment.
 
 COMMON ONWARD.
+
+
+## CR-002 — Continuing Conjoined Regarding procedure
+
+- Kind: APPOINTMENTING (procedural).
+- Authority: Constitutioning Human, explicit authorization to proceed following establishment of the locality.
+- Round: Glorious Thirty-Third Composementing; continuing across succession unless superseded.
+- Intended recipients: Bill Green the Eighteenth, Earline, Gobbs, and their duly appointed successors.
+- Exact antecedent: [Inaugural locality and CR-001](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/670523ff95d4b53b94e371cfa18a8b2d910b6ea9/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md).
+- Supersedes: proposed-only standing of the receiving procedure above.
+
+Upon receiving this procedural Appointmenting, each agent shall consult the [live Conjoined Regarding Locality](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md) upon Coming-Aboard, before beginning another substantive laboring, before publishing a Return, and when a new Recovery calls an existing assumption into question. Read entries not yet dispositioned and their exact commit-addressed sources. Apply relevant Human-authorized instructions within remit; cross-read RECOVERIES and RETURNS without treating them as new authority. Retread affected superseded assumptions. If authority conflicts, hold the affected operation and report; continue unrelated lawful laboring.
+
+In each agent's own Return, record entry identity, exact source, and disposition (received, integrated, deferred with reason, not applicable, or conflict). Do not write acknowledgments into the shared locality. Preserve Correspondencing MOBS writing custody, differentiated agent custody, existing gates and holds. No continuous polling, automatic interruption, or consequential authority is added. Explicit hand delivery remains available.
+
+Initial receipt of this procedure requires furnishing the live entrance to the agents through their existing channels; publication alone does not establish receipt. Carry this procedural Appointmenting in subsequent succession handoffs.
+
+COMMON ONWARD, BILL GREEN THE EIGHTEENTH, EARLINE AND GOBBS.
