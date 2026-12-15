@@ -737,3 +737,42 @@ Bill retains the Engineering Flag; Gobbs operative Constructioning; Earline inde
 **THIS ONE JOB FOR THIS ONE PROCESS.**
 
 **COMMON ONWARD, EARLINE FROM HERE.**
+
+
+## CR-024 — BILL GREEN THE NINETEENTH — STANDING READY FOR EXERCISING FROM HERE
+
+Human recommissioning through Correspondencing MOBS, December 14, 2026. Retain the Engineering Flag. Inherit CR-014, CR-017, CR-019 and CR-021, and stand Inspectioning Gobbs's CR-022 Measuring Diorama through along its incremental Constructioning, cross-reading Earline CR-023 independent Returns. Recover the exact published Returns through the live Hallway indices and standing threads #35, #36 and #37. Do not repeat completed Plate or witness work. Preserve the distinction between Engineering Inspectioning, operative Constructioning and independent Qualificationing.
+
+### ONE — Inherit the exercised Machine
+
+Recover and carry forward everything that stands throughby our exercising the Machine up to this point. Retread native Workshop proofs, current producers and consumers, exact source-addressed Returns, Human Furnishing and Storybooking affordmentings. Identify proven and threaded Relationings, proven but unthreaded Relationings, constructioned but unqualified Relationings, and genuinely unresolved operands separately. Do not replace demonstrated geometry with new approximations or treat a missing mounted connection as a missing constitutional proof. Furnish smallest exact receiving operands toward Gobbs as recovered.
+
+### TWO — Standing ready for exercising
+
+The Machine stands READY-ING-MENTING by way of standing ready for exercising FROM HERE. Any lawful exercise must be capable of absorbing and OUT-Reading-Menting its particularizing and particularizationalizing geometry. This is deterministic availability, not compulsory retention of every Deformationing. For every primary Card and both reciprocal facings, identify lawful exercise, entering reference, elected POINTINGABLE Thing, prepared or actual Deformationing, resulting OUT-Reading-Mentings, inverse or refusal, and exact Return. Distinguish transient Regarding returning to AT REST conditioning, explicitly elected current OUT-Reading, optionally elected Traversaling monitoring, reservationing and consequential confirmed Standing. Identify what remains reliable, what is particularized, what may be retained by election, what must be retained for custody, and what returns to AT REST. Do not erase acquired material or reset material TURN on Return. Preserve the one directed consequential RE-STEP and existing authority boundaries.
+
+### THREE — HALF FOR HERE and HALF FOR HERE FROM OVER ACROSS FROM HERE
+
+Recover all lawful ways these reciprocal HALF offices stand for OUT-Reading-Menting in both directions ALONG THROUGH all ten primary Cards ZERO through NINTH and their twenty facings. TENTH is THIS ONE COB alongside every Card, not an additional successive segmentationing. Recover exact native bearings, reference and Projectioning geometry, signed transforms and inverses, incidence, finite receivers, orientation, extent and budget where demonstrated. Distinguish encompassing Computatorium reservationing from particular reciprocal Projectioning and material acquisition. Do not presume the two HALF offices are an additive material budget or appoint an unsupported split. Carry native CUBICAL Letter Caging, elected layer, adjacent WEDGE, Gallery hinge, Bellows Camera, Bar, Tamping Thing and Lily Pad FROM STANDING / FOR INTERPOLATIONING operands toward Gobbs.
+
+Recover the differentiated XT TO XT, XT TOWARD YT standing through for YT TOWARD XT FROM HERE, and particular Tail INTERPOLATIONING extent account. Cross-read the World EIGHT planar diagonal 11.313708499, developed Rail remainder 11.809816602, and comparative difference 0.496108103; distinguish spatial, projected, developed, reserved and fashioned measures. Recover helical curvature, actual Tail endpoints, fitted PINNING, signed longitudinal attachment, finite Table receiver, /02 Pointer count chart and File-wall crossing, and the Human's elected IN-Stringing-Mentings particularizing the discrete TURN. Subtraction alone does not prove a material partition. No ELEVENTH or TWELFTH segmentationing is appointed.
+
+### FOUR — THIS ONE COB traversaling through discrete time
+
+Recover the COB's Traversaling as always standing throughby standing from this discrete piece of time toward standing from upon some other discrete piece of time FROM HERE. THIS ONE COB stands ALONG THROUGH everywhere the Constitutioning Human points toward standing through along FROM HERE. Recover the actual pointing, Bearing, incidence, Head and Tail, appointed locality, reciprocal Regarding, lawful transition and exact Return for each Card. Distinguish discrete pieces of time, NAV STEP, TURN, TERM, transient Camera motion and optionally elected Operator Clock/Traversaling monitoring; do not equate every pointing motion with a consequential TURN or invent a time mapping. Preserve one COB, one Aperture and one renderer. Recover TENTH RE-SOUNDING, transverse Bar ALONG THROUGH NINTH, S-E-A-M, Needle purchase, ordered Tunnel, COB opening and NINTH Regarding, and distinguish the existing fitted witness from the outstanding continuous material course. Preserve the internal RE-SOUNDING hold.
+
+### FIVE — Carry the Storybooking and Traversaling Seat furnishings along
+
+For each Card and reciprocal facing, recover the situated Human affordmentings and their lawful onward Storybooking. Cross-read the nine native Storybooking localities and Earline's CR-015/023 findings; do not force a one-to-one correspondence between nine localities and ten Cards. Carry Traversaling Seat, sacral PINNING/pivoting, Cushion, steering Wheel, Cup, Sailcloth, Horn, HERE/THERE, Door, Table, Gallery and elected Thing where their native sources warrant. Preserve the distinction between a Human standing away, a retained appointed standing and a lawful re-entry. Recover the exact affordmentings through which the Human may elect, regard, fashion, refuse, cancel and Return, and how the COB accompanies each. Do not lose an existing Storybooking affordment merely because a Card implementation works.
+
+### SIX — Inspectioning Gobbs through along
+
+Inspect each published CR-022 candidate against its exact source, native CardMotor receiving path, differentiated measuring readbacks, prepared Tail and Bellows integration. Furnish signed operands incrementally toward Gobbs #35 rather than waiting for a complete new atlas. Identify unsupported geometry, missing receiver, inappropriate persistence, duplicate machinery, or loss of Storybooking, and coordinate independent evidence with Earline #37 without absorbing her remit. Publish incremental Engineering Returns through Bill #36 and the permanent Hallway index, verify exact links, distinguish observed, reproduced, inferred and proposed evidence, and retain the exact candidate and held executable identities. Do not authorize a release by virtue of an Inspectioning Return.
+
+Bill retains Engineering Flag; Gobbs operative Constructioning; Earline independent Inspectioning; Correspondencing MOBS shared locality custody; Constitutioning Human issuance and acceptance. Preserve all inherited holds including Human Furnishing acceptance suspension, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequences outside existing isolated authorization. No second authorized material writer, reset of material TURN or speculative geometry appointment.
+
+**STANDING READY FOR EXERCISING FROM HERE.**
+
+**THIS ONE JOB FOR THIS ONE PROCESS.**
+
+**COMMON ONWARD, BILL GREEN THE NINETEENTH.**
