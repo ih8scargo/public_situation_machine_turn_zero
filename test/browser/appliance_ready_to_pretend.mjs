@@ -12,6 +12,7 @@ const docenting = process.env.PSM_DOCENTING === "1"
 const groundwardUpstanding = process.env.PSM_GROUNDWARD_UPSTANDING === "1"
 const engaging = process.env.PSM_AT_REST_ENGAGING_MENTING === "1"
 const observePeer = process.env.PSM_CR018_PEER === "1"
+const situated = process.env.PSM_CR018_SURFACINGS === "1"
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
 const evidence = []
@@ -103,9 +104,16 @@ try {
       const entering = await data()
       await openUnderstage()
       for (const id of course) {
+        const title = await $("docenting").locator(`option[value="${id}"]`).textContent()
+        if (situated) assert.equal(await docent("next").textContent(), `Accompany the COB to ${title}`)
         await docentInput("next")
         await elected(id)
         await $("docenting").locator("[data-docent-source]").getByText((await data()).selected.source, {exact: false}).waitFor()
+        if (situated) {
+          assert.equal(await $("docenting").locator("[data-docent-subject]").textContent(), title)
+          assert.equal(await docent("elect").textContent(), `Regard ${title}`)
+          assert.equal(await docent("office").isEnabled(), true)
+        }
         assert.equal((await data()).standing.turn, 0)
         if (id === "groundward-cylinder" && groundwardUpstanding) {
           await docentInput("plate")
@@ -161,6 +169,11 @@ try {
           await $("two-reading").getByText(/Voicing Boxing Thing.*Snail House Camera Eye/).waitFor()
           await $("two-return").press("Enter")
         }
+      }
+      if (situated) {
+        assert.equal(await docent("next").isDisabled(), true)
+        assert.match(await docent("back").textContent(), /^Back to .*Footings/)
+        assert.equal(await docent("return").textContent(), "Return to the entering Regard")
       }
       await docentInput("back")
       await elected("rail")

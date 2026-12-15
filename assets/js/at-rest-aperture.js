@@ -1260,7 +1260,7 @@ class Aperture {
     this.element("hit-choices").hidden = true
     this.hook.pushEvent("at-rest-regard", {address: id}, reply => {
       this.acceptReply(reply)
-      onReply?.()
+      onReply?.(reply)
       if (fromSign && this.selected === id) {
         const panel = this.element("current")
         const target = panel.hidden ? this.element("things").querySelector("summary") : this.field(panel, "thing")

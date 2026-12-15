@@ -43,6 +43,7 @@ export class AtRestDocenting {
       target => this.selectThing(target, true))
     this.choices = panel.querySelector('select[aria-label="Storybooking locality"]')
     this.choices.replaceChildren(...localities.map(({id, title}) => new Option(title, id)))
+    appliance.listen(this.choices, "change", () => this.renderCourseControls())
     const control = event => event.target.closest("button[data-docent]:not(:disabled)")
     appliance.listen(panel, "pointerdown", event => {
       this.touchHandled = null
@@ -149,18 +150,24 @@ export class AtRestDocenting {
 
   selectThing(id, frame, complete = () => {}) {
     const app = this.appliance
+    const thing = app.things.get(id)
+    if (!thing) {
+      this.element("status").textContent = "This Thing is unavailable in the current Appliance."
+      return
+    }
     if (app.roomingRegard) {
       this.element("status").textContent = "Return from the interior ROOMING Regard before electing another Thing."
       return
     }
     this.busy = true
+    this.electionPending = thing.label
     this.render()
-    const finish = () => {
+    const finish = (reply = {}) => {
       this.busy = false
-      if (app.selected === id) {
+      this.electionPending = null
+      if (!reply.refusal && app.selected === id && app.context?.selected?.id === id) {
         this.clearGlass()
         if (frame && app.renderer && app.aperture.dataset.renderer === "three") {
-          const thing = app.things.get(id)
           const mesh = app.meshes.get(id)
           const bounds = new Box3().setFromObject(mesh)
           const view = app.model.view
@@ -175,6 +182,9 @@ export class AtRestDocenting {
         complete()
       }
       this.render()
+      if (reply.refusal || app.context?.selected?.id !== id) {
+        this.element("status").textContent = reply.refusal ?? "The signed election did not settle. Try the locality again."
+      }
       this.resumeUnderstageReturn()
     }
     if (app.selected === id) finish()
@@ -495,6 +505,18 @@ export class AtRestDocenting {
     this.appliance.invalidate()
   }
 
+  renderCourseControls() {
+    const control = name => this.panel.querySelector(`[data-docent="${name}"]`)
+    const next = localities[(this.index ?? -1) + 1]
+    const choice = localities.find(({id}) => id === this.choices.value)
+    const prior = this.history?.at(-1)
+    const previous = localities[prior?.index]?.title ?? this.appliance.things.get(prior?.selected)?.label
+    control("next").textContent = next ? `Accompany the COB to ${next.title}` : "End of the COB course"
+    control("elect").textContent = choice ? `Regard ${choice.title}` : "Elect this locality"
+    control("back").textContent = previous ? `Back to ${previous}` : "Previous Regard"
+    control("return").textContent = "Return to the entering Regard"
+  }
+
   render() {
     const app = this.appliance
     const stop = localities[this.index]
@@ -521,7 +543,9 @@ export class AtRestDocenting {
     const stage = restep?.prepared
     const acquired = restep?.acquired
     this.element("subject").textContent = stop?.title ?? "Accompany the COB"
-    this.element("status").textContent = stop?.regard ?? ""
+    this.element("status").textContent = this.electionPending
+      ? `Recovering the signed Regard for ${this.electionPending}.`
+      : stop?.regard ?? ""
     this.element("source").textContent = stop && selected
       ? `COB Regarding toward ${app.things.get(selected.id)?.label ?? selected.id} · ${selected.source}`
       : ""
@@ -545,8 +569,8 @@ export class AtRestDocenting {
       ? `ZEROETH Bearinging · ${archway.zeroeth}${originating ? ` Signed FROM ${coordinate(originating)}.` : ""} ${archway.incoming ? `${archway.incoming.inscription} ${archway.incoming.receipt.bearing}° → ` : ""}${archway.outgoing.inscription} ${archway.outgoing.receipt.bearing}°.`
       : "ZEROETH Bearinging · originating ALONG THROUGH for the Human’s FROM Standing and toward its succeeding standing."
     this.element("pointer").hidden = stop?.office !== "draft"
+    this.renderCourseControls()
     const next = this.panel.querySelector('[data-docent="next"]')
-    next.textContent = stop ? "NAV-STEP with the COB" : "Accompany the COB"
     next.disabled = !app.context || this.busy || Boolean(this.standEntering) || this.index === localities.length - 1
     const controls = {
       elect: !app.context, back: !this.history?.length, return: !this.entering, office: !stop,
