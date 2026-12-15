@@ -70,3 +70,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [AT REST THERE–HERE ENGAGEMENTING and signed Docenting](gobbs-at-rest-engaging-menting/README.md)
 
 - [Gobbs · CR-003 inaugural Standing receipt](gobbs-cr003-stabilization/receipt.md)
+- [Gobbs CR-003 AT REST stabilization checkpoint](gobbs-cr003-stabilization/README.md)
