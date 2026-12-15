@@ -224,8 +224,10 @@ export class AtRestRoomingFashion {
     if (!reading) return
     const ongoing = reading.acquired
     const interval = values => values?.map(extent).join(" → ") ?? "YELLOW"
+    const retained = ongoing?.stringing_custody
     const material = ongoing
-      ? `Acquired TURN ${ongoing.turn} · ${ongoing.material} · TERM ${ongoing.revision} · fashioned receipt interval ${interval(ongoing.interval)} · ${ongoing.road ?? "YELLOW"}`
+      ? `Acquired TURN ${ongoing.turn} · ${ongoing.material} · TERM ${ongoing.revision} · fashioned receipt interval ${interval(ongoing.interval)} · ${ongoing.road ?? "YELLOW"}` +
+        (retained ? ` · ${retained.chaining.disposition} · ${retained.sourceLetter.cage} · ${retained.origin} → ${retained.reciprocal}` : "")
       : "No acquired receipt. Fashioned extent awaits the signed material TURN."
     if (reading.prepared_refusal) {
       this.measureStatus.textContent = `Material TURN ${reading.turn} · ${reading.prepared_refusal}`
@@ -243,6 +245,7 @@ export class AtRestRoomingFashion {
     const vector = (from, toward) => point(toward.map((value, axis) => value - from[axis]))
     this.measureStatus.textContent = `View ${chart} · material TURN ${reading.turn} · TERM ${reading.term} · ` +
       (reading.formation === null ? "Current signed reading." : "FOR INTERPOLATIONING · prepared trial. Relinquish with Exact Return.")
+    const custody = reading.custody
     const rows = [
       ["FROM STANDING · Road spatial chord", `${extent(reading.road.chord)} source extents · ${pair(places.road)}`],
       ["Developed String", `${extent(reading.road.developed)} sampled source extents · ${reading.road.source} · ${reading.road.registration}`],
@@ -256,7 +259,7 @@ export class AtRestRoomingFashion {
       ["Head comparison", `${extent(reading.head.chord)} source extents · ${pair(places.head)} · ${reading.head.source} · chart inverse residual ${extent(reading.head.reciprocal_residual)}`],
       ["Tail following the registered Head", `${pair(places.tail)} · ${reading.tail.source} · signed purchase ${extent(reading.tail.purchase?.[chart])}° · ${tailFrom ? `preceding TURN ${tailFrom.turn} · material ${tailFrom.material ?? "YELLOW"}.` : "Preceding acquired Head awaits its receipt."} Fitted PINNING YELLOW.`],
       ["FIFTH purchase inquiry", `${reading.purchasing.contact ? "Prepared Tail meets the finite receiver" : "Prepared finite Tail purchase refused"} · ${point(places.incidence)} · ${reading.purchasing.receiver} / ${reading.purchasing.address?.join(", ")} · ${reading.purchasing.source}. R62 mounted purchase · YELLOW.`],
-      ["Stringing and Chaining · common signed occurrence", `TURN ${reading.turn} · TERM ${reading.term} · ${reading.pocket} · ${reading.accounts.stringing}. ${reading.accounts.chaining}. Paid-out and secured balance · YELLOW. ${reading.accounts.source}`],
+      ["Stringing and Chaining · common signed occurrence", `TURN ${reading.turn} · TERM ${reading.term} · ${reading.pocket} · ${reading.accounts.stringing}. ${reading.accounts.chaining} · ${custody.chaining.disposition} · ${custody.sourceLetter.cage} · ${custody.origin} → ${custody.reciprocal}. ${custody.physicalRefusal}.`],
       ["Regarding bearing", `${degrees}° · ${reading.bearing_source}. NAV STEP elects a locality.`],
       ["Actual material and fashioned extent", material]
     ]

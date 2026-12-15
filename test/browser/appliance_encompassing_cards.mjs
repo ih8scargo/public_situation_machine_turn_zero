@@ -113,6 +113,13 @@ try {
       assert.equal(reference.charts.A.fifth.wall.contact.inside, true)
       assert.equal(reference.charts.B.fifth.wall.outside.inside, false)
       assert.ok(reference.wall_inverse_residual < 1e-10)
+      if (process.env.PSM_CR038 === "1") {
+        const {A,B} = reference.charts
+        assert.ok(Math.abs(A.fifth.stringing_joint.centered_margin - .257631487) < 5e-10)
+        assert.ok(Math.abs(B.fifth.stringing_joint.lower.occupation - .20) < 1e-12)
+        assert.deepEqual(B.fifth.stringing_joint.upper.residual.map(v => Number(v.toFixed(9))), [1,0,-1.7])
+        assert.equal(B.fifth.stringing_joint.installed_continuation,null)
+      }
       assert.notDeepEqual(reference.charts.B.tenth.zero, reference.charts.B.tenth.human.groundward)
       await disclose("fifth")
       await act("reciprocal")

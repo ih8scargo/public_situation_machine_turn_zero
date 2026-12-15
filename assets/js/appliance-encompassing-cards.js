@@ -292,6 +292,8 @@ export class EncompassingCards {
       `Structural FIVE → FOUR → THREE · ${fifth.structural.map(point).join(" → ")} · ${source.fifth}`,
       `Prepared FOUR Wall center · ${describe(fifth.wall.contact)} · ${source.wall}`,
       `Off-face refusal · ${describe(fifth.wall.outside)}`,
+      `Workshop Table bore · centered clearance ${extent(fifth.stringing_joint.centered_margin)}. ${fifth.stringing_joint.lower.receiver} refuses at ${point(fifth.stringing_joint.lower.stop)} · occupation ${extent(fifth.stringing_joint.lower.occupation)}.`,
+      `Upper bend misses ${fifth.stringing_joint.upper.office} · signed residual ${point(fifth.stringing_joint.upper.residual)}. Installed continuation · YELLOW.`,
       `Direct FIVE toward NINTH · ${fifth.direct.through ? "finite passage" : "finite passage refused"} · ${fifth.direct.hits.map(describe).join(" / ")}`,
       `Gallery reference · ${point(fifth.gallery)} · ${source.gallery}. SIX retains the calibrated return office.`,
       `FIFTH receiving office · ${source.purchase}. The authored Head and Tail comparison reads through the signed ROOMING and Gauge.`

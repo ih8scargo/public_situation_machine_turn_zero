@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     FurnishingSurface,
     GroundwardUpstanding,
     HeadTailRegistration,
+    OperativeStringing,
     InauguralComingAboard,
     TerminalBearinging,
     TwoZeroLocalities,
@@ -165,6 +166,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
             material: receipt["material"],
             draft_revision: receipt["revision"],
             authored_origin: receipt["authoredOrigin"],
+            stringing_custody: receipt["stringingCustody"],
             saved_rooming: receipt["savedRooming"],
             optical: receipt["opticalPurchase"],
             prior_eye_to_tail: receipt["priorEyeToTail"],
@@ -253,6 +255,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
            address: string["receiving"]["address"],
            contact: match?(%{"standing" => "finite comparative contact"}, finite)
          },
+         custody:
+           OperativeStringing.read(
+             plan,
+             road,
+             string,
+             FurnishingSurface.read(viewed)["draftSource"]
+           ),
          accounts: %{
            source: "human-apparatus-inspectioning.md#f--taking-on-reserving-and-holding-extent",
            stringing: "ONE-AND-A-HALF extents for a newly appointed Pocketing",
@@ -313,7 +322,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       revision: receipt["revision"],
       road: get_in(receipt, ["road", "registration"]),
       interval: get_in(receipt, ["fashioningInterval", "interval"]),
-      head_origin: get_in(receipt, ["headTail", "head", "authoredPredecessor"])
+      head_origin: get_in(receipt, ["headTail", "head", "authoredPredecessor"]),
+      stringing_custody: receipt["stringingCustody"]
     }
   end
 

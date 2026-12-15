@@ -15,6 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     HornTunneling,
     InauguralComingAboard,
     NinthPerch,
+    OperativeStringing,
     OrdinaryFraming,
     ProjectioningManifold,
     ResponsiveApproach,
@@ -624,6 +625,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         "revision" => proposal["draftDigest"]
       })
 
+    surface = FurnishingSurface.read(previous)
+
     witness =
       Map.merge(witness, %{
         "opticalPurchase" => proposal["opticalPurchase"],
@@ -637,7 +640,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
           ),
         "authoredMarks" =>
           AuthoredMarkAddresses.bind(
-            FurnishingSurface.read(previous)["authoredMarks"],
+            surface["authoredMarks"],
             road,
             witness["predecessor"]
           ),
@@ -658,6 +661,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
             get_in(previous, ["inaugural_coming_aboard", "firstHead"])
           ),
         "headTail" => head_tail,
+        "stringingCustody" =>
+          OperativeStringing.read(proposal, road, head_tail, surface["draftSource"]),
         "twoArrows" =>
           proposal
           |> TwoArrows.prepare(road, prior)

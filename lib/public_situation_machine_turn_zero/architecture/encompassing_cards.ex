@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     ClosingFraming,
     ClaspedSections,
     Computatorium,
+    OperativeStringing,
     ProjectioningManifold,
     RoundaboutRegarding,
     TraversalingPurchase
@@ -89,6 +90,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
            fifth: %{
              structural: Enum.map(path, sign),
              gallery: sign.(gallery.origin),
+             stringing_joint: OperativeStringing.joint(chart),
              wall: %{
                face: Enum.map(wall.face, sign),
                contact: signed_hit(wall.center, sign),

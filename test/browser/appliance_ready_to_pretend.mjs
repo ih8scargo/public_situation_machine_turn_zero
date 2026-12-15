@@ -13,6 +13,7 @@ const groundwardUpstanding = process.env.PSM_GROUNDWARD_UPSTANDING === "1"
 const engaging = process.env.PSM_AT_REST_ENGAGING_MENTING === "1"
 const observePeer = process.env.PSM_CR018_PEER === "1"
 const dropCommittedReply = process.env.PSM_CR018_REPLY_LOSS === "1"
+const operativeStringing = process.env.PSM_CR038 === "1"
 const tenthDatum = process.env.PSM_CR034 === "1"
 const interpolationing = process.env.PSM_CR030 === "1"
 const exercising = process.env.PSM_CR026 === "1"
@@ -161,6 +162,10 @@ try {
             await reference.getByText(new RegExp(`^View ${chart} ·`)).waitFor()
             const text = await reference.textContent()
             assert.match(text, ordinal === 0 ? /World ZERO.*Human datum references/s : /finite passage refused/)
+            if (operativeStringing && ordinal === 5) {
+              assert.match(text, /centered clearance 0.257631487/)
+              assert.match(text, /closed lower THREE refuses.*Upper bend misses/s)
+            }
             datumReadings.push({ordinal,chart})
             await (touch ? label.tap() : label.press("Enter"))
           }
@@ -488,6 +493,20 @@ try {
         await read("Stringing and Chaining · common signed occurrence")
         assert.equal(current.purchasing.contact, true)
         assert.equal(current.accounts.balance, null)
+      }
+      if (operativeStringing) {
+        const custody = current.custody
+        assert.deepEqual([custody.origin,custody.reciprocal], ["A","B"])
+        assert.deepEqual(custody.authoredSource.descriptor.id, "garden-notes")
+        assert.equal(custody.term,current.term)
+        assert.equal(custody.stringing.appointment,current.pocket)
+        assert.equal(custody.stringing.extent,1.5)
+        assert.equal(custody.stringing.physicalIssue,null)
+        assert.equal(custody.result,null)
+        assert.equal(custody.chaining.disposition,"prospective reservation")
+        assert.deepEqual(custody.chaining.road.interval,current.road.interval)
+        assert.equal(custody.sourceLetter.cage,"inscription-letter-1")
+        assert.notDeepEqual(custody.receiver.frame,custody.receiver.frameB)
       }
       await chart.selectOption("B")
       await measureStatus.getByText(/View B/).waitFor()
@@ -860,7 +879,7 @@ try {
     assert.deepEqual(errors, [])
     assert.equal(await canvas.count(), 1)
     assert.equal(await $("cob").count(), 1)
-    let successor
+    let successor, reorderedRefusal
     if (!touch) {
       if (await native.getAttribute("open") === null) await expose("native-iii")
       await expose("things")
@@ -873,6 +892,18 @@ try {
       const prepared = (await data()).restep.prepared
       assert.equal(prepared.preceding, 1)
       assert.equal(prepared.pocket, first.pocket)
+      if (operativeStringing) {
+        const lock = (await data()).restep.token
+        assert.ok(lock && lock !== used.token)
+        const delayed = await send("at-rest-native-iii", {
+          action:"restep-sweep", token:used.token, face:"A", from:used.from, toward:used.toward
+        })
+        assert.match(delayed.refusal,/current signed Cross LOCK/)
+        assert.equal(delayed.context.standing.turn,1)
+        assert.equal(delayed.context.restep.token,lock)
+        assert.deepEqual(delayed.context.restep.acquired,first)
+        reorderedRefusal = delayed.refusal
+      }
       await act("restep-accessible")
       await $("restep-status").getByText(/RE-CLASPED at TURN 2/).waitFor()
       successor = (await data()).restep.acquired
@@ -882,6 +913,26 @@ try {
       assert.equal(successor.authored_origin.predecessor.material, first.material)
       assert.equal(successor.authored_origin.descriptor.id, "garden-notes")
       assert.ok(successor.tail)
+      if (operativeStringing) {
+        const earlier = first.stringing_custody
+        const retained = successor.stringing_custody
+        assert.equal(earlier.result.turn,1)
+        assert.equal(retained.result.turn,2)
+        assert.equal(retained.result.material,successor.material)
+        assert.equal(retained.preceding.material,first.material)
+        assert.deepEqual(retained.stringing,earlier.stringing)
+        assert.equal(retained.chaining.disposition,"retained computational reservation")
+        assert.equal(retained.chaining.physicalSecuring,null)
+        assert.notEqual(retained.chaining.road.registration,earlier.chaining.road.registration)
+        assert.equal(retained.sourceLetter.cage,earlier.sourceLetter.cage)
+        assert.equal(retained.authoredSource.descriptor.id,"garden-notes")
+        assert.deepEqual(retained.chaining.road.interval,successor.reservation.interval)
+        if (peer) {
+          const mirrored = await peer.locator("#at-rest-hook").evaluate(el =>
+            window.liveSocket.owner(el).getHook(el).appliance.context.restep.acquired.stringing_custody)
+          assert.deepEqual(mirrored,retained)
+        }
+      }
       assert.equal(successor.transport.terminal.material, first.material)
       assert.equal(successor.transport.head.material, successor.material)
       assert.deepEqual(successor.transport.charts.A.terminal, first.pointingable.point)
@@ -916,6 +967,8 @@ try {
       samePlane: true, exactSource: first.authored_origin.descriptor.id, repeatSafe: true,
       exactProspectiveReturn: true, reconstructedReceipt: true,
       successorTurn: successor?.turn, savedPending: Boolean(saved),
+      stringingCustody: operativeStringing ? [first.stringing_custody,successor?.stringing_custody] : undefined,
+      reorderedRefusal,
       optical: successor?.prior_eye_to_tail, occupiedMarkCount: first.marks.count, frozen, loom: loomEvidence,
       visited, continuedDocenting: docenting, authoredThroughDocent: docenting, groundward: first.groundward, archway: successor?.archway, glass: successor?.glass_comparison,
       finiteDoorPointer: !touch, mixingReadback: true,
