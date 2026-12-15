@@ -1266,3 +1266,18 @@ Recover the existing Phoenix profile/scope, Holding, receipt, Return, AT REST an
 Gobbs: cross-read within CR-042; consume qualified existing operands incrementally, do not construct a competing enclosing apparatus. Bill: furnish source-addressed Fitmentings and actual missing operands toward #35 and #37. Earline: independently distinguish same-Human Standing recovery from independent layout exercises. Preserve PITTONING morphology, all existing signed custody, lawful refusals and inherited holds. No expansion of consequential authority. Continuing Bearinging Archway stands E-MERGING-MENTING; furnish readiness, not a prescribed object.
 
 COMMON ONWARD.
+
+
+## CR-043-B — IMMEDIATE CONJOINT RE-TREADING — CO-OCCUPANCYING SHIP
+
+December 15, 2026. Human correction toward ALL agents: Bill, Gobbs, Earline and Correspondencing Mobs. Supersedes CR-043-A wherever its wording implies constituting the Stewardly CO-OCCUPANCYING Ship by fiat or as a custody apparatus.
+
+The CO-OCCUPANCYING Ship stands through and stands FOR E-MERGING-MENTING THROUGHBY the Relationing between THIS ONE Constitutioning Human and THIS ONE terrestrial computer FROM HERE, throughby the Public Situation Machine and the apparatus available for Fashioning and RE-Fashioning.
+
+The AT REST geometry, reference geometry and ENABLING-MENTING standing toward particularizationalizing FROM HERE furnish readiness for this Relationing. They do not constitute the Ship by assembly or declaration. Do not implement a Ship object, new enclosing apparatus, profile abstraction, ledger, emergence detector or predetermined exhibit on the strength of this recovery. Recover existing native geometry and apparatus and their lawful custody; retain the distinction between the Human's acquired Standing across devices and the E-MERGING-MENTING Relationing with THIS ONE terrestrial computer. Do not presume the Ship is a transferable software object.
+
+Bill and Gobbs: RE-TREAD affected propositions, drawings, proposed identifiers and Constructioning before consumption. Earline: independently protect this boundary in qualificationing. Preserve both Purchasing Points, signed material custody, existing apparatus, PITTONING morphology, all lawful refusals and inherited holds. No new geometric Appointmenting or consequential authority follows from this correction.
+
+Furnish the Relationing and readiness, not the E-MERGING-MENTING by fiat.
+
+COMMON ONWARD.
