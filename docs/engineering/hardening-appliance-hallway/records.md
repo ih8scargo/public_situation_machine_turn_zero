@@ -83,3 +83,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs · CR-012 Table Pivoting Standing receipt](gobbs-cr012-table-pivot/README.md)
 
 - [Gobbs CR-018 · Originating RE-STEP echo](gobbs-cr018-originating-echo/README.md) verifies four exact isolated acquisitions, zero originating echo reads and same-owner peer delivery through one ordinary Appliance. The Return retains the independent qualification and held acceptance boundaries.
+
+- [Gobbs CR-018 · Situated consoling surfacings](gobbs-cr018-situated-surfacings/README.md) furnishes the named native offices through the same Aperture, with nine signed elections and exact held Return across three layouts.

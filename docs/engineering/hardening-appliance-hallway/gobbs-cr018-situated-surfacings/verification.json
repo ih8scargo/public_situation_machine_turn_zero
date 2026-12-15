@@ -1,0 +1,160 @@
+{
+  "build": "23a7cd5607a59c12bd2eaae619e01e625a2bd31f",
+  "route": "/machine/at-rest",
+  "scope": "Held formative rehearsal in an isolated locally migrated database and empty Cabinet.",
+  "situated_checks": [
+    "Destination control names every signed locality.",
+    "Readback connects selected Thing to its signed source.",
+    "Each existing office is available.",
+    "Back names the previous locality and Return restores the entering selection, view, standing and focus."
+  ],
+  "layouts": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ]
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ]
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ]
+    }
+  ],
+  "held_return": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "pointer",
+      "variant": "signed-success",
+      "visible_refusal": null,
+      "turn": 0,
+      "focus": "Understage summary",
+      "material_events": 0,
+      "one_canvas": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "variant": "signed-success",
+      "visible_refusal": null,
+      "turn": 0,
+      "focus": "Understage summary",
+      "material_events": 0,
+      "one_canvas": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "keyboard",
+      "variant": "signed-success",
+      "visible_refusal": null,
+      "turn": 0,
+      "focus": "Understage summary",
+      "material_events": 0,
+      "one_canvas": true
+    },
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "pointer",
+      "variant": "signed-refusal-then-retry",
+      "visible_refusal": "Recover the current Docenting Standing.",
+      "turn": 0,
+      "focus": "Understage summary",
+      "material_events": 0,
+      "one_canvas": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "variant": "signed-refusal-then-retry",
+      "visible_refusal": "Recover the current Docenting Standing.",
+      "turn": 0,
+      "focus": "Understage summary",
+      "material_events": 0,
+      "one_canvas": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "keyboard",
+      "variant": "signed-refusal-then-retry",
+      "visible_refusal": "Recover the current Docenting Standing.",
+      "turn": 0,
+      "focus": "Understage summary",
+      "material_events": 0,
+      "one_canvas": true
+    }
+  ],
+  "local_checks": [
+    "Committed Invariants preflight",
+    "Asset build",
+    "Node syntax for the two consumers and browser driver",
+    "Git whitespace check"
+  ],
+  "limitations": [
+    "The nine selected localities and three return inputs were exercised. Each specialized office retains its own qualification.",
+    "No loaded contact, occupied passage, deployment or Human Furnishing acceptance is inferred from these tests."
+  ]
+}
