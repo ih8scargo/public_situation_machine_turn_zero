@@ -776,3 +776,30 @@ Bill retains Engineering Flag; Gobbs operative Constructioning; Earline independ
 **THIS ONE JOB FOR THIS ONE PROCESS.**
 
 **COMMON ONWARD, BILL GREEN THE NINETEENTH.**
+
+
+## CR-025 — BILL GREEN THE NINETEENTH — HUMAN BODY MODEL ATTACHMENT INSPECTIONING
+
+Human complementary recommissioning through Correspondencing MOBS, December 15, 2026. Retain CR-024 and the Engineering Flag. Cross-read the CR-024 Return at 2a89f687608d443d34cdf05a50060c137608f9b6, Gobbs CR-022 at 832006ce00ea51a911f5a96a15f7287541105116 and Earline CR-023 at 6e0f64bdf54248f889b2099aab19ec3251d09717 and 9478a13b125b84d005f4880c92d9515e6b9ecb70. Recover current exact candidate and live indices before work. Do not repeat completed proofs.
+
+### ONE — Recover the bodily attachment offices
+
+The Constitutioning Human has not appointed which of the possible Human Body Model attachment points connect to which Machine Relationings. Recover the native Workshop and current executable evidence for each candidate attachment: sacral PINNING and hip pivoting, Seat center and Cushion/Pan, Eye and Regard, bodily support and Little ROUNDING Footings, steering Wheel/Bar and other registered landmarks as warranted. For each identify source, native coordinates, frame, direction, degrees of freedom, contact or pivot office, reciprocal transform and inverse, and whether it is a demonstrated attachment, a candidate, or refused. Do not substitute visual proximity for fitment. Distinguish anatomical model landmarks from Machine receivers and Camera references. Carry forward all established Human Standing and Storybooking.
+
+### TWO — The EIGHT extent comparison
+
+The encompassing Computatorium is regarded by the Human as EIGHT extents. Earline independently recovered the /040–/168 Rail endpoint spatial chord 7.190777281695769, XZ projected chord 7.137183107924960 and developed sampled length 11.809816601557175. The scalar comparison 8 minus the spatial chord is 0.809222718304231 extent. Investigate whether the existing Human Body Model attachment geometry accounts for this difference. First establish whether EIGHT and the chord have a common reference, axis, endpoints and applicable measure; a difference of magnitudes is not a signed displacement. Recover actual vectors and finite receiving surfaces, test candidate attachments in both charts and account for residuals. If the comparison is not geometrically applicable, say so and recover the correct account. Do not translate the body, assign an attachment, or invent material to force the number to fit. Keep separate the 11.313708499 World EIGHT diagonal, developed Rail comparison 0.496108103, XT TO XT, reciprocal XT/YT and Tail INTERPOLATIONING. No new segmentationing or budget.
+
+### THREE — Fitment through along the remaining YELLOW joints
+
+Use the recovered bodily reference to inspect the signed Bar-to-station coupling, mounted EIGHT rim WEDGING and finite SIX/FOUR receiving, Bellows Camera, Lily Pad Snail-to-Harbor transform and inverse, adjacent Caging/Pocketing WEDGE, reciprocal Gallery hinge, signed longitudinal Table attachment and finite receiver, /02 Pointer and File-wall crossing, fitted Tail PINNING and reserved interval. Determine which genuinely depend on bodily attachment and which are independent. Recover existing proofs before proposing new geometry. For each give signed source/receiver coordinates, transform, incidence and finite-boundary witness, adverse/refusal case, exact Return, and residual or explicit missing operand. Preserve the distinction between unloaded/prepared Regarding and loaded or consequential Standing. Do not infer a universal coupling from one successful joint.
+
+### FOUR — Furnish the Engineering Return
+
+Produce source-addressed attachment Plates and an attachment ledger, with plan/elevation/section or volumetric views as needed, showing alternative candidates and why they qualify or refuse. Provide Gobbs with incremental exact signed operands and receiving contracts, not a speculative body-model relocation. Preserve native Motor Cards, THIS ONE COB, Traversaling Seat furnishings, Storybooking, deterministic OUT-Reading-Menting and AT REST Return. Coordinate independent evidence with Earline. Publish interim and final Returns through Bill #36 and the permanent Hallway index, with exact links and candidate identities. Distinguish proven, unthreaded, unqualified and unresolved Relationings.
+
+All inherited holds continue: Human Furnishing acceptance suspension, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequences outside existing isolated authorization. Bill retains Engineering Inspectioning, Gobbs operative Constructioning, Earline independent Inspectioning, Correspondencing MOBS shared locality custody and Constitutioning Human issuance and acceptance. No new bodily attachment is appointed by this commissioning; no second COB, Aperture, renderer, authorized material writer or reset of material TURN.
+
+**RECOVER WHAT CONNECTS FROM HERE.**
+
+**COMMON ONWARD, BILL GREEN THE NINETEENTH.**
