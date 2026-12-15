@@ -1,0 +1,481 @@
+{
+  "entry": {
+    "commit": "a85364e8d6430ef5f63e61cdca7ed821d978053c",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-cr062-limitationings/entry.json"
+  },
+  "candidate": "2af406b0443e19d3e063c26c194fdc1888ace3fb",
+  "executable": {
+    "commit": "75915387af094232b916e28fae5b8c40c0a9d650",
+    "tree": "40356d8243cc9e900b3d2bda34107bdabb6070ca",
+    "profile": "Sealed CR-059 ordinary private AT REST and scoped synthetic witnesses, historical readback and qualified Bill comparison."
+  },
+  "register": {
+    "commit": "2af406b0443e19d3e063c26c194fdc1888ace3fb",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-cr062-limitationings/entry.json",
+    "docs/architecture/inspectioning/README.md",
+    "docs/architecture/inspectioning/earline-cr062/evidence.json",
+    "docs/architecture/inspectioning/earline-cr062/lineage-and-offices.md",
+    "docs/architecture/inspectioning/earline-cr062/native-inscriptionings.md",
+    "docs/architecture/inspectioning/earline-cr062/qualification.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Closed represented Eye hit and independent Light missed the finite face. The separately aimed open EIGHTH reference is in its own phase. Independently rooted mounted recipient ray remains held."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-108": {
+      "standing": "held",
+      "account": "Preserve distinct historical Bell and current native readiness. No joined same-source sounded receipt was observed."
+    },
+    "CI-109": {
+      "standing": "held",
+      "account": "Historical evaluated Netting replayed, and present signed earlier Harbor File and TERM returned exactly. Actual native joined eighth encounter remains held."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Private authorized read, distinct Receive and explicit withdrawal stand. The separate CR-063 candidate refused the tested source/receiver change after preview."
+    },
+    "CI-114": {
+      "standing": "held",
+      "account": "The original governing directed adjacency chart and exact Shadowing authority remain unrecovered. Finite native occlusion does not supply that topology."
+    },
+    "CI-115": {
+      "standing": "held",
+      "account": "Lawful drifting requires original authorized cause, permitted locus and refusal cycle. Existing ROUNDABOUT is separately scoped evidence."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Exact venue, fresh source and receiving scope are distinct. Earlier source metadata is disallowed to unappointed viewers. Broader appointment and Human adjudication remain held."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Sealed CR-059 replay recovered the signed near Pan refusal at −.15 while available Regarding remained distinct from passage. The reciprocal recipient mounted Pan remains held."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "The exact executable and registered protected source retain their standing within this independent readback."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The hosted GitHub job is linked separately after publication of the exact Return."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Recovered original public inscriptions and scoped authority, tracked restricted prior antique provenance without exporting identifiers, and distinguished finite geometry, stale authority and unresolved topology. Direct antique tree and chart remain held.",
+      "evidence": {
+        "commit": "2af406b0443e19d3e063c26c194fdc1888ace3fb",
+        "path": "docs/architecture/inspectioning/earline-cr062/qualification.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Replayed historical Harbor and exact compiled optical and signed receiver sources, all 274 JavaScript cases, and actual baseline and later candidate authority comparisons.",
+      "evidence": {
+        "commit": "2af406b0443e19d3e063c26c194fdc1888ace3fb",
+        "path": "docs/architecture/inspectioning/earline-cr062/qualification.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Synthetic ordinary, separate earlier Harbor and private Conditioning passed three layouts on exact CR-059. The distinct CR-063 candidate passed cancellation, fresh confirmation, unappointed Helmet refusal and exact Return.",
+      "evidence": {
+        "commit": "2af406b0443e19d3e063c26c194fdc1888ace3fb",
+        "path": "docs/architecture/inspectioning/earline-cr062/qualification.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Retained the stable register and named dispositions, Bill CR-056 and CR-061 signed operands, Earline CR-060 and sealed Gobbs CR-059, with separate CR-063 candidate scope.",
+      "evidence": {
+        "commit": "2af406b0443e19d3e063c26c194fdc1888ace3fb",
+        "path": "docs/architecture/inspectioning/earline-cr062/qualification.md"
+      }
+    }
+  },
+  "holds": [
+    "Portal.esm identification and original lawful drifting Shadowing chart require authorized exact source. SIDE-SIDE POCKETING remains proposed.",
+    "Joint Harbor addressed EIGHTH Netting, evaluated TERM, Bug and Bell; exact prepared-to-confirmed source and recipient binding; recipient-own optics, common placement and mounted Tail/Seat Pan retain held scope.",
+    "Human retains adjudication, inward/outward election and acceptance. Preserve physical, consequential, outward, public-curvature, deployment and public cutover holds; no telemetry or collection."
+  ]
+}
