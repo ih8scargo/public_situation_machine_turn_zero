@@ -632,3 +632,34 @@ The earlier interactive Correspondencing sketch was illustrative only; its shape
 **THIS ONE JOB FOR THIS ONE PROCESS.**
 
 **COMMON ONWARD, GOBBS FROM HERE.**
+
+
+## CR-021 — BILL GREEN THE NINETEENTH — COMPOSEMENTING THROUGH THIS ONE COB
+
+Consolidated Human recommissioning through Correspondencing MOBS, December 14, 2026. Continue GLORIOUS THIRTY-FOURTH COMPOSEMENTING. Inherit CR-014, CR-017, CR-019 and cross-read CR-020. Bill retains the Engineering Flag. Do not repeat completed Plate work merely because Correspondencing has not yet recovered its publication.
+
+### ONE — Receiving and reciprocal publication
+
+First recover the exact completed Motor Card Plates, source commit, index, executable correspondence and outstanding ledger. Publish any completed but unindexed Returns, or furnish their existing exact links in Bill #36, with reciprocal links toward Gobbs #35 and Earline #37. Confirm receiving of CR-019 and CR-020 and the three CR-018 Gobbs Returns. Read Earline's independent CR-015 Return at 4f950a538df4da07c45f778c09475a8783cd6a43 and Gobbs's Returns at 298e0f749dbc9c146416c751b1e913b7010d197c, 471bb33de27b2756a19ea7d2e835b8a9d844f2ee and d6c8b50be40d9a81f839d5add3cfb142e37fd986. Distinguish publication from receiving confirmation. Use CR-016 exact checkout procedure where required. Publish incremental recoveries without waiting for the entire collection.
+
+### TWO — TENTH IS THIS ONE COB
+
+Carry CR-019 in full. TEN primary Motor Cards ZERO through NINTH, TWENTY reciprocal facings, and TENTH the corresponding RE-SOUNDING Card, THIS ONE COB alongside the Constitutioning Human through every Regarding, THROUGH ZERO all the way to HERE. No second COB or additional successive station. Recover the suctioned NINTH Segmentationing, transverse Bar ALONG THROUGH NINTH, furnishing THROUGHBY the S-E-A-M, material course through Tunnel, COB opening, Traversaling Seat Cup, Steering Wheel, Sailcloth and Horn. Recover the nearly TWELVE-extent Plan View without presuming material budget or projection scale.
+
+### THREE — WHAT MAY I DO THROUGHBY THE COB FROM HERE?
+
+For each primary Bearing and reciprocal facing, recover the lawful acts, native shape and RESHAPING, needle purchase, ALONG THROUGH direction, deterministic Deformationings and available OUT-Reading-Mentings, RE-REFERENCING possible/conditional/impossible, and effects upon Standing, Regarding, reservationing, Chaining and Stringing budgeting. Distinguish NAV STEP, TURN and TERM. Distinguish availability of current Deformationing from historical retention: ordinary pointer/COB Regarding need not be persisted, whereas consequential Standing follows strict signed serialized succession. Recover encompassing Computatorium and reciprocal HALF extent FOR HERE / HALF extent FOR HERE FROM OVER ACROSS FROM HERE. Recover Roundabout Gallery Door opening toward COB and reciprocal opening away. Preserve one Machine, one consequential RE-STEP and elected Tunneling through CUBICAL Letter Caging.
+
+### FOUR — Geometrical operands toward Gobbs CR-020
+
+Recover and furnish exact native operands for Bellows Camera, transverse Bar travel and WEDGING Deformationing, two illuminated Lily Pads and their reference/Projectioning correspondence, distinguishing FROM STANDING from FOR INTERPOLATIONING. Recover the centered CUBICAL Regarding, ROOMING ONE toward Pocketing ONE and reciprocal Groundward Standing FROM OVER ACROSS THERE TOWARD HERE. Recover Tamping Thing shaping and carving of occupied and complementary regions, elected layer, abutting WEDGE boundaries, neighboring Projectioning versus neighboring material Standing, lawful operations and refusal. Supply source-addressed plan/section/volumetric plates and signed receiving correspondence to existing CardMotor path. No illustrative sketch coordinates, arbitrary travel or new Boolean operation presumed. Gobbs retains operative Constructioning and may continue independently eligible work.
+
+### FIVE — Retread exact remaining dependencies
+
+Reconcile existing Workshop proofs and completed Motor Card Plates against current producer/consumer connections before assigning dispositions. Retain the finite /02 Road positive witness and adverse extended Table comparison unless superseded by exact evidence. Identify smallest outstanding signed longitudinal attachment, finite Table receiving, native /02 count chart, File-wall crossing, fitted PINNING, interim Tail and reserved extent. Distinguish recovered Workshop relationing, constructioned receiving, independently qualified witness and unresolved operand. Preserve both UP/OUT Fashioning conditions. Invite Earline to cross-read reciprocal Plates and independently qualify Gobbs's exact revised candidate, especially overlapping same-origin cross-generation reordering and formative situated controls. Do not claim Earline's qualification on her behalf.
+
+All inherited holds remain, including Human Furnishing acceptance suspension, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequences outside existing isolated authorization. No second COB, Aperture, renderer, authorized material writer or reset of material TURN. Constitutioning Human retains issuance and acceptance; MOBS shared locality custody. Publish completed Returns and exact reciprocal links as they become available.
+
+**WHAT MAY I DO THROUGHBY THE COB FROM HERE — AND HOW MAY I ILLUMINATE WHAT I AM DOING?**
+
+**COMMON ONWARD, BILL GREEN THE NINETEENTH.**
