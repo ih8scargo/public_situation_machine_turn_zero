@@ -1,0 +1,192 @@
+{
+  "comparison": {
+    "sourceLookupCounts": {
+      "direct": 23,
+      "memo_checks": 23,
+      "memo_source": 14
+    },
+    "traces": [
+      {
+        "scope": "A",
+        "lane": "L",
+        "start": "leaf1",
+        "holding": "root",
+        "trace": [
+          [
+            "leaf1",
+            1
+          ],
+          [
+            "branch",
+            1
+          ],
+          [
+            "root",
+            1
+          ]
+        ],
+        "stop": "holding"
+      },
+      {
+        "scope": "A",
+        "lane": "L",
+        "start": "leaf2",
+        "holding": "root",
+        "trace": [
+          [
+            "leaf2",
+            1
+          ],
+          [
+            "branch",
+            1
+          ],
+          [
+            "root",
+            1
+          ]
+        ],
+        "stop": "holding"
+      },
+      {
+        "scope": "A",
+        "lane": "L",
+        "start": "leaf1",
+        "holding": "root",
+        "trace": [
+          [
+            "leaf1",
+            1
+          ],
+          [
+            "branch",
+            1
+          ],
+          [
+            "root",
+            1
+          ]
+        ],
+        "stop": "holding"
+      },
+      {
+        "scope": "A",
+        "lane": "L",
+        "start": "leaf1",
+        "holding": "missing",
+        "trace": [
+          [
+            "leaf1",
+            1
+          ],
+          [
+            "branch",
+            1
+          ],
+          [
+            "root",
+            1
+          ]
+        ],
+        "stop": "unavailable"
+      },
+      {
+        "scope": "A",
+        "lane": "L",
+        "start": "cycle1",
+        "holding": "root",
+        "trace": [
+          [
+            "cycle1",
+            1
+          ],
+          [
+            "cycle2",
+            1
+          ]
+        ],
+        "stop": "repeated"
+      },
+      {
+        "scope": "A",
+        "lane": "L",
+        "start": "long1",
+        "holding": "root",
+        "trace": [
+          [
+            "long1",
+            1
+          ],
+          [
+            "long2",
+            1
+          ],
+          [
+            "long3",
+            1
+          ],
+          [
+            "long4",
+            1
+          ]
+        ],
+        "stop": "bounded"
+      },
+      {
+        "scope": "B",
+        "lane": "L",
+        "start": "leaf1",
+        "holding": "root",
+        "trace": [],
+        "stop": "unavailable"
+      },
+      {
+        "scope": "A",
+        "lane": "other",
+        "start": "leaf1",
+        "holding": "root",
+        "trace": [],
+        "stop": "unavailable"
+      }
+    ],
+    "revisedTrace": [
+      [
+        [
+          "leaf1",
+          1
+        ],
+        [
+          "branch",
+          2
+        ],
+        [
+          "root",
+          1
+        ]
+      ],
+      "holding"
+    ],
+    "lateReply": "discarded by snapshot tag",
+    "revokedGrant": "unavailable"
+  },
+  "electionCases": [
+    "available reference",
+    "independent audio and sky",
+    "missing WASM",
+    "incompatible WASM",
+    "ordered deferred WASM",
+    "cycle refused",
+    "return unchanged"
+  ],
+  "scope": "Isolated deterministic in-memory fixtures, separate from the Appliance runtime",
+  "source": {
+    "authority": "cedac886380edaa551b83844df4d69215dbf8e32",
+    "baseline": "f9cae137e7eddc24832eed8275391a4824620a7f",
+    "executable": "34907711895b1de5398e7fb3fd00acbf5353ff62"
+  },
+  "reproduction": {
+    "command": "python3 -c 'import json,sys; exec(json.load(open(sys.argv[1]))[\"reproduction\"][\"python\"])' evidence.json",
+    "sha256": "6b5dd71b361161ee6abcec24a838aea55e72834ef257c09c8aa2546f935b95b9",
+    "python": "from collections import Counter\nimport json\n\n\ndef walk(read, scope, lane, start, holding):\n    visited, trace = set(), []\n    while row := read(scope, lane, start):\n        address = (start, row[\"revision\"])\n        if address in visited:\n            return trace, \"repeated\"\n        if len(trace) == 4:\n            return trace, \"bounded\"\n        trace.append(address)\n        if start == holding:\n            return trace, \"holding\"\n        visited.add(address)\n        start = row[\"parent\"]\n    return trace, \"unavailable\"\n\n\ndef exercise():\n    library = {\n        (\"A\", \"L\", key): {\"revision\": 1, \"parent\": parent}\n        for key, parent in [\n            (\"leaf1\", \"branch\"), (\"leaf2\", \"branch\"), (\"branch\", \"root\"),\n            (\"root\", None), (\"cycle1\", \"cycle2\"), (\"cycle2\", \"cycle1\"),\n            (\"long1\", \"long2\"), (\"long2\", \"long3\"), (\"long3\", \"long4\"),\n            (\"long4\", \"long5\"), (\"long5\", None)\n        ]\n    }\n    cases = [\n        (\"A\", \"L\", \"leaf1\", \"root\", \"holding\"),\n        (\"A\", \"L\", \"leaf2\", \"root\", \"holding\"),\n        (\"A\", \"L\", \"leaf1\", \"root\", \"holding\"),\n        (\"A\", \"L\", \"leaf1\", \"missing\", \"unavailable\"),\n        (\"A\", \"L\", \"cycle1\", \"root\", \"repeated\"),\n        (\"A\", \"L\", \"long1\", \"root\", \"bounded\"),\n        (\"B\", \"L\", \"leaf1\", \"root\", \"unavailable\"),\n        (\"A\", \"other\", \"leaf1\", \"root\", \"unavailable\")\n    ]\n    reads, cache, traces = Counter(), {}, []\n    grant_generation, snapshot_revision = 1, 1\n\n    def direct(*address):\n        reads[\"direct\"] += 1\n        return library.get(address)\n\n    def indexed(*address):\n        key = (grant_generation, snapshot_revision, *address)\n        reads[\"memo_checks\"] += 1\n        if key not in cache:\n            reads[\"memo_source\"] += 1\n            cache[key] = library.get(address)\n        return cache[key]\n\n    for *inputs, expected in cases:\n        result = walk(direct, *inputs)\n        assert result == walk(indexed, *inputs)\n        assert result[1] == expected\n        traces.append({\"scope\": inputs[0], \"lane\": inputs[1], \"start\": inputs[2],\n                       \"holding\": inputs[3], \"trace\": result[0], \"stop\": result[1]})\n    matched_reads = dict(reads)\n    previous = (grant_generation, snapshot_revision, 1)\n    snapshot_revision += 1\n    library[(\"A\", \"L\", \"branch\")] = {\"revision\": 2, \"parent\": \"root\"}\n    revised = walk(direct, \"A\", \"L\", \"leaf1\", \"root\")\n    assert revised == walk(indexed, \"A\", \"L\", \"leaf1\", \"root\")\n    assert (\"branch\", 2) in revised[0]\n    assert previous != (grant_generation, snapshot_revision, 1)  # late reply\n    grant_generation += 1\n    del library[(\"A\", \"L\", \"leaf1\")]\n    assert walk(indexed, \"A\", \"L\", \"leaf1\", \"root\") == ([], \"unavailable\")\n    return {\"sourceLookupCounts\": matched_reads, \"traces\": traces, \"revisedTrace\": revised,\n            \"lateReply\": \"discarded by snapshot tag\", \"revokedGrant\": \"unavailable\"}\n\n\ndef plan(target, prerequisites, state, stack=()):\n    if target in stack:\n        return \"refused cycle\", []\n    status = state.get(target, \"unavailable\")\n    if status in (\"unavailable\", \"incompatible\"):\n        return status, []\n    if status == \"available\":\n        return \"ready\", []\n    ordered = []\n    for dependency in prerequisites.get(target, ()):\n        result, steps = plan(dependency, prerequisites, state, (*stack, target))\n        if result != \"ready\":\n            return result, []\n        for step in steps:\n            if step not in ordered:\n                ordered.append(step)\n    return \"ready\", [*ordered, target]\n\n\ndef election_cases():\n    prerequisites = {\"section\": (\"paper\", \"wasm\"), \"cycle-a\": (\"cycle-b\",),\n                     \"cycle-b\": (\"cycle-a\",)}\n    state = {\"reference\": \"available\", \"audio\": \"optional\", \"sky\": \"optional\",\n             \"paper\": \"available\", \"wasm\": \"unavailable\", \"section\": \"optional\",\n             \"cycle-a\": \"optional\", \"cycle-b\": \"optional\"}\n    before = dict(state)\n    assert plan(\"reference\", prerequisites, state) == (\"ready\", [])\n    assert plan(\"audio\", prerequisites, state) == (\"ready\", [\"audio\"])\n    assert plan(\"sky\", prerequisites, state) == (\"ready\", [\"sky\"])\n    assert plan(\"section\", prerequisites, state) == (\"unavailable\", [])\n    assert plan(\"section\", prerequisites, dict(state, wasm=\"incompatible\")) == (\"incompatible\", [])\n    assert plan(\"section\", prerequisites, dict(state, wasm=\"optional\")) == (\"ready\", [\"wasm\", \"section\"])\n    assert plan(\"cycle-a\", prerequisites, state) == (\"refused cycle\", [])\n    assert state == before  # preview and cancellation leave the authorized state untouched\n    return [\"available reference\", \"independent audio and sky\", \"missing WASM\",\n            \"incompatible WASM\", \"ordered deferred WASM\", \"cycle refused\", \"return unchanged\"]\n\n\nprint(json.dumps({\"comparison\": exercise(), \"electionCases\": election_cases()}, indent=2))\n"
+  }
+}
