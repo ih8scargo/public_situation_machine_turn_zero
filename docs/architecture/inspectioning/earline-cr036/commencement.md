@@ -31,3 +31,9 @@ Bill’s sealed CR-035 Return gives native Table +X bounds 4.5–6–7.5 and sep
 Recovered Gobbs’s subsequent exact CR-034 candidate `19a1b5888a2cf32e3b5c040975c7ede898fe504e`, tree `eb6131560e9538fdefa34a55c6fbb9375b626a91`, in its own clean detached worktree. Its Register blob matches CR-030. Gobbs reports exact TURN-zero Return across three layouts, two isolated receipts, one concurrent render-change timeout and a 30.0-second isolated Doorway pass under the standard timeout. Those are Gobbs’s witnesses. The first independent source and prepared comparison results above are scoped to CR-030. [Gobbs’s CR-034 Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7742682826)
 
 The earlier preserved held executable `cd260779fb16940173cfbdb7a62874ecf84a407d` was also read back clean at tree `0aa8fd3bf851f6705615f39ed9dcb9472e1d1971`.
+
+## Focused CR-030 verification
+
+On the unchanged CR-030 worktree, the focused ExUnit run covered Ninth Perch, Head–Tail registration, ROOMING Fashion, Storybooking staging and NINTH Groundward LiveView. Seed `36035`, **11 tests, zero failures**, on a private local PostgreSQL instance. The first invocation lacked a created database and five cases failed at connection or sandbox setup. The rerun created and migrated its private database before executing the same tests. The ordinary three-layout gesture course, Eye motion and successive receipt qualification under Earline’s independent remit remain open.
+
+The first Engineering Hallway publication preceded this checkpoint’s Invariants Return. The [interim hosted check](https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/49595575993) reported the missing Return. The exact local preflight had already passed.
