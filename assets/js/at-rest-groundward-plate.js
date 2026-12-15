@@ -1,4 +1,11 @@
 const svgNS = "http://www.w3.org/2000/svg"
+const pointText = point => `[${point.map(value => value.toFixed(6)).join(", ")}]`
+const span = (from, toward) => Math.hypot(...toward.map((value, axis) => value - from[axis]))
+const relations = {
+  "xt-to-xt": "XT TO XT",
+  "xt-toward-yt": "XT TOWARD YT / YT TOWARD XT",
+  "tail": "Tail INTERPOLATIONING"
+}
 
 const svg = (name, attributes, value) => {
   const element = document.createElementNS(svgNS, name)
@@ -13,6 +20,7 @@ export function groundwardPlot(plate) {
   const loom = plate.weaving?.loom
   if (loom) mapped.push(...loom.receiver.corners.map(plan))
   if (loom?.road_tail) mapped.push(plan(loom.road_tail.from), plan(loom.road_tail.point))
+  if (loom?.pointer.measuring) mapped.push(plan(loom.pointer.measuring.interim_tail))
   const [cx, cy] = plan(plate.circle.center)
   const radius = plate.circle.radius
   mapped.push(...plate.receiving.corners.map(plan), [cx - radius, cy - radius], [cx + radius, cy + radius])
@@ -36,7 +44,11 @@ export class GroundwardPlate {
     appliance.listen(panel, "toggle", event => {
       if (event.target !== panel) return
       if (panel.open) this.sync()
-      else this.packet = null
+      else {
+        this.packet = null
+        this.illuminated = null
+        this.plate = null
+      }
     })
     appliance.listen(panel, "click", event => {
       const chart = event.target.closest("[data-ground-plate-chart]")?.dataset.groundPlateChart
@@ -46,6 +58,11 @@ export class GroundwardPlate {
       }
       const point = event.target.closest("[data-ground-plate-target]")?.dataset.groundPlateTarget
       if (point) this.select(point)
+      const relation = event.target.closest("[data-ground-plate-measure]")?.dataset.groundPlateMeasure
+      if (relation && this.plate) {
+        this.illuminated = this.illuminated === relation ? null : relation
+        this.illuminate()
+      }
       if (event.target.closest("[data-ground-plate-close]")) {
         panel.open = false
         panel.querySelector("summary").focus({preventScroll: true})
@@ -75,6 +92,7 @@ export class GroundwardPlate {
   }
 
   render(plate) {
+    this.plate = plate
     const {xy, scale} = groundwardPlot(plate)
     const image = this.field("image")
     const [cx, cy] = xy(plate.circle.center)
@@ -92,7 +110,8 @@ export class GroundwardPlate {
     })
     const paths = plate.paths.map(path => {
       const line = svg("polyline", {points: path.points.map(point => xy(point).join(",")).join(" "),
-        fill: "none", stroke: "#f0b97b", "marker-end": "url(#groundward-pointer)"})
+        fill: "none", stroke: "#f0b97b", "marker-end": "url(#groundward-pointer)",
+        "data-ground-plate-relation": path.id === "yt-to-xt" ? "xt-toward-yt" : path.id})
       line.append(svg("title", {}, `${path.office} · ${path.source}`))
       return line
     })
@@ -125,6 +144,14 @@ export class GroundwardPlate {
       })
       tail.append(svg("title", {}, "Signed prospective Road terminal segment"))
       material.push(tail)
+    }
+    if (loom?.pointer.measuring) {
+      const tail = loom.pointer.measuring.interim_tail
+      const [x, y] = xy(tail)
+      const marker = svg("circle", {cx: x, cy: y, r: 5, fill: "#a8ded3", stroke: "#fff1b9",
+        "data-ground-plate-relation": "tail"})
+      marker.append(svg("title", {}, "Signed /01 Pointer interim Tail"))
+      material.push(marker)
     }
     if (loom?.receiving_comparison?.within_segment) {
       const [x, y] = xy(loom.receiving_comparison.incidence.point)
@@ -210,13 +237,66 @@ export class GroundwardPlate {
     }
     const receipt = document.createElement("p")
     if (acquired) receipt.textContent = `Acquired TURN ${acquired.turn} · ${acquired.material}`
+    const measureControls = document.createElement("div")
+    measureControls.className = "at-rest-theatre-controls"
+    measureControls.setAttribute("role", "group")
+    measureControls.setAttribute("aria-label", "Illuminate signed extent comparisons")
+    for (const [key, name] of Object.entries(relations)) {
+      const button = document.createElement("button")
+      button.type = "button"
+      button.dataset.groundPlateMeasure = key
+      button.textContent = name
+      measureControls.append(button)
+    }
+    const current = document.createElement("p")
+    current.dataset.groundPlateCurrentMeasure = ""
+    current.setAttribute("role", "status")
+    const reservation = document.createElement("p")
+    const road = loom?.road
+    reservation.textContent = Number.isFinite(road?.developed)
+      ? `Available Road reservation · ${road.developed.toFixed(9)} developed extents · ${road.interval.join(" → ")} · ${road.registration}.`
+      : "Road reservation awaits an elected prepared File and Pocketing."
+    const fashioned = document.createElement("p")
+    fashioned.textContent = acquired ?
+      `Fashioned extent is unmeasured for the acquired TURN ${acquired.turn} receipt.` :
+      "Furnished draft and prepared Tail stand for Regarding. No fashioned extent is acquired."
     const finite = document.createElement("p")
     const incidence = plate.weaving?.optics?.finite_glass?.incidence
     if (incidence && !incidence.inside) finite.textContent = "The filed Ray lies outside finite Glass stock."
-    this.field("offices").replaceChildren(...offices, ...(prepared ? [step] : []), detail, ...(file ? [occurrences] : []),
+    this.field("offices").replaceChildren(measureControls, current, reservation, fashioned, ...offices, ...(prepared ? [step] : []), detail, ...(file ? [occurrences] : []),
       ...(loom ? [loomDetail] : []), ...(acquired ? [receipt] : []),
       ...(incidence && !incidence.inside ? [finite] : []), cup, plan, " · ", weaving)
     this.field("details").textContent = JSON.stringify(plate, null, 2)
     this.field("status").textContent = `View ${plate.chart} · ${plate.circle.title} · ${plate.calibration.stations.join(" → ")}`
+    this.illuminate()
+  }
+
+  illuminate() {
+    const {chart, paths, weaving, calibration} = this.plate
+    const elected = this.illuminated
+    for (const button of this.panel.querySelectorAll("[data-ground-plate-measure]"))
+      button.setAttribute("aria-pressed", String(button.dataset.groundPlateMeasure === elected))
+    for (const mark of this.panel.querySelectorAll("[data-ground-plate-relation]")) {
+      const active = mark.dataset.groundPlateRelation === elected
+      mark.setAttribute("stroke-width", active ? "4" : "1")
+      if (active) mark.setAttribute("data-illuminated", "")
+      else mark.removeAttribute("data-illuminated")
+    }
+    const output = this.field("current-measure")
+    if (elected === "tail") {
+      const loom = weaving?.loom
+      const tail = loom?.pointer.measuring
+      output.textContent = tail
+        ? `View ${chart} · ${loom.pocket} · prepared Pointer from ${pointText(tail.head)} to interim Tail ${pointText(tail.interim_tail)}. Projected ${tail.projected.toFixed(9)} extents · reserved ${tail.reserved.toFixed(9)} developed extents · interval ${tail.interval.join(" → ")} · ${tail.source}. Separate Tail interpolation extent and fitted PINNING receiver remain open.`
+        : `View ${chart} · Tail INTERPOLATIONING unavailable for ${loom?.pocket ?? "the current Standing"}. ${loom?.pointer.status ?? "Elect a prepared signed File and Pocketing."} ${calibration.source}.`
+    } else if (elected) {
+      const ids = elected === "xt-to-xt" ? [elected] : [elected, "yt-to-xt"]
+      output.textContent = paths.filter(path => ids.includes(path.id)).map(path => {
+        const [from, toward] = path.points
+        return `${path.office} · View ${chart} · ${pointText(from)} → ${pointText(toward)} · ${span(from, toward).toFixed(9)} spatial extents · ${path.source}.`
+      }).join(" ") + " These are registered comparisons. Their fitted extent partition remains open."
+    } else {
+      output.textContent = "Elect a signed comparison to illuminate its endpoints and read its extent."
+    }
   }
 }

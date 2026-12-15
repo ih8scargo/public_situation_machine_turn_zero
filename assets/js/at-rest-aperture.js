@@ -3545,6 +3545,33 @@ class Aperture {
     event.preventDefault()
   }
 
+  drawCardMeasure(reading, measure) {
+    if (!this.scene) return
+    this.cardMeasure?.removeFromParent()
+    if (this.cardMeasure) discard(this.cardMeasure)
+    this.cardMeasure = null
+    if (reading) {
+      const {perimeter, path, projected} = reading.measuring.native
+      const start = vector(path[0])
+      const delta = vector(path.at(-1)).sub(start)
+      const length = delta.length()
+      const points = measure === "developed" ? path : measure === "projected" ? projected : [path[0], path.at(-1)]
+      const group = new THREE.Group()
+      group.add(stroke(perimeter, 0x82cbbf, {closed: true}),
+        stroke(points, accent, {dashed: measure === "projected"}))
+      if (length > 0) {
+        const tip = Math.min(length / 4, .2)
+        const arrow = new THREE.ArrowHelper(delta.normalize(), start, length, 0xf8b370, tip, tip / 2)
+        arrow.line.geometry = arrow.line.geometry.clone()
+        arrow.cone.geometry = arrow.cone.geometry.clone()
+        group.add(arrow)
+      }
+      this.cardMeasure = group
+      this.scene.add(group)
+    }
+    this.invalidate()
+  }
+
   destroy() {
     this.conjointRegard?.release(false, false)
     this.roomingFashion?.reset(false)
@@ -3585,7 +3612,23 @@ export const AtRestAperture = {
         {chart: () => this.appliance.reciprocalNinth ? "B" : "A",
           selected: () => ({rail: 0, seat: 1, "projectioning-cross": 2, table: 3, "working-seam": 3,
             here: 4, "reciprocal-five": 5, six: 6, "ninth-perch": 9})[this.appliance.selected],
-          changed: () => {}, scroll: document.scrollingElement, signal: this.courseAbort.signal})
+          changed: (reading, measure) => this.appliance.drawCardMeasure(reading, measure),
+          view: {
+            capture: () => {
+              const current = this.appliance.model.view
+              return {...current, center: current.center.clone()}
+            },
+            center: points => {
+              const box = new THREE.Box3().setFromPoints(points.map(vector))
+              box.getCenter(this.appliance.model.view.center)
+              this.appliance.invalidate()
+            },
+            restore: view => {
+              this.appliance.model.view = view
+              this.appliance.invalidate()
+            }
+          },
+          scroll: document.scrollingElement, signal: this.courseAbort.signal})
     }
   },
   disconnected() {

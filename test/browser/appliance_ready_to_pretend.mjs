@@ -429,6 +429,25 @@ try {
       assert.deepEqual(a.prepared_step.order.map(half => half.id), ["half-here", "half-across"])
       assert.ok(Math.abs(b.prepared_step.developed - 1) < 1e-12)
       await plate.locator("[data-ground-plate-prepared-step]").getByText(/Prepared Projectioning STEP.*Developed extent 1.*View B/).waitFor()
+      if (process.env.PSM_CR022 === "1") {
+        const measure = name => plate.locator(`[data-ground-plate-measure="${name}"]`)
+        const current = plate.locator("[data-ground-plate-current-measure]")
+        await measure("xt-to-xt").press("Enter")
+        await current.getByText(/XT TO XT · View B.*spatial extents.*partition remains open/).waitFor()
+        assert.equal(await plate.locator("[data-ground-plate-relation='xt-to-xt'][data-illuminated]").count(), 1)
+        await measure("xt-toward-yt").press("Enter")
+        await current.getByText(/XT TOWARD YT.*YT TO XT.*partition remains open/).waitFor()
+        assert.equal(await plate.locator("[data-ground-plate-relation='xt-toward-yt'][data-illuminated]").count(), 2)
+        await measure("tail").press("Enter")
+        if (pocket.endsWith("/02")) {
+          await current.getByText(/Tail INTERPOLATIONING unavailable.*count-dependent Pointer/).waitFor()
+          assert.equal(await plate.locator("[data-ground-plate-relation='tail']").count(), 0)
+        } else {
+          await current.getByText(/prepared Pointer.*interim Tail.*Projected.*reserved.*fitted PINNING receiver remain open/).waitFor()
+          assert.equal(await plate.locator("[data-ground-plate-relation='tail'][data-illuminated]").count(), 1)
+        }
+        assert.deepEqual((await data()).standing, before.standing)
+      }
       if (pocket.endsWith("/02")) {
         for (const reading of [a, b]) {
           const {within_segment, incidence} = reading.weaving.loom.receiving_comparison

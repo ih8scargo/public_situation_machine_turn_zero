@@ -26,6 +26,20 @@
   opacity: 0.45;
 }
 
+.ninth-course button[aria-pressed="true"] {
+  border-color: #ffce8b;
+  background: #3a4738;
+}
+
+#ninth-course-card {
+  color: inherit;
+  background: #203735;
+  border: 1px solid #64978a;
+  max-inline-size: 100%;
+  min-block-size: 2.75rem;
+  margin-block-end: .55rem;
+}
+
 .ninth-course :focus-visible {
   outline: 2px solid #b6e6cf;
   outline-offset: 2px;

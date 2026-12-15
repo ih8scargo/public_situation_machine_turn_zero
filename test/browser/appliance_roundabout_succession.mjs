@@ -214,6 +214,11 @@ try {
     await tamping.and(page.locator('[data-position="tamp"]')).waitFor()
     const awayA = await tampReading()
     assert.deepEqual(awayA.native_reference_boundary, square.native_boundary)
+    assert.deepEqual(awayA.outline_measures.reference, square.outline_measures.elected)
+    assert.notDeepEqual(awayA.outline_measures.elected, square.outline_measures.elected)
+    assert.ok(awayA.outline_measures.elected.spatial > 0)
+    assert.ok(awayA.outline_measures.elected.developed > awayA.outline_measures.elected.spatial)
+    await status("sampled perimeter", "tamping-status")
     const compared = await visibleTamping()
     assert.equal(compared.length, 2)
     assert.deepEqual(compared[0], heldMarks[0])
@@ -237,6 +242,7 @@ try {
     assert.deepEqual(await visibleTamping(), compared)
     assert.deepEqual(awayB.native_center,awayA.native_center)
     assert.ok(awayB.inverse_residual < 1e-10)
+    assert.deepEqual(awayB.outline_measures, awayA.outline_measures)
     await press(tamp("toward"))
     await tamping.and(page.locator('[data-position="square"]')).waitFor()
     assert.deepEqual((await tampReading()).native_center,square.native_center)
@@ -281,12 +287,18 @@ try {
     const clear = await bellowsReading(0)
     assert.equal(clear.clear, true)
     assert.deepEqual(clear.opening_comparison.elected, clear.opening_comparison.clear)
+    assert.deepEqual(clear.opening_comparison.reference_measure, clear.opening_comparison.elected_measure)
     await press(arch("bellows-station", "blocked"))
     const blocked = await bellowsReading(12)
     assert.equal(blocked.clear, false)
     assert.match(blocked.status, /Monitor refusal.*reference \(dashed\)/)
     assert.deepEqual(blocked.opening_comparison.clear, clear.opening_comparison.elected)
     assert.notDeepEqual(blocked.opening_comparison.elected, clear.opening_comparison.elected)
+    assert.deepEqual(blocked.opening_comparison.reference_measure, clear.opening_comparison.reference_measure)
+    assert.notDeepEqual(blocked.opening_comparison.elected_measure, clear.opening_comparison.elected_measure)
+    assert.ok(blocked.opening_comparison.elected_measure.spatial > 0)
+    assert.ok(blocked.opening_comparison.elected_measure.developed > blocked.opening_comparison.elected_measure.spatial)
+    assert.match(blocked.status, /spatial diagonal.*X\/Z projected diagonal.*sampled perimeter/)
     await press(arch("bellows-hold", "through"))
     assert.equal(await arch("bellows-station", "clear").isDisabled(), true)
     await arch("return").press("Enter")
@@ -298,8 +310,9 @@ try {
       zeroDepth:lift.towardLocal, paperReturn:true, seed, phaseZero, hearing:heard,
       source:authored.draft_source.id, turn:first.standing.turn, onwardRefused:true,
       tamping:{square:square.center,toward:awayB.interval.from,away:awayA.center,awayB:awayB.center,scope:square.locative,
-        signedReferenceAndPreparedOutline:true,exactReturn:true,boundedRefusal:true,authoredSource:square.authored.source,stale:staleTamp.refusal},
+        outlineMeasures:awayA.outline_measures, signedReferenceAndPreparedOutline:true,exactReturn:true,boundedRefusal:true,authoredSource:square.authored.source,stale:staleTamp.refusal},
       bellows:{clearOpening:clear.opening_comparison.elected,electedOpening:blocked.opening_comparison.elected,
+        referenceMeasure:clear.opening_comparison.reference_measure,electedMeasure:blocked.opening_comparison.elected_measure,
         source:blocked.opening_comparison.source,monitorRefusal:true,holdThroughBlockedStationChange:true,exactReturn:true}})
     console.log(width+"×"+height+" · signed Paper/Three, native Tone and seeded COB")
     await page.close()

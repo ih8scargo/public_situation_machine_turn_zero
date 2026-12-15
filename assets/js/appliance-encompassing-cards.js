@@ -1,21 +1,33 @@
 const repo = "https://github.com/ih8scargo/public_situation_machine_turn_zero"
 const sourceURL = ({path, revision}) => `${repo}/blob/${revision}/${path}`
 const point = values => `[${values.map(value => Number(value.toFixed(6))).join(", ")}]`
+const extent = value => value.toFixed(9)
+const ordinals = ["ZERO", "ONE", "TWO", "THREE", "FOUR", "FIVE", "SIX", "SEVENTH", "EIGHT", "NINTH"]
+const measures = ["spatial", "projected", "developed"]
 const pressTime = 550
 const pressTravel = 9
 
 export class EncompassingCards {
-  constructor(root, read, {chart, selected, changed, scroll, signal}) {
+  constructor(root, read, {chart, selected, changed, view, scroll, signal}) {
     this.root = root
     this.read = read
     this.chart = chart
     this.selected = selected
     this.changed = changed
+    this.view = view
     this.scroll = scroll
     this.cards = JSON.parse(root.dataset.ninthCourse)
     this.token = 0
     this.item = name => root.querySelector(`#ninth-course-${name}`)
     const on = (name, event, callback) => this.item(name).addEventListener(event, callback, {signal})
+    this.item("card").replaceChildren(...this.cards.map(card =>
+      new Option(`${ordinals[card.ordinal]} · ${card.title}`, card.ordinal)))
+    on("card", "change", () => this.elect({ordinal: Number(this.item("card").value)}))
+    for (const name of measures) on(name, "click", () => this.measure(name))
+    if (view) {
+      this.item("center").hidden = false
+      on("center", "click", () => this.view.center(this.reading.measuring.native.perimeter))
+    }
     on("open", "pointerdown", () => { this.focusBeforeOpen = document.activeElement })
     on("open", "click", () => this.entry ? this.close() : this.open())
     on("back", "click", () => this.elect({ordinal: this.state.ordinal - 1}))
@@ -55,9 +67,10 @@ export class EncompassingCards {
   open() {
     const focus = this.focusBeforeOpen || document.activeElement
     this.focusBeforeOpen = null
-    this.entry = {focus, top: this.scroll.scrollTop, left: this.scroll.scrollLeft}
+    this.entry = {focus, top: this.scroll.scrollTop, left: this.scroll.scrollLeft, view: this.view?.capture()}
     const ordinal = Number(this.selected())
     this.state = {ordinal: this.cards[ordinal] ? ordinal : 0, chart: this.chart(), mode: this.root.dataset.startMode}
+    this.electedMeasure = "developed"
     this.item("sign").hidden = false
     this.item("open").setAttribute("aria-expanded", "true")
     this.elect()
@@ -70,7 +83,8 @@ export class EncompassingCards {
     this.item("open").setAttribute("aria-expanded", "false")
     this.item("source").open = false
     this.clearReading()
-    const {focus, top, left} = this.entry
+    const {focus, top, left, view} = this.entry
+    if (view) this.view.restore(view)
     this.entry = null
     this.state = null
     if (focus?.isConnected && focus !== document.body) focus.focus({preventScroll: true})
@@ -105,6 +119,7 @@ export class EncompassingCards {
   disconnected() {
     if (!this.entry) return
     this.invalidate()
+    this.clearReading()
     this.item("status").textContent = "Connection interrupted. Elect the Thing when it returns."
   }
 
@@ -136,6 +151,7 @@ export class EncompassingCards {
     this.state = state
     this.clearReading()
     this.item("thing").textContent = card.title
+    this.item("card").value = String(state.ordinal)
     this.item("thing").setAttribute("aria-label", `Regard ${card.title}. Hold for the UNDERSIDE.`)
     this.item("back").disabled = state.ordinal === 0
     this.item("next").disabled = state.ordinal === this.cards.length - 1
@@ -168,7 +184,7 @@ export class EncompassingCards {
     this.item("cob").textContent = reading.cob
     this.item("identities").textContent = `Thing ${reading.thing} · Card ${reading.card} · ${reading.height_station} · Native return ${reading.native_return_to}`
     const {from, toward, tangent} = reading.direction
-    this.item("direction").textContent = `${reading.chart} · ${point(from)} → ${point(toward)} · tangent ${point(tangent)}`
+    this.item("direction").textContent = `ALONG THROUGH · View ${reading.chart} · ${point(from)} → ${point(toward)} · tangent ${point(tangent)}`
     this.item("observations").replaceChildren(...reading.observations.map(({label, source, points, limit}) => {
       const row = document.createElement("li")
       row.textContent = [label, points.map(point).join(" → "), limit, source].filter(Boolean).join(" · ")
@@ -181,6 +197,32 @@ export class EncompassingCards {
     this.item("rail-link").href = sourceURL(reading.rail_source)
     this.item("story-link").href = sourceURL(reading.story_source)
     this.item("correction-link").href = sourceURL(reading.correction)
-    this.changed()
+    const {comparison, native} = reading.measuring
+    this.item("extent").textContent = `${native.perimeter.length} filed perimeter points · ${reading.measuring.samples} ordered Bearing samples. Card Regarding carries no reserved or fashioned extent.`
+    const {plan, out, rail, relative_to_ten: relative} = comparison
+    this.item("comparisons").replaceChildren(...[
+      `World EIGHT X/Z diagonal · ${extent(plan.extent)} spatial extents · ${point(plan.from)} → ${point(plan.toward)} · ${plan.source}.`,
+      `Signed OUT comparison · ${extent(out.extent)} directional extents · vector ${point(out.vector)} · ${out.source}.`,
+      `Archived Rail remainder · ${extent(rail.developed)} developed extents along ordered samples · ${rail.interval.join(" → ")} · ${point(rail.from)} → ${point(rail.toward)} · ${rail.source}.`,
+      `Relative to TEN · plan ${extent(relative.plan)} · Rail ${extent(relative.rail)} · comparative difference ${extent(relative.difference)}. These comparisons leave the material partition open.`
+    ].map(text => {
+      const row = document.createElement("li")
+      row.textContent = text
+      return row
+    }))
+    this.measure(this.electedMeasure)
+  }
+
+  measure(name) {
+    if (!this.reading) return
+    this.electedMeasure = name
+    for (const measure of measures) this.item(measure).setAttribute("aria-pressed", String(measure === name))
+    const {measuring, direction, chart, rail_source: source} = this.reading
+    const [from, toward] = name === "projected" ? measuring.plan : [direction.from, direction.toward]
+    const kind = {spatial: "Spatial chord", projected: `Plan projection · ${measuring.plane}`,
+      developed: `Sampled polyline · ${measuring.samples} ordered points`}[name]
+    this.item("measurement").textContent =
+      `${kind} · ${extent(measuring[name])} ${measuring.unit} · View ${chart} · ${point(from)} → ${point(toward)} · ${source.path} · ${source.entry}.`
+    this.changed(this.reading, name)
   }
 }

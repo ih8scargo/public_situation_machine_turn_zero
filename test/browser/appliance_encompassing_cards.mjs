@@ -8,13 +8,17 @@ assert.match(build, /^[a-f0-9]{40}$/)
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
   args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
 const result = {}
+const measuring = process.env.PSM_CR022 === "1"
 
 try {
-  for (const [name, width, height, touch] of [
+  const profiles = measuring ? [
+    ["flat", 1280, 900, false], ["portrait", 390, 844, true], ["landscape", 844, 390, true]
+  ] : [
     ["flat", 1280, 900, false], ["diorama", 1280, 900, false],
     ["portrait", 390, 844, true], ["landscape", 844, 390, true], ["large-text", 1280, 900, false]
-  ]) {
-    const shell = ["diorama", "landscape"].includes(name)
+  ]
+  for (const [name, width, height, touch] of profiles) {
+    const shell = !measuring && ["diorama", "landscape"].includes(name)
     const page = await browser.newPage({viewport: {width, height}, hasTouch: touch})
     const errors = [], sent = []
     page.on("pageerror", error => errors.push(error.message))
@@ -44,7 +48,7 @@ try {
 
     const draft = page.locator("#at-rest-native-string")
     if (shell) await page.locator("#shell-reciprocal").click()
-    else {
+    else if (!measuring) {
       await draft.fill("Draft retained through the ten Things")
       await draft.evaluate(element => element.setSelectionRange(3, 12, "backward"))
     }
@@ -63,6 +67,21 @@ try {
     const startChart = shell ? "B" : "A"
     const otherChart = shell ? "A" : "B"
     await at(0, startChart)
+    if (measuring) {
+      await q("card").selectOption("5")
+      await at(5, startChart)
+      const count = sent.length
+      await act("projected")
+      assert.match(await q("measurement").textContent(), /Plan projection · X\/Z.*source extents/)
+      await act("spatial")
+      assert.match(await q("measurement").textContent(), /Spatial chord.*source extents/)
+      await act("developed")
+      assert.match(await q("measurement").textContent(), /Sampled polyline.*ordered points/)
+      assert.equal(sent.length, count)
+      assert.equal(await hook.evaluate(el => Boolean(window.liveSocket.owner(el).getHook(el).appliance.cardMeasure?.parent)), true)
+      await q("card").selectOption("0")
+      await at(0, startChart)
+    }
     const rows = []
     for (let ordinal = 0; ordinal < 10; ordinal++) {
       await at(ordinal, startChart)
@@ -81,6 +100,16 @@ try {
       assert.equal(initial.story_digest, across.story_digest)
       assert.equal(initial.thing, across.thing)
       assert.notDeepEqual(initial.direction, across.direction)
+      if (measuring) {
+        assert.equal(initial.measuring.native.perimeter.length, initial.face.length)
+        assert.ok(Math.abs(initial.measuring.spatial - across.measuring.spatial) < 1e-9)
+        assert.ok(Math.abs(initial.measuring.developed - across.measuring.developed) < 1e-9)
+        assert.ok(initial.measuring.developed + 1e-9 >= initial.measuring.spatial)
+        assert.ok(Math.abs(initial.measuring.comparison.plan.extent - 11.313708499) < 1e-9)
+        assert.ok(Math.abs(initial.measuring.comparison.rail.developed - 11.809816602) < 1e-9)
+        assert.ok(Math.abs(initial.measuring.comparison.relative_to_ten.rail -
+          initial.measuring.comparison.relative_to_ten.plan - 0.496108103) < 1e-9)
+      }
       await act("reciprocal")
       await at(ordinal, startChart)
       assert.deepEqual(await reading(), initial)
@@ -97,7 +126,18 @@ try {
     assert.equal(rows[8].bow.a.points.length, 17)
     assert.ok(Math.abs(rows[8].bow.a.developed - 0.7969971277010065) < 1e-12)
     assert.ok(Math.abs(rows[8].bow.b.chord - 0.7496665925596523) < 1e-12)
+    if (measuring) {
+      await act("center")
+      await page.waitForFunction(prior =>
+        document.querySelector("#at-rest-aperture").dataset.view !== prior, before.view)
+      if (name === "flat" && process.env.PSM_CR022_CAPTURE)
+        await q("sign").screenshot({path: process.env.PSM_CR022_CAPTURE})
+    }
     await act("return")
+    if (measuring) await page.waitForFunction(prior =>
+      document.querySelector("#at-rest-aperture").dataset.view === prior, before.view)
+    if (measuring) assert.equal(await hook.evaluate(el =>
+      window.liveSocket.owner(el).getHook(el).appliance.cardMeasure), null)
     assert.deepEqual(await state(), before)
     if (!touch && name !== "large-text") {
       assert.equal(await page.evaluate(() => document.activeElement.id), beforeFocus || "ninth-course-open")
@@ -202,7 +242,7 @@ try {
     assert.deepEqual(errors, [])
     assert.ok(sent.includes("at-rest-encompassing-read"))
     assert.ok(sent.every(event => ["at-rest-encompassing-read", "at-rest-context"].includes(event)), JSON.stringify(sent))
-    result[name] = {startChart, rows, needle, returnExact: true, guardRefusals: guards.map(([, reason]) => reason)}
+    result[name] = {startChart, rows, needle, measuring, returnExact: true, guardRefusals: guards.map(([, reason]) => reason)}
     await page.close()
   }
   const evidence = {build, entrance, viewports: result}

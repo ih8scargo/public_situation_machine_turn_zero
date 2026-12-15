@@ -1,5 +1,5 @@
 import * as THREE from "three"
-import {discard, marker, stroke} from "./at-rest-architecture"
+import {describeSampledOutline, discard, marker, measureSampledOutline, stroke} from "./at-rest-architecture"
 
 const ink = {sight: 0x83c6d2, light: 0xf4bc77, reference: 0xb0b8d8, blocked: 0xf18c79}
 const outline = {closed: true}
@@ -80,13 +80,18 @@ export class HarborRegarding {
     if (this.section === "bellows") {
       const sample = bellows[this.station]
       const blocked = sample.nativeOcclusion
+      const referenceMeasure = measureSampledOutline(bellows.clear.opening)
+      const electedMeasure = measureSampledOutline(sample.opening)
       return {mode, source, section: this.section, hold: this.hold, station: sample.index,
         from: sample.sight[0], through: sample.reference, receiver: this.receiver,
         angle: sample.angle, clear: !blocked, blocked, outer_rim: bellows.outer_rim, four_join: bellows.four_join,
-        opening_comparison: {source: bellows.source, clear: bellows.clear.opening, elected: sample.opening},
+        opening_comparison: {source: bellows.source, clear: bellows.clear.opening, elected: sample.opening,
+          reference_measure: referenceMeasure, elected_measure: electedMeasure},
         status: `Bellows ${sample.angle}° · holding ${this.hold.toUpperCase()} · ` +
           (blocked ? "Monitor refusal. Elected 12° opening (solid) and 0° reference (dashed). " :
             "Clear 0° opening (solid). ") +
+          `Elected opening · ${describeSampledOutline(electedMeasure)}. ` +
+          (blocked ? `0° reference · ${describeSampledOutline(referenceMeasure)}. ` : "") +
           (this.receiver === "six-four" ? "SIX and the source FOUR comparison retain separate frames. " : "EIGHT/SIX are prepared sections. ") +
           "Outer-rim WEDGING and SIX/FOUR fit remain open."}
     }

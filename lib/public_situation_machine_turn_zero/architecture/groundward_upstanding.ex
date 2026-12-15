@@ -307,6 +307,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
           chart_source: pointer["source"],
           reserved_extent: get_in(pointer, ["preparedSeventh", "developed"]),
           interim_tail: pointer["interimTail"],
+          measuring: pointer_measures(prepared.pocket, pointer, chart),
           exact_file_wall_crossing: nil,
           fitted_segment_pinning: nil
         }
@@ -315,6 +316,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
   end
 
   defp loom(_, _, _), do: nil
+
+  defp pointer_measures(
+         "rooming:pretend/01/pocketing/01",
+         %{
+           "term" => "rooming:pretend/01/pocketing/01/term/1",
+           "source" => source,
+           "head" => head,
+           "interimTail" => tail,
+           "pointerInterval" => [from, toward] = interval,
+           "preparedSeventh" => %{"developed" => reserved}
+         },
+         chart
+       ) do
+    %{
+      source: source,
+      head: signed(head, chart),
+      interim_tail: signed(tail, chart),
+      interval: interval,
+      projected: toward - from,
+      reserved: reserved
+    }
+  end
+
+  defp pointer_measures(_, _, _), do: nil
 
   defp receiving_comparison(face, %{"from" => from, "point" => toward}) do
     direction = sub(toward, from)

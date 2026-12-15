@@ -4,7 +4,7 @@
 <section
   id="ninth-course"
   phx-update="ignore"
-  aria-label="TEN Things through NINTH"
+  aria-label="Measuring Diorama · TEN Motor Cards"
   class="ninth-course"
   data-ninth-course={Jason.encode!(@cards)}
   data-start-mode={@mode}
@@ -15,7 +15,7 @@
     aria-expanded="false"
     aria-controls="ninth-course-sign"
   >
-    TEN Things through NINTH
+    Measuring Diorama · TEN Motor Cards
   </button>
   <div id="ninth-course-sign" hidden>
     <div class="ninth-course-actions">
@@ -27,6 +27,8 @@
       ></button>
       <button id="ninth-course-next" type="button" aria-label="Succeeding Thing">→</button>
     </div>
+    <label for="ninth-course-card">Primary Motor Card</label>
+    <select id="ninth-course-card"></select>
     <div class="ninth-course-actions">
       <button id="ninth-course-mode" type="button"></button>
       <button id="ninth-course-reciprocal" type="button"></button>
@@ -44,6 +46,22 @@
     <div id="ninth-course-reading" hidden>
       <p id="ninth-course-office"></p>
       <p id="ninth-course-standing"></p>
+      <p>TENTH · THIS ONE COB accompanies the elected Card.</p>
+      <details open>
+        <summary>Measure the elected Bearing</summary>
+        <div class="ninth-course-actions" role="group" aria-label="Illuminate a measure">
+          <button id="ninth-course-spatial" type="button" aria-pressed="false">Spatial chord</button>
+          <button id="ninth-course-projected" type="button" aria-pressed="false">Plan projection</button>
+          <button id="ninth-course-developed" type="button" aria-pressed="true">Developed path</button>
+          <button id="ninth-course-center" type="button" hidden>Center on elected Card</button>
+        </div>
+        <p id="ninth-course-measurement" role="status"></p>
+        <p id="ninth-course-extent"></p>
+        <details>
+          <summary>Filed extent comparisons</summary>
+          <ul id="ninth-course-comparisons"></ul>
+        </details>
+      </details>
       <div id="ninth-course-story" tabindex="-1" hidden>
         <h3 id="ninth-course-inscription"></h3>
         <p id="ninth-course-passage"></p>

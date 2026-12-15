@@ -7,7 +7,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     CardRelationings,
     ClosingFraming,
     ClaspedSections,
-    ProjectioningManifold
+    Computatorium,
+    ProjectioningManifold,
+    RoundaboutRegarding
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
@@ -105,6 +107,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     native = Map.get(things, anchor_id)
     path = hd(if chart == "A", do: face["paths"], else: face["across"])
     [from, toward] = [hd(path), List.last(path)]
+    native_point = &CardRelationings.native_point(&1, chart)
+    plan = plan_chord(from, toward, chart)
 
     %{
       ordinal: ordinal,
@@ -122,6 +126,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
       anchor_source: if(native, do: native.source, else: face["id"]),
       direction: %{from: from, toward: toward, tangent: unit(sub(toward, from))},
       face: Enum.map(face["face"], &CardRelationings.point(&1, chart)),
+      measuring: %{
+        unit: "source extents",
+        spatial: norm(sub(toward, from)),
+        projected: norm(sub(List.last(plan), hd(plan))),
+        plane: if(chart == "A", do: "X/Z through FROM", else: "X/Y through FROM"),
+        developed: developed(path),
+        samples: length(path),
+        plan: plan,
+        comparison: comparisons(chart),
+        native: %{
+          perimeter: face["face"],
+          path: Enum.map(path, native_point),
+          projected: Enum.map(plan, native_point)
+        }
+      },
       observations: observations(ordinal, chart, things),
       office: Map.get(@offices, ordinal, face["office"]),
       standing: face["standing"],
@@ -134,6 +153,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
       correction: %{path: @correction, revision: @antecedent},
       bow: if(ordinal == 8, do: bow(face, chart))
     }
+  end
+
+  defp plan_chord([_, y, _] = from, [x, _, z], "A"), do: [from, [x, y, z]]
+  defp plan_chord([_, _, z] = from, [x, y, _], "B"), do: [from, [x, y, z]]
+
+  defp comparisons(chart) do
+    [[x0, y0, z0], [x1, _, z1]] = Computatorium.native_world()["eight"]
+    from = [x0, y0, z0]
+    toward = [x1, y0, z1]
+    space = norm(sub(toward, from))
+    rail = RoundaboutRegarding.archived_remainder(chart)
+
+    %{
+      plan: %{
+        source: "source-world.json#/eight",
+        from: CardRelationings.point(from, chart),
+        toward: CardRelationings.point(toward, chart),
+        extent: space
+      },
+      out: %{
+        source: "twenty-sixth-computatorium.md · signed OUT",
+        vector: [0, 8, 8],
+        extent: norm([0, 8, 8])
+      },
+      rail: rail,
+      relative_to_ten: %{
+        plan: space - 10,
+        rail: rail.developed - 10,
+        difference: rail.developed - space
+      }
+    }
+  end
+
+  defp developed(points) do
+    points |> Enum.chunk_every(2, 1, :discard) |> Enum.sum_by(fn [a, b] -> norm(sub(b, a)) end)
   end
 
   defp anchor(8, face), do: CardMotor.native_subject(face)["point"]
@@ -289,10 +343,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     points = Enum.map(native, &CardRelationings.point(&1, chart))
     points = if chart == "B", do: Enum.reverse(points), else: points
 
-    developed =
-      points |> Enum.chunk_every(2, 1, :discard) |> Enum.sum_by(fn [a, b] -> norm(sub(b, a)) end)
-
     chord = norm(sub(List.last(points), hd(points)))
+    developed = developed(points)
 
     %{
       source: source["path"] <> "#/composition/closure/bow",

@@ -123,3 +123,20 @@ export class GlassRegarding {
     }
   }
 }
+
+export function measureSampledOutline(points) {
+  const [from, , toward] = points
+  const distance = (a, b) => Math.hypot(...b.map((value, axis) => value - a[axis]))
+  const developed = points.reduce((sum, point, index) =>
+    sum + distance(point, points[(index + 1) % points.length]), 0)
+  return {
+    from, toward, units: "source extents", chart: "World A · X/Z projection",
+    spatial: distance(from, toward),
+    projected: Math.hypot(toward[0] - from[0], toward[2] - from[2]),
+    developed, count: points.length,
+    qualification: "Opposite-corner chord and sample-by-sample closed perimeter"
+  }
+}
+
+export const describeSampledOutline = measure =>
+  `${measure.spatial.toFixed(6)} spatial diagonal, ${measure.projected.toFixed(6)} X/Z projected diagonal, ${measure.developed.toFixed(6)} sampled perimeter · ${measure.units}`

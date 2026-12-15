@@ -13,6 +13,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoundaboutRegarding do
   @quarters [0, 24, 48, 72, 96, 120, 144]
   @epsilon 1.0e-9
 
+  @doc "The archived remaining interval on the ordered Rail samples."
+  def archived_remainder(chart) do
+    first = Enum.at(@rail["samples"], 40)
+    last = List.last(@rail["samples"])
+
+    %{
+      source: @rail_source,
+      revision: @rail["revision"],
+      interval: [first["id"], last["id"]],
+      from: CardRelationings.point(first["point"], chart),
+      toward: CardRelationings.point(last["point"], chart),
+      developed: last["distance"] - first["distance"]
+    }
+  end
+
   def register(placed, native, seat) do
     origin = hd(placed)
 
