@@ -412,7 +412,7 @@ try {
           const frameCount = privacyFrames.length
           const requestCount = privacyRequests.length
           privacyFrames = privacyRequests = null
-          await settle()
+          await page.waitForFunction(view => document.querySelector("#at-rest-aperture").dataset.view === view, prior.view)
           assert.deepEqual(await data(),prior)
           furnishingWitness = {confirmed:true,declined:true,staleRefused:true,azimuth:40,privateFrames:frameCount,privateRequests:requestCount,
             exactReturn:true,localPlacementCleared:true,affectedCards:3,unchangedCards:7,partialAndSubtracted:true,

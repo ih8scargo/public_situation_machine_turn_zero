@@ -51,6 +51,16 @@ export class AtRestDocenting {
     this.choices.replaceChildren(...localities.map(({id, title}) => new Option(title, id)))
     appliance.listen(this.choices, "change", () => this.renderCourseControls())
     const control = event => event.target.closest("button[data-docent]:not(:disabled)")
+    // Return can hide a pressed control before Chromium dispatches its touch click.
+    appliance.listen(appliance.root, "pointerdown", () => { this.furnishingTouch = null }, {capture: true})
+    appliance.listen(appliance.root, "click", event => {
+      const touch = this.furnishingTouch
+      if (!touch || event.detail === 0 || !(event.pointerType === "touch" || event.sourceCapabilities?.firesTouchEvents)
+          || Math.hypot(event.clientX - touch.x, event.clientY - touch.y) > 10) return
+      this.furnishingTouch = null
+      event.preventDefault()
+      event.stopImmediatePropagation()
+    }, {capture: true})
     appliance.listen(panel, "pointerdown", event => {
       this.touchHandled = null
       const button = control(event)
@@ -66,6 +76,8 @@ export class AtRestDocenting {
           Math.hypot(event.clientX - contact.x, event.clientY - contact.y) > 10) return
       const {button} = contact
       this.touchHandled = button
+      if (button.dataset.docent.startsWith("furnishing-"))
+        this.furnishingTouch = {x: event.clientX, y: event.clientY}
       event.preventDefault()
       button.focus({preventScroll: true})
       this.operate(button.dataset.docent, button)
