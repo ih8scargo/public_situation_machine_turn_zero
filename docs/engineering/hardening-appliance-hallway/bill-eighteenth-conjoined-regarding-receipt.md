@@ -10,6 +10,7 @@ The Constitutioning Human furnished the live entrance directly to Bill. I consul
 | CR-002 | **Received and integrated as standing procedure.** The link was explicitly handed to Bill and consulted upon receipt. This Return carries forward the live entrance, four consultation occasions, exact-source readback, separate custody and dispositioning. [Exact procedural appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3242fdbd6ee6deac883ed4619d14477d3dc4f45f/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#cr-002--continuing-conjoined-regarding-procedure) |
 
 ## Carry forward in Bill succession
+Bill’s standing publication destination is [Bill Returns for Conjoined Regarding and Retreading · #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36). Print each substantive Return there and index it in the Engineering Hallway. The [reciprocal CR-003 and inaugural CR-004 Return](bill-eighteenth-cr003-reciprocal-receipt.md) records the shared exchange with Gobbs’s #35.
 
 Consult the live locality upon Coming-Aboard, before beginning further substantive laboring, before publishing a Return, and when a new Recovery calls an existing assumption into question. Read each undispositioned applicable entry and its exact source. Apply Human appointments within remit and cross-read Recoveries and Returns within their reported scope. Retread a superseded premise. If authority conflicts, hold the affected operation, record the conflict and continue unrelated authorized work.
 
