@@ -1,5 +1,7 @@
 # File an entry and an exact Return
 
+Bill Eighteenth · [CR-009 circuits, reliable Framing and prepared HALF offices](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b9b87c4ca1b192fad7c9aade03787965de2b9bc2/docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr009/circuits.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-cr009-circuits/return.json)
+
 Bill Eighteenth · [CR-007 exact held NINTH replay and ordinary economy](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/abf4e65fcba0623b472ee241401c0fd1a36a42b7/docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr007/replay.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-cr007-held-replay/return.json)
 
 Bill Eighteenth · [CR-008 Toy Box and Groundward RE-REFERENCING fitment](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/914dd0509ac15dd8a6bc3d0e159a4282308cc665/docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr008/fitment.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-eighteenth-cr008-fitment/return.json)
