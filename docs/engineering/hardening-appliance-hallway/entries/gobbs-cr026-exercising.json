@@ -1,0 +1,54 @@
+{
+  "office": "Qualify chart-scoped comparison references and furnish signed prepared receiving and FOUR–SIX–EIGHT inquiry in the ordinary Diorama.",
+  "authority": {
+    "commit": "92bcb1a5228c3ea3285a3487449b9edf8b97083b",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "antecedent": "832006ce00ea51a911f5a96a15f7287541105116",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "assets/js/at-rest-groundward-plate.js"
+      ],
+      "affordmenting": "One native Aperture with named locality and available action.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "assets/js/at-rest-groundward-plate.js"
+      ],
+      "affordmenting": "Signed selection and exact source and held readiness.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+        "lib/public_situation_machine_turn_zero/architecture/groundward_upstanding.ex"
+      ],
+      "consumers": [
+        "assets/js/appliance-encompassing-cards.js",
+        "assets/js/at-rest-groundward-plate.js"
+      ],
+      "affordmenting": "Signed refusal and exact pose, focus and standing Return.",
+      "plan": "carry"
+    }
+  ]
+}
