@@ -325,3 +325,30 @@ Furnish a baseline ledger and prioritized watch register with metric definition,
 PRINT EVERY ONE substantive Return through [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37) and Engineering Hallway, with exact source, evidence, verification and holds; regard [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36) and [Gobbs #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35) at lawful laboring boundaries. MOBS retains shared locality writing custody. No automatic awakening, production monitoring or release is presumed.
 
 COMMON ONWARD, EARLINE FROM HERE.
+
+
+## CR-012 — GOBBS: LET THE FITTED GEOMETRY FURNISH THE AFFORDMENTING
+
+Immediate supplemental Human Appointmenting through Correspondencing MOBS toward Gobbs within continuing CR-010 Constructioning and the Glorious Thirty-Third. Bill and EARLINE FROM HERE regard within their complementary remits. Incorporate at the next affected lawful Constructioning boundary without restarting unrelated laboringing.
+
+### 1. Table Pivoting through native Standing
+
+The Human recovers that an OUT Relationing cannot appropriately undertake its particular Pivoting until it stands FROM UP UPON the Table. The entire transverse Ribbon may lawfully rotate about its own longitudinal Line axis, retaining the reference toward Groundward Standing. Do not conflate this axial rotation with translating a Line OUT, orbiting a Camera, or pivoting a detached Thing upon the Table.
+
+The Human clarifies that this need not be an externally imposed UP-before-OUT sequence constraint. It is what should stand through when the Appliance is fully wired in its RE-CLASPINGABLE CONDITIONING, the Constitutioning Human's Machine Piece prepared to be seated upon FROM WITHIN. Withdraw the preceding MOBS proposal to hard-code an independent UP-before-OUT rule as the primary solution. Fashion the native Groundward-to-Table Relationing so that the particular OUT Pivoting affordmenting arises from the requisite Standing itself. Retain the reference toward the Groundward EN-STANDING-MENTING Folder, particular File File and addressed Line throughout the lawful rotation.
+
+### 2. Construct and witness the actual dependency
+
+Retread [Bill's CR-008 fitment Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a7a1911ae5539c30d716bbf5dfd34d72f1ee0009/docs/engineering/hardening-appliance-hallway/bill-eighteenth-cr008/fitment.md) and exact native OAG, transverse Ribbon, Table, Seat and RE-CLASPING sources. The isolated UP-first finite hit and OUT-first beyond-segment intersection demonstrate order-sensitive finite incidence in that comparator; they are not yet proof of the complete Table Pivoting circuit or its ordinary permissible ranges. Recover the actual signed Line axis, Groundward reference, Table receiving incidence, prepared seating Relationing and the condition under which OUT Pivoting comes to stand. Do not prescribe an extra Human gesture if the prepared fitted geometry already furnishes the prerequisite.
+
+Connect the native affordmenting to that geometrical Standing and retain authoritative validation of exact signed operands, eligibility, source, scope and finite incidence. An unavailable Relationing should not be presented as an independently operative adjustment. Preserve prospective Regarding where lawfully supported, meaningful feedback and exact Return. Demonstrate the retained Groundward reference through axial rotation, the availability of the succeeding OUT Relationing when its requisite Standing is furnished, adverse loss-of-reference controls, cancellation, exact staged particularizationizing and refusal before unauthorized consequence. No invented axes, slider bounds, fitted support or arbitrary sequence gate.
+
+### 3. Continuing principle and exchange
+
+Apply this constructive principle to the Toybox circuits: let established native Standing furnish the availability and dependency of particular Operationing. Preserve reliable SIXTH, SEVENTH AT REST, the original HERE–OVER ACROSS THERE correspondence, the addressed Groundward reference, and differentiated prepared, particular and acquired offices. Do not silently overwrite a retained reference or treat Pivoting as material RE-STEP. Furnish Bill exact operands and any genuine incompatibility; invite Earline's independent native Human-course and refusal witness. Retain existing BEAM/HEEx scope and all consequential, physical, occupied support, production and Human Furnishing acceptance holds. No new Composementing round or authority beyond CR-010.
+
+PRINT substantive Returns through [Gobbs #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35) and Engineering Hallway, with exact candidate, evidence, qualifications and holds. Bill #36 and Earline #37 receive through continuing Regarding. MOBS retains shared locality writing custody.
+
+**LET THE FITTED GEOMETRY FURNISH THE AFFORDMENTING.**
+
+COMMON ONWARD, GOBBS.
