@@ -1,0 +1,213 @@
+{
+  "entry": {
+    "commit": "01c7259d50a8568398ddbcb8ac563c0c9d803795",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-nineteenth-publication/entry.json"
+  },
+  "candidate": "47e0948bcc39cf4f89b8d33c098b711c527a3991",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-nineteenth-publication/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr017/motor-card-plates.pdf",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+    "profile": "Publication-only readback of the previously sealed held-source Plates"
+  },
+  "register": {
+    "commit": "47e0948bcc39cf4f89b8d33c098b711c527a3991",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Print layout derives from the sealed paired coordinate views and supplies no geometric change."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Exact sealed Returns, HTML and signed evidence retain their original commits and provenance."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The PDF presents one Machine and one corresponding TENTH in the existing plates."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "The sealed HTML produced the 14-page vector PDF. Checked common registration, TENTH, the Plan View and all ten primary headings. Verified PDF link targets and inspected the rendered Plan page.",
+      "evidence": {
+        "commit": "47e0948bcc39cf4f89b8d33c098b711c527a3991",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr017/motor-card-plates.pdf"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "The public index points to the prior sealed CR-017 and CR-019 records and retains their own readback scopes.",
+      "evidence": {
+        "commit": "47e0948bcc39cf4f89b8d33c098b711c527a3991",
+        "path": "docs/engineering/hardening-appliance-hallway/records.md"
+      }
+    },
+    "ordinary": {
+      "result": "inapplicable",
+      "account": "Publication and reading-copy work uses the pre-existing source artifacts."
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The GitHub role branch and issue connection were read back before preparation of the PDF. Hosted technical Verification was outside publication scope."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The sealed HTML and prior Returns retain exact source ancestry. This range carries publication records, the index and the reading copy.",
+      "evidence": {
+        "commit": "47e0948bcc39cf4f89b8d33c098b711c527a3991",
+        "path": "docs/engineering/hardening-appliance-hallway/records.md"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing acceptance is suspended. Formative Storybooking and independent Inspectioning continue.",
+    "One Appliance, COB, Bug-Eyed Aperture, renderer and authorized material writer with the existing material TURN. Operative custody stays with Gobbs and the shared File stays with Correspondencing MOBS.",
+    "Occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance and owner preview, production cutover and material consequences beyond existing isolated authorization retain separate holds."
+  ]
+}
