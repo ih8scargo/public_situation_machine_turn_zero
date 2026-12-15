@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 560" width="1050" height="560" role="img" aria-labelledby="title description">
+<title id="title">CR-008 connected Toy Box and addressed File reference</title>
+<desc id="description">Signed A-chart schematic of the finite Bar and its longer computational S-E-A-M, and a separate File-bound Road comparison through a finite receiving plane. The question of the Pointer wall crossing is marked open.</desc>
+<rect width="1050" height="560" fill="#f2f6f4"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#38766c"/></marker></defs>
+<g fill="#183934" font-family="system-ui,sans-serif" font-size="15">
+<text x="28" y="42" font-size="25">CR-008 · Groundward reference through the Toy Box</text>
+<text x="28" y="68">A-chart coordinates and directed operands. Panels have independent scales.</text>
+<text x="30" y="117" font-size="19">PLAN · ON-ON Bar / S-E-A-M at Y 1.1, Z −1</text>
+<g stroke="#38766c">
+<path d="M72 158H448" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M72 159v14m94-14v14m94-14v14m94-14v14m94-14v14"/>
+<path d="M147 192H373" stroke-width="6"/>
+</g>
+<g font-size="13"><text x="67" y="149">1</text><text x="161" y="149">2</text><text x="255" y="149">3</text><text x="349" y="149">4</text><text x="443" y="149">5</text><text x="133" y="219">1.8</text><text x="358" y="219">4.2</text></g>
+<text x="30" y="245">Four-extent scan carrier · physical mounting unqualified</text>
+<text x="30" y="267">2.4-extent displayed Bar · same origin and +X bearing</text>
+<text x="550" y="117" font-size="19">SECTION · UP and OUT native bearings</text>
+<g fill="none" stroke="#38766c" stroke-width="2" marker-end="url(#arrow)">
+<path d="M621 232v-70"/>
+<path d="M745 230l76-76"/>
+</g>
+<circle cx="621" cy="232" r="4" fill="#38766c"/><circle cx="745" cy="230" r="4" fill="#38766c"/>
+<text x="641" y="168">+UP [0,1,0]</text><text x="824" y="153">+OUT [0,√½,√½]</text>
+<text x="548" y="254">Groundward [3,0,−3]</text><text x="732" y="279">LONGHOUSE [3,3.3,−1]</text>
+<path d="M27 300H1023" stroke="#adc2bd"/>
+<text x="30" y="335" font-size="19">GROUNDWARD · The observed /02 point lies on its elected receiver</text>
+<g fill="white" stroke="#527768">
+<rect x="31" y="376" width="270" height="82" rx="5"/>
+<rect x="390" y="376" width="270" height="82" rx="5"/>
+<rect x="749" y="376" width="270" height="82" rx="5" stroke-dasharray="6 5"/>
+</g>
+<g stroke="#38766c" stroke-width="2" marker-end="url(#arrow)"><path d="M302 417H385"/><path d="M661 417H744" stroke-dasharray="6 4"/></g>
+<text x="45" y="403">Garden Notes · TURN 0</text><text x="45" y="428">Exact File and authored revision</text><text x="45" y="448">23 accepted occurrences</text>
+<text x="404" y="403">Addressed Road segment · A/B</text><text x="404" y="428">Finite endpoint t=1 on receiver</text><text x="404" y="448">Normalized u=v=.5</text>
+<text x="763" y="403">Operative Pointer Line · /02</text><text x="763" y="428">Wall crossing and directed PINNING</text><text x="763" y="448">Own count-dependent chart required</text>
+<text x="30" y="503">UP first retains a finite endpoint. OUT first moves the comparison beyond the finite segment.</text>
+<text x="30" y="530">Ordered stages Return exactly. The proposed binding carries no material receipt or release authority.</text>
+</g></svg>
