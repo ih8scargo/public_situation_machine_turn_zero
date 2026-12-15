@@ -4,6 +4,8 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 ## Earline · Continuing Thirty-Third
 
+[E-A-R-L-I-N-E Standing-down Confirmationing and successor references](../../architecture/inspectioning/earline-next-standing/standing-down-confirmationing.md) records the outgoing independent Inspectioning custody, architectural priorities and the receiving course through CR-014. [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
+
 [CR-013 independent process and recovery Return](../../architecture/inspectioning/earline-next-standing/one-job-return.md) records held readiness and signed recovery, the proved redundant originating-socket read, and the source-bound construction bar. [Job ledger](../../architecture/inspectioning/earline-next-standing/one-job-ledger.md) · [Process and circuit plate](../../architecture/inspectioning/earline-next-standing/one-job-plate.md) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
 
 [CR-013 Flag Carrier intake](../../architecture/inspectioning/earline-next-standing/one-job-intake.md) pins the current Appliance, role Returns and independent runtime inspection scope. [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
