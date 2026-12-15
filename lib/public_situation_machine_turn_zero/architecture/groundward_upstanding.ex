@@ -219,14 +219,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
   def authored_file(cards), do: cards |> FurnishingSurface.read() |> file_trace()
 
   def weaving(cards, restep, chart) do
-    state = FurnishingSurface.read(cards)
+    accepted = authored_file(cards)
     acquired = restep.acquired
     prepared = restep.prepared
 
     %{
       source: @weaving,
       frame: chart,
-      accepted: file_trace(state),
+      accepted: accepted,
+      loom: loom(accepted, prepared, chart),
       receiving: get_in(prepared, [:groundward, "receiving"]),
       pointer: get_in(prepared, [:groundward, "pointer", "cage"]),
       acquired:
@@ -249,6 +250,53 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
       }
     }
   end
+
+  defp loom(
+         %{"authoredRevision" => revision, "file" => file, "folder" => folder},
+         %{
+           draft_revision: revision,
+           documented_source: %{"descriptor" => descriptor, "path" => folder},
+           groundward: %{"receiving" => receiving, "pointer" => pointer},
+           plane: %{"corners" => corners},
+           tail: tail,
+           reservation: road
+         } = prepared,
+         chart
+       ) do
+    if file == Map.take(descriptor, ~w(id label source revision)) do
+      %{
+        source: @weaving,
+        phase: "STAGING FOR STANDING",
+        authored_revision: revision,
+        pocket: prepared.pocket,
+        address: prepared.address,
+        predecessor: prepared.preceding,
+        receiver: %{
+          source: receiving["source"],
+          chart: chart,
+          purpose: receiving["purpose"],
+          corners: if(chart == "B", do: receiving["corners"], else: corners)
+        },
+        road: road,
+        road_tail: get_in(tail, ["charts", chart]),
+        pointer: %{
+          status: pointer_status(prepared.pocket, pointer),
+          chart_source: pointer["source"],
+          reserved_extent: get_in(pointer, ["preparedSeventh", "developed"]),
+          interim_tail: pointer["interimTail"],
+          exact_file_wall_crossing: nil,
+          fitted_segment_pinning: nil
+        }
+      }
+    end
+  end
+
+  defp loom(_, _, _), do: nil
+
+  defp pointer_status("rooming:pretend/01/pocketing/02", _pointer),
+    do: "/02 count-dependent Pointer chart awaits its signed source."
+
+  defp pointer_status(_pocket, pointer), do: pointer["status"]
 
   defp optical_trace(acquired, chart) do
     transport = get_in(acquired, [:prior_eye_to_tail, chart])

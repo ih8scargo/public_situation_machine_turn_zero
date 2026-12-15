@@ -10,6 +10,9 @@ const svg = (name, attributes, value) => {
 export function groundwardPlot(plate) {
   const plan = point => plate.chart === "A" ? [point[0], point[2]] : [point[0], point[1]]
   const mapped = plate.paths.flatMap(path => path.points.map(plan)).concat(plate.points.map(item => plan(item.point)))
+  const loom = plate.weaving?.loom
+  if (loom) mapped.push(...loom.receiver.corners.map(plan))
+  if (loom?.road_tail) mapped.push(plan(loom.road_tail.from), plan(loom.road_tail.point))
   const [cx, cy] = plan(plate.circle.center)
   const radius = plate.circle.radius
   mapped.push(...plate.receiving.corners.map(plan), [cx - radius, cy - radius], [cx + radius, cy + radius])
@@ -104,8 +107,27 @@ export class GroundwardPlate {
     const face = svg("polygon", {points: plate.receiving.corners.map(point => xy(point).join(",")).join(" "),
       fill: "#87aaed33", stroke: "#a9c6f3"})
     face.append(svg("title", {}, `Registered receiving face · ${plate.receiving.source}`))
+    const loom = plate.weaving?.loom
+    const material = []
+    if (loom) {
+      const receiver = svg("polygon", {
+        points: loom.receiver.corners.map(point => xy(point).join(",")).join(" "),
+        fill: "#a8ded322", stroke: "#a8ded3", "stroke-dasharray": "4 3",
+        "data-ground-plate-loom-receiver": loom.pocket
+      })
+      receiver.append(svg("title", {}, `Prepared receiver · ${loom.pocket} · ${loom.receiver.source}`))
+      material.push(receiver)
+    }
+    if (loom?.road_tail) {
+      const tail = svg("polyline", {
+        points: [loom.road_tail.from, loom.road_tail.point].map(point => xy(point).join(",")).join(" "),
+        fill: "none", stroke: "#f0b97b", "marker-end": "url(#groundward-pointer)"
+      })
+      tail.append(svg("title", {}, "Signed prospective Road terminal segment"))
+      material.push(tail)
+    }
     image.replaceChildren(defs, svg("text", {x: 16, y: 23, fill: "#dee9e5", "font-size": 13},
-      plate.chart === "A" ? "World A · X/Z plan" : "View B · X/Y plan"), circle, ...wedges, face, ...paths, ...points)
+      plate.chart === "A" ? "World A · X/Z plan" : "View B · X/Y plan"), circle, ...wedges, face, ...paths, ...material, ...points)
     const targets = new Map(plate.paths.filter(item => this.appliance.things.has(item.target))
       .map(item => [item.target, item]))
     const controls = [...targets].map(([id, item]) => {
@@ -141,6 +163,33 @@ export class GroundwardPlate {
     detail.textContent = file
       ? `File File · ${file.file.label ?? file.file.id} · ${file.entries.length} accepted occurrence addresses`
       : "Elect a File File through the native writer to read its accepted occurrence addresses."
+    const occurrences = document.createElement("details")
+    if (file) {
+      occurrences.dataset.groundPlateOccurrences = ""
+      occurrences.open = this.field("occurrences")?.open ?? false
+      const summary = document.createElement("summary")
+      summary.textContent = "File File source and accepted addresses"
+      const custody = document.createElement("p")
+      custody.textContent = [file.file.source, file.file.revision, file.authoredRevision].filter(Boolean).join(" · ")
+      const addresses = document.createElement("ol")
+      addresses.append(...file.entries.map(entry => {
+        const item = document.createElement("li")
+        item.textContent = `${entry.address} · ${entry.identity}`
+        return item
+      }))
+      occurrences.append(summary, custody, addresses)
+    }
+    const loomDetail = document.createElement("p")
+    if (loom) {
+      loomDetail.dataset.groundPlateLoom = loom.pocket
+      loomDetail.textContent = [
+        loom.pocket, `Predecessor TURN ${loom.predecessor}`,
+        `View ${loom.receiver.chart} prepared receiver`,
+        loom.road?.interval && `Signed Road interval ${loom.road.interval.join(" → ")}`,
+        loom.pointer.status,
+        "Fitted File wall crossing and Segment PINNING await qualification."
+      ].filter(Boolean).join(" · ")
+    }
     const cup = document.createElement("p")
     cup.textContent = plate.resounding.standing
     const receipt = document.createElement("p")
@@ -148,7 +197,8 @@ export class GroundwardPlate {
     const finite = document.createElement("p")
     const incidence = plate.weaving?.optics?.finite_glass?.incidence
     if (incidence && !incidence.inside) finite.textContent = "The filed Ray lies outside finite Glass stock."
-    this.field("offices").replaceChildren(...offices, detail, ...(acquired ? [receipt] : []),
+    this.field("offices").replaceChildren(...offices, detail, ...(file ? [occurrences] : []),
+      ...(loom ? [loomDetail] : []), ...(acquired ? [receipt] : []),
       ...(incidence && !incidence.inside ? [finite] : []), cup, plan, " · ", weaving)
     this.field("details").textContent = JSON.stringify(plate, null, 2)
     this.field("status").textContent = `View ${plate.chart} · ${plate.circle.title} · ${plate.calibration.stations.join(" → ")}`

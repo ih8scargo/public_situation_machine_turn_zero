@@ -89,7 +89,7 @@ try {
       if (await standPanel.getAttribute("open") === null) await standPanel.locator(":scope > summary").press("Enter")
     }
     const standReading = async () => JSON.parse(await standPanel.locator("[data-docent-stand-reading]").textContent())
-    let frozen
+    let frozen, loomEvidence
     const elected = id => page.locator(`#at-rest-aperture[data-selected="${id}"]`).waitFor()
     const settle = () => canvas.evaluate(() => new Promise(resolve =>
       requestAnimationFrame(() => requestAnimationFrame(resolve))))
@@ -347,6 +347,47 @@ try {
     assert.equal(before.restep.isolated, isolated)
     assert.ok(before.restep.token)
 
+    if (groundwardUpstanding) {
+      await openUnderstage()
+      await docentInput("plate")
+      const plate = $("docenting").locator("[data-docent-plate]")
+      const pocket = before.restep.prepared.pocket
+      const details = plate.locator("[data-ground-plate-details]")
+      const read = async chart => {
+        await plate.getByRole("button", {name: `View ${chart}`, exact: true}).press("Enter")
+        await plate.locator("[data-ground-plate-status]").getByText(new RegExp(`^View ${chart} ·`)).waitFor()
+        return JSON.parse(await details.textContent())
+      }
+      const a = await read("A")
+      const b = await read("B")
+      assert.equal(a.weaving.loom.pocket, pocket)
+      assert.deepEqual(a.weaving.loom.receiver.corners, before.restep.prepared.plane.corners)
+      assert.deepEqual(b.weaving.loom.receiver.corners, before.restep.prepared.groundward.receiving.corners)
+      assert.deepEqual(b.weaving.loom.road_tail, before.restep.prepared.tail.charts.B)
+      assert.deepEqual(b.weaving.loom.road, before.restep.prepared.reservation)
+      assert.equal(b.weaving.accepted.authoredRevision, before.restep.prepared.draft_revision)
+      assert.equal(b.weaving.accepted.entries.length, before.restep.prepared.mark_count)
+      assert.deepEqual(a.weaving.accepted, b.weaving.accepted)
+      assert.equal(await plate.locator("[data-ground-plate-occurrences] li").count(), b.weaving.accepted.entries.length)
+      assert.equal(b.weaving.loom.pointer.fitted_segment_pinning, null)
+      if (pocket.endsWith("/02")) {
+        assert.equal(b.weaving.loom.pointer.chart_source, null)
+        assert.equal(b.weaving.loom.pointer.reserved_extent, null)
+        await plate.locator("[data-ground-plate-loom]").getByText(/\/02 count-dependent Pointer chart awaits/).waitFor()
+      } else assert.ok(b.weaving.loom.pointer.chart_source)
+      assert.equal(await plate.locator("[data-ground-plate-loom-receiver]").count(), 1)
+      const wrongSource = await send("at-rest-groundward-plate", {chart: "B", source: "unrelated"})
+      assert.match(wrongSource.refusal, /Groundward plate locality/)
+      await plate.locator("[data-ground-plate-close]").press("Enter")
+      const afterPlate = await data()
+      assert.equal(afterPlate.selected.id, before.selected.id)
+      assert.deepEqual(afterPlate.standing, before.standing)
+      assert.equal(afterPlate.restep.token, before.restep.token)
+      loomEvidence = {pocket, file: b.weaving.accepted.file.id, authoredRevision: b.weaving.accepted.authoredRevision,
+        acceptedOccurrences: b.weaving.accepted.entries.length, readA: true, readB: true, refusedWrongSource: true,
+        pointer: b.weaving.loom.pointer, exactReturn: true}
+    }
+
     if (engaging) {
       await openStands()
       assert.equal(await docent("stand-reciprocal").isDisabled(), true)
@@ -494,7 +535,7 @@ try {
       await $("restep-status").getByText(/Consequential RE-STEPPING is HELD/).waitFor()
       assert.equal((await data()).standing.turn, 0)
       assert.equal((await data()).restep.acquired, null)
-      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited,
+      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited, loom: loomEvidence,
         buttoningRefused: buttoning, frozen})
       await page.close()
       continue
@@ -637,7 +678,7 @@ try {
       samePlane: true, exactSource: first.authored_origin.descriptor.id, repeatSafe: true,
       exactProspectiveReturn: true, reconstructedReceipt: true,
       successorTurn: successor?.turn, savedPending: Boolean(saved),
-      optical: successor?.prior_eye_to_tail, occupiedMarkCount: first.marks.count, frozen,
+      optical: successor?.prior_eye_to_tail, occupiedMarkCount: first.marks.count, frozen, loom: loomEvidence,
       visited, continuedDocenting: docenting, authoredThroughDocent: docenting, groundward: first.groundward, archway: successor?.archway, glass: successor?.glass_comparison,
       finiteDoorPointer: !touch, mixingReadback: true,
       deliberateInput: width === 844 ? "keyboard" : touch ? "touch Monitor sweep" : "pointer Monitor sweep"})

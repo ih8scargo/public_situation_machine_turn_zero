@@ -73,6 +73,48 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstandingTest d
       }
     }
 
+    road_tail = %{"from" => [2, 0, -1], "point" => [3, 1, -1]}
+
+    prepared = %{
+      draft_revision: "accepted",
+      documented_source: source,
+      groundward: GroundwardUpstanding.preparation(state, plan),
+      plane: plan["plane"],
+      tail: %{"charts" => %{"A" => road_tail}},
+      reservation: %{"interval" => [0, 1]},
+      pocket: plan["pocket"],
+      address: plan["address"],
+      preceding: plan["from"]
+    }
+
+    restep = %{prepared: prepared, acquired: nil}
+    a = GroundwardUpstanding.weaving(state, restep, "A")
+    b = GroundwardUpstanding.weaving(state, restep, "B")
+
+    assert a.accepted["entries"] ==
+             Enum.map(marks.("ROOM HERE"), &Map.take(&1, ~w(identity address)))
+
+    assert a.accepted == b.accepted
+    assert a.loom.receiver.corners == plan["plane"]["corners"]
+
+    assert b.loom.receiver.corners ==
+             Enum.map(a.loom.receiver.corners, &CardRelationings.point(&1, "B"))
+
+    assert a.loom.road == prepared.reservation
+    assert a.loom.road_tail == road_tail
+    assert a.loom.pointer.status =~ "/02 count-dependent"
+    assert a.loom.pointer.chart_source == nil
+    assert a.loom.pointer.reserved_extent == nil
+    assert a.loom.pointer.fitted_segment_pinning == nil
+
+    earlier = put_in(restep, [:prepared, :draft_revision], "earlier")
+    assert GroundwardUpstanding.weaving(state, earlier, "A").loom == nil
+
+    foreign =
+      put_in(restep, [:prepared, :documented_source, "descriptor", "revision"], "other-file")
+
+    assert GroundwardUpstanding.weaving(state, foreign, "A").loom == nil
+
     native = %{
       plan
       | "from" => 0,
