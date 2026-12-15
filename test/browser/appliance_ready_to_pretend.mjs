@@ -353,11 +353,12 @@ try {
       const hook = document.querySelector("#at-rest-hook")
       const appliance = window.liveSocket?.owner(hook)?.getHook(hook)?.appliance
       return appliance?.context?.standing?.turn === expected
-    }, turn)
+    }, turn, {polling: 100})
     if (peer) {
       assert.equal((await peer.goto(entrance)).status(), 200)
       await peer.locator(".phx-connected #at-rest-aperture[data-renderer=three]").waitFor()
       await peerTurn(0)
+      await page.bringToFront()
     }
 
     if (groundwardUpstanding) {
