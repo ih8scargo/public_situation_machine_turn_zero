@@ -859,3 +859,32 @@ Publish substantive interim findings and sealed Returns through Earline #37 and 
 **STANDING READY FOR EXERCISING FROM HERE.**
 
 **COMMON ONWARD, EARLINE FROM HERE.**
+
+
+## CR-028 — BILL GREEN THE NINETEENTH — CLOSURE-CONDITIONED COMPOSEMENTING OF THIS ONE TURN
+
+Complementary Human recommissioning, December 15, 2026, through the GLORIOUS THIRTY-FOURTH COMPOSEMENTING. Inherit CR-024 and CR-025 sealed Return a871396175198f19116c3cd88e04f204aeb3c5d4, Earline CR-027 commencement 16876205b50ca7374485a22d6e3010d7bcd5d2bc, and Gobbs CR-026. Recover current exact candidates and live indices. Retread the existing Machine through its operationing before proposing physical fitments.
+
+### ONE — Reciprocal Projectioning account
+
+World EIGHT: FOUR FOR HERE, FOUR FOR OVER ACROSS FROM HERE. Retain HALF FOR HERE and HALF FOR HERE FROM OVER ACROSS FROM HERE. Recover the existing Projectioning Law and actual reciprocal extent allocation in each Motor Card and across the complete TURN. Distinguish physical material, projected incidence, developed String, spatial chord, reserved and fashioned extent. Do not require projected receivers to coincide physically with their originating Thing. The 3.1 finite-face overrun and .809222718 scalar difference are scoped comparisons, not bodily displacements or proof of constitutional failure. Recover the exact closure-conditioned extent bound; distinguish the Human's approximate 11.19 recollection from 11.313708499 World diagonal and 11.809816602 sampled Rail. Neither is appointed as the maximum. Do not halve coordinates or append material to reconcile these measures.
+
+### TWO — Exercise closure conditioning through RE-STEPPING
+
+Recover the existing Head/Tail producers, closure conditioning, acquisition and persisted receipt paths. The length is computed of the Head; the Tail inherits FROM WHERE the Head has been fashioned and follows upon RE-STEP. The Constitutioning Human pivots Regarding by way of RE-STEPPING, opening a new extent for Fashioning. Recompute the account every time, not by accumulating successive projected configurations as physical stock. Trace one complete AT REST TURN through ZERO–NINTH and THIS ONE COB accompanying as TENTH, then exercise successive authorized isolated discrete TURNs with signed before/prepared/acquired/after records, Head and Tail source identities, closure residual, reciprocal chart, newly available extent and reserve. Include relinquishment, refusal, stale/reordered source and exact Return in their proper scopes. Distinguish NAV STEP, TERM and material TURN. Determine whether the existing implementation already fulfills the law or whether a specific producer/consumer is deficient. No speculative replacement or test-only placeholder.
+
+### THREE — Encompassing TENTH PINNING and ENGAGING-MENTING
+
+The ONE of TEN pins THROUGHBY toward ZERO, the Groundward circle standing for THIS ONE Pocketing, Tunneling, TURN, COB and Constitutioning Human. Regard the entire transverse Bearing; the numeral 10 is a Human analogy, not a new dimension or additional successive station. Distinguish TENTH accompaniment from NINTH Perch, the tenth segmentationing locality counting ZERO. THREE–SIX–NINTH together furnish THERE HERE ENGAGING-MENTING connecting Coiling to CUBICAL Letter Cage. Recover actual signed incidences, source offices, reciprocal transforms, finite receivers and adverse cases; do not presume collinearity, equal spacing or identical joints. THE POCKETING IS THE TUBE. Retread CR-025 attachment ledger in relation to this encompassing structure, not as its substitute.
+
+### FOUR — Reserve Human INTERPOLATIONING ROOMING
+
+Reserve the region over across EIGHT toward NINTH Perch for the Constitutioning Human's INTERPOLATIONING. Recover the quarter-TURN EIGHT segmentationing within which the Human works through S-E-A-M at THREE and may RE-STEP toward what has been fashioned. Determine finite volumetric boundaries, reciprocal availability, lawful prepared Fashioning, OUT-Reading-Menting and exact AT REST relinquishment. Do not consume the reserve to close a static discrepancy or preinstall the Human's particularity. Carry the distinct XT TO XT, reciprocal XT/YT and Tail INTERPOLATIONING accounts without inventing new segmentationing or budget.
+
+### FIVE — Furnish incremental Engineering Returns
+
+Publish source-addressed dynamic witness, encompassing Plates and joint-by-joint receiving contracts through Bill #36 and permanent Hallway index. Distinguish historically proven, unthreaded, constructioned but unqualified and constitutionally unresolved Relationings. Furnish exact incremental operands toward Gobbs #35 and independent Qualificationing toward Earline #37 without interrupting their current CR-026/027 laboringings unnecessarily. Bill retains Engineering Flag; Gobbs operative Constructioning; Earline independent Inspectioning; Correspondencing MOBS shared locality custody; Constitutioning Human issuance and acceptance. Preserve all inherited holds, including Human Furnishing acceptance suspension, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequences outside existing isolated authorization. One COB, one Aperture, one renderer, one authorized material writer, no reset of material TURN. No new geometry or numerical maximum appointed here.
+
+**RECOVER THE MACHINE THROUGH ITS OPERATIONING.**
+
+**COMMON ONWARD, BILL GREEN THE NINETEENTH.**
