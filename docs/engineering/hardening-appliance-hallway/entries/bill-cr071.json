@@ -1,0 +1,26 @@
+{
+  "office": "CR-071 · Receiving Return and first rooted Seat/Cushion/Needle source increment",
+  "authority": {
+    "commit": "14be07fc0062ebcedc5ec18e7dd1983863a51dfb",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "antecedent": "9788a8e9cea49bb3a14ad6d1d9482c69e2a4ed35",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-02",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-architecture.js"
+      ],
+      "affordmenting": "Trace held source geometry and candidate Needle support with exact inverse and adverse bounds.",
+      "plan": "carry"
+    }
+  ]
+}
