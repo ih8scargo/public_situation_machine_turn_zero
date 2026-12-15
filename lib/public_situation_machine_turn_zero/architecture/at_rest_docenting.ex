@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
     CardRelationings,
     GroundwardUpstanding,
     HelicalNext,
+    ProjectioningManifold,
     TheatreMotor
   }
 
@@ -48,6 +49,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
          view: view,
          bearing: bearing,
          prepared_receiving: get_in(restep, [:prepared, :groundward, "receiving"]),
+         framing: %{
+           source: course,
+           chart: view,
+           eye: eye,
+           light: CardRelationings.point(helical.light, view),
+           succeeding: get_in(restep, [:prepared, :groundward, "receiving"])
+         },
+         string_offices: string_offices(restep, view),
          seat_back: seat_back(sources["seat-back"], view),
          holds: %{mounted_transfer: nil, internal_resounding: nil}
        }}
@@ -78,11 +87,50 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
 
   defp authored(_, _, _), do: nil
 
-  def sounding(cards, source) do
+  defp string_offices(restep, view) do
+    reference = ProjectioningManifold.prospective_tail(nil)
+
+    %{
+      interim_interim_tail: %{
+        source: reference["source"],
+        point: CardRelationings.point(reference["center"], view),
+        edge: Enum.map(reference["edge"], &CardRelationings.point(&1, view))
+      },
+      interim_head_reappointment: nil,
+      material: string_material(restep, view)
+    }
+  end
+
+  defp string_material(%{prepared: %{head: head, tail: tail} = prepared}, "A") do
+    %{
+      phase: "STAGING FOR STANDING",
+      source: "HeadTailRegistration.read/3",
+      revision: prepared.draft_revision,
+      head: head,
+      interim_tail: tail && tail["charts"]["A"],
+      pointer: get_in(prepared, [:groundward, "pointer"])
+    }
+  end
+
+  defp string_material(%{acquired: %{pointingable: terminal} = acquired}, "B") do
+    %{
+      phase: "ACQUIRED",
+      source: "AtRestRestep.read/3#/acquired/pointingable",
+      revision: acquired.draft_revision,
+      terminal: terminal,
+      received_head: get_in(acquired, [:transport, :charts, "B", :head]),
+      pointer: get_in(acquired, [:groundward, "pointer"])
+    }
+  end
+
+  defp string_material(_, _), do: nil
+
+  def sounding(cards, source, locality \\ nil) do
     rule = TheatreMotor.stationary_rule(cards)
 
     %{
       source: source,
+      prepared_locality: locality,
       lanterning:
         rule && Map.take(rule, ~w(source count if then antecedent revision status result)),
       bell: %{

@@ -24,6 +24,7 @@ const localities = [
 ]
 
 const stands = ["ninth-perch", "working-seam", "seat", "groundward-cylinder"]
+const coordinate = values => `(${values.map(value => Number(value.toFixed(5))).join(", ")})`
 
 const officeLabels = {
   file: "Elect the authorized Groundward File", seat: "Regard Cushion and Pan",
@@ -310,6 +311,7 @@ export class AtRestDocenting {
       else if (reading) {
         const lantern = reading.lanterning
         text.textContent = [
+          reading.prepared_locality && `Prepared Lanterning locality · Cross ${coordinate(reading.prepared_locality.crossing)} · separate Eye and Light passages.`,
           lantern ? `${lantern.count} Lanterning Bugs · ${lantern.status} · ${lantern.source}` :
             "Lanterning awaits the signed IF–THEN appointment for the current File.",
           reading.bell.title, reading.bell.cause, reading.bell.refusal,
@@ -351,17 +353,24 @@ export class AtRestDocenting {
     const app = this.appliance
     this.clearStandRay()
     if (!app.renderer || app.aperture.dataset.renderer === "fallback") return
-    const {fixed_eye, station} = this.standReading
+    const {fixed_eye, station, string_offices: offices, view} = this.standReading
     this.standRay = stroke([fixed_eye.a, station.point.a], 0x7eacba)
     app.scene.add(this.standRay)
+    const tail = offices?.material?.interim_tail
+    if (view === "A" && tail?.from && tail?.point) {
+      this.standTail = stroke([tail.from, tail.point], 0xffcf89)
+      app.scene.add(this.standTail)
+    }
     app.invalidate()
   }
 
   clearStandRay() {
-    if (!this.standRay) return
-    this.appliance.scene.remove(this.standRay)
-    discard(this.standRay)
-    this.standRay = null
+    for (const key of ["standRay", "standTail"]) {
+      if (!this[key]) continue
+      this.appliance.scene.remove(this[key])
+      discard(this[key])
+      this[key] = null
+    }
   }
 
   leaveStand(onReturn) {
@@ -416,6 +425,17 @@ export class AtRestDocenting {
       ].filter(Boolean).join(" · ")
       : "Elect a native Regard. View B reads acquired material through its reciprocal Bearing."
     this.element("stand-reading").textContent = reading ? JSON.stringify(reading, null, 2) : ""
+    const offices = reading?.string_offices
+    const string = offices?.material
+    this.element("stand-string-offices").textContent = reading ? [
+      reading.framing.succeeding && "Prepared SEVENTH receiving frame · View B Reservationing",
+      string?.head?.source && `Head of String · ${string.head.source}`,
+      string?.interim_tail?.point && `INTERIM Tail of String · signed instringing menting end ${coordinate(string.interim_tail.point)}`,
+      offices?.interim_interim_tail && `INTERIM INTERIM Tail of String · ${offices.interim_interim_tail.source} far reference`,
+      string?.terminal?.reciprocal && `Acquired terminal · ${coordinate(string.terminal.reciprocal)}`,
+      string?.pointer?.status,
+      "Signed INTERIM Head reappointment awaits qualification."
+    ].filter(Boolean).join(" · ") : ""
     const indices = reading?.stations ?? []
     const i = indices.indexOf(reading?.station.index)
     const unavailable = {"stand-own": !current, "stand-reciprocal": !acquired,
@@ -507,7 +527,6 @@ export class AtRestDocenting {
       : ""
     const interval = (stage ?? acquired)?.reservation?.interval
     const tail = acquired?.pointingable?.point
-    const coordinate = values => `(${values.map(value => Number(value.toFixed(5))).join(", ")})`
     this.element("standing").textContent = [
       acquired ? `Acquired TURN ${acquired.turn} · ${acquired.authored_origin?.descriptor?.label ?? acquired.pocket}` :
         standing ? `AT REST · TURN ${standing.turn}` : "",

@@ -1170,8 +1170,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     with true <- socket.assigns.succession && socket.assigns.identity != :return_required,
          true <- current_packet?(socket, params),
          %{id: "lanterning-passages", source: source} <- context.selected,
-         true <- source == params["source"] do
-      {:reply, %{reading: AtRestDocenting.sounding(cards, source)}, socket}
+         true <- source == params["source"],
+         %{origin: crossing, registration: %{eye: eye, light: light}} <-
+           socket.assigns.sources["lanterning-passages"] do
+      locality = %{crossing: crossing, eye: eye, light: light}
+      {:reply, %{reading: AtRestDocenting.sounding(cards, source, locality)}, socket}
     else
       _ -> {:reply, %{refusal: "Elect the current signed Lanterning locality."}, socket}
     end

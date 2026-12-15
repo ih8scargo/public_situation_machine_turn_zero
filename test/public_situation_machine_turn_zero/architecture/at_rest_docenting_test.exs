@@ -28,6 +28,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocentingTest do
       documented_source: %{
         "descriptor" => %{"id" => "draft-file", "revision" => "draft-file-revision"}
       },
+      head: %{"source" => "cage"},
+      tail: %{"charts" => %{"A" => %{"point" => [1, 2, 3]}}},
       groundward: %{"receiving" => %{"chart" => "B"}},
       plane: plane
     }
@@ -41,6 +43,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocentingTest do
       authored_origin: %{
         "descriptor" => %{"id" => "acquired-file", "revision" => "file-revision"}
       },
+      pointingable: %{"point" => [1, 2, 3]},
       plane: plane
     }
 
@@ -73,6 +76,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocentingTest do
              plane["corners"]
 
     assert a.prepared_receiving == b.prepared_receiving
+    assert a.framing.succeeding == a.prepared_receiving
+    assert a.string_offices.material.interim_tail == %{"point" => [1, 2, 3]}
+    assert a.string_offices.interim_head_reappointment == nil
+    assert b.string_offices.material.terminal == acquired.pointingable
+    refute Map.has_key?(b.string_offices.material, :interim_tail)
 
     assert {:error, _} =
              AtRestDocenting.read(sources, %{state | acquired: nil}, helix, "ninth-perch", "B", 1)
@@ -84,11 +92,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocentingTest do
   test "the Bell caption retains its signed cause without manufacturing a qualified session" do
     assert %{
              lanterning: nil,
+             prepared_locality: %{crossing: [0, 0, 0]},
              bell: %{
                title: "THE OBSERVATIONING CLASS BELL IS IN SESSIONING",
                qualified_session: nil
              },
              internal_resounding: "HELD"
-           } = AtRestDocenting.sounding(%{}, "signed-source")
+           } = AtRestDocenting.sounding(%{}, "signed-source", %{crossing: [0, 0, 0]})
   end
 end

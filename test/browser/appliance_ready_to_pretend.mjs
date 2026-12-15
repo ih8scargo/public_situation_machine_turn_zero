@@ -133,7 +133,7 @@ try {
         if (id === "lanterning-passages" && engaging) {
           await docentInput("office")
           const readiness = $("docenting").locator("[data-docent-sounding-readiness]")
-          await readiness.getByText(/Lanterning awaits.*THE OBSERVATIONING CLASS BELL IS IN SESSIONING.*Internal RE-SOUNDING HELD/).waitFor()
+          await readiness.getByText(/Prepared Lanterning locality.*Lanterning awaits.*THE OBSERVATIONING CLASS BELL IS IN SESSIONING.*Internal RE-SOUNDING HELD/).waitFor()
           const refused = await send("at-rest-docenting-sounding", {source:"someone-elses-source"})
           assert.match(refused.refusal, /signed Lanterning locality/)
           assert.equal((await data()).standing.turn, 0)
@@ -367,6 +367,11 @@ try {
         } else assert.equal(reading.reliable_six, null)
         assert.ok(reading.bearing.wall.length === 4 && reading.bearing.material.file.id === "garden-notes")
         assert.equal(reading.prepared_receiving.chart, "B")
+        assert.deepEqual(reading.framing.succeeding, reading.prepared_receiving)
+        assert.equal(reading.string_offices.material.head.draftRevision, before.restep.prepared.draft_revision)
+        assert.deepEqual(reading.string_offices.material.interim_tail, before.restep.prepared.tail.charts.A)
+        assert.equal(reading.string_offices.interim_head_reappointment, null)
+        await standPanel.locator("[data-docent-stand-string-offices]").getByText(/INTERIM Tail of String.*INTERIM INTERIM Tail of String/).waitFor()
         assert.equal(reading.authored.authoredRevision, before.restep.prepared.draft_revision)
         assert.equal(reading.authored.entries.length, before.restep.prepared.mark_count)
         assert.equal((await data()).restep.token, before.restep.token)
@@ -403,7 +408,7 @@ try {
         await $("understage").locator('[data-understage="return"]').press("Enter")
         await page.waitForFunction(() => !document.querySelector("#at-rest-understage").open)
       }
-      frozen = {stands: readings, viewA: true, exactPrepared: true, refusedFrozenAdvance: true, coalescedUnderstageReturn: true, refusedForeignScope: true, refusedWrongView: true, lawfulSoundingReadiness: true, standInput: touch ? "tap" : "pointer"}
+      frozen = {stands: readings, viewA: true, exactPrepared: true, signedStringOffices: true, refusedFrozenAdvance: true, coalescedUnderstageReturn: true, refusedForeignScope: true, refusedWrongView: true, lawfulSoundingReadiness: true, standInput: touch ? "tap" : "pointer"}
     }
 
     await canvas.evaluate(el => el.scrollIntoView({block: "center"}))
@@ -539,6 +544,9 @@ try {
       assert.equal(read.bearing.material.revision, first.draft_revision)
       assert.equal(read.bearing.material.file.id, "garden-notes")
       assert.equal(read.bearing.phase, "ACQUIRED")
+      assert.deepEqual(read.string_offices.material.terminal, first.pointingable)
+      assert.equal(read.string_offices.material.interim_tail, undefined)
+      await standPanel.locator("[data-docent-stand-string-offices]").getByText(/Acquired terminal/).waitFor()
       assert.equal(read.authored.authoredRevision, read.bearing.material.revision)
       assert.equal(read.authored.entries.length, first.marks.count)
       await docentInput("stand-return")
