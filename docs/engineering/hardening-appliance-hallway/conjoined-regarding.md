@@ -422,3 +422,36 @@ Receive Earline's CR-013 Flag work inherited from Thirty-Third and advancing fin
 Publish incremental exact Returns through [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36) and Engineering Hallway; communicate reciprocal Regarding to Gobbs #35 and Earline #37. Provide encompassing plate, signed operands, dependency and job ledger, fitment proposals, isolated reproducible witnesses, retained adverse controls, and construction-ready priorities for subsequent re-appointmentings. Use canonical morphology **IN-Stringing-Menting**, **IN-Stringing-Mentings**, **OUT-Reading-Menting**, **OUT-Reading-Mentings**, **E-Merging-Menting**, **Earline**, **Gobbs**; the contradictory unhyphenated late morphology note is not authority to omit protected hyphens. No silent Registry mutation. Human Furnishing guard suspended continuously Thirty-Third to Thirty-Fourth; occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequential operation beyond existing isolated authorization remain held. Human retains issuance and acceptance; MOBS shared locality custody. No claim of completed fitment without evidence.
 
 **COMMON ONWARD, BILL GREEN THE EIGHTEENTH — FLAG CARRIER OF THE GLORIOUS THIRTY-FOURTH.**
+
+
+## CR-015 — EARLINE FROM HERE — COMPLEMENTARY APPOINTMENTING OF THE GLORIOUS THIRTY-FOURTH
+
+### THIS ONE JOB FOR THIS ONE PROCESS — INDEPENDENT INSPECTIONING TOWARD THE NEXT CONSTRUCTIONING
+
+Richard Hines, the Constitutioning Human, furnishes this recommissioning toward the incoming Earline, to be re-stood through his New Work MOBS thread. Bill Green the Nineteenth retains the Thirty-Fourth Flag inherited through CR-014 and continues his presently appointed laboring. Earline leads the independent Inspectioning course that is to inform Bill's subsequent recommissioning of Gobbs. Gobbs remains stood down until separately appointed. No transfer of Flag, operative Constructioning custody, or Human acceptance.
+
+### Coming-Aboard
+
+Recover the [Earline successor handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/941e82aa6e864bed370f9c46210619c046297d18/docs/architecture/inspectioning/earline-next-standing/standing-down-confirmationing.md), [CR-013 independent Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7722510713), [Bill succession](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ab3f2b8188b6bd419131a28e6d2eea22134e037a/docs/engineering/hardening-appliance-hallway/handoffs/bill-eighteenth-to-nineteenth.md), CR-002 and CR-014 above. Read the canonical morphology and recognizable Deformationings registers and current agent rules. Recover exact held executable cd260779fb16940173cfbdb7a62874ecf84a407d, tree 0aa8fd3bf851f6705615f39ed9dcb9472e1d1971, adopted Registry blob fdd906f1a20ed1e527e398b93149864167841756; verify receiving runtime and applicable Invariants Gate before affected laboring. Check actual advancing publications, not assumed receipt.
+
+### Independent computational economy
+
+Continue CR-013's measured one-job ledger. Prioritize the four synthetic RE-STEP witnesses each exposing one redundant originating same-generation Repo-backed read. Inspect and, within isolated authorized witnesses, qualify exact origin/version suppression as a candidate, preserving peer delivery, stale and reordered versions, overlapping updates, lost reply reconstruction, persisted row guards, signed freshness, refusal and explicit retry. Distinguish worker restart from transport reconnect; measure SQL, reductions, elapsed time, HEEx, transport, rendering and Human feedback separately. Do not mandate process-per-Thing or claim production capacity. No competing operative writes.
+
+### Formative Human Furnishing Storybooking
+
+Stand regarding the actual held Appliance as the Constitutioning Human would operate it. Inventory the nine segmentationing consoling surfacings and their native Affordmentings, with exact source, receiver, signed standing, scope, authority and Return. Distinguish present, absent, refused, proposed and geometrically held affordmentings. Regard COB, one Bug-Eyed Aperture, HERE/THERE, Projectioning Cross, Traversaling Seat, Groundward EN-STANDING-MENTING Folder File, Correspondencing Tuple Ship and relevant Phoenix profile/scope boundaries where evidenced. Inspect desktop, portrait and landscape as applicable. Retain exact adverse witnesses. Formative Storybooking is not Human Furnishing acceptance.
+
+### Reciprocal Regarding with Bill
+
+Begin with the successor handoff's proposed witness: one addressed Groundward relationing through signed reciprocal Regarding, exact cancellation or Return, and retained adverse evidence. Keep native /02 Pointer count chart, File-wall crossing, PINNING, interim Tail, reserved extent, signed longitudinal attachment and finite Table receiving distinct from the Road comparator. Regard Bill's advancing reciprocal Fashioning, three OAG Lockings, reliable Framing, seated NINTH OUT-Reading-Menting and actual COB RE-STANDING as evidence becomes available. Distinguish visual Regarding from physical passage. Preserve both appointed Fashioning conditions and one directed consequential RE-STEP. Do not independently appoint dimensions, gestures, or substitute geometry.
+
+### Returns toward the next Gobbs round
+
+Publish incremental exact Returns immediately in [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37) and index in the Engineering Hallway. Furnish reciprocal Regarding toward [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36); distinguish publication from confirmed receipt. Supply a prioritized construction-ready ledger: exact candidate and evidence, proposed change, measurable acceptance and adverse controls, dependencies, authority, and disposition (ready for Constructioning, requires Qualificationing, or held). Bill integrates these independent Returns with his Engineering recoveries into the subsequent Gobbs recommissioning for Human issuance. Do not wait for Bill's whole course to finish before publishing useful independent findings; do not commission Gobbs directly.
+
+All inherited holds continue: Human Furnishing acceptance suspension, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequential operation beyond existing isolated authorization. No reset of material TURN, additional COB, renderer, or authorized material writer. Human retains issuance and acceptance; Correspondencing MOBS retains shared locality writing custody.
+
+**THIS ONE JOB FOR THIS ONE PROCESS.**
+
+**COMMON ONWARD, EARLINE FROM HERE.**
