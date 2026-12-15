@@ -30,10 +30,10 @@ async function approachProfile(page, action, profile) {
   await form.locator("#profile_name").fill(profile.name)
   await form.locator("#profile_password").fill(profile.passphrase)
   await Promise.all([
-    page.waitForURL(new URL("/machine", entrance).href),
+    page.waitForNavigation({waitUntil:"domcontentloaded"}),
     form.locator(`[name="profile[action]"][value="${action}"]`).click()
   ])
-  assert.equal((await page.goto(entrance)).status(), 200)
+  assert.equal(page.url(),entrance)
   await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
 }
 
@@ -204,7 +204,7 @@ try {
       requestAnimationFrame(() => requestAnimationFrame(resolve))))
     const course = ["groundward-cylinder", "seat", "ninth-perch", "projectioning-crossing", "letter-cage",
       "table", "gallery-floor", "rail", "lanterning-passages"]
-    let visited, exercisedCards, datumReadings
+    let visited, exercisedCards, datumReadings, centeredReceiving, deviceReturn
     const exerciseCards = async () => {
       const entering = await data()
       const editor = $("native-string")
