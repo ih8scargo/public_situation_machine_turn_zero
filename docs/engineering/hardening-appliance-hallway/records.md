@@ -87,3 +87,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-018 · Situated consoling surfacings](gobbs-cr018-situated-surfacings/README.md) furnishes the named native offices through the same Aperture, with nine signed elections and exact held Return across three layouts.
 
 - [Gobbs CR-018 · Committed owner readback and reply loss](gobbs-cr018-owner-readback/README.md) removes the redundant profile lookup, verifies zero origin echo reads and exact lost-reply recovery across three layouts, and retains the earlier situated Human Return.
+
+- [Gobbs CR-020 · Elected Letter-Caging and OUT-Reading-Menting](gobbs-cr020-cage-illumination/README.md) furnishes the signed prepared layer, reversible center Regard, local current read and exact Return through both charts, with the native Bellows, Table and Manifold dependencies accounted for.

@@ -1,0 +1,387 @@
+{
+  "candidate": "ee2d5af22a615a82a915e85885f7b0a39474f513",
+  "geometry": "3e5618083b6951a4b900b1228a61f74eda3699eb413f357064bf361eeb7ececa",
+  "serving_scope": "isolated private held Appliance",
+  "caging": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "keyboard and pointer",
+      "sourceLabels": [
+        "17 \u00b7 O \u00b7 SITUATION",
+        "18 \u00b7 N \u00b7 SITUATION",
+        "19 \u00b7 M \u00b7 MACHINE"
+      ],
+      "authenticatedFileOffered": false,
+      "signedThereDisclosedWithOneExtentOpen": true,
+      "accessibleN18AndForwardBackward": true,
+      "frontPicks": [
+        {
+          "id": "inscription-letter-17",
+          "x": 640,
+          "y": 274.3593749999997,
+          "hit": "inscription-letter-17",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "O \u00b7 SITUATION \u00b7 inscription-letter-17 \u00b7 operating-witness.json#/assembly/coil \u00b7 civic-registration.json#/registration/inscription/letters \u00b7 CI-101, CI-102, CI-136, CI-142. View B \u00b7 7.108341, 1.983182, 1.080616 \u00b7 signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-18",
+          "x": 640.0000000000006,
+          "y": 274.359375,
+          "hit": "inscription-letter-18",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "N \u00b7 SITUATION \u00b7 inscription-letter-18 \u00b7 operating-witness.json#/assembly/coil \u00b7 civic-registration.json#/registration/inscription/letters \u00b7 CI-101, CI-102, CI-136, CI-142. View B \u00b7 7.254639, 2.376649, 1.907398 \u00b7 signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-19",
+          "x": 640,
+          "y": 274.3593749999997,
+          "hit": "inscription-letter-19",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "M \u00b7 MACHINE \u00b7 inscription-letter-19 \u00b7 operating-witness.json#/assembly/coil \u00b7 civic-registration.json#/registration/inscription/letters \u00b7 CI-101, CI-102, CI-136, CI-142. View B \u00b7 7.248819, 2.985266, 2.001055 \u00b7 signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        }
+      ],
+      "electedNativeLayerIlluminationInBothCharts": true,
+      "localMotionChangedViewWithoutSendingEvent": true,
+      "currentRegardReadOnlyWhenElected": true,
+      "exactCageApproachReturn": true,
+      "exactNinthReturnAndFocus": true,
+      "totalAllowedEvents": 8,
+      "pageErrors": 0,
+      "materialWrites": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "sourceLabels": [
+        "17 \u00b7 O \u00b7 SITUATION",
+        "18 \u00b7 N \u00b7 SITUATION",
+        "19 \u00b7 M \u00b7 MACHINE"
+      ],
+      "authenticatedFileOffered": false,
+      "signedThereDisclosedWithOneExtentOpen": true,
+      "accessibleN18AndForwardBackward": true,
+      "frontPicks": [
+        {
+          "id": "inscription-letter-17",
+          "x": 207,
+          "y": 366.14062499999955,
+          "hit": "inscription-letter-17",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "O \u00b7 SITUATION \u00b7 inscription-letter-17 \u00b7 operating-witness.json#/assembly/coil \u00b7 civic-registration.json#/registration/inscription/letters \u00b7 CI-101, CI-102, CI-136, CI-142. View B \u00b7 7.108341, 1.983182, 1.080616 \u00b7 signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-18",
+          "x": 207.00000000000085,
+          "y": 366.140625,
+          "hit": "inscription-letter-18",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "N \u00b7 SITUATION \u00b7 inscription-letter-18 \u00b7 operating-witness.json#/assembly/coil \u00b7 civic-registration.json#/registration/inscription/letters \u00b7 CI-101, CI-102, CI-136, CI-142. View B \u00b7 7.254639, 2.376649, 1.907398 \u00b7 signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-19",
+          "x": 207,
+          "y": 366.14062499999955,
+          "hit": "inscription-letter-19",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "M \u00b7 MACHINE \u00b7 inscription-letter-19 \u00b7 operating-witness.json#/assembly/coil \u00b7 civic-registration.json#/registration/inscription/letters \u00b7 CI-101, CI-102, CI-136, CI-142. View B \u00b7 7.248819, 2.985266, 2.001055 \u00b7 signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        }
+      ],
+      "electedNativeLayerIlluminationInBothCharts": true,
+      "localMotionChangedViewWithoutSendingEvent": true,
+      "currentRegardReadOnlyWhenElected": true,
+      "exactCageApproachReturn": true,
+      "exactNinthReturnAndFocus": true,
+      "totalAllowedEvents": 8,
+      "pageErrors": 0,
+      "materialWrites": 0
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "touch",
+      "sourceLabels": [
+        "17 \u00b7 O \u00b7 SITUATION",
+        "18 \u00b7 N \u00b7 SITUATION",
+        "19 \u00b7 M \u00b7 MACHINE"
+      ],
+      "authenticatedFileOffered": false,
+      "signedThereDisclosedWithOneExtentOpen": true,
+      "accessibleN18AndForwardBackward": true,
+      "frontPicks": [
+        {
+          "id": "inscription-letter-17",
+          "x": 422,
+          "y": 194.54687499999963,
+          "hit": "inscription-letter-17",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "O \u00b7 SITUATION \u00b7 inscription-letter-17 \u00b7 operating-witness.json#/assembly/coil \u00b7 civic-registration.json#/registration/inscription/letters \u00b7 CI-101, CI-102, CI-136, CI-142. View B \u00b7 7.108341, 1.983182, 1.080616 \u00b7 signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-18",
+          "x": 422.00000000000074,
+          "y": 194.546875,
+          "hit": "inscription-letter-18",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "N \u00b7 SITUATION \u00b7 inscription-letter-18 \u00b7 operating-witness.json#/assembly/coil \u00b7 civic-registration.json#/registration/inscription/letters \u00b7 CI-101, CI-102, CI-136, CI-142. View B \u00b7 7.254639, 2.376649, 1.907398 \u00b7 signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        },
+        {
+          "id": "inscription-letter-19",
+          "x": 422,
+          "y": 194.54687499999963,
+          "hit": "inscription-letter-19",
+          "occluded": false,
+          "target": "at-rest-canvas",
+          "foregroundRefused": true,
+          "focus": true,
+          "signed": "M \u00b7 MACHINE \u00b7 inscription-letter-19 \u00b7 operating-witness.json#/assembly/coil \u00b7 civic-registration.json#/registration/inscription/letters \u00b7 CI-101, CI-102, CI-136, CI-142. View B \u00b7 7.248819, 2.985266, 2.001055 \u00b7 signed transverse offset 0.000000. Prepared helical specimen. Finite supported same-Letter passage and axial mount remain held."
+        }
+      ],
+      "electedNativeLayerIlluminationInBothCharts": true,
+      "localMotionChangedViewWithoutSendingEvent": true,
+      "currentRegardReadOnlyWhenElected": true,
+      "exactCageApproachReturn": true,
+      "exactNinthReturnAndFocus": true,
+      "totalAllowedEvents": 8,
+      "pageErrors": 0,
+      "materialWrites": 0
+    }
+  ],
+  "inheritedNativeOffices": {
+    "build": "02469be1928ed03ba2b4fb7a520a6dfde26906bd",
+    "wasm": [
+      200
+    ],
+    "manifold": "NINTH mounting measured. 1 connected solid \u00b7 0.263912 cubic extents \u00b7 2 Groundward contacts. Eye, aimed Light and reverse clear. Flat blocks the occupied control.",
+    "bellows": {
+      "clear": {
+        "mode": "harbor",
+        "source": "af3e49c5d8dace7fe781a0bd90dc013ab8966f00",
+        "section": "bellows",
+        "hold": "from",
+        "station": 0,
+        "from": [
+          3,
+          1.63,
+          -3
+        ],
+        "through": [
+          3,
+          2.4,
+          -1.035
+        ],
+        "receiver": "both",
+        "angle": 0,
+        "clear": true,
+        "blocked": null,
+        "outer_rim": {
+          "source": "source-world.json#/eight",
+          "endpoints": [
+            [
+              0.5,
+              0,
+              -1.035
+            ],
+            [
+              0.5,
+              8,
+              -1.035
+            ]
+          ],
+          "reciprocal": [
+            [
+              3.5,
+              3.9849999999999994,
+              0.3999999999999999
+            ],
+            [
+              3.5,
+              3.9849999999999994,
+              -7.6
+            ]
+          ],
+          "mounted_wedging": null
+        },
+        "four_join": null,
+        "status": "Bellows 0\u00b0 \u00b7 holding FROM \u00b7 Clear sampled Sight. EIGHT/SIX are prepared sections. Outer-rim WEDGING and SIX/FOUR fit remain open."
+      },
+      "blocked": {
+        "mode": "harbor",
+        "source": "af3e49c5d8dace7fe781a0bd90dc013ab8966f00",
+        "section": "bellows",
+        "hold": "from",
+        "station": 1,
+        "from": [
+          3,
+          1.63,
+          -3
+        ],
+        "through": [
+          3.019667159339575,
+          2.4,
+          -0.8478794782640166
+        ],
+        "receiver": "both",
+        "angle": 12,
+        "clear": false,
+        "blocked": [
+          3.0181856205033464,
+          2.3419954410192547,
+          -1.01
+        ],
+        "outer_rim": {
+          "source": "source-world.json#/eight",
+          "endpoints": [
+            [
+              0.5,
+              0,
+              -1.035
+            ],
+            [
+              0.5,
+              8,
+              -1.035
+            ]
+          ],
+          "reciprocal": [
+            [
+              3.5,
+              3.9849999999999994,
+              0.3999999999999999
+            ],
+            [
+              3.5,
+              3.9849999999999994,
+              -7.6
+            ]
+          ],
+          "mounted_wedging": null
+        },
+        "four_join": null,
+        "status": "Bellows 12\u00b0 \u00b7 holding FROM \u00b7 Monitor refusal. EIGHT/SIX are prepared sections. Outer-rim WEDGING and SIX/FOUR fit remain open."
+      },
+      "throughDisablesStation": true
+    },
+    "final": {
+      "identity": "fresh",
+      "revision": 0,
+      "holding": false,
+      "turn": 0,
+      "sequence": 0,
+      "material_present": false
+    }
+  },
+  "inheritedPaperAndTamping": {
+    "build": "74533c6913099ddfb1c3d17d39f6a3a138de9bbb",
+    "entrance": "http://127.0.0.1:14771/machine/at-rest",
+    "cases": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "paperToThree": true,
+        "threeToPaper": true,
+        "zeroDepth": [
+          0.021520168338201622,
+          -0.021343003657826116,
+          0
+        ],
+        "paperReturn": true,
+        "seed": "f0ec0f94157f6604656a1f025bf0323b821df8fad92f5540c6ff6d02de641d5a",
+        "phaseZero": "0.49147634635608756",
+        "hearing": "c/(c+q) = 0.968085 \u00b7 Sounding 440.0 \u2192 426.0 Hz.",
+        "source": "garden-notes",
+        "turn": 0,
+        "onwardRefused": true,
+        "tamping": {
+          "square": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "toward": [
+            6,
+            2.9324999999999997,
+            -1.35
+          ],
+          "away": [
+            3,
+            2.263044102343151,
+            -1.2291377518489586
+          ],
+          "awayB": [
+            6,
+            3.790862248151041,
+            -1.8630441023431512
+          ],
+          "scope": {
+            "first": 4,
+            "successor": null
+          },
+          "exactReturn": true,
+          "boundedRefusal": true,
+          "authoredSource": {
+            "cage": "inscription-letter-1",
+            "developedInterval": [
+              0,
+              0.07300216210888492
+            ],
+            "road": "ribbon-source-25",
+            "roadRegistration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+            "sourceInterval": [
+              0,
+              0.04
+            ],
+            "sourcePurchase": [
+              0,
+              1
+            ]
+          },
+          "stale": "The TAMPING election is stale. Recover the original reference."
+        }
+      }
+    ]
+  },
+  "targetedTests": {
+    "passed": 22,
+    "failures": 0
+  },
+  "limits": [
+    "Prepared helical specimen and glyph layer only. Same-material and complementary region classification awaits the elected Pocketing binding.",
+    "Native Bellows samples are exercised through the standing controls. The Bar-to-WEDGING mounting and signed Lily Pad map remain open.",
+    "Existing Tamping relocates the registered Square. Carving the elected material or complement needs the source operands and qualifying witness."
+  ]
+}
