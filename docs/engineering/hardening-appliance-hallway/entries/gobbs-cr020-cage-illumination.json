@@ -1,0 +1,51 @@
+{
+  "office": "Illuminate the elected layer of the signed prepared CUBICAL Letter-Caging without changing Standing.",
+  "authority": {
+    "commit": "42723cc1af692ad8c1bee387e12942224d324ed6",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "antecedent": "d6c8b50be40d9a81f839d5add3cfb142e37fd986",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "One native Aperture with named locality and available action.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Signed selection and exact source and held readiness.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_inscriptioning.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Signed refusal and exact pose, focus and standing Return.",
+      "plan": "carry"
+    }
+  ]
+}
