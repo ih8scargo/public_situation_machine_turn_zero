@@ -1,0 +1,323 @@
+{
+  "entry": {
+    "commit": "e35e1dc6663c98716fea3ceb2be1689a7298ef1e",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr050-porting/entry.json"
+  },
+  "candidate": "4dc0cd340e612a30078a8a8072af158f4b93267f",
+  "executable": {
+    "commit": "4dc0cd340e612a30078a8a8072af158f4b93267f",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "4dc0cd340e612a30078a8a8072af158f4b93267f",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/celestial-service/celestial-engine.js",
+    "assets/js/at-rest-docenting.js",
+    "assets/js/at-rest-en-furnishing.js",
+    "assets/manifold-service/astronomy.js",
+    "assets/manifold-service/package-lock.json",
+    "assets/manifold-service/package.json",
+    "config/config.exs",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr050-porting/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr050-porting.json",
+    "lib/public_situation_machine_turn_zero/architecture/en_furnishing.ex",
+    "lib/public_situation_machine_turn_zero/architecture/resounding_receiver.ex",
+    "lib/public_situation_machine_turn_zero/grounding.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/browser/appliance_ready_to_pretend.mjs",
+    "test/js/celestial_test.mjs",
+    "test/public_situation_machine_turn_zero/architecture/en_furnishing_test.exs",
+    "test/public_situation_machine_turn_zero/grounding/situation_pathway_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Preserve Human election, authored File and signed material custody, independent ROOMING authentication, one COB/Aperture, private local Placementing, and exact source/view Return. Same-source material support and mounted Fitmenting, physical devices, production and final Human acceptance remain held or unqualified at their respective boundaries."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact hosted readback follows publication."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent Earline qualification requested through the published Return."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Passed full exact-build verification with 592 tests, 0 failures, 1 skipped and 274 JavaScript tests. Signed Phoenix Pathway checks and Bill’s historical adverse comparison are filed with the exact browser evidence.",
+      "evidence": {
+        "commit": "ad9f5d886132fd07bd91eefe62b28a66a2db7f27",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr050-porting/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Passed ordinary desktop pointer, portrait touch and landscape keyboard: one COB/Aperture, nine localities, twenty signed Facings, independent Cartridge withdrawal, signed Guide and private celestial calculation, exact view and Ask focus Return. The isolated authorization course verified the two TURNs, peer, reload and independent authenticated device Return.",
+      "evidence": {
+        "commit": "ad9f5d886132fd07bd91eefe62b28a66a2db7f27",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr050-porting/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Protected Register and Gate retain their exact adopted source and scope.",
+      "evidence": {
+        "commit": "ad9f5d886132fd07bd91eefe62b28a66a2db7f27",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr050-porting/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr050-porting.json"
+}
