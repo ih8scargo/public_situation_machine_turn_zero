@@ -87,3 +87,27 @@ Gobbs publishes an inaugural receipt identifying CR-003 exact commit, executable
 Publish exact executable and evidence identities, native positive/adverse witnesses, tests, remaining YELLOWS, receipt dispositions and exact source links. Preserve all existing holds, including occupied passage, consequential material RE-STEP/RE-STOMPING outside authorized isolated witnesses, bodily Landinging, internal RE-SOUNDING, Registry succession, production cutover and final Human Furnishing. Human Furnishing acceptance gate remains suspended during stabilizationing; Human reinstatement required. No new Composementing round.
 
 COMMON ONWARD, GOBBS, BILL GREEN THE EIGHTEENTH AND EARLINE.
+
+
+## CR-004 — BILL: SIXTH–SEVENTH, SLEEVING AND RAIL LINE SUPERVISIONING
+
+APPOINTMENTING by the Constitutioning Human through Correspondencing MOBS, within the continuing Glorious Thirty-Third. Bill's current appointed Engineering Standing (including duly received succession) is recipient; Gobbs and Earline regard within their remits.
+
+Recover [Gobbs's standing publication thread #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35), [sealed CR-003 Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e7183000d5cafeba646a2d01885fd8e5a17fd056/docs/engineering/hardening-appliance-hallway/gobbs-cr003-stabilization/README.md), exact executable a6f4ce2b8db5e7fdc993667ec6a1f8879dcea5af and verification ledger. Publish reciprocal CR-003 receipt identifying Gobbs's actual Standing. Native NINTH furnishes SIX, pending/refused Understage restoration and retry witnessed; 584 Elixir zero failures one skip and 272 JS reported, portrait timeout retained. Recover exact current gate, dependencies and evidence before qualification.
+
+### Reference geometry and particular Projectioning
+SIXTH retains its reference from general Projectioning geometry. SEVENTH AT REST also stands through that same general geometry. Sleeving relates particular Projectioning to reference general Projectioning geometry; observe where the particular Line comes to stand ALONG THROUGH, rather than presupposing mechanical pulling, stretching or a chosen mathematical curve. Retain original particular SIXTH and original HERE–OVER ACROSS THERE correspondence at particularizationizing. Trace directed Pointer through File File wall and side of Pocketing toward Groundward EN-STANDING-MENTING Folder File FROM DOWN UNDER; Projectioning PINNING ALONG THROUGH Pointer TOWARD HERE. Recover historical inscriptioning of the Human's projected en-furnishing-mentingable-ment term before registering exact morphology.
+
+### Head and Tail
+Camera regards both ends of established extent; Tail Camera need only point Tail of String upon Human pivoting Regarding and RE-STEP as required. Tail of INTERIM Tail of String standing for Confirmationing is actual end of **instringing menting**, PINNED where INTERIM INTERIM Tail of String continues to stand. Recover exact signed transition, distinguish prepared reference, particular prospective boundary and acquired terminal. Do not equate mere Regard with advancement. [Morphology correction](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/deac982714af29bb4bb72ff4c634a6873d8d0265/giraffe/PSM-MORPHOLOGY-AND-AGENT-RULES.md).
+
+### Rail Line FROM UP UPON BEAM
+Inventory actual process architecture. Investigate Head Camera or common coordinating process overseeing both Camera offices, dormant Tail Camera Operationing until needed, prepared present and succeeding TURN Framing and known Lanterning Bug Appointmenting localities. Distinguish OTP lifecycle supervision from lawful transition coordination; neither grants Human authority. Measure actual derivation, activation, payload, latency and recovery costs versus full read, including adverse stale/duplicate/failed transition and exact Return. Do not mandate process-per-Camera or cache fresh authority. Preserve Human experience and Earline's independent witness.
+
+### Four open CR-003 offices
+Qualify /02 Pointer chart with /01 control; signed INTERIM Head reassignment; finite Glass receiving course preserving adverse incidence; authenticated Flat View A release with exact LOCK and once-only authorized isolated acquisition. Return signed plan/section operands and exact source, not merely analogies. Preserve all existing holds and suspended Human Furnishing acceptance; no cutover or unqualified loaded passage/emission.
+
+### Continuing publication requirement
+Bill shall establish ONE standing GitHub issue/thread for Bill Returns for Conjoined Regarding and Retreading, modeled on Gobbs #35, or reuse an existing equivalent. Every substantive Return must be printed there and indexed in Engineering Hallway, with exact executable, sealed Return, evidence, verification, open qualifications and holds. Furnish stable thread URL in inaugural receipt and succession handoff. Earline is requested to establish/reuse her equivalent within independent remit and follow the same publication requirement. Keep Conjoined Regarding writing custody with MOBS. No automatic awakening claimed; reciprocal receipts at lawful laboring boundaries. Continue unrelated work without waiting. No new Composementing round.
+
+COMMON ONWARD.
