@@ -68,3 +68,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Weaving, PINNING and RE-SOUNDING — Human’s continuing addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/686e3f6207386ecbf9008106e1edee3f9e0aa760/docs/correspondencing/gobbs-thirty-third-weaving-resounding-addendum-2026-12-14.md)
 
 - [AT REST THERE–HERE ENGAGEMENTING and signed Docenting](gobbs-at-rest-engaging-menting/README.md)
+
+- [Gobbs · CR-003 inaugural Standing receipt](gobbs-cr003-stabilization/receipt.md)
