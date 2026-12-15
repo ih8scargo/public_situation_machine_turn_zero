@@ -1,0 +1,287 @@
+{
+  "entry": {
+    "commit": "1e8bcf0501fa96d499ed6573f061ac11aa5ab4ec",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-cr027-commencement/entry.json"
+  },
+  "candidate": "6b830ae76e0c22b8c63ef3d43939d423f3d7f673",
+  "executable": {
+    "commit": "3480968a63073c5edb5446de094645f8283b2868",
+    "tree": "bcb81fd2a12de49ebe2ccbe55f12c8befcc83ec6",
+    "profile": "Read-only exact CR-022 comparison and published CR-025/026 source intake. Live operative qualification requires a published exact receiving candidate."
+  },
+  "register": {
+    "commit": "6b830ae76e0c22b8c63ef3d43939d423f3d7f673",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-cr027-commencement/entry.json",
+    "docs/architecture/inspectioning/earline-cr027/commencement.md",
+    "docs/architecture/inspectioning/earline-cr027/rail-witness.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-065": {
+      "standing": "held",
+      "account": "Finite Table receiving remains a separate operand from EIGHT incidence."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "The signed mounted Bar coupling remains open."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The one COB remains the earlier connected CR-023 comparison."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "A finite positive-X reference incidence was computed in both charts. No fitted Pointing operation derived."
+    },
+    "CI-075": {
+      "standing": "held",
+      "account": "The reciprocal material office retains its existing signed qualification."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Recovered the voluntary Footing count source. Acquisition and installed light count retain separate offices."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Spatial chord and sampled development retain distinct measures."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "The fitted Tail and PINNING remain separate Engineering evidence requirements."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Consequential RE-STEP remains held outside its existing authorization."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "The CR-023 native connected walk remains the NAV comparison."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "No internal RE-SOUNDING alteration or release."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The prepared File and Pocketing authority retain their exact connected comparison."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Nine continuing situated localities are inherited pending a new connected candidate."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Source and numerical work carries no consequential runtime qualification."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The existing ordinary Aperture remains the connected comparison."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "The voluntary Footing source carries inaugural TWO. Whole-Contraption configuration awaits its own source."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Exact Return evidence stays anchored to the prior connected scope."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Distinct sampled and chord hits are both finite in the World EIGHT reference."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The existing Bug-Eyed Aperture remains the prior witnessed office."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Both signed charts retained the same chord parameter and sub-3e-16 sampled round-trip error."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "The interim evidence was pushed and read back from GitHub. The completed range has a separate hosted check.",
+      "evidence": {
+        "commit": "6b830ae76e0c22b8c63ef3d43939d423f3d7f673",
+        "path": "docs/architecture/inspectioning/earline-cr027/commencement.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Recomputed chord incidence, opposite-face control, reciprocal transform and sampled Rail crossing from the pinned source.",
+      "evidence": {
+        "commit": "6b830ae76e0c22b8c63ef3d43939d423f3d7f673",
+        "path": "docs/architecture/inspectioning/earline-cr027/commencement.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Exact adopted Register and committed preflight passed. Receipt and range are checked before seal publication.",
+      "evidence": {
+        "commit": "6b830ae76e0c22b8c63ef3d43939d423f3d7f673",
+        "path": "docs/architecture/inspectioning/earline-cr027/commencement.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "CR-023 connected results were cross-read within their pinned scope. The CR-026 advancing executable had yet to be published at this boundary."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The round changed documentary paths and preserved common held and exact CR-022 identity and assurance bytes.",
+      "evidence": {
+        "commit": "6b830ae76e0c22b8c63ef3d43939d423f3d7f673",
+        "path": "docs/architecture/inspectioning/earline-cr027/commencement.md"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing acceptance, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance and owner preview, and production cutover remain held.",
+    "No consequential operation outside existing isolated authorization. Preserve one COB, Aperture, renderer and authorized material writer and no reset of material TURN.",
+    "Bill retains the Flag, Gobbs operative Constructioning, Earline independent Inspectioning, Correspondencing MOBS the shared locality and the Constitutioning Human issuance and acceptance."
+  ]
+}
