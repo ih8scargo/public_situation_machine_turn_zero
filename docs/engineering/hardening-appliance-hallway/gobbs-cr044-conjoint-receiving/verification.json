@@ -1,0 +1,747 @@
+{
+  "build": "c45ed02bca452189866c92cdf5de8ef1c682e5a9",
+  "antecedent": "b568a9e275df633fc13dfba166767c2a9c6eaf7f",
+  "held": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+  "authority": {
+    "CR002": "3242fdbd6ee6deac883ed4619d14477d3dc4f45f",
+    "CR042": "d5d4c8e6e2a703df38f888d61c44386dd1395d0a",
+    "CR043C": "de4a4d40636e8bf4478c39caf2dc9df5699e4be4",
+    "CR043B": "0e5c9b564179ff40d7f48aa8379649a410be03cb",
+    "Bill": "8bdf283b603b51015daf4bdc0f449924dfbb0239",
+    "EarlineCR041": "f3411b1ccae344ea1e01e82af7642f2e4e8c12bb",
+    "CR044": "46bfbd4071e7baafd3d1ce92c19d955c744e1da7",
+    "CR045": "361b4226700f6a8b84cdfb88fe496e55cf2cd1bc",
+    "EarlineConcordance": "75de91371e17606836ab90c10efdb5172b13a9b9",
+    "CR046": "9d01898835acc8d3425792c9971eb32c7a3c8aa6",
+    "BillCR046Initial": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7745006925",
+    "EarlineCR042EconomyRepeat": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7744963598"
+  },
+  "ordinary": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "exercisedCards": [
+        "eighteenth:configuration/here/0",
+        "eighteenth:configuration/across/0",
+        "eighteenth:configuration/here/1",
+        "eighteenth:configuration/across/1",
+        "eighteenth:configuration/here/2",
+        "eighteenth:configuration/across/2",
+        "eighteenth:configuration/here/3",
+        "eighteenth:configuration/across/3",
+        "eighteenth:configuration/here/4",
+        "eighteenth:configuration/across/4",
+        "eighteenth:configuration/here/5",
+        "eighteenth:configuration/across/5",
+        "eighteenth:configuration/here/6",
+        "eighteenth:configuration/across/6",
+        "eighteenth:configuration/here/7",
+        "eighteenth:configuration/across/7",
+        "eighteenth:configuration/here/8",
+        "eighteenth:configuration/across/8",
+        "eighteenth:configuration/here/9",
+        "eighteenth:configuration/across/9"
+      ],
+      "oneCOB": true,
+      "oneAperture": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "exercisedCards": [
+        "eighteenth:configuration/here/0",
+        "eighteenth:configuration/across/0",
+        "eighteenth:configuration/here/1",
+        "eighteenth:configuration/across/1",
+        "eighteenth:configuration/here/2",
+        "eighteenth:configuration/across/2",
+        "eighteenth:configuration/here/3",
+        "eighteenth:configuration/across/3",
+        "eighteenth:configuration/here/4",
+        "eighteenth:configuration/across/4",
+        "eighteenth:configuration/here/5",
+        "eighteenth:configuration/across/5",
+        "eighteenth:configuration/here/6",
+        "eighteenth:configuration/across/6",
+        "eighteenth:configuration/here/7",
+        "eighteenth:configuration/across/7",
+        "eighteenth:configuration/here/8",
+        "eighteenth:configuration/across/8",
+        "eighteenth:configuration/here/9",
+        "eighteenth:configuration/across/9"
+      ],
+      "oneCOB": true,
+      "oneAperture": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "exercisedCards": [
+        "eighteenth:configuration/here/0",
+        "eighteenth:configuration/across/0",
+        "eighteenth:configuration/here/1",
+        "eighteenth:configuration/across/1",
+        "eighteenth:configuration/here/2",
+        "eighteenth:configuration/across/2",
+        "eighteenth:configuration/here/3",
+        "eighteenth:configuration/across/3",
+        "eighteenth:configuration/here/4",
+        "eighteenth:configuration/across/4",
+        "eighteenth:configuration/here/5",
+        "eighteenth:configuration/across/5",
+        "eighteenth:configuration/here/6",
+        "eighteenth:configuration/across/6",
+        "eighteenth:configuration/here/7",
+        "eighteenth:configuration/across/7",
+        "eighteenth:configuration/here/8",
+        "eighteenth:configuration/across/8",
+        "eighteenth:configuration/here/9",
+        "eighteenth:configuration/across/9"
+      ],
+      "oneCOB": true,
+      "oneAperture": true
+    }
+  ],
+  "isolated": {
+    "synthetic": true,
+    "turns": [
+      1,
+      2
+    ],
+    "peer": 2,
+    "exactReload": true,
+    "reorderedRefusal": "Recover the current signed Cross LOCK on the originating Face.",
+    "signedCustody": [
+      {
+        "term": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "turn": 1,
+        "preceding": null,
+        "result": {
+          "material": "card-pretend/8",
+          "revision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+          "turn": 1
+        },
+        "sourceLetter": {
+          "cage": "inscription-letter-1",
+          "developedInterval": [
+            0,
+            0.14368450284954332
+          ],
+          "road": "ribbon-source-25",
+          "roadRegistration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea",
+          "sourceInterval": [
+            0,
+            0.04
+          ],
+          "sourcePurchase": [
+            0,
+            1
+          ]
+        },
+        "stringing": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5,
+          "occasion": "newly appointed Pocketing",
+          "physicalGather": null,
+          "physicalIssue": null,
+          "scope": "Human apparatus · taking on, reserving and holding extent"
+        },
+        "chaining": {
+          "disposition": "retained computational reservation",
+          "physicalSecuring": null,
+          "road": {
+            "developed": 3.592112571238583,
+            "identity": "ribbon-source-25",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "registration": "021f92f2f8a607ed61402a8a7a0c569453386aa62a40acea4b8c32f9990228ea"
+          },
+          "source": "Globular reservations FOR Projectioning",
+          "terminal": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "authoredSource": {
+          "audience": "Only this signed private Human session",
+          "authority": "Personal originating Standing",
+          "folder": "garden",
+          "id": "garden-notes",
+          "kind": "text",
+          "label": "Garden Notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+          "scope": "personal",
+          "source": "priv/grounding/garden-notes.txt"
+        }
+      },
+      {
+        "term": "0ac3aeedf8182c1648ae8c849f6e7d32eed237109d826c24f0c515c3619ff0a4",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "turn": 2,
+        "preceding": {
+          "material": "card-pretend/8",
+          "revision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+          "turn": 1
+        },
+        "result": {
+          "material": "card-pretend/11",
+          "revision": "0ac3aeedf8182c1648ae8c849f6e7d32eed237109d826c24f0c515c3619ff0a4",
+          "turn": 2
+        },
+        "sourceLetter": {
+          "cage": "inscription-letter-1",
+          "developedInterval": [
+            0,
+            0.14368450284954332
+          ],
+          "road": "ribbon-source-25",
+          "roadRegistration": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+          "sourceInterval": [
+            0,
+            0.04
+          ],
+          "sourcePurchase": [
+            0,
+            1
+          ]
+        },
+        "stringing": {
+          "appointment": "rooming:pretend/01/pocketing/02",
+          "extent": 1.5,
+          "occasion": "newly appointed Pocketing",
+          "physicalGather": null,
+          "physicalIssue": null,
+          "scope": "Human apparatus · taking on, reserving and holding extent"
+        },
+        "chaining": {
+          "disposition": "retained computational reservation",
+          "physicalSecuring": null,
+          "road": {
+            "developed": 3.592112571238583,
+            "identity": "ribbon-source-25",
+            "interval": [
+              0,
+              0.44901407140482286
+            ],
+            "receivingAddress": [
+              "rooming:pretend/01/pocketing/02",
+              [
+                0,
+                0
+              ]
+            ],
+            "registration": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+          },
+          "source": "Globular reservations FOR Projectioning",
+          "terminal": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "authoredSource": {
+          "audience": "Only this signed private Human session",
+          "authority": "Personal originating Standing",
+          "folder": "garden",
+          "id": "garden-notes",
+          "kind": "text",
+          "label": "Garden Notes",
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+          "scope": "personal",
+          "source": "priv/grounding/garden-notes.txt"
+        }
+      }
+    ],
+    "earlierEye": {
+      "A": {
+        "direction": [
+          0.7770005153529663,
+          0,
+          0.6294999596038309
+        ],
+        "eye": [
+          2.9726239686179596,
+          1.63,
+          -3.0021545403958507
+        ],
+        "incidence": {
+          "inside": true,
+          "parameter": 3.2506250608729492,
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891289
+          ],
+          "signed": 0.6307020348310369,
+          "uv": [
+            0.4999999999999999,
+            0.5
+          ]
+        },
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      },
+      "B": {
+        "direction": [
+          0.7770005153529662,
+          0.6294999596038311,
+          0
+        ],
+        "eye": [
+          5.97262396861796,
+          2.017845459604149,
+          -1.23
+        ],
+        "incidence": {
+          "inside": true,
+          "parameter": 3.2506250608729492,
+          "point": [
+            8.498361316135508,
+            4.064113804110871,
+            -1.23
+          ],
+          "signed": 0.6307020348310372,
+          "uv": [
+            0.4999999999999998,
+            0.5
+          ]
+        },
+        "tail": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      },
+      "address": [
+        0,
+        0
+      ],
+      "bearing": 50.98675990920441,
+      "inverseResidual": 4.440892098500626e-16,
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "predecessor": 1,
+      "source": "twentieth-c-relationings.json#/pockets · civic-registration.json#/registration",
+      "successor": 2,
+      "tailResidualA": 4.440892098500626e-16
+    },
+    "earlierGlass": {
+      "signed": 0.6294999596038309,
+      "parameter": 3.140833466677507,
+      "point": [
+        5.413053190864226,
+        1.63,
+        -1.025
+      ],
+      "inside": false,
+      "uv": [
+        2.0081582442901422,
+        -0.0923076923076924
+      ]
+    },
+    "centeredReceiving": {
+      "presentation": "RE-SOUNDING Cup UP OVER the Horn FROM HERE",
+      "regarding": "FROM WITHIN THIS Tuple Ship TOWARD Standing FROM OUTING AMONG WITH THIS Tuple Ship FROM HERE",
+      "gauge": {
+        "address": [
+          0,
+          0
+        ],
+        "b": {
+          "signed": -0.19833711688046252,
+          "parameter": 2.520810860985493,
+          "point": [
+            8.498361316135508,
+            4.064113804110871,
+            -1.2300000000000009
+          ],
+          "inside": true,
+          "uv": [
+            0.4999999999999998,
+            0.5000000000000002
+          ]
+        },
+        "a": {
+          "signed": -0.19833711688046243,
+          "parameter": 2.520810860985494,
+          "point": [
+            5.498361316135508,
+            1.6300000000000003,
+            -0.9558861958891294
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5000000000000001
+          ]
+        },
+        "tail": {
+          "bearing": 50.98675990920441,
+          "material": "card-pretend/8",
+          "revision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+          "turn": 1
+        },
+        "from": {
+          "bearing": 51.174230366952585,
+          "material": "card-pretend/11",
+          "revision": "0ac3aeedf8182c1648ae8c849f6e7d32eed237109d826c24f0c515c3619ff0a4",
+          "turn": 2
+        },
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "inverse_residual": 9.930136612989092e-16,
+        "fixed_normal": {
+          "b": [
+            0.9785635701011324,
+            -0.2059449908857358,
+            0
+          ],
+          "a": [
+            0.9785635701011324,
+            0,
+            -0.20594499088573556
+          ]
+        },
+        "material_presentation": {
+          "b": {
+            "axis": [
+              0,
+              0,
+              -1
+            ],
+            "midpoint_source": "8bdf283b603b51015daf4bdc0f449924dfbb0239 · purchasing-witness.json#/fitment/centeredReceiver/twistControl",
+            "negative_mark_depth": 0.31999999999999973,
+            "original_normal": [
+              0.9785635701011324,
+              -0.2059449908857358,
+              0
+            ],
+            "positive_mark_depth": -0.31999999999999973,
+            "rolled_normal": [
+              -0.9785635701011324,
+              0.2059449908857357,
+              0
+            ],
+            "rolled_u": [
+              0.20594499088573526,
+              0.9785635701011319,
+              0
+            ]
+          },
+          "a": {
+            "axis": [
+              0,
+              1,
+              0
+            ],
+            "midpoint_source": "8bdf283b603b51015daf4bdc0f449924dfbb0239 · purchasing-witness.json#/fitment/centeredReceiver/twistControl",
+            "negative_mark_depth": 0.3199999999999999,
+            "original_normal": [
+              0.9785635701011324,
+              0,
+              -0.20594499088573556
+            ],
+            "positive_mark_depth": -0.3199999999999999,
+            "rolled_normal": [
+              -0.9785635701011324,
+              0,
+              0.20594499088573545
+            ],
+            "rolled_u": [
+              0.20594499088573545,
+              0,
+              0.9785635701011324
+            ]
+          }
+        },
+        "prior_eye_signed": 0.6307020348310369
+      },
+      "five": {
+        "b": [
+          10.305752794152564,
+          3.4552509313841875,
+          -3.1962937759963377
+        ],
+        "a": [
+          7.305752794152563,
+          3.5962937759963376,
+          -1.564749068615812
+        ],
+        "source": "NinthPerch.read/0#/optics/five_control/from",
+        "structural_table": [
+          6,
+          3,
+          -2
+        ]
+      },
+      "mounting": null,
+      "appointment": "de4a4d40636e8bf4478c39caf2dc9df5699e4be4 · CR-043-C",
+      "seventh": {
+        "b": [
+          9,
+          4.02,
+          -3.6999999999999997
+        ],
+        "a": [
+          6,
+          4.1,
+          -1
+        ],
+        "source": "9e2f7e4a9c45e0bd39c20de5a31bb16af4730793 · fitment-witness.json#/material/historicalUpper/pickup",
+        "historical_seam_fraction": 1.25
+      },
+      "five_comparison": {
+        "four": {
+          "signed": 0.5118978096702699,
+          "parameter": 0.5324316784804899,
+          "point": [
+            6.460660720424083,
+            3.922295864063446,
+            -1.1992396370679281
+          ],
+          "inside": false,
+          "uv": [
+            -0.020456860360012527,
+            0.4484872838416947
+          ]
+        },
+        "glass": {
+          "signed": -0.3742069548463747,
+          "parameter": 0.06680795125858445,
+          "point": [
+            6.057802343851267,
+            4.0777022109466134,
+            -1.025
+          ],
+          "inside": false,
+          "uv": [
+            2.4111264649070425,
+            1.790540162266626
+          ]
+        },
+        "directed_projection": null
+      },
+      "motion": "FROM THIS ONE Tuple Ship TOWARD Standing FROM HERE",
+      "original_cup": [
+        3,
+        1.81,
+        -3.69
+      ]
+    },
+    "deviceReturn": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "independentAuthentication": true,
+      "unauthenticatedRefused": true,
+      "supersededDesktopRefused": true,
+      "desktopRecovered": true,
+      "exactCustody": true,
+      "exactDeviceReturn": true,
+      "scope": "Independent browser contexts, existing authenticated profile, emulated portrait touch"
+    }
+  },
+  "verification": {
+    "full": "Finished in 313.9 seconds (72.9s async, 240.9s sync)\n590 tests, 0 failures, 1 skipped",
+    "javascript": "ℹ tests 272\nℹ suites 0\nℹ pass 272\nℹ fail 0",
+    "fullSuiteBuild": "9f6b33ea550d9a9789db690275cc40ae524ea0bc",
+    "fullSuiteSourceScope": "Only the Playwright browser driver's device-local Return witness changes between the full regression build and the sealed executable.",
+    "eyeBuild": "9f6b33ea550d9a9789db690275cc40ae524ea0bc",
+    "eye": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "exactReturn": true,
+        "frames": 8,
+        "reads": 8,
+        "equal": 5,
+        "changes": 3,
+        "glyphChanges": 4,
+        "panelMutations": 3,
+        "disposals": 0
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "exactReturn": true,
+        "frames": 8,
+        "reads": 8,
+        "equal": 5,
+        "changes": 3,
+        "glyphChanges": 4,
+        "panelMutations": 3,
+        "disposals": 0
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "exactReturn": true,
+        "frames": 8,
+        "reads": 8,
+        "equal": 5,
+        "changes": 3,
+        "glyphChanges": 3,
+        "panelMutations": 3,
+        "disposals": 0
+      }
+    ],
+    "doorway": {
+      "build": "1476ddc806d1ce0fddae0a35a26889fb4116ebe4",
+      "scope": "The final patch changes only Gauge address matching after Holding and its focused test. Room producer, panel, wire and browser code agree.",
+      "antecedent": {
+        "result": "Finished in 23.9 seconds (0.00s async, 23.9s sync)\n1 test, 0 failures",
+        "phase": {
+          "mount": {
+            "samples": 2,
+            "milliseconds": 1796
+          },
+          "render": {
+            "samples": 29,
+            "milliseconds": 14026
+          },
+          "handle_event": {
+            "samples": 28,
+            "milliseconds": 665
+          }
+        }
+      },
+      "candidate": {
+        "result": "Finished in 13.3 seconds (0.00s async, 13.3s sync)\n1 test, 0 failures",
+        "phase": {
+          "mount": {
+            "samples": 2,
+            "milliseconds": 1120
+          },
+          "render": {
+            "samples": 29,
+            "milliseconds": 5550
+          },
+          "handle_event": {
+            "samples": 28,
+            "milliseconds": 585
+          }
+        }
+      },
+      "model": {
+        "samples": [
+          {
+            "base_only_us": 94345,
+            "retained_room_us": 55272
+          },
+          {
+            "base_only_us": 95075,
+            "retained_room_us": 23392
+          },
+          {
+            "base_only_us": 98857,
+            "retained_room_us": 31251
+          },
+          {
+            "base_only_us": 96194,
+            "retained_room_us": 22375
+          }
+        ],
+        "base_panel": {
+          "bytes": 1204995,
+          "component_entry_us": 115604,
+          "html_expansion_and_serialization_us": 45866
+        },
+        "retained_panel": {
+          "bytes": 1204995,
+          "component_entry_us": 62083,
+          "html_expansion_and_serialization_us": 35582
+        },
+        "pieces": 82,
+        "same_html": true,
+        "changed_pieces": [
+          "doorway:letter-R"
+        ]
+      },
+      "browser": {
+        "build": "1476ddc806d1ce0fddae0a35a26889fb4116ebe4",
+        "phase": "open to passed",
+        "milliseconds": 764,
+        "wire": {
+          "sent": [
+            201
+          ],
+          "received": [
+            433,
+            230,
+            720860
+          ]
+        },
+        "mutations": {
+          "attributes": 8811,
+          "childList": 0,
+          "characterData": 1877
+        },
+        "standingExact": true
+      }
+    }
+  }
+}
