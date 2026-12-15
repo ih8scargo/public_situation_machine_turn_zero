@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestRibbon,
+    Bearingings,
     CardRelationings,
     CardThreshold,
     Computatorium,
@@ -11,13 +12,85 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
     HeadTailRegistration,
     InscriptionResolution,
     ProjectioningManifold,
-    RibbonSection
+    RibbonSection,
+    TheatreStanding
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @source "af3e49c5d8dace7fe781a0bd90dc013ab8966f00"
+  @composition Path.expand(
+                 "../../../docs/architecture/inspectioning/one-working-machine/composition.json",
+                 __DIR__
+               )
+  @external_resource @composition
+  @paired_arcs @composition
+               |> File.read!()
+               |> Jason.decode!()
+               |> Map.fetch!("things")
+               |> Enum.filter(&(&1["id"] in ["glass-reference", "glass-particular"]))
+               |> Map.new(fn %{"id" => id, "source" => source, "paths" => [path]} ->
+                 {id, %{source: source <> " · " <> id, path: path}}
+               end)
+
+  @doc "Regard the inherited ordered comparison and the elected Human's actual Road in their source frames."
+  def paired_arcs(cards, chart) when chart in ["A", "B"] do
+    reference = Map.fetch!(@paired_arcs, "glass-reference")
+    excursion = Map.fetch!(@paired_arcs, "glass-particular")
+    turn = TheatreStanding.current_turn(cards)
+
+    %{
+      chart: chart,
+      reference: paired_arc(reference.source, reference.path, chart),
+      excursion: paired_arc(excursion.source, excursion.path, chart),
+      acquired: acquired_arc(turn, FurnishingSurface.acquired_road(turn), chart),
+      limits: %{
+        region:
+          "Two signed WEDGINGS in a common frame are required for a Correspondencing Region.",
+        receiving_pan:
+          "The other Seat Pan, independent Light and second directed YT await a common signed placement."
+      }
+    }
+  end
+
+  defp acquired_arc(
+         %{
+           "index" => index,
+           "reciprocalSuccession" => %{"revision" => term, "material" => material}
+         },
+         %{"path" => [_, _ | _] = path, "registration" => registration, "source" => source} =
+           road,
+         chart
+       ) do
+    paired_arc(source, path, chart)
+    |> Map.merge(%{
+      registration: registration,
+      turn: index,
+      term: term,
+      material: material,
+      interval: road["interval"],
+      receiving_address: road["receivingAddress"]
+    })
+  end
+
+  defp acquired_arc(_, _, _), do: nil
+
+  defp paired_arc(source, native, chart) do
+    arc = Bearingings.arc(native, chart)
+
+    %{
+      source: source,
+      native: native,
+      points: arc["path"],
+      developed: arc["developed"],
+      inverse_residual:
+        Enum.zip_with(native, arc["path"], fn original, point ->
+          norm(sub(original, CardRelationings.native_point(point, chart)))
+        end)
+        |> Enum.max()
+    }
+  end
 
   def origin(world) do
     [_, [_, _, z]] = world["stock"]["cb:glass"]["bounds"]

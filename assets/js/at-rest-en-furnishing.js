@@ -60,6 +60,7 @@ export class AtRestEnFurnishing {
         conditioning.open = true
         return conditioning.querySelector("summary").focus()
       }
+      case "helmet-arcs": return this.helmetArcs()
       case "helmet-preview": return this.helmet("preview")
       case "helmet-regard": return this.helmet("regard", 0)
       case "helmet-left": return this.helmet("regard", -24)
@@ -171,7 +172,7 @@ export class AtRestEnFurnishing {
         result.textContent = JSON.stringify(current, null, 2)
       } else if (reply.reading) {
         const data = reply.reading
-        status.textContent = `${data.phase} · TURN ${data.observedTurn} · current TURN ${data.currentTurn} · chart ${data.frame.chart} · ${data.office}. Netting and Lanterning receipts unavailable.`
+        status.textContent = `${data.phase} · TURN ${data.observedTurn} · current TURN ${data.currentTurn} · chart ${data.frame.chart} · ${data.office}. ${data.outerEncounter.limit}`
         screens.textContent = `SECOND XT · ${data.secondXT.source}. SECOND YT · ${data.secondYT.status} Filed outer EIGHTH reference · ${data.outerPhase}.`
         result.textContent = JSON.stringify(data, null, 2)
         const corners = data.secondXT.nativeCorners
@@ -382,6 +383,38 @@ export class AtRestEnFurnishing {
     this.appliance.sendPreference("at-rest-undertaking", {source: this.source, action: "cancel"}, () => {})
   }
 
+  helmetArcs() {
+    if (!this.source || !this.element("helmet").open) return
+    this.clearHelmet()
+    const app = this.appliance
+    const request = this.helmetArcRequest = {}
+    const status = this.element("helmet-arcs-status")
+    const face = this.element("helmet-face").value
+    status.textContent = "Recovering the registered Glass arcs and current Road."
+    app.sendPreference("at-rest-reciprocal-helmet", {source: this.source, action: "arcs", face}, reply => {
+      if (request !== this.helmetArcRequest) return
+      this.helmetArcRequest = null
+      if (!reply.arcs) {
+        status.textContent = reply.refusal || "The paired arcs are unavailable in this ROOMING."
+        return
+      }
+      const {chart, reference, excursion, acquired, limits} = reply.arcs
+      status.textContent = `Chart ${chart} · invariant reference and retained Traversaling comparison. ${acquired
+        ? `Acquired Road · TURN ${acquired.turn}.` : "Acquired Traversaling is unavailable in this Standing."} ${limits.region} ${limits.receiving_pan}`
+      this.element("helmet-arc-evidence").hidden = false
+      this.element("helmet-arc-reading").textContent = JSON.stringify(reply.arcs, null, 2)
+      if (app.renderer && app.aperture.dataset.renderer === "three") {
+        this.helmetArcDrawing = [
+          stroke(reference.native, 0x76c9c6),
+          stroke(excursion.native, 0xa1b4d3, {dashed: true})
+        ]
+        if (acquired) this.helmetArcDrawing.push(stroke(acquired.native, 0xf3ca83))
+        app.scene.add(...this.helmetArcDrawing)
+        app.invalidate()
+      }
+    })
+  }
+
   helmet(action, yaw) {
     if (!this.source || !this.element("helmet").open) return
     this.clearHelmet(action === "preview")
@@ -395,6 +428,7 @@ export class AtRestEnFurnishing {
       packet.face = part("face").value
     } else {
       packet.yaw = yaw
+      packet.election = this.helmetPrepared
     }
     this.appliance.sendPreference("at-rest-reciprocal-helmet", packet, reply => {
       if (request !== this.helmetRequest) return
@@ -405,11 +439,14 @@ export class AtRestEnFurnishing {
         part("status").textContent = reply.refusal || "The appointed receiver is unavailable."
         return
       }
-      this.helmetPrepared = true
+      if (reply.prepared) this.helmetPrepared = reply.election
       part("controls").hidden = false
       part("result").hidden = false
-      const {file, revision, receiverFrame} = read
-      part("source").textContent = `File ${file.reference} · TURN ${file.turn} · revision ${revision} · receiving frame ${receiverFrame.source}`
+      const {file, revision, receiverFrame, bearing} = read
+      const source = `File ${file.reference} · TURN ${file.turn} · revision ${revision} · receiving frame ${receiverFrame.source}`
+      part("source").textContent = bearing
+        ? `${source}. ${bearing.office} · [${vector(bearing.from)}] → [${vector(bearing.toward)}].`
+        : source
       part("status").textContent = reply.prepared
         ? "The authorized receiver is prepared for Regarding."
         : "Read of the acquired section from the elected receiver."
@@ -432,6 +469,19 @@ export class AtRestEnFurnishing {
       this.helmetPrepared = false
     }
     this.helmetRequest = null
+    this.helmetArcRequest = null
+    if (this.helmetArcDrawing) {
+      for (const line of this.helmetArcDrawing) {
+        this.appliance.scene.remove(line)
+        discard(line)
+      }
+      this.helmetArcDrawing = null
+      this.appliance.invalidate()
+    }
+    this.element("helmet-arcs-status").textContent = ""
+    this.element("helmet-arc-evidence").hidden = true
+    this.element("helmet-arc-evidence").open = false
+    this.element("helmet-arc-reading").textContent = ""
     this.element("helmet-controls").hidden = true
     this.element("helmet-result").hidden = true
     this.element("helmet-source").textContent = ""

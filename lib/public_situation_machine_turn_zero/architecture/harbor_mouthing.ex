@@ -229,7 +229,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
          "fileToSegmentationingPinning" =>
            get_in(groundward, ["weaving", "file", "fittedSegmentPinning"]),
          "netting" => nil,
-         "lanterning" => nil
+         "lanterning" => nil,
+         "outerEncounter" => %{
+           "phase" => "Filed Mouthing",
+           "file" => entry["reference"],
+           "term" => revision,
+           "turn" => observed,
+           "occasion" => event["occasion"],
+           "required" => [
+             "evaluated Observationary Netting",
+             "Lanterning Bug activation",
+             "Bell receipt"
+           ],
+           "limit" => "Joined outer EIGHTH Observationing is unavailable for this filed TURN."
+         }
        }}
     else
       _ -> {:error, "The filed appointment has no matching retained signed TURN."}

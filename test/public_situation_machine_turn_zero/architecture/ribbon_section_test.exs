@@ -62,6 +62,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSectionTest do
     assert first["file"] == second["file"]
     assert first["receiverBinding"] == second["receiverBinding"]
     assert first["receipt"] == nil
+    assert first["bearing"] == second["bearing"]
+    assert first["bearing"]["toward"] == frame["eye"]
+
+    assert first["bearing"]["receiverReturn"] ==
+             Enum.map(first["bearing"]["direction"], &(-&1))
+
     assert Enum.map(first["points"], & &1["origin"]) == Enum.map(second["points"], & &1["origin"])
     assert Enum.map(first["points"], & &1["local"]) != Enum.map(second["points"], & &1["local"])
     assert Enum.all?(first["points"] ++ second["points"], &(&1["inverseResidual"] < 1.0e-9))

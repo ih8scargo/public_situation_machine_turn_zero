@@ -114,6 +114,10 @@ try {
       assert.equal(a.secondYT.contact,null)
       assert.equal(a.netting,null)
       assert.equal(a.lanterning,null)
+      assert.deepEqual(a.outerEncounter,b.outerEncounter)
+      assert.equal(a.outerEncounter.term,a.term)
+      assert.equal(a.outerEncounter.turn,a.observedTurn)
+      await status.getByText(/Joined outer EIGHTH Observationing is unavailable for this filed TURN/).waitFor()
       assert.equal(a.secondXT.corners.length,4)
       assert.ok(a.road.developed > 0)
       assert.ok(a.road.chord > 0)
@@ -132,12 +136,24 @@ try {
       assert.equal(await result.textContent(),"")
       assert.ok(await harbor.locator(":scope > summary").evaluate(el => el === document.activeElement))
       assert.deepEqual(await snapshot(page),entering)
+      const helmet = page.locator("[data-en-helmet]")
+      await act(helmet.locator(":scope > summary"))
+      await act(helmet.locator('[data-docent="furnishing-helmet-arcs"]'))
+      await helmet.locator("[data-en-helmet-arcs-status]").getByText(/Acquired Road · TURN 2/).waitFor()
+      const acquiredArc = JSON.parse(await helmet.locator("[data-en-helmet-arc-reading]").textContent()).acquired
+      assert.equal(acquiredArc.turn,2)
+      assert.equal(acquiredArc.material,entering.material)
+      assert.notEqual(acquiredArc.term,a.term)
+      assert.ok(acquiredArc.developed > 0)
+      assert.equal(acquiredArc.inverse_residual,0)
+      await act(helmet.locator('[data-docent="furnishing-helmet-return"]'))
+      assert.deepEqual(await snapshot(page),entering)
       assert.deepEqual(errors,[])
       evidence.push({viewport:[width,height],input,currentTurn:2,observedTurn:1,
         exactStandingAndView:true,exactFocus:true,sourceReceipt:a.file,occasion:a.occasion,
         rooming:a.rooming,term:a.term,screenA:a.secondXT.corners,screenB:b.secondXT.corners,
-        secondContact:a.secondYT.contact,heldLanterning:a.lanterning,lateReplyDiscarded:true,
-        currentAcquiredTurn:current.acquired.turn,road:a.road,inscription:a.inscription,pointer:a.pointer,
+        secondContact:a.secondYT.contact,heldLanterning:a.lanterning,outerEncounter:a.outerEncounter,lateReplyDiscarded:true,
+        currentAcquiredTurn:current.acquired.turn,acquiredArc,road:a.road,inscription:a.inscription,pointer:a.pointer,
         timings:await page.evaluate(() => window.harborSamples)})
       exactFile = a.file
     } finally {

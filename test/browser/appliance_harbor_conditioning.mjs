@@ -135,6 +135,44 @@ try {
 
       const helmet = actor.part("helmet")
       await actor.open(helmet)
+      const regardArcs = async chart => {
+        await actor.part("helmet-face").selectOption(chart)
+        await actor.button(actor.control("helmet-arcs"))
+        await actor.part("helmet-arcs-status").getByText(new RegExp(`Chart ${chart}.*Acquired Traversaling is unavailable`)).waitFor()
+        return JSON.parse(await actor.part("helmet-arc-reading").textContent())
+      }
+      const a = await regardArcs("A")
+      const b = await regardArcs("B")
+      for (const name of ["reference", "excursion"]) {
+        assert.equal(a[name].source, b[name].source)
+        assert.equal(a[name].points.length, 5)
+        assert.deepEqual(a[name].native, b[name].native)
+        assert.notDeepEqual(a[name].points, b[name].points)
+        assert.ok(a[name].inverse_residual < 1e-9 && b[name].inverse_residual < 1e-9)
+      }
+      assert.deepEqual(a.reference.points[0], a.excursion.points[0])
+      assert.deepEqual(a.reference.points.at(-1), a.excursion.points.at(-1))
+      assert.notDeepEqual(a.reference.points[2], a.excursion.points[2])
+      assert.equal(a.acquired, null)
+      await actor.hook.evaluate(el => {
+        const app = window.liveSocket.owner(el).getHook(el).appliance
+        const original = app.sendPreference.bind(app)
+        app.sendPreference = (event, params, respond) =>
+          original(event, params, result => {
+            if (event === "at-rest-reciprocal-helmet" && params.action === "arcs")
+              window.releaseArcs = () => {
+                app.sendPreference = original
+                respond(result)
+              }
+            else respond(result)
+          })
+      })
+      await actor.button(actor.control("helmet-arcs"))
+      await actor.page.waitForFunction(() => typeof window.releaseArcs === "function")
+      await actor.button(actor.control("helmet-return"))
+      await actor.page.evaluate(() => window.releaseArcs())
+      assert.equal(await actor.part("helmet-arc-reading").textContent(), "")
+      await actor.open(helmet)
       await actor.part("helmet-reference").fill("unappointed-synthetic-reference")
       await actor.button(actor.control("helmet-preview"))
       await actor.part("helmet-status").getByText(/No current verified File is appointed/).waitFor()
@@ -143,7 +181,11 @@ try {
       assert.ok(await helmet.locator(":scope > summary").evaluate(el => el === document.activeElement))
       assert.deepEqual(await actor.snapshot(),entering)
       evidence.push({layout,turn:0,exactReturn:true,lateReplyDiscarded:true,cancelledConfirmationRefused:true,
-        helmetUnappointedRefused:true,helmetExactReturn:true})
+        helmetUnappointedRefused:true,helmetExactReturn:true,arcReplyDiscarded:true,
+        pairedArcs:{stations:a.reference.points.length, charts:[a.chart,b.chart],
+          exactEndFixing:true, source:[a.reference.source,a.excursion.source],
+          residuals:[a.reference.inverse_residual,a.excursion.inverse_residual,
+            b.reference.inverse_residual,b.excursion.inverse_residual],acquired:a.acquired}})
       assert.equal(await actor.control("conditioning-offer").isVisible(),false)
       invitation = await offer(actor)
     } finally {

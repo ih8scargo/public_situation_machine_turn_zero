@@ -13,7 +13,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OutingProjection do
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [cross: 2, dot: 2, norm: 1, sub: 2]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2]
 
   @epsilon 1.0e-9
 
@@ -36,6 +36,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.OutingProjection do
       [a, b, c | _] = cap_b
       normal = cross(sub(b, a), sub(c, b))
       facing = dot(normal, sub(eye, a)) > @epsilon
+      from = cap_b |> Enum.reduce([0, 0, 0], &add/2) |> scale(1 / length(cap_b))
+      direction = sub(eye, from)
 
       points =
         (cap ++ [section["leadingToe"], section["trailingToe"]])
@@ -59,6 +61,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.OutingProjection do
          "receiver" => receiver,
          "face" => face,
          "common" => CardRelationings.source()["chart"],
+         "bearing" => %{
+           "office" => "FROM OVER ACROSS TOWARD HERE",
+           "from" => from,
+           "toward" => eye,
+           "direction" => direction,
+           "length" => norm(direction),
+           "receiverReturn" => scale(direction, -1)
+         },
          "receiverFrame" => %{"source" => frame_source, "eye" => eye, "basis" => regarding},
          "receiverBinding" =>
            FurnishingSurface.digest(

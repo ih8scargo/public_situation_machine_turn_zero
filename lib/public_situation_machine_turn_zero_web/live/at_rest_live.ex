@@ -1638,6 +1638,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   defp helmet_regarding(
+         "arcs",
+         %{"face" => face},
+         socket,
+         _occasion
+       )
+       when face in ["A", "B"] do
+    {:reply, %{arcs: AtRestGlass.paired_arcs(socket.assigns.cards, face)}, socket}
+  end
+
+  defp helmet_regarding(
          "preview",
          %{"reference" => reference, "face" => face},
          socket,
@@ -1647,25 +1657,47 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     case Grounding.outing_projection(owner, holding, reference, face, 0) do
       {:ok, reading} ->
         prepared = %{
+          election: Base.url_encode64(:crypto.strong_rand_bytes(18), padding: false),
           reference: reference,
           face: face,
           occasion: occasion,
           binding: helmet_binding(reading)
         }
 
-        {:reply, %{prepared: Map.take(reading, ~w(file revision receiverFrame))},
-         assign(socket, :helmet_regard, prepared)}
+        {:reply,
+         %{
+           prepared: Map.take(reading, ~w(file revision receiverFrame)),
+           election: prepared.election
+         }, assign(socket, :helmet_regard, prepared)}
 
       {:error, reason} ->
         helmet_refusal(socket, reason)
     end
   end
 
-  defp helmet_regarding("regard", %{"yaw" => yaw}, socket, {owner, holding, _, _, _} = occasion)
+  defp helmet_regarding(
+         "regard",
+         %{"yaw" => yaw, "election" => election},
+         socket,
+         {owner, holding, _, _, _} = occasion
+       )
        when yaw in [-24, 0, 24] do
-    with %{reference: reference, face: face, occasion: ^occasion, binding: binding} <-
-           socket.assigns[:helmet_regard],
-         {:ok, reading} <- Grounding.outing_projection(owner, holding, reference, face, yaw),
+    case socket.assigns[:helmet_regard] do
+      %{election: ^election, occasion: ^occasion} = prepared ->
+        read_prepared_helmet(socket, owner, holding, prepared, yaw)
+
+      _ ->
+        {:reply, %{refusal: "Elect the current prepared receiver before Regarding."}, socket}
+    end
+  end
+
+  defp helmet_regarding(_, _, socket, _),
+    do: helmet_refusal(socket, "Prepare an authorized Cabinet reference and signed face.")
+
+  defp read_prepared_helmet(socket, owner, holding, prepared, yaw) do
+    %{reference: reference, face: face, binding: binding} = prepared
+
+    with {:ok, reading} <- Grounding.outing_projection(owner, holding, reference, face, yaw),
          ^binding <- helmet_binding(reading) do
       points =
         Enum.map(reading["points"], fn point ->
@@ -1674,15 +1706,15 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
       {:reply,
        %{
-         reading: Map.take(reading, ~w(file revision receiverFrame)) |> Map.put("points", points)
+         reading:
+           reading
+           |> Map.take(~w(file revision receiverFrame bearing))
+           |> Map.put("points", points)
        }, socket}
     else
       _ -> helmet_refusal(socket, "The source or receiving frame needs fresh Regarding.")
     end
   end
-
-  defp helmet_regarding(_, _, socket, _),
-    do: helmet_refusal(socket, "Prepare an authorized Cabinet reference and signed face.")
 
   defp helmet_binding(reading), do: Map.take(reading, ~w(file revision identity receiverBinding))
 
