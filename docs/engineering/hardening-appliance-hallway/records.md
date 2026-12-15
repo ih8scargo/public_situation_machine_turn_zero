@@ -4,6 +4,8 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 ## Earline · Glorious Thirty-Fourth
 
+[CR-015 independent held Inspectioning](../../architecture/inspectioning/earline-cr015/held-inspectioning.md) records the responsive Nine-Surfacing course, reciprocal Groundward evidence, isolated read trace and the prioritized ledger for Bill. [Evidence](../../architecture/inspectioning/earline-cr015/held-browser-evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-cr015-held-inspectioning/return.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
+
 [CR-015 provisioning witness](../../architecture/inspectioning/earline-cr015/provisioning.md) records the exact clean held executable, adopted Register, committed preflight and continuing independent Inspectioning. [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
 
 ## Authority and Fitment at entry

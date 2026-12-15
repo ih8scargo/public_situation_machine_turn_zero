@@ -1,0 +1,373 @@
+{
+  "executable": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+  "tree": "0aa8fd3bf851f6705615f39ed9dcb9472e1d1971",
+  "browser": "Chromium 156.0.8078.79, SwiftShader, reduced motion",
+  "driver": "test/browser/appliance_at_rest_engaging_menting.mjs",
+  "route": "/machine/at-rest",
+  "held": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "desktopButtoningRefused": true,
+      "frozenControls": {
+        "viewA": true,
+        "exactPrepared": true,
+        "signedStringOffices": true,
+        "refusedFrozenAdvance": true,
+        "coalescedUnderstageReturn": true,
+        "refusedForeignScope": true,
+        "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "pointer"
+      },
+      "groundward": {
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "file": "garden-notes",
+        "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "acceptedOccurrences": 23,
+        "readA": true,
+        "readB": true,
+        "refusedWrongSource": true,
+        "incidence": {
+          "source": "HeadTailRegistration.read/3 \u00b7 signed Road tail and elected receiving face",
+          "direction": [
+            0.45871541642877034,
+            0.24117921668430187,
+            0.4974600404068963
+          ],
+          "incidence": {
+            "signed": 0.40029172580530936,
+            "parameter": 1,
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "within_segment": true
+        },
+        "exactReturn": true
+      },
+      "pointerQualification": {
+        "chart_source": false,
+        "exact_file_wall_crossing": false,
+        "fitted_segment_pinning": false,
+        "interim_tail": false,
+        "reserved_extent": false
+      },
+      "preparedStep": {
+        "A": {
+          "orderedOffices": [
+            "half-here",
+            "half-across"
+          ],
+          "developed": 1
+        },
+        "B": {
+          "orderedOffices": [
+            "half-here",
+            "half-across"
+          ],
+          "developed": 1
+        }
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "desktopButtoningRefused": false,
+      "frozenControls": {
+        "viewA": true,
+        "exactPrepared": true,
+        "signedStringOffices": true,
+        "refusedFrozenAdvance": true,
+        "coalescedUnderstageReturn": true,
+        "refusedForeignScope": true,
+        "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "tap"
+      },
+      "groundward": {
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "file": "garden-notes",
+        "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "acceptedOccurrences": 23,
+        "readA": true,
+        "readB": true,
+        "refusedWrongSource": true,
+        "incidence": {
+          "source": "HeadTailRegistration.read/3 \u00b7 signed Road tail and elected receiving face",
+          "direction": [
+            0.21315540461014848,
+            0.052657440529898736,
+            0.2915560648179283
+          ],
+          "incidence": {
+            "signed": 0.1975313261486109,
+            "parameter": 1,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "within_segment": true
+        },
+        "exactReturn": true
+      },
+      "pointerQualification": {
+        "chart_source": true,
+        "exact_file_wall_crossing": false,
+        "fitted_segment_pinning": false,
+        "interim_tail": true,
+        "reserved_extent": true
+      },
+      "preparedStep": {
+        "A": {
+          "orderedOffices": [
+            "half-here",
+            "half-across"
+          ],
+          "developed": 1
+        },
+        "B": {
+          "orderedOffices": [
+            "half-here",
+            "half-across"
+          ],
+          "developed": 1
+        }
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "desktopButtoningRefused": false,
+      "frozenControls": {
+        "viewA": true,
+        "exactPrepared": true,
+        "signedStringOffices": true,
+        "refusedFrozenAdvance": true,
+        "coalescedUnderstageReturn": true,
+        "refusedForeignScope": true,
+        "refusedWrongView": true,
+        "lawfulSoundingReadiness": true,
+        "standInput": "tap"
+      },
+      "groundward": {
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "file": "garden-notes",
+        "authoredRevision": "492ccde82b63387e4f65bc2bb4dfedb59d75f02107f62c7f3d31bebbf4699de2",
+        "acceptedOccurrences": 23,
+        "readA": true,
+        "readB": true,
+        "refusedWrongSource": true,
+        "incidence": {
+          "source": "HeadTailRegistration.read/3 \u00b7 signed Road tail and elected receiving face",
+          "direction": [
+            0.21315540461014848,
+            0.052657440529898736,
+            0.2915560648179283
+          ],
+          "incidence": {
+            "signed": 0.1975313261486109,
+            "parameter": 1,
+            "point": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          },
+          "within_segment": true
+        },
+        "exactReturn": true
+      },
+      "pointerQualification": {
+        "chart_source": true,
+        "exact_file_wall_crossing": false,
+        "fitted_segment_pinning": false,
+        "interim_tail": true,
+        "reserved_extent": true
+      },
+      "preparedStep": {
+        "A": {
+          "orderedOffices": [
+            "half-here",
+            "half-across"
+          ],
+          "developed": 1
+        },
+        "B": {
+          "orderedOffices": [
+            "half-here",
+            "half-across"
+          ],
+          "developed": 1
+        }
+      }
+    }
+  ],
+  "authorizedIsolated": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "turn": 1,
+      "successorTurn": 2,
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "deliberateInput": "pointer Monitor sweep",
+      "occupiedMarkCount": 23,
+      "finiteDoorPointer": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "turn": 1,
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "deliberateInput": "touch Monitor sweep",
+      "occupiedMarkCount": 23,
+      "finiteDoorPointer": false
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "turn": 1,
+      "pocket": "rooming:pretend/01/pocketing/01",
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "deliberateInput": "keyboard",
+      "occupiedMarkCount": 23,
+      "finiteDoorPointer": false
+    }
+  ],
+  "isolatedReadTrace": {
+    "method": "CR-013 arity-only callback trace. Match each successful sweep with its adjacent same-generation and same-TURN notification.",
+    "matchedPairs": [
+      {
+        "turn": 1,
+        "socketPresentationGeneration": 34,
+        "event": {
+          "refreshContextCalls": 2,
+          "groundingReadCalls": 2
+        },
+        "followingEcho": {
+          "refreshContextCalls": 1,
+          "groundingReadCalls": 1,
+          "pushedContext": false
+        }
+      },
+      {
+        "turn": 2,
+        "socketPresentationGeneration": 5,
+        "event": {
+          "refreshContextCalls": 2,
+          "groundingReadCalls": 2
+        },
+        "followingEcho": {
+          "refreshContextCalls": 1,
+          "groundingReadCalls": 1,
+          "pushedContext": false
+        }
+      },
+      {
+        "turn": 1,
+        "socketPresentationGeneration": 30,
+        "event": {
+          "refreshContextCalls": 2,
+          "groundingReadCalls": 2
+        },
+        "followingEcho": {
+          "refreshContextCalls": 1,
+          "groundingReadCalls": 1,
+          "pushedContext": false
+        }
+      },
+      {
+        "turn": 1,
+        "socketPresentationGeneration": 30,
+        "event": {
+          "refreshContextCalls": 2,
+          "groundingReadCalls": 2
+        },
+        "followingEcho": {
+          "refreshContextCalls": 1,
+          "groundingReadCalls": 1,
+          "pushedContext": false
+        }
+      }
+    ],
+    "scope": "Synthetic browser fixtures. Grounding.read calls are Repo-backed; callback SQL statement totals, reductions, elapsed time, HEEx evaluation, transport bytes, rendering and population capacity were not measured in this run."
+  }
+}
