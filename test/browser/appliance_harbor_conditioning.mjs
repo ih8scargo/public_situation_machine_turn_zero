@@ -68,18 +68,18 @@ async function approach(profile, [width,height,input]) {
       await button(control("yes"))
       await part("controls").waitFor()
     }
-    const details = part("pupil").locator("xpath=ancestor::details[1]")
+    const details = part("invitation").locator("xpath=ancestor::details[1]")
     await open(details)
   }
   return {page,context,open,button,hook,snapshot,control,part,read,harbor,conditioning,inspect,pathway}
 }
 
 async function offer(actor) {
-  await actor.pathway()
-  await actor.part("pupil").fill(fixture.pupil)
-  await actor.button(actor.control("pathway-offer"))
-  await actor.part("status").getByText(/Invitation ready/).waitFor()
-  const invitation = await actor.part("invitation").inputValue()
+  await actor.open(actor.conditioning)
+  await actor.inspect("preview","pupil",fixture.pupil,/Prepared locally/)
+  await actor.button(actor.control("conditioning-offer"))
+  await actor.read("status").getByText(/Invitation ready/).waitFor()
+  const invitation = await actor.read("invitation").inputValue()
   assert.ok(invitation.length > 25)
   return invitation
 }
@@ -107,7 +107,10 @@ try {
         app.sendPreference = (event, params, respond) =>
           original(event, params, result => {
             if (event === "at-rest-situation-pathway" && params.action === "preview")
-              window.releaseConditioning = () => respond(result)
+              window.releaseConditioning = () => {
+                app.sendPreference = original
+                respond(result)
+              }
             else respond(result)
           })
       })
@@ -122,7 +125,8 @@ try {
       assert.equal(await actor.page.locator("#at-rest-canvas").count(),1)
       assert.equal(await actor.page.locator("#at-rest-cob").count(),1)
       evidence.push({layout,turn:0,exactReturn:true,lateReplyDiscarded:true})
-      if (!invitation) invitation = await offer(actor)
+      assert.equal(await actor.control("conditioning-offer").isVisible(),false)
+      invitation = await offer(actor)
     } finally {
       await actor.context.close()
     }

@@ -217,12 +217,49 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
     [standing["scope"], standing["revision"], get_in(standing, ["cardMotor", "sequence"])]
   end
 
-  defp offer(token, pupil) do
-    assert {:ok, %{invitation: invitation}} =
-             Grounding.situation_pathway(token, "personal", guard(token), "offer", %{
-               "pupil" => pupil
+  test "an offer requires the same prepared String and receiving ROOMING" do
+    teacher = profile("confirm-teacher")
+    pupil = profile("confirm-pupil")
+    other = profile("confirm-other")
+    save_source(teacher.token, "First prepared String")
+    first = preview(teacher.token, pupil.name)
+
+    assert {:error, :fresh_pathway_preview} = confirm(teacher.token, other.name, first)
+    save_source(teacher.token, "Second prepared String")
+    assert {:error, :fresh_pathway_preview} = confirm(teacher.token, pupil.name, first)
+
+    second = preview(teacher.token, pupil.name)
+    save_source(pupil.token, "Receiver changed its saved String")
+    assert {:error, :fresh_pathway_preview} = confirm(teacher.token, pupil.name, second)
+
+    current = preview(teacher.token, pupil.name)
+    assert {:ok, %{invitation: invitation}} = confirm(teacher.token, pupil.name, current)
+    assert {:error, :fresh_pathway_preview} = confirm(teacher.token, pupil.name, current)
+    assert {:ok, %{hailing: %{term: term}}} = operate(pupil.token, "regard", invitation)
+
+    assert {:ok, %{received: %{"text" => "Second prepared String", "digest" => ^term}}} =
+             operate(pupil.token, "receive", invitation)
+  end
+
+  defp preview(token, pupil) do
+    assert {:ok, %{prepared: prepared}} =
+             Grounding.situation_pathway(token, "personal", guard(token), "preview", %{
+               "pupil" => pupil,
+               "purpose" => "situation-pathway"
              })
 
+    prepared
+  end
+
+  defp confirm(token, pupil, prepared) do
+    Grounding.situation_pathway(token, "personal", guard(token), "offer", %{
+      "pupil" => pupil,
+      "prepared" => prepared
+    })
+  end
+
+  defp offer(token, pupil) do
+    assert {:ok, %{invitation: invitation}} = confirm(token, pupil, preview(token, pupil))
     invitation
   end
 

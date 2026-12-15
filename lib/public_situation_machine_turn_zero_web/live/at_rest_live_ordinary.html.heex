@@ -210,7 +210,11 @@
                 Receiving profile
                 <input data-en-conditioning-pupil autocomplete="off" maxlength="40" />
               </label>
-              <button type="button" data-docent="furnishing-conditioning-preview">Read what would be furnished</button>
+              <button
+                type="button"
+                data-docent="furnishing-conditioning-preview"
+                data-en-conditioning-preview
+              >Read what would be furnished</button>
               <label>
                 Private Situation Cartridge invitation <textarea
                   data-en-conditioning-invitation
@@ -232,6 +236,12 @@
                 <div data-en-conditioning-derivative hidden>
                   <p>Authored String included in the proposed Pathway</p>
                   <pre data-en-conditioning-string tabindex="0"></pre>
+                  <button
+                    type="button"
+                    data-docent="furnishing-conditioning-offer"
+                    data-en-conditioning-offer
+                    hidden
+                  >Offer this prepared String</button>
                 </div>
                 <details>
                   <summary>Exact source and ROOMING addresses</summary>
@@ -345,14 +355,12 @@
               </details>
               <details>
                 <summary>Situation Cartridge · authorized Pathway</summary>
-                <label>Receiving profile <input data-en-pupil autocomplete="off" maxlength="40" /></label>
                 <label>Private invitation <textarea
                   data-en-invitation
                   autocomplete="off"
                   spellcheck="false"
                   maxlength="2048"
                 ></textarea></label>
-                <button type="button" data-docent="furnishing-pathway-offer">Offer current ROOMING String</button>
                 <button type="button" data-docent="furnishing-pathway-receive">Receive in my current ROOMING</button>
                 <button type="button" data-docent="furnishing-pathway-revoke">Withdraw my invitation</button>
                 <button type="button" data-docent="furnishing-pathway-read">Read received Pathways</button>

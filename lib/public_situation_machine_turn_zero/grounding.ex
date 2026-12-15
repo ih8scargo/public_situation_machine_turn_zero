@@ -360,6 +360,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          {:ok, _, _, pupil_frame, _, _} <- current_pathway_room(receiver, recipient) do
       {:ok,
        %{
+         prepared: prepared_pathway(origin, receiver, frame, pupil_frame, draft),
          conditioning:
            pathway_conditioning(draft, frame, pupil_frame)
            |> Map.merge(%{
@@ -373,8 +374,11 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
-  def situation_pathway(entrance, holding, expected, "offer", %{"pupil" => name})
-      when is_binary(name) and byte_size(name) <= 40 do
+  def situation_pathway(entrance, holding, expected, "offer", %{
+        "pupil" => name,
+        "prepared" => prepared
+      })
+      when is_binary(name) and byte_size(name) <= 40 and is_map(prepared) do
     with true <- enabled?(),
          %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
          %CoStewardingProfile{owner_id: recipient} <- pathway_recipient(name, owner) do
@@ -387,7 +391,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                  expected
                ),
              {:ok, draft, _, _} <- pathway_source(owner, scope, lane, frame, saved, cards),
-             {:ok, _, _, pupil_frame, _, _} <- current_pathway_room(pupil, recipient) do
+             {:ok, _, _, pupil_frame, _, _} <- current_pathway_room(pupil, recipient),
+             true <- prepared == prepared_pathway(teacher, pupil, frame, pupil_frame, draft) do
           grant = %{
             "teacher" => owner,
             "recipient" => recipient,
@@ -409,10 +414,16 @@ defmodule PublicSituationMachineTurnZero.Grounding do
           {:ok, %{invitation: Phoenix.Token.encrypt(pathway_endpoint(), @pathway_salt, grant)}}
         end
       end)
+      |> case do
+        {:error, :unauthorized_pathway} -> {:error, :fresh_pathway_preview}
+        result -> result
+      end
     else
-      _ -> {:error, :unauthorized_pathway}
+      _ -> {:error, :fresh_pathway_preview}
     end
   end
+
+  def situation_pathway(_, _, _, "offer", _), do: {:error, :fresh_pathway_preview}
 
   def situation_pathway(entrance, holding, expected, "regard", %{"invitation" => token})
       when is_binary(token) and byte_size(token) <= 2048 do
@@ -550,6 +561,16 @@ defmodule PublicSituationMachineTurnZero.Grounding do
            resource_standing?(Operation.readback(receiver.standing, receiver.revision), expected) do
       {:ok, draft, receiver_frame, receiver_scope, {receiver_lane, receiver_saved}}
     end
+  end
+
+  defp prepared_pathway(origin, receiver, origin_frame, receiver_frame, draft) do
+    %{
+      purpose: "situation-pathway",
+      origin: {origin.id, origin.revision, origin.updated_at, origin_frame},
+      receiver: {receiver.id, receiver.revision, receiver.updated_at, receiver_frame},
+      authored: draft["authored"],
+      derivative: pathway_receipt(draft, origin_frame, receiver_frame)
+    }
   end
 
   defp pathway_conditioning(draft, origin, receiving) do

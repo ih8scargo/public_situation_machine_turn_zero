@@ -1234,23 +1234,51 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-situation-pathway", %{"action" => "cancel-preview"}, socket) do
+    {:reply, %{cancelled: true}, assign(socket, :pathway_preview, nil)}
+  end
+
   def handle_event("at-rest-situation-pathway", %{"action" => action} = params, socket) do
     socket = refresh_context(socket)
-    %{owner: owner, holding: holding, context: context} = socket.assigns
+    %{context: context, holding: holding, owner: owner} = socket.assigns
+    previous = socket.assigns[:pathway_preview]
+
+    socket =
+      if action in ["preview", "offer"], do: assign(socket, :pathway_preview, nil), else: socket
 
     with true <- socket.assigns.succession && current_packet?(socket, params),
          %{id: "ninth-perch", source: source} <- context.selected,
          true <- source == params["source"] && is_binary(holding),
+         occasion <- {owner, source, context.scope, context.receiver_revision},
+         {:ok, packet} <- pathway_confirmation(action, params, previous, occasion),
          {:ok, reading} <-
            Grounding.situation_pathway(
              owner,
              holding,
              Enum.take(context.receiver_revision, 3),
              action,
-             Map.take(params, ~w(pupil invitation purpose))
+             packet
            ) do
-      {:reply, reading, socket}
+      case Map.pop(reading, :prepared) do
+        {nil, reply} ->
+          {:reply, reply, socket}
+
+        {prepared, reply} ->
+          reference = Base.url_encode64(:crypto.strong_rand_bytes(18), padding: false)
+
+          preview = %{
+            reference: reference,
+            occasion: occasion,
+            pupil: params["pupil"],
+            prepared: prepared
+          }
+
+          {:reply, Map.put(reply, :preview, reference), assign(socket, :pathway_preview, preview)}
+      end
     else
+      _ when action == "offer" ->
+        {:reply, %{refusal: "Read what would be furnished again before offering."}, socket}
+
       _ ->
         {:reply,
          %{
@@ -1581,6 +1609,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     |> Map.put(:phase, "Acquired Pocketing")
     |> Map.put(:secondYT, "The separate same-pose directed contact is YELLOW.")
   end
+
+  defp pathway_confirmation(
+         "offer",
+         %{"preview" => reference, "purpose" => "situation-pathway"},
+         %{reference: reference, occasion: occasion, pupil: pupil, prepared: prepared},
+         occasion
+       ),
+       do: {:ok, %{"pupil" => pupil, "prepared" => prepared}}
+
+  defp pathway_confirmation("offer", _, _, _), do: {:error, :fresh_pathway_preview}
+
+  defp pathway_confirmation(_, params, _, _),
+    do: {:ok, Map.take(params, ~w(pupil invitation purpose))}
 
   defp undertaking_reply("start", %{"limit" => limit}, _, read)
        when is_integer(limit) and limit in 1..6 do
@@ -2132,7 +2173,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   defp elect(socket, thing, reopen \\ false) do
     AtRestArrangement.elect(socket.assigns.owner, thing.id, thing.source, reopen)
-    socket = socket |> assign(address: thing.id, undertaking_course: nil) |> refresh_context()
+
+    socket =
+      socket
+      |> assign(address: thing.id, undertaking_course: nil, pathway_preview: nil)
+      |> refresh_context()
 
     {:reply,
      %{

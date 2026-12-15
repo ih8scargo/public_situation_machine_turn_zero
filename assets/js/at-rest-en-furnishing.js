@@ -54,6 +54,7 @@ export class AtRestEnFurnishing {
         return conditioning.querySelector("summary").focus()
       }
       case "conditioning-preview": return this.conditioning("preview")
+      case "conditioning-offer": return this.confirmConditioning()
       case "conditioning-regard": return this.conditioning("regard")
       case "conditioning-return": {
         const conditioning = this.element("conditioning")
@@ -88,7 +89,6 @@ export class AtRestEnFurnishing {
       case "undertaking-start": return this.undertake("start")
       case "undertaking-next": return this.undertake("next")
       case "undertaking-cancel": return this.cancelUndertaking(true)
-      case "pathway-offer": return this.pathway("offer")
       case "pathway-receive": return this.pathway("receive")
       case "pathway-revoke": return this.pathway("revoke")
       case "pathway-read": return this.pathway("read")
@@ -388,6 +388,8 @@ export class AtRestEnFurnishing {
         status.textContent = reply.refusal || "This source is unavailable."
         return
       }
+      this.preparedPathway = reply.preview
+      part("offer").hidden = !this.preparedPathway
       part("reading").hidden = false
       part("purpose").textContent = reading.purpose
       part("source").textContent = `${reading.source.label || reading.source.id} · revision ${reading.source.revision} · TERM ${reading.term}`
@@ -401,8 +403,42 @@ export class AtRestEnFurnishing {
     })
   }
 
+  confirmConditioning() {
+    if (!this.preparedPathway || !this.element("conditioning").open) return
+    const preview = this.preparedPathway
+    const request = {}
+    this.preparedPathway = null
+    this.conditioningRequest = request
+    this.element("conditioning-offer").hidden = true
+    const status = this.element("conditioning-status")
+    status.textContent = "Checking the prepared offer."
+    this.appliance.sendPreference("at-rest-situation-pathway", {
+      source: this.source, action: "offer", purpose: "situation-pathway", preview
+    }, reply => {
+      if (this.conditioningRequest !== request) return
+      this.conditioningRequest = null
+      if (!reply.invitation) {
+        this.clearConditioning()
+        status.textContent = reply.refusal || "Read what would be furnished again before offering."
+        this.element("conditioning-preview").focus({preventScroll: true})
+        return
+      }
+      this.element("conditioning-invitation").value = reply.invitation
+      this.element("invitation").value = reply.invitation
+      this.element("conditioning-invitation").focus({preventScroll: true})
+      status.textContent = "Invitation ready to give to the elected profile."
+    })
+  }
+
   clearConditioning(clearInputs = false) {
+    if (this.source && (this.preparedPathway || this.conditioningRequest)) {
+      this.appliance.sendPreference("at-rest-situation-pathway", {
+        source: this.source, action: "cancel-preview"
+      }, () => {})
+    }
+    this.preparedPathway = null
     this.conditioningRequest = null
+    this.element("conditioning-offer").hidden = true
     this.element("conditioning-reading").hidden = true
     for (const key of ["status", "purpose", "source", "audience", "authority", "excluded", "string", "result"]) {
       this.element(`conditioning-${key}`).textContent = ""
@@ -417,15 +453,12 @@ export class AtRestEnFurnishing {
   pathway(action) {
     const {source, reading} = this
     if (!reading || this.element("controls").hidden) return
-    const pupil = this.element("pupil")
     const invitation = this.element("invitation")
     const packet = {source, action}
-    if (action === "offer") packet.pupil = pupil.value
     if (action === "receive" || action === "revoke") packet.invitation = invitation.value
     this.appliance.sendPreference("at-rest-situation-pathway", packet, reply => {
       if (reading !== this.reading) return
       if (reply.refusal) return this.status(reply.refusal)
-      if (reply.invitation) invitation.value = reply.invitation
       if (reply.received) this.element("received").textContent =
         `Received in this ROOMING · ${reply.received.text} · signed source ${reply.received.digest}`
       if (reply.receipts) {
@@ -433,9 +466,12 @@ export class AtRestEnFurnishing {
           `${receipt.text} · signed source ${receipt.digest}`).join(" / ")
         return this.status(reply.receipts.length ? "Signed Pathways in this ROOMING." : "This ROOMING has no received Pathways.")
       }
-      if (reply.revoked || reply.received) invitation.value = ""
+      if (reply.revoked || reply.received) {
+        invitation.value = ""
+        this.element("conditioning-invitation").value = ""
+      }
       this.status(reply.received ? "The signed Pathway is in your ROOMING." :
-        reply.revoked ? "The Pathway offer is withdrawn." : "Invitation ready to give to the elected profile.")
+        "The Pathway offer is withdrawn.")
     })
   }
 
@@ -518,7 +554,7 @@ export class AtRestEnFurnishing {
     this.active.clear()
     this.partial = false
     this.localZero = undefined
-    for (const key of ["latitude", "longitude", "observation-time", "horizon-alignment", "pupil", "invitation"]) this.element(key).value = ""
+    for (const key of ["latitude", "longitude", "observation-time", "horizon-alignment", "invitation"]) this.element(key).value = ""
     for (const key of ["zero", "direction"]) this.element(key).value = "0"
     for (const key of ["overlay-status", "reference", "placement", "positions", "received", "status"]) this.element(key).textContent = ""
     this.element("subtract").replaceChildren()
