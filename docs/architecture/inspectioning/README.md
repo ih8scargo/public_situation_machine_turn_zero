@@ -200,3 +200,5 @@ The Constitutioning Human accepted the [Constitutional Invariant Register](../co
 - [Seventh Gobs correction · prepared EIGHT and the signed ordinary reference](gobs-seventh-constituted-reference.md) · directed local cage charts, THREE and FOUR, unchanged-Bearing material succession and open mounted qualification.
 
 - [Sounding alongside with Envisionizing-Menting](gobs-sounding-alongside.md) · signed native SEVEN, bounded Table-plane proposals, quiet Undulationing, Lanterning and exact Jacket Return.
+
+[Earline CR-055 · Exact CR-050 independent Return](earline-cr055/qualification.md) records the native Overlay, touch, authenticated two-TURN and scoped Cartridge replays, resource election, signed material controls and the celestial timestamp readback objection.
