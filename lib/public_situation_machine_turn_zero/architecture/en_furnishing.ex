@@ -3,6 +3,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.EnFurnishing do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     Bearingings,
+    CardRelationings,
+    Computatorium,
     EncompassingCards,
     ProjectioningManifold,
     ResoundingReadiness
@@ -17,7 +19,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.EnFurnishing do
   def reference do
     guide = Bearingings.zeroeth("A")
     reliable = ProjectioningManifold.reliable()
-    u = ResoundingReadiness.bar(nil).middle
+    [left, right] = Computatorium.reference().bar
+    pivot = Enum.zip_with(left, right, &((&1 + &2) / 2))
+    u = ResoundingReadiness.bar(pivot).middle
 
     %{
       authority: @authority,
@@ -40,6 +44,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EnFurnishing do
         a: guide,
         b: Bearingings.zeroeth("B"),
         u: u,
+        u_pivot: %{a: pivot, b: CardRelationings.point(pivot, "B")},
         convention: "A: +X toward −Z about +Y. Azimuth is relative to the elected local zero."
       },
       overlays: [

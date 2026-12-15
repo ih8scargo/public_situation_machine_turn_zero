@@ -43,7 +43,7 @@ export class AtRestDocenting {
     this.furnishing = new AtRestEnFurnishing(appliance, this.element("furnishing"), () => this.openFile())
     const under = panel.closest("details")
     appliance.listen(under, "toggle", () => {
-      if (!under.open) this.furnishing.clear()
+      if (!under.open) this.furnishing.reset("")
     })
     this.plate = new GroundwardPlate(appliance, panel.querySelector("[data-docent-plate]"),
       target => this.selectThing(target, true))

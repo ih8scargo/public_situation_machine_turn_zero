@@ -68,11 +68,13 @@ export class AtRestEnFurnishing {
   ask() {
     if (!this.source) return
     const source = this.source
+    const {view} = this.appliance.model
+    this.entering ??= {...view, center: view.center.clone()}
     const occasion = {}
     this.request = occasion
     this.appliance.sendPreference("at-rest-en-furnishing", {source}, ({reading, refusal}) => {
       if (this.request !== occasion || this.source !== source) return
-      if (!reading) return this.status(refusal || "The signed NINTH office is unavailable.")
+      if (!reading) return this.reset(refusal || "The signed NINTH office is unavailable.")
       this.reading = reading
       this.element("intent").hidden = false
       this.status(this.question())
@@ -109,9 +111,9 @@ export class AtRestEnFurnishing {
     if (inputs.some(input => input.value === "" || !input.validity.valid || !Number.isFinite(input.valueAsNumber)))
       return this.status("Enter finite local angles within the displayed range.")
     const [zero, direction] = inputs.map(input => input.valueAsNumber)
-    const {a, b, u, convention} = this.reading.guide
+    const {a, b, u, u_pivot: pivot, convention} = this.reading.guide
     this.element("reference").textContent =
-      `${u.glyph}${u.index} · originating ZERO A [${vector(a.from)}] and B [${vector(b.from)}]. ` +
+      `${u.glyph}${u.index} at A [${vector(pivot.a)}] · originating ZERO A [${vector(a.from)}] and B [${vector(b.from)}]. ` +
       `Elected local zero ${wrap(zero)}°. Relative azimuth ${localAzimuth(direction, zero)}°. ${convention}`
     this.localZero = wrap(zero)
     this.renderOverlays()
@@ -140,7 +142,7 @@ export class AtRestEnFurnishing {
       paths.forEach((path, index) => desired.set(`${layer.id}/${index}`, {path, color: layer.id === "guide" ? 0x7eacba : 0xffcf89}))
     }
     if (this.localZero !== undefined && this.localZero !== 0) {
-      const [x, y, z] = this.reading.guide.a.from
+      const [x, y, z] = this.reading.guide.u_pivot.a
       const radians = this.localZero * Math.PI / 180
       desired.set(`local/${this.localZero}`, {path:[[x,y,z], [x + Math.cos(radians),y,z - Math.sin(radians)]], color:0xeebc83})
     }
@@ -167,12 +169,18 @@ export class AtRestEnFurnishing {
   }
 
   reset(message) {
+    const entering = this.entering
     this.clear()
+    const app = this.appliance
+    if (entering && app.context?.selected?.source === this.source) {
+      app.model.view = entering
+      app.invalidate()
+    }
     this.status(message)
   }
 
   clear() {
-    this.request = this.reading = null
+    this.request = this.reading = this.entering = null
     for (const mesh of this.drawn.values()) {
       this.appliance.scene.remove(mesh)
       discard(mesh)

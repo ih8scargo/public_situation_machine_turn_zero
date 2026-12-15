@@ -7,6 +7,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.EnFurnishingTest do
     reference = EnFurnishing.reference()
     assert reference.guide.a == Bearingings.zeroeth("A")
     assert reference.guide.b == Bearingings.zeroeth("B")
+    [x, y, z] = reference.guide.u_pivot.a
+    assert [x, z] == [3.0, -1.0]
+    assert_in_delta y, 1.1, 1.0e-9
     assert reference.guide.u.id == "inscription-letter-13"
     assert reference.celestial.ephemeris == nil
     assert reference.cartridge.mounted_receiver == nil

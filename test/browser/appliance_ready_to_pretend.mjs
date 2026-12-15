@@ -137,7 +137,10 @@ try {
       })
     })
     const errors = [], materialRequests = [], doorRequests = []
-    let privacyFrames, furnishingWitness
+    let privacyFrames, privacyRequests, furnishingWitness
+    page.on("request", request => {
+      if (privacyRequests) privacyRequests.push(request.url() + (request.postData() ?? ""))
+    })
     page.on("pageerror", error => errors.push(error.message))
     page.on("websocket", socket => socket.on("framesent", ({payload}) => {
       const frame = JSON.parse(payload.toString())
@@ -379,6 +382,7 @@ try {
           await docentInput("furnishing-yes")
           await piece("controls").waitFor()
           privacyFrames = []
+          privacyRequests = []
           await piece("zero").fill("330")
           await piece("direction").fill("10")
           await docentInput("furnishing-reference")
@@ -404,12 +408,13 @@ try {
           await docentInput("furnishing-return")
           assert.equal(await piece("latitude").inputValue(),"")
           assert.equal(await piece("longitude").inputValue(),"")
-          assert.ok(privacyFrames.every(frame => !frame.includes("12.456789") && !frame.includes("-76.123456")))
+          assert.ok([...privacyFrames,...privacyRequests].every(frame => !frame.includes("12.456789") && !frame.includes("-76.123456")))
           const frameCount = privacyFrames.length
-          privacyFrames = null
+          const requestCount = privacyRequests.length
+          privacyFrames = privacyRequests = null
           await settle()
           assert.deepEqual(await data(),prior)
-          furnishingWitness = {confirmed:true,declined:true,staleRefused:true,azimuth:40,privateFrames:frameCount,
+          furnishingWitness = {confirmed:true,declined:true,staleRefused:true,azimuth:40,privateFrames:frameCount,privateRequests:requestCount,
             exactReturn:true,localPlacementCleared:true,affectedCards:3,unchangedCards:7,partialAndSubtracted:true,
             ephemeris:"unavailable"}
         }
