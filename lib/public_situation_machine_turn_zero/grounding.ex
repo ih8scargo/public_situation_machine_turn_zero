@@ -431,6 +431,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
            pathway_conditioning(draft, frame, receiver_frame)
            |> Map.merge(%{
              state: "Available private Hailing",
+             source: Map.take(draft["authored"]["descriptor"], ~w(id source revision)),
+             originating: %{rooming: frame["identity"]},
              response: "Optional through the existing Situation Cartridge",
              disclosure: "The authored String remains in its originating ROOMING until Receive."
            })

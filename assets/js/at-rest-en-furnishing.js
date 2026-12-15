@@ -386,7 +386,7 @@ export class AtRestEnFurnishing {
       }
       part("reading").hidden = false
       part("purpose").textContent = reading.purpose
-      part("source").textContent = `${reading.source.label} · revision ${reading.source.revision} · TERM ${reading.term}`
+      part("source").textContent = `${reading.source.label || reading.source.id} · revision ${reading.source.revision} · TERM ${reading.term}`
       part("audience").textContent = `${reading.audience || "Your authenticated receiving ROOMING"} · ${reading.scope} · TURN ${reading.receiving.turn}`
       part("authority").textContent = `${reading.permission} ${reading.withdrawal}`
       part("excluded").textContent = reading.excluded.join(", ")

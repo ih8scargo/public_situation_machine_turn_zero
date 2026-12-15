@@ -128,7 +128,8 @@ defmodule PublicSituationMachineTurnZero.Grounding.SituationPathwayTest do
       assert {:ok, %{hailing: hailing}} = operate(pupil.token, "regard", invitation)
       assert hailing.state == "Available private Hailing"
       assert hailing.term == prepared.term
-      assert hailing.originating == prepared.originating
+      assert hailing.originating == %{rooming: prepared.originating.rooming}
+      assert hailing.source == prepared.derivative["file"]
       assert hailing.receiving == prepared.receiving
       refute Map.has_key?(hailing, :derivative)
     end
