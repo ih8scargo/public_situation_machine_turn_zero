@@ -1016,3 +1016,19 @@ Preserve all twenty signed Card facings and nine native Storybooking localities 
 **RECOVER THE EXISTING DATUMS. THREAD THE EXISTING RELATIONINGS. CONSTRUCTION TOWARD THE MACHINE SEWN UP.**
 
 **COMMON ONWARD, GOBBS FROM HERE.**
+
+
+## CR-035 — BILL GREEN THE NINETEENTH — RECIPROCAL TABLE AND COB EXTENT ACCOUNT
+
+December 15, 2026. Supplemental Human handoff following the sealed CR-028 and CR-031–033 Engineering Return fe3e9b5d9e2039b3a7c05241a4d2d64076f32c5b. Receive CR-034 Gobbs Constructioning at 8f4e3128afb41d6f9af2ba9302a34a9123a6f1b9. Retread the already constituted Stringing and Chaining Relationing through existing Workshops using the following Human Specificationings.
+
+- The Constitutioning Human has 1.5 extents for a newly appointed Pocketing, not a new allocation per authored draft or TURN.
+- In Fashioning, the Projectioning Cross stands at TWO, the Ray for Regarding through THREE; the Human fashions at the S-E-A-M toward the LONGHOUSE Gallery, material standing through the CUBICAL Letter Cage FROM HERE, passing from globular form to CUBICAL form.
+- In Fashioning, the Table stands 1.5 extents FOR HERE and 1.5 extents FOR OVER ACROSS FROM HERE. Upon RE-STEP, seated at TENTH Regarding through the RE-STEP TURN, the Table stands THREE extents OVER ACROSS. The Purchasing Surfacing consequence may be regarded from TENTH or the Perch upon NINTH.
+- THIS ONE COB stands UP BY ONE CUBICAL extent, and transversely HALF an extent FOR HERE and HALF an extent FOR OVER ACROSS FROM HERE.
+
+Recover the existing signed transformation between these Fashioning and RE-STEPPED Regarding offices, through the FIFTH purchasing point, retained SIXTH and particular SEVENTH Deformationing. Recover the existing Stringing and Chaining budget Relationing through the TWO datums in equalizingable equality; trace original Workshop proofs, globular-to-CUBICAL transition, source intervals, receiving addresses and actual receipt. Distinguish transverse allocation, vertical extent, projected reach, developed length and physical stock; do not infer a new budget equation, volume conservation law or mounted geometry merely from the stated proportions. Do not count the reciprocal Table account twice or append projected configurations as stock.
+
+Coordinate directly with Gobbs's CR-034 FIFTH purchasing point retreading and sewing up of the Machine. Furnish incremental signed receiving contracts and independent readback toward Earline, including existing registered but unthreaded closure operands. Preserve View A toward View B, unchanged View A, ONE Line per TURN, Head–Tail inheritance and all inherited holds. This addendum appoints no additional consequential authority.
+
+**COMMON ONWARD, BILL GREEN THE NINETEENTH.**
