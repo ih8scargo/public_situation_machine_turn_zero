@@ -1,0 +1,436 @@
+{
+  "candidate": "66025c47c647a68cea2fbe04aae1d1859e5bfca6",
+  "nativeGeometry": "3e5618083b6951a4b900b1228a61f74eda3699eb413f357064bf361eeb7ececa",
+  "signedComparisons": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "paperToThree": true,
+      "threeToPaper": true,
+      "zeroDepth": [
+        0.021520168338201622,
+        -0.021343003657826116,
+        0
+      ],
+      "paperReturn": true,
+      "seed": "f0ec0f94157f6604656a1f025bf0323b821df8fad92f5540c6ff6d02de641d5a",
+      "phaseZero": "0.49147634635608756",
+      "hearing": "c/(c+q) = 0.968085 \u00b7 Sounding 440.0 \u2192 426.0 Hz.",
+      "source": "garden-notes",
+      "turn": 0,
+      "onwardRefused": true,
+      "tamping": {
+        "square": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "toward": [
+          6,
+          2.9324999999999997,
+          -1.35
+        ],
+        "away": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "awayB": [
+          6,
+          3.790862248151041,
+          -1.8630441023431512
+        ],
+        "scope": {
+          "first": 4,
+          "successor": null
+        },
+        "signedReferenceAndPreparedOutline": true,
+        "exactReturn": true,
+        "boundedRefusal": true,
+        "authoredSource": {
+          "cage": "inscription-letter-1",
+          "developedInterval": [
+            0,
+            0.07300216210888492
+          ],
+          "road": "ribbon-source-25",
+          "roadRegistration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+          "sourceInterval": [
+            0,
+            0.04
+          ],
+          "sourcePurchase": [
+            0,
+            1
+          ]
+        },
+        "stale": "The TAMPING election is stale. Recover the original reference."
+      },
+      "bellows": {
+        "clearOpening": [
+          [
+            2.91,
+            2.339796437659033,
+            -1.0100000000000002
+          ],
+          [
+            3.09,
+            2.339796437659033,
+            -1.0100000000000002
+          ],
+          [
+            3.09,
+            2.4797964376590325,
+            -1.0100000000000002
+          ],
+          [
+            2.91,
+            2.4797964376590325,
+            -1.0100000000000002
+          ],
+          [
+            2.91,
+            2.339796437659033,
+            -1.0100000000000002
+          ]
+        ],
+        "electedOpening": [
+          [
+            2.9281856205033465,
+            2.271995441019255,
+            -1.01
+          ],
+          [
+            3.1081856205033462,
+            2.271995441019255,
+            -1.01
+          ],
+          [
+            3.1081856205033462,
+            2.4119954410192546,
+            -1.01
+          ],
+          [
+            2.9281856205033465,
+            2.4119954410192546,
+            -1.01
+          ],
+          [
+            2.9281856205033465,
+            2.271995441019255,
+            -1.01
+          ]
+        ],
+        "source": "twentieth-c-relationings.json#/bellows",
+        "monitorRefusal": true,
+        "holdThroughBlockedStationChange": true,
+        "exactReturn": true
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "paperToThree": true,
+      "threeToPaper": true,
+      "zeroDepth": [
+        0.02155080498987093,
+        -0.02130365204392822,
+        0
+      ],
+      "paperReturn": true,
+      "seed": "f0ec0f94157f6604656a1f025bf0323b821df8fad92f5540c6ff6d02de641d5a",
+      "phaseZero": "0.49147634635608756",
+      "hearing": "c/(c+q) = 0.968085 \u00b7 Sounding 440.0 \u2192 426.0 Hz.",
+      "source": "garden-notes",
+      "turn": 0,
+      "onwardRefused": true,
+      "tamping": {
+        "square": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "toward": [
+          6,
+          2.9324999999999997,
+          -1.35
+        ],
+        "away": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "awayB": [
+          6,
+          3.790862248151041,
+          -1.8630441023431512
+        ],
+        "scope": {
+          "first": 4,
+          "successor": null
+        },
+        "signedReferenceAndPreparedOutline": true,
+        "exactReturn": true,
+        "boundedRefusal": true,
+        "authoredSource": {
+          "cage": "inscription-letter-1",
+          "developedInterval": [
+            0,
+            0.07300216210888492
+          ],
+          "road": "ribbon-source-25",
+          "roadRegistration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+          "sourceInterval": [
+            0,
+            0.04
+          ],
+          "sourcePurchase": [
+            0,
+            1
+          ]
+        },
+        "stale": "The TAMPING election is stale. Recover the original reference."
+      },
+      "bellows": {
+        "clearOpening": [
+          [
+            2.91,
+            2.339796437659033,
+            -1.0100000000000002
+          ],
+          [
+            3.09,
+            2.339796437659033,
+            -1.0100000000000002
+          ],
+          [
+            3.09,
+            2.4797964376590325,
+            -1.0100000000000002
+          ],
+          [
+            2.91,
+            2.4797964376590325,
+            -1.0100000000000002
+          ],
+          [
+            2.91,
+            2.339796437659033,
+            -1.0100000000000002
+          ]
+        ],
+        "electedOpening": [
+          [
+            2.9281856205033465,
+            2.271995441019255,
+            -1.01
+          ],
+          [
+            3.1081856205033462,
+            2.271995441019255,
+            -1.01
+          ],
+          [
+            3.1081856205033462,
+            2.4119954410192546,
+            -1.01
+          ],
+          [
+            2.9281856205033465,
+            2.4119954410192546,
+            -1.01
+          ],
+          [
+            2.9281856205033465,
+            2.271995441019255,
+            -1.01
+          ]
+        ],
+        "source": "twentieth-c-relationings.json#/bellows",
+        "monitorRefusal": true,
+        "holdThroughBlockedStationChange": true,
+        "exactReturn": true
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "paperToThree": true,
+      "threeToPaper": true,
+      "zeroDepth": [
+        0.02152082632659352,
+        -0.0213838309572454,
+        0
+      ],
+      "paperReturn": true,
+      "seed": "f0ec0f94157f6604656a1f025bf0323b821df8fad92f5540c6ff6d02de641d5a",
+      "phaseZero": "0.49147634635608756",
+      "hearing": "c/(c+q) = 0.968085 \u00b7 Sounding 440.0 \u2192 426.0 Hz.",
+      "source": "garden-notes",
+      "turn": 0,
+      "onwardRefused": true,
+      "tamping": {
+        "square": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "toward": [
+          6,
+          2.9324999999999997,
+          -1.35
+        ],
+        "away": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "awayB": [
+          6,
+          3.790862248151041,
+          -1.8630441023431512
+        ],
+        "scope": {
+          "first": 4,
+          "successor": null
+        },
+        "signedReferenceAndPreparedOutline": true,
+        "exactReturn": true,
+        "boundedRefusal": true,
+        "authoredSource": {
+          "cage": "inscription-letter-1",
+          "developedInterval": [
+            0,
+            0.07300216210888492
+          ],
+          "road": "ribbon-source-25",
+          "roadRegistration": "27e85f92fd810d84c575b402d604d7d1792af795804d15f29b10b6e8a1d2b5c1",
+          "sourceInterval": [
+            0,
+            0.04
+          ],
+          "sourcePurchase": [
+            0,
+            1
+          ]
+        },
+        "stale": "The TAMPING election is stale. Recover the original reference."
+      },
+      "bellows": {
+        "clearOpening": [
+          [
+            2.91,
+            2.339796437659033,
+            -1.0100000000000002
+          ],
+          [
+            3.09,
+            2.339796437659033,
+            -1.0100000000000002
+          ],
+          [
+            3.09,
+            2.4797964376590325,
+            -1.0100000000000002
+          ],
+          [
+            2.91,
+            2.4797964376590325,
+            -1.0100000000000002
+          ],
+          [
+            2.91,
+            2.339796437659033,
+            -1.0100000000000002
+          ]
+        ],
+        "electedOpening": [
+          [
+            2.9281856205033465,
+            2.271995441019255,
+            -1.01
+          ],
+          [
+            3.1081856205033462,
+            2.271995441019255,
+            -1.01
+          ],
+          [
+            3.1081856205033462,
+            2.4119954410192546,
+            -1.01
+          ],
+          [
+            2.9281856205033465,
+            2.4119954410192546,
+            -1.01
+          ],
+          [
+            2.9281856205033465,
+            2.271995441019255,
+            -1.01
+          ]
+        ],
+        "source": "twentieth-c-relationings.json#/bellows",
+        "monitorRefusal": true,
+        "holdThroughBlockedStationChange": true,
+        "exactReturn": true
+      }
+    }
+  ],
+  "cagingRegression": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "keyboard and pointer",
+      "electedNativeLayerIlluminationInBothCharts": true,
+      "localMotionChangedViewWithoutSendingEvent": true,
+      "currentRegardReadOnlyWhenElected": true,
+      "exactNinthReturnAndFocus": true,
+      "materialWrites": 0
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "electedNativeLayerIlluminationInBothCharts": true,
+      "localMotionChangedViewWithoutSendingEvent": true,
+      "currentRegardReadOnlyWhenElected": true,
+      "exactNinthReturnAndFocus": true,
+      "materialWrites": 0
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "touch",
+      "electedNativeLayerIlluminationInBothCharts": true,
+      "localMotionChangedViewWithoutSendingEvent": true,
+      "currentRegardReadOnlyWhenElected": true,
+      "exactNinthReturnAndFocus": true,
+      "materialWrites": 0
+    }
+  ],
+  "unit": {
+    "passed": 22,
+    "failures": 0
+  },
+  "limits": [
+    "The comparison illustrates the current signed samples. Mounted Bar-to-WEDGING operation and the two Lily Pad mappings require further signed operands.",
+    "Tamping shows the prepared AWAY and TOWARD controls and exact refusal. A qualified boundary and authority for an elected material or complementary volume are still required for carving."
+  ]
+}

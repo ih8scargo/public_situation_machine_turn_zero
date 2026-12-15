@@ -89,3 +89,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-018 · Committed owner readback and reply loss](gobbs-cr018-owner-readback/README.md) removes the redundant profile lookup, verifies zero origin echo reads and exact lost-reply recovery across three layouts, and retains the earlier situated Human Return.
 
 - [Gobbs CR-020 · Elected Letter-Caging and OUT-Reading-Menting](gobbs-cr020-cage-illumination/README.md) furnishes the signed prepared layer, reversible center Regard, local current read and exact Return through both charts, with the native Bellows, Table and Manifold dependencies accounted for.
+
+- [Gobbs CR-020 · Signed prepared deformation comparisons](gobbs-cr020-prepared-deformation/README.md) illuminates the held and prepared Tamping and native Bellows outlines with independent refusal, signed A/B scope and exact Return.
