@@ -1,0 +1,56 @@
+{
+  "entry": {
+    "commit": "05049cb4a6979cf1a14cf4a3450f94ef9920005b",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr018-owner-readback.json"
+  },
+  "candidate": "e9f2af3790e9113c32547674d21da8ca431184f3",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "One native Aperture with named locality and available action."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Signed selection and exact source and held readiness."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Signed refusal and exact pose, focus and standing Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "e9f2af3790e9113c32547674d21da8ca431184f3",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "e9cb880b128f1b6bea4bfc7beb90f6b960d943e4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr018-owner-readback/verification.json"
+      },
+      "account": "Three layouts recovered the exact withheld committed reply with repeat refusal and same-owner peer delivery. Four successes retained two guarded reads and zero originating echo reads."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}

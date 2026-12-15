@@ -1,0 +1,265 @@
+{
+  "entry": {
+    "commit": "05049cb4a6979cf1a14cf4a3450f94ef9920005b",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr018-owner-readback/entry.json"
+  },
+  "candidate": "e9f2af3790e9113c32547674d21da8ca431184f3",
+  "executable": {
+    "commit": "e9f2af3790e9113c32547674d21da8ca431184f3",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "e9f2af3790e9113c32547674d21da8ca431184f3",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr018-owner-readback/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr018-owner-readback.json",
+    "lib/public_situation_machine_turn_zero/grounding.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "test/browser/appliance_ready_to_pretend.mjs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "The signed committed origin and one writer retain their scope through authenticated readback and socket replacement."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact hosted readback follows publication."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent Earline qualification requested through the published Return."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Passed all 19 targeted tests for the exact refinement and the earlier full 584-test suite with zero failures and one skip.",
+      "evidence": {
+        "commit": "e9cb880b128f1b6bea4bfc7beb90f6b960d943e4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr018-owner-readback/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Three layouts recovered the exact withheld committed reply with repeat refusal and same-owner peer delivery. Four successes retained two guarded reads and zero originating echo reads.",
+      "evidence": {
+        "commit": "e9cb880b128f1b6bea4bfc7beb90f6b960d943e4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr018-owner-readback/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Protected Register and Gate retain their exact adopted source and scope.",
+      "evidence": {
+        "commit": "e9cb880b128f1b6bea4bfc7beb90f6b960d943e4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr018-owner-readback/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr018-owner-readback.json"
+}
