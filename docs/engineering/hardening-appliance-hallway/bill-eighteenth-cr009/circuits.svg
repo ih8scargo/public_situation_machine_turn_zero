@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="700" viewBox="0 0 1120 700" role="img" aria-labelledby="title desc"><title id="title">CR-009 signed circuits and two HALF offices</title><desc id="desc">A and B plan of the two HALF legs and signed A section of the optical controls. Separate source geometry shown at independent scales.</desc><rect width="1120" height="700" fill="#f4f7f5"/><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#56786e"/></marker></defs><g font-family="system-ui,sans-serif" fill="#183832">
+<text x="30.0" y="42.0" font-size="24" fill="#183832">CR-009 · Reliable Framing and particular Projectioning</text>
+<text x="30.0" y="69.0" font-size="14" fill="#183832">Two chart plans and an optical section. A shared plate gives provenance and signed coordinates.</text>
+<text x="30.0" y="111.0" font-size="18" fill="#183832">PLAN · A X/Z</text>
+<path d="M72.00 234.00L310.00 234.00" stroke="#a4bcb3" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M84.00 321.00L84.00 152.00" stroke="#a4bcb3" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<text x="312.0" y="238.0" font-size="14" fill="#183832">+X</text>
+<text x="69.0" y="143.0" font-size="14" fill="#183832">+Z</text>
+<path d="M84.00 234.00L84.00 318.00" stroke="#2b6e6c" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M84.00 318.00L168.00 318.00" stroke="#884b2d" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<circle cx="84.00" cy="234.00" r="4" fill="#2b6e6c"/>
+<text x="94.0" y="224.0" font-size="12" fill="#183832">Seat</text>
+<circle cx="84.00" cy="318.00" r="4" fill="#2b6e6c"/>
+<text x="19.0" y="340.0" font-size="12" fill="#183832">HERE end</text>
+<circle cx="168.00" cy="318.00" r="4" fill="#884b2d"/>
+<text x="178.0" y="340.0" font-size="12" fill="#183832">OVER ACROSS end</text>
+<text x="390.0" y="111.0" font-size="18" fill="#183832">PLAN · B X/Y</text>
+<path d="M432.00 234.00L670.00 234.00" stroke="#a4bcb3" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<path d="M444.00 321.00L444.00 152.00" stroke="#a4bcb3" stroke-width="1" fill="none" marker-end="url(#arrow)"/>
+<text x="672.0" y="238.0" font-size="14" fill="#183832">+X</text>
+<text x="429.0" y="143.0" font-size="14" fill="#183832">+Y</text>
+<path d="M444.00 234.00L444.00 318.00" stroke="#2b6e6c" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<path d="M444.00 318.00L528.00 318.00" stroke="#884b2d" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+<circle cx="444.00" cy="234.00" r="4" fill="#2b6e6c"/>
+<text x="454.0" y="224.0" font-size="12" fill="#183832">Seat</text>
+<circle cx="444.00" cy="318.00" r="4" fill="#2b6e6c"/>
+<text x="379.0" y="340.0" font-size="12" fill="#183832">HERE end</text>
+<circle cx="528.00" cy="318.00" r="4" fill="#884b2d"/>
+<text x="538.0" y="340.0" font-size="12" fill="#183832">OVER ACROSS end</text>
+<text x="32.0" y="413.0" font-size="15" fill="#2b6e6c">HERE leg · A [0,0,−.5] · B [0,−.5,0]</text>
+<text x="32.0" y="439.0" font-size="15" fill="#884b2d">OVER ACROSS leg · A and B [+.5,0,0]</text>
+<text x="32.0" y="465.0" font-size="15" fill="#183832">ONE developed extent · √½ chord · reciprocal residual 0</text>
+<text x="30.0" y="515.0" font-size="17" fill="#183832">Gauge inset · Finished Table [6,3.02,−2]</text>
+<text x="30.0" y="542.0" font-size="14" fill="#183832">to EIGHT midplane [6,3.02,−2.5]. Separate HALF read.</text>
+<text x="30.0" y="599.0" font-size="14" fill="#183832">Cage census face winding and companion opening are independent.</text>
+<text x="30.0" y="623.0" font-size="14" fill="#183832">Framing provenance and causal closure are on the dependency plate.</text>
+<text x="30.0" y="662.0" font-size="14" fill="#183832">CR-008 File/Line and ordered UP/OUT stay attached to the particular stage.</text>
+<text x="708.0" y="111.0" font-size="18" fill="#183832">SECTION · A Y/Z</text>
+<path d="M759.80 487.00L759.80 167.00" stroke="#d4e2dd" stroke-width="1" fill="none" />
+<text x="754.8" y="505.0" font-size="11" fill="#183832">-3</text>
+<path d="M835.80 487.00L835.80 167.00" stroke="#d4e2dd" stroke-width="1" fill="none" />
+<text x="830.8" y="505.0" font-size="11" fill="#183832">-2</text>
+<path d="M911.80 487.00L911.80 167.00" stroke="#d4e2dd" stroke-width="1" fill="none" />
+<text x="906.8" y="505.0" font-size="11" fill="#183832">-1</text>
+<path d="M987.80 487.00L987.80 167.00" stroke="#d4e2dd" stroke-width="1" fill="none" />
+<text x="982.8" y="505.0" font-size="11" fill="#183832">0</text>
+<path d="M1063.80 487.00L1063.80 167.00" stroke="#d4e2dd" stroke-width="1" fill="none" />
+<text x="1058.8" y="505.0" font-size="11" fill="#183832">1</text>
+<path d="M737.00 425.40L1078.00 425.40" stroke="#d4e2dd" stroke-width="1" fill="none" />
+<text x="717.0" y="429.4" font-size="11" fill="#183832">1</text>
+<path d="M737.00 348.40L1078.00 348.40" stroke="#d4e2dd" stroke-width="1" fill="none" />
+<text x="717.0" y="352.4" font-size="11" fill="#183832">2</text>
+<path d="M737.00 271.40L1078.00 271.40" stroke="#d4e2dd" stroke-width="1" fill="none" />
+<text x="717.0" y="275.4" font-size="11" fill="#183832">3</text>
+<path d="M737.00 194.40L1078.00 194.40" stroke="#d4e2dd" stroke-width="1" fill="none" />
+<text x="717.0" y="198.4" font-size="11" fill="#183832">4</text>
+<polyline points="698.68,446.66 698.68,446.66 959.62,288.64 959.62,288.64 698.68,446.66" fill="none" stroke="#426d62" stroke-width="2.4" />
+<polyline points="766.67,470.69 749.01,470.69 760.97,457.79 778.64,457.79 766.67,470.69" fill="none" stroke="#735192" stroke-width="2.4" />
+<path d="M759.80 376.89L813.89 376.89" stroke="#2b6e6c" stroke-width="2" fill="none" />
+<circle cx="759.80" cy="376.89" r="4" fill="#2b6e6c"/>
+<circle cx="813.89" cy="376.89" r="4" fill="#2b6e6c"/>
+<text x="765.8" y="366.9" font-size="13" fill="#2b6e6c">Eye</text>
+<path d="M911.80 222.89L1016.36 254.28" stroke="#a34834" stroke-width="2" fill="none" stroke-dasharray="6 4"/>
+<circle cx="911.80" cy="222.89" r="4" fill="#a34834"/>
+<circle cx="1016.36" cy="254.28" r="4" fill="#a34834"/>
+<text x="917.8" y="212.9" font-size="13" fill="#a34834">Light</text>
+<text x="709.0" y="543.0" font-size="14" fill="#2b6e6c">Cross · Eye inside at t=.711731</text>
+<text x="709.0" y="569.0" font-size="14" fill="#a34834">Cross · Light misses at v=1.217425</text>
+<text x="709.0" y="595.0" font-size="14" fill="#735192">Cage threshold · both sampled rays miss</text>
+<text x="709.0" y="621.0" font-size="13" fill="#183832">Y/Z projection. Signed native u/v governs incidence.</text>
+</g></svg>
