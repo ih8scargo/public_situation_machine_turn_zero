@@ -171,11 +171,13 @@ export class AtRestEnFurnishing {
     worker.onmessage = ({data}) => {
       if (this.worker !== worker) return
       this.stopCelestial()
-      this.element("positions").textContent = data.refusal || data.positions.map(position => {
+      const electedFrame = `UTC ${utc.replace("T", " ")} · geometric topocentric horizon`
+      const positions = data.positions?.map(position => {
         const offset = horizon === undefined ? "" :
           ` · U/V bearing ${signedAzimuth(position.azimuth, horizon).toFixed(2)}°`
         return `${position.body} ${position.altitude.toFixed(2)}° altitude, ${position.azimuth.toFixed(2)}° horizon azimuth${offset}`
       }).join(" / ")
+      this.element("positions").textContent = data.refusal || `${electedFrame} · ${positions}`
     }
     worker.onerror = () => {
       if (this.worker !== worker) return

@@ -428,6 +428,16 @@ try {
             await piece("horizon-alignment").fill("35")
             await docentInput("furnishing-celestial")
             await piece("positions").getByText(/Sun.*U\/V bearing.*Moon.*Polaris/).waitFor()
+            if (process.env.PSM_CR053 === "1") {
+              const elected = piece("positions")
+              await elected.getByText(/UTC 2025-03-20 12:00 · geometric topocentric horizon/).waitFor()
+              const first = await elected.textContent()
+              await piece("observation-time").fill("2025-03-20T18:00")
+              assert.equal(await elected.textContent(), first)
+              await docentInput("furnishing-celestial")
+              await elected.getByText(/UTC 2025-03-20 18:00 · geometric topocentric horizon/).waitFor()
+              assert.notEqual(await elected.textContent(), first)
+            }
             assert.ok(privacyRequests.every(url => url === new URL("/assets/js/celestial-engine.js", entrance).href))
           } else {
             await piece("ephemeris").getByText(/ephemeris unavailable/).waitFor()
