@@ -599,3 +599,36 @@ Furnish TENTH and its reciprocal Regardings alongside the TEN primary Motor Card
 **THIS ONE NEVER-ENDING BOBBINING STRINGING THING.**
 
 **COMMON ONWARD, BILL GREEN THE NINETEENTH.**
+
+
+## CR-020 — GOBBS FROM HERE — ILLUMINATE WHAT I AM FASHIONING
+
+Complementary Human recommissioning through Correspondencing MOBS, December 14, 2026. Continue CR-018, inherit CR-017 and CR-019, and cross-read Bill Green the Nineteenth's incremental Motor Card recoveries and Earline's independent Returns. Do not discard or interrupt unrelated eligible Constructioning.
+
+**WHAT MAY I DO THROUGHBY THE COB FROM HERE — AND HOW MAY I ILLUMINATE WHAT I AM DOING?**
+
+### ONE — Deterministic Deformationing and OUT-Reading-Menting
+
+Recover the lawful acts from EVERY ONE available Standing and reciprocal Regarding through THIS ONE COB (TENTH). Furnish each applicable Deformationing deterministically for OUT-Reading-Menting, including ordinary pointer/COB movement from AT REST. Distinguish availability of current geometry from election to retain its history. Do not automatically record pointer trajectories or ordinary Regarding movements as historical changes of Standing. Explicitly appointed Traversaling monitoring and Operator Clock binding may be furnished separately within existing authority. Preserve signed, serialized, persisted consequential Standing changes, reservationing and one directed RE-STEP. Distinguish NAV STEP, TURN and TERM; identify effects upon Chaining, semantical and Stringing budgeting, or their absence. Recover the encompassing Computatorium and reciprocal HALF extent FOR HERE / HALF extent FOR HERE FROM OVER ACROSS FROM HERE without inventing a second Machine or a new budget. Preserve CUBICAL Letter Caging and elected Tunneling through which the Terrestrial Computer zippers IN-Stringing-Mentings.
+
+### TWO — Bellows Camera and illuminated Lily Pads
+
+Furnish a formative Inspectioning Affordmenting for the Bellows Camera through the existing Aperture and renderer. Let the Human pull upon the appointed Bar and regard the actual WEDGING shape changing where the native operands and lawful prepared Deformationing are available. Recover the two Lily Pads and their correspondence through the reference geometry and reciprocal Projectioning variants. Differentiate what stands FROM STANDING from what stands FOR INTERPOLATIONING. Illuminate both with distinguishable, readable indications; illumination must not confer confirmation or imply acquired material. Show exact native source, retained reference, elected layer and proposed Deformationing; preserve exact cancellation and Return. No arbitrary travel range, invented WEDGE, independent Camera subsystem or second COB from the illustrative Correspondencing study.
+
+### THREE — Tamping Thing: shaping and carving
+
+Recover the Tamping Thing as a shaping tool. Furnish formative shaping and carving of what is there and/or what is not there within the encompassing CUBICAL reference geometry. Differentiate reference geometry, actual material Standing, complementary available region and proposed Deformationing. Recover the actual lawful operations, operands and limits from Workshop and Bill evidence; do not presume a particular Boolean operation, material acquisition or budget. Use the existing Three.js and Paper.js affordmentings where verified and appropriate; recover Manifold's existing volumetric office where useful. Verify library availability and integration before claims; avoid a parallel geometry engine or renderer.
+
+### FOUR — Illuminate CUBICAL Letter Caging and elected layer
+
+Begin Regarding the elected CUBICAL shape from its center. Recover ROOMING ONE toward Pocketing ONE and its reciprocal Groundward Standing FROM OVER ACROSS THERE, TOWARD HERE. Furnish a way to illuminate the CUBICAL Letter Caging and distinguish occupied material from complementary region by way of the Light FROM HERE. Show elected Pocketing, layer, adjacent WEDGE boundaries, and effects upon neighboring Projectioning separately from effects upon neighboring material Standing. Permit inspection of abutting regions without implying authority to change neighboring holdings. Recover Roundabout Gallery Doors opening toward THIS ONE COB or away through lawful reciprocal RE-REFERENCING. Keep the Human's elected Standing and reference recoverable while illuminating, shaping and Regarding. No automatic cross-Pocketing material write.
+
+### FIVE — Formative Human witness and incremental Returns
+
+Pretend to be the Constitutioning Human: enter the native centered Regarding, illuminate Caging, identify the two Lily Pads and elected layer, pull the Bar, regard the changing WEDGING, distinguish material and complementary region, attempt lawful prepared shaping/carving, inspect neighboring Projectioning, refuse unauthorized material changes, cancel and Return exactly. Demonstrate actual native affordmentings across desktop and mobile where supported, including readable distinctions without relying solely on color. Where a required geometry is not yet recovered, identify exact source, missing operand and receiving connection toward Bill; continue independent eligible work. Furnish deterministic current OUT-Reading-Menting without unsolicited motion-history persistence; verify held TURN and acquisition remain unchanged. Invite Earline to independently inspect the distinctions, refusal, exact Return and computational economy. Publish incremental completed Returns toward Gobbs #35, index in Engineering Hallway and verify exact links; cross-reference Bill #36 and Earline #37.
+
+The earlier interactive Correspondencing sketch was illustrative only; its shape, Bar travel and Lily Pad positions are not appointed geometry. Bill retains the Engineering Flag, Earline independent Inspectioning, Gobbs operative Constructioning, Correspondencing MOBS shared locality custody and Constitutioning Human issuance and acceptance. Preserve CR-018 and all inherited holds including Human Furnishing acceptance suspension, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequences outside existing isolated authorization. Formative prepared shaping is not authorization to commit material. No additional COB, Aperture, renderer, authorized material writer or reset of material TURN.
+
+**THIS ONE JOB FOR THIS ONE PROCESS.**
+
+**COMMON ONWARD, GOBBS FROM HERE.**
