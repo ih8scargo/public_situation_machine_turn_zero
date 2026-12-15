@@ -13,6 +13,7 @@ const groundwardUpstanding = process.env.PSM_GROUNDWARD_UPSTANDING === "1"
 const engaging = process.env.PSM_AT_REST_ENGAGING_MENTING === "1"
 const observePeer = process.env.PSM_CR018_PEER === "1"
 const dropCommittedReply = process.env.PSM_CR018_REPLY_LOSS === "1"
+const interpolationing = process.env.PSM_CR030 === "1"
 const exercising = process.env.PSM_CR026 === "1"
 const situated = process.env.PSM_CR018_SURFACINGS === "1"
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
@@ -118,7 +119,7 @@ try {
       if (await standPanel.getAttribute("open") === null) await standPanel.locator(":scope > summary").press("Enter")
     }
     const standReading = async () => JSON.parse(await standPanel.locator("[data-docent-stand-reading]").textContent())
-    let frozen, loomEvidence
+    let frozen, loomEvidence, interpolationEvidence
     const elected = id => page.locator(`#at-rest-aperture[data-selected="${id}"]`).waitFor()
     const settle = () => canvas.evaluate(() => new Promise(resolve =>
       requestAnimationFrame(() => requestAnimationFrame(resolve))))
@@ -441,6 +442,74 @@ try {
     assert.equal(before.restep.isolated, isolated)
     assert.ok(before.restep.token)
 
+    if (interpolationing) {
+      const panel = $("rooming-fashion")
+      const measure = panel.locator("[data-rooming-measuring]")
+      const measureStatus = panel.locator("[data-rooming-measure-status]")
+      const values = panel.locator("[data-rooming-measure-values]")
+      const chart = panel.locator("[data-rooming-measure-chart]")
+      const setting = panel.locator("[data-rooming-measure-setting]")
+      const context = () => $("hook").evaluate(el =>
+        window.liveSocket.owner(el).getHook(el).appliance.roomingFashion.measuring)
+      const read = label => values.getByText(label, {exact:true}).waitFor()
+      await panel.locator(":scope > summary").press("Enter")
+      await panel.locator("[data-rooming-fashion-status]").getByText(/ready for the current String/).waitFor()
+      await measure.locator(":scope > summary").press("Enter")
+      await measureStatus.getByText(/Current signed reading/).waitFor()
+      const current = await context()
+      assert.equal(current.turn, 0)
+      assert.equal(current.acquired, null)
+      assert.equal(current.fitted_room, null)
+      assert.equal(current.road.registration, before.restep.prepared.reservation.registration)
+      assert.equal(current.opening_degrees, 90)
+      assert.equal(current.reservation_fraction, .125)
+      assert.equal(current.charts.A.half.length, 3)
+      assert.equal(current.charts.B.half.length, 3)
+      assert.notDeepEqual(current.charts.A.opening, current.charts.B.opening)
+      assert.ok(current.head.chord > 0)
+      assert.ok(current.head.reciprocal_residual < 1e-10)
+      for (const label of ["FROM STANDING · Road spatial chord","Developed String","Projected incidence",
+        "Prepared Fashioning","Reserved Road interval","Actual material and fashioned extent"]) await read(label)
+      await chart.selectOption("B")
+      await measureStatus.getByText(/View B/).waitFor()
+      await panel.locator("[data-rooming-measure-extent]").selectOption("tail")
+      assert.deepEqual(await context(), current)
+
+      const compare = async index => {
+        await setting.selectOption(String(index))
+        await page.waitForFunction(expected => {
+          const el = document.querySelector("#at-rest-hook")
+          const app = window.liveSocket.owner(el).getHook(el).appliance
+          return app.roomingFashion.measuring?.formation === expected
+        }, index)
+        assert.deepEqual((await data()).restep, before.restep)
+        return context()
+      }
+      const zero = await compare(0)
+      const half = await compare(2)
+      const full = await compare(4)
+      assert.deepEqual([zero, half, full].map(item => item.projection.condition.humanFraction), [0,.5,1])
+      assert.ok(full.projection.presented >= zero.projection.presented)
+      for (const prepared of [zero,half,full]) {
+        assert.equal(prepared.road.developed, current.road.developed)
+        assert.deepEqual(prepared.road.interval, current.road.interval)
+        assert.ok(prepared.projection.condition.reciprocalResidual < 1e-9)
+      }
+      const adverse = await send("at-rest-rooming-fashion", {
+        action:"measure", frame:"different-frame", digest:current.term, index:2
+      })
+      assert.match(adverse.refusal, /current ROOMING Framing/)
+      await panel.locator('[data-rooming-fashion="return"]').press("Enter")
+      await settledView()
+      assert.deepEqual(await data(), before)
+      assert.ok(await panel.locator(":scope > summary").evaluate(element => element === document.activeElement))
+      assert.equal(await canvas.count(), 1)
+      assert.equal(await $("cob").count(), 1)
+      interpolationEvidence = {
+        current, prepared:[zero,half,full], exactReturn:true, staleSourceRefused:true, oneCanvas:true, oneCob:true
+      }
+    }
+
     const peer = observePeer && isolated ? await browserContext.newPage() : null
     const peerTurn = turn => peer.waitForFunction(expected => {
       const hook = document.querySelector("#at-rest-hook")
@@ -676,7 +745,7 @@ try {
       await $("restep-status").getByText(/Consequential RE-STEPPING is HELD/).waitFor()
       assert.equal((await data()).standing.turn, 0)
       assert.equal((await data()).restep.acquired, null)
-      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited, exercisedCards, loom: loomEvidence,
+      evidence.push({viewport: [width, height], held: true, exactProspectiveReturn: true, visited, exercisedCards, interpolation:interpolationEvidence, loom: loomEvidence,
         buttoningRefused: buttoning, frozen})
       await page.close()
       continue

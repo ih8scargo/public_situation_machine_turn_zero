@@ -265,6 +265,9 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
+  defp rooming_read({:interpolation_read, request}, frame, _saved, cards),
+    do: RoomingFashion.interpolation_read(frame, cards, request)
+
   defp rooming_read("rooming", frame, saved, _cards),
     do: {:ok, RoomingFashion.view("rooming", frame, saved)}
 

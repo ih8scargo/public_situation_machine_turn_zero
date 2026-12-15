@@ -5,6 +5,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNativeIII,
+    CardRelationings,
+    Computatorium,
     FurnishingSurface,
     GroundwardUpstanding,
     HeadTailRegistration,
@@ -13,6 +15,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     TwoZeroLocalities,
     TheatreStanding
   }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
 
   @held "Consequential RE-STEPPING is HELD at this Appliance. The elected Cross remains prospective."
   @stale "Recover the current signed Cross LOCK on the originating Face."
@@ -177,6 +181,129 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
       isolated: synthetic?()
     }
   end
+
+  @doc "Regards a signed existing Road and Head/Tail in a disposable interpolation reading."
+  def interpolation_read(cards, holding, index) do
+    turn = TheatreStanding.current_turn(cards)
+
+    with {:ok, viewed} <- interpolation_view(cards, index),
+         {:ok, plan} <- eligibility(viewed, holding) do
+      road = FurnishingSurface.road_registration(plan)
+      string = HeadTailRegistration.read(plan, road, turn)
+      [first | _] = road["path"]
+      last = List.last(road["path"])
+      head = string["head"]
+      tail = string["tail"]
+      needle = head["projected"]
+      finite = string["receiving"]["finite"]
+      projection = road["projection"]
+      references = Computatorium.ordinary_road_measures(road)
+      opening = references.opening
+      zero = string["circle"]
+
+      {:ok,
+       %{
+         turn: plan["from"],
+         pocket: plan["pocket"],
+         address: plan["address"],
+         term: plan["draftDigest"],
+         bearing: plan["bearing"],
+         bearing_source: plan["bearingSource"],
+         road: Map.take(road, ~w(source registration developed chord interval receivingAddress)),
+         opening_degrees: opening.degrees,
+         opening_source: "Computatorium.ordinary_road_measures/1 · registered originating frame",
+         half_source: references.re_step.source,
+         reservation_fraction: road["fraction"],
+         zero_source: zero["source"],
+         charts:
+           Map.new(["A", "B"], fn chart ->
+             {chart,
+              %{
+                road: signed_pair([first, last], chart),
+                half: signed_pair(references.re_step.points, chart),
+                opening: %{
+                  origin: signed_point(opening.origin, chart),
+                  from: signed_vector(opening.from, chart),
+                  toward: signed_vector(opening.toward, chart),
+                  axis: signed_vector(opening.axis, chart)
+                },
+                zero: signed_point(zero["center"], chart),
+                head: signed_pair([needle["point"], needle["toward"]], chart),
+                tail: if(tail["from"], do: signed_pair([tail["from"], tail["point"]], chart)),
+                incidence: signed_point(get_in(finite, ["contact", :point]), chart)
+              }}
+           end),
+         head: %{
+           source: head["source"],
+           originating: head["originating"],
+           chord: norm(sub(needle["toward"], needle["point"])),
+           predecessor: head["authoredPredecessor"],
+           reciprocal_residual: string["carrier"]["chartInverseResidual"]
+         },
+         tail: %{
+           source: "HeadTailRegistration.read/3 · terminal signed Road segment",
+           bend: tail["precedingBendDegrees"],
+           purchase: string["receiving"]["signedTailPurchase"],
+           preceding: string["predecessor"]
+         },
+         projection: %{
+           source: "AnchoredProjectioning.lettering_chart/2 · ordered signed Road",
+           condition: projection["seven"],
+           presented: projection["presented"],
+           incidence: finite && finite["standing"],
+           parameter: get_in(finite, ["contact", :parameter])
+         },
+         acquired: interpolation_acquired(turn),
+         formation: index,
+         fitted_room: nil
+       }}
+    else
+      {:error, reason} when is_nil(index) ->
+        {:ok,
+         %{
+           turn: (turn && turn["index"]) || 0,
+           acquired: interpolation_acquired(turn),
+           prepared_refusal: reason,
+           fitted_room: nil
+         }}
+
+      error ->
+        error
+    end
+  end
+
+  defp interpolation_view(cards, nil), do: {:ok, cards}
+
+  defp interpolation_view(cards, index) when is_integer(index) and index in 0..4 do
+    FurnishingSurface.ordinary_regarding(cards, %{
+      "occasion" => FurnishingSurface.ordinary_occasion(cards),
+      "action" => "interpolate",
+      "index" => index
+    })
+  end
+
+  defp interpolation_view(_, _), do: {:error, "Elect an appointed interpolation setting."}
+
+  defp signed_pair(points, chart), do: Enum.map(points, &CardRelationings.point(&1, chart))
+
+  defp signed_vector(vector, chart),
+    do: sub(CardRelationings.point(vector, chart), CardRelationings.point([0, 0, 0], chart))
+
+  defp signed_point(nil, _chart), do: nil
+  defp signed_point(point, chart), do: CardRelationings.point(point, chart)
+
+  defp interpolation_acquired(%{"index" => index, "reciprocalSuccession" => receipt}) do
+    %{
+      turn: index,
+      material: receipt["material"],
+      revision: receipt["revision"],
+      road: get_in(receipt, ["road", "registration"]),
+      interval: get_in(receipt, ["fashioningInterval", "interval"]),
+      head_origin: get_in(receipt, ["headTail", "head", "authoredPredecessor"])
+    }
+  end
+
+  defp interpolation_acquired(_), do: nil
 
   defp eligibility(cards, holding) do
     %{first: first, successor: successor} = AtRestNativeIII.locative_receipts(cards)

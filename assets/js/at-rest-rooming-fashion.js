@@ -2,6 +2,9 @@ import {Group, Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
 
 const view = camera => ({...camera, center: camera.center.clone()})
+const extent = value => Number.isFinite(value) ? value.toFixed(9) : "YELLOW"
+const point = values => values ? `[${values.map(value => value.toFixed(6)).join(", ")}]` : "YELLOW"
+const pair = values => values?.map(point).join(" → ") ?? "YELLOW"
 const packetKey = context => JSON.stringify([
   context?.scope, context?.geometry_revision, context?.receiver_revision, context?.selected?.source
 ])
@@ -14,6 +17,13 @@ export class AtRestRoomingFashion {
     this.appliance = appliance
     this.panel = panel
     this.layer = new Group()
+    this.measureLayer = new Group()
+    this.measurePanel = panel.querySelector("[data-rooming-measuring]")
+    this.measureStatus = panel.querySelector("[data-rooming-measure-status]")
+    this.measureValues = panel.querySelector("[data-rooming-measure-values]")
+    this.measureChart = panel.querySelector("[data-rooming-measure-chart]")
+    this.measureExtent = panel.querySelector("[data-rooming-measure-extent]")
+    this.measureSetting = panel.querySelector("[data-rooming-measure-setting]")
     this.locality = "one"
     this.status = panel.querySelector("[data-rooming-fashion-status]")
     this.saved = panel.querySelector("[data-rooming-fashion-saved]")
@@ -39,6 +49,13 @@ export class AtRestRoomingFashion {
       const action = event.target.closest("[data-rooming-fashion]")?.dataset.roomingFashion
       if (action) this.act(action)
     })
+    appliance.listen(this.measurePanel, "toggle", () => {
+      if (this.measurePanel.open) this.requestMeasure()
+      else this.clearMeasure()
+    })
+    appliance.listen(this.measureSetting, "change", () => this.requestMeasure())
+    appliance.listen(this.measureChart, "change", () => this.renderMeasure())
+    appliance.listen(this.measureExtent, "change", () => this.drawMeasure())
     const escape = event => {
       if (event.key !== "Escape" || !panel.open) return
       event.preventDefault()
@@ -63,12 +80,14 @@ export class AtRestRoomingFashion {
       this.panel.open = false
     } else if (available && this.panel.open && packetKey(this.packet) !== packetKey(context)) {
       this.inFlight = null
+      this.clearMeasure()
       this.request("read")
     }
   }
 
   refreshDraft() {
     if (!this.panel.open) return
+    this.clearMeasure()
     this.inFlight = null
     this.request("read")
   }
@@ -123,6 +142,7 @@ export class AtRestRoomingFashion {
         this.reading = reading
         if (action === "poof") this.regard("two")
         this.render()
+        if (this.measurePanel.open) this.requestMeasure()
         this.status.textContent = {
           save: `Locality ${this.locality.toUpperCase()} saved in ROOMING Framing.`,
           pending: "PENDING UN-BUTTONING appointed at locality TWO.",
@@ -171,6 +191,106 @@ export class AtRestRoomingFashion {
     }
   }
 
+  requestMeasure() {
+    if (!this.panel.open || !this.measurePanel.open || !this.reading) return
+    this.clearMeasure()
+    const {frame, stringRevision} = this.reading
+    const {appliance} = this
+    const context = appliance.context
+    const request = this.measureRequest = {}
+    this.measureStatus.textContent = "Reading the signed ROOMING…"
+    const setting = this.measureSetting.value
+    appliance.sendPreference("at-rest-rooming-fashion", {
+      action: "measure",
+      frame: frame.identity,
+      digest: stringRevision,
+      index: setting === "" ? null : Number(setting),
+      holding: context.selected.groundward?.folder?.id,
+      source: context.selected.source
+    }, ({reading, refusal}) => {
+      if (this.measureRequest !== request || packetKey(context) !== packetKey(appliance.context)) return
+      this.measureRequest = null
+      if (!reading) {
+        this.measureStatus.textContent = refusal || "Elect the current signed ROOMING."
+        return
+      }
+      this.measuring = reading
+      this.renderMeasure()
+    })
+  }
+
+  renderMeasure() {
+    const reading = this.measuring
+    if (!reading) return
+    const ongoing = reading.acquired
+    const interval = values => values?.map(extent).join(" → ") ?? "YELLOW"
+    const material = ongoing
+      ? `Acquired TURN ${ongoing.turn} · ${ongoing.material} · TERM ${ongoing.revision} · fashioned receipt interval ${interval(ongoing.interval)} · ${ongoing.road ?? "YELLOW"}`
+      : "No acquired receipt. Fashioned extent awaits the signed material TURN."
+    if (reading.prepared_refusal) {
+      this.measureStatus.textContent = `Material TURN ${reading.turn} · ${reading.prepared_refusal}`
+      this.renderMeasureRows([["Actual material and fashioned extent", material]])
+      return
+    }
+    const chart = this.measureChart.value
+    const places = reading.charts[chart]
+    const condition = reading.projection.condition
+    const degrees = reading.bearing
+    const fraction = condition.humanFraction
+    const tailFrom = reading.tail.preceding
+    const opening = places.opening
+    const [halfFrom, halfJoint, halfToward] = places.half
+    const vector = (from, toward) => point(toward.map((value, axis) => value - from[axis]))
+    this.measureStatus.textContent = `View ${chart} · material TURN ${reading.turn} · TERM ${reading.term} · ` +
+      (reading.formation === null ? "Current signed reading." : "FOR INTERPOLATIONING · prepared trial. Relinquish with Exact Return.")
+    const rows = [
+      ["FROM STANDING · Road spatial chord", `${extent(reading.road.chord)} source extents · ${pair(places.road)}`],
+      ["Developed String", `${extent(reading.road.developed)} sampled source extents · ${reading.road.source} · ${reading.road.registration}`],
+      ["Projected incidence", `${reading.projection.incidence ?? "YELLOW"} · ${point(places.incidence)} · parameter ${extent(reading.projection.parameter)} · ${reading.road.receivingAddress?.join(" · ") ?? reading.pocket}`],
+      ["Prepared Fashioning", `${extent(reading.projection.presented)} projected developed source extents · ${reading.projection.source} · selected fraction ${fraction ?? "awaiting election"}`],
+      ["Closure-conditioned read", `Available difference ${extent(condition.available)} · prepared particularization ${extent(condition.particular)} · remainder ${extent(condition.remaining)} · reciprocal residual ${extent(condition.reciprocalResidual)}. Mounted closure maximum · YELLOW.`],
+      ["Reserved Road interval", `${interval(reading.road.interval)} source extents · native Footing fraction ${reading.reservation_fraction} · ${reading.road.registration}`],
+      ["Registered quarter opening", `${reading.opening_degrees}° · origin ${point(opening.origin)} · axis ${point(opening.axis)} · direction ${point(opening.from)} → ${point(opening.toward)} · ${reading.opening_source}`],
+      ["Detached HALF comparison", `HALF FOR HERE ${vector(halfFrom, halfJoint)} · HALF FOR HERE FROM OVER ACROSS FROM HERE ${vector(halfJoint, halfToward)} · common point ${point(halfJoint)} · ${reading.half_source}`],
+      ["Registered Groundward ZERO", `${point(places.zero)} · ${reading.zero_source} · signed chart inverse residual ${extent(reading.head.reciprocal_residual)}.`],
+      ["Head comparison", `${extent(reading.head.chord)} source extents · ${pair(places.head)} · ${reading.head.source} · chart inverse residual ${extent(reading.head.reciprocal_residual)}`],
+      ["Tail following the registered Head", `${pair(places.tail)} · ${reading.tail.source} · signed purchase ${extent(reading.tail.purchase?.[chart])}° · ${tailFrom ? `preceding TURN ${tailFrom.turn} · material ${tailFrom.material ?? "YELLOW"}.` : "Preceding acquired Head awaits its receipt."} Fitted PINNING YELLOW.`],
+      ["Regarding bearing", `${degrees}° · ${reading.bearing_source}. NAV STEP elects a locality.`],
+      ["Actual material and fashioned extent", material]
+    ]
+    this.renderMeasureRows(rows)
+    this.drawMeasure()
+  }
+
+  renderMeasureRows(rows) {
+    this.measureValues.replaceChildren(...rows.flatMap(([label, value]) => {
+      const title = document.createElement("dt")
+      title.textContent = label
+      const item = document.createElement("dd")
+      item.textContent = value
+      return [title, item]
+    }))
+  }
+
+  drawMeasure() {
+    const {appliance, measureLayer} = this
+    discard(measureLayer)
+    const points = this.measuring?.charts?.A[this.measureExtent.value]
+    if (points && appliance.scene) {
+      measureLayer.add(stroke(points, 0xffce8b, {dashed: true}))
+      appliance.scene.add(measureLayer)
+    }
+    appliance.invalidate()
+  }
+
+  clearMeasure() {
+    this.measuring = this.measureRequest = null
+    this.measureValues.replaceChildren()
+    this.measureStatus.textContent = ""
+    this.measureLayer.removeFromParent()
+    this.drawMeasure()
+  }
+
   updateControls() {
     const {record, stringRevision} = this.reading || {}
     const live = Boolean(record && !this.inFlight)
@@ -196,6 +316,9 @@ export class AtRestRoomingFashion {
     this.layer.removeFromParent()
     discard(this.layer)
     this.appliance.invalidate()
+    this.clearMeasure()
+    this.measurePanel.open = false
+    for (const control of [this.measureChart, this.measureExtent, this.measureSetting]) control.selectedIndex = 0
     this.reading = this.inFlight = this.packet = this.entry = null
     this.locality = "one"
     this.saved.replaceChildren()

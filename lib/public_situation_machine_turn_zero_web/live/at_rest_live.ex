@@ -809,6 +809,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           action when action in ~w(read poof rooming pocketing) ->
             Grounding.rooming_fashion(owner, holding, action, expected)
 
+          "measure" ->
+            request = Map.take(params, ~w(frame digest index))
+            Grounding.rooming_fashion(owner, holding, {:interpolation_read, request}, expected)
+
           "appoint-agent" ->
             case Grounding.appoint_rooming_agent(owner, holding, params["frame"], params["agent"]) do
               {:ok, grant} -> {:ok, %{grant: grant}}

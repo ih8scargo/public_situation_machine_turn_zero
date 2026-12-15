@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNativeIII,
+    AtRestRestep,
     CardRelationings,
     CardThreshold,
     ConjointZero,
@@ -107,6 +108,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
       }
     }
   end
+
+  def interpolation_read(frame, cards, %{"frame" => identity, "digest" => digest} = request) do
+    text = FurnishingSurface.read(cards)["text"]
+
+    if identity == frame["identity"] and digest == FurnishingSurface.digest(text) do
+      AtRestRestep.interpolation_read(cards, frame["holding"], request["index"])
+    else
+      {:error, "Recover the current ROOMING Framing and signed String before measuring."}
+    end
+  end
+
+  def interpolation_read(_, _, _), do: {:error, "Elect the current signed ROOMING and String."}
 
   def change(frame, saved, cards, %{"action" => action} = params, resolve) do
     text = FurnishingSurface.read(cards)["text"]

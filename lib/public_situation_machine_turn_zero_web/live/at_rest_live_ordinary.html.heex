@@ -597,6 +597,45 @@
           <button type="button" data-rooming-fashion="save" disabled>Save current String here</button>
           <button type="button" data-rooming-fashion="return">Exact Return</button>
         </div>
+        <details data-rooming-measuring>
+          <summary>INTERPOLATIONING ROOMING · live measures</summary>
+          <p>
+            Over across EIGHT toward NINTH Perch, through S-E-A-M at THREE.
+            The finite enclosure and mounted receiving boundaries remain YELLOW.
+          </p>
+          <div class="at-rest-draft-actions">
+            <label for="at-rest-rooming-chart">Signed chart</label>
+            <select id="at-rest-rooming-chart" data-rooming-measure-chart>
+              <option value="A">A · FROM HERE</option>
+              <option value="B">B · FROM OVER ACROSS</option>
+            </select>
+            <label for="at-rest-rooming-extent">Illuminate</label>
+            <select id="at-rest-rooming-extent" data-rooming-measure-extent>
+              <option value="head">Prepared Head</option>
+              <option value="tail">Directed Tail</option>
+              <option value="road">Road spatial chord</option>
+            </select>
+            <label for="at-rest-rooming-interpolation">Prepared interpolation setting</label>
+            <select id="at-rest-rooming-interpolation" data-rooming-measure-setting>
+              <option value="">Current signed reading</option>
+              <option
+                :for={
+                  {member, index} <-
+                    Enum.with_index(
+                      PublicSituationMachineTurnZero.Architecture.CardThreshold.source()[
+                        "material"
+                      ]
+                    )
+                }
+                value={index}
+              >
+                {round(member["fraction"] * 100)}%
+              </option>
+            </select>
+          </div>
+          <p data-rooming-measure-status role="status"></p>
+          <dl data-rooming-measure-values></dl>
+        </details>
         <dl data-rooming-fashion-saved></dl>
         <details :if={@identity == :recognized}>
           <summary>Appoint a ROOMING draft author</summary>
