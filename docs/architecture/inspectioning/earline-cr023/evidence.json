@@ -1,0 +1,1130 @@
+{
+  "cr018": {
+    "commit": "e9f2af3790e9113c32547674d21da8ca431184f3",
+    "replyLoss": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "turn": 1,
+        "successorTurn": 2,
+        "peerTurn": 2,
+        "droppedReply": true,
+        "reconstructedReceipt": true,
+        "repeatSafe": true,
+        "deliberateInput": "pointer Monitor sweep"
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "turn": 1,
+        "peerTurn": 1,
+        "droppedReply": true,
+        "reconstructedReceipt": true,
+        "repeatSafe": true,
+        "deliberateInput": "touch Monitor sweep"
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "turn": 1,
+        "peerTurn": 1,
+        "droppedReply": true,
+        "reconstructedReceipt": true,
+        "repeatSafe": true,
+        "deliberateInput": "keyboard"
+      }
+    ],
+    "sameSocketOrder": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "turn": 1,
+        "successorTurn": 2,
+        "peerTurn": 2,
+        "repeatSafe": true,
+        "deliberateInput": "pointer Monitor sweep"
+      }
+    ],
+    "successfulGuardedSweeps": [
+      {
+        "turn": 1,
+        "reads": 2,
+        "sql": 9,
+        "elapsed_us": 110434
+      },
+      {
+        "turn": 2,
+        "reads": 2,
+        "sql": 13,
+        "elapsed_us": 234856
+      },
+      {
+        "turn": 1,
+        "reads": 2,
+        "sql": 9,
+        "elapsed_us": 102183
+      },
+      {
+        "turn": 1,
+        "reads": 2,
+        "sql": 9,
+        "elapsed_us": 157672
+      },
+      {
+        "turn": 1,
+        "reads": 2,
+        "sql": 9,
+        "elapsed_us": 31914
+      },
+      {
+        "turn": 2,
+        "reads": 2,
+        "sql": 13,
+        "elapsed_us": 165946
+      }
+    ],
+    "sameSocketTurnTwoNotifications": [
+      {
+        "office": "sweep",
+        "turn": 2,
+        "reads": 2,
+        "sql": 13,
+        "refused": false,
+        "elapsed_us": 165946
+      },
+      {
+        "office": "origin",
+        "turn": 2,
+        "reads": 0,
+        "sql": 0,
+        "refused": false,
+        "elapsed_us": 850
+      },
+      {
+        "office": "origin",
+        "turn": 2,
+        "reads": 0,
+        "sql": 0,
+        "refused": false,
+        "elapsed_us": 1028
+      },
+      {
+        "office": "legacy",
+        "turn": 2,
+        "reads": 1,
+        "sql": 4,
+        "refused": false,
+        "elapsed_us": 94173
+      },
+      {
+        "office": "origin",
+        "turn": 2,
+        "reads": 1,
+        "sql": 4,
+        "refused": false,
+        "elapsed_us": 37682
+      }
+    ],
+    "groundingWorkerRestart": {
+      "workerReplaced": true,
+      "endpointRetained": true,
+      "repoRetained": true,
+      "selectOne": true,
+      "workerRestart": true,
+      "exactEnteringStanding": true,
+      "websocketReconnected": false,
+      "oneCanvas": true,
+      "freshNativeSelection": true,
+      "turn": 0
+    }
+  },
+  "cr020": {
+    "commit": "66025c47c647a68cea2fbe04aae1d1859e5bfca6",
+    "storybooking": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "buttoningRefused": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "buttoningRefused": false
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "visited": [
+          "groundward-cylinder",
+          "seat",
+          "ninth-perch",
+          "projectioning-crossing",
+          "letter-cage",
+          "table",
+          "gallery-floor",
+          "rail",
+          "lanterning-passages"
+        ],
+        "held": true,
+        "exactProspectiveReturn": true,
+        "buttoningRefused": false
+      }
+    ],
+    "preparedComparisons": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "turn": 0,
+        "onwardRefused": true,
+        "paperReturn": true,
+        "bellows": {
+          "clearOpening": [
+            [
+              2.91,
+              2.339796437659033,
+              -1.0100000000000002
+            ],
+            [
+              3.09,
+              2.339796437659033,
+              -1.0100000000000002
+            ],
+            [
+              3.09,
+              2.4797964376590325,
+              -1.0100000000000002
+            ],
+            [
+              2.91,
+              2.4797964376590325,
+              -1.0100000000000002
+            ],
+            [
+              2.91,
+              2.339796437659033,
+              -1.0100000000000002
+            ]
+          ],
+          "electedOpening": [
+            [
+              2.9281856205033465,
+              2.271995441019255,
+              -1.01
+            ],
+            [
+              3.1081856205033462,
+              2.271995441019255,
+              -1.01
+            ],
+            [
+              3.1081856205033462,
+              2.4119954410192546,
+              -1.01
+            ],
+            [
+              2.9281856205033465,
+              2.4119954410192546,
+              -1.01
+            ],
+            [
+              2.9281856205033465,
+              2.271995441019255,
+              -1.01
+            ]
+          ],
+          "source": "twentieth-c-relationings.json#/bellows",
+          "monitorRefusal": true,
+          "holdThroughBlockedStationChange": true,
+          "exactReturn": true
+        },
+        "tamping": {
+          "square": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "toward": [
+            6,
+            2.9324999999999997,
+            -1.35
+          ],
+          "away": [
+            3,
+            2.263044102343151,
+            -1.2291377518489586
+          ],
+          "awayB": [
+            6,
+            3.790862248151041,
+            -1.8630441023431512
+          ],
+          "boundedRefusal": true,
+          "exactReturn": true,
+          "signedReferenceAndPreparedOutline": true,
+          "stale": "The TAMPING election is stale. Recover the original reference."
+        }
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "turn": 0,
+        "onwardRefused": true,
+        "paperReturn": true,
+        "bellows": {
+          "clearOpening": [
+            [
+              2.91,
+              2.339796437659033,
+              -1.0100000000000002
+            ],
+            [
+              3.09,
+              2.339796437659033,
+              -1.0100000000000002
+            ],
+            [
+              3.09,
+              2.4797964376590325,
+              -1.0100000000000002
+            ],
+            [
+              2.91,
+              2.4797964376590325,
+              -1.0100000000000002
+            ],
+            [
+              2.91,
+              2.339796437659033,
+              -1.0100000000000002
+            ]
+          ],
+          "electedOpening": [
+            [
+              2.9281856205033465,
+              2.271995441019255,
+              -1.01
+            ],
+            [
+              3.1081856205033462,
+              2.271995441019255,
+              -1.01
+            ],
+            [
+              3.1081856205033462,
+              2.4119954410192546,
+              -1.01
+            ],
+            [
+              2.9281856205033465,
+              2.4119954410192546,
+              -1.01
+            ],
+            [
+              2.9281856205033465,
+              2.271995441019255,
+              -1.01
+            ]
+          ],
+          "source": "twentieth-c-relationings.json#/bellows",
+          "monitorRefusal": true,
+          "holdThroughBlockedStationChange": true,
+          "exactReturn": true
+        },
+        "tamping": {
+          "square": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "toward": [
+            6,
+            2.9324999999999997,
+            -1.35
+          ],
+          "away": [
+            3,
+            2.263044102343151,
+            -1.2291377518489586
+          ],
+          "awayB": [
+            6,
+            3.790862248151041,
+            -1.8630441023431512
+          ],
+          "boundedRefusal": true,
+          "exactReturn": true,
+          "signedReferenceAndPreparedOutline": true,
+          "stale": "The TAMPING election is stale. Recover the original reference."
+        }
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "turn": 0,
+        "onwardRefused": true,
+        "paperReturn": true,
+        "bellows": {
+          "clearOpening": [
+            [
+              2.91,
+              2.339796437659033,
+              -1.0100000000000002
+            ],
+            [
+              3.09,
+              2.339796437659033,
+              -1.0100000000000002
+            ],
+            [
+              3.09,
+              2.4797964376590325,
+              -1.0100000000000002
+            ],
+            [
+              2.91,
+              2.4797964376590325,
+              -1.0100000000000002
+            ],
+            [
+              2.91,
+              2.339796437659033,
+              -1.0100000000000002
+            ]
+          ],
+          "electedOpening": [
+            [
+              2.9281856205033465,
+              2.271995441019255,
+              -1.01
+            ],
+            [
+              3.1081856205033462,
+              2.271995441019255,
+              -1.01
+            ],
+            [
+              3.1081856205033462,
+              2.4119954410192546,
+              -1.01
+            ],
+            [
+              2.9281856205033465,
+              2.4119954410192546,
+              -1.01
+            ],
+            [
+              2.9281856205033465,
+              2.271995441019255,
+              -1.01
+            ]
+          ],
+          "source": "twentieth-c-relationings.json#/bellows",
+          "monitorRefusal": true,
+          "holdThroughBlockedStationChange": true,
+          "exactReturn": true
+        },
+        "tamping": {
+          "square": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "toward": [
+            6,
+            2.9324999999999997,
+            -1.35
+          ],
+          "away": [
+            3,
+            2.263044102343151,
+            -1.2291377518489586
+          ],
+          "awayB": [
+            6,
+            3.790862248151041,
+            -1.8630441023431512
+          ],
+          "boundedRefusal": true,
+          "exactReturn": true,
+          "signedReferenceAndPreparedOutline": true,
+          "stale": "The TAMPING election is stale. Recover the original reference."
+        }
+      }
+    ],
+    "cageGeometry": "3e5618083b6951a4b900b1228a61f74eda3699eb413f357064bf361eeb7ececa",
+    "cage": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "input": "keyboard and pointer",
+        "accessibleN18AndForwardBackward": true,
+        "currentRegardReadOnlyWhenElected": true,
+        "electedNativeLayerIlluminationInBothCharts": true,
+        "exactCageApproachReturn": true,
+        "exactNinthReturnAndFocus": true,
+        "localMotionChangedViewWithoutSendingEvent": true,
+        "materialWrites": 0,
+        "sourceLabels": [
+          "17 \u00b7 O \u00b7 SITUATION",
+          "18 \u00b7 N \u00b7 SITUATION",
+          "19 \u00b7 M \u00b7 MACHINE"
+        ]
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "input": "touch",
+        "accessibleN18AndForwardBackward": true,
+        "currentRegardReadOnlyWhenElected": true,
+        "electedNativeLayerIlluminationInBothCharts": true,
+        "exactCageApproachReturn": true,
+        "exactNinthReturnAndFocus": true,
+        "localMotionChangedViewWithoutSendingEvent": true,
+        "materialWrites": 0,
+        "sourceLabels": [
+          "17 \u00b7 O \u00b7 SITUATION",
+          "18 \u00b7 N \u00b7 SITUATION",
+          "19 \u00b7 M \u00b7 MACHINE"
+        ]
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "input": "touch",
+        "accessibleN18AndForwardBackward": true,
+        "currentRegardReadOnlyWhenElected": true,
+        "electedNativeLayerIlluminationInBothCharts": true,
+        "exactCageApproachReturn": true,
+        "exactNinthReturnAndFocus": true,
+        "localMotionChangedViewWithoutSendingEvent": true,
+        "materialWrites": 0,
+        "sourceLabels": [
+          "17 \u00b7 O \u00b7 SITUATION",
+          "18 \u00b7 N \u00b7 SITUATION",
+          "19 \u00b7 M \u00b7 MACHINE"
+        ]
+      }
+    ]
+  },
+  "matchedStorybookingEconomy": {
+    "baseline": {
+      "commit": "cd260779fb16940173cfbdb7a62874ecf84a407d",
+      "viewports": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "samples": [
+            {
+              "id": "groundward-cylinder",
+              "source": "priv/grounding/eighteenth/responsive-registration.json#/cylinder",
+              "office": "Elect the authorized Groundward File",
+              "elapsedMs": 700,
+              "draws": 2,
+              "sentBytes": 127,
+              "receivedBytes": 3633
+            },
+            {
+              "id": "seat",
+              "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+              "office": "Regard Cushion and Pan",
+              "elapsedMs": 947,
+              "draws": 1,
+              "sentBytes": 112,
+              "receivedBytes": 3682
+            },
+            {
+              "id": "ninth-perch",
+              "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1",
+              "office": "Regard the signed origins",
+              "elapsedMs": 793,
+              "draws": 2,
+              "sentBytes": 543,
+              "receivedBytes": 18488
+            },
+            {
+              "id": "projectioning-crossing",
+              "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+              "office": "Regard Eye, Glass and Cross",
+              "elapsedMs": 1221,
+              "draws": 3,
+              "sentBytes": 565,
+              "receivedBytes": 13124
+            },
+            {
+              "id": "letter-cage",
+              "source": "CardThreshold.source/0 \u00b7 paths/c-cage",
+              "office": "Continue on the signed Slate",
+              "elapsedMs": 519,
+              "draws": 1,
+              "sentBytes": 543,
+              "receivedBytes": 12899
+            },
+            {
+              "id": "table",
+              "source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+              "office": "Regard the Standing-UP Table",
+              "elapsedMs": 655,
+              "draws": 1,
+              "sentBytes": 531,
+              "receivedBytes": 13418
+            },
+            {
+              "id": "gallery-floor",
+              "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+              "office": "Elect the native ROOMING Door",
+              "elapsedMs": 1163,
+              "draws": 1,
+              "sentBytes": 547,
+              "receivedBytes": 13043
+            },
+            {
+              "id": "rail",
+              "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0",
+              "office": "Regard FIVE from FOUR",
+              "elapsedMs": 819,
+              "draws": 1,
+              "sentBytes": 529,
+              "receivedBytes": 13994
+            },
+            {
+              "id": "lanterning-passages",
+              "source": "CivicInstrument.source/0 \u00b7 Cross; NinthPerch.read/0 \u00b7 the separate Eye and aimed Light",
+              "office": "Open the existing SOUNDING controls",
+              "elapsedMs": 991,
+              "draws": 1,
+              "sentBytes": 559,
+              "receivedBytes": 14388
+            }
+          ],
+          "turn": 0,
+          "exactReturn": true
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "samples": [
+            {
+              "id": "groundward-cylinder",
+              "source": "priv/grounding/eighteenth/responsive-registration.json#/cylinder",
+              "office": "Elect the authorized Groundward File",
+              "elapsedMs": 403,
+              "draws": 2,
+              "sentBytes": 127,
+              "receivedBytes": 3633
+            },
+            {
+              "id": "seat",
+              "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+              "office": "Regard Cushion and Pan",
+              "elapsedMs": 434,
+              "draws": 1,
+              "sentBytes": 112,
+              "receivedBytes": 3682
+            },
+            {
+              "id": "ninth-perch",
+              "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1",
+              "office": "Regard the signed origins",
+              "elapsedMs": 286,
+              "draws": 2,
+              "sentBytes": 119,
+              "receivedBytes": 9465
+            },
+            {
+              "id": "projectioning-crossing",
+              "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+              "office": "Regard Eye, Glass and Cross",
+              "elapsedMs": 387,
+              "draws": 2,
+              "sentBytes": 130,
+              "receivedBytes": 4101
+            },
+            {
+              "id": "letter-cage",
+              "source": "CardThreshold.source/0 \u00b7 paths/c-cage",
+              "office": "Continue on the signed Slate",
+              "elapsedMs": 214,
+              "draws": 1,
+              "sentBytes": 119,
+              "receivedBytes": 3876
+            },
+            {
+              "id": "table",
+              "source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+              "office": "Regard the Standing-UP Table",
+              "elapsedMs": 315,
+              "draws": 1,
+              "sentBytes": 113,
+              "receivedBytes": 4395
+            },
+            {
+              "id": "gallery-floor",
+              "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+              "office": "Elect the native ROOMING Door",
+              "elapsedMs": 380,
+              "draws": 1,
+              "sentBytes": 121,
+              "receivedBytes": 4020
+            },
+            {
+              "id": "rail",
+              "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0",
+              "office": "Regard FIVE from FOUR",
+              "elapsedMs": 297,
+              "draws": 1,
+              "sentBytes": 112,
+              "receivedBytes": 4971
+            },
+            {
+              "id": "lanterning-passages",
+              "source": "CivicInstrument.source/0 \u00b7 Cross; NinthPerch.read/0 \u00b7 the separate Eye and aimed Light",
+              "office": "Open the existing SOUNDING controls",
+              "elapsedMs": 271,
+              "draws": 1,
+              "sentBytes": 127,
+              "receivedBytes": 5365
+            }
+          ],
+          "turn": 0,
+          "exactReturn": true
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "samples": [
+            {
+              "id": "groundward-cylinder",
+              "source": "priv/grounding/eighteenth/responsive-registration.json#/cylinder",
+              "office": "Elect the authorized Groundward File",
+              "elapsedMs": 467,
+              "draws": 2,
+              "sentBytes": 127,
+              "receivedBytes": 3633
+            },
+            {
+              "id": "seat",
+              "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+              "office": "Regard Cushion and Pan",
+              "elapsedMs": 581,
+              "draws": 1,
+              "sentBytes": 112,
+              "receivedBytes": 3682
+            },
+            {
+              "id": "ninth-perch",
+              "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1",
+              "office": "Regard the signed origins",
+              "elapsedMs": 264,
+              "draws": 1,
+              "sentBytes": 119,
+              "receivedBytes": 9465
+            },
+            {
+              "id": "projectioning-crossing",
+              "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+              "office": "Regard Eye, Glass and Cross",
+              "elapsedMs": 326,
+              "draws": 1,
+              "sentBytes": 130,
+              "receivedBytes": 4101
+            },
+            {
+              "id": "letter-cage",
+              "source": "CardThreshold.source/0 \u00b7 paths/c-cage",
+              "office": "Continue on the signed Slate",
+              "elapsedMs": 197,
+              "draws": 1,
+              "sentBytes": 119,
+              "receivedBytes": 3876
+            },
+            {
+              "id": "table",
+              "source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+              "office": "Regard the Standing-UP Table",
+              "elapsedMs": 288,
+              "draws": 1,
+              "sentBytes": 113,
+              "receivedBytes": 4395
+            },
+            {
+              "id": "gallery-floor",
+              "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+              "office": "Elect the native ROOMING Door",
+              "elapsedMs": 195,
+              "draws": 1,
+              "sentBytes": 121,
+              "receivedBytes": 4020
+            },
+            {
+              "id": "rail",
+              "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0",
+              "office": "Regard FIVE from FOUR",
+              "elapsedMs": 218,
+              "draws": 1,
+              "sentBytes": 112,
+              "receivedBytes": 4971
+            },
+            {
+              "id": "lanterning-passages",
+              "source": "CivicInstrument.source/0 \u00b7 Cross; NinthPerch.read/0 \u00b7 the separate Eye and aimed Light",
+              "office": "Open the existing SOUNDING controls",
+              "elapsedMs": 164,
+              "draws": 1,
+              "sentBytes": 127,
+              "receivedBytes": 5365
+            }
+          ],
+          "turn": 0,
+          "exactReturn": true
+        }
+      ]
+    },
+    "formed": {
+      "commit": "66025c47c647a68cea2fbe04aae1d1859e5bfca6",
+      "viewports": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "samples": [
+            {
+              "id": "groundward-cylinder",
+              "source": "priv/grounding/eighteenth/responsive-registration.json#/cylinder",
+              "office": "Elect the authorized Groundward File",
+              "elapsedMs": 920,
+              "draws": 2,
+              "sentBytes": 127,
+              "receivedBytes": 3633
+            },
+            {
+              "id": "seat",
+              "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+              "office": "Regard Cushion and Pan",
+              "elapsedMs": 1051,
+              "draws": 1,
+              "sentBytes": 112,
+              "receivedBytes": 3682
+            },
+            {
+              "id": "ninth-perch",
+              "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1",
+              "office": "Regard the signed origins",
+              "elapsedMs": 1154,
+              "draws": 2,
+              "sentBytes": 543,
+              "receivedBytes": 18488
+            },
+            {
+              "id": "projectioning-crossing",
+              "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+              "office": "Regard Eye, Glass and Cross",
+              "elapsedMs": 634,
+              "draws": 3,
+              "sentBytes": 565,
+              "receivedBytes": 13124
+            },
+            {
+              "id": "letter-cage",
+              "source": "CardThreshold.source/0 \u00b7 paths/c-cage",
+              "office": "Continue on the signed Slate",
+              "elapsedMs": 915,
+              "draws": 1,
+              "sentBytes": 543,
+              "receivedBytes": 12899
+            },
+            {
+              "id": "table",
+              "source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+              "office": "Regard the Standing-UP Table",
+              "elapsedMs": 664,
+              "draws": 1,
+              "sentBytes": 531,
+              "receivedBytes": 13418
+            },
+            {
+              "id": "gallery-floor",
+              "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+              "office": "Elect the native ROOMING Door",
+              "elapsedMs": 1197,
+              "draws": 1,
+              "sentBytes": 547,
+              "receivedBytes": 13043
+            },
+            {
+              "id": "rail",
+              "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0",
+              "office": "Regard FIVE from FOUR",
+              "elapsedMs": 916,
+              "draws": 1,
+              "sentBytes": 529,
+              "receivedBytes": 13994
+            },
+            {
+              "id": "lanterning-passages",
+              "source": "CivicInstrument.source/0 \u00b7 Cross; NinthPerch.read/0 \u00b7 the separate Eye and aimed Light",
+              "office": "Open the existing SOUNDING controls",
+              "elapsedMs": 391,
+              "draws": 1,
+              "sentBytes": 559,
+              "receivedBytes": 14388
+            }
+          ],
+          "turn": 0,
+          "exactReturn": true
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "samples": [
+            {
+              "id": "groundward-cylinder",
+              "source": "priv/grounding/eighteenth/responsive-registration.json#/cylinder",
+              "office": "Elect the authorized Groundward File",
+              "elapsedMs": 530,
+              "draws": 2,
+              "sentBytes": 127,
+              "receivedBytes": 3633
+            },
+            {
+              "id": "seat",
+              "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+              "office": "Regard Cushion and Pan",
+              "elapsedMs": 329,
+              "draws": 1,
+              "sentBytes": 112,
+              "receivedBytes": 3682
+            },
+            {
+              "id": "ninth-perch",
+              "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1",
+              "office": "Regard the signed origins",
+              "elapsedMs": 399,
+              "draws": 2,
+              "sentBytes": 119,
+              "receivedBytes": 9465
+            },
+            {
+              "id": "projectioning-crossing",
+              "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+              "office": "Regard Eye, Glass and Cross",
+              "elapsedMs": 464,
+              "draws": 2,
+              "sentBytes": 130,
+              "receivedBytes": 4101
+            },
+            {
+              "id": "letter-cage",
+              "source": "CardThreshold.source/0 \u00b7 paths/c-cage",
+              "office": "Continue on the signed Slate",
+              "elapsedMs": 312,
+              "draws": 1,
+              "sentBytes": 119,
+              "receivedBytes": 3876
+            },
+            {
+              "id": "table",
+              "source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+              "office": "Regard the Standing-UP Table",
+              "elapsedMs": 234,
+              "draws": 1,
+              "sentBytes": 113,
+              "receivedBytes": 4395
+            },
+            {
+              "id": "gallery-floor",
+              "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+              "office": "Elect the native ROOMING Door",
+              "elapsedMs": 361,
+              "draws": 1,
+              "sentBytes": 121,
+              "receivedBytes": 4020
+            },
+            {
+              "id": "rail",
+              "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0",
+              "office": "Regard FIVE from FOUR",
+              "elapsedMs": 216,
+              "draws": 1,
+              "sentBytes": 112,
+              "receivedBytes": 4971
+            },
+            {
+              "id": "lanterning-passages",
+              "source": "CivicInstrument.source/0 \u00b7 Cross; NinthPerch.read/0 \u00b7 the separate Eye and aimed Light",
+              "office": "Open the existing SOUNDING controls",
+              "elapsedMs": 364,
+              "draws": 1,
+              "sentBytes": 127,
+              "receivedBytes": 5365
+            }
+          ],
+          "turn": 0,
+          "exactReturn": true
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "samples": [
+            {
+              "id": "groundward-cylinder",
+              "source": "priv/grounding/eighteenth/responsive-registration.json#/cylinder",
+              "office": "Elect the authorized Groundward File",
+              "elapsedMs": 372,
+              "draws": 2,
+              "sentBytes": 127,
+              "receivedBytes": 3633
+            },
+            {
+              "id": "seat",
+              "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/stock/cb:seat",
+              "office": "Regard Cushion and Pan",
+              "elapsedMs": 370,
+              "draws": 1,
+              "sentBytes": 112,
+              "receivedBytes": 3682
+            },
+            {
+              "id": "ninth-perch",
+              "source": "NinthPerch.read/0 \u00b7 Thirty-First issued NINTH \u00b7 mounting/1",
+              "office": "Regard the signed origins",
+              "elapsedMs": 356,
+              "draws": 1,
+              "sentBytes": 119,
+              "receivedBytes": 9465
+            },
+            {
+              "id": "projectioning-crossing",
+              "source": "CardThreshold.source/0 \u00b7 historical HERE frame",
+              "office": "Regard Eye, Glass and Cross",
+              "elapsedMs": 471,
+              "draws": 1,
+              "sentBytes": 130,
+              "receivedBytes": 4101
+            },
+            {
+              "id": "letter-cage",
+              "source": "CardThreshold.source/0 \u00b7 paths/c-cage",
+              "office": "Continue on the signed Slate",
+              "elapsedMs": 174,
+              "draws": 1,
+              "sentBytes": 119,
+              "receivedBytes": 3876
+            },
+            {
+              "id": "table",
+              "source": "priv/grounding/eighteenth/responsive-registration.json#/table",
+              "office": "Regard the Standing-UP Table",
+              "elapsedMs": 239,
+              "draws": 1,
+              "sentBytes": 113,
+              "receivedBytes": 4395
+            },
+            {
+              "id": "gallery-floor",
+              "source": "priv/grounding/eighteenth/civic-registration.json#/floor",
+              "office": "Elect the native ROOMING Door",
+              "elapsedMs": 234,
+              "draws": 1,
+              "sentBytes": 121,
+              "receivedBytes": 4020
+            },
+            {
+              "id": "rail",
+              "source": "docs/architecture/inspectioning/machine-atlas/source-world.json#/fixed/post \u00b7 Computatorium.vertical_rail/0",
+              "office": "Regard FIVE from FOUR",
+              "elapsedMs": 138,
+              "draws": 1,
+              "sentBytes": 112,
+              "receivedBytes": 4971
+            },
+            {
+              "id": "lanterning-passages",
+              "source": "CivicInstrument.source/0 \u00b7 Cross; NinthPerch.read/0 \u00b7 the separate Eye and aimed Light",
+              "office": "Open the existing SOUNDING controls",
+              "elapsedMs": 329,
+              "draws": 1,
+              "sentBytes": 127,
+              "receivedBytes": 5365
+            }
+          ],
+          "turn": 0,
+          "exactReturn": true
+        }
+      ]
+    }
+  },
+  "railComparison": {
+    "segments": 128,
+    "start": "flick-to-approach-v2/040",
+    "end": "flick-to-approach-v2/168",
+    "registeredRemainder": 11.809816601557163,
+    "samplePolyline": 11.809816601557175,
+    "worldEndpointChord": 7.190777281695769,
+    "xzEndpointChord": 7.13718310792496,
+    "worldEightPlanDiagonal": 11.313708498984761,
+    "comparisonDifference": 0.4961081025724017
+  }
+}
