@@ -2,6 +2,10 @@
 
 The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/constructioning-continuity/README.md) remain the source index and acquired history. An entry is a small scoped record in `entries/<name>.json` inside this Hallway. A Return goes in `returns/<name>.json`. Create a record when there is an actual charge. The [illustrated entry](entry-example.json) points to existing shell sources and is a rehearsal for the format. It grants no authority for a new Installation.
 
+## Earline · CR-036 independent Storybooking
+
+[Exact commencement and first independent readback](../../architecture/inspectioning/earline-cr036/commencement.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-cr036-storybooking/entry.json) · [Interim publications in Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36) · [Gobbs #35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35)
+
 ## Authority and Fitment at entry
 
 From the repository root:
