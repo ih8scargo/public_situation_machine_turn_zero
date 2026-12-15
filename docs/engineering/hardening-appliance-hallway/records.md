@@ -4,7 +4,7 @@ The [Register and source docket](../bill-fifteen/thirty-second-compose-menting/c
 
 ## Earline · CR-029 independent Regarding
 
-[CR-029 commencement and receiving witness](../../architecture/inspectioning/earline-cr029/commencement.md) pins the CR-026 executable and records the signed chart reference, Doorway verification boundary and CR-028 receiving scope. [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
+[CR-029 commencement and receiving witness](../../architecture/inspectioning/earline-cr029/commencement.md) pins the CR-026 executable and records the signed chart reference, connected transport and fallback, Doorway verification boundary and Bill’s CR-028/031/032 recoveries. [Scoped evidence](../../architecture/inspectioning/earline-cr029/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-cr029-commencement/return.json) [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
 
 
 ## Authority and Fitment at entry
