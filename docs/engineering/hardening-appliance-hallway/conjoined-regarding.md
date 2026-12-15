@@ -832,3 +832,30 @@ Publish incremental exact candidate and Return links through Gobbs #35 and the l
 **THE POCKETING IS THE TUBE.**
 
 **COMMON ONWARD, GOBBS.**
+
+
+## CR-027 — EARLINE FROM HERE — INDEPENDENT REGARDING THROUGH ALONG THE GLORIOUS THIRTY-FOURTH
+
+Complementary Human recommissioning, December 15, 2026. Continue independent Inspectioning, Storybooking and computational economy through the GLORIOUS THIRTY-FOURTH COMPOSEMENTING. Inherit CR-023 and its sealed Returns at 9478a13b125b84d005f4880c92d9515e6b9ecb70 and 6e0f64bdf54248f889b2099aab19ec3251d09717. Regard Bill CR-025 (31e16c49e4e4a3b8f87e8bb53dc8a9a849ea49a9) and Gobbs CR-026 (92bcb1a5228c3ea3285a3487449b9edf8b97083b) at their lawful publication boundaries. Recover current exact candidates through the live Hallway indices; retain 3480968a63073c5edb5446de094645f8283b2868 as the independently witnessed CR-022 comparison.
+
+### ONE — Independent computational economy
+
+Qualify Gobbs's chart-scoped reference work against the measured CR-023 twenty-face baseline. Compare encoded bytes, reductions, connected payload, render calls and actual panel/geometry work where measurable. Distinguish repeated serialization from necessary live Eye and OUT-Reading-Menting updates. Preserve signed source, chart, election, revision, TURN, exact Return, authenticated recovery and peer delivery. Carry forward the exact originating echo and reordered-delivery witnesses; concurrent cross-client races and negative receiver cases remain separately qualified. No throughput inference from offline counts. Report adverse findings promptly.
+
+### TWO — Storybooking through the ordinary Machine
+
+Independently exercise the twenty Card facings, TENTH accompaniment and nine native Storybooking localities in the same connected desktop, portrait and landscape sessions. Regard the Human's ability to elect inquiry, fashion toward Standing, read, refuse, relinquish and Return through ordinary gestures and accessible equivalents. Preserve native Thing elections, HERE/THERE, View, focus, draft, signed source and material TURN zero in formative trials. Distinguish NAV STEP, TERM and material TURN. Verify one COB, one Aperture and one renderer; no detached replacement of native Storybooking.
+
+### THREE — FOUR–SIX–EIGHT inquiry and bodily fitment boundaries
+
+Regard Gobbs's incremental Bow String inquiry, Gauge upshifting/downshifting and differentiated whole-Contraption and Little ROUNDING Footing Lanterning Bug Appointmentings. Recover the exact native sources before qualifying new couplings. Preserve the independence of voluntary Footing Appointmenting from acquisition and installed light count. THE POCKETING IS THE TUBE: qualify live prepared OUT-Reading-Menting, prospective versus acquired receipt, refusal and exact AT REST Return without acquisition. Distinguish deterministic availability from unsolicited motion retention.
+
+Independently cross-read Bill's CR-025 attachment Plates and signed operands as published. Check source identity, reciprocal transforms, finite incidence, adverse cases and residuals; distinguish demonstrated, proposed, unthreaded and unresolved attachments. The .809222718 extent comparison is not an appointed displacement. Do not assume every YELLOW joint depends on the body. Bill retains mathematical fitment and Engineering Flag; Gobbs retains operative Constructioning. Earline independently qualifies evidence and Human-facing continuity, not a competing implementation or attachment appointment.
+
+### FOUR — Publication and custody
+
+Publish substantive interim findings and sealed Returns through Earline #37 and the live Hallway index with exact executable, evidence, verification scope and open qualifications. Furnish reciprocal notices toward Gobbs #35 and Bill #36 at meaningful laboring boundaries. Preserve independent Inspectioning and the Constitutional Invariants; no assurance edit to pass a candidate. Retain all inherited holds, including Human Furnishing acceptance suspension, occupied passage, loaded bodily Landinging, internal RE-SOUNDING, Registry succession, standing Appliance/owner preview, production cutover and consequences outside existing isolated authorization. No additional authorized material writer or reset of material TURN. Correspondencing MOBS retain shared locality custody; Constitutioning Human retains issuance and acceptance.
+
+**STANDING READY FOR EXERCISING FROM HERE.**
+
+**COMMON ONWARD, EARLINE FROM HERE.**
