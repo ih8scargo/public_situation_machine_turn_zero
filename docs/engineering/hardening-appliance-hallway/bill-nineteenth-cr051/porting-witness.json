@@ -1,0 +1,297 @@
+{
+  "exact": "c928bbf1b8e8ee8af87ca58652fd21b3c5d85c71",
+  "sources": {
+    "overlay": [
+      "c928bbf1b8e8ee8af87ca58652fd21b3c5d85c71",
+      "assets/js/at-rest-en-furnishing.js"
+    ],
+    "controls": [
+      "c928bbf1b8e8ee8af87ca58652fd21b3c5d85c71",
+      "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+    ],
+    "grounding": [
+      "c928bbf1b8e8ee8af87ca58652fd21b3c5d85c71",
+      "lib/public_situation_machine_turn_zero/grounding.ex"
+    ],
+    "grantTest": [
+      "c928bbf1b8e8ee8af87ca58652fd21b3c5d85c71",
+      "test/public_situation_machine_turn_zero/architecture/rooming_fashion_test.exs"
+    ],
+    "native": [
+      "cd5a317dfdc35275351eff4ee7e79fd44a1998ba",
+      "docs/engineering/hardening-appliance-hallway/gobbs-cr047-en-furnishing/verification.json"
+    ],
+    "prior": [
+      "8c9c31b6feedec42094ec0d18a1829efcd23bf4c",
+      "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr049/standing-witness.json"
+    ],
+    "earlineNative": [
+      "d508cfbf570e96d62263e017e2443d36ef734efa",
+      "docs/architecture/constitutional-invariants/rounds/earline-cr048-native-cr047/return.json"
+    ],
+    "earline": [
+      "9eed9ff02f63f62f5e89c1ddb5936dba9135eb12",
+      "docs/architecture/inspectioning/earline-cr048/qualification.md"
+    ],
+    "packages": [
+      "c928bbf1b8e8ee8af87ca58652fd21b3c5d85c71",
+      "assets/package-lock.json"
+    ],
+    "manifold": [
+      "c928bbf1b8e8ee8af87ca58652fd21b3c5d85c71",
+      "assets/manifold-service/package-lock.json"
+    ]
+  },
+  "dependencies": {
+    "three": {
+      "version": "0.184.0",
+      "resolved": "https://registry.npmjs.org/three/-/three-0.184.0.tgz",
+      "integrity": "sha512-wtTRjG92pM5eUg/KuUnHsqSAlPM296brTOcLgMRqEeylYTh/CdtvKUvCyyCQTzFuStieWxvZb8mVTMvdPyUpxg==",
+      "license": null
+    },
+    "paper": {
+      "version": "0.12.19",
+      "resolved": "https://registry.npmjs.org/paper/-/paper-0.12.19.tgz",
+      "integrity": "sha512-e+5y8BnwN9Pcw40ksA8o/MM13FykEvY7lYlNQCsH9/9s7QiuFj/BO7WWXGFCH0qEIJXsL7fWAvcjg8b+fSUmXg==",
+      "license": null
+    },
+    "tone": {
+      "version": "15.5.57",
+      "resolved": "https://registry.npmjs.org/tone/-/tone-15.5.57.tgz",
+      "integrity": "sha512-sRdRh8MGzYjnPkWoR+Y0dUSI8nkpZQ+rtPGyyD5BzEYvCcmyPJIgC3Fw+XnrDiqb8BgRqwicr/4TV0gL1DzelQ==",
+      "license": null
+    },
+    "manifold-3d": {
+      "version": "3.5.5",
+      "resolved": "https://registry.npmjs.org/manifold-3d/-/manifold-3d-3.5.5.tgz",
+      "integrity": "sha512-IinnMlac/DNvde+nJTqxmqeyAA9fmFVZ9Vupqgl5juXLbh0lw5KNaPIh8BEwWIORu240D5YvH0FGw9f10uW7Yg==",
+      "license": null
+    }
+  },
+  "scopeWitness": {
+    "profileDeviceReturn": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "independentAuthentication": true,
+      "unauthenticatedRefused": true,
+      "supersededDesktopRefused": true,
+      "desktopRecovered": true,
+      "exactCustody": true,
+      "exactDeviceReturn": true
+    },
+    "turns": [
+      1,
+      2
+    ],
+    "rooms": "Exact ROOMING draft grant, authenticated distinct author, idempotent identical retry, stale content refusal, old receipt refused after replacement.",
+    "receivingElection": null
+  },
+  "independentOrdinary": {
+    "result": "failed",
+    "account": "Desktop pointer, portrait touch and landscape keyboard preserved the signed camera, source, Standing and TURN 0 on Return, with private transient input cleared. Native Cartridge withdrawal is missing, the local-only overlay status is inaccurate, and portrait touch moved focus after its initial restoration.",
+    "evidence": {
+      "commit": "7521adff17608044cb27e17fac38da79436ecefb",
+      "path": "docs/architecture/inspectioning/earline-cr048/native-cr047.md"
+    }
+  },
+  "overlayWitness": {
+    "scope": "Exact CR-047 JavaScript with synthetic drawing and control adapters",
+    "selectorSupportsCartridge": false,
+    "localOnlyPathWithEnteringStatus": true,
+    "explicitReturnDisposesLocalPath": true,
+    "explicitReturnRestoresViewAndFocus": true
+  },
+  "inheritedFitment": {
+    "gauge": {
+      "signed": -0.19833711688046243,
+      "parameter": 2.520810860985494,
+      "point": [
+        5.498361316135508,
+        1.6300000000000003,
+        -0.9558861958891294
+      ],
+      "inside": true,
+      "uv": [
+        0.5,
+        0.5000000000000001
+      ]
+    },
+    "hornTrial": {
+      "nativeBoreRadius": 0.04,
+      "trialHalfDiagonal": 0.060827625302982184,
+      "margin": -0.020827625302982183,
+      "scope": "same unscaled .12 by .02 trial section, perpendicular and centered in circular Horn reference; the actual carried Horn section remains unqualified",
+      "maximumTrialWidthAtUnchangedThickness": 0.07745966692414834
+    },
+    "history": {
+      "isolatedBore": 0.2576314872321211,
+      "lowerThree": 0.20000000000000018,
+      "pan": {
+        "interval": [
+          "Mixing · ONWARD",
+          "Groundward Selectioning Valve"
+        ],
+        "solid": "cb:seat",
+        "margin": -0.1499999999999999,
+        "hit": [
+          3.18,
+          1.04,
+          -3.02
+        ]
+      },
+      "physicalGlass": {
+        "point": [
+          5.413053190864226,
+          1.63,
+          -1.025
+        ],
+        "uv": [
+          2.0081582442901422,
+          -0.0923076923076924
+        ],
+        "t": 0.03377553305577392,
+        "signed": -2.0462683445067213,
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "onSegment": true,
+        "inside": false
+      }
+    },
+    "retainedUpperMiss": [
+      1,
+      1.6999999999999997,
+      0
+    ]
+  },
+  "exactProjection": {
+    "zero": {
+      "b": {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "degrees": 0,
+        "face": "B",
+        "from": [
+          6,
+          4.02,
+          -2
+        ],
+        "toward": [
+          7,
+          4.02,
+          -2
+        ],
+        "width": 0
+      },
+      "a": {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "degrees": 0,
+        "face": "A",
+        "from": [
+          3,
+          2.4,
+          -1
+        ],
+        "toward": [
+          4,
+          2.4,
+          -1
+        ],
+        "width": 0
+      },
+      "source": "Bearingings.zeroeth/1 · ProjectioningManifold.reliable/0#/guide",
+      "u": {
+        "id": "inscription-letter-13",
+        "index": 13,
+        "interval": [
+          0.48,
+          0.52
+        ],
+        "glyph": "U"
+      },
+      "convention": "A: +X toward −Z about +Y. Azimuth is relative to the elected local zero.",
+      "u_pivot": {
+        "b": [
+          6,
+          4.02,
+          -0.7
+        ],
+        "a": [
+          3,
+          1.0999999999999999,
+          -1
+        ]
+      }
+    },
+    "angles": {
+      "b": 40.00000000000003,
+      "a": 40.00000000000003,
+      "counter": -40.00000000000003
+    },
+    "passage": {
+      "labels": 62,
+      "faces": 2582,
+      "records": 82,
+      "changedPieces": [
+        "doorway:letter-R"
+      ],
+      "equalCamera": true,
+      "exactFaceOrder": false,
+      "changedFaceGroups": [
+        "doorway:letter-R"
+      ],
+      "changedLabelGroups": [
+        "doorway:letter-R"
+      ],
+      "cameraChange": true,
+      "regardChangedFaceGroups": 50,
+      "regardChangedLabelGroups": 62,
+      "recomposedExact": true,
+      "projectionUs": [
+        {
+          "full": 15472,
+          "recomposed": 13401
+        },
+        {
+          "full": 20620,
+          "recomposed": 13786
+        },
+        {
+          "full": 35620,
+          "recomposed": 38670
+        },
+        {
+          "full": 34050,
+          "recomposed": 40808
+        },
+        {
+          "full": 48057,
+          "recomposed": 37675
+        },
+        {
+          "full": 34965,
+          "recomposed": 42208
+        },
+        {
+          "full": 36940,
+          "recomposed": 46542
+        },
+        {
+          "full": 169690,
+          "recomposed": 49892
+        }
+      ]
+    }
+  }
+}
