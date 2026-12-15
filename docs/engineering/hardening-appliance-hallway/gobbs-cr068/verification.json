@@ -1,198 +1,604 @@
-[
-  {
-    "mode": "direct",
-    "bytes": 1008,
-    "result": "ok",
-    "n": 1,
-    "queries": 2,
-    "checks": 0,
-    "reads": 1,
-    "scenario": "cold",
-    "setup_us": 0,
-    "total_us": 2731,
-    "query_us": 2102,
-    "serialization_us": 23
-  },
-  {
-    "mode": "memo",
-    "bytes": 1008,
-    "result": "ok",
-    "n": 1,
-    "queries": 2,
-    "checks": 1,
-    "reads": 1,
-    "scenario": "cold",
-    "setup_us": 0,
-    "total_us": 3939,
-    "query_us": 3482,
-    "serialization_us": 23
-  },
-  {
-    "mode": "direct",
-    "bytes": 1008,
-    "result": "ok",
-    "n": 20,
-    "queries": 40,
-    "checks": 0,
-    "reads": 20,
-    "scenario": "repeat",
-    "setup_us": 0,
-    "total_us": 101642,
-    "query_us": 88490,
-    "serialization_us": 469
-  },
-  {
-    "mode": "memo",
-    "bytes": 1008,
-    "result": "ok",
-    "n": 20,
-    "queries": 40,
-    "checks": 20,
-    "reads": 1,
-    "scenario": "repeat",
-    "setup_us": 0,
-    "total_us": 71971,
-    "query_us": 58322,
-    "serialization_us": 367
-  },
-  {
-    "mode": "direct",
-    "bytes": 100,
-    "result": "error",
-    "n": 1,
-    "queries": 2,
-    "checks": 0,
-    "reads": 0,
-    "scenario": "foreign",
-    "setup_us": 0,
-    "total_us": 2543,
-    "query_us": 1941,
-    "serialization_us": 6
-  },
-  {
-    "mode": "memo",
-    "bytes": 100,
-    "result": "error",
-    "n": 1,
-    "queries": 2,
-    "checks": 0,
-    "reads": 0,
-    "scenario": "foreign",
-    "setup_us": 0,
-    "total_us": 4033,
-    "query_us": 3634,
-    "serialization_us": 6
-  },
-  {
-    "mode": "direct",
-    "bytes": 100,
-    "result": "error",
-    "n": 1,
-    "queries": 2,
-    "checks": 0,
-    "reads": 0,
-    "scenario": "stale",
-    "setup_us": 0,
-    "total_us": 2316,
-    "query_us": 1949,
-    "serialization_us": 6
-  },
-  {
-    "mode": "memo",
-    "bytes": 100,
-    "result": "error",
-    "n": 1,
-    "queries": 2,
-    "checks": 0,
-    "reads": 0,
-    "scenario": "stale",
-    "setup_us": 0,
-    "total_us": 2619,
-    "query_us": 2300,
-    "serialization_us": 6
-  },
-  {
-    "mode": "direct",
-    "bytes": 1005,
-    "result": "ok",
-    "n": 1,
-    "queries": 2,
-    "checks": 0,
-    "reads": 1,
-    "scenario": "changed",
-    "setup_us": 0,
-    "total_us": 2463,
-    "query_us": 2067,
-    "serialization_us": 17
-  },
-  {
-    "mode": "memo",
-    "bytes": 1005,
-    "result": "ok",
-    "n": 1,
-    "queries": 2,
-    "checks": 1,
-    "reads": 1,
-    "scenario": "changed",
-    "setup_us": 0,
-    "total_us": 9068,
-    "query_us": 8577,
-    "serialization_us": 23
-  },
-  {
-    "mode": "direct",
-    "bytes": 1005,
-    "result": "ok",
-    "n": 1,
-    "queries": 2,
-    "checks": 0,
-    "reads": 1,
-    "scenario": "same_guard_new_source",
-    "setup_us": 0,
-    "total_us": 2525,
-    "query_us": 1847,
-    "serialization_us": 23
-  },
-  {
-    "mode": "memo",
-    "bytes": 1005,
-    "result": "ok",
-    "n": 1,
-    "queries": 2,
-    "checks": 1,
-    "reads": 1,
-    "scenario": "same_guard_new_source",
-    "setup_us": 0,
-    "total_us": 3487,
-    "query_us": 2846,
-    "serialization_us": 21
-  },
-  {
-    "mode": "direct",
-    "bytes": 100,
-    "result": "error",
-    "n": 1,
-    "queries": 1,
-    "checks": 0,
-    "reads": 0,
-    "scenario": "revoked",
-    "setup_us": 501,
-    "total_us": 31501,
-    "query_us": 7621,
-    "serialization_us": 40
-  },
-  {
-    "mode": "memo",
-    "bytes": 100,
-    "result": "error",
-    "n": 1,
-    "queries": 1,
-    "checks": 0,
-    "reads": 0,
-    "scenario": "revoked",
-    "setup_us": 0,
-    "total_us": 5419,
-    "query_us": 5035,
-    "serialization_us": 9
+{
+  "walk": [
+    {
+      "mode": "direct",
+      "bytes": 1008,
+      "result": "ok",
+      "n": 1,
+      "queries": 2,
+      "checks": 0,
+      "reads": 1,
+      "scenario": "cold",
+      "setup_us": 0,
+      "total_us": 2731,
+      "query_us": 2102,
+      "serialization_us": 23
+    },
+    {
+      "mode": "memo",
+      "bytes": 1008,
+      "result": "ok",
+      "n": 1,
+      "queries": 2,
+      "checks": 1,
+      "reads": 1,
+      "scenario": "cold",
+      "setup_us": 0,
+      "total_us": 3939,
+      "query_us": 3482,
+      "serialization_us": 23
+    },
+    {
+      "mode": "direct",
+      "bytes": 1008,
+      "result": "ok",
+      "n": 20,
+      "queries": 40,
+      "checks": 0,
+      "reads": 20,
+      "scenario": "repeat",
+      "setup_us": 0,
+      "total_us": 101642,
+      "query_us": 88490,
+      "serialization_us": 469
+    },
+    {
+      "mode": "memo",
+      "bytes": 1008,
+      "result": "ok",
+      "n": 20,
+      "queries": 40,
+      "checks": 20,
+      "reads": 1,
+      "scenario": "repeat",
+      "setup_us": 0,
+      "total_us": 71971,
+      "query_us": 58322,
+      "serialization_us": 367
+    },
+    {
+      "mode": "direct",
+      "bytes": 100,
+      "result": "error",
+      "n": 1,
+      "queries": 2,
+      "checks": 0,
+      "reads": 0,
+      "scenario": "foreign",
+      "setup_us": 0,
+      "total_us": 2543,
+      "query_us": 1941,
+      "serialization_us": 6
+    },
+    {
+      "mode": "memo",
+      "bytes": 100,
+      "result": "error",
+      "n": 1,
+      "queries": 2,
+      "checks": 0,
+      "reads": 0,
+      "scenario": "foreign",
+      "setup_us": 0,
+      "total_us": 4033,
+      "query_us": 3634,
+      "serialization_us": 6
+    },
+    {
+      "mode": "direct",
+      "bytes": 100,
+      "result": "error",
+      "n": 1,
+      "queries": 2,
+      "checks": 0,
+      "reads": 0,
+      "scenario": "stale",
+      "setup_us": 0,
+      "total_us": 2316,
+      "query_us": 1949,
+      "serialization_us": 6
+    },
+    {
+      "mode": "memo",
+      "bytes": 100,
+      "result": "error",
+      "n": 1,
+      "queries": 2,
+      "checks": 0,
+      "reads": 0,
+      "scenario": "stale",
+      "setup_us": 0,
+      "total_us": 2619,
+      "query_us": 2300,
+      "serialization_us": 6
+    },
+    {
+      "mode": "direct",
+      "bytes": 1005,
+      "result": "ok",
+      "n": 1,
+      "queries": 2,
+      "checks": 0,
+      "reads": 1,
+      "scenario": "changed",
+      "setup_us": 0,
+      "total_us": 2463,
+      "query_us": 2067,
+      "serialization_us": 17
+    },
+    {
+      "mode": "memo",
+      "bytes": 1005,
+      "result": "ok",
+      "n": 1,
+      "queries": 2,
+      "checks": 1,
+      "reads": 1,
+      "scenario": "changed",
+      "setup_us": 0,
+      "total_us": 9068,
+      "query_us": 8577,
+      "serialization_us": 23
+    },
+    {
+      "mode": "direct",
+      "bytes": 1005,
+      "result": "ok",
+      "n": 1,
+      "queries": 2,
+      "checks": 0,
+      "reads": 1,
+      "scenario": "same_guard_new_source",
+      "setup_us": 0,
+      "total_us": 2525,
+      "query_us": 1847,
+      "serialization_us": 23
+    },
+    {
+      "mode": "memo",
+      "bytes": 1005,
+      "result": "ok",
+      "n": 1,
+      "queries": 2,
+      "checks": 1,
+      "reads": 1,
+      "scenario": "same_guard_new_source",
+      "setup_us": 0,
+      "total_us": 3487,
+      "query_us": 2846,
+      "serialization_us": 21
+    },
+    {
+      "mode": "direct",
+      "bytes": 100,
+      "result": "error",
+      "n": 1,
+      "queries": 1,
+      "checks": 0,
+      "reads": 0,
+      "scenario": "revoked",
+      "setup_us": 501,
+      "total_us": 31501,
+      "query_us": 7621,
+      "serialization_us": 40
+    },
+    {
+      "mode": "memo",
+      "bytes": 100,
+      "result": "error",
+      "n": 1,
+      "queries": 1,
+      "checks": 0,
+      "reads": 0,
+      "scenario": "revoked",
+      "setup_us": 0,
+      "total_us": 5419,
+      "query_us": 5035,
+      "serialization_us": 9
+    }
+  ],
+  "executable": "88b6349646e0bb8febb20ba8ad1998407ecfe857",
+  "ordinary68": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "exercisedCards": [
+        "eighteenth:configuration/here/0",
+        "eighteenth:configuration/across/0",
+        "eighteenth:configuration/here/1",
+        "eighteenth:configuration/across/1",
+        "eighteenth:configuration/here/2",
+        "eighteenth:configuration/across/2",
+        "eighteenth:configuration/here/3",
+        "eighteenth:configuration/across/3",
+        "eighteenth:configuration/here/4",
+        "eighteenth:configuration/across/4",
+        "eighteenth:configuration/here/5",
+        "eighteenth:configuration/across/5",
+        "eighteenth:configuration/here/6",
+        "eighteenth:configuration/across/6",
+        "eighteenth:configuration/here/7",
+        "eighteenth:configuration/across/7",
+        "eighteenth:configuration/here/8",
+        "eighteenth:configuration/across/8",
+        "eighteenth:configuration/here/9",
+        "eighteenth:configuration/across/9"
+      ],
+      "datumReadings": [
+        {
+          "ordinal": 0,
+          "chart": "A"
+        },
+        {
+          "ordinal": 0,
+          "chart": "B"
+        },
+        {
+          "ordinal": 5,
+          "chart": "A"
+        },
+        {
+          "ordinal": 5,
+          "chart": "B"
+        }
+      ],
+      "furnishingWitness": {
+        "confirmed": true,
+        "declined": true,
+        "staleRefused": true,
+        "azimuth": 40,
+        "privateFrames": 0,
+        "privateRequests": 1,
+        "transportHeartbeats": 1,
+        "reverseAzimuth": -40,
+        "exactReturn": true,
+        "localPlacementCleared": true,
+        "affectedCards": 3,
+        "unchangedCards": 7,
+        "partialAndSubtracted": true,
+        "ephemeris": "local UTC worker",
+        "exactFocus": true,
+        "independentCartridgeWithdrawal": true
+      }
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "exercisedCards": [
+        "eighteenth:configuration/here/0",
+        "eighteenth:configuration/across/0",
+        "eighteenth:configuration/here/1",
+        "eighteenth:configuration/across/1",
+        "eighteenth:configuration/here/2",
+        "eighteenth:configuration/across/2",
+        "eighteenth:configuration/here/3",
+        "eighteenth:configuration/across/3",
+        "eighteenth:configuration/here/4",
+        "eighteenth:configuration/across/4",
+        "eighteenth:configuration/here/5",
+        "eighteenth:configuration/across/5",
+        "eighteenth:configuration/here/6",
+        "eighteenth:configuration/across/6",
+        "eighteenth:configuration/here/7",
+        "eighteenth:configuration/across/7",
+        "eighteenth:configuration/here/8",
+        "eighteenth:configuration/across/8",
+        "eighteenth:configuration/here/9",
+        "eighteenth:configuration/across/9"
+      ],
+      "datumReadings": [
+        {
+          "ordinal": 0,
+          "chart": "A"
+        },
+        {
+          "ordinal": 0,
+          "chart": "B"
+        },
+        {
+          "ordinal": 5,
+          "chart": "A"
+        },
+        {
+          "ordinal": 5,
+          "chart": "B"
+        }
+      ],
+      "furnishingWitness": {
+        "confirmed": true,
+        "declined": true,
+        "staleRefused": true,
+        "azimuth": 40,
+        "privateFrames": 0,
+        "privateRequests": 1,
+        "transportHeartbeats": 0,
+        "reverseAzimuth": -40,
+        "exactReturn": true,
+        "localPlacementCleared": true,
+        "affectedCards": 3,
+        "unchangedCards": 7,
+        "partialAndSubtracted": true,
+        "ephemeris": "local UTC worker",
+        "exactFocus": true,
+        "independentCartridgeWithdrawal": true
+      }
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "visited": [
+        "groundward-cylinder",
+        "seat",
+        "ninth-perch",
+        "projectioning-crossing",
+        "letter-cage",
+        "table",
+        "gallery-floor",
+        "rail",
+        "lanterning-passages"
+      ],
+      "exercisedCards": [
+        "eighteenth:configuration/here/0",
+        "eighteenth:configuration/across/0",
+        "eighteenth:configuration/here/1",
+        "eighteenth:configuration/across/1",
+        "eighteenth:configuration/here/2",
+        "eighteenth:configuration/across/2",
+        "eighteenth:configuration/here/3",
+        "eighteenth:configuration/across/3",
+        "eighteenth:configuration/here/4",
+        "eighteenth:configuration/across/4",
+        "eighteenth:configuration/here/5",
+        "eighteenth:configuration/across/5",
+        "eighteenth:configuration/here/6",
+        "eighteenth:configuration/across/6",
+        "eighteenth:configuration/here/7",
+        "eighteenth:configuration/across/7",
+        "eighteenth:configuration/here/8",
+        "eighteenth:configuration/across/8",
+        "eighteenth:configuration/here/9",
+        "eighteenth:configuration/across/9"
+      ],
+      "datumReadings": [
+        {
+          "ordinal": 0,
+          "chart": "A"
+        },
+        {
+          "ordinal": 0,
+          "chart": "B"
+        },
+        {
+          "ordinal": 5,
+          "chart": "A"
+        },
+        {
+          "ordinal": 5,
+          "chart": "B"
+        }
+      ],
+      "furnishingWitness": {
+        "confirmed": true,
+        "declined": true,
+        "staleRefused": true,
+        "azimuth": 40,
+        "privateFrames": 0,
+        "privateRequests": 1,
+        "transportHeartbeats": 0,
+        "reverseAzimuth": -40,
+        "exactReturn": true,
+        "localPlacementCleared": true,
+        "affectedCards": 3,
+        "unchangedCards": 7,
+        "partialAndSubtracted": true,
+        "ephemeris": "local UTC worker",
+        "exactFocus": true,
+        "independentCartridgeWithdrawal": true
+      }
+    }
+  ],
+  "isolated68": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "turn": 1,
+      "peerTurn": 2,
+      "droppedReply": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "reconstructedReceipt": true,
+      "successorTurn": 2,
+      "deliberateInput": "pointer Monitor sweep"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "turn": 1,
+      "peerTurn": 1,
+      "droppedReply": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "reconstructedReceipt": true,
+      "deliberateInput": "touch Monitor sweep"
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "turn": 1,
+      "peerTurn": 1,
+      "droppedReply": true,
+      "exactSource": "garden-notes",
+      "repeatSafe": true,
+      "reconstructedReceipt": true,
+      "deliberateInput": "keyboard"
+    }
+  ],
+  "harbor68": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "input": "pointer",
+      "currentTurn": 2,
+      "observedTurn": 1,
+      "exactStandingAndView": true,
+      "exactFocus": true,
+      "heldLanterning": null,
+      "lateReplyDiscarded": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "input": "touch",
+      "currentTurn": 2,
+      "observedTurn": 1,
+      "exactStandingAndView": true,
+      "exactFocus": true,
+      "heldLanterning": null,
+      "lateReplyDiscarded": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "input": "keyboard",
+      "currentTurn": 2,
+      "observedTurn": 1,
+      "exactStandingAndView": true,
+      "exactFocus": true,
+      "heldLanterning": null,
+      "lateReplyDiscarded": true
+    }
+  ],
+  "plate68b": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "turn": 0,
+      "exactReturn": true,
+      "lateReplyDiscarded": true,
+      "cancelledConfirmationRefused": true,
+      "helmetUnappointedRefused": true,
+      "helmetExactReturn": true,
+      "arcReplyDiscarded": true
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "turn": 0,
+      "exactReturn": true,
+      "lateReplyDiscarded": true,
+      "cancelledConfirmationRefused": true,
+      "helmetUnappointedRefused": true,
+      "helmetExactReturn": true,
+      "arcReplyDiscarded": true
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "turn": 0,
+      "exactReturn": true,
+      "lateReplyDiscarded": true,
+      "cancelledConfirmationRefused": true,
+      "helmetUnappointedRefused": true,
+      "helmetExactReturn": true,
+      "arcReplyDiscarded": true
+    }
+  ],
+  "private": {
+    "restartedProcess": true,
+    "measurements": {
+      "timing": [
+        {
+          "replyMs": 65.79999999981374,
+          "updateMs": 0.20000000018626451
+        },
+        {
+          "replyMs": 60.0999999998603,
+          "updateMs": 0.19999999995343387
+        },
+        {
+          "replyMs": 64.5,
+          "updateMs": 0.19999999995343387
+        },
+        {
+          "replyMs": 11.800000000046566,
+          "updateMs": 0
+        }
+      ],
+      "wire": [
+        {
+          "requestBytes": 389,
+          "replyBytes": 495
+        },
+        {
+          "requestBytes": 389,
+          "replyBytes": 484
+        },
+        {
+          "requestBytes": 389,
+          "replyBytes": 451
+        },
+        {
+          "requestBytes": 389,
+          "replyBytes": 461
+        }
+      ]
+    },
+    "relinquishment": true,
+    "supersededRefusal": true
   }
-]
+}
