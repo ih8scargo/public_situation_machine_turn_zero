@@ -1,0 +1,132 @@
+{
+  "entry": {
+    "commit": "9d60edfd59c246c07596a546cbe997f2708ba4b8",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr064-regarding-framing-plating.json"
+  },
+  "candidate": "34907711895b1de5398e7fb3fd00acbf5353ff62",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The existing NINTH Consoling Surfacing furnishes the exact Inscriptioning at the signed finite Glass face through its one Aperture."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The exact authorized Cabinet file election carries its reciprocal Bearing through the same Plating. Earlier Harbor and prepared confirmation retain their exact source, scope and lifetime."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Return clears the Inscriptioning and frame drawing, retires the reciprocal preparation, restores focus and discards delayed results."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "34907711895b1de5398e7fb3fd00acbf5353ff62",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_harbor_conditioning.mjs",
+      "evidence": {
+        "commit": "259c5b04a7ce4d2c4c0a61f5d0d77bbafd551139",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr064-regarding-framing-plating/verification.json"
+      },
+      "account": "Three layouts read the exact Inscriptioning at the signed A and B Glass framing, returned exactly and discarded delayed replies. The unappointed Helmet and cancelled Cartridge preparation refused."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "34907711895b1de5398e7fb3fd00acbf5353ff62",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "259c5b04a7ce4d2c4c0a61f5d0d77bbafd551139",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr064-regarding-framing-plating/verification.json"
+      },
+      "account": "All twenty signed Card facings and nine ordinary localities passed across three layouts."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "34907711895b1de5398e7fb3fd00acbf5353ff62",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "259c5b04a7ce4d2c4c0a61f5d0d77bbafd551139",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr064-regarding-framing-plating/verification.json"
+      },
+      "account": "The separate isolated course reconstructed the exact signed TURN 1 receipt after a dropped reply and reload across three layouts. The desktop peer also matched the elected TURN 2."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "34907711895b1de5398e7fb3fd00acbf5353ff62",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_continuing_undertaking.mjs",
+      "evidence": {
+        "commit": "259c5b04a7ce4d2c4c0a61f5d0d77bbafd551139",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr064-regarding-framing-plating/verification.json"
+      },
+      "account": "The authenticated undertaking was recovered with the exact source and Standing after a controlled restart."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "34907711895b1de5398e7fb3fd00acbf5353ff62",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_observationing_harbor.mjs",
+      "evidence": {
+        "commit": "259c5b04a7ce4d2c4c0a61f5d0d77bbafd551139",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr064-regarding-framing-plating/verification.json"
+      },
+      "account": "The legacy Observationing Harbor retained earlier TURN 1 while current TURN 2 furnished its own acquired Road. All three layouts passed exact Return and the filed outer EIGHTH refusal."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
