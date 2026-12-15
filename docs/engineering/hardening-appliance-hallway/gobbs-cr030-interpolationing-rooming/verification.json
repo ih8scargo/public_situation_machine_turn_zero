@@ -11,12 +11,13 @@
     "EarlineCR029": "1111570ca091754379892aa812d7bdc12370ef48",
     "CR030": "3ee9597fcd8cbf27ccf625cdef1fe311837218d3",
     "CR031": "452f00d5f3bab30e252f81cc5570de7b0a88a1b2",
+    "CR032": "244700f964c611bdd918cbcebc506cf587c89c4d",
     "held": "cd260779fb16940173cfbdb7a62874ecf84a407d"
   },
   "local": {
     "assetBuild": "passed",
     "unit": "18 tests, 0 failures",
-    "fullPrecommit": "See the published scope of the ordinary and targeted verification.",
+    "fullPrecommit": "584 tests, 0 failures, 1 skipped",
     "inherited": {
       "exactVerification": "a38680cbbef8e2869dea1f7560d97078eef6369b",
       "fullPrecommit": "584 tests, 1 failure, 1 skipped",
@@ -4533,5 +4534,19 @@
       "deliberateInput": "pointer Monitor sweep"
     }
   ],
+  "directionality": {
+    "source": "priv/grounding/twentieth/lawful-relationings.json#/chart",
+    "originatingFace": "A",
+    "reciprocalRead": "B",
+    "layoutsWithBOriginRefused": 3,
+    "pairedComparisons": 180,
+    "maxResidual": 6.123233995736766e-17,
+    "roadSourceEndpointsAndTermRetained": true,
+    "trialRegistrationsIncludeProjection": true,
+    "ordinaryTurn": 0,
+    "disposablePeerTurn": 2,
+    "budgetLedgerSource": "docs/architecture/inspectioning/machine-atlas/third/one-working-machine.md#7-bounded-stringing-and-chaining-investigation",
+    "budgetReceiving": "Signed equalizing relation between the existing Machine and Human datums awaits Bill’s receiving contract."
+  },
   "independentQualification": "pending"
 }
