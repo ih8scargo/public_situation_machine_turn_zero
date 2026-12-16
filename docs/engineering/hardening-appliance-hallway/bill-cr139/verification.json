@@ -1,0 +1,57 @@
+{
+  "checkpoint": "41bf43fc3f0b6fa96a3f478a50a3fb0d7c233a7f",
+  "gobbsSeal": "88952d45d936f68daa3069a16b75a707e2205187",
+  "nativeDiff": [],
+  "seed": 139,
+  "scope": "Detached CR-137 test checkout. Review tests outside the native tree. Counts overlap.",
+  "tests": [
+    {
+      "command": "mix test --seed 139",
+      "tests": 653,
+      "failures": 0,
+      "skipped": 1
+    },
+    {
+      "command": "node --test test/js/*.mjs",
+      "tests": 296,
+      "failures": 0,
+      "skipped": 0
+    },
+    {
+      "command": "mix test \"$review/camera_test.exs\" test/cr137_test.exs test/cr130_test.exs test/public_situation_machine_turn_zero/architecture/{responsive_approach,helical_next,conjoint_zero,upstanding_regarding,clasped_passage,rooming_fashion,authored_origin}_test.exs --seed 139",
+      "tests": 34,
+      "includesReviewTests": 4,
+      "failures": 0
+    },
+    {
+      "command": "PSM_TWO_ZERO_LOCALITIES=1 PSM_THIRTIETH_SYNTHETIC_RESTEP=1 PSM_TEST_DATABASE=psm_thirtieth_restep_bill136 mix test \"$review/../bill-cr136/axis_test.exs\" \"$review/../bill-cr134/filing_test.exs\" --seed 139",
+      "tests": 6,
+      "failures": 0
+    }
+  ],
+  "passed": [
+    "mix compile --warnings-as-errors",
+    "mix format --check-formatted",
+    "node docs/architecture/constitutional-invariants/constructioning-gate.mjs local",
+    "matrix.json reproduced byte for byte",
+    "plan.svg and section.svg reproduced byte for byte"
+  ],
+  "history": "Hallway check required fetching historical object 93caf75ecd1dca6981ed7a83b95364f9d067280c. Gate unchanged.",
+  "independent": {
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "checks": 860,
+    "max_error": 5.684341886080802e-14
+  },
+  "sha256": {
+    "README.md": "aee274703826e763e5ff0d3a9ce1cc91efbb96847d8473fb89e9419330aa3e81",
+    "camera.exs": "3cea3558ef22b8ac7efe76c58c6b5a696358e779c79e157043f5fd845b90f41e",
+    "camera_test.exs": "1f2832c467779b5f4d1c4e96b5e576fd9cbf1bcd0329e20ef57bb35acb358403",
+    "matrix.json": "b907c685dc823e9870467e0ca2635046af1e6784dd750ccc3b68cf53fd336fcb",
+    "native.json": "a3da4d2544415f600250ca30df006288b90cf091fa58ff367c9323f55416f221",
+    "plan.svg": "9116d8f687e7bed722c6df09cb001be9d04225071f6522786c6e2e72b651a31d",
+    "plates.py": "7b8712bc1e7fb6c3c3ead3ef47192cf45f22dff32b7f2d190263b162fd082aa4",
+    "section.svg": "077a533f3628435e155a33bd421a5e23642bcdf659cf4b0be4821e2536df9c5b",
+    "verify.py": "9f73d5588ab8a25e70e68e6d961eb0fcff24d9e5133a476ad1fb151fefee2a9f"
+  }
+}
