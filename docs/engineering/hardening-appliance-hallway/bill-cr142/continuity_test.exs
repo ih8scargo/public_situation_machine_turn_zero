@@ -296,6 +296,141 @@ defmodule Bill142.ContinuityTest do
     end
   end
 
+  alias PublicSituationMachineTurnZero.Architecture.{
+    EmbodiedRegarding,
+    VisitingTupleShip,
+    TraversalingPurchase,
+    ConjointZero,
+    SeatEqualization,
+    CollarRegistration
+  }
+
+  defp pose(degrees, h) do
+    EmbodiedRegarding.read(degrees, "monitorPlane", nil, h)
+    |> Map.take(
+      ~w(axis seat sacral hips hipSections hipRegistration eye sacralRay light cross degrees)
+    )
+  end
+
+  defp collar(c, h) do
+    CollarRegistration.acquired(turns(c), turn(c), h)
+    |> Map.take(~w(cupToCollar xtToXt xtTowardYt ytTowardYt ytToXt openedAt))
+  end
+
+  test "pivoting retains the receipt, seated origin, both filed hips and fixed opening", s do
+    c = s.retained
+    before = get_in(c, ["native", "A"])
+    after_pivot = ResponsiveApproach.command(before, "pivot-human", %{"delta" => 18})
+    back = ResponsiveApproach.command(after_pivot, "pivot-human", %{"delta" => -18})
+    assert back == before
+    viewed = put_in(c, ["native", "A"], after_pivot)
+    assert AcquiredTail.intact?(viewed)
+    assert turns(viewed) == turns(c)
+
+    for h <- ~w(A B) do
+      root = pose(0, h)
+      moved = pose(18, h)
+      assert root["seat"] == moved["seat"] and root["sacral"] == moved["sacral"]
+      for hip <- ~w(left right), do: refute(root["hips"][hip] == moved["hips"][hip])
+      refute root["hipRegistration"]["cup"] == moved["hipRegistration"]["cup"]
+      assert collar(viewed, h) == collar(c, h)
+      x = VisitingTupleShip.regard(viewed, h, turn(c)["plane"], turn(c)["deformation"]["carried"])
+      assert x.pivot == 18 and length(x.sections) == 3
+      assert Enum.all?(x.sections, &(&1.inverse < 1.0e-12))
+      assert collar(c, h)["ytToXt"] == Enum.reverse(collar(c, h)["xtTowardYt"])
+    end
+
+    for {owner, index} <- [{"foreign", 2}, {"test", 1}] do
+      assert {:error, _} =
+               TraversalingPurchase.appoint_needle_from(viewed, %{
+                 "holding" => owner,
+                 "preceding" => index
+               })
+    end
+  end
+
+  test "a single earlier material cannot inspect the Ceiling and a retained opening cannot raise it",
+       s do
+    assert {:error, _} = OrdinaryFraming.inspect(s.first, "test")
+    assert {:error, _} = OrdinaryFraming.inspect(s.fresh, "test")
+    {:ok, qualified} = OrdinaryFraming.admit(s.third, "whole")
+    assert Enum.map(qualified["footingEvidence"], & &1["station"]) == [12, 24]
+    assert {:error, _} = OrdinaryFraming.acquire(s.retained, turn(s.retained), qualified)
+
+    assert {:error, _} =
+             OrdinaryFraming.acquire(
+               s.whole,
+               turn(s.whole),
+               Map.put(qualified, "terminal", [0, 0, 0])
+             )
+  end
+
+  test "a whole reader must independently check slot count, order and underlying revision", s do
+    assert turn(s.whole)["reciprocalSuccession"]["tailLink"] ==
+             turn(s.ordinary)["reciprocalSuccession"]["tailLink"]
+
+    record = turn(s.whole)["wholeFraming"]
+
+    for changed <- [
+          update_in(record["footingEvidence"], &Enum.reverse/1),
+          update_in(record["footingEvidence"], &Enum.take(&1, 1)),
+          put_in(record, ["revision", "turn"], 1)
+        ] do
+      alt =
+        put_in(
+          s.whole,
+          ["traversaling_purchase", "turns", Access.at(-1), "wholeFraming"],
+          changed
+        )
+
+      assert AcquiredTail.intact?(alt)
+      assert frame(alt, "A") == frame(s.whole, "A")
+    end
+  end
+
+  test "the four named stands accept each upper reference on either eligible reading", s do
+    alias PublicSituationMachineTurnZero.Architecture.AtRestDocenting
+    h = HelicalNext.reference()
+    state = AtRestRestep.read(s.pending, "test", nil)
+
+    read = fn side, id, index ->
+      AtRestDocenting.read(s.sources, state, h, id, side, index, s.pending)
+    end
+
+    for id <- ~w(ninth-perch working-seam seat groundward-cylinder), i <- 9..16 do
+      assert {:ok, x} = read.("A", id, i)
+      assert {:ok, y} = read.("B", id, i)
+      assert x.station.index == i and y.station.index == i
+      assert x.station.ordinal == rem(i, 8)
+      assert x.station.point.a == y.station.point.a
+
+      assert y.station.point.inverse ==
+               CardRelationings.native_point(y.station.point.regarded, "B")
+
+      assert x.bearing.material.predecessor == 1
+      assert y.bearing.material.turn == 1
+      assert y.bearing.material.id == turn(s.first)["reciprocalSuccession"]["material"]
+      refute x.framing.eye == x.framing.light
+      refute x.holds.mounted_transfer || y.holds.mounted_transfer
+    end
+
+    assert {:error, _} = read.("A", "ninth-perch", 17)
+    assert {:error, _} = read.("A", "six", 12)
+
+    assert {:error, _} =
+             AtRestDocenting.read(
+               s.sources,
+               %{state | acquired: nil},
+               h,
+               "ninth-perch",
+               "B",
+               12,
+               s.pending
+             )
+
+    assert turns(s.pending) == turns(s.first)
+  end
+
   defp evidence(s) do
     f = AtRestFootings.read(s.whole)
     h = HelicalNext.reference()
@@ -329,6 +464,16 @@ defmodule Bill142.ContinuityTest do
     %{
       cards: cards(s.sources),
       course: rows,
+      poses: Map.new(~w(A B), fn h -> {h, [pose(0, h), pose(18, h)]} end),
+      collars:
+        Map.new(~w(A B), fn h ->
+          {h, Map.new([:first, :retained, :fresh, :whole], fn k -> {k, collar(s[k], h)} end)}
+        end),
+      cushion:
+        ConjointZero.cushion_probe(
+          SeatEqualization.read(s.first)["airCourse"],
+          TraversalingPurchase.medium()
+        ),
       reference: charts,
       offices: ClosingFraming.offices(),
       footings:
