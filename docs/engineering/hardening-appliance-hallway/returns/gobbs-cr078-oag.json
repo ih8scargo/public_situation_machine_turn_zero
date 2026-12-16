@@ -1,0 +1,145 @@
+{
+  "entry": {
+    "commit": "0adc541a20b4a905d9551b8bf46806facd66feba",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr078-oag.json"
+  },
+  "candidate": "0b6e7cea9128a09db9fb3b434e19bc144069b16e",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The native Aperture carries the Rail, Card Motor and Glass with no additional camera, writer or COB."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The same-source plane, ordered mark binding and optional Hailing were checked separately. Independent receiving placement remains open."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Nested view Return and the single directed synthetic advance preserve scope and prior material. No release follows."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "0b6e7cea9128a09db9fb3b434e19bc144069b16e",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr078.mjs",
+      "evidence": {
+        "commit": "e4701229f2da4d1fb8d6e1d7832176ae2f58a6b7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr078-oag/README.md"
+      },
+      "account": "Three layouts, two charts, four local approaches, native square references, axis trials, Bellows and Apron, rendered endpoint, ordered Gauge and paired arcs."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "0b6e7cea9128a09db9fb3b434e19bc144069b16e",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr072.mjs",
+      "evidence": {
+        "commit": "e4701229f2da4d1fb8d6e1d7832176ae2f58a6b7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr078-oag/README.md"
+      },
+      "account": "Earlier bounded control and Return checks on the successor."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "0b6e7cea9128a09db9fb3b434e19bc144069b16e",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_needle_mixing.mjs",
+      "evidence": {
+        "commit": "e4701229f2da4d1fb8d6e1d7832176ae2f58a6b7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr078-oag/README.md"
+      },
+      "account": "Retained signed Needle and Valve trials with disallowed order and no support release."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "0b6e7cea9128a09db9fb3b434e19bc144069b16e",
+      "result": "passed",
+      "covers": [
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_observationing_harbor.mjs",
+      "evidence": {
+        "commit": "e4701229f2da4d1fb8d6e1d7832176ae2f58a6b7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr078-oag/README.md"
+      },
+      "account": "Directed and optical fixture courses included foreign-source refusal and exact Return."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "0b6e7cea9128a09db9fb3b434e19bc144069b16e",
+      "result": "passed",
+      "covers": [
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_harbor_conditioning.mjs",
+      "evidence": {
+        "commit": "e4701229f2da4d1fb8d6e1d7832176ae2f58a6b7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr078-oag/README.md"
+      },
+      "account": "Scoped synthetic Hailing, withdrawal, replay and unappointed Helmet checks."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "0b6e7cea9128a09db9fb3b434e19bc144069b16e",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "e4701229f2da4d1fb8d6e1d7832176ae2f58a6b7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr078-oag/README.md"
+      },
+      "account": "Ordinary nine localities and twenty facings, separately isolated directed trial, peer, lost reply and unchanged prior return."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
