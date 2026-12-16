@@ -1,0 +1,110 @@
+{
+  "entry": {
+    "commit": "e4e87c677f59317859fb243620a43e11ece23724",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr137.json"
+  },
+  "candidate": "41bf43fc3f0b6fa96a3f478a50a3fb0d7c233a7f",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Regard the current registered Gallery and EIGHT sources and four native Table rims. Keep the prospective Wall view separate from post-RE-STEP consequences."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Re-read distinct Standing authority under the active receipt. Preserve reciprocal chart geometry, withdrawal and independent local Return. The visiting Rail has no mounted receiving address."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Keep the authorized inquiry separate from purchase or acquisition. Recheck both sources and refuse the earlier reading after succession. Retain ordinary securing refusal."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "41bf43fc3f0b6fa96a3f478a50a3fb0d7c233a7f",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr124.mjs",
+      "evidence": {
+        "commit": "05ad5313ace5b7fd52749386eaeac8396eeecc48",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr137/README.md"
+      },
+      "account": "Isolated TURN 2 on all three layouts. Inspect both lines in both charts, native Wall counts, exact Return and purchase identity. Separate TURN 0 control confirms no optical acquisition."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "41bf43fc3f0b6fa96a3f478a50a3fb0d7c233a7f",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr115.mjs",
+      "evidence": {
+        "commit": "05ad5313ace5b7fd52749386eaeac8396eeecc48",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr137/README.md"
+      },
+      "account": "Fresh three-layout run and keyboard restart passed after two authentication timeouts on earlier runs. Issuer TURN 1, visitor TURN 0 and exact local Return."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "41bf43fc3f0b6fa96a3f478a50a3fb0d7c233a7f",
+      "result": "passed",
+      "covers": [
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr109.mjs",
+      "evidence": {
+        "commit": "05ad5313ace5b7fd52749386eaeac8396eeecc48",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr137/README.md"
+      },
+      "account": "Local directed receipt, altered, stale, replay, refusal, withdrawal, wrong actor and purpose controls. Retained reading after restart."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "41bf43fc3f0b6fa96a3f478a50a3fb0d7c233a7f",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr132_editor.mjs",
+      "evidence": {
+        "commit": "05ad5313ace5b7fd52749386eaeac8396eeecc48",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr137/README.md"
+      },
+      "account": "Three layouts and a restarted keyboard pass at TURN 0. Save different and original wording in one File. Check focus, exact pose, refusal of earlier order and generation and a fresh prospective response."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
