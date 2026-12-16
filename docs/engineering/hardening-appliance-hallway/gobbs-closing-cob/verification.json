@@ -1,0 +1,1323 @@
+{
+  "application": "0f86af71fed030a9c781f432d0324ca53201e6c1",
+  "predecessor_report": "9d47ddf0d470f096e3aec36f23054431a07fc45b",
+  "candidate": "b168fe44f97a9397834da3236f63c3124a60cfd7",
+  "preflight": {
+    "entry": "ef59ea89458ee7db6c308e9c6f9f420e2fde76ef",
+    "result": "passed",
+    "dependencies": 139,
+    "hallway_entry": "passed"
+  },
+  "protected_steering": {
+    "path": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/restep.mjs",
+    "sha256": "08d1cea590bb020cb39bff8d1ef1305fcb416dc0d8c227a6ddefb631d650cccb",
+    "exact_tree_matches": true
+  },
+  "regression": {
+    "precommit": {
+      "result": "passed",
+      "tests": 666,
+      "failures": 0,
+      "skipped": 1,
+      "seed": 313574,
+      "setup_retry": "The initial run used a new database before creation and migration. Recreated the run after provisioning the isolated database with the existing migrations."
+    },
+    "javascript": {
+      "command": "node --test test/js/*.mjs",
+      "result": "passed",
+      "tests": 302,
+      "failures": 0
+    }
+  },
+  "native": {
+    "command": "MIX_ENV=test mix run --no-start docs/engineering/hardening-appliance-hallway/gobbs-closing-cob/witness.exs",
+    "result": "passed",
+    "evidence": {
+      "poses": {
+        "pointed": {
+          "tip": [
+            2.487995603719396,
+            1.025,
+            2.5016363928764624
+          ],
+          "fifth": [
+            8,
+            4.414213562373095,
+            -0.5857864376269051
+          ],
+          "table_degrees": 0
+        },
+        "pivoted": {
+          "tip": [
+            2.487995603719396,
+            1.025,
+            2.5016363928764624
+          ],
+          "fifth": [
+            8,
+            4.414213562373095,
+            -0.5857864376269051
+          ],
+          "table_degrees": 30
+        },
+        "drafted": {
+          "tip": [
+            2.487995603719396,
+            1.025,
+            2.5016363928764624
+          ],
+          "fifth": [
+            8,
+            4.414213562373095,
+            -0.5857864376269051
+          ],
+          "table_degrees": 30
+        },
+        "substituted": {
+          "tip": [
+            2.487995603719396,
+            1.025,
+            2.5016363928764624
+          ],
+          "fifth": [
+            8,
+            4.414213562373095,
+            -0.5857864376269051
+          ],
+          "table_degrees": 0
+        },
+        "absent": {
+          "tip": null,
+          "fifth": [
+            8,
+            4.414213562373095,
+            -0.5857864376269051
+          ],
+          "table_degrees": 0
+        }
+      },
+      "staged_folds": [
+        {
+          "station": -3,
+          "seventh": {
+            "partition": null,
+            "source": [
+              [
+                2.5,
+                -0.9000000000000001,
+                -2.0900000000000003
+              ],
+              [
+                6.5,
+                -0.9000000000000001,
+                -2.0900000000000003
+              ],
+              [
+                6.5,
+                3.0999999999999996,
+                -2.0900000000000003
+              ],
+              [
+                2.5,
+                3.0999999999999996,
+                -2.0900000000000003
+              ]
+            ],
+            "fraction": 0,
+            "inverse": 7.021666937153402e-16,
+            "office": "new-aperture",
+            "carried": [
+              [
+                5.5030599616516085,
+                0.6039117953136977,
+                1.6798529639925828
+              ],
+              [
+                8.10294350691154,
+                0.6039117953136977,
+                -1.3599834709306267
+              ],
+              [
+                5.493662670619408,
+                2.656088204686302,
+                -3.5916253557708417
+              ],
+              [
+                2.893779125359476,
+                2.656088204686302,
+                -0.5517889208476323
+              ]
+            ],
+            "source_local": [
+              [
+                -2,
+                -1.0260882046863022,
+                1.7167244963020825
+              ],
+              [
+                2,
+                -1.0260882046863022,
+                1.7167244963020825
+              ],
+              [
+                2,
+                1.0260882046863025,
+                -1.7167244963020827
+              ],
+              [
+                -2,
+                1.0260882046863025,
+                -1.7167244963020827
+              ]
+            ],
+            "axes": [
+              [
+                0.6499708863149831,
+                0,
+                -0.7599591087308023
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.7599591087308023,
+                0,
+                0.6499708863149831
+              ]
+            ],
+            "signed_depth": null
+          },
+          "bearing": -1.25,
+          "fold_degrees": -27,
+          "stage_fraction": 0.6,
+          "stage_occasion": 16,
+          "inherited_turn": 2,
+          "admitted_turn": 3,
+          "valve_attached": false
+        },
+        {
+          "station": 3,
+          "seventh": {
+            "partition": null,
+            "source": [
+              [
+                2.5,
+                -0.9000000000000001,
+                -2.0900000000000003
+              ],
+              [
+                6.5,
+                -0.9000000000000001,
+                -2.0900000000000003
+              ],
+              [
+                6.5,
+                3.0999999999999996,
+                -2.0900000000000003
+              ],
+              [
+                2.5,
+                3.0999999999999996,
+                -2.0900000000000003
+              ]
+            ],
+            "fraction": 0,
+            "inverse": 7.021666937153402e-16,
+            "office": "new-aperture",
+            "carried": [
+              [
+                5.5030599616516085,
+                0.6039117953136977,
+                1.6798529639925828
+              ],
+              [
+                8.10294350691154,
+                0.6039117953136977,
+                -1.3599834709306267
+              ],
+              [
+                5.493662670619408,
+                2.656088204686302,
+                -3.5916253557708417
+              ],
+              [
+                2.893779125359476,
+                2.656088204686302,
+                -0.5517889208476323
+              ]
+            ],
+            "source_local": [
+              [
+                -2,
+                -1.0260882046863022,
+                1.7167244963020825
+              ],
+              [
+                2,
+                -1.0260882046863022,
+                1.7167244963020825
+              ],
+              [
+                2,
+                1.0260882046863025,
+                -1.7167244963020827
+              ],
+              [
+                -2,
+                1.0260882046863025,
+                -1.7167244963020827
+              ]
+            ],
+            "axes": [
+              [
+                0.6499708863149831,
+                0,
+                -0.7599591087308023
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.7599591087308023,
+                0,
+                0.6499708863149831
+              ]
+            ],
+            "signed_depth": null
+          },
+          "bearing": -1.25,
+          "fold_degrees": 27,
+          "stage_fraction": 0.6,
+          "stage_occasion": 16,
+          "inherited_turn": 2,
+          "admitted_turn": 3,
+          "valve_attached": false
+        }
+      ],
+      "openings": [
+        {
+          "file": {
+            "id": "synthetic",
+            "revision": "synthetic-file-revision"
+          },
+          "term": "6d10ff22bf56bfcbedae82be3de457e49238a8284394abfaa4574398c116c088",
+          "head": [
+            4.27512825676143,
+            0.49555216603213137,
+            -2.9470434749072902
+          ],
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "inverse": 8.881784197001252e-16,
+          "pin": [
+            3,
+            2.4,
+            -3
+          ],
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "turn": 1,
+          "folder": [
+            "garden"
+          ],
+          "material": "card-pretend/8",
+          "predecessor": 0,
+          "seventh": {
+            "partition": null,
+            "source": [
+              [
+                2.5,
+                -0.9000000000000001,
+                -2.0900000000000003
+              ],
+              [
+                6.5,
+                -0.9000000000000001,
+                -2.0900000000000003
+              ],
+              [
+                6.5,
+                3.0999999999999996,
+                -2.0900000000000003
+              ],
+              [
+                2.5,
+                3.0999999999999996,
+                -2.0900000000000003
+              ]
+            ],
+            "fraction": 0,
+            "inverse": 7.021666937153402e-16,
+            "office": "new-aperture",
+            "carried": [
+              [
+                7.577130871916757,
+                0.6039117953136977,
+                0.6645643989025376
+              ],
+              [
+                6.785051663995966,
+                0.6039117953136977,
+                -3.256227680305383
+              ],
+              [
+                3.419591760354259,
+                2.656088204686302,
+                -2.5763367906807964
+              ],
+              [
+                4.21167096827505,
+                2.656088204686302,
+                1.3444552885271244
+              ]
+            ],
+            "source_local": [
+              [
+                -2,
+                -1.0260882046863022,
+                1.7167244963020825
+              ],
+              [
+                2,
+                -1.0260882046863022,
+                1.7167244963020825
+              ],
+              [
+                2,
+                1.0260882046863025,
+                -1.7167244963020827
+              ],
+              [
+                -2,
+                1.0260882046863025,
+                -1.7167244963020827
+              ]
+            ],
+            "axes": [
+              [
+                -0.19801980198019792,
+                0,
+                -0.9801980198019802
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9801980198019802,
+                0,
+                -0.19801980198019792
+              ]
+            ],
+            "signed_depth": null
+          },
+          "opening": 1,
+          "accepted_count": 24,
+          "screen": {
+            "ordered": [
+              [
+                5.8944009200959036,
+                -0.3700000000000001,
+                1.004509843714831
+              ],
+              [
+                5.1023217121751125,
+                -0.3700000000000001,
+                -2.9162822354930897
+              ],
+              [
+                5.1023217121751125,
+                3.63,
+                -2.9162822354930897
+              ],
+              [
+                5.8944009200959036,
+                3.63,
+                1.004509843714831
+              ]
+            ],
+            "basis": [
+              [
+                -0.19801980198019792,
+                0,
+                -0.9801980198019802
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9801980198019802,
+                0,
+                -0.19801980198019792
+              ]
+            ],
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "collar": {
+            "inverse": 4.440892098500626e-16,
+            "ordered_yt": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ]
+            ],
+            "ordered_xt": [
+              [
+                3,
+                2.4,
+                -3
+              ],
+              [
+                3,
+                8.4,
+                -3
+              ]
+            ],
+            "cup_source": "/piece/fittings/sail/0/0–3",
+            "matched_attachment": null
+          },
+          "offsets": {
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "tip": null,
+            "fifth": [
+              -0.8581450469826735,
+              2.784213562373095,
+              2.378814203340002
+            ],
+            "second_yt": [
+              0,
+              6,
+              0
+            ]
+          }
+        },
+        {
+          "file": {
+            "id": "synthetic",
+            "revision": "synthetic-file-revision"
+          },
+          "term": "6125b0e94c3d56f5148c249ddcfdecc790e82ece1e67cf7adf1da7c0d8077e5e",
+          "head": [
+            4.27512825676143,
+            0.49555216603213137,
+            -2.9470434749072902
+          ],
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "inverse": 8.881784197001252e-16,
+          "pin": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "phase": {
+            "prepared": null,
+            "office": "retained-tunnel",
+            "carried": 0
+          },
+          "turn": 2,
+          "folder": [
+            "garden"
+          ],
+          "material": "card-pretend/10",
+          "predecessor": 1,
+          "seventh": {
+            "partition": null,
+            "source": [
+              [
+                2.5,
+                -0.9000000000000001,
+                -2.0900000000000003
+              ],
+              [
+                6.5,
+                -0.9000000000000001,
+                -2.0900000000000003
+              ],
+              [
+                6.5,
+                3.0999999999999996,
+                -2.0900000000000003
+              ],
+              [
+                2.5,
+                3.0999999999999996,
+                -2.0900000000000003
+              ]
+            ],
+            "fraction": 0,
+            "inverse": 7.021666937153402e-16,
+            "office": "retained-tunnel",
+            "carried": [
+              [
+                7.577130871916757,
+                0.6039117953136977,
+                0.6645643989025376
+              ],
+              [
+                6.785051663995966,
+                0.6039117953136977,
+                -3.256227680305383
+              ],
+              [
+                3.419591760354259,
+                2.656088204686302,
+                -2.5763367906807964
+              ],
+              [
+                4.21167096827505,
+                2.656088204686302,
+                1.3444552885271244
+              ]
+            ],
+            "source_local": [
+              [
+                -2,
+                -1.0260882046863022,
+                1.7167244963020825
+              ],
+              [
+                2,
+                -1.0260882046863022,
+                1.7167244963020825
+              ],
+              [
+                2,
+                1.0260882046863025,
+                -1.7167244963020827
+              ],
+              [
+                -2,
+                1.0260882046863025,
+                -1.7167244963020827
+              ]
+            ],
+            "axes": [
+              [
+                -0.19801980198019792,
+                0,
+                -0.9801980198019802
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9801980198019802,
+                0,
+                -0.19801980198019792
+              ]
+            ],
+            "signed_depth": null
+          },
+          "opening": 1,
+          "accepted_count": 27,
+          "screen": {
+            "ordered": [
+              [
+                5.8944009200959036,
+                -0.3700000000000001,
+                1.004509843714831
+              ],
+              [
+                5.1023217121751125,
+                -0.3700000000000001,
+                -2.9162822354930897
+              ],
+              [
+                5.1023217121751125,
+                3.63,
+                -2.9162822354930897
+              ],
+              [
+                5.8944009200959036,
+                3.63,
+                1.004509843714831
+              ]
+            ],
+            "basis": [
+              [
+                -0.19801980198019792,
+                0,
+                -0.9801980198019802
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9801980198019802,
+                0,
+                -0.19801980198019792
+              ]
+            ],
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "collar": {
+            "inverse": 4.440892098500626e-16,
+            "ordered_yt": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ]
+            ],
+            "ordered_xt": [
+              [
+                3,
+                2.4,
+                -3
+              ],
+              [
+                3,
+                8.4,
+                -3
+              ]
+            ],
+            "cup_source": "/piece/fittings/sail/0/0–3",
+            "matched_attachment": null
+          },
+          "offsets": {
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "tip": null,
+            "fifth": [
+              -0.8581450469826735,
+              2.784213562373095,
+              2.378814203340002
+            ],
+            "second_yt": [
+              0,
+              6,
+              0
+            ]
+          }
+        },
+        {
+          "file": {
+            "id": "synthetic",
+            "revision": "synthetic-file-revision"
+          },
+          "term": "a726b859eb8a8cdb6e32060519c80c603025953f4a9f36b556b7d238b83e8170",
+          "head": [
+            4.27512825676143,
+            0.49555216603213137,
+            -2.9470434749072902
+          ],
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "inverse": 9.930136612989092e-16,
+          "pin": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "turn": 3,
+          "folder": [
+            "garden"
+          ],
+          "material": "card-pretend/15",
+          "predecessor": 2,
+          "seventh": {
+            "partition": null,
+            "source": [
+              [
+                2.5,
+                -0.9000000000000001,
+                -2.0900000000000003
+              ],
+              [
+                6.5,
+                -0.9000000000000001,
+                -2.0900000000000003
+              ],
+              [
+                6.5,
+                3.0999999999999996,
+                -2.0900000000000003
+              ],
+              [
+                2.5,
+                3.0999999999999996,
+                -2.0900000000000003
+              ]
+            ],
+            "fraction": 0,
+            "inverse": 9.930136612989092e-16,
+            "office": "new-aperture",
+            "carried": [
+              [
+                7.541286237625805,
+                0.6039117953136977,
+                0.7095268944153457
+              ],
+              [
+                6.8349271515594054,
+                0.6039117953136977,
+                -3.2276112593114745
+              ],
+              [
+                3.4554363946452114,
+                2.656088204686302,
+                -2.6212992861936044
+              ],
+              [
+                4.161795480711611,
+                2.656088204686302,
+                1.3158388675332158
+              ]
+            ],
+            "source_local": [
+              [
+                -2,
+                -1.0260882046863022,
+                1.7167244963020825
+              ],
+              [
+                2,
+                -1.0260882046863022,
+                1.7167244963020825
+              ],
+              [
+                2,
+                1.0260882046863025,
+                -1.7167244963020827
+              ],
+              [
+                -2,
+                1.0260882046863025,
+                -1.7167244963020827
+              ]
+            ],
+            "axes": [
+              [
+                -0.17658977151660002,
+                0,
+                -0.984284538431705
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.984284538431705,
+                0,
+                -0.17658977151660002
+              ]
+            ],
+            "signed_depth": null
+          },
+          "opening": 3,
+          "accepted_count": 24,
+          "screen": {
+            "ordered": [
+              [
+                5.851540859168708,
+                -0.3700000000000001,
+                1.0126828809742807
+              ],
+              [
+                5.145181773102308,
+                -0.3700000000000001,
+                -2.9244552727525397
+              ],
+              [
+                5.145181773102308,
+                3.63,
+                -2.9244552727525397
+              ],
+              [
+                5.851540859168708,
+                3.63,
+                1.0126828809742807
+              ]
+            ],
+            "basis": [
+              [
+                -0.17658977151660002,
+                0,
+                -0.984284538431705
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.984284538431705,
+                0,
+                -0.17658977151660002
+              ]
+            ],
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "collar": {
+            "inverse": 4.440892098500626e-16,
+            "ordered_yt": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ]
+            ],
+            "ordered_xt": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ]
+            ],
+            "cup_source": "/piece/fittings/sail/0/0–3",
+            "matched_attachment": null
+          },
+          "offsets": {
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "tip": null,
+            "fifth": [
+              -0.8060472733355377,
+              2.784213562373095,
+              2.3969684455205846
+            ],
+            "second_yt": [
+              0,
+              6,
+              0
+            ]
+          }
+        }
+      ],
+      "refused_in_both_charts": [
+        "material",
+        "term",
+        "turn",
+        "phase",
+        "winding",
+        "predecessor",
+        "tail",
+        "file"
+      ],
+      "equal_coordinate_substitution_keeps_separate_pointer": true,
+      "original_whole_only": true
+    }
+  },
+  "finite": {
+    "command": "MIX_ENV=test node docs/engineering/hardening-appliance-hallway/gobbs-cr143-framing/witness.mjs",
+    "parsed_matches_sealed_matrix": true,
+    "sealed_matrix": "docs/engineering/hardening-appliance-hallway/gobbs-cr143-framing/bearings.json",
+    "screen_finite_hits": 0,
+    "carried_seventh_finite_hits": 1,
+    "rooming_01_forward": 0.239666033,
+    "rail_mismatch": 0.115497606
+  },
+  "connected": {
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession",
+    "scope": "isolated synthetic users and database",
+    "application_tree_matches_at_both_served_commits": true,
+    "ordinary": {
+      "build": "d5de409597a84a55d454086441c1cb73b7ad9dde",
+      "driver": "test/browser/cr143.mjs",
+      "checks": [
+        {
+          "turn": 0,
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "exactReturn": true,
+          "unchanged": true,
+          "stations": 17,
+          "chartInverse": true,
+          "addedBytes": 10057,
+          "signed_receipt_present": false
+        },
+        {
+          "turn": 1,
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "exactReturn": true,
+          "unchanged": true,
+          "stations": 17,
+          "chartInverse": true,
+          "addedBytes": 17613,
+          "signed_receipt_present": true
+        },
+        {
+          "turn": 2,
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "exactReturn": true,
+          "unchanged": true,
+          "stations": 17,
+          "chartInverse": true,
+          "addedBytes": 17892,
+          "signed_receipt_present": true
+        },
+        {
+          "turn": 2,
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "exactReturn": true,
+          "unchanged": true,
+          "stations": 17,
+          "chartInverse": true,
+          "addedBytes": 17892,
+          "signed_receipt_present": true
+        },
+        {
+          "turn": 2,
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "exactReturn": true,
+          "unchanged": true,
+          "stations": 17,
+          "chartInverse": true,
+          "addedBytes": 17892,
+          "signed_receipt_present": true
+        }
+      ]
+    },
+    "footings": {
+      "build": "d5de409597a84a55d454086441c1cb73b7ad9dde",
+      "driver": "test/browser/cr143_framing.mjs",
+      "checks": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "variants": [
+            {
+              "relation": "within",
+              "carrier": "snail-radial-arc-v1/12",
+              "prior": "snail-radial-arc-v1/24",
+              "margins": [
+                0.06540667128785102,
+                0.015406671287851129
+              ],
+              "interval": [
+                -0.15173362761035483,
+                0.04
+              ],
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "within",
+              "carrier": "snail-radial-arc-v1/24",
+              "prior": "snail-radial-arc-v1/12",
+              "margins": [
+                0.06834310678575548,
+                0.008582058108821664
+              ],
+              "interval": [
+                -0.15306870008210352,
+                0.04
+              ],
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "alongside",
+              "carrier": "snail-radial-arc-v1/12",
+              "prior": "snail-radial-arc-v1/24",
+              "margins": [
+                0.06540667128785102,
+                0.015406671287851129
+              ],
+              "interval": null,
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "alongside",
+              "carrier": "snail-radial-arc-v1/24",
+              "prior": "snail-radial-arc-v1/12",
+              "margins": [
+                0.06834310678575548,
+                0.008582058108821664
+              ],
+              "interval": null,
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            }
+          ],
+          "turn": 0,
+          "unchanged": true,
+          "returned": true,
+          "stale": true,
+          "floor": [
+            3,
+            0,
+            -2
+          ]
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "variants": [
+            {
+              "relation": "within",
+              "carrier": "snail-radial-arc-v1/12",
+              "prior": "snail-radial-arc-v1/24",
+              "margins": [
+                0.06540667128785102,
+                0.015406671287851129
+              ],
+              "interval": [
+                -0.15173362761035483,
+                0.04
+              ],
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "within",
+              "carrier": "snail-radial-arc-v1/24",
+              "prior": "snail-radial-arc-v1/12",
+              "margins": [
+                0.06834310678575548,
+                0.008582058108821664
+              ],
+              "interval": [
+                -0.15306870008210352,
+                0.04
+              ],
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "alongside",
+              "carrier": "snail-radial-arc-v1/12",
+              "prior": "snail-radial-arc-v1/24",
+              "margins": [
+                0.06540667128785102,
+                0.015406671287851129
+              ],
+              "interval": null,
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "alongside",
+              "carrier": "snail-radial-arc-v1/24",
+              "prior": "snail-radial-arc-v1/12",
+              "margins": [
+                0.06834310678575548,
+                0.008582058108821664
+              ],
+              "interval": null,
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            }
+          ],
+          "turn": 0,
+          "unchanged": true,
+          "returned": true,
+          "stale": true,
+          "floor": [
+            3,
+            0,
+            -2
+          ]
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "variants": [
+            {
+              "relation": "within",
+              "carrier": "snail-radial-arc-v1/12",
+              "prior": "snail-radial-arc-v1/24",
+              "margins": [
+                0.06540667128785102,
+                0.015406671287851129
+              ],
+              "interval": [
+                -0.15173362761035483,
+                0.04
+              ],
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "within",
+              "carrier": "snail-radial-arc-v1/24",
+              "prior": "snail-radial-arc-v1/12",
+              "margins": [
+                0.06834310678575548,
+                0.008582058108821664
+              ],
+              "interval": [
+                -0.15306870008210352,
+                0.04
+              ],
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "alongside",
+              "carrier": "snail-radial-arc-v1/12",
+              "prior": "snail-radial-arc-v1/24",
+              "margins": [
+                0.06540667128785102,
+                0.015406671287851129
+              ],
+              "interval": null,
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "alongside",
+              "carrier": "snail-radial-arc-v1/24",
+              "prior": "snail-radial-arc-v1/12",
+              "margins": [
+                0.06834310678575548,
+                0.008582058108821664
+              ],
+              "interval": null,
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            }
+          ],
+          "turn": 0,
+          "unchanged": true,
+          "returned": true,
+          "stale": true,
+          "floor": [
+            3,
+            0,
+            -2
+          ]
+        }
+      ]
+    },
+    "fresh_server": {
+      "build": "b168fe44f97a9397834da3236f63c3124a60cfd7",
+      "driver": "test/browser/cr143.mjs",
+      "check": {
+        "turn": 2,
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "chartInverse": true,
+        "addedBytes": 17892,
+        "signed_receipt_present": true
+      },
+      "complete_record_matches": true
+    }
+  },
+  "independent": [
+    "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7785721226",
+    "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7785625696"
+  ],
+  "awaiting_human": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7785651524"
+}
