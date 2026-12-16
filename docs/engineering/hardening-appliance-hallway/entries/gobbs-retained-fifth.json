@@ -1,0 +1,81 @@
+{
+  "office": "Gobbs FROM HERE · Native executive Registrationing and retained FIFTH",
+  "authority": {
+    "commit": "a466af2ffb817a3d867947ec05b9c95dbee15eb8",
+    "path": "docs/engineering/hardening-appliance-hallway/gobbs-retained-fifth/appointment.md"
+  },
+  "antecedent": "77e4bfdc2298f72bdf2c51483f4ff62ee3f3bc03",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
+        "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-en-furnishing.js",
+        "assets/js/at-rest-architecture.js",
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-harbor.js"
+      ],
+      "affordmenting": "The existing Consoling Surfacing retains the one COB and Aperture.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
+        "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-en-furnishing.js",
+        "assets/js/at-rest-architecture.js",
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-harbor.js"
+      ],
+      "affordmenting": "The existing Pointingable Thing carries the signed Needle, preceding Head, retained opening, and authored Stringing extent through ordinary controls.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
+        "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-en-furnishing.js",
+        "assets/js/at-rest-architecture.js",
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-harbor.js"
+      ],
+      "affordmenting": "Exact Return keeps current Standing and refuses missing or unbound observation.",
+      "plan": "carry"
+    }
+  ]
+}
