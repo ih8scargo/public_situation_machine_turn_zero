@@ -230,4 +230,106 @@ defmodule Bill.OrderedTest do
 
     refute view(altered, read(altered, "A")).current.tunnel
   end
+
+  test "locative /01 to /02 and separate saved Buttoning with exact election and source" do
+    alias PublicSituationMachineTurnZero.Architecture.{
+      InauguralComingAboard,
+      RoomingFashion,
+      FurnishingSurface
+    }
+
+    command = fn cards, k, args ->
+      {:ok, next} = CardMotor.command(cards, :ft, k, Map.put(args, "holding", "test"))
+      next
+    end
+
+    door = InauguralComingAboard.prepared()
+    [one, two] = InauguralComingAboard.pockets(door)
+
+    {:ok, lock} =
+      InauguralComingAboard.prospect(door, one["key"], [0, 0], ResponsiveApproach.initial())
+
+    file = %{
+      "path" => ["garden"],
+      "descriptor" => %{"id" => "synthetic", "revision" => "synthetic-file-revision"}
+    }
+
+    seat =
+      CardMotor.initial()
+      |> command.("inaugural_seat", %{})
+      |> command.("inaugural_within", %{"direction" => 1})
+      |> command.("inaugural_rooming", %{"door" => door})
+      |> command.("inaugural_confirm", %{"lock" => lock})
+      |> command.("ordinary_aboard", %{})
+      |> command.("ordinary_text", %{
+        "draft_source" => file,
+        "text" => "FIRST · synthetic String",
+        "turn" => "0"
+      })
+
+    candidate = InauguralComingAboard.successor_candidate(seat)
+
+    {:ok, second} =
+      InauguralComingAboard.successor_prospect(
+        seat,
+        Map.merge(candidate, %{"address" => [0, 0], "placement" => "from-within"})
+      )
+
+    assert second["source"] == two["key"] and second["through"]["toward"] == two["center"]
+    assert is_nil(second["materialReceipt"])
+
+    aboard =
+      command.(seat, "inaugural_successor", %{
+        "face" => "A",
+        "lock" => second,
+        "expected_sequence" => seat["sequence"]
+      })
+
+    cards = command.(aboard, "ordinary_square", %{"index" => 3})
+    {:ok, frame} = RoomingFashion.frame(cards, "test", "synthetic")
+
+    change = fn state, op, args ->
+      params =
+        Map.merge(args, %{
+          "frame" => frame["identity"],
+          "action" => op,
+          "expected" => state["revision"] || 0
+        })
+
+      RoomingFashion.change(frame, state, cards, params, fn _, d -> {:ok, d} end)
+    end
+
+    digest = FurnishingSurface.digest(FurnishingSurface.read(cards)["text"])
+    assert {:error, _} = change.(%{}, "save", %{"locality" => "two", "digest" => digest})
+    {:ok, initial} = change.(%{}, "save", %{"locality" => "one", "digest" => digest})
+    {:ok, saved} = change.(initial, "save", %{"locality" => "two", "digest" => digest})
+
+    {:ok, pending} =
+      change.(saved, "pending", %{"locality" => "two", "draft" => saved["two"]["id"]})
+
+    id = pending["pending"]["id"]
+    assert {:error, _} = change.(pending, "elect", %{"pending" => id, "receiver" => one["key"]})
+    {:ok, elected} = change.(pending, "elect", %{"pending" => id, "receiver" => two["key"]})
+
+    ticket = %{
+      "pending" => id,
+      "frame" => frame["identity"],
+      "election" => elected["election"]["id"],
+      "pin" => elected["election"]["pinReference"]
+    }
+
+    p = FurnishingSurface.ordinary_proposal(cards)
+
+    admit = fn state, proposal, key ->
+      RoomingFashion.admit_sweep(frame, state, cards, proposal, key)
+    end
+
+    assert {:ok, admitted} = admit.(elected, p, ticket)
+    assert admitted["receiver"] == two["key"] and p["plane"]["center"] == two["center"]
+    assert {:error, _} = admit.(pending, p, ticket)
+    assert {:error, _} = admit.(elected, Map.put(p, "address", [1, 0]), ticket)
+    assert {:error, _} = admit.(elected, p, Map.put(ticket, "pin", "other"))
+    assert {:error, _} = admit.(elected, Map.put(p, "draftDigest", "other"), ticket)
+    refute TheatreStanding.current_turn(cards)
+  end
 end
