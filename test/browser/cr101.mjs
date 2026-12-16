@@ -88,6 +88,13 @@ try {
   assert.equal(before.standing.turn,1)
   assert.equal(entering.standing.turn,0)
   await a.enter()
+  if (process.env.PSM_RESUME) {
+    const current=await a.send({action:"own",kind:"acquired",chart:"A"})
+    if (current.harbor.selected) {
+      await a.act("own",area)
+      await a.act("end",empty)
+    }
+  }
   const initial=await a.act("own",empty)
   assert.equal(initial.offices,null)
   await a.field("start").fill("3")
@@ -136,6 +143,28 @@ try {
   assert.deepEqual(await b.snapshot(),entering)
   await a.act("outcome",/unreturned/)
   await b.enter()
+  // Hold an actual server reply across Return, then deliver it late.
+  await b.enter()
+  await b.field("invitation").fill(invitation)
+  await b.hook.evaluate(el=>{
+    const app=window.liveSocket.owner(el).getHook(el).appliance
+    const send=app.sendPreference
+    app.sendPreference=function(event,data,done) {
+      if (event==="at-rest-harbor-exchange" && data.action==="metadata") {
+        app.sendPreference=send
+        return send.call(app,event,data,r=>{window.deliverHarbor=()=>done(r)})
+      }
+      return send.call(app,event,data,done)
+    }
+  })
+  await b.button(b.control("ex-metadata"))
+  await b.page.waitForFunction(()=>!!window.deliverHarbor)
+  await b.leave()
+  await b.page.evaluate(()=>window.deliverHarbor())
+  assert.equal(await b.field("result").textContent(),"")
+  assert.equal(await b.field("answer").isHidden(),true)
+  assert.deepEqual(await b.snapshot(),entering)
+  await b.enter()
   const first=await b.send({action:"metadata",invitation})
   assert.ok(first.ticket)
   await b.send({action:"return"})
@@ -178,7 +207,7 @@ try {
   assert.deepEqual(await a.snapshot(),before)
   evidence.push({eye:selected.offices.eye.area,light:selected.offices.light,sail:selected.support.area,
     gap:selected.support.signed_gap,inverse:selected.support.inverse,retained:true,unreturned:true,
-    wrongPurpose:true,prematureRefused:true,declined:true,withdrawn:true,sourceChanged:true,returned:true,visitorTurn:entering.standing.turn})
+    lateReplyDiscarded:true,wrongPurpose:true,prematureRefused:true,declined:true,withdrawn:true,sourceChanged:true,returned:true,visitorTurn:entering.standing.turn})
   await a.context.close()
   await b.context.close()
   const k=await approach(fixture.teacher,layouts[2])

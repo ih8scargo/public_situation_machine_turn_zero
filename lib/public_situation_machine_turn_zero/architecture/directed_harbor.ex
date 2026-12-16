@@ -132,8 +132,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
   end
 
   defp passages(turn, cards, face) do
+    # Clip once in native stock. Re-clipping after sign conversion can choose
+    # a different first vertex on the same polygon at roundoff.
     with %{wedging: %{offices: offices}} <-
-           VisitingTupleShip.regard(cards, face, turn["plane"], turn["deformation"]["carried"]) do
+           VisitingTupleShip.regard(cards, "A", turn["plane"], turn["deformation"]["carried"]) do
       for {key, office} <- offices, into: %{} do
         region =
           case office.sight do
