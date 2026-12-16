@@ -1,0 +1,356 @@
+{
+  "executable": "0b6e7cea9128a09db9fb3b434e19bc144069b16e",
+  "sourceIdenticalPaths": [
+    "assets",
+    "config",
+    "lib",
+    "priv",
+    "test",
+    "mix.exs",
+    "mix.lock"
+  ],
+  "readback": {
+    "governingDevelopment": "7c10250011bb79784f18f52d5438ae78712b8282",
+    "hallway": "d5ce1885ae7941eda66555ed881b32b6208161c9",
+    "addendumAuthority": "d2f6afe6d041e6a46bdfe6075d15c88fe1621fae",
+    "interim": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7756800064"
+  },
+  "focusedNative": {
+    "seed": 86086,
+    "tests": 26,
+    "failures": 0,
+    "profiles": [
+      "CR-078",
+      "One CUBICAL Doorway",
+      "Opening Slice",
+      "Authored Mark Addresses",
+      "Groundward UPSTANDING",
+      "Head/Tail Registration",
+      "At Rest Re-Step",
+      "Conjoint Zero",
+      "Needle Mixing Regarding"
+    ],
+    "command": "MIX_ENV=test mix run --no-start --no-deps-check with ExUnit.start(seed: 86086, autorun: false) and the named test files",
+    "connectedRuntime": "unexecuted"
+  },
+  "publicGeometryReplays": {
+    "commonSupport": {
+      "independent_native_trial_section_comparison": {
+        "posterior": {
+          "probe_radius": 0.003946761086881893,
+          "support_margins": [
+            -0.004614764105212208,
+            0.06071095992413543,
+            0.07772055180723354
+          ],
+          "cushion_margins": [
+            0.24499999999999922,
+            0.3311747739187806,
+            0.4249999999999998,
+            0.3311747739187815
+          ]
+        },
+        "sacral": {
+          "probe_radius": 0.002510677586932692,
+          "support_margins": [
+            0.07928838992837287,
+            -0.006918744652231951,
+            -0.0037475411086877446
+          ],
+          "cushion_margins": [
+            0.1599999999999997,
+            0.33438595424603323,
+            0.5099999999999993,
+            0.33438595424603323
+          ]
+        },
+        "Groundward\u2013sacral": {
+          "probe_radius": 0.0022004346967046495,
+          "support_margins": [
+            0.10756800900265226,
+            -0.029790189310024827,
+            -0.031351015889761
+          ],
+          "cushion_margins": [
+            0.1313636363636359,
+            0.33507967843811914,
+            0.5386363636363631,
+            0.33507967843811914
+          ]
+        }
+      },
+      "trial_center_A": [
+        3.0,
+        1.28,
+        -3.2036363636363636
+      ],
+      "trial_center_B": [
+        6.0,
+        1.816363636363636,
+        -0.8800000000000001
+      ],
+      "groundward_line_parameter": 1.1636363636363638,
+      "projected_vertices_A": [
+        [
+          3.187101451878825,
+          1.28,
+          -3.121679772085675
+        ],
+        [
+          2.842418738324553,
+          1.28,
+          -3.0609029099022496
+        ],
+        [
+          3,
+          1.28,
+          -3.175
+        ]
+      ],
+      "source_edge_order": [
+        "left \u2192 right",
+        "right \u2192 sacral",
+        "sacral \u2192 left"
+      ],
+      "ordered_centerline_margins_A": [
+        0.1132013129271679,
+        -0.02319473953894334,
+        -0.02753988258214126
+      ],
+      "ordered_centerline_margins_B": [
+        0.1132013129271679,
+        -0.02319473953894334,
+        -0.02753988258214126
+      ],
+      "maximum_A_B_A_round_trip_residual": 0.0,
+      "minimum_distance_to_projected_triangle": 0.028636363636363793,
+      "original_shaft": [
+        [
+          2.3,
+          1.2,
+          -1.4
+        ],
+        [
+          2.3,
+          1.55,
+          -1.4
+        ]
+      ],
+      "original_plan_miss": 1.3104197800704935,
+      "original_Valve_plane_parameter": -0.010000000000000009,
+      "synthetic_section_radius": 0.002,
+      "synthetic_section_margins_A": [
+        0.10808113923335001,
+        -0.029189418482116494,
+        -0.031003864779229187
+      ],
+      "positive_centroid_section_margins_A": [
+        0.02321315963951541,
+        0.04497745004280012,
+        0.047508146788885174
+      ],
+      "reversed_order_margins_A": [
+        -0.027539882582141267,
+        -0.023194739538943337,
+        0.11320131292716788
+      ],
+      "vector_B": [
+        0.6607014500055862,
+        0.6740489540461024,
+        0.3303507250027931
+      ]
+    },
+    "supportMethod": "Use the issued Upper Cushion plane from SeatEqualization, left/right/sacral positions from civic-registration and lawful-relationings, and operating-witness Valve endpoint. Intersect the Groundward-to-sacral line with the upper plane. Project the ordered support vertices into A x/z and B x/y. Take each inward-normal signed edge distance and subtract the oblique section's support radius in that direction. Recompute after reversing the traversal and use a centroid positive control.",
+    "commonTWO": {
+      "centerGap": 0,
+      "turnAtCommonTWO": -16.83056598321068,
+      "commonSectionCornerMiss": 0.002926938008068734
+    },
+    "quarterCommand": "node docs/engineering/hardening-appliance-hallway/bill-cr085/quarter-witness.mjs",
+    "lengths": [
+      1.6232252401402305,
+      2.8144499630865787,
+      0.40071665454365735
+    ],
+    "accounts": [
+      [
+        13,
+        3,
+        16
+      ],
+      [
+        26,
+        6,
+        32
+      ],
+      [
+        39,
+        9,
+        48
+      ]
+    ],
+    "stockContacts": {
+      "medium": [
+        [
+          0,
+          "monitor"
+        ],
+        [
+          1,
+          "seat-pan"
+        ]
+      ],
+      "little": [
+        [
+          0,
+          "monitor"
+        ],
+        [
+          0.75,
+          "monitor"
+        ]
+      ]
+    },
+    "endToMediumTail": [
+      0,
+      0.09999999999999987,
+      -0.17499999999999982
+    ],
+    "physicalReceivingConnection": null
+  },
+  "nativeRoom": {
+    "measurement": {
+      "unchanged": 81,
+      "changed": [
+        "doorway:letter-R"
+      ],
+      "records": 82,
+      "acquired_delta": 0,
+      "authored_workshop_letters": [
+        "R",
+        "O1",
+        "O2",
+        "M"
+      ],
+      "premature_needle": "refused"
+    },
+    "replayElixir": [
+      "alias PublicSituationMachineTurnZero.Workshop.{OneCubicalDoorway, RoomFromHere}",
+      "pass = fn state, operation ->",
+      "  {:ok, next} = RoomFromHere.change(state, state.revision, {:doorway, operation})",
+      "  next",
+      "end",
+      "opened = Enum.reduce([:trace, :select, :place, :open], RoomFromHere.new(), &pass.(&2, &1))",
+      "{:error, :letter_predecessor_required} =",
+      "  RoomFromHere.change(opened, opened.revision, {:doorway, :needle})",
+      "passed = pass.(opened, {:progress, 1.0})",
+      "before = RoomFromHere.model(opened)",
+      "after_pass = RoomFromHere.model(passed)",
+      "records = fn model -> Map.new(model.pieces, &{&1.id, &1}) end",
+      "prior = records.(before)",
+      "following = records.(after_pass)",
+      "82 = length(before.pieces)",
+      "82 = length(after_pass.pieces)",
+      "82 = map_size(prior)",
+      "82 = map_size(following)",
+      "true = MapSet.new(Map.keys(prior)) == MapSet.new(Map.keys(following))",
+      "[\"doorway:letter-R\"] = for {id, record} <- prior, record !== Map.fetch!(following, id), do: id",
+      "true = prior[\"doorway:r-wall\"] === following[\"doorway:r-wall\"]",
+      "true = prior[\"room:body-bearing\"] === following[\"room:body-bearing\"]",
+      "0 = after_pass.doorway.protected.acquired_delta",
+      "IO.puts(Jason.encode!(%{records: 82, unchanged: 81, changed: [\"doorway:letter-R\"], acquired_delta: 0,",
+      "  authored_workshop_letters: OneCubicalDoorway.letters(), premature_needle: \"refused\"}))"
+    ]
+  },
+  "nativeOrdinary": {
+    "selectedPocket": "rooming:pretend/01/pocketing/02",
+    "predecessor": 1,
+    "turn": 2,
+    "staleTokenRefused": true,
+    "result": {
+      "material": "card-pretend/6",
+      "revision": "8dfb478586c77b153cc4be33cc4102213337e4ba6a2a1b4358f763ea72ff2322",
+      "turn": 2
+    },
+    "acquisition": "qualified computational",
+    "authoredMarks": 26,
+    "reservedMarkAddresses": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "terminalOccurrence": {
+      "address": 26,
+      "cumulativeCount": 26,
+      "identity": "443dcd6e470bac8966c6cb28298ab2a04a69c38a71d1562177bd05fe8c5fbbed",
+      "mark": "K"
+    },
+    "roadInterval": [
+      0,
+      0.23388626317361
+    ],
+    "markDerivedExtent": null,
+    "mountedThickness": null,
+    "pointer": {},
+    "replayElixir": [
+      "alias PublicSituationMachineTurnZero.Architecture.{CardMotor, FurnishingSurface, TheatreStanding}",
+      "cmd = fn cards, op, params ->",
+      "  CardMotor.command(cards, :ft, op, Map.put(params, \"holding\", \"personal\"))",
+      "end",
+      "advance = fn cards ->",
+      "  token = FurnishingSurface.token(cards, FurnishingSurface.ordinary_proposal(cards))",
+      "  {:ok, next} = cmd.(cards, \"surface_open\", %{\"token\" => token})",
+      "  {next, token}",
+      "end",
+      "{:ok, aboard} = cmd.(CardMotor.initial(), \"ordinary_aboard\", %{})",
+      "{:ok, draft} = cmd.(aboard, \"ordinary_text\", %{\"text\" => \"G\", \"turn\" => \"0\"})",
+      "{:ok, ready} = cmd.(draft, \"ordinary_square\", %{\"index\" => 3})",
+      "{first, old_token} = advance.(ready)",
+      "{:error, _} = cmd.(first, \"surface_open\", %{\"token\" => old_token})",
+      "regard = fn state, options ->",
+      "  cmd.(state, \"ordinary_regarding\", Map.put(options, \"occasion\", FurnishingSurface.ordinary_occasion(state)))",
+      "end",
+      "{:ok, pointed} = regard.(first, %{\"action\"=>\"point\", \"along\"=>1, \"pivot\"=>35, \"address\"=>[0.15, 0]})",
+      "true = String.ends_with?(FurnishingSurface.ordinary_proposal(pointed)[\"pocket\"], \"/02\")",
+      "{:ok, prepared} = cmd.(pointed, \"ordinary_text\", %{\"text\" => \"EARLINE CR086 SLEEVE CHECK\", \"turn\" => \"1\"})",
+      "{:ok, second_ready} = cmd.(prepared, \"ordinary_square\", %{\"index\" => 3})",
+      "true = TheatreStanding.current_turn(first) === TheatreStanding.current_turn(second_ready)",
+      "{second, _token} = advance.(second_ready)",
+      "first_turn = TheatreStanding.current_turn(first)",
+      "second_turn = TheatreStanding.current_turn(second)",
+      "IO.puts(Jason.encode!(%{first: first_turn, second: second_turn,",
+      "  selected: FurnishingSurface.ordinary_proposal(second_ready)[\"pocket\"], stale_refused: true}))"
+    ]
+  },
+  "cr087ArithmeticNegativeControl": {
+    "scope": "Synthetic unit vector and fixed center, mathematical only",
+    "method": "About +Y in A use R(t)[1,0,0]=[cos(t),0,-sin(t)]. Compare whole-stage endpoints and halfway hands; preserve native axis transport to minus Z in B.",
+    "endpointGapPlus180Minus180": 2.4492935982947064e-16,
+    "endpointGapOneThreeHalfRolls": 2.449293598294706e-16,
+    "halfwayGapPlus180Minus180": 2.0,
+    "halfwayGapOneThreeHalfRolls": 2.0
+  }
+}
