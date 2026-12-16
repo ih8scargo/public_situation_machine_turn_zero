@@ -1,0 +1,74 @@
+{
+  "entry": {
+    "commit": "ef59ea89458ee7db6c308e9c6f9f420e2fde76ef",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-closing-cob.json"
+  },
+  "candidate": "b168fe44f97a9397834da3236f63c3124a60cfd7",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Original whole election and both prepared Footings retain the signed source. Mounted entry remains held."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "unresolved",
+      "account": "The native pre-SIX COB occurrence and finite sleeve attachment remain open. The two charts retain the existing authored File, signed TURN and VII."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Independent /01 Horn and /02 File offices retain the finite Valve refusal, exact Return and stationary release refusal."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "b168fe44f97a9397834da3236f63c3124a60cfd7",
+      "result": "passed",
+      "check": "test/browser/cr143.mjs",
+      "evidence": {
+        "commit": "1ac39d89488af670f26cac45f516091cead14a4a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-closing-cob/verification.json"
+      },
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "account": "Fresh-server keyboard witness preserved exact TURN 2 receipt, opening/retained Buttoning, both charts and rendered Return from the earlier application-identical checkout."
+    },
+    {
+      "kind": "local",
+      "result": "passed",
+      "evidence": {
+        "commit": "1ac39d89488af670f26cac45f516091cead14a4a",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-closing-cob/verification.json"
+      },
+      "account": "Current native replay, signed staged fold discrimination, both layouts of the prepared Footings across three presentations, parsed finite matrix and full suites."
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "unexecuted",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "account": "The exact pre-SIX Tip occurrence and mounted acceptance cannot be exercised from the signed operands currently recovered."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held"
+  ]
+}
