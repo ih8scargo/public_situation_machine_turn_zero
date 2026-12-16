@@ -206,3 +206,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Earline · Independent Closing AT REST Certificationing
 
 - [Closing register and independent Returns](earline-closing-at-rest/README.md) · [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7785518448) · [Interim pre-SIX COB finding](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7785625696).
+
+## Earline · FIRST XT through SECOND XT
+
+- [Independent XT register and evidence](earline-first-xt/README.md) · [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7785959616) · [Interim FIRST XT Inspectioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7786033212).
