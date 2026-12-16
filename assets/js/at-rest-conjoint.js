@@ -1,4 +1,4 @@
-import {CanvasTexture, Group, Matrix4, Mesh, MeshBasicMaterial, PlaneGeometry, SRGBColorSpace, Vector3} from "three"
+import {BufferGeometry, DoubleSide, CanvasTexture, Group, Matrix4, Mesh, MeshBasicMaterial, PlaneGeometry, SRGBColorSpace, Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
 
 const colors = [0xffd18b, 0xf2ac79, 0xe3a3a3, 0xb6d9ff, 0x91e1d1, 0xd1b7fc, 0xffc9a6, 0x97c6f5, 0xffdf9a, 0xfff0cb]
@@ -93,6 +93,10 @@ export class AtRestConjoint {
     this.needlePanel = panel.querySelector("[data-conjoint-needle]")
     this.needleStations = panel.querySelector("[data-conjoint-needle-stations]")
     this.needleStatus = panel.querySelector("[data-conjoint-needle-status]")
+    this.supportStatus = panel.querySelector("[data-support-status]")
+    this.supportButtons = [...panel.querySelectorAll("[data-support-section]")]
+    this.supportButtons.forEach((button, index) =>
+      appliance.listen(button, "click", () => this.inspectSupport(index)))
     appliance.listen(this.needlePanel, "toggle", event => {
       if (event.target === this.needlePanel) this.drawNeedle()
     })
@@ -802,7 +806,65 @@ export class AtRestConjoint {
     this.appliance.invalidate()
   }
 
+  inspectSupport(index) {
+    const section = this.supports?.[index]
+    const status = this.supportStatus
+    if (!section || !this.token || this.request || !this.needlePanel.open ||
+        this.entry?.source !== sourceKey(this.appliance.context) ||
+        this.supportChart !== this.chart || this.bound !== this.appliance.context) {
+      status.textContent = "Recover the current signed NINTH before reading this support."
+      return false
+    }
+    const [pittons, cushion] = section.faces
+    const signed = this.workshopFitment.active_fitment.conjoint_investigation.support.projected_support
+    if (JSON.stringify(pittons.signed) !== JSON.stringify(signed) ||
+        section.faces.some(face => face.inverse_error > 1e-9) || section.axis_error > 1e-9) {
+      status.textContent = "The ordered support or signed inverse changed. Recover the registered face."
+      return false
+    }
+    const clearances = face => face.edges.map(edge => edge.clearance.toFixed(7)).join(" · ")
+    status.textContent = `${section.name} · chart ${this.chart}. Cushion ${cushion.contains ? "clears" : "misses"}. ` +
+      `Left hip → right hip → sacral → left hip · section clearances ${clearances(pittons)}. ` +
+      (section.contained ? "Section contained. " : "Section extends beyond support. ") +
+      "A mounted purchase requires an appointed bearing patch and stock. No load applied."
+    this.supportButtons.forEach((button, i) => button.setAttribute("aria-pressed", String(i === index)))
+    this.supportLines.forEach((line, i) => line.material.color.setHex(i === index ? 0xffde78 : 0x9ea3b7))
+    this.appliance.invalidate()
+    return true
+  }
+
+  pickSupport(ray, solids) {
+    if (!this.supportMesh || !this.needlePanel.open || !this.group.parent) return false
+    const [hit] = ray.intersectObject(this.supportMesh, false)
+    if (!hit || ray.intersectObjects(solids, false).some(other =>
+      other.object.parent.visible && other.distance < hit.distance - 1e-6)) return false
+    if (!this.inspectSupport(2)) return false
+    this.supportButtons[2].focus({preventScroll:true})
+    return true
+  }
+
+  clearSupport() {
+    this.supportMesh = this.supports = this.supportChart = this.supportLines = null
+    this.supportStatus.textContent = ""
+    this.supportButtons.forEach(button => button.setAttribute("aria-pressed","false"))
+  }
+
+  drawSupport(layer, fit) {
+    this.supports = fit.support_sections
+    this.supportChart = this.chart
+    const [triangle, cushion] = this.supports[2].faces
+    const geometry = new BufferGeometry().setFromPoints(triangle.native.map(p => new Vector3(...p)))
+    this.supportMesh = new Mesh(geometry, new MeshBasicMaterial({
+      color: 0x66cfc3, transparent: true, opacity: .28, depthWrite: false, side: DoubleSide
+    }))
+    layer.add(this.supportMesh, stroke(triangle.native, 0x66cfc3, {closed:true}),
+      stroke(cushion.native, 0x9dbad6, {closed:true}))
+    this.supportLines = this.supports.map(section => stroke(section.shaft, 0x9ea3b7, {dashed:true}))
+    layer.add(...this.supportLines)
+  }
+
   drawNeedle() {
+    this.clearSupport()
     if (this.needleLayer) {
       this.needleLayer.removeFromParent()
       discard(this.needleLayer)
@@ -825,11 +887,8 @@ export class AtRestConjoint {
       }))
       const fit = this.workshopFitment
       const trials = fit?.active_fitment?.candidates || []
-      for (const [index, trial] of trials.entries())
-        layer.add(stroke(trial.course.native_shaft, index === 0 ? 0xffd18b : 0x90d8f8, {dashed:true}))
       if (trials.length) layer.add(stroke(trials[0].course.native_path.slice(1), 0xb5e2bb, {dashed:true}))
-      const conjoint = fit?.active_fitment?.conjoint_investigation
-      if (conjoint) layer.add(stroke(conjoint.trial.course.native_shaft, 0xe9a8f4, {dashed:true}))
+      if (fit?.active_fitment?.support_sections) this.drawSupport(layer, fit.active_fitment)
       const trialText = trials.map(trial => `${trial.name} ${trial.stock.length.toFixed(6)}.`).join(" ")
       const seat = fit ?
         ` ${fit.attachment}. Prepared Cushion miss ${fit.cushion.plan_separation.toFixed(6)}. ${trialText} ${fit.first_held}` : ""
@@ -918,6 +977,7 @@ export class AtRestConjoint {
     this.stringStatus.textContent = ""
     this.stringPointer.hidden = true
     this.stringPointer.textContent = ""
+    this.clearSupport()
     this.needlePanel.open = false
     this.needleStations.replaceChildren()
     this.needleStatus.textContent = ""

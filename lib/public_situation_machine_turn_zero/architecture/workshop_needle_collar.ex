@@ -174,12 +174,66 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
       native_mixing: Enum.map(receiver.origins, point),
       cloth_elevation_trials: cloth_elevation_trials(cloth, point),
       candidates: candidates,
+      support_sections:
+        Enum.map(candidates ++ [third], &support_section(&1, probe, cushion_face, chart)),
       conjoint_investigation: %{support: signed_probe, trial: third, elected: nil},
       standing: "Constructed finite trial assemblies · actual loaded qualification held",
       particular_choice:
         "Both source-aligned upper-face sleeves reach the finite Valve. Establish the actual loaded Cushion interface and whether a supported sleeve and sliding Valve coupling may occupy that stock before choosing an attachment.",
       qualified_candidate: nil
     }
+  end
+
+  # The support is a comparison at the upper Cushion plane. Containment of
+  # the whole oblique section is necessary but cannot issue a mounting.
+  defp support_section(trial, probe, cushion, chart) do
+    [center, flap] = trial.course.native_shaft
+    axis = unit(sub(flap, center))
+    radius = trial.stock.probe_radius
+    support = probe.projected_support
+    signed = &CardRelationings.point(&1, chart)
+    restore = &CardRelationings.native_point(&1, chart)
+    inverse = fn p -> restore.(signed.(p)) end
+    [start, finish] = Enum.map([center, flap], inverse)
+    recovered_axis = unit(sub(finish, start))
+
+    faces =
+      for {name, boundary} <- [pittons: support, cushion: cushion] do
+        margins = section_margins(boundary, center, axis, radius)
+        recovered = section_margins(Enum.map(boundary, inverse), start, recovered_axis, radius)
+        error = Enum.zip_with(margins, recovered, &abs(&1.clearance - &2.clearance)) |> Enum.max()
+
+        %{
+          name: name,
+          native: boundary,
+          signed: Enum.map(boundary, signed),
+          edges: margins,
+          inverse_error: error,
+          contains: error <= @tolerance and Enum.all?(margins ++ recovered, &(&1.clearance >= 0))
+        }
+      end
+
+    %{
+      name: trial.name,
+      faces: faces,
+      radius: radius,
+      shaft: trial.course.native_shaft,
+      signed_axis: trial.stock.axis,
+      axis_error: norm(sub(recovered_axis, axis)),
+      contained: Enum.all?(faces, & &1.contains) and norm(sub(recovered_axis, axis)) <= @tolerance
+    }
+  end
+
+  defp section_margins([a, b, c | _] = outline, center, axis, radius) do
+    normal = unit(cross(sub(b, a), sub(c, a)))
+    incidence = dot(axis, normal)
+
+    Enum.zip_with(outline, tl(outline) ++ [a], fn from, toward ->
+      inward = unit(cross(normal, sub(toward, from)))
+      distance = dot(sub(center, from), inward)
+      extent = radius * :math.sqrt(1 + :math.pow(dot(axis, inward) / incidence, 2))
+      %{inward: inward, distance: distance, extent: extent, clearance: distance - extent}
+    end)
   end
 
   defp candidate(name, center, receiver, point, chart) do

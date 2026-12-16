@@ -1732,6 +1732,7 @@ class Aperture {
 
   pick(event) {
     const visible = new Set(this.hitIds(event))
+    if (this.conjointRegard?.pickSupport(this.ray, this.opaqueParts)) return
     if (this.conjointRegard?.pickCage(this.ray, this.opaqueParts)) return
     const ids = this.hitIds(event, true)
     const choices = this.element("hit-choices")

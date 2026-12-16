@@ -87,6 +87,28 @@ try {
     await press(needle.locator(":scope > summary"))
     await needle.getByText(/MEDIUM CASE · MEDIUM SHOE · STEADY PLUS STEADY/).waitFor()
     assert.equal(await needle.locator("li").count(),5)
+    const support = needle.locator("[data-support-section]")
+    const supportStatus = needle.locator("[data-support-status]")
+    for (let i = 0; i < 3; i++) {
+      if (width === 844) await support.nth(i).press("Enter")
+      else await press(support.nth(i))
+      await supportStatus.getByText(/Section extends beyond support/).waitFor()
+      assert.equal(await support.nth(i).getAttribute("aria-pressed"),"true")
+    }
+    assert.match(await supportStatus.textContent(),/-0.0297902 · -0.0313510/)
+    assert.deepEqual(await element("hook").evaluate(el => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      const c = app.conjointRegard
+      const triangle = c.supports[2].faces[0].signed
+      triangle.reverse()
+      const reversed = c.inspectSupport(2)
+      triangle.reverse()
+      const source = c.entry.source
+      c.entry.source = "foreign"
+      const changed = c.inspectSupport(2)
+      c.entry.source = source
+      return [reversed,changed,c.inspectSupport(2)]
+    }),[false,false,true])
     const measures = panel.locator("[data-conjoint-measures]")
     assert.equal(await measures.textContent(),"")
     await measures.locator("..").locator("summary").press("Enter")
@@ -111,6 +133,8 @@ try {
     assert.ok(nativeObjects.length > 0)
     await press(action("B"))
     await chart("B")
+    await press(support.nth(2))
+    await supportStatus.getByText(/chart B.*-0.0313510/).waitFor()
     const across = JSON.parse(await panel.locator("[data-conjoint-measures]").textContent())
     assert.deepEqual(across.string_regarding.geometry,reading.string_regarding.geometry)
     assert.notDeepEqual(across.string_regarding.here,reading.string_regarding.here)
