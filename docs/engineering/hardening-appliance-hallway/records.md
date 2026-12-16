@@ -136,3 +136,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-094 · Receiving Return](gobbs-cr094/receiving.md) continues the sealed CR-091 Storybooking on the same Office’s review branch.
 
 - [Gobbs CR-094 · Constructioning Return](gobbs-cr094/README.md) records reciprocal private EIGHTH readings, conditional Cupping and the directed sleeve at 552cb114. Includes Earline CR-095 and Bill CR-096. Physical fit and external action remain held.
+
+## Earline · CR-099 independent adverse Inspectioning
+
+- [Receiving Return](../../architecture/inspectioning/earline-cr099/receiving.md) · [Independent adverse Return](../../architecture/inspectioning/earline-cr099/adverse.md) · [Exact evidence](../../architecture/inspectioning/earline-cr099/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-cr099-adverse/return.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)

@@ -1,0 +1,1203 @@
+{
+  "authority": "c5677bc6dd44227af1430049fc044f8ba709f2c8",
+  "hallReadback": "4c2313f14eea7e19b1a64c047abc83cfa06e0657",
+  "executable": "552cb11451cc073b4999c5e2a3403ab7cfebd7f4",
+  "gobbsSeal": "0d6975347612c438772ddef5772ab4d1421386d2",
+  "interim": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7760607058",
+  "bill": {
+    "geometry": "3941145c6234a2b57e1e69e6a3246b932577bf6a",
+    "harbor": "f9812c954e9117bdf6978737a42811424d0bd691",
+    "ray": "0e39e5983d2c0c5a0b5d5c744faa05cdc4719a04"
+  },
+  "native": {
+    "exact_acquired": {
+      "phase": 0,
+      "turn": 2,
+      "regarding": [
+        "boundary",
+        "boundary",
+        "boundary",
+        "boundary"
+      ],
+      "mounted": null,
+      "fashioning": [
+        {
+          "ordered": false,
+          "office": "floor",
+          "center": "outside",
+          "area": null
+        },
+        {
+          "ordered": false,
+          "office": "acquiredCeiling",
+          "center": "outside",
+          "area": null
+        },
+        {
+          "ordered": false,
+          "office": "approachingFloor",
+          "center": "outside",
+          "area": null
+        },
+        {
+          "ordered": false,
+          "office": "nextApproachingCeiling",
+          "center": "outside",
+          "area": null
+        }
+      ],
+      "center": "coincident",
+      "road": "endpoint",
+      "toes": [
+        "beyond",
+        "outside",
+        "outside",
+        "outside"
+      ],
+      "lattice": [
+        "through",
+        "through",
+        "beyond",
+        "beyond"
+      ]
+    },
+    "phase_only_substitution": "producer refused; DirectedSleeve returned atom :unavailable",
+    "source_fraction_counterfactuals": [
+      {
+        "phase": 0,
+        "turn": 2,
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "mounted": null,
+        "fashioning": [
+          {
+            "ordered": false,
+            "office": "floor",
+            "center": "outside",
+            "area": null
+          },
+          {
+            "ordered": false,
+            "office": "acquiredCeiling",
+            "center": "outside",
+            "area": null
+          },
+          {
+            "ordered": false,
+            "office": "approachingFloor",
+            "center": "outside",
+            "area": null
+          },
+          {
+            "ordered": false,
+            "office": "nextApproachingCeiling",
+            "center": "outside",
+            "area": null
+          }
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      },
+      {
+        "phase": 0.25,
+        "turn": 2,
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "mounted": null,
+        "fashioning": [
+          {
+            "ordered": false,
+            "office": "floor",
+            "center": "outside",
+            "area": null
+          },
+          {
+            "ordered": false,
+            "office": "acquiredCeiling",
+            "center": "outside",
+            "area": null
+          },
+          {
+            "ordered": false,
+            "office": "approachingFloor",
+            "center": "outside",
+            "area": null
+          },
+          {
+            "ordered": false,
+            "office": "nextApproachingCeiling",
+            "center": "outside",
+            "area": null
+          }
+        ],
+        "center": "endpoint",
+        "road": "beyond",
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "beyond",
+          "beyond",
+          "beyond"
+        ]
+      },
+      {
+        "phase": 0.5,
+        "turn": 2,
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "mounted": null,
+        "fashioning": [
+          {
+            "ordered": false,
+            "office": "floor",
+            "center": "outside",
+            "area": null
+          },
+          {
+            "ordered": false,
+            "office": "acquiredCeiling",
+            "center": "outside",
+            "area": null
+          },
+          {
+            "ordered": false,
+            "office": "approachingFloor",
+            "center": "outside",
+            "area": null
+          },
+          {
+            "ordered": false,
+            "office": "nextApproachingCeiling",
+            "center": "outside",
+            "area": null
+          }
+        ],
+        "center": "endpoint",
+        "road": "outside",
+        "toes": [
+          "beyond",
+          "outside",
+          "beyond",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "outside",
+          "beyond",
+          "beyond"
+        ]
+      },
+      {
+        "phase": 0.75,
+        "turn": 2,
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "mounted": null,
+        "fashioning": [
+          {
+            "ordered": false,
+            "office": "floor",
+            "center": "outside",
+            "area": 0.44729574200594735
+          },
+          {
+            "ordered": false,
+            "office": "acquiredCeiling",
+            "center": "outside",
+            "area": null
+          },
+          {
+            "ordered": false,
+            "office": "approachingFloor",
+            "center": "outside",
+            "area": null
+          },
+          {
+            "ordered": false,
+            "office": "nextApproachingCeiling",
+            "center": "outside",
+            "area": null
+          }
+        ],
+        "center": "endpoint",
+        "road": "beyond",
+        "toes": [
+          "beyond",
+          "outside",
+          "beyond",
+          "outside"
+        ],
+        "lattice": [
+          "boundary",
+          "outside",
+          "outside",
+          "boundary"
+        ]
+      },
+      {
+        "phase": 1,
+        "turn": 2,
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "mounted": null,
+        "fashioning": [
+          {
+            "ordered": false,
+            "office": "floor",
+            "center": "outside",
+            "area": 3.043334861705527
+          },
+          {
+            "ordered": false,
+            "office": "acquiredCeiling",
+            "center": "outside",
+            "area": 0.24097840331568388
+          },
+          {
+            "ordered": false,
+            "office": "approachingFloor",
+            "center": "outside",
+            "area": 0.24097840331568388
+          },
+          {
+            "ordered": false,
+            "office": "nextApproachingCeiling",
+            "center": "outside",
+            "area": null
+          }
+        ],
+        "center": "parallel",
+        "road": "endpoint",
+        "toes": [
+          "beyond",
+          "outside",
+          "beyond",
+          "outside"
+        ],
+        "lattice": [
+          "parallel",
+          "parallel",
+          "parallel",
+          "parallel"
+        ]
+      }
+    ],
+    "ordinary_separate_acquisitions": [
+      {
+        "result": {
+          "phase": 0,
+          "turn": 2,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "mounted": null,
+          "fashioning": [
+            {
+              "ordered": false,
+              "office": "floor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "acquiredCeiling",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "approachingFloor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "nextApproachingCeiling",
+              "center": "outside",
+              "area": null
+            }
+          ],
+          "center": "coincident",
+          "road": "endpoint",
+          "toes": [
+            "beyond",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "lattice": [
+            "through",
+            "through",
+            "beyond",
+            "beyond"
+          ]
+        },
+        "pivot": 0,
+        "ordinal": 0,
+        "aperture": "retained",
+        "successor_office": "retained-tunnel",
+        "recorded_interpolation": 0,
+        "elected_fraction": 0,
+        "retained_fraction": 0,
+        "exact_same_source": true
+      },
+      {
+        "result": {
+          "phase": 0,
+          "turn": 2,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "mounted": null,
+          "fashioning": [
+            {
+              "ordered": false,
+              "office": "floor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "acquiredCeiling",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "approachingFloor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "nextApproachingCeiling",
+              "center": "outside",
+              "area": null
+            }
+          ],
+          "center": "coincident",
+          "road": "endpoint",
+          "toes": [
+            "beyond",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "lattice": [
+            "through",
+            "through",
+            "beyond",
+            "beyond"
+          ]
+        },
+        "pivot": 0,
+        "ordinal": 1,
+        "aperture": "retained",
+        "successor_office": "retained-tunnel",
+        "recorded_interpolation": 0.25,
+        "elected_fraction": 0.25,
+        "retained_fraction": 0,
+        "exact_same_source": true
+      },
+      {
+        "result": {
+          "phase": 0,
+          "turn": 2,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "mounted": null,
+          "fashioning": [
+            {
+              "ordered": false,
+              "office": "floor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "acquiredCeiling",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "approachingFloor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "nextApproachingCeiling",
+              "center": "outside",
+              "area": null
+            }
+          ],
+          "center": "coincident",
+          "road": "endpoint",
+          "toes": [
+            "beyond",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "lattice": [
+            "through",
+            "through",
+            "beyond",
+            "beyond"
+          ]
+        },
+        "pivot": 0,
+        "ordinal": 2,
+        "aperture": "retained",
+        "successor_office": "retained-tunnel",
+        "recorded_interpolation": 0.5,
+        "elected_fraction": 0.5,
+        "retained_fraction": 0,
+        "exact_same_source": true
+      },
+      {
+        "result": {
+          "phase": 0,
+          "turn": 2,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "mounted": null,
+          "fashioning": [
+            {
+              "ordered": false,
+              "office": "floor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "acquiredCeiling",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "approachingFloor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "nextApproachingCeiling",
+              "center": "outside",
+              "area": null
+            }
+          ],
+          "center": "coincident",
+          "road": "endpoint",
+          "toes": [
+            "beyond",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "lattice": [
+            "through",
+            "through",
+            "beyond",
+            "beyond"
+          ]
+        },
+        "pivot": 0,
+        "ordinal": 3,
+        "aperture": "retained",
+        "successor_office": "retained-tunnel",
+        "recorded_interpolation": 0.75,
+        "elected_fraction": 0.75,
+        "retained_fraction": 0,
+        "exact_same_source": true
+      },
+      {
+        "result": {
+          "phase": 0,
+          "turn": 2,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "mounted": null,
+          "fashioning": [
+            {
+              "ordered": false,
+              "office": "floor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "acquiredCeiling",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "approachingFloor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "nextApproachingCeiling",
+              "center": "outside",
+              "area": null
+            }
+          ],
+          "center": "coincident",
+          "road": "endpoint",
+          "toes": [
+            "beyond",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "lattice": [
+            "through",
+            "through",
+            "beyond",
+            "beyond"
+          ]
+        },
+        "pivot": 0,
+        "ordinal": 4,
+        "aperture": "retained",
+        "successor_office": "retained-tunnel",
+        "recorded_interpolation": 1,
+        "elected_fraction": 1,
+        "retained_fraction": 0,
+        "exact_same_source": true
+      },
+      {
+        "result": {
+          "phase": 0,
+          "turn": 2,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "mounted": null,
+          "fashioning": [
+            {
+              "ordered": false,
+              "office": "floor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "acquiredCeiling",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "approachingFloor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "nextApproachingCeiling",
+              "center": "outside",
+              "area": null
+            }
+          ],
+          "center": "coincident",
+          "road": "endpoint",
+          "toes": [
+            "beyond",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "lattice": [
+            "through",
+            "through",
+            "beyond",
+            "beyond"
+          ]
+        },
+        "pivot": 25,
+        "ordinal": 0,
+        "aperture": "new",
+        "successor_office": "new-aperture",
+        "recorded_interpolation": 0,
+        "elected_fraction": 0,
+        "retained_fraction": 0,
+        "exact_same_source": true
+      },
+      {
+        "result": {
+          "phase": 0.25,
+          "turn": 2,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "mounted": null,
+          "fashioning": [
+            {
+              "ordered": false,
+              "office": "floor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "acquiredCeiling",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "approachingFloor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "nextApproachingCeiling",
+              "center": "outside",
+              "area": null
+            }
+          ],
+          "center": "endpoint",
+          "road": "beyond",
+          "toes": [
+            "beyond",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "lattice": [
+            "through",
+            "beyond",
+            "beyond",
+            "beyond"
+          ]
+        },
+        "pivot": 25,
+        "ordinal": 1,
+        "aperture": "new",
+        "successor_office": "new-aperture",
+        "recorded_interpolation": 0.25,
+        "elected_fraction": 0.25,
+        "retained_fraction": 0.25,
+        "exact_same_source": true
+      },
+      {
+        "result": {
+          "phase": 0.5,
+          "turn": 2,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "mounted": null,
+          "fashioning": [
+            {
+              "ordered": false,
+              "office": "floor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "acquiredCeiling",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "approachingFloor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "nextApproachingCeiling",
+              "center": "outside",
+              "area": null
+            }
+          ],
+          "center": "endpoint",
+          "road": "outside",
+          "toes": [
+            "beyond",
+            "outside",
+            "beyond",
+            "outside"
+          ],
+          "lattice": [
+            "through",
+            "outside",
+            "beyond",
+            "beyond"
+          ]
+        },
+        "pivot": 25,
+        "ordinal": 2,
+        "aperture": "new",
+        "successor_office": "new-aperture",
+        "recorded_interpolation": 0.5,
+        "elected_fraction": 0.5,
+        "retained_fraction": 0.5,
+        "exact_same_source": true
+      },
+      {
+        "result": {
+          "phase": 0.75,
+          "turn": 2,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "mounted": null,
+          "fashioning": [
+            {
+              "ordered": false,
+              "office": "floor",
+              "center": "outside",
+              "area": 0.3254838315195756
+            },
+            {
+              "ordered": false,
+              "office": "acquiredCeiling",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "approachingFloor",
+              "center": "outside",
+              "area": null
+            },
+            {
+              "ordered": false,
+              "office": "nextApproachingCeiling",
+              "center": "outside",
+              "area": null
+            }
+          ],
+          "center": "endpoint",
+          "road": "beyond",
+          "toes": [
+            "beyond",
+            "outside",
+            "beyond",
+            "outside"
+          ],
+          "lattice": [
+            "boundary",
+            "outside",
+            "outside",
+            "boundary"
+          ]
+        },
+        "pivot": 25,
+        "ordinal": 3,
+        "aperture": "new",
+        "successor_office": "new-aperture",
+        "recorded_interpolation": 0.75,
+        "elected_fraction": 0.75,
+        "retained_fraction": 0.75,
+        "exact_same_source": true
+      },
+      {
+        "result": {
+          "phase": 1,
+          "turn": 2,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "mounted": null,
+          "fashioning": [
+            {
+              "ordered": false,
+              "office": "floor",
+              "center": "outside",
+              "area": 3.034298507683218
+            },
+            {
+              "ordered": false,
+              "office": "acquiredCeiling",
+              "center": "outside",
+              "area": 0.2757496432488715
+            },
+            {
+              "ordered": false,
+              "office": "approachingFloor",
+              "center": "outside",
+              "area": 0.27574964324887086
+            },
+            {
+              "ordered": false,
+              "office": "nextApproachingCeiling",
+              "center": "outside",
+              "area": null
+            }
+          ],
+          "center": "parallel",
+          "road": "endpoint",
+          "toes": [
+            "beyond",
+            "outside",
+            "beyond",
+            "outside"
+          ],
+          "lattice": [
+            "parallel",
+            "parallel",
+            "parallel",
+            "parallel"
+          ]
+        },
+        "pivot": 25,
+        "ordinal": 4,
+        "aperture": "new",
+        "successor_office": "new-aperture",
+        "recorded_interpolation": 1,
+        "elected_fraction": 1,
+        "retained_fraction": 1,
+        "exact_same_source": true
+      }
+    ],
+    "signed_eye_light": {
+      "0": {
+        "rays": {
+          "eye": {
+            "position": "endpoint",
+            "aimed_uv": [
+              0.5,
+              0.5
+            ],
+            "all_perch": false,
+            "near": 0.9784191056182124,
+            "ordered_area": 1.062284230769908
+          },
+          "light": {
+            "position": "endpoint",
+            "aimed_uv": [
+              0.5,
+              0.5
+            ],
+            "all_perch": false,
+            "near": 0.0,
+            "ordered_area": null
+          }
+        },
+        "a_eye_to_light_components": [
+          -1.96856907686341,
+          2.0,
+          -0.35317954303320004
+        ],
+        "b_eye_to_light_components": [
+          -1.9685690768634103,
+          2.0,
+          -0.35317954303319965
+        ],
+        "a_signed_origin_delta": [
+          0.0,
+          2.0,
+          2.0
+        ],
+        "b_signed_origin_delta": [
+          0.0,
+          2.0,
+          -2.0
+        ],
+        "flipped_normal_component": 0.35317954303319965,
+        "same_corresponding_perch_openings": true
+      },
+      "31": {
+        "rays": {
+          "eye": {
+            "position": "endpoint",
+            "aimed_uv": [
+              0.4999999999999998,
+              0.5
+            ],
+            "all_perch": false,
+            "near": 0.9786798119934487,
+            "ordered_area": 0.6202239519452881
+          },
+          "light": {
+            "position": "endpoint",
+            "aimed_uv": [
+              0.5,
+              0.5
+            ],
+            "all_perch": false,
+            "near": 0.0,
+            "ordered_area": null
+          }
+        },
+        "a_eye_to_light_components": [
+          -2.009088309721026,
+          2.0,
+          -0.26887832951509044
+        ],
+        "b_eye_to_light_components": [
+          -2.0090883097210264,
+          2.0,
+          -0.26887832951509005
+        ],
+        "a_signed_origin_delta": [
+          0.09013166310925946,
+          2.0,
+          2.02499572237713
+        ],
+        "b_signed_origin_delta": [
+          0.09013166310925946,
+          2.02499572237713,
+          -2.0
+        ],
+        "flipped_normal_component": 0.26887832951509005,
+        "same_corresponding_perch_openings": true
+      }
+    },
+    "off_center_positive": {
+      "inverse": 0.0,
+      "area": 2.0,
+      "center_hit": false,
+      "reverse_phase_refused": true
+    },
+    "common_mounted_support": {
+      "here": null,
+      "mounted": null,
+      "there": null
+    },
+    "pointer_elected": false,
+    "boundary_without_finite_segment": {
+      "position": "boundary",
+      "inverse": 0.0,
+      "hit": {
+        "signed": 1.0,
+        "parameter": 2.0,
+        "point": [
+          -1.0E-10,
+          0.5,
+          2.0
+        ],
+        "uv": [
+          -1.0E-10,
+          0.5
+        ],
+        "inside": false
+      }
+    }
+  },
+  "connected": {
+    "build": "552cb11451cc073b4999c5e2a3403ab7cfebd7f4",
+    "ownHarbor": {
+      "initialEmpty": true,
+      "eligibleFiledObservations": 0,
+      "sameTermAcrossCharts": false,
+      "observedTurn": null,
+      "listKeys": [
+        "acquired",
+        "chart",
+        "prepared"
+      ],
+      "signedReadKeys": [],
+      "orderedResultPresent": false,
+      "lateReplyDiscarded": true,
+      "exactReturn": true
+    },
+    "diagnosticPairedEye": 1.317524142757886,
+    "diagnosticPairedLight": null,
+    "sameOwnHarborBeforeAndAfterBilateral": true,
+    "unrelatedOtherReadLeftOwnStanding": true,
+    "separateProfileOwnHarbor": {
+      "initialEmpty": true,
+      "eligibleFiledObservations": 0,
+      "sameTermAcrossCharts": false,
+      "observedTurn": null,
+      "listKeys": [
+        "acquired",
+        "chart",
+        "prepared"
+      ],
+      "signedReadKeys": [],
+      "orderedResultPresent": false,
+      "lateReplyDiscarded": true,
+      "exactReturn": true
+    },
+    "verifiedFiledObservation": {
+      "initialEmpty": true,
+      "eligibleFiledObservations": 1,
+      "sameTermAcrossCharts": true,
+      "observedTurn": 1,
+      "listKeys": [
+        "acquired",
+        "chart",
+        "prepared"
+      ],
+      "signedReadKeys": [
+        "currentTurn",
+        "file",
+        "fileToSegmentationingPinning",
+        "frame",
+        "inlet",
+        "inletSource",
+        "inscription",
+        "lanterning",
+        "material",
+        "needle",
+        "netting",
+        "observedTurn",
+        "occasion",
+        "office",
+        "outerCourse",
+        "outerEncounter",
+        "outerPhase",
+        "phase",
+        "pointer",
+        "purchaseDegrees",
+        "road",
+        "rooming",
+        "secondXT",
+        "secondYT",
+        "tailPinning",
+        "term"
+      ],
+      "orderedResultPresent": false,
+      "lateReplyDiscarded": true,
+      "exactReturn": true
+    }
+  },
+  "resize": {
+    "build": "552cb11451cc073b4999c5e2a3403ab7cfebd7f4",
+    "sizes": [
+      {
+        "screen": [
+          1280,
+          920
+        ],
+        "aperture": [
+          694.78125,
+          694.78125
+        ]
+      },
+      {
+        "screen": [
+          390,
+          844
+        ],
+        "aperture": [
+          366,
+          366
+        ]
+      },
+      {
+        "screen": [
+          844,
+          390
+        ],
+        "aperture": [
+          320,
+          320
+        ]
+      }
+    ],
+    "sameSignedPacket": true,
+    "transverseLeftToRight": true,
+    "exactReturn": true
+  },
+  "presenter": {
+    "scope": "isolated presentation with known native refusal shape",
+    "directedRefusal": "unavailable",
+    "readoutThrowsBeforeControlRefresh": true,
+    "displayListing": {
+      "own": [
+        "eye",
+        "light"
+      ],
+      "visit": [
+        "eye",
+        "light"
+      ]
+    }
+  },
+  "tests": {
+    "native": 11,
+    "javascript": 5,
+    "failures": 0,
+    "seed": 99098
+  },
+  "limits": {
+    "mountedFit": "unverified",
+    "activePrivateLooking": "unverified, exact ordinary source-bound action/lifetime unavailable on the sealed build",
+    "appSourceChanged": false,
+    "replay": "Run native-replay.exs via MIX_ENV=dev mix run --no-start --no-deps-check from the exact operative. The ordinary replay uses the sanctioned disposable paired CR-094 and filed CR-058 fixtures. PSM_CR099_PRESENTATION_ONLY=1 runs the presenter control without a browser. PSM_CR099_RESIZE_ONLY=1 exercises the visiting resize path."
+  }
+}
