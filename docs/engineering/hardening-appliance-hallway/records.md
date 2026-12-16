@@ -146,3 +146,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-103 · continuing CR-101](gobbs-cr101/receiving.md#cr-103--deterministic-cob-inquiry) records the confirmed persistence and restart witness on 3fe47cbb.
 
 - [Bill CR-105 · Interim Engineering Return](bill-cr105/README.md) accounts for HERE/OVER ACROSS THERE, authenticators and Standing, signed finite source custody, directed Harbor authorization and recovery options. [Historical question resolved by CR-107](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7761367325) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr105/return.json).
+
+- [Bill CR-107 · PRETEND two-key Engineering Return](bill-cr107/README.md) records the resolved historical question and an isolated existing-native witness for the separate HERE authenticator and furnished Harbor grant. Includes the [synthetic witness](bill-cr107/pretend-key-witness.exs) and [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr107/return.json).
