@@ -180,3 +180,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-132 · current NINTH, signed civic rim and one Helmet read](gobbs-cr132/README.md) · [source ledger](gobbs-cr132/ledger.md) · [measurements](gobbs-cr132/verification.json) · [Hallway Return](returns/gobbs-cr132.json) · executable defb52e0. Synthetic acquisition only. Ordinary securing, finite transfer and Human acceptance held.
 
 - [Gobbs CR-135 · Receiving Return](gobbs-cr135/receiving.md) · reciprocal Letter Cage and helix investigation from e9cc200c.
+
+- [Gobbs CR-135 · two prepared standings](gobbs-cr135/interim.md) · [plate](gobbs-cr135/plates.svg) · [native arrays](gobbs-cr135/witness.json).
