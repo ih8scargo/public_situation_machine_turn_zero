@@ -1,0 +1,271 @@
+{
+  "entry": {
+    "commit": "43b4fcf18edaba09416400c796246c8bec9e54f2",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-cr093-storybooking/entry.json"
+  },
+  "candidate": "f2ba638950da4fb56e64b7eb5dbee58ed0b8bdfc",
+  "executable": {
+    "commit": "cf4f82feffe3ce7cf5f54ba332691719e8d6e5e2",
+    "profile": "Published Gobbs CR-089/090 operative, disposable loopback with isolated synthetic custody"
+  },
+  "register": {
+    "commit": "f2ba638950da4fb56e64b7eb5dbee58ed0b8bdfc",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-cr093-storybooking/entry.json",
+    "docs/architecture/inspectioning/earline-cr093/evidence.json",
+    "docs/architecture/inspectioning/earline-cr093/receiving.md",
+    "docs/architecture/inspectioning/earline-cr093/replay.mjs",
+    "docs/architecture/inspectioning/earline-cr093/whole-machine.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-014": {
+      "standing": "held",
+      "account": "Native seated transfer and full support section remain unverified."
+    },
+    "CI-051": {
+      "standing": "held",
+      "account": "Two separately measured Cushion footprints and a same-phase mount remain open."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Both current signed centers and independent visitor optics retain the finite receiver and exact Refusal."
+    },
+    "CI-069": {
+      "standing": "held",
+      "account": "Preserve both .01 offices without inferring actual physical folded tip or sleeve."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "RE-SEATING remains staged, with separate elected and once-confirmed isolated advancement."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Retain ordered same File, CUBICAL extent and address independent of Road and mounted pitch."
+    },
+    "CI-097": {
+      "standing": "held",
+      "account": "Authored source and its finite signed comparisons stand; physical Pointer chart and crossing remain open."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Exact connected Return through View A, B and independently scoped visitors."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Preserve native Pan closure and bounded receiver comparison."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Ordinary signed Regard retains independently originated Ray and material source."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "Physical reservationed extent at tip and sleeve is still open."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Eye, Light, aimed endpoint and individually finite cuts retain their different roles."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "Retain mounted transfer and ordered physical course as unresolved."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Private elected Pathway preserves authored order, source and independent recipient, without advancing that visitor TURN."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Signed synthetic visibility allows an adverse relative SEVENTH order; the connected selected path retained ordered cuts."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "No physical fit, joined encounter or consequential external permission inferred."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Hosted standing appliance unexecuted. Exact GitHub publication readback is separate."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Cut-order counterexample, bounded visiting receiver negative controls, structural audit and matched retained/full Room comparison.",
+      "evidence": {
+        "commit": "f2ba638950da4fb56e64b7eb5dbee58ed0b8bdfc",
+        "path": "docs/architecture/inspectioning/earline-cr093/evidence.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "The sealed native suite, successor pose and latest native and JavaScript checks passed on their exact scoped builds.",
+      "evidence": {
+        "commit": "f2ba638950da4fb56e64b7eb5dbee58ed0b8bdfc",
+        "path": "docs/architecture/inspectioning/earline-cr093/evidence.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Eight seated signed reads across three layouts on cf4f82fe, and connected author lock, single isolated RE-STEP and private visiting Return in three layouts on b020fb10.",
+      "evidence": {
+        "commit": "f2ba638950da4fb56e64b7eb5dbee58ed0b8bdfc",
+        "path": "docs/architecture/inspectioning/earline-cr093/evidence.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact CR-093 authority, CR-088 correction and prior protected adverse evidence carried without changing operative sources.",
+      "evidence": {
+        "commit": "f2ba638950da4fb56e64b7eb5dbee58ed0b8bdfc",
+        "path": "docs/architecture/constitutional-invariants/rounds/earline-cr093-storybooking/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "Actual mounted fit, occupied/loaded operation, consequential advancement outside authorized isolated scope and independent external encounter remain separately held.",
+    "Preserve Human Furnishing Gate suspension and existing RE-SOUNDING, Netting/Bug/Bell, public transmission, acceptance, integration, release and deployment holds."
+  ]
+}
