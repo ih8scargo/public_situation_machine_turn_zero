@@ -1,0 +1,245 @@
+import assert from "node:assert/strict"
+import {readFile, writeFile} from "node:fs/promises"
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const entrance = process.env.PSM_BROWSER_MACHINE_URL
+const build = process.env.THIRTIETH_EXPECT_BUILD
+const fixture = JSON.parse(await readFile(process.env.PSM_CR109_FIXTURE_FILE, "utf8"))
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
+assert.match(build, /^[a-f0-9]{40}$/)
+
+const browser = await chromium.launch({
+  executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
+})
+const errors = []
+const layouts = [[1280,920,"pointer"], [390,844,"touch"], [844,390,"keyboard"]]
+
+async function approach(profile, [width,height,input]) {
+  const context = await browser.newContext({viewport:{width,height}, hasTouch:input === "touch", reducedMotion:"reduce"})
+  const page = await context.newPage()
+  page.setDefaultTimeout(35000)
+  page.on("pageerror", error => errors.push(error.message))
+  const button = locator => input === "touch" ? locator.tap() : input === "keyboard" ? locator.press("Enter") : locator.click()
+  const open = async details => {
+    if (await details.getAttribute("open") === null) await button(details.locator(":scope > summary"))
+  }
+
+  assert.equal((await page.goto(entrance)).status(),200)
+  const profilePanel = page.locator(".phx-connected #steward-profile")
+  await profilePanel.waitFor()
+  await open(profilePanel)
+  const form = page.locator("#steward-credentials")
+  await form.locator("#profile_name").fill(profile)
+  await form.locator("#profile_password").fill("synthetic-private-passphrase")
+  await Promise.all([page.waitForNavigation({waitUntil:"domcontentloaded"}),
+    button(form.locator('[name="profile[action]"][value="return"]'))])
+  await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
+  assert.equal(await page.locator("#at-rest").getAttribute("data-build"),build)
+  await open(page.locator("#at-rest-things"))
+  await button(page.locator("#at-rest-choice-ninth-perch"))
+  await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
+  await open(page.locator("#at-rest-understage"))
+
+  const hook = page.locator("#at-rest-hook")
+  const snapshot = () => hook.evaluate(el => {
+    const app = window.liveSocket.owner(el).getHook(el).appliance
+    return {standing:app.context.standing, receiver:app.context.receiver_revision,
+      view:app.aperture.dataset.view, source:app.context.selected.source}
+  })
+  const panel = page.locator("[data-docent-furnishing]")
+  const control = key => panel.locator(`[data-docent="furnishing-${key}"]`)
+  const part = key => panel.locator(`[data-en-${key}]`)
+  const field = key => part("ex-"+key)
+  const send = data => hook.evaluate((el,data)=>new Promise(resolve=>{
+    const app=window.liveSocket.owner(el).getHook(el).appliance
+    app.sendPreference("at-rest-harbor-exchange",{source:app.context.selected.source,purpose:"harbor-regard",...data},resolve)
+  }),data)
+  const enter = async () => {
+    await open(part("harbor"))
+    await open(part("exchange"))
+  }
+  const leave = async () => {
+    await button(control("harbor-return"))
+    assert.equal(await field("result").textContent(),"")
+    assert.equal(await field("invitation").inputValue(),"")
+    assert.equal(await field("comparison").textContent(),"")
+    assert.ok(await part("harbor").locator(":scope > summary").evaluate(el=>document.activeElement===el))
+  }
+  const act = async (key,pattern) => {
+    if (key==="fashion") {
+      const prepared=await act("inquire",/Prepared on TWO/)
+      assert.equal(prepared.extent[0],Number(await field("start").inputValue()))
+    }
+    await button(control("ex-"+key))
+    await field("status").getByText(pattern).waitFor()
+    const value=await field("result").textContent()
+    return value && JSON.parse(value)
+  }
+  return {field,act,enter,leave,control,send,page,context,part,snapshot,hook,button}
+}
+
+const empty=/No particular/
+const area=/native square units/
+const refused=/unavailable/
+const issued=/Private Hailing available/
+const preview=/Only these particulars/
+const received=/Private Regard/
+const retained = process.env.PSM_CR109_PRIVATE
+const resume = !!process.env.PSM_RESUME
+const receipt = /Receipt of Hailing · this one Hailing received/
+const evidence = {build,resume}
+const near = (a,b) => assert.ok(Math.abs(a-b)<1e-9)
+const material = (b,packet) => b.hook.evaluate((el,packet)=>new Promise(resolve=>{
+  const app=window.liveSocket.owner(el).getHook(el).appliance
+  app.sendPreference("at-rest-situation-pathway",{source:app.context.selected.source,...packet},resolve)
+}),packet)
+try {
+  const a=await approach(fixture.teacher,layouts[0])
+  const b=await approach(fixture.visitor,layouts[resume?2:1])
+  const start=await a.snapshot(), landing=await b.snapshot()
+  assert.equal(start.standing.turn,1)
+  assert.equal(landing.standing.turn,0)
+  await a.enter()
+  await b.enter()
+  await b.field("kind").selectOption("saved")
+  const own=await b.act("own",empty)
+  assert.equal(own.inquiry.received_here,0)
+  assert.deepEqual((await material(b,{action:"read"})).receipts,[])
+  let invitation, record
+  if (!resume) {
+    const first=await a.act("own",empty)
+    assert.notEqual(first.inquiry.term,own.inquiry.term)
+    assert.notEqual(first.inquiry.rooming,own.inquiry.rooming)
+    await a.field("start").fill("3")
+    await a.field("count").fill("8")
+    const selected=await a.act("fashion",area)
+    const offer=async()=>{
+      await a.field("pupil").fill(fixture.visitor)
+      await a.field("section").check()
+      const shown=await a.act("prepare",preview)
+      assert.deepEqual(shown.extent,[3,10])
+      assert.equal(shown.particular,"repeated")
+      assert.match(await a.field("status").textContent(),/J06/)
+      await a.act("hail",issued)
+      return a.field("invitation").inputValue()
+    }
+    const read=async token=>{
+      await b.field("invitation").fill(token)
+      const m=await b.act("metadata",received)
+      assert.equal(m.metadata.particular,"repeated")
+      assert.deepEqual(m.order,["light","eye"])
+      assert.ok(await b.control("ex-receive-hailing").isVisible())
+      assert.match(await b.field("choice").textContent(),/TURN 0/)
+    }
+    const reject=async(token,extra={})=>{
+      assert.ok((await b.send({action:"respond",answer:"receive-hailing",invitation:token,...extra})).refusal)
+    }
+    const withdrawn=await offer()
+    await reject(withdrawn)
+    await read(withdrawn)
+    await a.act("withdraw",/withdrawn/)
+    await b.act("receive-hailing",refused)
+    const denied=await offer()
+    await read(denied)
+    await b.act("declined",/declined/)
+    await reject(denied)
+    const stale=await offer()
+    await read(stale)
+    await a.field("count").fill("7")
+    await a.act("fashion",area)
+    await b.act("receive-hailing",refused)
+    await a.field("count").fill("8")
+    await a.act("fashion",area)
+    invitation=await offer()
+    assert.ok((await a.send({action:"metadata",invitation})).refusal)
+    assert.ok((await material(b,{action:"receive",invitation})).refusal)
+    for (const change of [{extent:[1,8]},{phase:1},{recipient:"other"},{source:"wrong"},{purpose:"situation-pathway"},{term:"wrong"}]) {
+      const m=await b.send({action:"metadata",invitation})
+      assert.ok(m.review && !m.receipt && !m.hailingReceived)
+      await reject(invitation,{ticket:m.ticket,...change})
+      await reject(invitation,{ticket:m.ticket})
+    }
+    await read(invitation)
+    await b.leave()
+    assert.deepEqual(await b.snapshot(),landing)
+    await a.act("outcome",/unreturned/)
+    assert.doesNotMatch(await a.field("status").textContent(),/recorded separately/)
+    await b.enter()
+    await read(invitation)
+    record=await b.act("receive-hailing",receipt)
+    await a.act("outcome",/recorded separately/)
+    assert.match(await a.field("status").textContent(),/unreturned/)
+    await b.leave()
+    assert.deepEqual(await b.snapshot(),landing)
+    await b.enter()
+    await b.field("invitation").fill(invitation)
+    assert.deepEqual(await b.act("metadata",receipt),record)
+    const m=await b.send({action:"metadata",invitation})
+    await reject(invitation,{ticket:m.ticket})
+    await writeFile(retained,JSON.stringify({invitation,reference:record.registration,own:own.source}),{mode:0o600})
+    evidence.controls={unanswered:true,withdrawn:true,declined:true,stale:true,altered:true,replay:true,wrongActor:true,wrongPurpose:true}
+  } else {
+    const earlier=JSON.parse(await readFile(retained,"utf8"))
+    invitation=earlier.invitation
+    assert.equal(earlier.own,own.source)
+    await b.field("invitation").fill(invitation)
+    record=await b.act("metadata",receipt)
+    assert.equal(earlier.reference,record.registration)
+    assert.ok(await b.control("ex-receive-hailing").isHidden())
+    assert.ok(await b.control("ex-declined").isHidden())
+    await b.act("returned",/returned/)
+    await a.field("invitation").fill(invitation)
+    await a.act("outcome",/recorded separately/)
+    assert.match(await a.field("status").textContent(),/returned/)
+    await b.field("invitation").fill(invitation)
+    assert.deepEqual(await b.act("metadata",receipt),record)
+    evidence.separateAnswer=true
+  }
+  const left=record.issuing, right=record.receiving
+  assert.equal(right.turn,0)
+  assert.equal(left.turn,1)
+  assert.notEqual(left.provenance,right.provenance)
+  assert.equal(record.receiving_term,own.inquiry.term)
+  assert.deepEqual(record.bounds,[2,10])
+  assert.equal(record.purchase.kind,"line")
+  assert.equal(record.mounted,null)
+  assert.ok(record.inverse<1e-9)
+  for(const side of [left,right]) {
+    assert.equal(side.squares.length,2)
+    assert.notDeepEqual(side.rays.light.origin,side.rays.eye.origin)
+    assert.ok(side.rays.eye.toward_purchase.inside && side.rays.light.toward_purchase.inside)
+    assert.equal(side.traces.length,4)
+    for(const t of side.traces) {
+      assert.ok(t.inverse<1e-9 && t.hit.inside)
+      assert.equal(t.position,"beyond")
+      assert.ok(t.hit.parameter<0)
+    }
+  }
+  for (let i=0;i<4;i++) {
+    const same=record.reexpressed[i], original=left.traces[i], other=right.traces[i]
+    near(same.hit.parameter,original.hit.parameter)
+    same.hit.uv.forEach((v,j)=>near(v,original.hit.uv[j]))
+    assert.ok(Math.abs(other.hit.parameter-same.hit.parameter)>.001)
+  }
+  assert.match(await b.field("comparison").textContent(),/B · receiving/)
+  assert.deepEqual((await material(b,{action:"read"})).receipts,[])
+  await b.leave()
+  await b.enter()
+  await b.field("kind").selectOption("saved")
+  assert.deepEqual(await b.act("own",empty),own)
+  await b.leave()
+  const now=await a.act("own",area)
+  assert.equal(now.inquiry.particular.hailing_receipts,1)
+  assert.equal(now.inquiry.particular.reference,record.particular)
+  if(resume) await a.act("end",empty)
+  await a.leave()
+  assert.deepEqual(await a.snapshot(),start)
+  assert.deepEqual(await b.snapshot(),landing)
+  assert.deepEqual(errors,[])
+  const compact=side=>side.traces.map(t=>({t:t.hit.parameter,uv:t.hit.uv,interval:t.interval,position:t.position,inverse:t.inverse}))
+  evidence.measured={bounds:record.bounds,issuing:compact(left),receiving:compact(right),
+    purchase:record.purchase,chartInvariant:true,inverse:record.inverse,exactReturn:true,
+    unchangedTurns:[1,0],materialReceipts:0,ownSourceRetained:true}
+  await writeFile(process.env.PSM_EVIDENCE,JSON.stringify(evidence))
+} finally {await browser.close()}

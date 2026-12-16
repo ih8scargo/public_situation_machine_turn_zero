@@ -105,7 +105,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
           particular != nil,
           grant["from"] == frame["identity"],
           grant["binding"] == particular.reference,
-          do: grant["response"] || "unanswered"
+          do: {grant["response"] || "unanswered", is_binary(grant["acceptance"])}
 
     %{
       particular: %{
@@ -115,7 +115,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
         replace_or_withdraw: if(selection, do: "available", else: "unavailable"),
         hailing_preview: if(selection, do: "available", else: "confirm marks first"),
         issuing: "separate election and current recipient required",
-        recorded_outcomes: Enum.frequencies(answers),
+        recorded_outcomes: Enum.frequencies_by(answers, &elem(&1, 0)),
+        hailing_receipts: Enum.count(answers, &elem(&1, 1)),
         material_receipt: "separate Cartridge required",
         relinquishment: "undetermined",
         draft_on_original: "unappointed",

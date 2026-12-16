@@ -17,7 +17,7 @@ export function describeInquiry(h) {
   const choice = p.extent
     ? "Marks " + p.extent.join("–") + " · replace, withdraw or preview for one recipient. Hailing requires a separate election. " +
       "Recorded for this range and occasion · " + (Object.entries(p.recorded_outcomes).map(([state,n])=>state+" "+n).join(", ") || "no Hailing recorded") +
-      ". Use the invitation to check current availability."
+      ". Receipts of this Hailing · " + (p.hailing_receipts ?? 0) + ". Use the invitation to check current availability."
     : "You can review a range before confirming it for your private Looking."
   const draft = q.draft_only
     ? "A draft-only appointment is recorded in this ROOMING. Its author can propose a separate draft."
@@ -25,6 +25,24 @@ export function describeInquiry(h) {
   return [where, choice, "For this File, a draft grant gives no right to edit or forward these marks. " +
     "Receipt requires a separate Cartridge. Relinquishment is undetermined here.", draft, "Material receipts in this ROOMING · " + q.received_here + ". Inspect them separately in the Cartridge.",
     "You hold this File. Authorship and licensing are undetermined here. Neither custody nor Regard grants alteration, administration or onward distribution."].join(" ")
+}
+
+export function traceLabel(trace, bounds) {
+  if (!trace.hit) return trace.position
+  const {parameter:t,uv}=trace.hit
+  const depth=bounds[0]+(bounds[1]-bounds[0])*t
+  const location=t < -1e-9 ? "before" : t > 1+1e-9 ? "after" : trace.interval
+  const finite=trace.near_edge ? "edge" : trace.hit.inside ? "inside" : "outside"
+  return location+" · t "+t.toFixed(7)+" · UV "+uv.map(n=>n.toFixed(5)).join(", ")+
+    " ("+finite+") · depth "+depth.toFixed(5)
+}
+
+export function receiptLines(r) {
+  const rows=(name,side)=>[name+" · TURN "+side.turn+" · "+side.phase.office,
+    ...side.traces.map((t,i)=>(i+1)+"   "+traceLabel(t,r.bounds))]
+  return ["Common purchase · "+r.purchase.kind+" · J06 ["+r.bounds.join(", ")+"]",
+    ...rows("A · issued",r.issuing),...rows("B · receiving",r.receiving),
+    "Inverse residual "+r.inverse.toExponential(3)+" · mounting unqualified"].join("\n")
 }
 
 export class DirectedHarbor {
@@ -37,7 +55,7 @@ export class DirectedHarbor {
     this.control = key => this.panel.querySelector('[data-docent="furnishing-ex-'+key+'"]')
     const listen = (...args) => host.appliance.listen(...args)
     listen(this.panel,"toggle",() => { if (!this.panel.open) this.clear(true) })
-    for (const key of ["kind","start","count","bearing","pupil","invitation"]) {
+    for (const key of ["kind","start","count","bearing","pupil","invitation","section"]) {
       listen(this.part(key),"input",() => {
         this.clear(false,key==="kind")
         if (["start","count","bearing"].includes(key) && this.own?.selected) {
@@ -53,9 +71,13 @@ export class DirectedHarbor {
       this.host.appliance.sendPreference("at-rest-harbor-exchange",{action:"return"},()=>{})
     }
     this.request = this.ticket = null
+    this.part("comparison").hidden = this.control("receive-hailing").hidden = true
+    this.control("declined").hidden = false
+    this.part("choice").textContent = this.part("comparison").textContent = ""
     this.control("fashion").hidden = this.control("hail").hidden = this.part("answer").hidden = true
     this.part("status").textContent = this.part("result").textContent = ""
     if (forget) {
+      this.part("section").checked = false
       this.own = null
       this.part("editor").hidden = true
       this.part("inquiry").textContent = this.part("source").textContent = ""
@@ -77,7 +99,7 @@ export class DirectedHarbor {
   operate(key) {
     const {host,part,control} = this
     if (!host.source || !host.element("harbor").open || !this.panel.open || this.request) return
-    const action = ["returned","declined"].includes(key) ? "respond" : key
+    const action = ["returned","declined","receive-hailing"].includes(key) ? "respond" : key
     const packet = {action,source:host.source,purpose:"harbor-regard"}
     if (["metadata","outcome","withdraw","respond"].includes(action)) {
       packet.invitation = part("invitation").value.trim()
@@ -95,7 +117,10 @@ export class DirectedHarbor {
         packet.start = part("start").valueAsNumber
         packet.count = part("count").valueAsNumber
       }
-      if (["prepare","hail"].includes(action)) packet.pupil = part("pupil").value
+      if (["prepare","hail"].includes(action)) {
+        packet.pupil = part("pupil").value
+        if (part("section").checked) packet.includeSection = true
+      }
     }
     if (["fashion","hail","respond"].includes(action)) {
       packet.ticket = this.ticket
@@ -118,6 +143,8 @@ export class DirectedHarbor {
       if (h) {
         this.own = h
         part("editor").hidden = false
+        part("section-option").hidden = h.kind!=="acquired" || !h.support?.selected_section
+        if (part("section-option").hidden) part("section").checked=false
         control("end").hidden = part("address").hidden = !h.selected
         part("source").textContent = h.file.id + " · revision " + h.file.revision +
           " · TURN " + h.turn + " · " + h.extent + " marks · chart " + h.chart
@@ -144,12 +171,41 @@ export class DirectedHarbor {
           "”. Confirm to " + (this.own.selected ? "replace the previous particular" : "keep this particular") +
           " until withdrawn or replaced. No Hailing, receipt or TURN."
         part("result").textContent = JSON.stringify(p,null,2)
+      } else if (reply.receipt) {
+        const r = reply.receipt
+        status.textContent = "Receipt of Hailing · this one Hailing received at my TWO. " +
+          (reply.outcome ? "Private answer "+reply.outcome+"." : "No answer sent. Read again to return the Hailing separately.") +
+          " No String received or TURN taken."
+        part("comparison").hidden=false
+        part("comparison").textContent=receiptLines(r)
+        part("result").textContent=JSON.stringify(r,null,2)
+        part("answer").hidden = !reply.ticket
+        control("declined").hidden = true
+        if (host.appliance.aperture.dataset.renderer==="three") {
+          const group=this.drawing=this.stroke(r.purchase.boundary,0xffdc82,{closed:r.purchase.kind==="coplanar"})
+          group.add(this.stroke(r.issuing.section,0xeaaf75,{closed:true}))
+          group.add(this.stroke(r.receiving_native,0x76d7cd,{closed:true}))
+          for(const t of r.issuing.traces) group.add(this.stroke([t.from,t.toward],0x90b7ff))
+          host.appliance.scene.add(group)
+          host.appliance.invalidate()
+        }
       } else if (reply.preview || reply.metadata) {
         const preview = !!reply.preview
         status.textContent = preview ? "Only these particulars for " + reply.audience + " if eligible. This preview does not confirm a profile exists. File ID, revision, Pocketing and the particular reference are included. Private Regard for up to " +
           reply.lifetime/60 + " minutes. You can withdraw access. No material receipt, onward authority or external send." :
           "Private Regard · independent Light then Ray FOR Regarding. Leave unanswered, decline or return privately. No material receipt, editing, licensing or onward rights."
         part("result").textContent = JSON.stringify(reply.preview || {metadata:reply.metadata,visitor:reply.visitor,order:reply.order},null,2)
+        if (preview && reply.includesSection) {
+          status.textContent += " On acceptance the selected J06 geometry, Squares, section and Ray references will also be available."
+        } else if (reply.review) {
+          const b=reply.review
+          part("choice").textContent="Receipt of Hailing · use my saved TWO at TURN "+b.turn+
+            " · "+b.pocket+" · address "+b.address.join(", ")+" · prepared SEVENTH "+b.phase.prepared+
+            " · revision "+b.term+". Record this one receipt and compare the finite sections. No return Hailing, material receipt or rights transfer."
+          control("receive-hailing").hidden=false
+        } else if (!preview && reply.includesSection) {
+          part("choice").textContent="Receipt unavailable. Recover the current authored and saved TWO at TURN 0 on the same signed Pocketing and address."
+        }
         control("hail").hidden = !preview
         part("answer").hidden = preview
       } else if (reply.invitation) {
@@ -158,6 +214,7 @@ export class DirectedHarbor {
       } else {
         status.textContent = reply.withdrawn ? "Hailing withdrawn. Prior readings cannot be recalled." :
           "Private Hailing · " + (reply.outcome || reply.response) + "."
+        if (reply.hailingReceived) status.textContent += " Receipt of this Hailing recorded separately."
         if (reply.withdrawn || reply.response) part("invitation").value = ""
       }
     })

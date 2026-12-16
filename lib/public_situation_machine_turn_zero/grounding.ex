@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     AtRestStorybooking,
     ConditionalCorrespondencing,
     DirectedHarbor,
+    ReceivedHailing,
     CardMotor,
     FurnishingSurface,
     NinthConjoint,
@@ -491,9 +492,18 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       with %CoStewardingProfile{owner_id: ^owner} <- CoStewardingProfile.active(entrance),
            true <-
              resource_standing?(Operation.readback(origin.standing, origin.revision), expected),
-           {:ok, scope, lane, frame, saved, _} = room <- rooming_state(origin, owner, holding),
+           {:ok, scope, lane, frame, saved, cards} = room <-
+             rooming_state(origin, owner, holding),
            %{} = source <- harbor_source(owner, room, request),
            %{"occasion" => occasion} = selection <- DirectedHarbor.current(source, saved),
+           {:ok, section} <-
+             ReceivedHailing.offer(
+               Map.get(request, "includeSection", false),
+               source,
+               selection,
+               frame,
+               cards
+             ),
            true <- source.id == request["binding"] and occasion == request["occasion"] do
         meta = DirectedHarbor.metadata(source, selection)
 
@@ -506,6 +516,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
               "from" => frame["identity"],
               "toward" => toward["identity"],
               "binding" => meta.reference,
+              "section" => ReceivedHailing.binding(section),
               "kind" => source.kind,
               "reference" => if(source.kind == "filed", do: request["reference"])
             }
@@ -517,7 +528,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
         case {action, prepared} do
           {"prepare", _} ->
-            {:ok, %{preview: meta, audience: name, guard: prepared, lifetime: @pathway_age}}
+            {:ok,
+             %{
+               preview: meta,
+               audience: name,
+               guard: prepared,
+               lifetime: @pathway_age,
+               includesSection: not is_nil(section)
+             }}
 
           {"hail", {grant, _, _}} ->
             if request["guard"] == prepared do
@@ -583,11 +601,13 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
         with %CoStewardingProfile{owner_id: ^caller} <- CoStewardingProfile.active(entrance),
              true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
-             {:ok, scope, lane, frame, saved, _} = room <- current_pathway_room(origin, owner),
+             {:ok, scope, lane, frame, saved, cards} = room <-
+               current_pathway_room(origin, owner),
              true <- frame["identity"] == grant["from"],
              %{} = stored <- get_in(saved, ["pathwayOffers", "harbor:" <> recipient]),
-             true <- grant == Map.delete(stored, "response"),
-             {:ok, _, _, toward, _, visitor} <- current_pathway_room(receiver, recipient),
+             true <- grant == Map.drop(stored, ~w(response acceptance)),
+             {:ok, _, _, toward, _, visitor} = receiving <-
+               current_pathway_room(receiver, recipient),
              true <- toward["identity"] == grant["toward"],
              true <- holding == if(sender, do: frame["holding"], else: toward["holding"]),
              %{} = source <- harbor_source(owner, room, grant),
@@ -600,27 +620,74 @@ defmodule PublicSituationMachineTurnZero.Grounding do
               {:ok, %{withdrawn: true}}
 
             "outcome" ->
-              {:ok, %{outcome: stored["response"] || "unreturned"}}
+              {:ok,
+               %{
+                 outcome: stored["response"] || "unreturned",
+                 hailingReceived: is_binary(stored["acceptance"])
+               }}
 
-            "metadata" ->
-              if is_nil(stored["response"]) do
-                {:ok,
-                 %{
-                   metadata: meta,
-                   visitor: DirectedHarbor.visitor(visitor, toward),
-                   order: ~w(light eye),
-                   guard: grant["nonce"]
-                 }}
-              end
+            incoming when incoming in ["metadata", "respond"] ->
+              with true <-
+                     is_nil(stored["response"]) or
+                       (incoming == "metadata" and is_binary(stored["acceptance"])),
+                   {:ok, section} <-
+                     ReceivedHailing.offer(
+                       is_binary(grant["section"]),
+                       source,
+                       selection,
+                       frame,
+                       cards
+                     ),
+                   true <- ReceivedHailing.binding(section) == grant["section"] do
+                registration = prepare_receiving(section, receiving, grant)
+                accepted = stored["acceptance"]
+                guard = {grant["nonce"], registration && registration.id, accepted}
+                receipt = verified_hailing(registration, receiving, grant, accepted)
 
-            "respond" ->
-              answer = request["answer"]
+                cond do
+                  incoming == "metadata" and is_binary(accepted) and is_nil(receipt) ->
+                    {:error, :unauthorized_pathway}
 
-              if request["guard"] == grant["nonce"] and is_nil(stored["response"]) and
-                   answer in ["returned", "declined"] do
-                next = put_hail(saved, recipient, Map.put(grant, "response", answer))
-                store_pathway_room(origin, scope, lane, frame, next)
-                {:ok, %{response: answer}}
+                  incoming == "metadata" and is_binary(stored["response"]) ->
+                    {:ok, %{receipt: receipt, hailingReceived: true, outcome: stored["response"]}}
+
+                  incoming == "metadata" ->
+                    {:ok,
+                     %{
+                       metadata: meta,
+                       visitor: DirectedHarbor.visitor(visitor, toward),
+                       order: ~w(light eye),
+                       guard: guard,
+                       includesSection: not is_nil(section),
+                       review:
+                         if(registration && !accepted, do: ReceivedHailing.preview(registration)),
+                       hailingReceived: is_binary(accepted),
+                       receipt: receipt
+                     }}
+
+                  request["guard"] != guard ->
+                    {:error, :unauthorized_pathway}
+
+                  request["answer"] == "receive-hailing" and is_map(registration) and
+                      is_nil(accepted) ->
+                    accept_hailing(
+                      registration,
+                      grant,
+                      {origin, scope, lane, frame, saved},
+                      receiver,
+                      receiving
+                    )
+
+                  request["answer"] == "returned" or
+                      (request["answer"] == "declined" and is_nil(accepted)) ->
+                    answer = request["answer"]
+                    next = put_hail(saved, recipient, Map.put(stored, "response", answer))
+                    store_pathway_room(origin, scope, lane, frame, next)
+                    {:ok, %{response: answer}}
+
+                  true ->
+                    {:error, :unauthorized_pathway}
+                end
               end
           end
         end
@@ -631,6 +698,47 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   end
 
   defp consult_harbor(_, _, _, _, _, _), do: {:error, :unauthorized_pathway}
+
+  defp prepare_receiving(nil, _, _), do: nil
+
+  defp prepare_receiving(section, {:ok, _, _, frame, _, cards} = room, grant) do
+    case harbor_source(grant["recipient"], room, %{"kind" => "saved"}) do
+      %{} = source -> ReceivedHailing.prepare(section, source, frame, cards, grant)
+      _ -> nil
+    end
+  end
+
+  defp verified_hailing(%{id: id} = registration, {:ok, _, _, _, saved, _}, grant, id) do
+    if get_in(saved, ["hailingReceipts", grant["nonce"]]) == id,
+      do: ReceivedHailing.read(registration)
+  end
+
+  defp verified_hailing(_, _, _, _), do: nil
+
+  # Under the same ordered two-row lock. Persist the agreed reference only.
+  # A String receipt and an outward response have their own separate writers.
+  defp accept_hailing(
+         r,
+         grant,
+         {origin, scope, lane, frame, saved},
+         receiver,
+         {:ok, scope_b, lane_b, frame_b, saved_b, _}
+       ) do
+    with nil <- get_in(saved_b, ["hailingReceipts", grant["nonce"]]),
+         %{} = receipt <- ReceivedHailing.read(r) do
+      next_b =
+        Map.put(
+          saved_b,
+          "hailingReceipts",
+          Map.put(saved_b["hailingReceipts"] || %{}, grant["nonce"], r.id)
+        )
+
+      next = put_hail(saved, grant["recipient"], Map.put(grant, "acceptance", r.id))
+      store_pathway_room(receiver, scope_b, lane_b, frame_b, next_b)
+      store_pathway_room(origin, scope, lane, frame, next)
+      {:ok, %{receipt: receipt, hailingReceived: true}}
+    end
+  end
 
   @pathway_salt "current ROOMING Situation Cartridge"
 

@@ -1,0 +1,254 @@
+defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
+  @moduledoc """
+  Receipt of one private Hailing at the receiver's own saved TWO.
+  Geometry is reconstructed from the two current signed sources. No TURN,
+  new material, inferred mounting, or copied String is produced.
+  """
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestRegarding,
+    CardRelationings,
+    CardThreshold,
+    DirectedHarbor,
+    DirectedSleeve,
+    EmbodiedRegarding,
+    FurnishingSurface,
+    ProjectioningManifold,
+    ResponsiveApproach,
+    SameMaterialCourse,
+    StorybookingCourse,
+    TraversalingPurchase
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, sub: 2, scale: 2, norm: 1, unit: 1, dot: 2, cross: 2]
+
+  @epsilon 1.0e-9
+
+  def offer(false, _, _, _, _), do: {:ok, nil}
+
+  def offer(true, %{kind: "acquired", turn: turn} = source, pick, frame, cards) do
+    with %{} = section <-
+           SameMaterialCourse.selected_faces(
+             cards,
+             turn,
+             source.term,
+             pick["start"],
+             pick["count"]
+           ),
+         %{} = a <-
+           side(
+             frame,
+             cards,
+             source,
+             turn["plane"],
+             turn["deformation"]["carried"],
+             source.phase,
+             "A"
+           ) do
+      {:ok, Map.put(a, :section, section)}
+    else
+      _ -> :unavailable
+    end
+  end
+
+  def offer(_, _, _, _, _), do: :unavailable
+
+  def binding(nil), do: nil
+  def binding(section), do: DirectedHarbor.seal(section)
+
+  # A prepared B has its own authenticated authored frame. Use the native
+  # projection and SEVENTH transfer without opening or sweeping that TURN.
+  def prepare(a, %{kind: "saved"} = source, frame, cards, grant) do
+    with %{} = plan <- FurnishingSurface.ordinary_proposal(cards),
+         true <- plan["from"] == source.index and source.index == 0,
+         true <- plan["draftDigest"] == source.term and is_map(plan["authoringFrame"]),
+         true <- plan["holdingCourse"] == frame["holding"],
+         true <- plan["pocket"] == source.pocket and plan["address"] == frame["two"]["address"],
+         %{"center" => center, "basis" => basis} = plane <- plan["plane"],
+         {fraction, _, _, _, _, seventh} <-
+           TraversalingPurchase.seventh_transfer(center, basis, plan["control"]),
+         %{} = b <-
+           side(
+             frame,
+             cards,
+             source,
+             plane,
+             seventh,
+             %{office: "prepared", prepared: fraction, carried: nil},
+             "B"
+           ),
+         true <- a.frame != b.frame and a.pocket == b.pocket and a.address == b.address,
+         %{} = purchase <- common(a.plane, b.plane) do
+      # Neither side's private identity or unselected text is a presentation field.
+      id = DirectedHarbor.seal({grant, a, b, purchase})
+      %{id: id, particular: grant["binding"], issuing: a, receiving: b, purchase: purchase}
+    else
+      _ -> nil
+    end
+  end
+
+  def prepare(_, _, _, _, _), do: nil
+
+  defp side(frame, cards, source, plane, seventh, phase, chart) do
+    with true <- norm(sub(plane["center"], frame["two"]["pointA"])) < @epsilon,
+         %{inverse: residual} when residual < @epsilon <-
+           AtRestRegarding.receiver(%{plane: plane}, chart),
+         %{} <- StorybookingCourse.overlap(seventh, seventh) do
+      pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+      body = EmbodiedRegarding.read(pose.human_pivot, pose.seated_plane, nil, "A")
+      stock = FurnishingSurface.geometry(FurnishingSurface.read(cards)["pivot"])
+
+      %{
+        frame: frame["identity"],
+        source: source.id,
+        term: source.term,
+        turn: source.index,
+        phase: phase,
+        address: frame["two"]["address"],
+        pocket: source.pocket,
+        here: frame["one"]["pointA"],
+        chart: chart,
+        plane: Map.take(plane, ~w(center basis corners)),
+        seventh: seventh,
+        squares: [stock.pivot_upper, stock.pivot_lower],
+        rays:
+          Map.new(~w(eye light), fn key -> {key, Map.take(body[key], ~w(origin direction))} end)
+      }
+    end
+  end
+
+  # Both finite Screens must stand on the very same signed address. When
+  # their normals differ the common cut is a bounded line, not an area.
+  def common(
+        %{"center" => p, "basis" => [_, _, n], "corners" => first} = a,
+        %{"center" => q, "basis" => [_, _, m], "corners" => second} = b
+      ) do
+    if norm(sub(p, q)) < @epsilon do
+      axis = cross(n, m)
+
+      if norm(axis) < @epsilon do
+        if overlap = StorybookingCourse.overlap(first, second) do
+          %{kind: "coplanar", origin: p, boundary: overlap.polygon, area: overlap.area}
+        end
+      else
+        line = unit(axis)
+
+        limit =
+          for plane <- [a, b],
+              u <- Enum.take(plane["basis"], 2),
+              c = abs(dot(u, line)),
+              c > @epsilon do
+            abs(dot(sub(hd(plane["corners"]), plane["center"]), u)) / c
+          end
+          |> Enum.min()
+
+        if limit > @epsilon do
+          %{
+            kind: "line",
+            origin: p,
+            boundary: [sub(p, scale(line, limit)), add(p, scale(line, limit))],
+            area: 0.0
+          }
+        end
+      end
+    end
+  end
+
+  def preview(r) do
+    b = r.receiving
+
+    %{
+      reference: r.particular,
+      turn: b.turn,
+      address: b.address,
+      pocket: b.pocket,
+      phase: b.phase,
+      term: b.term,
+      frame: b.frame,
+      signed: Enum.map(b.seventh, &CardRelationings.point(&1, "B"))
+    }
+  end
+
+  def read(%{issuing: a, receiving: b} = r) do
+    # Transport actual points, never the near/far coordinates of B's own File.
+    pairs = Enum.zip(a.section.near, a.section.far)
+
+    converted =
+      for {p, q} <- pairs, do: {transport(p, a.plane, b.plane), transport(q, a.plane, b.plane)}
+
+    inverse =
+      Enum.zip_with(pairs, converted, fn {p, q}, {x, y} ->
+        max(
+          norm(sub(p, transport(x, b.plane, a.plane))),
+          norm(sub(q, transport(y, b.plane, a.plane)))
+        )
+      end)
+      |> Enum.max()
+
+    if inverse < @epsilon do
+      %{
+        registration: r.id,
+        particular: r.particular,
+        bounds: a.section.bounds,
+        order: DirectedHarbor.seal(a.section.identities),
+        issuing_term: DirectedHarbor.seal({r.particular, a.term, a.phase}),
+        receiving_term: b.term,
+        purchase: r.purchase,
+        inverse: inverse,
+        issuing: presentation(a, pairs, r.purchase),
+        receiving: presentation(b, converted, r.purchase),
+        receiving_native: b.seventh,
+        reexpressed: traces(pairs, a.seventh, "B"),
+        mounted: nil
+      }
+    end
+  end
+
+  defp transport(point, from, to) do
+    local = CardThreshold.chart(point, from["center"], from["basis"])
+    world = CardThreshold.resolve(local, from["center"], from["basis"])
+    coordinates = CardThreshold.chart(world, to["center"], to["basis"])
+    CardThreshold.resolve(coordinates, to["center"], to["basis"])
+  end
+
+  defp presentation(side, pairs, purchase) do
+    sign = &CardRelationings.point(&1, side.chart)
+    screen = Enum.map(side.plane["corners"], sign)
+    point = sign.(purchase.origin)
+
+    rays =
+      for {name, ray} <- side.rays, into: %{} do
+        origin = sign.(ray["origin"])
+        direction = sub(sign.(ray["direction"]), sign.([0, 0, 0]))
+
+        {name,
+         %{
+           origin: origin,
+           direction: direction,
+           retained: ProjectioningManifold.incidence(screen, origin, direction),
+           toward_purchase: ProjectioningManifold.incidence(screen, origin, sub(point, origin))
+         }}
+      end
+
+    %{
+      chart: side.chart,
+      turn: side.turn,
+      phase: side.phase,
+      here: sign.(side.here),
+      provenance:
+        DirectedHarbor.seal({side.frame, side.source, side.term, side.turn, side.phase}),
+      squares: Enum.map(side.squares, &Enum.map(&1, sign)),
+      screen: screen,
+      section: Enum.map(side.seventh, sign),
+      purchase: Enum.map(purchase.boundary, sign),
+      rays: rays,
+      traces: traces(pairs, side.seventh, side.chart)
+    }
+  end
+
+  defp traces(pairs, plane, chart) do
+    sign = &CardRelationings.point(&1, chart)
+    section = Enum.map(plane, sign)
+    Enum.map(pairs, fn {p, q} -> DirectedSleeve.trace(sign.(p), sign.(q), section, chart) end)
+  end
+end
