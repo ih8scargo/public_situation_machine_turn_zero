@@ -1,0 +1,277 @@
+{
+  "entry": {
+    "commit": "6b706651a8429bb2627d4aa3057d3f10aa3f787f",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-cr116-continuity/entry.json"
+  },
+  "candidate": "77856baf24de2a1c833575f48d81e6d9551e8458",
+  "executable": {
+    "commit": "c789ed02640f85742c36b180dcfa8e395143b00f",
+    "profile": "Sealed CR-109 baseline and any separately identified CR-115 successor with disposable synthetic adult controls"
+  },
+  "register": {
+    "commit": "77856baf24de2a1c833575f48d81e6d9551e8458",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-cr116-continuity/entry.json",
+    "docs/architecture/inspectioning/earline-cr116/continuity.md",
+    "docs/architecture/inspectioning/earline-cr116/evidence.json",
+    "docs/architecture/inspectioning/earline-cr116/native-replay.exs",
+    "docs/architecture/inspectioning/earline-cr116/ordinary-replay.mjs",
+    "docs/architecture/inspectioning/earline-cr116/receiving.md",
+    "docs/architecture/inspectioning/earline-cr116/silent-replay.mjs",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-024": {
+      "standing": "held",
+      "account": "Bounded comparison keeps secure purchase pending. No physical Collar or Sounding Cup transfer is qualified."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Coincident Table coordinates did not convey access or unify distinct signed ROOMING identities."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Exact Return and focused helical Tamping controls preserve prior recorded motion. Actual transfer remains held."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "An exact saved occurrence and bounded authored extent were distinguished from permission."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Silent lifecycle guards passed. Audible and consequential RE-SOUNDING await appointed evidence."
+    },
+    "CI-099": {
+      "standing": "held",
+      "account": "Restored bytes require a fresh NEXT election after a new TWO save, but the same-save Clear NEXT command guard remains stale."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "No new appointment, audio or signaling authority follows from the silent comparison."
+    },
+    "CI-108": {
+      "standing": "held",
+      "account": "Muted comparison leaves the authoritative scale and exact station particulars awaiting Human furnishing."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Two independent adult Standings and separated receipt, response, and custody held on the isolated course."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Current sender reference, recipient receipt, response and withdrawal remained separate. No external Hailing is authorized."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "All three ordinary layouts and a separate-process receipt re-entry recovered exact Return and unchanged turns."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "The inherited signed nearest receiving depth remains short of the finite ordered J06 interval."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Focused regression retained the signed aperture and distinct optical receivers. No physical passage is claimed."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Current owner and Holding constrained access independently of the shared Table and coincident coordinates."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Current authored String and bounded grapheme read stood separately from custody. Mounted secure purchase remains pending."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Native refusal guards for superseded saved sources and physical adverse comparisons were retained."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "Private receipt and Return afford no physical presentation, external signaling, deployment or Human acceptance."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Standing hosted appliance unexecuted. Readback of the GitHub Return is a separate Correspondencing witness."
+    },
+    "independent": {
+      "result": "failed",
+      "account": "A specific same-owner command can be replayed after Clear NEXT on the same saved occurrence. The corrected restored-source case and exact remaining holds are documented.",
+      "evidence": {
+        "commit": "77856baf24de2a1c833575f48d81e6d9551e8458",
+        "path": "docs/architecture/inspectioning/earline-cr116/evidence.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Scoped native, focused regression, silent production lifecycle and deterministic numerical controls ran. Passing the replay includes reproducibly recording the adverse Clear NEXT behavior.",
+      "evidence": {
+        "commit": "77856baf24de2a1c833575f48d81e6d9551e8458",
+        "path": "docs/architecture/inspectioning/earline-cr116/evidence.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Desktop pointer, portrait touch and landscape keyboard continued authored Furnishing and sender recovery. A separate process recovered and returned the exact registered Hailing in the tested earlier executable.",
+      "evidence": {
+        "commit": "77856baf24de2a1c833575f48d81e6d9551e8458",
+        "path": "docs/architecture/inspectioning/earline-cr116/evidence.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The earlier signed evidence and all appointment restrictions stand. This branch changes only allowed inspection and index records.",
+      "evidence": {
+        "commit": "77856baf24de2a1c833575f48d81e6d9551e8458",
+        "path": "docs/architecture/constitutional-invariants/rounds/earline-cr116-continuity/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing Gate, mounted or occupied operation and physical fit remain held.",
+    "External Hailing, consequential RE-SOUNDING, credentials, Human acceptance, integration, release and deployment remain held."
+  ]
+}
