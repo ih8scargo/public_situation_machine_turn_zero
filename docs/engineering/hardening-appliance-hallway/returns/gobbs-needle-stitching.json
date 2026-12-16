@@ -1,0 +1,75 @@
+{
+  "entry": {
+    "commit": "50ddb445c304dcaa33aaaa494ae6d75b6bc5e204",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-needle-stitching.json"
+  },
+  "candidate": "77e4bfdc2298f72bdf2c51483f4ff62ee3f3bc03",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Both Footing courses and carrier orders retained prepared comparisons, finite entry refusal and exact Return."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "unresolved",
+      "account": "Exact Needle/PINNING and authored Head are signed on the ordinary /02 receipt. The paired TAMPING cut, fitted required issuing boundary and direct-facing NINTH comparison remain YELLOW."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The filed Harbor observation and original authority continue with the exact connected Return and bounded comparative scope."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "77e4bfdc2298f72bdf2c51483f4ff62ee3f3bc03",
+      "check": "test/browser/cr143.mjs",
+      "evidence": {
+        "commit": "e5162f115614b3a15e89a07124fb4702e3ec0a59",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-needle-stitching/verification.json"
+      },
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "account": "Held and acquired ordinary states in three input layouts. The exact keyboard Return matched after fresh-server restart."
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "77e4bfdc2298f72bdf2c51483f4ff62ee3f3bc03",
+      "check": "test/browser/cr143_framing.mjs",
+      "evidence": {
+        "commit": "e5162f115614b3a15e89a07124fb4702e3ec0a59",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-needle-stitching/verification.json"
+      },
+      "covers": [
+        "AC-01"
+      ],
+      "encompassing": false,
+      "account": "Both Footing courses and both carrier orders in three layouts, with adverse finite entry and Return controls."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held"
+  ]
+}
