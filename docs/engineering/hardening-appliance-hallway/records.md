@@ -128,3 +128,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-089 · Receiving Return](gobbs-cr089/receiving.md) continues the sealed CR-078 baseline and the CR-088 RE-SEATING correction.
 
 - [Gobbs CR-089 with CR-090 · Constructioning Return](gobbs-cr089/README.md) records the signed /02 File course, seated Ray, directed Collar controls, SEVENTH and exact Return at cf4f82fe. Physical mounting remains held.
+
+- [Gobbs CR-091 · Receiving Return](gobbs-cr091/receiving.md) carries the ordinary Storybooking forward from CR-089 and CR-090.

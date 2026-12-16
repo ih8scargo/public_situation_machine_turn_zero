@@ -1,0 +1,7 @@
+# Gobbs FROM HERE · CR-091 Receiving Return
+
+Richard Hines directly furnished [CR-091](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f5d01d77c79411ceaecad0213f69507e62d6cbaf/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2668-L2696). The continuing Gobbs Office recovered live development AGENTS 7c10250011bb79784f18f52d5438ae78712b8282, blob 4cfb736a09a9671c786da15b7da466d0e62d96da, Engineering Coming-Aboard, the current Standing, CR-002, CR-069 and commissioning index at 6880b1507ca4698dcf70d280c3aa8ecfa12d3752. No intervening Gobbs handoff. Writing custody here is review/gobbs-cr091 alone. Preflight 80ac5532 passed 145 dispositions.
+
+The [sealed CR-089 and CR-090 Return](../gobbs-cr089/README.md) at 45501ec9 and executable cf4f82fe continue CR-072/074, CR-078 and CR-088. Bill 69fe0c04 and Earline d1f85ebf retain independent custody. The signed File, seated comparisons, ordered staging and signed Head–Tail stand within prior evidence. The physical folded tip, sleeve, common supports, finite transfer and second receiver remain open.
+
+Proceed from the ordinary Storybooking, keeping the original File and author through the authorized isolated directed passage, acquired View B and the approaching Tuple Ship. Preserve exact Return, withheld or unappointed reception, occupied and consequential holds, internal RE-SOUNDING, external Bug/Bell/SOUNDING, Human acceptance, integration, release and deployment. No new operational test is claimed on receipt.
