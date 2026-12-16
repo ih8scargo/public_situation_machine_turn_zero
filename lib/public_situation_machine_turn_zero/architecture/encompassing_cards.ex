@@ -197,6 +197,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
       title: title,
       chart: chart,
       card: face["id"],
+      motor: CardMotor.regarding_controls(ordinal, chart),
       native_return_to: face["returnTo"],
       rail_line: face["register"],
       rail_source: face["source"],

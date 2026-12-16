@@ -89,6 +89,62 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     }
   end
 
+  @doc "Independent, non-recording comparisons from the elected Card at rest."
+  def regarding_controls(ordinal, chart) when ordinal in 0..9 and chart in ["A", "B"] do
+    state = %{initial() | "ordinal" => ordinal}
+    account = CardRelationings.account(face(ordinal, chart), %{"side" => chart})
+    role = if chart == "A", do: :ft, else: :tf
+
+    elections =
+      [
+        {"waist", -90},
+        {"waist", 90},
+        {"cross", -45},
+        {"cross", 45},
+        {"slice", 0},
+        {"slice", 1},
+        {"slice", 2},
+        {"slice", 3},
+        {"apron", true}
+      ]
+
+    moves =
+      for {operation, value} <- elections, operation in account["accepted"] do
+        data =
+          case operation do
+            "slice" -> %{"index" => value}
+            "apron" -> %{}
+            _ -> %{"delta" => value}
+          end
+
+        {:ok, next, thing, reading} = change(state, role, chart, operation, data)
+
+        {label, paths} =
+          case operation do
+            "slice" ->
+              {"#{thing} #{value + 1}", [Enum.fetch!(@source["slice"], next["slice"])["section"]]}
+
+            "apron" ->
+              {"#{thing} down from folded", [apron(next)]}
+
+            axis ->
+              id = if axis == "waist", do: "piece-lower", else: "piece-upper"
+              {^id, paths} = List.keyfind(CardRelationings.piece(next["views"][chart]), id, 0)
+              {"#{axis} #{value}° · #{reading["held"]} held at #{reading["heldValue"]}°", paths}
+          end
+
+        %{
+          operation: operation,
+          input: data,
+          label: label,
+          paths: paths,
+          signed: CardRelationings.point(hd(hd(paths)), chart)
+        }
+      end
+
+    %{bearing: account["bearing"], moves: moves}
+  end
+
   def side(:tf), do: "B"
   def side(_), do: "A"
   def face(n, "A"), do: Map.fetch!(@cards, {n, "here"})

@@ -3706,6 +3706,10 @@ export const AtRestAperture = {
               const current = this.appliance.model.view
               return {...current, center: current.center.clone()}
             },
+            motor: (read, move) => {
+              this.appliance.drawCardMeasure(read, "developed")
+              for (const path of move.paths) this.appliance.cardMeasure.add(stroke(path, accent))
+            },
             regard: (...args) => this.appliance.regardCard(...args),
             center: points => {
               const box = new THREE.Box3().setFromPoints(points.map(vector))

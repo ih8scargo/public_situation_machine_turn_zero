@@ -3,11 +3,38 @@ defmodule PublicSituationMachineTurnZero.Cr078Test do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestRegarding,
+    CardMotor,
     CardRelationings,
     ProjectioningManifold
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+
+  test "read-only movements match the native Motor at each of twenty facings" do
+    for n <- 0..9, {side, role} <- [{"A", :ft}, {"B", :tf}] do
+      state = %{CardMotor.initial() | "ordinal" => n}
+      controls = CardMotor.regarding_controls(n, side)
+
+      expected = if n >= 8, do: n, else: 4
+      assert length(controls.moves) == expected
+
+      for move <- controls.moves do
+        assert {:ok, next} = CardMotor.command(state, role, move.operation, move.input)
+        [event] = next["events"]
+        assert event["bearing"] == controls.bearing
+        assert event["reference"] == CardMotor.face(n, side)["id"]
+        refute event["consequential"]
+
+        assert norm(sub(CardRelationings.native_point(move.signed, side), hd(hd(move.paths)))) <
+                 1.0e-9
+      end
+
+      if n < 8, do: assert({:error, _} = CardMotor.command(state, role, "slice", %{"index" => 0}))
+      if n < 9, do: assert({:error, _} = CardMotor.command(state, role, "apron", %{}))
+      assert {:error, _} = CardMotor.command(state, role, "slice", %{"index" => 4})
+      assert {:error, _} = CardMotor.command(state, role, "waist", %{"delta" => 45})
+    end
+  end
 
   test "four approaches transport all HERE addresses independently of facing" do
     rows = AtRestRegarding.standings("A")

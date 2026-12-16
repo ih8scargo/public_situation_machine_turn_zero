@@ -80,10 +80,15 @@ export class BoundedFurnishing {
       this.step = next
     }
     if (action === "roof") {
+      if (!this.offset) this.heldGauge = {...this.gauge}
       const rows = this.source.roof
       this.offset = rows[(rows.indexOf(this.offset) + 1) % rows.length]
     }
-    if (action === "roof-return" || action === "return") this.offset = undefined
+    if (action === "roof-return" || action === "return") {
+      if (action === "roof-return" && this.heldGauge) Object.assign(this.gauge, this.heldGauge)
+      this.heldGauge = undefined
+      this.offset = undefined
+    }
     if (action === "half" || action === "full") this.gauge.fraction = action
     else changeGauge(this.gauge, action)
     if (action === "return") this.gauge.fraction = "held"

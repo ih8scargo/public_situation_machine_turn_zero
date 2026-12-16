@@ -93,6 +93,30 @@ async function approach(profile, width, height, input) {
       rows.push({id,chart,obstruction,finite:read.receiver.approaches[id].forward_inside})
     }
   }
+  const motor = []
+  for (const ordinal of [8,9]) {
+    await card("card").selectOption(String(ordinal))
+    await page.waitForFunction(n => JSON.parse(document.querySelector("[data-ninth-course]").dataset.reading ?? "null")?.ordinal === n,ordinal)
+    for (let side = 0; side < 2; side++) {
+      const read = JSON.parse(await page.locator("[data-ninth-course]").getAttribute("data-reading"))
+      await open(card("approach"))
+      assert.equal(read.motor.moves.length,ordinal)
+      assert.equal(read.motor.bearing,ordinal === 8 ? "ROUNDABOUT" : "DOWN UNDER")
+      const entry = await pose()
+      for (const [index,move] of read.motor.moves.entries()) {
+        await card("move").selectOption({index})
+        await press("motor")
+        assert.ok((await card("approach-status").textContent()).includes(move.label))
+        await press("restore")
+        assert.equal(await pose(),entry)
+      }
+      motor.push([read.chart,ordinal,read.motor.moves.length])
+      if (!side) {
+        await press("reciprocal")
+        await at(read.chart === "A" ? "B" : "A")
+      }
+    }
+  }
   await press("return")
   assert.equal(await pose(),before)
   await open(page.locator("#at-rest-understage"))
@@ -165,6 +189,8 @@ async function approach(profile, width, height, input) {
     assert.deepEqual((await gauge()).offset,row.offset)
     await command("bearing")
   }
+  await command("bearing")
+  await command("down")
   await command("roof-return")
   assert.deepEqual(await gauge(),initial)
   assert.equal(await pose(),gaugeView)
@@ -174,7 +200,7 @@ async function approach(profile, width, height, input) {
   assert.deepEqual(await gauge(),initial)
   await act(arch("furnishing-return"))
   assert.deepEqual(errors,[])
-  evidence.push({width,height,input,rows,arcs,rail:true,roof:4,exactReturn:true})
+  evidence.push({width,height,input,rows,arcs,motor,rail:true,roof:4,exactReturn:true})
   await context.close()
 }
 try {

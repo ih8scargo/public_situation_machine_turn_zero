@@ -31,9 +31,10 @@ export class EncompassingCards {
       this.item("approach").hidden = false
       this.item("square").replaceChildren(...this.reference.charts.A.standings.map(row =>
         new Option(row.name, row.id)))
+      on("move", "change", () => this.restoreApproach())
       on("square", "change", () => this.restoreApproach())
       on("approach", "toggle", () => { if (!this.item("approach").open) this.restoreApproach() })
-      for (const action of ["from", "through", "toward", "material", "reference", "restore"])
+      for (const action of ["from", "through", "toward", "material", "reference", "motor", "restore"])
         on(action, "click", () => this.approach(action))
       this.item("center").hidden = false
       on("center", "click", () => { this.restoreApproach(); this.view.center(this.reading.measuring.native.perimeter) })
@@ -174,10 +175,19 @@ export class EncompassingCards {
       status.textContent = "Regard THROUGH first. A requires a prepared or acquired section. B requires its receipt."
       return
     }
+    if (this.phase === "motor" || action === "motor") this.restoreApproach()
     this.beforeApproach ??= this.view.capture()
     const label = chart === "A" ? "A · FIVE–SIX–NINE UP THROUGH TENTH" : "B · SIX–FIVE–NINE OUT FROM TENTH"
     const identity = label + " · " + read.card + " · " + row.name + " · TURN " + scope.turn
-    if (action === "reference") {
+    if (action === "motor") {
+      const move = read.motor.moves[this.item("move").selectedIndex]
+      if (!move) return this.restoreApproach()
+      this.view.motor(read, move)
+      this.view.center(move.paths.flat())
+      status.textContent = identity + " · " + read.motor.bearing + " · " + move.label +
+        " · first point " + point(move.signed) + ". From rest. Card and material retained."
+    } else if (action === "reference") {
+      this.measure(this.electedMeasure)
       this.view.center([reference.wedgingCenter])
       status.textContent = identity + " · WEDGING " + point(reference.wedgingChart) + ". Card and material retained."
     } else {
@@ -283,7 +293,9 @@ export class EncompassingCards {
     this.item("cob").textContent = reading.cob
     this.item("identities").textContent = `Thing ${reading.thing} · Card ${reading.card} · ${reading.height_station} · Native return ${reading.native_return_to}`
     const {from, toward, tangent} = reading.direction
-    this.item("direction").textContent = `ALONG THROUGH · View ${reading.chart} · ${point(from)} → ${point(toward)} · tangent ${point(tangent)}`
+    if (this.view) this.item("move").replaceChildren(...reading.motor.moves.map(move =>
+      new Option(move.label)))
+    this.item("direction").textContent = `Primary Bearing · ${reading.motor.bearing} · ALONG THROUGH · View ${reading.chart} · ${point(from)} → ${point(toward)} · tangent ${point(tangent)}`
     this.item("observations").replaceChildren(...reading.observations.map(({label, source, points, limit}) => {
       const row = document.createElement("li")
       row.textContent = [label, points.map(point).join(" → "), limit, source].filter(Boolean).join(" · ")
