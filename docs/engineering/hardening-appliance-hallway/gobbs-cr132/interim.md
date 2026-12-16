@@ -1,0 +1,9 @@
+# CR-132 · One Helmet read and a returning String
+
+[Receiving Return](receiving.md) · [Executable fbb01678](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/fbb0167857668e2629fd8c2796956a9f7351d5d4) · [Bill CR-131 interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7779073187) · [Earline CR-133](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7779141846)
+
+The ordinary Helmet now uses the validated occurrence and its registered carrier in the same request. I traced SameMaterialSource.read/1 and RibbonSection.section/1 in isolated native calls at mark 1 on both acquired TURNs in both charts, comparing with the inherited 1e324638 application. Source checks fell from 2 to 1 per call. Carrier section derivations fell from 4 to 1 in A and 4 to 2 in B. The four complete deterministic term hashes and JSON sizes agreed. Eleven focused tests passed. No persistent cache or general transform. Bill’s separate retention experiment and Earline’s CR-130 replay are independent of these counts.
+
+The smaller signed-editor replay opened both times and restored the first wording at TURN 0. An early touch sample compared the preceding camera frame to the completed framing view. After two rendered frames before sampling, focus, pose and scope returned exactly on pointer, touch and keyboard. This does not establish the cause of the older hidden-input observation.
+
+**Adverse** — after replacing and restoring the same File wording on all three layouts, the original signed NINTH request still returned prospective. Its draft digest matched again. No material or TURN change from the read. Continuing with a current receiver check, finite references, connected controls and final gates. Ordinary consequential securing, actual media, mounting and Human acceptance remain held.

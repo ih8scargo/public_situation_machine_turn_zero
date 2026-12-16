@@ -174,3 +174,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-130 · acquired Tail, reliable HERE and two local optical readings](gobbs-cr130/README.md) · [measurements](gobbs-cr130/verification.json) · [Hallway Return](returns/gobbs-cr130.json) · executable 1e324638. Synthetic acquisition only. Ordinary securing, finite transfer and Human acceptance held.
 
 - [Gobbs CR-132 Receiving Return](gobbs-cr132/receiving.md) · inherited CR-130 at 5b985ce6 · preflight 13ac689a.
+
+- [Gobbs CR-132 interim](gobbs-cr132/interim.md) · fbb01678 · measured reuse and earlier Card request after re-authoring.
