@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AcquiredTail,
+    AnchoredProjectioning,
     AtRestRegarding,
     CardThreshold,
     ResoundingReadiness,
@@ -184,6 +185,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
     }
   end
 
+  # Agreement between stored values would also accept two equal substitutions.
+  # Reconstruct the opening from its own predecessor, never the current Road.
+  defp anchored?(turns, opened, current) do
+    i = opened["index"]
+    previous = if i > 1, do: Enum.find(turns, &(&1["index"] == i - 1))
+
+    with true <- i > 0 and opened["preceding"] == i - 1,
+         true <- i == 1 or (is_map(previous) and previous["ship"] == opened["ship"]),
+         %{} = plane <- opened["plane"],
+         %{} = election <- opened["regarding"] do
+      reference = AnchoredProjectioning.registration(i, previous, plane, election)
+
+      Enum.all?([opened, current], fn row ->
+        Enum.all?(~w(six developed), fn field ->
+          value = get_in(row, ["anchored", field])
+          is_number(value) and abs(value - reference[field]) < @tolerance
+        end)
+      end)
+    else
+      _ -> false
+    end
+  end
+
   # Read the furnished opening. Retention refers back to that opening, never
   # to a fresh approximation from the Camera, gauge or current aspect ratio.
   defp furnished(turns, t, chart, s) do
@@ -203,7 +227,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
          true <-
            opened["plane"] == t["plane"] and
              opened["deformation"]["carried"] == t["deformation"]["carried"],
-         true <- opened["anchored"]["six"] == t["anchored"]["six"] do
+         true <- anchored?(turns, opened, t) do
       datum = s["machineDatum"]
 
       %{
@@ -213,6 +237,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
         invariant: Enum.map(datum["sixth"], fn row -> %{key: row["key"], face: row[chart]} end),
         source: datum["sixthSource"],
         chord: opened["anchored"]["six"],
+        developed: opened["anchored"]["developed"],
         transfer: nil,
         independent_b: nil,
         along_through: nil

@@ -110,6 +110,27 @@ results =
     true = abs(view.current.paired.length - 0.96) < 1.0e-9
     true = abs(view.coiling.gap - 10.295435882) < 1.0e-9
     true = view.coiling.tangent != view.coiling.last_segment
+
+    for field <- ~w(six developed), indices <- [[2], [1, 2]] do
+      replacement =
+        update_in(cards, ["traversaling_purchase", "turns"], fn turns ->
+          Enum.map(turns, fn t ->
+            if t["index"] in indices, do: put_in(t, ["anchored", field], 99.0), else: t
+          end)
+        end)
+
+      altered =
+        ConjointRegard.attach(
+          %{chart: side, receiver: receiver, purchase: purchase},
+          election,
+          replacement,
+          h
+        ).conjoint
+
+      %{tunnel: nil, cloth: nil, buttoning: nil, paired: nil} = altered.current
+      true = altered.current.clip == view.current.clip
+    end
+
     1 = view.current.buttoning.opened
     nil = view.current.buttoning.second_xt_fit
     false = view.current.paired.twist.applied
@@ -159,7 +180,8 @@ results =
       through: if(course, do: Map.take(course, [:area, :transit, :endpoint, :inverse, :polygon])),
       pivot: purchase.pivot,
       altered_receipts_refused: 12,
-      altered_sections_refused: 7
+      altered_sections_refused: 7,
+      altered_anchors_refused: 4
     }
   end
 
