@@ -1,0 +1,206 @@
+defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
+  use ExUnit.Case, async: true
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AcquiredTail,
+    CardMotor,
+    CardRelationings,
+    FurnishingSurface,
+    InauguralComingAboard,
+    ResponsiveApproach,
+    RetainedFifth,
+    TheatreStanding
+  }
+
+  @holding "retained-fifth"
+  @source %{
+    "path" => ["synthetic"],
+    "descriptor" => %{"id" => "one-file", "revision" => "file-rev"}
+  }
+
+  setup_all do
+    door = InauguralComingAboard.prepared()
+    [_, pocket] = InauguralComingAboard.pockets(door)
+
+    {:ok, lock} =
+      InauguralComingAboard.prospect(door, pocket["key"], [0, 0], ResponsiveApproach.initial())
+
+    ready =
+      CardMotor.initial()
+      |> command("inaugural_seat")
+      |> command("inaugural_within", %{"direction" => 1})
+      |> command("inaugural_rooming", %{"door" => door})
+      |> command("inaugural_confirm", %{"lock" => lock})
+      |> command("ordinary_aboard")
+
+    first = ready |> draft("First synthetic File", 0) |> open()
+    needle = command(first, "appoint_needle_from", %{"preceding" => 1})
+    drafted = draft(needle, "Later File · retained opening", 1)
+
+    %{first: first, draft: drafted, held: open(drafted), pivot: point(drafted, 30)}
+  end
+
+  test "inaugural receipt uses the signed origin and the same Needle is sufficient for held advance",
+       s do
+    first = receipt(s.first)
+    held = receipt(s.held)
+    assert first["fifth"]["phase"] == "confirmed"
+    assert first["fifth"]["purchase"]["inaugural"] == first["firstXt"]["origin"]
+    assert first["fifth"]["purchase"]["fromHead"] == nil
+    assert first["needleFrom"] == nil
+    assert held["fifth"]["phase"] == "retained"
+    assert held["fifth"]["purchase"] == first["fifth"]["purchase"]
+    assert held["fifth"]["purchase"]["four"] == current(s.first)["plane"]["corners"]
+    assert length(held["fifth"]["purchase"]["cloth"]) == 4
+    assert held["fifth"]["purchase"]["fifthPoint"] == nil
+    assert held["fifth"]["fromHead"] == Map.put(first["authoredHead"], "turn", 1)
+    assert held["fifth"]["stitching"]["head"] == held["authoredHead"]
+    assert held["fifth"]["stitching"]["receiving"]["chart"] == "B"
+    assert held["fifth"]["stitching"]["receiving"]["predecessor"] == 1
+    assert held["fifth"]["stitching"]["needleFrom"] == held["needleFrom"]["occasion"]
+    assert held["revision"] != first["revision"]
+    assert held["headTail"]["tail"] == first["headTail"]["tail"]
+    assert held["fifth"]["pinning"] == first["headTail"]["tail"]["point"]
+
+    third = s.held |> draft("Third File · same opening", 2) |> open()
+    third_receipt = receipt(third)
+    assert third_receipt["fifth"]["purchase"] == held["fifth"]["purchase"]
+    assert third_receipt["fifth"]["fromHead"] == Map.put(held["authoredHead"], "turn", 2)
+    assert third_receipt["pinning"] == held["pinning"]
+  end
+
+  test "A and B RE-REFERENCING reads the signed purchase without a new TURN", s do
+    a = RetainedFifth.read(s.held, current(s.held), "A")
+    b = RetainedFifth.read(s.held, current(s.held), "B")
+
+    for key <- ~w(four cloth xtTowardYt ytTowardYt twoTowardThree) do
+      assert b.purchase[key] == Enum.map(a.purchase[key], &CardRelationings.point(&1, "B"))
+    end
+
+    assert b.tail == CardRelationings.point(a.tail, "B")
+    assert a.purchase["pointingable"]["source"] == b.purchase["pointingable"]["source"]
+    assert a.purchase["pointingable"]["extent"] == b.purchase["pointingable"]["extent"]
+
+    for side <- ~w(A B) do
+      referenced = command(s.held, "re_reference", %{"face" => side})
+      assert current(referenced) == current(s.held)
+      assert referenced["piece"] == s.held["piece"]
+      [reference | _] = referenced["events"]
+      assert reference["operation"] == "re_reference"
+      assert reference["reading"]["fifth"]["opening"] == 1
+      returned = command(referenced, "return_reference", %{"face" => side})
+      assert current(returned) == current(s.held)
+      assert returned["views"][side] == s.held["views"][side]
+    end
+  end
+
+  test "a pivot stays prospective through Return or stale confirmation, then establishes an opening only on capture",
+       s do
+    plan = FurnishingSurface.ordinary_proposal(s.pivot)
+    prospective = RetainedFifth.prospective(s.pivot, plan)
+    token = FurnishingSurface.token(s.pivot, plan)
+
+    assert prospective["phase"] == "prospective"
+    assert prospective["fromHead"] == Map.put(receipt(s.first)["authoredHead"], "turn", 1)
+    assert prospective["regarding"]["pivot"] == 30
+    assert current(s.pivot) == current(s.first)
+
+    cancelled = regard(s.pivot, %{"action" => "return"})
+    assert current(cancelled) == current(s.first)
+
+    assert RetainedFifth.prospective(cancelled, FurnishingSurface.ordinary_proposal(cancelled)) ==
+             nil
+
+    assert {:error, _} =
+             CardMotor.command(cancelled, :ft, "surface_open", %{
+               "holding" => @holding,
+               "token" => token
+             })
+
+    assert {:error, _} =
+             CardMotor.command(s.pivot, :ft, "surface_open", %{
+               "holding" => @holding,
+               "token" => token,
+               "framing" => "whole"
+             })
+
+    confirmed = open(s.pivot)
+    purchase = receipt(confirmed)["fifth"]["purchase"]
+    assert receipt(confirmed)["fifth"]["phase"] == "confirmed"
+    assert purchase["opening"] == 2
+    assert purchase["four"] == prospective["four"]
+    assert purchase["regarding"] == prospective["regarding"]
+    assert purchase["fromHead"] == prospective["fromHead"]
+    assert receipt(confirmed)["pinning"] == receipt(s.first)["headTail"]["tail"]["point"]
+
+    continued = confirmed |> draft("Third File · elected opening", 2) |> open()
+    assert receipt(continued)["fifth"]["phase"] == "retained"
+    assert receipt(continued)["fifth"]["purchase"] == purchase
+    assert receipt(continued)["fifth"]["tail"] == purchase["openingTail"]
+  end
+
+  test "a borrowed same-coordinate Head is withheld by the signed receipt", s do
+    substitute =
+      update_in(s.held, ["traversaling_purchase", "turns", Access.at(-1)], fn turn ->
+        put_in(turn, ~w(reciprocalSuccession fifth fromHead identity), "foreign Head")
+      end)
+
+    assert current(substitute)["plane"] == current(s.held)["plane"]
+    refute AcquiredTail.intact?(substitute)
+    refute RetainedFifth.read(substitute, current(substitute), "A")
+  end
+
+  test "a historical opening keeps its original receipt and can supply its exact signed purchase",
+       s do
+    historical =
+      update_in(s.first, ["traversaling_purchase", "turns", Access.at(-1)], fn turn ->
+        receipt = Map.delete(turn["reciprocalSuccession"], "fifth")
+        Map.put(turn, "reciprocalSuccession", AcquiredTail.bind(nil, turn, receipt))
+      end)
+
+    assert AcquiredTail.intact?(historical)
+    refute RetainedFifth.read(historical, current(historical), "A")
+
+    after_upgrade = historical |> draft("Fresh after the historical receipt", 1) |> open()
+    assert receipt(after_upgrade)["fifth"]["phase"] == "retained"
+    assert receipt(after_upgrade)["fifth"]["purchase"] == receipt(s.first)["fifth"]["purchase"]
+
+    assert hd(after_upgrade["traversaling_purchase"]["turns"]) == current(historical)
+  end
+
+  defp current(cards), do: TheatreStanding.current_turn(cards)
+  defp receipt(cards), do: current(cards)["reciprocalSuccession"]
+
+  defp draft(cards, text, preceding) do
+    cards
+    |> command("ordinary_text", %{
+      "text" => text,
+      "turn" => to_string(preceding),
+      "draft_source" => @source
+    })
+    |> command("ordinary_square", %{"index" => 3})
+  end
+
+  defp point(cards, degrees),
+    do: regard(cards, %{"action" => "point", "along" => 0, "pivot" => degrees})
+
+  defp regard(cards, data),
+    do:
+      command(
+        cards,
+        "ordinary_regarding",
+        Map.put(data, "occasion", FurnishingSurface.ordinary_occasion(cards))
+      )
+
+  defp open(cards) do
+    plan = FurnishingSurface.ordinary_proposal(cards)
+    command(cards, "surface_open", %{"token" => FurnishingSurface.token(cards, plan)})
+  end
+
+  defp command(cards, operation, data \\ %{}) do
+    assert {:ok, next} =
+             CardMotor.command(cards, :ft, operation, Map.put(data, "holding", @holding))
+
+    next
+  end
+end

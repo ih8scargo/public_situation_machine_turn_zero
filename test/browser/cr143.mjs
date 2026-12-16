@@ -73,6 +73,12 @@ async function check(profile,turn,layout) {
   await open(card("line"))
   await click("follow")
   await card("renewal").waitFor()
+  if (turn) {
+    await page.waitForFunction(expected => {
+      const packet = JSON.parse(document.querySelector("[data-ninth-course]").dataset.reading || "null")
+      return packet?.line?.material?.confirmed?.turn === expected
+    }, turn)
+  }
   const {line,...unchanged}=await at("A")
   assert.deepEqual(unchanged,original)
   assert.equal(line.stations.length,17)
@@ -91,6 +97,12 @@ async function check(profile,turn,layout) {
     // This issuer opens a fresh aperture while retaining the first Buttoning.
     assert.equal(cob.opening,turn)
     assert.equal(cob.opening,confirmed.tunnel)
+    assert.equal(confirmed.fifth.phase,"confirmed")
+    assert.equal(confirmed.fifth.purchase.opening,turn)
+    assert.equal(confirmed.fifth.purchase.fifthPoint,null)
+    assert.deepEqual(confirmed.fifth.purchase.four,confirmed.receiver.corners)
+    assert.deepEqual(confirmed.fifth.pinning,confirmed.tail.pin)
+    assert.deepEqual(confirmed.fifth.tail,confirmed.tail.current.tail)
     assert.equal(cob.phase.office,"new-aperture")
     assert.deepEqual(cob.phase,confirmed.phase)
     assert.deepEqual(cob.reference,confirmed.receiver.corners)
@@ -148,6 +160,11 @@ async function check(profile,turn,layout) {
   if(turn) {
     assert.deepEqual(b.material.confirmed.receipt,confirmed.receipt)
     assert.notDeepEqual(b.material.confirmed.receiver,confirmed.receiver)
+    const fifthB=b.material.confirmed.fifth
+    assert.deepEqual(fifthB.from_head,confirmed.fifth.from_head)
+    assert.deepEqual(fifthB.purchase.four,b.material.confirmed.receiver.corners)
+    assert.deepEqual(fifthB.purchase.xtTowardYt,b.material.confirmed.cob.xt_toward_yt)
+    assert.deepEqual(fifthB.purchase.ytTowardYt,b.material.confirmed.cob.yt_toward_yt)
     const other=b.material.confirmed.cob
     assert.equal(other.following.chart,"B")
     assert.equal(other.turn,turn)
@@ -168,7 +185,8 @@ async function check(profile,turn,layout) {
   assert.deepEqual(await snapshot(),before)
   await context.close()
   return {turn,layout,exactReturn:true,unchanged:true,stations:line.stations.length,
-    receipt:confirmed?.receipt??null,chartInverse:true,addedBytes:Buffer.byteLength(JSON.stringify(line))}
+    receipt:confirmed?.receipt??null,fifth:confirmed?.fifth.phase??null,
+    chartInverse:true,addedBytes:Buffer.byteLength(JSON.stringify(line))}
 }
 try {
   assert.equal(fixture.turn,2)

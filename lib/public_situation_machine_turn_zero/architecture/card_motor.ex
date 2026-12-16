@@ -20,6 +20,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     OperativeStringing,
     OrdinaryFraming,
     ProjectioningManifold,
+    RetainedFifth,
     ResponsiveApproach,
     RoadRelationings,
     RibbonSection,
@@ -755,6 +756,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         |> bind_authored_head(piece)
         |> bind_needle_from(previous, prior, turn)
         |> then(&FirstXtLineage.bind(previous, turn, &1))
+        |> RetainedFifth.bind(previous, prior, turn)
 
       linked = AcquiredTail.bind(prior, turn, witness)
       List.update_at(turns, -1, &Map.put(&1, "reciprocalSuccession", linked))
@@ -1142,7 +1144,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   end
 
   defp change(state, _, side, "re_reference", _) do
-    changed(rereference(state, side), "Center of THIS WEDGING", CardRelationings.references(side))
+    reference = CardRelationings.references(side)
+
+    reference =
+      case RetainedFifth.read(state, TheatreStanding.current_turn(state), side) do
+        %{purchase: purchase} ->
+          Map.put(reference, "fifth", Map.take(purchase, ~w(opening establishedAt receiver)))
+
+        nil ->
+          reference
+      end
+
+    changed(rereference(state, side), "Center of THIS WEDGING", reference)
   end
 
   defp change(state, _, side, "return_reference", _) do

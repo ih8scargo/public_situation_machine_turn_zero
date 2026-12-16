@@ -22,7 +22,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
       Map.take(
         receipt,
         ~w(turn material revision aperture bearing predecessor pinning
-       authoredMarks authoredHead road headTail interpolation stringingCustody groundwardCoursing firstXt needleFrom)
+       authoredMarks authoredHead road headTail interpolation stringingCustody groundwardCoursing firstXt needleFrom fifth)
       )
     ]
     |> Jason.encode!()

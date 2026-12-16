@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     HeadTailRegistration,
     OperativeStringing,
     InauguralComingAboard,
+    RetainedFifth,
     TerminalBearinging,
     TwoZeroLocalities,
     TheatreStanding
@@ -146,6 +147,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
              tail: string["tail"],
              reservation: Map.take(road, ~w(registration interval developed)),
              optical: plan["opticalPurchase"],
+             fifth: RetainedFifth.prospective(cards, plan),
              mark_count: get_in(FurnishingSurface.read(cards), ["authoredMarks", "count"]),
              groundward: GroundwardUpstanding.preparation(cards, plan)
            }, token}

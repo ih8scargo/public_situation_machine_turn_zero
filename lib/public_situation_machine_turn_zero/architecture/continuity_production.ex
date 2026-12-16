@@ -17,6 +17,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
     ConjointRegard,
     HeldPurchase,
     OrdinaryFraming,
+    RetainedFifth,
     SameMaterialSource
   }
 
@@ -182,6 +183,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
         sixth: tunnel.invariant,
         frame: Map.take(framing, [:floor, :ceiling, :approaching_floor, :completed]),
         receiver: Map.take(local.receiver, [:axes, :corners]),
+        fifth: RetainedFifth.read(cards, t, chart),
         bodily: Map.take(local.optics, [:sections, :pivot, :sacral]) |> Map.put(:hip_update, nil),
         cup: pair.origin,
         collar: pair.receiving,
