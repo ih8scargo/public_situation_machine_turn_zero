@@ -186,3 +186,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Bill Green XX · CR-136 carried sections](bill-cr136/axis.json) · [Three ordered ledgers](bill-cr136/ledger.json) · [Isolated reader and regression diff](bill-cr136/native.patch) · [Independent inverse and order control](bill-cr136/verify.py). Review custody only.
 
 - [Bill Green XX · CR-136 signed Return](bill-cr136/README.md) · [Carried section](bill-cr136/axis.svg) · [EIGHT Bearings](bill-cr136/bearings.svg) · [J06](bill-cr136/j06.svg) · [Verification](bill-cr136/verification.json). Table attachment and visiting mount remain open.
+
+- [Bill XX · CR-139 native Camera and WEDGING read](bill-cr139/camera.exs) · [signed checkpoint evidence](bill-cr139/native.json) · [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7781397453). Isolated CR-137 comparison.
