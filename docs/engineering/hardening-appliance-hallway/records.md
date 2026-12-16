@@ -138,3 +138,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Receiving Return](../../architecture/inspectioning/earline-cr086/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-cr086-closure/entry.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
 
 - [Independent closure challenge and CR-087 cross-check](../../architecture/inspectioning/earline-cr086/closure-challenge.md) · [Exact evidence](../../architecture/inspectioning/earline-cr086/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-cr086-closure/return.json) · [Interim in #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7756800064)
+
+## Earline · CR-090 independent AT REST mounting
+
+- [Receiving Return and CR-088 correction](../../architecture/inspectioning/earline-cr090/receiving.md) · [Independent AT REST Return](../../architecture/inspectioning/earline-cr090/at-rest-lock.md) · [Executable replay](../../architecture/inspectioning/earline-cr090/replay.exs) · [Evidence](../../architecture/inspectioning/earline-cr090/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-cr090-rest-lock/return.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)

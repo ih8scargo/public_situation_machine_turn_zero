@@ -1,0 +1,145 @@
+{
+  "executable": "0b6e7cea9128a09db9fb3b434e19bc144069b16e",
+  "sourceIdenticalPaths": [
+    "assets",
+    "lib",
+    "priv",
+    "test",
+    "config",
+    "mix.exs",
+    "mix.lock"
+  ],
+  "authority": "39cad312fc58416c5184085fae7fb6eeea3c32e3",
+  "correction": "f226d2faae14916f01ba0761c43ef5a2916ea58c",
+  "hallwayReadback": "abaa4a8fb087b4f0bc6e0e0657d7057e66c502dd",
+  "governingDevelopment": "7c10250011bb79784f18f52d5438ae78712b8282",
+  "interim": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7757058911",
+  "observation": {
+    "mounted_common_pittoning": null,
+    "mounted_transfer": null,
+    "mounted_ray_origin": null,
+    "fitted_contact": null,
+    "fitted_support": null,
+    "xt": [
+      0.6332377902572627,
+      0.0,
+      -0.773957299203321
+    ],
+    "native_origins": {
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "projectioning": [
+        3,
+        3.63,
+        -1
+      ],
+      "center": [
+        3,
+        2.4,
+        -1
+      ]
+    },
+    "closed_ray_origins_a": [
+      [
+        3.0,
+        1.63,
+        -3.0
+      ],
+      [
+        3,
+        3.63,
+        -1
+      ]
+    ],
+    "closed_ray_origins_b": [
+      [
+        6.0,
+        2.0199999999999996,
+        -1.23
+      ],
+      [
+        6.0,
+        4.02,
+        -3.23
+      ]
+    ],
+    "closed_eye_hit": true,
+    "closed_light_hit": false,
+    "inverse_residuals": {
+      "optical": 0.0,
+      "historical_shaft": 0.0,
+      "directed_xt": 0.0
+    },
+    "distinct_optical_origins": true,
+    "xt_toward_yt": [
+      0.0,
+      1.0,
+      0.0
+    ],
+    "yt_to_xt": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "receipt_normal": [
+      0.773957299203321,
+      0.0,
+      0.6332377902572627
+    ],
+    "signed_comparisons": {
+      "line_vs_normal": 0.0,
+      "line_vs_xt": 0.0,
+      "line_vs_inverse": -1.0
+    },
+    "shaft_plan_separation": 1.3104197800704935,
+    "trial": {
+      "parameter": 1.1636363636363638,
+      "point": [
+        3.0,
+        1.28,
+        -3.2036363636363636
+      ],
+      "inside_cushion_face": true,
+      "inside_projected_support": false,
+      "actual_contact": null,
+      "support_edge_margins": [
+        0.11320131292716785,
+        -0.02319473953894334,
+        -0.027539882582141254
+      ]
+    },
+    "ordinary_a_return_exact": true,
+    "wrong_source_geometry_unchanged": true,
+    "wrong_source_permission": null,
+    "finite_opening": "opening-refused",
+    "phase_refusals": [
+      "stale_turn",
+      "stale_draft",
+      "wrong_receiver"
+    ],
+    "reseating": {
+      "phase": "re-seated",
+      "prelock_advance": "unchanged",
+      "step_probe": "unchanged"
+    }
+  },
+  "replay": "MIX_ENV=test mix run --no-start --no-deps-check /absolute/path/to/replay.exs from the exact executable",
+  "unchangedTests": {
+    "seed": 90088,
+    "tests": 15,
+    "failures": 0,
+    "files": [
+      "at_rest_conjoint",
+      "conjoint_zero",
+      "needle_mixing_regarding",
+      "head_tail_registration",
+      "responsive_approach",
+      "bounded_stage_one"
+    ],
+    "scope": "Elixir native no-start; connected browser unexecuted"
+  },
+  "priorObliqueControl": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fd6f73337bc5dd47e91d270019ca284a84d1fc55/docs/architecture/inspectioning/earline-cr086/evidence.json"
+}
