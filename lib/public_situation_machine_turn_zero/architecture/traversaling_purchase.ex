@@ -562,20 +562,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
     }
   end
 
-  defp turn(course, previous, pocket, address, election) do
+  # Replay the very same SEVENTH producer for read-only signed projection.
+  def seventh_transfer(origin, basis, election) do
     c = CardThreshold.source()
     pivot = CardRelationings.continuing()["pivot"]
-    prior_plane = ProjectioningManifold.inherited_plane(previous)
-
-    plane = ConjointDiorama.receiving(pocket, address, election, prior_plane)
-    prior_plane = ConjointDiorama.departure(prior_plane, election)
-
-    from = prior_plane["center"]
-    origin = plane["center"]
-    basis = plane["basis"]
-    prior_basis = prior_plane["basis"]
-    number = index(course) + 1
-    foot = ProjectioningManifold.projected_footing(plane)
     fraction = election["interpolation"] || 0
     seventh = Enum.find(c["material"], &(&1["fraction"] == fraction))
     [rest | _] = c["material"]
@@ -603,6 +593,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.TraversalingPurchase do
           partition["interpolation"]
         )
       )
+
+    {fraction, seventh, local_seventh, deformation_basis, partition, carried_seventh}
+  end
+
+  defp turn(course, previous, pocket, address, election) do
+    pivot = CardRelationings.continuing()["pivot"]
+    prior_plane = ProjectioningManifold.inherited_plane(previous)
+
+    plane = ConjointDiorama.receiving(pocket, address, election, prior_plane)
+    prior_plane = ConjointDiorama.departure(prior_plane, election)
+
+    from = prior_plane["center"]
+    origin = plane["center"]
+    basis = plane["basis"]
+    prior_basis = prior_plane["basis"]
+    number = index(course) + 1
+    foot = ProjectioningManifold.projected_footing(plane)
+
+    {fraction, seventh, local_seventh, deformation_basis, partition, carried_seventh} =
+      seventh_transfer(origin, basis, election)
 
     record = %{
       "index" => number,

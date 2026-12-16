@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   alias PublicSituationMachineTurnZero.{PubSub, Repo}
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestStorybooking,
     CardMotor,
     FurnishingSurface,
     NinthConjoint,
@@ -256,7 +257,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
          {:ok, scope, lane, frame, saved, cards} <- rooming_state(row, owner, holding),
          {:ok, draft, descriptor, folder} <-
-           pathway_source(owner, scope, lane, frame, saved, cards),
+           pathway_source(owner, scope, lane, frame, saved, cards, false),
          {:ok, folders, stopping} <- undertaking_folders(scope, lane, folder, holding) do
       steps = [
         %{
@@ -343,10 +344,16 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   @pathway_age 3600
 
   @doc "Regard or elect a content-only Pathway in the two exact authenticated ROOMINGs."
-  def situation_pathway(entrance, holding, expected, "preview", %{
-        "pupil" => name,
-        "purpose" => "situation-pathway"
-      })
+  def situation_pathway(
+        entrance,
+        holding,
+        expected,
+        "preview",
+        %{
+          "pupil" => name,
+          "purpose" => "situation-pathway"
+        } = request
+      )
       when is_binary(name) and byte_size(name) <= 40 do
     with true <- enabled?(),
          %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
@@ -356,7 +363,16 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          true <-
            resource_standing?(Operation.readback(origin.standing, origin.revision), expected),
          {:ok, scope, lane, frame, saved, cards} <- rooming_state(origin, owner, holding),
-         {:ok, draft, _, _} <- pathway_source(owner, scope, lane, frame, saved, cards),
+         {:ok, draft, _, _} <-
+           pathway_source(
+             owner,
+             scope,
+             lane,
+             frame,
+             saved,
+             cards,
+             request["acquired"] == true
+           ),
          {:ok, _, _, pupil_frame, _, _} <- current_pathway_room(receiver, recipient) do
       {:ok,
        %{
@@ -391,7 +407,16 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                  Operation.readback(teacher.standing, teacher.revision),
                  expected
                ),
-             {:ok, draft, _, _} <- pathway_source(owner, scope, lane, frame, saved, cards),
+             {:ok, draft, _, _} <-
+               pathway_source(
+                 owner,
+                 scope,
+                 lane,
+                 frame,
+                 saved,
+                 cards,
+                 is_map(prepared[:derivative]["course"])
+               ),
              {:ok, _, _, pupil_frame, _, _} <- current_pathway_room(pupil, recipient),
              true <- prepared == prepared_pathway(teacher, pupil, frame, pupil_frame, draft) do
           grant = %{
@@ -400,6 +425,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
             "frame" => frame["identity"],
             "recipientFrame" => pupil_frame["identity"],
             "draft" => draft["id"],
+            "acquired" => is_map(draft["course"]),
             "nonce" => Base.url_encode64(:crypto.strong_rand_bytes(24), padding: false)
           }
 
@@ -481,6 +507,22 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
+  # A reference can only select a derivative already received in THIS ROOMING.
+  def situation_pathway(entrance, holding, expected, "visit", %{"id" => id})
+      when is_binary(id) and byte_size(id) == 64 do
+    with true <- enabled?(),
+         %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %Standing{} = row <- Repo.get(Standing, owner, log: false),
+         {:ok, _, _, frame, saved, cards} <- rooming_state(row, owner, holding),
+         true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
+         %{"id" => ^id} = receipt <- get_in(saved, ["pathwayReceipts", id]),
+         %{} = course <- AtRestStorybooking.visit(cards, frame, receipt) do
+      {:ok, course}
+    else
+      _ -> {:error, :unauthorized_pathway}
+    end
+  end
+
   def situation_pathway(entrance, holding, expected, "read", _) do
     with true <- enabled?(),
          %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
@@ -553,7 +595,16 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          {:ok, scope, lane, frame, saved, cards},
          receiver
        ) do
-    with {:ok, draft, _, _} <- pathway_source(grant["teacher"], scope, lane, frame, saved, cards),
+    with {:ok, draft, _, _} <-
+           pathway_source(
+             grant["teacher"],
+             scope,
+             lane,
+             frame,
+             saved,
+             cards,
+             grant["acquired"] == true
+           ),
          true <- draft["id"] == grant["draft"],
          {:ok, receiver_scope, receiver_lane, receiver_frame, receiver_saved, _} <-
            rooming_state(receiver, grant["recipient"], holding),
@@ -576,7 +627,12 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   defp pathway_conditioning(draft, origin, receiving) do
     %{
-      purpose: "Authored Situation Cartridge for the elected receiving ROOMING",
+      purpose:
+        if(draft["course"],
+          do:
+            "Authored String, ordered reservation digest, acquired TURN and Screen and SEVENTH geometry for private Regarding",
+          else: "Authored Situation Cartridge for the elected receiving ROOMING"
+        ),
       source: Map.take(draft["authored"]["descriptor"], ~w(id label source revision)),
       term: draft["digest"],
       originating: pathway_locus(origin),
@@ -606,18 +662,33 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   defp pathway_receipt(draft, origin, receiver) do
     draft
-    |> Map.take(~w(id text digest source))
+    |> Map.take(~w(id text digest source course))
     |> Map.put("file", Map.take(draft["authored"]["descriptor"], ~w(id source revision)))
     |> Map.put("from", origin["identity"])
     |> Map.put("toward", receiver["identity"])
   end
 
-  defp pathway_source(owner, scope, lane, frame, saved, cards) do
-    with {:ok, draft} <- pathway_draft(saved, cards),
+  defp pathway_source(owner, scope, lane, frame, saved, cards, acquired) do
+    source =
+      if acquired,
+        do: AtRestStorybooking.acquired_draft(cards, lane, frame),
+        else: pathway_draft(saved, cards)
+
+    turn = frame["antecedent"]["turn"]
+
+    with {:ok, draft} <- source,
          %{"path" => path, "descriptor" => %{"id" => id} = descriptor} <- draft["authored"],
          {:ok, folder} <- resource_path(scope, lane, frame["holding"], path, :descend),
          {:ok, ^descriptor} <-
-           resource_selection(owner, scope, lane, folder, id, frame["antecedent"]["turn"], []) do
+           resource_selection(
+             owner,
+             scope,
+             lane,
+             folder,
+             id,
+             if(acquired, do: turn - 1, else: turn),
+             []
+           ) do
       {:ok, draft, descriptor, folder}
     else
       _ -> {:error, :resource}

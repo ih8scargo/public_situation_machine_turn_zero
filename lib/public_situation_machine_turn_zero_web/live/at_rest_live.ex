@@ -20,6 +20,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestOnOn,
     AtRestRecursive,
     AtRestRestep,
+    AtRestStorybooking,
     AtRestRibbon,
     AtRestSeatBack,
     AtRestScene,
@@ -1679,20 +1680,47 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   defp helmet_regarding(
          "arcs",
-         %{"face" => face},
+         %{"face" => face} = params,
          socket,
          _occasion
        )
        when face in ["A", "B"] do
     cards = socket.assigns.cards
     source = SameMaterialSource.read(cards)
+    %{owner: owner, holding: holding, context: context} = socket.assigns
 
-    {:reply,
-     %{
-       arcs: AtRestGlass.paired_arcs(cards, face),
-       mount: SameMaterialGeometry.mount(cards, face),
-       binding: source && source.binding
-     }, socket}
+    story =
+      case params["visit"] do
+        nil ->
+          AtRestStorybooking.local(cards, face, context.restep, source)
+
+        id when face == "B" ->
+          case Grounding.situation_pathway(
+                 owner,
+                 holding,
+                 Enum.take(context.receiver_revision, 3),
+                 "visit",
+                 %{"id" => id}
+               ) do
+            {:ok, read} -> read
+            _ -> :refused
+          end
+
+        _ ->
+          :refused
+      end
+
+    if story == :refused do
+      {:reply, %{refusal: "Choose B and an acquired Pathway received in this ROOMING."}, socket}
+    else
+      {:reply,
+       %{
+         arcs: AtRestGlass.paired_arcs(cards, face),
+         mount: SameMaterialGeometry.mount(cards, face),
+         story: story,
+         binding: if(is_nil(params["visit"]) && source, do: source.binding)
+       }, socket}
+    end
   end
 
   defp helmet_regarding("course", %{"face" => face, "token" => token, "address" => i}, socket, _) do
@@ -1802,7 +1830,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp pathway_confirmation("offer", _, _, _), do: {:error, :fresh_pathway_preview}
 
   defp pathway_confirmation(_, params, _, _),
-    do: {:ok, Map.take(params, ~w(pupil invitation purpose))}
+    do: {:ok, Map.take(params, ~w(pupil invitation purpose acquired))}
 
   defp undertaking_reply("start", %{"limit" => limit}, _, read)
        when is_integer(limit) and limit in 1..6 do

@@ -1,3 +1,4 @@
+import {storyLines, storyPath, storyLabel, receiptLabel} from "./at-rest-storybooking"
 import {SameMaterial} from "./at-rest-same-material"
 import {Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
@@ -48,7 +49,7 @@ export class AtRestEnFurnishing {
     for (const name of ["reference", "face"]) {
       appliance.listen(this.element(`helmet-${name}`), "input", () => this.clearHelmet())
     }
-    for (const name of ["pupil", "invitation"]) {
+    for (const name of ["pupil", "invitation", "acquired"]) {
       appliance.listen(this.element(`conditioning-${name}`), "input", () => this.clearConditioning())
     }
   }
@@ -498,7 +499,9 @@ export class AtRestEnFurnishing {
     const status = this.element("helmet-arcs-status")
     const face = this.element("helmet-face").value
     status.textContent = "Recovering the registered Glass arcs and current Road."
-    app.sendPreference("at-rest-reciprocal-helmet", {source: this.source, action: "arcs", face}, reply => {
+    const reference = this.element("helmet-reference").value.trim()
+    const visit = reference.startsWith("visit/") ? reference.slice(6) : undefined
+    app.sendPreference("at-rest-reciprocal-helmet", {source: this.source, action: "arcs", face, visit}, reply => {
       if (request !== this.helmetArcRequest) return
       this.helmetArcRequest = null
       if (!reply.arcs) {
@@ -516,7 +519,7 @@ export class AtRestEnFurnishing {
       const passage = ray => ray.through ? "clear" : "limited"
       status.textContent += ` Eye ${passage(eye)} · aimed Light ${passage(aimed_light)} · reverse Eye ${passage(reciprocal_eye)}. These rays share one mounting. A second independently appointed HERE and supported Tail remain open.`
       this.element("helmet-arc-evidence").hidden = false
-      this.element("helmet-arc-reading").textContent = JSON.stringify({...reply.arcs, mount: reply.mount,
+      this.element("helmet-arc-reading").textContent = JSON.stringify({...reply.arcs, mount: reply.mount, story: reply.story,
         mounting: {source: perch.source, eye, aimed_light, reciprocal_eye,
           seat: perch.groundward.seat, eighth: perch.eighth_reference}
       }, null, 2)
@@ -531,8 +534,14 @@ export class AtRestEnFurnishing {
           arcs.push(stroke(local.native.body,0x97c6f5))
           for (const path of local.native.paths) arcs.push(stroke(path,0xf3ca83,{closed:path.length > 2}))
         }
+        const {story} = reply
+        if (story) {
+          this.element("helmet-story").textContent = storyLabel(story)
+          this.element("helmet-path").querySelector('[value="story"]').disabled = false
+          arcs.push(...storyLines(story, stroke))
+        }
         this.addHelmetDrawing(arcs)
-        this.arcSource = {packet: reply.arcs, eye: eye.from, occasion: this.occasion}
+        this.arcSource = {packet: reply.arcs, eye: eye.from, occasion: this.occasion, story}
         this.material.open(reply)
         this.element("helmet-curvature").hidden = false
         const {pocketing} = reply.arcs
@@ -614,10 +623,12 @@ export class AtRestEnFurnishing {
     const app = this.appliance
     const source = this.arcSource
     if (!source || source.occasion !== this.occasion || !this.element("helmet").open) return
-    const {packet, eye} = source
+    const {packet, story} = source
     const name = this.element("helmet-path").value
     const helical = name === "helical"
-    const path = helical ? packet.pocketing.stations.map(row => row.point.a) : packet[name]?.native
+    const target = name === "story" && story ? storyPath(story) : packet[name]
+    const eye = name === "story" && story ? story.optics.rays.eye.native[0] : source.eye
+    const path = helical ? packet.pocketing.stations.map(row => row.point.a) : target?.native
     const status = this.element("helmet-position")
     if (!path) {
       status.textContent = "No acquired Road for this TURN."
@@ -649,12 +660,13 @@ export class AtRestEnFurnishing {
       app.scene.add(this.arcMarker)
     }
     this.arcMarker.position.copy(anchor)
-    const signed = helical ? packet.pocketing.stations[index].point.regarded : packet[name].points[index]
+    const signed = helical ? packet.pocketing.stations[index].point.regarded : target.points[index]
     const sample = packet.pocketing.samples[index]
     status.textContent = packet.chart + " · " + name + " · station " + (index+1) + "/" + path.length +
       " · [" + vector(signed) + "] · " + (around ? "AROUND ABOUT 24°" : "Point OUT") +
       (sample && ["reference","excursion"].includes(name) ? " · paired gap " + sample.gap.toFixed(6) : "") +
-      (packet.acquired ? " · retained TURN " + packet.acquired.turn : " · prospective only") +
+      (name === "story" ? " · " + story.phase + " TURN " + story.turn :
+        packet.acquired ? " · retained TURN " + packet.acquired.turn : " · prospective only") +
       ". Comparative Regarding only."
     app.invalidate()
   }
@@ -694,6 +706,8 @@ export class AtRestEnFurnishing {
       this.helmetDrawing = null
       this.appliance.invalidate()
     }
+    this.element("helmet-story").textContent = ""
+    this.element("helmet-path").querySelector('[value="story"]').disabled = true
     this.element("helmet-arcs-status").textContent = ""
     this.element("helmet-arc-evidence").hidden = true
     this.element("helmet-arc-evidence").open = false
@@ -720,6 +734,7 @@ export class AtRestEnFurnishing {
     if (action === "preview") {
       packet.purpose = "situation-pathway"
       packet.pupil = part("pupil").value
+      packet.acquired = part("acquired").checked
     } else {
       packet.invitation = part("invitation").value
     }
@@ -788,6 +803,7 @@ export class AtRestEnFurnishing {
     }
     if (clearInputs) {
       this.conditioningEntry = null
+      this.element("conditioning-acquired").checked = false
       this.element("conditioning-pupil").value = ""
       this.element("conditioning-invitation").value = ""
     }
@@ -803,10 +819,9 @@ export class AtRestEnFurnishing {
       if (reading !== this.reading) return
       if (reply.refusal) return this.status(reply.refusal)
       if (reply.received) this.element("received").textContent =
-        `Received in this ROOMING · ${reply.received.text} · signed source ${reply.received.digest}`
+        "Received in this ROOMING · " + receiptLabel(reply.received)
       if (reply.receipts) {
-        this.element("received").textContent = reply.receipts.map(receipt =>
-          `${receipt.text} · signed source ${receipt.digest}`).join(" / ")
+        this.element("received").textContent = reply.receipts.map(receiptLabel).join(" / ")
         return this.status(reply.receipts.length ? "Signed Pathways in this ROOMING." : "This ROOMING has no received Pathways.")
       }
       if (reply.revoked || reply.received) {
