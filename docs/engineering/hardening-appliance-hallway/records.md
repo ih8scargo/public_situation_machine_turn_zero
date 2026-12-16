@@ -144,3 +144,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-101 · two private Harbor offices](gobbs-cr101/interim.md#two-private-harbor-offices) records a TURN 0 visitor without a prior receipt, refusals and exact Return on d18e4447.
 
 - [Gobbs CR-103 · continuing CR-101](gobbs-cr101/receiving.md#cr-103--deterministic-cob-inquiry) records the confirmed persistence and restart witness on 3fe47cbb.
+
+- [Bill CR-105 · Interim Engineering Return](bill-cr105/README.md) accounts for HERE/OVER ACROSS THERE, authenticators and Standing, signed finite source custody, directed Harbor authorization and recovery options. [Historical question resolved by CR-107](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7761367325) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr105/return.json).
