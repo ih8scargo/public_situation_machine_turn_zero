@@ -59,6 +59,9 @@ async function check(profile,turn,layout) {
     await page.waitForFunction(c=>JSON.parse(document.querySelector("[data-ninth-course]").dataset.reading || "null")?.chart===c,chart)
     return JSON.parse(await card("open").evaluate(el=>el.closest("[data-ninth-course]").dataset.reading))
   }
+  // Selecting the Thing and restoring a pose schedule separate Three renders.
+  // Keyboard presses can finish before either render updates the DOM.
+  await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done()))))
   const before=await snapshot()
   assert.equal(before.turn,turn)
   assert.equal(before.lock,null)
@@ -187,6 +190,7 @@ async function check(profile,turn,layout) {
   }
   await click("restore")
   await click("return")
+  await page.waitForFunction(view=>document.querySelector("#at-rest-aperture").dataset.view===view,before.view)
   assert.deepEqual(await snapshot(),before)
   await context.close()
   return {turn,layout,directionsA,directionsB,cacheRetry:true,wallInside:true,phase:a.receiver.phase,reciprocal:b.purchase.state,
