@@ -226,3 +226,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Gobbs FROM HERE · Needle TAMPING and Stitching
 
 [Receiving Return](gobbs-needle-stitching/receiving.md) · [Human appointment](gobbs-needle-stitching/appointment.md) · [Hallway entry](entries/gobbs-needle-stitching.json). Application antecedent c4fbe64b. Trace native Needle and retained material through existing authority.
+
+## Earline · Retained Tail and prospective / confirmed FIFTH
+
+[Independent Return and reproducible paired witness](earline-fifth/README.md) · [Engineering Invariants entry](../../architecture/constitutional-invariants/rounds/earline-fifth/entry.json) · [Exact Invariants Return](../../architecture/constitutional-invariants/rounds/earline-fifth/return.json) · [Earline's appointed role issue](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37). Sealed `77e4bfdc`, executive candidate `02e9f278` revised `a77c93db` Cabinet readback `221e9fac` and signed opening frame `4755bcd4` each retain their exact scope. Opening and authored Head provenance and complete Tail retention stand in the revised computational replay. Actual FIFTH, FOUR sourced ROUND ABOUT it, the same-Needle finite section, SECOND YT contact and direct-facing NINTH remain YELLOW. Human holds remain.
