@@ -1,0 +1,237 @@
+[
+  {
+    "id": "A01",
+    "family": "Whole Machine",
+    "title": "The conjoint Machine at AT REST",
+    "pose": "Native chart A · ordinary shell stock and retained coil witness · no occupied route",
+    "finding": "Registered stock sits within SIX and EIGHT. The retained Snail trace is plotted without bridging it to the receiving cage. The Seat and open rail joins retain their actual separate positions.",
+    "office": "AtRestScene and ApplianceShell → ordinary AT REST Theatre; operating-witness gives the separately identified native coil.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+      "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "B01",
+    "family": "Motor Cards",
+    "title": "Originating Needle Purchase",
+    "pose": "Native ordinal 0 · FROM DOWN UNDER through sacral PITTONING · A/B · ordinary geometry layer",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [0, 1]. Return reference eighteenth:configuration/across/0. Source-panel framing and ordinary display framing are shown separately.",
+    "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · fashion · next. Exact A/B identities: eighteenth:configuration/here/0 / eighteenth:configuration/across/0.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+      "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+      {
+        "entry": "rail-line/0",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      }
+    ],
+    "yellow": false
+  },
+  {
+    "id": "B02",
+    "family": "Motor Cards",
+    "title": "Seated locality",
+    "pose": "Native ordinal 1 · ACROSS ONE · UP ONE · ONE ON ONE · A/B · ordinary geometry layer",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [1, 2]. Return reference eighteenth:configuration/across/1. Source-panel framing and ordinary display framing are shown separately.",
+    "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · next. Exact A/B identities: eighteenth:configuration/here/1 / eighteenth:configuration/across/1.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+      "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+      {
+        "entry": "rail-line/1",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      }
+    ],
+    "yellow": false
+  },
+  {
+    "id": "B03",
+    "family": "Motor Cards",
+    "title": "Opening to the Projectioning Cross",
+    "pose": "Native ordinal 2 · FROM TWO toward the particular Pocketing · A/B · ordinary geometry layer",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [2, 3]. Return reference eighteenth:configuration/across/2. Source-panel framing and ordinary display framing are shown separately.",
+    "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · fashion · next. Exact A/B identities: eighteenth:configuration/here/2 / eighteenth:configuration/across/2.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+      "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+      {
+        "entry": "rail-line/2",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      }
+    ],
+    "yellow": false
+  },
+  {
+    "id": "B04",
+    "family": "Motor Cards",
+    "title": "SEAM TOWARD Fashioning",
+    "pose": "Native ordinal 3 · FROM TWO TOWARD THREE · Table at TWO AND A HALF · A/B · ordinary geometry layer",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [3, 4]. Return reference eighteenth:configuration/across/3. Source-panel framing and ordinary display framing are shown separately.",
+    "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · fashion · next. Exact A/B identities: eighteenth:configuration/here/3 / eighteenth:configuration/across/3.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+      "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+      {
+        "entry": "rail-line/3",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      }
+    ],
+    "yellow": false
+  },
+  {
+    "id": "B05",
+    "family": "Motor Cards",
+    "title": "Intervening reciprocal Relationing",
+    "pose": "Native ordinal 4 · FROM FIVE THROUGH FOUR TOWARD THREE · A/B · ordinary geometry layer",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [4, 5]. Return reference eighteenth:configuration/across/4. Source-panel framing and ordinary display framing are shown separately.",
+    "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · next. Exact A/B identities: eighteenth:configuration/here/4 / eighteenth:configuration/across/4.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+      "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+      {
+        "entry": "rail-line/4",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      }
+    ],
+    "yellow": false
+  },
+  {
+    "id": "B06",
+    "family": "Motor Cards",
+    "title": "Reciprocal Regarding",
+    "pose": "Native ordinal 5 · Recover the material fashioned FROM TWO INTO THREE · A/B · ordinary geometry layer",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [5, 6]. Return reference eighteenth:configuration/across/5. Source-panel framing and ordinary display framing are shown separately.",
+    "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · fashion · next. Exact A/B identities: eighteenth:configuration/here/5 / eighteenth:configuration/across/5.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+      "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+      {
+        "entry": "rail-line/5",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      }
+    ],
+    "yellow": false
+  },
+  {
+    "id": "B07",
+    "family": "Motor Cards",
+    "title": "Reliable AT REST",
+    "pose": "Native ordinal 6 · SIX stands throughout the TURN · A/B · ordinary geometry layer",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [6, 7]. Return reference eighteenth:configuration/across/6. Source-panel framing and ordinary display framing are shown separately.",
+    "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · next. Exact A/B identities: eighteenth:configuration/here/6 / eighteenth:configuration/across/6.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+      "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+      {
+        "entry": "rail-line/6",
+        "path": "docs/architecture/geometry/six-extent-framing.md",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      }
+    ],
+    "yellow": false
+  },
+  {
+    "id": "B08",
+    "family": "Motor Cards",
+    "title": "Particular Deformationing",
+    "pose": "Native ordinal 7 · SEVEN restored THROUGHBY Projectioning · A/B · ordinary geometry layer",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [7, 8]. Return reference eighteenth:configuration/across/7. Source-panel framing and ordinary display framing are shown separately.",
+    "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · next. Exact A/B identities: eighteenth:configuration/here/7 / eighteenth:configuration/across/7.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+      "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+      {
+        "entry": "rail-line/7",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      }
+    ],
+    "yellow": false
+  },
+  {
+    "id": "B09",
+    "family": "Motor Cards",
+    "title": "Bow String",
+    "pose": "Native ordinal 8 · Curvature, closure and centerline standing THROUGH EIGHT · A/B · ordinary geometry layer",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [8, 9]. Return reference eighteenth:configuration/across/8. Source-panel framing and ordinary display framing are shown separately.",
+    "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · slice · next. Exact A/B identities: eighteenth:configuration/here/8 / eighteenth:configuration/across/8.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+      "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+      {
+        "entry": "rail-line/8",
+        "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      }
+    ],
+    "yellow": false
+  },
+  {
+    "id": "B10",
+    "family": "Motor Cards",
+    "title": "NINTH Perch and doorway",
+    "pose": "Native ordinal 9 · Conjoint Regarding TOWARD the REAL PRETEND TERRESTRIAL COMPUTER · A/B · ordinary geometry layer",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [9, 10]. Return reference eighteenth:configuration/across/9. Source-panel framing and ordinary display framing are shown separately.",
+    "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · slice · apron · file. Exact A/B identities: eighteenth:configuration/here/9 / eighteenth:configuration/across/9.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+      "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+      {
+        "entry": "rail-line/9",
+        "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+        "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+      }
+    ],
+    "yellow": false
+  },
+  {
+    "id": "C01",
+    "family": "Snail House",
+    "title": "Snail Shell · native coiling profile",
+    "pose": "Original local SnailBody in the left panel · registered World placement in the right",
+    "finding": "145 ordered samples over 540° (1½ windings). Local profile and placed World path have different scales. The registered placement and full terminal are distinct from a mounted continuation.",
+    "office": "SnailBody.reference_arc → HelicalNext.reference → signed ordinary helical Regarding; terminal mounting held.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/workshop/snail_body.ex#L208-L246",
+      "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L29-L69",
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "D01",
+    "family": "CUBICAL Letter Cage",
+    "title": "CUBICAL Letter Cage · signed adjacency",
+    "pose": "Chart A · indexed EIGHT lattice and one native cell-face pair",
+    "finding": "3072 local faces; 1344 paired interior interfaces; 384 boundary faces. The geometric index names candidate neighbours. Signed face office and material seam/stitch appointment are absent.",
+    "office": "CageCensus → ApplianceShell and finite native cage picking. Curved inscription stock is addressed separately on D02.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/cage_census.ex",
+      "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "E01",
+    "family": "OAG, SOUNDING and Time",
+    "title": "The Oscillationing Airiness Gauge",
+    "pose": "Native source registered at the Seat-back · separate fixed THREE/SIX reference",
+    "finding": "The native office exposes a finite signed section against actual Seat-back stock. The apparent line is a reference, with the mounted sensor, actuation, feedback and loaded coupling open.",
+    "office": "AtRestTableGauge.gauge and signed source office → native Gauge read and the related FOUR comparison.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L218-L255",
+      "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+      "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge.md"
+    ],
+    "yellow": true
+  }
+]
