@@ -202,3 +202,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-143 · Card Continuity and upper Projectioning](gobbs-cr143/README.md) · [numeric readings](gobbs-cr143/evidence.json) · [connected verification](gobbs-cr143/verification.json)
 
 - [Gobbs CR-143 · whole-framing continuation](gobbs-cr143-framing/interim.md) · original Motor and two historical relations.
+
+## Earline · Independent Closing AT REST Certificationing
+
+- [Closing register and independent Returns](earline-closing-at-rest/README.md) · [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7785518448) · [Interim pre-SIX COB finding](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7785625696).
