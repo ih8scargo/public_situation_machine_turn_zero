@@ -1,0 +1,265 @@
+{
+  "entry": {
+    "commit": "657a2cc396b3e12afbedc9c2e1b2ff944ef70467",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-cr077/entry.json"
+  },
+  "candidate": "2fa31ce0aa90eb5b875946735031de866408dce7",
+  "executable": {
+    "commit": "2fa31ce0aa90eb5b875946735031de866408dce7",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "2fa31ce0aa90eb5b875946735031de866408dce7",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-cr077/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr077/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr077/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr077/signed-receiving.mjs",
+    "docs/engineering/hardening-appliance-hallway/entries/bill-cr077.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Existing originating and inherited aperture producer retains exact prior plane and source chronology."
+    },
+    "CI-003": {
+      "standing": "held",
+      "account": "Same-Holding terminal-to-Head read and inverse available. Mounted terminal and Landinging receipt remain open."
+    },
+    "CI-007": {
+      "standing": "held",
+      "account": "CR-077 appoints corresponding Seat Cushions and invariant centered Needling. Native finite support and exact entered corner/phase are open."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "ZERO, axle foot and seated ONE kept distinct with exact native point and direction inversion."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Existing Seat and original Cushion references are distinct from the two actual same-phase supports. The prior adverse margins stand."
+    },
+    "CI-025": {
+      "standing": "held",
+      "account": "Exact authored receipt carries its own Ribbon and section. Physical transformation to supported Cloth curvature needs a same-occurrence witness."
+    },
+    "CI-050": {
+      "standing": "held",
+      "account": "Acquired SECOND XT polygon and finite optical read recovered. The directed side-side sleeve wall remains unmounted."
+    },
+    "CI-064": {
+      "standing": "held",
+      "account": "LONGHOUSE Gallery Wall is the appointed receiving office. Native route and evidence retain the adverse section advance; mounted directed transfer remains open."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The existing Table and Bar retain their own source. Ninth-to-Table-to-Gallery transmission requires the same signed material occurrence."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "Exact centered XT TOWARD YT retained in the archived comparison. Distinct plane-normal Needle receipt axis and full mounted section/contacts remain to fit."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Owner, Standing, filing lane, Folder path and elected File identity remain distinct. Exact source is re-resolved for authorized isolated acquisition."
+    },
+    "CI-097": {
+      "standing": "held",
+      "account": "/01 mark-derived prepared Pointer resolves in its own bounded scope. /02 per-TURN reserve and fitted File-wall and sleeve crossing stay open."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "NINTH Regard furnishes existing reliable SIX. SEVENTH variance and signed intervals are retained with exact source and distinct actual material closure."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Published Receiving Return and index read back. The signed fitment document was read back by exact GitHub address and furnished in Bill #36.",
+      "evidence": {
+        "commit": "2fa31ce0aa90eb5b875946735031de866408dce7",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr077/README.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Earline’s sealed adverse witness was recovered within its prior scope. Independent inspection of CR-077 remains separate."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Independent signed receiving replay and fifteen focused ExUnit tests passed. Tests exercised unchanged native modules without booting the application.",
+      "evidence": {
+        "commit": "2fa31ce0aa90eb5b875946735031de866408dce7",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr077/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Ordinary consumer trace and attributed prior isolated receipts inspected. CR-077 ran no fresh connected or mounted transfer witness."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Mandatory preflight passed over 145 inherited records and 137 closed dependencies.",
+      "evidence": {
+        "commit": "72d11183ca1197c764fc4170ebf03c4e3e5f9f5a",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr077/receiving.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/bill-cr077.json"
+}

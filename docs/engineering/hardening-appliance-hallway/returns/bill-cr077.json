@@ -1,0 +1,49 @@
+{
+  "entry": {
+    "commit": "657a2cc396b3e12afbedc9c2e1b2ff944ef70467",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/bill-cr077.json"
+  },
+  "candidate": "2fa31ce0aa90eb5b875946735031de866408dce7",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-17",
+      "disposition": "unresolved",
+      "account": "Scoped file and authored receipt continue. Per-TURN /02 Pointer extent and mounted File-wall/side-side Pocketing passage remain to fit."
+    },
+    {
+      "id": "AC-33",
+      "disposition": "unresolved",
+      "account": "The signed acquired receiver and centered comparison are traceable. Both actual Cushion contact patches and finite same-phase receiving and Gallery transfer remain open."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "2fa31ce0aa90eb5b875946735031de866408dce7",
+      "result": "unexecuted",
+      "encompassing": false,
+      "covers": [
+        "AC-17",
+        "AC-33"
+      ],
+      "check": "test/browser/appliance_cob_docenting.mjs",
+      "account": "No fresh connected course or mounted passage ran for this source inspection."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment"
+  ]
+}
