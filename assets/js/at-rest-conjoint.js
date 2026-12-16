@@ -318,7 +318,7 @@ export class AtRestConjoint {
       horizontal * Math.cos(view.yaw))
     const eye = view.center.clone().add(offset)
     const ray = new Raycaster(eye, offset.negate().normalize(), 0, view.range - 1e-6)
-    const blocker = ray.intersectObjects(app.opaqueParts, false).find(hit =>
+    const blocker = ray.intersectObjects(app.opaqueParts.filter(part => !part.isLineSegments2), false).find(hit =>
       hit.object.parent.visible && hit.object.userData.id !== owner.id)
     if (blocker) return refuse(station.id + " is covered by " + blocker.object.userData.id + ". The preceding view stands.")
     this.indexEntry = {...entry, rail, step, last: copyView(view)}

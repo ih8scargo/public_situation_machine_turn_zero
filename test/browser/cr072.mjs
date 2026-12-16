@@ -27,6 +27,7 @@ async function approach(profile, width, height, input) {
     if (await details.getAttribute("open") === null) await act(details.locator(":scope > summary"))
   }
   assert.equal((await page.goto(entrance)).status(), 200)
+  await page.locator(".phx-connected #at-rest-aperture[data-renderer=three]").waitFor()
   await open(page.locator("#steward-profile"))
   const form = page.locator("#steward-credentials")
   await form.locator("#profile_name").fill(profile)

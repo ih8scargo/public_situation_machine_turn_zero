@@ -24,6 +24,15 @@ export class AtRestEnFurnishing {
     appliance.listen(harbor, "toggle", () => {
       if (!harbor.open) this.clearHarbor()
     })
+    for (const field of ["harbor-source", "harbor-chart"]) {
+      appliance.listen(this.element(field), "change", () => {
+        this.harborRequest = null
+        this.removeHarborDrawing()
+        this.element("harbor-read").disabled = !this.element("harbor-source").value
+        this.element("harbor-result").textContent = this.element("harbor-screens").textContent = ""
+        this.element("harbor-status").textContent = "Read this election in the current signed ROOMING."
+      })
+    }
     const conditioning = this.element("conditioning")
     appliance.listen(conditioning, "toggle", () => {
       if (!conditioning.open) this.clearConditioning(true)
@@ -185,10 +194,19 @@ export class AtRestEnFurnishing {
         status.textContent = `${data.phase} · TURN ${data.observedTurn} · current TURN ${data.currentTurn} · chart ${data.frame.chart} · ${data.office}. ${data.outerEncounter.limit}`
         screens.textContent = `SECOND XT · ${data.secondXT.source}. SECOND YT · ${data.secondYT.status} Filed outer EIGHTH reference · ${data.outerPhase}.`
         result.textContent = JSON.stringify(data, null, 2)
+        const course = data.outerCourse
+        const net = course.comparison
+        status.textContent += " " + course.visibility + " " +
+          (course.attention ? "Jacket attention recorded. " : "No matched Jacket attention. ") + course.bellLimit
         const corners = data.secondXT.nativeCorners
         const app = this.appliance
         if (corners.length && app.renderer && app.aperture.dataset.renderer === "three") {
           this.harborDrawing = stroke([...corners, corners[0]], 0x7eacba)
+          if (net) {
+            this.harborDrawing.add(stroke(net.nativeCorners, 0xe7ba72, {closed:true}))
+            for (const ray of net.nativePaths)
+              this.harborDrawing.add(stroke(ray, 0xe7ba72, {dashed:true}))
+          }
           app.scene.add(this.harborDrawing)
           app.invalidate()
         }

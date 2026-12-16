@@ -27,6 +27,7 @@ async function approach(profile, width, height, input) {
     if (await details.getAttribute("open") === null) await act(details.locator(":scope > summary"))
   }
   assert.equal((await page.goto(entrance)).status(), 200)
+  await page.locator(".phx-connected #at-rest-aperture[data-renderer=three]").waitFor()
   await open(page.locator("#steward-profile"))
   const form = page.locator("#steward-credentials")
   await form.locator("#profile_name").fill(profile)
@@ -114,6 +115,19 @@ try {
       assert.equal(a.secondYT.contact,null)
       assert.equal(a.netting,null)
       assert.equal(a.lanterning,null)
+      assert.ok(a.outerCourse.stitch)
+      for (const key of ["attention","activation","participation","bellReceipt","sounding"])
+        assert.equal(a.outerCourse[key],null)
+      if (fixture.directed) {
+        const net = a.outerCourse.comparison
+        assert.equal(net.monitor.verified,true)
+        assert.equal(net.nativePaths.length,2)
+        assert.equal(net.evaluatedTerm,null)
+        assert.equal(net.mountedReceiver,null)
+        for (const key of ["eye","projection"]) assert.ok(net.rays[key].illuminated)
+        for (const [i,corner] of net.corners.entries())
+          assert.ok(reciprocal(corner).every((v,j) => Math.abs(v-b.outerCourse.comparison.corners[i][j]) < 1e-9))
+      } else assert.equal(a.outerCourse.comparison,null)
       assert.deepEqual(a.outerEncounter,b.outerEncounter)
       assert.equal(a.outerEncounter.term,a.term)
       assert.equal(a.outerEncounter.turn,a.observedTurn)

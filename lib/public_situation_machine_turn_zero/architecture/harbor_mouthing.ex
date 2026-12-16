@@ -2,6 +2,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
   @moduledoc "The Observationing Harbor's local Correspondencing appointment in the signed Card Motor."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBodilySection,
+    EmbodiedRegarding,
+    ResponsiveApproach,
+    SensoryRegarding,
+    TransverseRegarding,
     CardRelationings,
     CardThreshold,
     CollarRegistration,
@@ -176,7 +181,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
     appointment = event["reading"]
     needle = appointment["needlePurchase"]
 
-    with %{"index" => present} <- current,
+    with true <-
+           is_map(event) and event == filed_event(cards, entry) and not is_nil(event["occasion"]),
+         %{"index" => present} <- current,
          %{
            "index" => observed,
            "aperture" => aperture,
@@ -185,6 +192,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
            "reciprocalSuccession" => %{"revision" => revision} = receipt
          } = turn <-
            Enum.find(course["turns"], &(&1["index"] == entry["turn"])),
+         true <- observed == receipt["turn"] and not is_nil(revision),
          true <- observed <= present and aperture == appointment["aperture"],
          true <- receipt["material"] == entry["material"],
          true <- turn["succession"]["pin"] == needle["from"],
@@ -230,6 +238,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
            get_in(groundward, ["weaving", "file", "fittedSegmentPinning"]),
          "netting" => nil,
          "lanterning" => nil,
+         "outerCourse" => outer_course(cards, turn, face),
          "outerEncounter" => %{
            "phase" => "Filed Mouthing",
            "file" => entry["reference"],
@@ -247,6 +256,115 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
     else
       _ -> {:error, "The filed appointment has no matching retained signed TURN."}
     end
+  end
+
+  # Re-read only the retained optical election. The current draft's Eye, light,
+  # Bar and any later Lanterning rule cannot fill an absent filed purchase.
+  def net_comparison(
+        %{
+          "aperture" => pocket,
+          "address" => address,
+          "plane" => %{"center" => center, "basis" => [_, _, _]} = plane,
+          "reciprocalSuccession" => %{
+            "opticalPurchase" =>
+              %{
+                "directedReceiving" => true,
+                "pivot" => pivot,
+                "monitorDatum" => datum
+              } = optical
+          }
+        },
+        face
+      )
+      when face in ["A", "B"] and datum in ~w(nearPlane monitorPlane farPlane) and
+             is_number(pivot) and pivot >= 0 and pivot <= 90 do
+    with %{} = target <- Enum.find(CardThreshold.source()["pockets"], &(&1["key"] == pocket)),
+         [u, v] when is_number(u) and is_number(v) and abs(u) <= 1 and abs(v) <= 1 <- address,
+         true <- optical["target"] == center,
+         true <- optical == EmbodiedRegarding.receiving(target, address, pivot, "A", datum) do
+      # The Net in this constructor uses only the elected rays and plane.
+      # Discard the unrelated Waistband and tamping comparisons.
+      proposal = %{"opticalPurchase" => optical, "plane" => plane}
+
+      net =
+        TransverseRegarding.prospective_incidence(
+          AtRestBodilySection.waistband(),
+          ResponsiveApproach.initial(),
+          proposal,
+          nil,
+          face
+        )["netting"]
+
+      native = Enum.map(net["corners"], &CardRelationings.native_point(&1, face))
+
+      paths =
+        for key <- ~w(eye projection), hit = net["rays"][key], hit && hit["parameter"] > 0 do
+          [optical[key]["origin"], CardRelationings.native_point(hit["point"], face)]
+        end
+
+      Map.merge(net, %{
+        "nativeCorners" => native,
+        "nativePaths" => paths,
+        "monitor" => optical["monitorObstruction"],
+        "chart" => face
+      })
+    else
+      _ -> nil
+    end
+  end
+
+  def net_comparison(_, _), do: nil
+
+  defp outer_course(cards, turn, face) do
+    receipt = turn["reciprocalSuccession"]
+
+    stitch =
+      Enum.find(SensoryRegarding.stitches(cards), fn s ->
+        Map.take(s, ~w(turn revision material)) == Map.take(receipt, ~w(turn revision material))
+      end)
+
+    attention =
+      if stitch do
+        target = Map.take(stitch, ~w(id turn material revision predecessor disposition))
+
+        case get_in(cards, ["theatre_standing", "sensory_attention", "targets", stitch["id"]]) do
+          %{"target" => ^target, "office" => "Attentioning"} = registration ->
+            Map.take(registration, ~w(bug office target appointment))
+
+          _ ->
+            nil
+        end
+      end
+
+    comparison = net_comparison(turn, face)
+
+    limit =
+      cond do
+        is_nil(receipt["opticalPurchase"]) ->
+          "No directed optical purchase in this TURN."
+
+        is_nil(comparison) ->
+          "The directed frame does not reproduce in this TURN."
+
+        comparison["monitor"]["verified"] ->
+          "Monitor obstruction verified. Directed Net comparison only."
+
+        true ->
+          "Finite comparison only. Mounted visibility remains unqualified."
+      end
+
+    %{
+      "comparison" => comparison,
+      "visibility" => limit,
+      "stitch" => stitch && stitch["id"],
+      "attention" => attention,
+      "activation" => nil,
+      "participation" => nil,
+      "bellReceipt" => nil,
+      "sounding" => nil,
+      "bellLimit" =>
+        "Signed Hailing, Bug activation and an eligible Bell occasion remain required."
+    }
   end
 
   defp allowed?(cards, material, @operation) do
