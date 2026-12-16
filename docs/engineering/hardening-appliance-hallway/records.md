@@ -124,3 +124,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Bill Green the Nineteenth · CR-071 Receiving Return](bill-cr071/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-cr071/entry.json) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36).
 
 - [Bill Green the Nineteenth · CR-071 first rooted fitment](bill-cr071/README.md) · [Hallway Return](returns/bill-cr071.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr071/return.json).
+
+## Earline · CR-073 independent AT REST fitmenting
+
+- [Receiving Return and first scope](../../architecture/inspectioning/earline-cr073/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-cr073-needle/entry.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
