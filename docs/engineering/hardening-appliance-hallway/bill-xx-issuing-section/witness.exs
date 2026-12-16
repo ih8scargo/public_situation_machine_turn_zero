@@ -5,15 +5,26 @@ defmodule BillIssuingSectionWitness do
     AtRestStorybooking,
     CardMotor,
     CardRelationings,
+    CollarRegistration,
+    Computatorium,
+    HeadTailRegistration,
     GroundwardUpstanding,
     NeedleMixingRegarding,
+    NinthPerch,
+    ProjectioningManifold,
     FurnishingSurface,
     InauguralComingAboard,
     ResponsiveApproach,
     SameMaterialSource,
     SeamContacts,
-    TheatreStanding
+    TheatreStanding,
+    TraversalingPurchase
   }
+
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, dot: 2, norm: 1, sub: 2]
 
   test "an issued receiving address changes the signed section and refuses a stale prospect" do
     draft = draft(ready(), "FIRST · issuing witness", 0)
@@ -144,6 +155,121 @@ defmodule BillIssuingSectionWitness do
     assert GroundwardUpstanding.calibration().stations == [0, 1, 4, 5]
   end
 
+  test "Needle FROM and successive Fashioning preserve the computational Tail without a Table pivot" do
+    first = ready() |> draft("Alpha synthetic Needle String", 0) |> open()
+    previous = SameMaterialSource.read(first)
+    assert first["piece"]["head"] == "A"
+    assert first["reservation"]["head"] == "A"
+
+    assert {:error, _} =
+             CardMotor.command(first, :ft, "appoint_needle_from", %{
+               "holding" => "bill-issuing-witness",
+               "preceding" => 0
+             })
+
+    held = event(first, "appoint_needle_from", %{"preceding" => 1})
+    needle = held["needle_from"]
+    assert needle["nativeShaft"] == TraversalingPurchase.medium()["needle"]
+    assert needle["material"]["id"] == previous.binding.material
+    assert TheatreStanding.current_turn(held) == previous.turn
+
+    assert norm(
+             sub(needle["reference"], CardRelationings.native_point(needle["reciprocal"], "B"))
+           ) < 1.0e-9
+
+    staged = draft(held, "Beta synthetic Needle String", 1)
+    plan = FurnishingSurface.ordinary_proposal(staged)
+
+    prospective =
+      HeadTailRegistration.read(plan, FurnishingSurface.road_registration(plan), previous.turn)
+
+    assert staged["piece"]["head"] == "A"
+    assert prospective["acquisition"] == "prospective"
+    assert prospective["result"] == nil
+
+    optical = FurnishingSurface.ordinary_proposal(directed(staged, [0, 0]))
+    assert get_in(optical, ["receivingFitment", "needle", "retainedFrom"]) == needle
+
+    retained = open(staged)
+    next = SameMaterialSource.read(retained)
+    receipt = next.turn["reciprocalSuccession"]
+    assert retained["piece"]["head"] == "B"
+    assert retained["reservation"]["head"] == "B"
+    assert retained["needle_from"] == needle
+    assert next.binding.predecessor == previous.binding.turn
+
+    assert receipt["pinning"] ==
+             previous.turn["reciprocalSuccession"]["headTail"]["tail"]["point"]
+
+    assert receipt["headTail"]["tail"]["point"] == List.last(receipt["road"]["path"])
+    assert receipt["headTail"]["head"] == prospective["head"]
+
+    assert receipt["headTail"]["head"]["authoredPredecessor"] ==
+             %{"character" => "A", "revision" => previous.binding.term}
+
+    assert receipt["headTail"]["acquisition"] == "qualified computational"
+    assert receipt["stringingCustody"]["chaining"]["physicalSecuring"] == nil
+    assert AtRestStorybooking.cob(retained, "A").following.degrees == 0
+    assert AtRestStorybooking.cob(retained, "A").opening == 1
+
+    tilted = observe(retained, "tip-table", %{"delta" => 30})
+    assert tilted["needle_from"] == needle
+    assert TheatreStanding.current_turn(tilted) == next.turn
+    assert AtRestStorybooking.cob(tilted, "A").following.degrees == 30
+    assert FurnishingSurface.geometry(0).camera == FurnishingSurface.geometry(0.5).camera
+    assert FurnishingSurface.geometry(0).camera == [6, 6, -2]
+
+    assert AtRestStorybooking.following(retained, "A").fifth ==
+             FurnishingSurface.geometry(0).fifth
+  end
+
+  test "TAMPING is transverse and the signed Collar half-turn is a reversible comparison" do
+    cards = ready() |> draft("Cloth diagnostic only", 0) |> open()
+    turns = cards["traversaling_purchase"]["turns"]
+    turn = TheatreStanding.current_turn(cards)
+
+    for yaw <- [-27, 0, 9] do
+      tamp = ResponsiveApproach.tamping(%{ResponsiveApproach.initial() | yaw: yaw})
+      assert tamp.degrees == 90
+      assert_in_delta dot(tamp.reading, tamp.transverse), 0.0, 1.0e-12
+      assert_in_delta norm(tamp.transverse), 1.0, 1.0e-12
+    end
+
+    for chart <- ~w(A B) do
+      cloth = CollarRegistration.acquired(turns, turn, chart)["cupToCollar"]
+      axis = cloth["approach"]
+      assert length(cloth["transported"]) == 4
+
+      for point <- cloth["transported"] do
+        origin = cloth["collar"]
+        offset = sub(point, origin)
+        half_turn = fn angle -> add(origin, RoomRibbon.rotate(offset, axis, angle)) end
+        ahead = half_turn.(:math.pi())
+        opposed = half_turn.(-:math.pi())
+        assert norm(sub(ahead, opposed)) < 1.0e-9
+        back = add(origin, RoomRibbon.rotate(sub(ahead, origin), axis, -:math.pi()))
+        assert norm(sub(back, point)) < 1.0e-9
+        assert_in_delta dot(sub(ahead, origin), axis), dot(offset, axis), 1.0e-9
+      end
+    end
+
+    plane = turn["plane"]
+    from = NinthPerch.origin()
+    direction = sub(plane["center"], from)
+
+    assert %{inside: true, uv: [0.5, 0.5], parameter: parameter} =
+             ProjectioningManifold.incidence(plane["corners"], from, direction)
+
+    assert_in_delta parameter, 1.0, 1.0e-9
+
+    assert_in_delta dot(direction, List.last(plane["basis"])) / norm(direction),
+                    0.8211455391385319,
+                    1.0e-9
+
+    assert Computatorium.measures().footing_here + Computatorium.measures().footing_there == 3
+    assert AtRestStorybooking.cob(cards, "A").first_xt_lineage.fold == nil
+  end
+
   defp ready do
     door = InauguralComingAboard.prepared()
     [_, pocket] = InauguralComingAboard.pockets(door)
@@ -183,11 +309,15 @@ defmodule BillIssuingSectionWitness do
   end
 
   defp point(cards, x, y) do
+    observe(cards, "point", %{"x" => x, "y" => y})
+  end
+
+  defp observe(cards, operation, parameters) do
     prior = get_in(cards, ["native", "A"])
-    next = ResponsiveApproach.command(prior, "point", %{"x" => x, "y" => y})
+    next = ResponsiveApproach.command(prior, operation, parameters)
 
     event(cards, "observe", %{
-      "thing" => "Responsive Gallery · point",
+      "thing" => "Responsive Gallery · " <> operation,
       "reading" => %{"from" => prior, "toward" => next}
     })
   end
