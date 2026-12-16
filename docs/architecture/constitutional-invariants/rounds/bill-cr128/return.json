@@ -1,0 +1,374 @@
+{
+  "entry": {
+    "commit": "9c8a3a1951e745ea916a389141c8f8dabc7f2873",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-cr128/entry.json"
+  },
+  "candidate": "de37d171e0fdfe54ff30cc94558c2a4676613a58",
+  "executable": {
+    "commit": "96eb5dbade46124b034eeecd3903d37177200d1f",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "de37d171e0fdfe54ff30cc94558c2a4676613a58",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-cr128/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr128/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr128/check.py",
+    "docs/engineering/hardening-appliance-hallway/bill-cr128/tail.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-cr128/witness.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "No hundredth joins or authorizes the native terminal."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Ordered civic rim and VII survive proper signed re-expression."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Full-frame rotation admitted only as an inverse-tested comparison."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "SIXTH levels and ordered faces remain identical over the two archived turns."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Machine ZERO, Groundward foot, Seat and Eye are separate references."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "One Human line and local apparatus per independent scope."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Table Projectioning is available separately from any physical supports."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Existing handle steps and carried control remain separate."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Each NINTH and Standing retains its own local registration."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The retained Eye and Light miss independently in both presentations."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "Table camera kept fixed. Local Eye comparison does not move that camera."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The handle comparison is no digital gate. Stored path and identity preserved."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Working Bar is 2.175 from the parallel sacral line."
+    },
+    "CI-044": {
+      "standing": "held",
+      "account": "Loaded FIVE contact and limiting edges unmeasured."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Own Groundward disposition continues through directed Regarding."
+    },
+    "CI-050": {
+      "standing": "held",
+      "account": "Directed reservations and folded arc remain separate."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Only the selected source remains available through its current authorized read."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Projectioning keeps registered Table, path and camera distinct."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "No duplicate COB or transfer into the carrier."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Holding, prospective editing and securing retain distinct COB offices."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Independent XT and handle directions are carried per occurrence."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "No supported bearing inferred from H or the vertical purchase."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Prior Tail equals next pin and purchase FROM while reliable HERE stays fixed."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Independent archived synthetic chronology retained. No new material authorized."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "The synthetic receipt explicitly retains held RE-ZIPPERING."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Ordered SEVENTH replay and rejected changed corners."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Same File and distinct revision receipts verified on the archived fixture."
+    },
+    "CI-098": {
+      "standing": "held",
+      "account": "Human pair and COB attribution retained. No clock semantics added."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Directed receipt Return leaves actual acquisition independent."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The directed optical relation alone confers no material passage."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "Prepared /48 cannot close the /144 transfer."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "No new physical Landinging follows a chart read."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Independent HERE, Eye and Light kept in both signed readings."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "No second COB created in either locality."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Neither civic receiver has an installed World frame."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "No stretch or loaded transfer authorized."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Authored extent changes by three while Road coordinates stay fixed in this fixture."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Original order, acquisition, authoring frame and current grant remain required."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Both chart and conditional full-frame inverses verified."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Read CR-128 and CR-129, posted Hallway receipts and sent independent offices the finite and predecessor controls.",
+      "evidence": {
+        "commit": "de37d171e0fdfe54ff30cc94558c2a4676613a58",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr128/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Compiled pinned CR-124 separately. Replayed the synthetic CR-092 checks, recomputed optical comparisons and Node observer controls. Repeated JSON matched byte for byte.",
+      "evidence": {
+        "commit": "de37d171e0fdfe54ff30cc94558c2a4676613a58",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr128/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Held all coordinates fixed and mutated only prior revision. Current token stayed unchanged. Prior-plus-current comparison refused. Checked finite optical order and outside controls.",
+      "evidence": {
+        "commit": "de37d171e0fdfe54ff30cc94558c2a4676613a58",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr128/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Inspected 1c419e18 and ran isolated native readers. Connected pair evidence is inherited from f4ddbdb4. No new connected course or release."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Original signed views and machine sources unchanged. Program files are isolated inspection witnesses only.",
+      "evidence": {
+        "commit": "de37d171e0fdfe54ff30cc94558c2a4676613a58",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr128/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority"
+  ]
+}
