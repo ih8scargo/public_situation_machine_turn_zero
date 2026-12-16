@@ -138,3 +138,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-094 · Constructioning Return](gobbs-cr094/README.md) records reciprocal private EIGHTH readings, conditional Cupping and the directed sleeve at 552cb114. Includes Earline CR-095 and Bill CR-096. Physical fit and external action remain held.
 
 - [Gobbs CR-101 · Receiving Return](gobbs-cr101/receiving.md) continues CR-094 with the directed membrane exchange and the two Observationing Harbors.
+
+- [Gobbs CR-101 · phase and interval increment](gobbs-cr101/interim.md) preserves the retained ZERO and the two positive new-aperture floor windows.
