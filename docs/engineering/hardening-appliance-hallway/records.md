@@ -128,3 +128,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Bill Green the Twentieth · CR-084 Head and Tail Inspectioning
 
 [Bill’s Head and Tail Return](bill-cr084/README.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-cr084/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr084/return.json) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36).
+
+## Bill Green the Twentieth · CR-085 Three THIRTEENs Inspectioning
+
+[Bill’s Return](bill-cr085/README.md) · [Signed quarter witness](bill-cr085/quarter-witness.mjs) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-cr085/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr085/return.json) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36).
