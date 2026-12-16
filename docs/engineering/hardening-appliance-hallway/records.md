@@ -228,3 +228,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Receiving Return](gobbs-needle-stitching/receiving.md) · [Human appointment](gobbs-needle-stitching/appointment.md) · [Hallway entry](entries/gobbs-needle-stitching.json). Application antecedent c4fbe64b. Trace native Needle and retained material through existing authority.
 
 [Held Needle TAMPING and Stitching register](gobbs-needle-stitching/README.md) · [Verification](gobbs-needle-stitching/verification.json) · [Hallway Return](returns/gobbs-needle-stitching.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-needle-stitching/return.json). The signed Needle FROM, authored Head and retained Tail/PINNING stand in the existing ordinary receipt. The same-Needle fitted issuing section, second finite contact and direct-facing NINTH presentation remain YELLOW.
+
+## Gobbs FROM HERE · Native executive Registrationing and retained FIFTH
+
+[Receiving Return](gobbs-retained-fifth/receiving.md) · [Human appointment](gobbs-retained-fifth/appointment.md) · [Hallway entry](entries/gobbs-retained-fifth.json). Exact application 77e4bfdc. Trace the signed preceding Head and retained opening through the existing Needle, Regarding, Fashioning and confirming writer.
