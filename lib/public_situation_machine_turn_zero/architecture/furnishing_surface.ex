@@ -1068,9 +1068,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   def coupled_corner([_, v, _] = local, point, basis, delta) do
     [_, _, normal] = basis
+    CardThreshold.resolve(local, point, basis) |> add(scale(normal, coupled_depth(v, delta)))
+  end
+
+  # Both acquisition and its inverse use the same signed offset from the SEAM.
+  def coupled_depth(v, delta) do
     half = ProjectioningManifold.reliable()["here"]["extent"] / 2
-    # Each signed side carries its normal amount relative to the common zero at the SEAM.
-    CardThreshold.resolve(local, point, basis) |> add(scale(normal, (delta || 0) * v / half))
+    (delta || 0) * v / half
   end
 
   defp wall_reference(pivot, pin, [u, v]) do

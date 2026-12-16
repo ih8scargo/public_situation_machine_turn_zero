@@ -86,19 +86,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStorybooking do
            Enum.zip_with(local, carried, fn original, point ->
              [x, y, z] = CardThreshold.chart(point, center, axes)
 
-             offset =
-               CardThreshold.chart(
-                 FurnishingSurface.coupled_corner(
-                   [0, y, 0],
-                   center,
-                   axes,
-                   partition["interpolation"]
-                 ),
-                 center,
-                 axes
-               )
-               |> List.last()
-
+             offset = FurnishingSurface.coupled_depth(y, partition["interpolation"])
              norm(sub([x, y, z - offset], original))
            end)
            |> Enum.max(),
@@ -186,6 +174,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStorybooking do
     end
   end
 
+  def addressed?(%{"course" => course}, frame),
+    do:
+      frame["two"]["source"] == course["pocket"] and frame["two"]["address"] == course["address"]
+
+  def addressed?(_, _), do: true
+
   def visit(
         cards,
         frame,
@@ -198,8 +192,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStorybooking do
         } = receipt
       ) do
     with true <- author != recipient and recipient == frame["identity"],
-         true <-
-           frame["two"]["source"] == c["pocket"] and frame["two"]["address"] == c["address"],
+         true <- addressed?(receipt, frame),
          true <-
            term == c["term"] and term == FurnishingSurface.digest(text) and
              c["count"] == String.length(text),

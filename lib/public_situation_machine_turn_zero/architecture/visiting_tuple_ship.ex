@@ -2,9 +2,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.VisitingTupleShip do
   @moduledoc "Re-seat at THIS profile's native Eye and Light. Test each finite cut separately."
   alias PublicSituationMachineTurnZero.Architecture.{
     CardRelationings,
+    CardThreshold,
+    ClaspedSections,
+    SeatEqualization,
     EmbodiedRegarding,
     NinthPerch,
     ProjectioningManifold,
+    StorybookingCourse,
     ResponsiveApproach
   }
 
@@ -24,6 +28,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.VisitingTupleShip do
       screen = polygon.(plane["corners"])
       carried = sleeve && polygon.(sleeve)
       center = point.(plane["center"])
+      basis = Enum.map(plane["basis"], &ClaspedSections.vector(&1, face))
+      # All three native hip sections share the same sacral vertex.
+      # Measure them as issued, without extending the Groundward shaft.
+      [[left, _, far], [right, top, near]] =
+        SeatEqualization.read(cards)["airCourse"]["cushionTrial"]
+
+      cushion = [[left, top, far], [right, top, far], [right, top, near], [left, top, near]]
+
+      hips =
+        Enum.map(body["hipSections"], fn section ->
+          vertices = section["vertices"]
+          native = Enum.map(vertices, &CardRelationings.native_point(&1, face))
+          local = Enum.map(vertices, &CardThreshold.chart(&1, center, basis))
+          gap = Enum.map(native, fn [_, y, _] -> top - y end)
+
+          %{
+            source: section["materialAddress"],
+            native: native,
+            receiver: local,
+            upper_clearance: Enum.min_max(gap) |> Tuple.to_list(),
+            inverse:
+              Enum.zip_with(vertices, local, fn p, q ->
+                norm(sub(p, CardThreshold.resolve(q, center, basis)))
+              end)
+              |> Enum.max()
+          }
+        end)
 
       rays =
         for office <- ~w(eye light), into: %{} do
@@ -37,14 +68,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.VisitingTupleShip do
           {office,
            %{
              origin: origin,
+             receiver_origin: CardThreshold.chart(origin, center, basis),
              direction: ray["direction"],
              native: [CardRelationings.native_point(origin, face), plane["center"]],
              aimed: hit.(screen),
              retained: ProjectioningManifold.incidence(screen, origin, ray["direction"]),
              seventh: passage,
              openings: cuts,
-             through_seventh: finite?(passage),
-             through_perch: Enum.all?(cuts, &finite?/1),
+             seventh_position: StorybookingCourse.position(passage),
+             through_seventh: StorybookingCourse.position(passage) == "through",
+             through_perch: Enum.all?(cuts, &(StorybookingCourse.position(&1) == "through")),
+             visible:
+               if(carried, do: StorybookingCourse.visible(origin, carried, openings, face)),
              projection:
                if(carried,
                  do:
@@ -57,6 +92,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.VisitingTupleShip do
 
       %{
         rays: rays,
+        receiver_center: center,
+        receiver_basis: basis,
+        sections: hips,
+        cushion: cushion,
         pivot: pose.human_pivot,
         distance: norm(sub(rays["eye"].origin, rays["light"].origin)),
         seated: Map.take(seated, [:locality, :phase]),
@@ -68,7 +107,4 @@ defmodule PublicSituationMachineTurnZero.Architecture.VisitingTupleShip do
       _ -> nil
     end
   end
-
-  defp finite?(%{inside: true, parameter: t}) when t > 0 and t <= 1, do: true
-  defp finite?(_), do: false
 end

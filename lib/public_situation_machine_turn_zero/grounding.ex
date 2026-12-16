@@ -373,7 +373,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              cards,
              request["acquired"] == true
            ),
-         {:ok, _, _, pupil_frame, _, _} <- current_pathway_room(receiver, recipient) do
+         {:ok, _, _, pupil_frame, _, _} <- current_pathway_room(receiver, recipient),
+         true <- AtRestStorybooking.addressed?(draft, pupil_frame) do
       {:ok,
        %{
          prepared: prepared_pathway(origin, receiver, frame, pupil_frame, draft),
@@ -609,6 +610,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          {:ok, receiver_scope, receiver_lane, receiver_frame, receiver_saved, _} <-
            rooming_state(receiver, grant["recipient"], holding),
          true <- receiver_frame["identity"] == grant["recipientFrame"],
+         true <- AtRestStorybooking.addressed?(draft, receiver_frame),
          true <-
            resource_standing?(Operation.readback(receiver.standing, receiver.revision), expected) do
       {:ok, draft, receiver_frame, receiver_scope, {receiver_lane, receiver_saved}}
