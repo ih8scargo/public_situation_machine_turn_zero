@@ -357,7 +357,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     with true <- enabled?() and Cabinet.enabled?(),
          %CoStewardingProfile{owner_id: caller} <- CoStewardingProfile.active(entrance) do
       case action do
-        key when key in ~w(own fashion end) ->
+        key when key in ~w(own inquire fashion end) ->
           Repo.transaction(fn ->
             with %Standing{} = row <- locked(caller),
                  %CoStewardingProfile{owner_id: ^caller} <- CoStewardingProfile.active(entrance),
@@ -367,9 +367,19 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                    resource_standing?(Operation.readback(row.standing, row.revision), expected),
                  face when face in ~w(A B) <- request["chart"],
                  %{} = source <- harbor_source(caller, room, request),
-                 {:ok, next} <- harbor_selection(key, source, saved, request) do
-              if next != saved, do: store_pathway_room(row, scope, lane, frame, next)
-              %{harbor: DirectedHarbor.read(source, frame, cards, next, face)}
+                 {:ok, result} <- harbor_selection(key, source, saved, request) do
+              case result do
+                {:inquire, selection} ->
+                  %{proposed: DirectedHarbor.metadata(source, selection), guard: selection}
+
+                next ->
+                  if next != saved, do: store_pathway_room(row, scope, lane, frame, next)
+
+                  %{
+                    harbor: DirectedHarbor.read(source, frame, cards, next, face),
+                    withdrawn_selection: key == "end"
+                  }
+              end
             else
               _ -> Repo.rollback(:unauthorized_pathway)
             end
@@ -443,8 +453,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     if request["binding"] == source.id and Map.has_key?(request, "occasion") and
          request["occasion"] == get_in(saved, ["harborLooking", source.id, "occasion"]) do
       case action do
-        "fashion" ->
+        "inquire" ->
           with %{} = selection <- DirectedHarbor.fashion(source, request) do
+            {:ok, {:inquire, selection}}
+          end
+
+        "fashion" ->
+          with %{} = selection <- DirectedHarbor.fashion(source, request),
+               true <- request["guard"] == selection do
             {:ok,
              Map.put(
                saved,
@@ -493,7 +509,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
           cond do
             action == "prepare" ->
-              {:ok, %{preview: meta, audience: audience, guard: prepared}}
+              {:ok, %{preview: meta, audience: audience, guard: prepared, lifetime: @pathway_age}}
 
             request["guard"] == prepared ->
               grant = Map.put(grant, "nonce", Ecto.UUID.generate())

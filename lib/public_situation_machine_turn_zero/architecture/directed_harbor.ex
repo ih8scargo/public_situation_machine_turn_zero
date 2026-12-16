@@ -5,6 +5,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
     CardRelationings,
     CardThreshold,
     CollarRegistration,
+    DirectedSleeve,
+    SameMaterialCourse,
     FurnishingSurface,
     VisitingTupleShip
   }
@@ -39,6 +41,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
         filed: filed,
         file: Map.take(file, ~w(id revision)),
         term: draft["digest"],
+        folder: draft["authored"]["path"],
         pocket: frame["two"]["source"],
         index: if(turn, do: turn["index"], else: frame["antecedent"]["turn"])
       }
@@ -90,6 +93,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
     }
   end
 
+  # This account stays with the custodian. Only metadata/2 may cross.
+  def inquiry(source, frame, saved, selection) do
+    receipts = saved["pathwayReceipts"] || %{}
+
+    %{
+      holding: frame["holding"],
+      rooming: frame["identity"],
+      pocket: source.pocket,
+      address: frame["two"]["address"],
+      term: source.term,
+      folder: source.folder,
+      looking: if(selection, do: "confirmed", else: "unelected"),
+      received_here: Enum.count(receipts, fn {_, r} -> r["toward"] == frame["identity"] end),
+      draft_only:
+        Enum.any?(saved["agentGrants"] || %{}, fn {_, g} ->
+          g["rooming"] == frame["identity"] and g["draftOnly"] == true
+        end)
+    }
+  end
+
   def read(source, frame, cards, saved, face) do
     selection = current(source, saved)
     turn = source.turn
@@ -108,11 +131,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
       toward: two,
       bearing: sub(two, one),
       occasion: selection && selection["occasion"],
+      inquiry: inquiry(source, frame, saved, selection),
       selected: selection && metadata(source, selection),
       order: ~w(eye light),
       offices: if(selection && turn, do: passages(turn, cards, face)),
       direction: "YT TOWARD YT, TOWARD HERE, FROM OVER ACROSS THERE",
-      support: if(turn, do: support(cards, turn, face))
+      support: if(turn, do: support(cards, source, selection, face))
     }
   end
 
@@ -155,7 +179,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
     end
   end
 
-  defp support(cards, turn, face) do
+  defp comparison(_, _, nil, _), do: nil
+
+  defp comparison(cards, source, selection, cloth) do
+    with %{near: near, far: far} = section <-
+           SameMaterialCourse.selected_faces(
+             cards,
+             source.turn,
+             source.term,
+             selection["start"],
+             selection["count"]
+           ) do
+      traces = fn plane -> Enum.zip_with(near, far, &DirectedSleeve.trace(&1, &2, plane, "A")) end
+
+      %{
+        bounds: section.bounds,
+        identities: section.identities,
+        inverse: section.inverse,
+        cloth: traces.(cloth),
+        seventh: traces.(source.turn["deformation"]["carried"])
+      }
+    end
+  end
+
+  defp support(cards, source, selection, face) do
+    turn = source.turn
+
     with %{"cupToCollar" => cup, "valve" => valve} = collar <-
            CollarRegistration.acquired(cards["traversaling_purchase"]["turns"], turn, face) do
       [a, b, _, d] = transported = cup["transported"]
@@ -175,6 +224,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
         valve: route,
         attachment: valve["matchedAttachment"],
         signed_gap: dot(unit(normal), sub(route["collarPlane"]["origin"], a)),
+        selected_section: comparison(cards, source, selection, transported),
         second_pocket_contact: nil
       }
     end

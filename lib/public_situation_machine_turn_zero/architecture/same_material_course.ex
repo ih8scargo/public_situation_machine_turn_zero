@@ -23,7 +23,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
-  def read(cards, chart, token, address)
+  def read(cards, chart, token, address, helical \\ nil)
+
+  def read(cards, chart, token, address, helical)
       when chart in ~w(A B) and is_binary(token) and is_integer(address) and address > 0 do
     with %{binding: %{token: ^token} = binding, turn: turn, marks: marks} <-
            SameMaterialSource.read(cards),
@@ -39,7 +41,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
              chart
            ),
          %{} = frame <- HeadTailRegistration.acquired(turn, chart),
-         %{} = terminal <- terminal(turn["reciprocalSuccession"], chart) do
+         %{} = terminal <- terminal(turn["reciprocalSuccession"], chart, helical) do
       pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
 
       staged =
@@ -80,7 +82,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
     end
   end
 
-  def read(_, _, _, _), do: nil
+  def read(_, _, _, _, _), do: nil
+
+  # Outer faces of this contiguous run in the actual acquired J06. A unit
+  # reservation is not a proposed pitch or an election of the Pointer.
+  def selected_faces(cards, turn, term, first, count) do
+    last = first + count - 1
+
+    with %{turn: ^turn, binding: %{term: ^term, reservation: %{extent: extent}}, marks: marks} <-
+           SameMaterialSource.read(cards),
+         %{"address" => ^first} = a <- Enum.at(marks, first - 1),
+         %{"address" => ^last} = b <- Enum.at(marks, last - 1),
+         start <- occurrence(a, extent),
+         finish <- occurrence(b, extent),
+         run <- %{start | faces: [hd(start.faces), List.last(finish.faces)]},
+         %{faces: [near, far]} = section <- crossing(turn["reciprocalSuccession"], run, "A") do
+      %{
+        bounds: [first - 1, last],
+        identities: [start.identity, finish.identity],
+        near: Enum.map(near, & &1.native),
+        far: Enum.map(far, & &1.native),
+        inverse: section.inverse
+      }
+    else
+      _ -> nil
+    end
+  end
 
   defp occurrence(%{"address" => i} = mark, count) do
     h = OneCubicalDoorway.unit_half_extent()
@@ -100,7 +127,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
     }
   end
 
-  defp terminal(%{"headTail" => head, "road" => road}, chart) do
+  defp terminal(%{"headTail" => head, "road" => road}, chart, helical) do
     %{here: here} = reservations = AtRestFitment.reservations()
 
     with [tip, previous | _] <- Enum.reverse(road["path"]),
@@ -111,7 +138,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
          true <- head["carrier"]["nativeToes"] == [native["leadingToe"], native["trailingToe"]] do
       sign = &CardRelationings.point(&1, chart)
       start = add(tip, scale(direction, -here))
-      station = Enum.min_by(HelicalNext.reference().stations, &norm(sub(&1.point, tip)))
+
+      station =
+        Enum.min_by((helical || HelicalNext.reference()).stations, &norm(sub(&1.point, tip)))
+
       [leading, trailing | _] = native["faces"]
 
       %{

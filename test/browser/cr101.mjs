@@ -66,6 +66,10 @@ async function approach(profile, [width,height,input]) {
     assert.ok(await part("harbor").locator(":scope > summary").evaluate(el=>document.activeElement===el))
   }
   const act = async (key,pattern) => {
+    if (key==="fashion") {
+      const prepared=await act("inquire",/Prepared on TWO/)
+      assert.equal(prepared.extent[0],Number(await field("start").inputValue()))
+    }
     await button(control("ex-"+key))
     await field("status").getByText(pattern).waitFor()
     const value=await field("result").textContent()
@@ -103,6 +107,23 @@ try {
   }
   const initial=await a.act("own",empty)
   assert.equal(initial.offices,null)
+  assert.equal(initial.inquiry.looking,"unelected")
+  assert.equal(initial.inquiry.holding,"personal")
+  assert.match(await a.field("inquiry").textContent(),/separate appointment/)
+  const cartridge = data => a.hook.evaluate((el,data)=>new Promise(resolve=>{
+    const app=window.liveSocket.owner(el).getHook(el).appliance
+    app.sendPreference("at-rest-situation-pathway",{source:app.context.selected.source,purpose:"situation-pathway",...data},resolve)
+  }),data)
+  const prepared=await cartridge({action:"preview",pupil:fixture.pupil,acquired:true,paired:true})
+  assert.ok(prepared.preview)
+  assert.ok((await cartridge({action:"offer",preview:prepared.preview,pupil:fixture.visitor})).refusal)
+  assert.ok((await cartridge({action:"offer",preview:prepared.preview})).refusal)
+  const packet={kind:"acquired",chart:"A",binding:initial.source,occasion:null,bearing:"provision",start:3,count:8}
+  const query=await a.send({...packet,action:"inquire"})
+  assert.equal(query.proposed.particular,"repeated")
+  assert.ok((await a.send({...packet,count:7,action:"fashion",ticket:query.ticket})).refusal)
+  assert.ok((await a.send({...packet,action:"fashion",ticket:query.ticket})).refusal)
+  assert.deepEqual(await a.snapshot(),before)
   await a.field("start").fill("3")
   await a.field("count").fill("8")
   const selected=await a.act("fashion",area)
@@ -111,6 +132,18 @@ try {
   assert.ok(selected.offices.eye.area > 0 && !selected.offices.light)
   assert.ok(Math.abs(selected.support.area-.2112)<1e-9)
   assert.equal(selected.support.attachment,null)
+  const section=selected.support.selected_section
+  assert.deepEqual(section.bounds,[2,10])
+  assert.equal(section.cloth.length,4)
+  assert.equal(selected.support.second_pocket_contact,null)
+  assert.equal(selected.inquiry.looking,"confirmed")
+  const addressing={kind:"acquired",chart:"A",binding:selected.source,occasion:selected.occasion,pupil:fixture.visitor}
+  for (const change of [{pupil:fixture.pupil},{purpose:"situation-pathway"},{binding:"changed"},{holding:"elsewhere"}]) {
+    const p=await a.send({...addressing,action:"prepare"})
+    assert.ok(p.ticket)
+    assert.ok((await a.send({...addressing,action:"hail",ticket:p.ticket,...change})).refusal)
+    assert.ok((await a.send({...addressing,action:"hail",ticket:p.ticket})).refusal)
+  }
   await a.leave()
   assert.deepEqual(await a.snapshot(),before)
   await a.enter()
@@ -119,6 +152,7 @@ try {
   const signed=await a.act("own",area)
   assert.equal(signed.source,selected.source)
   assert.deepEqual(signed.offices.eye.polygon,selected.offices.eye.polygon)
+  assert.deepEqual(signed.support.selected_section,section)
   assert.notDeepEqual(signed.offices.eye.signed,selected.offices.eye.signed)
   const offer=async()=>{
     await a.field("pupil").fill(fixture.visitor)
@@ -132,7 +166,7 @@ try {
   const {invitation,proposed}=await offer()
   await b.enter()
   assert.ok((await a.send({action:"metadata",invitation})).refusal)
-  for(const request of [{action:"respond",answer:"returned"},{action:"metadata",purpose:"situation-pathway"},{action:"metadata",source:"wrong"}]) {
+  for(const request of [{action:"respond",answer:"returned"},{action:"metadata",purpose:"situation-pathway"},{action:"metadata",source:"wrong"},{action:"metadata",holding:"elsewhere"}]) {
     assert.ok((await b.send({...request,invitation})).refusal)
   }
   const material=await b.hook.evaluate((el,invitation)=>new Promise(resolve=>{
@@ -201,12 +235,15 @@ try {
   await b.act("metadata",received)
   await b.act("returned",/· returned/)
   await a.act("outcome",/· returned/)
+  assert.ok((await b.send({action:"metadata",invitation:last.invitation})).refusal)
   await b.field("kind").selectOption("saved")
   await b.act("own",empty)
   await b.field("bearing").selectOption("need-for-provision")
   const saved=await b.act("fashion",/No qualified acquired section/)
   assert.equal(saved.selected.bearing,"need-for-provision")
   assert.equal(saved.offices,null)
+  assert.equal(saved.inquiry.received_here,0)
+  assert.equal(saved.inquiry.draft_only,false)
   await b.act("end",empty)
   await b.leave()
   assert.deepEqual(await b.snapshot(),entering)
@@ -218,6 +255,8 @@ try {
   await a.leave()
   assert.deepEqual(await a.snapshot(),before)
   evidence.push({eye:selected.offices.eye.area,light:selected.offices.light,sail:selected.support.area,
+    changedPreviewRefused:true,wrongHoldingRefused:true,recipientSubstitutionRefused:true,
+    section:{bounds:section.bounds,inverse:section.inverse,cloth:section.cloth.map(r=>r.position),seventh:section.seventh.map(r=>r.position)},
     gap:selected.support.signed_gap,inverse:selected.support.inverse,retained:true,unreturned:true,
     lateReplyDiscarded:true,wrongPurpose:true,prematureRefused:true,declined:true,withdrawn:true,sourceChanged:true,returned:true,visitorTurn:entering.standing.turn})
   await a.context.close()
@@ -242,12 +281,14 @@ try {
   assert.ok((await f.send({action:"own",kind:"filed",chart:"B",reference:"wrong"})).refusal)
   const filed=await f.act("own",empty)
   assert.equal(filed.kind,"filed")
+  assert.ok(filed.inquiry.draft_only)
+  assert.match(await f.field("inquiry").textContent(),/draft-only appointment/)
   const confirmed=await f.act("fashion",area)
   assert.equal(confirmed.selected.particular,"F")
   await f.act("end",empty)
   await f.leave()
   assert.deepEqual(await f.snapshot(),frame)
-  evidence.push({filed:true,wrongFileRefused:true,staleWithdrawalRefused:true,replacement:true,
+  evidence.push({filed:true,draftOnly:true,cartridgeSubstitutionRefused:true,wrongFileRefused:true,staleWithdrawalRefused:true,replacement:true,
     restartVerified:!!(restart && process.env.PSM_RESUME),filedEye:confirmed.offices.eye?.area??null,
     filedLight:confirmed.offices.light?.area??null})
   assert.deepEqual(errors,[])

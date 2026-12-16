@@ -39,7 +39,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
                end)
 
   @doc "Regard the inherited ordered comparison and the elected Human's actual Road in their source frames."
-  def paired_arcs(cards, chart) when chart in ["A", "B"] do
+  def paired_arcs(cards, chart, helical \\ HelicalNext.reference()) when chart in ["A", "B"] do
     reference = Map.fetch!(@paired_arcs, "glass-reference")
     excursion = Map.fetch!(@paired_arcs, "glass-particular")
     turn = TheatreStanding.current_turn(cards)
@@ -47,7 +47,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
     %{
       chart: chart,
       reference: paired_arc(reference.source, reference.path, chart),
-      pocketing: arc_registration(reference.path, excursion.path, turn, chart),
+      pocketing: arc_registration(reference.path, excursion.path, turn, chart, helical),
       excursion: paired_arc(excursion.source, excursion.path, chart),
       local_frame: HeadTailRegistration.acquired(turn, chart),
       acquired: acquired_arc(turn, FurnishingSurface.acquired_road(turn), chart),
@@ -63,8 +63,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
 
   # Compare ordered sections in the same chart. Neither the first nor the
   # last historical Glass sample can appoint the current physical COB tip.
-  defp arc_registration(reference, excursion, turn, chart) do
-    helical = HelicalNext.reference()
+  defp arc_registration(reference, excursion, turn, chart, helical) do
+    projected = HelicalNext.regarding(helical, chart).stations
     reservations = AtRestFitment.reservations()
     sign = &CardRelationings.point(&1, chart)
 
@@ -81,9 +81,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
       terminal_comparison: traversaling_reservation(chart),
       helical_source: helical.source,
       stations:
-        Enum.map(helical.stations, fn station ->
-          frame = HelicalNext.regarding_station(helical, chart, station.index).station
-
+        Enum.zip_with(helical.stations, projected, fn station, frame ->
           %{
             index: station.index,
             point: frame.point,

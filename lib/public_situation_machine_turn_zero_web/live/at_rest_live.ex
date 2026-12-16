@@ -1206,8 +1206,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          scope <-
            {owner, holding, source, context.scope, context.geometry_revision,
             context.receiver_revision},
+         true <- Map.get(params, "holding", holding) == holding,
          fields <-
-           Map.take(params, ~w(purpose kind reference chart binding occasion pupil invitation)),
+           Map.take(
+             params,
+             ~w(purpose kind reference chart binding occasion pupil invitation start count bearing)
+           ),
          {:ok, packet} <- harbor_packet(action, params, fields, scope, previous),
          {:ok, reply} <-
            Grounding.harbor_exchange(
@@ -1223,7 +1227,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
         {guard, read} ->
           ticket = Base.url_encode64(:crypto.strong_rand_bytes(24), padding: false)
-          next = if action == "prepare", do: "hail", else: "respond"
+
+          next =
+            Map.fetch!(
+              %{"inquire" => "fashion", "prepare" => "hail", "metadata" => "respond"},
+              action
+            )
 
           {:reply, Map.put(read, :ticket, ticket),
            assign(socket, :harbor_preview, {next, scope, fields, ticket, guard})}
@@ -1729,6 +1738,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     |> Map.put(:secondYT, "The separate same-pose directed contact is YELLOW.")
   end
 
+  # The launch already prepared this fixed stock. Never share a read of cards,
+  # source, terminal, occurrence or authority between requests.
+  defp fixed_helix(%{assigns: %{operative_stock: %{invariant_basis: %{helical: h}}}}), do: h
+  defp fixed_helix(_), do: PublicSituationMachineTurnZero.Architecture.HelicalNext.reference()
+
   defp helmet_regarding(
          "arcs",
          %{"face" => face} = params,
@@ -1777,7 +1791,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         {:reply,
          %{
            condition: own,
-           arcs: AtRestGlass.paired_arcs(cards, face),
+           arcs: AtRestGlass.paired_arcs(cards, face, fixed_helix(socket)),
            mount: SameMaterialGeometry.mount(cards, face),
            story: story,
            binding: if(is_nil(params["visit"]) && source, do: source.binding)
@@ -1786,7 +1800,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   defp helmet_regarding("course", %{"face" => face, "token" => token, "address" => i}, socket, _) do
-    case SameMaterialCourse.read(socket.assigns.cards, face, token, i) do
+    case SameMaterialCourse.read(socket.assigns.cards, face, token, i, fixed_helix(socket)) do
       nil ->
         {:reply, %{refusal: "Reopen the paired arcs for the current File, TURN and occurrence."},
          socket}
@@ -1888,21 +1902,31 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          scope,
          {action, scope, fields, ticket, guard}
        )
-       when action in ["hail", "respond"],
+       when action in ["fashion", "hail", "respond"],
        do: {:ok, Map.merge(fields, %{"guard" => guard, "answer" => params["answer"]})}
 
-  defp harbor_packet(action, _, _, _, _) when action in ["hail", "respond"], do: :stale
+  defp harbor_packet(action, _, _, _, _) when action in ["fashion", "hail", "respond"], do: :stale
 
-  defp harbor_packet(_, params, fields, _, _),
-    do: {:ok, Map.merge(fields, Map.take(params, ~w(start count bearing)))}
+  defp harbor_packet(_, _, fields, _, _), do: {:ok, fields}
 
   defp pathway_confirmation(
          "offer",
-         %{"preview" => reference, "purpose" => "situation-pathway"},
+         %{"preview" => reference, "purpose" => "situation-pathway"} = request,
          %{reference: reference, occasion: occasion, pupil: pupil, prepared: prepared},
          occasion
-       ),
-       do: {:ok, %{"pupil" => pupil, "purpose" => "situation-pathway", "prepared" => prepared}}
+       ) do
+    derivative = prepared.derivative
+
+    if Map.get(request, "pupil", pupil) == pupil and
+         Map.get(request, "acquired", is_map(derivative["course"])) ==
+           is_map(derivative["course"]) and
+         Map.get(request, "paired", derivative["paired"] == true) ==
+           (derivative["paired"] == true) do
+      {:ok, %{"pupil" => pupil, "purpose" => "situation-pathway", "prepared" => prepared}}
+    else
+      {:error, :fresh_pathway_preview}
+    end
+  end
 
   defp pathway_confirmation("offer", _, _, _), do: {:error, :fresh_pathway_preview}
 

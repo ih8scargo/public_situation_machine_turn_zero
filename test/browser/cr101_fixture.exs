@@ -51,6 +51,30 @@ proposal = FurnishingSurface.ordinary_proposal(c)
 
 {:ok, _} = Fixture.appoint(token, c)
 
+# A draft-only author does not acquire authority over the filed particular.
+author = Fixture.profile()
+{:ok, room} = Grounding.rooming_fashion(token, "personal", "read", nil)
+frame = room["frame"]["identity"]
+{:ok, g} = Grounding.appoint_rooming_agent(token, "personal", frame, author.name)
+draft = %{"grant" => g["receipt"], "expected" => 0, "text" => "Independent proposal"}
+
+{:ok, authored} =
+  Grounding.rooming_agent_draft(author.token, g["custodian"], "personal", frame, draft)
+
+true = authored["author"] == g["author"] and authored["author"] != g["custodian"]
+
+{:error, _} =
+  Grounding.rooming_agent_draft(visitor.token, g["custodian"], "personal", frame, draft)
+
+{:error, _} =
+  Grounding.rooming_agent_draft(
+    author.token,
+    g["custodian"],
+    "personal",
+    frame,
+    Map.put(draft, "text", "Changed")
+  )
+
 File.write!(
   System.fetch_env!("PSM_CR101_FIXTURE_FILE"),
   Jason.encode!(Map.merge(f, %{"visitor" => visitor.name, "filed" => p.name}))

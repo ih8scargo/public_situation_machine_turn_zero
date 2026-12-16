@@ -11,3 +11,14 @@ test("a missing election, unavailable section and empty ordered region remain di
   h.offices.eye={area:1.25}
   assert.match(describeOwn(h),/Ray 1.250000 · independent Light empty/)
 })
+
+import {describeInquiry} from "../../assets/js/at-rest-directed-harbor.js"
+
+test("the COB distinguishes custody and received material from a possible appointment",()=>{
+  const inquiry={holding:"personal",rooming:"frame",address:[0,1],term:"r1",pocket:"p",received_here:0,draft_only:false}
+  assert.match(describeInquiry({inquiry}),/separate appointment/)
+  const current=describeInquiry({inquiry:{...inquiry,received_here:1,draft_only:true},selected:{}})
+  assert.match(current,/ROOMING · 1/)
+  assert.match(current,/draft-only appointment/)
+  assert.match(current,/licensing are undetermined/)
+})

@@ -9,6 +9,20 @@ export function describeOwn(h) {
     ". Physical Cupping held."
 }
 
+export function describeInquiry(h) {
+  const q = h.inquiry
+  const where = "Holding " + q.holding + " · ROOMING " + q.rooming + " · TWO " + q.pocket +
+    " · address " + JSON.stringify(q.address) + " · authored revision " + q.term
+  const choice = h.selected
+    ? "You can replace or withdraw these marks, or preview them for one recipient. A Hailing needs a separate confirmation."
+    : "You can review a range before confirming it for your private Looking."
+  const draft = q.draft_only
+    ? "A draft-only appointment is recorded in this ROOMING. Its author can propose a separate draft."
+    : "Contributing another draft needs a separate appointment in this ROOMING."
+  return [where, choice, draft, "Material receipts in this ROOMING · " + q.received_here + ". Inspect them separately in the Cartridge.",
+    "You hold this File. Authorship and licensing are undetermined here. Neither custody nor Regard grants alteration, administration or onward distribution."].join(" ")
+}
+
 export class DirectedHarbor {
   constructor(host,stroke,discard) {
     this.host = host
@@ -35,12 +49,12 @@ export class DirectedHarbor {
       this.host.appliance.sendPreference("at-rest-harbor-exchange",{action:"return"},()=>{})
     }
     this.request = this.ticket = null
-    this.control("hail").hidden = this.part("answer").hidden = true
+    this.control("fashion").hidden = this.control("hail").hidden = this.part("answer").hidden = true
     this.part("status").textContent = this.part("result").textContent = ""
     if (forget) {
       this.own = null
       this.part("editor").hidden = true
-      this.part("source").textContent = ""
+      this.part("inquiry").textContent = this.part("source").textContent = ""
     }
     if (reset) {
       this.part("invitation").value = this.part("pupil").value = ""
@@ -72,14 +86,14 @@ export class DirectedHarbor {
         packet.binding = this.own.source
         packet.occasion = this.own.occasion
       }
-      if (action==="fashion") {
+      if (["inquire","fashion"].includes(action)) {
         packet.bearing = part("bearing").value
         packet.start = part("start").valueAsNumber
         packet.count = part("count").valueAsNumber
       }
       if (["prepare","hail"].includes(action)) packet.pupil = part("pupil").value
     }
-    if (["hail","respond"].includes(action)) {
+    if (["fashion","hail","respond"].includes(action)) {
       packet.ticket = this.ticket
       this.ticket = null
     }
@@ -109,7 +123,8 @@ export class DirectedHarbor {
           part("count").value=last-first+1
           part("bearing").value=h.selected.bearing
         }
-        status.textContent = describeOwn(h)
+        part("inquiry").textContent = describeInquiry(h)
+        status.textContent = (reply.withdrawn_selection ? "Particular withdrawn. " : "") + describeOwn(h)
         part("result").textContent = JSON.stringify(h,null,2)
         const polygon = h.offices?.eye?.polygon
         if (polygon && host.appliance.aperture.dataset.renderer==="three") {
@@ -117,10 +132,19 @@ export class DirectedHarbor {
           host.appliance.scene.add(this.drawing)
           host.appliance.invalidate()
         }
+      } else if (reply.proposed) {
+        const p = reply.proposed
+        part("address").hidden = true
+        control("fashion").hidden = false
+        status.textContent = "Prepared on TWO · marks " + p.extent.join("–") + " · “" + p.particular +
+          "”. Confirm to " + (this.own.selected ? "replace the previous particular" : "keep this particular") +
+          " until withdrawn or replaced. No Hailing, receipt or TURN."
+        part("result").textContent = JSON.stringify(p,null,2)
       } else if (reply.preview || reply.metadata) {
         const preview = !!reply.preview
-        status.textContent = preview ? "Only these particulars for " + reply.audience + ". No material receipt." :
-          "Private Regard · independent Light then Ray FOR Regarding. No answer or material receipt yet."
+        status.textContent = preview ? "Only these particulars for " + reply.audience + " in their current ROOMING. Private Regard for up to " +
+          reply.lifetime/60 + " minutes. You can withdraw access. No material receipt, onward authority or external send." :
+          "Private Regard · independent Light then Ray FOR Regarding. Leave unanswered, decline or return privately. No material receipt, editing, licensing or onward rights."
         part("result").textContent = JSON.stringify(reply.preview || {metadata:reply.metadata,visitor:reply.visitor,order:reply.order},null,2)
         control("hail").hidden = !preview
         part("answer").hidden = preview
@@ -128,7 +152,7 @@ export class DirectedHarbor {
         part("invitation").value = reply.invitation
         status.textContent = "Private Hailing available. No outward transmission."
       } else {
-        status.textContent = reply.withdrawn ? "Hailing withdrawn." :
+        status.textContent = reply.withdrawn ? "Hailing withdrawn. Prior readings cannot be recalled." :
           "Private Hailing · " + (reply.outcome || reply.response) + "."
         if (reply.withdrawn || reply.response) part("invitation").value = ""
       }
