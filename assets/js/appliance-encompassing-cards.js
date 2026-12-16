@@ -72,7 +72,22 @@ export class EncompassingCards {
         this.close()
       }
     }, {signal, capture: true})
-    signal.addEventListener("abort", () => this.cancelPress(), {once: true})
+    // A read can be superseded while the Card is already on screen.
+    // Keep Return available, but retire its old motion and material data.
+    const main = root.closest("main")
+    const revisions = new MutationObserver(() => {
+      if (!this.entry || !this.reading) return
+      const current = JSON.stringify(JSON.parse(main.dataset.encompassingContext || "null"))
+      if (current === this.comparisonScope) return
+      this.invalidate()
+      this.clearReading()
+      this.item("status").textContent = "Standing changed. Elect the current Card again."
+    })
+    revisions.observe(main, {attributes: true, attributeFilter: ["data-encompassing-context"]})
+    signal.addEventListener("abort", () => {
+      revisions.disconnect()
+      this.cancelPress()
+    }, {once: true})
   }
 
   open() {
@@ -372,7 +387,7 @@ export class EncompassingCards {
       "THIS ONE VOICING BOXING THING · " + furnishing.voice.map(point).join(" → ") +
         " · Sound Cup " + point(furnishing.cup) + " · c-voice and TraversalingPurchase.medium/0",
       "Sounding · transverse Bar " + furnishing.bar.map(point).join(" → ") + " · " +
-        extent(bar_extent) + " source extents · " + source.bar + ". Tone and score require their own election.",
+        extent(bar_extent) + " source extents · station limit " + this.reference.bar_limit + " · " + source.bar + ". Tone and score require their own election.",
       ray("AT REST Eye", furnishing.eye, source.eye),
       ray("AT REST Projectioning Light", furnishing.light, source.light),
       "Local references for Regarding only. No device or media session. Internal RE-SOUNDING held.",

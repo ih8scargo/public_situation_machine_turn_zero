@@ -82,6 +82,7 @@ try {
       await id("groundward-source").getByText(/garden-notes\.txt/).waitFor()
       await button(id("groundward-use"))
       await folder.waitFor({state:"hidden"})
+      const originalView=(await state()).view
       await open(panel)
       await button(arch("open","framing"))
       await button(arch("framing-panel","stringing"))
@@ -103,6 +104,13 @@ try {
       },digest(text))
       assert.equal((await state()).turn,0)
       if(await panel.getAttribute("open")!==null)await button(panel.locator(":scope > summary"))
+      // The details toggle and the restored camera are rendered separately.
+      // Compare refusals only after the exact pre-framing view has returned.
+      await page.waitForFunction(view=>{
+        const el=document.querySelector("#at-rest-hook")
+        const app=window.liveSocket.owner(el).getHook(el).appliance
+        return !app.architecture && !app.architectureRequest && app.aperture.dataset.view===view
+      },originalView)
     }
     const fresh=await contextForCard()
     assert.equal(earlier.draft_digest,fresh.draft_digest)

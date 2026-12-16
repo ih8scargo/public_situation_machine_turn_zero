@@ -15,6 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     OperativeStringing,
     ProjectioningManifold,
     RoundaboutRegarding,
+    TransverseRegarding,
     TraversalingPurchase
   }
 
@@ -130,6 +131,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
       medium: body["standing"],
       calibration: GroundwardUpstanding.calibration(),
       bar_extent: norm(sub(right, left)),
+      bar_limit: TransverseRegarding.limit(),
       source: %{
         cob: cob.source,
         bar: sources["transverse-bar"].source,
