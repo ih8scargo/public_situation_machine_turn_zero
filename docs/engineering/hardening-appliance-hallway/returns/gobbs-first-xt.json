@@ -1,0 +1,75 @@
+{
+  "entry": {
+    "commit": "d936045d4a716489dc4dbd483de09b69d0dd07e6",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-first-xt.json"
+  },
+  "candidate": "c4fbe64bbe74ef78ee271b6687c309e279e0adea",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Original whole election holds its computational scope. Both native Footings and carrier orders are lawfully reversible with finite entry refusal."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "unresolved",
+      "account": "The signed FIRST XT locative origin is retained in the ordinary receipt. The issued folded Tip and fitted receiving attachment remain open."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The /01 Horn and /02 File remain distinct. The finite Valve refusal, stationary guard and exact reciprocal Return remain."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "c4fbe64bbe74ef78ee271b6687c309e279e0adea",
+      "result": "passed",
+      "check": "test/browser/cr143.mjs",
+      "evidence": {
+        "commit": "03f59e647afd6834aeaf826e3e33b81da676dd08",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-first-xt/verification.json"
+      },
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "account": "Isolated ordinary profiles exercised the signed inaugural provenance in A/B on the exact candidate and recovered the exact keyboard receipt and Return after restart."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "c4fbe64bbe74ef78ee271b6687c309e279e0adea",
+      "result": "passed",
+      "check": "test/browser/cr143_framing.mjs",
+      "evidence": {
+        "commit": "03f59e647afd6834aeaf826e3e33b81da676dd08",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-first-xt/verification.json"
+      },
+      "covers": [
+        "AC-01"
+      ],
+      "encompassing": false,
+      "account": "Both reversible Footing courses and carrier orders, entry refusal and exact Return in three layouts."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held"
+  ]
+}

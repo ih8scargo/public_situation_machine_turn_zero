@@ -1,0 +1,374 @@
+{
+  "entry": {
+    "commit": "d936045d4a716489dc4dbd483de09b69d0dd07e6",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-first-xt/entry.json"
+  },
+  "candidate": "03f59e647afd6834aeaf826e3e33b81da676dd08",
+  "executable": {
+    "commit": "c4fbe64bbe74ef78ee271b6687c309e279e0adea",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "03f59e647afd6834aeaf826e3e33b81da676dd08",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/continuity-production.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-first-xt/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-first-xt.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-first-xt/README.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-first-xt/interim.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-first-xt/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-first-xt/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_storybooking.ex",
+    "lib/public_situation_machine_turn_zero/architecture/card_motor.ex",
+    "lib/public_situation_machine_turn_zero/architecture/first_xt_lineage.ex",
+    "test/browser/cr143.mjs",
+    "test/gobbs_first_xt_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-003": {
+      "standing": "preserved",
+      "account": "The filed originating extent retains its own coordinates and scope in the receipt."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The receiver's physical stock geometry was preserved and the finite matrix reproduced."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "Retained and fresh Collar openings preserve their ordered signed XT/YT lines and terminal."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Ordered Cup Cloth recovered in the opening inverse; the finite Valve attachment remains held."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Original Cup and Valve authority and the finite refusal retain prior scope."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The native origins retain their independent mounting constraints."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "The Transverse Bar's signed stage angles replay within their own seam/grip source."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The source-bound /02 occurrence still addresses its elected receiver."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The /01 Horn remains differentiated. Inverse readback preserves the original material direction."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Both WITHIN and ALONGSIDE stay available as reversible preparations."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The inherited finite comparison retains respective TERM, parent and Tail rather than sharing an offset."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The ordinary sibling stays fixed. Only the original signed whole event raises the computational Floor."
+    },
+    "CI-062": {
+      "standing": "held",
+      "account": "The differentiated sleeve theory is preserved. The material Tip patch and installed Pocketing remain YELLOW."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Signed native frames retain their geometry and round-trip in both charts."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "The approved Table geometry and inherited finite limits were preserved."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The one CUBICAL rise is retained as a separate measured office."
+    },
+    "CI-070": {
+      "standing": "held",
+      "account": "The globular/square and responsive sources are preserved. The matching pre-SIX folded COB occurrence has not been recovered."
+    },
+    "CI-071": {
+      "standing": "held",
+      "account": "The live Tip and FIFTH are read separately from the opening Collar; same-coordinate substitution supplies no fitted attachment."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "Pointing, Table pivot and drafting preserve the current ordered material."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "The File-bound Pointer and /01 Horn retain independent laws and producer paths."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Both carrier orders passed prepared connected comparison and refused actual entry."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "The native registered source is preserved and partial issuing evidence remains held."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "The independent filed reference is used in its existing office."
+    },
+    "CI-096": {
+      "standing": "integrated",
+      "account": "Actual inaugural events now enter the same existing stamp as the exact verified /02 Folder and File occurrence."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "The existing Bar fold remains signed and read through its own source. No material release is introduced."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "The exact application recovered the same keyboard signed receipt and Return after a fresh server."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The two signed staged angles still produce the same ordered carried corners, axes and inverse."
+    },
+    "CI-132": {
+      "standing": "held",
+      "account": "Pre-SIX ordered material issuance through the Tip and its distinct .01 reference remains without an addressed occurrence."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "The native Stringing account retains the current Head, Tail, TERM and acquired PINNING."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Furnishing retains the prepared issuing axis. No actual unqualified emission is recorded."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The directed opening and ordered inverse preserve signed source, phase and finite refusals."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Prospective staging remains distinct from computational acquisition and mounted support."
+    },
+    "CI-141": {
+      "standing": "integrated",
+      "account": "The original Motor acquisition now retains inaugural provenance under the existing signed Tail and validates the exact surface-opening event."
+    },
+    "CI-142": {
+      "standing": "integrated",
+      "account": "The existing NINTH reader presents the same received origin and actual ordered receiver in A and B."
+    },
+    "CI-143": {
+      "standing": "integrated",
+      "account": "The File-bound receipt carries the signed antecedent; older receipts remain readable without a retroactive link."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The fixture preserves the ordinary Return, exact withdrawal and prior acquisition."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Published exact Receiving and interim files read back on GitHub. Final reviewed seal receives exact readback after publication.",
+      "evidence": {
+        "commit": "03f59e647afd6834aeaf826e3e33b81da676dd08",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-first-xt/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Received and reconciled the scoped independent baseline controls by Bill and Earline. Construction and signed candidate verification retain Gobbs custody.",
+      "evidence": {
+        "commit": "03f59e647afd6834aeaf826e3e33b81da676dd08",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-first-xt/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Focused native and full ExUnit, JavaScript, signed Bar controls and the finite matrix passed.",
+      "evidence": {
+        "commit": "03f59e647afd6834aeaf826e3e33b81da676dd08",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-first-xt/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact candidate passed authenticated NINTH on both charts and three layouts, two Footing courses, and fresh-server keyboard Return.",
+      "evidence": {
+        "commit": "03f59e647afd6834aeaf826e3e33b81da676dd08",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-first-xt/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Precommit archive checks passed. Protected Steering and its filed digest matched the exact inherited baseline.",
+      "evidence": {
+        "commit": "03f59e647afd6834aeaf826e3e33b81da676dd08",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-first-xt/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-first-xt.json"
+}
