@@ -23,7 +23,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScore do
     key =
       seal(
         {holding, tone.guard, draft["draftRegion"], subject.source, subject.file, subject.pocket,
-         subject.address, subject.turn, subject.revision, station, current && current["reciprocalSuccession"]}
+         subject.address, subject.turn, subject.revision, station,
+         current && current["reciprocalSuccession"]}
       )
 
     %{
