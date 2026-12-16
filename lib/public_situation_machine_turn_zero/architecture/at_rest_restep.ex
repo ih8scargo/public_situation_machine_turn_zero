@@ -359,6 +359,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     }
   end
 
+  def current_buttoning?(owner, holding, cards, %{pending_buttoning: ticket}) do
+    pending_ticket(owner, holding, cards) == ticket
+  end
+
   defp pending_ticket(owner, holding, cards) do
     binding = PublicSituationMachineTurnZero.Architecture.RoomingFashion.draft_binding(cards)
 

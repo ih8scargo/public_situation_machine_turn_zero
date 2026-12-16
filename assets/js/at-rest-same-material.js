@@ -122,7 +122,8 @@ export class SameMaterial {
           const d = p.directed
           status.textContent += " NINTH toward SIXTH through SEVENTH first · " +
             d.fashioning.filter(cut => cut.seventh_first).length + " of " + d.fashioning.length +
-            " center comparisons. FIVE toward SEVENTH · " + d.center.position +
+            " center comparisons, " + d.fashioning.filter(cut => cut.finite).length +
+            " finite faces. FIVE toward SEVENTH · " + d.center.position +
             ". Road .01 · " + d.road.position + ". Pointer .01 · " + (d.pointer?.position || "unelected") +
             ". Mounted sleeve held."
         }

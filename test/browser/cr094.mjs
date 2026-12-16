@@ -133,7 +133,7 @@ async function regard(actor,face,reference="") {
       assert.equal(d.toes.length,4)
       assert.equal(d.lattice.length,4)
       assert.ok(d.fashioning.every(row=>row.toward.inside))
-      sleeve.push({fashioning:d.fashioning.map(row=>[row.office,row.seventh.position,row.seventh_first]),regarding:d.regarding.map(row=>row.position),center:d.center.position,road:d.road.position,pointer:d.pointer?.position || null,toes:d.toes.map(row=>row.position),lattice:d.lattice.map(row=>row.position)})
+      sleeve.push({fashioning:d.fashioning.map(row=>[row.office,row.seventh.position,row.seventh_first,row.finite?.area ?? null]),regarding:d.regarding.map(row=>row.position),center:d.center.position,road:d.road.position,pointer:d.pointer?.position || null,toes:d.toes.map(row=>row.position),lattice:d.lattice.map(row=>row.position)})
       const [near,far]=course.crossing.screen
       assert.ok(near.on_screen && !far.on_screen)
       assert.ok(Math.abs(near.margin-.375)<1e-9 && far.depth.every(d=>Math.abs(d-1)<1e-9))
@@ -278,12 +278,31 @@ try {
   assert.notEqual(first.term,second.term)
   if(!resume) {
     await region(a,fixture.pupil,false)
+    const withdrawn=await offer(a,fixture.pupil,first)
+    await a.pathway()
+    await a.part("invitation").fill(withdrawn.token)
+    await a.button(a.control("pathway-revoke"))
+    await a.part("status").getByText(/offer is withdrawn/).waitFor()
+    await b.open(b.conditioning)
+    assert.equal(await b.inspect("regard","invitation",withdrawn.token,/Recover the authenticated ROOMING/),null)
+    await b.button(b.control("conditioning-return"))
     const ab=await offer(a,fixture.pupil,first)
+    await a.open(a.conditioning)
+    assert.equal(await a.inspect("regard","invitation",ab.token,/Recover the authenticated ROOMING/),null)
+    await a.button(a.control("conditioning-return"))
     await receive(b,fixture.teacher,ab,first)
     await region(a,fixture.pupil,false)
     await region(b,fixture.teacher,false)
     const ba=await offer(b,fixture.teacher,second)
     await receive(a,fixture.pupil,ba,second)
+  }
+  for(const wrong of [{purpose:"situation-pathway"},{pupil:fixture.teacher}]) {
+    const refused=await a.hook.evaluate((el,data)=>new Promise(resolve=>{
+      const app=window.liveSocket.owner(el).getHook(el).appliance
+      app.sendPreference("at-rest-situation-pathway",{source:app.context.selected.source,
+        action:"region",...data},resolve)
+    }),{purpose:"paired-eighth",pupil:fixture.pupil,...wrong})
+    assert.ok(refused.refusal)
   }
   const here=await region(a,fixture.pupil,true)
   const there=await region(b,fixture.teacher,true)

@@ -32,7 +32,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalWedging do
       offices =
         for {office, ray} <- rays, into: %{} do
           footprint = StorybookingCourse.wedge(ray.origin, cuts) |> Enum.map(native)
-          sight = reciprocal(ray.origin, ray.visible, [sleeve | cuts])
+          sight = reciprocal(ray.origin, ray.visible, [sleeve | cuts], face)
 
           {office,
            %{
@@ -52,12 +52,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalWedging do
     end
   end
 
-  def reciprocal(_, nil, _), do: nil
+  def reciprocal(origin, sight, sections, face \\ "A")
+  def reciprocal(_, nil, _, _), do: nil
 
   def reciprocal(
         origin,
-        %{target: aim, hits: hits, order: order, native_boundary: polygon},
-        sections
+        %{target: aim, hits: hits, order: order, boundary: polygon},
+        sections,
+        face
       ) do
     reverse = Enum.map(sections, &ProjectioningManifold.incidence(&1, aim, sub(origin, aim)))
 
@@ -72,14 +74,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalWedging do
            |> Enum.sort_by(fn {_, hit} -> hit.parameter end)
            |> Enum.map(&elem(&1, 0)),
          true <- back == Enum.reverse(order),
-         %{} = region <- StorybookingCourse.overlap(polygon, polygon) do
+         native <- Enum.map(polygon, &CardRelationings.native_point(&1, face)),
+         %{} = region <- StorybookingCourse.overlap(native, native) do
+      ordered =
+        StorybookingCourse.ordered_boundary(origin, sections, polygon)
+        |> Enum.map(&CardRelationings.native_point(&1, face))
+
       %{
         forward: order,
         reverse: back,
         hits: reverse,
         inverse: Enum.max(errors),
         ordered: order == @order,
-        region: region
+        region: region,
+        passage: StorybookingCourse.overlap(ordered, native)
       }
     else
       _ -> nil
@@ -99,7 +107,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalWedging do
     end
   end
 
-  defp ordered(%{ordered: true, region: region}), do: region
+  defp ordered(%{ordered: true, passage: region}), do: region
   defp ordered(_), do: nil
   defp intersection(%{polygon: p}, %{polygon: q}), do: StorybookingCourse.overlap(p, q)
   defp intersection(_, _), do: nil

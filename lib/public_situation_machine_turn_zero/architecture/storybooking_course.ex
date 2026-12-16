@@ -59,6 +59,49 @@ defmodule PublicSituationMachineTurnZero.Architecture.StorybookingCourse do
     end
   end
 
+  # A visible centroid alone cannot certify the whole polygon. On the
+  # positive cone the reciprocal intersection parameter is linear in the
+  # target. Clip where each successive plane is strictly farther away.
+  def ordered_boundary(origin, sections, polygon) do
+    rates =
+      for [a, b, _, d] <- sections do
+        n = cross(sub(b, a), sub(d, a))
+        distance = dot(n, sub(a, origin))
+        if abs(distance) > @epsilon, do: scale(n, 1 / distance)
+      end
+
+    if Enum.all?(rates) do
+      Enum.chunk_every(rates, 2, 1, :discard)
+      |> Enum.reduce(polygon, fn [first, second], points ->
+        clip(points, fn p -> dot(sub(first, second), sub(p, origin)) - @epsilon end)
+      end)
+    else
+      []
+    end
+  end
+
+  def through_section(origin, section, target) do
+    boundary = project(target, origin, section)
+    ordered = ordered_boundary(origin, [section, target], boundary)
+
+    with %{polygon: polygon} = area <- overlap(ordered, target),
+         aim <- middle(polygon),
+         delta <- sub(aim, origin),
+         transit <- ProjectioningManifold.incidence(section, origin, delta),
+         endpoint <- ProjectioningManifold.incidence(target, origin, delta),
+         "through" <- position(transit),
+         "endpoint" <- position(endpoint),
+         %{inside: true} = back <-
+           ProjectioningManifold.incidence(section, aim, sub(origin, aim)),
+         error <-
+           max(norm(sub(back.point, transit.point)), abs(back.parameter + transit.parameter - 1)),
+         true <- error < @epsilon do
+      Map.merge(area, %{transit: transit, endpoint: endpoint, inverse: error})
+    else
+      _ -> nil
+    end
+  end
+
   def wedge(origin, [near, far, eighth]) do
     Enum.reduce([near, far], eighth, &project(&2, origin, &1))
   end

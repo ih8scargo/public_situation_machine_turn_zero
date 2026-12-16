@@ -520,7 +520,7 @@ export class AtRestEnFurnishing {
       const perch = app.context.selected.registration.perch
       const {eye, aimed_light, reciprocal_eye} = perch.optics
       const passage = ray => ray.through ? "clear" : "limited"
-      status.textContent += ` Eye ${passage(eye)} · aimed Light ${passage(aimed_light)} · reverse Eye ${passage(reciprocal_eye)}. These rays share one mounting. A second independently appointed HERE and supported Tail remain open.`
+      status.textContent += ` Eye ${passage(eye)} · aimed Light ${passage(aimed_light)} · reverse Eye ${passage(reciprocal_eye)}. These reference rays share one mounting. Physical support for the Tail remains open.`
       this.element("helmet-arc-evidence").hidden = false
       this.element("helmet-arc-reading").textContent = JSON.stringify({...reply.arcs, mount: reply.mount, story: reply.story, condition: reply.condition,
         mounting: {source: perch.source, eye, aimed_light, reciprocal_eye,
@@ -548,6 +548,8 @@ export class AtRestEnFurnishing {
               (own.twist ? " · " + own.twist.degrees + "° once, preview only" : "") + ". Internal action held."
           }
           if (story.optics.wedging) {
+            const back = story.optics.wedging.offices.eye.sight?.reverse
+            if (back) this.element("helmet-story").textContent += " Return cuts · " + back.join(" → ") + "."
             const screen = this.element("helmet-screen")
             app.readStoryScreen = () => {
               const reading = screenReference(story,app.canvas,point => new Vector3(...point).project(app.camera))
@@ -784,6 +786,7 @@ export class AtRestEnFurnishing {
           "No current shared region. Each Human must separately offer and receive a paired acquired String."
         if (reply.region) {
           part("reading").hidden = false
+          part("reading").querySelector("dl").hidden = true
           part("derivative").hidden = true
           part("result").textContent = JSON.stringify(reply,null,2)
         }
@@ -797,6 +800,7 @@ export class AtRestEnFurnishing {
       this.preparedPathway = reply.preview
       part("offer").hidden = !this.preparedPathway
       part("reading").hidden = false
+      part("reading").querySelector("dl").hidden = false
       part("purpose").textContent = reading.purpose
       part("source").textContent = `${reading.source.label || reading.source.id} · revision ${reading.source.revision} · TERM ${reading.term}`
       part("audience").textContent = `${reading.audience || "Your authenticated receiving ROOMING"} · ${reading.scope} · TURN ${reading.receiving.turn}`

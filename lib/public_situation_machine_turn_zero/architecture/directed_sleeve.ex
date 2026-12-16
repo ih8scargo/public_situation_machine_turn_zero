@@ -28,6 +28,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedSleeve do
           %{
             office: office.key,
             toward: stop,
+            finite: StorybookingCourse.through_section(from, section, target.corners),
             seventh: test,
             seventh_first:
               test.position == "through" and StorybookingCourse.position(stop) == "endpoint"
@@ -75,7 +76,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedSleeve do
         norm(sub(a, b)) < 1.0e-9 ->
           "coincident"
 
-        (forward && Enum.all?(forward.uv, &(&1 >= -1.0e-9 and &1 <= 1 + 1.0e-9))) and
+        is_map(forward) and Enum.all?(forward.uv, &(&1 >= -1.0e-9 and &1 <= 1 + 1.0e-9)) and
             not forward.inside ->
           "boundary"
 

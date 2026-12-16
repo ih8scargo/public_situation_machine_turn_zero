@@ -1714,7 +1714,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     own = ConditionalCorrespondencing.own(story, context.restep, params["resounding"], cards)
 
     cond do
-      Map.has_key?(params, "resounding") and not match?(%{requested: true}, own) ->
+      Map.has_key?(params, "resounding") and
+          (not match?(%{requested: true}, own) or
+             not AtRestRestep.current_buttoning?(owner, holding, cards, context.restep)) ->
         {:reply, %{refusal: "Recover your current View A Cross LOCK for this local request."},
          socket}
 
