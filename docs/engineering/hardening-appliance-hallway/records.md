@@ -136,3 +136,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-094 · Receiving Return](gobbs-cr094/receiving.md) continues the sealed CR-091 Storybooking on the same Office’s review branch.
 
 - [Gobbs CR-094 · Constructioning Return](gobbs-cr094/README.md) records reciprocal private EIGHTH readings, conditional Cupping and the directed sleeve at 552cb114. Includes Earline CR-095 and Bill CR-096. Physical fit and external action remain held.
+
+- [Bill CR-097 · Interim Engineering Return](bill-cr097/README.md) traces Looking-FOR-Findinging from its Workshop appointment to the existing Harbor and Conditioning actions. Includes the distinction between geometric footprint, ordered diagnostic polygon, and passage furnished FOR the particular Human, with [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr097/return.json).
