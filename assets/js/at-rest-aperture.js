@@ -2414,7 +2414,19 @@ class Aperture {
         this.viewFrom(...this.furnishing.tableRegard("table", true))
       }
     }
-    if (action === "furnishing-gauge" && this.furnishing.gauge) this.furnishing.gaugeAction(value)
+    if (action === "furnishing-gauge" && this.furnishing.gauge) {
+      const view = this.model.view
+      if (value === "roof" && !this.furnishing.offset)
+        this.furnishing.beforeRoof = {...view, center: view.center.clone(), focus: document.activeElement}
+      this.furnishing.gaugeAction(value)
+      if (value === "roof") this.viewFrom(...this.furnishing.view())
+      if (!this.furnishing.offset && this.furnishing.beforeRoof) {
+        const {focus, ...previous} = this.furnishing.beforeRoof
+        this.model.view = previous
+        this.furnishing.beforeRoof = null
+        focus?.focus({preventScroll: true})
+      }
+    }
     if (action === "furnishing-pivot") {
       const [table, direction] = value.split(":")
       this.furnishing.pivot(table, Number(direction))

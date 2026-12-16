@@ -37,6 +37,7 @@ export class BoundedFurnishing {
   }
 
   view() {
+    if (this.offset) return [[4.5, 15, 1], this.offset.signed.A.four]
     if (this.gauge) return [[7.1,4.8,0.2], [3.7,2.4,-2.5]]
     if (this.source.mode === "tables") return [[9,7,8], [3,3,-1.6]]
     return [[6,4.3,2], this.source.rail.station.point]
@@ -63,6 +64,11 @@ export class BoundedFurnishing {
   }
 
   gaugeAction(action) {
+    if (action === "roof") {
+      const rows = this.source.roof
+      this.offset = rows[(rows.indexOf(this.offset) + 1) % rows.length]
+    }
+    if (action === "roof-return" || action === "return") this.offset = null
     if (action === "half" || action === "full") this.gauge.fraction = action
     else changeGauge(this.gauge, action)
     if (action === "return") this.gauge.fraction = "held"
@@ -92,6 +98,14 @@ export class BoundedFurnishing {
     const {mode, rail, tables, seam, gauge, from_here: origin} = this.source
     this.group.add(marker(origin, gold, .055))
     if (mode === "gauge") {
+      if (this.offset) {
+        for (const row of this.source.roof) {
+          const {six, four} = row.signed.A
+          const active = row === this.offset
+          this.group.add(stroke([six, four], active ? gold : stock),
+            marker(four, active ? gold : stock, active ? .09 : .04))
+        }
+      }
       const {station, finite} = this.gaugeReading()
       this.group.add(stroke([gauge.perch.origin, gauge.perch.eighth_reference], mint, comparison),
         stroke(gauge.perch.readable.corners, mint, outlined),
@@ -177,8 +191,15 @@ export class BoundedFurnishing {
         `YT closing ${tail.closing.standing}. ${tail.closing.refusal ?? ""}`
       const recorded = tail.recorded_tail_to_eye ?
         ` Recorded Tail ${coordinates(tail.acquired_pinning)} to prior Eye ${coordinates(tail.recorded_previous_eye)} · difference ${coordinates(tail.recorded_tail_to_eye)}.` : ""
-      return {mode, held, gauge, controls: {...this.gauge}, station, finite, signed, variance,
-        status: `A04 ${station.address + 1}/25 · X pivot ${this.gauge.pivot}°. ` +
+      const row = this.offset
+      const offset = row?.signed[this.gauge.reciprocal ? "B" : "A"]
+      const roof = row ? `UP OVER · ${row.label} · ${row.face} ↔ ${row.opposite} · ${row.interface}. ` +
+        `SIX → FOUR ${coordinates(offset.delta)} · inverse ${coordinates(offset.reverse)}. ` +
+        `Lower NINTH ${offset.ninth.map(hit => number(hit.parameter)).join(" / ")} · ` +
+        (offset.ninth.every(hit => hit.parameter < 0) ? "behind Eye" : "outside opening") +
+        `. Finite Wall miss ${number(offset.forward.parameter)} · reverse ${number(offset.backward.parameter)}. No mounted receiver. ` : ""
+      return {mode, held, gauge, offset: row, controls: {...this.gauge}, station, finite, signed, variance,
+        status: roof + `A04 ${station.address + 1}/25 · X pivot ${this.gauge.pivot}°. ` +
           "THREE held Table · FOUR comparison · SIX Reliable Reference. " +
           `${this.gauge.reciprocal ? "B" : "A"} horizontal ${coordinates(signed.horizontal)}, ` +
           `vertical ${coordinates(signed.vertical)}. ` +

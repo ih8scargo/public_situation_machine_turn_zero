@@ -109,6 +109,32 @@ try {
       c.entry.source = source
       return [reversed,changed,c.inspectSupport(2)]
     }),[false,false,true])
+    const hits = await element("hook").evaluate(el => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      const c = app.conjointRegard, mesh = c.supportMesh
+      const [a,b,d] = c.supports[2].faces[0].native.map(p => mesh.position.clone().fromArray(p))
+      const center = a.clone().add(b).add(d).divideScalar(3)
+      const normal = b.clone().sub(a).cross(d.clone().sub(a)).normalize()
+      const ray = app.ray
+      const fire = (target, solids) => {
+        ray.set(target.clone().add(normal), normal.clone().negate())
+        return c.pickSupport(ray, solids)
+      }
+      const cover = mesh.clone()
+      mesh.parent.add(cover)
+      cover.position.copy(normal).multiplyScalar(.5)
+      cover.updateMatrixWorld()
+      const covered = fire(center, [cover])
+      cover.removeFromParent()
+      const outside = fire(a.clone().multiplyScalar(2).sub(center), [])
+      const chart = c.supportChart
+      c.supportChart = "foreign"
+      const wrong = fire(center, [])
+      c.supportChart = chart
+      const hit = fire(center, [])
+      return [covered, outside, wrong, hit, document.activeElement === c.supportButtons[2]]
+    })
+    assert.deepEqual(hits,[false,false,false,true,true])
     const measures = panel.locator("[data-conjoint-measures]")
     assert.equal(await measures.textContent(),"")
     await measures.locator("..").locator("summary").press("Enter")

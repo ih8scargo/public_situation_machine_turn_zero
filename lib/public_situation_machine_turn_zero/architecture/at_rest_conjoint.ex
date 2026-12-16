@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     BoundedStageOne,
     CardRelationings,
     CardThreshold,
+    CivicInstrument,
     ClaspedSections,
     CollarRegistration,
     Computatorium,
@@ -169,6 +170,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
           perch,
           chart
         ),
+      indexing: indexing(chart),
       string_regarding: string,
       optical_origins: optical_origins(medium, chart),
       ray_line: ConjointZero.ray_line(phase, string, chart),
@@ -307,6 +309,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     else
       _ -> nil
     end
+  end
+
+  defp indexing(chart) do
+    cob = %{id: "cob", point: CivicInstrument.source()["registration"]["cob"]["point"]}
+
+    Enum.map(Computatorium.vertical_rail().stations ++ [cob], fn station ->
+      %{
+        id: station.id,
+        point: station.point,
+        signed: CardRelationings.point(station.point, chart)
+      }
+    end)
   end
 
   defp string_regarding(cards, reference, medium, groundward, signed_collar, chart) do

@@ -48,7 +48,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
 
     case mode do
       "gauge" ->
-        Map.put(context, :gauge, AtRestTableGauge.toy_read(from, instrument, cards))
+        context
+        |> Map.put(:gauge, AtRestTableGauge.toy_read(from, instrument, cards))
+        |> Map.put(:roof, roof_offsets())
 
       "tables" ->
         fill(
@@ -60,6 +62,66 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
 
       _ ->
         fill(mode, context, instrument, sources)
+    end
+  end
+
+  # Bill Sixteenth, roundabout-relief/geometry. The inclined historical FOUR
+  # is the pinned Wall, distinct from the present horizontal reliable HERE.
+  def roof_offsets do
+    [[left, _, back], [right, y, front]] = Computatorium.native_world()["six"]
+    span = Computatorium.measures().contiguous_square
+    historical = CardThreshold.source()["here"]
+
+    wall =
+      ProjectioningManifold.square(historical["center"], historical["basis"], span)["corners"]
+
+    perch = NinthPerch.read()
+    eye = perch.optics.eye.from
+    dx = (right - left - span) / 2
+    dz = (front - back - span) / 2
+
+    for {label, x, z, i, k} <- [
+          {"upper-right", right, back, 5, 2},
+          {"upper-left", left, back, 2, 2},
+          {"lower-left", left, front, 2, 5},
+          {"lower-right", right, front, 5, 5}
+        ] do
+      six = [x, y, z]
+      delta = [if(x == right, do: -dx, else: dx), 0, if(z == back, do: dz, else: -dz)]
+      four = add(six, delta)
+
+      signed =
+        for chart <- ["A", "B"], into: %{} do
+          point = &CardRelationings.point(&1, chart)
+          a = point.(six)
+          b = point.(four)
+          ray = sub(b, point.(eye))
+          plane = Enum.map(wall, point)
+
+          {chart,
+           %{
+             six: a,
+             four: b,
+             delta: sub(b, a),
+             reverse: sub(a, b),
+             recovered: Enum.map([a, b], &CardRelationings.native_point(&1, chart)),
+             forward: ProjectioningManifold.incidence(plane, a, sub(b, a)),
+             backward: ProjectioningManifold.incidence(plane, b, sub(a, b)),
+             ninth:
+               Enum.map(perch.aperture, fn opening ->
+                 ProjectioningManifold.incidence(Enum.map(opening, point), point.(eye), ray)
+               end)
+           }}
+        end
+
+      %{
+        label: label,
+        face: "EIGHT/#{i}/5/#{k}/face/Y/1",
+        opposite: "EIGHT/#{i}/6/#{k}/face/Y/-1",
+        interface: "EIGHT/face/Y/6/#{i}/#{k}",
+        length: norm(delta),
+        signed: signed
+      }
     end
   end
 

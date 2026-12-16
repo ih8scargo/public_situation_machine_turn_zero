@@ -1,4 +1,4 @@
-import {BufferGeometry, DoubleSide, CanvasTexture, Group, Matrix4, Mesh, MeshBasicMaterial, PlaneGeometry, SRGBColorSpace, Vector3} from "three"
+import {Raycaster, BufferGeometry, DoubleSide, CanvasTexture, Group, Matrix4, Mesh, MeshBasicMaterial, PlaneGeometry, SRGBColorSpace, Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
 
 const colors = [0xffd18b, 0xf2ac79, 0xe3a3a3, 0xb6d9ff, 0x91e1d1, 0xd1b7fc, 0xffc9a6, 0x97c6f5, 0xffdf9a, 0xfff0cb]
@@ -18,6 +18,9 @@ export class AtRestConjoint {
     this.references = new Map()
     this.status = panel.querySelector("[data-conjoint-status]")
     this.summary = panel.querySelector(":scope > summary")
+    this.indexStatus = panel.querySelector("[data-index-status]")
+    for (const button of panel.querySelectorAll("[data-index-regard]"))
+      appliance.listen(button, "click", () => this.indexRegard(button))
     this.filing = panel.querySelector("[data-conjoint-filing]")
     this.inscription = panel.querySelector("[data-conjoint-inscription]")
     this.offices = panel.querySelector("[data-conjoint-offices]")
@@ -267,6 +270,65 @@ export class AtRestConjoint {
     })
   }
 
+  restoreIndex(focus = true) {
+    if (!this.indexEntry) return
+    const {view, button} = this.indexEntry
+    this.appliance.model.view = view
+    this.indexEntry = null
+    this.indexStatus.textContent = ""
+    if (focus) button.focus({preventScroll: true})
+    this.appliance.invalidate()
+  }
+
+  indexRegard(button) {
+    const action = button.dataset.indexRegard
+    if (action === "return") return this.restoreIndex()
+    const app = this.appliance
+    const reading = this.measurement
+    const refuse = reason => { this.indexStatus.textContent = reason }
+    if (!this.token || this.request || this.bound !== app.context ||
+        this.entry?.source !== sourceKey(app.context) || reading?.chart !== this.chart ||
+        this.cageEntry || this.toyEntry || app.ninthDraftPrior)
+      return refuse("Recover the current NINTH and release any held presentation first.")
+    const prior = this.indexEntry
+    if (prior && !sameView(prior.last, app.model.view))
+      return refuse("The view moved independently. Return before indexing again.")
+    const view = copyView(app.model.view)
+    const entry = prior || {view: copyView(view), button, step: 0}
+    const row = reading.indexing
+    let rail = entry.rail
+    let step = entry.step
+    if (action === "up" || action === "down") {
+      rail = rail == null ? row.length - 1 : rail + (action === "up" ? 1 : -1)
+      if (!row[rail]) return refuse("End of the signed Rail. The preceding station stands.")
+    } else {
+      step += action === "left" ? -1 : 1
+      if (Math.abs(step) > 1) return refuse("End of the anchored angular sweep.")
+    }
+    const station = row[rail ?? row.length - 1]
+    const owner = station.id === "cob" ? app.things.get("cob") : app.things.get("rail")
+    const point = station.id === "cob" ? owner?.origin :
+      owner?.registration.stations.find(item => item.id === station.id)?.point
+    if (!point || !point.every((v,i) => v === station.point[i]))
+      return refuse("The native station changed. Recover its registered source.")
+    view.center.fromArray(point)
+    view.yaw = entry.view.yaw + step * Math.PI * 24 / 180
+    const horizontal = view.range * Math.cos(view.elevation)
+    const offset = new Vector3(horizontal * Math.sin(view.yaw), view.range * Math.sin(view.elevation),
+      horizontal * Math.cos(view.yaw))
+    const eye = view.center.clone().add(offset)
+    const ray = new Raycaster(eye, offset.negate().normalize(), 0, view.range - 1e-6)
+    const blocker = ray.intersectObjects(app.opaqueParts, false).find(hit =>
+      hit.object.parent.visible && hit.object.userData.id !== owner.id)
+    if (blocker) return refuse(station.id + " is covered by " + blocker.object.userData.id + ". The preceding view stands.")
+    this.indexEntry = {...entry, rail, step, last: copyView(view)}
+    app.model.view = view
+    this.indexStatus.textContent = station.id + " · " + this.chart + " (" +
+      station.signed.join(", ") + ") · AROUND ABOUT " + (24 * step) + "° · UP " +
+      (this.chart === "A" ? "+Y" : "−Z")
+    app.invalidate()
+  }
+
   captureEntry() {
     this.entry ??= {view: copyView(this.appliance.model.view), focus: this.summary,
       source: sourceKey(this.appliance.context)}
@@ -286,6 +348,7 @@ export class AtRestConjoint {
 
   disconnect() {
     if (!this.entry || !this.panel.open) return
+    this.restoreIndex(false)
     this.resume = {chart: this.chart || "A", fromA: this.fromA}
     this.request = this.token = null
     this.references.clear()
@@ -306,6 +369,7 @@ export class AtRestConjoint {
     const context = appliance.context
     if (!context?.selected || context.selected.id !== "ninth-perch" || !appliance.scene ||
         this.request || appliance.ninthDraftPrior) return
+    this.restoreIndex(false)
     if (action === "A" || action === "B") this.restoreCageView()
     this.captureEntry()
     const request = this.request = {view: copyView(appliance.model.view)}
@@ -942,6 +1006,8 @@ export class AtRestConjoint {
 
   release(notify = true, restore = true) {
     const {appliance} = this
+    this.indexEntry = null
+    this.indexStatus.textContent = ""
     this.cageEntry = null
     this.localities.open = false
     this.clearLocalities()
