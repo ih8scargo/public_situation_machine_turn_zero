@@ -115,6 +115,22 @@ def verify():
     carried = C+(original-C)@Q.T
     local = (carried-H)@basis(A['seventh'])
     assert np.min(local[:,2])>0 or np.max(local[:,2])<0
+    bore = axis['bore']
+    shaft = arr(axis['bore_stations'][::-1])-[bore['bore'],0,0]
+    equal(shaft[:,1],[bore['underside'],bore['top']])
+    equal(shaft.mean(0),axis['table'])
+    bore_trials = []
+    for points in (shaft,C+(shaft-C)@Q.T):
+        u,v=(points-H)@basis(A['seventh'])
+        parameter = -u[2]/(v[2]-u[2])
+        hit = u+parameter*(v-u)
+        equal(hit[2],0)
+        assert not 0<=parameter<=1
+        bore_trials.append(dict(ends=points.tolist(),local=[u.tolist(),v.tolist()],
+            t=parameter,plane_local=hit.tolist(),finite_face=bool(max(abs(hit[:2]))<=2)))
+    # The point and membership in VII admit a continuum even at zero depth.
+    for tangent in (A['section']['u'], A['section']['v']):
+        equal(np.dot(tangent,A['section']['normal']),0)
     required = C+(arr(A['section']['ends'])-C)@Q
     equal(C+(required-C)@Q.T,A['section']['ends'])
     # Conditional ordered control. W is an observed frame comparison.
@@ -126,7 +142,7 @@ def verify():
     equal(C+(H+(ordered-H)@W-C)@Q,corners)
     displacement = norm(ordered-wrong,axis=1).max()
     assert displacement>1
-    return dict(max_residual=max(errors),comparisons=len(errors),opening_gap=gap.tolist(),
+    return dict(bore_trials=bore_trials,max_residual=max(errors),comparisons=len(errors),opening_gap=gap.tolist(),
                 bar_preimage=required.tolist(),bar_control=carried.tolist(),
                 bar_control_in_A_VII=local.tolist(),order_error=displacement,
                 frame_angle=np.degrees(np.arctan2(W[0,2],W[0,0])),

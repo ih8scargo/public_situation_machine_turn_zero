@@ -59,9 +59,8 @@
       "chart": "A",
       "pocket": "rooming:pretend/01/pocketing/02",
       "extent": 24,
+      "fitted_segment_pinning": null,
       "purchase_from": null,
-      "supported_pivot": null,
-      "table_axis": null,
       "section": [
         {
           "local": [
@@ -100,6 +99,8 @@
           ]
         }
       ],
+      "supported_pivot": null,
+      "table_axis": null,
       "centered_footing_trial": [
         {
           "local": [
@@ -225,7 +226,6 @@
         2.4,
         -3.0
       ],
-      "fitted_segment_pinning": null,
       "carried_edge": [
         {
           "local": [
@@ -319,9 +319,8 @@
       "chart": "B",
       "pocket": "rooming:pretend/01/pocketing/02",
       "extent": 24,
+      "fitted_segment_pinning": null,
       "purchase_from": null,
-      "supported_pivot": null,
-      "table_axis": null,
       "section": [
         {
           "local": [
@@ -360,6 +359,8 @@
           ]
         }
       ],
+      "supported_pivot": null,
+      "table_axis": null,
       "centered_footing_trial": [
         {
           "local": [
@@ -485,7 +486,6 @@
         2.0199999999999996,
         -2.0
       ],
-      "fitted_segment_pinning": null,
       "carried_edge": [
         {
           "local": [
@@ -579,13 +579,12 @@
       "chart": "A",
       "pocket": "rooming:pretend/01/pocketing/02",
       "extent": 27,
+      "fitted_segment_pinning": null,
       "purchase_from": [
         5.498361316135508,
         1.63,
         -0.9558861958891294
       ],
-      "supported_pivot": null,
-      "table_axis": null,
       "section": [
         {
           "local": [
@@ -624,6 +623,8 @@
           ]
         }
       ],
+      "supported_pivot": null,
+      "table_axis": null,
       "centered_footing_trial": [
         {
           "local": [
@@ -749,7 +750,6 @@
         2.4,
         -3.0
       ],
-      "fitted_segment_pinning": null,
       "carried_edge": [
         {
           "local": [
@@ -843,13 +843,12 @@
       "chart": "B",
       "pocket": "rooming:pretend/01/pocketing/02",
       "extent": 27,
+      "fitted_segment_pinning": null,
       "purchase_from": [
         8.498361316135508,
         4.06411380411087,
         -1.23
       ],
-      "supported_pivot": null,
-      "table_axis": null,
       "section": [
         {
           "local": [
@@ -888,6 +887,8 @@
           ]
         }
       ],
+      "supported_pivot": null,
+      "table_axis": null,
       "centered_footing_trial": [
         {
           "local": [
@@ -1013,7 +1014,6 @@
         2.0199999999999996,
         -2.0
       ],
-      "fitted_segment_pinning": null,
       "carried_edge": [
         {
           "local": [
@@ -1054,6 +1054,29 @@
       ]
     }
   ],
+  "prospective": {
+    "actualPinning": null,
+    "center": [
+      3,
+      2.4,
+      -1
+    ],
+    "edge": [
+      [
+        2.94,
+        2.4,
+        -1.0
+      ],
+      [
+        3.06,
+        2.4,
+        -1.0
+      ]
+    ],
+    "material": null,
+    "source": "room-ribbon:1",
+    "width": 0.12
+  },
   "bar": [
     [
       1.8,
@@ -1066,6 +1089,56 @@
       -1
     ]
   ],
+  "axis": [
+    1,
+    0,
+    0
+  ],
+  "bore": {
+    "radius": 1.5,
+    "top": 3.02,
+    "bore": 0.32,
+    "underside": 2.98
+  },
+  "staging": {
+    "pointer": {
+      "status": "/02 count-dependent Pointer chart awaits the signed sleeve and tip. The File reserves 24 CUBICAL.",
+      "chart_source": null,
+      "reserved_extent": null,
+      "fitted_segment_pinning": null,
+      "cubical_reservation": {
+        "digest": "b4e22ec2be9558c8d332cb13bf6e2f63fede3c07fb9f60425ea560e3bd572f0f",
+        "extent": 24,
+        "unit": "CUBICAL"
+      },
+      "exact_file_wall_crossing": null,
+      "interim_tail": null,
+      "measuring": null
+    },
+    "receiving_comparison": {
+      "source": "HeadTailRegistration.read/3 · signed Road tail and elected receiving face",
+      "direction": [
+        0.45871541642877034,
+        -0.4974600404068963,
+        0.24117921668430187
+      ],
+      "within_segment": true,
+      "incidence": {
+        "signed": 0.40187368210655683,
+        "parameter": 0.9999999999999999,
+        "point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "uv": [
+          0.5,
+          0.5
+        ],
+        "inside": true
+      }
+    }
+  },
   "pivots": {
     "lower": {
       "axis": [
@@ -1100,48 +1173,16 @@
       "step": 45
     }
   },
-  "axis": [
-    1,
-    0,
-    0
-  ],
-  "staging": {
-    "pointer": {
-      "status": "/02 count-dependent Pointer chart awaits the signed sleeve and tip. The File reserves 24 CUBICAL.",
-      "cubical_reservation": {
-        "digest": "b4e22ec2be9558c8d332cb13bf6e2f63fede3c07fb9f60425ea560e3bd572f0f",
-        "extent": 24,
-        "unit": "CUBICAL"
-      },
-      "interim_tail": null,
-      "fitted_segment_pinning": null,
-      "chart_source": null,
-      "exact_file_wall_crossing": null,
-      "measuring": null,
-      "reserved_extent": null
-    },
-    "receiving_comparison": {
-      "source": "HeadTailRegistration.read/3 · signed Road tail and elected receiving face",
-      "direction": [
-        0.45871541642877034,
-        -0.4974600404068963,
-        0.24117921668430187
-      ],
-      "incidence": {
-        "signed": 0.40187368210655683,
-        "parameter": 0.9999999999999999,
-        "point": [
-          5.498361316135508,
-          1.63,
-          -0.9558861958891294
-        ],
-        "inside": true,
-        "uv": [
-          0.5,
-          0.5
-        ]
-      },
-      "within_segment": true
-    }
-  }
+  "bore_stations": [
+    [
+      6.32,
+      3.02,
+      -2
+    ],
+    [
+      6.32,
+      2.98,
+      -2
+    ]
+  ]
 }

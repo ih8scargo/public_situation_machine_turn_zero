@@ -197,6 +197,10 @@ defmodule PublicSituationMachineTurnZero.CR136Test do
             bar: Computatorium.reference().bar,
             pivots: CardRelationings.continuing()["pivot"],
             table: ClaspedSections.table("A").center,
+            bore: Map.take(ClaspedSections.table("A"), [:top, :underside, :bore, :radius]),
+            bore_stations:
+              Enum.map(Enum.take(Computatorium.stringing_sections()["table-bore"], 2), &hd/1),
+            prospective: ProjectioningManifold.prospective_tail(nil),
             axis: hd(ProjectioningManifold.reliable()["here"]["basis"]),
             staging: Map.take(loom, [:receiving_comparison, :pointer])
           },
@@ -204,6 +208,39 @@ defmodule PublicSituationMachineTurnZero.CR136Test do
         ) <> "\n"
       )
     end
+  end
+
+  test "the existing history separates trajectory, navigation and custody" do
+    alias PublicSituationMachineTurnZero.Grounding.Continuity
+    {stage, first, _, cards, _} = pair()
+    now = ~U[2026-12-16 00:00:00Z]
+    lane = %{"folder" => %{"id" => "test"}, "cardMotor" => stage}
+    one = Continuity.motor(lane, :ft, "surface_open", first, now)
+    same = Continuity.motor(one, :ft, "surface_open", first, now)
+    assert same == one
+    nav = Continuity.motor(one, :tf, "conjoint_reference", first, now)
+    two = Continuity.motor(nav, :ft, "surface_open", cards, now)
+    selected = %{"material" => first["piece"]["id"], "reference" => "synthetic"}
+    saved = Map.put(two, "cabinet_files", %{"synthetic" => selected})
+
+    kept =
+      Continuity.cabinet(
+        %{"test" => two},
+        %{"test" => saved},
+        "test",
+        "preserve",
+        selected["material"],
+        now
+      )
+
+    desk = Continuity.desk(kept, [])
+
+    assert Enum.map(desk.events, &{&1["occasion"], &1["turn"], &1["kind"]}) ==
+             [{1, 1, "trajectory"}, {2, 1, "navigation"}, {3, 2, "trajectory"}, {4, 2, "custody"}]
+
+    assert hd(desk.events)["material"] == List.last(desk.events)["material"]
+    assert Enum.all?(desk.events, &(&1["holding"] == "test" and is_binary(&1["authority"])))
+    refute Continuity.withdrawal(desk, selected["material"]).actual
   end
 
   test "receipt, provenance, endpoint order and independent address checks" do
