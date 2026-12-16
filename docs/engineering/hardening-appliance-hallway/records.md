@@ -206,3 +206,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Bill XX · both lawful Footing courses](bill-cr142/README.md#6--two-little-rounding-footings-both-lawful-courses) · [plan](bill-cr142/plan.svg) · [sections](bill-cr142/sections.svg).
 
 - [Bill XX · CR-142 terminal Return](bill-cr142/README.md) · [registration ledger](bill-cr142/README.md#7--registration-ledger-and-handoff) · [both signed facings](bill-cr142/cards.md) · [verification](bill-cr142/verification.json). Distinguish the ordinary Floor reader from the matched CR-143 event.
+
+- [Bill XX · FIVE–SEVEN–TWO Receiving Return](bill-cob/README.md) · supplemental after CR-142.
