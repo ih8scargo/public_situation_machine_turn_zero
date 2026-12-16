@@ -1,0 +1,798 @@
+{
+  "entry": {
+    "commit": "9ba9b3bdd6457f66561836343dbb802fa826347b",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-closing-at-rest/entry.json"
+  },
+  "candidate": "ce4de988b74c8c5394c11d82642e0afc96cff925",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-closing-at-rest/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-closing-at-rest/README.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "0f86af71fed030a9c781f432d0324ca53201e6c1",
+    "profile": "Independent sealed baseline, native and disposable loopback replay"
+  },
+  "register": {
+    "commit": "ce4de988b74c8c5394c11d82642e0afc96cff925",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Operative and assurance source unchanged. The bounded native, archive and connected findings and unresolved fitments are accounted for in the baseline Certificationing Register."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "The first public evidence and Hallway index were opened by exact commit and matched their local blobs. The terminal publication is subject to exact readback.",
+      "evidence": {
+        "commit": "ce4de988b74c8c5394c11d82642e0afc96cff925",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-closing-at-rest/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Native 48-row replay, independently derived RAIL corner residual, retained and fresh openings, both charts, equal-coordinate/absent Tip, and signed refusals. The pre-SIX identity operand remains YELLOW. The independently replayed final Gobbs seal matches its diagnostic, including the retained opposite Bar folds and identical downstream ordered SEVENTH.",
+      "evidence": {
+        "commit": "ce4de988b74c8c5394c11d82642e0afc96cff925",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-closing-at-rest/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Full precommit passed after fetching the pinned Hallway object and using a newly migrated disposable database. ExUnit 666 tests, zero failures, one skip. All 302 JavaScript tests passed.",
+      "evidence": {
+        "commit": "ce4de988b74c8c5394c11d82642e0afc96cff925",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-closing-at-rest/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Connected framing and Line exact Return passed on pointer, touch and keyboard. The unchanged retry followed an authentication timeout. A fresh process recovered the identical TURN 2 keyboard result and receipt.",
+      "evidence": {
+        "commit": "ce4de988b74c8c5394c11d82642e0afc96cff925",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-closing-at-rest/README.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Restored steering/restep.mjs matches its historical Git blob and SHA-256. No operative or assurance paths changed.",
+      "evidence": {
+        "commit": "ce4de988b74c8c5394c11d82642e0afc96cff925",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-closing-at-rest/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential Operationing",
+    "Occupied physical Fitmenting",
+    "Human acceptance",
+    "Integration and release"
+  ]
+}
