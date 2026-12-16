@@ -735,6 +735,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                term: source.term,
                occasion: selection["occasion"],
                current: true,
+               observation:
+                 if(is_binary(stored["acceptance"]) and source.kind == "acquired",
+                   do: %{
+                     chart: "A",
+                     turn: source.index,
+                     flat: PublicSituationMachineTurnZero.Architecture.NinthPerch.origin()
+                   }
+                 ),
                hailingReceived: is_binary(stored["acceptance"])
              }}
 

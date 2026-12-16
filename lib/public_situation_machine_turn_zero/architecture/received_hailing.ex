@@ -5,6 +5,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
   new material, inferred mounting, or copied String is produced.
   """
   alias PublicSituationMachineTurnZero.Architecture.{
+    AcquiredTail,
+    ReciprocalOptics,
     AtRestRegarding,
     AtRestStorybooking,
     CommonPittoning,
@@ -50,7 +52,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
              source.phase,
              "A"
            ) do
-      {:ok, Map.put(a, :section, section)}
+      # Original receipts retain their existing grant IDs. New offers
+      # seal the local presentation and the exact two-record reference.
+      offered = Map.put(a, :section, section)
+
+      case turn["reciprocalSuccession"]["tailLink"] do
+        nil ->
+          {:ok, Map.delete(offered, :projection)}
+
+        link ->
+          continuity = AcquiredTail.course(cards, turn, "A")
+
+          {:ok,
+           Map.merge(offered, %{occurrence: link, tail: continuity && continuity.current.tail})}
+      end
     else
       _ -> :unavailable
     end
@@ -87,6 +102,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
          true <- a.frame != b.frame and a.pocket == b.pocket and a.address == b.address,
          %{} = purchase <- common(a.plane, b.plane) do
       # Neither side's private identity or unselected text is a presentation field.
+      b = if Map.has_key?(a, :projection), do: b, else: Map.delete(b, :projection)
       id = DirectedHarbor.seal({grant, a, b, purchase})
       %{id: id, particular: grant["binding"], issuing: a, receiving: b, purchase: purchase}
     else
@@ -117,6 +133,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         chart: chart,
         plane: Map.take(plane, ~w(center basis corners)),
         seventh: seventh,
+        projection: ReciprocalOptics.local(cards, pose),
         squares: [stock.pivot_upper, stock.pivot_lower],
         rays:
           Map.new(~w(eye light), fn key -> {key, Map.take(body[key], ~w(origin direction))} end)
@@ -182,9 +199,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         %{id: _, particular: _, purchase: _, issuing: a, receiving: b} = r,
         %{"binding" => _, "section" => _} = grant
       ) do
-    if r.id == DirectedHarbor.seal({grant, a, b, r.purchase}) and
+    if is_map(a) and is_map(b) and r.id == DirectedHarbor.seal({grant, a, b, r.purchase}) and
          r.particular == grant["binding"] and __MODULE__.binding(a) == grant["section"] do
-      registered(r, a, b)
+      if a[:chart] == "A" and b[:chart] == "B" and a.frame == grant["from"] and
+           b.frame == grant["toward"] and a.frame != b.frame and b.turn == 0 and
+           a.turn > 0 and b.phase.office == "prepared" do
+        registered(r, a, b)
+      end
     end
   end
 
@@ -220,6 +241,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         purchase: r.purchase,
         inverse: inverse,
         issuing: issuing,
+        optical_course: ReciprocalOptics.interface(issuing.seams, receiving.seams),
+        issuing_tail_in_b: if(a[:tail], do: CardRelationings.point(a.tail, "B")),
         receiving: receiving,
         issuing_gap: depth_gap(issuing.traces, a.section.bounds),
         receiving_gap: depth_gap(receiving.traces, a.section.bounds),
@@ -293,6 +316,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
 
     %{
       chart: side.chart,
+      seams: ReciprocalOptics.read(side, purchase),
+      acquired_tail: side[:tail],
       incidence: cut(side, purchase, side.chart),
       turn: side.turn,
       phase: side.phase,

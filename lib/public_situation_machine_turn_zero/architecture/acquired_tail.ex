@@ -48,7 +48,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
 
   def intact?(cards) do
     case TheatreStanding.current_turn(cards) do
-      %{"reciprocalSuccession" => %{"tailLink" => _}} = turn -> valid?(cards, turn)
+      %{"reciprocalSuccession" => %{}} = turn -> valid?(cards, turn)
       _ -> true
     end
   end
@@ -184,6 +184,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
          {:ok, _} <- AtRestStorybooking.replay(t),
          %{extent: extent} <- SameMaterialSource.reserve(r["authoredMarks"]),
          true <- t["index"] == r["turn"] and t["aperture"] == r["aperture"],
+         true <- r["stringingCustody"]["authoredSource"] == r["authoredMarks"]["source"],
+         true <- r["stringingCustody"]["term"] == r["revision"],
+         true <- r["authoredMarks"]["priorMaterial"] == r["predecessor"],
+         true <-
+           r["authoredMarks"]["road"] == Map.take(road, ~w(registration interval developed)),
          true <- r["revision"] == r["authoredMarks"]["revision"],
          true <- r["headTail"]["result"] == Map.take(r, ~w(turn material revision)),
          true <- road["fromFrame"] == Map.take(here, ~w(center basis)),

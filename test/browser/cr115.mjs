@@ -199,6 +199,11 @@ try {
       assert.equal(live.outcome,response)
       assert.equal(live.term,own.inquiry.term)
       assert.equal(live.hailingReceived,received)
+      if(received) {
+        assert.equal(live.observation.turn,1)
+        assert.equal(live.observation.chart,"A")
+        assert.match(await a.field("status").textContent(),/NINTH Observationing Harbor/)
+      } else assert.equal(live.observation,null)
       assert.equal(live.outgoing.reference,slots[0].reference)
       assert.ok(!/invitation|recipient|nonce|owner/.test(JSON.stringify(live)))
       return slots[0].reference
@@ -241,6 +246,21 @@ try {
     assert.ok(Math.abs(receiving.perpendicular-.017423593)<1e-9)
     assert.ok(Math.abs(receipt.receiving_gap.distance-.053949487)<1e-9)
     assert.ok(receipt.frame_comparison.residual<1e-9)
+    assert.deepEqual(receipt.optical_course.order,["A.Eye","A.Light","B.Light","B.Eye"])
+    assert.equal(receipt.optical_course.same_forward_address,false)
+    assert.match(panel,/no common forward Light address/)
+    assert.match(panel,/No acquired Tail/)
+    assert.ok(distance(across(issuing.acquired_tail),receipt.issuing_tail_in_b)<1e-9)
+    assert.equal(receiving.acquired_tail,null)
+    assert.ok(distance(receipt.issuing_tail_in_b,receiving.seams.groundward)>1)
+    for(const {seams} of [issuing,receiving]) {
+      const {eye, light}=seams.readings
+      assert.equal(seams.table_degrees,0)
+      assert.ok(eye.four.forward && eye.four.t===2)
+      assert.ok(light.four.departure && !light.four.forward && !light.two.inside)
+      assert.ok(light.rear.forward && Math.abs(light.rear.t-.132154311)<1e-9)
+      assert.ok(!light.interface.forward_hit && Math.abs(light.interface.distance-2.498750747)<1e-9)
+    }
     assert.equal(issuing.turn,1)
     assert.equal(receiving.turn,0)
     assert.equal(receipt.mounted,null)
@@ -280,6 +300,8 @@ try {
     assert.deepEqual(await b.snapshot(),landing)
     assert.deepEqual(errors,[])
     evidence.layouts.push({layout,comparison,exactReturn:true,turns:[before.standing.turn,landing.standing.turn],noMaterial:true,
+      order:receipt.optical_course, tail:issuing.acquired_tail, sameTailInB:receipt.issuing_tail_in_b,
+      bGroundward:receiving.seams.groundward, bAcquisition:receiving.acquired_tail,
       perpendicular:receiving.perpendicular,depth:receipt.receiving_gap.distance,frames:receipt.frame_comparison,
       incidence:issuing.incidence,reciprocal:issuing_in_b,independent:receiving.incidence,explicitNext:true,declineAndReplace:!resume,receivedUnreturned:true,returnedAndWithdrawn:!last||resume})
     await a.context.close()

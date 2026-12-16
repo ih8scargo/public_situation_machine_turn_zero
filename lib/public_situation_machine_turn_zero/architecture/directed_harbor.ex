@@ -1,6 +1,7 @@
 defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
   @moduledoc "A particular on the existing TWO, and a separate read of the appointed outer section."
   alias PublicSituationMachineTurnZero.Architecture.{
+    AcquiredTail,
     AtRestStorybooking,
     CardRelationings,
     CardThreshold,
@@ -186,6 +187,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
       occasion: selection && selection["occasion"],
       inquiry: inquiry(source, frame, saved, selection),
       selected: selection && metadata(source, selection),
+      continuity: if(source.kind == "acquired", do: AcquiredTail.course(cards, turn, face)),
       order: ~w(eye light),
       offices: if(selection && turn, do: passages(turn, cards, face)),
       direction: "YT TOWARD YT, TOWARD HERE, FROM OVER ACROSS THERE",

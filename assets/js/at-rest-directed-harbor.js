@@ -48,16 +48,42 @@ function incidence(label, cut) {
       " · no unique central Purchase crossing established.")
 }
 
+function seamLines(side) {
+  const s=side.seams
+  if (!s) return []
+  const parameter = hit => {
+    if (!hit) return "parallel"
+    const interval=hit.departure ? "departure" : hit.forward ? "forward" : hit.t<0 ? "behind" : "outside or edge"
+    return hit.t.toFixed(9)+" ("+interval+")"
+  }
+  const local=name=>{
+    const ray=s.readings[name]
+    return name+" · Monitor FOUR "+parameter(ray.four)+" · TWO "+parameter(ray.two)+
+      " · Table "+parameter(ray.table)+" · NINTH rear "+parameter(ray.rear)+
+      (ray.interface ? " · segment distance "+ray.interface.distance.toFixed(9) : "")
+  }
+  const point=p=>p.map(x=>x.toFixed(6)).join(", ")
+  return [(side.acquired_tail ? "Acquired Tail ["+point(side.acquired_tail)+"]" :
+    "Own Groundward ["+point(s.groundward)+"]. No acquired Tail.")+
+    " · Table Projectioning "+s.table_degrees+"° · signed ray parameters",
+    ...((side.chart==="A" ? ["eye","light"] : ["light","eye"]).map(local))]
+}
+
 export function receiptLines(r) {
   const rows=(name,side,gap)=>[name+" · TURN "+side.turn+" · "+side.phase.office,
+    ...seamLines(side),
     ...side.traces.map((t,i)=>(i+1)+"   "+traceLabel(t,r.bounds)),
     ...(side.perpendicular != null ? ["Nearest perpendicular gap "+side.perpendicular.toFixed(9)+" extents."] : []),
     ...(gap ? ["Nearest of four hits at depth "+gap.depth.toFixed(7)+" · "+
       gap.distance.toFixed(7)+" depth units "+gap.side+" the selected span."] : [])]
   return ["Common purchase · "+r.purchase.kind+" · J06 ["+r.bounds.join(", ")+"]",
+    ...(r.optical_course ? [r.optical_course.order.join(" → ")+
+      (r.optical_course.same_forward_address ? " · common forward Light address." :
+        " · no common forward Light address.")] : []),
     ...rows("A · issued",r.issuing,r.issuing_gap),
     incidence("A · retained",r.issuing.incidence),
     incidence("Same A in chart B",r.issuing_in_b),
+    ...(r.issuing_tail_in_b ? ["A’s Tail in B ["+r.issuing_tail_in_b.map(x=>x.toFixed(6)).join(", ")+"]"] : []),
     ...rows("B · receiving",r.receiving,r.receiving_gap),
     incidence("B · own preparation",r.receiving.incidence),
     ...(r.frame_comparison ? ["Ordered SEVENTH frames about World A +Y at H · "+
@@ -185,6 +211,11 @@ export class DirectedHarbor {
         control("end").hidden = part("address").hidden = !h.selected
         part("source").textContent = h.file.id + " · revision " + h.file.revision +
           " · TURN " + h.turn + " · " + h.extent + " marks · chart " + h.chart
+        if (h.continuity?.previous) {
+          const c=h.continuity
+          part("source").textContent+=" · PINNING from TURN "+c.previous.turn+" Tail · "+
+            c.previous.extent+" → "+c.current.extent+" CUBICAL · Road from reliable HERE"
+        }
         if (h.selected) {
           const [first,last]=h.selected.extent
           part("start").value=first
@@ -234,6 +265,8 @@ export class DirectedHarbor {
           " Marks "+m.extent.join("–")+" · "+m.file.id+" · revision "+m.file.revision+
           " · "+m.purpose+". No material receipt or attendance follows."
         part("result").textContent=JSON.stringify(reply,null,2)
+        if (reply.observation) status.textContent+=" A · NINTH Observationing Harbor · TURN "+
+          reply.observation.turn+" · local Flat ["+reply.observation.flat.map(n=>n.toFixed(6)).join(", ")+"]."
         if (referenced && reply.outgoing.reference===packet.outgoing) {
           this.checkedReference=packet.outgoing
           control("revoke").hidden=false

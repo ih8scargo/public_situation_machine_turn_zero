@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.CR130Test do
     FurnishingSurface,
     InauguralComingAboard,
     ResponsiveApproach,
+    ReciprocalOptics,
     SameMaterialSource,
     TheatreStanding
   }
@@ -178,5 +179,58 @@ defmodule PublicSituationMachineTurnZero.CR130Test do
     assert order.(b)["digest"] != order.(a)["digest"]
     assert AcquiredTail.read(first, "A") == AcquiredTail.read(b, "A")
     refute order.(write.(b, "  "))
+  end
+
+  test "directed finite Light address distinguishes endpoint, departure and paired incidence" do
+    line = %{kind: "line", boundary: [[1, -2, 0], [1, 2, 0]]}
+    hit = fn p, d -> ReciprocalOptics.nearest(line, p, d) end
+    a = hit.([0, 0, 0], [1, 0, 0])
+    assert a.forward_hit and a.t == 1 and a.fraction == 0.5
+    b = hit.([2, 0, 0], [-1, 0, 0])
+    c = hit.([0, 1, 0], [1, 0, 0])
+    depart = hit.([1, 0, 0], [0, 0, 1])
+    assert depart.t == 0 and not depart.forward_hit
+    refute hit.([0, 2.01, 0], [1, 0, 0]).forward_hit
+    refute hit.([2, 0, 0], [1, 0, 0]).forward_hit
+    assert_in_delta hit.([0, 0, 0], [0, 1, 0]).distance, 1, 1.0e-9
+    side = fn x -> %{readings: %{"light" => %{interface: x}}} end
+    assert ReciprocalOptics.interface(side.(a), side.(b)).same_forward_address
+
+    for wrong <- [c, depart] do
+      refute ReciprocalOptics.interface(side.(a), side.(wrong)).same_forward_address
+    end
+  end
+
+  test "the local Table projection follows the elected phase independently of the other side" do
+    {first, _, _, _} = pair()
+
+    pose =
+      ResponsiveApproach.command(ResponsiveApproach.initial(), "arrive", %{"id" => "ROOMING/01"})
+
+    upright = ResponsiveApproach.command(pose, "tip-table", %{"delta" => 90})
+    flat = ReciprocalOptics.local(first, pose)
+    raised = ReciprocalOptics.local(first, upright)
+    assert flat.degrees == 0 and raised.degrees == 90
+    assert flat.pivot == raised.pivot and flat.path != raised.path
+
+    body =
+      PublicSituationMachineTurnZero.Architecture.EmbodiedRegarding.read(
+        0,
+        "monitorPlane",
+        nil,
+        "A"
+      )
+
+    ray = fn stock, name ->
+      ReciprocalOptics.polygon(stock.path, body[name]["origin"], body[name]["direction"])
+    end
+
+    refute ray.(flat, "eye")
+    eye = ray.(raised, "eye")
+    assert eye.forward
+    assert_in_delta eye.t, 2.982295147, 1.0e-9
+    assert_in_delta eye.margin, 0.528619148, 1.0e-9
+    assert_in_delta ray.(raised, "light").margin, -1.065508781, 1.0e-9
+    assert ReciprocalOptics.local(first, pose) == flat
   end
 end

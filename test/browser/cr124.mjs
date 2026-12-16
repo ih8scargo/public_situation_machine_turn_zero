@@ -5,6 +5,7 @@ const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const fixture = JSON.parse(await readFile(process.env.PSM_CR109_FIXTURE_FILE, "utf8"))
+const turn = fixture.turn ?? 1
 const evidencePath = process.env.PSM_EVIDENCE
 assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
@@ -59,7 +60,7 @@ async function approach(profile, width, height, input) {
     await page.waitForFunction(n=>JSON.parse(document.querySelector("[data-ninth-course]").dataset.reading || "null")?.ordinal===n,ordinal)
     const a=await at("A")
     assert.equal(a.purchase.state,"acquired")
-    assert.equal(a.purchase.turn,1)
+    assert.equal(a.purchase.turn,turn)
     assert.equal(a.purchase.pivot,null)
     assert.match(await card("cob").textContent(),/Pivot unavailable/)
     assert.ok(Math.abs(gap(...a.motor.half)-.5)<1e-9)
@@ -71,6 +72,22 @@ async function approach(profile, width, height, input) {
     await press("reciprocal")
     const b=await at("B")
     assert.deepEqual(b.receiver.identity,a.receiver.identity)
+    if(turn===2) {
+      const c=a.purchase.continuity
+      assert.deepEqual(c.pin,c.previous.tail)
+      assert.deepEqual(c.pin,c.purchase_from)
+      assert.deepEqual(c.current.here,c.previous.here)
+      assert.notDeepEqual(c.pin,c.current.here)
+      assert.equal(c.same_path,true)
+      assert.equal(c.same_registration,false)
+      assert.equal(c.previous.extent,24)
+      assert.equal(c.current.extent,27)
+      assert.equal(c.time.cob.re_zippering,null)
+      assert.equal(c.current.length,c.previous.length)
+      const [x,y,z]=c.pin
+      assert.ok(gap(b.purchase.continuity.pin,[x+3,z+5.02,.4-y])<1e-9)
+      assert.match(await card("cob").textContent(),/TURN 1 Tail = PINNING.*24 → 27 CUBICAL.*reliable HERE/)
+    }
     assert.deepEqual(b.purchase.phase,a.purchase.phase)
     if(a.purchase.pointer) {
       const p=a.purchase.pointer
@@ -86,7 +103,7 @@ async function approach(profile, width, height, input) {
     await press("reciprocal")
     assert.deepEqual((await at("A")).purchase,a.purchase)
     rows.push({ordinal,turn:a.purchase.turn,phase:a.purchase.phase,half:a.motor.half,
-      pointer:a.purchase.pointer,cut:a.purchase.incidence.length})
+      continuity:a.purchase.continuity,pointer:a.purchase.pointer,cut:a.purchase.incidence.length})
   }
   await press("return")
   assert.equal(await pose(),before)
@@ -98,7 +115,7 @@ async function approach(profile, width, height, input) {
   await operate("yes")
   await part("controls").waitFor()
   await act(page.getByText("Card OUT-Reading-Mentings",{exact:true}))
-  assert.match(await part("cards").textContent(),/Acquired TURN 1.*Pivot unavailable/)
+  assert.match(await part("cards").textContent(),new RegExp("Acquired TURN "+turn+".*Pivot unavailable"))
   await operate("return")
   await open(part("helmet"))
   const trials=[]
@@ -111,9 +128,10 @@ async function approach(profile, width, height, input) {
     await part("helmet-course-status").getByText(/Ready to RE-SEAT/).waitFor()
     const {course}=JSON.parse(await part("helmet-course-reading").textContent())
     assert.equal(course.chart,side)
-    assert.equal(course.binding.turn,1)
+    assert.equal(course.binding.turn,turn)
     assert.match(await part("helmet-section").textContent(),/Pivot unavailable.*PRETEND/)
     assert.ok(course.comparison.inverse<1e-9 && course.comparison.wrong_order>1)
+    if(turn===2) assert.match(await part("helmet-section").textContent(),/TURN 1 Tail = PINNING/)
     assert.equal(course.comparison.table_axis,null)
     assert.equal(await page.locator('[data-docent="furnishing-helmet-around-about"]').isDisabled(),true)
     for(const key of ["seat","over","around-about","back"]) await operate("helmet-"+key)
