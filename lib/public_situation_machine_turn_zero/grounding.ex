@@ -291,8 +291,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          {:ok, folders, stopping} <- undertaking_folders(scope, lane, folder, holding) do
       source =
         DirectedHarbor.seal(
-          {owner, scope, holding, frame["identity"], frame["antecedent"], draft["id"],
-           draft["digest"], descriptor, folder}
+          {owner, scope, holding, frame["identity"], frame["antecedent"], saved["twoOccurrence"],
+           draft["id"], draft["digest"], descriptor, folder}
         )
 
       saved_step = saved["undertakingNext"]
@@ -457,12 +457,23 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
     with {:ok, draft, _, _} <- pathway_source(owner, scope, lane, frame, saved, cards, acquired),
          true <- acquired or is_map(saved["one"]) do
-      DirectedHarbor.source(
-        frame,
-        kind,
-        draft,
-        if(acquired, do: TheatreStanding.current_turn(cards))
-      )
+      source =
+        DirectedHarbor.source(
+          frame,
+          kind,
+          draft,
+          if(acquired, do: TheatreStanding.current_turn(cards))
+        )
+
+      # Do not revive an old selection or Hailing if a replaced saved TWO
+      # later has identical content. Existing unsuperseded grants keep their IDs.
+      case {kind, source, saved["twoOccurrence"]} do
+        {"saved", %{id: id}, occurrence} when is_integer(occurrence) ->
+          %{source | id: DirectedHarbor.seal({id, occurrence})}
+
+        _ ->
+          source
+      end
     end
   end
 

@@ -248,4 +248,49 @@ defmodule PublicSituationMachineTurnZero.CR115Test do
 
     refute DirectedHarbor.outgoing(%{}, slot.reference)
   end
+
+  test "a genuine re-save at TWO retires NEXT even if identical content returns" do
+    alias PublicSituationMachineTurnZero.Architecture.RoomingFashion
+    cards = signed_room()
+    {:ok, frame} = RoomingFashion.frame(cards, "personal", "owner")
+
+    save = fn record, model ->
+      digest = FurnishingSurface.digest(FurnishingSurface.read(model)["text"])
+
+      {:ok, saved} =
+        RoomingFashion.change(
+          frame,
+          record,
+          model,
+          %{
+            "action" => "save",
+            "locality" => "two",
+            "digest" => digest,
+            "frame" => frame["identity"],
+            "expected" => record["revision"]
+          },
+          fn _, _ -> :error end
+        )
+
+      saved
+    end
+
+    a = save.(%{"one" => %{}, "revision" => 3}, cards)
+    selected = Map.put(a, "undertakingNext", %{"start" => 1, "count" => 3})
+    assert save.(selected, cards) == selected
+
+    {:ok, other} =
+      CardMotor.command(cards, :ft, "ordinary_text", %{
+        "holding" => "personal",
+        "turn" => "0",
+        "text" => "Another draft"
+      })
+
+    b = save.(selected, other)
+    refute b["undertakingNext"]
+    restored = save.(b, cards)
+    assert restored["two"] == a["two"]
+    assert restored["twoOccurrence"] > a["twoOccurrence"]
+    refute restored["undertakingNext"]
+  end
 end

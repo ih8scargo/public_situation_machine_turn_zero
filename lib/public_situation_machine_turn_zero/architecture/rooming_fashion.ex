@@ -274,7 +274,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
         next = Map.put(saved, office, snapshot)
 
         next =
-          if office == "two", do: Map.drop(next, ~w(pending election undertakingNext)), else: next
+          if office == "two" do
+            # The content identifier can recur after A → B → A. Retain the
+            # actual save occasion without making a no-op a new election.
+            next
+            |> Map.drop(~w(pending election undertakingNext))
+            |> Map.put("twoOccurrence", (saved["revision"] || 0) + 1)
+          else
+            next
+          end
 
         revised(next)
       end
