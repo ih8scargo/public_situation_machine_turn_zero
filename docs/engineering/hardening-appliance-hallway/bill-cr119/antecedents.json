@@ -1,0 +1,728 @@
+[
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/plates/01-here.svg",
+    "blob": "bfee47967fc0a53f54b8d75d5f8a1874598fc077",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A01",
+      "A02"
+    ],
+    "disposition": "historical source or replay; read in its original office"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/plates/02-continuity.svg",
+    "blob": "86f3cc02c3a70222279e545069099e3878db13b0",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "G07"
+    ],
+    "disposition": "historical source or replay; read in its original office"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/plates/03-time.svg",
+    "blob": "69cbd70a83fac6b2cb4b2ff4964ebf44cb475ccb",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "E06"
+    ],
+    "disposition": "historical source or replay; read in its original office"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/plates/04-weddinginging.svg",
+    "blob": "7592f11886302bb22fa960bd7bbc4dcf7da768f8",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A03",
+      "F04"
+    ],
+    "disposition": "historical source or replay; read in its original office"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/plates/05-opening.svg",
+    "blob": "44de8fd51bd3fa9c1c6e9d43c11076109f464cc8",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A04",
+      "G08"
+    ],
+    "disposition": "historical source or replay; read in its original office"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/plates/06-quadrangling.svg",
+    "blob": "5c856f2c33690a0b2e76f17adc04bea3c5eec24a",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A03",
+      "A05"
+    ],
+    "disposition": "historical source or replay; read in its original office"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/plates/07-railway.svg",
+    "blob": "9b8cc2bddc937f342ecda8222550b94757a184ef",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "C01",
+      "C03",
+      "C05"
+    ],
+    "disposition": "historical source or replay; read in its original office"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/plates/08-sail-basin.svg",
+    "blob": "7d17a0485a94d3e95a3f54cf49c3146627721d2e",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "F05"
+    ],
+    "disposition": "historical source or replay; read in its original office"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/plates/09-sandwich.svg",
+    "blob": "b7fb5fb384d126d38b1b17f8c52e2efe2dd1a222",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A03",
+      "F04",
+      "F05"
+    ],
+    "disposition": "historical source or replay; read in its original office"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/plates/10-records.svg",
+    "blob": "349df9897d4a9bd5310956804d374fd2ccf7721e",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "G06",
+      "G07",
+      "G08"
+    ],
+    "disposition": "historical source or replay; read in its original office"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/a1-at-rest.svg",
+    "blob": "6fb0d88a38fd7264423a982ee3675f040c5e60dc",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A01",
+      "A04"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/a2-six-inward.svg",
+    "blob": "769c9ffe99aa3b9aa7d80fedfa49be6f5a117246",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A03",
+      "A05"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/a3-six-outward.svg",
+    "blob": "b951744776751fe14aeb87dfc32a2f120341142e",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A02",
+      "G04"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/a4-nine.svg",
+    "blob": "1e0d6d16971aff26c6ce619125b0bbb99e780638",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "B10",
+      "G04"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/b1-bearings.svg",
+    "blob": "7965f829b6814bb8d479b9ee134ef51ba46b2aa1",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "F03"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/c1-not-time.svg",
+    "blob": "a15a9930375551d02b640b346aafb93b439a03a1",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "E06",
+      "G07"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/c2-framing.svg",
+    "blob": "b650b8fe144bb596f4a890fdac40afe4f0e1787d",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "B08",
+      "C04",
+      "G03"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/d1-seat.svg",
+    "blob": "9dda50fb8b7798e10ae135cf34d62f67be55f756",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "F01",
+      "F02"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/d2-cushion.svg",
+    "blob": "8809fd593701449526698fd9f02b97efbb9fc9c4",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "F02"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/e1-gallery.svg",
+    "blob": "aaacf7418f80004a5bf2c3e5cb2fa2fa2fafdd4d",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A02",
+      "G05",
+      "G06"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/e2-letters.svg",
+    "blob": "e41026496cfb9a3c8d5cbdae3bda660eefe928ec",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "D01",
+      "D02"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/f1-presentation.svg",
+    "blob": "c1a2a153fe35e0c74b34cdee22161d86313253a0",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "B01",
+      "B10"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/f2-stage.svg",
+    "blob": "da05770e07907f2e6a6534dfbe3e7ad60bd88410",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A04",
+      "G08"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/second/plates/g1-computering.svg",
+    "blob": "f45cd430681405cbc99a738a7418272bff5195df",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "G07",
+      "G08"
+    ],
+    "disposition": "historical signed section; current view uses new producer where available"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/continuing-plates/a-xt-here-and-four.svg",
+    "blob": "fb58533c67a9f154540cda43f0e4a4326b922780",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A05",
+      "G03"
+    ],
+    "disposition": "retained sampled geometry and the differentiated coiling appointments"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/continuing-plates/b-continuing-coil.svg",
+    "blob": "2b4f014956ce21eca1a83d14e1c27558ca3b2163",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "C01",
+      "C03",
+      "C04",
+      "C05"
+    ],
+    "disposition": "retained sampled geometry and the differentiated coiling appointments"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/exchange-plates/a-common-bearing.svg",
+    "blob": "9839f5241153b2985bb2a56a525f06d0957afc40",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "D05",
+      "G05",
+      "G06"
+    ],
+    "disposition": "prior signed comparison; current sourced receiving comparison has a separate finite span"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/exchange-plates/b-ninth-and-exchange.svg",
+    "blob": "0890dcff0d2060701e3c6b504ff3d4e65982d63f",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "D05",
+      "G05",
+      "G06"
+    ],
+    "disposition": "prior signed comparison; current sourced receiving comparison has a separate finite span"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/exchange-plates/c-one-composition.svg",
+    "blob": "c0fb84581d06c9c53270287b4258afa4ad1b2d2b",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "D05",
+      "G05",
+      "G06"
+    ],
+    "disposition": "prior signed comparison; current sourced receiving comparison has a separate finite span"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/exchange-plates/d-retained-regarding.svg",
+    "blob": "7ed4a626180dfbc92aaa70e1b1a35b9283f7d733",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "D05",
+      "G05",
+      "G06"
+    ],
+    "disposition": "prior signed comparison; current sourced receiving comparison has a separate finite span"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/exchange-plates/e-computational-correspondencing.svg",
+    "blob": "eea865ab9c5252bd4cf62cee86c5e402a79ce7e7",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "D05",
+      "G05",
+      "G06"
+    ],
+    "disposition": "prior signed comparison; current sourced receiving comparison has a separate finite span"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/inheritance/a-human-ray-and-slate.svg",
+    "blob": "82ee4d652bfd8b76660e666f67e61932b4892d9a",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "F03",
+      "F05",
+      "G07"
+    ],
+    "disposition": "retained independent source; mechanical and authority joins stay open"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/inheritance/b-spindle-and-continuity.svg",
+    "blob": "06bfaaa4fdbbd471ac5ad3b5e89526080fc5e989",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "F03",
+      "F05",
+      "G07"
+    ],
+    "disposition": "retained independent source; mechanical and authority joins stay open"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/inheritance/c-letter-and-wedging.svg",
+    "blob": "b1b1fc890936770e9d995ed31d8c03ccf79e814a",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "F03",
+      "F05",
+      "G07"
+    ],
+    "disposition": "retained independent source; mechanical and authority joins stay open"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/inheritance/d-cloth-and-held-fit.svg",
+    "blob": "0c1760c95a04c0d53c46ddbb492dd4db926ff62f",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "F03",
+      "F05",
+      "G07"
+    ],
+    "disposition": "retained independent source; mechanical and authority joins stay open"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/ninth-plates/a-encompassing.svg",
+    "blob": "6f6a73956a477d93567284d63280fc73bc44ce74",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "B10",
+      "G04",
+      "G08"
+    ],
+    "disposition": "historical presentation; ordinary current read and controls are separately checked"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/ninth-plates/b-pivoting.svg",
+    "blob": "e7e8a52e29b510148a3ce2d16d1603db6df76979",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "B10",
+      "G04",
+      "G08"
+    ],
+    "disposition": "historical presentation; ordinary current read and controls are separately checked"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/ninth-plates/c-opening.svg",
+    "blob": "c0aa9447eeef2c9fe29fdf13cd95183a6e92d57b",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "B10",
+      "G04",
+      "G08"
+    ],
+    "disposition": "historical presentation; ordinary current read and controls are separately checked"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/ninth-plates/d-spindle-and-time.svg",
+    "blob": "fc729012311a42ea4c7f02ff6acda024acc8bffb",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "B10",
+      "G04",
+      "G08"
+    ],
+    "disposition": "historical presentation; ordinary current read and controls are separately checked"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/ninth-plates/e-reciprocal.svg",
+    "blob": "fb060347b0685abce07de81049c884166c9c796f",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "B10",
+      "G04",
+      "G08"
+    ],
+    "disposition": "historical presentation; ordinary current read and controls are separately checked"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/ninth-plates/f-configuration.svg",
+    "blob": "ea04f5d6abcff8bb49d4fa50aceb8ca912f3afd8",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "B10",
+      "G04",
+      "G08"
+    ],
+    "disposition": "historical presentation; ordinary current read and controls are separately checked"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/opening-the-tuple/first-regarding.svg",
+    "blob": "e171dc8c84d8a48a21b1f3ba20e35515dff87790",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A03",
+      "A05",
+      "F01"
+    ],
+    "disposition": "historical local comparison; signed conjunction remains source-specific"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/opening-the-tuple/signed-corner.svg",
+    "blob": "bde3087b22d2b2ea92c9a1cbebf32e2f3a400374",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A03",
+      "A05",
+      "F01"
+    ],
+    "disposition": "historical local comparison; signed conjunction remains source-specific"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/perch-plates/a-perch-and-cameras.svg",
+    "blob": "b72d5e81676fb928c5e1749fb821050283811cee",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "G01",
+      "G04"
+    ],
+    "disposition": "earlier signed display; current Table and optical loci supersede any conflated scope"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/perch-plates/b-inherited-bearingings.svg",
+    "blob": "4ed5cf88c8f527e29dedbc757e78e7e1a36eeb52",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "G01",
+      "G04"
+    ],
+    "disposition": "earlier signed display; current Table and optical loci supersede any conflated scope"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/perch-plates/c-three-presentationings.svg",
+    "blob": "0f2f3f49121993abea7f5a2446f46019ad12440a",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "G01",
+      "G04"
+    ],
+    "disposition": "earlier signed display; current Table and optical loci supersede any conflated scope"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/perch-plates/d-reciprocal-table.svg",
+    "blob": "11ef9a6108758bac437d52ebbf0044092b8fbcb8",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "G01",
+      "G04"
+    ],
+    "disposition": "earlier signed display; current Table and optical loci supersede any conflated scope"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/perch-plates/e-one-computering-relationing.svg",
+    "blob": "b067fd1de822ee769cb305f0b22e29e622337bde",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "G01",
+      "G04"
+    ],
+    "disposition": "earlier signed display; current Table and optical loci supersede any conflated scope"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/a-approaching.svg",
+    "blob": "c9d4d52e98cf057cea616db802784140cabf9e3e",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "F01"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/b-rooming.svg",
+    "blob": "affeb38c2c1fb5f07346463b179d7f47b83246bf",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "G02"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/c-bellows.svg",
+    "blob": "eeef85afece2c68b101562d30d2aeb476cb0eabe",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "E03"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/d-cab.svg",
+    "blob": "e803e1614eda8311febc149a4f69afb15b257086",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A04",
+      "F04"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/d-staging.svg",
+    "blob": "bc849b394b17148cd8a2e1eed11d42404873d607",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "G01",
+      "G02"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/e-axes.svg",
+    "blob": "dc753b317770661be66930793ea2d3e7e375d982",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A03",
+      "A05"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/e-post.svg",
+    "blob": "fc77dd8b1c6e54f55980f0461bafb85ec6da44b0",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "F05"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/f-extents.svg",
+    "blob": "e188f23db1dc5b5c11ffe81873652345c0d97418",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A05"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/f-roomings.svg",
+    "blob": "8a2653e5778a4cb6dcca304581ef5246f2b16b83",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A02",
+      "G02"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/g-garage.svg",
+    "blob": "b5bc0207face2db2c563391bf432cabc8aa00194",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "F04",
+      "F05"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/h-flat.svg",
+    "blob": "c9e0523e758a87df0b326cbb4728e1848cf542c9",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "B10"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/standing-f-ninth-regarding.svg",
+    "blob": "1c300b61687154db866fca373039caf9c071604d",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "F03",
+      "G04"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/standing-i-sail-cloth.svg",
+    "blob": "ccc948cc8a900f0e2678f64941d49de41c99859f",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "F05"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/plates/standing-m-re-sounding.svg",
+    "blob": "a6798da65dddc139764a8b64456384cca543fd53",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "E05",
+      "F05"
+    ],
+    "disposition": "historical geometry; open physical joints retain their contrary witnesses"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/reciprocal-offices/one-machine.svg",
+    "blob": "0ffc8eecea1d0e74f5002080f2a9c0027bc4ece5",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A06",
+      "G05"
+    ],
+    "disposition": "one authored source in two charts; independent receiving frame is a later office"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/reference-plates/a-groundward-field-and-crossing.svg",
+    "blob": "6878a252ffb69ebfa2c0f63911f933bfc5858a86",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A01",
+      "A02",
+      "A05"
+    ],
+    "disposition": "source-backed Groundward geometry retained at its original extent"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/registering-from-here/plates/a-four-and-four.svg",
+    "blob": "dae03f8b514aec7f44aecdd7c5282e47f1e1e98c",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A03",
+      "A06",
+      "G04",
+      "G07"
+    ],
+    "disposition": "prior signed provisional joints; scope preserved beside current geometry"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/registering-from-here/plates/b-the-seam.svg",
+    "blob": "e7a6ab25825540c0a017eb642267c41ab6b9e27c",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A03",
+      "A06",
+      "G04",
+      "G07"
+    ],
+    "disposition": "prior signed provisional joints; scope preserved beside current geometry"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/registering-from-here/plates/c-inaugural-regarding.svg",
+    "blob": "1fbb93cc001c7e66642b350c59ee733076e7d563",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A03",
+      "A06",
+      "G04",
+      "G07"
+    ],
+    "disposition": "prior signed provisional joints; scope preserved beside current geometry"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/registering-from-here/plates/d-transverse-support.svg",
+    "blob": "65fc94a2211143776b848357f0c8e97fcb805c62",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A03",
+      "A06",
+      "G04",
+      "G07"
+    ],
+    "disposition": "prior signed provisional joints; scope preserved beside current geometry"
+  },
+  {
+    "file": "docs/architecture/inspectioning/machine-atlas/third/registering-from-here/plates/e-reciprocal-re-step.svg",
+    "blob": "8908eb0af94baaff77d469ec6861fa3b02f71cca",
+    "originalRevision": "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a",
+    "currentPlateIDs": [
+      "A03",
+      "A06",
+      "G04",
+      "G07"
+    ],
+    "disposition": "prior signed provisional joints; scope preserved beside current geometry"
+  }
+]

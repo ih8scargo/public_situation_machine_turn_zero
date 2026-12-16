@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate landscape technical plates, PNG previews, and the ordered Atlas."""
 import argparse
+from base64 import b64encode
 from concurrent.futures import ThreadPoolExecutor
 from html import escape
 import importlib.util
@@ -25,19 +26,19 @@ TEAL, AMBER, ROSE, YELLOW = "#176d70", "#9b5a17", "#ac4460", "#835900"
 INK, MUTED = "#152633", "#425966"
 BASE, PAPER = "#edf2ef", "#fafbf7"
 CAMERAS = {
-    "axon": ((.7071067812, 0, -.7071067812), (.4082482905, .8164965809, .4082482905)),
-    "plan": ((1, 0, 0), (0, 0, 1)),
+    "axon": ((.7071067812, 0, -.7071067812), (-.4082482905, .8164965809, -.4082482905)),
+    "plan": ((1, 0, 0), (0, 0, -1)),
     "front": ((1, 0, 0), (0, 1, 0)),
     "side": ((0, 0, 1), (0, 1, 0)),
     "profile": ((0, 0, 1), (0, 1, 0)),
     "display": ((1, 0, 0), (0, -1, 0)),
 }
 VIEWS = {
-    "axon": "ORTHOGRAPHIC AXON · U=(X−Z)/√2, V=(X+2Y+Z)/√6",
-    "plan": "PLAN · +X RIGHT / +Z UP · LOOK −Y",
-    "front": "ELEVATION · +X RIGHT / +Y UP · LOOK +Z",
-    "side": "SECTION / ELEVATION · +Z RIGHT / +Y UP · LOOK −X",
-    "profile": "PROFILE · +Z RIGHT / +Y UP · LOOK −X",
+    "axon": "ORTHOGRAPHIC AXON · U=(X−Z)/√2, V=(−X+2Y−Z)/√6",
+    "plan": "PLAN · +X RIGHT / −Z UP · LOOK −Y",
+    "front": "ELEVATION · +X RIGHT / +Y UP · LOOK −Z",
+    "side": "SECTION / ELEVATION · +Z RIGHT / +Y UP · LOOK +X",
+    "profile": "PROFILE · +Z RIGHT / +Y UP · LOOK +X",
     "display": "NATIVE DISPLAY · +x RIGHT / +y DOWN · SCREEN COORDINATES",
 }
 DASH = {AMBER: ' stroke-dasharray="8 5"', ROSE: ' stroke-dasharray="4 5"'}
@@ -140,6 +141,13 @@ def draw_panel(p, rect, shared=None):
     body.append(chart_text(x + 15, y + 24, p["title"], 14, INK, 700))
     lens = p.get("axes", VIEWS[view])
     body.append(chart_text(x + 15, y + 43, lens, 9, MUTED, mono=True))
+    if p.get("screenshot"):
+        href = b64encode((ROOT / p["screenshot"]).read_bytes()).decode("ascii")
+        body.append(
+            f'<image x="{x+16}" y="{y+52}" width="{width-32}" height="{height-68}" '
+            f'preserveAspectRatio="xMidYMid meet" xlink:href="data:image/png;base64,{href}"/>'
+        )
+        return "".join(body)
     if not p["paths"]:
         body.append(chart_text(cx, cy, "SOURCE SECTION UNAVAILABLE", 16, YELLOW, 700, anchor="middle"))
     for line in p["paths"]:
@@ -292,7 +300,9 @@ def book(items):
         writer = PdfWriter()
         writer.append(contents)
         for i, (page, item) in enumerate(zip(pages, items), 1):
-            writer.add_page(PdfReader(page).pages[0])
+            sheet = PdfReader(page).pages[0]
+            sheet.scale_to(842, 595)
+            writer.add_page(sheet)
             writer.add_outline_item(f'{item["id"]} · {item["title"]}', i)
         writer.add_metadata({"/Title": "CR-119 · The Machine Atlas", "/Author": "Bill Green the Twentieth"})
         with (HERE / "atlas.pdf").open("wb") as result:
@@ -307,6 +317,7 @@ def main():
     courses = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(courses)
     items = courses.plates()
+    (HERE / "antecedents.json").write_text(json.dumps(courses.antecedents(), indent=2, ensure_ascii=False) + "\n")
     chosen = [x for x in items if not args.only or x["id"] in args.only]
     ids = [p["id"] for p in chosen]
     assert ids and ids == [x for x in EXPECTED if x in (args.only or EXPECTED)], ids

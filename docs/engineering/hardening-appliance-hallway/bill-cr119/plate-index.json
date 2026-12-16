@@ -14,11 +14,80 @@
     "yellow": true
   },
   {
+    "id": "A02",
+    "family": "Whole Machine",
+    "title": "Groundward plan",
+    "pose": "Native +Y overhead · archive extent and surveyed Gallery",
+    "finding": "The survey supplies ROOMING, threshold and floor. The exact finite Pocketing on the later F06 plate has its own boundary. Door, passage, Cage and Table remain distinct on this plan.",
+    "office": "AtRestScene with ResponsiveApproach.rooming/1; ordinary Gallery and Groundward appliance.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+      "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex#L272-L309",
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "A03",
+    "family": "Whole Machine",
+    "title": "Elevation and central stock cut",
+    "pose": "World +Y up · parallel cut planes named independently",
+    "finding": "Cut planes use actual stock bounds. The X=6 comparison is displaced from the X=3 seat/axle cut. Apparent overlaid passage does not establish physical support.",
+    "office": "AtRestScene and stock bounds in operating-witness → source shell and Table support.",
+    "source": [
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "A04",
+    "family": "Whole Machine",
+    "title": "Appliance Shell and Human Approaching",
+    "pose": "Native shell cutaway and separately inherited synthetic body",
+    "finding": "The left body is the archived signed synthetic comparator. The ordinary Shell uses native Seat, axes and Eye; current connected approach and confirmation are independently qualified at TURN 0, with occupied Landinging held.",
+    "office": "ApplianceShell → ordinary AT REST rendering; Earline CR-118 entrance and all four layout witnesses.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+      "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d10911c3f9126bae32eaaf2791f6ba37cfb0a6c2/docs/architecture/inspectioning/earline-cr118/inspection.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "A05",
+    "family": "Whole Machine",
+    "title": "Reliable scale and XT",
+    "pose": "World/Local A · three independent scale offices",
+    "finding": "CUBICAL unit 6; working card 0.1; native opening 0.25. The 3/6/9 offices, −.50 Table-to-EIGHT and .01 terminal reservation have separate source roles.",
+    "office": "Computatorium.measures, AtRestTableGauge.signed_half and AtRestFitment.reservations; ordinary source scale.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L244-L256",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_fitment.ex"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "A06",
+    "family": "Whole Machine",
+    "title": "The same section in View A and View B",
+    "pose": "CR-109 issuing authored TURN 1 · exact chart change",
+    "finding": "The paired plate transforms one issuing section and fixed geometry. B's independently prepared receiving Screen and independent ray belong to G05. The reciprocal view does not produce a second acquired TURN.",
+    "office": "CardRelationings proper B chart; CardMotor frame and CR-109 signed source, with B return already bounded.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex#L63-L94",
+      "docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca305784a9588e8f3eb0ff8e27d6be15eed1eb8d/docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+    ],
+    "yellow": true
+  },
+  {
     "id": "B01",
     "family": "Motor Cards",
     "title": "Originating Needle Purchase",
     "pose": "Native ordinal 0 · FROM DOWN UNDER through sacral PITTONING · A/B · ordinary geometry layer",
-    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [0, 1]. Return reference eighteenth:configuration/across/0. Source-panel framing and ordinary display framing are shown separately.",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [0, 1]. Return eighteenth:configuration/across/0. Seat to source 0.202 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
     "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · fashion · next. Exact A/B identities: eighteenth:configuration/here/0 / eighteenth:configuration/across/0.",
     "source": [
       "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
@@ -29,14 +98,41 @@
         "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
       }
     ],
-    "yellow": false
+    "yellow": false,
+    "card_evidence": {
+      "exact_pair": [
+        "eighteenth:configuration/here/0",
+        "eighteenth:configuration/across/0"
+      ],
+      "source_ordinal": 0,
+      "source_face_normal_a": [
+        -5.782411586589336e-16,
+        0.6707482907407548,
+        -0.7416850615108517
+      ],
+      "source_plane_residual_a": 1.699473932324261e-16,
+      "seat_gap_a": 0.20155644370746353,
+      "regarding_source_normal_b": [
+        -5.782411586589336e-16,
+        0.6707482907407548,
+        -0.7416850615108517
+      ],
+      "extent_a": 0.4999999999999998,
+      "extent_b": 0.4999999999999998,
+      "affordments": [
+        "point",
+        "approach",
+        "return"
+      ],
+      "returnTo": "eighteenth:configuration/across/0"
+    }
   },
   {
     "id": "B02",
     "family": "Motor Cards",
     "title": "Seated locality",
     "pose": "Native ordinal 1 · ACROSS ONE · UP ONE · ONE ON ONE · A/B · ordinary geometry layer",
-    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [1, 2]. Return reference eighteenth:configuration/across/1. Source-panel framing and ordinary display framing are shown separately.",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [1, 2]. Return eighteenth:configuration/across/1. Seat to source 0.600 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
     "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · next. Exact A/B identities: eighteenth:configuration/here/1 / eighteenth:configuration/across/1.",
     "source": [
       "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
@@ -47,14 +143,41 @@
         "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
       }
     ],
-    "yellow": false
+    "yellow": false,
+    "card_evidence": {
+      "exact_pair": [
+        "eighteenth:configuration/here/1",
+        "eighteenth:configuration/across/1"
+      ],
+      "source_ordinal": 1,
+      "source_face_normal_a": [
+        -7.709882115452453e-16,
+        0.6707482907407546,
+        -0.7416850615108517
+      ],
+      "source_plane_residual_a": 2.062014503685425e-16,
+      "seat_gap_a": 0.6004359965691318,
+      "regarding_source_normal_b": [
+        -7.709882115452453e-16,
+        0.6707482907407546,
+        -0.7416850615108517
+      ],
+      "extent_a": 0.5000000000000001,
+      "extent_b": 0.5000000000000001,
+      "affordments": [
+        "point",
+        "approach",
+        "return"
+      ],
+      "returnTo": "eighteenth:configuration/across/1"
+    }
   },
   {
     "id": "B03",
     "family": "Motor Cards",
     "title": "Opening to the Projectioning Cross",
     "pose": "Native ordinal 2 · FROM TWO toward the particular Pocketing · A/B · ordinary geometry layer",
-    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [2, 3]. Return reference eighteenth:configuration/across/2. Source-panel framing and ordinary display framing are shown separately.",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [2, 3]. Return eighteenth:configuration/across/2. Seat to source 1.183 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
     "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · fashion · next. Exact A/B identities: eighteenth:configuration/here/2 / eighteenth:configuration/across/2.",
     "source": [
       "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
@@ -65,14 +188,41 @@
         "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
       }
     ],
-    "yellow": false
+    "yellow": false,
+    "card_evidence": {
+      "exact_pair": [
+        "eighteenth:configuration/here/2",
+        "eighteenth:configuration/across/2"
+      ],
+      "source_ordinal": 2,
+      "source_face_normal_a": [
+        -7.709882115452443e-16,
+        0.6707482907407547,
+        -0.7416850615108517
+      ],
+      "source_plane_residual_a": 2.3199165923549714e-16,
+      "seat_gap_a": 1.183394174378061,
+      "regarding_source_normal_b": [
+        -7.709882115452443e-16,
+        0.6707482907407547,
+        -0.7416850615108517
+      ],
+      "extent_a": 0.49999999999999994,
+      "extent_b": 0.49999999999999994,
+      "affordments": [
+        "point",
+        "approach",
+        "return"
+      ],
+      "returnTo": "eighteenth:configuration/across/2"
+    }
   },
   {
     "id": "B04",
     "family": "Motor Cards",
     "title": "SEAM TOWARD Fashioning",
     "pose": "Native ordinal 3 · FROM TWO TOWARD THREE · Table at TWO AND A HALF · A/B · ordinary geometry layer",
-    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [3, 4]. Return reference eighteenth:configuration/across/3. Source-panel framing and ordinary display framing are shown separately.",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [3, 4]. Return eighteenth:configuration/across/3. Seat to source 1.778 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
     "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · fashion · next. Exact A/B identities: eighteenth:configuration/here/3 / eighteenth:configuration/across/3.",
     "source": [
       "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
@@ -83,14 +233,41 @@
         "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
       }
     ],
-    "yellow": false
+    "yellow": false,
+    "card_evidence": {
+      "exact_pair": [
+        "eighteenth:configuration/here/3",
+        "eighteenth:configuration/across/3"
+      ],
+      "source_ordinal": 3,
+      "source_face_normal_a": [
+        1.1564823173178703e-15,
+        0.6707482907407534,
+        -0.7416850615108531
+      ],
+      "source_plane_residual_a": 3.634294671478877e-16,
+      "seat_gap_a": 1.7777289326350911,
+      "regarding_source_normal_b": [
+        1.1564823173178703e-15,
+        0.6707482907407534,
+        -0.7416850615108531
+      ],
+      "extent_a": 0.5000000000000001,
+      "extent_b": 0.5000000000000001,
+      "affordments": [
+        "point",
+        "approach",
+        "return"
+      ],
+      "returnTo": "eighteenth:configuration/across/3"
+    }
   },
   {
     "id": "B05",
     "family": "Motor Cards",
     "title": "Intervening reciprocal Relationing",
     "pose": "Native ordinal 4 · FROM FIVE THROUGH FOUR TOWARD THREE · A/B · ordinary geometry layer",
-    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [4, 5]. Return reference eighteenth:configuration/across/4. Source-panel framing and ordinary display framing are shown separately.",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [4, 5]. Return eighteenth:configuration/across/4. Seat to source 2.375 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
     "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · next. Exact A/B identities: eighteenth:configuration/here/4 / eighteenth:configuration/across/4.",
     "source": [
       "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
@@ -101,14 +278,41 @@
         "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
       }
     ],
-    "yellow": false
+    "yellow": false,
+    "card_evidence": {
+      "exact_pair": [
+        "eighteenth:configuration/here/4",
+        "eighteenth:configuration/across/4"
+      ],
+      "source_ordinal": 4,
+      "source_face_normal_a": [
+        1.734723475976803e-15,
+        0.6707482907407537,
+        -0.7416850615108527
+      ],
+      "source_plane_residual_a": 2.1969831919479213e-16,
+      "seat_gap_a": 2.3749144287539843,
+      "regarding_source_normal_b": [
+        1.734723475976803e-15,
+        0.6707482907407537,
+        -0.7416850615108527
+      ],
+      "extent_a": 0.49999999999999994,
+      "extent_b": 0.49999999999999994,
+      "affordments": [
+        "point",
+        "approach",
+        "return"
+      ],
+      "returnTo": "eighteenth:configuration/across/4"
+    }
   },
   {
     "id": "B06",
     "family": "Motor Cards",
     "title": "Reciprocal Regarding",
     "pose": "Native ordinal 5 · Recover the material fashioned FROM TWO INTO THREE · A/B · ordinary geometry layer",
-    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [5, 6]. Return reference eighteenth:configuration/across/5. Source-panel framing and ordinary display framing are shown separately.",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [5, 6]. Return eighteenth:configuration/across/5. Seat to source 2.973 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
     "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · fashion · next. Exact A/B identities: eighteenth:configuration/here/5 / eighteenth:configuration/across/5.",
     "source": [
       "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
@@ -119,14 +323,41 @@
         "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
       }
     ],
-    "yellow": false
+    "yellow": false,
+    "card_evidence": {
+      "exact_pair": [
+        "eighteenth:configuration/here/5",
+        "eighteenth:configuration/across/5"
+      ],
+      "source_ordinal": 5,
+      "source_face_normal_a": [
+        9.637352644315565e-16,
+        0.6707482907407529,
+        -0.7416850615108534
+      ],
+      "source_plane_residual_a": 2.8618140804429967e-16,
+      "seat_gap_a": 2.9732334132859184,
+      "regarding_source_normal_b": [
+        9.637352644315565e-16,
+        0.6707482907407529,
+        -0.7416850615108534
+      ],
+      "extent_a": 0.5000000000000001,
+      "extent_b": 0.5000000000000001,
+      "affordments": [
+        "point",
+        "approach",
+        "return"
+      ],
+      "returnTo": "eighteenth:configuration/across/5"
+    }
   },
   {
     "id": "B07",
     "family": "Motor Cards",
     "title": "Reliable AT REST",
     "pose": "Native ordinal 6 · SIX stands throughout the TURN · A/B · ordinary geometry layer",
-    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [6, 7]. Return reference eighteenth:configuration/across/6. Source-panel framing and ordinary display framing are shown separately.",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [6, 7]. Return eighteenth:configuration/across/6. Seat to source 3.572 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
     "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · next. Exact A/B identities: eighteenth:configuration/here/6 / eighteenth:configuration/across/6.",
     "source": [
       "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
@@ -137,14 +368,41 @@
         "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
       }
     ],
-    "yellow": false
+    "yellow": false,
+    "card_evidence": {
+      "exact_pair": [
+        "eighteenth:configuration/here/6",
+        "eighteenth:configuration/across/6"
+      ],
+      "source_ordinal": 6,
+      "source_face_normal_a": [
+        9.63735264431557e-16,
+        0.6707482907407539,
+        -0.7416850615108526
+      ],
+      "source_plane_residual_a": 6.293213558678345e-16,
+      "seat_gap_a": 3.572116363705948,
+      "regarding_source_normal_b": [
+        9.63735264431557e-16,
+        0.6707482907407539,
+        -0.7416850615108526
+      ],
+      "extent_a": 0.5,
+      "extent_b": 0.5,
+      "affordments": [
+        "point",
+        "approach",
+        "return"
+      ],
+      "returnTo": "eighteenth:configuration/across/6"
+    }
   },
   {
     "id": "B08",
     "family": "Motor Cards",
     "title": "Particular Deformationing",
     "pose": "Native ordinal 7 · SEVEN restored THROUGHBY Projectioning · A/B · ordinary geometry layer",
-    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [7, 8]. Return reference eighteenth:configuration/across/7. Source-panel framing and ordinary display framing are shown separately.",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [7, 8]. Return eighteenth:configuration/across/7. Seat to source 4.171 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
     "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · next. Exact A/B identities: eighteenth:configuration/here/7 / eighteenth:configuration/across/7.",
     "source": [
       "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
@@ -155,14 +413,41 @@
         "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
       }
     ],
-    "yellow": false
+    "yellow": false,
+    "card_evidence": {
+      "exact_pair": [
+        "eighteenth:configuration/here/7",
+        "eighteenth:configuration/across/7"
+      ],
+      "source_ordinal": 7,
+      "source_face_normal_a": [
+        1.9274705288631158e-16,
+        0.670748290740754,
+        -0.7416850615108526
+      ],
+      "source_plane_residual_a": 6.758201706710889e-16,
+      "seat_gap_a": 4.171320378708853,
+      "regarding_source_normal_b": [
+        1.9274705288631158e-16,
+        0.670748290740754,
+        -0.7416850615108526
+      ],
+      "extent_a": 0.5000000000000003,
+      "extent_b": 0.5000000000000003,
+      "affordments": [
+        "point",
+        "approach",
+        "return"
+      ],
+      "returnTo": "eighteenth:configuration/across/7"
+    }
   },
   {
     "id": "B09",
     "family": "Motor Cards",
     "title": "Bow String",
     "pose": "Native ordinal 8 · Curvature, closure and centerline standing THROUGH EIGHT · A/B · ordinary geometry layer",
-    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [8, 9]. Return reference eighteenth:configuration/across/8. Source-panel framing and ordinary display framing are shown separately.",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [8, 9]. Return eighteenth:configuration/across/8. Seat to source 4.771 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
     "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · slice · next. Exact A/B identities: eighteenth:configuration/here/8 / eighteenth:configuration/across/8.",
     "source": [
       "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
@@ -173,14 +458,41 @@
         "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
       }
     ],
-    "yellow": false
+    "yellow": false,
+    "card_evidence": {
+      "exact_pair": [
+        "eighteenth:configuration/here/8",
+        "eighteenth:configuration/across/8"
+      ],
+      "source_ordinal": 8,
+      "source_face_normal_a": [
+        9.637352644315565e-16,
+        0.6707482907407543,
+        -0.7416850615108522
+      ],
+      "source_plane_residual_a": 4.040402941937269e-16,
+      "seat_gap_a": 4.77072448248772,
+      "regarding_source_normal_b": [
+        7.709882115452453e-16,
+        0.670748290740754,
+        -0.7416850615108522
+      ],
+      "extent_a": 0.49999999999999967,
+      "extent_b": 0.49999999999999967,
+      "affordments": [
+        "point",
+        "approach",
+        "return"
+      ],
+      "returnTo": "eighteenth:configuration/across/8"
+    }
   },
   {
     "id": "B10",
     "family": "Motor Cards",
     "title": "NINTH Perch and doorway",
     "pose": "Native ordinal 9 · Conjoint Regarding TOWARD the REAL PRETEND TERRESTRIAL COMPUTER · A/B · ordinary geometry layer",
-    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [9, 10]. Return reference eighteenth:configuration/across/9. Source-panel framing and ordinary display framing are shown separately.",
+    "finding": "HALF from each first distinct path direction. Signed source span 1 · boundary [9, 10]. Return eighteenth:configuration/across/9. Seat to source 5.370 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
     "office": "CardMotor.view → CardMotorView.geometry. Native A operation identifiers: card · chamber · waist · cross · distance · eye · hold · volume · tunnel · return · observe · history · square · machine · pose · reciprocal · regard · re_reference · return_reference · joint · interpolate · regard_pocket · seam_half · ready_threshold · tongue_sample · preview_aperture · originate_rooming · elect_pocket · particularize · slice · apron · file. Exact A/B identities: eighteenth:configuration/here/9 / eighteenth:configuration/across/9.",
     "source": [
       "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
@@ -191,7 +503,34 @@
         "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
       }
     ],
-    "yellow": false
+    "yellow": false,
+    "card_evidence": {
+      "exact_pair": [
+        "eighteenth:configuration/here/9",
+        "eighteenth:configuration/across/9"
+      ],
+      "source_ordinal": 9,
+      "source_face_normal_a": [
+        9.637352644315577e-16,
+        0.6707482907407543,
+        -0.7416850615108523
+      ],
+      "source_plane_residual_a": 4.011523543542634e-16,
+      "seat_gap_a": 5.370261676471985,
+      "regarding_source_normal_b": [
+        1.1564823173178692e-15,
+        0.670748290740754,
+        -0.7416850615108523
+      ],
+      "extent_a": 0.5000000000000002,
+      "extent_b": 0.5000000000000002,
+      "affordments": [
+        "point",
+        "approach",
+        "return"
+      ],
+      "returnTo": "eighteenth:configuration/across/9"
+    }
   },
   {
     "id": "C01",
@@ -204,6 +543,74 @@
       "lib/public_situation_machine_turn_zero/workshop/snail_body.ex#L208-L246",
       "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L29-L69",
       "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "C02",
+    "family": "Snail House",
+    "title": "Coil plan, pitch and handedness",
+    "pose": "Native placement · recorded World coordinates and point order",
+    "finding": "World projection drops 1.50 extents over the full registered descending trace, 1.00 per revolution. Signed direction is sample order; viewed from +Y, +X starts toward +Z. Prepared ascent reverses the native address direction.",
+    "office": "SnailBody.reference_arc / operating-witness placement and HelicalNext station reading.",
+    "source": [
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+      "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L29-L69",
+      "docs/architecture/inspectioning/machine-atlas/third/continuing-plates/measurements.json"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "C03",
+    "family": "Snail House",
+    "title": "Native ordered sections and samples",
+    "pose": "Placed centerline and a separate finite bent-ribbon PRETEND trial",
+    "finding": "The complete native trace ends at sample 144. The finite 0–48 transformed trial uses ordered rectangular sections and retains its own transform and endpoint. Neither endpoint can substitute for the other.",
+    "office": "Operating witness → AtRestFitment comparison. HelicalNext keeps separate spatial and prepared course indexes.",
+    "source": [
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_fitment.ex#L135-L158",
+      "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L146-L166"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "C04",
+    "family": "Snail House",
+    "title": "Little ROUNDING and RE-STEPPING",
+    "pose": "Prepared Footing and Framing trial · inherited ⅛ and ¼ offices",
+    "finding": "The inherited ⅛ Footing and ¼ Framing are separate offices. This registration uses −45° and −90°; trial Footing margin 0.064502. The lower vertex supplies a prepared plane, with the installed support missing.",
+    "office": "Operating witness trial and inherited R12 WEDGING; ordinary prepared helical station ≠ acquired Framing.",
+    "source": [
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+      "docs/architecture/inspectioning/machine-atlas/third/coiling-inheritance.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "C05",
+    "family": "Snail House",
+    "title": "Equal-unit UP/OUT and ROUNDABOUT",
+    "pose": "Signed inherited local comparison beside current prepared stations",
+    "finding": "The equal-unit direction has length √2 and 45° elevation in its own chart. Seventeen prepared stations begin at native /96. The station step is 45°, with .125 lift in the placed Y reference. Continuing ROUNDABOUT has its own Return.",
+    "office": "HelicalNext.reference → installed wheel nil; the lawful next station remains an elected course.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L45-L69",
+      "docs/architecture/constitutional-invariants/ninth-geometry-witness.json"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "C06",
+    "family": "Snail House",
+    "title": "Full coil beside the Cage entrance",
+    "pose": "World A and proper reciprocal B · prepared portal retained as comparison",
+    "finding": "The World-chart center separation is 3.418533 extents. The plotted mouth is the detached portal comparison. The cage's native letter-local entrance remains unmounted in this World.",
+    "office": "HelicalNext onward retains exact terminal and finite entry refusal; operating-witness supplies candidate mouth only.",
+    "source": [
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+      "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L117-L128",
+      "lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex#L23-L50"
     ],
     "yellow": true
   },
@@ -221,6 +628,76 @@
     "yellow": true
   },
   {
+    "id": "D02",
+    "family": "CUBICAL Letter Cage",
+    "title": "Native CUBICAL letter stock",
+    "pose": "Civic inscription order · one selected local CUBICAL enclosure",
+    "finding": "The 25 ordered civic addresses retain their original marks and orientation. The first CUBICAL allocation is ±.50 on each local axis. A registered letter allocation cannot fix its mount to the helix.",
+    "office": "InscriptionResolution.curved_cages → native Cage picking and visual inscription Head relationing.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex#L23-L76",
+      "priv/grounding/eighteenth/civic-registration.json"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "D03",
+    "family": "CUBICAL Letter Cage",
+    "title": "Terminal Rail address and letter-facing entrance",
+    "pose": "Two independent signed frames · A World terminal and first letter-local origin",
+    "finding": "The full Snail terminal and local first-letter receiving face each resolve. The letter entrance sits at its local (0,0,0), with a signed normal. A common physical receiving frame is absent.",
+    "office": "SnailBody / HelicalNext terminal; InscriptionResolution.leading_cage; no invented World transform.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L117-L128",
+      "lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex#L41-L76",
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "D04",
+    "family": "CUBICAL Letter Cage",
+    "title": "Coil-to-Cage transfer · finite aperture tests",
+    "pose": "Same World A comparison for the portal trial; native Table rims in their own panel",
+    "finding": "Portal rims .30×.30. Terminal plane extension is 115.310 last-chord lengths; face coordinates (10.793, -5.726) lie outside ±.15. No direct transfer follows. The two circular Table rims are separately registered stock.",
+    "office": "Operating-witness portal trial and Computatorium.stringing_sections → axial OUT-Reading. No shared Cage-to-Table rim asserted.",
+    "source": [
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+      "lib/public_situation_machine_turn_zero/architecture/stringing_standing.ex#L20-L63",
+      "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L117-L128"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "D05",
+    "family": "CUBICAL Letter Cage",
+    "title": "Acquired J06 through both signed charts",
+    "pose": "Isolated acquired TURN 1 · named source depth [2,10] · ordered faces",
+    "finding": "The ordered four A traces remain beyond after proper B re-expression. This retained material view is separate from the receiving B preparation on G05. The exact signed inverse preserves source order and carried SEVENTH.",
+    "office": "SameMaterialCourse.selected_faces → ReceivedHailing native read; exact isolated acquisition and ordered Road.",
+    "source": [
+      "docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json",
+      "lib/public_situation_machine_turn_zero/architecture/same_material_course.ex#L89-L110",
+      "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "D06",
+    "family": "CUBICAL Letter Cage",
+    "title": "The .01 terminal, sleeve and supported passage",
+    "pose": "Responsive zero signed sample · independent Table support trial",
+    "finding": "The .01 segment follows the existing HALF ray. The folded sleeve and reciprocal PINNING require the same mounted source and support. An endpoint, a two-dimensional overlap or a finite Table specimen supplies no material receipt.",
+    "office": "SameMaterialCourse.pointer and AtRestFitment; CR-109 paired sleeve adverse Fashioning reads.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/same_material_course.ex#L233-L261",
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+      "docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca305784a9588e8f3eb0ff8e27d6be15eed1eb8d/docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+    ],
+    "yellow": true
+  },
+  {
     "id": "E01",
     "family": "OAG, SOUNDING and Time",
     "title": "The Oscillationing Airiness Gauge",
@@ -231,6 +708,273 @@
       "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L218-L255",
       "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
       "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "E02",
+    "family": "OAG, SOUNDING and Time",
+    "title": "FOUR relative to reliable THREE and SIX",
+    "pose": "A04 source comparison · 25 matched addresses from 0° to 90°",
+    "finding": "FOUR/SIX/EIGHT radii 1, 1.5 and 2 give signed −.50 / 0 / +.50 radial differences at each matched A04 address. The Table is the fixed THREE reference. Geometry here measures variation rather than a variable pitch or sensor response.",
+    "office": "Ninth geometry matched samples → Fourteenth Gauge inspector and ordinary registered Gauge read.",
+    "source": [
+      "docs/architecture/constitutional-invariants/ninth-geometry-witness.json",
+      "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "E03",
+    "family": "OAG, SOUNDING and Time",
+    "title": "Gauge, Seat-back and Bellows sections",
+    "pose": "Separate finite native Seat-back and inherited 0°, 12°, 24°, 36° Bellows planes",
+    "finding": "The first and reverse points stand .038367 and .050612 below the Seat-back top. The +.10Y opposed control misses above stock. Bellows planes preserve their .62 width and .90 radius. Mechanical coupling is absent.",
+    "office": "Fourteenth Gauge finite return read; Seventeenth C signed Bellows planes and ordinary Gauge inspection.",
+    "source": [
+      "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge.md",
+      "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "E04",
+    "family": "OAG, SOUNDING and Time",
+    "title": "BAR BAR through SEVENTH",
+    "pose": "Local registered Bar and independent signed ON–ON read",
+    "finding": "Native finite Bar length 2.4. ON–ON retains signed fold and particular source. Opposite signs can share magnitude. Pointer reach stays HALF even when AROUND ABOUT moves Purchasing. Neither witness appoints SIDE-SIDE mounting.",
+    "office": "AtRestOnOn → native signed Bar; ResponsiveApproach → independent finite survey sweep.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+      "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca305784a9588e8f3eb0ff8e27d6be15eed1eb8d/docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "E05",
+    "family": "OAG, SOUNDING and Time",
+    "title": "Length ratio and elected Tone",
+    "pose": "Dimensionless comparison · absolute pitch follows Human election",
+    "finding": "For positive chord and admitted q, ratios at opposite signed stations may match while their station identities differ. ±3 at 440 Hz gives about 419.267 Hz; −5 about 406.497 Hz. Secure, audible physical transition stays held.",
+    "office": "SensoryRegarding.ratio and signed AtRestOnOn; current AtRestScore.compile quiet event choice. Earline CR-113/118 independent.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/sensory_regarding.ex#L77-L96",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_score.ex",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4bf64ea8a03051bf8a9c307b58ad902791bad353/docs/engineering/hardening-appliance-hallway/addenda/cr117-common-scaling-percussioning.md",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d10911c3f9126bae32eaaf2791f6ba37cfb0a6c2/docs/architecture/inspectioning/earline-cr118/inspection.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "E06",
+    "family": "OAG, SOUNDING and Time",
+    "title": "Operator Clock and the discrete RE-STEP",
+    "pose": "Quiet native score in seconds · separate material course",
+    "finding": "At the frozen read, Operator Clock and the score have separate browser origins. Earline verified pulses with ADVANCE held. Successor 78872eb shares elected pulse data, retains one occupied prior score and anchors words on Bar/Rail. Later 954cdd40 separates keyboard ADVANCE from clock controls.",
+    "office": "AtRestScore.compile and ordinary aperture/score scripts. No audible or secure RE-SOUNDING; no common material timebase inferred.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_score.ex",
+      "assets/js/at-rest-score.js",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d10911c3f9126bae32eaaf2791f6ba37cfb0a6c2/docs/architecture/inspectioning/earline-cr118/inspection.md",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/78872eb21b07c4114e6a11096851f98609ef0d08",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/954cdd40194ab3f6f008256215cfc93aab086151"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "F01",
+    "family": "Body and Bearing",
+    "title": "Approaching, standing and Landing from HERE",
+    "pose": "Registered Gallery/Rail and separate synthetic Body/Footings",
+    "finding": "Seat, Groundward Rail and standing volume are actual native registrations. The 15 body segments and separate Footings are scoped comparators. Ordinary confirmation can leave TURN 0 exact; occupied bodily passage remains held.",
+    "office": "ApplianceShell and VolumetricStanding; local approach and Earline's independent ordinary signed entrance.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+      "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d10911c3f9126bae32eaaf2791f6ba37cfb0a6c2/docs/architecture/inspectioning/earline-cr118/inspection.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "F02",
+    "family": "Body and Bearing",
+    "title": "Seat, Cushion, sacral PITTONING and Needle",
+    "pose": "Native Pan and operative reference · signed candidate support enlarged",
+    "finding": "The Pan remains rigid stock. The two Body-based L/R contacts are provisional comparators. The Needle and sacral register still need loaded Cushion and both signed XT attachments to qualify conjoint seating.",
+    "office": "AtRestScene Seat; SeatEqualization bounding stock and the historical Needle witness.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+      "lib/public_situation_machine_turn_zero/architecture/seat_equalization.ex",
+      "docs/architecture/inspectioning/one-working-machine/composition.json"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "F03",
+    "family": "Body and Bearing",
+    "title": "Independent Eye, Light and aimed purchase",
+    "pose": "CR-109 isolated issuing A and independent prepared receiving B",
+    "finding": "The four retained Eye/Light rays miss the actual finite Screens. Separately aimed controls reach the common purchase. The Eye in A is at Y=1.63 and the separate Light at Y=3.63. Neither read establishes mounted alignment.",
+    "office": "EmbodiedRegarding and ReceivedHailing preserve independent origins, local signed direction and inside/outside controls.",
+    "source": [
+      "docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json",
+      "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex",
+      "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "F04",
+    "family": "Body and Bearing",
+    "title": "Steering Wheel, axle and monitor SEAM",
+    "pose": "Actual stock and old signed finite monitor/axle comparisons",
+    "finding": "The square axle, Wheel and Monitor keep their named source stock and placements. Native solid Pan and finite monitor intersections remain the adverse controls. A trial portal clearance is not a supported path.",
+    "office": "Third joint witnesses, signed AtRestScene and exact stock in Layering ZERO.",
+    "source": [
+      "docs/architecture/inspectioning/machine-atlas/third/joints-witness.json",
+      "docs/architecture/inspectioning/machine-atlas/third/standing-witness.json",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "F05",
+    "family": "Body and Bearing",
+    "title": "Post, Mouth, Valve, Collar, Horn and Cloth",
+    "pose": "Ordered finite source offices across the registered stock",
+    "finding": "The finite Mouth, Horn, RE-SOUNDING Cup and Collar records each keep their source anchor. The valve is shown as its actual prepared aperture. Cloth and Collar do not furnish a sealed pressure path or occupied fitment.",
+    "office": "Standing witness and Composition inspection. Internal secure RE-SOUNDING is separately held.",
+    "source": [
+      "docs/architecture/inspectioning/machine-atlas/third/standing-witness.json",
+      "docs/architecture/inspectioning/one-working-machine/composition.json",
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "F06",
+    "family": "Body and Bearing",
+    "title": "Fixed purchase and the signed HALF",
+    "pose": "ROOMING/01 · actual native ±24° and a conditional same-origin comparison",
+    "finding": "Native ±24° reselects Purchasing by 1.864330 and 1.373417 extents. Triangle tip margins −.500000, −.500000, −.485172. The right panel translates the same directions to one trial point. Actual prescribed O, boundary and support remain absent.",
+    "office": "ResponsiveApproach.point/roundabout → ordinary native Pointing; CR-112 same-material and inverse witness.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex#L87-L121",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca305784a9588e8f3eb0ff8e27d6be15eed1eb8d/docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "G01",
+    "family": "Correspondencing and seams",
+    "title": "RE-Surfacing Table and Crossing HALVES",
+    "pose": "Signed fixed Table and separately registered raised COB comparison",
+    "finding": "The signed HALF offices [−.5,0] and [0,+.5] preserve their direction. The extent ONE from stock and the historical COB 1.01 above it are independent. The separate Table-to-EIGHT gauge reads −.50. Crossing projection gives no material acquisition.",
+    "office": "AtRestTableGauge / R06 and R21 → ordinary signed Table; CR-112 and Seventeenth D historical stock comparison.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L218-L256",
+      "docs/architecture/geometry/table-crossing-staging.md",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca305784a9588e8f3eb0ff8e27d6be15eed1eb8d/docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "G02",
+    "family": "Correspondencing and seams",
+    "title": "ROOMING, Pocketing and the Head–Tail route",
+    "pose": "Two surveyed Rooms in A; actual FRAME ONE and TWO from the single signed /01 course",
+    "finding": "Two actual surveyed Rooms; the authored pair belongs to one ROOMING/01. Offset A=(1.337425367,0,1.094257119); B=(1.337425367,1.094257119,0), with zero measured inverse. Two owners with identical survey geometry still had different signed ROOMINGs.",
+    "office": "RoomingFashion exact first locative receipt, paired Pocketing and owner-scoped identity → ordinary Undertaking.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex#L25-L58",
+      "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f562b1d190dbc86cafe4567996fbe5ae9c601bf1/docs/engineering/hardening-appliance-hallway/bill-cr114/README.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "G03",
+    "family": "Correspondencing and seams",
+    "title": "Three THIRTEENs and the FOUR WEDGE",
+    "pose": "13 / 26 / 39 account; developed quarter curves in their retained chart",
+    "finding": "Medium radius 1.791734495 / developed 2.814449963. Little radius .255104145 / developed .400716655. Centers differ by 1.549319407. These are independent quarter comparisons with native stock contacts, not counted material extents.",
+    "office": "Seventeenth C exact CI-139 quarter geometry, CR-085 and signed FOUR WEDGE sources; adverse monitor and Seat Pan preserved.",
+    "source": [
+      "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fef822e52e9b10e55cb9c60b9d77de2b6273b151/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2549-L2569"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "G04",
+    "family": "Correspondencing and seams",
+    "title": "NINTH and the exchange rail",
+    "pose": "Native SIX, aperture, NINTH and reciprocal support · no forced Card-to-rail mapping",
+    "finding": "TWO → FIVE → SEVEN is regarded from NINTH. FOUR–SIX–EIGHT have their own measured rail and exchange offices. The leading Toe has prepared support and no recovered loaded passage or whole mounted carrier.",
+    "office": "NinthPerch/Computatorium and Seventeenth geometry → ordinary NINTH, leading Toe and finite comparison read.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+      "docs/architecture/inspectioning/machine-atlas/third/ninth-through-the-exchange.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "G05",
+    "family": "Correspondencing and seams",
+    "title": "Observationing Harbor and the finite common line",
+    "pose": "CR-109 issuing A and independent B · acquired/ prepared separation",
+    "finding": "Common line length 4 and area 0. Four native B parameters −.161032916 / −.006743686 / −.338967084 / −.493256314, all before the selected [2,10] interval. Closest shortfall .053949487 depth extent. The independent optical misses are on F03.",
+    "office": "ReceivedHailing and finite Glass → ordinary exact Receipt of Hailing, separately elected, with no material receipt.",
+    "source": [
+      "docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json",
+      "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex",
+      "docs/engineering/hardening-appliance-hallway/gobbs-cr109/README.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "G06",
+    "family": "Correspondencing and seams",
+    "title": "Directed membrane and independent HEREs",
+    "pose": "Signed drafting and receiving localities · native CR-109 separate offices",
+    "finding": "Looking-FOR-Findinging → exact Hailing → separate B yes → optional Return are differentiated offices. The native connected B kept its own File and zero material receipts. A signed screen or known old reference confers no permission.",
+    "office": "DirectedHarbor and ReceivedHailing → ordinary existing Harbor. CR-115 sender/recipient re-entry and CR-114 scope.",
+    "source": [
+      "lib/public_situation_machine_turn_zero/architecture/directed_harbor.ex",
+      "docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json",
+      "docs/engineering/hardening-appliance-hallway/gobbs-cr115/README.md",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f562b1d190dbc86cafe4567996fbe5ae9c601bf1/docs/engineering/hardening-appliance-hallway/bill-cr114/README.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "G07",
+    "family": "Correspondencing and seams",
+    "title": "The continuity Line across discrete TURNs",
+    "pose": "Historical replay separately framed from current acquired geometry",
+    "finding": "The early Atlas reversible archive keeps the same authored item. CR-114 recovered TURN 1’s exact File/TERM and signed SECOND XT while TURN 2 stayed current; TURN 2’s pin matched the prior terminal. Historical Regard restores no former permission.",
+    "office": "TraversalingPurchase and Grounding.Continuity → scoped Cabinet and ordinary Referencing.",
+    "source": [
+      "docs/architecture/inspectioning/machine-atlas/continuity.json",
+      "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f562b1d190dbc86cafe4567996fbe5ae9c601bf1/docs/engineering/hardening-appliance-hallway/bill-cr114/README.md"
+    ],
+    "yellow": true
+  },
+  {
+    "id": "G08",
+    "family": "Correspondencing and seams",
+    "title": "Ordinary Storybooking on the whole Machine",
+    "pose": "Current source drawing and ordinary presentation; comparison separated from history",
+    "finding": "Follow NINTH → Understage → exact File and chosen NEXT → Return. In the current example a prospective receive remains bounded separately from the last retained receipt. The screenshot is an earlier connected observation, not the current source drawing.",
+    "office": "CardMotorView and ordinary AT REST; Gobbs CR-115 and Earline CR-118 connected witnesses. See file sources for exact build.",
+    "source": [
+      "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+      "docs/engineering/hardening-appliance-hallway/gobbs-cr115/README.md",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d10911c3f9126bae32eaaf2791f6ba37cfb0a6c2/docs/architecture/inspectioning/earline-cr118/inspection.md",
+      "docs/architecture/inspectioning/gobbs-appliance-shell/retreading/evidence/held-rail-1280.png"
     ],
     "yellow": true
   }

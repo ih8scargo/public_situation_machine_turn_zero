@@ -158,3 +158,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-115 · Continuing NEXT, Hailing reference and comparison Tone](gobbs-cr115/README.md) · [measurements](gobbs-cr115/verification.json) · [Hallway Return](returns/gobbs-cr115.json) · 3112020a. Exact Return, separate receipt and answer, quiet comparison, eight finite misses and continuing holds.
 
 - [Gobbs CR-117 · Receiving Return](gobbs-cr117/receiving.md) · 79281ad3 from c53e39c0. Common scaling, authored overlays, Operator Clock and situated Noticingmentings.
+
+- [Bill Green the Twentieth · CR-119 Machine Atlas](bill-cr119/README.md) furnishes the 48 primary plates, printable book, complete gallery and source-backed YELLOW Reflectioning. [Book](bill-cr119/atlas.pdf) · [Evidence](bill-cr119/evidence.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr119/return.json).

@@ -2,6 +2,7 @@
 alias PublicSituationMachineTurnZero.Architecture.{
   ApplianceShell,
   AtRestScene,
+  AtRestScore,
   AtRestTableGauge,
   CageCensus,
   CardMotor,
@@ -102,7 +103,18 @@ rooming =
 
 tamp = SituatedCamera.tamping_reference(initial, sources, nil)
 
+{:ok, quiet_score} =
+  AtRestScore.compile(
+    %{elected: true, station: 3, hz: 360, level: 0, text: "My independent signed TWO"},
+    %{
+      "pulse" => 320,
+      "pattern" => "X.x.",
+      "frames" => "4 11 5 4 3 7 6 0\n16 6 2 1 0 1 1 0\n1 2 3 2 2 2 1 -1"
+    }
+  )
+
 data = %{
+  quiet_score: quiet_score,
   scene: scene,
   shell:
     Map.take(shell, [
@@ -136,6 +148,7 @@ data = %{
   letters: InscriptionResolution.curved_cages(),
   gauge: AtRestTableGauge.gauge(),
   table: AtRestTableGauge.table(),
+  stringing_sections: Computatorium.stringing_sections(),
   half: AtRestTableGauge.signed_half(),
   optics: EmbodiedRegarding.read(0, "monitorPlane", nil, "A"),
   perch: NinthPerch.read(),
