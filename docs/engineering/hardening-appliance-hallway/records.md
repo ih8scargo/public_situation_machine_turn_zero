@@ -216,3 +216,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Receiving Return](gobbs-first-xt/receiving.md) · [Human clarification](gobbs-first-xt/clarification.md) · [Hallway entry](entries/gobbs-first-xt.json). Continuation from application 0f86af71. FIRST XT is the appointed antecedent. Exact material and mounting claims require the signed native evidence.
 
 [Held FIRST XT certificationing register](gobbs-first-xt/README.md) · [Exact verification](gobbs-first-xt/verification.json) · [Hallway Return](returns/gobbs-first-xt.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-first-xt/return.json). Application c4fbe64b binds the verified inaugural events to the ordinary signed /02 receiver. The ordered pre-SIX issuing section containing the folded terminal .01 and distinct .01 arc remains YELLOW.
+
+## Gobbs FROM HERE · issuing section through existing Human controls
+
+[Receiving Return](gobbs-issuing-section/receiving.md) · [Human commission](gobbs-issuing-section/appointment.md) · [Hallway entry](entries/gobbs-issuing-section.json). Application antecedent c4fbe64b. Follow the actual signed native course and the particular pre-SIX issuing section. Inherited holds continue.
