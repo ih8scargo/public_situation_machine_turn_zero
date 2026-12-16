@@ -727,7 +727,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
       reading =
         if params["line"] do
-          Map.put(reading, :line, ContinuityProduction.read(reading, socket.assigns, fixed_helix(socket)))
+          Map.put(
+            reading,
+            :line,
+            ContinuityProduction.read(reading, socket.assigns, fixed_helix(socket))
+          )
         else
           reading
         end
