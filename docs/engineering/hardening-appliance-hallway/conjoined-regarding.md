@@ -3381,3 +3381,15 @@ December 16, 2026 · PRINTED at the Constitutioning Human's request toward Bill 
 - Carry the Human's evolving draft Inscriptioning forward as Noticingmentings at reliable Rail Line, Motor Card and diorama localities, preserving protected morphology and uncertainty. Continue CR-112 fixed purchase/actual SIDE-SIDE support, CR-114–116 and their separate holds. No receipt, independent qualification, release or Human acceptance inferred.
 
 **COMMON ONWARD.**
+
+---
+
+## CR-118 — EARLINE FROM HERE — INDEPENDENT INSPECTIONING THROUGH HUMAN EN-FURNISHINGMENTINGS, SOUNDING, WHOLE-MACHINE STORYBOOKING AND THE MOTOR CARDS
+
+December 16, 2026 · PRINTED at Richard's request for Human hand-delivery toward Earline. [Exact complete Commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b766568855558b4f74a8dfca9f71d31698a83ae6/docs/engineering/hardening-appliance-hallway/addenda/cr118-earline-human-furnishingmenting-storybooking.md). Richard confirms CR-117 furnished directly to Gobbs; [Gobbs RECEIVED](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7764001420), Constructioning commencing from the CR-115 seal; no new operative result yet witnessed.
+
+- Independently PRETEND the Constitutioning Human's entire ordinary course through Rail Line, Snail House, Motor Cards, diorama, one aperture and the applicable ROOMING/particular Pocketing/Table. Interrogate lawful affordmentings, exact source, native geometry, continuity, reciprocal Regardings and Return at each actual locality. Recover missing and economical furnishings while Gobbs constructs.
+- Carry CR-117's common scaling and fully Human-authored tonal RE-Relationing, timed words/frame/music overlays, Operator Clock background percussioning and qualified Human RE-STEP through actual ordinary controls. Distinguish elected expression, signed geometry, cadence, attention, source-bound OAG comparison and material advancement. Original signed station allocation remains an open source inquiry; Human choice proceeds.
+- Independently challenge Inscriptioning placement, actual curving Rail/Motor Card Storybooking and economy; preserve CR-116 adverse controls and the CR-112 fixed-purchase/actual SIDE-SIDE qualification. Publish actionable positive/adverse witnesses through #37 promptly. All inherited holds stand; no receipt or independent new qualification inferred. Bill's forward charge follows separately under Human direction.
+
+**COMMON ONWARD, EARLINE FROM HERE.**
