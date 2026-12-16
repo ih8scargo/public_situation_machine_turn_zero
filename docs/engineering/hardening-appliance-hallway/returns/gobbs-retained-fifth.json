@@ -1,0 +1,75 @@
+{
+  "entry": {
+    "commit": "79d4c5ed33d687904ad71b822e0a81ad3b91a1b0",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-retained-fifth.json"
+  },
+  "candidate": "4755bcd410e8c4656eff32621c1bfae67718adc1",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Both Footing courses and carrier orders retained prepared comparisons, finite entry refusal and exact Return."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "unresolved",
+      "account": "The actual signed opening, Needle/PINNING, preceding Head and retained Tail stand on the ordinary receipt. The physical FIFTH, paired TAMPING cut and direct-facing NINTH remain YELLOW."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The filed Harbor observation and original authority continue with the exact connected Return and bounded comparative scope."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "4755bcd410e8c4656eff32621c1bfae67718adc1",
+      "check": "test/browser/cr143.mjs",
+      "evidence": {
+        "commit": "9e6406b4ab643e5e3728f61449081b5b7dfae633",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-retained-fifth/verification.json"
+      },
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "account": "Held and acquired ordinary states in three input layouts. The exact keyboard Return matched after fresh-server restart."
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "4755bcd410e8c4656eff32621c1bfae67718adc1",
+      "check": "test/browser/cr143_framing.mjs",
+      "evidence": {
+        "commit": "9e6406b4ab643e5e3728f61449081b5b7dfae633",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-retained-fifth/verification.json"
+      },
+      "covers": [
+        "AC-01"
+      ],
+      "encompassing": false,
+      "account": "Both Footing courses and both carrier orders in three layouts, with adverse finite entry and Return controls."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held"
+  ]
+}
