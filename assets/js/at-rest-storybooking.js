@@ -1,9 +1,23 @@
 // Use the existing helmet path, marker, native renderer and exact withdrawal.
+// A finite projection may meet the sleeve after the Perch. It remains
+// inspectable in the signed readback, outside the ordered Point OUT path.
+export function orderedSightline(ray) {
+  const sight = ray.visible
+  return sight?.order.join("/") === "seventh/near/far/eighth" ? sight : null
+}
+
+export function centeredPassage(ray) {
+  if (!ray.through_perch || ray.openings.length !== 3) return false
+  const [near,far,eighth] = ray.openings
+  return near.parameter < far.parameter && far.parameter < eighth.parameter
+}
+
 export function storyPath(story) {
   const eye = story.optics.rays.eye
+  const sight = orderedSightline(eye)
   return {
-    native: [eye.native[1], ...(eye.visible ? [eye.visible.native[1]] : []), ...(story.seventh?.carried || [])],
-    points: [story.optics.receiver_center, ...(eye.visible ? [eye.visible.target] : []), ...(story.signed || [])]
+    native: [eye.native[1], ...(sight ? [sight.native[1]] : []), ...(story.seventh?.carried || [])],
+    points: [story.optics.receiver_center, ...(sight ? [sight.target] : []), ...(story.signed || [])]
   }
 }
 
@@ -21,9 +35,10 @@ export function storyLines(story, stroke) {
   ]
   for (const section of story.optics.sections) lines.push(stroke(section.native,0x97c6f5))
   lines.push(stroke(story.optics.cushion,0xa1b4d3,{closed:true}))
-  if (eye.visible) {
-    lines.push(stroke(eye.visible.native,0x86d9b5),
-      stroke(eye.visible.native_boundary,0x86d9b5,{closed:true}))
+  const sight = orderedSightline(eye)
+  if (sight) {
+    lines.push(stroke(sight.native,0x86d9b5),
+      stroke(sight.native_boundary,0x86d9b5,{closed:true}))
   }
   if (story.seventh) {
     lines.push(stroke(story.seventh.source,0xa1b4d3,{closed:true,dashed:true}),
@@ -37,15 +52,15 @@ export function storyLabel(story) {
     const inside = ray.retained?.inside && ray.retained.parameter > 0
     const aimed = ray.aimed ? ray.aimed.uv.map(v => v.toFixed(3)).join(", ") : "parallel"
     return office + " aimed UV " + aimed + " · retained " + (inside ? "inside" : "miss") +
-      " · NINTH/EIGHTH " + (ray.through_perch ? "clear" : "limited") +
+      " · NINTH/EIGHTH " + (centeredPassage(ray) ? "clear" : "limited") +
       (story.seventh ? " · SEVENTH " + ray.seventh_position +
-        (ray.visible ? " · finite EIGHTH sightline" : " · no finite EIGHTH sightline") : "")
+        (ray.visible ? " · finite sightline " + ray.visible.order.join(" → ") : " · no finite EIGHTH sightline") : "")
   }
   return story.phase + " · TURN " + story.turn + " · " + story.count + " CUBICAL · " +
     (story.phase === "visiting" ? "Received from " + story.from + " · " + story.text + " · " : "") +
     (story.seventh ? "SEVENTH source dashed, carried gold. " : "Prospective Screen. ") +
     Object.entries(story.optics.rays).map(describe).join(". ") +
     ". Point OUT to the Screen center." +
-    (story.optics.rays.eye.visible ? " Next station follows the green Eye line through SEVENTH and NINTH." : "") +
+    (orderedSightline(story.optics.rays.eye) ? " Next station follows the green Eye line through SEVENTH and NINTH." : "") +
     " No RE-STEP or Sounding."
 }
