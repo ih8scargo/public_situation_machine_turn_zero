@@ -205,20 +205,23 @@ defmodule Bill.OrderedTest do
     end)
   end
 
-  test "adverse diagnostic on 38d904e0: equality between stored chords alone does not verify the opening",
+  test "opening replay refuses equal substitutions on the original, retained and fresh cases",
        s do
-    for original <- [s.first, s.retained, s.fresh] do
+    for original <- [s.first, s.retained, s.fresh], field <- ~w(six developed) do
       assert verified_opening?(original)
 
       modified =
         update_in(original, ["traversaling_purchase", "turns"], fn turns ->
-          Enum.map(turns, &put_in(&1, ["anchored", "six"], 99.0))
+          Enum.map(turns, &put_in(&1, ["anchored", field], 99.0))
         end)
 
       refute verified_opening?(modified)
-      # A deliberately inconsistent, in-memory fixture. No external command or write.
-      reading = read(modified, "A")
-      assert view(modified, reading).current.tunnel.chord == 99.0
+
+      for face <- ~w(A B) do
+        current = view(modified, read(modified, face)).current
+        assert %{tunnel: nil, cloth: nil, buttoning: nil, paired: nil} = current
+        assert current.clip == view(original, read(original, face)).current.clip
+      end
     end
 
     altered =

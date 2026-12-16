@@ -374,6 +374,45 @@ def coils():
                 sections=rows,visiting_rail=src['visitingRail'],assigned_phase=None)
 
 
+def paired():
+    results=json.loads((root/'verification.json').read_text())['pair']
+    ar,br=results
+    summaries={}
+    for row in results:
+        b=row['buttoning']
+        c=row['paired']
+        assert b['opened']==1 and row['opened']==row['turn']==2
+        assert b['second_xt_fit'] is None and not b['current_election']
+        assert c['independent_cup'] is None and c['letter_phase'] is None
+        assert c['twist']['hand'] is None and not c['twist']['applied']
+        assert not c['horn_acquired']
+        assert c['cage']['id']=='inscription-letter-1'
+        eq(basis(b['vertices']),a(b['axes']).T)
+        t=a(c['cage']['from']['vertices'])
+        points=(t-b['center'])@basis(b['vertices'])
+        margins=np.min(a(b['extent'])/2-abs(points[:,:2]),axis=1)
+        eq(margins,[x['margin'] for x in b['cap']])
+        eq(points[:,2],[x['depth'] for x in b['cap']])
+        assert margins.max()<0 and points[:,2].min()>0
+        for key in ['origin','receiving']:
+            cloth=c[key]['cloth']
+            u,v=a(cloth['edges'])
+            eq(norm(u),.96)
+            eq(norm(v),.22)
+            eq(unit(u),c[key]['tangent'])
+            eq(basis(cloth['vertices']),a(c[key]['basis']).T)
+        eq(basis(row['screen'])[:,0],c['receiving']['tangent'])
+        eq(row['area'],.8816932424401649)
+        eq(row['transit'],.667980752619751)
+        summaries[row['chart']]=dict(min_cap_depth=points[:,2].min(),max_cap_depth=points[:,2].max(),
+                                     best_vertex_margin=margins.max(),screen_percent=100*row['area']/16)
+    for k in ('screen','seventh'):
+        eq(a(ar[k])@R.T+offset,br[k])
+    for k in ('origin','receiving'):
+        eq(a(ar['paired'][k]['cloth']['vertices'])@R.T+offset,br['paired'][k]['cloth']['vertices'])
+    return summaries
+
+
 def draw(result):
     import matplotlib
     matplotlib.use('Agg')
@@ -438,7 +477,7 @@ def draw(result):
 
 
 if __name__=='__main__':
-    result=dict(pair=independent(),receiving=inspect_views(),transport=rotation(),coiling=coils())
+    result=dict(pair=independent(),receiving=inspect_views(),transport=rotation(),coiling=coils(),elected_pair=paired())
     result.update(comparisons=len(errors),max_error=max(errors))
     import sys
     if "--draw" in sys.argv:

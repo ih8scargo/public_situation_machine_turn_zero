@@ -4993,6 +4993,20 @@
     "visiting_rail": null,
     "assigned_phase": null
   },
-  "comparisons": 1016,
+  "elected_pair": {
+    "A": {
+      "min_cap_depth": 2.9940944302914243,
+      "max_cap_depth": 3.46197573974823,
+      "best_vertex_margin": -0.1715167362809906,
+      "screen_percent": 5.510582765251031
+    },
+    "B": {
+      "min_cap_depth": 2.9940944302914247,
+      "max_cap_depth": 3.461975739748229,
+      "best_vertex_margin": -0.17151673628098738,
+      "screen_percent": 5.510582765251057
+    }
+  },
+  "comparisons": 1078,
   "max_error": 3.602576015282466e-10
 }
