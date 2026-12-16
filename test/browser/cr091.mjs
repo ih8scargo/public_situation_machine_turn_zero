@@ -90,6 +90,19 @@ async function regard(actor,face,reference="") {
   const {story}=JSON.parse(result)
   if (story) {
     const original=await actor.snapshot()
+    if (story.phase === "acquired") {
+      await part("helmet-address").fill("1")
+      await button(control("helmet-bind"))
+      await part("helmet-course-status").getByText(/Ready to RE-SEAT/).waitFor()
+      const {course}=JSON.parse(await part("helmet-course-reading").textContent())
+      const [near,far]=course.crossing.screen
+      assert.ok(near.on_screen && !far.on_screen)
+      assert.ok(Math.abs(near.margin-.375)<1e-9 && far.depth.every(d=>Math.abs(d-1)<1e-9))
+      assert.equal(course.binding.reservation.digest,story.order)
+      for(const step of ["seat","over","around-about"]) await button(control("helmet-"+step))
+      assert.equal(await control("helmet-head").isDisabled(),true)
+      await button(control("helmet-back"))
+    }
     await part("helmet-path").selectOption("story")
     await button(control("helmet-point"))
     await part("helmet-position").getByText(/station 1/).waitFor()

@@ -107,12 +107,16 @@ export class SameMaterial {
         this.part("course-evidence").hidden = false
         const counts = this.mount.counts
         const pin = p.pointer ? "Elected Pointer tip to acquired pin " + decimal(p.pointer.pin_distance) : "No elected Pointer tip"
+        const near = p.crossing?.screen[0]
+        const footprint = near ? "J06 signed depth " + decimal(near.depth[0]) +
+          " · projected UV margin " + decimal(near.margin) +
+          (near.on_screen ? " · on Screen. " : " · off Screen. ") : "J06 unavailable. "
         this.part("section").textContent = "Occurrence " + address + " · " + JSON.stringify(p.occurrence.mark) +
           " · " + counts[0][0] + " UPSTANDING / " + counts[1][0] + " TOWARD HERE / " +
           counts[2][0] + " OVER ACROSS · separate " + counts.map(row => row[2]).join(" / ") + ". " +
           "Common TWO " + decimal(q.degrees) + "° · corner miss " + decimal(q.cornerMiss) +
           " · stock " + q.here.contacts.join(", ") + " / " + q.across.contacts.join(", ") +
-          ". Direct join refused. " + pin + ". Folded tip and sleeve held."
+          ". Direct join refused. " + footprint + pin + ". Folded tip and sleeve held."
         status.textContent = p.staging ? "Ready to RE-SEAT. TURN retained." : "No current seated locality."
         this.controls()
       })

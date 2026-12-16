@@ -3,6 +3,8 @@ defmodule CR091Test do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestStorybooking,
+    CageCensus,
+    HeadTailRegistration,
     CardMotor,
     CardRelationings,
     CardThreshold,
@@ -86,6 +88,20 @@ defmodule CR091Test do
 
     for t <- [1.0 - 1.0e-15, 1.0, 1.0 + 1.0e-15] do
       assert StorybookingCourse.position(%{inside: true, parameter: t}) == "endpoint"
+    end
+  end
+
+  test "opposed Cage faces return on their own interface and leave external boundaries alone" do
+    for id <- [[0, 0, 0], [4, 5, 6], [7, 7, 7]] do
+      selected = HeadTailRegistration.selected_cell(CageCensus.resolve(id))
+
+      for face <- selected["faces"] do
+        if face["neighbor"],
+          do: assert(face["returnError"] < 1.0e-9),
+          else: assert(is_nil(face["returnError"]))
+      end
+
+      refute selected["latticeToCarrier"]
     end
   end
 

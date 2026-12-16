@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     Bearingings,
+    CageCensus,
     CardRelationings,
     CardThreshold,
     CivicInstrument,
@@ -153,15 +154,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
     %{
       "address" => cell["id"],
       "faces" =>
-        Enum.map(
-          cell["faces"],
-          &Map.take(&1, ~w(id interface origin basis originB basisB opposite neighbor))
-        ),
+        Enum.map(cell["faces"], fn face ->
+          face
+          |> Map.take(~w(id interface origin basis originB basisB opposite neighbor))
+          |> Map.put("returnError", interface_return(face))
+        end),
       "latticeToCarrier" => nil,
       "refusal" =>
         "Exact directed lattice face and curved carrier correspondence is unregistered."
     }
   end
+
+  # The directed neighbour closes a lattice interface only. Neither
+  # face appoints a station on the curved Letter carrier.
+  defp interface_return(%{"neighbor" => id} = face) when is_binary(id) do
+    with %{"faces" => faces} <- CageCensus.resolve(id),
+         %{} = opposite <- Enum.find(faces, &(&1["id"] == face["opposite"])),
+         true <-
+           opposite["opposite"] == face["id"] and opposite["interface"] == face["interface"],
+         true <-
+           opposite["origin"] == face["origin"] and
+             MapSet.new(face["corners"]) == MapSet.new(opposite["corners"]),
+         true <- List.last(opposite["basis"]) == scale(List.last(face["basis"]), -1) do
+      Enum.map(face["corners"], fn point ->
+        local = CardThreshold.chart(point, face["origin"], face["basis"])
+        through = Enum.map(face["forward"], &dot(&1, local))
+        recovered = CardThreshold.resolve(through, opposite["origin"], opposite["basis"])
+        norm(sub(recovered, point))
+      end)
+      |> Enum.max()
+    else
+      _ -> nil
+    end
+  end
+
+  defp interface_return(_), do: nil
 
   defp circle do
     [left, right] = Computatorium.reference().seam

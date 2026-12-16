@@ -20,7 +20,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
   alias PublicSituationMachineTurnZero.Workshop.OneCubicalDoorway
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   def read(cards, chart, token, address)
       when chart in ~w(A B) and is_binary(token) and is_integer(address) and address > 0 do
@@ -129,7 +129,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
   defp crossing(receipt, occurrence, chart) do
     road = receipt["road"]
 
-    with [
+    with [a, b, _, d] <- receipt["faceA"],
+         [
            %{"id" => "J05", "toward" => common},
            %{"id" => "J06", "from" => from, "toward" => toward, "path" => path}
          ] <- receipt["conJointing"]["weave"],
@@ -140,7 +141,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
              from["point"] == road["fromFrame"]["center"],
          true <-
            toward["basis"] == road["receivingFrame"]["basis"] and
-             toward["point"] == road["receivingFrame"]["center"] do
+             toward["point"] == road["receivingFrame"]["center"],
+         true <-
+           Enum.all?([from, toward], fn %{"basis" => [u, v, w]} ->
+             abs(dot(cross(u, v), w) - 1) < 1.0e-9 and
+               Enum.all?([u, v, w], &(abs(norm(&1) - 1) < 1.0e-9)) and
+               norm(sub(cross(u, v), w)) < 1.0e-9 and abs(dot(u, v)) < 1.0e-9
+           end) do
+      # CR-092. Depth is signed along the receipt normal. UV is the
+      # projection on the finite Screen, not a sleeve or a contact.
+      edges = [sub(b, a), sub(d, a)]
+
       samples =
         for face <- occurrence.faces do
           for local <- face do
@@ -155,6 +166,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
               source: CardRelationings.point(original, chart),
               signed: signed,
               native: received,
+              uv: Enum.map(edges, fn edge -> dot(sub(back, a), edge) / dot(edge, edge) end),
               depth: List.last(recovered),
               inverse_error: norm(sub(recovered, local))
             }
@@ -165,6 +177,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
         id: "J06",
         address: toward["address"],
         faces: samples,
+        screen:
+          for face <- samples do
+            margin = face |> Enum.flat_map(& &1.uv) |> Enum.map(&min(&1, 1 - &1)) |> Enum.min()
+
+            %{
+              margin: margin,
+              depth: Enum.map(face, & &1.depth),
+              on_screen: margin > 1.0e-9 and Enum.all?(face, &(abs(&1.depth) < 1.0e-9))
+            }
+          end,
         inverse: samples |> List.flatten() |> Enum.map(& &1.inverse_error) |> Enum.max()
       }
     else
