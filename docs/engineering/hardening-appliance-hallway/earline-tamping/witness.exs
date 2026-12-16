@@ -117,7 +117,30 @@ true = next_receipt["pinning"] == r2["headTail"]["tail"]["point"]
 true = next_receipt["ribbonSection"]["authoredHead"] == first_head
 true = next["piece"]["head"] == "N"
 needle_binding = next_receipt["needleFrom"]
-authored_head = get_in(next_receipt, ~w(headTail head authoredOccasion))
+
+authored_head =
+  next_receipt["authoredHead"] || get_in(next_receipt, ~w(headTail head authoredOccasion))
+
+authored_head_slot =
+  cond do
+    next_receipt["authoredHead"] -> "receipt"
+    authored_head -> "headTail.head"
+    true -> nil
+  end
+
+third_projection =
+  HeadTailRegistration.read(
+    next_proposal,
+    FurnishingSurface.road_registration(next_proposal),
+    second
+  )
+
+exact_prospective_head =
+  next_receipt["headTail"]["head"] == third_projection["head"]
+
+if authored_head_slot == "receipt" do
+  true = exact_prospective_head
+end
 
 if needle_binding do
   true = needle_binding["appointment"] == needle
@@ -247,6 +270,8 @@ IO.puts(
       turn: current.(next)["index"],
       prepared_retained_needle: true,
       authored_head: authored_head,
+      authored_head_slot: authored_head_slot,
+      exact_prospective_head: exact_prospective_head,
       receipt_needle_binding: needle_binding,
       fold: AtRestStorybooking.cob(next, "A").first_xt_lineage.fold
     },
