@@ -1,0 +1,92 @@
+{
+  "entry": {
+    "commit": "79281ad30ae19fe423b9da256e5f32ae23d0a4a4",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr117.json"
+  },
+  "candidate": "fc3b05918048e9089a28ecb3af7d560dbfa529da",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The existing signed ON–ON section, Bar grip and Rail anchors use the one Aperture and the same COB. Visual score and voluntary SOUNDING are separate."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "No score, clock or obstacle conveys a Hailing. Existing private issuance, B receipt, answer and withdrawal remain separate and authenticated."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Return clears presentation and repeating voices. Re-entry needs the same eligible signed source and a new voluntary replay. Both measured TURN and returned camera match entry."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "fc3b05918048e9089a28ecb3af7d560dbfa529da",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr117.mjs",
+      "evidence": {
+        "commit": "abcfa36d3fc684cb7f2b6fdd5cc687cd1743c567",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr117/README.md"
+      },
+      "account": "Three layouts, shared and independent pulses, superseded input, authored overlay, saved predecessor, reciprocal replay, retired Pedal refusal, restart and exact Return."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "fc3b05918048e9089a28ecb3af7d560dbfa529da",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr115.mjs",
+      "evidence": {
+        "commit": "abcfa36d3fc684cb7f2b6fdd5cc687cd1743c567",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr117/README.md"
+      },
+      "account": "Separate authenticated sender and receiver, 70-second browser wait, explicit NEXT, receipt before answer, withdrawal and Return. No implicit material acquisition."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "fc3b05918048e9089a28ecb3af7d560dbfa529da",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr078.mjs",
+      "evidence": {
+        "commit": "abcfa36d3fc684cb7f2b6fdd5cc687cd1743c567",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr117/README.md"
+      },
+      "account": "Signed acquired Card and Gauge course on three layouts with supplemental marker readback. Four roof stations per course, ordered rail and exact reverse."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
