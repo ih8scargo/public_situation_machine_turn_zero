@@ -1,0 +1,711 @@
+{
+  "executable": "552cb11451cc073b4999c5e2a3403ab7cfebd7f4",
+  "authority": {
+    "commission": "ef98eaea68e8a9fee5e394b1ed42503b4a9ae38f",
+    "priorSeal": "37764c8dc55b4a312b7d4e390b74379871dd27b6",
+    "Bill": "bb85f4b1b014d3bde7e9f154e06908aa479ba677",
+    "Earline": "31c01e8e413dd38e6dc93753a8e0736b2e44889b",
+    "BillInterim": "3941145c6234a2b57e1e69e6a3246b932577bf6a"
+  },
+  "matchedDoorway": {
+    "count": 82,
+    "changed": [
+      "doorway:letter-R"
+    ],
+    "checks": [
+      {
+        "exact": true,
+        "pose": "open",
+        "retained_us": 73803,
+        "rebuild_us": 1903221
+      },
+      {
+        "exact": true,
+        "pose": "passing",
+        "retained_us": 77576,
+        "rebuild_us": 1402277
+      },
+      {
+        "exact": true,
+        "pose": "passed",
+        "retained_us": 53894,
+        "rebuild_us": 1263151
+      }
+    ]
+  },
+  "paired": {
+    "build": "552cb11451cc073b4999c5e2a3403ab7cfebd7f4",
+    "sleeve": [
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      },
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      }
+    ],
+    "eye": {
+      "perch": 4.790271226415097,
+      "passage": 1.317524142757886
+    },
+    "light": {
+      "perch": 4.790271226415097,
+      "passage": null
+    }
+  },
+  "oneWay": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "turn": 1,
+      "visitorTurn": 0,
+      "inverse": 5.438959822042073e-16,
+      "rays": [
+        {
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "perch": false,
+          "seventh": "endpoint",
+          "through": [
+            "seventh",
+            "near",
+            "far",
+            "eighth"
+          ],
+          "returnError": 4.440892098500626e-16
+        },
+        {
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "perch": false,
+          "seventh": "endpoint",
+          "through": null,
+          "returnError": null
+        }
+      ]
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "turn": 1,
+      "visitorTurn": 0,
+      "inverse": 5.438959822042073e-16,
+      "rays": [
+        {
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "perch": false,
+          "seventh": "endpoint",
+          "through": [
+            "seventh",
+            "near",
+            "far",
+            "eighth"
+          ],
+          "returnError": 4.440892098500626e-16
+        },
+        {
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "perch": false,
+          "seventh": "endpoint",
+          "through": null,
+          "returnError": null
+        }
+      ]
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "turn": 1,
+      "visitorTurn": 0,
+      "inverse": 5.438959822042073e-16,
+      "rays": [
+        {
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "perch": false,
+          "seventh": "endpoint",
+          "through": [
+            "seventh",
+            "near",
+            "far",
+            "eighth"
+          ],
+          "returnError": 4.440892098500626e-16
+        },
+        {
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "perch": false,
+          "seventh": "endpoint",
+          "through": null,
+          "returnError": null
+        }
+      ]
+    }
+  ],
+  "sameBuildRestart": true,
+  "native": {
+    "cuts": [
+      {
+        "address": 1,
+        "chart": "A",
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ],
+        "max_error": 2.55351295663786e-14
+      },
+      {
+        "address": 17,
+        "chart": "A",
+        "lattice": [
+          "beyond",
+          "beyond",
+          "beyond",
+          "beyond"
+        ],
+        "max_error": 2.55351295663786e-14
+      },
+      {
+        "address": 1,
+        "chart": "B",
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ],
+        "max_error": 2.6201263381153694e-14
+      },
+      {
+        "address": 17,
+        "chart": "B",
+        "lattice": [
+          "beyond",
+          "beyond",
+          "beyond",
+          "beyond"
+        ],
+        "max_error": 2.6201263381153694e-14
+      }
+    ],
+    "poses": [
+      {
+        "inverse": 2.5121479338940403e-15,
+        "degrees": 0,
+        "readings": [
+          {
+            "office": "eye",
+            "centered": [
+              0.5,
+              0.5
+            ],
+            "perch": false,
+            "sight": [
+              "seventh",
+              "near",
+              "far",
+              "eighth"
+            ],
+            "area": 4.790271226415097
+          },
+          {
+            "office": "light",
+            "centered": [
+              0.5,
+              0.5
+            ],
+            "perch": false,
+            "sight": null,
+            "area": 4.790271226415097
+          }
+        ]
+      },
+      {
+        "inverse": 2.5121479338940403e-15,
+        "degrees": 9,
+        "readings": [
+          {
+            "office": "eye",
+            "centered": [
+              0.4999999999999998,
+              0.5
+            ],
+            "perch": false,
+            "sight": [
+              "seventh",
+              "near",
+              "far",
+              "eighth"
+            ],
+            "area": 4.738617035596121
+          },
+          {
+            "office": "light",
+            "centered": [
+              0.5,
+              0.5
+            ],
+            "perch": false,
+            "sight": null,
+            "area": 4.790271226415097
+          }
+        ]
+      },
+      {
+        "inverse": 2.5121479338940403e-15,
+        "degrees": 31,
+        "readings": [
+          {
+            "office": "eye",
+            "centered": [
+              0.4999999999999998,
+              0.5
+            ],
+            "perch": false,
+            "sight": [
+              "seventh",
+              "near",
+              "far",
+              "eighth"
+            ],
+            "area": 4.529996663999636
+          },
+          {
+            "office": "light",
+            "centered": [
+              0.5,
+              0.5
+            ],
+            "perch": false,
+            "sight": null,
+            "area": 4.790271226415097
+          }
+        ]
+      }
+    ],
+    "substitutions_refused": 16,
+    "billCR096": {
+      "seventh_first": {
+        "reverse": [
+          "eighth",
+          "far",
+          "near",
+          "seventh"
+        ],
+        "forward": [
+          "seventh",
+          "near",
+          "far",
+          "eighth"
+        ],
+        "inverse": 4.440892098500626e-16,
+        "parameters": [
+          0.41777777777777775,
+          0.4444444444444444,
+          0.47111111111111115,
+          1.0
+        ],
+        "geometric_area": 3.8004315535929276,
+        "ordered_area": 3.8004315535929276
+      },
+      "seventh_after_far": {
+        "reverse": [
+          "eighth",
+          "seventh",
+          "far",
+          "near"
+        ],
+        "forward": [
+          "near",
+          "far",
+          "seventh",
+          "eighth"
+        ],
+        "inverse": 0.0,
+        "parameters": [
+          0.4977777777777778,
+          0.4444444444444444,
+          0.47111111111111115,
+          1.0
+        ],
+        "geometric_area": 3.5045220822704106,
+        "ordered_area": null
+      }
+    }
+  },
+  "priorCourse": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.49999999999999994,
+        0.5000000000000001
+      ],
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.4999999999999998,
+        0.5000000000000002
+      ],
+      "returned": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.49999999999999994,
+        0.5000000000000001
+      ],
+      "returned": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.4999999999999998,
+        0.5000000000000002
+      ],
+      "returned": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.49999999999999994,
+        0.5000000000000001
+      ],
+      "returned": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.4999999999999998,
+        0.5000000000000002
+      ],
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "A",
+      "crossed": true,
+      "turn": 2,
+      "separation": 1.728035085019827,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": null,
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "B",
+      "crossed": true,
+      "turn": 2,
+      "separation": 1.728035085019827,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": null,
+      "returned": true
+    }
+  ],
+  "conditioning": {
+    "twoWayHailing": true,
+    "foreignRefused": true,
+    "withdrawRefused": true,
+    "replayRefused": true,
+    "optionalRegardPreservedStanding": true,
+    "separatelyElectedReceive": true,
+    "harborReturnClearsHailing": true,
+    "layouts": [
+      {
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true,
+        "helmetUnappointedRefused": true,
+        "helmetExactReturn": true,
+        "arcReplyDiscarded": true
+      },
+      {
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true,
+        "helmetUnappointedRefused": true,
+        "helmetExactReturn": true,
+        "arcReplyDiscarded": true
+      },
+      {
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true,
+        "helmetUnappointedRefused": true,
+        "helmetExactReturn": true,
+        "arcReplyDiscarded": true
+      }
+    ]
+  },
+  "ordinaryRoute": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "localities": 9,
+      "facings": 20
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "localities": 9,
+      "facings": 20
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "localities": 9,
+      "facings": 20
+    }
+  ],
+  "isolated": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "turn": 1,
+      "successorTurn": 2,
+      "peerTurn": 2,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "reorderedRefusal": "Recover the current signed Cross LOCK on the originating Face."
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "turn": 1,
+      "peerTurn": 1,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "turn": 1,
+      "peerTurn": 1,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true
+    }
+  ],
+  "tests": {
+    "exUnit": "624 tests, 0 failures, 1 skipped",
+    "seed": 976718,
+    "maxCases": 2,
+    "javascript": 281,
+    "exUnitStatus": 0,
+    "jsStatus": 0
+  }
+}
