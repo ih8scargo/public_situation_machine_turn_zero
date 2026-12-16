@@ -7,6 +7,9 @@ defmodule Bill.Ordered do
     AtRestRegarding,
     AtRestStorybooking,
     AtRestFitment,
+    CardThreshold,
+    TraversalingPurchase,
+    HelicalNext,
     ProjectioningLaw,
     CardRelationings,
     CollarRegistration,
@@ -104,6 +107,10 @@ defmodule Bill.Ordered do
 
         %{
           turn: t["index"],
+          bearing: t["bearing"],
+          anchor: Map.take(t["anchored"], ~w(six developed)),
+          received: Map.take(t["plane"], ~w(center corners basis extent)),
+          address: t["address"],
           revision: c["revision"],
           material: c["material"],
           phase: AtRestStorybooking.phase(t),
@@ -143,6 +150,19 @@ defmodule Bill.Ordered do
       )
 
     readiness = ResoundingReadiness.read(b)
+    medium = TraversalingPurchase.medium()
+    [sail] = medium["machinePiece"]["fittings"]["sail"]
+    helix = HelicalNext.reference()
+    pockets = CardThreshold.source()["pockets"] |> Enum.take(2)
+    [_, two] = pockets
+    true = two["key"] == old["aperture"] and two["key"] == new["aperture"]
+
+    for t <- [old, new] do
+      plane =
+        ProjectioningManifold.receiving(two, t["address"], t["bearing"], t["precedingPlane"])
+
+      true = plane["corners"] == t["plane"]["corners"]
+    end
 
     corners =
       for face <- ~w(A B), into: %{} do
@@ -169,6 +189,16 @@ defmodule Bill.Ordered do
         end),
       native: "41bf43fc3f0b6fa96a3f478a50a3fb0d7c233a7f",
       corners: corners,
+      pocketings:
+        Enum.map(pockets, &Map.take(&1, ~w(key basis center halfSpans footprint signedRay))),
+      cup: medium["soundCup"],
+      sail: Enum.take(sail, 4),
+      local_cloth:
+        CollarRegistration.acquired([old, new], new, "A")["cupToCollar"]
+        |> Map.take(~w(cup cupBasis collar collarBasis purchases transported approach)),
+      station_points: Enum.map(helix.stations, & &1.point),
+      gauge_station_binding: helix.gauge_station_binding,
+      mounting: helix.mounted_wheel,
       states: %{
         stage: snapshot(stage),
         first: snapshot(a),
