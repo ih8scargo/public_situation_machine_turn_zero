@@ -1,0 +1,148 @@
+{
+  "entry": {
+    "commit": "71a445aa900c836abb93a40d3bc618161fed05c7",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr109.json"
+  },
+  "candidate": "c789ed02640f85742c36b180dcfa8e395143b00f",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The existing NINTH and one Aperture show two registered SEVENTH sections and the bounded common cut with one COB readout."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "B elects receipt of the addressed Hailing through the existing scoped Harbor. The separate response grants no String or material authority."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Return clears presentation and the preview. The current invitation recovers the same signed registration on restart. Neither own TURN changes."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "c789ed02640f85742c36b180dcfa8e395143b00f",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr109.mjs",
+      "evidence": {
+        "commit": "ce819937ee18b44c05d042f949cb4569facae7b0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr109/README.md"
+      },
+      "account": "Addressed comparison, explicit yes, exact restart and Return, optional response, independent B section, adverse intervals, inverse, replay and substitution controls, zero material receipts."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "c789ed02640f85742c36b180dcfa8e395143b00f",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr101.mjs",
+      "evidence": {
+        "commit": "ce819937ee18b44c05d042f949cb4569facae7b0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr109/README.md"
+      },
+      "account": "Exact mark inquiry, saved, acquired and filed sources, draft-only witness, declined and unreturned Hailing, changed preview, private answer, stale and late replies, exact Return."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "c789ed02640f85742c36b180dcfa8e395143b00f",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr094.mjs",
+      "evidence": {
+        "commit": "ce819937ee18b44c05d042f949cb4569facae7b0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr109/README.md"
+      },
+      "account": "Two synthetic Files, one sweep each, own request and pending ticket, withdrawal, one-way refusal, two current directions, resize and restart, directed sleeve controls."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "c789ed02640f85742c36b180dcfa8e395143b00f",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr089.mjs",
+      "evidence": {
+        "commit": "ce819937ee18b44c05d042f949cb4569facae7b0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr109/README.md"
+      },
+      "account": "Eight A/B readings on two synthetic File routes, ordered staging, inverse, prior Eye refusal, exact withdrawal and focus."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "c789ed02640f85742c36b180dcfa8e395143b00f",
+      "result": "passed",
+      "covers": [
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_harbor_conditioning.mjs",
+      "evidence": {
+        "commit": "ce819937ee18b44c05d042f949cb4569facae7b0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr109/README.md"
+      },
+      "account": "Scoped synthetic Hailing, withdrawal, replay and unappointed Helmet checks."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "c789ed02640f85742c36b180dcfa8e395143b00f",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "ce819937ee18b44c05d042f949cb4569facae7b0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr109/README.md"
+      },
+      "account": "Ordinary nine localities and twenty facings, separately isolated directed trial, peer, lost reply and unchanged prior return."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
