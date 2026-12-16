@@ -42,6 +42,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
         pocket: frame["two"]["source"],
         index: if(turn, do: turn["index"], else: frame["antecedent"]["turn"])
       }
+    else
+      _ -> nil
     end
   end
 

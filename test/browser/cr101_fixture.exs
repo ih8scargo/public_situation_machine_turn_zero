@@ -31,7 +31,27 @@ for k <- ~w(one two) do
     })
 end
 
+alias PublicSituationMachineTurnZero.Architecture.FurnishingSurface
+p = Fixture.profile()
+token = p.token
+{:ok, _, file} = Grounding.ordinary_resources(token, "personal", ["garden"], "garden-notes", 0)
+
+{:ok, _} =
+  Fixture.event(token, "ordinary_text", %{
+    "turn" => "0",
+    "text" => "Filed particular",
+    "draft_source" => %{"path" => ["garden"], "descriptor" => file}
+  })
+
+{:ok, c} = Fixture.event(token, "ordinary_square", %{"index" => 3})
+proposal = FurnishingSurface.ordinary_proposal(c)
+
+{:ok, c} =
+  Fixture.event(token, "surface_open", %{"token" => FurnishingSurface.token(c, proposal)})
+
+{:ok, _} = Fixture.appoint(token, c)
+
 File.write!(
   System.fetch_env!("PSM_CR101_FIXTURE_FILE"),
-  Jason.encode!(Map.put(f, "visitor", visitor.name))
+  Jason.encode!(Map.merge(f, %{"visitor" => visitor.name, "filed" => p.name}))
 )

@@ -20,7 +20,13 @@ export class DirectedHarbor {
     const listen = (...args) => host.appliance.listen(...args)
     listen(this.panel,"toggle",() => { if (!this.panel.open) this.clear(true) })
     for (const key of ["kind","start","count","bearing","pupil","invitation"]) {
-      listen(this.part(key),"input",() => this.clear(false,key==="kind"))
+      listen(this.part(key),"input",() => {
+        this.clear(false,key==="kind")
+        if (["start","count","bearing"].includes(key) && this.own?.selected) {
+          this.part("address").hidden = true
+          this.part("status").textContent = "Your previous particular stands until you confirm a replacement or withdraw it."
+        }
+      })
     }
   }
 

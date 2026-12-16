@@ -88,7 +88,13 @@ try {
   assert.equal(before.standing.turn,1)
   assert.equal(entering.standing.turn,0)
   await a.enter()
-  if (process.env.PSM_RESUME) {
+  const restart = process.env.PSM_RESTART_REFERENCE
+  if (process.env.PSM_RESUME && restart) {
+    const restored=await a.act("own",area)
+    assert.equal(restored.selected.reference,await readFile(restart,"utf8"))
+    assert.equal(restored.selected.particular,"repeated")
+    await a.act("end",empty)
+  } else if (process.env.PSM_RESUME) {
     const current=await a.send({action:"own",kind:"acquired",chart:"A"})
     if (current.harbor.selected) {
       await a.act("own",area)
@@ -142,7 +148,6 @@ try {
   await b.leave()
   assert.deepEqual(await b.snapshot(),entering)
   await a.act("outcome",/unreturned/)
-  await b.enter()
   // Hold an actual server reply across Return, then deliver it late.
   await b.enter()
   await b.field("invitation").fill(invitation)
@@ -180,8 +185,15 @@ try {
   const stale=await offer()
   await b.field("invitation").fill(stale.invitation)
   await b.act("metadata",received)
-  await a.act("end",empty)
+  await a.field("count").fill("7")
+  assert.ok(await a.field("address").isHidden())
+  const replacement=await a.act("fashion",area)
+  assert.equal(replacement.selected.particular,"repeate")
+  assert.notEqual(replacement.occasion,selected.occasion)
+  assert.ok((await a.send({action:"end",kind:"acquired",chart:"B",binding:selected.source,occasion:selected.occasion})).refusal)
   await b.act("returned",refused)
+  await a.act("end",empty)
+  await a.field("count").fill("8")
   await a.act("fashion",area)
   assert.ok((await b.send({action:"metadata",invitation:stale.invitation})).refusal)
   const last=await offer()
@@ -213,7 +225,31 @@ try {
   const k=await approach(fixture.teacher,layouts[2])
   await k.enter()
   await k.act("own",empty)
+  if (restart && !process.env.PSM_RESUME) {
+    await k.field("start").fill("3")
+    await k.field("count").fill("8")
+    const kept=await k.act("fashion",area)
+    await writeFile(restart,kept.selected.reference,{mode:0o600})
+  }
   await k.leave()
+  await k.context.close()
+  const f=await approach(fixture.filed,layouts[2])
+  const frame=await f.snapshot()
+  await f.enter()
+  await f.button(f.control("harbor-list"))
+  await f.part("harbor-status").getByText(/Elect an appointed File/).waitFor()
+  await f.field("kind").selectOption("filed")
+  assert.ok((await f.send({action:"own",kind:"filed",chart:"B",reference:"wrong"})).refusal)
+  const filed=await f.act("own",empty)
+  assert.equal(filed.kind,"filed")
+  const confirmed=await f.act("fashion",area)
+  assert.equal(confirmed.selected.particular,"F")
+  await f.act("end",empty)
+  await f.leave()
+  assert.deepEqual(await f.snapshot(),frame)
+  evidence.push({filed:true,wrongFileRefused:true,staleWithdrawalRefused:true,replacement:true,
+    restartVerified:!!(restart && process.env.PSM_RESUME),filedEye:confirmed.offices.eye?.area??null,
+    filedLight:confirmed.offices.light?.area??null})
   assert.deepEqual(errors,[])
   await writeFile(process.env.PSM_EVIDENCE,JSON.stringify({build,evidence}))
 } finally {await browser.close()}
