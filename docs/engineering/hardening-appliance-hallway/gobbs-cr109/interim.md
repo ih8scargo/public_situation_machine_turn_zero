@@ -1,0 +1,7 @@
+# CR-109 · First connected receipt
+
+[Executable d16357c0](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/d16357c0cd3affa8c67052e2c84cf889c3703930) · [ordinary driver](../../../../test/browser/cr109.mjs) · [registration](../../../../lib/public_situation_machine_turn_zero/architecture/received_hailing.ex)
+
+In an isolated exercise A confirmed marks 3 through 10 from its acquired /02 File and deliberately offered the finite comparison. B saw the authorized metadata at TURN 0 and could Return without answering. B's own **Yes, receive this one Hailing at my TWO** registered the joint reference under both current records. B retained its own saved File and zero String receipts. A read a receipt with no return Hailing. Keyboard re-entry after a private server restart recovered the same reference and B separately returned the Hailing. Wrong actor, altered purpose, source, phase, extent, stale choice, withdrawal, decline, premature acceptance and replay were refused. Exact Return retained both authenticated Standings.
+
+Both Screens locate the same signed TWO address. Their actual finite intersection is a four-unit line with zero area. The two SEVENTH sections tested the same A J06 span [2, 10]. A retained four beyond results under chart conversion. B independently produced −0.161032916, −0.006743686, −0.338967084 and −0.493256314. All UV coordinates were inside, all parameters before the selected start. The recovered frame residual was 5.403 × 10⁻¹⁵. No within result, mounted fit, physical operation or external transmission.

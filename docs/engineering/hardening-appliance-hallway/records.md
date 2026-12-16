@@ -148,3 +148,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-101 with CR-103 · directed Harbors and the prospective COB](gobbs-cr101/README.md) · [executable 0f5eaf47](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/0f5eaf4774fb1c56827fc4f90982fea5a3515958) · [verification](gobbs-cr101/verification.json) · [Return](returns/gobbs-cr101.json). Exact confirmation, independent TURN 0 reading, signed J06, matched reuse and restart. Physical action and Human acceptance held. Carry CR-104 in succession.
 
 - [Gobbs CR-109 Receiving Return](gobbs-cr109/receiving.md) carries CR-108 and the receiving Human’s distinct election from 19c25756.
+
+- [Gobbs CR-109 · first connected receipt](gobbs-cr109/interim.md) at d16357c0 preserves the independent TURN 0 and four adverse receiving comparisons.
