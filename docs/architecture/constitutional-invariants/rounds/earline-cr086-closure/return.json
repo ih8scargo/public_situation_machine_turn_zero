@@ -1,0 +1,247 @@
+{
+  "entry": {
+    "commit": "5de2a9dcd574d255e2899d452051d7e93d43df69",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-cr086-closure/entry.json"
+  },
+  "candidate": "650f5b0fbfb96e6bf01883a757c127517236475e",
+  "executable": {
+    "commit": "0b6e7cea9128a09db9fb3b434e19bc144069b16e",
+    "profile": "Sealed Gobbs CR-078 and independently reproduced bounded source and in-memory counterexamples"
+  },
+  "register": {
+    "commit": "650f5b0fbfb96e6bf01883a757c127517236475e",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-cr086-closure/entry.json",
+    "docs/architecture/inspectioning/earline-cr086/closure-challenge.md",
+    "docs/architecture/inspectioning/earline-cr086/evidence.json",
+    "docs/architecture/inspectioning/earline-cr086/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Keep signed comparisons and inherited operating geometry before claiming advancement."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Held for the actual two ordered finite Cushion contacts and sacral support in the same phase."
+    },
+    "CI-051": {
+      "standing": "held",
+      "account": "Held for the actual two ordered finite Cushion contacts and sacral support in the same phase."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The appointed opposite Screen center and independent signed receiver stand. Mounted purchase is held."
+    },
+    "CI-069": {
+      "standing": "held",
+      "account": "Both .01 offices retain their different meanings; actual tip fold and receiver remain open."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Lawful reversible Regarding and staged receding retain their scope and exact refusals."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The full 82-record comparison is separate from ordered CUBICAL mark identities."
+    },
+    "CI-097": {
+      "standing": "held",
+      "account": "The exact synthetic /02 receipt stands; the actual File-wall and sleeve crossing remain open."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Native reversible Return replayed; current connected and mounted Return remain unexecuted."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "The registered Road interval, mark-derived extent and /02 physical reservation remain distinct."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Preserve the exact source, signed direction, intermediate hand and distinction between Projectioning and material clearance."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Current standing runtime unexecuted. GitHub publication uses separate exact readback."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Same-cushion adverse geometry, native /02 with stale refusal, full 81-of-82 equality and signed roll ambiguity were discriminated.",
+      "evidence": {
+        "commit": "650f5b0fbfb96e6bf01883a757c127517236475e",
+        "path": "docs/architecture/inspectioning/earline-cr086/evidence.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "26 no-start focused ExUnit checks with zero failures, plus isolated native Room and synthetic /02 replays.",
+      "evidence": {
+        "commit": "650f5b0fbfb96e6bf01883a757c127517236475e",
+        "path": "docs/architecture/inspectioning/earline-cr086/evidence.json"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Current connected ordinary witness unexecuted. Sealed earlier connected witness stays attributed to Gobbs."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Read the adopted exact authority and 137 dependencies. Reviewed operative source identity and scoped documentation paths.",
+      "evidence": {
+        "commit": "650f5b0fbfb96e6bf01883a757c127517236475e",
+        "path": "docs/architecture/constitutional-invariants/rounds/earline-cr086-closure/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "Actual mounted, occupied, or loaded support and material advance remain separately held.",
+    "No integration, release, deployment, new external encounter or Human acceptance.",
+    "No private Antique source, substitution of geometry or shared writing custody."
+  ]
+}
