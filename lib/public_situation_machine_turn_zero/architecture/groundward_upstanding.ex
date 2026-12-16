@@ -305,7 +305,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
         receiving_comparison: receiving_comparison(face, road_tail),
         pointer: %{
           status: pointer_status(prepared.pocket, pointer),
-          chart_source: pointer["source"],
+          # A File reserves semantic extent before it has a fitted chart.
+          chart_source: if(pointer["preparedSeventh"], do: pointer["source"]),
+          cubical_reservation: pointer["cubicalReservation"],
           reserved_extent: get_in(pointer, ["preparedSeventh", "developed"]),
           interim_tail: pointer["interimTail"],
           measuring: pointer_measures(prepared.pocket, pointer, chart),
@@ -362,7 +364,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
 
   defp receiving_comparison(_, _), do: nil
 
-  defp pointer_status(_, %{"cubicalReservation" => _, "status" => status}), do: status
+  defp pointer_status("rooming:pretend/01/pocketing/02", %{
+         "cubicalReservation" => %{"extent" => count}
+       }),
+       do:
+         "/02 count-dependent Pointer chart awaits the signed sleeve and tip. The File reserves #{count} CUBICAL."
 
   defp pointer_status("rooming:pretend/01/pocketing/02", _pointer),
     do: "/02 count-dependent Pointer chart awaits its signed source."
