@@ -68,7 +68,7 @@ export class BoundedFurnishing {
       const rows = this.source.roof
       this.offset = rows[(rows.indexOf(this.offset) + 1) % rows.length]
     }
-    if (action === "roof-return" || action === "return") this.offset = null
+    if (action === "roof-return" || action === "return") this.offset = undefined
     if (action === "half" || action === "full") this.gauge.fraction = action
     else changeGauge(this.gauge, action)
     if (action === "return") this.gauge.fraction = "held"

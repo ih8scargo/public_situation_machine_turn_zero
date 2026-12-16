@@ -155,6 +155,15 @@ try {
       await act(helmet.locator('[data-docent="furnishing-helmet-arcs"]'))
       await helmet.locator("[data-en-helmet-arcs-status]").getByText(/Acquired Road · TURN 2/).waitFor()
       const acquiredArc = JSON.parse(await helmet.locator("[data-en-helmet-arc-reading]").textContent()).acquired
+      const frame = JSON.parse(await helmet.locator("[data-en-helmet-arc-reading]").textContent()).local_frame
+      assert.equal(frame.term,acquiredArc.term)
+      assert.equal(frame.material,entering.material)
+      assert.equal(frame.turn,2)
+      assert.equal(frame.predecessor,1)
+      assert.equal(frame.mounted_thickness,null)
+      assert.ok(frame.inverse_error < 1e-9)
+      assert.deepEqual(frame.registration.sourceInterval,[0,0.04])
+      assert.equal(frame.faces_and_toes.at(-1).length,2)
       assert.equal(acquiredArc.turn,2)
       assert.equal(acquiredArc.material,entering.material)
       assert.notEqual(acquiredArc.term,a.term)

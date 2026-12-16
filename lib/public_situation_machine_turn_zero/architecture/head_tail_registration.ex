@@ -76,6 +76,77 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
     }
   end
 
+  @doc "Resolve the acquired leading Cage and Pocketing plane only from their bound TURN."
+  def acquired(
+        %{
+          "index" => index,
+          "seat" => seat,
+          "sacral" => sacral,
+          "basis" => basis,
+          "plane" => %{
+            "corners" => [_, _, _, _] = corners,
+            "center" => center,
+            "basis" => [_, _, normal]
+          },
+          "reciprocalSuccession" =>
+            %{
+              "road" => road,
+              "ribbonSection" => binding,
+              "turn" => index,
+              "material" => material,
+              "revision" => revision
+            } = receipt
+        },
+        chart
+      )
+      when is_map(road) and is_map(binding) and chart in ["A", "B"] do
+    identity = RibbonSection.identity(road)
+
+    with true <- Map.take(binding, Map.keys(identity)) == identity,
+         true <-
+           Map.take(binding, ~w(turn revision material)) ==
+             Map.take(receipt, ~w(turn revision material)),
+         true <- is_binary(material) and is_binary(revision),
+         %{"native" => native} <- RibbonSection.section(road) do
+      point = &CardRelationings.point(&1, chart)
+      paths = native["faces"] ++ [[native["leadingToe"], native["trailingToe"]]]
+
+      error =
+        for path <- [corners, [seat, sacral] | paths], p <- path do
+          norm(sub(CardRelationings.native_point(point.(p), chart), p))
+        end
+
+      %{
+        turn: index,
+        term: revision,
+        material: material,
+        chart: chart,
+        registration: identity,
+        predecessor: receipt["predecessor"]["turn"],
+        seat: point.(seat),
+        sacral: point.(sacral),
+        basis: Enum.map(basis, &vector(&1, chart)),
+        plane: Enum.map(corners, point),
+        center: point.(center),
+        normal: vector(normal, chart),
+        faces_and_toes: Enum.map(paths, &Enum.map(&1, point)),
+        native: %{
+          corners: corners,
+          center: center,
+          normal: normal,
+          paths: paths,
+          body: [seat, sacral]
+        },
+        inverse_error: Enum.max(error),
+        mounted_thickness: nil
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  def acquired(_, _), do: nil
+
   def selected_cell(nil), do: nil
 
   def selected_cell(cell) do

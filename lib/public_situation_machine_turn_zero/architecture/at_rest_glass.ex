@@ -46,6 +46,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
       chart: chart,
       reference: paired_arc(reference.source, reference.path, chart),
       excursion: paired_arc(excursion.source, excursion.path, chart),
+      local_frame: HeadTailRegistration.acquired(turn, chart),
       acquired: acquired_arc(turn, FurnishingSurface.acquired_road(turn), chart),
       framing: regarding_framing(chart),
       limits: %{

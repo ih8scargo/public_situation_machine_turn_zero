@@ -273,6 +273,34 @@ try {
     assert.ok(await pupil.control("harbor-hailing").evaluate(el => el === document.activeElement))
     assert.deepEqual(await pupil.snapshot(),entering)
 
+    if (fixture.reverse) {
+      // Two independent authored Files. Both invitations remain outstanding at once.
+      const teacherBefore = await teacher.snapshot()
+      await pupil.open(pupil.conditioning)
+      const reverse = await pupil.inspect("preview","pupil",fixture.teacher,/Prepared locally/)
+      assert.equal(reverse.derivative.text,fixture.reverse)
+      assert.notEqual(reverse.term,prepared.term)
+      await pupil.button(pupil.control("conditioning-offer"))
+      await pupil.read("status").getByText(/Invitation ready/).waitFor()
+      const other = await pupil.read("invitation").inputValue()
+      assert.ok(other.length > 25 && other !== invitation)
+      await teacher.open(teacher.conditioning)
+      const inward = await teacher.inspect("regard","invitation",other,/Available private Hailing/)
+      assert.deepEqual(inward.source,reverse.derivative.file)
+      assert.equal(inward.term,reverse.term)
+      assert.equal(inward.derivative,undefined)
+      assert.equal((await pupil.inspect("regard","invitation",invitation,/Available private Hailing/)).term,prepared.term)
+      for (const actor of [pupil,teacher]) await actor.button(actor.control("conditioning-return"))
+      assert.deepEqual(await teacher.snapshot(),teacherBefore)
+      assert.deepEqual(await pupil.snapshot(),entering)
+      await pupil.pathway()
+      await pupil.part("invitation").fill(other)
+      await pupil.button(pupil.control("pathway-revoke"))
+      await pupil.part("status").getByText(/offer is withdrawn/).waitFor()
+      await teacher.open(teacher.conditioning)
+      assert.equal(await teacher.inspect("regard","invitation",other,/Recover the authenticated ROOMING/),null)
+      await teacher.button(teacher.control("conditioning-return"))
+    }
     await teacher.pathway()
     await teacher.part("invitation").fill(invitation)
     await teacher.button(teacher.control("pathway-revoke"))
@@ -295,7 +323,7 @@ try {
     assert.ok(await pupil.harbor.locator(":scope > summary").evaluate(el => el === document.activeElement))
     assert.deepEqual(errors,[])
     await writeFile(process.env.PSM_EVIDENCE,JSON.stringify({build, evidence, source:prepared.source,
-      term:prepared.term, foreignRefused:true, withdrawRefused:true, replayRefused:true,
+      twoWayHailing: Boolean(fixture.reverse), term:prepared.term, foreignRefused:true, withdrawRefused:true, replayRefused:true,
       optionalRegardPreservedStanding:true, separatelyElectedReceive:true, harborReturnClearsHailing:true},null,2)+"\n")
   } finally {
     await teacher.context.close()

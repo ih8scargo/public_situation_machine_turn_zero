@@ -18,6 +18,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     EighteenthFiling,
     EmbodiedRegarding,
     FurnishingSurface,
+    HeadTailRegistration,
     HelicalNext,
     NinthPerch,
     NeedleMixingRegarding,
@@ -348,6 +349,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
       sacral: point.(medium["sacral"]),
       hips: Map.new(medium["hips"], fn {side, location} -> {side, point.(location)} end),
       zero: point.(zero),
+      acquired_frame:
+        if(road, do: HeadTailRegistration.acquired(TheatreStanding.current_turn(cards), chart)),
       entered_file: entered,
       pointer: TwoZeroLocalities.pointer(entered),
       slate: point.(CardThreshold.source()["slate"]["center"]),

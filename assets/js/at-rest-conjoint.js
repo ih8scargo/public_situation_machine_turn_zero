@@ -79,6 +79,9 @@ export class AtRestConjoint {
       }
     })
     this.stringPanel = panel.querySelector("[data-conjoint-string]")
+    this.storyStatus = panel.querySelector("[data-story-status]")
+    for (const button of panel.querySelectorAll("[data-story]"))
+      appliance.listen(button,"click", () => this.story(button))
     this.stringStatus = panel.querySelector("[data-conjoint-string-status]")
     this.stringPointer = panel.querySelector("[data-conjoint-string-pointer]")
     this.fashioningReading = panel.querySelector("[data-conjoint-fashioning]")
@@ -288,7 +291,7 @@ export class AtRestConjoint {
     const refuse = reason => { this.indexStatus.textContent = reason }
     if (!this.token || this.request || this.bound !== app.context ||
         this.entry?.source !== sourceKey(app.context) || reading?.chart !== this.chart ||
-        this.cageEntry || this.toyEntry || app.ninthDraftPrior)
+        this.storyEntry || this.cageEntry || this.toyEntry || app.ninthDraftPrior)
       return refuse("Recover the current NINTH and release any held presentation first.")
     const prior = this.indexEntry
     if (prior && !sameView(prior.last, app.model.view))
@@ -348,6 +351,7 @@ export class AtRestConjoint {
 
   disconnect() {
     if (!this.entry || !this.panel.open) return
+    this.releaseStory(false)
     this.restoreIndex(false)
     this.resume = {chart: this.chart || "A", fromA: this.fromA}
     this.request = this.token = null
@@ -369,6 +373,7 @@ export class AtRestConjoint {
     const context = appliance.context
     if (!context?.selected || context.selected.id !== "ninth-perch" || !appliance.scene ||
         this.request || appliance.ninthDraftPrior) return
+    this.releaseStory(false)
     this.restoreIndex(false)
     if (action === "A" || action === "B") this.restoreCageView()
     this.captureEntry()
@@ -830,7 +835,62 @@ export class AtRestConjoint {
       JSON.stringify(this.measurement, null, 2) : ""
   }
 
+  releaseStory(focus = true) {
+    if (!this.storyEntry) return
+    const {view, button, layer} = this.storyEntry
+    layer.removeFromParent()
+    discard(layer)
+    this.storyEntry = null
+    this.appliance.model.view = view
+    this.storyStatus.textContent = ""
+    if (focus) button.focus({preventScroll:true})
+    this.appliance.invalidate()
+  }
+
+  story(button) {
+    const action = button.dataset.story
+    if (action === "release") return this.releaseStory()
+    const app = this.appliance
+    const frame = this.stringReading?.acquired_frame
+    const identity = this.stringReading?.material_identity
+    const held = this.storyEntry
+    const refuse = reason => { this.storyStatus.textContent = reason }
+    if (!this.token || this.request || !this.stringPanel.open || this.bound !== app.context ||
+        this.entry?.source !== sourceKey(app.context) || this.indexEntry || this.cageEntry || this.toyEntry ||
+        !frame || frame.chart !== this.chart || frame.inverse_error > 1e-9 ||
+        frame.turn !== identity?.turn || frame.term !== identity?.revision ||
+        frame.material !== identity?.material || frame.registration.roadRegistration !== identity.road)
+      return refuse("Recover an acquired String and its signed Pocketing frame in this view.")
+    if (held && (held.frame !== frame || !sameView(app.model.view,held.last)))
+      return refuse("The entered view changed. Release before recalling this String.")
+    if (action === "point") {
+      if (held) return refuse("Release the present election first.")
+      const layer = new Group()
+      layer.add(stroke(frame.native.corners,0x9af4d8,{closed:true}))
+      for (const path of frame.native.paths)
+        layer.add(stroke(path,0xf9c97d,{closed:path.length > 2}))
+      this.group.add(layer)
+      this.storyEntry = {button, layer, frame, view:copyView(app.model.view), last:copyView(app.model.view)}
+      this.storyStatus.textContent = "TURN " + frame.turn + " · acquired Pocketing and leading Cage · " +
+        frame.chart + " (" + frame.center.join(", ") + "). The curved COB purchase remains unappointed."
+    } else if (!held) return refuse("Point to the retained Pocketing before drawing its flat presentation.")
+    else if (action === "flat") {
+      const {center,normal} = frame.native
+      const eye = new Vector3(...center).addScaledVector(new Vector3(...normal),held.view.range)
+      app.viewFrom(eye.toArray(),center)
+      held.last = copyView(app.model.view)
+      this.storyStatus.textContent = "Flat Regarding · TURN " + frame.turn +
+        ". Original String held. Telescoping, attenuation and bodily purchase await qualification."
+    } else if (action === "withdraw") {
+      app.model.view = copyView(held.view)
+      held.last = copyView(held.view)
+      this.storyStatus.textContent = "Withdrawn. Recall this TURN or release the held frame."
+    }
+    app.invalidate()
+  }
+
   drawString() {
+    if (!this.stringPanel.open) this.releaseStory(false)
     if (this.stringLayer) {
       this.stringLayer.removeFromParent()
       discard(this.stringLayer)
@@ -1006,6 +1066,8 @@ export class AtRestConjoint {
 
   release(notify = true, restore = true) {
     const {appliance} = this
+    this.storyEntry = null
+    this.storyStatus.textContent = ""
     this.indexEntry = null
     this.indexStatus.textContent = ""
     this.cageEntry = null

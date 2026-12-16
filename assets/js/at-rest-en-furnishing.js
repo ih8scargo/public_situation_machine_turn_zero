@@ -493,6 +493,9 @@ export class AtRestEnFurnishing {
       const {chart, reference, excursion, acquired, framing, limits} = reply.arcs
       status.textContent = `Chart ${chart} · invariant reference and retained Traversaling comparison. ${acquired
         ? `Acquired Road · TURN ${acquired.turn}.` : "Acquired Traversaling is unavailable in this Standing."} ${limits.region} ${limits.receiving_pan}`
+      const local = reply.arcs.local_frame
+      if (local) status.textContent += " Local Seat → sacral " + vector(local.seat) + " → " + vector(local.sacral) +
+        " · TURN " + local.turn + " · leading Cage and Toes. Mounted thickness remains held."
       const perch = app.context.selected.registration.perch
       const {eye, aimed_light, reciprocal_eye} = perch.optics
       const passage = ray => ray.through ? "clear" : "limited"
@@ -509,6 +512,10 @@ export class AtRestEnFurnishing {
           stroke(excursion.native, 0xa1b4d3, {dashed: true})
         ]
         if (acquired) arcs.push(stroke(acquired.native, 0xf3ca83))
+        if (local) {
+          arcs.push(stroke(local.native.body,0x97c6f5))
+          for (const path of local.native.paths) arcs.push(stroke(path,0xf3ca83,{closed:path.length > 2}))
+        }
         this.addHelmetDrawing(arcs)
       }
     })
