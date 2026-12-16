@@ -152,3 +152,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-109 · first connected receipt](gobbs-cr109/interim.md) at d16357c0 preserves the independent TURN 0 and four adverse receiving comparisons.
 
 - [Gobbs CR-109 · Receipt of Hailing](gobbs-cr109/README.md) · [connected evidence](gobbs-cr109/verification.json) · [Hallway Return](returns/gobbs-cr109.json) · c789ed02. Explicit yes at TURN 0, separate answer, eight beyond results and continuing physical holds.
+
+- [Gobbs CR-115 Receiving Return](gobbs-cr115/receiving.md) carries the CR-109 seal and three Human elections.
