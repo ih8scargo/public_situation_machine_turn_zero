@@ -1,0 +1,323 @@
+{
+  "entry": {
+    "commit": "cd9e9cac5c4a598c12bc3b3b34a818dfa7d4c9b7",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-cr112/entry.json"
+  },
+  "candidate": "e645383c00478ac8b8f40661f9e45f65cf9b847d",
+  "executable": {
+    "commit": "d16357c0cd3affa8c67052e2c84cf889c3703930",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "e645383c00478ac8b8f40661f9e45f65cf9b847d",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-cr112/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr112/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr112/half-reach-witness.exs",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "The computational pin is exact. The tested pointer terminal stays separated from it and the installed support remains open."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "The signed replay uses the four ordered source corners and rejects generic substituted corners."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The signed A and B charts preserve the same finite endpoint, direction and ordered section, with numerical inverse."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "The seated PITTONING remains independently registered. No loaded Seat Pan or Pointer coupling was established."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "The reversible ordinary comparison leaves the held seated pose authority in its existing office."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The inherited 45-degree elevation is distinct from the native yaw command and the separate helical station step."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The registered NINTH reading is traced through retained material custody and current Standing."
+    },
+    "CI-032": {
+      "standing": "held",
+      "account": "Card view bearing and HALF path were measured independently. A fixed same-source sweep through the appointed support needs a witness."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The projectioning Light and signed projectioning section keep independent source addresses."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The signed Projectioning frame and ordered section keep their acquired TURN during Regard and Return."
+    },
+    "CI-040": {
+      "standing": "held",
+      "account": "The historical HERE fold reference remains available. No supported mounted transfer at the SEAM was inferred."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Square and TAMP OUT were measured as the existing reversible signed ONE comparison, with refusal beyond both endpoints."
+    },
+    "CI-050": {
+      "standing": "held",
+      "account": "Exact digital /02 survives the comparison. The loaded SIDE-SIDE receiving boundary and admissible signed sweep remain open."
+    },
+    "CI-064": {
+      "standing": "held",
+      "account": "Gallery perimeter is surveyed and used for Pointing. Occupied Gallery passage and continued support still require qualification."
+    },
+    "CI-067": {
+      "standing": "held",
+      "account": "The signed instruments retain their source offices and the conjoint physical support remains open."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "The independent seat and optics are recovered. The seated Needle and common mounting need occupied qualification."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited authorized RE-STEP is separate from the isolated read and stays under its existing gate."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Ten paired Card positions and signed Regarding observed one retained TURN. The native Regarding occasion was nonconsequential."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The synthetic retained Groundward File and its ancestry survived same-source reciprocal readback."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Exact authored File, selected occurrence and TERM stayed bound while a saved native pose required a fresh read token."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "The authorized Hallway furnishing and existing independent Hailing roles preserve their scope."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The particular aperture and viewport picking refused unsupported inputs with their inherited guards."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "The source-bound retained section is recoverable. The finite receiving-side miss and actual Landinging remain held."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Exact ordered authored material and SEVENTH were recovered. The receiving mounted passage is still unqualified."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "The signed return works through the proper chart. The same-purchase mounting and Pocketing limits remain open."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "No view, signed reverse or pose sample took a material TURN in the native witness."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "A and B retain the same occurrence and reconstruct finite signed endpoints within the measured inverse precision."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "The exact Human PRINT was read from GitHub, and receipt and initial operand were posted in the appointed Hallway.",
+      "evidence": {
+        "commit": "e645383c00478ac8b8f40661f9e45f65cf9b847d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "The signed native witness, 23 targeted ExUnit tests and two presentation tests passed.",
+      "evidence": {
+        "commit": "e645383c00478ac8b8f40661f9e45f65cf9b847d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Both signed returns, changed Purchasing, outside triangle endpoints, token scope, refusal and exact retained section checked independently in the isolated authored fixture.",
+      "evidence": {
+        "commit": "e645383c00478ac8b8f40661f9e45f65cf9b847d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Native ordinary consumers were traced at the pinned executable and reused in fixtures. No new connected CR-112 browser run."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The protected Invariants register and 137 declared dependency records passed pre-round readback.",
+      "evidence": {
+        "commit": "e645383c00478ac8b8f40661f9e45f65cf9b847d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority"
+  ]
+}
