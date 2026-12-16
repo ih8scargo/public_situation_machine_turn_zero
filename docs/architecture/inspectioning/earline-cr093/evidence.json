@@ -1,0 +1,433 @@
+{
+  "authority": "1e4ced8263cc7e072e3cf7bea97d21341562bee8",
+  "hallReadback": "4ca3c2416f0ddfc6b8783ec82592e9dba2c60f37",
+  "interim": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7758347433",
+  "connectedInterim": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7758477517",
+  "baseline": {
+    "executable": "cf4f82feffe3ce7cf5f54ba332691719e8d6e5e2",
+    "exactConnected": {
+      "build": "cf4f82feffe3ce7cf5f54ba332691719e8d6e5e2",
+      "evidence": [
+        {
+          "width": 1280,
+          "height": 920,
+          "input": "pointer",
+          "chart": "A",
+          "crossed": false,
+          "turn": 2,
+          "separation": 0,
+          "nearest": 1.8984706022024114,
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304E-16,
+          "gauge": [
+            0.49999999999999994,
+            0.5000000000000001
+          ],
+          "returned": true
+        },
+        {
+          "width": 1280,
+          "height": 920,
+          "input": "pointer",
+          "chart": "B",
+          "crossed": false,
+          "turn": 2,
+          "separation": 0,
+          "nearest": 1.8984706022024114,
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304E-16,
+          "gauge": [
+            0.4999999999999998,
+            0.5000000000000002
+          ],
+          "returned": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "input": "touch",
+          "chart": "A",
+          "crossed": false,
+          "turn": 2,
+          "separation": 0,
+          "nearest": 1.8984706022024114,
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304E-16,
+          "gauge": [
+            0.49999999999999994,
+            0.5000000000000001
+          ],
+          "returned": true
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "input": "touch",
+          "chart": "B",
+          "crossed": false,
+          "turn": 2,
+          "separation": 0,
+          "nearest": 1.8984706022024114,
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304E-16,
+          "gauge": [
+            0.4999999999999998,
+            0.5000000000000002
+          ],
+          "returned": true
+        },
+        {
+          "width": 844,
+          "height": 390,
+          "input": "keyboard",
+          "chart": "A",
+          "crossed": false,
+          "turn": 2,
+          "separation": 0,
+          "nearest": 1.8984706022024114,
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304E-16,
+          "gauge": [
+            0.49999999999999994,
+            0.5000000000000001
+          ],
+          "returned": true
+        },
+        {
+          "width": 844,
+          "height": 390,
+          "input": "keyboard",
+          "chart": "B",
+          "crossed": false,
+          "turn": 2,
+          "separation": 0,
+          "nearest": 1.8984706022024114,
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304E-16,
+          "gauge": [
+            0.4999999999999998,
+            0.5000000000000002
+          ],
+          "returned": true
+        },
+        {
+          "width": 1280,
+          "height": 920,
+          "input": "pointer",
+          "chart": "A",
+          "crossed": true,
+          "turn": 2,
+          "separation": 1.728035085019827,
+          "nearest": 1.8984706022024114,
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304E-16,
+          "gauge": null,
+          "returned": true
+        },
+        {
+          "width": 1280,
+          "height": 920,
+          "input": "pointer",
+          "chart": "B",
+          "crossed": true,
+          "turn": 2,
+          "separation": 1.728035085019827,
+          "nearest": 1.8984706022024114,
+          "angle": -16.830565983210665,
+          "cornerMiss": 0.002926938008068734,
+          "inverse": 7.35050053424304E-16,
+          "gauge": null,
+          "returned": true
+        }
+      ]
+    },
+    "fixture": "test/browser/cr089_fixture.exs",
+    "driver": "test/browser/cr089.mjs",
+    "focused": {
+      "native": 11,
+      "failures": 0,
+      "seed": 93089,
+      "files": [
+        "test/cr089_test.exs",
+        "test/cr078_test.exs"
+      ]
+    },
+    "additionalProbe": {
+      "scope": "independent desktop authored A/B, same authenticated peer and reload",
+      "result": "the authored phase and exact readback assertions completed before the independent anonymous branch; the extra script expected an anonymous support read and timed out there",
+      "protectedBehavior": "The signed Helmet handler requires recognized authenticated receiving ROOMING."
+    },
+    "economy": {
+      "scope": "same three doorway poses, retained base versus full model, exact equality; single samples under concurrent load without generalized performance claim",
+      "rows": [
+        {
+          "exact": true,
+          "phase": "open",
+          "records": 82,
+          "full_micros": 6720380,
+          "reused_micros": 458813
+        },
+        {
+          "exact": true,
+          "phase": "passing",
+          "records": 82,
+          "full_micros": 5448198,
+          "reused_micros": 275628
+        },
+        {
+          "exact": true,
+          "phase": "passed",
+          "records": 82,
+          "full_micros": 6888084,
+          "reused_micros": 299032
+        }
+      ],
+      "replayElixir": [
+        "alias PublicSituationMachineTurnZero.Workshop.RoomFromHere, as: Room",
+        "step = fn operation, state ->",
+        "  {:ok, next} = Room.change(state, state.revision, {:doorway, operation})",
+        "  next",
+        "end",
+        "opened = Enum.reduce([:trace, :select, :place, :open], Room.new(), step)",
+        "passing = step.({:progress, 0.5}, opened)",
+        "passed = step.({:progress, 1.0}, passing)",
+        "retained = Room.retained_room(opened, nil)",
+        "for state <- [opened, passing, passed], do: ^retained = Room.retained_room(state, retained)",
+        "result =",
+        "  for {phase,state} <- [{\"open\",opened},{\"passing\",passing},{\"passed\",passed}] do",
+        "    {full_time,full} = :timer.tc(fn -> Room.model(state) end)",
+        "    {reuse_time,reuse} = :timer.tc(fn -> Room.model(state,retained) end)",
+        "    true = full === reuse",
+        "    %{phase: phase,records: length(full.pieces),full_micros: full_time,reused_micros: reuse_time,exact: true}",
+        "  end",
+        "IO.puts(Jason.encode!(result))",
+        ""
+      ]
+    }
+  },
+  "firstSuccessor": {
+    "executable": "f7b41f4f3afbe1196b0691bbaa85e4cc14b18bee",
+    "method": "Read-only in-memory Bill fixture followed by the three exact changed receiver/SEVENTH modules, distinct native pose and a synthetic consumer-only receipt.",
+    "observation": {
+      "passes": {
+        "eye": {
+          "seventh": true,
+          "perch": false,
+          "aimed_uv": [
+            0.4999999999999998,
+            0.5
+          ],
+          "perch_parameters": [
+            0.9786798119934487,
+            1.036675775215213,
+            2.1869290457802024
+          ]
+        },
+        "light": {
+          "seventh": true,
+          "perch": false,
+          "aimed_uv": [
+            0.5,
+            0.5
+          ],
+          "perch_parameters": [
+            0.0,
+            2.72023695119119,
+            56.67160314981641
+          ]
+        }
+      },
+      "sleeve": null,
+      "isolated_stages": [
+        1,
+        2
+      ],
+      "duplicate_refused": true,
+      "exact_native_return": true,
+      "physical_pinning": null,
+      "carried_inverse": 9.930136612989092E-16,
+      "substituted_carried_corner": "refused",
+      "visitor_scope": "consumer-level synthetic receipt; no issued external encounter",
+      "wrong_recipient": "refused",
+      "wrong_address": "refused",
+      "independently_originated": true,
+      "eye_and_light_differ": true
+    }
+  },
+  "latest": {
+    "executable": "b020fb100c7c14b5d587a56339700d541eace069",
+    "scopedOrderCounterexample": {
+      "scope": "synthetic nested finite squares",
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "named_forward_order": [
+        "seventh",
+        "near",
+        "far",
+        "eighth"
+      ],
+      "post_perch_seventh_accepted_order": [
+        "near",
+        "far",
+        "seventh",
+        "eighth"
+      ],
+      "signed_parameters_forward": [
+        0.125,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "signed_parameters_late": [
+        0.75,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "reverse_near_far_refused": true,
+      "inverses": [
+        0.0,
+        0.0
+      ]
+    },
+    "focused": {
+      "native": 4,
+      "javascript": 2,
+      "failures": 0,
+      "seed": 93091,
+      "files": [
+        "test/cr091_test.exs",
+        "test/js/cr091_test.mjs"
+      ]
+    },
+    "reproducibleFromExactCheckout": "MIX_ENV=dev node /absolute/path/to/replay.mjs",
+    "connected": {
+      "build": "b020fb100c7c14b5d587a56339700d541eace069",
+      "evidence": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "turn": 1,
+          "visitorTurn": 0,
+          "inverse": 5.438959822042073E-16,
+          "rays": [
+            {
+              "uv": [
+                0.5,
+                0.5
+              ],
+              "perch": false,
+              "seventh": "endpoint",
+              "through": [
+                "seventh",
+                "near",
+                "far",
+                "eighth"
+              ],
+              "returnError": 4.440892098500626E-16
+            },
+            {
+              "uv": [
+                0.5,
+                0.5
+              ],
+              "perch": false,
+              "seventh": "endpoint",
+              "through": null,
+              "returnError": null
+            }
+          ]
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "turn": 1,
+          "visitorTurn": 0,
+          "inverse": 5.438959822042073E-16,
+          "rays": [
+            {
+              "uv": [
+                0.5,
+                0.5
+              ],
+              "perch": false,
+              "seventh": "endpoint",
+              "through": [
+                "seventh",
+                "near",
+                "far",
+                "eighth"
+              ],
+              "returnError": 4.440892098500626E-16
+            },
+            {
+              "uv": [
+                0.5,
+                0.5
+              ],
+              "perch": false,
+              "seventh": "endpoint",
+              "through": null,
+              "returnError": null
+            }
+          ]
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "turn": 1,
+          "visitorTurn": 0,
+          "inverse": 5.438959822042073E-16,
+          "rays": [
+            {
+              "uv": [
+                0.5,
+                0.5
+              ],
+              "perch": false,
+              "seventh": "endpoint",
+              "through": [
+                "seventh",
+                "near",
+                "far",
+                "eighth"
+              ],
+              "returnError": 4.440892098500626E-16
+            },
+            {
+              "uv": [
+                0.5,
+                0.5
+              ],
+              "perch": false,
+              "seventh": "endpoint",
+              "through": null,
+              "returnError": null
+            }
+          ]
+        }
+      ]
+    },
+    "driver": "test/browser/cr091.mjs",
+    "fixture": "test/browser/cr091_fixture.exs"
+  }
+}

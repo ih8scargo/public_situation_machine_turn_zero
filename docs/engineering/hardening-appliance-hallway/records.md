@@ -130,3 +130,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-089 with CR-090 · Constructioning Return](gobbs-cr089/README.md) records the signed /02 File course, seated Ray, directed Collar controls, SEVENTH and exact Return at cf4f82fe. Physical mounting remains held.
 
 - [Gobbs CR-091 · Receiving Return](gobbs-cr091/receiving.md) carries the ordinary Storybooking forward from CR-089 and CR-090.
+
+## Earline · CR-093 independent whole-Machine Storybooking
+
+- [Receiving Return](../../architecture/inspectioning/earline-cr093/receiving.md) · [Independent Storybooking Return](../../architecture/inspectioning/earline-cr093/whole-machine.md) · [Evidence](../../architecture/inspectioning/earline-cr093/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-cr093-storybooking/return.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
