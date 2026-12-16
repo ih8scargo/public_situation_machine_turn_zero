@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
     CardRelationings,
     CardThreshold,
     ClaspedSections,
+    DirectedSleeve,
     HeadTailRegistration,
     HelicalNext,
     ResoundingReceiver,
@@ -50,6 +51,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
 
       occurrence = occurrence(mark, binding.reservation.extent)
       receipt = turn["reciprocalSuccession"]
+      crossing = crossing(receipt, occurrence, chart)
+      pointer = pointer(pose.pointer, receipt["pinning"], chart)
 
       %{
         chart: chart,
@@ -63,8 +66,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
           pin: CardRelationings.point(receipt["pinning"], chart),
           seventh: receipt["stringingCustody"]["humanDatum"]["seventh"]
         },
-        crossing: crossing(receipt, occurrence, chart),
-        pointer: pointer(pose.pointer, receipt["pinning"], chart),
+        crossing: crossing,
+        pointer: pointer,
+        directed: DirectedSleeve.read(turn, chart, terminal, pointer, crossing),
         alongside: AtRestGlass.traversaling_reservation(chart),
         staging: if(staged, do: Map.take(staged, [:locality, :phase, :lock])),
         presentation: presentation(cards, turn, chart, occurrence),

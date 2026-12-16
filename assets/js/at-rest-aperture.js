@@ -818,6 +818,7 @@ class Aperture {
     }
     this.conjointRegard?.updateZeroRegarding()
     this.renderer.render(this.scene, this.camera)
+    this.readStoryScreen?.()
     this.placeLabels()
     this.aperture.dataset.renderer = "three"
     this.aperture.dataset.view = JSON.stringify(snapshot(this.model, this.camera))

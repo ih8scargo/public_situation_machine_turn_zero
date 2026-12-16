@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestStorybooking,
+    ConditionalCorrespondencing,
     CardMotor,
     FurnishingSurface,
     NinthConjoint,
@@ -374,6 +375,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              request["acquired"] == true
            ),
          {:ok, _, _, pupil_frame, _, _} <- current_pathway_room(receiver, recipient),
+         %{} = draft <-
+           ConditionalCorrespondencing.pair(
+             draft,
+             cards,
+             frame,
+             pupil_frame,
+             Map.get(request, "paired", false)
+           ),
          true <- AtRestStorybooking.addressed?(draft, pupil_frame) do
       {:ok,
        %{
@@ -419,6 +428,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                  is_map(prepared[:derivative]["course"])
                ),
              {:ok, _, _, pupil_frame, _, _} <- current_pathway_room(pupil, recipient),
+             %{} = draft <-
+               ConditionalCorrespondencing.pair(
+                 draft,
+                 cards,
+                 frame,
+                 pupil_frame,
+                 prepared[:derivative]["paired"] == true
+               ),
              true <- prepared == prepared_pathway(teacher, pupil, frame, pupil_frame, draft) do
           grant = %{
             "teacher" => owner,
@@ -427,6 +444,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
             "recipientFrame" => pupil_frame["identity"],
             "draft" => draft["id"],
             "acquired" => is_map(draft["course"]),
+            "paired" => draft["paired"] == true,
             "nonce" => Base.url_encode64(:crypto.strong_rand_bytes(24), padding: false)
           }
 
@@ -503,6 +521,33 @@ defmodule PublicSituationMachineTurnZero.Grounding do
           )
         end
       end)
+    else
+      _ -> {:error, :unauthorized_pathway}
+    end
+  end
+
+  # Read both records in one snapshot. A missing direction, a changed
+  # source and an unelected comparison give the same private refusal.
+  def situation_pathway(entrance, holding, expected, "region", %{
+        "pupil" => name,
+        "purpose" => "paired-eighth"
+      })
+      when is_binary(name) and byte_size(name) <= 40 do
+    with true <- enabled?(),
+         %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %CoStewardingProfile{owner_id: recipient} <- pathway_recipient(name, owner),
+         {%Standing{} = origin, %Standing{} = receiver} <- pathway_rows(owner, recipient),
+         true <-
+           resource_standing?(Operation.readback(origin.standing, origin.revision), expected),
+         {:ok, scope, lane, a, saved, acards} <- rooming_state(origin, owner, holding),
+         {:ok, other_scope, other_lane, b, received, bcards} <-
+           current_pathway_room(receiver, recipient),
+         {:ok, first, _, _} <- pathway_source(owner, scope, lane, a, saved, acards, true),
+         {:ok, second, _, _} <-
+           pathway_source(recipient, other_scope, other_lane, b, received, bcards, true),
+         ab <- pathway_receipt(ConditionalCorrespondencing.pair(first, acards, a, b, true), a, b),
+         ba <- pathway_receipt(ConditionalCorrespondencing.pair(second, bcards, b, a, true), b, a) do
+      ConditionalCorrespondencing.mutual({a, acards, saved, ab}, {b, bcards, received, ba})
     else
       _ -> {:error, :unauthorized_pathway}
     end
@@ -606,10 +651,18 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              cards,
              grant["acquired"] == true
            ),
-         true <- draft["id"] == grant["draft"],
          {:ok, receiver_scope, receiver_lane, receiver_frame, receiver_saved, _} <-
            rooming_state(receiver, grant["recipient"], holding),
          true <- receiver_frame["identity"] == grant["recipientFrame"],
+         %{} = draft <-
+           ConditionalCorrespondencing.pair(
+             draft,
+             cards,
+             frame,
+             receiver_frame,
+             grant["paired"] == true
+           ),
+         true <- draft["id"] == grant["draft"],
          true <- AtRestStorybooking.addressed?(draft, receiver_frame),
          true <-
            resource_standing?(Operation.readback(receiver.standing, receiver.revision), expected) do
@@ -639,7 +692,12 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       term: draft["digest"],
       originating: pathway_locus(origin),
       receiving: pathway_locus(receiving),
-      scope: "The two addressed ROOMINGs",
+      scope:
+        if(draft["paired"],
+          do:
+            "Two addressed ROOMINGs. Share the common EIGHTH region only while both acquired offers are elected, received and current. No pose is furnished.",
+          else: "The two addressed ROOMINGs"
+        ),
       permission:
         "A prepared read gives no outward authority. An elected invitation is one use and expires after one hour.",
       withdrawal: "The originating Human can withdraw an issued invitation until receipt.",
@@ -664,7 +722,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   defp pathway_receipt(draft, origin, receiver) do
     draft
-    |> Map.take(~w(id text digest source course))
+    |> Map.take(~w(id text digest source course paired))
     |> Map.put("file", Map.take(draft["authored"]["descriptor"], ~w(id source revision)))
     |> Map.put("from", origin["identity"])
     |> Map.put("toward", receiver["identity"])

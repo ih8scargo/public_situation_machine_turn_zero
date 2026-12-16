@@ -59,6 +59,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.StorybookingCourse do
     end
   end
 
+  def wedge(origin, [near, far, eighth]) do
+    Enum.reduce([near, far], eighth, &project(&2, origin, &1))
+  end
+
+  # The two cuts have to be on the same stock. Work in native space and
+  # normalize inward normals so reversing the chart cannot reverse "inside".
+  def overlap(first, second) do
+    with [a | _] <- first,
+         n <- area_vector(first),
+         true <- norm(n) > @epsilon,
+         normal <- scale(n, 1 / norm(n)),
+         true <- Enum.all?(second, &(abs(dot(normal, sub(&1, a))) < @epsilon)),
+         true <- norm(area_vector(second)) > @epsilon do
+      polygon =
+        Enum.reduce(edges(first), second, fn {p, q}, points ->
+          inward = cross(normal, sub(q, p))
+          clip(points, fn x -> dot(inward, sub(x, p)) end)
+        end)
+
+      area = norm(area_vector(polygon))
+      if area > @epsilon, do: %{polygon: polygon, area: area}
+    else
+      _ -> nil
+    end
+  end
+
+  defp area_vector(points) do
+    Enum.reduce(edges(points), [0, 0, 0], fn {p, q}, acc -> add(acc, scale(cross(p, q), 0.5)) end)
+  end
+
   defp project([], _, _), do: []
 
   defp project(boundary, origin, [a, b, _, d] = section) do

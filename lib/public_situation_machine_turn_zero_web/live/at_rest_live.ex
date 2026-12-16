@@ -21,6 +21,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestRecursive,
     AtRestRestep,
     AtRestStorybooking,
+    ConditionalCorrespondencing,
     AtRestRibbon,
     AtRestSeatBack,
     AtRestScene,
@@ -1710,16 +1711,25 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           :refused
       end
 
-    if story == :refused do
-      {:reply, %{refusal: "Choose B and an acquired Pathway received in this ROOMING."}, socket}
-    else
-      {:reply,
-       %{
-         arcs: AtRestGlass.paired_arcs(cards, face),
-         mount: SameMaterialGeometry.mount(cards, face),
-         story: story,
-         binding: if(is_nil(params["visit"]) && source, do: source.binding)
-       }, socket}
+    own = ConditionalCorrespondencing.own(story, context.restep, params["resounding"], cards)
+
+    cond do
+      Map.has_key?(params, "resounding") and not match?(%{requested: true}, own) ->
+        {:reply, %{refusal: "Recover your current View A Cross LOCK for this local request."},
+         socket}
+
+      story == :refused ->
+        {:reply, %{refusal: "Choose B and an acquired Pathway received in this ROOMING."}, socket}
+
+      true ->
+        {:reply,
+         %{
+           condition: own,
+           arcs: AtRestGlass.paired_arcs(cards, face),
+           mount: SameMaterialGeometry.mount(cards, face),
+           story: story,
+           binding: if(is_nil(params["visit"]) && source, do: source.binding)
+         }, socket}
     end
   end
 
@@ -1830,7 +1840,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp pathway_confirmation("offer", _, _, _), do: {:error, :fresh_pathway_preview}
 
   defp pathway_confirmation(_, params, _, _),
-    do: {:ok, Map.take(params, ~w(pupil invitation purpose acquired))}
+    do: {:ok, Map.take(params, ~w(pupil invitation purpose acquired paired))}
 
   defp undertaking_reply("start", %{"limit" => limit}, _, read)
        when is_integer(limit) and limit in 1..6 do

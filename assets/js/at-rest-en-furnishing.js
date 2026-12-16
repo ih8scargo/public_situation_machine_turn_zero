@@ -1,4 +1,5 @@
 import {storyLines, storyPath, storyLabel, receiptLabel} from "./at-rest-storybooking"
+import {reference as screenReference, describeRegion} from "./at-rest-reciprocal-wedging"
 import {SameMaterial} from "./at-rest-same-material"
 import {Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
@@ -49,7 +50,7 @@ export class AtRestEnFurnishing {
     for (const name of ["reference", "face"]) {
       appliance.listen(this.element(`helmet-${name}`), "input", () => this.clearHelmet())
     }
-    for (const name of ["pupil", "invitation", "acquired"]) {
+    for (const name of ["pupil", "invitation", "acquired", "paired"]) {
       appliance.listen(this.element(`conditioning-${name}`), "input", () => this.clearConditioning())
     }
   }
@@ -90,6 +91,7 @@ export class AtRestEnFurnishing {
       case "helmet-around-about":
       case "helmet-head": return this.material.advance(action === "helmet-around-about" ? "around" : action.slice(7))
       case "helmet-back": return this.material.withdraw(true)
+      case "helmet-request": return this.helmetArcs(this.arcSource?.lock)
       case "helmet-arcs": return this.helmetArcs()
       case "helmet-point":
       case "helmet-earlier":
@@ -106,6 +108,7 @@ export class AtRestEnFurnishing {
         helmet.open = false
         return helmet.querySelector("summary").focus({preventScroll: true})
       }
+      case "conditioning-region": return this.conditioning("region")
       case "conditioning-preview": return this.conditioning("preview")
       case "conditioning-offer": return this.confirmConditioning()
       case "conditioning-regard": return this.conditioning("regard")
@@ -491,7 +494,7 @@ export class AtRestEnFurnishing {
     this.appliance.sendPreference("at-rest-undertaking", {source: this.source, action: "cancel"}, () => {})
   }
 
-  helmetArcs() {
+  helmetArcs(resounding) {
     if (!this.source || !this.element("helmet").open) return
     this.clearHelmet()
     const app = this.appliance
@@ -501,7 +504,7 @@ export class AtRestEnFurnishing {
     status.textContent = "Recovering the registered Glass arcs and current Road."
     const reference = this.element("helmet-reference").value.trim()
     const visit = reference.startsWith("visit/") ? reference.slice(6) : undefined
-    app.sendPreference("at-rest-reciprocal-helmet", {source: this.source, action: "arcs", face, visit}, reply => {
+    app.sendPreference("at-rest-reciprocal-helmet", {source: this.source, action: "arcs", face, visit, resounding}, reply => {
       if (request !== this.helmetArcRequest) return
       this.helmetArcRequest = null
       if (!reply.arcs) {
@@ -519,7 +522,7 @@ export class AtRestEnFurnishing {
       const passage = ray => ray.through ? "clear" : "limited"
       status.textContent += ` Eye ${passage(eye)} · aimed Light ${passage(aimed_light)} · reverse Eye ${passage(reciprocal_eye)}. These rays share one mounting. A second independently appointed HERE and supported Tail remain open.`
       this.element("helmet-arc-evidence").hidden = false
-      this.element("helmet-arc-reading").textContent = JSON.stringify({...reply.arcs, mount: reply.mount, story: reply.story,
+      this.element("helmet-arc-reading").textContent = JSON.stringify({...reply.arcs, mount: reply.mount, story: reply.story, condition: reply.condition,
         mounting: {source: perch.source, eye, aimed_light, reciprocal_eye,
           seat: perch.groundward.seat, eighth: perch.eighth_reference}
       }, null, 2)
@@ -537,11 +540,32 @@ export class AtRestEnFurnishing {
         const {story} = reply
         if (story) {
           this.element("helmet-story").textContent = storyLabel(story)
+          const own = reply.condition
+          if (own) {
+            this.element("helmet-request").hidden = own.requested
+            this.element("helmet-condition").textContent = own.disposition +
+              (own.buttoned ? " · PENDING UN-BUTTONING" : " · No Buttoning") +
+              (own.twist ? " · " + own.twist.degrees + "° once, preview only" : "") + ". Internal action held."
+          }
+          if (story.optics.wedging) {
+            const screen = this.element("helmet-screen")
+            app.readStoryScreen = () => {
+              const reading = screenReference(story,app.canvas,point => new Vector3(...point).project(app.camera))
+              if (!reading) return
+              screen.dataset.reference = JSON.stringify(reading)
+              const size = pair => pair.map(Math.round).join(" × ")
+              const [a,b] = reading.near
+              screen.textContent = "Screen " + size(reading.screen) + " · Aperture " + size(reading.aperture) +
+                " px · seated near cut left to right " + Math.round(a[0]) + " → " + Math.round(b[0]) +
+                " px · " + reading.projected.filter(Boolean).length + " Screen corners in the camera frame."
+            }
+            app.readStoryScreen()
+          }
           this.element("helmet-path").querySelector('[value="story"]').disabled = false
           arcs.push(...storyLines(story, stroke))
         }
         this.addHelmetDrawing(arcs)
-        this.arcSource = {packet: reply.arcs, eye: eye.from, occasion: this.occasion, story}
+        this.arcSource = {lock: reply.condition && app.context.restep.token, packet: reply.arcs, eye: eye.from, occasion: this.occasion, story}
         this.material.open(reply)
         this.element("helmet-curvature").hidden = false
         const {pocketing} = reply.arcs
@@ -706,6 +730,11 @@ export class AtRestEnFurnishing {
       this.helmetDrawing = null
       this.appliance.invalidate()
     }
+    this.appliance.readStoryScreen = null
+    this.element("helmet-screen").textContent = ""
+    delete this.element("helmet-screen").dataset.reference
+    this.element("helmet-condition").textContent = ""
+    this.element("helmet-request").hidden = true
     this.element("helmet-story").textContent = ""
     this.element("helmet-path").querySelector('[value="story"]').disabled = true
     this.element("helmet-arcs-status").textContent = ""
@@ -735,12 +764,31 @@ export class AtRestEnFurnishing {
       packet.purpose = "situation-pathway"
       packet.pupil = part("pupil").value
       packet.acquired = part("acquired").checked
+      packet.paired = part("paired").checked
+      if (packet.paired && !packet.acquired) {
+        this.conditioningRequest = null
+        status.textContent = "Select the acquired /02 String to include a shared region."
+        return
+      }
+    } else if (action === "region") {
+      packet.purpose = "paired-eighth"
+      packet.pupil = part("pupil").value
     } else {
       packet.invitation = part("invitation").value
     }
     this.appliance.sendPreference("at-rest-situation-pathway", packet, reply => {
       if (request !== this.conditioningRequest) return
       this.conditioningRequest = null
+      if (action === "region") {
+        status.textContent = reply.region ? describeRegion(reply.region) :
+          "No current shared region. Each Human must separately offer and receive a paired acquired String."
+        if (reply.region) {
+          part("reading").hidden = false
+          part("derivative").hidden = true
+          part("result").textContent = JSON.stringify(reply,null,2)
+        }
+        return
+      }
       const reading = reply.conditioning || reply.hailing
       if (!reading) {
         status.textContent = reply.refusal || "This source is unavailable."
@@ -803,6 +851,7 @@ export class AtRestEnFurnishing {
     }
     if (clearInputs) {
       this.conditioningEntry = null
+      this.element("conditioning-paired").checked = false
       this.element("conditioning-acquired").checked = false
       this.element("conditioning-pupil").value = ""
       this.element("conditioning-invitation").value = ""

@@ -1,0 +1,78 @@
+defmodule PublicSituationMachineTurnZero.Architecture.ConditionalCorrespondencing do
+  @moduledoc "Read-only own Cupping and bilateral comparison of already received acquired derivatives."
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestStorybooking,
+    FurnishingSurface,
+    ReciprocalWedging,
+    ResoundingReadiness,
+    ResponsiveApproach
+  }
+
+  def own(
+        %{phase: "prepared", chart: "A"} = story,
+        %{token: token, pending_buttoning: ticket},
+        request,
+        cards
+      )
+      when is_binary(token) and (is_nil(request) or request == token) do
+    buttoned = is_map(ticket)
+    requested = not is_nil(request)
+
+    disposition =
+      cond do
+        not requested ->
+          "No RE-SOUNDING request"
+
+        not buttoned ->
+          "Gallery floor mixing to particular Pocketing"
+
+        true ->
+          "Cupping ALONG THROUGH Tunneling · YT TOWARD YT FROM OVER ACROSS THERE TOWARD HERE · Cup UP OVER Horn"
+      end
+
+    twist =
+      if requested and buttoned do
+        ResoundingReadiness.read(cards).twist
+        |> Map.take([:degrees, :direction, :reciprocal, :applied, :supported_cup])
+      end
+
+    %{
+      source: Map.take(story, [:term, :order, :turn, :road]),
+      requested: requested,
+      buttoned: buttoned,
+      disposition: disposition,
+      twist: twist
+    }
+  end
+
+  def own(_, _, _, _), do: nil
+
+  # Each offering Human permits the finite result only in this receiving
+  # frame, from this pose. No private pose or LOCK enters the derivative.
+  def pair(%{"course" => %{}} = draft, cards, from, toward, true) do
+    pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+
+    binding =
+      {:paired_eighth, draft["id"], from["identity"], toward["identity"], pose.locality,
+       pose.human_pivot, pose.seated_plane}
+
+    id = FurnishingSurface.digest(:erlang.term_to_binary(binding, [:deterministic]))
+    Map.merge(draft, %{"id" => id, "paired" => true})
+  end
+
+  def pair(draft, _, _, _, false), do: draft
+  def pair(_, _, _, _, _), do: nil
+
+  def mutual({a, acards, asaved, ab}, {b, bcards, bsaved, ba}) do
+    with %{"paired" => true, "id" => aid} <- ab,
+         %{"paired" => true, "id" => bid} <- ba,
+         ^ab <- get_in(bsaved, ["pathwayReceipts", aid]),
+         ^ba <- get_in(asaved, ["pathwayReceipts", bid]),
+         %{optics: %{wedging: %{} = here}} <- AtRestStorybooking.visit(acards, a, ba),
+         %{optics: %{wedging: %{} = there}} <- AtRestStorybooking.visit(bcards, b, ab) do
+      {:ok, %{region: ReciprocalWedging.common(here, there), outward: aid, inward: bid}}
+    else
+      _ -> {:error, :unauthorized_pathway}
+    end
+  end
+end

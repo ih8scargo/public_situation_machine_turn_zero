@@ -9,6 +9,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.VisitingTupleShip do
     NinthPerch,
     ProjectioningManifold,
     StorybookingCourse,
+    ReciprocalWedging,
     ResponsiveApproach
   }
 
@@ -92,6 +93,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.VisitingTupleShip do
 
       %{
         rays: rays,
+        wedging: ReciprocalWedging.read(perch, body, rays, carried, face),
         receiver_center: center,
         receiver_basis: basis,
         sections: hips,

@@ -118,6 +118,14 @@ export class SameMaterial {
           " · stock " + q.here.contacts.join(", ") + " / " + q.across.contacts.join(", ") +
           ". Direct join refused. " + footprint + pin + ". Folded tip and sleeve held."
         status.textContent = p.staging ? "Ready to RE-SEAT. TURN retained." : "No current seated locality."
+        if (p.directed) {
+          const d = p.directed
+          status.textContent += " NINTH toward SIXTH through SEVENTH first · " +
+            d.fashioning.filter(cut => cut.seventh_first).length + " of " + d.fashioning.length +
+            " center comparisons. FIVE toward SEVENTH · " + d.center.position +
+            ". Road .01 · " + d.road.position + ". Pointer .01 · " + (d.pointer?.position || "unelected") +
+            ". Mounted sleeve held."
+        }
         this.controls()
       })
   }
