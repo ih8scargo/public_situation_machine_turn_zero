@@ -56,6 +56,7 @@ export function showStation(item,d) {
   const station=d.stations[Number(item("helical").value)]
   item("step").textContent=[
     "Station "+station.index,station.degrees+"°",point(station.point.regarded),
+    "Tangent "+point(station.basis[1]),"Helix curvature "+fmt(d.coiling.curvature),
     station.gallery===null?"Beyond retained Gallery":"Gallery /"+station.gallery,
     station.step?"Eye and translated Light step "+station.step.ray_step.toFixed(9):"Departure",
     "No WEDGING or time assignment."
@@ -93,12 +94,38 @@ export function showConjoint(item,{conjoint:d,purchase,receiver}) {
   if(c) rows.unshift("Eye "+point(c.from)+" → FIRST "+point(c.first)+" → threshold "+point(c.threshold),
     "U, V, N "+c.basis.map(point).join(" · ")+". Trial LOCK → arrival "+c.arrival.yaw+"° / "+
       c.arrival.distance+" → Return "+fmt(c.return.yaw)+"° / "+c.return.distance+".")
+  const coil=d.coiling
+  rows.push("Gallery to "+coil.station+" · gap "+coil.gap.toFixed(9)+" · filed tangent "+point(coil.tangent)+
+    " · helix radius "+coil.radius+" · pitch "+coil.pitch+". No mounted continuation.")
+  if(d.pending) rows.push("PENDING UN-BUTTONING · saved election at Cross LOCK. No release by Regarding.")
+  if(!r) rows.push("No acquired Buttoning shown. Gallery disposition remains available.")
   for(const trial of d.corners) rows.push(
     trial.id+" · "+trial.source+" · boundary "+point(trial.corner)+" · aperture "+point(trial.size)+
     " · "+(chart==="A"?"registered A ray":"B corner toward center")+" · receiver "+incidence(trial.receiver)+
     (trial.margin===null?"":" · signed margin "+fmt(trial.margin)))
   if(r) {
-    const t=r.tunnel
+    const {tunnel:t,buttoning:opening,paired}=r
+    if(opening){
+      rows.push("Buttoning · "+opening.pocket+" opened on TURN "+opening.opened+
+        " · finite Wall "+point(opening.extent)+" · center "+point(opening.center),
+        "SECOND XT locality "+opening.vertices.map(point).join(" → ")+
+        ". B is the furnishing COB in this course. Chart B alone supplies no other owner.",
+        "Leading Cage vertices · depth / lateral margin to the Wall "+
+        opening.cap.map(p=>fmt(p.depth)+" / "+fmt(p.margin)).join(" · ")+
+        ". Material fit and protected UN-BUTTONING held.")
+    } else rows.push("No matching saved Buttoning at the opening. No release or material fit inferred.")
+    if(paired){
+      const {origin,receiving,rail,cage,twist}=paired
+      rows.push("Originating Cup "+point(origin.cup)+" · "+rail+" · length "+paired.length+
+        " · signed tangent "+point(origin.tangent),
+        "Receiving Collar "+point(receiving.collar)+" · transported tangent "+point(receiving.tangent)+
+        ". Independent receiving Cup and Cloth mounting YELLOW.",
+        cage.id+" · interval "+point(cage.interval)+" · ordered cap "+cage.from.vertices.map(point).join(" → ")+
+        " · normal "+point(cage.from.normal)+". Mounted triangle and letter phase YELLOW.",
+        "RE-SOUNDING "+twist.degrees+"° · no applied roll or elected hand."+
+        (twist.trials?" Midpoint alternatives "+point(twist.trials.positive_midpoint)+" and "+
+          point(twist.trials.negative_midpoint)+".":""))
+    }
     rows.push(t?t.office+" · Tunnel opened on TURN "+t.opened+" · "+t.source+" · invariant SIX "+
       t.invariant.map(row=>row.key+" "+point(row.face.center)).join(" · ")+
       " · prepared fraction "+(r.phase.prepared??"unelected")+" · carried "+r.phase.carried:

@@ -174,6 +174,10 @@ defmodule PublicSituationMachineTurnZero.CR141Test do
           %{"sixth" => 2},
           %{"transfer" => "confirmed"},
           %{"roll" => 360},
+          %{"rail" => "substitute"},
+          %{"phase" => 1, "opened" => true},
+          %{"winding" => -1},
+          %{"second_xt" => []},
           %{"basis" => []},
           %{"extent" => -1}
         ] do

@@ -31,6 +31,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
          receipt = t["reciprocalSuccession"],
          true <-
            a.marks == receipt["authoredMarks"] and
+             Map.get(a, :saved_rooming) == receipt["savedRooming"] and
+             Map.get(a, :authored_origin) == receipt["authoredOrigin"] and
              a.stringing_custody == receipt["stringingCustody"],
          true <- a.tail == get_in(receipt, ["headTail", "tail"]),
          true <- a.plane == Map.take(t["plane"], ~w(center basis corners)),

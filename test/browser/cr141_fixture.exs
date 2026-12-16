@@ -40,6 +40,8 @@ results =
     for key <- [
           :turn,
           :pocket,
+          :authored_origin,
+          :saved_rooming,
           :stringing_custody,
           :seventh_phase,
           :tail,
@@ -85,6 +87,33 @@ results =
     end
 
     view = read.(receiver, purchase, "")
+
+    for altered <- [
+          Map.delete(cards, "open_tunnels"),
+          put_in(cards, ["open_tunnels", turn["aperture"], "openedAt"], 2)
+        ] do
+      checked = HeldPurchase.current(altered, side, receipt, true)
+
+      result =
+        ConjointRegard.attach(
+          %{chart: side, receiver: receiver, purchase: checked},
+          election,
+          altered,
+          h
+        ).conjoint
+
+      nil = result.current.buttoning
+      true = result.current.clip == view.current.clip
+    end
+
+    true = Enum.all?(view.current.buttoning.cap, &(&1.margin < 0 and abs(&1.depth) > 1.0e-9))
+    true = abs(view.current.paired.length - 0.96) < 1.0e-9
+    true = abs(view.coiling.gap - 10.295435882) < 1.0e-9
+    true = view.coiling.tangent != view.coiling.last_segment
+    1 = view.current.buttoning.opened
+    nil = view.current.buttoning.second_xt_fit
+    false = view.current.paired.twist.applied
+    nil = view.current.paired.independent_cup
     true = view.current.tunnel.screen == receiver.corners
     true = length(view.current.tunnel.invariant) == 4
     nil = view.current.tunnel.along_through
@@ -111,7 +140,11 @@ results =
     ^view = read.(receiver, purchase, "")
 
     %{
-      display: %{view | current: Map.take(view.current, [:clip, :cloth, :tail, :tunnel, :phase])},
+      display: %{
+        view
+        | current:
+            Map.take(view.current, [:clip, :cloth, :tail, :tunnel, :phase, :paired, :buttoning])
+      },
       pin: purchase.continuity.pin,
       here: purchase.continuity.current.here,
       half: half,
@@ -125,7 +158,7 @@ results =
       rail_incidence: downward,
       through: if(course, do: Map.take(course, [:area, :transit, :endpoint, :inverse, :polygon])),
       pivot: purchase.pivot,
-      altered_receipts_refused: 10,
+      altered_receipts_refused: 12,
       altered_sections_refused: 7
     }
   end

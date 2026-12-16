@@ -103,6 +103,11 @@ async function check(profile,turn,layout) {
       if(!turn) assert.equal(d.current,null)
       else {
         const {accounts,clip,gauge,tail,cloth,tunnel}=d.current
+        assert.equal(d.current.buttoning.opened,1)
+        assert.equal(d.current.buttoning.second_xt_fit,null)
+        assert.equal(d.current.paired.twist.applied,false)
+        assert.equal(d.current.paired.letter_phase,null)
+        assert.equal(d.current.paired.independent_cup,null)
         assert.equal(tunnel.invariant.length,4)
         assert.equal(tunnel.along_through,null)
         assert.equal(tunnel.transfer,null)

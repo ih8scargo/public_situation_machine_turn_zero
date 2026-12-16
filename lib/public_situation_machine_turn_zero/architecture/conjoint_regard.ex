@@ -7,7 +7,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
   alias PublicSituationMachineTurnZero.TupleProjectioning
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AcquiredTail,
     AtRestRegarding,
+    CardThreshold,
+    ResoundingReadiness,
+    RibbonSection,
+    RoundaboutRegarding,
     AtRestStorybooking,
     CardRelationings,
     ClaspedSections,
@@ -246,6 +251,172 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
 
   defp corners(_, _), do: []
 
+  # Each successor signs the previous admission. Check the intervening
+  # links back to the archived source, without replaying a material command.
+  defp intact_opening?(turns, first) do
+    turns
+    |> Enum.drop(max(0, first - 1))
+    |> Enum.chunk_every(2, 1, :discard)
+    |> Enum.all?(fn [prior, next] ->
+      next["index"] == prior["index"] + 1 and
+        AcquiredTail.valid?(%{"traversaling_purchase" => %{"turns" => [prior, next]}}, next)
+    end)
+  end
+
+  # A saved election is consumed at its own opening. An ordinary later TURN
+  # can keep the same Pocketing while changing the receiving plane.
+  defp buttoning(cards, t, chart, tunnel, cap) when is_map(tunnel) do
+    pocket = t["aperture"]
+    address = t["address"]
+    turns = cards["traversaling_purchase"]["turns"]
+
+    with %{"openedAt" => first, "return" => back}
+         when is_integer(first) and first > 0 and first <= tunnel.opened <-
+           get_in(cards, ["open_tunnels", pocket]),
+         true <- intact_opening?(turns, first),
+         %{"aperture" => ^pocket, "address" => ^address, "return" => ^back} = initial <-
+           Enum.find(turns, &(&1["index"] == first)),
+         true <-
+           initial["ship"] == t["ship"] and
+             initial["succession"]["tunnel"] == %{"pocket" => pocket, "openedAt" => first},
+         %{
+           "savedRooming" => %{"receiver" => ^pocket, "address" => ^address} = ad,
+           "authoredOrigin" => origin
+         } = r <- initial["reciprocalSuccession"],
+         true <- Enum.all?(~w(frame pending election pin head), &is_binary(ad[&1])),
+         true <-
+           ad["holding"] == t["ship"] and ad["predecessor"] == origin["predecessor"] and
+             ad["authoredRevision"] == r["revision"],
+         %{} = stock <- Enum.find(CardThreshold.source()["pockets"], &(&1["key"] == pocket)),
+         ref = CardThreshold.pocket_reference(stock, address, "A"),
+         true <- ref == initial["plane"]["pocket"] and ref == t["plane"]["pocket"],
+         true <- norm(sub(ref["point"], t["plane"]["center"])) < @tolerance do
+      polygon = signed(stock["footprint"], chart)
+      center = CardRelationings.point(stock["center"], chart)
+      axes = Enum.map(stock["basis"], &ClaspedSections.vector(&1, chart))
+      [w, h] = stock["halfSpans"]
+      # Signed distances of the ordered cap to the original Wall. A lateral
+      # margin alone cannot qualify a point away from the receiving plane.
+      samples =
+        for p <- cap do
+          [x, y, z] = CardThreshold.chart(p, center, axes)
+          %{depth: z, margin: min(w - abs(x), h - abs(y))}
+        end
+
+      %{
+        opened: first,
+        pocket: pocket,
+        address: address,
+        source: "CardThreshold · elected Pocketing footprint",
+        vertices: polygon,
+        center: center,
+        axes: axes,
+        extent: [2 * w, 2 * h],
+        cap: samples,
+        current_election: first == t["index"],
+        second_xt_fit: nil,
+        unbutton: nil
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp buttoning(_, _, _, _, _), do: nil
+
+  defp frame([a, b, _, d] = face) do
+    u = sub(b, a)
+    v = sub(d, a)
+    %{vertices: face, edges: [u, v], normal: unit(cross(u, v))}
+  end
+
+  # Two finite Cloth regions in one calculation. A transported purchase
+  # is not the approaching owner's Cup, consent or mounting.
+  defp clamshell(_, _, nil, _, _), do: nil
+
+  defp clamshell(cards, chart, collar, t, cap) do
+    cup = collar["cupToCollar"]
+    rail = CardThreshold.source()["tongue"]["cup"]["rail"]
+    [a, b | _] = cup["purchases"]
+    [c, d | _] = cup["transported"]
+
+    with true <- norm(sub(a, CardRelationings.point(rail["from"], chart))) < @tolerance,
+         true <- norm(sub(b, CardRelationings.point(rail["toward"], chart))) < @tolerance,
+         true <-
+           abs(norm(sub(d, c)) - rail["length"]) < @tolerance and
+             cup["inverseResidual"] < @tolerance,
+         cage = RibbonSection.section(t["reciprocalSuccession"]["road"]),
+         true <-
+           cage["id"] == get_in(t, ~w(reciprocalSuccession stringingCustody sourceLetter cage)),
+         true <- cap == signed(hd(cage["native"]["faces"]), chart) do
+      twist = ResoundingReadiness.read(cards).twist
+
+      %{
+        rail: rail["id"],
+        length: rail["length"],
+        origin: %{
+          cup: cup["cup"],
+          basis: cup["cupBasis"],
+          cloth: frame(cup["purchases"]),
+          tangent: unit(sub(b, a))
+        },
+        receiving: %{
+          collar: cup["collar"],
+          basis: cup["collarBasis"],
+          cloth: frame(cup["transported"]),
+          tangent: unit(sub(d, c))
+        },
+        cage: %{
+          id: cage["id"],
+          interval: cage["interval"],
+          from: frame(cap),
+          toward: frame(signed(Enum.at(cage["native"]["faces"], 1), chart)),
+          mounted_triangle: nil
+        },
+        horn_acquired: is_map(t["hornTunneling"]),
+        twist: %{
+          degrees: twist.degrees,
+          applied: twist.applied,
+          hand: twist.signed_intermediate_handoff,
+          trials: twist.midpoint_comparisons && twist.midpoint_comparisons[chart]
+        },
+        independent_cup: nil,
+        letter_phase: nil
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp coiling(h, chart) do
+    [first, _, _, _, opposite | _] = h.stations
+
+    radius =
+      norm(
+        sub(first.point, Enum.zip_with(opposite.point, h.next_pitch, fn p, up -> p - up / 2 end))
+      ) / 2
+
+    pitch = norm(h.next_pitch)
+    rail = RoundaboutRegarding.rail_path(chart)
+    ending = RoundaboutRegarding.rail_destination(chart)
+    destination = ending.point
+    placed = CardRelationings.point(List.last(h.roundabout.spatial).a, chart)
+
+    %{
+      source: h.roundabout.rail.source,
+      station: ending.id,
+      tangent: ending.tangent,
+      point: destination,
+      last_segment: unit(sub(destination, Enum.at(rail, -2))),
+      gap: norm(sub(destination, placed)),
+      radius: radius,
+      pitch: pitch,
+      curvature: radius / (radius * radius + :math.pow(pitch / (2 * :math.pi()), 2)),
+      mounted_boundary: h.opening.mounted_boundary,
+      mounted_wheel: h.mounted_wheel
+    }
+  end
+
   # Only the current HeldPurchase supplies both ordered sections. A prepared
   # receiver, a door hit or a FOUR projection cannot satisfy this contract.
   defp occurrence(
@@ -278,6 +449,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
         turn: index,
         phase: held.phase,
         tunnel: tunnel,
+        buttoning: buttoning(cards, t, chart, tunnel, held.cap),
+        paired: clamshell(cards, chart, reference, t, held.cap),
         clip: section(chart, screen, seventh),
         cloth: transport(reference, camera),
         tail: Map.take(tail, ~w(from point direction)),
@@ -331,6 +504,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
     map = %{
       chart: chart,
       source: request["source"],
+      coiling: coiling(h, chart),
+      pending: reading[:pending_buttoning] == true,
       corners: if(authorized, do: corners(reading[:receiver], chart), else: []),
       camera: camera,
       axes: Enum.map([[1, 0, 0], [0, 1, 0], [0, 0, 1]], &ClaspedSections.vector(&1, chart)),
@@ -353,6 +528,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
       current: current
     }
 
-    Map.put(reading, :conjoint, map)
+    reading |> Map.delete(:pending_buttoning) |> Map.put(:conjoint, map)
   end
 end

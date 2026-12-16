@@ -32,6 +32,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoundaboutRegarding do
   def rail_path(chart),
     do: Enum.map(@rail["samples"], &CardRelationings.point(&1["point"], chart))
 
+  # Preserve the filed tangent. The last sampled chord has a different sign
+  # component and is not the derivative at the destination.
+  def rail_destination(chart) when chart in ["A", "B"] do
+    row = List.last(@rail["samples"])
+
+    %{
+      id: row["id"],
+      point: CardRelationings.point(row["point"], chart),
+      tangent:
+        sub(
+          CardRelationings.point(row["tangent"], chart),
+          CardRelationings.point([0, 0, 0], chart)
+        )
+    }
+  end
+
   def register(placed, native, seat) do
     origin = hd(placed)
 

@@ -706,7 +706,18 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         if params["conjoint"],
           do:
             ConjointRegard.attach(
-              reading,
+              Map.put(
+                reading,
+                :pending_buttoning,
+                reading.chart == "A" and is_binary(restep.token) and
+                  is_map(restep.pending_buttoning) and
+                  AtRestRestep.current_buttoning?(
+                    socket.assigns.owner,
+                    socket.assigns.holding,
+                    socket.assigns.cards,
+                    restep
+                  )
+              ),
               params["conjoint"],
               socket.assigns.cards,
               fixed_helix(socket)
