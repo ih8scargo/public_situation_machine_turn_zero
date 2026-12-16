@@ -208,3 +208,9 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Bill XX · CR-142 terminal Return](bill-cr142/README.md) · [registration ledger](bill-cr142/README.md#7--registration-ledger-and-handoff) · [both signed facings](bill-cr142/cards.md) · [verification](bill-cr142/verification.json). Distinguish the ordinary Floor reader from the matched CR-143 event.
 
 - [Bill XX · FIVE–SEVEN–TWO, receiver inverse and SIX sides under EIGHT Bearings](bill-cob/README.md) · supplemental after CR-142.
+
+## Bill Green the Twentieth · Standing-Down
+
+[Same-Office handoff and 28-checkpoint recovery index](handoffs/bill-xx-handoff.md) · [Last Engineering Return](bill-cob/README.md) · [Prior Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cob/return.json) · [Handoff entry](../../architecture/constitutional-invariants/rounds/bill-xx-handoff/entry.json) · [Bill's Hallway, #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36).
+
+The Constitutioning Human requested a new thread for **Bill Green the Twentieth**. The ordinal and all inherited holds continue. The final #36 notice links the verified handoff seal and its Invariants Return.
