@@ -142,3 +142,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-101 · phase and interval increment](gobbs-cr101/interim.md) preserves the retained ZERO and the two positive new-aperture floor windows.
 
 - [Gobbs CR-101 · two private Harbor offices](gobbs-cr101/interim.md#two-private-harbor-offices) records a TURN 0 visitor without a prior receipt, refusals and exact Return on d18e4447.
+
+- [Gobbs CR-103 · continuing CR-101](gobbs-cr101/receiving.md#cr-103--deterministic-cob-inquiry) records the confirmed persistence and restart witness on 3fe47cbb.
