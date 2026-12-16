@@ -1,0 +1,44 @@
+{
+  "humanCommission": "9eadaf1f14921d9d89b9eb91018c552e1b9ab3f5",
+  "localExecutable": "954cdd40194ab3f6f008256215cfc93aab086151",
+  "finalAdvancingSourceRead": "65a512acf31ba0eff424710d52414ced906ece53",
+  "unchangedComparedPaths": [
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_score.ex",
+    "lib/public_situation_machine_turn_zero/grounding/continuity.ex",
+    "assets/js/at-rest-score.js",
+    "docs/architecture/constitutional-invariants/ninth-geometry-witness.json"
+  ],
+  "gauge": {
+    "matchedAddresses": 25,
+    "differenceRange": [
+      -0.5,
+      0.5
+    ],
+    "sectionLengthA": 0.5463515351859097,
+    "sectionLengthB": 0.5463515351859098,
+    "seatBack": [
+      0.18367346938775564,
+      0.30612244897959245
+    ],
+    "radialTransferLaw": null,
+    "mountTransform": null
+  },
+  "nativeGeometry": "14 tests, 0 failures",
+  "nativeCR117": "2 tests, 0 failures",
+  "silentPresentationJS": "pass 4",
+  "previousScore": "Same-score save: earlierAtFirstStation=false earlierAtCurrentStationDuplicates=true otherCardStateExact=true",
+  "previousScoreLocalTestResult": "2 tests, 0 failures",
+  "priorOrdinaryWitnesses": {
+    "earlineCR118": "2ef71a62d9f4f83032e5b8b72bd735902a477178",
+    "gobbsCR117": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7764480909"
+  },
+  "unexecuted": [
+    "Combined proposed Annex course",
+    "Independent browser at the final advancing source",
+    "Installed sensing and physical fit",
+    "Acquired two-Tuple Ship bicycle/OAG temporal course"
+  ],
+  "historicalScope": "Public addresses only. Exact private-source recoveries in appointed consultation custody."
+}
