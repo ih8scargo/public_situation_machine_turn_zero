@@ -313,7 +313,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
         holding,
         %{"token" => token} = params
       ) do
-    with :ok <- eligible(cards, holding),
+    with :ok <- check_subject(cards, holding, state.subject),
+         :ok <- current_pose(state, cards),
          {:ok, closure} <- closure_step(state, cards, holding, params) do
       next = %{state | closure: closure, token: token()}
       {:ok, next, %{token: next.token, closure: AtRestClosure.read(closure)}}
@@ -322,6 +323,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
 
   def closure(_, _, _, _, _),
     do: {:error, "Take the current signed ON-ON Purchase before re-referencing the Footings."}
+
+  defp current_pose(state, cards) do
+    if state.prior == approach(cards),
+      do: :ok,
+      else: {:error, "Recover the held Pointer and Table pose before comparing the Footings."}
+  end
 
   defp closure_step(%{closure: nil} = state, cards, holding, %{"action" => "begin"}),
     do: AtRestClosure.begin(cards, holding, state)

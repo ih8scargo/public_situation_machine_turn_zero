@@ -5,6 +5,8 @@ alias CR058HarborFixture, as: Fixture
 alias PublicSituationMachineTurnZero.Grounding
 
 alias PublicSituationMachineTurnZero.Architecture.{
+  AtRestOnOn,
+  AtRestScene,
   AtRestRestep,
   AtRestStorybooking,
   ContinuityProduction,
@@ -94,6 +96,11 @@ true = first.receipt.approach.from == toward.from["id"]
 true = first.receipt.approach.toward == first.receipt.from
 true = first.receipt.toward == toward.toward["id"]
 true = first.receiver.corners == stage.corners
+true = first.cob.head == stage.head and first.cob.tail == stage.tail
+true = first.cob.interval == stage.interval
+true = first.cob.following.fifth == stage.following.fifth
+true = first.cob.preceding == stage.preceding
+true = is_nil(first.cob.release) and is_nil(stage.following.debit)
 local = AtRestStorybooking.local(next, "A", nil, SameMaterialSource.read(next))
 keys = [:term, :order, :count, :road, :pocket, :address]
 true = Map.take(before, keys) == Map.take(local, keys)
@@ -229,6 +236,7 @@ File.write!(
     target: toward.toward["id"],
     from: toward.from["id"],
     staged: stage,
+    cob: [first.cob, current.cob, across.cob],
     first: first.receipt,
     second: current.receipt,
     previous: current.tail.previous,
@@ -245,5 +253,13 @@ File.write!(
 
 # Private loopback logins stay in the fixture file alone.
 path = System.fetch_env!("PSM_CR109_FIXTURE_FILE")
-login = path |> File.read!() |> Jason.decode!() |> Map.put("successor", profile.name)
+bar = AtRestOnOn.instrument(Map.new(AtRestScene.read().things, &{&1.id, &1})).bar
+
+login =
+  path
+  |> File.read!()
+  |> Jason.decode!()
+  |> Map.put("successor", profile.name)
+  |> Map.put("bar", Map.take(bar, [:center, :source]))
+
 File.write!(path, Jason.encode!(login))

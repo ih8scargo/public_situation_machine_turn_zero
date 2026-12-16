@@ -86,6 +86,16 @@ async function check(profile,turn,layout) {
   assert.equal(line.material.staged,null)
   if(turn){
     assert.equal(confirmed.turn,turn)
+    const cob=confirmed.cob
+    assert.equal(cob.turn,turn)
+    assert.equal(cob.opening,1)
+    assert.deepEqual(cob.phase,confirmed.phase)
+    assert.deepEqual(cob.reference,confirmed.receiver.corners)
+    assert.deepEqual(cob.pin,confirmed.tail.pin)
+    assert.deepEqual(cob.tail,confirmed.tail.current.tail)
+    assert.equal(cob.release,null)
+    assert.equal(cob.following.debit,null)
+    assert.ok(cob.inverse < 1e-9)
     assert.equal(confirmed.opening,1)
     assert.equal(confirmed.tunnel,turn)
     assert.deepEqual(confirmed.receiver.corners,before.receipt.plane.corners)
@@ -128,6 +138,11 @@ async function check(profile,turn,layout) {
   if(turn) {
     assert.deepEqual(b.material.confirmed.receipt,confirmed.receipt)
     assert.notDeepEqual(b.material.confirmed.receiver,confirmed.receiver)
+    const other=b.material.confirmed.cob
+    assert.equal(other.following.chart,"B")
+    assert.equal(other.turn,turn)
+    assert.notDeepEqual(other.seventh,confirmed.cob.seventh)
+    assert.ok(other.inverse < 1e-9)
   } else assert.equal(b.material.confirmed,null)
   await click("reciprocal")
   assert.deepEqual((await at("A")).line,line)

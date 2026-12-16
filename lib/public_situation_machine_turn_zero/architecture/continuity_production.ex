@@ -133,7 +133,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
         preceding: local.turn,
         marks: local.count,
         corners: local.receiver.corners,
-        fraction: p.prepared_fraction
+        fraction: p.prepared_fraction,
+        following: AtRestStorybooking.following(cards, "A"),
+        head: p.head["projected"]["point"],
+        tail: p.tail["point"],
+        interval: p.reservation["interval"]
       }
     else
       _ -> nil
@@ -170,6 +174,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
         turn: local.turn,
         marks: local.count,
         receipt: receipt,
+        cob: AtRestStorybooking.cob(cards, chart),
         tail: line,
         phase: held.phase,
         opening: button.opened,

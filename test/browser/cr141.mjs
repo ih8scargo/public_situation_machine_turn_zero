@@ -103,6 +103,9 @@ async function check(profile,turn,layout) {
       if(!turn) assert.equal(d.current,null)
       else {
         const {accounts,clip,gauge,tail,cloth,tunnel}=d.current
+        assert.equal(gauge.following.turn,turn)
+        assert.equal(gauge.following.chart,chart)
+        assert.equal(gauge.following.debit,null)
         assert.equal(d.current.buttoning.opened,1)
         assert.equal(d.current.buttoning.second_xt_fit,null)
         assert.equal(d.current.paired.twist.applied,false)
@@ -130,6 +133,7 @@ async function check(profile,turn,layout) {
       const current=(await at(chart)).conjoint.current
       assert.equal(current.gauge.entered,current.gauge.available/2)
       assert.deepEqual(current.accounts,baseline.current.accounts)
+      assert.deepEqual(current.gauge.following,baseline.current.gauge.following)
       await card("wedge-extent").fill("-1")
       await click("gauge")
       await card("variance").getByText(/within/).waitFor()

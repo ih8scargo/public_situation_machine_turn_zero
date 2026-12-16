@@ -137,7 +137,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
 
   # A gauge election is confined to this read. The accepted extent is never
   # applied to the authored Road or inferred from the highlighted station.
-  defp gauge(cards, chart, extent) do
+  defp gauge(cards, chart, extent, turn, registration) do
     pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
 
     if source = UpstandingRegarding.source(cards, pose) do
@@ -154,9 +154,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
 
       result = UpstandingRegarding.read(source, state)["gauge"]
 
-      if result do
+      if result && result["source"] == registration && source["identity"]["turn"] == turn do
         Map.take(result, ~w(available entered particular enVizionizing))
         |> Map.put("refusal", state.refusal)
+        |> Map.put("following", %{
+          turn: turn,
+          chart: chart,
+          debit: nil,
+          tip: AtRestStorybooking.following(cards, chart).tip
+        })
       end
     end
   end
@@ -500,7 +506,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
         clip: section(chart, screen, seventh),
         cloth: transport(section.reference, camera),
         tail: Map.take(tail, ~w(from point direction)),
-        gauge: gauge(cards, chart, extent),
+        gauge: gauge(cards, chart, extent, index, r["road"]["registration"]),
         accounts: %{
           revision: s["term"],
           table_door: get_in(cards, ["piece", "ordinaryTable", "door"]),

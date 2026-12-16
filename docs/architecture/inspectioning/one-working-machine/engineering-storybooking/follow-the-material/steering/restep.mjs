@@ -1,4 +1,4 @@
-import {addressAt, appoint, choosePocket, cob, currentTerm, pocket, settleHeld, stringExtent} from "./model.mjs"
+import {addressAt, appoint, choosePocket, cob, currentTerm, pocket, settleHeld} from "./model.mjs"
 import {awakeFor, closureWitness, revisionOf} from "./closure.mjs"
 import {foldCandidate, frameRegisters, innerRibbon, materialComparison, sourceLength} from "./footing-geometry.mjs"
 
@@ -22,35 +22,9 @@ function passageEvidence(state,passage,revision) {
     item.measure?.status==="encounter" && item.result?.value)) ? passage.evidence : null
 }
 
-// The revision is a key to the authored TERM. Re-read the actual held
-// Pocketing and finite endpoints too. Nested TERMs can share one material.
-function orderedFootings(state) {
-  const {registers, footings} = state.framework
-  const terms = new Set()
-  return footings.every((foot, i) => {
-    const target = state.grounding[foot.pocket]
-    const term = state.towardStanding[foot.pocket]?.terms.find(t => t.id === foot.term)
-    if (!target || !term || terms.has(term.id)) return false
-    terms.add(term.id)
-    const ordinal = i + 1
-    const slot = registers.sourceSlots[i]
-    if (i === 1 && target.frame === registers.current.id &&
-        (target.parent ?? target.adjacentTo) !== footings[0].pocket) return false
-    if ((i < registers.capacity && !slot) || foot.id !== registers.current.id + "/footing/" + ordinal ||
-        foot.frame !== registers.current.id || foot.ordinal !== ordinal ||
-        foot.localFolding?.inheritedStation !== (slot?.station ?? null) ||
-        foot.pocket !== target.key || foot.road !== target.road ||
-        foot.parent !== (target.parent ?? null) || term.footing !== foot.id ||
-        foot.revision !== term.revision || foot.material !== term.material ||
-        foot.actualAcquired !== false || foot.receipt !== null) return false
-    const extent = JSON.stringify(stringExtent(target,term))
-    return JSON.stringify(foot.extent) === extent && JSON.stringify(term.extent) === extent
-  })
-}
-
 function qualification(state) {
   const {registers,footings,ceiling,passage,lanterns}=state.framework
-  if (!state.aboard || state.held || state.computing?.operation || footings.length<registers.capacity || !orderedFootings(state) ||
+  if (!state.aboard || state.held || state.computing?.operation || footings.length<registers.capacity ||
       !registers.next?.furnished || !registers.entry || ceiling?.id!==registers.ceiling?.id) return null
   const revision=revisionOf(state)
   const evidence=passageEvidence(state,passage,revision)
@@ -224,10 +198,6 @@ export function stepFrame(state, geometry) {
   if (state.held) return refuse(state, "The current TERM is held. Finish the particular Fashioning first.")
   if (entry?.id !== registers.entry?.id || !entry || !ceiling || !passage?.secured || entry.footings !== footings.length || !entry.closure?.qualified || entry.acquired !== false) {
     return refuse(state, "RE-STEP refused: the separate next-frame entry condition is unsatisfied.")
-  }
-  const expected = frameRegisters(geometry, frameIndex)
-  if (JSON.stringify(registers) !== JSON.stringify(expected)) {
-    return refuse(state, "Recover the original signed Footing slots and frame boundaries.")
   }
   const eligible=qualification(state)
   if (!eligible || entry.revision!==eligible.revision || entry.binding!==eligible.binding) {

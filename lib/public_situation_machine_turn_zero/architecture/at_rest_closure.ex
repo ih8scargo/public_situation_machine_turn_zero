@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     AtRestEncompassing,
     AtRestFootings,
     AtRestSuccessor,
+    AtRestStorybooking,
     CardRelationings,
     CardThreshold,
     Computatorium,
@@ -45,6 +46,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
       {:ok,
        %{
          fit: fit,
+         following: AtRestStorybooking.following(cards, election.regarding_side),
+         held_cob: held_cob(cards, election.regarding_side),
          held: Map.take(election.subject, [:source, :revision, :pocket, :address, :turn]),
          from_here: election.instrument.from_here,
          six: election.instrument.six,
@@ -195,6 +198,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
     end)
   end
 
+  defp held_cob(cards, side) do
+    if cob = AtRestStorybooking.cob(cards, side) do
+      Map.take(cob, [:turn, :opening, :pin, :head, :tail, :phase, :yt_toward_yt, :seventh])
+    end
+  end
+
   defp preceding(nil), do: nil
 
   defp preceding(turn), do: Map.take(turn, ~w(index revision material pocket succession))
@@ -223,6 +232,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestClosure do
 
     %{
       arrangement: arrangement,
+      cob: %{
+        from: state.held.turn,
+        retained: state.held_cob,
+        head:
+          CardRelationings.point(
+            state.encompassing.body.head["projected"]["point"],
+            state.following.chart
+          ),
+        tail:
+          CardRelationings.point(
+            state.encompassing.body.retained_tail["point"],
+            state.following.chart
+          ),
+        interval: state.reservation.interval,
+        following: state.following,
+        prior_pocket: pocket["key"],
+        toward: if(arrangement == "within", do: pocket["key"], else: adjacent["key"]),
+        outstanding: arrangement == "within",
+        release: nil
+      },
       held: state.held,
       preceding: state.preceding,
       standing: %{

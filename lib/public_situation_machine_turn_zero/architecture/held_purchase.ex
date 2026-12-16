@@ -145,7 +145,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
     end
   end
 
-  defp pointer(%{pointer: %{cob: origin, tip: tip, extent: extent}} = pose, chart) do
+  def pointer(%{pointer: %{cob: origin, tip: tip, extent: extent}} = pose, chart) do
     delta = sub(tip, origin)
 
     if extent == ResponsiveApproach.source()["pointer"]["extent"] and
@@ -174,7 +174,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
     end
   end
 
-  defp pointer(_, _), do: nil
+  def pointer(_, _), do: nil
 
   # Signed plan clearance of both endpoints against each ROOMING edge.
   # Containment of a segment gives no bound on swept or loaded stock.

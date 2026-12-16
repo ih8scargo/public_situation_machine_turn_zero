@@ -16,18 +16,27 @@ export function showWinding(item, line) {
     ". No rewind, Card assignment or RE-STEP."
 }
 
+function following(f) {
+  if (!f) return ""
+  return "FIVE " + point(f.fifth) + (f.tip ? " · leading Tip " + point(f.tip) : " · Pointer unelected") +
+    " · Table handle " + f.degrees + "°. OAG follows only. "
+}
+
 function standing(material) {
   const staged = material?.staged
   const c = material?.confirmed
   const stage = staged ? "LOCK staged after TURN " + staged.preceding + " · " + staged.marks +
-    " marks TOWARD. Confirmation pending. " : ""
+    " marks TOWARD. Confirmation pending. " + following(staged.following) : ""
   if (!c) return stage || "No confirmed Line in this reading. FOUR remains a prospective crossing."
   const route = c.receipt.approach
   return stage + (route ? "Regarded " + route.from + " → " + route.toward + ". " : "") + "FROM TURN " + c.turn + " · " + c.receipt.toward +
     " · Motor " + c.receipt.occasion + " · trajectory " + c.receipt.trajectory + " · custody " + c.receipt.custody +
     ". " + (c.tail.previous ? "Prior Tail " + point(c.tail.previous.tail) : "Reliable HERE " + point(c.tail.current.here)) +
     " → PIN " + point(c.tail.pin) + " → Tail " + point(c.tail.current.tail) +
-    ". Buttoning " + c.opening + " · Tunnel " + c.tunnel + " · SEVENTH " + c.phase.carried +
+    ". " + (c.cob ? "COB · " + following(c.cob.following) +
+      "SEVENTH carried " + c.cob.phase.carried + " · SECOND YT " + point(c.cob.yt_toward_yt[1]) +
+      " from opening TURN " + c.cob.opening + " · Head " + point(c.cob.head) +
+      ". Physical fit and release held. " : "") + "Buttoning " + c.opening + " · Tunnel " + c.tunnel + " · SEVENTH " + c.phase.carried +
     " · " + c.sixth.length + " SIX references. ALONG THROUGH · ordered normal " + point(c.receiver.axes.receipt_normal) +
     ". Sacral " + point(c.bodily.sacral) + " · pivot " + c.bodily.pivot + "° · fixed Cup " + point(c.cup.cup) +
     ". Individual hip update, second Cup and Letter phase held. Whole frames acquired " + c.frame.completed.length + "."

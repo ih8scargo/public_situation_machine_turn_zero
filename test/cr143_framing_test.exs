@@ -7,6 +7,8 @@ defmodule PublicSituationMachineTurnZero.CR143FramingTest do
     AtRestScene,
     AtRestSuccessor,
     CardMotor,
+    CardRelationings,
+    AtRestStorybooking,
     ClosingFraming,
     ConjointDiorama,
     ConstitutionalAlignment,
@@ -16,6 +18,8 @@ defmodule PublicSituationMachineTurnZero.CR143FramingTest do
     ResponsiveApproach,
     TheatreStanding
   }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
 
   # Reproduce the public /02 Card Motor branch in Bill CR-142, 65998ed2.
   setup_all do
@@ -128,6 +132,8 @@ defmodule PublicSituationMachineTurnZero.CR143FramingTest do
       first: first,
       paired: s,
       ready: ready,
+      observe: observe,
+      draft: draft,
       third: third,
       inspected: inspected,
       exit: exit,
@@ -234,6 +240,109 @@ defmodule PublicSituationMachineTurnZero.CR143FramingTest do
         ] do
       assert {:error, _} = OrdinaryFraming.admit(c, "whole")
       assert {:error, _} = CardMotor.command(c, :ft, "surface_open", s.data)
+    end
+  end
+
+  test "one source across FIVE, retained SEVENTH and SECOND YT, with reciprocal inverse", s do
+    for cards <- [s.first, s.paired, s.whole] do
+      a = AtRestStorybooking.cob(cards, "A")
+      b = AtRestStorybooking.cob(cards, "B")
+      assert a.turn == turn(cards)["index"]
+      assert a.preceding + 1 == a.turn
+      assert a.opening == if(a.turn == 2, do: 1, else: a.turn)
+      assert a.phase == b.phase
+      assert a.reference == turn(cards)["plane"]["corners"]
+      assert a.seventh == turn(cards)["deformation"]["carried"]
+      assert a.following.extents == [1.5, 1.5]
+      assert a.stringing == 1.5
+      assert a.inverse < 1.0e-9 and b.inverse < 1.0e-9
+      assert is_nil(a.release) and is_nil(a.mounting)
+      assert is_nil(a.following.debit)
+
+      for key <- ~w(two three pin head tail)a do
+        assert b[key] == CardRelationings.point(a[key], "B")
+      end
+
+      for key <-
+            ~w(seventh reference crossing four second_xt xt_to_xt xt_toward_yt yt_toward_yt rise division)a do
+        assert b[key] == Enum.map(a[key], &CardRelationings.point(&1, "B"))
+      end
+
+      [x, y] = a.rise
+      assert_in_delta norm(sub(y, x)), 1, 1.0e-9
+      [x, y, z] = a.division
+      assert_in_delta norm(sub(y, x)), 0.5, 1.0e-9
+      assert_in_delta norm(sub(z, y)), 0.5, 1.0e-9
+      refute a.plane.fifth == a.plane.second_yt
+    end
+
+    a = AtRestStorybooking.cob(s.first, "A")
+    b = AtRestStorybooking.cob(s.paired, "A")
+    assert a.yt_toward_yt == b.yt_toward_yt
+    assert a.tail == b.pin
+    assert a.seventh == b.seventh
+
+    for change <- [
+          &put_in(&1, ~w(reciprocalSuccession material), "borrowed"),
+          &put_in(&1, ~w(reciprocalSuccession stringingCustody term), "borrowed"),
+          &put_in(&1, ~w(deformation carried), Enum.reverse(&1["deformation"]["carried"])),
+          &put_in(&1, ~w(reciprocalSuccession pinning), a.pin)
+        ] do
+      refute AtRestStorybooking.cob(replace(s.paired, change), "A")
+    end
+  end
+
+  test "real Table pivot, Pointer, Fashioning and both reversible Footings", s do
+    prior = AtRestStorybooking.cob(s.paired, "A")
+    pointed = s.observe.(s.ready, "point", %{"x" => 180, "y" => 250})
+    pivot = s.observe.(pointed, "tip-table", %{"delta" => 30})
+    held = AtRestStorybooking.cob(pivot, "A")
+    assert held.following.tip
+    assert held.following.degrees == 30
+    refute held.following.table == prior.following.table
+    assert held.seventh == prior.seventh
+    assert held.yt_toward_yt == prior.yt_toward_yt
+    assert held.turn == prior.turn
+    draft = s.draft.(pivot, "THIRD · synthetic String", 2)
+    assert turn(draft) == turn(s.paired)
+    assert {:ok, on} = AtRestOnOn.begin(draft, s.sources, "test", 1)
+
+    {:ok, moved, _} =
+      AtRestOnOn.operate(on, 1, %{
+        "operation" => "move",
+        "station" => 1,
+        "point" => on.instrument.bar.center,
+        "source" => on.instrument.bar.source,
+        "side" => "A",
+        "token" => on.token
+      })
+
+    call = fn state, cards, action, value ->
+      AtRestOnOn.closure(state, 1, cards, "test", %{
+        "token" => state.token,
+        "action" => action,
+        "value" => value
+      })
+    end
+
+    {:ok, opened, _} = call.(moved, draft, "begin", nil)
+
+    for relation <- ~w(within alongside) do
+      {:ok, chosen, _} = call.(opened, draft, "arrange", relation)
+      {:ok, fitted, %{closure: %{sequence: seq}}} = call.(chosen, draft, "fit", "second")
+      assert seq.cob.following == held.following
+      assert seq.cob.from == 2
+      assert seq.cob.retained.turn == 2
+      assert seq.cob.retained.seventh == held.seventh
+      assert seq.cob.retained.tail == held.tail
+      assert seq.cob.interval == fitted.closure.reservation.interval
+      assert {:error, _} = call.(fitted, s.third, "half", nil)
+      assert seq.cob.outstanding == (relation == "within")
+      assert seq.cob.prior_pocket == seq.cob.toward == (relation == "within")
+      assert is_nil(seq.cob.release)
+
+      assert {:error, _} =
+               call.(fitted, s.draft.(pivot, "OTHER · synthetic String", 2), "half", nil)
     end
   end
 

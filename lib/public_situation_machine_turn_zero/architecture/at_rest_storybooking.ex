@@ -5,6 +5,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStorybooking do
     AtRestRegarding,
     CardRelationings,
     CardThreshold,
+    CollarRegistration,
+    Computatorium,
+    HeldPurchase,
+    ReciprocalOptics,
+    ResponsiveApproach,
     FurnishingSurface,
     SameMaterialSource,
     TraversalingPurchase,
@@ -145,6 +150,116 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStorybooking do
     else
       _ -> nil
     end
+  end
+
+  # Read one signed occurrence. The current pointer can be absent or move
+  # after confirmation. Neither it nor an equal point appoints material.
+  def cob(cards, chart) when chart in ~w(A B) do
+    with %{turn: t} = source <- SameMaterialSource.read(cards),
+         %{} = local <- local(cards, chart, nil, source),
+         %{} = ref <-
+           CollarRegistration.acquired(cards["traversaling_purchase"]["turns"], t, chart) do
+      acquired_cob(cards, source, local, ref)
+    else
+      _ -> nil
+    end
+  end
+
+  defp acquired_cob(cards, %{binding: b, turn: t}, local, ref) do
+    chart = local.chart
+    sign = &CardRelationings.point(&1, chart)
+    r = t["reciprocalSuccession"]
+    road = r["road"]
+    [from, second] = ref["ytTowardYt"]
+    [pin, toward] = ref["xtTowardYt"]
+    [two, three] = ref["crossing"]["twoTowardThree"]
+    # The Collar is registered at the opening TURN. Do not replace its
+    # origin with the new terminal of a retained Tunnel.
+    with true <- ref["openedAt"] == get_in(t, ~w(succession tunnel openedAt)),
+         true <- from == ref["pinning"]["terminal"],
+         true <- norm(sub(sub(second, from), sub(toward, pin))) < 1.0e-9,
+         true <- ref["crossing"]["threeTowardTwo"] == [three, two],
+         true <- local.order == b.reservation.digest and local.turn == b.turn,
+         %{"point" => head} <- r["headTail"]["head"]["projected"],
+         %{"point" => tail} <- r["headTail"]["tail"],
+         true <- tail == r["stringingCustody"]["chaining"]["terminal"] do
+      measures = Computatorium.ordinary_road_measures(road)
+      [%{signed: cross}, %{signed: four} | _] = AtRestRegarding.standings(chart)
+      pose = following(cards, chart)
+      # Express the distinct references in the actual purchased frame,
+      # retaining signed offsets. No inferred rigid mounting or fold angle.
+      center = sign.(t["plane"]["center"])
+      axes = local.receiver.axes
+      basis = [axes.xt, axes.yt, axes.receipt_normal]
+      points = [pose.fifth, second] ++ if(pose.tip, do: [pose.tip], else: [])
+      offsets = Enum.map(points, &CardThreshold.chart(&1, center, basis))
+
+      inverse =
+        Enum.zip_with(points, offsets, fn p, v ->
+          norm(sub(p, CardThreshold.resolve(v, center, basis)))
+        end)
+        |> Enum.max()
+
+      if inverse < 1.0e-9 do
+        %{
+          turn: b.turn,
+          preceding: b.predecessor,
+          opening: ref["openedAt"],
+          phase: phase(t),
+          pin: sign.(r["pinning"]),
+          head: sign.(head),
+          tail: sign.(tail),
+          interval: road["interval"],
+          stringing: r["stringingCustody"]["stringing"]["extent"],
+          two: two,
+          three: three,
+          crossing: cross,
+          four: four,
+          following: pose,
+          seventh: local.signed,
+          reference: local.receiver.corners,
+          second_xt: local.receiver.second_xt,
+          xt_to_xt: ref["xtToXt"],
+          xt_toward_yt: [pin, toward],
+          yt_toward_yt: [from, second],
+          rise: Enum.map(measures.cob.rise, sign),
+          division: Enum.map(measures.re_step.points, sign),
+          plane: %{
+            center: center,
+            fifth: hd(offsets),
+            second_yt: Enum.at(offsets, 1),
+            tip: Enum.at(offsets, 2)
+          },
+          inverse: Enum.max([inverse, local.seventh["inverse"], local.receiver.inverse]),
+          mounting: nil,
+          release: nil
+        }
+      end
+    else
+      _ -> nil
+    end
+  end
+
+  # Both the LOCK and ON-ON use the active human controls. Read the actual
+  # room's pivot. A handle rotation is not a rotation of the loaded Road.
+  def following(cards, chart) do
+    pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+    table = ReciprocalOptics.local(cards, pose)
+    sign = &CardRelationings.point(&1, chart)
+    pointer = HeldPurchase.pointer(pose, chart)
+    geometry = FurnishingSurface.geometry(FurnishingSurface.read(cards)["pivot"])
+    m = Computatorium.measures()
+
+    %{
+      chart: chart,
+      tip: pointer && sign.(ResponsiveApproach.cob_base(pose, true)),
+      fifth: sign.(geometry.fifth),
+      table: Enum.map(table.path, sign),
+      pivot: sign.(table.pivot),
+      degrees: table.degrees,
+      extents: [m.footing_here, m.footing_there],
+      debit: nil
+    }
   end
 
   def acquired_draft(cards, lane, frame) do

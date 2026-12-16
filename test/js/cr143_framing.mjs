@@ -3,29 +3,32 @@ import * as f from '../../docs/architecture/inspectioning/one-working-machine/en
 import {readFileSync} from 'node:fs'
 const docs=Object.fromEntries(Object.entries(m.sources).map(([key,p])=>[key,JSON.parse(readFileSync(p))]))
 const g=m.prepare(docs,{minLevel:-2})
-const a=f.composedAtRest(m.start(),g)
-const p=m.pocket(g,0)
-const start=m.appoint(m.choosePocket(m.comeAboard(a),p),p)
-const add=(x,t,text)=>f.acquireFooting(f.stageFooting(m.fashion(m.takeNeedle(x,t),text),g))
-const one=add(start,p,'ROOM')
-function make(mode){
- const x=f.createInnerPocket(one,g,mode)
- const two=add(x,x.grounding[x.view.pocket],'SECOND')
- const ready=f.qualifyEntry(f.witnessPassage(f.inspectCeiling(two)))
- const next=f.stepFrame(ready,g)
- return {two,ready,next}
+import {fashionPair,qualifiedStep} from "../../docs/engineering/hardening-appliance-hallway/gobbs-cr143-framing/plates.mjs"
+function make(mode) {
+  const {one,two,ready}=fashionPair(g,mode,"ROOM","SECOND")
+  return {one,two,ready,next:qualifiedStep(ready,g)}
 }
 import test from "node:test"
 import assert from "node:assert/strict"
 
 for (const mode of ["within","adjacent"]) test("two ordered occurrences · "+mode,()=>{
-  const {two,ready,next}=make(mode)
+  const {one,two,ready,next}=make(mode)
   const [a,b]=ready.framework.footings
   assert.notEqual(a.term,b.term)
   assert.equal(a.material===b.material,mode==="within")
   assert.equal(ready.grounding[b.pocket][mode==="within"?"parent":"adjacentTo"],a.pocket)
   assert.deepEqual([a,b].map(x=>x.localFolding.inheritedStation),[12,24])
   assert.equal(next.framework.frameIndex,1)
+  assert.equal(one.cob.id, m.cob)
+  assert.deepEqual(two.cob,one.cob)
+  assert.equal(ready.cob.ready,false)
+  assert.match(ready.framework.passage.pendingUnbuttoning,/PRETEND/)
+  assert.equal(next.cob.id,one.cob.id)
+  assert.equal(next.cob.ready,true)
+  const changed=structuredClone(ready)
+  changed.framework.footings[1].parent="other"
+  assert.equal(f.stepFrame(changed,g).framework.frameIndex,1)
+  assert.equal(qualifiedStep(changed,g).framework.frameIndex,0)
   const acquired=next.framework.history[0]
   assert.equal(acquired.toward,next.framework.registers.current.id)
   assert.equal(acquired.actualAcquired,false)
@@ -33,8 +36,8 @@ for (const mode of ["within","adjacent"]) test("two ordered occurrences · "+mod
   assert.deepEqual(acquired.footings,[a,b])
   const foreign = structuredClone(ready)
   foreign.grounding[b.pocket][mode === "within" ? "parent" : "adjacentTo"] = "other"
-  assert.equal(f.stepFrame(foreign,g).framework.frameIndex,0)
-  for (const x of [one,two]) assert.equal(f.stepFrame(x,g).framework.frameIndex,0)
+  assert.equal(qualifiedStep(foreign,g).framework.frameIndex,0)
+  for (const x of [one,two]) assert.equal(qualifiedStep(x,g).framework.frameIndex,0)
   for (const mutate of [
     v=>v.footings.reverse(),
     v=>v.footings[1].parent="other",
@@ -51,6 +54,6 @@ for (const mode of ["within","adjacent"]) test("two ordered occurrences · "+mod
   ]) {
     const altered=structuredClone(ready)
     mutate(altered.framework)
-    assert.equal(f.stepFrame(altered,g).framework.frameIndex,0)
+    assert.equal(qualifiedStep(altered,g).framework.frameIndex,0)
   }
 })
