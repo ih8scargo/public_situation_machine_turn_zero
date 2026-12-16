@@ -198,3 +198,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Bill XX · ordered furnishing Return](bill-ordered/README.md) · [finite sections](bill-ordered/sections.svg) · [opening replay](bill-ordered/ordered_test.exs) · [Cage and Rail measurements](bill-ordered/matrix.json) · [verification](bill-ordered/verification.json). Buttoning locates the receiver. Paired mounting and passage remain held.
 
 - [Bill XX · CR-142 Receiving Return](bill-cr142/receiving.md) · Continuity Production, TURNING ZERO and little Rounding Footings.
+
+- [Bill XX · CR-142 two Footings and whole entry](bill-cr142/README.md) · [synthetic replay](bill-cr142/continuity_test.exs) · [ordered operands](bill-cr142/native.json).

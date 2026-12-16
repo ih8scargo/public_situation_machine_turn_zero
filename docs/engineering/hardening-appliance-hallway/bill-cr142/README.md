@@ -1,0 +1,16 @@
+# CR-142 · Continuity Production through the existing Card Motor
+
+[Receipt](receiving.md) · [native tests](continuity_test.exs) · [ordered operands](native.json) · [Gobbs CR-141 seal](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1df07c70b9c98ee03ad7c0f55e7bb8913fdf8a75/docs/engineering/hardening-appliance-hallway/gobbs-cr141/README.md) · [CR-143 received](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a47dab58f7eb2aa04493d6d0fbf1b026a8fac885/docs/engineering/hardening-appliance-hallway/gobbs-cr143/receiving.md). These later two Returns preserve the tested fe2c916c executable.
+
+## 1 · First replay for Gobbs and Earline
+
+**The native binding exists.** [OrdinaryFraming](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fe2c916ccf7143700b7d71d937fc557c32137adc/lib/public_situation_machine_turn_zero/architecture/ordinary_framing.ex#L13-L48) already pairs the two ordinary materials with [filed Footing slots](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fe2c916ccf7143700b7d71d937fc557c32137adc/priv/grounding/twenty-fifth/closing-framing.json). [CardMotor](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fe2c916ccf7143700b7d71d937fc557c32137adc/lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L571-L604) consumes the separately admitted whole entry. I replayed both branches of one synthetic third draft. All six focused checks passed.
+
+| Occurrence | Active source and effect |
+|---|---|
+| TURN 1, occasion 8 | `card-pretend/8` opens /02. The first purchase begins at reliable HERE. |
+| TURN 2, occasion 10 | `card-pretend/10` retains Tunnel 1. Its predecessor Tail becomes PINNING. A fresh TURN 2 instead refuses the retained-pair inspection. |
+| Occasions 11 → 12 → 13 | Inspect Ceiling → leave Gallery → arrive RE-SEATED at ROOMING/01. Ordered slots /12 and /24 carry /8 and /10 respectively. Floor remains (3,0,−2). |
+| TURN 3, occasion 15 | With eligible whole entry and new aperture, prior Ceiling (3,6,−2) becomes Flooring. Next Ceiling is (3,12,−2). Without whole entry the same draft advances material but leaves Flooring unchanged. |
+
+[Reader boundary](continuity_test.exs#L253-L275). In memory only, deleting the whole record from the eligible branch or placing it on the ordinary sibling changes the displayed Floor while [AcquiredTail](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fe2c916ccf7143700b7d71d937fc557c32137adc/lib/public_situation_machine_turn_zero/architecture/acquired_tail.ex#L18-L29) stays intact. Its stamp omits wholeFraming. [ConjointDiorama](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fe2c916ccf7143700b7d71d937fc557c32137adc/lib/public_situation_machine_turn_zero/architecture/conjoint_diorama.ex#L431-L464) consumes the acquired flag and exact adjacent boundaries. This demonstrates two different checks. No writer bypass was attempted. Before using that Floor as continuity evidence, independently bind the ordered material pair, retained Tunnel, holding, revision, terminal, inspect/exit/entry order, new opening and actual whole election. Preserve `actualAcquired=false` and `receipt=nil` for this computational frame.
