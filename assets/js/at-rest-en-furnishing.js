@@ -1,3 +1,4 @@
+import {SameMaterial} from "./at-rest-same-material"
 import {Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
 
@@ -14,6 +15,7 @@ export class AtRestEnFurnishing {
     this.appliance = appliance
     this.panel = panel
     this.openFile = openFile
+    this.material = new SameMaterial(this,stroke,discard)
     this.drawn = new Map()
     this.active = new Set()
     const dependencies = this.element("dependencies")
@@ -81,6 +83,12 @@ export class AtRestEnFurnishing {
         conditioning.open = true
         return conditioning.querySelector("summary").focus()
       }
+      case "helmet-bind": return this.material.bind()
+      case "helmet-seat":
+      case "helmet-over":
+      case "helmet-around-about":
+      case "helmet-head": return this.material.advance(action === "helmet-around-about" ? "around" : action.slice(7))
+      case "helmet-back": return this.material.withdraw(true)
       case "helmet-arcs": return this.helmetArcs()
       case "helmet-point":
       case "helmet-earlier":
@@ -508,7 +516,7 @@ export class AtRestEnFurnishing {
       const passage = ray => ray.through ? "clear" : "limited"
       status.textContent += ` Eye ${passage(eye)} · aimed Light ${passage(aimed_light)} · reverse Eye ${passage(reciprocal_eye)}. These rays share one mounting. A second independently appointed HERE and supported Tail remain open.`
       this.element("helmet-arc-evidence").hidden = false
-      this.element("helmet-arc-reading").textContent = JSON.stringify({...reply.arcs,
+      this.element("helmet-arc-reading").textContent = JSON.stringify({...reply.arcs, mount: reply.mount,
         mounting: {source: perch.source, eye, aimed_light, reciprocal_eye,
           seat: perch.groundward.seat, eighth: perch.eighth_reference}
       }, null, 2)
@@ -525,6 +533,7 @@ export class AtRestEnFurnishing {
         }
         this.addHelmetDrawing(arcs)
         this.arcSource = {packet: reply.arcs, eye: eye.from, occasion: this.occasion}
+        this.material.open(reply)
         this.element("helmet-curvature").hidden = false
         const {pocketing} = reply.arcs
         status.textContent += " Side-side Pocketing · Pointer through the COB tip " + pocketing.reservations.here +
@@ -601,6 +610,7 @@ export class AtRestEnFurnishing {
   }
 
   pointArc(action) {
+    this.material.withdraw()
     const app = this.appliance
     const source = this.arcSource
     if (!source || source.occasion !== this.occasion || !this.element("helmet").open) return
@@ -650,6 +660,7 @@ export class AtRestEnFurnishing {
   }
 
   withdrawArc() {
+    this.material.withdraw()
     if (this.arcEntry) {
       this.appliance.model.view = this.arcEntry.view
       this.arcEntry = null
@@ -663,6 +674,7 @@ export class AtRestEnFurnishing {
 
   clearHelmet(cancel = true) {
     this.withdrawArc()
+    this.material.close()
     this.arcSource = null
     this.element("helmet-curvature").hidden = true
     this.element("helmet-path").value = "reference"
