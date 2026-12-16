@@ -1,0 +1,492 @@
+{
+  "entry": {
+    "commit": "cd8898871fba024427101afaf4d3ade181dcf2d9",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-cr136/entry.json"
+  },
+  "candidate": "4c1ca179f61a54a47ddf2340a2f19b1a2c9f165b",
+  "executable": {
+    "commit": "defb52e08f89b09440ab66f3abe840dc20a498a8",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "4c1ca179f61a54a47ddf2340a2f19b1a2c9f165b",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-cr136/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/axis.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/axis.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/axis.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/axis_test.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/bearings.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/j06.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/ledger.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/native.patch",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/optics.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/optics_test.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/plate.py",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/verification.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr136/verify.py",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The continuing central PINNING of the particular Line. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The ordered XT/YT Relationings and reciprocal diagonal references. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The encompassing EIGHT × EIGHT × EIGHT CUBICAL and its FOUR + FOUR division. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "THIS ONE CONSTITUTIONING HUMAN FROM HERE. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The Traversaling Seat and sacral PITTONING. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The ordered EIGHT, ZERO locality. Sections 1 and 3 preserve ordered signs, two independent Standing records and finite adverse results. No new optical or visitor registration."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The ordered ZERO, EIGHT locality. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The differentiated Regarding ray and illumination ray. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Crossing and its inherited TURN succession. Sections 1 and 3 preserve ordered signs, two independent Standing records and finite adverse results. No new optical or visitor registration."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM. Sections 1 and 3 preserve ordered signs, two independent Standing records and finite adverse results. No new optical or visitor registration."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing. Sections 1 and 3 preserve ordered signs, two independent Standing records and finite adverse results. No new optical or visitor registration."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The particular HERE-to-THERE Pocketing Standing. Sections 1 and 3 preserve ordered signs, two independent Standing records and finite adverse results. No new optical or visitor registration."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor. Sections 1 and 2 retain inherited directed reference and the CR-134 Seat offset. This review adds no operative or protected geometry."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The EIGHT Gallery Doors. Sections 1 and 3 preserve ordered signs, two independent Standing records and finite adverse results. No new optical or visitor registration."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The particular ROOMING WEDGING. Sections 1 and 3 preserve ordered signs, two independent Standing records and finite adverse results. No new optical or visitor registration."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING. Sections 1 and 3 preserve ordered signs, two independent Standing records and finite adverse results. No new optical or visitor registration."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The successively furnished variable number of particular Pocketings. Sections 1 and 3 preserve ordered signs, two independent Standing records and finite adverse results. No new optical or visitor registration."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The deterministic offsets of particular Pocketings. Sections 1 and 3 preserve ordered signs, two independent Standing records and finite adverse results. No new optical or visitor registration."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The originating UP OVER succession of newly furnished Pocketings. Section 2 checks File provenance and independent authority, retained trajectory and current signed occurrence. No grant derives from the receipt."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Human RE-referencing and rearrangement with retained originating ancestry. Section 2 checks File provenance and independent authority, retained trajectory and current signed occurrence. No grant derives from the receipt."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING. Section 2 checks File provenance and independent authority, retained trajectory and current signed occurrence. No grant derives from the receipt."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE. Sections 1 and 3 preserve ordered signs, two independent Standing records and finite adverse results. No new optical or visitor registration."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The native RE-Surfacing Table. Fixed reference and signed diameter retained. Neither finite bore nor transported half-spans certify the carried support. See section 1."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "Its central bore, axle correspondence and directed PIVOTING. Fixed reference and signed diameter retained. Neither finite bore nor transported half-spans certify the carried support. See section 1."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The COB's UP ONE Standing FROM the Table reference. Fixed reference and signed diameter retained. Neither finite bore nor transported half-spans certify the carried support. See section 1."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB. Fixed reference and signed diameter retained. Neither finite bore nor transported half-spans certify the carried support. See section 1."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN. Retain the established finite and adverse limits. No contact, passage, sound, occupied use or installed support inferred from the synthetic measurements."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE. Retain the established finite and adverse limits. No contact, passage, sound, occupied use or installed support inferred from the synthetic measurements."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB. Retain the established finite and adverse limits. No contact, passage, sound, occupied use or installed support inferred from the synthetic measurements."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices. Historical provisional point, /02 signed synthetic sweep, same Road succession and exact local Return distinguished in section 2. Physical securing and time remain open."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Qualified RE-STEP and consequential Standing. Historical provisional point, /02 signed synthetic sweep, same Road succession and exact local Return distinguished in section 2. Physical securing and time remain open."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "RE-ZIPPERING and continuing material custody. Historical provisional point, /02 signed synthetic sweep, same Road succession and exact local Return distinguished in section 2. Physical securing and time remain open."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "RE-SOUNDING. Retain the established finite and adverse limits. No contact, passage, sound, occupied use or installed support inferred from the synthetic measurements."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Discrete TURN Registrationing and its supported interpolationing. Historical provisional point, /02 signed synthetic sweep, same Road succession and exact local Return distinguished in section 2. Physical securing and time remain open."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING. Section 2 checks File provenance and independent authority, retained trajectory and current signed occurrence. No grant derives from the receipt."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The particular TOWARD File File. Section 2 checks File provenance and independent authority, retained trajectory and current signed occurrence. No grant derives from the receipt."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's held piece of Time. Section 2 checks File provenance and independent authority, retained trajectory and current signed occurrence. No grant derives from the receipt."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing. Section 2 checks File provenance and independent authority, retained trajectory and current signed occurrence. No grant derives from the receipt."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities. Section 2 checks File provenance and independent authority, retained trajectory and current signed occurrence. No grant derives from the receipt."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Finite Pan, Bridge and native RAIL receiver. Retain the established finite and adverse limits. No contact, passage, sound, occupied use or installed support inferred from the synthetic measurements."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking. Retain the established finite and adverse limits. No contact, passage, sound, occupied use or installed support inferred from the synthetic measurements."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "SIXTH · appointed Landinging holds AT REST material FOR Resolutioning. Retain the established finite and adverse limits. No contact, passage, sound, occupied use or installed support inferred from the synthetic measurements."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE. Retain the established finite and adverse limits. No contact, passage, sound, occupied use or installed support inferred from the synthetic measurements."
+    },
+    "CI-129": {
+      "standing": "held",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry. Retain the established finite and adverse limits. No contact, passage, sound, occupied use or installed support inferred from the synthetic measurements."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Conjoint fixed Table and particular Snail House Camera offices. Fixed reference and signed diameter retained. Neither finite bore nor transported half-spans certify the carried support. See section 1."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND. Sections 1 and 3 preserve ordered signs, two independent Standing records and finite adverse results. No new optical or visitor registration."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE. Fixed reference and signed diameter retained. Neither finite bore nor transported half-spans certify the carried support. See section 1."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One String received INTO, held WITHIN and issued FROM COB. Historical provisional point, /02 signed synthetic sweep, same Road succession and exact local Return distinguished in section 2. Physical securing and time remain open."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center. Retain the established finite and adverse limits. No contact, passage, sound, occupied use or installed support inferred from the synthetic measurements."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "One registered conjoint PRETEND and accountable Fold. Sections 1 and 3 preserve ordered signs, two independent Standing records and finite adverse results. No new optical or visitor registration."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW. Historical provisional point, /02 signed synthetic sweep, same Road succession and exact local Return distinguished in section 2. Physical securing and time remain open."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "THE LAW OF SUCCESSION THROUGH THE MOTOR. Historical provisional point, /02 signed synthetic sweep, same Road succession and exact local Return distinguished in section 2. Physical securing and time remain open."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "THE LAW OF RECIPROCAL PRESENTATIONING. Historical provisional point, /02 signed synthetic sweep, same Road succession and exact local Return distinguished in section 2. Physical securing and time remain open."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Recovered CR-136 and CR-135, verified #36 receipt and signed interim, published review diff and indexed the Return.",
+      "evidence": {
+        "commit": "4c1ca179f61a54a47ddf2340a2f19b1a2c9f165b",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr136/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Baseline 649 tests with one skip, 290 JS, 31 focused and 11 isolated patch tests, zero failures. Three reproduced plates.",
+      "evidence": {
+        "commit": "4c1ca179f61a54a47ddf2340a2f19b1a2c9f165b",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr136/verification.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "301 independent comparisons including finite line parameters, basis inverses, actual signed offsets, order and two separate sets of eight misses.",
+      "evidence": {
+        "commit": "4c1ca179f61a54a47ddf2340a2f19b1a2c9f165b",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr136/verify.py"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Synthetic Cross LOCK and directed sweep, stale and wrong face refusal, fresh readback, succession and existing history tested with current authority.",
+      "evidence": {
+        "commit": "4c1ca179f61a54a47ddf2340a2f19b1a2c9f165b",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr136/axis_test.exs"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Review-only paths preserve the Registry, gates, older observations, material and negative results. No operative adoption or deployment.",
+      "evidence": {
+        "commit": "4c1ca179f61a54a47ddf2340a2f19b1a2c9f165b",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr136/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority"
+  ]
+}
