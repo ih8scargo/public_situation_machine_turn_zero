@@ -1,0 +1,283 @@
+{
+  "entry": {
+    "commit": "e2ede6c6b4e14fc53ea1901fb45a7adc6fc8450f",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-cr081-standing-down/entry.json"
+  },
+  "candidate": "9fbf80ad02e69456ddeb294fc68d8ead150f2a7f",
+  "executable": {
+    "commit": "1b6885d058618db1eae83614f98cf172b93b8990",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "9fbf80ad02e69456ddeb294fc68d8ead150f2a7f",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-cr081-standing-down/entry.json",
+    "docs/engineering/hardening-appliance-hallway/handoffs/bill-cr081-standing-down.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Preserved the original signed HERE reference, prior frame and qualified receipt scope."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "Preserved the appointed ZERO TO ONE inverse and open actual mounted terminal and Landinging."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Preserved CR-080 tip pinning and differentiated folded sleeve, with its finite physical contact open."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Preserved lawful quadrangling-menting and the corresponding Cushions. The actual finite centered Needle support remains open."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Preserved distinct ZERO, axle foot and seated ONE identities and their signed chart."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Preserved Seat and sacral sources and the two negative finite support margins in their comparative scope."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Preserved the appointed Sail Cloth and ordered material source. Actual mounted Gallery transfer remains open."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Preserved the signed Projectioning Cross LOCK, distinct angles and authorized discrete succession."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Preserved the elected SECOND XT receiver and side-side Pocketing office. The fitted File-wall crossing remains open."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Preserved the inherited arc sources and the discrete negative Glass-to-helix witness in its scope."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Preserved LONGHOUSE receiver and Railway lineage and the adverse signed corner advance."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Preserved Table and Bar frames and the measured local ±.01 half-thicknesses with zero ACROSS projection."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Preserved the existing COB standing and the appointed tip relation. Mounted finite tip contact remains open."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Preserved the original Needle miss, centered YT comparison and separate receipt normal and Valve parameter."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Preserved the adopted letter identities, ordered occurrence allocation and exact Projectioning Law."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Preserved scoped Groundward File and Folder lineage with private sources in existing custody."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Preserved the source-bound /01 Pointer and exact /02 evidence. /02 extent and fitted receiver remain open."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Preserved SIX through NINTH Regarding and the inherited SEVENTH reservation evidence."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Retrieved exact published handoff and Hallway index independently through GitHub and matched both blobs to the committed candidate.",
+      "evidence": {
+        "commit": "9fbf80ad02e69456ddeb294fc68d8ead150f2a7f",
+        "path": "docs/engineering/hardening-appliance-hallway/handoffs/bill-cr081-standing-down.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Recovered Earline’s and Gobbs’s exact attributed findings. The incoming Engineering assessment is a separate Human appointment."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Reconciled Bill’s clean worktrees with the published heads, pinned the Standing-Down authority and preserved operative source. Checked the documentation-only candidate.",
+      "evidence": {
+        "commit": "9fbf80ad02e69456ddeb294fc68d8ead150f2a7f",
+        "path": "docs/engineering/hardening-appliance-hallway/handoffs/bill-cr081-standing-down.md"
+      }
+    },
+    "ordinary": {
+      "result": "inapplicable",
+      "account": "Standing-Down documentation only. Prior runtime and connected witnesses retain their exact published scope."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Mandatory preflight preserved the 145-identity Register and closed 137 dependencies. The read-only candidate preserves the prior source and receipts.",
+      "evidence": {
+        "commit": "9fbf80ad02e69456ddeb294fc68d8ead150f2a7f",
+        "path": "docs/engineering/hardening-appliance-hallway/handoffs/bill-cr081-standing-down.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Standing-Down handoff and its readback only. Any incoming Engineering custody requires separate Human appointment.",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority"
+  ]
+}
