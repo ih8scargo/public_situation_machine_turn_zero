@@ -1,0 +1,128 @@
+{
+  "entry": {
+    "commit": "00e398f8230a2a767356773482593d0d135c45a6",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr141.json"
+  },
+  "candidate": "fe2c916ccf7143700b7d71d937fc557c32137adc",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Retain signed door, Cloth, Card and Wall sources. Keep confirmed NINTH consequences, the finite Buttoning locality and ordered material passage distinct."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Re-read distinct Standing authority under the active receipt. Preserve reciprocal chart geometry, withdrawal and independent local Return. The visiting Rail has no mounted receiving address."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Keep the authorized inquiry separate from purchase or acquisition. Recheck both sources and refuse the earlier reading after succession. Retain ordinary securing refusal."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "fe2c916ccf7143700b7d71d937fc557c32137adc",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr124.mjs",
+      "evidence": {
+        "commit": "a597dede570eb9471aa7e57d60fee56bb4a648bf",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr141/README.md"
+      },
+      "account": "Isolated TURN 2 on all three layouts. Inspect both lines in both charts, native Wall counts, exact Return and purchase identity. Separate TURN 0 control confirms no optical acquisition."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "fe2c916ccf7143700b7d71d937fc557c32137adc",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr115.mjs",
+      "evidence": {
+        "commit": "a597dede570eb9471aa7e57d60fee56bb4a648bf",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr141/README.md"
+      },
+      "account": "Full three-layout Harbor and keyboard restart with issuer TURN 1, visitor TURN 0, withdrawal and exact local Return."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "fe2c916ccf7143700b7d71d937fc557c32137adc",
+      "result": "passed",
+      "covers": [
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr109.mjs",
+      "evidence": {
+        "commit": "a597dede570eb9471aa7e57d60fee56bb4a648bf",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr141/README.md"
+      },
+      "account": "Local directed receipt, altered, stale, replay, refusal, withdrawal, wrong actor and purpose controls. Retained reading after restart."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "fe2c916ccf7143700b7d71d937fc557c32137adc",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr132_editor.mjs",
+      "evidence": {
+        "commit": "a597dede570eb9471aa7e57d60fee56bb4a648bf",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr141/README.md"
+      },
+      "account": "Three layouts and keyboard restart at TURN 0. Repeat with three replacement and restoration cycles per layout. Verify stale order and generation refusal, exact pose and focus."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "fe2c916ccf7143700b7d71d937fc557c32137adc",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr141.mjs",
+      "evidence": {
+        "commit": "a597dede570eb9471aa7e57d60fee56bb4a648bf",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr141/README.md"
+      },
+      "account": "TURN 0 prepared and B refusal. TURN 2 all eight doors and both charts on pointer, first and last on touch and keyboard. Faulted comparison cache, gauge refusal, exact pose and restart."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
