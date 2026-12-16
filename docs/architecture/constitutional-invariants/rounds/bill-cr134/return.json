@@ -1,0 +1,405 @@
+{
+  "entry": {
+    "commit": "ba4c2b7aca4d367f07a3ea94cf85c5974c7271aa",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-cr134/entry.json"
+  },
+  "candidate": "f97610b61489311d1890d771c30cf704bcaad962",
+  "executable": {
+    "commit": "defb52e08f89b09440ab66f3abe840dc20a498a8",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "f97610b61489311d1890d771c30cf704bcaad962",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-cr134/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr134/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr134/filing_test.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-cr134/native.patch",
+    "docs/engineering/hardening-appliance-hallway/bill-cr134/plan-section.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr134/plate.py",
+    "docs/engineering/hardening-appliance-hallway/bill-cr134/registration.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-cr134/registration_test.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-cr134/registry.patch",
+    "docs/engineering/hardening-appliance-hallway/bill-cr134/registry.py",
+    "docs/engineering/hardening-appliance-hallway/bill-cr134/verification.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr134/witness.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Native Groundward foot, ONE and machine ZERO cross-checked with RoomToyBox and stock. The square axle lacks a verified load path."
+    },
+    "CI-006": {
+      "standing": "held",
+      "account": "No physical or material qualification from the comparison. Negative support margin and independent receiver holds preserved."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Signed Seat and chart inverse checked. Preserve the separate reference ray, Table, seams and finite geometry. No installed optical inference."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Signed Seat and chart inverse checked. Preserve the separate reference ray, Table, seams and finite geometry. No installed optical inference."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Native Groundward foot, ONE and machine ZERO cross-checked with RoomToyBox and stock. The square axle lacks a verified load path."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Native Groundward foot, ONE and machine ZERO cross-checked with RoomToyBox and stock. The square axle lacks a verified load path."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "Central 3/4 rearward pivot, differentiated civic hips and upper XT origin re-established by native review. Body and Seat charts remain separate. Registry adoption pending."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Central 3/4 rearward pivot, differentiated civic hips and upper XT origin re-established by native review. Body and Seat charts remain separate. Registry adoption pending."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Central 3/4 rearward pivot, differentiated civic hips and upper XT origin re-established by native review. Body and Seat charts remain separate. Registry adoption pending."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Central 3/4 rearward pivot, differentiated civic hips and upper XT origin re-established by native review. Body and Seat charts remain separate. Registry adoption pending."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Signed Seat and chart inverse checked. Preserve the separate reference ray, Table, seams and finite geometry. No installed optical inference."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Signed Seat and chart inverse checked. Preserve the separate reference ray, Table, seams and finite geometry. No installed optical inference."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Signed Seat and chart inverse checked. Preserve the separate reference ray, Table, seams and finite geometry. No installed optical inference."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Signed Seat and chart inverse checked. Preserve the separate reference ray, Table, seams and finite geometry. No installed optical inference."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Signed Seat and chart inverse checked. Preserve the separate reference ray, Table, seams and finite geometry. No installed optical inference."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Native Groundward foot, ONE and machine ZERO cross-checked with RoomToyBox and stock. The square axle lacks a verified load path."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Native Groundward foot, ONE and machine ZERO cross-checked with RoomToyBox and stock. The square axle lacks a verified load path."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "One COB and independent material identity per Standing. Regarding alone causes no TURN."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Native Groundward foot, ONE and machine ZERO cross-checked with RoomToyBox and stock. The square axle lacks a verified load path."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Signed Seat and chart inverse checked. Preserve the separate reference ray, Table, seams and finite geometry. No installed optical inference."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Native Groundward foot, ONE and machine ZERO cross-checked with RoomToyBox and stock. The square axle lacks a verified load path."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "One COB and independent material identity per Standing. Regarding alone causes no TURN."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "One COB and independent material identity per Standing. Regarding alone causes no TURN."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Signed Seat and chart inverse checked. Preserve the separate reference ray, Table, seams and finite geometry. No installed optical inference."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "No physical or material qualification from the comparison. Negative support margin and independent receiver holds preserved."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "No physical or material qualification from the comparison. Negative support margin and independent receiver holds preserved."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "No physical or material qualification from the comparison. Negative support margin and independent receiver holds preserved."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "No physical or material qualification from the comparison. Negative support margin and independent receiver holds preserved."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "No physical or material qualification from the comparison. Negative support margin and independent receiver holds preserved."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Return, stale and reciprocal reads tested independently of the elected acquisition command in scoped fixtures."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Linked origin Folder and exact acquired File through the same Seat key only after scoped checks. Verified in disposable patched LiveView. No integration or protected adoption."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Linked origin Folder and exact acquired File through the same Seat key only after scoped checks. Verified in disposable patched LiveView. No integration or protected adoption."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Return, stale and reciprocal reads tested independently of the elected acquisition command in scoped fixtures."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Return, stale and reciprocal reads tested independently of the elected acquisition command in scoped fixtures."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Return, stale and reciprocal reads tested independently of the elected acquisition command in scoped fixtures."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "No physical or material qualification from the comparison. Negative support margin and independent receiver holds preserved."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "No physical or material qualification from the comparison. Negative support margin and independent receiver holds preserved."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "Central 3/4 rearward pivot, differentiated civic hips and upper XT origin re-established by native review. Body and Seat charts remain separate. Registry adoption pending."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "One COB and independent material identity per Standing. Regarding alone causes no TURN."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One COB and independent material identity per Standing. Regarding alone causes no TURN."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Signed Seat and chart inverse checked. Preserve the separate reference ray, Table, seams and finite geometry. No installed optical inference."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Signed Seat and chart inverse checked. Preserve the separate reference ray, Table, seams and finite geometry. No installed optical inference."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Return, stale and reciprocal reads tested independently of the elected acquisition command in scoped fixtures."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Signed Seat and chart inverse checked. Preserve the separate reference ray, Table, seams and finite geometry. No installed optical inference."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Recovered CR-134 PRINT, live Standing and CR-131/132/133. Verified Bill receiving and published interims in #36.",
+      "evidence": {
+        "commit": "f97610b61489311d1890d771c30cf704bcaad962",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr134/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Baseline 649 tests with one existing skip and zero failures, 290 JavaScript passes. Seven new review tests passed. Repeated signed JSON bytes matched.",
+      "evidence": {
+        "commit": "f97610b61489311d1890d771c30cf704bcaad962",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr134/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Zeroing the XT offset failed two original regression tests. Trial register edit refused by inherited equality. Five existing CI records proposed only.",
+      "evidence": {
+        "commit": "f97610b61489311d1890d771c30cf704bcaad962",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr134/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Authenticated synthetic isolated LiveView against disposable review patch. Fifteen focused tests including election, A/B and spent Return refusal passed. No production session.",
+      "evidence": {
+        "commit": "f97610b61489311d1890d771c30cf704bcaad962",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr134/README.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Original register and application untouched on review branch. Exact native and Registry diffs are artifacts. Protected adoption requires independent succession.",
+      "evidence": {
+        "commit": "f97610b61489311d1890d771c30cf704bcaad962",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr134/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority"
+  ]
+}
