@@ -1,7 +1,9 @@
 defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialSource do
   @moduledoc "An ordered /02 File reservation, independent of physical Road length or a mounted sleeve."
   alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
     FurnishingSurface,
+    OperativeStringing,
     HeadTailRegistration,
     TheatreStanding
   }
@@ -80,6 +82,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialSource do
          %{"material" => ^material, "turn" => ^index, "revision" => ^term} = result <-
            head_tail["result"],
          true <- custody["result"] == result,
+         true <-
+           custody ==
+             OperativeStringing.read(
+               %{"draftDigest" => term, "pocket" => @pocket},
+               road,
+               head_tail,
+               source
+             ),
+         true <-
+           receipt["pinning"] == turn["succession"]["pin"] and
+             receipt["bearing"] == turn["bearing"],
+         true <- receipt["faceA"] == turn["plane"]["corners"],
+         true <- receipt["faceB"] == Enum.map(receipt["faceA"], &CardRelationings.point(&1, "B")),
+         true <- head_tail["acquisition"] == "qualified computational",
+         true <-
+           head_tail["receiving"]["address"] == address and
+             head_tail["receiving"]["pocket"] == @pocket,
          %{
            "pocket" => @pocket,
            "address" => ^address,
@@ -131,7 +150,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialSource do
             :token,
             seal(
               {binding, turn["plane"], turn["ship"], turn["deformation"], receipt["predecessor"],
-               receipt["priorEyeToTail"]}
+               receipt["priorEyeToTail"], receipt["pinning"], receipt["conJointing"]["weave"],
+               get_in(cards, ["native", "A"])}
             )
           ),
         turn: turn,

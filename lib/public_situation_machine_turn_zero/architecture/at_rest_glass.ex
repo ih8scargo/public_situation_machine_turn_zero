@@ -73,21 +73,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
         %{reference: sign.(a), traversaling: sign.(b), gap: norm(sub(a, b))}
       end)
 
-    # One traversal reservation measured back along the terminal segment.
-    [last, previous | _] = Enum.reverse(excursion)
-    segment = sub(previous, last)
-    interval = reservations.over_across
-
-    comparison =
-      if norm(segment) >= interval do
-        along = add(last, scale(unit(segment), interval))
-        %{from: sign.(along), toward: sign.(last), extent: norm(sub(along, last))}
-      end
+    last = List.last(excursion)
 
     %{
       reservations: reservations,
       samples: samples,
-      terminal_comparison: comparison,
+      terminal_comparison: traversaling_reservation(chart),
       helical_source: helical.source,
       stations:
         Enum.map(helical.stations, fn station ->
@@ -103,6 +94,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
       binding: arc_binding(turn),
       fit: :finite_tip_and_fold_unqualified
     }
+  end
+
+  def traversaling_reservation(chart) when chart in ~w(A B) do
+    excursion = Map.fetch!(@paired_arcs, "glass-particular").path
+    sign = &CardRelationings.point(&1, chart)
+    # One traversal reservation measured back along the terminal segment.
+    [last, previous | _] = Enum.reverse(excursion)
+    segment = sub(previous, last)
+    interval = AtRestFitment.reservations().over_across
+
+    if norm(segment) >= interval do
+      along = add(last, scale(unit(segment), interval))
+      %{from: sign.(along), toward: sign.(last), extent: norm(sub(along, last))}
+    end
   end
 
   defp arc_binding(%{"index" => index, "reciprocalSuccession" => receipt}) when is_map(receipt) do

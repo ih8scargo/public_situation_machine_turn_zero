@@ -119,11 +119,10 @@ prepare = fn crossed ->
   read = SameMaterialCourse.read(second, "B", binding.token, 1)
   m = SameMaterialGeometry.mount(second, "A")
 
-  IO.inspect(
-    {crossed, m.collar.separation, read.staging.phase,
-     read.presentation && read.presentation.center, read.terminal.sample_distance}
-  )
-
+  true = read.staging.phase == "re-seated"
+  true = is_nil(read.presentation) == crossed
+  true = abs(m.collar.separation - if(crossed, do: 1.728035085, else: 0)) < 1.0e-9
+  true = read.crossing.inverse < 1.0e-9
   name
 end
 

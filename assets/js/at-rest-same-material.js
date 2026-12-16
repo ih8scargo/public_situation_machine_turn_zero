@@ -105,11 +105,14 @@ export class SameMaterial {
         this.draw([q.up,q.here.points,q.across.points,w.seam,w.waist_seam], [w.monitor,w.here,...q.here.faces,...q.across.faces])
         this.part("course-reading").textContent = JSON.stringify({course:p,quarter:q},null,2)
         this.part("course-evidence").hidden = false
+        const counts = this.mount.counts
+        const pin = p.pointer ? "Elected Pointer tip to acquired pin " + decimal(p.pointer.pin_distance) : "No elected Pointer tip"
         this.part("section").textContent = "Occurrence " + address + " · " + JSON.stringify(p.occurrence.mark) +
-          " · 13 UPSTANDING / 26 TOWARD HERE / 39 OVER ACROSS · separate 16 / 32 / 48. " +
+          " · " + counts[0][0] + " UPSTANDING / " + counts[1][0] + " TOWARD HERE / " +
+          counts[2][0] + " OVER ACROSS · separate " + counts.map(row => row[2]).join(" / ") + ". " +
           "Common TWO " + decimal(q.degrees) + "° · corner miss " + decimal(q.cornerMiss) +
           " · stock " + q.here.contacts.join(", ") + " / " + q.across.contacts.join(", ") +
-          ". Direct join refused. Folded tip and sleeve held."
+          ". Direct join refused. " + pin + ". Folded tip and sleeve held."
         status.textContent = p.staging ? "Ready to RE-SEAT. TURN retained." : "No current seated locality."
         this.controls()
       })
@@ -132,7 +135,9 @@ export class SameMaterial {
     if (collar) fixed.push(collar.here.native,collar.there.native)
     let note
     if (key === "seat") {
-      this.draw(fixed,[...faces.map(f => f.native),p.seventh.carried,p.frame.native.corners])
+      if (p.pointer) fixed.push(p.pointer.native)
+      const ends = p.crossing?.faces.map(face => face.map(v => v.native)) ?? []
+      this.draw(fixed,[...faces.map(f => f.native),...ends,p.seventh.carried,p.frame.native.corners])
       note = p.staging.locality + " · SEVENTH retained. No RE-STANDING or RE-STEP."
     } else if (key === "head") {
       const {presentation:r} = p

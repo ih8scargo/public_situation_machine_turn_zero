@@ -19,7 +19,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialGeometry do
 
   def mount(cards, chart) when chart in ~w(A B) do
     n = NeedleMixingRegarding.read(cards, "A")
-    fit = WorkshopNeedleCollar.read(cards, "A", n).active_fitment
+    workshop = WorkshopNeedleCollar.read(cards, "A", n)
+    fit = workshop.active_fitment
+    purchasing = workshop.purchasing
     trial = fit.conjoint_investigation.support
     faces = List.last(fit.support_sections).faces
     cushion = Enum.find(faces, &(&1.name == :cushion)).native
@@ -34,6 +36,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialGeometry do
       turn: n.origin.turn,
       zero_one: Enum.map(Computatorium.native_world()["fixed"]["zero_one"], point),
       wedge: wedge,
+      counts: purchasing.plan.counts,
+      quarter_controls:
+        Map.take(purchasing.course, [
+          :minimum_signed_advance,
+          :corner_minimum,
+          :reservation_control
+        ]),
+      table: purchasing.reservations,
+      seat:
+        Map.take(workshop.cushion, [
+          :seat_taken,
+          :occupied_travel,
+          :transmission_ratio,
+          :actual_transmission
+        ]),
+      xt: %{first: workshop.xt.first, second: Map.take(workshop.xt.second, [:source, :mounted])},
       hinge_delta: CardRelationings.continuing()["wedging"]["hingeDelta"],
       bar: Map.take(n.bar, [:source, :seated, :signed_axis, :held, :free, :mounted_joint]),
       tongue_miss: n.cushion.plan_separation,

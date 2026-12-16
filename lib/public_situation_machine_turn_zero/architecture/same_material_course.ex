@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
   @moduledoc "An on-demand, reversible reading of one retained occurrence. No acquisition or material election."
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestFitment,
+    AtRestGlass,
     AtRestRegarding,
     CardRelationings,
     CardThreshold,
@@ -48,6 +49,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
             })
 
       occurrence = occurrence(mark, binding.reservation.extent)
+      receipt = turn["reciprocalSuccession"]
 
       %{
         chart: chart,
@@ -57,7 +59,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
         frame: frame,
         receiver: receiver,
         seventh: turn["deformation"],
-        pointer: pose.pointer,
+        acquisition: %{
+          pin: CardRelationings.point(receipt["pinning"], chart),
+          seventh: receipt["stringingCustody"]["humanDatum"]["seventh"]
+        },
+        crossing: crossing(receipt, occurrence, chart),
+        pointer: pointer(pose.pointer, receipt["pinning"], chart),
+        alongside: AtRestGlass.traversaling_reservation(chart),
         staging: if(staged, do: Map.take(staged, [:locality, :phase, :lock])),
         presentation: presentation(cards, turn, chart, occurrence),
         pinning: nil,
@@ -115,6 +123,82 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
       _ -> nil
     end
   end
+
+  # J06 supplies both frames and their order. Compare a unit source extent
+  # in those frames without assigning the Road interval as its length.
+  defp crossing(receipt, occurrence, chart) do
+    road = receipt["road"]
+
+    with [
+           %{"id" => "J05", "toward" => common},
+           %{"id" => "J06", "from" => from, "toward" => toward, "path" => path}
+         ] <- receipt["conJointing"]["weave"],
+         true <- common == from and path == road["path"],
+         true <- toward["address"] == road["receivingAddress"],
+         true <-
+           from["basis"] == road["fromFrame"]["basis"] and
+             from["point"] == road["fromFrame"]["center"],
+         true <-
+           toward["basis"] == road["receivingFrame"]["basis"] and
+             toward["point"] == road["receivingFrame"]["center"] do
+      samples =
+        for face <- occurrence.faces do
+          for local <- face do
+            original = CardThreshold.resolve(local, from["point"], from["basis"])
+            coords = CardThreshold.chart(original, from["point"], from["basis"])
+            received = CardThreshold.resolve(coords, toward["point"], toward["basis"])
+            signed = CardRelationings.point(received, chart)
+            back = CardRelationings.native_point(signed, chart)
+            recovered = CardThreshold.chart(back, toward["point"], toward["basis"])
+
+            %{
+              source: CardRelationings.point(original, chart),
+              signed: signed,
+              native: received,
+              depth: List.last(recovered),
+              inverse_error: norm(sub(recovered, local))
+            }
+          end
+        end
+
+      %{
+        id: "J06",
+        address: toward["address"],
+        faces: samples,
+        inverse: samples |> List.flatten() |> Enum.map(& &1.inverse_error) |> Enum.max()
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  # ResponsiveApproach alone owns the elected Pointer. Never infer its tip
+  # from the last Road sample, the Glass, or the computational pin.
+  defp pointer(%{cob: cob, tip: tip, extent: extent}, pin, chart) do
+    length = AtRestFitment.reservations().here
+    delta = sub(tip, cob)
+
+    if norm(delta) >= length and abs(norm(delta) - extent) < 1.0e-9 do
+      segment = [sub(tip, scale(unit(delta), length)), tip]
+      signed = Enum.map(segment, &CardRelationings.point(&1, chart))
+
+      %{
+        cob: CardRelationings.point(cob, chart),
+        tip: List.last(signed),
+        extent: extent,
+        native: segment,
+        segment: signed,
+        pin_distance: norm(sub(tip, pin)),
+        inverse:
+          Enum.zip_with(segment, signed, fn a, b ->
+            norm(sub(a, CardRelationings.native_point(b, chart)))
+          end)
+          |> Enum.max()
+      }
+    end
+  end
+
+  defp pointer(_, _, _), do: nil
 
   defp presentation(cards, turn, chart, occurrence) do
     receipt = turn["reciprocalSuccession"]

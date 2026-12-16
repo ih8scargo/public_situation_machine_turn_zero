@@ -108,6 +108,49 @@ defmodule CR089Test do
     refute SameMaterialCourse.read(cards, "C", a.binding.token, 1)
   end
 
+  test "J06 retains signed finite order and separates an elected Pointer from the computational pin" do
+    {_, _, cards} = acquire()
+    alias PublicSituationMachineTurnZero.Architecture.ResponsiveApproach
+
+    pose =
+      ResponsiveApproach.command(ResponsiveApproach.restore(cards["native"]["A"]), "point", %{
+        "x" => 310,
+        "y" => 220
+      })
+
+    pointed = put_in(cards, ["native", "A"], pose)
+    a = read(pointed, "A", 1)
+    b = read(pointed, "B", 1)
+    assert a.acquisition.pin == TheatreStanding.current_turn(cards)["succession"]["pin"]
+    assert a.crossing.inverse < 1.0e-9 and b.crossing.inverse < 1.0e-9
+    assert a.pointer.pin_distance > 0
+    assert a.pointer.tip == pose.pointer.tip
+    assert b.pointer.inverse < 1.0e-9
+    [from, toward] = a.pointer.native
+    assert_in_delta norm(sub(toward, from)), 0.01, 1.0e-10
+    assert_in_delta a.alongside.extent, 0.01, 1.0e-10
+    refute SameMaterialCourse.read(cards, "A", a.binding.token, 1)
+
+    changed =
+      put_in(
+        cards,
+        [
+          "traversaling_purchase",
+          "turns",
+          Access.at(1),
+          "reciprocalSuccession",
+          "conJointing",
+          "weave",
+          Access.at(1),
+          "path"
+        ],
+        []
+      )
+
+    refute read(changed, "A", 1).crossing
+    assert read(changed, "A", 1).occurrence == a.occurrence
+  end
+
   test "stale custody, substituted receiver, shifted Road and misordered marks refuse" do
     {_, _, cards} = acquire()
 
