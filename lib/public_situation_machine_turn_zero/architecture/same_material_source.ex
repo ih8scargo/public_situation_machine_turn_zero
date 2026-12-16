@@ -1,6 +1,7 @@
 defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialSource do
   @moduledoc "An ordered /02 File reservation, independent of physical Road length or a mounted sleeve."
   alias PublicSituationMachineTurnZero.Architecture.{
+    AcquiredTail,
     CardRelationings,
     FurnishingSurface,
     OperativeStringing,
@@ -54,6 +55,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialSource do
            "reciprocalSuccession" => receipt
          } = turn <- TheatreStanding.current_turn(cards),
          true <- retained_phase?(cards, turn),
+         true <- AcquiredTail.valid?(cards, turn),
          %{"id" => material} <- cards["piece"],
          %{
            "turn" => ^index,
@@ -150,9 +152,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialSource do
             binding,
             :token,
             seal(
-              {binding, turn["plane"], turn["ship"], turn["deformation"], receipt["predecessor"],
-               receipt["priorEyeToTail"], receipt["pinning"], receipt["conJointing"]["weave"],
-               get_in(cards, ["native", "A"])}
+              {binding, receipt["tailLink"], turn["plane"], turn["ship"], turn["deformation"],
+               receipt["predecessor"], receipt["priorEyeToTail"], receipt["pinning"],
+               receipt["conJointing"]["weave"], get_in(cards, ["native", "A"])}
             )
           ),
         turn: turn,

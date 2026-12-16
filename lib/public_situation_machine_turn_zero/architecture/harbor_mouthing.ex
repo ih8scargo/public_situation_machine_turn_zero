@@ -192,6 +192,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HarborMouthing do
            "reciprocalSuccession" => %{"revision" => revision} = receipt
          } = turn <-
            Enum.find(course["turns"], &(&1["index"] == entry["turn"])),
+         true <- PublicSituationMachineTurnZero.Architecture.AcquiredTail.filed?(cards, turn),
          true <- observed == receipt["turn"] and not is_nil(revision),
          true <- observed <= present and aperture == appointment["aperture"],
          true <- receipt["material"] == entry["material"],

@@ -122,6 +122,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
           next["draftSource"]
         )
 
+      ledger = order_revision(ledger, state["authoredMarks"], text)
       furnished = store(cards, Map.put(next, "authoredMarks", ledger))
 
       furnished =
@@ -146,6 +147,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
 
   def ordinary_draft(_, _),
     do: {:error, "Furnish a String within the existing 4096-byte Staging extent."}
+
+  # Keep one bounded chain of accepted changes in this authored occurrence.
+  # A revision is neither an aperture timestamp nor a new TURN.
+  defp order_revision(ledger, prior, text) do
+    if semantical?(text) and is_map(ledger["region"]) and is_map(ledger["source"]) do
+      same = prior && prior["region"] == ledger["region"] && prior["source"] == ledger["source"]
+      previous = same && prior["termOrder"]
+
+      order =
+        if previous && prior["revision"] == ledger["revision"] do
+          previous
+        else
+          count = if previous, do: previous["count"] + 1, else: 1
+          chain = {ledger["region"], ledger["source"], previous || nil, ledger["revision"]}
+          %{"count" => count, "digest" => digest(:erlang.term_to_binary(chain, [:deterministic]))}
+        end
+
+      Map.put(ledger, "termOrder", order)
+    else
+      ledger
+    end
+  end
 
   defp bind_draft_source(%{"text" => text} = state, data) do
     cond do

@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   @moduledoc "Signed inherited Card faces and the non-consequential personal Theatre register."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AcquiredTail,
     AuthoredMarkAddresses,
     AnchoredProjectioning,
     Bearingings,
@@ -570,6 +571,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     table = proposal["workingTable"]
 
     with true <- is_binary(holding) && inherited_holding in [nil, holding],
+         true <- AcquiredTail.intact?(state),
          true <- FurnishingSurface.ordinary_ready?(state, proposal),
          ^token <- FurnishingSurface.token(state, proposal),
          {:ok, staged} <- SeventhStaging.admit(state, data["staging"], proposal),
@@ -749,7 +751,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       })
 
     update_in(next, ["traversaling_purchase", "turns"], fn turns ->
-      List.update_at(turns, -1, &Map.put(&1, "reciprocalSuccession", witness))
+      linked = AcquiredTail.bind(prior, turn, witness)
+      List.update_at(turns, -1, &Map.put(&1, "reciprocalSuccession", linked))
     end)
   end
 

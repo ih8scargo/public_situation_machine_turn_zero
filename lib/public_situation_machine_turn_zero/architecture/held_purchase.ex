@@ -4,6 +4,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
   perimeter and the two embodied control axes supply comparisons only.
   """
   alias PublicSituationMachineTurnZero.Architecture.{
+    AcquiredTail,
     AtRestStorybooking,
     CardRelationings,
     ClaspedSections,
@@ -73,6 +74,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
       end
 
     "Acquired TURN #{hold.turn} · carried phase #{hold.phase.carried}. #{section} #{pointer} " <>
+      AcquiredTail.describe(hold.continuity) <>
+      " " <>
       "Pivot unavailable. Loaded FIVE contact, carried Table axis and SIDE-SIDE limits unverified."
   end
 
@@ -103,6 +106,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
         turn: b.turn,
         phase: phase,
         incidence: CommonPittoning.read(screen, seventh),
+        continuity: AcquiredTail.course(cards, t, chart),
         pointer: pointer(pose, chart),
         pivot: nil
       }

@@ -1,0 +1,227 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
+  @moduledoc """
+  Link the two acquired records at the existing Card writer. The link is an
+  integrity check in local custody, never an invitation or a material copy.
+  """
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestStorybooking,
+    Bearingings,
+    CardRelationings,
+    ConstitutionalAlignment,
+    DirectedHarbor,
+    ProjectioningManifold,
+    SameMaterialSource,
+    TheatreStanding
+  }
+
+  # Only acquisition fields. Subsequent Regarding and the live pose are not
+  # part of the recorded occurrence. Normalize native and stored JSON keys.
+  defp stamp(turn, receipt) do
+    [
+      Map.take(turn, ~w(index preceding aperture address ship plane deformation succession)),
+      Map.take(receipt, ~w(turn material revision aperture bearing predecessor pinning
+       authoredMarks road headTail interpolation stringingCustody groundwardCoursing))
+    ]
+    |> Jason.encode!()
+    |> Jason.decode!()
+    |> DirectedHarbor.seal()
+  end
+
+  defp stamp(t), do: stamp(t, t["reciprocalSuccession"] || %{})
+
+  defp predecessor(nil), do: nil
+
+  defp predecessor(prior) do
+    receipt = prior["reciprocalSuccession"] || %{}
+
+    DirectedHarbor.seal(
+      {stamp(prior), Map.take(receipt, ~w(tailLink authoredOrigin savedRooming))}
+    )
+  end
+
+  def bind(prior, turn, receipt) do
+    Map.put(receipt, "tailLink", %{
+      "prior" => predecessor(prior),
+      "current" => stamp(turn, receipt)
+    })
+  end
+
+  def intact?(cards) do
+    case TheatreStanding.current_turn(cards) do
+      %{"reciprocalSuccession" => %{"tailLink" => _}} = turn -> valid?(cards, turn)
+      _ -> true
+    end
+  end
+
+  # Earlier receipts remain readable in their original scope. Never issue
+  # a retrospective stamp or treat a missing historical link as verified.
+  def valid?(cards, %{"reciprocalSuccession" => %{"tailLink" => link}} = turn) do
+    case Enum.take(cards["traversaling_purchase"]["turns"], -2) do
+      [^turn] ->
+        turn["index"] == 1 and turn["preceding"] == 0 and
+          link == %{"prior" => nil, "current" => stamp(turn)}
+
+      [prior, ^turn] ->
+        prior["index"] == turn["preceding"] and prior["index"] + 1 == turn["index"] and
+          prior["ship"] == turn["ship"] and
+          link == %{"prior" => predecessor(prior), "current" => stamp(turn)} and
+          prior_intact?(prior)
+
+      _ ->
+        false
+    end
+  end
+
+  def valid?(cards, %{"reciprocalSuccession" => %{} = receipt}) do
+    case Enum.take(cards["traversaling_purchase"]["turns"], -2) do
+      [%{"reciprocalSuccession" => %{} = prior}, _] ->
+        not Map.has_key?(prior, "tailLink") and
+          receipt["headTail"]["predecessor"] == Map.take(prior, ~w(turn material revision))
+
+      _ ->
+        true
+    end
+  end
+
+  def valid?(_, _), do: false
+
+  # The caller must first resolve the exact retained Cabinet entry and event.
+  def filed?(cards, turn) do
+    case Enum.drop_while(cards["traversaling_purchase"]["turns"], &(&1 != turn)) do
+      [^turn, %{"reciprocalSuccession" => %{"tailLink" => link}} | _] ->
+        prior_intact?(turn) and link["prior"] == predecessor(turn)
+
+      [^turn | _] ->
+        prior_intact?(turn)
+
+      _ ->
+        false
+    end
+  end
+
+  defp prior_intact?(%{"reciprocalSuccession" => %{"tailLink" => link}} = prior),
+    do: link["current"] == stamp(prior)
+
+  defp prior_intact?(_), do: true
+
+  def read(cards, chart) when chart in ~w(A B) do
+    with %{turn: t} <- SameMaterialSource.read(cards), do: course(cards, t, chart)
+  end
+
+  def read(_, _), do: nil
+
+  def course(cards, %{"reciprocalSuccession" => %{"tailLink" => _}} = t, chart)
+      when chart in ~w(A B) do
+    prior = Enum.at(cards["traversaling_purchase"]["turns"], -2)
+    r = t["reciprocalSuccession"]
+
+    with true <- valid?(cards, t),
+         %{} = current <- record(t, chart),
+         {:ok, predecessor} <- previous(prior, t, chart),
+         true <- r["pinning"] == t["succession"]["pin"] do
+      %{
+        current: current,
+        time: %{
+          turn: t["index"],
+          ordered_revisions: get_in(r, ["authoredMarks", "termOrder", "count"]),
+          human_aperture: %{take_up: nil, relinquish: nil},
+          cob: %{
+            re_zippering: nil,
+            standing: get_in(r, ["twoArrows", "tail", "reZippering", "standing"])
+          }
+        },
+        previous: predecessor,
+        pin: CardRelationings.point(r["pinning"], chart),
+        purchase_from: if(predecessor, do: predecessor.tail),
+        same_path:
+          if(prior, do: prior["reciprocalSuccession"]["road"]["path"] == r["road"]["path"]),
+        same_registration:
+          if(prior,
+            do: prior["reciprocalSuccession"]["road"]["registration"] == r["road"]["registration"]
+          )
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  def course(_, _, _), do: nil
+
+  defp previous(nil, %{"index" => 1} = t, _) do
+    if t["succession"]["pin"] == ProjectioningManifold.reliable()["here"]["center"],
+      do: {:ok, nil}
+  end
+
+  defp previous(prior, t, chart) do
+    p = prior["reciprocalSuccession"]
+    r = t["reciprocalSuccession"]
+    pin = r["pinning"]
+
+    with %{} = old <- record(prior, chart),
+         true <-
+           r["predecessor"] == %{"turn" => p["turn"], "material" => p["material"], "tail" => pin},
+         true <- r["stringingCustody"]["preceding"] == Map.take(p, ~w(turn material revision)),
+         true <- r["headTail"]["predecessor"] == Map.take(p, ~w(turn material revision)),
+         true <-
+           pin == p["headTail"]["tail"]["point"] and
+             pin == ConstitutionalAlignment.terminal(prior),
+         %{"charts" => charts} <- ConstitutionalAlignment.purchase(prior, t["plane"]),
+         true <- charts[chart]["from"] == old.tail,
+         true <-
+           t["succession"]["office"] == "retained-tunnel" or
+             t["succession"]["purchase"]["charts"] == charts do
+      {:ok, old}
+    else
+      _ -> nil
+    end
+  end
+
+  defp record(%{"reciprocalSuccession" => r} = t, chart) when is_map(r) do
+    road = r["road"]
+    here = ProjectioningManifold.reliable()["here"]
+
+    with %{} = phase <- AtRestStorybooking.phase(t),
+         {:ok, _} <- AtRestStorybooking.replay(t),
+         %{extent: extent} <- SameMaterialSource.reserve(r["authoredMarks"]),
+         true <- t["index"] == r["turn"] and t["aperture"] == r["aperture"],
+         true <- r["revision"] == r["authoredMarks"]["revision"],
+         true <- r["headTail"]["result"] == Map.take(r, ~w(turn material revision)),
+         true <- road["fromFrame"] == Map.take(here, ~w(center basis)),
+         [first, _ | _] = path <- road["path"],
+         true <- first == here["center"] and List.last(path) == r["headTail"]["tail"]["point"],
+         measured = Bearingings.arc(path, chart)["developed"],
+         true <- abs(measured - road["developed"]) < 1.0e-9 do
+      sign = &CardRelationings.point(&1, chart)
+
+      %{
+        turn: t["index"],
+        phase: phase,
+        extent: extent,
+        length: measured,
+        here: sign.(first),
+        tail: sign.(List.last(path))
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp record(_, _), do: nil
+
+  def describe(nil), do: "No verified Tail link for this occurrence."
+
+  def describe(%{current: current, previous: previous}) do
+    prefix =
+      if previous do
+        "TURN #{previous.turn} Tail = PINNING and purchase FROM [#{point(previous.tail)}]. #{previous.extent} → #{current.extent} CUBICAL."
+      else
+        "First PINNING at reliable HERE. #{current.extent} CUBICAL."
+      end
+
+    prefix <>
+      " Road starts at reliable HERE [#{point(current.here)}] · developed #{decimal(current.length)}."
+  end
+
+  defp point(p), do: Enum.map_join(p, ", ", &decimal/1)
+  defp decimal(n), do: :erlang.float_to_binary(n * 1.0, decimals: 9)
+end
