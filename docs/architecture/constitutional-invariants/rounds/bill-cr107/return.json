@@ -1,0 +1,269 @@
+{
+  "entry": {
+    "commit": "7571924d9a4f2dc2cd33058fcfdf7f5ee52488ea",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-cr107/entry.json"
+  },
+  "candidate": "61e7b445b3ee6d3be970f69a3af8dac7345a54ec",
+  "executable": {
+    "commit": "01d3293e7295ff68c010874081aeeb76bead3f3f",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "61e7b445b3ee6d3be970f69a3af8dac7345a54ec",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-cr107/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr107/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr107/pretend-key-witness.exs",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Same authenticated FROM HERE and native confirmed selection survive re-entry under independent scope."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Signed reference is geometric and independent of verifier or session."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "Two signed frames and visitor optical offices remain distinctly located."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Exact selected TWO and source bound to the recipient metadata office."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Preview, exact source confirmation, Hailing and receipt are independent conditional acts."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "No TURN advance or actual material operation accompanies the synthetic delegated read."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Exact Folder/File custody and scoped preservation reference retain their current owner and separate integrity offices."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Positive proof is bound to recipient and current source; the request does not grant onward or bilateral authority."
+    },
+    "CI-114": {
+      "standing": "held",
+      "account": "Independent authorized broader Traversaling Furnishing and actual receiver fit remain held. Synthetic metadata scope verified only."
+    },
+    "CI-115": {
+      "standing": "held",
+      "account": "Physical RE-SOUNDING and consequential release remain separately held."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Signed native scope and two optical offices remain distinct from directional authorization."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Actual mounted material, extent and transfer retain independent bound and phase obligations."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Reauthentication preserves the local scoped selection, while ordinary Return or relinquishment has its own office."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Exact native A/B transport does not create authorization or fitted receiving structure."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact Human answer recovered and read back. Published branch verification follows publication."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Existing authority interfaces issued and verified a metadata-only grant in an isolated migrated synthetic database. No token or fixture credential value printed.",
+      "evidence": {
+        "commit": "61e7b445b3ee6d3be970f69a3af8dac7345a54ec",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr107/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Tested wrong parties, scope and source, stale Standing, replay, withdrawal, replacement and supersession, session renewal and loss; separate Phoenix expiry fixture and native one-hour bound verified.",
+      "evidence": {
+        "commit": "61e7b445b3ee6d3be970f69a3af8dac7345a54ec",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr107/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Native calls ran in an isolated synthetic harness. This round did not execute ordinary browser controls or production custody. Gobbs connected results remain separate."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Restored read-only Invariants on the same operative source and all 139 dependencies for this round.",
+      "evidence": {
+        "commit": "61e7b445b3ee6d3be970f69a3af8dac7345a54ec",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr107/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority"
+  ]
+}
