@@ -5,6 +5,7 @@ export class AtRestSounding {
     this.root = root
     this.save = save
     this.preferences = {level: 25, muted: false}
+    this.epoch = 0
     this.voices = new Map()
     const listen = (element, name, action) => element.addEventListener(name, action, {signal})
     const control = name => root.querySelector(`[data-sound="${name}"]`)
@@ -22,10 +23,12 @@ export class AtRestSounding {
   }
 
   async resume(event) {
-    if (!event.isTrusted) return
+    if (!event.isTrusted || this.destroyed) return
+    const epoch = ++this.epoch
     try {
       // Begin browser authorization in the trusted gesture, before any server work.
       await start()
+      if (epoch !== this.epoch) return
       this.unavailable = false
       if (!this.output) {
         this.context = getContext().rawContext
@@ -37,6 +40,7 @@ export class AtRestSounding {
       }
       this.apply(this.preferences)
     } catch {
+      if (epoch !== this.epoch) return
       this.unavailable = true
       this.render()
     }
@@ -74,6 +78,7 @@ export class AtRestSounding {
 
   receiveScope(scope) {
     if (scope === this.selectionScope) return
+    if (this.selectionScope != null) this.release()
     this.selectionScope = scope
     this.selectionSequence = 0
   }
@@ -87,15 +92,16 @@ export class AtRestSounding {
   }
 
   native(measurement) {
-    if (this.test.disabled) return "SOUNDING is off, muted or at zero output."
-    const ratio = measurement.ratio
-    if (!Number.isFinite(ratio) || ratio <= 0 || ratio > 1) return "The native length ratio refuses."
     this.stopNative()
-    const base = Math.min(880, Math.max(80 / ratio, 440))
-    if (base * ratio < 80) return "The ratio falls outside the appointed 80–880 Hz range."
-    // The existing master tops out at .15. The native preview remains at .10 or lower.
-    this.nativeVoice = this.play(base, base * ratio, .27, 2 / 3)
-    return "Sounding " + base.toFixed(1) + " → " + (base * ratio).toFixed(1) + " Hz."
+    const {ratio, hz, level} = measurement
+    const end = hz * ratio
+    if (![hz, ratio, level].every(Number.isFinite) || ratio <= 0 || ratio >= 1 ||
+        hz < 80 || hz > 880 || end < 80 || end > 880 || level < 0 || level > .10)
+      return "Comparison unavailable within 80–880 Hz and 0–10%."
+    if (this.destroyed || this.test.disabled || !level) return "SOUNDING is off, muted or at zero output."
+    // The existing master reaches .15 at full gain. The elected level is an absolute cap.
+    this.nativeVoice = this.play(hz, end, .27, level / .15)
+    return "Sounding " + hz + " → " + end.toFixed(3) + " Hz."
   }
 
   stopNative() {
@@ -129,6 +135,13 @@ export class AtRestSounding {
   }
 
   destroy() {
+    this.destroyed = true
+    this.release()
+  }
+
+  release() {
+    ++this.epoch
+    this.nativeVoice = null
     this.context?.removeEventListener("statechange", this.onState)
     const voices = [...this.voices]
     this.voices.clear()
@@ -138,5 +151,7 @@ export class AtRestSounding {
     }
     this.meter?.dispose()
     this.output?.dispose()
+    this.context = this.output = this.meter = this.onState = null
+    this.render()
   }
 }

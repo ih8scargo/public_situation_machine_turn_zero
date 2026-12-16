@@ -1669,6 +1669,17 @@
               Check Projectioning Light Scan
             </button>
             <p id="at-rest-on-on-scan-reading" hidden></p>
+            <label>
+              Comparison Tone (Hz)
+              <input id="at-rest-on-on-hz" type="number" min="80" max="880" step="any" />
+            </label>
+            <label>
+              Output cap (%)
+              <input id="at-rest-on-on-level" type="number" min="0" max="10" step="any" />
+            </label>
+            <button type="button" id="at-rest-on-on-tone" data-architecture="on-on-tone" disabled>
+              Save comparison Tone
+            </button>
             <button
               type="button"
               id="at-rest-on-on-sound"

@@ -2278,8 +2278,12 @@ class Aperture {
       this.requestOnOn("return")
       return
     }
-    if (action === "on-on-sound") {
-      if (event?.isTrusted) this.requestOnOn("sound")
+    if (action === "on-on-tone" || action === "on-on-sound") {
+      if (!event?.isTrusted || !this.onOnTone) return
+      const guard = this.onOnTone.guard
+      if (action === "on-on-sound") this.requestOnOn("sound", {guard})
+      else this.requestOnOn("tone", {guard, hz: this.element("on-on-hz").value,
+        level: this.element("on-on-level").value})
       return
     }
     if (action === "on-on-scan") {
@@ -2560,9 +2564,14 @@ class Aperture {
   }
 
   requestOnOn(operation, data = {}, then) {
+    if (operation === "return") {
+      this.onOnRequest = null
+      this.sounding.release()
+    }
     if (this.onOnRequest) return
     const architecture = this.architecture
-    if (operation !== "scan" && operation !== "sound") this.sounding.stopNative()
+    this.sounding.stopNative()
+    this.element("on-on-sound-reading").textContent = ""
     const request = this.onOnRequest = Symbol()
     const context = this.context
     const view = operation === "move" && !architecture.onOn ?
@@ -2596,9 +2605,18 @@ class Aperture {
         architecture.closure = null
       }
       if (reply.selectioning) this.sounding.selection(reply.selectioning)
-      if (operation === "sound") {
+      if (reply.refusal) this.sounding.stopNative()
+      if (reply.tone) {
+        this.onOnTone = reply.tone
+        this.element("on-on-hz").value = reply.tone.hz
+        this.element("on-on-level").value = +(reply.tone.level * 100).toFixed(8)
+      }
+      if (operation === "sound" || operation === "tone") {
+        const m = reply.sound
         this.element("on-on-sound-reading").textContent = reply.refusal ??
-          ("c/(c+q) = " + reply.sound.ratio.toFixed(6) + " · " + this.sounding.native(reply.sound))
+          (m ? "Station "+m.station+" · c/(c+q) = "+m.ratio+" · "+m.hz+" → "+m.endpoint.toFixed(6)+
+            " Hz · "+(m.level*100).toFixed(2)+"% cap · "+this.sounding.native(m)+
+            " Secure purchase pending." : "Tone saved for comparison. No sound requested.")
       }
       architecture.draw()
       this.renderArchitecture()
@@ -2624,7 +2642,9 @@ class Aperture {
   }
 
   resetOnOn() {
-    this.sounding.stopNative()
+    if (this.onOnRequest || this.onOnToken) this.sounding.release()
+    this.onOnTone = null
+    this.element("on-on-sound-reading").textContent = ""
     this.cancelOnOnDrag()
     if (this.onOnToken) this.sendPreference("at-rest-on-on", {operation: "return", token: this.onOnToken}, () => {})
     this.onOnRequest = null
@@ -2728,6 +2748,7 @@ class Aperture {
       reciprocal.textContent = reading.readback?.side === "B" ? "Regard FROM HERE" : "Regard FROM OVER ACROSS"
       this.element("on-on-scan").disabled = !reading.readback
       this.element("on-on-sound").disabled = !reading.readback || Boolean(reading.closure)
+      this.element("on-on-tone").disabled = this.element("on-on-sound").disabled
       if (!reading.readback) this.element("on-on-sound-reading").textContent = ""
       this.element("on-on-scan-reading").hidden = !reading.scan
       this.element("on-on-scan-reading").textContent = reading.scan ? `${reading.scan.source}. ${reading.scan.refusal}` : ""
@@ -3672,6 +3693,7 @@ class Aperture {
     this.undulation?.finish()
     this.roundabout?.release()
     for (const contact of this.contacts.values()) clearTimeout(contact.disclosure)
+    this.onOnRequest = null
     this.sounding.destroy()
     this.abort.abort()
     this.observeDisclosure.disconnect()

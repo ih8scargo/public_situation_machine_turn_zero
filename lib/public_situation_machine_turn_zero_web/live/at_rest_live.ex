@@ -18,6 +18,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestInscriptioning,
     AtRestNativeIII,
     AtRestOnOn,
+    SensoryRegarding,
     AtRestRecursive,
     AtRestRestep,
     AtRestStorybooking,
@@ -1101,14 +1102,23 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         params["operation"] == "closure" ->
           AtRestOnOn.closure(state, context.receiver_revision, cards, holding, params)
 
-        params["operation"] == "sound" ->
-          AtRestOnOn.sound(state, context.receiver_revision, params)
+        params["operation"] in ["sound", "tone"] ->
+          on_on_comparison(socket, state, cards, context.receiver_revision, params)
 
         params["operation"] == "scan" ->
           AtRestOnOn.scan(state, context.receiver_revision, params)
 
         true ->
           AtRestOnOn.operate(state, context.receiver_revision, params)
+      end
+
+    result =
+      case result do
+        {:ok, next, %{reading: _} = reply} ->
+          {:ok, next, Map.put(reply, :tone, SensoryRegarding.tone_reference(cards))}
+
+        other ->
+          other
       end
 
     case result do
@@ -2316,6 +2326,48 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
        token: next.token,
        reading: SituatedCamera.tamping_comparison(next.reference, next.position, next.chart)
      }, assign(socket, tamping_session: next)}
+  end
+
+  defp on_on_comparison(socket, state, cards, revision, params) do
+    tone = SensoryRegarding.tone_reference(cards)
+    holding = socket.assigns.holding
+
+    with true <- params["guard"] == tone.guard,
+         {:ok, next, %{sound: measurement}} <- AtRestOnOn.sound(state, revision, params),
+         true <- state.subject.revision == measurement["revision"] do
+      if params["operation"] == "tone" do
+        with true <- socket.assigns.identity == :recognized and socket.assigns.succession == true,
+             {:ok, saved} <-
+               Grounding.card_event(
+                 socket.assigns.owner,
+                 :ft,
+                 "sounding_profile",
+                 %{
+                   "turn" => state.subject.turn,
+                   "draft" => state.subject.revision,
+                   "profile_guard" => tone.guard,
+                   "hz" => params["hz"],
+                   "level" => params["level"],
+                   "expected_sequence" => cards["sequence"],
+                   "expected_holding" => holding
+                 },
+                 cards
+               ) do
+          {:ok, next, %{tone: SensoryRegarding.tone_reference(saved)}}
+        else
+          _ ->
+            {:error,
+             "Recover your authenticated current draft and elect 80–880 Hz with a level from 0 to 10."}
+        end
+      else
+        with {:ok, sound} <- SensoryRegarding.comparison(measurement, tone) do
+          {:ok, next, %{sound: sound}}
+        end
+      end
+    else
+      {:error, _} = error -> error
+      _ -> {:error, "Recover the current signed station, draft and Tone before comparing."}
+    end
   end
 
   defp current_packet?(socket, params) do
