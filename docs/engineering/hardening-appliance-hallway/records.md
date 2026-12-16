@@ -126,3 +126,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-078 · Receiving Return](gobbs-cr078/receiving.md), [first Card increment](gobbs-cr078/README.md) and [reciprocal OAG, Card Motor and paired Glass](gobbs-cr078-oag/README.md) cover executable 0b6e7cea9128a09db9fb3b434e19bc144069b16e. Includes corrected View B scene incidence, signed Return, the isolated directed advance and Bill CR-082 cross-read. The common Cushion purchase, /02 tip fold and Human Furnishing remain held. [Hallway Return](returns/gobbs-cr078-oag.json).
 
 - [Gobbs CR-089 · Receiving Return](gobbs-cr089/receiving.md) continues the sealed CR-078 baseline and the CR-088 RE-SEATING correction.
+
+- [Gobbs CR-089 with CR-090 · Constructioning Return](gobbs-cr089/README.md) records the signed /02 File course, seated Ray, directed Collar controls, SEVENTH and exact Return at cf4f82fe. Physical mounting remains held.

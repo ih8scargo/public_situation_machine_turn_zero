@@ -1,0 +1,1022 @@
+{
+  "executable": "cf4f82feffe3ce7cf5f54ba332691719e8d6e5e2",
+  "authority": {
+    "commission": "6df8252bdef03c1d008ad31f665ccc9871b4bf93",
+    "recovery": "39cad312fc58416c5184085fae7fb6eeea3c32e3",
+    "Bill": "69fe0c04150f2ddeb92eb78cfa0aded82f4cb67e",
+    "Earline": "d1f85ebf2049df77419584ab8d9ca0b64d8cc0a9"
+  },
+  "native": {
+    "orders": [
+      {
+        "count": 23,
+        "semantic": 23,
+        "road": [
+          0,
+          0.44901407140482286
+        ],
+        "lastBounds": [
+          22,
+          23
+        ],
+        "maxInverse": 1.0667388882858398e-14,
+        "threeReadsUs": 57921
+      },
+      {
+        "count": 27,
+        "semantic": 27,
+        "road": [
+          0,
+          0.44901407140482286
+        ],
+        "lastBounds": [
+          26,
+          27
+        ],
+        "maxInverse": 1.0695084443661336e-14,
+        "threeReadsUs": 16420
+      },
+      {
+        "count": 50,
+        "semantic": 50,
+        "road": [
+          0,
+          0.44901407140482286
+        ],
+        "lastBounds": [
+          49,
+          50
+        ],
+        "maxInverse": 2.1316282072803006e-14,
+        "threeReadsUs": 16103
+      }
+    ],
+    "charts": [
+      {
+        "light": {
+          "origin": [
+            3,
+            3.63,
+            -1
+          ],
+          "sacral_along": -3.103975843161285,
+          "sacral_line_distance": 1.2234618772447265,
+          "aperture": true
+        },
+        "comparison": [
+          [
+            5.491975801990148,
+            1.636924855827824,
+            -0.9592435133991755
+          ],
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        ],
+        "chart": "A",
+        "eye": {
+          "origin": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "sacral_along": -0.4955061377776397,
+          "sacral_line_distance": 0.2569020580390252,
+          "aperture": true
+        },
+        "current": 2,
+        "nativePin": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "electedPointer": {
+          "native": [
+            [
+              6.144163286936159,
+              1.025,
+              1.1837391846761764
+            ],
+            [
+              6.152873629154206,
+              1.025,
+              1.1886514080469648
+            ]
+          ],
+          "inverse": 0.0,
+          "segment": [
+            [
+              6.144163286936159,
+              1.025,
+              1.1837391846761764
+            ],
+            [
+              6.152873629154206,
+              1.025,
+              1.1886514080469648
+            ]
+          ],
+          "extent": 0.5,
+          "cob": [
+            5.717356518251885,
+            1.025,
+            0.9430402395075528
+          ],
+          "tip": [
+            6.152873629154206,
+            1.025,
+            1.1886514080469648
+          ],
+          "pin_distance": 2.322380869407309
+        },
+        "alongside": {
+          "from": [
+            2.074484837605337,
+            3.601455808502141,
+            -2.0884089352246478
+          ],
+          "toward": [
+            2.0807611844574883,
+            3.6,
+            -2.0807611844574883
+          ],
+          "extent": 0.01000000000000011
+        },
+        "occurrenceInverse": 3.7238012298709097e-16,
+        "screen": {
+          "signed": -0.198961871657297,
+          "parameter": 2.520810860985494,
+          "inside": true,
+          "point": [
+            5.498361316135508,
+            1.6300000000000003,
+            -0.9558861958891294
+          ],
+          "uv": [
+            0.49999999999999994,
+            0.5000000000000001
+          ]
+        },
+        "horn": -0.020827625302982197,
+        "maxRollReturn": 6.661338147750939e-16,
+        "earlier": 1,
+        "trial": [
+          {
+            "reverse": 1.0583333333333333,
+            "forward": -0.05833333333333331,
+            "segment": false,
+            "inside": false
+          },
+          {
+            "reverse": 1.0583333333333333,
+            "forward": -0.05833333333333331,
+            "segment": false,
+            "inside": false
+          }
+        ],
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "support": [
+          0.11320131292716785,
+          -0.02319473953894334,
+          -0.027539882582141254
+        ],
+        "oblique": [
+          0.10756800900265222,
+          -0.029790189310024827,
+          -0.03135101588976099
+        ],
+        "carried": [
+          {
+            "phase": "over",
+            "carried": [
+              0.10756800900265238,
+              -0.029790189310024924,
+              -0.031351015889761136
+            ],
+            "vertical_control": [
+              0.009087233701431384,
+              0.08878130402290024,
+              0.12080919752172495
+            ]
+          },
+          {
+            "phase": "around",
+            "carried": [
+              0.10756800900265222,
+              -0.02979018931002482,
+              -0.031351015889761
+            ],
+            "vertical_control": [
+              0.09020319123595928,
+              0.12620301788491928,
+              -0.06748892859519821
+            ]
+          }
+        ],
+        "orderDifference": 0.1871241612407296,
+        "hinge": [
+          0,
+          0.37608820468630233,
+          0.6292244963020828
+        ]
+      },
+      {
+        "light": {
+          "origin": [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          "sacral_along": -3.103975843161285,
+          "sacral_line_distance": 1.2234618772447265,
+          "aperture": true
+        },
+        "comparison": [
+          [
+            8.491975801990147,
+            4.060756486600824,
+            -1.236924855827824
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        ],
+        "chart": "B",
+        "eye": {
+          "origin": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "sacral_along": -0.4955061377776397,
+          "sacral_line_distance": 0.2569020580390252,
+          "aperture": true
+        },
+        "current": 2,
+        "nativePin": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "electedPointer": {
+          "native": [
+            [
+              6.144163286936159,
+              1.025,
+              1.1837391846761764
+            ],
+            [
+              6.152873629154206,
+              1.025,
+              1.1886514080469648
+            ]
+          ],
+          "inverse": 4.440892098500626e-16,
+          "segment": [
+            [
+              9.144163286936159,
+              6.203739184676176,
+              -0.625
+            ],
+            [
+              9.152873629154206,
+              6.208651408046965,
+              -0.625
+            ]
+          ],
+          "extent": 0.5,
+          "cob": [
+            8.717356518251885,
+            5.963040239507553,
+            -0.625
+          ],
+          "tip": [
+            9.152873629154206,
+            6.208651408046965,
+            -0.625
+          ],
+          "pin_distance": 2.322380869407309
+        },
+        "alongside": {
+          "from": [
+            5.074484837605337,
+            2.931591064775352,
+            -3.201455808502141
+          ],
+          "toward": [
+            5.080761184457488,
+            2.9392388155425113,
+            -3.2
+          ],
+          "extent": 0.01000000000000011
+        },
+        "occurrenceInverse": 3.510833468576701e-16,
+        "screen": {
+          "signed": -0.1989618716572971,
+          "parameter": 2.520810860985493,
+          "inside": true,
+          "point": [
+            8.498361316135508,
+            4.064113804110871,
+            -1.2300000000000009
+          ],
+          "uv": [
+            0.4999999999999998,
+            0.5000000000000002
+          ]
+        },
+        "horn": -0.020827625302982197,
+        "maxRollReturn": 8.881784197001252e-16,
+        "earlier": 1,
+        "trial": [
+          {
+            "reverse": 1.0583333333333333,
+            "forward": -0.05833333333333331,
+            "segment": false,
+            "inside": false
+          },
+          {
+            "reverse": 1.0583333333333333,
+            "forward": -0.05833333333333331,
+            "segment": false,
+            "inside": false
+          }
+        ],
+        "sacral": [
+          6.0,
+          1.8449999999999998,
+          -0.7
+        ],
+        "support": [
+          0.11320131292716785,
+          -0.02319473953894334,
+          -0.027539882582141254
+        ],
+        "oblique": [
+          0.10756800900265222,
+          -0.029790189310024827,
+          -0.03135101588976099
+        ],
+        "carried": [
+          {
+            "phase": "over",
+            "carried": [
+              0.10756800900265238,
+              -0.029790189310024924,
+              -0.031351015889761136
+            ],
+            "vertical_control": [
+              0.009087233701431384,
+              0.08878130402290024,
+              0.12080919752172495
+            ]
+          },
+          {
+            "phase": "around",
+            "carried": [
+              0.10756800900265222,
+              -0.02979018931002482,
+              -0.031351015889761
+            ],
+            "vertical_control": [
+              0.09020319123595928,
+              0.12620301788491928,
+              -0.06748892859519821
+            ]
+          }
+        ],
+        "orderDifference": 0.1871241612407296,
+        "hinge": [
+          0,
+          0.37608820468630233,
+          0.6292244963020828
+        ]
+      }
+    ]
+  },
+  "matchedDoorway": {
+    "count": 82,
+    "changed": [
+      "doorway:letter-R"
+    ],
+    "checks": [
+      {
+        "exact": true,
+        "pose": "open",
+        "retained_us": 28787,
+        "rebuild_us": 1012042
+      },
+      {
+        "exact": true,
+        "pose": "passing",
+        "retained_us": 66360,
+        "rebuild_us": 1322404
+      },
+      {
+        "exact": true,
+        "pose": "passed",
+        "retained_us": 148182,
+        "rebuild_us": 994103
+      }
+    ]
+  },
+  "ordinary": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.49999999999999994,
+        0.5000000000000001
+      ],
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.4999999999999998,
+        0.5000000000000002
+      ],
+      "returned": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.49999999999999994,
+        0.5000000000000001
+      ],
+      "returned": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.4999999999999998,
+        0.5000000000000002
+      ],
+      "returned": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.49999999999999994,
+        0.5000000000000001
+      ],
+      "returned": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.4999999999999998,
+        0.5000000000000002
+      ],
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "A",
+      "crossed": true,
+      "turn": 2,
+      "separation": 1.728035085019827,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": null,
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "B",
+      "crossed": true,
+      "turn": 2,
+      "separation": 1.728035085019827,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": null,
+      "returned": true
+    }
+  ],
+  "unchangedReplays": {
+    "bill": {
+      "return_exact": true,
+      "axes": {
+        "xt": [
+          -0.1980198019801978,
+          0.0,
+          -0.9801980198019802
+        ],
+        "yt": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "collar": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1609359488049815,
+            7.63,
+            -2.0501433146141057
+          ]
+        ],
+        "receipt_normal": [
+          0.9801980198019802,
+          0.0,
+          -0.1980198019801978
+        ],
+        "collar_terminal_line": [
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          [
+            5.498361316135508,
+            7.63,
+            -0.9558861958891294
+          ]
+        ],
+        "terminal_transport_returns": [
+          0.0,
+          4.440892098500626e-16
+        ],
+        "receipt_center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "collar_start_to_receiver": 1.728035085019827
+      },
+      "held_mount_fields_in_prepared_and_acquired": 8,
+      "on_on_r62_mount": null
+    },
+    "earline": {
+      "signed_comparisons": {
+        "line_vs_normal": 0.0,
+        "line_vs_xt": 0.0,
+        "line_vs_inverse": -1.0
+      },
+      "closed_eye_hit": true,
+      "closed_light_hit": false,
+      "ordinary_a_return_exact": true,
+      "wrong_source_permission": null,
+      "phase_refusals": [
+        "stale_turn",
+        "stale_draft",
+        "wrong_receiver"
+      ],
+      "reseating": {
+        "phase": "re-seated",
+        "prelock_advance": "unchanged",
+        "step_probe": "unchanged"
+      }
+    }
+  },
+  "oag": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true,
+      "motor": [
+        [
+          "B",
+          8,
+          12
+        ],
+        [
+          "A",
+          8,
+          12
+        ],
+        [
+          "A",
+          9,
+          13
+        ],
+        [
+          "B",
+          9,
+          13
+        ]
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true,
+      "motor": [
+        [
+          "B",
+          8,
+          12
+        ],
+        [
+          "A",
+          8,
+          12
+        ],
+        [
+          "A",
+          9,
+          13
+        ],
+        [
+          "B",
+          9,
+          13
+        ]
+      ]
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true,
+      "motor": [
+        [
+          "B",
+          8,
+          12
+        ],
+        [
+          "A",
+          8,
+          12
+        ],
+        [
+          "A",
+          9,
+          13
+        ],
+        [
+          "B",
+          9,
+          13
+        ]
+      ]
+    }
+  ],
+  "needle": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "exactABAReturn": true,
+      "independentPivot": true,
+      "exactFocus": true,
+      "held": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "exactABAReturn": true,
+      "independentPivot": true,
+      "exactFocus": true,
+      "held": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "exactABAReturn": true,
+      "independentPivot": true,
+      "exactFocus": true,
+      "held": true
+    }
+  ],
+  "controls": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true
+    }
+  ],
+  "harbor": {
+    "directed": {
+      "foreignReferenceRefused": true,
+      "layouts": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "currentTurn": 2,
+          "observedTurn": 1,
+          "exactStandingAndView": true,
+          "exactFocus": true,
+          "lateReplyDiscarded": true
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "currentTurn": 2,
+          "observedTurn": 1,
+          "exactStandingAndView": true,
+          "exactFocus": true,
+          "lateReplyDiscarded": true
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "currentTurn": 2,
+          "observedTurn": 1,
+          "exactStandingAndView": true,
+          "exactFocus": true,
+          "lateReplyDiscarded": true
+        }
+      ]
+    },
+    "plain": {
+      "foreignReferenceRefused": true,
+      "layouts": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "currentTurn": 2,
+          "observedTurn": 1,
+          "exactStandingAndView": true,
+          "exactFocus": true,
+          "lateReplyDiscarded": true
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "currentTurn": 2,
+          "observedTurn": 1,
+          "exactStandingAndView": true,
+          "exactFocus": true,
+          "lateReplyDiscarded": true
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "currentTurn": 2,
+          "observedTurn": 1,
+          "exactStandingAndView": true,
+          "exactFocus": true,
+          "lateReplyDiscarded": true
+        }
+      ]
+    }
+  },
+  "conditioning": {
+    "twoWayHailing": true,
+    "foreignRefused": true,
+    "withdrawRefused": true,
+    "replayRefused": true,
+    "optionalRegardPreservedStanding": true,
+    "separatelyElectedReceive": true,
+    "harborReturnClearsHailing": true,
+    "layouts": [
+      {
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true,
+        "helmetUnappointedRefused": true,
+        "helmetExactReturn": true,
+        "arcReplyDiscarded": true
+      },
+      {
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true,
+        "helmetUnappointedRefused": true,
+        "helmetExactReturn": true,
+        "arcReplyDiscarded": true
+      },
+      {
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true,
+        "helmetUnappointedRefused": true,
+        "helmetExactReturn": true,
+        "arcReplyDiscarded": true
+      }
+    ]
+  },
+  "ordinaryRoute": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "localities": 9,
+      "facings": 20
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "localities": 9,
+      "facings": 20
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "localities": 9,
+      "facings": 20
+    }
+  ],
+  "isolated": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "turn": 1,
+      "successorTurn": 2,
+      "peerTurn": 2,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "reorderedRefusal": "Recover the current signed Cross LOCK on the originating Face."
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "turn": 1,
+      "peerTurn": 1,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "turn": 1,
+      "peerTurn": 1,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true
+    }
+  ],
+  "continuing": {
+    "relinquishment": true,
+    "supersededRefusal": true,
+    "restartedProcess": true,
+    "layouts": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "rows": 4
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "rows": 4
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "rows": 4
+      }
+    ]
+  },
+  "tests": {
+    "exUnit": "613 tests, 0 failures, 1 skipped",
+    "seed": 732186,
+    "javascript": 276,
+    "status": 0
+  }
+}
