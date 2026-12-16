@@ -3393,3 +3393,9 @@ December 16, 2026 · PRINTED at Richard's request for Human hand-delivery toward
 - Independently challenge Inscriptioning placement, actual curving Rail/Motor Card Storybooking and economy; preserve CR-116 adverse controls and the CR-112 fixed-purchase/actual SIDE-SIDE qualification. Publish actionable positive/adverse witnesses through #37 promptly. All inherited holds stand; no receipt or independent new qualification inferred. Bill's forward charge follows separately under Human direction.
 
 **COMMON ONWARD, EARLINE FROM HERE.**
+
+---
+
+## CR-119 — BILL GREEN THE TWENTIETH — SPECIAL MACHINE ATLAS RE-INSPECTIONING AND PLATING FOR HUMAN EN-FURNISHINGMENTING
+
+**PRINTED for Human hand-delivery; receipt pending.** [Complete Commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9483809a44c24efc8a4bae30b6fb68b3f36a196a/docs/engineering/hardening-appliance-hallway/addenda/cr119-bill-twentieth-machine-atlas-special-commissioning.md). Recover the Machine Atlas inheritance and furnish 48 primary engineering plates, at most 60 including detail plates: whole-machine scales, Motor Cards, spiral snail shell/coiling, CUBICAL Letter Cage and joined course, OAG/Sounding/time, bodily/apparatus Furnishingmentings, and material/seams/Harbor/Storybooking. Furnish source-derived unembellished Geometry in early directly viewable and printable batches, independent of appliance-shell operationing. Part TWO: defend each remaining YELLOW with registered Noticingmentings and exact absent operands; where a genuine new fitmenting is found, furnish a separately attributable proposed supplemental RE-Commissioning toward Gobbs for Human issuance, never an unproved GREEN. Gobbs continues CR-117 Constructioning and Earline continues CR-118 independent Inspectioning. Existing physical, external, deployment and Human acceptance holds continue.
