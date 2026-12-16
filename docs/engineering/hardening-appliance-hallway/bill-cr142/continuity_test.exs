@@ -437,6 +437,58 @@ defmodule Bill142.ContinuityTest do
     assert turns(s.pending) == turns(s.first)
   end
 
+  # This branch is only available on Gobbs's later CR-143 reader.
+  if Code.ensure_loaded?(PublicSituationMachineTurnZero.Architecture.ContinuityProduction) do
+    test "CR-143 event reader separates the real sibling records before any whole claim", s do
+      alias PublicSituationMachineTurnZero.Architecture.ContinuityProduction
+      # Controlled values matching only the public fields consumed by receipt/3.
+      # No real Cabinet, permission or elected owner is created by these maps.
+      t = turn(s.whole)
+      evt = hd(s.whole["events"])
+
+      base = %{
+        "holding" => t["ship"],
+        "turn" => 3,
+        "material" => t["reciprocalSuccession"]["material"],
+        "operationOccasion" => evt["occasion"],
+        "face" => "A",
+        "origin" => t["origin"],
+        "aperture" => t["aperture"],
+        "source" => evt["source"]
+      }
+
+      move =
+        Map.merge(base, %{"kind" => "trajectory", "operation" => "surface_open", "occasion" => 1})
+
+      save =
+        Map.merge(base, %{
+          "kind" => "custody",
+          "operation" => "preserve",
+          "occasion" => 2,
+          "secureReference" => "synthetic"
+        })
+
+      file = Map.merge(base, %{"availability" => "verified", "reference" => "synthetic"})
+      desk = %{scope: t["ship"], turn: 3, events: [move, save], files: [file]}
+
+      for c <- [s.whole, s.ordinary] do
+        assert %{occasion: 15} = ContinuityProduction.receipt(c, desk, turn(c))
+
+        for bad <- [
+              %{desk | scope: "other"},
+              %{desk | events: [save, move]},
+              %{desk | files: []},
+              %{desk | turn: 2}
+            ] do
+          assert is_nil(ContinuityProduction.receipt(c, bad, turn(c)))
+        end
+      end
+
+      assert is_nil(ContinuityProduction.receipt(s.ordinary, desk, t))
+      assert is_nil(ContinuityProduction.receipt(s.whole, desk, turn(s.ordinary)))
+    end
+  end
+
   defp evidence(s) do
     f = AtRestFootings.read(s.whole)
     h = HelicalNext.reference()

@@ -1,0 +1,49 @@
+{
+  "scope": "Forward Engineering, isolated synthetic comparisons. Counts overlap. No hosted browser or actual client acquisition.",
+  "baseline": "54f3f1c22376954541d96ef65fc003cd0c5b0ccd",
+  "authority": [
+    "8e34f4b8cbd747dd6cce57be3a9151aa61468722",
+    "3b9e4de11bb610f052654dd3b4355ecb2daf34b0",
+    "9c0f1257dc87d5a02f99234cc5c15eda66ede3c9",
+    "05cca10e130e08f769969c06bbbff05e41e4d4e2"
+  ],
+  "native": [
+    {
+      "revision": "fe2c916ccf7143700b7d71d937fc557c32137adc",
+      "precommit": "Local gate passed. Default 60 s ExUnit timeouts in OpeningSliceProjection and RoomFromHere. Initial mix precommit returned 2.",
+      "rerun": "mix test --seed 142 --timeout 240000",
+      "tests": 657,
+      "failures": 0,
+      "skip": 1,
+      "js": 298,
+      "jsFailures": 0,
+      "focused": 76,
+      "focusedFailures": 0,
+      "focusedCommand": "mix test \"$review/continuity_test.exs\" \"$review/../bill-ordered/ordered_test.exs\" test/cr{094,101,130,137,141}_test.exs test/public_situation_machine_turn_zero/architecture/{helical_next,projectioning_law,resounding_readiness,rooming_fashion,at_rest_restep,card_motor,theatre_standing,at_rest_docenting,at_rest_conjoint,conjoint_diorama}_test.exs --seed 142 --timeout 180000",
+      "historical": "Unmodified steering/verify-restep.mjs passed, including 120 picks. Both PRETEND relationships independently exercised in verify.py."
+    },
+    {
+      "revision": "6157391ef874a35c8124281bfdd716e8625a475a",
+      "focused": 80,
+      "focusedFailures": 0,
+      "js": 300,
+      "jsFailures": 0,
+      "environment": "Restored the manifold-service astronomy-engine dependency after a missing package on first JS launch.",
+      "command": "mix test \"$review/continuity_test.exs\" \"$review/../bill-ordered/ordered_test.exs\" test/cr{094,101,130,137,141,143}_test.exs test/public_situation_machine_turn_zero/architecture/{helical_next,projectioning_law,resounding_readiness,rooming_fashion,at_rest_restep,card_motor,theatre_standing,at_rest_docenting,at_rest_conjoint,conjoint_diorama}_test.exs --seed 142 --timeout 180000"
+    },
+    {
+      "revision": "11f33247a2bec1f97441c4cdf03f5a5ee1666c5c",
+      "focused": 81,
+      "focusedFailures": 0,
+      "command": "mix test \"$review/continuity_test.exs\" \"$review/../bill-ordered/ordered_test.exs\" test/cr{094,101,130,137,141,143}_test.exs test/public_situation_machine_turn_zero/architecture/{helical_next,projectioning_law,resounding_readiness,rooming_fashion,at_rest_restep,card_motor,theatre_standing,at_rest_docenting,at_rest_conjoint,conjoint_diorama}_test.exs --seed 142 --timeout 180000",
+      "scope": "Adds CR-143 receipt sibling test on top of the prior focused set. No change to JS compared to 6157391e. No full ExUnit run at this tip."
+    }
+  ],
+  "reader": "Use review set to the absolute path of this review directory, in the native checkout with the isolated test database and MIX_ENV=test. Use Bash for brace expansion. Desk fields are synthetic and never submitted.",
+  "independent": {
+    "comparisons": 1376,
+    "maxError": 3.552713678800501e-13,
+    "checks": "Inverse via original chart functions. An initial exact float assertion differed by a last bit at station 10. Native points checked separately from rounded inverse. No clearance tolerance added.",
+    "draw": "Reproduce matrix, table and plates via python verify.py --draw. Node reads the inherited Steering modules."
+  }
+}
