@@ -1,0 +1,323 @@
+{
+  "entry": {
+    "commit": "0635b13aae5606b7b8cb36d4314003326094fe3d",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-cr122/entry.json"
+  },
+  "candidate": "a7b3867b24568f3abc10597d7a438ce8517a024c",
+  "executable": {
+    "commit": "96eb5dbade46124b034eeecd3903d37177200d1f",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "a7b3867b24568f3abc10597d7a438ce8517a024c",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-cr122/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/cr122/F06-S1.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/cr122/F06-S1.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/cr122/F06-S2.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/cr122/F06-S2.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/cr122/F06-S3.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/cr122/F06-S3.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/cr122/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/cr122/build.py",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/cr122/witness.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "Prior CR-121 finding retained. The .01 tip and arc remain directed appointments. Actual receiving cage binding and support are unqualified."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Ordered VII corners retained under proper rigid transport."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Signed inverse restores the surveyed endpoints."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Bar and sacral reference remain 2.175 apart. Loaded pivot unresolved."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Prior CR-121 finding retained. The signed plus and minus 45-degree trial projections keep distinct origins, signs and scope."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Prior CR-121 finding retained. Native NINTH readable stock and the inherited upper trial are addressed separately."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Prior CR-121 finding retained. The formally named bodily Ray and independent Light retain independent signed origins."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "Prior CR-121 finding retained. The invariant Table camera and prepared Table projection keep different source offices."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Prior CR-121 finding retained. The prepared Table image and observed COB offset are separated from Ground and physical advancement."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Prior CR-121 finding retained. SEAM and the Table comparison retain their recorded source and stand separately from the native coil terminal."
+    },
+    "CI-044": {
+      "standing": "held",
+      "account": "Prior CR-121 finding retained. Exact HERE and finite prepared contacts remain available. Loaded mounting and common support remain held."
+    },
+    "CI-050": {
+      "standing": "held",
+      "account": "Prior CR-121 finding retained. The two reserved hundredths and folded SIDE-SIDE source were recovered. No installed directed conjunction followed."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Prior CR-121 finding retained. Table datum, finished stock, image, and finite Ground separation are recorded independently."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Prior CR-121 finding retained. Raised COB comparison keeps its independent ONE, .01 UP and .90 OUT values and the distinct measurable scene envelope."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "Prior CR-121 finding retained. SIXTEEN centered line and paired Cushion appointment are retained. Loaded Needle support not witnessed."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Isolated TURN 2 replay remains separate from acquired TURN 1."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Prior CR-121 finding retained. Both conditioned projection and HALF phase remain source-addressed and distinct from registered discrete material advancement."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Prior CR-121 finding retained. The finite detached portal admits its prepared stock and refuses shifted stock. A native-coil direct transfer still refuses."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "Prior CR-121 finding retained. Prepared /48 to route 0 correspondence is exact. Actual loaded /144 to native cage placement remains open."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Prior CR-121 finding retained. Independent camera, BODY Eye, Light, NINTH and Table stock remain in their signed office."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Prior CR-121 finding retained. Native first Cage coordinates and normal are available, with actual World frame and mounting still absent."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "Prior CR-121 finding retained. No lawful deformation to bind the actual coil to the coiling receiver was recovered. Exact source omissions and opposed controls preserved."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Prior CR-121 finding retained. Orthographic shortening was compared to true ordered half-phase interpolation and an independent rigid control."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Prior CR-121 finding retained. Prepared presentations preserve native source order, winding and the discrete-turn authority boundary."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Signed B chart and conditional ordered inverse checked in F06."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Read the pinned PRINT and posted the exact linked first visual Return in Bill #36.",
+      "evidence": {
+        "commit": "a7b3867b24568f3abc10597d7a438ce8517a024c",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr119/cr122/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Rendered three F06 pairs and reran the CR-112 synthetic native witness with the inherited build.",
+      "evidence": {
+        "commit": "a7b3867b24568f3abc10597d7a438ce8517a024c",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr119/cr122/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Checked finite common endpoints, ordered inverse, origin shift, reversed composition, different same-center sections and signed margins.",
+      "evidence": {
+        "commit": "a7b3867b24568f3abc10597d7a438ce8517a024c",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr119/cr122/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "The inherited native sources and ordinary consumers were traced. The supplement did not start a new connected Appliance session."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The 48 original plates, prior gallery and print book remain exact; 137 declared round dependencies passed preflight.",
+      "evidence": {
+        "commit": "a7b3867b24568f3abc10597d7a438ce8517a024c",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr119/cr122/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority"
+  ]
+}
