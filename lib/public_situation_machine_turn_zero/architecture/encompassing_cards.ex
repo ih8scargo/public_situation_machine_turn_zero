@@ -181,7 +181,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
         {:error, :stale_draft}
 
       # Re-authoring A → B → A restores the digest, not the original occasion.
-      params["receiver_revision"] != current[:receiver_revision] ->
+      params["receiver_revision"] != current[:receiver_revision] or
+        params["generation"] != current[:generation] or
+          params["draft_order"] != current[:draft_order] ->
         {:error, :stale_receiver}
 
       chart not in ["A", "B"] ->

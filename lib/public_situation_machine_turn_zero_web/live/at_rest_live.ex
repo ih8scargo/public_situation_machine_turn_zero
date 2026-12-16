@@ -2777,9 +2777,15 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       restep_read: {restep_key, restep},
       stage_context: if(socket.assigns.stage_registration, do: stage_context),
       encompassing_context:
-        if(socket.assigns.encompassing_cards,
-          do: Map.merge(stage_context, Map.take(context, [:scope, :receiver_revision]))
-        ),
+        if socket.assigns.encompassing_cards do
+          # Draft edits need not advance either sequence or TURN. The local
+          # generation also separates a cleared and re-opened draft.
+          order = get_in(cards, ["furnishing_surface", "authoredMarks", "termOrder", "digest"])
+
+          stage_context
+          |> Map.merge(Map.take(context, [:scope, :receiver_revision, :generation]))
+          |> Map.put(:draft_order, order)
+        end,
       standing: readback,
       identity: identity,
       holding_folder: standing["folder"],

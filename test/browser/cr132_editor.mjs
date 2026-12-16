@@ -106,12 +106,16 @@ try {
     }
     const fresh=await contextForCard()
     assert.equal(earlier.draft_digest,fresh.draft_digest)
-    assert.notDeepEqual(fresh.receiver_revision,earlier.receiver_revision)
+    assert.ok(fresh.generation>earlier.generation)
+    assert.ok(fresh.draft_order && fresh.draft_order!==earlier.draft_order)
     const focus=()=>page.evaluate(()=>document.activeElement.id)
     const entranceFocus=await focus()
     const prior=await state()
     const refusal=await readCard(earlier)
     assert.equal(refusal,"stale_receiver")
+    for(const key of ["draft_order","generation"]) {
+      assert.equal(await readCard({...fresh,[key]:earlier[key]}),"stale_receiver")
+    }
     assert.equal(await readCard(fresh),"prospective")
     assert.deepEqual(await state(),prior)
     assert.equal(await focus(),entranceFocus)
