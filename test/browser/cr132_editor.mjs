@@ -47,6 +47,7 @@ async function approach(profile, [width,height,input]) {
 
 const resume=process.env.PSM_RESUME==="1"
 const results=[]
+const cycles=process.env.PSM_CR141_STRESS==="1"?3:1
 const original="My independent signed TWO"
 const changed="A second wording at the same Pocketing"
 try {
@@ -63,18 +64,21 @@ try {
         source:app.context.selected.source,view:app.aperture.dataset.view,receiver:app.context.receiver_revision}
     })
     // Reuse the actual signed request after returning to the same wording.
-    const contextForCard=()=>page.locator("[data-ninth-course]").evaluate(el=>{
+    const contextForCard=()=>page.locator("[data-ninth-course]").evaluate((el,stress)=>{
       const entry=JSON.parse(el.dataset.ninthCourse).find(card=>card.ordinal===9)
+      const door=JSON.parse(el.dataset.cardReference).doors[0]
+      const conjoint={door:door.id,index:door.index,source:door.source,extent:""}
       return {...JSON.parse(el.closest("main").dataset.encompassingContext),
+        ...(stress?{conjoint}:{}),
         ordinal:9,chart:"A",mode:"thing",source:entry.charts.A,elected:true}
-    })
+    },cycles>1)
     const readCard=packet=>hook.evaluate((el,packet)=>new Promise(resolve=>{
       window.liveSocket.owner(el).getHook(el).pushEvent("at-rest-encompassing-read",packet,reply=>
         resolve(reply.refusal || reply.reading?.purchase?.state))
     }),packet)
     const earlier=await contextForCard()
     assert.equal(await readCard(earlier),"prospective")
-    for(const text of [changed,original]){
+    for(const text of Array.from({length:cycles},()=>[changed,original]).flat()){
       console.log(layout[2],text===original?"restore":"replace")
       await button(id("groundward-open"))
       const folder=id("groundward")
@@ -127,7 +131,7 @@ try {
     assert.equal(await readCard(fresh),"prospective")
     assert.deepEqual(await state(),prior)
     assert.equal(await focus(),entranceFocus)
-    results.push({layout,refusal,restored:true,focus:true,unchangedPose:true,turn:0})
+    results.push({layout,cycles,refusal,restored:true,focus:true,unchangedPose:true,turn:0})
     await context.close()
   }
   assert.deepEqual(errors,[])

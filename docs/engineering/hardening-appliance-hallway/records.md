@@ -190,3 +190,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-137 · EIGHT lower XT and FOUR Crossing](gobbs-cr137/README.md) · [paired](gobbs-cr137/paired.svg) · [gauge](gobbs-cr137/gauge.svg) · [NINTH conditional section](gobbs-cr137/reciprocal.svg) · [finite ledger](gobbs-cr137/ledger.md) · [measurements](gobbs-cr137/verification.json) · [Hallway Return](returns/gobbs-cr137.json) · executable 41bf43fc. No straight passage intended. Physical fit held.
 
 - [Gobbs CR-141 · Receiving Return](gobbs-cr141/receiving.md) · continuing native Constructioning from sealed CR-137.
+
+- [Gobbs CR-141 · Camera, Cloth and conditional NINTH checkpoint](gobbs-cr141/interim.md) · focused verification.

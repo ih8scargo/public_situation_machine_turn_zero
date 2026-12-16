@@ -1,0 +1,185 @@
+defmodule PublicSituationMachineTurnZero.CR141Test do
+  use ExUnit.Case, async: true
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestScene,
+    CardRelationings,
+    CardMotor,
+    ClaspedSections,
+    ConjointRegard,
+    EncompassingCards,
+    HelicalNext,
+    ResponsiveApproach
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [sub: 2, norm: 1, unit: 1, cross: 2]
+
+  defp close(p, q), do: assert(norm(sub(p, q)) < 1.0e-9)
+
+  defp election(d),
+    do: %{"door" => d.id, "index" => d.index, "source" => d.source, "extent" => ""}
+
+  setup_all do
+    h = HelicalNext.reference()
+    doors = ConjointRegard.doors()
+
+    views =
+      for d <- doors do
+        for chart <- ~w(A B) do
+          read = ConjointRegard.attach(%{chart: chart}, election(d), %{}, h)
+          read.conjoint
+        end
+      end
+
+    %{views: views, doors: doors}
+  end
+
+  test "eight source bearings preserve signed frames in both charts", %{views: views} do
+    # Bill CR-139 independent rounded witnesses. No production geometry depends on them.
+    expected = [
+      50.710593,
+      18.434949,
+      -29.054604,
+      -78.690068,
+      -144.462322,
+      156.801409,
+      122.471192,
+      84.805571
+    ]
+
+    assert length(views) == length(expected)
+
+    for {[a, b], yaw} <- Enum.zip(views, expected) do
+      assert_in_delta a.camera.yaw, yaw, 1.0e-6
+
+      for {p, q} <- Enum.zip(a.camera.face ++ a.cloth, b.camera.face ++ b.cloth) do
+        close(p, CardRelationings.native_point(q, "B"))
+      end
+
+      for {p, q} <- Enum.zip(a.camera.basis, b.camera.basis),
+          do: close(q, ClaspedSections.vector(p, "B"))
+
+      for d <- [a, b] do
+        c = d.camera
+        [u, v, n] = c.basis
+        [p, q, _, s] = c.face
+        close(unit(sub(q, p)), u)
+        close(unit(sub(s, p)), v)
+        close(cross(u, v), n)
+        close(c.lock.bearing, n)
+        close(c.lock.locality, c.threshold)
+        assert_in_delta norm(sub(c.first, c.from)), 1.5, 1.0e-9
+        assert_in_delta norm(sub(c.threshold, c.from)), 3, 1.0e-9
+        assert_in_delta norm(sub(p, q)), 0.84, 1.0e-9
+        assert_in_delta norm(sub(p, s)), 2.05, 1.0e-9
+        assert c.opening.inside
+        assert_in_delta c.opening.parameter, 4.6, 1.0e-9
+        close(c.opening.uv, [0.5, 1.63 / 2.05])
+        assert c.arrival.yaw == 0 and c.arrival.distance == 1
+        assert_in_delta c.return.yaw, c.yaw, 1.0e-9
+        assert is_nil(c.tuple_segment) and is_nil(c.cloth_role)
+        assert is_nil(d.current)
+        assert d.visible_bar == [5]
+        assert d.tuple == ~w(0 1 2 3 4 5 6)
+      end
+
+      for delta <- [-63, 0, 73] do
+        s =
+          ResponsiveApproach.initial()
+          |> ResponsiveApproach.command("roundabout", %{"delta" => delta})
+          |> ResponsiveApproach.command("draw", %{"delta" => 0.2})
+
+        arrived = ResponsiveApproach.command(s, "arrive", %{"id" => a.camera.id})
+        back = ResponsiveApproach.command(arrived, "return", %{})
+        assert arrived.lock.bearing == a.camera.lock.bearing
+        assert {back.yaw, back.distance} == {s.yaw, s.distance}
+      end
+    end
+  end
+
+  test "forward infinite intersections remain finite misses", %{views: views} do
+    for {[a, b], i} <- Enum.with_index(views, 1) do
+      assert a.cloth == [
+               [2.52, 1.81, -3.49],
+               [3.48, 1.81, -3.49],
+               [3.48, 2.03, -3.49],
+               [2.52, 2.03, -3.49]
+             ]
+
+      for c <- [a.camera, b.camera] do
+        refute c.prepared.inside
+        assert c.prepared.parameter > 0 == i in [5, 6, 7]
+        assert_in_delta List.last(c.prepared.uv) * 0.22, -0.18, 1.0e-9
+        if i == 7, do: assert(hd(c.prepared.uv) < 0 or hd(c.prepared.uv) > 1)
+      end
+    end
+  end
+
+  test "two ZERO accounts, ordered native matches, no station-to-gauge assignment", %{
+    views: [[a, b] | _]
+  } do
+    assert a.machine == [3, 0, -2] and a.ground == [3, 0, -3] and a.seat == [3, 1, -3]
+    close(a.offset, [0, 2, 2])
+    assert_in_delta a.zero.signed_resolution.difference, -9.735610317, 1.0e-9
+    assert a.zero.signed_resolution.reciprocal == -a.zero.signed_resolution.difference
+
+    for d <- [a, b] do
+      assert is_nil(d.gauge_station_binding)
+
+      assert Enum.map(d.stations, & &1.gallery) ==
+               Enum.to_list(96..0//-12) ++ List.duplicate(nil, 8)
+
+      for s <- tl(d.stations) do
+        assert_in_delta s.step.ray_step, 1.154835263, 1.0e-9
+        assert s.step.residual < 1.0e-9
+        close(s.point.a, s.point.inverse)
+      end
+    end
+  end
+
+  test "wrong Card, frame, source, Cloth claim or occasion fails closed", %{doors: [first | _]} do
+    current = %{
+      revision: "build",
+      geometry_revision: 1,
+      scope: "local",
+      owner_scope: "a",
+      turn: 0,
+      draft_digest: "same",
+      generation: 3,
+      receiver_revision: [1, 2]
+    }
+
+    request =
+      Map.new(current, fn {k, v} -> {to_string(k), v} end)
+      |> Map.merge(%{
+        "ordinal" => 9,
+        "source" => CardMotor.face(9, "A")["id"],
+        "elected" => true,
+        "mode" => "thing",
+        "chart" => "A",
+        "conjoint" => election(first)
+      })
+
+    things = Map.new(AtRestScene.read().things, &{&1.id, &1})
+    read = fn p -> EncompassingCards.read(p, current, things) end
+    assert {:ok, _} = read.(request)
+
+    for wrong <- [
+          %{"door" => "ROOMING/02"},
+          %{"index" => -1},
+          %{"source" => "other"},
+          %{"phase" => 0},
+          %{"cloth" => "other"},
+          %{"basis" => []},
+          %{"extent" => -1}
+        ] do
+      assert {:error, :wrong_conjoint_source} =
+               read.(Map.put(request, "conjoint", Map.merge(election(first), wrong)))
+    end
+
+    assert {:error, :wrong_conjoint_source} = read.(%{request | "ordinal" => 8})
+    assert {:error, :foreign_receiver} = read.(%{request | "scope" => "elsewhere"})
+    assert {:error, :stale_receiver} = read.(%{request | "generation" => 2})
+  end
+end

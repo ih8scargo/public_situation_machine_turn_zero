@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     ClosingFraming,
     ClaspedSections,
     Computatorium,
+    ConjointRegard,
     GroundwardUpstanding,
     OperativeStringing,
     ProjectioningManifold,
@@ -129,6 +130,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
 
     %{
       charts: charts,
+      doors: ConjointRegard.doors(),
       medium: body["standing"],
       calibration: GroundwardUpstanding.calibration(),
       bar_extent: norm(sub(right, left)),
@@ -200,6 +202,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
 
       not is_integer(ordinal) or ordinal not in 0..9 ->
         {:error, :unregistered_ordinal}
+
+      not ConjointRegard.valid?(params["conjoint"], ordinal) ->
+        {:error, :wrong_conjoint_source}
 
       not ReciprocalBearings.valid?(params["bearings"]) ->
         {:error, :wrong_bearing_source}

@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     SameMaterialSource,
     HeldPurchase,
     ReciprocalBearings,
+    ConjointRegard,
     AtRestDocenting,
     AtRestHarbor,
     AtRestInheritedOffices,
@@ -693,13 +694,24 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
               socket.assigns.cards,
               reading.chart,
               restep,
-              Map.has_key?(reading, :bearings)
+              Map.has_key?(reading, :bearings) or is_map(params["conjoint"])
             )
 
           Map.merge(reading, %{purchase: held, purchase_reading: HeldPurchase.describe(held)})
         else
           reading
         end
+
+      reading =
+        if params["conjoint"],
+          do:
+            ConjointRegard.attach(
+              reading,
+              params["conjoint"],
+              socket.assigns.cards,
+              fixed_helix(socket)
+            ),
+          else: reading
 
       {:reply, %{reading: reading}, socket}
     else

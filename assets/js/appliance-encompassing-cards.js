@@ -1,3 +1,4 @@
+import {showConjoint, showStation} from "./conjoint-regard.js"
 import {regard} from "./reciprocal-bearings.js"
 
 const repo = "https://github.com/ih8scargo/public_situation_machine_turn_zero"
@@ -32,6 +33,27 @@ export class EncompassingCards {
     })
     on("station","input", () => {
       if (this.reading?.bearings) regard(this.item, this.reading, Number(this.item("station").value))
+    })
+    this.item("door").replaceChildren(...this.reference.doors.map(d=>new Option(d.id,d.index)))
+    const compare = (focus, extent = "") => {
+      const {id,index,source} = this.reference.doors[Number(this.item("door").value)]
+      this.conjoint = {door:id, index, source, extent}
+      this.elect({}, false, focus)
+    }
+    on("door","change",()=>compare("door"))
+    on("compare","click",()=>compare("compare"))
+    on("gauge","click",()=>compare("gauge",this.item("extent").value))
+    on("halfway","click",()=>{
+      const gauge=this.reading?.conjoint?.current?.gauge
+      if (gauge) compare("halfway",String(gauge.available/2))
+    })
+    on("ungauge","click",()=>compare("ungauge"))
+    on("release","click",()=>{
+      this.resetConjoint()
+      this.elect({},false,"compare")
+    })
+    on("helical","input",()=>{
+      if (this.reading?.conjoint) showStation(this.item,this.reading.conjoint)
     })
     on("card", "change", () => this.elect({ordinal: Number(this.item("card").value)}))
     for (const name of measures) on(name, "click", () => { this.restoreApproach(); this.measure(name) })
@@ -89,6 +111,7 @@ export class EncompassingCards {
       const current = JSON.stringify(JSON.parse(main.dataset.encompassingContext || "null"))
       if (current === this.comparisonScope) return
       this.invalidate()
+      this.resetConjoint()
       this.clearReading()
       this.item("status").textContent = "Standing changed. Elect the current Card again."
     })
@@ -114,10 +137,12 @@ export class EncompassingCards {
 
   close() {
     this.invalidate()
+    this.resetConjoint()
     this.item("sign").hidden = true
     this.item("open").setAttribute("aria-expanded", "false")
     this.item("approach").open = false
     this.item("bearings").open = false
+    this.item("conjoint").open = false
     this.bearing = null
     this.item("source").open = false
     for (const name of ["datum", "fifth", "inquiry"]) this.item(name).open = false
@@ -161,6 +186,7 @@ export class EncompassingCards {
     this.comparisonScope = null
     if (!this.entry) return
     this.invalidate()
+    this.resetConjoint()
     this.clearReading()
     this.item("status").textContent = "Connection interrupted. Elect the Thing when it returns."
   }
@@ -226,10 +252,20 @@ export class EncompassingCards {
     this.phase = action
   }
 
+  resetConjoint() {
+    this.conjoint = null
+    this.item("extent").value = ""
+    this.item("helical").value = "0"
+    this.item("door").selectedIndex = 0
+  }
+
   clearReading() {
     this.restoreApproach()
     this.reading = null
     delete this.root.dataset.reading
+    this.item("comparison").hidden = true
+    this.item("extent").value = ""
+    for (const key of ["field","opening","cloth","region","accounts","step","variance"]) this.item(key).replaceChildren()
     for (const name of ["plate","bearing","sample","limits"]) this.item(name).replaceChildren()
     for (const line of ["actual","pretend"]) this.item(line).setAttribute("aria-pressed","false")
     this.item("stations").hidden = true
@@ -257,7 +293,9 @@ export class EncompassingCards {
     if (!this.item("bearings").open) this.bearing = null
     const card = this.cards[state.ordinal]
     if (!card) return
+    if (!this.item("conjoint").open || state.ordinal !== 9) this.resetConjoint()
     if (state.ordinal !== this.state.ordinal) {
+      this.item("conjoint").open = false
       for (const name of ["fifth", "inquiry"]) this.item(name).open = false
       if (this.referenceElection !== "datum") this.referenceElection = null
     }
@@ -279,6 +317,7 @@ export class EncompassingCards {
     }
     const token = ++this.token
     const signed = {...context, ...state, source: card.charts[state.chart], elected: true}
+    if (this.conjoint) signed.conjoint = this.conjoint
     if (this.bearing) signed.bearings = {line:this.bearing, from:"computatorium/0/0", table:"table",
       via:"projectioning-crossing", toward:"RE-STEP-Wall-FOUR"}
     this.item("status").textContent = "Reading the native source…"
@@ -312,8 +351,10 @@ export class EncompassingCards {
       if (reading.bearings) {
         regard(this.item, reading, station ?? reading.bearings.gallery.length-1)
         this.item(reading.bearings.line).setAttribute("aria-pressed","true")
-        if (focusLine) this.item(focusLine).focus()
       }
+      this.item("conjoint").hidden = reading.ordinal !== 9
+      if (reading.conjoint) showConjoint(this.item,reading)
+      if (focusLine) this.item(focusLine).focus()
       this.setUnderside(underside)
     }
     const request = this.comparisons.has(state.chart) ? {...signed, comparison_chart: state.chart} : signed
