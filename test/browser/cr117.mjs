@@ -101,6 +101,12 @@ try {
       await button(el("on-on-tone"))
       await el("on-on-sound-reading").getByText(/Tone saved/).waitFor()
     }
+    // Exercise occlusion before any pointer pick in the keyboard course.
+    if (input === "keyboard") {
+      for (let i=0;i<7;i++) await button(el("toward"))
+      for (let i=0;i<5;i++) await button(el("reduce"))
+      await page.waitForFunction(view=>document.querySelector("#at-rest-aperture").dataset.view!==view,before.view)
+    }
     await open(el("score"))
     await score("source").getByText(/360 Hz/).waitFor()
     if(first) {

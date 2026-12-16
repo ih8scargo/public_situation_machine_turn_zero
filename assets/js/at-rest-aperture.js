@@ -907,9 +907,9 @@ class Aperture {
     const within = Math.max(Math.abs(projected.x), Math.abs(projected.y), Math.abs(projected.z)) < .98
     let status = "outside the aperture"
     if (within) {
-      const direction = world.sub(this.camera.position)
-      const distance = direction.length()
-      this.ray.set(this.camera.position, direction.normalize())
+      const distance = world.distanceTo(this.camera.position)
+      // Screen-space lines need a camera even before the first pointer pick.
+      this.ray.setFromCamera(projected, this.camera)
       const solid = this.opaqueParts.filter(part => part.parent.visible)
       const occluded = this.ray.intersectObjects(solid, false).some(hit => hit.distance < distance - .01)
       status = occluded ? "occluded" : "visible"
