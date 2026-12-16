@@ -166,3 +166,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-124 · distinct score predecessor](gobbs-cr124/interim.md) · cdfacede · focused native witness, connected verification pending.
 
 - [Gobbs CR-124 · signed finite cuts, retained HALF and one prior score](gobbs-cr124/README.md) · [measurements](gobbs-cr124/verification.json) · [Hallway Return](returns/gobbs-cr124.json) · executable 1c419e18. Loaded mounting, finite transfer and Human acceptance held.
+
+- [Gobbs CR-130 · Receiving Return](gobbs-cr130/receiving.md) · dc9434e0 from f4ddbdb4. Prior Tail, PINNING, reliable HERE and independent B.
