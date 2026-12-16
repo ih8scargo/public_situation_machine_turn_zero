@@ -1,0 +1,27 @@
+{
+  "office": "CR-075 · Signed fitmenting THROUGH FIVE",
+  "authority": {
+    "commit": "6248b8398d2026827c863c6b6cdee2c2fe69b079",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "antecedent": "955c1a90e12ba3426036c4d7ca921107967f99f6",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-33",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Recover supported finite Needle and Mixing geometry in the ordered same-PITTONING phase through FIVE.",
+      "plan": "carry"
+    }
+  ]
+}
