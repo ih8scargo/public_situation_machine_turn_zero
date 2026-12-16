@@ -42,7 +42,7 @@ export class EncompassingCards {
     }
     on("door","change",()=>compare("door"))
     on("compare","click",()=>compare("compare"))
-    on("gauge","click",()=>compare("gauge",this.item("extent").value))
+    on("gauge","click",()=>compare("gauge",this.item("wedge-extent").value))
     on("halfway","click",()=>{
       const gauge=this.reading?.conjoint?.current?.gauge
       if (gauge) compare("halfway",String(gauge.available/2))
@@ -254,7 +254,7 @@ export class EncompassingCards {
 
   resetConjoint() {
     this.conjoint = null
-    this.item("extent").value = ""
+    this.item("wedge-extent").value = ""
     this.item("helical").value = "0"
     this.item("door").selectedIndex = 0
   }
@@ -264,7 +264,7 @@ export class EncompassingCards {
     this.reading = null
     delete this.root.dataset.reading
     this.item("comparison").hidden = true
-    this.item("extent").value = ""
+    this.item("wedge-extent").value = ""
     for (const key of ["field","opening","cloth","region","accounts","step","variance"]) this.item(key).replaceChildren()
     for (const name of ["plate","bearing","sample","limits"]) this.item(name).replaceChildren()
     for (const line of ["actual","pretend"]) this.item(line).setAttribute("aria-pressed","false")

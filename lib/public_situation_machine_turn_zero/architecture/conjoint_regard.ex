@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
   alias PublicSituationMachineTurnZero.TupleProjectioning
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestRegarding,
     AtRestStorybooking,
     CardRelationings,
     ClaspedSections,
@@ -178,6 +179,73 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
     }
   end
 
+  # Read the furnished opening. Retention refers back to that opening, never
+  # to a fresh approximation from the Camera, gauge or current aspect ratio.
+  defp furnished(turns, t, chart, s) do
+    with %{"office" => office, "tunnel" => %{"openedAt" => i, "pocket" => p} = register} <-
+           t["succession"],
+         true <- p == t["aperture"],
+         %{"aperture" => ^p, "ship" => ship} = opened <- Enum.find(turns, &(&1["index"] == i)),
+         true <- ship == t["ship"] and opened["succession"]["tunnel"] == register,
+         true <- opened["succession"]["office"] == "new-aperture",
+         true <-
+           (office == "new-aperture" and i == t["index"]) or
+             (office == "retained-tunnel" and i < t["index"] and
+                Enum.any?(
+                  turns,
+                  &(&1["index"] == t["preceding"] and &1["succession"]["tunnel"] == register)
+                )),
+         true <-
+           opened["plane"] == t["plane"] and
+             opened["deformation"]["carried"] == t["deformation"]["carried"],
+         true <- opened["anchored"]["six"] == t["anchored"]["six"] do
+      datum = s["machineDatum"]
+
+      %{
+        opened: i,
+        office: office,
+        screen: signed(opened["plane"]["corners"], chart),
+        invariant: Enum.map(datum["sixth"], fn row -> %{key: row["key"], face: row[chart]} end),
+        source: datum["sixthSource"],
+        chord: opened["anchored"]["six"],
+        transfer: nil,
+        independent_b: nil,
+        along_through: nil
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  # The ray comes from AtRestRegarding. Its terminal section and the
+  # addressed aperture are different finite targets.
+  defp corners(%{approaches: approaches, corners: [a, b, _, d]}, chart) do
+    for row <- AtRestRegarding.standings(chart) do
+      trial = approaches[row.id]
+
+      margin =
+        case trial.hit do
+          %{uv: [u, v]} -> min(min(u, 1 - u) * norm(sub(b, a)), min(v, 1 - v) * norm(sub(d, a)))
+          _ -> nil
+        end
+
+      %{
+        id: row.id,
+        source: row.source,
+        vertices: row.signed,
+        size: [row.width, row.height],
+        corner: row.through.signed_focus,
+        boundary: row.through.hit,
+        from: CardRelationings.point(trial.eye, chart),
+        toward: CardRelationings.point(trial.focus, chart),
+        receiver: trial.hit,
+        margin: margin
+      }
+    end
+  end
+
+  defp corners(_, _), do: []
+
   # Only the current HeldPurchase supplies both ordered sections. A prepared
   # receiver, a door hit or a FOUR projection cannot satisfy this contract.
   defp occurrence(
@@ -202,11 +270,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
          true <- seventh == signed(t["deformation"]["carried"], chart) do
       s = r["stringingCustody"]
       tail = s["humanDatum"]["tail"]["charts"][chart]
-      reference = CollarRegistration.acquired(cards["traversaling_purchase"]["turns"], t, chart)
+      turns = cards["traversaling_purchase"]["turns"]
+      tunnel = furnished(turns, t, chart, s)
+      reference = if tunnel, do: CollarRegistration.acquired(turns, t, chart)
 
       %{
         turn: index,
         phase: held.phase,
+        tunnel: tunnel,
         clip: section(chart, screen, seventh),
         cloth: transport(reference, camera),
         tail: Map.take(tail, ~w(from point direction)),
@@ -252,9 +323,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
         SituatedCamera.read(fixed, pose, chart)
       end
 
+    current = occurrence(reading, cards, camera, request["extent"])
+
+    authorized =
+      current != nil or (chart == "A" and match?(%{phase: "prepared"}, reading[:receiver]))
+
     map = %{
       chart: chart,
       source: request["source"],
+      corners: if(authorized, do: corners(reading[:receiver], chart), else: []),
       camera: camera,
       axes: Enum.map([[1, 0, 0], [0, 1, 0], [0, 0, 1]], &ClaspedSections.vector(&1, chart)),
       openings:
@@ -273,7 +350,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
       seat: CardRelationings.point(m["seat"], chart),
       stations: station_readings(h, chart, z),
       gauge_station_binding: h.gauge_station_binding,
-      current: occurrence(reading, cards, camera, request["extent"])
+      current: current
     }
 
     Map.put(reading, :conjoint, map)

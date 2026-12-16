@@ -81,10 +81,20 @@ results =
           {receiver, %{purchase | seventh: Enum.reverse(seventh)}},
           {receiver, %{purchase | seventh: receiver.corners}}
         ] do
-      nil = read.(rx, held, "").current
+      %{current: nil, corners: []} = read.(rx, held, "")
     end
 
     view = read.(receiver, purchase, "")
+    true = view.current.tunnel.screen == receiver.corners
+    true = length(view.current.tunnel.invariant) == 4
+    nil = view.current.tunnel.along_through
+
+    true =
+      Enum.all?(view.corners, fn row ->
+        not row.boundary.inside and Enum.all?(row.boundary.uv, &(abs(&1 - 1) < 1.0e-9)) and
+          (side == "A" or row.from == row.corner)
+      end)
+
     ^course = Map.merge(course, view.current.clip.region)
     true = view.current.cloth.inverse < 1.0e-9
     true = view.current.accounts.terminal == view.current.tail["point"]
@@ -101,7 +111,7 @@ results =
     ^view = read.(receiver, purchase, "")
 
     %{
-      display: %{view | current: Map.take(view.current, [:clip, :cloth, :tail])},
+      display: %{view | current: Map.take(view.current, [:clip, :cloth, :tail, :tunnel, :phase])},
       pin: purchase.continuity.pin,
       here: purchase.continuity.current.here,
       half: half,

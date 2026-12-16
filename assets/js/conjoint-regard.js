@@ -93,7 +93,19 @@ export function showConjoint(item,{conjoint:d,purchase,receiver}) {
   if(c) rows.unshift("Eye "+point(c.from)+" → FIRST "+point(c.first)+" → threshold "+point(c.threshold),
     "U, V, N "+c.basis.map(point).join(" · ")+". Trial LOCK → arrival "+c.arrival.yaw+"° / "+
       c.arrival.distance+" → Return "+fmt(c.return.yaw)+"° / "+c.return.distance+".")
+  for(const trial of d.corners) rows.push(
+    trial.id+" · "+trial.source+" · boundary "+point(trial.corner)+" · aperture "+point(trial.size)+
+    " · "+(chart==="A"?"registered A ray":"B corner toward center")+" · receiver "+incidence(trial.receiver)+
+    (trial.margin===null?"":" · signed margin "+fmt(trial.margin)))
   if(r) {
+    const t=r.tunnel
+    rows.push(t?t.office+" · Tunnel opened on TURN "+t.opened+" · "+t.source+" · invariant SIX "+
+      t.invariant.map(row=>row.key+" "+point(row.face.center)).join(" · ")+
+      " · prepared fraction "+(r.phase.prepared??"unelected")+" · carried "+r.phase.carried:
+      "YELLOW · no matching furnished Tunnel source.")
+    rows.push("Signed receiver "+receiver.corners.map(point).join(" → ")+
+      " · SECOND XT edge "+receiver.second_xt.map(point).join(" → ")+
+      ". Face comparison only. Independent B, ordered transfer and Standing ALONG THROUGH held.")
     const {accounts:a,tail}=r
     rows.push("TURN "+r.turn+" · TERM "+a.revision+" · "+a.pocket+" "+point(a.address)+" · "+a.letter,
       "Ordinary Table "+a.table_door+" · authenticated File and Pointer · "+a.pocket+" · independent of the Camera trial.",
@@ -122,7 +134,7 @@ export function showConjoint(item,{conjoint:d,purchase,receiver}) {
   const gauge=r?.gauge
   item("wedging").hidden=!gauge
   if(gauge) {
-    item("extent").value=gauge.entered??""
+    item("wedge-extent").value=gauge.entered??""
     item("variance").textContent=(gauge.refusal||"")+" Available "+gauge.available.toFixed(9)+
       " · chord "+gauge.particular.three.reliable.toFixed(9)+" · projected "+gauge.particular.three.projected.toFixed(9)+
       (gauge.entered===null?" · prospective":" · reversible trial")

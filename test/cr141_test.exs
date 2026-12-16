@@ -171,6 +171,9 @@ defmodule PublicSituationMachineTurnZero.CR141Test do
           %{"source" => "other"},
           %{"phase" => 0},
           %{"cloth" => "other"},
+          %{"sixth" => 2},
+          %{"transfer" => "confirmed"},
+          %{"roll" => 360},
           %{"basis" => []},
           %{"extent" => -1}
         ] do

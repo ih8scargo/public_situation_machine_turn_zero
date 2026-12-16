@@ -89,12 +89,20 @@ async function check(profile,turn,layout) {
       assert.equal(d.camera.prepared.inside,false)
       assert.equal(d.camera.prepared.parameter>0,[4,5,6].includes(i))
       assert.deepEqual(d.visible_bar,[5])
+      assert.equal(d.corners.length,!turn && chart==="B"?0:4)
+      for(const row of d.corners){
+        assert.equal(row.boundary.inside,false)
+        if(chart==="B") assert.deepEqual(row.from,row.corner)
+      }
       assert.equal(d.camera.cloth_role,null)
       assert.equal(await card("field").locator("polygon").count(),turn?1:0)
       seen.push(d.camera.id)
       if(!turn) assert.equal(d.current,null)
       else {
-        const {accounts,clip,gauge,tail,cloth}=d.current
+        const {accounts,clip,gauge,tail,cloth,tunnel}=d.current
+        assert.equal(tunnel.invariant.length,4)
+        assert.equal(tunnel.along_through,null)
+        assert.equal(tunnel.transfer,null)
         assert.ok(Math.abs(clip.region.area-.881693242)<1e-9)
         assert.ok(Math.abs(clip.region.transit.parameter-.667980753)<1e-9)
         assert.equal(clip.rail_hit.inside,false)
@@ -114,7 +122,7 @@ async function check(profile,turn,layout) {
       const current=(await at(chart)).conjoint.current
       assert.equal(current.gauge.entered,current.gauge.available/2)
       assert.deepEqual(current.accounts,baseline.current.accounts)
-      await card("extent").fill("-1")
+      await card("wedge-extent").fill("-1")
       await click("gauge")
       await card("variance").getByText(/within/).waitFor()
       assert.equal((await at(chart)).conjoint.current.gauge.entered,null)
