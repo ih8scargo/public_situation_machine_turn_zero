@@ -126,3 +126,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Bill Green the Nineteenth · CR-077 Receiving Return](bill-cr077/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-cr077/entry.json).
 
 - [Bill Green the Nineteenth · CR-077 signed mounting, receiving and File-to-Pointer Return](bill-cr077/README.md) · [Replay](bill-cr077/signed-receiving.mjs) · [Hallway Return](returns/bill-cr077.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr077/return.json).
+
+## Bill Green the Nineteenth · CR-081 Standing-Down
+
+[Outgoing handoff](handoffs/bill-cr081-standing-down.md) · [Read-only Invariants entry](../../architecture/constitutional-invariants/rounds/bill-cr081-standing-down/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr081-standing-down/return.json) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36). The handoff preserves Bill's CR-071, CR-075, CR-077 and CR-080, the separate Gobbs and Earline records, and the Human's authority over succession and acceptance.
