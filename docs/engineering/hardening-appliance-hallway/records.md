@@ -124,3 +124,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-072/074 · Receiving Return](gobbs-cr072/receiving.md) and [FIVE signed comparisons](gobbs-cr072/README.md) cover executable 1b6885d058618db1eae83614f98cf172b93b8990, the Needle support, ordered pivots, Harbor, Gauge, flat recall and expanded isolated recovery. [Held Hallway Return](returns/gobbs-cr072.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-cr072/return.json) · [#35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35).
 
 - [Bill Green the Nineteenth · CR-077 Receiving Return](bill-cr077/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-cr077/entry.json).
+
+- [Bill Green the Nineteenth · CR-077 signed mounting, receiving and File-to-Pointer Return](bill-cr077/README.md) · [Replay](bill-cr077/signed-receiving.mjs) · [Hallway Return](returns/bill-cr077.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr077/return.json).
