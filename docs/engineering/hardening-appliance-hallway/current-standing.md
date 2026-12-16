@@ -20,6 +20,8 @@ GLORIOUS THIRTY-FIFTH COMPOSEMENTING ([CR-082](https://github.com/ih8scargo/publ
 
 ### Current actionable evidence
 
+- [Instant MOBS constitutional Bulletin Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/instant-bulletin-board.md) — stable Human-directed Medium → Instant Markdown PRINT locality, discovered from both Archways. Current active post is the YELLOW-joints handoff below; optional Human-elected read-only Inspectioning by Instant. Not an extra Lanterning, receipt or Engineering charge.
+
 - [Medium → Instant MOBS current YELLOW Discussioning handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5782f8d3c3f9106ef17190526c53e8b1bd60bdcc/docs/correspondencing/medium-to-instant-yellow-joints-2026-12-16.md) — targeted source inventory, current human hypotheses and Office status; not a new charge or a mandatory additional Lanterning.
 
 - Bill: retention 40→16 evaluations and 91,204→19,008 local JSON bytes in five synthetic comparisons with full fallback; no deployed savings. Signed source and current authority separately validated. Distinct 145 Gallery points and 169 Rail samples; 180° Regarding/135° Projectioning separate. Three r184 preserved tested full coordinates; flat loses depth. Stage moved HERE changes that HERE's rays; synthetic Bar direction changes at unchanged TURN, sample time independent. Mono cannot recover distinct channel pairs. No Human media or codec choice. Propose missing occurrence/frame, bilateral use/Return, independent sample timebase only.
