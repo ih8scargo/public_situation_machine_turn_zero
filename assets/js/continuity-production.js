@@ -36,6 +36,9 @@ function standing(material) {
     ". " + (c.cob ? "COB · " + following(c.cob.following) +
       "SEVENTH carried " + c.cob.phase.carried + " · SECOND YT " + point(c.cob.yt_toward_yt[1]) +
       " from opening TURN " + c.cob.opening + " · Head " + point(c.cob.head) +
+      (c.cob.first_xt_lineage ? " · FIRST XT Seat occasion " + c.cob.first_xt_lineage.seat_occasion +
+        " → SECOND XT Motor occasion " + c.cob.first_xt_lineage.receiver_occasion +
+        " · Tip fold open" : "") +
       ". Physical fit and release held. " : "") + "Buttoning " + c.opening + " · Tunnel " + c.tunnel + " · SEVENTH " + c.phase.carried +
     " · " + c.sixth.length + " SIX references. ALONG THROUGH · ordered normal " + point(c.receiver.axes.receipt_normal) +
     ". Sacral " + point(c.bodily.sacral) + " · pivot " + c.bodily.pivot + "° · fixed Cup " + point(c.cup.cup) +

@@ -20,7 +20,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
     [
       Map.take(turn, ~w(index preceding aperture address ship plane deformation succession)),
       Map.take(receipt, ~w(turn material revision aperture bearing predecessor pinning
-       authoredMarks road headTail interpolation stringingCustody groundwardCoursing))
+       authoredMarks road headTail interpolation stringingCustody groundwardCoursing firstXt))
     ]
     |> Jason.encode!()
     |> Jason.decode!()

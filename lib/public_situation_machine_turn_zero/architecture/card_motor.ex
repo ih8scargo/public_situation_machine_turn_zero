@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     ClaspedPassage,
     ConjointDiorama,
     ConstitutionalAlignment,
+    FirstXtLineage,
     FurnishingSurface,
     HeadTailRegistration,
     HarborMouthing,
@@ -751,6 +752,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       })
 
     update_in(next, ["traversaling_purchase", "turns"], fn turns ->
+      witness = FirstXtLineage.bind(previous, turn, witness)
       linked = AcquiredTail.bind(prior, turn, witness)
       List.update_at(turns, -1, &Map.put(&1, "reciprocalSuccession", linked))
     end)
