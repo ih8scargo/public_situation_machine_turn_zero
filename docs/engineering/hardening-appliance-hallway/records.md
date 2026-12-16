@@ -202,3 +202,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Bill XX · CR-142 two Footings and whole entry](bill-cr142/README.md) · [synthetic replay](bill-cr142/continuity_test.exs) · [ordered operands](bill-cr142/native.json).
 
 - [Bill XX · Projectioning beyond EIGHT](bill-cr142/README.md#3--nine-through-sixteen-for-projectioning) · [20 Card facings](bill-cr142/cards.md) · [reciprocal finite cuts](bill-cr142/matrix.json).
+
+- [Bill XX · both lawful Footing courses](bill-cr142/README.md#6--two-little-rounding-footings-both-lawful-courses) · [plan](bill-cr142/plan.svg) · [sections](bill-cr142/sections.svg).

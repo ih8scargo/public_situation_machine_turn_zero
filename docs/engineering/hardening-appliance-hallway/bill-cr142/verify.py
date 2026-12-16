@@ -329,7 +329,7 @@ def finite_cuts():
 
 def independent():
     path='docs/engineering/hardening-appliance-hallway/gobbs-cr135/witness.json'
-    pair=json.loads(subprocess.check_output(['git','show','82de8da29c37a1d898b61544a3b6be85a30e16d7:'+path]))
+    pair=json.loads(subprocess.check_output(['git','-C',str(root),'show','82de8da29c37a1d898b61544a3b6be85a30e16d7:'+path]))
     x,y=pair['a'],pair['b']
     assert x['turn']==1 and y['turn']==0 and x['term']!=y['term']
     assert y['phase']['office']=='prepared' and pair['visitingRail'] is None
@@ -438,6 +438,90 @@ def projection():
     return records
 
 
+def story(st):
+    # Reuse the native historical modules in place. Two distinct Pocketing elections.
+    src=r"""
+import * as m from './model.mjs'
+import * as f from './restep.mjs'
+import {readFileSync} from 'node:fs'
+const docs=Object.fromEntries(Object.entries(m.sources).map(([key,p])=>[key,JSON.parse(readFileSync(p))]))
+const g=m.prepare(docs,{minLevel:-2})
+const a=f.composedAtRest(m.start(),g)
+const p=m.pocket(g,0)
+const start=m.appoint(m.choosePocket(m.comeAboard(a),p),p)
+const add=(x,t,text)=>f.acquireFooting(f.stageFooting(m.fashion(m.takeNeedle(x,t),text),g))
+const one=add(start,p,'ROOM')
+function make(mode){
+ const x=f.createInnerPocket(one,g,mode)
+ const two=add(x,x.grounding[x.view.pocket],'SECOND')
+ const ready=f.qualifyEntry(f.witnessPassage(f.inspectCeiling(two)))
+ const next=f.stepFrame(ready,g)
+ return {two,ready,next}
+}
+const output={}
+for(const mode of ['within','adjacent']){
+ const {two,ready,next}=make(mode)
+ const foot=ready.framework.footings
+ const step=x=>f.stepFrame(x,g).framework.frameIndex
+ const mutate=fn=>{ const r=structuredClone(ready); fn(r.framework); return step(r) }
+ const result={
+   one:step(one),unconfirmed:step(two),qualified:step(ready),
+   reverse:mutate(v=>v.footings.reverse()),
+   parent:mutate(v=>v.footings[1].parent='other'),
+   stale:mutate(v=>v.footings[0].revision++),
+   material:mutate(v=>v.footings[1].material='other'),
+   borrowed:mutate(v=>v.entry=make(mode==='within'?'adjacent':'within').ready.framework.entry),
+   endpoint:mutate(v=>v.footings[1].extent.interimTail.point[0]++),
+   absent:mutate(v=>v.passage.confirmed=false)
+ }
+ const h=next.framework.history[0]
+ output[mode]={result,foot,relation:two.grounding[foot[1].pocket],from:h.from,toward:h.toward,closure:h.entry.closure,entry:h.registers.entry,
+   slots:h.registers.sourceSlots,frame:h.registers.current.frame,next:next.framework.registers.current.frame,
+   aperture:h.registers.aperture,feed:h.ribbon.feed.margins,actual:h.actualAcquired,receipt:h.receipt,
+   boundary:h.ribbon.bands.map(v=>({id:v.id,first:v.sections[0],last:v.sections.at(-1),angle:v.angle,curvatureRadius:v.curvatureRadius}))}
+}
+output.rooms=Array.from({length:17},(_,i)=>{
+ const x=m.addressAt(g,i)
+ return {room:x.key,source:x.source.id,angle:x.source.angle,eye:x.eye,point:x.helicalPoint,local:x.phaseIndex,support:x.support}
+})
+console.log(JSON.stringify(output))
+"""
+    path='./docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/'
+    results=json.loads(subprocess.check_output(['node','--input-type=module'],cwd=root.parents[3],
+                     input=src.replace("from './","from '"+path),text=True))
+    for i,row in enumerate(results['rooms']):
+        eq(row['point'],st[i]['point'])
+        eq(row['eye'],a(cam['eye'])+[0,i/8,0])
+        eq(row['angle'],cam['rooms'][i%8]['degrees'])
+        assert row['source']==cam['rooms'][i%8]['id']
+    for mode in ['within','adjacent']:
+        x=results[mode]
+        assert x['result']==dict(one=0,unconfirmed=0,qualified=1,reverse=0,parent=1,
+                                 stale=0,material=0,borrowed=0,endpoint=1,absent=0)
+        u,v=x['foot']
+        assert u['term']!=v['term'] and u['pocket']!=v['pocket']
+        assert (u['material']==v['material'])==(mode=='within')
+        assert x['relation']['parent' if mode=='within' else 'adjacentTo']==u['pocket']
+        assert x['actual'] is False and x['receipt'] is None
+        eq(x['feed'],[.01,.05])
+        eq(a(x['next']['origin'])-x['frame']['origin'],[0,1,1])
+        for idx,foot in enumerate([u,v]):
+            e=foot['extent']
+            eq(a(e['head']['point'])+a(e['signedRay'])*e['length'],e['interimTail']['point'])
+            eq(x['slots'][idx]['contact'],s['footings']['filed_trials'][idx]['center_A'])
+            for key in ['head','interimTail']:
+                e[key]['chartB']=B(e[key]['point']).tolist()
+        for row in x['boundary']:
+            f=x['frame']
+            for end in ['first','last']:
+                local=a(row[end]['corners'])
+                world=local@a([f['right'],f['up'],f['out']])+f['origin']
+                row[end]['world']=world.tolist()
+                row[end]['chartB']=B(world).tolist()
+                eq(inv(B(world)),world)
+        eq(x['boundary'][0]['last']['world'],x['boundary'][1]['first']['world'])
+    return results
+
 def run():
     st=stations()
     rays=projection()
@@ -450,12 +534,116 @@ def run():
         eq(cage[x]['edges'],cage[y]['edges'][::-1])
         eq(hits[x]['point'],hits[y]['point'])
     gap=norm(a(p['point'])-q['point'])
-    result=dict(stations=st,cards=cards(st),cameras=bearings(),feet=footings(),
+    result=dict(story=story(st),stations=st,cards=cards(st),cameras=bearings(),feet=footings(),
                 hips=hips(),cups=cups(),framing=framing(),paired=independent(),
                 cloth_intersections=finite_cuts(),projection=rays,reverse_P_chord=gap)
     assert not any(r['hit'] or r['rail_hit'] for rows in result['cloth_intersections'].values() for r in rows)
     result.update(numeric_comparisons=len(errors),max_error=max(errors))
+    if "--draw" in sys.argv: draw(result)
     print(json.dumps(result,indent=2,allow_nan=False))
+
+def draw(m):
+    import matplotlib as mpl
+    mpl.use('Agg')
+    import matplotlib.pyplot as plt
+    mpl.rcParams.update({'svg.hashsalt':'cr142','font.family':'DejaVu Sans','font.size':10})
+    ink='#152D43'
+    teal='#007E76'
+    orange='#BC4D25'
+    faint='#D8E1E8'
+    gray='#466074'
+    def sheet(num,title,heads,notes):
+        fig=plt.figure(figsize=(15,7.6),facecolor='#F8FAFA')
+        fig.text(.045,.934,'BILL GREEN XX    /    CR-142     •     '+num,weight='bold',color=teal,fontsize=11)
+        fig.text(.045,.852,title,fontsize=24,weight='bold',color=ink)
+        axes=[]
+        for j,(header,note) in enumerate(zip(heads,notes)):
+            x=.045+.318*j
+            fig.text(x,.77,header,weight='bold',fontsize=14,color=ink)
+            ax=fig.add_axes([x+.023,.273,.244,.438])
+            axes.append(ax)
+            ax.tick_params(colors=gray,labelsize=9)
+            for side in ax.spines.values(): side.set_color(faint)
+            ax.grid(color=faint,linewidth=.65)
+            ax.set_axisbelow(True)
+            fig.text(x,.135,note,linespacing=1.55,color=ink,fontsize=11)
+        fig.text(.045,.042,'A WORLD    /    SOURCE EXTENTS      •      Finite comparisons only. No loaded support, passage or independent acquisition.',color=gray,fontsize=10)
+        return fig,axes
+    def save(fig,name):
+        fig.savefig(root/(name+'.svg'),metadata={'Date':None})
+        path=root/(name+'.svg')
+        path.write_text('\n'.join(x.rstrip() for x in path.read_text().splitlines())+'\n')
+        if '--preview' in sys.argv: fig.savefig(Path.cwd()/(name+'.png'),dpi=79)
+        plt.close(fig)
+    def line(ax,points,c,proj=(0,2),**kw):
+        xy=a(points)[:,proj]
+        ax.plot(*xy.T,color=c,**kw)
+    fig,(ax,bx,cx)=sheet('01   /   PLAN','Three readings from the same signed coordinates',
+        ['01    Eye TWO  ·  X / Z','02    Card and station  ·  X / Y','03    Sacral frame  ·  X / Z'],
+        ['Eight directed bearings at the fixed Eye.\nBars mark actual Door widths in plan.\nOpposite numbers are not antipodal.',
+         'The ten Card segments rise from the sacral PIN.\nPrepared stations 0, 8 and 16 repeat bearing.\nThe vertical displacement survives each turn.',
+         'Teal gives the seated thirds. Orange shows\nthe 18° common pose. The short Cloth Rail\nstays in its filed position for comparison.'])
+    for i,row in enumerate(m['cameras']['rooms']):
+        p=a(row['eye'])
+        t=a(row['center'])
+        line(ax,[p,t],gray,lw=1.3)
+        line(ax,row['face'][:2],teal,lw=4)
+        ax.text(*(p+.76*(t-p))[[0,2]],str(i+1),ha='center',va='center',weight='bold',color=ink,bbox=dict(fc='white',ec='none',pad=1))
+    ax.scatter(3,-3,c=orange,zorder=5)
+    ax.axis('equal')
+    pts=[r['origin'] for r in m['cards'][:10]]+[m['cards'][9]['toward']]
+    line(bx,pts,ink,(0,1),marker='o',ms=4)
+    for i in [0,4,9]: bx.annotate('Card '+str(i),pts[i][:2],xytext=(-45,6),textcoords='offset points',color=ink)
+    for r in m['stations']:
+        x,y,_=r['point']
+        c=orange if r['i']>8 else teal
+        bx.scatter(x,y,color=c,s=22)
+        if r['i']%4==0: bx.text(x+.12,y-.06,str(r['i']),color=c)
+    bx.set(xlim=(1,7.1),ylim=(-1.3,4.9))
+    for row,c in zip(s['poses']['A'],[teal,orange]):
+        for t in row['hipSections']: line(cx,t['vertices'],c,lw=1.4)
+        cup=a(row['hipRegistration']['cup'])
+        line(cx,[row['sacral'],cup],c,ls='--')
+        cx.scatter(*cup[[0,2]],c=c,s=34)
+    line(cx,old['sail'][:2],ink,lw=3)
+    cx.scatter(3,-3,c=ink,s=15)
+    for x,y,t in [(2.57,-3.45,'Cloth Rail'),(3.05,-3.72,'Cup'),(3.04,-3.00,'Seat'),(3.05,-3.21,'PIN')]:
+        cx.text(x,y,t,color=ink)
+    cx.set(xlim=(2.46,3.54),ylim=(-3.8,-2.91),aspect='equal')
+    save(fig,'plan')
+    fig,(ax,bx,cx)=sheet('02   /   SECTION','What changes at a confirmed whole entry',
+        ['01    SIX  ·  X / Y','02    /12 and /24  ·  X / Z','03    Station 10  ·  Z / Y'],
+        ['The same boundary at Y = 6 has opposite\nface normals. Only the admitted whole branch\nmoves the next Floor to that boundary.',
+         'Two prepared squares of side 0.25.\nEach winds from +X toward +Z with normal −Y.\nNeither supplies a loaded Footing.',
+         'The matched Light offset crosses P in reverse.\nIts two cuts span 0.198521 in the X = 3 plane.\nThis section gives no mounted passage.'])
+    for y,label,c in [(0,'Floor',ink),(6,'Ceiling / next Floor',orange),(12,'Next Ceiling',ink)]:
+        ax.plot([0,6],[y,y],lw=3,c=c)
+        ax.text(3,y+.31,label,color=c,ha='center',weight='bold')
+    for x,dy,c in [(2,-1.5,orange),(5.4,1.5,teal)]:
+        ax.arrow(x,6,0,dy,color=c,head_width=.17,length_includes_head=True)
+    ax.scatter(6,4,c=teal)
+    ax.text(5.65,3.85,'COB',ha='right',color=teal)
+    ax.set(xlim=(-.5,6.5),ylim=(-1,13.3),yticks=[0,3,6,9,12])
+    for j,row in enumerate(s['footings']['filed_trials']):
+        c=[teal,orange][j]
+        pts=a(row['corners_A'])[:,[0,2]]
+        bx.fill(*pts.T,color=c,alpha=.11)
+        bx.plot(*np.vstack([pts,pts[0]]).T,c=c,lw=2)
+        bx.annotate('',xy=pts[1],xytext=pts[0],arrowprops=dict(arrowstyle='->',color=c,lw=2))
+        x,y,z=row['center_A']
+        bx.text(x,z,f'/{12*(j+1)}\nY {y:.5f}',color=c,ha='center',va='center',weight='bold')
+    bx.set(xlim=(4.09,4.69),ylim=(-1.42,-.88),aspect='equal')
+    r=m['projection'][10]
+    l=a([3,3.63,-1])
+    line(cx,[l,r['translated']],gray,(2,1),lw=2)
+    for k,c,off in [('exit',orange,(-7,22)),('entry',teal,(-86,-16))]:
+        v=r['cuts']['Light offset']['inscription-letter-4/'+k]
+        x,y,z=v['point']
+        cx.scatter(z,y,c=c,s=62,zorder=4)
+        cx.annotate('P '+k,(z,y),xytext=off,textcoords='offset points',color=c,weight='bold')
+    cx.set(xlim=(-2.62,-2.03),ylim=(2.16,2.71),aspect='equal')
+    cx.annotate('',xy=(-2.15,2.45),xytext=(-2.07,2.524),arrowprops=dict(arrowstyle='->',color=ink))
+    save(fig,'sections')
 
 if __name__=='__main__':
     run()

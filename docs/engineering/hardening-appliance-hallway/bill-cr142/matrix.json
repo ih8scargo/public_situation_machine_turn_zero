@@ -1,4 +1,2170 @@
 {
+  "story": {
+    "within": {
+      "result": {
+        "one": 0,
+        "unconfirmed": 0,
+        "qualified": 1,
+        "reverse": 0,
+        "parent": 1,
+        "stale": 0,
+        "material": 0,
+        "borrowed": 0,
+        "endpoint": 1,
+        "absent": 0
+      },
+      "foot": [
+        {
+          "id": "restep-frame/1/footing/1",
+          "ordinal": 1,
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "parent": null,
+          "road": "rooming:pretend/01/road/1",
+          "material": "room-string/1",
+          "term": "rooming:pretend/01/pocketing/01/term/1",
+          "revision": 1,
+          "extent": {
+            "id": "rooming:pretend/01/pocketing/01/term/1/extent/1",
+            "head": {
+              "distance": 1.5,
+              "point": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              "chartB": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ]
+            },
+            "interimTail": {
+              "distance": 1.7280350850198276,
+              "point": [
+                4.3374253673305265,
+                1.63,
+                -1.905742881275023
+              ],
+              "chartB": [
+                7.3374253673305265,
+                3.114257118724977,
+                -1.23
+              ]
+            },
+            "length": 0.22803508501982758,
+            "signedRay": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "pointer": {
+              "office": "Pointer / Extenter",
+              "exactReference": "rooming:pretend/01/pocketing/01/term/1/extent/1",
+              "pocketing": "rooming:pretend/01/pocketing/01",
+              "term": "rooming:pretend/01/pocketing/01/term/1",
+              "revision": 1,
+              "world": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+              "interval": [
+                1.5,
+                1.7280350850198276
+              ]
+            }
+          },
+          "sourceInterval": [
+            0,
+            5.721096079278529
+          ],
+          "length": 5.721096079278529,
+          "frame": "restep-frame/1",
+          "localFolding": {
+            "from": 0,
+            "toward": 1,
+            "phaseOffsetDegrees": -45,
+            "inheritedStation": 12
+          },
+          "outerRoomingLevel": 0,
+          "continuity": {
+            "marks": [
+              "r1",
+              "o1",
+              "o2",
+              "m1"
+            ],
+            "chair": "rooming:pretend/01/chair/1",
+            "compactR": {
+              "shape": "projection:compact-opening",
+              "hash": "923fd6aca59eac99c818716ea9c876ac0630bb3d6a4c149404d8954ab11b35a2",
+              "dimensions": [
+                0.18,
+                0.14
+              ],
+              "reservation": {
+                "id": "ROOM/wedge-1",
+                "resolved": false,
+                "letter": "R",
+                "ROOM_hash": "f5797f69b783a940b74e04ef93dab26c34d355938dd1364838693c628d73cf73",
+                "law_hash": "f2c86be8e2209dcb8f435597a57fe3bb77728b2e95a61ba041a7b6ec5303513d",
+                "source_identity": "doorway:letter-R",
+                "source_hash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+                "ordinal": 0,
+                "allocation": {
+                  "domain": [
+                    [
+                      -0.5,
+                      0.5
+                    ],
+                    [
+                      -0.5,
+                      0.5
+                    ],
+                    [
+                      -0.5,
+                      0.5
+                    ]
+                  ],
+                  "measure": [
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              },
+              "sourceDigest": "b7b94872c80b8dfedb7f733c5f867b095dff3a21100562533de9bf0c7426d408",
+              "resolved": {
+                "id": "doorway:letter-R",
+                "hash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+                "frame": "resolved_Gallery_chart"
+              },
+              "resolvedWouldHit": true
+            }
+          },
+          "standing": "local acquired PRETEND",
+          "actualAcquired": false,
+          "actualAcquisitionDelta": 0,
+          "receipt": null,
+          "payout": null
+        },
+        {
+          "id": "restep-frame/1/footing/2",
+          "ordinal": 2,
+          "pocket": "rooming:pretend/01/pocketing/01/within/1",
+          "parent": "rooming:pretend/01/pocketing/01",
+          "road": "rooming:pretend/01/road/1",
+          "material": "room-string/1",
+          "term": "rooming:pretend/01/pocketing/01/within/1/term/1",
+          "revision": 1,
+          "extent": {
+            "id": "rooming:pretend/01/pocketing/01/within/1/term/1/extent/1",
+            "head": {
+              "distance": 1.5,
+              "point": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              "chartB": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ]
+            },
+            "interimTail": {
+              "distance": 1.804138126514911,
+              "point": [
+                4.39632587178722,
+                1.63,
+                -1.8575515594468197
+              ],
+              "chartB": [
+                7.39632587178722,
+                3.16244844055318,
+                -1.23
+              ]
+            },
+            "length": 0.304138126514911,
+            "signedRay": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "pointer": {
+              "office": "Pointer / Extenter",
+              "exactReference": "rooming:pretend/01/pocketing/01/within/1/term/1/extent/1",
+              "pocketing": "rooming:pretend/01/pocketing/01/within/1",
+              "term": "rooming:pretend/01/pocketing/01/within/1/term/1",
+              "revision": 1,
+              "world": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+              "interval": [
+                1.5,
+                1.804138126514911
+              ]
+            }
+          },
+          "sourceInterval": [
+            5.721096079278529,
+            12.45030923913494
+          ],
+          "length": 6.729213159856411,
+          "frame": "restep-frame/1",
+          "localFolding": {
+            "from": 1,
+            "toward": 2,
+            "phaseOffsetDegrees": -45,
+            "inheritedStation": 24
+          },
+          "outerRoomingLevel": 0,
+          "continuity": null,
+          "standing": "local acquired PRETEND",
+          "actualAcquired": false,
+          "actualAcquisitionDelta": 0,
+          "receipt": null,
+          "payout": null
+        }
+      ],
+      "relation": {
+        "key": "rooming:pretend/01/pocketing/01/within/1",
+        "room": "rooming:pretend/01",
+        "road": "rooming:pretend/01/road/1",
+        "atlas": "ROOMING/01",
+        "world": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+        "phaseIndex": 96,
+        "sourceSample": 96,
+        "turn": 0,
+        "ordinal": 1,
+        "distance": 1.5,
+        "center": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "atlasBaseline": "eab9ac18c565112252dd8808f3a69eb2a38b7908",
+        "zero": [
+          3,
+          0,
+          -2
+        ],
+        "sourceEye": [
+          3,
+          1.63,
+          -3
+        ],
+        "appointmentBy": "THIS ONE CONSTITUTIONING HUMAN FROM HERE",
+        "authority": "isolated PRETEND witness",
+        "limit": 7.106335201775948,
+        "edge": [
+          8.5,
+          1.63,
+          1.5
+        ],
+        "signedRay": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "parent": "rooming:pretend/01/pocketing/01",
+        "depth": 1,
+        "frame": "restep-frame/1"
+      },
+      "from": "restep-frame/1",
+      "toward": "restep-frame/2",
+      "closure": {
+        "office": "whole SIX computational closure",
+        "source": "six-frame",
+        "from": [
+          0,
+          0,
+          0
+        ],
+        "toward": [
+          0,
+          6,
+          0
+        ],
+        "measured": 6,
+        "qualified": true,
+        "localTransition": {
+          "offset": [
+            0,
+            1,
+            1
+          ],
+          "turn": -90
+        },
+        "scope": "canonical SIX source chart and separate native framed transition \u00b7 physical closure datum pending"
+      },
+      "entry": {
+        "id": "restep-frame/2/entry-reference",
+        "point": [
+          4.5,
+          2.0999999999999996,
+          -1.0900000000000003
+        ],
+        "normal": [
+          -1,
+          0,
+          6.123233995736766e-17
+        ],
+        "qualification": "signed prospective reference; actual closure and occupied entry pending"
+      },
+      "slots": [
+        {
+          "station": 12,
+          "section": "snail:coil/12",
+          "contact": [
+            4.2803300858899105,
+            1.5293595512902538,
+            -1.2150000000000007
+          ],
+          "status": "reference available"
+        },
+        {
+          "station": 24,
+          "section": "snail:coil/24",
+          "contact": [
+            4.5,
+            2.092091101295155,
+            -1.0900000000000003
+          ],
+          "status": "reference available"
+        }
+      ],
+      "frame": {
+        "id": "THIS ONE STANDINGING LANDINGING FROM HERE",
+        "predecessor": null,
+        "origin": [
+          4.5,
+          1.0999999999999999,
+          -2.0900000000000003
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "xt": [
+          [
+            2.5,
+            1.0999999999999999,
+            -2.0900000000000003
+          ],
+          [
+            3.5,
+            1.0999999999999999,
+            -2.0900000000000003
+          ]
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "left": [
+          -1,
+          0,
+          0
+        ],
+        "right": [
+          1,
+          0,
+          0
+        ],
+        "yt": [
+          1,
+          0,
+          0
+        ],
+        "face": [
+          [
+            2.5,
+            1.0999999999999999,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            1.0999999999999999,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            5.1,
+            -2.0900000000000003
+          ],
+          [
+            2.5,
+            5.1,
+            -2.0900000000000003
+          ]
+        ],
+        "groundFace": [
+          [
+            2.5,
+            1.0999999999999999,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            1.0999999999999999,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            1.0999999999999999,
+            1.9099999999999997
+          ],
+          [
+            2.5,
+            1.0999999999999999,
+            1.9099999999999997
+          ]
+        ],
+        "diagonals": {
+          "A": [
+            [
+              2.5,
+              1.0999999999999999,
+              -2.0900000000000003
+            ],
+            [
+              6.5,
+              5.1,
+              -2.0900000000000003
+            ]
+          ],
+          "B": [
+            [
+              2.5,
+              5.1,
+              -2.0900000000000003
+            ],
+            [
+              6.5,
+              1.0999999999999999,
+              -2.0900000000000003
+            ]
+          ]
+        }
+      },
+      "next": {
+        "id": "RE-STEPPING Framing 2",
+        "predecessor": "THIS ONE STANDINGING LANDINGING FROM HERE",
+        "origin": [
+          4.5,
+          2.0999999999999996,
+          -1.0900000000000003
+        ],
+        "basis": [
+          [
+            6.123233995736766e-17,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            -1,
+            0,
+            6.123233995736766e-17
+          ]
+        ],
+        "xt": [
+          [
+            4.5,
+            2.0999999999999996,
+            -3.0900000000000003
+          ],
+          [
+            4.5,
+            2.0999999999999996,
+            -2.0900000000000003
+          ]
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "out": [
+          -1,
+          0,
+          6.123233995736766e-17
+        ],
+        "left": [
+          -6.123233995736766e-17,
+          0,
+          -1
+        ],
+        "right": [
+          6.123233995736766e-17,
+          0,
+          1
+        ],
+        "yt": [
+          6.123233995736766e-17,
+          0,
+          1
+        ],
+        "face": [
+          [
+            4.5,
+            2.0999999999999996,
+            -3.0900000000000003
+          ],
+          [
+            4.5,
+            2.0999999999999996,
+            0.9099999999999997
+          ],
+          [
+            4.5,
+            6.1,
+            0.9099999999999997
+          ],
+          [
+            4.5,
+            6.1,
+            -3.0900000000000003
+          ]
+        ],
+        "groundFace": [
+          [
+            4.5,
+            2.0999999999999996,
+            -3.0900000000000003
+          ],
+          [
+            4.5,
+            2.0999999999999996,
+            0.9099999999999997
+          ],
+          [
+            0.5000000000000004,
+            2.0999999999999996,
+            0.9099999999999997
+          ],
+          [
+            0.5,
+            2.0999999999999996,
+            -3.09
+          ]
+        ],
+        "diagonals": {
+          "A": [
+            [
+              4.5,
+              2.0999999999999996,
+              -3.0900000000000003
+            ],
+            [
+              4.5,
+              6.1,
+              0.9099999999999997
+            ]
+          ],
+          "B": [
+            [
+              4.5,
+              6.1,
+              -3.0900000000000003
+            ],
+            [
+              4.5,
+              2.0999999999999996,
+              0.9099999999999997
+            ]
+          ]
+        }
+      },
+      "aperture": {
+        "center": [
+          4.5,
+          4.1,
+          -2.0900000000000003
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "right": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "halfSpans": [
+          0.09,
+          0.07
+        ]
+      },
+      "feed": [
+        0.009999999999999995,
+        0.05
+      ],
+      "actual": false,
+      "receipt": null,
+      "boundary": [
+        {
+          "id": "restep-frame/1/footing/2",
+          "first": {
+            "point": [
+              0,
+              0.1,
+              1.5
+            ],
+            "corners": [
+              [
+                0.08,
+                0.08,
+                1.5
+              ],
+              [
+                -0.08,
+                0.08,
+                1.5
+              ],
+              [
+                -0.08,
+                0.12000000000000001,
+                1.5
+              ],
+              [
+                0.08,
+                0.12000000000000001,
+                1.5
+              ]
+            ],
+            "world": [
+              [
+                4.58,
+                1.18,
+                -0.5900000000000003
+              ],
+              [
+                4.42,
+                1.18,
+                -0.5900000000000003
+              ],
+              [
+                4.42,
+                1.22,
+                -0.5900000000000003
+              ],
+              [
+                4.58,
+                1.22,
+                -0.5900000000000003
+              ]
+            ],
+            "chartB": [
+              [
+                7.58,
+                4.43,
+                -0.7799999999999999
+              ],
+              [
+                7.42,
+                4.43,
+                -0.7799999999999999
+              ],
+              [
+                7.42,
+                4.43,
+                -0.82
+              ],
+              [
+                7.58,
+                4.43,
+                -0.82
+              ]
+            ]
+          },
+          "last": {
+            "point": [
+              1.3409895656453752,
+              1.55,
+              1.961769783873188
+            ],
+            "corners": [
+              [
+                1.2779506786432018,
+                1.53,
+                1.912514340260048
+              ],
+              [
+                1.4040284526475486,
+                1.53,
+                2.011025227486328
+              ],
+              [
+                1.4040284526475486,
+                1.57,
+                2.011025227486328
+              ],
+              [
+                1.2779506786432018,
+                1.57,
+                1.912514340260048
+              ]
+            ],
+            "world": [
+              [
+                5.777950678643202,
+                2.63,
+                -0.17748565973995234
+              ],
+              [
+                5.904028452647548,
+                2.63,
+                -0.07897477251367224
+              ],
+              [
+                5.904028452647548,
+                2.67,
+                -0.07897477251367224
+              ],
+              [
+                5.777950678643202,
+                2.67,
+                -0.17748565973995234
+              ]
+            ],
+            "chartB": [
+              [
+                8.7779506786432,
+                4.842514340260047,
+                -2.23
+              ],
+              [
+                8.904028452647548,
+                4.941025227486327,
+                -2.23
+              ],
+              [
+                8.904028452647548,
+                4.941025227486327,
+                -2.27
+              ],
+              [
+                8.7779506786432,
+                4.842514340260047,
+                -2.27
+              ]
+            ]
+          },
+          "angle": [
+            0,
+            8.761512781684294
+          ],
+          "curvatureRadius": 0.7865188037904994
+        },
+        {
+          "id": "restep-frame/1/footing/1",
+          "first": {
+            "point": [
+              1.3409895656453752,
+              1.55,
+              1.961769783873188
+            ],
+            "corners": [
+              [
+                1.2779506786432018,
+                1.53,
+                1.912514340260048
+              ],
+              [
+                1.4040284526475486,
+                1.53,
+                2.011025227486328
+              ],
+              [
+                1.4040284526475486,
+                1.57,
+                2.011025227486328
+              ],
+              [
+                1.2779506786432018,
+                1.57,
+                1.912514340260048
+              ]
+            ],
+            "world": [
+              [
+                5.777950678643202,
+                2.63,
+                -0.17748565973995234
+              ],
+              [
+                5.904028452647548,
+                2.63,
+                -0.07897477251367224
+              ],
+              [
+                5.904028452647548,
+                2.67,
+                -0.07897477251367224
+              ],
+              [
+                5.777950678643202,
+                2.67,
+                -0.17748565973995234
+              ]
+            ],
+            "chartB": [
+              [
+                8.7779506786432,
+                4.842514340260047,
+                -2.23
+              ],
+              [
+                8.904028452647548,
+                4.941025227486327,
+                -2.23
+              ],
+              [
+                8.904028452647548,
+                4.941025227486327,
+                -2.27
+              ],
+              [
+                8.7779506786432,
+                4.842514340260047,
+                -2.27
+              ]
+            ]
+          },
+          "last": {
+            "point": [
+              1.3603304782079615,
+              2.275,
+              1.0641138825674292
+            ],
+            "corners": [
+              [
+                1.2952285605324456,
+                2.255,
+                1.1106084017602367
+              ],
+              [
+                1.4254323958834774,
+                2.255,
+                1.0176193633746218
+              ],
+              [
+                1.4254323958834774,
+                2.295,
+                1.0176193633746218
+              ],
+              [
+                1.2952285605324456,
+                2.295,
+                1.1106084017602367
+              ]
+            ],
+            "world": [
+              [
+                5.795228560532445,
+                3.3549999999999995,
+                -0.9793915982397636
+              ],
+              [
+                5.925432395883478,
+                3.3549999999999995,
+                -1.0723806366253785
+              ],
+              [
+                5.925432395883478,
+                3.3949999999999996,
+                -1.0723806366253785
+              ],
+              [
+                5.795228560532445,
+                3.3949999999999996,
+                -0.9793915982397636
+              ]
+            ],
+            "chartB": [
+              [
+                8.795228560532445,
+                4.040608401760236,
+                -2.9549999999999996
+              ],
+              [
+                8.925432395883478,
+                3.947619363374621,
+                -2.9549999999999996
+              ],
+              [
+                8.925432395883478,
+                3.947619363374621,
+                -2.9949999999999997
+              ],
+              [
+                8.795228560532445,
+                4.040608401760236,
+                -2.9949999999999997
+              ]
+            ]
+          },
+          "angle": [
+            8.761512781684294,
+            16.328143072150297
+          ],
+          "curvatureRadius": 0.7622407976986434
+        }
+      ]
+    },
+    "adjacent": {
+      "result": {
+        "one": 0,
+        "unconfirmed": 0,
+        "qualified": 1,
+        "reverse": 0,
+        "parent": 1,
+        "stale": 0,
+        "material": 0,
+        "borrowed": 0,
+        "endpoint": 1,
+        "absent": 0
+      },
+      "foot": [
+        {
+          "id": "restep-frame/1/footing/1",
+          "ordinal": 1,
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "parent": null,
+          "road": "rooming:pretend/01/road/1",
+          "material": "room-string/1",
+          "term": "rooming:pretend/01/pocketing/01/term/1",
+          "revision": 1,
+          "extent": {
+            "id": "rooming:pretend/01/pocketing/01/term/1/extent/1",
+            "head": {
+              "distance": 1.5,
+              "point": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              "chartB": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ]
+            },
+            "interimTail": {
+              "distance": 1.7280350850198276,
+              "point": [
+                4.3374253673305265,
+                1.63,
+                -1.905742881275023
+              ],
+              "chartB": [
+                7.3374253673305265,
+                3.114257118724977,
+                -1.23
+              ]
+            },
+            "length": 0.22803508501982758,
+            "signedRay": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "pointer": {
+              "office": "Pointer / Extenter",
+              "exactReference": "rooming:pretend/01/pocketing/01/term/1/extent/1",
+              "pocketing": "rooming:pretend/01/pocketing/01",
+              "term": "rooming:pretend/01/pocketing/01/term/1",
+              "revision": 1,
+              "world": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+              "interval": [
+                1.5,
+                1.7280350850198276
+              ]
+            }
+          },
+          "sourceInterval": [
+            0,
+            5.721096079278529
+          ],
+          "length": 5.721096079278529,
+          "frame": "restep-frame/1",
+          "localFolding": {
+            "from": 0,
+            "toward": 1,
+            "phaseOffsetDegrees": -45,
+            "inheritedStation": 12
+          },
+          "outerRoomingLevel": 0,
+          "continuity": {
+            "marks": [
+              "r1",
+              "o1",
+              "o2",
+              "m1"
+            ],
+            "chair": "rooming:pretend/01/chair/1",
+            "compactR": {
+              "shape": "projection:compact-opening",
+              "hash": "923fd6aca59eac99c818716ea9c876ac0630bb3d6a4c149404d8954ab11b35a2",
+              "dimensions": [
+                0.18,
+                0.14
+              ],
+              "reservation": {
+                "id": "ROOM/wedge-1",
+                "resolved": false,
+                "letter": "R",
+                "ROOM_hash": "f5797f69b783a940b74e04ef93dab26c34d355938dd1364838693c628d73cf73",
+                "law_hash": "f2c86be8e2209dcb8f435597a57fe3bb77728b2e95a61ba041a7b6ec5303513d",
+                "source_identity": "doorway:letter-R",
+                "source_hash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+                "ordinal": 0,
+                "allocation": {
+                  "domain": [
+                    [
+                      -0.5,
+                      0.5
+                    ],
+                    [
+                      -0.5,
+                      0.5
+                    ],
+                    [
+                      -0.5,
+                      0.5
+                    ]
+                  ],
+                  "measure": [
+                    1,
+                    1,
+                    1
+                  ]
+                }
+              },
+              "sourceDigest": "b7b94872c80b8dfedb7f733c5f867b095dff3a21100562533de9bf0c7426d408",
+              "resolved": {
+                "id": "doorway:letter-R",
+                "hash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+                "frame": "resolved_Gallery_chart"
+              },
+              "resolvedWouldHit": true
+            }
+          },
+          "standing": "local acquired PRETEND",
+          "actualAcquired": false,
+          "actualAcquisitionDelta": 0,
+          "receipt": null,
+          "payout": null
+        },
+        {
+          "id": "restep-frame/1/footing/2",
+          "ordinal": 2,
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "parent": null,
+          "road": "rooming:pretend/01/road/1",
+          "material": "rooming:pretend/01/pocketing/02/string/1",
+          "term": "rooming:pretend/01/pocketing/02/term/1",
+          "revision": 1,
+          "extent": {
+            "id": "rooming:pretend/01/pocketing/02/term/1/extent/1",
+            "head": {
+              "distance": 3.228035085019828,
+              "point": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "chartB": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "interimTail": {
+              "distance": 3.532173211534739,
+              "point": [
+                5.733751239117747,
+                1.63,
+                -0.7632944407218434
+              ],
+              "chartB": [
+                8.733751239117748,
+                4.256705559278156,
+                -1.23
+              ]
+            },
+            "length": 0.304138126514911,
+            "signedRay": [
+              0.773957299203321,
+              0,
+              0.6332377902572627
+            ],
+            "pointer": {
+              "office": "Pointer / Extenter",
+              "exactReference": "rooming:pretend/01/pocketing/02/term/1/extent/1",
+              "pocketing": "rooming:pretend/01/pocketing/02",
+              "term": "rooming:pretend/01/pocketing/02/term/1",
+              "revision": 1,
+              "world": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+              "interval": [
+                3.228035085019828,
+                3.532173211534739
+              ]
+            }
+          },
+          "sourceInterval": [
+            5.721096079278529,
+            12.45030923913494
+          ],
+          "length": 6.729213159856411,
+          "frame": "restep-frame/1",
+          "localFolding": {
+            "from": 1,
+            "toward": 2,
+            "phaseOffsetDegrees": -45,
+            "inheritedStation": 24
+          },
+          "outerRoomingLevel": 0,
+          "continuity": null,
+          "standing": "local acquired PRETEND",
+          "actualAcquired": false,
+          "actualAcquisitionDelta": 0,
+          "receipt": null,
+          "payout": null
+        }
+      ],
+      "relation": {
+        "key": "rooming:pretend/01/pocketing/02",
+        "room": "rooming:pretend/01",
+        "road": "rooming:pretend/01/road/1",
+        "atlas": "ROOMING/01",
+        "world": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+        "phaseIndex": 96,
+        "sourceSample": 96,
+        "turn": 0,
+        "ordinal": 2,
+        "distance": 3.228035085019828,
+        "center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "atlasBaseline": "eab9ac18c565112252dd8808f3a69eb2a38b7908",
+        "zero": [
+          3,
+          0,
+          -2
+        ],
+        "sourceEye": [
+          3,
+          1.63,
+          -3
+        ],
+        "appointmentBy": "THIS ONE CONSTITUTIONING HUMAN FROM HERE",
+        "authority": "isolated PRETEND witness",
+        "limit": 7.106335201775948,
+        "edge": [
+          8.5,
+          1.63,
+          1.5
+        ],
+        "signedRay": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "adjacentTo": "rooming:pretend/01/pocketing/01",
+        "frame": "restep-frame/1"
+      },
+      "from": "restep-frame/1",
+      "toward": "restep-frame/2",
+      "closure": {
+        "office": "whole SIX computational closure",
+        "source": "six-frame",
+        "from": [
+          0,
+          0,
+          0
+        ],
+        "toward": [
+          0,
+          6,
+          0
+        ],
+        "measured": 6,
+        "qualified": true,
+        "localTransition": {
+          "offset": [
+            0,
+            1,
+            1
+          ],
+          "turn": -90
+        },
+        "scope": "canonical SIX source chart and separate native framed transition \u00b7 physical closure datum pending"
+      },
+      "entry": {
+        "id": "restep-frame/2/entry-reference",
+        "point": [
+          4.5,
+          2.0999999999999996,
+          -1.0900000000000003
+        ],
+        "normal": [
+          -1,
+          0,
+          6.123233995736766e-17
+        ],
+        "qualification": "signed prospective reference; actual closure and occupied entry pending"
+      },
+      "slots": [
+        {
+          "station": 12,
+          "section": "snail:coil/12",
+          "contact": [
+            4.2803300858899105,
+            1.5293595512902538,
+            -1.2150000000000007
+          ],
+          "status": "reference available"
+        },
+        {
+          "station": 24,
+          "section": "snail:coil/24",
+          "contact": [
+            4.5,
+            2.092091101295155,
+            -1.0900000000000003
+          ],
+          "status": "reference available"
+        }
+      ],
+      "frame": {
+        "id": "THIS ONE STANDINGING LANDINGING FROM HERE",
+        "predecessor": null,
+        "origin": [
+          4.5,
+          1.0999999999999999,
+          -2.0900000000000003
+        ],
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "xt": [
+          [
+            2.5,
+            1.0999999999999999,
+            -2.0900000000000003
+          ],
+          [
+            3.5,
+            1.0999999999999999,
+            -2.0900000000000003
+          ]
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "out": [
+          0,
+          0,
+          1
+        ],
+        "left": [
+          -1,
+          0,
+          0
+        ],
+        "right": [
+          1,
+          0,
+          0
+        ],
+        "yt": [
+          1,
+          0,
+          0
+        ],
+        "face": [
+          [
+            2.5,
+            1.0999999999999999,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            1.0999999999999999,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            5.1,
+            -2.0900000000000003
+          ],
+          [
+            2.5,
+            5.1,
+            -2.0900000000000003
+          ]
+        ],
+        "groundFace": [
+          [
+            2.5,
+            1.0999999999999999,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            1.0999999999999999,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            1.0999999999999999,
+            1.9099999999999997
+          ],
+          [
+            2.5,
+            1.0999999999999999,
+            1.9099999999999997
+          ]
+        ],
+        "diagonals": {
+          "A": [
+            [
+              2.5,
+              1.0999999999999999,
+              -2.0900000000000003
+            ],
+            [
+              6.5,
+              5.1,
+              -2.0900000000000003
+            ]
+          ],
+          "B": [
+            [
+              2.5,
+              5.1,
+              -2.0900000000000003
+            ],
+            [
+              6.5,
+              1.0999999999999999,
+              -2.0900000000000003
+            ]
+          ]
+        }
+      },
+      "next": {
+        "id": "RE-STEPPING Framing 2",
+        "predecessor": "THIS ONE STANDINGING LANDINGING FROM HERE",
+        "origin": [
+          4.5,
+          2.0999999999999996,
+          -1.0900000000000003
+        ],
+        "basis": [
+          [
+            6.123233995736766e-17,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            -1,
+            0,
+            6.123233995736766e-17
+          ]
+        ],
+        "xt": [
+          [
+            4.5,
+            2.0999999999999996,
+            -3.0900000000000003
+          ],
+          [
+            4.5,
+            2.0999999999999996,
+            -2.0900000000000003
+          ]
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "out": [
+          -1,
+          0,
+          6.123233995736766e-17
+        ],
+        "left": [
+          -6.123233995736766e-17,
+          0,
+          -1
+        ],
+        "right": [
+          6.123233995736766e-17,
+          0,
+          1
+        ],
+        "yt": [
+          6.123233995736766e-17,
+          0,
+          1
+        ],
+        "face": [
+          [
+            4.5,
+            2.0999999999999996,
+            -3.0900000000000003
+          ],
+          [
+            4.5,
+            2.0999999999999996,
+            0.9099999999999997
+          ],
+          [
+            4.5,
+            6.1,
+            0.9099999999999997
+          ],
+          [
+            4.5,
+            6.1,
+            -3.0900000000000003
+          ]
+        ],
+        "groundFace": [
+          [
+            4.5,
+            2.0999999999999996,
+            -3.0900000000000003
+          ],
+          [
+            4.5,
+            2.0999999999999996,
+            0.9099999999999997
+          ],
+          [
+            0.5000000000000004,
+            2.0999999999999996,
+            0.9099999999999997
+          ],
+          [
+            0.5,
+            2.0999999999999996,
+            -3.09
+          ]
+        ],
+        "diagonals": {
+          "A": [
+            [
+              4.5,
+              2.0999999999999996,
+              -3.0900000000000003
+            ],
+            [
+              4.5,
+              6.1,
+              0.9099999999999997
+            ]
+          ],
+          "B": [
+            [
+              4.5,
+              6.1,
+              -3.0900000000000003
+            ],
+            [
+              4.5,
+              2.0999999999999996,
+              0.9099999999999997
+            ]
+          ]
+        }
+      },
+      "aperture": {
+        "center": [
+          4.5,
+          4.1,
+          -2.0900000000000003
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "right": [
+          1,
+          0,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "halfSpans": [
+          0.09,
+          0.07
+        ]
+      },
+      "feed": [
+        0.009999999999999995,
+        0.05
+      ],
+      "actual": false,
+      "receipt": null,
+      "boundary": [
+        {
+          "id": "restep-frame/1/footing/2",
+          "first": {
+            "point": [
+              0,
+              0.1,
+              1.5
+            ],
+            "corners": [
+              [
+                0.08,
+                0.08,
+                1.5
+              ],
+              [
+                -0.08,
+                0.08,
+                1.5
+              ],
+              [
+                -0.08,
+                0.12000000000000001,
+                1.5
+              ],
+              [
+                0.08,
+                0.12000000000000001,
+                1.5
+              ]
+            ],
+            "world": [
+              [
+                4.58,
+                1.18,
+                -0.5900000000000003
+              ],
+              [
+                4.42,
+                1.18,
+                -0.5900000000000003
+              ],
+              [
+                4.42,
+                1.22,
+                -0.5900000000000003
+              ],
+              [
+                4.58,
+                1.22,
+                -0.5900000000000003
+              ]
+            ],
+            "chartB": [
+              [
+                7.58,
+                4.43,
+                -0.7799999999999999
+              ],
+              [
+                7.42,
+                4.43,
+                -0.7799999999999999
+              ],
+              [
+                7.42,
+                4.43,
+                -0.82
+              ],
+              [
+                7.58,
+                4.43,
+                -0.82
+              ]
+            ]
+          },
+          "last": {
+            "point": [
+              1.3409895656453752,
+              1.55,
+              1.961769783873188
+            ],
+            "corners": [
+              [
+                1.2779506786432018,
+                1.53,
+                1.912514340260048
+              ],
+              [
+                1.4040284526475486,
+                1.53,
+                2.011025227486328
+              ],
+              [
+                1.4040284526475486,
+                1.57,
+                2.011025227486328
+              ],
+              [
+                1.2779506786432018,
+                1.57,
+                1.912514340260048
+              ]
+            ],
+            "world": [
+              [
+                5.777950678643202,
+                2.63,
+                -0.17748565973995234
+              ],
+              [
+                5.904028452647548,
+                2.63,
+                -0.07897477251367224
+              ],
+              [
+                5.904028452647548,
+                2.67,
+                -0.07897477251367224
+              ],
+              [
+                5.777950678643202,
+                2.67,
+                -0.17748565973995234
+              ]
+            ],
+            "chartB": [
+              [
+                8.7779506786432,
+                4.842514340260047,
+                -2.23
+              ],
+              [
+                8.904028452647548,
+                4.941025227486327,
+                -2.23
+              ],
+              [
+                8.904028452647548,
+                4.941025227486327,
+                -2.27
+              ],
+              [
+                8.7779506786432,
+                4.842514340260047,
+                -2.27
+              ]
+            ]
+          },
+          "angle": [
+            0,
+            8.761512781684294
+          ],
+          "curvatureRadius": 0.7865188037904994
+        },
+        {
+          "id": "restep-frame/1/footing/1",
+          "first": {
+            "point": [
+              1.3409895656453752,
+              1.55,
+              1.961769783873188
+            ],
+            "corners": [
+              [
+                1.2779506786432018,
+                1.53,
+                1.912514340260048
+              ],
+              [
+                1.4040284526475486,
+                1.53,
+                2.011025227486328
+              ],
+              [
+                1.4040284526475486,
+                1.57,
+                2.011025227486328
+              ],
+              [
+                1.2779506786432018,
+                1.57,
+                1.912514340260048
+              ]
+            ],
+            "world": [
+              [
+                5.777950678643202,
+                2.63,
+                -0.17748565973995234
+              ],
+              [
+                5.904028452647548,
+                2.63,
+                -0.07897477251367224
+              ],
+              [
+                5.904028452647548,
+                2.67,
+                -0.07897477251367224
+              ],
+              [
+                5.777950678643202,
+                2.67,
+                -0.17748565973995234
+              ]
+            ],
+            "chartB": [
+              [
+                8.7779506786432,
+                4.842514340260047,
+                -2.23
+              ],
+              [
+                8.904028452647548,
+                4.941025227486327,
+                -2.23
+              ],
+              [
+                8.904028452647548,
+                4.941025227486327,
+                -2.27
+              ],
+              [
+                8.7779506786432,
+                4.842514340260047,
+                -2.27
+              ]
+            ]
+          },
+          "last": {
+            "point": [
+              1.3603304782079615,
+              2.275,
+              1.0641138825674292
+            ],
+            "corners": [
+              [
+                1.2952285605324456,
+                2.255,
+                1.1106084017602367
+              ],
+              [
+                1.4254323958834774,
+                2.255,
+                1.0176193633746218
+              ],
+              [
+                1.4254323958834774,
+                2.295,
+                1.0176193633746218
+              ],
+              [
+                1.2952285605324456,
+                2.295,
+                1.1106084017602367
+              ]
+            ],
+            "world": [
+              [
+                5.795228560532445,
+                3.3549999999999995,
+                -0.9793915982397636
+              ],
+              [
+                5.925432395883478,
+                3.3549999999999995,
+                -1.0723806366253785
+              ],
+              [
+                5.925432395883478,
+                3.3949999999999996,
+                -1.0723806366253785
+              ],
+              [
+                5.795228560532445,
+                3.3949999999999996,
+                -0.9793915982397636
+              ]
+            ],
+            "chartB": [
+              [
+                8.795228560532445,
+                4.040608401760236,
+                -2.9549999999999996
+              ],
+              [
+                8.925432395883478,
+                3.947619363374621,
+                -2.9549999999999996
+              ],
+              [
+                8.925432395883478,
+                3.947619363374621,
+                -2.9949999999999997
+              ],
+              [
+                8.795228560532445,
+                4.040608401760236,
+                -2.9949999999999997
+              ]
+            ]
+          },
+          "angle": [
+            8.761512781684294,
+            16.328143072150297
+          ],
+          "curvatureRadius": 0.7622407976986434
+        }
+      ]
+    },
+    "rooms": [
+      {
+        "room": "rooming:pretend/01",
+        "source": "ROOMING/01",
+        "angle": 50.71059313749964,
+        "eye": [
+          3,
+          1.63,
+          -3
+        ],
+        "point": [
+          4.5,
+          -1,
+          -3.0000000000000004
+        ],
+        "local": 96,
+        "support": "native sample"
+      },
+      {
+        "room": "rooming:pretend/02",
+        "source": "ROOMING/02",
+        "angle": 18.43494882292201,
+        "eye": [
+          3,
+          1.755,
+          -3
+        ],
+        "point": [
+          4.060660171779821,
+          -0.875,
+          -4.060660171779822
+        ],
+        "local": 84,
+        "support": "native sample"
+      },
+      {
+        "room": "rooming:pretend/03",
+        "source": "ROOMING/03",
+        "angle": -29.054604099077146,
+        "eye": [
+          3,
+          1.88,
+          -3
+        ],
+        "point": [
+          2.9999999999999996,
+          -0.75,
+          -4.5
+        ],
+        "local": 72,
+        "support": "native sample"
+      },
+      {
+        "room": "rooming:pretend/04",
+        "source": "ROOMING/04",
+        "angle": -78.69006752597979,
+        "eye": [
+          3,
+          2.005,
+          -3
+        ],
+        "point": [
+          1.9393398282201784,
+          -0.625,
+          -4.060660171779821
+        ],
+        "local": 60,
+        "support": "native sample"
+      },
+      {
+        "room": "rooming:pretend/05",
+        "source": "ROOMING/05",
+        "angle": -144.46232220802563,
+        "eye": [
+          3,
+          2.13,
+          -3
+        ],
+        "point": [
+          1.5,
+          -0.5,
+          -3
+        ],
+        "local": 48,
+        "support": "native sample"
+      },
+      {
+        "room": "rooming:pretend/06",
+        "source": "ROOMING/06",
+        "angle": 156.80140948635182,
+        "eye": [
+          3,
+          2.255,
+          -3
+        ],
+        "point": [
+          1.9393398282201788,
+          -0.375,
+          -1.9393398282201786
+        ],
+        "local": 36,
+        "support": "native sample"
+      },
+      {
+        "room": "rooming:pretend/07",
+        "source": "ROOMING/07",
+        "angle": 122.47119229084849,
+        "eye": [
+          3,
+          2.38,
+          -3
+        ],
+        "point": [
+          3,
+          -0.25,
+          -1.5
+        ],
+        "local": 24,
+        "support": "native sample"
+      },
+      {
+        "room": "rooming:pretend/08",
+        "source": "ROOMING/08",
+        "angle": 84.8055710922652,
+        "eye": [
+          3,
+          2.505,
+          -3
+        ],
+        "point": [
+          4.060660171779821,
+          -0.125,
+          -1.9393398282201788
+        ],
+        "local": 12,
+        "support": "native sample"
+      },
+      {
+        "room": "rooming:pretend/09",
+        "source": "ROOMING/01",
+        "angle": 50.71059313749964,
+        "eye": [
+          3,
+          2.63,
+          -3
+        ],
+        "point": [
+          4.5,
+          0,
+          -3.0000000000000004
+        ],
+        "local": 96,
+        "support": "periodic PRETEND continuation"
+      },
+      {
+        "room": "rooming:pretend/10",
+        "source": "ROOMING/02",
+        "angle": 18.43494882292201,
+        "eye": [
+          3,
+          2.755,
+          -3
+        ],
+        "point": [
+          4.060660171779821,
+          0.125,
+          -4.060660171779822
+        ],
+        "local": 84,
+        "support": "periodic PRETEND continuation"
+      },
+      {
+        "room": "rooming:pretend/11",
+        "source": "ROOMING/03",
+        "angle": -29.054604099077146,
+        "eye": [
+          3,
+          2.88,
+          -3
+        ],
+        "point": [
+          2.9999999999999996,
+          0.25,
+          -4.5
+        ],
+        "local": 72,
+        "support": "periodic PRETEND continuation"
+      },
+      {
+        "room": "rooming:pretend/12",
+        "source": "ROOMING/04",
+        "angle": -78.69006752597979,
+        "eye": [
+          3,
+          3.005,
+          -3
+        ],
+        "point": [
+          1.9393398282201784,
+          0.375,
+          -4.060660171779821
+        ],
+        "local": 60,
+        "support": "periodic PRETEND continuation"
+      },
+      {
+        "room": "rooming:pretend/13",
+        "source": "ROOMING/05",
+        "angle": -144.46232220802563,
+        "eye": [
+          3,
+          3.13,
+          -3
+        ],
+        "point": [
+          1.5,
+          0.5,
+          -3
+        ],
+        "local": 48,
+        "support": "periodic PRETEND continuation"
+      },
+      {
+        "room": "rooming:pretend/14",
+        "source": "ROOMING/06",
+        "angle": 156.80140948635182,
+        "eye": [
+          3,
+          3.255,
+          -3
+        ],
+        "point": [
+          1.9393398282201788,
+          0.625,
+          -1.9393398282201786
+        ],
+        "local": 36,
+        "support": "periodic PRETEND continuation"
+      },
+      {
+        "room": "rooming:pretend/15",
+        "source": "ROOMING/07",
+        "angle": 122.47119229084849,
+        "eye": [
+          3,
+          3.38,
+          -3
+        ],
+        "point": [
+          3,
+          0.75,
+          -1.5
+        ],
+        "local": 24,
+        "support": "periodic PRETEND continuation"
+      },
+      {
+        "room": "rooming:pretend/16",
+        "source": "ROOMING/08",
+        "angle": 84.8055710922652,
+        "eye": [
+          3,
+          3.505,
+          -3
+        ],
+        "point": [
+          4.060660171779821,
+          0.875,
+          -1.9393398282201788
+        ],
+        "local": 12,
+        "support": "periodic PRETEND continuation"
+      },
+      {
+        "room": "rooming:pretend/17",
+        "source": "ROOMING/01",
+        "angle": 50.71059313749964,
+        "eye": [
+          3,
+          3.63,
+          -3
+        ],
+        "point": [
+          4.5,
+          1,
+          -3.0000000000000004
+        ],
+        "local": 96,
+        "support": "periodic PRETEND continuation"
+      }
+    ]
+  },
   "stations": [
     {
       "i": 0,
@@ -8806,6 +10972,6 @@
     }
   },
   "reverse_P_chord": 0.1985206207425563,
-  "numeric_comparisons": 1303,
+  "numeric_comparisons": 1376,
   "max_error": 3.552713678800501e-13
 }

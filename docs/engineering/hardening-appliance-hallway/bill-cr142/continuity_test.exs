@@ -142,6 +142,12 @@ defmodule Bill142.ContinuityTest do
       held = s.retained
       eight = go(held, role, "card", %{"ordinal" => 8})
       nine = go(eight, role, "next", %{})
+      assert hd(nine["events"])["from"] == hd(eight["events"])["toward"]
+      refute hd(nine["events"])["consequential"]
+
+      assert {:error, _} =
+               CardMotor.command(nine, role, "theatre_nav", %{"holding" => "test", "delta" => 1})
+
       assert {:error, _} = CardMotor.command(nine, role, "next", %{})
       past = go(nine, role, "history", %{"index" => eight["sequence"]})
       assert CardMotor.view(past, side).card["ordinal"] == 8
