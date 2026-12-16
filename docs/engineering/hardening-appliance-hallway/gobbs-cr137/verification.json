@@ -1,0 +1,805 @@
+{
+  "election": {
+    "comparison": "Both reliable HERE frames only",
+    "control": "TWO",
+    "physicalRegistration": null,
+    "publication": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7780486912"
+  },
+  "executable": "41bf43fc3f0b6fa96a3f478a50a3fb0d7c233a7f",
+  "baselineApplication": "defb52e08f89b09440ab66f3abe840dc20a498a8",
+  "paired": {
+    "scope": "isolated synthetic acquisition",
+    "course": {
+      "time": {
+        "turn": 2,
+        "cob": {
+          "standing": "held",
+          "re_zippering": null
+        },
+        "human_aperture": {
+          "relinquish": null,
+          "take_up": null
+        },
+        "ordered_revisions": 1
+      },
+      "pin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "current": {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 2,
+        "extent": 27
+      },
+      "previous": {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 1,
+        "extent": 24
+      },
+      "same_path": true,
+      "same_registration": false,
+      "purchase_from": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ]
+    },
+    "turnsBefore": [
+      1,
+      0
+    ],
+    "turnsAfter": [
+      2,
+      0
+    ],
+    "retainedObservation": 1,
+    "formerGrantRefused": true,
+    "foreignFileRefused": true,
+    "oldTokenRefused": true,
+    "originalOccurrence": true,
+    "carrierRechecked": true,
+    "receiverUnchanged": true,
+    "noNewSelection": true
+  },
+  "reproduction": {
+    "nativeArraysEqualAfterParsing": true,
+    "staleGrantAfterSuccession": "refused",
+    "humanRegistration": null
+  },
+  "ordinary": {
+    "viewport": [
+      1280,
+      920
+    ],
+    "initialPulse": "Pulse 1 · X",
+    "finalPulse": "Pulse 12 · .",
+    "held": true,
+    "buttoningRefused": true,
+    "exactProspectiveReturn": true,
+    "visited": [
+      "groundward-cylinder",
+      "seat",
+      "ninth-perch",
+      "projectioning-crossing",
+      "letter-cage",
+      "table",
+      "gallery-floor",
+      "rail",
+      "lanterning-passages"
+    ]
+  },
+  "harbor": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exactReturn": true,
+      "noMaterial": true,
+      "explicitNext": true,
+      "receivedUnreturned": true,
+      "returnedAndWithdrawn": true
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exactReturn": true,
+      "noMaterial": true,
+      "explicitNext": true,
+      "receivedUnreturned": true,
+      "returnedAndWithdrawn": true
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exactReturn": true,
+      "noMaterial": true,
+      "explicitNext": true,
+      "receivedUnreturned": true,
+      "returnedAndWithdrawn": false
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exactReturn": true,
+      "noMaterial": true,
+      "explicitNext": true,
+      "receivedUnreturned": true,
+      "returnedAndWithdrawn": true
+    }
+  ],
+  "firstHarbor": "On each of two attempts pointer and touch passed and the second keyboard profile authentication timed out. The third full run and its keyboard restart passed on fresh synthetic fixtures.",
+  "controls": {
+    "unanswered": true,
+    "withdrawn": true,
+    "declined": true,
+    "stale": true,
+    "altered": true,
+    "replay": true,
+    "wrongActor": true,
+    "wrongPurpose": true
+  },
+  "separateAnswerOnRestart": true,
+  "card": [
+    {
+      "input": "pointer",
+      "exactReturn": true,
+      "rim": {
+        "inverse": 9.930136612989092e-16,
+        "corners": [
+          [
+            2.116260163672411,
+            2.3686675638508334,
+            -0.9114577358717814
+          ],
+          [
+            2.53414370486511,
+            1.4913375662948478,
+            -0.6755225299599348
+          ],
+          [
+            2.9133804369766736,
+            1.8957795265767385,
+            0.15670712691410593
+          ],
+          [
+            2.4954968957839747,
+            2.773109524132724,
+            -0.07922807899774065
+          ]
+        ],
+        "clearance": -0.9133804369766743,
+        "mounted": null
+      },
+      "bearings": [
+        {
+          "name": "actual",
+          "turn": 2,
+          "elevation": 10.974705819257604,
+          "extent": 10.295435881981879,
+          "reciprocal": true
+        },
+        {
+          "name": "pretend",
+          "turn": 2,
+          "elevation": 45,
+          "extent": 11.313708498984761,
+          "reciprocal": true
+        }
+      ]
+    },
+    {
+      "input": "touch",
+      "exactReturn": true,
+      "rim": {
+        "inverse": 9.930136612989092e-16,
+        "corners": [
+          [
+            2.116260163672411,
+            2.3686675638508334,
+            -0.9114577358717814
+          ],
+          [
+            2.53414370486511,
+            1.4913375662948478,
+            -0.6755225299599348
+          ],
+          [
+            2.9133804369766736,
+            1.8957795265767385,
+            0.15670712691410593
+          ],
+          [
+            2.4954968957839747,
+            2.773109524132724,
+            -0.07922807899774065
+          ]
+        ],
+        "clearance": -0.9133804369766743,
+        "mounted": null
+      },
+      "bearings": [
+        {
+          "name": "actual",
+          "turn": 2,
+          "elevation": 10.974705819257604,
+          "extent": 10.295435881981879,
+          "reciprocal": true
+        },
+        {
+          "name": "pretend",
+          "turn": 2,
+          "elevation": 45,
+          "extent": 11.313708498984761,
+          "reciprocal": true
+        }
+      ]
+    },
+    {
+      "input": "keyboard",
+      "exactReturn": true,
+      "rim": {
+        "inverse": 9.930136612989092e-16,
+        "corners": [
+          [
+            2.116260163672411,
+            2.3686675638508334,
+            -0.9114577358717814
+          ],
+          [
+            2.53414370486511,
+            1.4913375662948478,
+            -0.6755225299599348
+          ],
+          [
+            2.9133804369766736,
+            1.8957795265767385,
+            0.15670712691410593
+          ],
+          [
+            2.4954968957839747,
+            2.773109524132724,
+            -0.07922807899774065
+          ]
+        ],
+        "clearance": -0.9133804369766743,
+        "mounted": null
+      },
+      "bearings": [
+        {
+          "name": "actual",
+          "turn": 2,
+          "elevation": 10.974705819257604,
+          "extent": 10.295435881981879,
+          "reciprocal": true
+        },
+        {
+          "name": "pretend",
+          "turn": 2,
+          "elevation": 45,
+          "extent": 11.313708498984761,
+          "reciprocal": true
+        }
+      ]
+    }
+  ],
+  "editor": [
+    [
+      {
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      },
+      {
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      },
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      }
+    ],
+    [
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      }
+    ]
+  ],
+  "loss": {
+    "layout": [
+      1280,
+      920,
+      "pointer"
+    ],
+    "bar": {
+      "a": [
+        [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          4.2,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "b": [
+        [
+          4.8,
+          4.02,
+          -0.7
+        ],
+        [
+          7.2,
+          4.02,
+          -0.7
+        ]
+      ],
+      "extent": 2.4000000000000004,
+      "limit": 5
+    },
+    "requests": [
+      [
+        "A",
+        false
+      ],
+      [
+        null,
+        true
+      ]
+    ],
+    "identicalFallback": true,
+    "invalidated": true,
+    "fresh": true,
+    "turn": 0
+  },
+  "lossWithBearings": {
+    "layout": [
+      1280,
+      920,
+      "pointer"
+    ],
+    "bar": {
+      "a": [
+        [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          4.2,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "b": [
+        [
+          4.8,
+          4.02,
+          -0.7
+        ],
+        [
+          7.2,
+          4.02,
+          -0.7
+        ]
+      ],
+      "extent": 2.4000000000000004,
+      "limit": 5
+    },
+    "requests": [
+      [
+        "A",
+        false
+      ],
+      [
+        null,
+        true
+      ]
+    ],
+    "bearingOverlayCleared": true,
+    "identicalFallback": true,
+    "invalidated": true,
+    "fresh": true,
+    "turn": 0
+  },
+  "clarification": "19f854873f2874f201d3efe4496a1a5a22639efe",
+  "offices": [
+    "computatorium/0/0",
+    "projectioning-crossing",
+    "table",
+    "RE-STEP-Wall-FOUR"
+  ],
+  "focused": {
+    "Elixir": 7,
+    "JavaScript": 2
+  },
+  "postRestep": [
+    {
+      "turn": 0,
+      "wallInside": true,
+      "phase": "prepared",
+      "reciprocal": "unavailable",
+      "acquiredReadback": false,
+      "unchanged": true,
+      "exactReturn": true,
+      "verdict": "B requires its receipt"
+    },
+    {
+      "turn": 2,
+      "wallInside": true,
+      "phase": "acquired",
+      "reciprocal": "acquired",
+      "acquiredReadback": true,
+      "unchanged": true,
+      "exactReturn": true,
+      "verdict": "No mounted Cloth transfer or RE-STEP."
+    }
+  ],
+  "clarificationCourse": "c748fafa2d01f487ae7bbbb1b66f7e9a0d615771",
+  "ninthTrial": [
+    {
+      "pivot": null,
+      "phase": {
+        "prepared": null,
+        "office": "new-aperture",
+        "carried": 0
+      },
+      "from": [
+        1.97,
+        3.91,
+        -1.0
+      ],
+      "turn": 2,
+      "chart": "A",
+      "through": {
+        "inverse": 3.2023728339893768e-15,
+        "endpoint": {
+          "signed": 3.4436408291387464,
+          "parameter": 1.0,
+          "point": [
+            5.498361316135508,
+            1.519788344473247,
+            -0.9558861958891294
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.47244708611831177
+          ]
+        },
+        "area": 0.8816932424401649,
+        "transit": {
+          "signed": -0.2849278322170533,
+          "parameter": 0.667980752619751,
+          "point": [
+            4.326877447466612,
+            2.313384619420739,
+            -0.9705328279291003
+          ],
+          "inside": true,
+          "uv": [
+            0.5638984737986984,
+            0.8330048120130492
+          ]
+        },
+        "polygon": [
+          [
+            5.086471334364037,
+            1.4095766891682262,
+            -2.913013336091394
+          ],
+          [
+            5.086471334364037,
+            1.6299999997782677,
+            -2.913013336091394
+          ],
+          [
+            5.910251297906979,
+            1.6299999997782675,
+            1.0012409443131354
+          ],
+          [
+            5.910251297906979,
+            1.4095766891682264,
+            1.0012409443131354
+          ]
+        ]
+      },
+      "seventh": [
+        [
+          7.590175349888413,
+          0.6039117953136977,
+          0.647690133568884
+        ],
+        [
+          6.766395386345471,
+          0.6039117953136977,
+          -3.2665641468356457
+        ],
+        [
+          3.4065472823826033,
+          2.656088204686302,
+          -2.5594625253471426
+        ],
+        [
+          4.230327245925545,
+          2.656088204686302,
+          1.3547917550573867
+        ]
+      ],
+      "screen": [
+        [
+          5.910251297906979,
+          -0.3700000000000001,
+          1.0012409443131354
+        ],
+        [
+          5.086471334364037,
+          -0.3700000000000001,
+          -2.913013336091394
+        ],
+        [
+          5.086471334364037,
+          3.63,
+          -2.913013336091394
+        ],
+        [
+          5.910251297906979,
+          3.63,
+          1.0012409443131354
+        ]
+      ],
+      "rail": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "rail_incidence": {
+        "signed": -0.8583622481510416,
+        "parameter": 0.22173191821592167,
+        "point": [
+          1.97,
+          3.6882680817840785,
+          -1.0
+        ],
+        "inside": false,
+        "uv": [
+          0.692454125183646,
+          1.5029683960811808
+        ]
+      },
+      "altered_receipts_refused": 7
+    },
+    {
+      "pivot": null,
+      "phase": {
+        "prepared": null,
+        "office": "new-aperture",
+        "carried": 0
+      },
+      "from": [
+        4.97,
+        4.02,
+        -3.5100000000000002
+      ],
+      "turn": 2,
+      "chart": "B",
+      "through": {
+        "inverse": 5.068262347813025e-15,
+        "endpoint": {
+          "signed": 3.4436408291387464,
+          "parameter": 1.0,
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.1197883444732475
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.4724470861183119
+          ]
+        },
+        "area": 0.881693242440169,
+        "transit": {
+          "signed": -0.2849278322170521,
+          "parameter": 0.6679807526197502,
+          "point": [
+            7.326877447466609,
+            4.049467172070899,
+            -1.913384619420741
+          ],
+          "inside": true,
+          "uv": [
+            0.5638984737986982,
+            0.8330048120130499
+          ]
+        },
+        "polygon": [
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -1.0095766891682256
+          ],
+          [
+            8.086471334364038,
+            2.1069866639086055,
+            -1.2299999997782687
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -1.2299999997782685
+          ],
+          [
+            8.910251297906978,
+            6.021240944313135,
+            -1.0095766891682267
+          ]
+        ]
+      },
+      "seventh": [
+        [
+          10.590175349888412,
+          5.667690133568883,
+          -0.20391179531369774
+        ],
+        [
+          9.766395386345472,
+          1.753435853164354,
+          -0.20391179531369774
+        ],
+        [
+          6.406547282382603,
+          2.460537474652857,
+          -2.2560882046863022
+        ],
+        [
+          7.230327245925545,
+          6.3747917550573865,
+          -2.2560882046863022
+        ]
+      ],
+      "screen": [
+        [
+          8.910251297906978,
+          6.021240944313135,
+          0.77
+        ],
+        [
+          8.086471334364038,
+          2.1069866639086055,
+          0.77
+        ],
+        [
+          8.086471334364038,
+          2.1069866639086055,
+          -3.23
+        ],
+        [
+          8.910251297906978,
+          6.021240944313135,
+          -3.23
+        ]
+      ],
+      "rail": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "rail_incidence": {
+        "signed": -0.8583622481510415,
+        "parameter": 0.2217319182159205,
+        "point": [
+          4.97,
+          4.02,
+          -3.28826808178408
+        ],
+        "inside": false,
+        "uv": [
+          0.6924541251836454,
+          1.502968396081181
+        ]
+      },
+      "altered_receipts_refused": 7
+    }
+  ],
+  "tests": {
+    "ExUnit": "653 tests, 0 failures, 1 inherited skip",
+    "seed": 516902,
+    "maxCases": 4,
+    "timeoutMs": 180000,
+    "JavaScript": 296
+  }
+}

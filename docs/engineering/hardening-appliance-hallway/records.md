@@ -186,3 +186,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-135 · reliable HERE comparison only](gobbs-cr135/README.md) · [reciprocal plate](gobbs-cr135/reciprocal.svg) · [Gallery and Rail](gobbs-cr135/sections.svg) · [source ledger](gobbs-cr135/ledger.md) · [measurements](gobbs-cr135/verification.json) · [Hallway Return](returns/gobbs-cr135.json) · executable 765c8304. Physical registration held.
 
 - [Gobbs CR-137 · Receiving Return](gobbs-cr137/receiving.md) · actual and PRETEND bearings from the CR-135 comparison.
+
+- [Gobbs CR-137 · EIGHT lower XT and FOUR Crossing](gobbs-cr137/README.md) · [paired](gobbs-cr137/paired.svg) · [gauge](gobbs-cr137/gauge.svg) · [NINTH conditional section](gobbs-cr137/reciprocal.svg) · [finite ledger](gobbs-cr137/ledger.md) · [measurements](gobbs-cr137/verification.json) · [Hallway Return](returns/gobbs-cr137.json) · executable 41bf43fc. No straight passage intended. Physical fit held.
