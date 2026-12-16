@@ -15,6 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
     ClosingFraming,
     ConjointDiorama,
     ConjointRegard,
+    HeldPurchase,
     SameMaterialSource
   }
 
@@ -161,7 +162,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
          {:ok, %{desk: desk}} <- Grounding.cabinet(owner, :ft),
          %{} = receipt <- receipt(cards, desk, t),
          %{tunnel: %{} = tunnel, buttoning: %{} = button, paired: %{} = pair} <-
-           ConjointRegard.section_at(cards, t, chart, held.cap) do
+           ConjointRegard.section_at(cards, t, chart, HeldPurchase.signed_cap(source, chart)) do
       turns = cards["traversaling_purchase"]["turns"]
       framing = ConjointDiorama.framing(turns, chart)
 

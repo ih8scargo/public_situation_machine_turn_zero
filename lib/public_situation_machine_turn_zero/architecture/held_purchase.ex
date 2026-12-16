@@ -39,11 +39,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
          true <- a.seventh_phase == AtRestStorybooking.phase(t),
          %{} = held <- bound(cards, chart, source, false) do
       # Only the verified present occurrence has a transported first cap.
-      [front | _] = source.frame.faces_and_toes
-      sign = &CardRelationings.point(&1, chart)
-
-      cap = Enum.map(front, sign)
-      carried = Enum.map(t["deformation"]["carried"], sign)
+      cap = signed_cap(source, chart)
+      carried = Enum.map(t["deformation"]["carried"], &CardRelationings.point(&1, chart))
       held = Map.put(held, :rim, CommonPittoning.rim(cap, carried))
       if sections?, do: Map.merge(held, %{cap: cap, seventh: carried}), else: held
     else
@@ -55,6 +52,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
     do: %{state: "prospective", after_turn: n}
 
   def current(_, _, _, _), do: %{state: "unavailable"}
+
+  def signed_cap(%{frame: %{faces_and_toes: [front | _]}}, chart),
+    do: Enum.map(front, &CardRelationings.point(&1, chart))
 
   def describe(%{state: "unavailable"}), do: "No current signed SEVENTH for this view."
 

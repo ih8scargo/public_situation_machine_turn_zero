@@ -58,7 +58,7 @@ nil = AtRestStorybooking.local(staged_cards, "B", lock_read, nil)
 nil = TheatreStanding.current_turn(staged_cards)
 
 read = fn user, snapshot, restep, face ->
-  reading = %{chart: face, purchase: HeldPurchase.current(snapshot, face, restep, true)}
+  reading = %{chart: face, purchase: HeldPurchase.current(snapshot, face, restep)}
 
   context = %{
     identity: :recognized,
