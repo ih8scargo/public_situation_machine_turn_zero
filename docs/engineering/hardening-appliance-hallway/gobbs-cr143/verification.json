@@ -1,0 +1,809 @@
+{
+  "election": {
+    "comparison": "Both reliable HERE frames only",
+    "control": "TWO",
+    "physicalRegistration": null,
+    "publication": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7780486912"
+  },
+  "executable": "11f33247a2bec1f97441c4cdf03f5a5ee1666c5c",
+  "baselineApplication": "fe2c916ccf7143700b7d71d937fc557c32137adc",
+  "paired": {
+    "scope": "isolated synthetic acquisition",
+    "course": {
+      "time": {
+        "turn": 2,
+        "cob": {
+          "standing": "held",
+          "re_zippering": null
+        },
+        "human_aperture": {
+          "relinquish": null,
+          "take_up": null
+        },
+        "ordered_revisions": 1
+      },
+      "pin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "current": {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 2,
+        "extent": 27
+      },
+      "previous": {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 1,
+        "extent": 24
+      },
+      "purchase_from": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "same_path": true,
+      "same_registration": false
+    },
+    "turnsBefore": [
+      1,
+      0
+    ],
+    "turnsAfter": [
+      2,
+      0
+    ],
+    "retainedObservation": 1,
+    "formerGrantRefused": true,
+    "foreignFileRefused": true,
+    "oldTokenRefused": true,
+    "originalOccurrence": true,
+    "carrierRechecked": true,
+    "receiverUnchanged": true,
+    "noNewSelection": true
+  },
+  "reproduction": {
+    "nativeArraysEqualAfterParsing": true,
+    "staleGrantAfterSuccession": "refused",
+    "humanRegistration": null
+  },
+  "ordinary": {
+    "viewport": [
+      1280,
+      920
+    ],
+    "initialPulse": "Pulse 1 · X",
+    "finalPulse": "Pulse 6 · .",
+    "held": true,
+    "buttoningRefused": true,
+    "exactProspectiveReturn": true,
+    "visited": [
+      "groundward-cylinder",
+      "seat",
+      "ninth-perch",
+      "projectioning-crossing",
+      "letter-cage",
+      "table",
+      "gallery-floor",
+      "rail",
+      "lanterning-passages"
+    ]
+  },
+  "harbor": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exactReturn": true,
+      "noMaterial": true,
+      "explicitNext": true,
+      "receivedUnreturned": true,
+      "returnedAndWithdrawn": true
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exactReturn": true,
+      "noMaterial": true,
+      "explicitNext": true,
+      "receivedUnreturned": true,
+      "returnedAndWithdrawn": true
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exactReturn": true,
+      "noMaterial": true,
+      "explicitNext": true,
+      "receivedUnreturned": true,
+      "returnedAndWithdrawn": false
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exactReturn": true,
+      "noMaterial": true,
+      "explicitNext": true,
+      "receivedUnreturned": true,
+      "returnedAndWithdrawn": true
+    }
+  ],
+  "controls": {
+    "unanswered": true,
+    "withdrawn": true,
+    "declined": true,
+    "stale": true,
+    "altered": true,
+    "replay": true,
+    "wrongActor": true,
+    "wrongPurpose": true
+  },
+  "separateAnswerOnRestart": true,
+  "card": [
+    {
+      "input": "pointer",
+      "exactReturn": true,
+      "rim": {
+        "inverse": 9.930136612989092e-16,
+        "corners": [
+          [
+            2.116260163672411,
+            2.3686675638508334,
+            -0.9114577358717814
+          ],
+          [
+            2.53414370486511,
+            1.4913375662948478,
+            -0.6755225299599348
+          ],
+          [
+            2.9133804369766736,
+            1.8957795265767385,
+            0.15670712691410593
+          ],
+          [
+            2.4954968957839747,
+            2.773109524132724,
+            -0.07922807899774065
+          ]
+        ],
+        "clearance": -0.9133804369766743,
+        "mounted": null
+      },
+      "bearings": [
+        {
+          "name": "actual",
+          "turn": 2,
+          "elevation": 10.974705819257604,
+          "extent": 10.295435881981879,
+          "reciprocal": true
+        },
+        {
+          "name": "pretend",
+          "turn": 2,
+          "elevation": 45,
+          "extent": 11.313708498984761,
+          "reciprocal": true
+        }
+      ]
+    },
+    {
+      "input": "touch",
+      "exactReturn": true,
+      "rim": {
+        "inverse": 9.930136612989092e-16,
+        "corners": [
+          [
+            2.116260163672411,
+            2.3686675638508334,
+            -0.9114577358717814
+          ],
+          [
+            2.53414370486511,
+            1.4913375662948478,
+            -0.6755225299599348
+          ],
+          [
+            2.9133804369766736,
+            1.8957795265767385,
+            0.15670712691410593
+          ],
+          [
+            2.4954968957839747,
+            2.773109524132724,
+            -0.07922807899774065
+          ]
+        ],
+        "clearance": -0.9133804369766743,
+        "mounted": null
+      },
+      "bearings": [
+        {
+          "name": "actual",
+          "turn": 2,
+          "elevation": 10.974705819257604,
+          "extent": 10.295435881981879,
+          "reciprocal": true
+        },
+        {
+          "name": "pretend",
+          "turn": 2,
+          "elevation": 45,
+          "extent": 11.313708498984761,
+          "reciprocal": true
+        }
+      ]
+    },
+    {
+      "input": "keyboard",
+      "exactReturn": true,
+      "rim": {
+        "inverse": 9.930136612989092e-16,
+        "corners": [
+          [
+            2.116260163672411,
+            2.3686675638508334,
+            -0.9114577358717814
+          ],
+          [
+            2.53414370486511,
+            1.4913375662948478,
+            -0.6755225299599348
+          ],
+          [
+            2.9133804369766736,
+            1.8957795265767385,
+            0.15670712691410593
+          ],
+          [
+            2.4954968957839747,
+            2.773109524132724,
+            -0.07922807899774065
+          ]
+        ],
+        "clearance": -0.9133804369766743,
+        "mounted": null
+      },
+      "bearings": [
+        {
+          "name": "actual",
+          "turn": 2,
+          "elevation": 10.974705819257604,
+          "extent": 10.295435881981879,
+          "reciprocal": true
+        },
+        {
+          "name": "pretend",
+          "turn": 2,
+          "elevation": 45,
+          "extent": 11.313708498984761,
+          "reciprocal": true
+        }
+      ]
+    }
+  ],
+  "editor": [
+    [
+      {
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "cycles": 1,
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      },
+      {
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "cycles": 1,
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      },
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "cycles": 1,
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      }
+    ],
+    [
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "cycles": 1,
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      }
+    ]
+  ],
+  "loss": {
+    "layout": [
+      1280,
+      920,
+      "pointer"
+    ],
+    "bar": {
+      "a": [
+        [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          4.2,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "b": [
+        [
+          4.8,
+          4.02,
+          -0.7
+        ],
+        [
+          7.2,
+          4.02,
+          -0.7
+        ]
+      ],
+      "extent": 2.4000000000000004,
+      "limit": 5
+    },
+    "requests": [
+      [
+        "A",
+        false
+      ],
+      [
+        null,
+        true
+      ]
+    ],
+    "identicalFallback": true,
+    "invalidated": true,
+    "fresh": true,
+    "turn": 0
+  },
+  "retainedControl": {
+    "scope": "isolated synthetic acquisition",
+    "course": {
+      "time": {
+        "turn": 2,
+        "cob": {
+          "standing": "held",
+          "re_zippering": null
+        },
+        "human_aperture": {
+          "relinquish": null,
+          "take_up": null
+        },
+        "ordered_revisions": 1
+      },
+      "pin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "current": {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "retained-tunnel",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 2,
+        "extent": 27
+      },
+      "purchase_from": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "previous": {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 1,
+        "extent": 24
+      },
+      "same_path": true,
+      "same_registration": true
+    },
+    "turnsBefore": [
+      1,
+      0
+    ],
+    "turnsAfter": [
+      2,
+      0
+    ],
+    "retainedObservation": 1,
+    "formerGrantRefused": true,
+    "foreignFileRefused": true,
+    "oldTokenRefused": true,
+    "originalOccurrence": true,
+    "carrierRechecked": true,
+    "receiverUnchanged": true,
+    "noNewSelection": true
+  },
+  "conjoint": [
+    [
+      {
+        "turn": 0,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "directionsA": 8,
+        "directionsB": 8,
+        "cacheRetry": true,
+        "wallInside": true,
+        "phase": "prepared",
+        "reciprocal": "unavailable",
+        "acquiredReadback": false,
+        "unchanged": true,
+        "exactReturn": true,
+        "verdict": "B requires its receipt"
+      },
+      {
+        "turn": 2,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "directionsA": 8,
+        "directionsB": 8,
+        "cacheRetry": true,
+        "wallInside": true,
+        "phase": "acquired",
+        "reciprocal": "acquired",
+        "acquiredReadback": true,
+        "unchanged": true,
+        "exactReturn": true,
+        "verdict": "No mounted Cloth transfer or RE-STEP."
+      },
+      {
+        "turn": 2,
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "directionsA": 2,
+        "directionsB": 2,
+        "cacheRetry": true,
+        "wallInside": true,
+        "phase": "acquired",
+        "reciprocal": "acquired",
+        "acquiredReadback": true,
+        "unchanged": true,
+        "exactReturn": true,
+        "verdict": "No mounted Cloth transfer or RE-STEP."
+      },
+      {
+        "turn": 2,
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "directionsA": 2,
+        "directionsB": 2,
+        "cacheRetry": true,
+        "wallInside": true,
+        "phase": "acquired",
+        "reciprocal": "acquired",
+        "acquiredReadback": true,
+        "unchanged": true,
+        "exactReturn": true,
+        "verdict": "No mounted Cloth transfer or RE-STEP."
+      }
+    ]
+  ],
+  "stress": [
+    [
+      {
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "cycles": 3,
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      },
+      {
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "cycles": 3,
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      },
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "cycles": 3,
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      }
+    ],
+    [
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "cycles": 3,
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      }
+    ]
+  ],
+  "stressEdits": 24,
+  "line": [
+    [
+      {
+        "turn": 0,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "receipt": null,
+        "chartInverse": true,
+        "addedBytes": 10057
+      },
+      {
+        "turn": 1,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "receipt": {
+          "from": "eighteenth:configuration/here/9",
+          "occasion": 11,
+          "toward": "eighteenth:configuration/here/9",
+          "approach": {
+            "from": "eighteenth:configuration/here/8",
+            "occasion": 8,
+            "toward": "eighteenth:configuration/here/9"
+          },
+          "custody": 2,
+          "trajectory": 1
+        },
+        "chartInverse": true,
+        "addedBytes": 14323
+      },
+      {
+        "turn": 2,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "receipt": {
+          "from": "eighteenth:configuration/here/0",
+          "occasion": 13,
+          "toward": "eighteenth:configuration/here/0",
+          "approach": null,
+          "custody": 4,
+          "trajectory": 3
+        },
+        "chartInverse": true,
+        "addedBytes": 14467
+      },
+      {
+        "turn": 2,
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "receipt": {
+          "from": "eighteenth:configuration/here/0",
+          "occasion": 13,
+          "toward": "eighteenth:configuration/here/0",
+          "approach": null,
+          "custody": 4,
+          "trajectory": 3
+        },
+        "chartInverse": true,
+        "addedBytes": 14467
+      },
+      {
+        "turn": 2,
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "receipt": {
+          "from": "eighteenth:configuration/here/0",
+          "occasion": 13,
+          "toward": "eighteenth:configuration/here/0",
+          "approach": null,
+          "custody": 4,
+          "trajectory": 3
+        },
+        "chartInverse": true,
+        "addedBytes": 14467
+      }
+    ],
+    [
+      {
+        "turn": 2,
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "receipt": {
+          "from": "eighteenth:configuration/here/0",
+          "occasion": 13,
+          "toward": "eighteenth:configuration/here/0",
+          "approach": null,
+          "custody": 4,
+          "trajectory": 3
+        },
+        "chartInverse": true,
+        "addedBytes": 14467
+      }
+    ]
+  ],
+  "adverse": [
+    "6157391e expected a cap in a compact reply and the connected TURN 1 driver timed out. The corrected source read at 11f33247 passed the same assertion.",
+    "The first Harbor and guard restart runs crossed a build change. Exact-build assertions stopped them. A separate Harbor keyboard attempt timed out at authentication after pointer and touch. Fresh runs and restarts passed on 11f33247."
+  ],
+  "tests": {
+    "focusedPrecommit": 12,
+    "seed": 516902,
+    "maxCases": 4,
+    "timeoutMs": 180000,
+    "JavaScript": 300
+  }
+}

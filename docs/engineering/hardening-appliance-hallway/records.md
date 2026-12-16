@@ -198,3 +198,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-143 · Receiving Return](gobbs-cr143/receiving.md) · continuing after CR-141 seal.
 
 - [Gobbs CR-143 · signed Line and upper Projectioning checkpoint](gobbs-cr143/interim.md)
+
+- [Gobbs CR-143 · Card Continuity and upper Projectioning](gobbs-cr143/README.md) · [numeric readings](gobbs-cr143/evidence.json) · [connected verification](gobbs-cr143/verification.json)
