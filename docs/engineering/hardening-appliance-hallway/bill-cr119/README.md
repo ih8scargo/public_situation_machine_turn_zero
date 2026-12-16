@@ -109,6 +109,10 @@ The full placed Snail trace never intersects the detached preview mouth plane. T
 | G07 · The continuity Line across discrete TURNs | [SVG](plates/G07.svg) | [PNG](plates/G07.png) |
 | G08 · Ordinary Storybooking on the whole Machine | [SVG](plates/G08.svg) | [PNG](plates/G08.png) |
 
+## CR-121 · C01 supplements
+
+[Conjoint reference, early visual Return](cr121/README.md) · [C01-S1 SVG](cr121/C01-S1.svg) · [PNG](cr121/C01-S1.png)
+
 ## Reproduce
 
 From the repository root, the native exporter reads the signed coordinates without starting the Appliance. The build uses Inkscape for PNG/vector rendering, Node for the inherited exact quarter sections, and ReportLab and pypdf for the book.
