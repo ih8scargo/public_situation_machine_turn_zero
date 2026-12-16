@@ -1,0 +1,146 @@
+{
+  "entry": {
+    "commit": "13ac689a2b8ba3fa8dd7241a018bf2a264daf724",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr132.json"
+  },
+  "candidate": "defb52e08f89b09440ab66f3abe840dc20a498a8",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Read current File, bodily COB, medium, rays, Bar and verified carrier rim on the existing Card. Preserve signed Helmet output and the unelected purchase."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Keep the directed Harbor scoped to separately prepared profiles. Compare issued A in B with B’s own seams and Groundward reference. Leave visiting bearing and mounted transfer unavailable."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Invalidate the Card on changed presentation or ordered revision even after restoring wording. Preserve focus and exact Return, require a fresh comparison on loss and a separate explicit answer."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "defb52e08f89b09440ab66f3abe840dc20a498a8",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr124.mjs",
+      "evidence": {
+        "commit": "faa0fd820ec51903c31e031e6b89c1fa1016b46c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr132/README.md"
+      },
+      "account": "Three layouts each for TURN 1 without and with elected Pointing and TURN 2. Card, Helmet, ordered rim depths, margins, unrecorded times, reciprocal view and exact Return."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "defb52e08f89b09440ab66f3abe840dc20a498a8",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr115.mjs",
+      "evidence": {
+        "commit": "faa0fd820ec51903c31e031e6b89c1fa1016b46c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr132/README.md"
+      },
+      "account": "Three layouts and restart with TURN 1 issuer and TURN 0 receiver. Directed order, local seams, separate response, withdrawal and exact Return."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "defb52e08f89b09440ab66f3abe840dc20a498a8",
+      "result": "passed",
+      "covers": [
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr109.mjs",
+      "evidence": {
+        "commit": "faa0fd820ec51903c31e031e6b89c1fa1016b46c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr132/README.md"
+      },
+      "account": "Local directed receipt, altered, stale, replay, refusal, withdrawal, wrong actor and purpose controls. Retained reading after restart."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "defb52e08f89b09440ab66f3abe840dc20a498a8",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr117.mjs",
+      "evidence": {
+        "commit": "faa0fd820ec51903c31e031e6b89c1fa1016b46c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr132/README.md"
+      },
+      "account": "Three layouts and restart with score repeat, predecessor replay, stale refusal, pulse, quiet clock and exact Return at TURN 0."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "defb52e08f89b09440ab66f3abe840dc20a498a8",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr078.mjs",
+      "evidence": {
+        "commit": "faa0fd820ec51903c31e031e6b89c1fa1016b46c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr132/README.md"
+      },
+      "account": "Signed TURN 2 Card, rail and Gauge with reciprocal Return on all three layouts."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "defb52e08f89b09440ab66f3abe840dc20a498a8",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr132_editor.mjs",
+      "evidence": {
+        "commit": "faa0fd820ec51903c31e031e6b89c1fa1016b46c",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr132/README.md"
+      },
+      "account": "Three layouts and a restarted keyboard pass at TURN 0. Save different and original wording in one File. Check focus, exact pose, refusal of earlier order and generation and a fresh prospective response."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
