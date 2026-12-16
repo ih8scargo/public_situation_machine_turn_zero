@@ -166,6 +166,31 @@ const stations = [0, .5, 1].map(s => {
   return {s, footing: a, axle: b}
 })
 
+const bar = json("priv/grounding/eighteenth/configurationings.json").things.bar.paths[0]
+const seamOrigin = twentieth.seam.halfSections[0].path[0]
+const barPoint = add(bar[0], [0, sacral[1] - seamOrigin[1], 0])
+const tablePivot = json("priv/grounding/eighteenth/responsive-registration.json").table.point
+const barGap = norm(cross(subtract(sacral, barPoint), across))
+const tableGap = norm(cross(subtract(sacral, tablePivot), across))
+assert.ok(barGap > 2 && tableGap > 2)
+const tableCarriedAxis = rotate(lower.axis, across, 90)
+
+const sections = [...assembly.ribbon, ...route.ribbon.slice(1)]
+assert.equal(sections.length, 85)
+let limitingCorner = {advance: Infinity}
+for (const [index, from] of sections.slice(0, -1).entries()) {
+  const to = sections[index + 1]
+  for (const [corner, vertex] of from.vertices.entries()) {
+    const delta = subtract(to.vertices[corner], vertex)
+    const advance = Math.min(dot(delta, from.normal), dot(delta, to.normal))
+    if (advance < limitingCorner.advance) limitingCorner = {from: from.id, to: to.id, corner, advance}
+  }
+}
+near(limitingCorner.advance, -.54)
+assert.equal(limitingCorner.from, "Mixing · UPSTANDING")
+assert.equal(limitingCorner.to, "RAIL coupling approach")
+
 console.log(JSON.stringify({t, center, radius, before, phases, orderResidual, residual,
   tableOffset, halfThicknesses, acrossOffsets, pitch, shaftSpan, planOffset, bearing,
+  barPoint, barGap, tablePivot, tableGap, tableCarriedAxis, limitingCorner,
   exactAcrossAtMinus16: (-z) * Math.tan(radians(16)), diagonal, normalized, valveOffset, stations}, null, 2))
