@@ -1,0 +1,2080 @@
+{
+  "election": {
+    "comparison": "Both reliable HERE frames only",
+    "control": "TWO",
+    "physicalRegistration": null,
+    "publication": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7780486912"
+  },
+  "executable": "0f86af71fed030a9c781f432d0324ca53201e6c1",
+  "baselineApplication": "bc9e4eb70f4e5550976dee6111784498445c7075",
+  "paired": {
+    "scope": "isolated synthetic acquisition",
+    "course": {
+      "time": {
+        "turn": 2,
+        "cob": {
+          "standing": "held",
+          "re_zippering": null
+        },
+        "human_aperture": {
+          "relinquish": null,
+          "take_up": null
+        },
+        "ordered_revisions": 1
+      },
+      "pin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "current": {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 2,
+        "extent": 27
+      },
+      "previous": {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 1,
+        "extent": 24
+      },
+      "purchase_from": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "same_path": true,
+      "same_registration": false
+    },
+    "turnsBefore": [
+      1,
+      0
+    ],
+    "turnsAfter": [
+      2,
+      0
+    ],
+    "retainedObservation": 1,
+    "formerGrantRefused": true,
+    "foreignFileRefused": true,
+    "oldTokenRefused": true,
+    "originalOccurrence": true,
+    "carrierRechecked": true,
+    "receiverUnchanged": true,
+    "noNewSelection": true
+  },
+  "reproduction": {
+    "nativeArraysEqualAfterParsing": true,
+    "staleGrantAfterSuccession": "refused",
+    "humanRegistration": null
+  },
+  "ordinary": {
+    "viewport": [
+      1280,
+      920
+    ],
+    "initialPulse": "Pulse 1 · X",
+    "finalPulse": "Pulse 6 · .",
+    "held": true,
+    "buttoningRefused": true,
+    "exactProspectiveReturn": true,
+    "visited": [
+      "groundward-cylinder",
+      "seat",
+      "ninth-perch",
+      "projectioning-crossing",
+      "letter-cage",
+      "table",
+      "gallery-floor",
+      "rail",
+      "lanterning-passages"
+    ]
+  },
+  "harbor": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exactReturn": true,
+      "noMaterial": true,
+      "explicitNext": true,
+      "receivedUnreturned": true,
+      "returnedAndWithdrawn": true
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exactReturn": true,
+      "noMaterial": true,
+      "explicitNext": true,
+      "receivedUnreturned": true,
+      "returnedAndWithdrawn": true
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exactReturn": true,
+      "noMaterial": true,
+      "explicitNext": true,
+      "receivedUnreturned": true,
+      "returnedAndWithdrawn": false
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "turns": [
+        1,
+        0
+      ],
+      "exactReturn": true,
+      "noMaterial": true,
+      "explicitNext": true,
+      "receivedUnreturned": true,
+      "returnedAndWithdrawn": true
+    }
+  ],
+  "controls": {
+    "unanswered": true,
+    "withdrawn": true,
+    "declined": true,
+    "stale": true,
+    "altered": true,
+    "replay": true,
+    "wrongActor": true,
+    "wrongPurpose": true
+  },
+  "separateAnswerOnRestart": true,
+  "editor": [
+    [
+      {
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "cycles": 1,
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      },
+      {
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "cycles": 1,
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      },
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "cycles": 1,
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      }
+    ],
+    [
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "cycles": 1,
+        "refusal": "stale_receiver",
+        "restored": true,
+        "focus": true,
+        "unchangedPose": true,
+        "turn": 0
+      }
+    ]
+  ],
+  "loss": {
+    "layout": [
+      1280,
+      920,
+      "pointer"
+    ],
+    "bar": {
+      "a": [
+        [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          4.2,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "b": [
+        [
+          4.8,
+          4.02,
+          -0.7
+        ],
+        [
+          7.2,
+          4.02,
+          -0.7
+        ]
+      ],
+      "extent": 2.4000000000000004,
+      "limit": 5
+    },
+    "requests": [
+      [
+        "A",
+        false
+      ],
+      [
+        null,
+        true
+      ]
+    ],
+    "identicalFallback": true,
+    "invalidated": true,
+    "fresh": true,
+    "turn": 0
+  },
+  "retainedControl": {
+    "scope": "isolated synthetic acquisition",
+    "course": {
+      "time": {
+        "turn": 2,
+        "cob": {
+          "standing": "held",
+          "re_zippering": null
+        },
+        "human_aperture": {
+          "relinquish": null,
+          "take_up": null
+        },
+        "ordered_revisions": 1
+      },
+      "pin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "current": {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "retained-tunnel",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 2,
+        "extent": 27
+      },
+      "purchase_from": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "previous": {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 1,
+        "extent": 24
+      },
+      "same_path": true,
+      "same_registration": true
+    },
+    "turnsBefore": [
+      1,
+      0
+    ],
+    "turnsAfter": [
+      2,
+      0
+    ],
+    "retainedObservation": 1,
+    "formerGrantRefused": true,
+    "foreignFileRefused": true,
+    "oldTokenRefused": true,
+    "originalOccurrence": true,
+    "carrierRechecked": true,
+    "receiverUnchanged": true,
+    "noNewSelection": true
+  },
+  "conjoint": [
+    [
+      {
+        "turn": 0,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "directionsA": 8,
+        "directionsB": 8,
+        "cacheRetry": true,
+        "wallInside": true,
+        "phase": "prepared",
+        "reciprocal": "unavailable",
+        "acquiredReadback": false,
+        "unchanged": true,
+        "exactReturn": true,
+        "verdict": "B requires its receipt"
+      },
+      {
+        "turn": 2,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "directionsA": 8,
+        "directionsB": 8,
+        "cacheRetry": true,
+        "wallInside": true,
+        "phase": "acquired",
+        "reciprocal": "acquired",
+        "acquiredReadback": true,
+        "unchanged": true,
+        "exactReturn": true,
+        "verdict": "No mounted Cloth transfer or RE-STEP."
+      },
+      {
+        "turn": 2,
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "directionsA": 2,
+        "directionsB": 2,
+        "cacheRetry": true,
+        "wallInside": true,
+        "phase": "acquired",
+        "reciprocal": "acquired",
+        "acquiredReadback": true,
+        "unchanged": true,
+        "exactReturn": true,
+        "verdict": "No mounted Cloth transfer or RE-STEP."
+      },
+      {
+        "turn": 2,
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "directionsA": 2,
+        "directionsB": 2,
+        "cacheRetry": true,
+        "wallInside": true,
+        "phase": "acquired",
+        "reciprocal": "acquired",
+        "acquiredReadback": true,
+        "unchanged": true,
+        "exactReturn": true,
+        "verdict": "No mounted Cloth transfer or RE-STEP."
+      }
+    ]
+  ],
+  "line": [
+    [
+      {
+        "turn": 0,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "receipt": null,
+        "chartInverse": true,
+        "addedBytes": 10057
+      },
+      {
+        "turn": 1,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "receipt": {
+          "from": "eighteenth:configuration/here/9",
+          "occasion": 11,
+          "toward": "eighteenth:configuration/here/9",
+          "approach": {
+            "from": "eighteenth:configuration/here/8",
+            "occasion": 8,
+            "toward": "eighteenth:configuration/here/9"
+          },
+          "custody": 2,
+          "trajectory": 1
+        },
+        "chartInverse": true,
+        "addedBytes": 17613
+      },
+      {
+        "turn": 2,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "receipt": {
+          "from": "eighteenth:configuration/here/0",
+          "occasion": 13,
+          "toward": "eighteenth:configuration/here/0",
+          "approach": null,
+          "custody": 4,
+          "trajectory": 3
+        },
+        "chartInverse": true,
+        "addedBytes": 17892
+      },
+      {
+        "turn": 2,
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "receipt": {
+          "from": "eighteenth:configuration/here/0",
+          "occasion": 13,
+          "toward": "eighteenth:configuration/here/0",
+          "approach": null,
+          "custody": 4,
+          "trajectory": 3
+        },
+        "chartInverse": true,
+        "addedBytes": 17892
+      },
+      {
+        "turn": 2,
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "receipt": {
+          "from": "eighteenth:configuration/here/0",
+          "occasion": 13,
+          "toward": "eighteenth:configuration/here/0",
+          "approach": null,
+          "custody": 4,
+          "trajectory": 3
+        },
+        "chartInverse": true,
+        "addedBytes": 17892
+      }
+    ],
+    [
+      {
+        "turn": 2,
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "receipt": {
+          "from": "eighteenth:configuration/here/0",
+          "occasion": 13,
+          "toward": "eighteenth:configuration/here/0",
+          "approach": null,
+          "custody": 4,
+          "trajectory": 3
+        },
+        "chartInverse": true,
+        "addedBytes": 17892
+      }
+    ]
+  ],
+  "connectedClosure": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "variants": [
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "interval": [
+            -0.15173362761035483,
+            0.04
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "interval": [
+            -0.15306870008210352,
+            0.04
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "interval": null,
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "interval": null,
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        }
+      ],
+      "turn": 0,
+      "unchanged": true,
+      "returned": true,
+      "stale": true,
+      "floor": [
+        3,
+        0,
+        -2
+      ]
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "variants": [
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "interval": [
+            -0.15173362761035483,
+            0.04
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "interval": [
+            -0.15306870008210352,
+            0.04
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "interval": null,
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "interval": null,
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        }
+      ],
+      "turn": 0,
+      "unchanged": true,
+      "returned": true,
+      "stale": true,
+      "floor": [
+        3,
+        0,
+        -2
+      ]
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "variants": [
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "interval": [
+            -0.15173362761035483,
+            0.04
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "within",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "interval": [
+            -0.15306870008210352,
+            0.04
+          ],
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/12",
+          "prior": "snail-radial-arc-v1/24",
+          "margins": [
+            0.06540667128785102,
+            0.015406671287851129
+          ],
+          "interval": null,
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        },
+        {
+          "relation": "alongside",
+          "carrier": "snail-radial-arc-v1/24",
+          "prior": "snail-radial-arc-v1/12",
+          "margins": [
+            0.06834310678575548,
+            0.008582058108821664
+          ],
+          "interval": null,
+          "mounted": null,
+          "receipt": null,
+          "refused": true
+        }
+      ],
+      "turn": 0,
+      "unchanged": true,
+      "returned": true,
+      "stale": true,
+      "floor": [
+        3,
+        0,
+        -2
+      ]
+    }
+  ],
+  "cob": [
+    {
+      "head": [
+        4.27512825676143,
+        0.49555216603213137,
+        -2.9470434749072902
+      ],
+      "reference": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ],
+      "tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "inverse": 5.438959822042073e-16,
+      "pin": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "phase": {
+        "prepared": null,
+        "office": "new-aperture",
+        "carried": 0
+      },
+      "interval": [
+        0,
+        0.44901407140482286
+      ],
+      "turn": 1,
+      "crossing": [
+        [
+          2,
+          1.4,
+          -1
+        ],
+        [
+          4,
+          1.4,
+          -1
+        ],
+        [
+          4,
+          3.4,
+          -1
+        ],
+        [
+          2,
+          3.4,
+          -1
+        ]
+      ],
+      "plane": {
+        "center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "fifth": [
+          -0.8696009648699304,
+          2.784213562373095,
+          2.374650310586868
+        ],
+        "tip": null,
+        "second_yt": [
+          0.0,
+          6.0,
+          0.0
+        ]
+      },
+      "preceding": 0,
+      "following": {
+        "table": [
+          [
+            5.250766050324938,
+            1.025,
+            -0.017704853047303033
+          ],
+          [
+            5.221943970929783,
+            1.025,
+            0.2749306299768894
+          ],
+          [
+            5.136585349091868,
+            1.025,
+            0.5563202955003316
+          ],
+          [
+            4.997970468778755,
+            1.025,
+            0.8156504964821002
+          ],
+          [
+            4.811426222104759,
+            1.025,
+            1.0429553187325182
+          ],
+          [
+            4.584121399854341,
+            1.025,
+            1.2294995654065148
+          ],
+          [
+            4.324791198872572,
+            1.025,
+            1.368114445719627
+          ],
+          [
+            4.04340153334913,
+            1.025,
+            1.4534730675575427
+          ],
+          [
+            3.7507660503249376,
+            1.025,
+            1.482295146952697
+          ],
+          [
+            3.4581305673007456,
+            1.025,
+            1.4534730675575427
+          ],
+          [
+            3.176740901777303,
+            1.025,
+            1.368114445719627
+          ],
+          [
+            2.9174107007955348,
+            1.025,
+            1.229499565406515
+          ],
+          [
+            2.6901058785451166,
+            1.025,
+            1.0429553187325185
+          ],
+          [
+            2.5035616318711194,
+            1.025,
+            0.8156504964821002
+          ],
+          [
+            2.3649467515580076,
+            1.025,
+            0.5563202955003318
+          ],
+          [
+            2.279588129720092,
+            1.025,
+            0.27493062997688983
+          ],
+          [
+            2.2507660503249376,
+            1.025,
+            -0.01770485304730281
+          ],
+          [
+            2.279588129720092,
+            1.025,
+            -0.3103403360714954
+          ],
+          [
+            2.3649467515580076,
+            1.025,
+            -0.5917300015949375
+          ],
+          [
+            2.5035616318711194,
+            1.025,
+            -0.8510602025767059
+          ],
+          [
+            2.6901058785451166,
+            1.025,
+            -1.078365024827124
+          ],
+          [
+            2.917410700795534,
+            1.025,
+            -1.2649092715011208
+          ],
+          [
+            3.1767409017773023,
+            1.025,
+            -1.403524151814233
+          ],
+          [
+            3.4581305673007448,
+            1.025,
+            -1.4888827736521486
+          ],
+          [
+            3.7507660503249376,
+            1.025,
+            -1.517704853047303
+          ],
+          [
+            4.04340153334913,
+            1.025,
+            -1.4888827736521486
+          ],
+          [
+            4.324791198872573,
+            1.025,
+            -1.403524151814233
+          ],
+          [
+            4.58412139985434,
+            1.025,
+            -1.2649092715011212
+          ],
+          [
+            4.811426222104759,
+            1.025,
+            -1.0783650248271244
+          ],
+          [
+            4.997970468778755,
+            1.025,
+            -0.8510602025767063
+          ],
+          [
+            5.136585349091868,
+            1.025,
+            -0.5917300015949384
+          ],
+          [
+            5.221943970929783,
+            1.025,
+            -0.31034033607149586
+          ],
+          [
+            5.250766050324938,
+            1.025,
+            -0.017704853047303033
+          ]
+        ],
+        "pivot": [
+          3.7507660503249376,
+          1.025,
+          -0.017704853047303033
+        ],
+        "chart": "A",
+        "fifth": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "debit": null,
+        "degrees": 0,
+        "tip": null,
+        "extents": [
+          1.5,
+          1.5
+        ]
+      },
+      "release": null,
+      "seventh": [
+        [
+          7.5849172975083565,
+          0.6039117953136977,
+          0.6545259044134071
+        ],
+        [
+          6.773949069685939,
+          0.6039117953136977,
+          -3.2624028074043823
+        ],
+        [
+          3.4118053347626596,
+          2.656088204686302,
+          -2.5662982961916656
+        ],
+        [
+          4.222773562585077,
+          2.656088204686302,
+          1.3506304156261233
+        ]
+      ],
+      "opening": 1,
+      "four": [
+        [
+          1.0,
+          0.3999999999999999,
+          -1.0
+        ],
+        [
+          5.0,
+          0.3999999999999999,
+          -1.0
+        ],
+        [
+          5.0,
+          4.4,
+          -1.0
+        ],
+        [
+          1.0,
+          4.4,
+          -1.0
+        ]
+      ],
+      "three": [
+        6,
+        3.02,
+        -2
+      ],
+      "rise": [
+        [
+          6,
+          3,
+          -2
+        ],
+        [
+          6,
+          4,
+          -2
+        ]
+      ],
+      "stringing": 1.5,
+      "second_xt": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ]
+      ],
+      "division": [
+        [
+          3.0,
+          2.4,
+          -2.5
+        ],
+        [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        [
+          3.0,
+          2.4,
+          -3.5
+        ]
+      ],
+      "mounting": null,
+      "two": [
+        3,
+        1,
+        -3
+      ],
+      "xt_to_xt": [
+        [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        [
+          1.7835476582663734,
+          2.4,
+          -8.875393067726684
+        ]
+      ],
+      "xt_toward_yt": [
+        [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        [
+          3.0,
+          8.4,
+          -3.0
+        ]
+      ],
+      "yt_toward_yt": [
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        [
+          5.498361316135508,
+          7.63,
+          -0.9558861958891294
+        ]
+      ]
+    },
+    {
+      "head": [
+        4.27512825676143,
+        0.49555216603213137,
+        -2.9470434749072902
+      ],
+      "reference": [
+        [
+          5.910251297906979,
+          -0.3700000000000001,
+          1.0012409443131354
+        ],
+        [
+          5.086471334364037,
+          -0.3700000000000001,
+          -2.913013336091394
+        ],
+        [
+          5.086471334364037,
+          3.63,
+          -2.913013336091394
+        ],
+        [
+          5.910251297906979,
+          3.63,
+          1.0012409443131354
+        ]
+      ],
+      "tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "inverse": 2.059156955057807e-15,
+      "pin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "phase": {
+        "prepared": null,
+        "office": "new-aperture",
+        "carried": 0
+      },
+      "interval": [
+        0,
+        0.44901407140482286
+      ],
+      "turn": 2,
+      "crossing": [
+        [
+          2,
+          1.4,
+          -1
+        ],
+        [
+          4,
+          1.4,
+          -1
+        ],
+        [
+          4,
+          3.4,
+          -1
+        ],
+        [
+          2,
+          3.4,
+          -1
+        ]
+      ],
+      "plane": {
+        "center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "fifth": [
+          -0.8773660966865245,
+          2.784213562373095,
+          2.3717922902434085
+        ],
+        "tip": null,
+        "second_yt": [
+          0.0,
+          6.0,
+          0.0
+        ]
+      },
+      "preceding": 1,
+      "following": {
+        "table": [
+          [
+            5.250766050324938,
+            1.025,
+            -0.017704853047303033
+          ],
+          [
+            5.221943970929783,
+            1.025,
+            0.2749306299768894
+          ],
+          [
+            5.136585349091868,
+            1.025,
+            0.5563202955003316
+          ],
+          [
+            4.997970468778755,
+            1.025,
+            0.8156504964821002
+          ],
+          [
+            4.811426222104759,
+            1.025,
+            1.0429553187325182
+          ],
+          [
+            4.584121399854341,
+            1.025,
+            1.2294995654065148
+          ],
+          [
+            4.324791198872572,
+            1.025,
+            1.368114445719627
+          ],
+          [
+            4.04340153334913,
+            1.025,
+            1.4534730675575427
+          ],
+          [
+            3.7507660503249376,
+            1.025,
+            1.482295146952697
+          ],
+          [
+            3.4581305673007456,
+            1.025,
+            1.4534730675575427
+          ],
+          [
+            3.176740901777303,
+            1.025,
+            1.368114445719627
+          ],
+          [
+            2.9174107007955348,
+            1.025,
+            1.229499565406515
+          ],
+          [
+            2.6901058785451166,
+            1.025,
+            1.0429553187325185
+          ],
+          [
+            2.5035616318711194,
+            1.025,
+            0.8156504964821002
+          ],
+          [
+            2.3649467515580076,
+            1.025,
+            0.5563202955003318
+          ],
+          [
+            2.279588129720092,
+            1.025,
+            0.27493062997688983
+          ],
+          [
+            2.2507660503249376,
+            1.025,
+            -0.01770485304730281
+          ],
+          [
+            2.279588129720092,
+            1.025,
+            -0.3103403360714954
+          ],
+          [
+            2.3649467515580076,
+            1.025,
+            -0.5917300015949375
+          ],
+          [
+            2.5035616318711194,
+            1.025,
+            -0.8510602025767059
+          ],
+          [
+            2.6901058785451166,
+            1.025,
+            -1.078365024827124
+          ],
+          [
+            2.917410700795534,
+            1.025,
+            -1.2649092715011208
+          ],
+          [
+            3.1767409017773023,
+            1.025,
+            -1.403524151814233
+          ],
+          [
+            3.4581305673007448,
+            1.025,
+            -1.4888827736521486
+          ],
+          [
+            3.7507660503249376,
+            1.025,
+            -1.517704853047303
+          ],
+          [
+            4.04340153334913,
+            1.025,
+            -1.4888827736521486
+          ],
+          [
+            4.324791198872573,
+            1.025,
+            -1.403524151814233
+          ],
+          [
+            4.58412139985434,
+            1.025,
+            -1.2649092715011212
+          ],
+          [
+            4.811426222104759,
+            1.025,
+            -1.0783650248271244
+          ],
+          [
+            4.997970468778755,
+            1.025,
+            -0.8510602025767063
+          ],
+          [
+            5.136585349091868,
+            1.025,
+            -0.5917300015949384
+          ],
+          [
+            5.221943970929783,
+            1.025,
+            -0.31034033607149586
+          ],
+          [
+            5.250766050324938,
+            1.025,
+            -0.017704853047303033
+          ]
+        ],
+        "pivot": [
+          3.7507660503249376,
+          1.025,
+          -0.017704853047303033
+        ],
+        "chart": "A",
+        "fifth": [
+          8.0,
+          4.414213562373095,
+          -0.5857864376269051
+        ],
+        "debit": null,
+        "degrees": 0,
+        "tip": null,
+        "extents": [
+          1.5,
+          1.5
+        ]
+      },
+      "release": null,
+      "seventh": [
+        [
+          7.590175349888413,
+          0.6039117953136977,
+          0.647690133568884
+        ],
+        [
+          6.766395386345471,
+          0.6039117953136977,
+          -3.2665641468356457
+        ],
+        [
+          3.4065472823826033,
+          2.656088204686302,
+          -2.5594625253471426
+        ],
+        [
+          4.230327245925545,
+          2.656088204686302,
+          1.3547917550573867
+        ]
+      ],
+      "opening": 2,
+      "four": [
+        [
+          1.0,
+          0.3999999999999999,
+          -1.0
+        ],
+        [
+          5.0,
+          0.3999999999999999,
+          -1.0
+        ],
+        [
+          5.0,
+          4.4,
+          -1.0
+        ],
+        [
+          1.0,
+          4.4,
+          -1.0
+        ]
+      ],
+      "three": [
+        6,
+        3.02,
+        -2
+      ],
+      "rise": [
+        [
+          6,
+          3,
+          -2
+        ],
+        [
+          6,
+          4,
+          -2
+        ]
+      ],
+      "stringing": 1.5,
+      "second_xt": [
+        [
+          5.910251297906979,
+          -0.3700000000000001,
+          1.0012409443131354
+        ],
+        [
+          5.086471334364037,
+          -0.3700000000000001,
+          -2.913013336091394
+        ]
+      ],
+      "division": [
+        [
+          3.0,
+          2.4,
+          -2.5
+        ],
+        [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        [
+          3.0,
+          2.4,
+          -3.5
+        ]
+      ],
+      "mounting": null,
+      "two": [
+        3,
+        1,
+        -3
+      ],
+      "xt_to_xt": [
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        [
+          4.262691370821095,
+          1.63,
+          -6.827267616495924
+        ]
+      ],
+      "xt_toward_yt": [
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        [
+          5.498361316135508,
+          7.63,
+          -0.9558861958891294
+        ]
+      ],
+      "yt_toward_yt": [
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        [
+          5.498361316135508,
+          7.63,
+          -0.9558861958891294
+        ]
+      ]
+    },
+    {
+      "head": [
+        7.27512825676143,
+        2.0729565250927093,
+        -0.09555216603213146
+      ],
+      "reference": [
+        [
+          8.910251297906978,
+          6.021240944313135,
+          0.77
+        ],
+        [
+          8.086471334364038,
+          2.1069866639086055,
+          0.77
+        ],
+        [
+          8.086471334364038,
+          2.1069866639086055,
+          -3.23
+        ],
+        [
+          8.910251297906978,
+          6.021240944313135,
+          -3.23
+        ]
+      ],
+      "tail": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "inverse": 2.5121479338940403e-15,
+      "pin": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "phase": {
+        "prepared": null,
+        "office": "new-aperture",
+        "carried": 0
+      },
+      "interval": [
+        0,
+        0.44901407140482286
+      ],
+      "turn": 2,
+      "crossing": [
+        [
+          5.0,
+          4.02,
+          -1.0
+        ],
+        [
+          7.0,
+          4.02,
+          -1.0
+        ],
+        [
+          7.0,
+          4.02,
+          -3.0
+        ],
+        [
+          5.0,
+          4.02,
+          -3.0
+        ]
+      ],
+      "plane": {
+        "center": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "fifth": [
+          -0.877366096686524,
+          2.7842135623730955,
+          2.3717922902434085
+        ],
+        "tip": null,
+        "second_yt": [
+          0.0,
+          6.0,
+          0.0
+        ]
+      },
+      "preceding": 1,
+      "following": {
+        "table": [
+          [
+            8.250766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          [
+            8.221943970929782,
+            5.294930629976889,
+            -0.625
+          ],
+          [
+            8.136585349091867,
+            5.576320295500331,
+            -0.625
+          ],
+          [
+            7.997970468778755,
+            5.835650496482099,
+            -0.625
+          ],
+          [
+            7.811426222104759,
+            6.062955318732518,
+            -0.625
+          ],
+          [
+            7.584121399854341,
+            6.249499565406515,
+            -0.625
+          ],
+          [
+            7.324791198872572,
+            6.388114445719626,
+            -0.625
+          ],
+          [
+            7.04340153334913,
+            6.473473067557542,
+            -0.625
+          ],
+          [
+            6.750766050324938,
+            6.502295146952696,
+            -0.625
+          ],
+          [
+            6.458130567300746,
+            6.473473067557542,
+            -0.625
+          ],
+          [
+            6.176740901777303,
+            6.388114445719626,
+            -0.625
+          ],
+          [
+            5.917410700795535,
+            6.249499565406515,
+            -0.625
+          ],
+          [
+            5.690105878545117,
+            6.062955318732518,
+            -0.625
+          ],
+          [
+            5.503561631871119,
+            5.835650496482099,
+            -0.625
+          ],
+          [
+            5.364946751558008,
+            5.576320295500331,
+            -0.625
+          ],
+          [
+            5.279588129720092,
+            5.294930629976889,
+            -0.625
+          ],
+          [
+            5.250766050324938,
+            5.002295146952696,
+            -0.625
+          ],
+          [
+            5.279588129720092,
+            4.709659663928504,
+            -0.625
+          ],
+          [
+            5.364946751558008,
+            4.428269998405062,
+            -0.625
+          ],
+          [
+            5.503561631871119,
+            4.168939797423294,
+            -0.625
+          ],
+          [
+            5.690105878545117,
+            3.9416349751728754,
+            -0.625
+          ],
+          [
+            5.917410700795534,
+            3.755090728498879,
+            -0.625
+          ],
+          [
+            6.176740901777302,
+            3.6164758481857664,
+            -0.625
+          ],
+          [
+            6.458130567300745,
+            3.5311172263478507,
+            -0.625
+          ],
+          [
+            6.750766050324938,
+            3.5022951469526964,
+            -0.625
+          ],
+          [
+            7.04340153334913,
+            3.5311172263478507,
+            -0.625
+          ],
+          [
+            7.324791198872573,
+            3.6164758481857664,
+            -0.625
+          ],
+          [
+            7.58412139985434,
+            3.755090728498878,
+            -0.625
+          ],
+          [
+            7.811426222104759,
+            3.9416349751728754,
+            -0.625
+          ],
+          [
+            7.997970468778755,
+            4.168939797423294,
+            -0.625
+          ],
+          [
+            8.136585349091867,
+            4.428269998405061,
+            -0.625
+          ],
+          [
+            8.221943970929782,
+            4.7096596639285035,
+            -0.625
+          ],
+          [
+            8.250766050324938,
+            5.002295146952696,
+            -0.625
+          ]
+        ],
+        "pivot": [
+          6.750766050324938,
+          5.002295146952696,
+          -0.625
+        ],
+        "chart": "B",
+        "fifth": [
+          11.0,
+          4.4342135623730945,
+          -4.0142135623730955
+        ],
+        "debit": null,
+        "degrees": 0,
+        "tip": null,
+        "extents": [
+          1.5,
+          1.5
+        ]
+      },
+      "release": null,
+      "seventh": [
+        [
+          10.590175349888412,
+          5.667690133568883,
+          -0.20391179531369774
+        ],
+        [
+          9.766395386345472,
+          1.753435853164354,
+          -0.20391179531369774
+        ],
+        [
+          6.406547282382603,
+          2.460537474652857,
+          -2.2560882046863022
+        ],
+        [
+          7.230327245925545,
+          6.3747917550573865,
+          -2.2560882046863022
+        ]
+      ],
+      "opening": 2,
+      "four": [
+        [
+          4.0,
+          4.02,
+          0.0
+        ],
+        [
+          8.0,
+          4.02,
+          0.0
+        ],
+        [
+          8.0,
+          4.02,
+          -4.0
+        ],
+        [
+          4.0,
+          4.02,
+          -4.0
+        ]
+      ],
+      "three": [
+        9.0,
+        3.0199999999999996,
+        -2.62
+      ],
+      "rise": [
+        [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        [
+          9.0,
+          3.0199999999999996,
+          -3.6
+        ]
+      ],
+      "stringing": 1.5,
+      "second_xt": [
+        [
+          8.910251297906978,
+          6.021240944313135,
+          0.77
+        ],
+        [
+          8.086471334364038,
+          2.1069866639086055,
+          0.77
+        ]
+      ],
+      "division": [
+        [
+          6.0,
+          2.5199999999999996,
+          -2.0
+        ],
+        [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        [
+          6.0,
+          1.5199999999999996,
+          -2.0
+        ]
+      ],
+      "mounting": null,
+      "two": [
+        6.0,
+        2.0199999999999996,
+        -0.6000000000000001
+      ],
+      "xt_to_xt": [
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        [
+          7.262691370821095,
+          -1.807267616495924,
+          -1.23
+        ]
+      ],
+      "xt_toward_yt": [
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -7.23
+        ]
+      ],
+      "yt_toward_yt": [
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -7.23
+        ]
+      ]
+    }
+  ],
+  "adverse": [
+    "06611f53 failed the registered Steering digest. Restored the original bytes and verified the legacy counterexample separately.",
+    "8e98ea70 browser test confused inherited Buttoning with the new Collar. Corrected test only.",
+    "Some login waits expired, including restarts for Harbor, guard and editor and a keyboard session for the camera. Retried unmodified checks."
+  ],
+  "tests": {
+    "precommit": 666,
+    "skipped": 1,
+    "seed": 516902,
+    "maxCases": 4,
+    "timeoutMs": 180000,
+    "JavaScript": 302
+  }
+}
