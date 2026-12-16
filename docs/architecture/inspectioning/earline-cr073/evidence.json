@@ -1,0 +1,318 @@
+{
+  "issued_source": "88b6349646e0bb8febb20ba8ad1998407ecfe857",
+  "bill_trial": "cc9ba1913c86b6f22e45ef63530c4cbadcacb4f8",
+  "native_successor": "623966f206fd2b81e12c06964c887c1d2e4f20f4",
+  "independent_python": {
+    "independent_native_trial_section_comparison": {
+      "posterior": {
+        "probe_radius": 0.003946761086881893,
+        "support_margins": [
+          -0.004614764105212208,
+          0.06071095992413543,
+          0.07772055180723354
+        ],
+        "cushion_margins": [
+          0.24499999999999922,
+          0.3311747739187806,
+          0.4249999999999998,
+          0.3311747739187815
+        ]
+      },
+      "sacral": {
+        "probe_radius": 0.002510677586932692,
+        "support_margins": [
+          0.07928838992837287,
+          -0.006918744652231951,
+          -0.0037475411086877446
+        ],
+        "cushion_margins": [
+          0.1599999999999997,
+          0.33438595424603323,
+          0.5099999999999993,
+          0.33438595424603323
+        ]
+      },
+      "Groundward\u2013sacral": {
+        "probe_radius": 0.0022004346967046495,
+        "support_margins": [
+          0.10756800900265226,
+          -0.029790189310024827,
+          -0.031351015889761
+        ],
+        "cushion_margins": [
+          0.1313636363636359,
+          0.33507967843811914,
+          0.5386363636363631,
+          0.33507967843811914
+        ]
+      }
+    },
+    "trial_center_A": [
+      3.0,
+      1.28,
+      -3.2036363636363636
+    ],
+    "trial_center_B": [
+      6.0,
+      1.816363636363636,
+      -0.8800000000000001
+    ],
+    "groundward_line_parameter": 1.1636363636363638,
+    "projected_vertices_A": [
+      [
+        3.187101451878825,
+        1.28,
+        -3.121679772085675
+      ],
+      [
+        2.842418738324553,
+        1.28,
+        -3.0609029099022496
+      ],
+      [
+        3,
+        1.28,
+        -3.175
+      ]
+    ],
+    "source_edge_order": [
+      "left \u2192 right",
+      "right \u2192 sacral",
+      "sacral \u2192 left"
+    ],
+    "ordered_centerline_margins_A": [
+      0.1132013129271679,
+      -0.02319473953894334,
+      -0.02753988258214126
+    ],
+    "ordered_centerline_margins_B": [
+      0.1132013129271679,
+      -0.02319473953894334,
+      -0.02753988258214126
+    ],
+    "maximum_A_B_A_round_trip_residual": 0.0,
+    "minimum_distance_to_projected_triangle": 0.028636363636363793,
+    "original_shaft": [
+      [
+        2.3,
+        1.2,
+        -1.4
+      ],
+      [
+        2.3,
+        1.55,
+        -1.4
+      ]
+    ],
+    "original_plan_miss": 1.3104197800704935,
+    "original_Valve_plane_parameter": -0.010000000000000009,
+    "synthetic_section_radius": 0.002,
+    "synthetic_section_margins_A": [
+      0.10808113923335001,
+      -0.029189418482116494,
+      -0.031003864779229187
+    ],
+    "positive_centroid_section_margins_A": [
+      0.02321315963951541,
+      0.04497745004280012,
+      0.047508146788885174
+    ],
+    "reversed_order_margins_A": [
+      -0.027539882582141267,
+      -0.023194739538943337,
+      0.11320131292716788
+    ],
+    "vector_B": [
+      0.6607014500055862,
+      0.6740489540461024,
+      0.3303507250027931
+    ]
+  },
+  "native_sections_by_chart": {
+    "A": [
+      {
+        "name": "Posterior-aligned upper-face sleeve",
+        "radius": 0.003946761086881893,
+        "contained": false,
+        "faces": [
+          {
+            "name": "pittons",
+            "contains": false,
+            "clearance": [
+              -0.004614764105212207,
+              0.06071095992413543,
+              0.07772055180723353
+            ],
+            "inverse_error": 0.0
+          },
+          {
+            "name": "cushion",
+            "contains": true,
+            "clearance": [
+              0.24499999999999922,
+              0.3311747739187806,
+              0.4249999999999998,
+              0.3311747739187815
+            ],
+            "inverse_error": 0.0
+          }
+        ]
+      },
+      {
+        "name": "Sacral-aligned upper-face sleeve",
+        "radius": 0.002510677586932692,
+        "contained": false,
+        "faces": [
+          {
+            "name": "pittons",
+            "contains": false,
+            "clearance": [
+              0.07928838992837285,
+              -0.006918744652231951,
+              -0.0037475411086877438
+            ],
+            "inverse_error": 0.0
+          },
+          {
+            "name": "cushion",
+            "contains": true,
+            "clearance": [
+              0.1599999999999997,
+              0.33438595424603323,
+              0.5099999999999993,
+              0.33438595424603323
+            ],
+            "inverse_error": 0.0
+          }
+        ]
+      },
+      {
+        "name": "Conjoint Groundward\u2013sacral upper-face trial",
+        "radius": 0.0022004346967046495,
+        "contained": false,
+        "faces": [
+          {
+            "name": "pittons",
+            "contains": false,
+            "clearance": [
+              0.10756800900265222,
+              -0.029790189310024827,
+              -0.03135101588976099
+            ],
+            "inverse_error": 0.0
+          },
+          {
+            "name": "cushion",
+            "contains": true,
+            "clearance": [
+              0.1313636363636359,
+              0.33507967843811914,
+              0.5386363636363631,
+              0.33507967843811914
+            ],
+            "inverse_error": 0.0
+          }
+        ]
+      }
+    ],
+    "B": [
+      {
+        "name": "Posterior-aligned upper-face sleeve",
+        "radius": 0.003946761086881893,
+        "contained": false,
+        "faces": [
+          {
+            "name": "pittons",
+            "contains": false,
+            "clearance": [
+              -0.004614764105212207,
+              0.06071095992413543,
+              0.07772055180723353
+            ],
+            "inverse_error": 2.636779683484747e-16
+          },
+          {
+            "name": "cushion",
+            "contains": true,
+            "clearance": [
+              0.24499999999999922,
+              0.3311747739187806,
+              0.4249999999999998,
+              0.3311747739187815
+            ],
+            "inverse_error": 4.440892098500626e-16
+          }
+        ]
+      },
+      {
+        "name": "Sacral-aligned upper-face sleeve",
+        "radius": 0.002510677586932692,
+        "contained": false,
+        "faces": [
+          {
+            "name": "pittons",
+            "contains": false,
+            "clearance": [
+              0.07928838992837285,
+              -0.006918744652231951,
+              -0.0037475411086877438
+            ],
+            "inverse_error": 1.3877787807814457e-17
+          },
+          {
+            "name": "cushion",
+            "contains": true,
+            "clearance": [
+              0.1599999999999997,
+              0.33438595424603323,
+              0.5099999999999993,
+              0.33438595424603323
+            ],
+            "inverse_error": 0.0
+          }
+        ]
+      },
+      {
+        "name": "Conjoint Groundward\u2013sacral upper-face trial",
+        "radius": 0.0022004346967046495,
+        "contained": false,
+        "faces": [
+          {
+            "name": "pittons",
+            "contains": false,
+            "clearance": [
+              0.10756800900265222,
+              -0.029790189310024827,
+              -0.03135101588976099
+            ],
+            "inverse_error": 6.938893903907228e-18
+          },
+          {
+            "name": "cushion",
+            "contains": true,
+            "clearance": [
+              0.1313636363636359,
+              0.33507967843811914,
+              0.5386363636363631,
+              0.33507967843811914
+            ],
+            "inverse_error": 0.0
+          }
+        ]
+      }
+    ]
+  },
+  "comparison_tolerance": 1e-12,
+  "focused_exunit": {
+    "seed": 73072,
+    "application_started": false,
+    "tests": 5,
+    "failures": 0,
+    "readback": "Running ExUnit with seed: 73072, max_cases: 8\n\n.....\nFinished in 0.2 seconds (0.2s async, 0.00s sync)\n5 tests, 0 failures\n"
+  },
+  "reproduction": {
+    "command": "From repository root: python3 -c \"import json,sys; exec(json.load(open(sys.argv[1]))['reproduction']['python'])\" docs/architecture/inspectioning/earline-cr073/evidence.json",
+    "python_sha256": "f465f904c469a8900d18110fb238c7d88081cff7c698c8dd0612477e9b07af16",
+    "python": "\"\"\"Read the issued files from the current repo; compute independently in x/z and B x/y.\"\"\"\nimport json\nimport math\nfrom pathlib import Path\nimport re\n\ndef read(path):\n    return json.loads(Path(path).read_text())\n\ndef sub(a, b):\n    return tuple(i - j for i, j in zip(a, b))\n\ndef add(a, b):\n    return tuple(i + j for i, j in zip(a, b))\n\ndef mul(v, k):\n    return tuple(i * k for i in v)\n\ndef dot(a, b):\n    return sum(i * j for i, j in zip(a, b))\n\ndef cross(a, b):\n    return a[0] * b[1] - a[1] * b[0]\n\ndef unit(v):\n    return mul(v, 1 / math.hypot(*v))\n\ndef close(a, b, tol=1e-9):\n    assert math.isclose(a, b, abs_tol=tol, rel_tol=0), (a, b)\n\ndef close_vec(a, b, tol=1e-9):\n    assert len(a) == len(b)\n    for x, y in zip(a, b):\n        close(x, y, tol)\n\ndef boundary(poly, point):\n    sign = math.copysign(1, cross(sub(poly[1], poly[0]), sub(poly[2], poly[0])))\n    return [\n        (dot(sub(point, v), normal), normal)\n        for v, next_v in zip(poly, poly[1:] + poly[:1])\n        for edge in [unit(sub(next_v, v))]\n        for normal in [mul((-edge[1], edge[0]), sign)]\n    ]\n\ndef distance_to_edge(point, a, b):\n    edge = sub(b, a)\n    t = max(0, min(1, dot(sub(point, a), edge) / dot(edge, edge)))\n    return math.dist(point, add(a, mul(edge, t)))\n\nlaw = read('priv/grounding/twentieth/lawful-relationings.json')\ncivic = read('priv/grounding/eighteenth/civic-registration.json')['registration']\nneedle = read('priv/grounding/twentieth/twentieth-c-relationings.json')['tongue']['needle']['shaft']\noperating = read('docs/architecture/inspectioning/one-working-machine/operating-witness.json')['route']\nseat_source = Path('lib/public_situation_machine_turn_zero/architecture/seat_equalization.ex').read_text()\nlower, upper = json.loads(re.search(r'\"cushionTrial\" => (\\[\\[[^\\]]+\\], \\[[^\\]]+\\]\\])', seat_source)[1])\nxz = lambda v: (v[0], v[2])\nxy = lambda v: (v[0], v[1])\nchart = law['chart']\n\ndef vector_b(v):\n    return tuple(dot(row, v) for row in zip(*chart['basis']))\n\ndef point_b(p):\n    return add(chart['table'], vector_b(sub(p, chart['native'])))\n\ndef point_a(p):\n    return add(chart['native'], tuple(dot(a, sub(p, chart['table'])) for a in chart['basis']))\n\ndef inside_face(p):\n    return all(lower[i] <= p[i] <= upper[i] for i in (0, 2))\n\ng, s = law['groundward'], law['pivot']\ndirection = sub(s, g)\nt = (upper[1] - g[1]) / direction[1]\ncenter = add(g, mul(direction, t))\nprojected = [(v[0], upper[1], v[2]) for v in (civic['hips']['left'], civic['hips']['right'], s)]\na_poly = [xz(p) for p in projected]\nb_poly = [xy(point_b(p)) for p in projected]\na_edges = boundary(a_poly, xz(center))\na_margins = [d for d, _ in a_edges]\nb_margins = [d for d, _ in boundary(b_poly, xy(point_b(center)))]\nclose_vec(a_margins, [0.113201313, -0.023194740, -0.027539883])\nclose_vec(a_margins, b_margins, 1e-12)\nclose_vec(center, [3, 1.28, -3.203636364])\nclose_vec(point_b(center), [6, 1.816363636, -.88])\nassert inside_face(center) and all(inside_face(v) for v in projected)\nassert a_margins[0] > 0 and a_margins[1] < 0 and a_margins[2] < 0\ncentroid = tuple(sum(axis)/3 for axis in zip(*a_poly))\nassert min(d for d, _ in boundary(a_poly, centroid)) > 0\nreversed_margins = [d for d, _ in boundary([a_poly[0], a_poly[2], a_poly[1]], xz(center))]\nclose_vec(reversed_margins, list(reversed(a_margins)), 1e-12)\n\nv = sub(operating['valve'], center)\naxis = unit(v)\naxis_b = vector_b(axis)\nclose_vec(sub(point_b(add(center, axis)), point_b(center)), axis_b, 1e-12)\nassert math.dist(axis_b, point_b(axis)) > 1\nround_trip = max(math.dist(p, point_a(point_b(p))) for p in [g, s, center, *needle, *projected])\nassert round_trip < 1e-12\n# An oblique cylinder cuts an ellipse on the upper plane. Inward support\n# distance is reduced by its directional half-width. The 0.002 trial is\n# synthetic and used only to make the full-section adverse visible.\nradius = .002\nellipse_margins = [distance - radius * math.hypot(1, dot(normal, xz(axis)) / axis[1])\n                   for distance, normal in a_edges]\nassert all(section < centerline for section, centerline in zip(ellipse_margins, a_margins))\npositive_ellipse = [distance - radius * math.hypot(1, dot(normal, xz(axis)) / axis[1])\n                    for distance, normal in boundary(a_poly, centroid)]\nassert min(positive_ellipse) > 0\nclosest_support = min(distance_to_edge(xz(center), a, b)\n                      for a, b in zip(a_poly, a_poly[1:] + a_poly[:1]))\nnearest = tuple(max(lower[i], min(upper[i], needle[0][i])) for i in (0, 2))\nmiss = math.dist(xz(needle[0]), nearest)\nshaft_axis = unit(sub(*reversed(needle)))\nvalve_plane_parameter = (operating['valve'][1] - needle[0][1]) / shaft_axis[1]\nclose(miss, 1.31041978)\nclose(valve_plane_parameter, -.01, 1e-12)\nassert not 0 <= valve_plane_parameter <= math.dist(*needle)\ncushion = [(lower[0], lower[2]), (upper[0], lower[2]),\n           (upper[0], upper[2]), (lower[0], upper[2])]\nribbon = {item['id']: item for item in operating['ribbon']}\nonward = ribbon['Mixing \u00b7 ONWARD']['vertices']\nvalve = ribbon['Groundward Selectioning Valve']['vertices']\nvalve_y = operating['valve'][1]\nflap = [xz(add(a, mul(sub(b, a), (valve_y - a[1]) / (b[1] - a[1]))))\n        for a, b in zip(onward, valve)]\norigins = read('docs/architecture/inspectioning/one-working-machine/motor-witness.json')['composition']\nsections = {}\nfor name, source in [('posterior', origins['contact']), ('sacral', origins['sacral']),\n                     ('Groundward\u2013sacral', center)]:\n    start = (source[0], upper[1], source[2])\n    shot = unit(sub(operating['valve'], start))\n    def width_factor(normal):\n        return math.hypot(1, dot(normal, xz(shot)) / shot[1])\n    face_limits = [min(length / width_factor(normal) for length, normal in boundary(face, site))\n                   for face, site in [(cushion, xz(start)), (flap, xz(operating['valve']))]]\n    stock_radius = min(face_limits) / 2\n    support_margins = [length - stock_radius * width_factor(normal)\n                       for length, normal in boundary(a_poly, xz(start))]\n    cushion_margins = [length - stock_radius * width_factor(normal)\n                       for length, normal in boundary(cushion, xz(start))]\n    assert stock_radius > 0 and min(support_margins) < 0\n    sections[name] = {'probe_radius': stock_radius, 'support_margins': support_margins,\n                      'cushion_margins': cushion_margins}\nclose_vec(sections['Groundward\u2013sacral']['support_margins'],\n          [.107568009, -.029790189, -.031351016])\nassert min(sections['Groundward\u2013sacral']['cushion_margins']) > 0\n\nprint(json.dumps({\n    'independent_native_trial_section_comparison': sections,\n    'trial_center_A': center, 'trial_center_B': point_b(center), 'groundward_line_parameter': t,\n    'projected_vertices_A': projected, 'source_edge_order': ['left \u2192 right','right \u2192 sacral','sacral \u2192 left'],\n    'ordered_centerline_margins_A': a_margins, 'ordered_centerline_margins_B': b_margins,\n    'maximum_A_B_A_round_trip_residual': round_trip, 'minimum_distance_to_projected_triangle': closest_support,\n    'original_shaft': needle, 'original_plan_miss': miss, 'original_Valve_plane_parameter': valve_plane_parameter,\n    'synthetic_section_radius': radius, 'synthetic_section_margins_A': ellipse_margins,\n    'positive_centroid_section_margins_A': positive_ellipse,\n    'reversed_order_margins_A': reversed_margins, 'vector_B': axis_b\n}, indent=2))\n"
+  }
+}

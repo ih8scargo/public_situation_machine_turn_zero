@@ -128,3 +128,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Earline · CR-073 independent AT REST fitmenting
 
 - [Receiving Return and first scope](../../architecture/inspectioning/earline-cr073/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-cr073-needle/entry.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
+- [First independent Needle–Cushion Return](../../architecture/inspectioning/earline-cr073/needle-cushion.md) · [Reproducible comparison](../../architecture/inspectioning/earline-cr073/evidence.json) · [First independent witness in #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7754155273)
