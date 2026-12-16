@@ -480,54 +480,78 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
+  # Preview the caller's disclosure even when the typed destination is
+  # unavailable. Only the server holds the resolved scope until confirmation.
   defp prepare_harbor(entrance, owner, holding, expected, action, %{"pupil" => name} = request)
        when is_binary(name) and byte_size(name) in 1..40 do
-    with %CoStewardingProfile{owner_id: recipient, name: audience} <-
-           pathway_recipient(name, owner) do
-      with_pathway_rows(owner, recipient, fn origin, receiver ->
-        with %CoStewardingProfile{owner_id: ^owner} <- CoStewardingProfile.active(entrance),
-             true <-
-               resource_standing?(Operation.readback(origin.standing, origin.revision), expected),
-             {:ok, scope, lane, frame, saved, _} = room <- rooming_state(origin, owner, holding),
-             {:ok, _, _, toward, _, _} <- current_pathway_room(receiver, recipient),
-             %{} = source <- harbor_source(owner, room, request),
-             %{"occasion" => occasion} = selection <- DirectedHarbor.current(source, saved),
-             true <- source.id == request["binding"] and occasion == request["occasion"] do
-          meta = DirectedHarbor.metadata(source, selection)
+    profile = pathway_recipient(name, owner)
+    recipient = profile && profile.owner_id
 
-          grant = %{
-            "owner" => owner,
-            "recipient" => recipient,
-            "from" => frame["identity"],
-            "toward" => toward["identity"],
-            "binding" => meta.reference,
-            "kind" => source.kind,
-            "reference" => if(source.kind == "filed", do: request["reference"])
-          }
+    harbor_rows(action, owner, recipient, fn origin, receiver ->
+      with %CoStewardingProfile{owner_id: ^owner} <- CoStewardingProfile.active(entrance),
+           true <-
+             resource_standing?(Operation.readback(origin.standing, origin.revision), expected),
+           {:ok, scope, lane, frame, saved, _} = room <- rooming_state(origin, owner, holding),
+           %{} = source <- harbor_source(owner, room, request),
+           %{"occasion" => occasion} = selection <- DirectedHarbor.current(source, saved),
+           true <- source.id == request["binding"] and occasion == request["occasion"] do
+        meta = DirectedHarbor.metadata(source, selection)
 
-          prepared = {grant, origin.updated_at, receiver.updated_at}
+        prepared =
+          with %Standing{} <- receiver,
+               {:ok, _, _, toward, _, _} <- current_pathway_room(receiver, recipient) do
+            grant = %{
+              "owner" => owner,
+              "recipient" => recipient,
+              "from" => frame["identity"],
+              "toward" => toward["identity"],
+              "binding" => meta.reference,
+              "kind" => source.kind,
+              "reference" => if(source.kind == "filed", do: request["reference"])
+            }
 
-          cond do
-            action == "prepare" ->
-              {:ok, %{preview: meta, audience: audience, guard: prepared, lifetime: @pathway_age}}
-
-            request["guard"] == prepared ->
-              grant = Map.put(grant, "nonce", Ecto.UUID.generate())
-              next = put_hail(saved, recipient, grant)
-              store_pathway_room(origin, scope, lane, frame, next)
-              {:ok, %{invitation: Phoenix.Token.encrypt(pathway_endpoint(), @harbor_salt, grant)}}
-
-            true ->
-              {:error, :unauthorized_pathway}
+            {grant, origin.updated_at, receiver.updated_at}
+          else
+            _ -> :unavailable
           end
+
+        case {action, prepared} do
+          {"prepare", _} ->
+            {:ok, %{preview: meta, audience: name, guard: prepared, lifetime: @pathway_age}}
+
+          {"hail", {grant, _, _}} ->
+            if request["guard"] == prepared do
+              issued = Map.put(grant, "nonce", Ecto.UUID.generate())
+              next = put_hail(saved, recipient, issued)
+              store_pathway_room(origin, scope, lane, frame, next)
+
+              {:ok,
+               %{invitation: Phoenix.Token.encrypt(pathway_endpoint(), @harbor_salt, issued)}}
+            end
+
+          _ ->
+            {:error, :unauthorized_pathway}
         end
-      end)
+      end
+    end)
+  end
+
+  defp prepare_harbor(_, _, _, _, _, _), do: {:error, :unauthorized_pathway}
+
+  defp harbor_rows("prepare", owner, recipient, read) do
+    with %Standing{} = origin <- Repo.get(Standing, owner, log: false),
+         receiver <- if(recipient, do: Repo.get(Standing, recipient, log: false)),
+         {:ok, reply} <- read.(origin, receiver) do
+      {:ok, reply}
     else
       _ -> {:error, :unauthorized_pathway}
     end
   end
 
-  defp prepare_harbor(_, _, _, _, _, _), do: {:error, :unauthorized_pathway}
+  defp harbor_rows("hail", owner, recipient, change) when is_binary(recipient),
+    do: with_pathway_rows(owner, recipient, change)
+
+  defp harbor_rows(_, _, _, _), do: {:error, :unauthorized_pathway}
 
   defp put_hail(saved, recipient, grant) do
     key = "harbor:" <> recipient

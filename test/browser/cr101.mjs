@@ -157,6 +157,14 @@ try {
   assert.notDeepEqual(signed.support.transported,selected.support.transported)
   assert.notDeepEqual(signed.support.yt,selected.support.yt)
   assert.notDeepEqual(signed.offices.eye.signed,selected.offices.eye.signed)
+  const unavailable={...addressing,chart:"B",pupil:"unavailable-"+selected.occasion.slice(0,12)}
+  const neutral=await a.send({...unavailable,action:"prepare"})
+  const eligible=await a.send({...addressing,chart:"B",action:"prepare"})
+  assert.deepEqual(neutral.preview,eligible.preview)
+  assert.deepEqual(Object.keys(neutral).sort(),Object.keys(eligible).sort())
+  assert.equal(neutral.audience,unavailable.pupil)
+  const again=await a.send({...unavailable,action:"prepare"})
+  assert.ok((await a.send({...unavailable,action:"hail",ticket:again.ticket})).refusal)
   const offer=async()=>{
     await a.field("pupil").fill(fixture.visitor)
     const proposed=await a.act("prepare",preview)
@@ -254,6 +262,10 @@ try {
   await a.enter()
   const final=await a.act("own",area)
   assert.deepEqual(final.offices,selected.offices)
+  assert.deepEqual(final.inquiry.particular.recorded_outcomes,{returned:1})
+  assert.equal(final.inquiry.particular.reference,final.selected.reference)
+  assert.deepEqual(final.inquiry.particular.extent,[3,10])
+  assert.match(await a.field("inquiry").textContent(),/returned 1/)
   await a.act("end",empty)
   await a.leave()
   assert.deepEqual(await a.snapshot(),before)
@@ -285,13 +297,15 @@ try {
   const filed=await f.act("own",empty)
   assert.equal(filed.kind,"filed")
   assert.ok(filed.inquiry.draft_only)
+  assert.equal(filed.inquiry.particular.draft_on_original,"unappointed")
+  assert.deepEqual(filed.inquiry.particular.recorded_outcomes,{})
   assert.match(await f.field("inquiry").textContent(),/draft-only appointment/)
   const confirmed=await f.act("fashion",area)
   assert.equal(confirmed.selected.particular,"F")
   await f.act("end",empty)
   await f.leave()
   assert.deepEqual(await f.snapshot(),frame)
-  evidence.push({filed:true,draftOnly:true,cartridgeSubstitutionRefused:true,wrongFileRefused:true,staleWithdrawalRefused:true,replacement:true,
+  evidence.push({filed:true,neutralPreview:true,scopedOutcome:true,draftOnly:true,cartridgeSubstitutionRefused:true,wrongFileRefused:true,staleWithdrawalRefused:true,replacement:true,
     restartVerified:!!(restart && process.env.PSM_RESUME),filedEye:confirmed.offices.eye?.area??null,
     filedLight:confirmed.offices.light?.area??null})
   assert.deepEqual(errors,[])

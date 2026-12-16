@@ -96,8 +96,32 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
   # This account stays with the custodian. Only metadata/2 may cross.
   def inquiry(source, frame, saved, selection) do
     receipts = saved["pathwayReceipts"] || %{}
+    particular = selection && metadata(source, selection)
+
+    # Consult only this custodian's record for this exact occasion. An old
+    # entry cannot tell us whether the other Holding is still available.
+    answers =
+      for {_, grant} <- saved["pathwayOffers"] || %{},
+          particular != nil,
+          grant["from"] == frame["identity"],
+          grant["binding"] == particular.reference,
+          do: grant["response"] || "unanswered"
 
     %{
+      particular: %{
+        reference: particular && particular.reference,
+        extent: particular && particular.extent,
+        private_regard: "available",
+        replace_or_withdraw: if(selection, do: "available", else: "unavailable"),
+        hailing_preview: if(selection, do: "available", else: "confirm marks first"),
+        issuing: "separate election and current recipient required",
+        recorded_outcomes: Enum.frequencies(answers),
+        material_receipt: "separate Cartridge required",
+        relinquishment: "undetermined",
+        draft_on_original: "unappointed",
+        alter_or_forward: "unappointed",
+        license: "undetermined"
+      },
       holding: frame["holding"],
       rooming: frame["identity"],
       pocket: source.pocket,

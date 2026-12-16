@@ -84,4 +84,49 @@ defmodule CR101Test do
     refute Map.has_key?(range, "text")
     refute Map.has_key?(metadata, :occasion)
   end
+
+  test "the confirmed range has its own account independent of ROOMING receipts and grants" do
+    frame = %{"identity" => "here", "holding" => "personal", "two" => %{"address" => [0, 0]}}
+
+    source = %{
+      id: "source",
+      term: "term",
+      file: %{"revision" => "file"},
+      folder: [],
+      pocket: "p",
+      index: 1,
+      phase: nil,
+      text: "abc",
+      extent: 3
+    }
+
+    pick = %{
+      "source" => "source",
+      "start" => 1,
+      "count" => 2,
+      "bearing" => "provision",
+      "occasion" => "one"
+    }
+
+    ref = DirectedHarbor.metadata(source, pick).reference
+
+    saved = %{
+      "pathwayReceipts" => %{"x" => %{"toward" => "here"}},
+      "agentGrants" => %{"g" => %{"rooming" => "here", "draftOnly" => true}},
+      "pathwayOffers" => %{
+        "k" => %{"from" => "here", "binding" => ref, "response" => "declined"},
+        "other" => %{"from" => "elsewhere", "binding" => ref, "response" => "returned"}
+      }
+    }
+
+    current = DirectedHarbor.inquiry(source, frame, saved, pick)
+    assert current.received_here == 1 and current.draft_only
+    assert current.particular.recorded_outcomes == %{"declined" => 1}
+    assert current.particular.draft_on_original == "unappointed"
+    next = DirectedHarbor.inquiry(source, frame, saved, Map.put(pick, "occasion", "two"))
+    assert next.particular.recorded_outcomes == %{}
+    empty = DirectedHarbor.inquiry(source, frame, saved, nil)
+    assert empty.particular.replace_or_withdraw == "unavailable"
+    assert empty.particular.recorded_outcomes == %{}
+  end
 end

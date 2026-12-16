@@ -13,13 +13,17 @@ export function describeInquiry(h) {
   const q = h.inquiry
   const where = "Holding " + q.holding + " · ROOMING " + q.rooming + " · TWO " + q.pocket +
     " · address " + JSON.stringify(q.address) + " · authored revision " + q.term
-  const choice = h.selected
-    ? "You can replace or withdraw these marks, or preview them for one recipient. A Hailing needs a separate confirmation."
+  const p = q.particular
+  const choice = p.extent
+    ? "Marks " + p.extent.join("–") + " · replace, withdraw or preview for one recipient. Hailing requires a separate election. " +
+      "Recorded for this range and occasion · " + (Object.entries(p.recorded_outcomes).map(([state,n])=>state+" "+n).join(", ") || "no Hailing recorded") +
+      ". Use the invitation to check current availability."
     : "You can review a range before confirming it for your private Looking."
   const draft = q.draft_only
     ? "A draft-only appointment is recorded in this ROOMING. Its author can propose a separate draft."
     : "Contributing another draft needs a separate appointment in this ROOMING."
-  return [where, choice, draft, "Material receipts in this ROOMING · " + q.received_here + ". Inspect them separately in the Cartridge.",
+  return [where, choice, "For this File, a draft grant gives no right to edit or forward these marks. " +
+    "Receipt requires a separate Cartridge. Relinquishment is undetermined here.", draft, "Material receipts in this ROOMING · " + q.received_here + ". Inspect them separately in the Cartridge.",
     "You hold this File. Authorship and licensing are undetermined here. Neither custody nor Regard grants alteration, administration or onward distribution."].join(" ")
 }
 
@@ -142,7 +146,7 @@ export class DirectedHarbor {
         part("result").textContent = JSON.stringify(p,null,2)
       } else if (reply.preview || reply.metadata) {
         const preview = !!reply.preview
-        status.textContent = preview ? "Only these particulars for " + reply.audience + " in their current ROOMING. Private Regard for up to " +
+        status.textContent = preview ? "Only these particulars for " + reply.audience + " if eligible. This preview does not confirm a profile exists. File ID, revision, Pocketing and the particular reference are included. Private Regard for up to " +
           reply.lifetime/60 + " minutes. You can withdraw access. No material receipt, onward authority or external send." :
           "Private Regard · independent Light then Ray FOR Regarding. Leave unanswered, decline or return privately. No material receipt, editing, licensing or onward rights."
         part("result").textContent = JSON.stringify(reply.preview || {metadata:reply.metadata,visitor:reply.visitor,order:reply.order},null,2)
