@@ -7,6 +7,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CommonPittoning do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, sub: 2, norm: 1, scale: 2, dot: 2, cross: 2, unit: 1]
 
+  alias PublicSituationMachineTurnZero.Architecture.{CardRelationings, ClaspedSections}
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
+
   @epsilon 1.0e-9
 
   def read(screen, seventh, purchase \\ nil) do
@@ -41,6 +44,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.CommonPittoning do
     else
       _ -> nil
     end
+  end
+
+  # Compare independently registered sections about World A vertical only
+  # when both finite purchases span the same vertical interval through H.
+  # This is a change of basis between records, never a LOCK or motion.
+  def compare(%{purchase: %{} = left} = a, %{purchase: %{} = right} = b) do
+    vertical = [0, 1, 0]
+    native = &CardRelationings.native_point(&1, "B")
+    vector = &sub(native.(&1), native.([0, 0, 0]))
+    u = vector.(b.u)
+
+    with true <- norm(sub(a.center, native.(b.center))) < @epsilon,
+         true <- abs(left.length - right.length) < @epsilon,
+         true <- abs(left.parameter - right.parameter) < @epsilon,
+         true <- abs(dot(a.u, vertical)) < @epsilon and abs(dot(u, vertical)) < @epsilon,
+         true <- vertical?(a, vertical) and vertical?(b, ClaspedSections.vector(vertical, "B")) do
+      angle = :math.atan2(dot(vertical, cross(a.u, u)), dot(a.u, u))
+
+      residual =
+        for key <- [:u, :v, :normal] do
+          norm(sub(RoomRibbon.rotate(a[key], vertical, angle), vector.(b[key])))
+        end
+        |> Enum.max()
+
+      if residual < @epsilon, do: %{degrees: angle * 180 / :math.pi(), residual: residual}
+    end
+  end
+
+  def compare(_, _), do: nil
+
+  defp vertical?(%{purchase: %{local: [first, last], length: length}} = cut, axis) do
+    projected = for u <- [cut.u, cut.v, cut.normal], do: dot(axis, u)
+
+    length > @epsilon and norm(sub(last, first)) > @epsilon and
+      norm(cross(unit(sub(last, first)), projected)) < @epsilon
   end
 
   defp frame([a, b, c, d] = corners) do

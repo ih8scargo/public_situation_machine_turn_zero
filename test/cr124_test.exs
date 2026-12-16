@@ -209,7 +209,18 @@ defmodule PublicSituationMachineTurnZero.CR124Test do
     restep = AtRestRestep.read(c, "personal", nil)
     assert HeldPurchase.current(c, "A", restep).state == "acquired"
 
-    for field <- [:material, :turn, :address, :pocket, :seventh_phase, :plane, :draft_revision] do
+    for field <- [
+          :tail,
+          :marks,
+          :stringing_custody,
+          :material,
+          :turn,
+          :address,
+          :pocket,
+          :seventh_phase,
+          :plane,
+          :draft_revision
+        ] do
       wrong = put_in(restep, [:acquired, field], "wrong")
       assert HeldPurchase.current(c, "A", wrong).state == "unavailable"
     end
@@ -228,6 +239,13 @@ defmodule PublicSituationMachineTurnZero.CR124Test do
     assert a.purchase.hit == [0, 0, 0] and a.purchase.area == 0
     assert a.purchase.local == [[0, 0, 2], [0, 0, -2]]
     refute a.supported_pivot
+    chart = fn points -> Enum.map(points, &CardRelationings.point(&1, "B")) end
+    b = CommonPittoning.read(chart.(screen), chart.(seventh), chart.(line))
+    assert_in_delta CommonPittoning.compare(a, b).degrees, 0.0, 1.0e-9
+    flipped = CommonPittoning.read(chart.(screen), chart.(Enum.reverse(seventh)), chart.(line))
+    assert norm(sub(b.center, flipped.center)) < 1.0e-9
+    refute CommonPittoning.compare(a, flipped)
+    refute CommonPittoning.compare(a, nil)
     assert CommonPittoning.read(seventh, screen).length == 4
     refute CommonPittoning.read(screen, screen)
     refute CommonPittoning.read(screen, Enum.map(seventh, &add(&1, [0, 0, 0.01])))
@@ -264,6 +282,8 @@ defmodule PublicSituationMachineTurnZero.CR124Test do
       refute ReceivedHailing.read(%{r | issuing: wrong}, grant)
     end
 
+    refute ReceivedHailing.read(%{}, grant)
+    refute ReceivedHailing.read(r, nil)
     refute ReceivedHailing.read(%{r | id: "stale"}, grant)
     refute ReceivedHailing.read(r, Map.put(grant, "binding", "other"))
     refute ReceivedHailing.read(%{r | receiving: a}, grant)

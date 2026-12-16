@@ -226,6 +226,8 @@ try {
     } else {
       invitation=earlier.invitation
       assert.equal(await check("unreturned",true),earlier.ref)
+      await b.field("invitation").fill(invitation)
+      await b.act("metadata",/Receipt of Hailing/)
     }
     const receipt=JSON.parse(await b.field("result").textContent())
     const panel=await b.field("comparison").textContent()
@@ -234,6 +236,11 @@ try {
     const {issuing,receiving,issuing_in_b}=receipt
     const distance=(a,b)=>Math.hypot(...a.map((x,i)=>x-b[i]))
     const across=([x,y,z])=>[x+3,z+5.02,.4-y]
+    assert.match(panel,/Nearest perpendicular gap 0\.017423593/)
+    assert.match(panel,/-50\.986759909°/)
+    assert.ok(Math.abs(receiving.perpendicular-.017423593)<1e-9)
+    assert.ok(Math.abs(receipt.receiving_gap.distance-.053949487)<1e-9)
+    assert.ok(receipt.frame_comparison.residual<1e-9)
     assert.equal(issuing.turn,1)
     assert.equal(receiving.turn,0)
     assert.equal(receipt.mounted,null)
@@ -253,8 +260,10 @@ try {
       assert.ok(distance(issuing_in_b.ends[i],receiving.incidence.ends[i])>1)
     }
     if(!last || resume) {
-      await b.field("invitation").fill(invitation)
-      await b.act("metadata",/Receipt of Hailing/)
+      if(!resume) {
+        await b.field("invitation").fill(invitation)
+        await b.act("metadata",/Receipt of Hailing/)
+      }
       await b.act("returned",/returned/)
       const ref=await check("returned",true)
       await a.act("revoke",/withdrawn/)
@@ -271,6 +280,7 @@ try {
     assert.deepEqual(await b.snapshot(),landing)
     assert.deepEqual(errors,[])
     evidence.layouts.push({layout,comparison,exactReturn:true,turns:[before.standing.turn,landing.standing.turn],noMaterial:true,
+      perpendicular:receiving.perpendicular,depth:receipt.receiving_gap.distance,frames:receipt.frame_comparison,
       incidence:issuing.incidence,reciprocal:issuing_in_b,independent:receiving.incidence,explicitNext:true,declineAndReplace:!resume,receivedUnreturned:true,returnedAndWithdrawn:!last||resume})
     await a.context.close()
     await b.context.close()

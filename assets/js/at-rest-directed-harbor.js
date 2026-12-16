@@ -51,6 +51,7 @@ function incidence(label, cut) {
 export function receiptLines(r) {
   const rows=(name,side,gap)=>[name+" · TURN "+side.turn+" · "+side.phase.office,
     ...side.traces.map((t,i)=>(i+1)+"   "+traceLabel(t,r.bounds)),
+    ...(side.perpendicular != null ? ["Nearest perpendicular gap "+side.perpendicular.toFixed(9)+" extents."] : []),
     ...(gap ? ["Nearest of four hits at depth "+gap.depth.toFixed(7)+" · "+
       gap.distance.toFixed(7)+" depth units "+gap.side+" the selected span."] : [])]
   return ["Common purchase · "+r.purchase.kind+" · J06 ["+r.bounds.join(", ")+"]",
@@ -59,6 +60,8 @@ export function receiptLines(r) {
     incidence("Same A in chart B",r.issuing_in_b),
     ...rows("B · receiving",r.receiving,r.receiving_gap),
     incidence("B · own preparation",r.receiving.incidence),
+    ...(r.frame_comparison ? ["Ordered SEVENTH frames about World A +Y at H · "+
+      r.frame_comparison.degrees.toFixed(9)+"° · comparison only. Table LOCK angle unverified."] : []),
     "Inverse residual "+r.inverse.toExponential(3)+" · mounting unqualified"].join("\n")
 }
 

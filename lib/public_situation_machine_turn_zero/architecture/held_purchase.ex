@@ -25,6 +25,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
          true <-
            {b.turn, b.material, b.term, b.address, b.pocket} ==
              {a.turn, a.material, a.draft_revision, a.address, a.pocket},
+         receipt = t["reciprocalSuccession"],
+         true <-
+           a.marks == receipt["authoredMarks"] and
+             a.stringing_custody == receipt["stringingCustody"],
+         true <- a.tail == get_in(receipt, ["headTail", "tail"]),
          true <- a.plane == Map.take(t["plane"], ~w(center basis corners)),
          true <- a.seventh_phase == AtRestStorybooking.phase(t),
          %{} = held <- bound(cards, chart, source, false) do

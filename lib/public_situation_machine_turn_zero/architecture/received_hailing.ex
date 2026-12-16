@@ -178,12 +178,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
 
   # Recheck the registration under Grounding's current two-row grant. A shared
   # center, an earlier section or the visitor's own prepared plane cannot stand in.
-  def read(%{issuing: a, receiving: b} = r, grant) do
+  def read(
+        %{id: _, particular: _, purchase: _, issuing: a, receiving: b} = r,
+        %{"binding" => _, "section" => _} = grant
+      ) do
     if r.id == DirectedHarbor.seal({grant, a, b, r.purchase}) and
          r.particular == grant["binding"] and __MODULE__.binding(a) == grant["section"] do
       registered(r, a, b)
     end
   end
+
+  def read(_, _), do: nil
 
   defp registered(r, a, b) do
     # Transport actual points, never the near/far coordinates of B's own File.
@@ -219,6 +224,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         issuing_gap: depth_gap(issuing.traces, a.section.bounds),
         receiving_gap: depth_gap(receiving.traces, a.section.bounds),
         receiving_native: b.seventh,
+        frame_comparison: CommonPittoning.compare(issuing.incidence, receiving.incidence),
         issuing_in_b: cut(a, r.purchase, "B"),
         reexpressed: traces(pairs, a.seventh, "B"),
         mounted: nil
@@ -282,6 +288,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
          }}
       end
 
+    section = Enum.map(side.seventh, sign)
+    samples = traces(pairs, side.seventh, side.chart)
+
     %{
       chart: side.chart,
       incidence: cut(side, purchase, side.chart),
@@ -292,11 +301,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         DirectedHarbor.seal({side.frame, side.source, side.term, side.turn, side.phase}),
       squares: Enum.map(side.squares, &Enum.map(&1, sign)),
       screen: screen,
-      section: Enum.map(side.seventh, sign),
+      section: section,
       purchase: Enum.map(purchase.boundary, sign),
       rays: rays,
-      traces: traces(pairs, side.seventh, side.chart)
+      traces: samples,
+      perpendicular: perpendicular(samples, section)
     }
+  end
+
+  # Only quote this minimum if all four nearest segment ends project
+  # inside the finite face. Edge and corner minima need a different witness.
+  defp perpendicular(samples, [a, b, _, d] = section) do
+    normal = unit(cross(sub(b, a), sub(d, a)))
+
+    distances =
+      for %{interval: "beyond", hit: %{parameter: t}, from: p, toward: q} <- samples,
+          t < 0 or t > 1,
+          endpoint = if(t < 0, do: p, else: q),
+          hit = ProjectioningManifold.incidence(section, endpoint, normal),
+          hit.inside,
+          do: abs(hit.parameter)
+
+    if length(distances) == 4, do: Enum.min(distances)
   end
 
   defp traces(pairs, plane, chart) do

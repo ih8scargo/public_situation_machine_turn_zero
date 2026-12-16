@@ -72,6 +72,15 @@ async function approach(profile, width, height, input) {
     const b=await at("B")
     assert.deepEqual(b.receiver.identity,a.receiver.identity)
     assert.deepEqual(b.purchase.phase,a.purchase.phase)
+    if(a.purchase.pointer) {
+      const p=a.purchase.pointer
+      assert.ok(Math.abs(gap(p.origin,p.tip)-.5)<1e-9)
+      for(const key of ["origin","tip"]) {
+        const [x,y,z]=p[key]
+        assert.ok(gap(b.purchase.pointer[key],[x+3,z+5.02,.4-y])<1e-9)
+      }
+      if(p.margin<0) assert.match(await card("cob").textContent(),/Outside ROOMING/)
+    } else assert.equal(b.purchase.pointer,null)
     for(const [i,[x,y,z]] of a.purchase.incidence.ends.entries())
       assert.ok(gap(b.purchase.incidence.ends[i],[x+3,z+5.02,.4-y])<1e-9)
     await press("reciprocal")
