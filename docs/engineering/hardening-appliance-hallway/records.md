@@ -170,3 +170,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-130 · Receiving Return](gobbs-cr130/receiving.md) · dc9434e0 from f4ddbdb4. Prior Tail, PINNING, reliable HERE and independent B.
 
 - [Gobbs CR-130 · paired acquisition interim](gobbs-cr130/interim.md) · 25e937dd · local synthetic controls.
+
+- [Gobbs CR-130 · acquired Tail, reliable HERE and two local optical readings](gobbs-cr130/README.md) · [measurements](gobbs-cr130/verification.json) · [Hallway Return](returns/gobbs-cr130.json) · executable 1e324638. Synthetic acquisition only. Ordinary securing, finite transfer and Human acceptance held.

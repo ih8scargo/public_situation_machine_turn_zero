@@ -1,0 +1,5280 @@
+{
+  "executable": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+  "scope": "Local synthetic profiles on /machine/at-rest. Audio off. No deployed, physical, occupied or Human acceptance claim.",
+  "profile": "constitutional-succession",
+  "authority": {
+    "CR130": "3286d6b50949083e10eb2de0fb00513c52005d02",
+    "priorSeal": "f4ddbdb41f667e551c711345a9c759c237495dae",
+    "preflight": "dc9434e0d4e750ed152eda98a84a073d2bfcf18a",
+    "receipt": "cb657d79f98e2563d7ea54a332058db06cf68e62",
+    "interim": "cd2509f2c9ff37697da4e17ebaecf8bf21c844f9",
+    "earline123entry": "7894eefef9293af684212ac00a59a022ba2855fd",
+    "bill125_126": "c3df0ca6c07467b74e66e7f2676db30b7399f2ca",
+    "bill128_129": "1a4acc8e8be57bd144496b8c7ea57f1f43d4ab54",
+    "development": "7c10250011bb79784f18f52d5438ae78712b8282",
+    "standing": "ee587d7c80cc8669f53f3c4e0eb52ee6c9bafc03"
+  },
+  "doublecard": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "rows": [
+        {
+          "ordinal": 5,
+          "turn": 2,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            [
+              5.218960463421755,
+              3.107517527228662,
+              -1.3594868935640185
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 2,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 2,
+              "extent": 27
+            },
+            "previous": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 24
+            },
+            "purchase_from": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "same_path": true,
+            "same_registration": false
+          },
+          "pointer": null,
+          "cut": 3.999999999999998
+        },
+        {
+          "ordinal": 7,
+          "turn": 2,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            [
+              5.979746908023499,
+              3.7958092508499157,
+              -0.7370252570716767
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 2,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 2,
+              "extent": 27
+            },
+            "previous": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 24
+            },
+            "purchase_from": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "same_path": true,
+            "same_registration": false
+          },
+          "pointer": null,
+          "cut": 3.999999999999998
+        },
+        {
+          "ordinal": 9,
+          "turn": 2,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            [
+              6.740533352625247,
+              4.484100974471169,
+              -0.11456362057934383
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 2,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 2,
+              "extent": 27
+            },
+            "previous": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 24
+            },
+            "purchase_from": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "same_path": true,
+            "same_registration": false
+          },
+          "pointer": null,
+          "cut": 3.999999999999998
+        }
+      ],
+      "trials": [
+        {
+          "inverse": 9.155133597044475e-16,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865476,
+            -0.7071067811865475
+          ],
+          "table_axis": null,
+          "trial_endpoints": [],
+          "wrong_order": 3.108186013412847
+        },
+        {
+          "inverse": 1.1102230246251565e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "table_axis": null,
+          "trial_endpoints": [],
+          "wrong_order": 3.108186013412848
+        }
+      ],
+      "exactReturn": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "rows": [
+        {
+          "ordinal": 5,
+          "turn": 2,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            [
+              5.218960463421755,
+              3.107517527228662,
+              -1.3594868935640185
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 2,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 2,
+              "extent": 27
+            },
+            "previous": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 24
+            },
+            "purchase_from": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "same_path": true,
+            "same_registration": false
+          },
+          "pointer": null,
+          "cut": 3.999999999999998
+        },
+        {
+          "ordinal": 7,
+          "turn": 2,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            [
+              5.979746908023499,
+              3.7958092508499157,
+              -0.7370252570716767
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 2,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 2,
+              "extent": 27
+            },
+            "previous": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 24
+            },
+            "purchase_from": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "same_path": true,
+            "same_registration": false
+          },
+          "pointer": null,
+          "cut": 3.999999999999998
+        },
+        {
+          "ordinal": 9,
+          "turn": 2,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            [
+              6.740533352625247,
+              4.484100974471169,
+              -0.11456362057934383
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 2,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 2,
+              "extent": 27
+            },
+            "previous": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 24
+            },
+            "purchase_from": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "same_path": true,
+            "same_registration": false
+          },
+          "pointer": null,
+          "cut": 3.999999999999998
+        }
+      ],
+      "trials": [
+        {
+          "inverse": 9.155133597044475e-16,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865476,
+            -0.7071067811865475
+          ],
+          "table_axis": null,
+          "trial_endpoints": [],
+          "wrong_order": 3.108186013412847
+        },
+        {
+          "inverse": 1.1102230246251565e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "table_axis": null,
+          "trial_endpoints": [],
+          "wrong_order": 3.108186013412848
+        }
+      ],
+      "exactReturn": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "rows": [
+        {
+          "ordinal": 5,
+          "turn": 2,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            [
+              5.218960463421755,
+              3.107517527228662,
+              -1.3594868935640185
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 2,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 2,
+              "extent": 27
+            },
+            "previous": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 24
+            },
+            "purchase_from": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "same_path": true,
+            "same_registration": false
+          },
+          "pointer": null,
+          "cut": 3.999999999999998
+        },
+        {
+          "ordinal": 7,
+          "turn": 2,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            [
+              5.979746908023499,
+              3.7958092508499157,
+              -0.7370252570716767
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 2,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 2,
+              "extent": 27
+            },
+            "previous": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 24
+            },
+            "purchase_from": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "same_path": true,
+            "same_registration": false
+          },
+          "pointer": null,
+          "cut": 3.999999999999998
+        },
+        {
+          "ordinal": 9,
+          "turn": 2,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            [
+              6.740533352625247,
+              4.484100974471169,
+              -0.11456362057934383
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 2,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 2,
+              "extent": 27
+            },
+            "previous": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 24
+            },
+            "purchase_from": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "same_path": true,
+            "same_registration": false
+          },
+          "pointer": null,
+          "cut": 3.999999999999998
+        }
+      ],
+      "trials": [
+        {
+          "inverse": 9.155133597044475e-16,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865476,
+            -0.7071067811865475
+          ],
+          "table_axis": null,
+          "trial_endpoints": [],
+          "wrong_order": 3.108186013412847
+        },
+        {
+          "inverse": 1.1102230246251565e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "table_axis": null,
+          "trial_endpoints": [],
+          "wrong_order": 3.108186013412848
+        }
+      ],
+      "exactReturn": true
+    }
+  ],
+  "card": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "rows": [
+        {
+          "ordinal": 5,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            [
+              5.218960463421755,
+              3.107517527228662,
+              -1.3594868935640185
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": null,
+          "cut": 3.9999999999999987
+        },
+        {
+          "ordinal": 7,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            [
+              5.979746908023499,
+              3.7958092508499157,
+              -0.7370252570716767
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": null,
+          "cut": 3.9999999999999987
+        },
+        {
+          "ordinal": 9,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            [
+              6.740533352625247,
+              4.484100974471169,
+              -0.11456362057934383
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": null,
+          "cut": 3.9999999999999987
+        }
+      ],
+      "trials": [
+        {
+          "inverse": 1.6764000044290905e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865476,
+            -0.7071067811865475
+          ],
+          "table_axis": null,
+          "trial_endpoints": [],
+          "wrong_order": 3.1114535403151193
+        },
+        {
+          "inverse": 1.831026719408895e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "table_axis": null,
+          "trial_endpoints": [],
+          "wrong_order": 3.1114535403151193
+        }
+      ],
+      "exactReturn": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "rows": [
+        {
+          "ordinal": 5,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            [
+              5.218960463421755,
+              3.107517527228662,
+              -1.3594868935640185
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": null,
+          "cut": 3.9999999999999987
+        },
+        {
+          "ordinal": 7,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            [
+              5.979746908023499,
+              3.7958092508499157,
+              -0.7370252570716767
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": null,
+          "cut": 3.9999999999999987
+        },
+        {
+          "ordinal": 9,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            [
+              6.740533352625247,
+              4.484100974471169,
+              -0.11456362057934383
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": null,
+          "cut": 3.9999999999999987
+        }
+      ],
+      "trials": [
+        {
+          "inverse": 1.6764000044290905e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865476,
+            -0.7071067811865475
+          ],
+          "table_axis": null,
+          "trial_endpoints": [],
+          "wrong_order": 3.1114535403151193
+        },
+        {
+          "inverse": 1.831026719408895e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "table_axis": null,
+          "trial_endpoints": [],
+          "wrong_order": 3.1114535403151193
+        }
+      ],
+      "exactReturn": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "rows": [
+        {
+          "ordinal": 5,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            [
+              5.218960463421755,
+              3.107517527228662,
+              -1.3594868935640185
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": null,
+          "cut": 3.9999999999999987
+        },
+        {
+          "ordinal": 7,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            [
+              5.979746908023499,
+              3.7958092508499157,
+              -0.7370252570716767
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": null,
+          "cut": 3.9999999999999987
+        },
+        {
+          "ordinal": 9,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            [
+              6.740533352625247,
+              4.484100974471169,
+              -0.11456362057934383
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": null,
+          "cut": 3.9999999999999987
+        }
+      ],
+      "trials": [
+        {
+          "inverse": 1.6764000044290905e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865476,
+            -0.7071067811865475
+          ],
+          "table_axis": null,
+          "trial_endpoints": [],
+          "wrong_order": 3.1114535403151193
+        },
+        {
+          "inverse": 1.831026719408895e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "table_axis": null,
+          "trial_endpoints": [],
+          "wrong_order": 3.1114535403151193
+        }
+      ],
+      "exactReturn": true
+    }
+  ],
+  "pointed": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "rows": [
+        {
+          "ordinal": 5,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            [
+              5.218960463421755,
+              3.107517527228662,
+              -1.3594868935640185
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": {
+            "origin": [
+              5.717356518251885,
+              1.025,
+              0.9430402395075528
+            ],
+            "inverse": 0,
+            "direction": [
+              0.9479402125725578,
+              0,
+              0.3184483527793702
+            ],
+            "extent": 0.5,
+            "tip": [
+              6.1913266245381635,
+              1.025,
+              1.102264415897238
+            ],
+            "locality": "ROOMING/01",
+            "margin": -0.30093582465641644
+          },
+          "cut": 3.9999999999999987
+        },
+        {
+          "ordinal": 7,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            [
+              5.979746908023499,
+              3.7958092508499157,
+              -0.7370252570716767
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": {
+            "origin": [
+              5.717356518251885,
+              1.025,
+              0.9430402395075528
+            ],
+            "inverse": 0,
+            "direction": [
+              0.9479402125725578,
+              0,
+              0.3184483527793702
+            ],
+            "extent": 0.5,
+            "tip": [
+              6.1913266245381635,
+              1.025,
+              1.102264415897238
+            ],
+            "locality": "ROOMING/01",
+            "margin": -0.30093582465641644
+          },
+          "cut": 3.9999999999999987
+        },
+        {
+          "ordinal": 9,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            [
+              6.740533352625247,
+              4.484100974471169,
+              -0.11456362057934383
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": {
+            "origin": [
+              5.717356518251885,
+              1.025,
+              0.9430402395075528
+            ],
+            "inverse": 0,
+            "direction": [
+              0.9479402125725578,
+              0,
+              0.3184483527793702
+            ],
+            "extent": 0.5,
+            "tip": [
+              6.1913266245381635,
+              1.025,
+              1.102264415897238
+            ],
+            "locality": "ROOMING/01",
+            "margin": -0.30093582465641644
+          },
+          "cut": 3.9999999999999987
+        }
+      ],
+      "trials": [
+        {
+          "inverse": 1.6764000044290905e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865476,
+            -0.7071067811865475
+          ],
+          "table_axis": null,
+          "trial_endpoints": [
+            [
+              -1.1180402395075522,
+              -0.8744942295463651,
+              -1.3065717876316165
+            ],
+            [
+              -1.2772644158972373,
+              -1.2096417057811013,
+              -0.9714243113968801
+            ]
+          ],
+          "wrong_order": 3.1114535403151193
+        },
+        {
+          "inverse": 1.831026719408895e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "table_axis": null,
+          "trial_endpoints": [
+            [
+              1.881959760492446,
+              3.713428212368383,
+              1.2744942295463653
+            ],
+            [
+              1.7227355841027627,
+              4.04857568860312,
+              1.6096417057811008
+            ]
+          ],
+          "wrong_order": 3.1114535403151193
+        }
+      ],
+      "exactReturn": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "rows": [
+        {
+          "ordinal": 5,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            [
+              5.218960463421755,
+              3.107517527228662,
+              -1.3594868935640185
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": {
+            "origin": [
+              5.717356518251885,
+              1.025,
+              0.9430402395075528
+            ],
+            "inverse": 0,
+            "direction": [
+              0.9479402125725578,
+              0,
+              0.3184483527793702
+            ],
+            "extent": 0.5,
+            "tip": [
+              6.1913266245381635,
+              1.025,
+              1.102264415897238
+            ],
+            "locality": "ROOMING/01",
+            "margin": -0.30093582465641644
+          },
+          "cut": 3.9999999999999987
+        },
+        {
+          "ordinal": 7,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            [
+              5.979746908023499,
+              3.7958092508499157,
+              -0.7370252570716767
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": {
+            "origin": [
+              5.717356518251885,
+              1.025,
+              0.9430402395075528
+            ],
+            "inverse": 0,
+            "direction": [
+              0.9479402125725578,
+              0,
+              0.3184483527793702
+            ],
+            "extent": 0.5,
+            "tip": [
+              6.1913266245381635,
+              1.025,
+              1.102264415897238
+            ],
+            "locality": "ROOMING/01",
+            "margin": -0.30093582465641644
+          },
+          "cut": 3.9999999999999987
+        },
+        {
+          "ordinal": 9,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            [
+              6.740533352625247,
+              4.484100974471169,
+              -0.11456362057934383
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": {
+            "origin": [
+              5.717356518251885,
+              1.025,
+              0.9430402395075528
+            ],
+            "inverse": 0,
+            "direction": [
+              0.9479402125725578,
+              0,
+              0.3184483527793702
+            ],
+            "extent": 0.5,
+            "tip": [
+              6.1913266245381635,
+              1.025,
+              1.102264415897238
+            ],
+            "locality": "ROOMING/01",
+            "margin": -0.30093582465641644
+          },
+          "cut": 3.9999999999999987
+        }
+      ],
+      "trials": [
+        {
+          "inverse": 1.6764000044290905e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865476,
+            -0.7071067811865475
+          ],
+          "table_axis": null,
+          "trial_endpoints": [
+            [
+              -1.1180402395075522,
+              -0.8744942295463651,
+              -1.3065717876316165
+            ],
+            [
+              -1.2772644158972373,
+              -1.2096417057811013,
+              -0.9714243113968801
+            ]
+          ],
+          "wrong_order": 3.1114535403151193
+        },
+        {
+          "inverse": 1.831026719408895e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "table_axis": null,
+          "trial_endpoints": [
+            [
+              1.881959760492446,
+              3.713428212368383,
+              1.2744942295463653
+            ],
+            [
+              1.7227355841027627,
+              4.04857568860312,
+              1.6096417057811008
+            ]
+          ],
+          "wrong_order": 3.1114535403151193
+        }
+      ],
+      "exactReturn": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "rows": [
+        {
+          "ordinal": 5,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              4.901966111504361,
+              2.820729309053138,
+              -1.6188459087691571
+            ],
+            [
+              5.218960463421755,
+              3.107517527228662,
+              -1.3594868935640185
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": {
+            "origin": [
+              5.717356518251885,
+              1.025,
+              0.9430402395075528
+            ],
+            "inverse": 0,
+            "direction": [
+              0.9479402125725578,
+              0,
+              0.3184483527793702
+            ],
+            "extent": 0.5,
+            "tip": [
+              6.1913266245381635,
+              1.025,
+              1.102264415897238
+            ],
+            "locality": "ROOMING/01",
+            "margin": -0.30093582465641644
+          },
+          "cut": 3.9999999999999987
+        },
+        {
+          "ordinal": 7,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              5.662752556106106,
+              3.5090210326743936,
+              -0.9963842722768201
+            ],
+            [
+              5.979746908023499,
+              3.7958092508499157,
+              -0.7370252570716767
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": {
+            "origin": [
+              5.717356518251885,
+              1.025,
+              0.9430402395075528
+            ],
+            "inverse": 0,
+            "direction": [
+              0.9479402125725578,
+              0,
+              0.3184483527793702
+            ],
+            "extent": 0.5,
+            "tip": [
+              6.1913266245381635,
+              1.025,
+              1.102264415897238
+            ],
+            "locality": "ROOMING/01",
+            "margin": -0.30093582465641644
+          },
+          "cut": 3.9999999999999987
+        },
+        {
+          "ordinal": 9,
+          "turn": 1,
+          "phase": {
+            "prepared": null,
+            "office": "new-aperture",
+            "carried": 0
+          },
+          "half": [
+            [
+              6.4235390007078506,
+              4.1973127562956485,
+              -0.37392263578448315
+            ],
+            [
+              6.740533352625247,
+              4.484100974471169,
+              -0.11456362057934383
+            ]
+          ],
+          "continuity": {
+            "time": {
+              "turn": 1,
+              "cob": {
+                "standing": "held",
+                "re_zippering": null
+              },
+              "human_aperture": {
+                "relinquish": null,
+                "take_up": null
+              },
+              "ordered_revisions": 1
+            },
+            "pin": [
+              3,
+              2.4,
+              -3
+            ],
+            "current": {
+              "length": 3.592112571238583,
+              "tail": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "phase": {
+                "prepared": null,
+                "office": "new-aperture",
+                "carried": 0
+              },
+              "here": [
+                3,
+                2.4,
+                -3
+              ],
+              "turn": 1,
+              "extent": 31
+            },
+            "previous": null,
+            "purchase_from": null,
+            "same_path": null,
+            "same_registration": null
+          },
+          "pointer": {
+            "origin": [
+              5.717356518251885,
+              1.025,
+              0.9430402395075528
+            ],
+            "inverse": 0,
+            "direction": [
+              0.9479402125725578,
+              0,
+              0.3184483527793702
+            ],
+            "extent": 0.5,
+            "tip": [
+              6.1913266245381635,
+              1.025,
+              1.102264415897238
+            ],
+            "locality": "ROOMING/01",
+            "margin": -0.30093582465641644
+          },
+          "cut": 3.9999999999999987
+        }
+      ],
+      "trials": [
+        {
+          "inverse": 1.6764000044290905e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865476,
+            -0.7071067811865475
+          ],
+          "table_axis": null,
+          "trial_endpoints": [
+            [
+              -1.1180402395075522,
+              -0.8744942295463651,
+              -1.3065717876316165
+            ],
+            [
+              -1.2772644158972373,
+              -1.2096417057811013,
+              -0.9714243113968801
+            ]
+          ],
+          "wrong_order": 3.1114535403151193
+        },
+        {
+          "inverse": 1.831026719408895e-15,
+          "office": "PRETEND",
+          "bar_distance": 2.175,
+          "carried_control": [
+            0,
+            -0.7071067811865475,
+            0.7071067811865476
+          ],
+          "table_axis": null,
+          "trial_endpoints": [
+            [
+              1.881959760492446,
+              3.713428212368383,
+              1.2744942295463653
+            ],
+            [
+              1.7227355841027627,
+              4.04857568860312,
+              1.6096417057811008
+            ]
+          ],
+          "wrong_order": 3.1114535403151193
+        }
+      ],
+      "exactReturn": true
+    }
+  ],
+  "score": [
+    {
+      "build": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+      "resume": false,
+      "results": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "turn": 0,
+          "frequencies": [
+            420,
+            null,
+            360
+          ],
+          "pulse": 410,
+          "anchor": {
+            "word": "independent",
+            "visibility": "outside the aperture",
+            "hidden": true
+          },
+          "clock": {
+            "start": "Pulse 1 · X",
+            "after": "Pulse 4 · .",
+            "held": "Pulse 5 · X",
+            "refusal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross."
+          },
+          "linkedPulses": 11,
+          "duplicatePreserved": true,
+          "priorReplayed": true,
+          "paused": true,
+          "repeated": true,
+          "quiet": true,
+          "reciprocal": true,
+          "exactReturn": true
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "turn": 0,
+          "frequencies": [
+            420,
+            null,
+            360
+          ],
+          "pulse": 410,
+          "anchor": {
+            "word": "independent",
+            "visibility": "outside the aperture",
+            "hidden": true
+          },
+          "clock": {
+            "start": "Pulse 1 · X",
+            "after": "Pulse 3 · x",
+            "held": "Pulse 4 · .",
+            "refusal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross."
+          },
+          "linkedPulses": 11,
+          "duplicatePreserved": false,
+          "priorReplayed": false,
+          "paused": true,
+          "repeated": true,
+          "quiet": true,
+          "reciprocal": true,
+          "exactReturn": true
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "turn": 0,
+          "frequencies": [
+            420,
+            null,
+            360
+          ],
+          "pulse": 410,
+          "anchor": {
+            "word": "independent",
+            "visibility": "visible",
+            "hidden": false
+          },
+          "clock": {
+            "start": "Pulse 1 · X",
+            "after": "Pulse 3 · x",
+            "held": "Pulse 3 · x",
+            "refusal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross."
+          },
+          "linkedPulses": 11,
+          "duplicatePreserved": false,
+          "priorReplayed": false,
+          "paused": true,
+          "repeated": true,
+          "quiet": true,
+          "reciprocal": true,
+          "exactReturn": true
+        }
+      ]
+    },
+    {
+      "build": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+      "resume": true,
+      "results": [
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "turn": 0,
+          "frequencies": [
+            420,
+            null,
+            360
+          ],
+          "pulse": 410,
+          "anchor": {
+            "word": "independent",
+            "visibility": "visible",
+            "hidden": false
+          },
+          "clock": {
+            "start": "Pulse 1 · X",
+            "after": "Pulse 3 · x",
+            "held": "Pulse 4 · .",
+            "refusal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross."
+          },
+          "linkedPulses": 11,
+          "duplicatePreserved": false,
+          "priorReplayed": false,
+          "paused": true,
+          "repeated": true,
+          "quiet": true,
+          "reciprocal": true,
+          "exactReturn": true
+        }
+      ]
+    }
+  ],
+  "receipt": [
+    {
+      "build": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+      "resume": false,
+      "layouts": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "order": {
+            "order": [
+              "A.Eye",
+              "A.Light",
+              "B.Light",
+              "B.Eye"
+            ],
+            "same_forward_address": false
+          },
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "sameTailInB": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "bGroundward": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "bAcquisition": null,
+          "perpendicular": 0.01742359336475996,
+          "depth": 0.05394948716770464,
+          "frames": {
+            "degrees": -50.98675990920441,
+            "residual": 2.9893669801409083e-16
+          },
+          "incidence": {
+            "normal": [
+              0.5023892937241684,
+              0.8583622481510415,
+              -0.10401561661799213
+            ],
+            "length": 3.9999999999999987,
+            "v": [
+              -0.8405359337308201,
+              0.5130441023431513,
+              0.17402612780317914
+            ],
+            "purchase": {
+              "local": [
+                [
+                  1.0871661104188662e-16,
+                  1.0260882046863027,
+                  1.716724496302083
+                ],
+                [
+                  1.0871661104188662e-16,
+                  -1.0260882046863027,
+                  -1.716724496302083
+                ]
+              ],
+              "length": 4,
+              "parameter": 0.5,
+              "area": 0,
+              "hit": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891293
+            ],
+            "u": [
+              -0.2027420569556045,
+              0,
+              -0.9792321779544475
+            ],
+            "ends": [
+              [
+                5.903845430046717,
+                1.63,
+                1.0025781600197647
+              ],
+              [
+                5.092877202224299,
+                1.63,
+                -2.914350551798023
+              ]
+            ],
+            "supported_pivot": null
+          },
+          "reciprocal": {
+            "normal": [
+              0.5023892937241684,
+              -0.10401561661799213,
+              -0.8583622481510415
+            ],
+            "length": 3.9999999999999987,
+            "v": [
+              -0.8405359337308201,
+              0.17402612780317925,
+              -0.5130441023431513
+            ],
+            "purchase": {
+              "local": [
+                [
+                  0,
+                  1.0260882046863027,
+                  1.716724496302083
+                ],
+                [
+                  0,
+                  -1.0260882046863027,
+                  -1.716724496302083
+                ]
+              ],
+              "length": 4,
+              "parameter": 0.5,
+              "area": 0,
+              "hit": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "u": [
+              -0.2027420569556045,
+              -0.9792321779544475,
+              0
+            ],
+            "ends": [
+              [
+                8.903845430046717,
+                6.022578160019764,
+                -1.23
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019765,
+                -1.23
+              ]
+            ],
+            "supported_pivot": null
+          },
+          "independent": {
+            "normal": [
+              0.39707422782169755,
+              0.32487891367229793,
+              -0.8583622481510416
+            ],
+            "length": 3.9999999999999996,
+            "v": [
+              -0.664335727317071,
+              -0.5435474132594217,
+              -0.5130441023431512
+            ],
+            "purchase": {
+              "local": [
+                [
+                  0,
+                  1.0260882046863025,
+                  1.7167244963020831
+                ],
+                [
+                  0,
+                  -1.0260882046863025,
+                  -1.7167244963020831
+                ]
+              ],
+              "length": 4,
+              "parameter": 0.5,
+              "area": 0,
+              "hit": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "u": [
+              0.6332377902572627,
+              -0.7739572992033212,
+              0
+            ],
+            "ends": [
+              [
+                7.231885735620983,
+                5.612028402517512,
+                -1.23
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                -1.23
+              ]
+            ],
+            "supported_pivot": null
+          },
+          "explicitNext": true,
+          "declineAndReplace": true,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": true
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "order": {
+            "order": [
+              "A.Eye",
+              "A.Light",
+              "B.Light",
+              "B.Eye"
+            ],
+            "same_forward_address": false
+          },
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "sameTailInB": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "bGroundward": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "bAcquisition": null,
+          "perpendicular": 0.01742359336475996,
+          "depth": 0.05394948716770464,
+          "frames": {
+            "degrees": -50.98675990920441,
+            "residual": 2.9893669801409083e-16
+          },
+          "incidence": {
+            "normal": [
+              0.5023892937241684,
+              0.8583622481510415,
+              -0.10401561661799213
+            ],
+            "length": 3.9999999999999987,
+            "v": [
+              -0.8405359337308201,
+              0.5130441023431513,
+              0.17402612780317914
+            ],
+            "purchase": {
+              "local": [
+                [
+                  1.0871661104188662e-16,
+                  1.0260882046863027,
+                  1.716724496302083
+                ],
+                [
+                  1.0871661104188662e-16,
+                  -1.0260882046863027,
+                  -1.716724496302083
+                ]
+              ],
+              "length": 4,
+              "parameter": 0.5,
+              "area": 0,
+              "hit": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891293
+            ],
+            "u": [
+              -0.2027420569556045,
+              0,
+              -0.9792321779544475
+            ],
+            "ends": [
+              [
+                5.903845430046717,
+                1.63,
+                1.0025781600197647
+              ],
+              [
+                5.092877202224299,
+                1.63,
+                -2.914350551798023
+              ]
+            ],
+            "supported_pivot": null
+          },
+          "reciprocal": {
+            "normal": [
+              0.5023892937241684,
+              -0.10401561661799213,
+              -0.8583622481510415
+            ],
+            "length": 3.9999999999999987,
+            "v": [
+              -0.8405359337308201,
+              0.17402612780317925,
+              -0.5130441023431513
+            ],
+            "purchase": {
+              "local": [
+                [
+                  0,
+                  1.0260882046863027,
+                  1.716724496302083
+                ],
+                [
+                  0,
+                  -1.0260882046863027,
+                  -1.716724496302083
+                ]
+              ],
+              "length": 4,
+              "parameter": 0.5,
+              "area": 0,
+              "hit": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "u": [
+              -0.2027420569556045,
+              -0.9792321779544475,
+              0
+            ],
+            "ends": [
+              [
+                8.903845430046717,
+                6.022578160019764,
+                -1.23
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019765,
+                -1.23
+              ]
+            ],
+            "supported_pivot": null
+          },
+          "independent": {
+            "normal": [
+              0.39707422782169755,
+              0.32487891367229793,
+              -0.8583622481510416
+            ],
+            "length": 3.9999999999999996,
+            "v": [
+              -0.664335727317071,
+              -0.5435474132594217,
+              -0.5130441023431512
+            ],
+            "purchase": {
+              "local": [
+                [
+                  0,
+                  1.0260882046863025,
+                  1.7167244963020831
+                ],
+                [
+                  0,
+                  -1.0260882046863025,
+                  -1.7167244963020831
+                ]
+              ],
+              "length": 4,
+              "parameter": 0.5,
+              "area": 0,
+              "hit": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "u": [
+              0.6332377902572627,
+              -0.7739572992033212,
+              0
+            ],
+            "ends": [
+              [
+                7.231885735620983,
+                5.612028402517512,
+                -1.23
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                -1.23
+              ]
+            ],
+            "supported_pivot": null
+          },
+          "explicitNext": true,
+          "declineAndReplace": true,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": true
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "order": {
+            "order": [
+              "A.Eye",
+              "A.Light",
+              "B.Light",
+              "B.Eye"
+            ],
+            "same_forward_address": false
+          },
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "sameTailInB": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "bGroundward": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "bAcquisition": null,
+          "perpendicular": 0.01742359336475996,
+          "depth": 0.05394948716770464,
+          "frames": {
+            "degrees": -50.98675990920441,
+            "residual": 2.9893669801409083e-16
+          },
+          "incidence": {
+            "normal": [
+              0.5023892937241684,
+              0.8583622481510415,
+              -0.10401561661799213
+            ],
+            "length": 3.9999999999999987,
+            "v": [
+              -0.8405359337308201,
+              0.5130441023431513,
+              0.17402612780317914
+            ],
+            "purchase": {
+              "local": [
+                [
+                  1.0871661104188662e-16,
+                  1.0260882046863027,
+                  1.716724496302083
+                ],
+                [
+                  1.0871661104188662e-16,
+                  -1.0260882046863027,
+                  -1.716724496302083
+                ]
+              ],
+              "length": 4,
+              "parameter": 0.5,
+              "area": 0,
+              "hit": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891293
+            ],
+            "u": [
+              -0.2027420569556045,
+              0,
+              -0.9792321779544475
+            ],
+            "ends": [
+              [
+                5.903845430046717,
+                1.63,
+                1.0025781600197647
+              ],
+              [
+                5.092877202224299,
+                1.63,
+                -2.914350551798023
+              ]
+            ],
+            "supported_pivot": null
+          },
+          "reciprocal": {
+            "normal": [
+              0.5023892937241684,
+              -0.10401561661799213,
+              -0.8583622481510415
+            ],
+            "length": 3.9999999999999987,
+            "v": [
+              -0.8405359337308201,
+              0.17402612780317925,
+              -0.5130441023431513
+            ],
+            "purchase": {
+              "local": [
+                [
+                  0,
+                  1.0260882046863027,
+                  1.716724496302083
+                ],
+                [
+                  0,
+                  -1.0260882046863027,
+                  -1.716724496302083
+                ]
+              ],
+              "length": 4,
+              "parameter": 0.5,
+              "area": 0,
+              "hit": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "u": [
+              -0.2027420569556045,
+              -0.9792321779544475,
+              0
+            ],
+            "ends": [
+              [
+                8.903845430046717,
+                6.022578160019764,
+                -1.23
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019765,
+                -1.23
+              ]
+            ],
+            "supported_pivot": null
+          },
+          "independent": {
+            "normal": [
+              0.39707422782169755,
+              0.32487891367229793,
+              -0.8583622481510416
+            ],
+            "length": 3.9999999999999996,
+            "v": [
+              -0.664335727317071,
+              -0.5435474132594217,
+              -0.5130441023431512
+            ],
+            "purchase": {
+              "local": [
+                [
+                  0,
+                  1.0260882046863025,
+                  1.7167244963020831
+                ],
+                [
+                  0,
+                  -1.0260882046863025,
+                  -1.7167244963020831
+                ]
+              ],
+              "length": 4,
+              "parameter": 0.5,
+              "area": 0,
+              "hit": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "u": [
+              0.6332377902572627,
+              -0.7739572992033212,
+              0
+            ],
+            "ends": [
+              [
+                7.231885735620983,
+                5.612028402517512,
+                -1.23
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                -1.23
+              ]
+            ],
+            "supported_pivot": null
+          },
+          "explicitNext": true,
+          "declineAndReplace": true,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": false
+        }
+      ]
+    },
+    {
+      "build": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+      "resume": true,
+      "layouts": [
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "order": {
+            "order": [
+              "A.Eye",
+              "A.Light",
+              "B.Light",
+              "B.Eye"
+            ],
+            "same_forward_address": false
+          },
+          "tail": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "sameTailInB": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "bGroundward": [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          "bAcquisition": null,
+          "perpendicular": 0.01742359336475996,
+          "depth": 0.05394948716770464,
+          "frames": {
+            "degrees": -50.98675990920441,
+            "residual": 2.9893669801409083e-16
+          },
+          "incidence": {
+            "normal": [
+              0.5023892937241684,
+              0.8583622481510415,
+              -0.10401561661799213
+            ],
+            "length": 3.9999999999999987,
+            "v": [
+              -0.8405359337308201,
+              0.5130441023431513,
+              0.17402612780317914
+            ],
+            "purchase": {
+              "local": [
+                [
+                  1.0871661104188662e-16,
+                  1.0260882046863027,
+                  1.716724496302083
+                ],
+                [
+                  1.0871661104188662e-16,
+                  -1.0260882046863027,
+                  -1.716724496302083
+                ]
+              ],
+              "length": 4,
+              "parameter": 0.5,
+              "area": 0,
+              "hit": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            },
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891293
+            ],
+            "u": [
+              -0.2027420569556045,
+              0,
+              -0.9792321779544475
+            ],
+            "ends": [
+              [
+                5.903845430046717,
+                1.63,
+                1.0025781600197647
+              ],
+              [
+                5.092877202224299,
+                1.63,
+                -2.914350551798023
+              ]
+            ],
+            "supported_pivot": null
+          },
+          "reciprocal": {
+            "normal": [
+              0.5023892937241684,
+              -0.10401561661799213,
+              -0.8583622481510415
+            ],
+            "length": 3.9999999999999987,
+            "v": [
+              -0.8405359337308201,
+              0.17402612780317925,
+              -0.5130441023431513
+            ],
+            "purchase": {
+              "local": [
+                [
+                  0,
+                  1.0260882046863027,
+                  1.716724496302083
+                ],
+                [
+                  0,
+                  -1.0260882046863027,
+                  -1.716724496302083
+                ]
+              ],
+              "length": 4,
+              "parameter": 0.5,
+              "area": 0,
+              "hit": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "u": [
+              -0.2027420569556045,
+              -0.9792321779544475,
+              0
+            ],
+            "ends": [
+              [
+                8.903845430046717,
+                6.022578160019764,
+                -1.23
+              ],
+              [
+                8.0928772022243,
+                2.1056494482019765,
+                -1.23
+              ]
+            ],
+            "supported_pivot": null
+          },
+          "independent": {
+            "normal": [
+              0.39707422782169755,
+              0.32487891367229793,
+              -0.8583622481510416
+            ],
+            "length": 3.9999999999999996,
+            "v": [
+              -0.664335727317071,
+              -0.5435474132594217,
+              -0.5130441023431512
+            ],
+            "purchase": {
+              "local": [
+                [
+                  0,
+                  1.0260882046863025,
+                  1.7167244963020831
+                ],
+                [
+                  0,
+                  -1.0260882046863025,
+                  -1.7167244963020831
+                ]
+              ],
+              "length": 4,
+              "parameter": 0.5,
+              "area": 0,
+              "hit": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            },
+            "center": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "u": [
+              0.6332377902572627,
+              -0.7739572992033212,
+              0
+            ],
+            "ends": [
+              [
+                7.231885735620983,
+                5.612028402517512,
+                -1.23
+              ],
+              [
+                9.764836896650033,
+                2.516199205704228,
+                -1.23
+              ]
+            ],
+            "supported_pivot": null
+          },
+          "explicitNext": true,
+          "declineAndReplace": false,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": true
+        }
+      ]
+    }
+  ],
+  "authorityControls": [
+    {
+      "build": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+      "resume": false,
+      "controls": {
+        "unanswered": true,
+        "withdrawn": true,
+        "declined": true,
+        "stale": true,
+        "altered": true,
+        "replay": true,
+        "wrongActor": true,
+        "wrongPurpose": true
+      },
+      "measured": {
+        "bounds": [
+          2,
+          10
+        ],
+        "issuingGap": {
+          "depth": 0.8365384615384619,
+          "distance": 1.163461538461538,
+          "side": "before"
+        },
+        "receivingGap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "issuing": [
+          {
+            "t": -0.14543269230769226,
+            "uv": [
+              0.37500000000000006,
+              0.2563562285793642
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 2.220446049250313e-16
+          },
+          {
+            "t": -0.14543269230769235,
+            "uv": [
+              0.6250000000000001,
+              0.2563562285793641
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 0
+          },
+          {
+            "t": -0.35456730769230776,
+            "uv": [
+              0.625,
+              0.7436437714206356
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 0
+          },
+          {
+            "t": -0.35456730769230765,
+            "uv": [
+              0.37500000000000006,
+              0.7436437714206358
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 2.220446049250313e-16
+          }
+        ],
+        "receiving": [
+          {
+            "t": -0.16103291647867055,
+            "uv": [
+              0.5595674445405677,
+              0.2563562285793642
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 0
+          },
+          {
+            "t": -0.00674368589596308,
+            "uv": [
+              0.9567080577938785,
+              0.2563562285793641
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 1.831026719408895e-15
+          },
+          {
+            "t": -0.3389670835213292,
+            "uv": [
+              0.4404325554594328,
+              0.7436437714206358
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 8.881784197001252e-16
+          },
+          {
+            "t": -0.4932563141040366,
+            "uv": [
+              0.04329194220612199,
+              0.7436437714206355
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 8.881784197001252e-16
+          }
+        ],
+        "purchase": {
+          "origin": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "kind": "line",
+          "area": 0,
+          "boundary": [
+            [
+              5.498361316135508,
+              3.63,
+              -0.9558861958891294
+            ],
+            [
+              5.498361316135508,
+              -0.3700000000000001,
+              -0.9558861958891294
+            ]
+          ]
+        },
+        "chartInvariant": true,
+        "inverse": 5.4025784115714076e-15,
+        "exactReturn": true,
+        "unchangedTurns": [
+          1,
+          0
+        ],
+        "materialReceipts": 0,
+        "ownSourceRetained": true
+      }
+    },
+    {
+      "build": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+      "resume": true,
+      "separateAnswer": true,
+      "measured": {
+        "bounds": [
+          2,
+          10
+        ],
+        "issuingGap": {
+          "depth": 0.8365384615384619,
+          "distance": 1.163461538461538,
+          "side": "before"
+        },
+        "receivingGap": {
+          "depth": 1.9460505128322954,
+          "distance": 0.05394948716770464,
+          "side": "before"
+        },
+        "issuing": [
+          {
+            "t": -0.14543269230769226,
+            "uv": [
+              0.37500000000000006,
+              0.2563562285793642
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 2.220446049250313e-16
+          },
+          {
+            "t": -0.14543269230769235,
+            "uv": [
+              0.6250000000000001,
+              0.2563562285793641
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 0
+          },
+          {
+            "t": -0.35456730769230776,
+            "uv": [
+              0.625,
+              0.7436437714206356
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 0
+          },
+          {
+            "t": -0.35456730769230765,
+            "uv": [
+              0.37500000000000006,
+              0.7436437714206358
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 2.220446049250313e-16
+          }
+        ],
+        "receiving": [
+          {
+            "t": -0.16103291647867055,
+            "uv": [
+              0.5595674445405677,
+              0.2563562285793642
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 0
+          },
+          {
+            "t": -0.00674368589596308,
+            "uv": [
+              0.9567080577938785,
+              0.2563562285793641
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 1.831026719408895e-15
+          },
+          {
+            "t": -0.3389670835213292,
+            "uv": [
+              0.4404325554594328,
+              0.7436437714206358
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 8.881784197001252e-16
+          },
+          {
+            "t": -0.4932563141040366,
+            "uv": [
+              0.04329194220612199,
+              0.7436437714206355
+            ],
+            "interval": "beyond",
+            "position": "beyond",
+            "inverse": 8.881784197001252e-16
+          }
+        ],
+        "purchase": {
+          "origin": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "kind": "line",
+          "area": 0,
+          "boundary": [
+            [
+              5.498361316135508,
+              3.63,
+              -0.9558861958891294
+            ],
+            [
+              5.498361316135508,
+              -0.3700000000000001,
+              -0.9558861958891294
+            ]
+          ]
+        },
+        "chartInvariant": true,
+        "inverse": 5.4025784115714076e-15,
+        "exactReturn": true,
+        "unchangedTurns": [
+          1,
+          0
+        ],
+        "materialReceipts": 0,
+        "ownSourceRetained": true
+      }
+    }
+  ],
+  "isolated": {
+    "viewport": [
+      1280,
+      920
+    ],
+    "turn": 1,
+    "exactProspectiveReturn": true,
+    "successorTurn": 2,
+    "peerTurn": 2,
+    "droppedReply": true,
+    "samePlane": true,
+    "repeatSafe": true,
+    "reconstructedReceipt": true,
+    "reorderedRefusal": "Recover the current signed Cross LOCK on the originating Face.",
+    "finiteDoorPointer": true,
+    "visitedCount": 9
+  },
+  "held": {
+    "viewport": [
+      1280,
+      920
+    ],
+    "held": true,
+    "buttoningRefused": true,
+    "exactProspectiveReturn": true,
+    "initialPulse": "Pulse 1 · X",
+    "finalPulse": "Pulse 6 · .",
+    "visitedCount": 9,
+    "turn": 0,
+    "acquired": null
+  },
+  "prospective": {
+    "build": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+    "staged": {
+      "state": "prospective",
+      "after_turn": 0
+    },
+    "other": {
+      "state": "unavailable"
+    },
+    "turn": 0,
+    "exactReturn": true
+  },
+  "rail": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "rows": [
+        {
+          "id": "two",
+          "chart": "A",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "flat",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "inscribed",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "two",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "flat",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "inscribed",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        }
+      ],
+      "arcs": [
+        {
+          "chart": "A",
+          "turn": 2,
+          "marks": 17,
+          "gap": 0.04999999999999982,
+          "helical": 17
+        },
+        {
+          "chart": "B",
+          "turn": 2,
+          "marks": 17,
+          "gap": 0.04999999999999982,
+          "helical": 17
+        }
+      ],
+      "motor": [
+        [
+          "B",
+          8,
+          12
+        ],
+        [
+          "A",
+          8,
+          12
+        ],
+        [
+          "A",
+          9,
+          13
+        ],
+        [
+          "B",
+          9,
+          13
+        ]
+      ],
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "rows": [
+        {
+          "id": "two",
+          "chart": "A",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "flat",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "inscribed",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "two",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "flat",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "inscribed",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        }
+      ],
+      "arcs": [
+        {
+          "chart": "A",
+          "turn": 2,
+          "marks": 17,
+          "gap": 0.04999999999999982,
+          "helical": 17
+        },
+        {
+          "chart": "B",
+          "turn": 2,
+          "marks": 17,
+          "gap": 0.04999999999999982,
+          "helical": 17
+        }
+      ],
+      "motor": [
+        [
+          "B",
+          8,
+          12
+        ],
+        [
+          "A",
+          8,
+          12
+        ],
+        [
+          "A",
+          9,
+          13
+        ],
+        [
+          "B",
+          9,
+          13
+        ]
+      ],
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "rows": [
+        {
+          "id": "two",
+          "chart": "A",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "flat",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "inscribed",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "two",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "flat",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "inscribed",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        }
+      ],
+      "arcs": [
+        {
+          "chart": "A",
+          "turn": 2,
+          "marks": 17,
+          "gap": 0.04999999999999982,
+          "helical": 17
+        },
+        {
+          "chart": "B",
+          "turn": 2,
+          "marks": 17,
+          "gap": 0.04999999999999982,
+          "helical": 17
+        }
+      ],
+      "motor": [
+        [
+          "B",
+          8,
+          12
+        ],
+        [
+          "A",
+          8,
+          12
+        ],
+        [
+          "A",
+          9,
+          13
+        ],
+        [
+          "B",
+          9,
+          13
+        ]
+      ],
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true
+    }
+  ],
+  "paired": {
+    "scope": "isolated synthetic acquisition",
+    "course": {
+      "time": {
+        "turn": 2,
+        "cob": {
+          "standing": "held",
+          "re_zippering": null
+        },
+        "human_aperture": {
+          "relinquish": null,
+          "take_up": null
+        },
+        "ordered_revisions": 1
+      },
+      "pin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "current": {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 2,
+        "extent": 27
+      },
+      "previous": {
+        "length": 3.592112571238583,
+        "tail": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "phase": {
+          "prepared": null,
+          "office": "new-aperture",
+          "carried": 0
+        },
+        "here": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "turn": 1,
+        "extent": 24
+      },
+      "same_path": true,
+      "same_registration": false,
+      "purchase_from": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ]
+    },
+    "turnsBefore": [
+      1,
+      0
+    ],
+    "turnsAfter": [
+      2,
+      0
+    ],
+    "retainedObservation": 1,
+    "formerGrantRefused": true,
+    "foreignFileRefused": true,
+    "oldTokenRefused": true,
+    "originalOccurrence": true,
+    "receiverUnchanged": true,
+    "noNewSelection": true
+  },
+  "native": {
+    "purchase": {
+      "origin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "kind": "line",
+      "area": 0.0,
+      "boundary": [
+        [
+          5.498361316135508,
+          3.63,
+          -0.9558861958891294
+        ],
+        [
+          5.498361316135508,
+          -0.3700000000000001,
+          -0.9558861958891294
+        ]
+      ]
+    },
+    "issuing_in_b": {
+      "normal": [
+        0.5023892937241684,
+        -0.10401561661799213,
+        -0.8583622481510415
+      ],
+      "length": 3.9999999999999987,
+      "v": [
+        -0.8405359337308201,
+        0.17402612780317925,
+        -0.5130441023431513
+      ],
+      "purchase": {
+        "local": [
+          [
+            0.0,
+            1.0260882046863027,
+            1.716724496302083
+          ],
+          [
+            0.0,
+            -1.0260882046863027,
+            -1.716724496302083
+          ]
+        ],
+        "length": 4.0,
+        "parameter": 0.5,
+        "area": 0.0,
+        "hit": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ]
+      },
+      "center": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "u": [
+        -0.2027420569556045,
+        -0.9792321779544475,
+        0.0
+      ],
+      "ends": [
+        [
+          8.903845430046717,
+          6.022578160019764,
+          -1.23
+        ],
+        [
+          8.0928772022243,
+          2.1056494482019765,
+          -1.23
+        ]
+      ],
+      "supported_pivot": null
+    },
+    "issuing_tail_in_b": [
+      8.498361316135508,
+      4.06411380411087,
+      -1.23
+    ],
+    "frame_comparison": {
+      "residual": 2.9893669801409083e-16,
+      "degrees": -50.98675990920441
+    },
+    "optical_course": {
+      "order": [
+        "A.Eye",
+        "A.Light",
+        "B.Light",
+        "B.Eye"
+      ],
+      "same_forward_address": false
+    },
+    "issuing_gap": {
+      "depth": 0.8365384615384619,
+      "distance": 1.163461538461538,
+      "side": "before"
+    },
+    "receiving_gap": {
+      "depth": 1.9460505128322954,
+      "distance": 0.05394948716770464,
+      "side": "before"
+    },
+    "inverse": 5.4025784115714076e-15,
+    "mounted": null,
+    "bounds": [
+      2,
+      10
+    ],
+    "issuing": {
+      "chart": "A",
+      "phase": {
+        "prepared": null,
+        "office": "new-aperture",
+        "carried": 0
+      },
+      "turn": 1,
+      "rays": {
+        "eye": {
+          "origin": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "retained": {
+            "signed": -0.2027420569556045,
+            "parameter": -10.022824006686971,
+            "point": [
+              3.0,
+              1.63,
+              -13.022824006686971
+            ],
+            "uv": [
+              3.5807141764900163,
+              0.5
+            ],
+            "inside": false
+          },
+          "toward_purchase": {
+            "signed": 2.03204795561973,
+            "parameter": 1.0,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "uv": [
+              0.5,
+              0.5
+            ],
+            "inside": true
+          }
+        },
+        "light": {
+          "origin": [
+            3,
+            3.63,
+            -1
+          ],
+          "direction": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "retained": {
+            "signed": -0.4984653854180745,
+            "parameter": -4.890072893399657,
+            "point": [
+              4.56989371298401,
+              4.945946986835544,
+              -5.440329960772489
+            ],
+            "uv": [
+              1.6448877666201371,
+              1.328986746708886
+            ],
+            "inside": false
+          },
+          "toward_purchase": {
+            "signed": 2.437532069530939,
+            "parameter": 1.0,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "uv": [
+              0.5,
+              0.5
+            ],
+            "inside": true
+          }
+        }
+      },
+      "seams": {
+        "groundward": [
+          3,
+          0,
+          -3
+        ],
+        "chart": "A",
+        "readings": {
+          "eye": {
+            "table": null,
+            "interface": {
+              "fraction": 0.5,
+              "t": 2.0441138041108706,
+              "distance": 2.498361316135508,
+              "forward_hit": false
+            },
+            "four": {
+              "signed": 1.0,
+              "forward": true,
+              "t": 2.0,
+              "uv": [
+                0.5,
+                0.3075
+              ],
+              "inside": true,
+              "departure": false
+            },
+            "two": {
+              "signed": 1.0,
+              "forward": true,
+              "t": 2.0,
+              "uv": [
+                0.5,
+                0.11499999999999999
+              ],
+              "inside": true,
+              "departure": false
+            },
+            "front": {
+              "signed": 1.0,
+              "forward": false,
+              "t": 2.0,
+              "uv": [
+                0.03529411764705886,
+                -2.5810810810810803
+              ],
+              "inside": false,
+              "departure": false
+            },
+            "rear": {
+              "signed": 1.0,
+              "forward": false,
+              "t": 2.12,
+              "uv": [
+                0.03529411764705886,
+                -2.5810810810810803
+              ],
+              "inside": false,
+              "departure": false
+            }
+          },
+          "light": {
+            "table": {
+              "signed": 0.2691058017993423,
+              "forward": false,
+              "t": 9.680207496761472,
+              "margin": -7.21179711115345,
+              "inside": false
+            },
+            "interface": {
+              "fraction": 0.0,
+              "t": 0.0,
+              "distance": 2.4987507466082888,
+              "forward_hit": false
+            },
+            "four": {
+              "signed": 0.9080294011088863,
+              "forward": false,
+              "t": 0.0,
+              "uv": [
+                0.5,
+                0.8075
+              ],
+              "inside": true,
+              "departure": true
+            },
+            "two": {
+              "signed": 0.9080294011088863,
+              "forward": false,
+              "t": 0.0,
+              "uv": [
+                0.5,
+                1.115
+              ],
+              "inside": false,
+              "departure": true
+            },
+            "front": {
+              "signed": 0.9080294011088863,
+              "forward": false,
+              "t": 0.0,
+              "uv": [
+                0.03529411764705886,
+                0.12162162162162139
+              ],
+              "inside": true,
+              "departure": true
+            },
+            "rear": {
+              "signed": 0.9080294011088863,
+              "forward": true,
+              "t": 0.13215431114174925,
+              "uv": [
+                0.01033740772282792,
+                0.07356284883643203
+              ],
+              "inside": true,
+              "departure": false
+            }
+          }
+        },
+        "ninth_flat": [
+          1.97,
+          3.91,
+          -1.0
+        ],
+        "table_degrees": 0,
+        "table_pivot": [
+          3.7507660503249376,
+          1.025,
+          -0.017704853047303033
+        ]
+      },
+      "incidence": {
+        "normal": [
+          0.5023892937241684,
+          0.8583622481510415,
+          -0.10401561661799213
+        ],
+        "length": 3.9999999999999987,
+        "v": [
+          -0.8405359337308201,
+          0.5130441023431513,
+          0.17402612780317914
+        ],
+        "purchase": {
+          "local": [
+            [
+              1.0871661104188662e-16,
+              1.0260882046863027,
+              1.716724496302083
+            ],
+            [
+              1.0871661104188662e-16,
+              -1.0260882046863027,
+              -1.716724496302083
+            ]
+          ],
+          "length": 4.0,
+          "parameter": 0.5,
+          "area": 0.0,
+          "hit": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891293
+        ],
+        "u": [
+          -0.2027420569556045,
+          0.0,
+          -0.9792321779544475
+        ],
+        "ends": [
+          [
+            5.903845430046717,
+            1.63,
+            1.0025781600197647
+          ],
+          [
+            5.092877202224299,
+            1.63,
+            -2.914350551798023
+          ]
+        ],
+        "supported_pivot": null
+      },
+      "acquired_tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "traces": [
+        {
+          "position": "beyond",
+          "inverse": 2.220446049250313e-16,
+          "from": [
+            7.558196700522204,
+            1.13,
+            -0.8717542208231147
+          ],
+          "interval": "beyond",
+          "toward": [
+            15.392054124157783,
+            1.13,
+            -2.49369067646795
+          ],
+          "hit": {
+            "signed": 4.10435281874521,
+            "parameter": -0.14543269230769226,
+            "point": [
+              6.41889772424828,
+              1.13,
+              -0.6358716353266904
+            ],
+            "uv": [
+              0.37500000000000006,
+              0.2563562285793642
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        },
+        {
+          "position": "beyond",
+          "inverse": 0.0,
+          "from": [
+            7.355454643566601,
+            1.13,
+            -1.8509863987775619
+          ],
+          "interval": "beyond",
+          "toward": [
+            15.189312067202179,
+            1.13,
+            -3.4729228544223973
+          ],
+          "hit": {
+            "signed": 4.10435281874521,
+            "parameter": -0.14543269230769235,
+            "point": [
+              6.216155667292677,
+              1.13,
+              -1.6151038132811375
+            ],
+            "uv": [
+              0.6250000000000001,
+              0.2563562285793641
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        },
+        {
+          "position": "beyond",
+          "inverse": 0.0,
+          "from": [
+            7.355454643566601,
+            2.13,
+            -1.8509863987775619
+          ],
+          "interval": "beyond",
+          "toward": [
+            15.189312067202179,
+            2.13,
+            -3.4729228544223973
+          ],
+          "hit": {
+            "signed": 4.10435281874521,
+            "parameter": -0.35456730769230776,
+            "point": [
+              4.577824908022736,
+              2.13,
+              -1.2759007564515685
+            ],
+            "uv": [
+              0.625,
+              0.7436437714206356
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        },
+        {
+          "position": "beyond",
+          "inverse": 2.220446049250313e-16,
+          "from": [
+            7.558196700522204,
+            2.13,
+            -0.8717542208231147
+          ],
+          "interval": "beyond",
+          "toward": [
+            15.392054124157783,
+            2.13,
+            -2.49369067646795
+          ],
+          "hit": {
+            "signed": 4.10435281874521,
+            "parameter": -0.35456730769230765,
+            "point": [
+              4.780566964978339,
+              2.13,
+              -0.29666857849712147
+            ],
+            "uv": [
+              0.37500000000000006,
+              0.7436437714206358
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        }
+      ],
+      "perpendicular": 0.5969070806107816
+    },
+    "receiving": {
+      "chart": "B",
+      "phase": {
+        "prepared": 0,
+        "office": "prepared",
+        "carried": null
+      },
+      "turn": 0,
+      "rays": {
+        "eye": {
+          "origin": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "retained": {
+            "signed": 0.6332377902572627,
+            "parameter": 5.097666523832047,
+            "point": [
+              6.0,
+              7.117666523832047,
+              -1.23
+            ],
+            "uv": [
+              -0.4863440537560584,
+              0.5
+            ],
+            "inside": false
+          },
+          "toward_purchase": {
+            "signed": 3.228035085019828,
+            "parameter": 0.9999999999999999,
+            "point": [
+              8.498361316135508,
+              4.064113804110869,
+              -1.23
+            ],
+            "uv": [
+              0.5000000000000002,
+              0.5
+            ],
+            "inside": true
+          }
+        },
+        "light": {
+          "origin": [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          "direction": [
+            -0.3210368735204261,
+            0.9080294011088865,
+            0.2691058017993422
+          ],
+          "retained": {
+            "signed": 0.32652969987226965,
+            "parameter": 6.007292767771556,
+            "point": [
+              4.071437511512753,
+              9.474798454205352,
+              -1.6134026630854459
+            ],
+            "uv": [
+              -1.247733581576145,
+              0.5958506657713615
+            ],
+            "inside": false
+          },
+          "toward_purchase": {
+            "signed": 1.9615595045053023,
+            "parameter": 1.0,
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "uv": [
+              0.5,
+              0.5
+            ],
+            "inside": true
+          }
+        }
+      },
+      "seams": {
+        "groundward": [
+          6.0,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "chart": "B",
+        "readings": {
+          "eye": {
+            "table": null,
+            "interface": {
+              "fraction": 0.5,
+              "t": 2.0441138041108706,
+              "distance": 2.498361316135508,
+              "forward_hit": false
+            },
+            "four": {
+              "signed": 1.0,
+              "forward": true,
+              "t": 2.0,
+              "uv": [
+                0.5,
+                0.3075
+              ],
+              "inside": true,
+              "departure": false
+            },
+            "two": {
+              "signed": 1.0,
+              "forward": true,
+              "t": 2.0,
+              "uv": [
+                0.5,
+                0.11499999999999999
+              ],
+              "inside": true,
+              "departure": false
+            },
+            "front": {
+              "signed": 1.0,
+              "forward": false,
+              "t": 2.0,
+              "uv": [
+                0.03529411764705886,
+                -2.5810810810810803
+              ],
+              "inside": false,
+              "departure": false
+            },
+            "rear": {
+              "signed": 1.0,
+              "forward": false,
+              "t": 2.12,
+              "uv": [
+                0.03529411764705886,
+                -2.5810810810810803
+              ],
+              "inside": false,
+              "departure": false
+            }
+          },
+          "light": {
+            "table": {
+              "signed": 0.2691058017993423,
+              "forward": false,
+              "t": 9.680207496761472,
+              "margin": -7.21179711115345,
+              "inside": false
+            },
+            "interface": {
+              "fraction": 0.0,
+              "t": 0.0,
+              "distance": 2.4987507466082888,
+              "forward_hit": false
+            },
+            "four": {
+              "signed": 0.9080294011088863,
+              "forward": false,
+              "t": 0.0,
+              "uv": [
+                0.5,
+                0.8075
+              ],
+              "inside": true,
+              "departure": true
+            },
+            "two": {
+              "signed": 0.9080294011088863,
+              "forward": false,
+              "t": 0.0,
+              "uv": [
+                0.5,
+                1.115
+              ],
+              "inside": false,
+              "departure": true
+            },
+            "front": {
+              "signed": 0.9080294011088863,
+              "forward": false,
+              "t": 0.0,
+              "uv": [
+                0.03529411764705886,
+                0.12162162162162139
+              ],
+              "inside": true,
+              "departure": true
+            },
+            "rear": {
+              "signed": 0.9080294011088863,
+              "forward": true,
+              "t": 0.13215431114174925,
+              "uv": [
+                0.01033740772282792,
+                0.07356284883643203
+              ],
+              "inside": true,
+              "departure": false
+            }
+          }
+        },
+        "ninth_flat": [
+          4.97,
+          4.02,
+          -3.5100000000000002
+        ],
+        "table_degrees": 0,
+        "table_pivot": [
+          6.750766050324938,
+          5.002295146952696,
+          -0.625
+        ]
+      },
+      "incidence": {
+        "normal": [
+          0.39707422782169755,
+          0.32487891367229793,
+          -0.8583622481510416
+        ],
+        "length": 3.9999999999999996,
+        "v": [
+          -0.664335727317071,
+          -0.5435474132594217,
+          -0.5130441023431512
+        ],
+        "purchase": {
+          "local": [
+            [
+              0.0,
+              1.0260882046863025,
+              1.7167244963020831
+            ],
+            [
+              0.0,
+              -1.0260882046863025,
+              -1.7167244963020831
+            ]
+          ],
+          "length": 4.0,
+          "parameter": 0.5,
+          "area": 0.0,
+          "hit": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        },
+        "center": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "u": [
+          0.6332377902572627,
+          -0.7739572992033212,
+          0.0
+        ],
+        "ends": [
+          [
+            7.231885735620983,
+            5.612028402517512,
+            -1.23
+          ],
+          [
+            9.764836896650033,
+            2.516199205704228,
+            -1.23
+          ]
+        ],
+        "supported_pivot": null
+      },
+      "acquired_tail": null,
+      "traces": [
+        {
+          "position": "beyond",
+          "inverse": 0.0,
+          "from": [
+            10.558196700522203,
+            4.148245779176885,
+            -0.73
+          ],
+          "interval": "beyond",
+          "toward": [
+            18.39205412415778,
+            2.5263093235320504,
+            -0.73
+          ],
+          "hit": {
+            "signed": 2.5836899335999792,
+            "parameter": -0.16103291647867055,
+            "point": [
+              9.296687792316082,
+              4.40943093697245,
+              -0.73
+            ],
+            "uv": [
+              0.5595674445405677,
+              0.2563562285793642
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        },
+        {
+          "position": "beyond",
+          "inverse": 1.831026719408895e-15,
+          "from": [
+            10.3554546435666,
+            3.1690136012224377,
+            -0.73
+          ],
+          "interval": "beyond",
+          "toward": [
+            18.189312067202177,
+            1.5470771455776036,
+            -0.73
+          ],
+          "hit": {
+            "signed": 2.5836899335999783,
+            "parameter": -0.00674368589596308,
+            "point": [
+              10.302625569747844,
+              3.179951431222518,
+              -0.73
+            ],
+            "uv": [
+              0.9567080577938785,
+              0.2563562285793641
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        },
+        {
+          "position": "beyond",
+          "inverse": 8.881784197001252e-16,
+          "from": [
+            10.3554546435666,
+            3.1690136012224377,
+            -1.73
+          ],
+          "interval": "beyond",
+          "toward": [
+            18.189312067202177,
+            1.5470771455776036,
+            -1.73
+          ],
+          "hit": {
+            "signed": 2.5836899335999783,
+            "parameter": -0.3389670835213292,
+            "point": [
+              7.700034839954935,
+              3.718796671249289,
+              -1.73
+            ],
+            "uv": [
+              0.4404325554594328,
+              0.7436437714206358
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        },
+        {
+          "position": "beyond",
+          "inverse": 8.881784197001252e-16,
+          "from": [
+            10.558196700522203,
+            4.148245779176885,
+            -1.73
+          ],
+          "interval": "beyond",
+          "toward": [
+            18.39205412415778,
+            2.5263093235320504,
+            -1.73
+          ],
+          "hit": {
+            "signed": 2.5836899335999792,
+            "parameter": -0.4932563141040366,
+            "point": [
+              6.6940970625231735,
+              4.948276176999221,
+              -1.73
+            ],
+            "uv": [
+              0.04329194220612199,
+              0.7436437714206355
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        }
+      ],
+      "perpendicular": 0.01742359336475996
+    }
+  },
+  "billComparison": {
+    "priorPinAndPurchase": true,
+    "bothCharts": true,
+    "extentsAndLengths": true,
+    "orderedVertexCount": 6,
+    "opticalScalars": 60,
+    "maxResidual": 4.440892098500626e-16
+  },
+  "tests": {
+    "precommit": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+    "exUnit": "646 tests, 0 failures, 1 skipped",
+    "seed": 516902,
+    "maxCases": 4,
+    "timeoutMs": 180000,
+    "javascript": 290,
+    "assets": "mix assets.build"
+  }
+}
