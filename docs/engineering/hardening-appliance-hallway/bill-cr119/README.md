@@ -129,3 +129,13 @@ PYTHONDONTWRITEBYTECODE=1 python docs/engineering/hardening-appliance-hallway/bi
 ```
 
 [Atlas I](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a/docs/architecture/inspectioning/machine-atlas/README.md) · [Atlas II](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a/docs/architecture/inspectioning/machine-atlas/second/README.md) · [Atlas III](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a/docs/architecture/inspectioning/machine-atlas/third/README.md) · [69-SVG exact crosswalk](antecedents.json)
+
+## CR-122 · Common PITTONING through FIVE and SEVEN
+
+[Source register and calculations](cr122/README.md) · [Witness](cr122/witness.json)
+
+| Supplement | Preview | Vector |
+|---|---|---|
+| F06-S1 · Common purchase | [PNG](cr122/F06-S1.png) | [SVG](cr122/F06-S1.svg) |
+| F06-S2 · Ordered pivots | [PNG](cr122/F06-S2.png) | [SVG](cr122/F06-S2.svg) |
+| F06-S3 · Fixed HALF | [PNG](cr122/F06-S3.png) | [SVG](cr122/F06-S3.svg) |

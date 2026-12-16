@@ -162,3 +162,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Bill Green the Twentieth · CR-119 Machine Atlas](bill-cr119/README.md) furnishes the 48 primary plates, printable book, complete gallery and source-backed YELLOW Reflectioning. [Book](bill-cr119/atlas.pdf) · [Evidence](bill-cr119/evidence.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr119/return.json).
 
 - [Bill Green the Twentieth · CR-121 C01 supplement](bill-cr119/cr121/README.md) furnishes three conjoint coiling plates and the quantitative appointment register. [Witness](bill-cr119/cr121/witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr121/return.json).
+
+- [Bill Green the Twentieth · CR-122 F06 supplement](bill-cr119/cr122/README.md) records finite Screen and SEVENTH incidence, conditional pivot order and HALF re-election. [Witness](bill-cr119/cr122/witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr122/return.json)

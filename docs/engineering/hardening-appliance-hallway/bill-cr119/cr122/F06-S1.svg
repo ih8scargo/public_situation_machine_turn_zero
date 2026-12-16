@@ -743,6 +743,15 @@ L 938.88 382.987059
     </g>
    </g>
    <g id="line2d_98">
+    <path d="M 956.751116 294.84 
+L 921.008884 294.84 
+" clip-path="url(#p0a55095439)" style="fill: none; stroke: #007875; stroke-width: 3; stroke-linecap: square"/>
+    <g clip-path="url(#p0a55095439)">
+     <use xlink:href="#me73b363a66" x="956.751116" y="294.84" style="fill: #007875; stroke: #007875"/>
+     <use xlink:href="#me73b363a66" x="921.008884" y="294.84" style="fill: #007875; stroke: #007875"/>
+    </g>
+   </g>
+   <g id="line2d_99">
     <path d="M 938.88 294.84 
 " clip-path="url(#p0a55095439)" style="fill: none; stroke: #007875; stroke-width: 2; stroke-linecap: square"/>
     <g clip-path="url(#p0a55095439)">
@@ -756,7 +765,7 @@ L 938.88 382.987059
     <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start; fill: #182e3e" x="850.918114" y="243.616671" transform="rotate(-0 850.918114 243.616671)">VII</text>
    </g>
   </g>
-  <g id="line2d_99">
+  <g id="line2d_100">
    <path d="M 76.032 566.352 
 L 110.592 566.352 
 " style="fill: none; stroke: #000000; stroke-width: 1.5; stroke-linecap: square"/>
@@ -793,8 +802,8 @@ L 110.592 566.352
   </g>
   <g id="text_63">
    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #182e3e" transform="translate(771.84 467.254125)">A  /  File 02   •   TURN 1   •   carried 0</text>
-   <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #182e3e" transform="translate(771.84 483.244575)">Screen and VII share the center.</text>
-   <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #182e3e" transform="translate(771.84 499.235025)">Cut length 4, bearing area unproved.</text>
+   <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #182e3e" transform="translate(771.84 483.244575)">Screen ∩ VII runs across at Y 1.63.</text>
+   <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #182e3e" transform="translate(771.84 499.235025)">Vertical purchase meets it once.</text>
    <text style="font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #182e3e" transform="translate(771.84 515.225475)">SIX retains calibrated Return.</text>
   </g>
   <g id="text_64">
