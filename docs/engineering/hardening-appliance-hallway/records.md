@@ -124,3 +124,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Earline · CR-076 · Hold the Earline through FIVE
 
 - [Receiving Return](../../architecture/inspectioning/earline-cr076/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-cr076-five/entry.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
+- [First independent Return through FIVE](../../architecture/inspectioning/earline-cr076/through-five.md) · [Exact numerical, native and connected evidence](../../architecture/inspectioning/earline-cr076/evidence.json) · [Interim Hallway witness](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7754576056)
