@@ -1,0 +1,71 @@
+{
+  "authority": {
+    "commit": "1f2558457dcee9c90268dae198816f80ea744634",
+    "path": "docs/engineering/hardening-appliance-hallway/addenda/cr134-bill-twentieth-bodily-groundward-re-registrationing.md",
+    "section": "CR-134 — BILL GREEN THE TWENTIETH — BODILY RE-REGISTRATIONING, GROUNDWARD FILING AND CONSTITUTIONAL INVARIANCE",
+    "sha256": "648b4ae5823c560c8698208d57528c5e9ee16056c18d39e1df15abfe7dc3dd34"
+  },
+  "baseline": "e9cc200c8ecf0dc6de892b1cc316b4f561fad7a9",
+  "executable": {
+    "commit": "defb52e08f89b09440ab66f3abe840dc20a498a8",
+    "profile": "constitutional-succession"
+  },
+  "entry": "ba4c2b7aca4d367f07a3ea94cf85c5974c7271aa",
+  "sha256": {
+    "filing_test.exs": "e1f92e9ae9cffbd747fde4463122a41f07e689fef2d7ad41015d9dd1e783628a",
+    "native.patch": "9f393df8fdf64bc692ab5ccb6e6e7551394ac7e10769273213102e060a3144fc",
+    "plan-section.svg": "718549f627facb673122553d5a8ce31f6186d5963452d5dea34794b4cd05e0ce",
+    "registration.exs": "7a90989b27ff64013c9697f83da00fbb7f46f826a2e496283be3e9cb27907c74",
+    "registration_test.exs": "872b80d8853dfc443583f9e3cb9b62e69b184ebb0e11ff226927d24924e0bc39",
+    "registry.patch": "53eb957daf3ecb8586d3ea85dcd8b688b70d7e43c433254cd42c0fb7e8a77172",
+    "witness.json": "0982f53263d791be4161fb146663419ee7e453c51ebc942e5fc81dcc184ac271"
+  },
+  "baselineExUnit": [
+    "Finished in 290.1 seconds (78.9s async, 211.1s sync)",
+    "649 tests, 0 failures, 1 skipped"
+  ],
+  "seed": 516902,
+  "js": [
+    "ℹ tests 290",
+    "ℹ suites 0",
+    "ℹ pass 290",
+    "ℹ fail 0",
+    "ℹ cancelled 0",
+    "ℹ skipped 0",
+    "ℹ todo 0",
+    "ℹ duration_ms 10583.891867"
+  ],
+  "review": [
+    "Finished in 3.7 seconds (0.00s async, 3.7s sync)",
+    "7 tests, 0 failures"
+  ],
+  "isolatedPatched": [
+    "Finished in 8.1 seconds (0.6s async, 7.5s sync)",
+    "15 tests, 0 failures"
+  ],
+  "reviewSeed": 134,
+  "mutation": {
+    "edit": "offset = sub(xt, pin) → offset = sub(pin, pin)",
+    "results": [
+      "Finished in 1.9 seconds (0.00s async, 1.9s sync)",
+      "4 tests, 2 failures"
+    ]
+  },
+  "sourceKey": "b044fddfa0bd894a1f09b6a0c2e217262d1466b0f01eec6460b8ff9fcfce2b2e",
+  "registry": {
+    "authoritativeBlob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "trialBlob": "7a33d1d725f574e4bd7c8614ea7e34b07abe4404",
+    "scope": [
+      "CI-011",
+      "CI-014",
+      "CI-015",
+      "CI-096",
+      "CI-097"
+    ],
+    "records": 145,
+    "closure": 138,
+    "preflightExit": 1,
+    "reason": "AssertionError [ERR_ASSERTION]: Inherited protected Invariants changed",
+    "adopted": false
+  }
+}

@@ -93,6 +93,40 @@ defmodule Bill134.RegistrationTest do
     end
   end
 
+  test "the Seat reading persists through taking, leaving, and RE-SEATING without a TURN", %{
+    a: a,
+    s: s
+  } do
+    alias PublicSituationMachineTurnZero.Architecture.{
+      SeatEqualization,
+      ResponsiveApproach,
+      TheatreStanding
+    }
+
+    cards = CardMotor.initial()
+    seated = SeatEqualization.command(cards, "take_seat")
+    released = SeatEqualization.command(seated, "leave_seat")
+    assert SeatEqualization.read(seated)["taken"]
+    refute SeatEqualization.read(released)["taken"]
+
+    for state <- [cards, seated, released] do
+      reading = SeatEqualization.read(state)
+      assert reading["sacral"] == a.from and reading["seat"] == a.seat
+      refute reading["physicalTransmission"]
+      refute reading["airCourse"]["occupiedDisplacement"]
+      refute TheatreStanding.current_turn(state)
+    end
+
+    data = %{"id" => "lower-door"}
+    initial = ResponsiveApproach.initial()
+    assert ResponsiveApproach.command(initial, "advance", data) == initial
+    next = Enum.reduce(~w(elect lock advance), initial, &ResponsiveApproach.command(&2, &1, data))
+    assert next.phase == "re-seated"
+    assert next.lock.id == data["id"]
+    assert ResponsiveApproach.command(next, "return", %{}) == initial
+    assert {:ok, ^a} = SeatRegistration.read(s, "A")
+  end
+
   test "refuse signed and source losses", %{s: s, a: a, b: b} do
     for invalid <- [
           %{a | left: a.right, right: a.left},

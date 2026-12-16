@@ -1,0 +1,265 @@
+--- a/docs/architecture/constitutional-invariants/register.json
++++ b/docs/architecture/constitutional-invariants/register.json
+@@ -401,6 +401,13 @@
+       "lines": "3-31",
+       "sourceScope": "Existing Theatre acceptance and pinned Human source",
+       "pinnedUrl": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/63a2f876402c80eafea1233a8653b13ed306d6dc/docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/dollhouse/acceptance.md#L3-L31"
++    },
++    "CR134": {
++      "path": "docs/engineering/hardening-appliance-hallway/addenda/cr134-bill-twentieth-bodily-groundward-re-registrationing.md",
++      "revision": "1f2558457dcee9c90268dae198816f80ea744634",
++      "lines": "1-36",
++      "sourceScope": "Bodily and directed Filing registration only. No loaded or granting office.",
++      "pinnedUrl": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1f2558457dcee9c90268dae198816f80ea744634/docs/engineering/hardening-appliance-hallway/addenda/cr134-bill-twentieth-bodily-groundward-re-registrationing.md"
+     }
+   },
+   "verificationSources": {
+@@ -1622,7 +1629,7 @@
+     {
+       "id": "CI-011",
+       "canonicalName": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references",
+-      "constitutionalOffice": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references · World ZERO [3,0,-2]; axle foot [3,0,-3]; Y UP",
++      "constitutionalOffice": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references · World ZERO [3,0,-2]; axle foot [3,0,-3]; Y UP CR-134 · Groundward foot → Seat ONE through the square axle comparison. Machine ZERO is separate.",
+       "existingArchitecturalIdentifiers": [
+         "AI:world-zero",
+         "AI:groundward-zero",
+@@ -1651,12 +1658,16 @@
+           {
+             "id": "MOTOR",
+             "revision": "63a2f876402c80eafea1233a8653b13ed306d6dc"
++          },
++          {
++            "id": "CR134",
++            "revision": "1f2558457dcee9c90268dae198816f80ea744634"
+           }
+         ],
+         "limit": "Authority and Engineering specimen retain cited scope."
+       },
+       "historicalSupersession": "No supersession evidenced in this audit. Retain cited scopes.",
+-      "originatingReference": "CI-001",
++      "originatingReference": "CI-001 CR-134 · fbb0167857668e2629fd8c2796956a9f7351d5d4 civic registration, lawful relationings and seated body. Directed Filing ancestry 7c10250011bb79784f18f52d5438ae78712b8282.",
+       "nativeChartOrderedAxesAndSignedBasis": "World ZERO [3,0,-2]; axle foot [3,0,-3]; Y UP",
+       "dimensionsAndFiniteMaterialGeometry": "Seat ONE and embodied Eye TWO distinguished from Seat-back proxy [3,1.63,-3]",
+       "directedRelationings": [
+@@ -1697,8 +1708,8 @@
+       "currentExecutableConstructor": "MOTOR + ORIGIN Seat/foot",
+       "currentExecutableConsumers": "DRAW section; THEAT eye uses separate comparison",
+       "currentExecutableConstructorAndConsumers": "MOTOR + ORIGIN Seat/foot; DRAW section; THEAT eye uses separate comparison",
+-      "existingVerification": "VM/VO:anchors and fixed stock",
+-      "existingNegativeControls": "Displaced anchors; distinct ceiling consumer unprotected",
++      "existingVerification": "VM/VO:anchors and fixed stock CR-134 isolated review f0878f40dc18ebe9a4c84905abaa40c11860146f · docs/engineering/hardening-appliance-hallway/bill-cr134/registration_test.exs and filing_test.exs. No production or physical qualification.",
++      "existingNegativeControls": "Displaced anchors; distinct ceiling consumer unprotected CR-134 · Wrong foot, missing axle stock or coincident ZERO refuses.",
+       "actualHumanUsing": {
+         "desktopWitness": "BE 1180×920 pointer / exterior then Inspect Things",
+         "mobileWitness": "BE 390×844 touch / exterior and complete Inspectioning",
+@@ -1929,7 +1940,7 @@
+     {
+       "id": "CI-014",
+       "canonicalName": "The Traversaling Seat and sacral PITTONING",
+-      "constitutionalOffice": "The Traversaling Seat and sacral PITTONING · Seat stock native, sacral [3,1.1,-3.175], bared support versus loaded contact",
++      "constitutionalOffice": "The Traversaling Seat and sacral PITTONING · Seat stock native, sacral [3,1.1,-3.175], bared support versus loaded contact CR-134 · Seat (+X,−Z,+Y). Central sacral pin at 3/4 rearward. XT upper rear (+u,+v), YT (−u,+v). XT reservation offset (+.35,+.175,0) Seat-local for this stock. Regarding only.",
+       "existingArchitecturalIdentifiers": [
+         "AI:seat",
+         "AI:sacral",
+@@ -1958,12 +1969,16 @@
+           {
+             "id": "ORIGIN",
+             "revision": "63a2f876402c80eafea1233a8653b13ed306d6dc"
++          },
++          {
++            "id": "CR134",
++            "revision": "1f2558457dcee9c90268dae198816f80ea744634"
+           }
+         ],
+         "limit": "Authority and Engineering specimen retain cited scope."
+       },
+       "historicalSupersession": "No supersession evidenced in this audit. Retain cited scopes.",
+-      "originatingReference": "CI-011",
++      "originatingReference": "CI-011 CR-134 · fbb0167857668e2629fd8c2796956a9f7351d5d4 civic registration, lawful relationings and seated body. Directed Filing ancestry 7c10250011bb79784f18f52d5438ae78712b8282.",
+       "nativeChartOrderedAxesAndSignedBasis": "Seat stock native, sacral [3,1.1,-3.175], bared support versus loaded contact",
+       "dimensionsAndFiniteMaterialGeometry": "Seat-back X2.65…3.35 Y1.10…1.75 Z−3.40…−3.34",
+       "directedRelationings": [
+@@ -1987,7 +2002,8 @@
+         "CI-026",
+         "CI-044",
+         "CI-124",
+-        "CI-126"
++        "CI-126",
++        "CI-096"
+       ],
+       "directedDependencyEdges": [
+         {
+@@ -2021,8 +2037,8 @@
+       "currentExecutableConstructor": "ORIGIN/MOTOR",
+       "currentExecutableConsumers": "DRAW section",
+       "currentExecutableConstructorAndConsumers": "ORIGIN/MOTOR; DRAW section",
+-      "existingVerification": "VO/VE:dimension and modeled Seat/monitor",
+-      "existingNegativeControls": "Wrong center; no load/actuation test",
++      "existingVerification": "VO/VE:dimension and modeled Seat/monitor CR-134 isolated review f0878f40dc18ebe9a4c84905abaa40c11860146f · docs/engineering/hardening-appliance-hallway/bill-cr134/registration_test.exs and filing_test.exs. No production or physical qualification.",
++      "existingNegativeControls": "Wrong center; no load/actuation test CR-134 · Reject reflected sign, missing offset, center substitution, wrong chart, stale source and loaded inference.",
+       "actualHumanUsing": {
+         "desktopWitness": "BE 1180×920 pointer / exterior then Inspect Things",
+         "mobileWitness": "BE 390×844 touch / exterior and complete Inspectioning",
+@@ -2048,7 +2064,7 @@
+     {
+       "id": "CI-015",
+       "canonicalName": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots",
+-      "constitutionalOffice": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots · Ordered source supports hip/neck/head/eye; ears retain differentiated local pivots",
++      "constitutionalOffice": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots · Ordered source supports hip/neck/head/eye; ears retain differentiated local pivots CR-134 · Civic left XT and right YT keep signed corner correspondence through pose, with separate hip sections and historical contact patches.",
+       "existingArchitecturalIdentifiers": [
+         "AI:hip",
+         "AI:neck",
+@@ -2073,12 +2089,16 @@
+           {
+             "id": "LOCK",
+             "revision": "f237c35030c3e586261a6b62023f20dabe549197"
++          },
++          {
++            "id": "CR134",
++            "revision": "1f2558457dcee9c90268dae198816f80ea744634"
+           }
+         ],
+         "limit": "Authority and Engineering specimen retain cited scope."
+       },
+       "historicalSupersession": "No supersession evidenced in this audit. Retain cited scopes.",
+-      "originatingReference": "CI-012",
++      "originatingReference": "CI-012 CR-134 · fbb0167857668e2629fd8c2796956a9f7351d5d4 civic registration, lawful relationings and seated body. Directed Filing ancestry 7c10250011bb79784f18f52d5438ae78712b8282.",
+       "nativeChartOrderedAxesAndSignedBasis": "Ordered source supports hip/neck/head/eye; ears retain differentiated local pivots",
+       "dimensionsAndFiniteMaterialGeometry": "Native/synthetic snapshots only; complete bodily measure unresolved",
+       "directedRelationings": [
+@@ -2089,7 +2109,9 @@
+         "CI-012",
+         "CI-014"
+       ],
+-      "dependentThings": [],
++      "dependentThings": [
++        "CI-096"
++      ],
+       "directedDependencyEdges": [
+         {
+           "from": "CI-012",
+@@ -2117,8 +2139,8 @@
+       "currentExecutableConstructor": "MOTOR + THEAT:bodyOffsets",
+       "currentExecutableConsumers": "DRAW only partial ordinary readbacks",
+       "currentExecutableConstructorAndConsumers": "MOTOR + THEAT:bodyOffsets; DRAW only partial ordinary readbacks",
+-      "existingVerification": "VM/VT:body support comparisons",
+-      "existingNegativeControls": "No whole bodily chain test under RE-relation",
++      "existingVerification": "VM/VT:body support comparisons CR-134 isolated review f0878f40dc18ebe9a4c84905abaa40c11860146f · docs/engineering/hardening-appliance-hallway/bill-cr134/registration_test.exs and filing_test.exs. No production or physical qualification.",
++      "existingNegativeControls": "No whole bodily chain test under RE-relation CR-134 · Reject swapped hips, corner coincidence by substitution and displaced sacral pivot.",
+       "actualHumanUsing": {
+         "desktopWitness": "BE or BR desktop full Inspectioning; readback scope",
+         "mobileWitness": "BE or BR touch full Inspectioning; readback scope",
+@@ -11331,7 +11353,7 @@
+     {
+       "id": "CI-096",
+       "canonicalName": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING",
+-      "constitutionalOffice": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING · Groundward Folder File and GROUNDING EN-STANDING-MENTING originate Theatre; exact authority matters",
++      "constitutionalOffice": "The Groundward Folder File and GROUNDING EN-STANDING-MENTING · Groundward Folder File and GROUNDING EN-STANDING-MENTING originate Theatre; exact authority matters CR-134 · The authorized originating Folder read can reference the same Seat and bodily source under the current Holding.",
+       "existingArchitecturalIdentifiers": [
+         "DOL-08",
+         "REG-08",
+@@ -11370,12 +11392,16 @@
+           {
+             "id": "CTRL",
+             "revision": "63a2f876402c80eafea1233a8653b13ed306d6dc"
++          },
++          {
++            "id": "CR134",
++            "revision": "1f2558457dcee9c90268dae198816f80ea744634"
+           }
+         ],
+         "limit": "Authority and Engineering specimen retain cited scope."
+       },
+       "historicalSupersession": "Clarification distinguishes originating Groundward, particular reference and recognized return. Timing remains under Correspondencing.",
+-      "originatingReference": "CI-001",
++      "originatingReference": "CI-001 CR-134 · fbb0167857668e2629fd8c2796956a9f7351d5d4 civic registration, lawful relationings and seated body. Directed Filing ancestry 7c10250011bb79784f18f52d5438ae78712b8282.",
+       "nativeChartOrderedAxesAndSignedBasis": "Groundward Folder File and GROUNDING EN-STANDING-MENTING originate Theatre; exact authority matters",
+       "dimensionsAndFiniteMaterialGeometry": "Local staged source revisions available; ordinary default not anchored/furnished at opening",
+       "directedRelationings": [
+@@ -11383,14 +11409,18 @@
+         "CI-049",
+         "CI-053",
+         "CI-093",
+-        "CI-094"
++        "CI-094",
++        "CI-014",
++        "CI-015"
+       ],
+       "supportingThings": [
+         "CI-001",
+         "CI-049",
+         "CI-053",
+         "CI-093",
+-        "CI-094"
++        "CI-094",
++        "CI-014",
++        "CI-015"
+       ],
+       "dependentThings": [
+         "CI-049",
+@@ -11429,6 +11459,16 @@
+           "from": "CI-094",
+           "toward": "CI-096",
+           "scope": "Source or required coupling. See named movement for any reciprocal."
++        },
++        {
++          "from": "CI-014",
++          "toward": "CI-096",
++          "scope": "CR-134 elected bodily comparison only. No prerequisite for ordinary Folder access."
++        },
++        {
++          "from": "CI-015",
++          "toward": "CI-096",
++          "scope": "CR-134 elected bodily comparison only. No prerequisite for ordinary Folder access."
+         }
+       ],
+       "authorizedTransformations": [
+@@ -11446,8 +11486,8 @@
+       "currentExecutableConstructor": "appliance exchange and mobile recall",
+       "currentExecutableConsumers": "CTRL opens explicit Groundward disclosure at later phases",
+       "currentExecutableConstructorAndConsumers": "appliance exchange and mobile recall; CTRL opens explicit Groundward disclosure at later phases",
+-      "existingVerification": "BA/BH/BE:explicit bounded selection; Human refused immediate ordinary locality",
+-      "existingNegativeControls": "No co-visibility/ordinary origin test",
++      "existingVerification": "BA/BH/BE:explicit bounded selection; Human refused immediate ordinary locality CR-134 isolated review f0878f40dc18ebe9a4c84905abaa40c11860146f · docs/engineering/hardening-appliance-hallway/bill-cr134/registration_test.exs and filing_test.exs. No production or physical qualification.",
++      "existingNegativeControls": "No co-visibility/ordinary origin test CR-134 · Wrong root, scope, Standing or resource revision must refuse.",
+       "actualHumanUsing": {
+         "desktopWitness": "BA/BH earlier File control. BE bounded disclosure",
+         "mobileWitness": "BA/BH earlier touch recall. BE bounded disclosure, ordinary origin absent",
+@@ -11473,7 +11513,7 @@
+     {
+       "id": "CI-097",
+       "canonicalName": "The particular TOWARD File File",
+-      "constitutionalOffice": "The particular TOWARD File File · TOWARD File File scoped to actual Pocketing/region, predecessor Folder retains distinct record",
++      "constitutionalOffice": "The particular TOWARD File File · TOWARD File File scoped to actual Pocketing/region, predecessor Folder retains distinct record CR-134 · Bind the TOWARD File File Filing to the same bodily reference only for the exact elected acquired occurrence and current receiver.",
+       "existingArchitecturalIdentifiers": [
+         "REG-09",
+         "DOL-08",
+@@ -11504,12 +11544,16 @@
+           {
+             "id": "USE",
+             "revision": "63a2f876402c80eafea1233a8653b13ed306d6dc"
++          },
++          {
++            "id": "CR134",
++            "revision": "1f2558457dcee9c90268dae198816f80ea744634"
+           }
+         ],
+         "limit": "Authority and Engineering specimen retain cited scope."
+       },
+       "historicalSupersession": "No supersession evidenced in this audit. Retain cited scopes.",
+-      "originatingReference": "CI-050",
++      "originatingReference": "CI-050 CR-134 · fbb0167857668e2629fd8c2796956a9f7351d5d4 civic registration, lawful relationings and seated body. Directed Filing ancestry 7c10250011bb79784f18f52d5438ae78712b8282.",
+       "nativeChartOrderedAxesAndSignedBasis": "TOWARD File File scoped to actual Pocketing/region, predecessor Folder retains distinct record",
+       "dimensionsAndFiniteMaterialGeometry": "Exact local file and revision with source address; no actual acquisition",
+       "directedRelationings": [
+@@ -11570,8 +11614,8 @@
+       "currentExecutableConstructor": "Harbor/computing and ordinary Table",
+       "currentExecutableConsumers": "mobile-computation explicit file access",
+       "currentExecutableConstructorAndConsumers": "Harbor/computing and ordinary Table; mobile-computation explicit file access",
+-      "existingVerification": "BH/BA/BE:exact recall and actual material revision",
+-      "existingNegativeControls": "No substitute/older revision after incompatible change and exact recall",
++      "existingVerification": "BH/BA/BE:exact recall and actual material revision CR-134 isolated review f0878f40dc18ebe9a4c84905abaa40c11860146f · docs/engineering/hardening-appliance-hallway/bill-cr134/registration_test.exs and filing_test.exs. No production or physical qualification.",
++      "existingNegativeControls": "No substitute/older revision after incompatible change and exact recall CR-134 · Reject prospective-only, foreign File, retired view and changed material. Regarding never writes a TURN.",
+       "actualHumanUsing": {
+         "desktopWitness": "BA/BH earlier File control. BE bounded disclosure",
+         "mobileWitness": "BA/BH earlier touch recall. BE bounded disclosure, ordinary origin absent",
