@@ -1,0 +1,249 @@
+{
+  "entry": {
+    "commit": "6515a4f4ca7f7c74ef90678b340e61d54789423f",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-cr075/entry.json"
+  },
+  "candidate": "2fc7f2cce9ee0b40bb0bc15a6b4a5d889d4324ce",
+  "executable": {
+    "commit": "2fc7f2cce9ee0b40bb0bc15a6b4a5d889d4324ce",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "2fc7f2cce9ee0b40bb0bc15a6b4a5d889d4324ce",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-cr075/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr075/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr075/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr075/signed-comparison.mjs",
+    "docs/engineering/hardening-appliance-hallway/entries/bill-cr075.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Four waistband squares and signed corner Regard recovered in their own office; no entry or exit inferred."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "Both registered comparison axes, carried second axis, inverse and wrong-order control recovered. Actual shared mounting and relative supported phase not established."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Carried finite support preserves both negative edges. Fixed vertical reprojection yields a false positive under first comparison tilt. Actual common bearing patch still missing."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Projectioning Cross retains its finite pair LOCK and separate third election. No angle or passage inferred from SIXTEEN arithmetic."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Unscaled Snail ordinate and current signed +Y pitch remain separate from plan norm and two coil reservations."
+    },
+    "CI-065": {
+      "standing": "held",
+      "account": "Native Table tilt and stock planes measured. The operative FIVE receiving plane and relative reservation transport remain unqualified."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The common COB reference stands UP one from the Table Tail. Two .01 thickness halves have zero ACROSS projection; directed reservation sections remain open."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "Original shaft and Valve adverse controls preserved. Exact mounted supported section and swept clearance remain open."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": ".90-to-ONE, signed −45° correspondence and .10 axle interpolation inverse recovered. Linear Pan refusal retained."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Exact published Receiving Return, index and initial signed checkpoint were read back and indexed in Bill #36.",
+      "evidence": {
+        "commit": "666ea0767a45bf3e2337d35b993753ab07d5ebc0",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr075/README.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Earline’s attributed CR-073 witness was adopted as an adverse comparison. Independent inspection of this phase-control increment remains separate."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Independent source replay verified phase and chart inverse, negative finite margins, wrong-order and reprojection controls, two zero ACROSS projections, distinct loci, finite section order and /12 interval.",
+      "evidence": {
+        "commit": "2fc7f2cce9ee0b40bb0bc15a6b4a5d889d4324ce",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr075/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Ordinary consumer source checked on the declared baseline and the advancing Gobbs comparison. No connected test or mounted witness ran in this read-only increment."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Mandatory preflight passed against the unchanged Register, 14 adopted offices and 137 dependencies.",
+      "evidence": {
+        "commit": "6a6708f4f4941e5c111bd114726df18bdee7f15b",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr075/receiving.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Independent reciprocal mounting and joined outer EIGHTH acquisition",
+    "Production integration, deployment and release"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/bill-cr075.json"
+}

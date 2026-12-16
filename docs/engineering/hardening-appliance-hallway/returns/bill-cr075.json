@@ -1,0 +1,43 @@
+{
+  "entry": {
+    "commit": "6515a4f4ca7f7c74ef90678b340e61d54789423f",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/bill-cr075.json"
+  },
+  "candidate": "2fc7f2cce9ee0b40bb0bc15a6b4a5d889d4324ce",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-33",
+      "disposition": "unresolved",
+      "account": "The signed native Mixing and comparison packet continue. Finite directed support and actual joined receiving surface through FIVE remain open."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "2fc7f2cce9ee0b40bb0bc15a6b4a5d889d4324ce",
+      "result": "unexecuted",
+      "encompassing": false,
+      "covers": [
+        "AC-33"
+      ],
+      "check": "test/browser/appliance_needle_mixing.mjs",
+      "account": "The signed source comparison and section replay do not qualify mounted contact or actual connected Return."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Independent reciprocal mounting and joined outer EIGHTH acquisition",
+    "Production integration, deployment and release"
+  ]
+}
