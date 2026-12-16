@@ -99,6 +99,9 @@ export class AtRestConjoint {
     this.needlePanel = panel.querySelector("[data-conjoint-needle]")
     this.needleStations = panel.querySelector("[data-conjoint-needle-stations]")
     this.needleStatus = panel.querySelector("[data-conjoint-needle-status]")
+    this.purchaseStatus = panel.querySelector("[data-purchase-status]")
+    for (const button of panel.querySelectorAll("[data-purchase]"))
+      appliance.listen(button,"click",() => this.purchase(button))
     this.supportStatus = panel.querySelector("[data-support-status]")
     this.supportButtons = [...panel.querySelectorAll("[data-support-section]")]
     this.supportButtons.forEach((button, index) =>
@@ -987,7 +990,86 @@ export class AtRestConjoint {
     layer.add(...this.supportLines)
   }
 
+  closePurchase(focus = true) {
+    const held = this.purchaseEntry
+    if (held) {
+      held.layer.removeFromParent()
+      discard(held.layer)
+      if (focus) held.button.focus({preventScroll:true})
+      this.purchaseEntry = null
+      this.appliance.invalidate()
+    }
+    this.purchaseStatus.textContent = ""
+  }
+
+  purchase(button) {
+    const action = button.dataset.purchase
+    if (action === "return") return this.closePurchase()
+    const app = this.appliance
+    const data = this.workshopFitment?.purchasing
+    const held = this.purchaseEntry
+    const refuse = reason => { this.purchaseStatus.textContent = reason; return false }
+    if (!this.token || this.request || this.bound !== app.context || !this.needlePanel.open ||
+        this.entry?.source !== sourceKey(app.context) || data?.chart !== this.chart ||
+        (held && (held.data !== data || held.token !== this.token)))
+      return refuse("Recover the signed NINTH and receiver before comparing FIVE.")
+    const {plan, course, reservations, pivots, footing} = data
+    if (action === "around" && held?.action !== "up")
+      return refuse("Turn the comparison Table UP first. The preceding phase stands.")
+    if (!course.shared || course.hands <= 0 || course.max_inverse > 1e-9 ||
+        course.sections.some(s => s.hand <= 0 || s.inverse > 1e-9 || s.half_error > 1e-9))
+      return refuse("Recover the original ordered socket and signed section before continuing.")
+    this.closePurchase(false)
+    const layer = new Group()
+    this.purchaseEntry = {action, data, token:this.token, layer, button:held?.button || button}
+    this.needleLayer.add(layer)
+    const draw = (path, color = 0xf1c382, closed = false) =>
+      layer.add(stroke(path, color, {closed,dashed:!closed}))
+    const number = n => Number(n.toFixed(9))
+    const xyz = v => v.map(number).join(" / ")
+    let text
+    if (action === "plan") {
+      const [start,corner,flap] = plan.native
+      draw([start,corner])
+      draw([start,flap],0xef9e89)
+      draw(footing.native,0x90e1d3)
+      text = "Needle → Cushion " + xyz(plan.gap) + " · " + number(plan.norm) +
+        " at " + number(plan.degrees) + "° about native +Y. Recalled sweep remains unappointed. " +
+        "Groundward extension past sacral " + number(plan.extension) + " · t " + number(plan.parameter) +
+        ". Valve offset " + xyz(plan.valve) + ". Footing " + number(footing.extent) +
+        " · normalized diagonals " + xyz(plan.orthonormal) + "."
+    } else if (action === "coil") {
+      draw(course.centers)
+      draw(course.platform,0x82ded6,true)
+      for (const section of course.sections) draw(section.native,0x82ded6,true)
+      draw(reservations.native,0x90b0ef)
+      text = course.count + " sections · /12 margin " + number(course.platform_margin) +
+        " · /48 shared socket. HERE .01 and OVER ACROSS .01 leave " + number(reservations.retained) +
+        " of " + number(reservations.span) + ". Table half-thickness follows UP " + xyz(reservations.table_up) +
+        ". Its ACROSS projection is zero. Tip placement unqualified. " +
+        course.corner_pair.join(" → ") + " · least signed corner advance " + number(course.corner_minimum) + "."
+    } else if (action === "up") {
+      for (const path of pivots.table) draw(path)
+      text = "Table UP " + pivots.table_degrees + "° · axis " + xyz(pivots.table_axis) +
+        " · transported direction " + xyz(pivots.table_inherited) +
+        ". Sacral distances to Bar and Table axes " + number(pivots.bar_gap) + " / " + number(pivots.support_gap) + "."
+    } else {
+      draw(pivots.table[1])
+      const [,over,ordered,reverse] = pivots.native
+      draw(over)
+      draw(ordered,0x90e1d3)
+      draw(reverse,0xef9e89)
+      text = "Body comparison " + pivots.degrees.join("° → ") + "° · carried axis " + xyz(pivots.inherited) +
+        ". Reversed order differs by " + number(pivots.order_gap) + ". " + pivots.limitation
+    }
+    this.purchaseStatus.textContent = data.chart + " · " + text +
+      " TWO toward THREE at the SEAM. THROUGH PITON FROM FOUR Wall toward FIVE Purchase. SEVEN Projectioning remains separate."
+    app.invalidate()
+    return true
+  }
+
   drawNeedle() {
+    this.closePurchase(false)
     this.clearSupport()
     if (this.needleLayer) {
       this.needleLayer.removeFromParent()
@@ -1086,6 +1168,7 @@ export class AtRestConjoint {
         revision: appliance.root.dataset.build
       }, () => {})
     }
+    this.closePurchase(false)
     this.group.removeFromParent()
     discard(this.group)
     this.geometry.clear()

@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
   @moduledoc "Signed Workshop comparisons and the first finite dependency in the conjoint material course."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestFitment,
     CardRelationings,
     CardThreshold,
     ClaspedSections,
@@ -93,6 +94,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
         reciprocal_office: "RE-STOMPING",
         terminal_wall_camera: nil
       },
+      purchasing: AtRestFitment.read(@stock, seat["airCourse"], chart),
       active_fitment: fitment(seat["airCourse"], needle, chart),
       first_held:
         "Recover the loaded Needle section ON the Seat Cushion, occupied pressure and travel, signed axis and permitted sweep, and both mounted XT faces."
