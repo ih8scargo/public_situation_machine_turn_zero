@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     CardMotor,
     CardRelationings,
     FurnishingSurface,
+    HeadTailRegistration,
     InauguralComingAboard,
     ResponsiveApproach,
     RetainedFifth,
@@ -161,7 +162,8 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
       |> open()
 
     before = receipt(elected)
-    later = elected |> draft("Road terminal at the held addressed receiver", 2) |> open()
+    drafted = draft(elected, "Road terminal at the held addressed receiver", 2)
+    later = open(drafted)
     after_open = receipt(later)
     old_tail = before["headTail"]["tail"]
     road_tail = get_in(after_open, ~w(headTail roadTerminal tail))
@@ -174,6 +176,14 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     assert road_tail["point"] == old_tail["point"]
     refute road_tail["direction"] == old_tail["direction"]
     refute road_tail["from"] == old_tail["from"]
+
+    persisted = Jason.decode!(Jason.encode!(current(elected)))
+    proposal = FurnishingSurface.ordinary_proposal(drafted)
+    road = FurnishingSurface.road_registration(proposal)
+    readback = HeadTailRegistration.read(proposal, road, persisted)
+
+    assert %{"contact" => %{point: _point}} = before["headTail"]["receiving"]["finite"]
+    assert readback["receiving"]["finite"] == before["headTail"]["receiving"]["finite"]
   end
 
   test "a historical opening keeps its original receipt and can supply its exact signed purchase",

@@ -103,9 +103,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
          },
          {%{"point" => point}, _, _}
        ),
-       do: {previous, purchase, finite}
+       do: {previous, purchase, native_contact(finite)}
 
   defp retained_tail(_, _, directed), do: directed
+
+  # Cabinet JSON stores incidence keys as strings. The ordinary read API emits
+  # the same native incidence keys for both a prepared and a retained receiver.
+  defp native_contact(
+         %{
+           "contact" => %{
+             "parameter" => p,
+             "point" => point,
+             "uv" => uv,
+             "signed" => signed,
+             "inside" => inside
+           }
+         } = finite
+       ) do
+    %{finite | "contact" => %{parameter: p, point: point, uv: uv, signed: signed, inside: inside}}
+  end
+
+  defp native_contact(finite), do: finite
 
   @doc "Resolve the acquired leading Cage and Pocketing plane only from their bound TURN."
   def acquired(
