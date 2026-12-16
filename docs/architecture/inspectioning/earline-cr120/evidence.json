@@ -40,5 +40,44 @@
     "Installed sensing and physical fit",
     "Acquired two-Tuple Ship bicycle/OAG temporal course"
   ],
-  "historicalScope": "Public addresses only. Exact private-source recoveries in appointed consultation custody."
+  "historicalScope": "Public addresses only. Exact private-source recoveries in appointed consultation custody.",
+  "humanClarification": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7764899174",
+  "antiqueModes": {
+    "scope": "Private read-only consultation. Existing unit controls and synthetic comparison of the same active source.",
+    "existingNativeTests": 28,
+    "distinctVisualReadingsForOneSource": 3,
+    "cyclicReturn": true,
+    "alternatingFixtureDiffersFromRepeatedDirection": true
+  },
+  "illustrativeStockComparison": {
+    "synthetic": true,
+    "valueHorizonDays": 30,
+    "commonWeights": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "outputs": {
+      "A": {
+        "scenariosPercent": [
+          12,
+          4,
+          -10
+        ],
+        "weightedMeanPercent": 2.5,
+        "weightedLossPercentagePoints": 2.5,
+        "conditionalLossProbability": 0.25
+      },
+      "B": {
+        "scenariosPercent": [
+          8,
+          3,
+          -4
+        ],
+        "weightedMeanPercent": 2.5,
+        "weightedLossPercentagePoints": 1.0,
+        "conditionalLossProbability": 0.25
+      }
+    }
+  }
 }
