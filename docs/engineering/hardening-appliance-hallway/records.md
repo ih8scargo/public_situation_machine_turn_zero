@@ -144,3 +144,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-101 · two private Harbor offices](gobbs-cr101/interim.md#two-private-harbor-offices) records a TURN 0 visitor without a prior receipt, refusals and exact Return on d18e4447.
 
 - [Gobbs CR-103 · continuing CR-101](gobbs-cr101/receiving.md#cr-103--deterministic-cob-inquiry) records the confirmed persistence and restart witness on 3fe47cbb.
+
+- [Bill CR-108 · Interim Engineering Return](bill-cr108/README.md) records signed Projectioning succession, both independently constituted synthetic Holdings, the issued J06 adverse and exact missing purchase toward the other Ship. Includes the [native witness](bill-cr108/alongside-witness.exs) and [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr108/return.json).
