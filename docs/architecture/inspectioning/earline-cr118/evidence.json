@@ -1,0 +1,361 @@
+{
+  "commission": "b766568855558b4f74a8dfca9f71d31698a83ae6",
+  "scope": "Isolated local synthetic adults and ordinary PRETEND. Production appliance and audio device unexercised.",
+  "sealedCR115": {
+    "build": "3112020ab824f87041109aea9b8669e54e9002d2",
+    "native": "2 tests, 0 failures",
+    "inheritedNative": "7 tests, 0 failures",
+    "sameSaveClear": {
+      "oldEmptyGuardMatches": false,
+      "stalePreClearCommandAccepted": false
+    },
+    "identicalSourceRestoration": {
+      "electionReappears": false,
+      "formerGuardMatches": false,
+      "initialGuardMatches": false,
+      "staleOriginalCommandAccepted": false
+    },
+    "entranceAndPocketing": {
+      "build": "3112020ab824f87041109aea9b8669e54e9002d2",
+      "results": [
+        {
+          "viewport": [
+            1180,
+            920
+          ],
+          "holdingRecovered": true,
+          "canceled": true,
+          "partial": true,
+          "unsupportedDoor": true,
+          "offFootprint": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "wrongFace": "Confirmationing needs the current unused LOCK on the originating Face.",
+          "stale": "Confirmationing needs the current unused LOCK on the originating Face.",
+          "replay": "Confirmationing needs the current unused LOCK on the originating Face.",
+          "standing": {
+            "identity": "session_holding",
+            "revision": 1,
+            "turn": 0,
+            "sequence": 4,
+            "holding": true,
+            "material_present": false
+          }
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "holdingRecovered": true,
+          "canceled": true,
+          "partial": true,
+          "unsupportedDoor": true,
+          "offFootprint": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "wrongFace": "Confirmationing needs the current unused LOCK on the originating Face.",
+          "stale": "Confirmationing needs the current unused LOCK on the originating Face.",
+          "replay": "Confirmationing needs the current unused LOCK on the originating Face.",
+          "standing": {
+            "identity": "session_holding",
+            "revision": 1,
+            "turn": 0,
+            "sequence": 4,
+            "holding": true,
+            "material_present": false
+          }
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "holdingRecovered": true,
+          "canceled": true,
+          "partial": true,
+          "unsupportedDoor": true,
+          "offFootprint": "The inherited signed Pocketing requires a directed receiving inside its finite TWO footprint.",
+          "wrongFace": "Confirmationing needs the current unused LOCK on the originating Face.",
+          "stale": "Confirmationing needs the current unused LOCK on the originating Face.",
+          "replay": "Confirmationing needs the current unused LOCK on the originating Face.",
+          "standing": {
+            "identity": "session_holding",
+            "revision": 1,
+            "turn": 0,
+            "sequence": 4,
+            "holding": true,
+            "material_present": false
+          }
+        }
+      ]
+    },
+    "motorCards": {
+      "build": "3112020ab824f87041109aea9b8669e54e9002d2",
+      "results": [
+        {
+          "viewport": [
+            1280,
+            920
+          ],
+          "input": "pointer",
+          "faces": [
+            "rail",
+            "seat",
+            "projectioning-cross",
+            "working-seam",
+            "here-square",
+            "purchase-surface-five",
+            "six",
+            "particular-deformationing",
+            "bow-string",
+            "ninth-perch"
+          ],
+          "reciprocalFaces": 20,
+          "exactReturn": true
+        },
+        {
+          "viewport": [
+            390,
+            844
+          ],
+          "input": "touch",
+          "faces": [
+            "rail",
+            "seat",
+            "projectioning-cross",
+            "working-seam",
+            "here-square",
+            "purchase-surface-five",
+            "six",
+            "particular-deformationing",
+            "bow-string",
+            "ninth-perch"
+          ],
+          "reciprocalFaces": 20,
+          "exactReturn": true
+        },
+        {
+          "viewport": [
+            844,
+            390
+          ],
+          "input": "touch",
+          "faces": [
+            "rail",
+            "seat",
+            "projectioning-cross",
+            "working-seam",
+            "here-square",
+            "purchase-surface-five",
+            "six",
+            "particular-deformationing",
+            "bow-string",
+            "ninth-perch"
+          ],
+          "reciprocalFaces": 20,
+          "exactReturn": true
+        },
+        {
+          "viewport": [
+            1100,
+            800
+          ],
+          "input": "keyboard",
+          "faces": [
+            "rail",
+            "seat",
+            "projectioning-cross",
+            "working-seam",
+            "here-square",
+            "purchase-surface-five",
+            "six",
+            "particular-deformationing",
+            "bow-string",
+            "ninth-perch"
+          ],
+          "reciprocalFaces": 20,
+          "exactReturn": true
+        }
+      ]
+    },
+    "connectedNinth": {
+      "build": "3112020ab824f87041109aea9b8669e54e9002d2",
+      "resume": false,
+      "layouts": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "explicitNext": true,
+          "declineAndReplace": true,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": true
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "explicitNext": true,
+          "declineAndReplace": true,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": true
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "explicitNext": true,
+          "declineAndReplace": true,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": false
+        }
+      ]
+    },
+    "extraOrdinaryReauthoring": {
+      "result": "incomplete",
+      "first": "Keyboard returning sign-in did not connect within the driver timeout.",
+      "retry": "The signed String input remained hidden on the second authoring round.",
+      "qualification": "Focused connected NINTH and native source restoration stand separately."
+    }
+  },
+  "advancingCR117": {
+    "build": "96eb5dbade46124b034eeecd3903d37177200d1f",
+    "score": {
+      "build": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "resume": false,
+      "results": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "turn": 0,
+          "frequencies": [
+            420,
+            null,
+            360
+          ],
+          "pulse": 320,
+          "paused": true,
+          "repeated": true,
+          "quiet": true,
+          "reciprocal": true,
+          "exactReturn": true
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "turn": 0,
+          "frequencies": [
+            420,
+            null,
+            360
+          ],
+          "pulse": 320,
+          "paused": true,
+          "repeated": true,
+          "quiet": true,
+          "reciprocal": true,
+          "exactReturn": true
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "touch"
+          ],
+          "turn": 0,
+          "frequencies": [
+            420,
+            null,
+            360
+          ],
+          "pulse": 320,
+          "paused": true,
+          "repeated": true,
+          "quiet": true,
+          "reciprocal": true,
+          "exactReturn": true
+        },
+        {
+          "layout": [
+            1100,
+            800,
+            "keyboard"
+          ],
+          "turn": 0,
+          "frequencies": [
+            420,
+            null,
+            360
+          ],
+          "pulse": 320,
+          "paused": true,
+          "repeated": true,
+          "quiet": true,
+          "reciprocal": true,
+          "exactReturn": true
+        }
+      ]
+    },
+    "heldAdvanceVisualClock": {
+      "build": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "heldAdvance": true,
+      "tickWhileHeld": true,
+      "pauseResume": true,
+      "tempoEditStops": true,
+      "explicitRestart": true,
+      "unchangedStanding": true,
+      "noReceipt": true
+    },
+    "native": "3 tests, 0 failures",
+    "js": "pass 4",
+    "scoreReplacement": {
+      "earlierStationChoiceAfterReplacement": null,
+      "replacementStationChoice": "retained",
+      "baseCardStateExact": true,
+      "witness": "Stationed score comparison: firstActive=false revisedActive=true baseCardsExact=true"
+    }
+  },
+  "open": [
+    "Prior stationed score unavailable after replacement",
+    "Shared source-addressed cadence, continuous tone mapping and background percussion",
+    "Original seven-degree signed station plate",
+    "Signed Rail, Card and diorama placement of new Inscriptioning",
+    "Two-Tuple Ship bicycle and signed OAG course",
+    "Audible, secure, consequential and material fit qualifications"
+  ]
+}
