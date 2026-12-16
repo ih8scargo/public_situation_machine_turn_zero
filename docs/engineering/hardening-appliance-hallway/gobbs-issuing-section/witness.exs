@@ -7,12 +7,15 @@ alias PublicSituationMachineTurnZero.Architecture.{
   AtRestRestep,
   AtRestStorybooking,
   CardRelationings,
+  Computatorium,
   ContinuityProduction,
   FurnishingSurface,
+  GroundwardUpstanding,
   HeldPurchase,
   ResponsiveApproach,
   SameMaterialSource,
-  TheatreStanding
+  TheatreStanding,
+  TransverseRegarding
 }
 
 import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
@@ -184,8 +187,78 @@ nil =
     }
   )
 
+# The filed Harbor reader has an actual retained /02 SECOND XT section.
+# Its SECOND YT is a directed line, with no second same-pose contact.
+issuer = pair[:issuer]
+filed = pair[:retained]
+reference = filed["file"]["reference"]
+guard = pair[:expected].(issuer)
+issuer_before = cards.(issuer)
+
+{:ok, %{reading: there}} =
+  Grounding.harbor_observation(issuer.token, holding, guard, reference, "B")
+
+^issuer_before = cards.(issuer)
+true = {filed["observedTurn"], filed["currentTurn"]} == {1, 2}
+
+true =
+  Map.take(filed, ~w(term observedTurn occasion)) ==
+    Map.take(there, ~w(term observedTurn occasion))
+
+true =
+  there["secondXT"]["corners"] ==
+    Enum.map(filed["secondXT"]["corners"], &CardRelationings.point(&1, "B"))
+
+true =
+  there["secondYT"]["reference"] ==
+    Enum.map(filed["secondYT"]["reference"], &CardRelationings.point(&1, "B"))
+
+nil = filed["secondYT"]["contact"]
+nil = there["secondYT"]["contact"]
+
+# Sweep each existing Bar station against the held SEAM separately. These
+# prepared incidence comparisons do not supply a SECOND YT receiving face.
+bar = Computatorium.reference()
+limit = TransverseRegarding.limit()
+
+seam_sweep =
+  for station <- -limit..limit do
+    pose =
+      ResponsiveApproach.command(ResponsiveApproach.initial(), "bar-regarding", %{
+        "station" => to_string(station)
+      })
+
+    %{fold: degrees} = TransverseRegarding.move_section(bar, pose, [])
+
+    contacts =
+      for {chart, angle} <- [{"A", degrees}, {"B", -degrees}] do
+        comparison =
+          TransverseRegarding.elected_incidence(
+            bar,
+            station,
+            angle,
+            receipt["road"]["path"],
+            chart
+          )
+
+        comparison["nativeFold"]["distinctContacts"]
+      end
+
+    [1, 1] = contacts
+    %{station: station, signed_degrees_a: degrees, native_seam_contacts_a_b: contacts}
+  end
+
 result = %{
   scope: "isolated signed synthetic Human-control path",
+  joint_vi: %{
+    calibration: GroundwardUpstanding.calibration(),
+    observed_turn: filed["observedTurn"],
+    current_turn: filed["currentTurn"],
+    second_xt_ordered_a: filed["secondXT"]["corners"],
+    second_yt_reference_a: filed["secondYT"]["reference"],
+    same_pose_second_contact: nil,
+    prepared_seam_sweep: seam_sweep
+  },
   responsive_point: %{tip: drawn, leaves_proposal_unchanged: true},
   elected_pointing: %{
     first_pivot: 4,
