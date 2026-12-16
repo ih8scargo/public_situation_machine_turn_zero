@@ -139,3 +139,19 @@ PYTHONDONTWRITEBYTECODE=1 python docs/engineering/hardening-appliance-hallway/bi
 | F06-S1 · Common purchase | [PNG](cr122/F06-S1.png) | [SVG](cr122/F06-S1.svg) |
 | F06-S2 · Ordered pivots | [PNG](cr122/F06-S2.png) | [SVG](cr122/F06-S2.svg) |
 | F06-S3 · Fixed HALF | [PNG](cr122/F06-S3.png) | [SVG](cr122/F06-S3.svg) |
+
+## CR-125 and CR-126 · Independent Tuple Ships and Table LOCK
+
+[Signed comparisons and source register](cr125/README.md) · [18-view witness](cr125/witness.json)
+
+| Subject | Locality | VA | VB |
+|---|---|---|---|
+| F06-S4 | A | [PNG](cr125/F06-S4-A-VA.png) · [SVG](cr125/F06-S4-A-VA.svg) | [PNG](cr125/F06-S4-A-VB.png) · [SVG](cr125/F06-S4-A-VB.svg) |
+| F06-S4 | B | [PNG](cr125/F06-S4-B-VA.png) · [SVG](cr125/F06-S4-B-VA.svg) | [PNG](cr125/F06-S4-B-VB.png) · [SVG](cr125/F06-S4-B-VB.svg) |
+| F06-S4 | MUTUAL | [PNG](cr125/F06-S4-MUTUAL-VA.png) · [SVG](cr125/F06-S4-MUTUAL-VA.svg) | [PNG](cr125/F06-S4-MUTUAL-VB.png) · [SVG](cr125/F06-S4-MUTUAL-VB.svg) |
+| D04-S1 | A | [PNG](cr125/D04-S1-A-VA.png) · [SVG](cr125/D04-S1-A-VA.svg) | [PNG](cr125/D04-S1-A-VB.png) · [SVG](cr125/D04-S1-A-VB.svg) |
+| D04-S1 | B | [PNG](cr125/D04-S1-B-VA.png) · [SVG](cr125/D04-S1-B-VA.svg) | [PNG](cr125/D04-S1-B-VB.png) · [SVG](cr125/D04-S1-B-VB.svg) |
+| D04-S1 | MUTUAL | [PNG](cr125/D04-S1-MUTUAL-VA.png) · [SVG](cr125/D04-S1-MUTUAL-VA.svg) | [PNG](cr125/D04-S1-MUTUAL-VB.png) · [SVG](cr125/D04-S1-MUTUAL-VB.svg) |
+| D04-S2 | A | [PNG](cr125/D04-S2-A-VA.png) · [SVG](cr125/D04-S2-A-VA.svg) | [PNG](cr125/D04-S2-A-VB.png) · [SVG](cr125/D04-S2-A-VB.svg) |
+| D04-S2 | B | [PNG](cr125/D04-S2-B-VA.png) · [SVG](cr125/D04-S2-B-VA.svg) | [PNG](cr125/D04-S2-B-VB.png) · [SVG](cr125/D04-S2-B-VB.svg) |
+| D04-S2 | MUTUAL | [PNG](cr125/D04-S2-MUTUAL-VA.png) · [SVG](cr125/D04-S2-MUTUAL-VA.svg) | [PNG](cr125/D04-S2-MUTUAL-VB.png) · [SVG](cr125/D04-S2-MUTUAL-VB.svg) |

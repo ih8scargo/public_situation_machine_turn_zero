@@ -164,3 +164,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Bill Green the Twentieth · CR-121 C01 supplement](bill-cr119/cr121/README.md) furnishes three conjoint coiling plates and the quantitative appointment register. [Witness](bill-cr119/cr121/witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr121/return.json).
 
 - [Bill Green the Twentieth · CR-122 F06 supplement](bill-cr119/cr122/README.md) records finite Screen and SEVENTH incidence, conditional pivot order and HALF re-election. [Witness](bill-cr119/cr122/witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr122/return.json)
+
+- [Bill Green XX · CR-125 and CR-126](bill-cr119/cr125/README.md) records 18 signed views, the two current localities, Cross LOCK and finite handle comparison. [Witness](bill-cr119/cr125/witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr125/return.json)
