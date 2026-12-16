@@ -181,9 +181,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.RetainedFifth do
 
   defp retained_tail?(prior, receipt, purchase) do
     tail = purchase["openingTail"]
+    registration = get_in(receipt, ~w(headTail tail))
 
-    tail == get_in(prior, ~w(reciprocalSuccession headTail tail point)) and
-      tail == get_in(receipt, ~w(headTail tail point)) and tail == receipt["pinning"]
+    registration == get_in(prior, ~w(reciprocalSuccession headTail tail)) and
+      tail == registration["point"] and tail == receipt["pinning"]
   end
 
   defp pointingable do

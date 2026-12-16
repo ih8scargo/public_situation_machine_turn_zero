@@ -150,6 +150,32 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     refute RetainedFifth.read(substitute, current(substitute), "A")
   end
 
+  test "an addressed opening retains the whole Tail and files the changed Road direction", s do
+    elected =
+      regard(s.draft, %{
+        "action" => "point",
+        "along" => 0,
+        "pivot" => 9,
+        "address" => [-0.125, -0.25]
+      })
+      |> open()
+
+    before = receipt(elected)
+    later = elected |> draft("Road terminal at the held addressed receiver", 2) |> open()
+    after_open = receipt(later)
+    old_tail = before["headTail"]["tail"]
+    road_tail = get_in(after_open, ~w(headTail roadTerminal tail))
+
+    assert current(later)["address"] == [-0.125, -0.25]
+    assert after_open["fifth"]["phase"] == "retained"
+    assert after_open["fifth"]["purchase"] == before["fifth"]["purchase"]
+    assert after_open["headTail"]["tail"] == old_tail
+    assert after_open["pinning"] == old_tail["point"]
+    assert road_tail["point"] == old_tail["point"]
+    refute road_tail["direction"] == old_tail["direction"]
+    refute road_tail["from"] == old_tail["from"]
+  end
+
   test "a historical opening keeps its original receipt and can supply its exact signed purchase",
        s do
     historical =

@@ -25,10 +25,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
     head = RibbonSection.head(receiver["center"], nil)
     section = RibbonSection.section(road)
     native = section["native"]
-    {tail, purchase, entry} = tail(road["path"], receiver)
+    directed = tail(road["path"], receiver)
+    {tail, purchase, entry} = retained_tail(proposal, preceding, directed)
     receipt = preceding && preceding["reciprocalSuccession"]
 
-    %{
+    read = %{
       "authority" => @authority,
       "circle" => circle(),
       "road" =>
@@ -75,7 +76,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeadTailRegistration do
       "inverse" =>
         "A/B/A retains the native section; planar Projectioning requires the original normal coordinate."
     }
+
+    case directed do
+      {^tail, ^purchase, ^entry} ->
+        read
+
+      {road_tail, road_purchase, road_entry} ->
+        Map.put(read, "roadTerminal", %{
+          "tail" => road_tail,
+          "signedTailPurchase" => road_purchase,
+          "finite" => road_entry
+        })
+    end
   end
+
+  defp retained_tail(
+         %{"apertureOffice" => "retained", "plane" => plane},
+         %{
+           "plane" => plane,
+           "reciprocalSuccession" => %{
+             "headTail" => %{
+               "tail" => %{"point" => point} = previous,
+               "receiving" => %{"signedTailPurchase" => purchase, "finite" => finite}
+             }
+           }
+         },
+         {%{"point" => point}, _, _}
+       ),
+       do: {previous, purchase, finite}
+
+  defp retained_tail(_, _, directed), do: directed
 
   @doc "Resolve the acquired leading Cage and Pocketing plane only from their bound TURN."
   def acquired(
