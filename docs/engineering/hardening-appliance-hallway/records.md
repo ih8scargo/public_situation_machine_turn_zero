@@ -182,3 +182,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Bill Green XX · CR-134 isolated native registration](bill-cr134/registration.exs) · [Body and support](bill-cr134/witness.json) · [Filing regressions](bill-cr134/filing_test.exs) · [Gobbs review diff](bill-cr134/native.patch) · [Receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7779953298)
 
 - [CR-134 · Bill Green the Twentieth · signed Seat and directed Filing Return](bill-cr134/README.md) · [Plan and section](bill-cr134/plan-section.svg) · [Test receipts](bill-cr134/verification.json) · [Native interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7780241454) · protected Registry succession pending.
+
+- [Bill Green XX · CR-136 carried sections](bill-cr136/axis.json) · [Three ordered ledgers](bill-cr136/ledger.json) · [Isolated reader and regression diff](bill-cr136/native.patch) · [Independent inverse and order control](bill-cr136/verify.py). Review custody only.

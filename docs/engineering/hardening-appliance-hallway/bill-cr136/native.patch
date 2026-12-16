@@ -1,0 +1,330 @@
+diff --git a/lib/public_situation_machine_turn_zero/architecture/carried_section.ex b/lib/public_situation_machine_turn_zero/architecture/carried_section.ex
+new file mode 100644
+index 00000000..32c45c3e
+--- /dev/null
++++ b/lib/public_situation_machine_turn_zero/architecture/carried_section.ex
+@@ -0,0 +1,103 @@
++defmodule PublicSituationMachineTurnZero.Architecture.CarriedSection do
++  @moduledoc """
++  Read-only CR-136 comparison in one owner's signed chart. Only the centered
++  transverse case is tested. A finite cut supplies no Table attachment.
++  """
++  alias PublicSituationMachineTurnZero.Architecture.{
++    CardRelationings,
++    Computatorium,
++    HeldPurchase,
++    SameMaterialSource
++  }
++
++  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
++    only: [add: 2, sub: 2, dot: 2, scale: 2, norm: 1]
++
++  def read(cards, chart, token) when chart in ~w(A B) and is_binary(token) do
++    with {%{turn: t, binding: b}, %{incidence: %{} = f, continuity: %{} = course} = held} <-
++           HeldPurchase.resolve(cards, chart, token),
++         receipt = t["reciprocalSuccession"],
++         %{"pointer" => p, "receiving" => r, "originating" => o, "handle" => h} <-
++           receipt["groundwardCoursing"],
++         true <-
++           p["authoredRevision"] == b.term and
++             p["cubicalReservation"] == SameMaterialSource.reservation_fields(b.reservation),
++         true <-
++           {o["source"], o["address"], o["plane"], o["chart"]} ==
++             {b.pocket, b.address, t["plane"], "A"},
++         true <-
++           {r["pocket"], r["address"], r["corners"], r["chart"]} ==
++             {b.pocket, b.address, receipt["faceB"], "B"},
++         true <-
++           r["predecessor"] == b.predecessor and
++             r["center"] == CardRelationings.point(t["plane"]["center"], "B"),
++         true <-
++           r["basis"] ==
++             Enum.map(t["plane"]["basis"], fn d ->
++               sub(CardRelationings.point(d, "B"), CardRelationings.point([0, 0, 0], "B"))
++             end),
++         [a, z | _] <- receipt["faceA"],
++         true <-
++           {h["turn"], h["source"], h["address"], h["from"], h["toward"], h["presented"]} ==
++             {b.turn, b.pocket, b.address, a, z, Enum.take(receipt["faceB"], 2)},
++         true <-
++           h["direction"] ==
++             PublicSituationMachineTurnZero.Workshop.MaterialRibbon.unit(sub(z, a)),
++         point = &CardRelationings.point(&1, chart),
++         true <- near(f.center, point.(receipt["headTail"]["tail"]["point"])),
++         [left, right, far_right, far_left] <- Enum.map(t["deformation"]["carried"], point),
++         [lo, hi] <- f.ends,
++         true <-
++           near(lo, scale(add(left, far_left), 0.5)) and
++             near(hi, scale(add(right, far_right), 0.5)),
++         half = Computatorium.measures().footing_here,
++         true <- 2 * half <= f.length,
++         comparison = for(s <- [-half, half], do: add(f.center, scale(f.u, s))),
++         rows =
++           Enum.map(
++             [lo, hi] ++ comparison ++ [point.(a), point.(z), left, right],
++             &measure(&1, f, chart)
++           ),
++         true <- Enum.all?(rows, &(&1.inverse < 1.0e-9)) do
++      %{
++        chart: chart,
++        turn: b.turn,
++        phase: held.phase,
++        pocket: b.pocket,
++        address: b.address,
++        frame: Map.take(f, [:center, :u, :v, :normal]),
++        section: Enum.take(rows, 2),
++        centered_footing_trial: Enum.slice(rows, 2, 2),
++        screen_handle: Enum.slice(rows, 4, 2),
++        carried_edge: Enum.drop(rows, 6),
++        pin: course.pin,
++        purchase_from: course.purchase_from,
++        reliable_start: course.current.here,
++        extent: course.current.extent,
++        table_axis: nil,
++        supported_pivot: nil,
++        fitted_segment_pinning: nil
++      }
++    else
++      _ -> nil
++    end
++  end
++
++  def read(_, _, _), do: nil
++
++  defp near(a, b), do: norm(sub(a, b)) < 1.0e-9
++
++  defp measure(p, f, chart) do
++    axes = [f.u, f.v, f.normal]
++    q = Enum.map(axes, &dot(sub(p, f.center), &1))
++    back = Enum.zip(axes, q) |> Enum.reduce(f.center, fn {d, k}, acc -> add(acc, scale(d, k)) end)
++    native = CardRelationings.native_point(p, chart)
++
++    %{
++      point: p,
++      local: q,
++      native: native,
++      inverse: max(norm(sub(back, p)), norm(sub(CardRelationings.point(native, chart), p)))
++    }
++  end
++end
+diff --git a/test/cr136_test.exs b/test/cr136_test.exs
+new file mode 100644
+index 00000000..70ca60d0
+--- /dev/null
++++ b/test/cr136_test.exs
+@@ -0,0 +1,215 @@
++defmodule PublicSituationMachineTurnZero.CR136Test do
++  use ExUnit.Case, async: true
++
++  alias PublicSituationMachineTurnZero.Architecture.{
++    CarriedSection,
++    HeldPurchase,
++    GroundwardUpstanding,
++    TraversalingPurchase
++  }
++
++  alias PublicSituationMachineTurnZero.Architecture.{
++    AtRestRestep,
++    AcquiredTail,
++    CardMotor,
++    CardRelationings,
++    FurnishingSurface,
++    InauguralComingAboard,
++    ResponsiveApproach,
++    SameMaterialSource,
++    TheatreStanding
++  }
++
++  # CR-092 synthetic course at bb85f4b1. Both acquisitions use the ordinary writer.
++  defp pair do
++    holding = "test"
++
++    command = fn cards, operation, attrs ->
++      {:ok, next} = CardMotor.command(cards, :ft, operation, Map.put(attrs, "holding", holding))
++      next
++    end
++
++    door = InauguralComingAboard.prepared()
++    [_, pocket | _] = InauguralComingAboard.pockets(door)
++
++    {:ok, prospect} =
++      InauguralComingAboard.prospect(door, pocket["key"], [0, 0], ResponsiveApproach.initial())
++
++    seated =
++      Enum.reduce(
++        [
++          {"inaugural_seat", %{}},
++          {"inaugural_within", %{"direction" => 1}},
++          {"inaugural_rooming", %{"door" => door}},
++          {"inaugural_confirm", %{"lock" => prospect}}
++        ],
++        CardMotor.initial(),
++        fn {operation, data}, cards -> command.(cards, operation, data) end
++      )
++
++    file = %{
++      "path" => ["garden"],
++      "descriptor" => %{"id" => "synthetic", "revision" => "synthetic-file-revision"}
++    }
++
++    draft = fn cards, text, index ->
++      cards
++      |> command.("ordinary_text", %{
++        "draft_source" => file,
++        "text" => text,
++        "turn" => Integer.to_string(index)
++      })
++      |> command.("ordinary_square", %{"index" => 3})
++    end
++
++    first_stage =
++      seated |> command.("ordinary_aboard", %{}) |> draft.("FIRST · synthetic String", 0)
++
++    first_stage =
++      command.(first_stage, "ordinary_regarding", %{
++        "occasion" => FurnishingSurface.ordinary_occasion(first_stage),
++        "action" => "point",
++        "along" => 0,
++        "pivot" => 0
++      })
++
++    first_proposal = FurnishingSurface.ordinary_proposal(first_stage)
++
++    first =
++      command.(first_stage, "surface_open", %{
++        "token" => FurnishingSurface.token(first_stage, first_proposal)
++      })
++
++    %{"index" => 1} = prior = TheatreStanding.current_turn(first)
++    next_stage = draft.(first, "R SECOND · synthetic String", 1)
++
++    %{prepared: %{preceding: 1}, acquired: %{turn: 1}} =
++      AtRestRestep.read(next_stage, holding, nil)
++
++    ^prior = TheatreStanding.current_turn(next_stage)
++    true = first["piece"] == next_stage["piece"]
++    nil = AtRestRestep.read(next_stage, "foreign", nil).prepared
++
++    bearing = prior["bearing"] - 1.25
++    proposal = FurnishingSurface.ordinary_proposal(next_stage, bearing)
++    token = FurnishingSurface.token(next_stage, proposal)
++
++    {:error, _} =
++      CardMotor.command(next_stage, :ft, "surface_open", %{
++        "token" => token,
++        "holding" => "foreign",
++        "bearing" => bearing
++      })
++
++    cards = command.(next_stage, "surface_open", %{"token" => token, "bearing" => bearing})
++    %{"index" => 2} = TheatreStanding.current_turn(cards)
++
++    {:error, _} =
++      CardMotor.command(cards, :ft, "surface_open", %{
++        "token" => token,
++        "holding" => holding,
++        "bearing" => bearing
++      })
++
++    {first_stage, first, next_stage, cards, command}
++  end
++
++  test "current ordered VII and signed predecessor remain distinct from prospective and visiting offices" do
++    {stage, first, next, cards, command} = pair()
++    token = fn c -> SameMaterialSource.read(c).binding.token end
++    refute CarriedSection.read(stage, "A", token.(first))
++    refute CarriedSection.read(cards, "A", token.(first))
++    assert CarriedSection.read(next, "A", token.(first)).turn == 1
++    refute CarriedSection.read(cards, "visitor", token.(cards))
++
++    rows =
++      for c <- [first, cards], chart <- ~w(A B) do
++        a = CarriedSection.read(c, chart, token.(c))
++        assert a
++        assert a == CarriedSection.read(command.(c, "regard", %{"delta" => 24}), chart, token.(c))
++        held = HeldPurchase.read(c, chart, token.(c))
++        assert held.comparison.inverse < 1.0e-9 and held.comparison.wrong_order > 1
++
++        refute held.pivot || held.incidence.supported_pivot || held.comparison.table_axis ||
++                 a.table_axis
++
++        for {row, x} <- Enum.zip(a.section ++ a.centered_footing_trial, [-2, 2, -1.5, 1.5]) do
++          [u, v, d] = row.local
++          assert_in_delta u, x, 1.0e-9
++          assert abs(v) + abs(d) + row.inverse < 1.0e-9
++        end
++
++        for row <- a.screen_handle, do: assert(List.last(row.local) < -1.7)
++        t = TheatreStanding.current_turn(c)
++
++        {_, _, local, axes, _, _} =
++          TraversalingPurchase.seventh_transfer(
++            t["plane"]["center"],
++            t["plane"]["basis"],
++            t["regarding"]
++          )
++
++        Map.merge(a, %{
++          source_local: local,
++          axes_va: axes,
++          control: held.comparison,
++          head_va: t["reciprocalSuccession"]["headTail"]["head"]["projected"]["point"]
++        })
++      end
++
++    [a, b, second, other] = rows
++    assert a.extent == 24 and second.extent == 27
++
++    assert a.pin == a.reliable_start and second.pin == a.frame.center and
++             second.pin == second.purchase_from
++
++    assert other.pin == b.frame.center and other.pin == CardRelationings.point(second.pin, "B")
++    assert second.reliable_start == a.reliable_start and second.pin != a.reliable_start
++    trail = AcquiredTail.read(cards, "A")
++    assert trail.same_path and not trail.same_registration
++    assert a.section != second.section
++
++    for {l, r} <- Enum.zip(a.section, b.section),
++        do:
++          assert(
++            CardRelationings.point(l.point, "B") == r.point or
++              (r.inverse < 1.0e-9 and
++                 Enum.zip_with(l.point, r.native, &abs(&1 - &2)) |> Enum.max() < 1.0e-9)
++          )
++
++    loom = GroundwardUpstanding.weaving(stage, AtRestRestep.read(stage, "test", nil), "A").loom
++    assert loom.pointer.cubical_reservation["extent"] == 24
++    refute loom.pointer.interim_tail || loom.pointer.fitted_segment_pinning
++    assert loom.road_tail["point"] == a.frame.center
++  end
++
++  test "receipt, provenance, endpoint order and independent address checks" do
++    {_, _, _, cards, _} = pair()
++    key = ["traversaling_purchase", "turns", Access.at(-1)]
++    r = key ++ ["reciprocalSuccession"]
++    g = r ++ ["groundwardCoursing"]
++    token = SameMaterialSource.read(cards).binding.token
++    t = TheatreStanding.current_turn(cards)
++    [_, right | _] = t["plane"]["corners"]
++
++    for {path, value} <- [
++          {key ++ ["aperture"], "other"},
++          {key ++ ~w(deformation fraction), 0.75},
++          {key ++ ~w(deformation carried), Enum.reverse(t["deformation"]["carried"])},
++          {g ++ ~w(handle from), right},
++          {g ++ ~w(handle direction), [0, 0, 0]},
++          {g ++ ~w(receiving center), t["plane"]["center"]},
++          {g ++ ~w(receiving basis), t["plane"]["basis"]},
++          {g ++ ~w(receiving chart), "A"},
++          {g ++ ~w(receiving corners), t["plane"]["corners"]},
++          {g ++ ~w(pointer), nil},
++          {g ++ ~w(pointer authoredRevision), "wrong"},
++          {g ++ ~w(weaving file), nil},
++          {r ++ ~w(revision), "other"},
++          {r ++ ["authoredMarks", "marks", Access.at(0), "identity"], "other"},
++          {r ++ ~w(headTail tail point), [0, 0, 0]}
++        ] do
++      refute CarriedSection.read(put_in(cards, path, value), "A", token), inspect(path)
++    end
++  end
++end
