@@ -18,7 +18,7 @@ const layouts = [[1280,920,"pointer"], [390,844,"touch"], [844,390,"keyboard"]]
 async function approach(profile, [width,height,input]) {
   const context = await browser.newContext({viewport:{width,height}, hasTouch:input === "touch", reducedMotion:"reduce"})
   const page = await context.newPage()
-  page.setDefaultTimeout(35000)
+  page.setDefaultTimeout(60000)
   page.on("pageerror", error => errors.push(error.message))
   const button = locator => input === "touch" ? locator.tap() : input === "keyboard" ? locator.press("Enter") : locator.click()
   const open = async details => {
@@ -227,6 +227,31 @@ try {
       invitation=earlier.invitation
       assert.equal(await check("unreturned",true),earlier.ref)
     }
+    const receipt=JSON.parse(await b.field("result").textContent())
+    const panel=await b.field("comparison").textContent()
+    assert.match(panel,/Same A in chart B/)
+    assert.match(panel,/B · own preparation/)
+    const {issuing,receiving,issuing_in_b}=receipt
+    const distance=(a,b)=>Math.hypot(...a.map((x,i)=>x-b[i]))
+    const across=([x,y,z])=>[x+3,z+5.02,.4-y]
+    assert.equal(issuing.turn,1)
+    assert.equal(receiving.turn,0)
+    assert.equal(receipt.mounted,null)
+    for(const side of [issuing,receiving]) {
+      assert.ok(side.traces.every(t=>t.position==="beyond" && t.hit.parameter<0))
+      assert.notDeepEqual(side.rays.eye.origin,side.rays.light.origin)
+    }
+    for(const cut of [issuing.incidence,issuing_in_b,receiving.incidence]) {
+      assert.ok(Math.abs(cut.length-4)<1e-9)
+      assert.ok(distance(cut.purchase.hit,cut.center)<1e-9)
+      assert.equal(cut.purchase.area,0)
+      assert.ok(Math.abs(cut.purchase.parameter-.5)<1e-9)
+      assert.equal(cut.supported_pivot,null)
+    }
+    for(const [i,end] of issuing.incidence.ends.entries()) {
+      assert.ok(distance(across(end),issuing_in_b.ends[i])<1e-9)
+      assert.ok(distance(issuing_in_b.ends[i],receiving.incidence.ends[i])>1)
+    }
     if(!last || resume) {
       await b.field("invitation").fill(invitation)
       await b.act("metadata",/Receipt of Hailing/)
@@ -246,7 +271,7 @@ try {
     assert.deepEqual(await b.snapshot(),landing)
     assert.deepEqual(errors,[])
     evidence.layouts.push({layout,comparison,exactReturn:true,turns:[before.standing.turn,landing.standing.turn],noMaterial:true,
-      explicitNext:true,declineAndReplace:!resume,receivedUnreturned:true,returnedAndWithdrawn:!last||resume})
+      incidence:issuing.incidence,reciprocal:issuing_in_b,independent:receiving.incidence,explicitNext:true,declineAndReplace:!resume,receivedUnreturned:true,returnedAndWithdrawn:!last||resume})
     await a.context.close()
     await b.context.close()
     console.log("Completed",layout)

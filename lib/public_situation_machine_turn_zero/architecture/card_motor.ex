@@ -151,13 +151,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         }
       end
 
-    %{bearing: account["bearing"], moves: moves}
+    cob = face(ordinal, chart) |> card_pointer()
+    signed = for p <- [cob.upon, cob.toward], p, do: CardRelationings.point(p, chart)
+    %{bearing: account["bearing"], moves: moves, half: signed}
   end
 
   def side(:tf), do: "B"
   def side(_), do: "A"
   def face(n, "A"), do: Map.fetch!(@cards, {n, "here"})
   def face(n, "B"), do: Map.fetch!(@cards, {n, "across"})
+
+  defp card_pointer(card) do
+    [origin | rest] = hd(card["paths"])
+    target = Enum.find(rest, &(&1 != origin))
+    %{upon: origin, toward: if(target, do: half_extent(origin, target))}
+  end
 
   def view(state, side) do
     optics = Map.merge(@rest, state["views"][side])
@@ -173,10 +181,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     card = face(effective["ordinal"], side)
     previous = if card["ordinal"] > 0, do: face(card["ordinal"] - 1, side)
     path = hd(card["paths"])
-    origin = hd(path)
     target = List.last(path)
-    bearing_target = Enum.find(path, &(&1 != origin))
-    cob = if bearing_target, do: half_extent(origin, bearing_target)
     subject = native_subject(card)
     cross = @filing["things"]["cross"]
     handle = cross["paths"] |> List.last() |> hd()
@@ -199,7 +204,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         purchase: @filing["things"]["sacral"]["point"]
       },
       toward: target,
-      cob: %{upon: origin, toward: cob},
+      cob: card_pointer(card),
       history: earlier,
       optics: optics,
       threshold_c: CardThreshold.read(effective, optics, side),

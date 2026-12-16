@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
     DirectedSleeve,
     HeadTailRegistration,
     HelicalNext,
+    HeldPurchase,
     ResoundingReceiver,
     ResponsiveApproach,
     RibbonSection,
@@ -55,6 +56,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
       receipt = turn["reciprocalSuccession"]
       crossing = crossing(receipt, occurrence, chart)
       pointer = pointer(pose.pointer, receipt["pinning"], chart)
+      held = HeldPurchase.read(cards, chart, token)
 
       %{
         chart: chart,
@@ -70,6 +72,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
         },
         crossing: crossing,
         pointer: pointer,
+        held: if(held, do: HeldPurchase.describe(held)),
+        comparison: held && held.comparison,
         directed: DirectedSleeve.read(turn, chart, terminal, pointer, crossing),
         alongside: AtRestGlass.traversaling_reservation(chart),
         staging: if(staged, do: Map.take(staged, [:locality, :phase, :lock])),

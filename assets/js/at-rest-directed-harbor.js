@@ -37,13 +37,28 @@ export function traceLabel(trace, bounds) {
     " ("+finite+") · depth "+depth.toFixed(5)
 }
 
+function incidence(label, cut) {
+  if (!cut) return label + " · no transverse centered Screen / SEVENTH cut"
+  const point = p => p.map(x => x.toFixed(6)).join(", ")
+  const line = cut.purchase
+  return label + " · Screen ∩ SEVENTH " + cut.length.toFixed(6) + " · " +
+    cut.ends.map(point).join(" → ") + (line ?
+      " · Purchase meets SEVENTH only at H (" + point(line.hit) + "). Line length " +
+      line.length.toFixed(6) + " · zero area. Local ends " + line.local.map(point).join(" → ") :
+      " · no unique central Purchase crossing established.")
+}
+
 export function receiptLines(r) {
   const rows=(name,side,gap)=>[name+" · TURN "+side.turn+" · "+side.phase.office,
     ...side.traces.map((t,i)=>(i+1)+"   "+traceLabel(t,r.bounds)),
     ...(gap ? ["Nearest of four hits at depth "+gap.depth.toFixed(7)+" · "+
       gap.distance.toFixed(7)+" depth units "+gap.side+" the selected span."] : [])]
   return ["Common purchase · "+r.purchase.kind+" · J06 ["+r.bounds.join(", ")+"]",
-    ...rows("A · issued",r.issuing,r.issuing_gap),...rows("B · receiving",r.receiving,r.receiving_gap),
+    ...rows("A · issued",r.issuing,r.issuing_gap),
+    incidence("A · retained",r.issuing.incidence),
+    incidence("Same A in chart B",r.issuing_in_b),
+    ...rows("B · receiving",r.receiving,r.receiving_gap),
+    incidence("B · own preparation",r.receiving.incidence),
     "Inverse residual "+r.inverse.toExponential(3)+" · mounting unqualified"].join("\n")
 }
 
@@ -202,6 +217,7 @@ export class DirectedHarbor {
         control("declined").hidden = true
         if (host.appliance.aperture.dataset.renderer==="three") {
           const group=this.drawing=this.stroke(r.purchase.boundary,0xffdc82,{closed:r.purchase.kind==="coplanar"})
+          if (r.issuing.incidence) group.add(this.stroke(r.issuing.incidence.ends,0xf8f5d3))
           group.add(this.stroke(r.issuing.section,0xeaaf75,{closed:true}))
           group.add(this.stroke(r.receiving_native,0x76d7cd,{closed:true}))
           for(const t of r.issuing.traces) group.add(this.stroke([t.from,t.toward],0x90b7ff))

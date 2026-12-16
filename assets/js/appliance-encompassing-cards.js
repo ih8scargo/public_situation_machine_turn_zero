@@ -290,7 +290,10 @@ export class EncompassingCards {
     this.item("standing").textContent = reading.standing
     this.item("inscription").textContent = reading.story.inscription
     this.item("passage").textContent = reading.story.passage
-    this.item("cob").textContent = reading.cob
+    const half = reading.motor.half
+    this.item("cob").textContent = [reading.cob,
+      half?.length === 2 && "Card HALF · " + half.map(point).join(" → ") + ".",
+      reading.purchase_reading].filter(Boolean).join(" ")
     this.item("identities").textContent = `Thing ${reading.thing} · Card ${reading.card} · ${reading.height_station} · Native return ${reading.native_return_to}`
     const {from, toward, tangent} = reading.direction
     if (this.view) this.item("move").replaceChildren(...reading.motor.moves.map(move =>

@@ -817,7 +817,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   defp verified_hailing(%{id: id} = registration, {:ok, _, _, _, saved, _}, grant, id) do
     if get_in(saved, ["hailingReceipts", grant["nonce"]]) == id,
-      do: ReceivedHailing.read(registration)
+      do: ReceivedHailing.read(registration, grant)
   end
 
   defp verified_hailing(_, _, _, _), do: nil
@@ -832,7 +832,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          {:ok, scope_b, lane_b, frame_b, saved_b, _}
        ) do
     with nil <- get_in(saved_b, ["hailingReceipts", grant["nonce"]]),
-         %{} = receipt <- ReceivedHailing.read(r) do
+         %{} = receipt <- ReceivedHailing.read(r, grant) do
       next_b =
         Map.put(
           saved_b,

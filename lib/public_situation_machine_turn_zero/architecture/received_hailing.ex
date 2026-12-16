@@ -6,6 +6,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
   """
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestRegarding,
+    AtRestStorybooking,
+    CommonPittoning,
     CardRelationings,
     CardThreshold,
     DirectedHarbor,
@@ -27,7 +29,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
   def offer(false, _, _, _, _), do: {:ok, nil}
 
   def offer(true, %{kind: "acquired", turn: turn} = source, pick, frame, cards) do
-    with %{} = section <-
+    with %{} = phase <- AtRestStorybooking.phase(turn),
+         true <- phase == source.phase and turn["index"] == source.index,
+         {:ok, _} <- AtRestStorybooking.replay(turn),
+         %{} = section <-
            SameMaterialCourse.selected_faces(
              cards,
              turn,
@@ -59,7 +64,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
   # A prepared B has its own authenticated authored frame. Use the native
   # projection and SEVENTH transfer without opening or sweeping that TURN.
   def prepare(a, %{kind: "saved"} = source, frame, cards, grant) do
-    with %{} = plan <- FurnishingSurface.ordinary_proposal(cards),
+    with true <- __MODULE__.binding(a) == grant["section"] and grant["from"] == a.frame,
+         true <- grant["toward"] == frame["identity"],
+         %{} = plan <- FurnishingSurface.ordinary_proposal(cards),
          true <- plan["from"] == source.index and source.index == 0,
          true <- plan["draftDigest"] == source.term and is_map(plan["authoringFrame"]),
          true <- plan["holdingCourse"] == frame["holding"],
@@ -169,7 +176,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
     }
   end
 
-  def read(%{issuing: a, receiving: b} = r) do
+  # Recheck the registration under Grounding's current two-row grant. A shared
+  # center, an earlier section or the visitor's own prepared plane cannot stand in.
+  def read(%{issuing: a, receiving: b} = r, grant) do
+    if r.id == DirectedHarbor.seal({grant, a, b, r.purchase}) and
+         r.particular == grant["binding"] and __MODULE__.binding(a) == grant["section"] do
+      registered(r, a, b)
+    end
+  end
+
+  defp registered(r, a, b) do
     # Transport actual points, never the near/far coordinates of B's own File.
     pairs = Enum.zip(a.section.near, a.section.far)
 
@@ -203,6 +219,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         issuing_gap: depth_gap(issuing.traces, a.section.bounds),
         receiving_gap: depth_gap(receiving.traces, a.section.bounds),
         receiving_native: b.seventh,
+        issuing_in_b: cut(a, r.purchase, "B"),
         reexpressed: traces(pairs, a.seventh, "B"),
         mounted: nil
       }
@@ -235,6 +252,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
     CardThreshold.resolve(coordinates, to["center"], to["basis"])
   end
 
+  defp cut(side, purchase, chart) do
+    sign = &CardRelationings.point(&1, chart)
+    line = if purchase.kind == "line", do: Enum.map(purchase.boundary, sign)
+
+    CommonPittoning.read(
+      Enum.map(side.plane["corners"], sign),
+      Enum.map(side.seventh, sign),
+      line
+    )
+  end
+
   defp presentation(side, pairs, purchase) do
     sign = &CardRelationings.point(&1, side.chart)
     screen = Enum.map(side.plane["corners"], sign)
@@ -256,6 +284,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
 
     %{
       chart: side.chart,
+      incidence: cut(side, purchase, side.chart),
       turn: side.turn,
       phase: side.phase,
       here: sign.(side.here),

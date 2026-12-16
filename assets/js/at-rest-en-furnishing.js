@@ -361,6 +361,8 @@ export class AtRestEnFurnishing {
       this.element("cards").replaceChildren(...reading.cards.map(card => {
         const row = document.createElement("li")
         row.textContent = `${card.title} · ${card.status} · A ${card.charts.A} · B ${card.charts.B}`
+        if (card.ordinal === 9 && reading.purchase_reading)
+          row.textContent += " · View A · " + reading.purchase_reading
         return row
       }))
     })

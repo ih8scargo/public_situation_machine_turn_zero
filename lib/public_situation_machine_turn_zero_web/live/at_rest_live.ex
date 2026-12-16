@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     SameMaterialCourse,
     SameMaterialGeometry,
     SameMaterialSource,
+    HeldPurchase,
     AtRestDocenting,
     AtRestHarbor,
     AtRestInheritedOffices,
@@ -669,7 +670,17 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       restep = socket.assigns.context.restep
       plane = restep.acquired || if(reading.chart == "A", do: restep.prepared)
       receiver = AtRestRegarding.receiver(plane, reading.chart)
-      {:reply, %{reading: Map.put(reading, :receiver, receiver)}, socket}
+      reading = Map.put(reading, :receiver, receiver)
+
+      reading =
+        if reading.ordinal in [5, 7, 9] and identity == :recognized do
+          held = HeldPurchase.current(socket.assigns.cards, reading.chart, restep)
+          Map.merge(reading, %{purchase: held, purchase_reading: HeldPurchase.describe(held)})
+        else
+          reading
+        end
+
+      {:reply, %{reading: reading}, socket}
     else
       false -> {:reply, %{refusal: :unappointed_profile}, socket}
       {:error, reason} -> {:reply, %{refusal: reason}, socket}
@@ -1449,7 +1460,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         socket.assigns[:en_furnishing_reference] ||
           PublicSituationMachineTurnZero.Architecture.EnFurnishing.reference()
 
-      {:reply, %{reading: reference},
+      # Only the static reference can be reused between readings.
+      reading =
+        if socket.assigns.identity == :recognized do
+          held = HeldPurchase.current(socket.assigns.cards, "A", socket.assigns.context.restep)
+          Map.put(reference, :purchase_reading, HeldPurchase.describe(held))
+        else
+          reference
+        end
+
+      {:reply, %{reading: reading},
        assign(socket, en_furnishing_reference: reference, undertaking_course: nil)}
     else
       _ -> {:reply, %{refusal: "Elect the current signed NINTH Consoling Surfacing."}, socket}

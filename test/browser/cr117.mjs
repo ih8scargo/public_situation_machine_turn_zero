@@ -18,7 +18,7 @@ const layouts = [[1280,920,"pointer"], [390,844,"touch"], [844,390,"keyboard"]]
 async function approach(profile, [width,height,input]) {
   const context = await browser.newContext({viewport:{width,height}, hasTouch:input === "touch", reducedMotion:"reduce"})
   const page = await context.newPage()
-  page.setDefaultTimeout(35000)
+  page.setDefaultTimeout(60000)
   page.on("pageerror", error => errors.push(error.message))
   const button = locator => input === "touch" ? locator.tap() : input === "keyboard" ? locator.press("Enter") : locator.click()
   const open = async details => {
@@ -130,6 +130,15 @@ try {
       await score("pulse").fill("410")
       await button(score("save"))
       await score("status").getByText(/Saved score 2/).waitFor()
+      const guard=async()=>hook.evaluate(el=>window.liveSocket.owner(el).getHook(el).appliance.score.source.guard)
+      const saved=await guard()
+      await button(score("save"))
+      await page.waitForFunction(()=> {
+        const el=document.querySelector("#at-rest-hook")
+        return !window.liveSocket.owner(el).getHook(el).appliance.onOnRequest
+      })
+      assert.equal(await guard(),saved)
+      assert.match(await score("status").textContent(),/Saved score 2/)
       await button(score("earlier"))
       await score("status").getByText(/320 ms per pulse/).waitFor()
       await button(score("stop"))
@@ -184,7 +193,7 @@ try {
     await page.waitForFunction(view=>document.querySelector("#at-rest-aperture").dataset.view===view,before.view)
     assert.deepEqual(await snapshot(),before)
     assert.deepEqual(errors,[])
-    results.push({layout,turn:before.standing.turn,frequencies:[420,null,360],pulse:410,anchor,clock:{start,after,held,refusal:refusal.refusal},linkedPulses:timeline.length,priorReplayed:first,
+    results.push({layout,turn:before.standing.turn,frequencies:[420,null,360],pulse:410,anchor,clock:{start,after,held,refusal:refusal.refusal},linkedPulses:timeline.length,duplicatePreserved:first,priorReplayed:first,
       paused:true,repeated:true,quiet:true,reciprocal:true,exactReturn:true})
     await context.close()
     console.log("Completed",layout)

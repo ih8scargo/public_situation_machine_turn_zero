@@ -121,6 +121,14 @@ export class SameMaterial {
           "Common TWO " + decimal(q.degrees) + "° · corner miss " + decimal(q.cornerMiss) +
           " · stock " + q.here.contacts.join(", ") + " / " + q.across.contacts.join(", ") +
           ". Direct join refused. " + footprint + pin + ". Folded tip and sleeve held."
+        if (p.held) this.part("section").textContent += " " + p.held
+        if (p.comparison) {
+          const c = p.comparison
+          this.part("section").textContent += " PRETEND · Bar and sacral axes " +
+            decimal(c.bar_distance) + " apart. UP OVER then UP AROUND ABOUT · inverse residual " +
+            c.inverse.toExponential(3) + " · reversed order moves a corner by " +
+            decimal(c.wrong_order) + ". The carried control is a comparison only."
+        }
         status.textContent = p.staging ? "Ready to RE-SEAT. TURN retained." : "No current seated locality."
         {
           const d = p.directed

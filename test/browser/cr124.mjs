@@ -1,0 +1,123 @@
+import assert from "node:assert/strict"
+import {readFile, writeFile} from "node:fs/promises"
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const entrance = process.env.PSM_BROWSER_MACHINE_URL
+const build = process.env.THIRTIETH_EXPECT_BUILD
+const fixture = JSON.parse(await readFile(process.env.PSM_CR109_FIXTURE_FILE, "utf8"))
+const evidencePath = process.env.PSM_EVIDENCE
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
+assert.match(build, /^[a-f0-9]{40}$/)
+
+const browser = await chromium.launch({
+  executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
+})
+const layouts = [[1280, 920, "pointer"], [390, 844, "touch"], [844, 390, "keyboard"]]
+const evidence = []
+
+async function approach(profile, width, height, input) {
+  const context = await browser.newContext({viewport: {width,height}, hasTouch: input === "touch", reducedMotion: "reduce"})
+  const page = await context.newPage()
+  page.setDefaultTimeout(60000)
+  const errors = []
+  page.on("pageerror", error => errors.push(error.message))
+  const act = control => input === "touch" ? control.tap() : input === "keyboard" ? control.press("Enter") : control.click()
+  const open = async details => {
+    if (await details.getAttribute("open") === null) await act(details.locator(":scope > summary"))
+  }
+  assert.equal((await page.goto(entrance)).status(), 200)
+  await page.locator(".phx-connected #at-rest-aperture[data-renderer=three]").waitFor()
+  await open(page.locator("#steward-profile"))
+  const form = page.locator("#steward-credentials")
+  await form.locator("#profile_name").fill(profile)
+  await form.locator("#profile_password").fill("synthetic-private-passphrase")
+  await Promise.all([page.waitForNavigation({waitUntil:"domcontentloaded"}),
+    act(form.locator('[name="profile[action]"][value="return"]'))])
+  await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
+  assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
+  await open(page.locator("#at-rest-things"))
+  await act(page.locator("#at-rest-choice-ninth-perch"))
+  await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
+  await page.locator("#at-rest-canvas").evaluate(() => new Promise(resolve =>
+    requestAnimationFrame(() => requestAnimationFrame(resolve))))
+  const pose = () => page.locator("#at-rest-aperture").evaluate(el =>
+    new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve(el.dataset.view)))))
+  const card = key => page.locator("#ninth-course-" + key)
+  const press = key => act(card(key))
+  const before = await pose()
+  await press("open")
+  const at = async chart => {
+    await page.waitForFunction(chart => JSON.parse(document.querySelector("[data-ninth-course]").dataset.reading ?? "null")?.chart === chart,chart)
+    return JSON.parse(await page.locator("[data-ninth-course]").getAttribute("data-reading"))
+  }
+  await at("A")
+  const rows=[]
+  const gap=(a,b)=>Math.hypot(...a.map((n,i)=>n-b[i]))
+  for(const ordinal of [5,7,9]) {
+    await card("card").selectOption(String(ordinal))
+    await page.waitForFunction(n=>JSON.parse(document.querySelector("[data-ninth-course]").dataset.reading || "null")?.ordinal===n,ordinal)
+    const a=await at("A")
+    assert.equal(a.purchase.state,"acquired")
+    assert.equal(a.purchase.turn,1)
+    assert.equal(a.purchase.pivot,null)
+    assert.match(await card("cob").textContent(),/Pivot unavailable/)
+    assert.ok(Math.abs(gap(...a.motor.half)-.5)<1e-9)
+    await open(card("approach"))
+    const entry=await pose()
+    await press("motor")
+    await press("restore")
+    assert.equal(await pose(),entry)
+    await press("reciprocal")
+    const b=await at("B")
+    assert.deepEqual(b.receiver.identity,a.receiver.identity)
+    assert.deepEqual(b.purchase.phase,a.purchase.phase)
+    for(const [i,[x,y,z]] of a.purchase.incidence.ends.entries())
+      assert.ok(gap(b.purchase.incidence.ends[i],[x+3,z+5.02,.4-y])<1e-9)
+    await press("reciprocal")
+    assert.deepEqual((await at("A")).purchase,a.purchase)
+    rows.push({ordinal,turn:a.purchase.turn,phase:a.purchase.phase,half:a.motor.half,
+      pointer:a.purchase.pointer,cut:a.purchase.incidence.length})
+  }
+  await press("return")
+  assert.equal(await pose(),before)
+  await open(page.locator("#at-rest-understage"))
+  const part=key=>page.locator("[data-en-"+key+"]")
+  const operate=key=>act(page.locator('[data-docent="furnishing-'+key+'"]'))
+  await operate("ask")
+  await part("status").getByText(/through U13/).waitFor()
+  await operate("yes")
+  await part("controls").waitFor()
+  await act(page.getByText("Card OUT-Reading-Mentings",{exact:true}))
+  assert.match(await part("cards").textContent(),/Acquired TURN 1.*Pivot unavailable/)
+  await operate("return")
+  await open(part("helmet"))
+  const trials=[]
+  for (const side of ["A","B"]) {
+    await part("helmet-face").selectOption(side)
+    await operate("helmet-arcs")
+    await part("helmet-arcs-status").getByText(new RegExp("Chart "+side+".*Acquired Road")).waitFor()
+    await part("helmet-address").fill("1")
+    await operate("helmet-bind")
+    await part("helmet-course-status").getByText(/Ready to RE-SEAT/).waitFor()
+    const {course}=JSON.parse(await part("helmet-course-reading").textContent())
+    assert.equal(course.chart,side)
+    assert.equal(course.binding.turn,1)
+    assert.match(await part("helmet-section").textContent(),/Pivot unavailable.*PRETEND/)
+    assert.ok(course.comparison.inverse<1e-9 && course.comparison.wrong_order>1)
+    assert.equal(course.comparison.table_axis,null)
+    assert.equal(await page.locator('[data-docent="furnishing-helmet-around-about"]').isDisabled(),true)
+    for(const key of ["seat","over","around-about","back"]) await operate("helmet-"+key)
+    trials.push(course.comparison)
+  }
+  await operate("helmet-return")
+  assert.equal(await pose(),before)
+  assert.deepEqual(errors,[])
+  evidence.push({width,height,input,rows,trials,exactReturn:true})
+  await context.close()
+  console.log("Completed",input)
+}
+try {
+  for (const layout of layouts) await approach(fixture.teacher,...layout)
+  await writeFile(evidencePath,JSON.stringify({build,evidence}))
+} finally { await browser.close() }
