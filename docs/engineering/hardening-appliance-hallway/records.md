@@ -150,3 +150,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-109 Receiving Return](gobbs-cr109/receiving.md) carries CR-108 and the receiving Human’s distinct election from 19c25756.
 
 - [Gobbs CR-109 · first connected receipt](gobbs-cr109/interim.md) at d16357c0 preserves the independent TURN 0 and four adverse receiving comparisons.
+
+- [Bill Green the Twentieth · CR-112 Engineering Return](bill-cr112/README.md) furnishes measured signed HALF reach, same-source SEVENTH, the current TURN and a changing native purchase witness. [Executable witness](bill-cr112/half-reach-witness.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr112/return.json).
