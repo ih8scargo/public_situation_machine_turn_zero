@@ -704,7 +704,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     head_tail =
       proposal
       |> HeadTailRegistration.read(road, prior)
-      |> admit_authored_head(authored_marks, piece, proposal["draftDigest"])
       |> Map.put("acquisition", "qualified computational")
       |> Map.put("result", %{
         "turn" => turn["index"],
@@ -753,6 +752,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     update_in(next, ["traversaling_purchase", "turns"], fn turns ->
       witness =
         witness
+        |> bind_authored_head(piece)
         |> bind_needle_from(previous, prior, turn)
         |> then(&FirstXtLineage.bind(previous, turn, &1))
 
@@ -761,15 +761,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     end)
   end
 
-  defp admit_authored_head(
-         head_tail,
-         %{"revision" => revision, "marks" => [first | _]},
-         %{"head" => head, "id" => material},
-         revision
+  defp bind_authored_head(
+         %{
+           "authoredMarks" => %{"revision" => revision, "marks" => [first | _]},
+           "revision" => revision,
+           "material" => material
+         } = witness,
+         %{"head" => head, "id" => material}
        ) do
     case first do
       %{"address" => 1, "mark" => ^head} ->
-        put_in(head_tail, ["head", "authoredOccasion"], %{
+        Map.put(witness, "authoredHead", %{
           "address" => 1,
           "identity" => first["identity"],
           "material" => material,
@@ -777,11 +779,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
         })
 
       _ ->
-        head_tail
+        witness
     end
   end
 
-  defp admit_authored_head(head_tail, _, _, _), do: head_tail
+  defp bind_authored_head(witness, _), do: witness
 
   # The Needle reads the same Pocketing as the predecessor, but its appointed
   # reference and the retained Road Tail have different source offices.

@@ -82,19 +82,23 @@ defmodule PublicSituationMachineTurnZero.GobbsNeedleStitchingTest do
     head = receipt["headTail"]["head"]
     first = hd(receipt["authoredMarks"]["marks"])
 
-    assert old["headTail"]["head"]["authoredOccasion"]["identity"] != first["identity"]
+    assert old["authoredHead"]["identity"] != first["identity"]
     assert head["authoredPredecessor"] == old["ribbonSection"]["authoredHead"]
     assert head["projected"] != nil
 
-    assert head["authoredOccasion"] == %{
+    assert receipt["authoredHead"] == %{
              "address" => 1,
              "identity" => first["identity"],
              "material" => receipt["material"],
              "revision" => receipt["revision"]
            }
 
-    assert receipt["stringingCustody"]["humanDatum"]["head"]["authoredOccasion"] ==
-             head["authoredOccasion"]
+    altered =
+      update_in(s.continued, ["traversaling_purchase", "turns", Access.at(-1)], fn turn ->
+        put_in(turn, ~w(reciprocalSuccession authoredHead address), 2)
+      end)
+
+    refute AcquiredTail.intact?(altered)
   end
 
   test "wrong or stale Needle appointments do not promote and ordinary capture remains available",

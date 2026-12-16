@@ -58,8 +58,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeStringing do
       },
       "humanDatum" => %{
         "office" => "Constitutioning Human Machine Piece · one elected Line",
-        "head" =>
-          Map.take(head, ~w(source originating projected authoredPredecessor authoredOccasion)),
+        "head" => Map.take(head, ~w(source originating projected authoredPredecessor)),
         "tail" => Map.take(tail, ~w(point charts direction)),
         "seventhSource" => "AnchoredProjectioning.lettering_chart/2",
         "seventh" => get_in(road, ["projection", "seven"])
