@@ -210,3 +210,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Receiving Return](bill-xx-closing-cob/receiving.md) · [Closing commission](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7785502486) · [Standing-down handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7785469983) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xx-closing-cob/entry.json).
 
 The review opens at Gobbs’s executable `0f86af71` under evidence seal `9d47ddf0`. First question is the signed pre-SIX COB occurrence across the folded Face. Existing holds continue.
+
+[Interim mathematical Return](bill-xx-closing-cob/interim.md) records the signed Screen-to-SEVENTH inverse, the pre-SIX occurrence still open, the finite receiver and cross-office operands, and the exact Gobbs interim replay.
