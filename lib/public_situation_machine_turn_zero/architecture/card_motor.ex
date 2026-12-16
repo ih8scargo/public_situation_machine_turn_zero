@@ -252,6 +252,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
   def command(state, :ft, "surface_text", data), do: FurnishingSurface.draft(state, data)
 
+  def command(state, :ft, "sounding_profile", %{:bar_session => _} = data) do
+    PublicSituationMachineTurnZero.Architecture.AtRestScore.save(state, data)
+  end
+
   def command(state, :ft, "sounding_profile", %{"profile_guard" => _} = data) do
     PublicSituationMachineTurnZero.Architecture.AtRestOnOn.appoint_profile(state, data)
   end

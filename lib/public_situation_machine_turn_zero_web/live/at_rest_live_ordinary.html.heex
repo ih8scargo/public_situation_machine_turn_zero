@@ -515,7 +515,9 @@
                 <p data-en-overlay-status role="status"></p>
               </fieldset>
               <details>
-                <summary>Card OUT-Reading-Mentings</summary><ul data-en-cards></ul>
+                <summary>Card OUT-Reading-Mentings</summary>
+                <blockquote>FROM HERE UPON THIS HERE APPROACHING LANDINGING</blockquote><ul data-en-cards>
+                </ul>
               </details>
               <details>
                 <summary>Particular Furnishings</summary><p data-en-resources></p><p data-en-cartridge>
@@ -590,9 +592,30 @@
             </div>
           </section>
           <p data-docent-geometry></p>
+          <blockquote data-docent-ray hidden>THIS ONE RAY FOR REGARDING</blockquote>
           <p data-docent-sounding-readiness role="status"></p>
           <details>
             <summary>PENDING UN-BUTTONING</summary>
+            <details id="at-rest-pulse">
+              <summary>Operator Clock · alongside ADVANCE</summary>
+              <blockquote>the Clock does not run the Machine.</blockquote>
+              <label>
+                Local pulse in milliseconds
+                <input type="number" min="100" max="4000" data-pulse="ms" placeholder="500" />
+              </label>
+              <label>
+                Rhythm · X accent, x beat, . rest
+                <input data-pulse="pattern" maxlength="64" placeholder="X.x." />
+              </label>
+              <button type="button" data-pulse="start">Start visual clock</button>
+              <button type="button" data-pulse="pause" disabled>Pause</button>
+              <button type="button" data-pulse="stop">Stop clock</button>
+              <p data-pulse="tick" aria-live="off"></p>
+              <p data-pulse="reading" role="status"></p>
+              <p>
+                PRETEND · learner and caregiver each observe from HERE. For a noticed obstacle, elect your own words through the existing private Hailing. No alert is sent by the clock.
+              </p>
+            </details>
             <p data-docent-eligible></p>
             <button type="button" data-docent="buttoning">BUTTONING · ADVANCE through the existing RE-STEP</button>
           </details>
@@ -961,6 +984,7 @@
           <output id="at-rest-roundabout-condition" role="status"></output>
           <details>
             <summary>Rail Line and Projectioning Law</summary>
+            <blockquote>WITH THIS ONE RAIL LINE standing up FROM XT TO XT</blockquote>
             <p id="at-rest-roundabout-law"></p>
             <pre id="at-rest-roundabout-measures" tabindex="0"></pre>
           </details>
@@ -1716,6 +1740,48 @@
               Hear native length comparison
             </button>
             <output id="at-rest-on-on-sound-reading" role="status"></output>
+            <details id="at-rest-score" hidden>
+              <summary>Common scaling · words, music and percussion</summary>
+              <p data-score="source" style="overflow-wrap:anywhere"></p>
+              <p>
+                ONE–NINE · 1/1 through 9/1. Elect any ratio of partials at your own Tone. SIX is the reference for 7/6. EIGHT over FOUR gives 2/1. ZERO stays quiet.
+              </p>
+              <label>
+                Milliseconds per pulse (100–4000)
+                <input data-score="pulse" type="number" min="100" max="4000" placeholder="500" />
+              </label>
+              <label>
+                Repeating rhythm · X accent, x beat, . rest
+                <input data-score="pattern" maxlength="64" placeholder="X.x." />
+              </label>
+              <p id="at-rest-score-help">
+                One frame per line. Enter first mark, count, frame pulses, word pulses, tone pulses, numerator, denominator, octave shift.
+                Marks start at 1. Use 0 pulses for silence or hidden words. Each frame lasts 1–64 pulses. Up to 32 frames.
+                For example, 1 2 4 3 2 7 6 0 shows marks 1–2 for three pulses and plays 7/6 for two.
+              </p>
+              <label>
+                Ordered frames <textarea
+                  data-score="frames"
+                  rows="4"
+                  cols="23"
+                  maxlength="4096"
+                  aria-describedby="at-rest-score-help"
+                ></textarea>
+              </label>
+              <label><input type="checkbox" data-score="percussion" />
+              Add percussion when SOUNDING is enabled</label>
+              <label><input type="checkbox" data-score="repeat" /> Repeat until stopped</label>
+              <p>Save replaces your one current score. The clock never advances the material.</p>
+              <button type="button" data-score="preview">Preview edits</button>
+              <button type="button" data-score="save">Save score</button>
+              <button type="button" data-score="replay">Replay saved score</button>
+              <button type="button" data-score="clear">Clear saved score</button>
+              <button type="button" data-score="pause">Pause</button>
+              <button type="button" data-score="stop">Stop</button>
+              <p data-score="status" role="status"></p>
+              <p data-score="clock" aria-live="off"></p>
+              <strong data-score="word" style="white-space:pre-wrap;overflow-wrap:anywhere"></strong>
+            </details>
             <button
               type="button"
               id="at-rest-open-closure"

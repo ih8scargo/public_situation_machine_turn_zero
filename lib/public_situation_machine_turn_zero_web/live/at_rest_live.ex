@@ -18,6 +18,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestInscriptioning,
     AtRestNativeIII,
     AtRestOnOn,
+    AtRestScore,
     AtRestRecursive,
     AtRestRestep,
     AtRestStorybooking,
@@ -1101,6 +1102,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         params["operation"] == "closure" ->
           AtRestOnOn.closure(state, context.receiver_revision, cards, holding, params)
 
+        params["operation"] in ["score-save", "score-preview", "score-replay", "score-clear"] ->
+          on_on_score(socket, state, cards, context.receiver_revision, params)
+
         params["operation"] in ["sound", "tone"] ->
           on_on_comparison(socket, state, cards, context.receiver_revision, params)
 
@@ -1114,7 +1118,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     result =
       case result do
         {:ok, next, %{reading: _} = reply} ->
-          {:ok, next, Map.put(reply, :tone, AtRestOnOn.tone_reference(cards))}
+          {:ok, next, Map.merge(reply, on_on_info(socket, cards, next))}
 
         other ->
           other
@@ -2330,6 +2334,52 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
      }, assign(socket, tamping_session: next)}
   end
 
+  defp on_on_info(socket, cards, state) do
+    info = %{tone: AtRestOnOn.tone_reference(cards)}
+
+    if socket.assigns.identity == :recognized and socket.assigns.succession == true do
+      Map.put(info, :score, AtRestScore.read(cards, socket.assigns.holding, state))
+    else
+      info
+    end
+  end
+
+  defp on_on_score(socket, state, cards, revision, params) do
+    holding = socket.assigns.holding
+
+    with true <- socket.assigns.identity == :recognized and socket.assigns.succession == true,
+         {:ok, _, %{sound: _}} <- AtRestOnOn.sound(state, revision, params),
+         :ok <- AtRestOnOn.check_subject(cards, holding, state.subject),
+         source = AtRestScore.read(cards, holding, state),
+         true <- params["guard"] == source.guard do
+      case params["operation"] do
+        command when command in ["score-save", "score-clear"] ->
+          data = %{
+            :bar_session => state,
+            "guard" => source.guard,
+            "choice" => if(command == "score-clear", do: "clear", else: params["choice"]),
+            "expected_sequence" => cards["sequence"],
+            "expected_holding" => holding
+          }
+
+          with {:ok, saved} <-
+                 Grounding.card_event(socket.assigns.owner, :ft, "sounding_profile", data, cards) do
+            {:ok, state, %{score: AtRestScore.read(saved, holding, state)}}
+          end
+
+        command ->
+          choice = if command == "score-replay", do: source.choice, else: params["choice"]
+
+          with {:ok, plan} <- AtRestScore.compile(source, choice) do
+            {:ok, state, %{plan: plan}}
+          end
+      end
+    else
+      {:error, reason} -> {:error, reason}
+      _ -> {:error, "Recover the current authenticated source, station and score."}
+    end
+  end
+
   defp on_on_comparison(socket, state, cards, revision, params) do
     tone = AtRestOnOn.tone_reference(cards)
     holding = socket.assigns.holding
@@ -2355,7 +2405,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                  },
                  cards
                ) do
-          {:ok, next, %{tone: AtRestOnOn.tone_reference(saved)}}
+          {:ok, next, on_on_info(socket, saved, next)}
         else
           _ ->
             {:error,

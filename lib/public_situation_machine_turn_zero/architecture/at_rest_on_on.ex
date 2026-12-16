@@ -343,6 +343,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOnOn do
     end
   end
 
+  def check_subject(cards, holding, subject) do
+    with :ok <- eligible(cards, holding),
+         ^subject <- authored_subject(cards, holding) do
+      :ok
+    else
+      _ -> {:error, "Recover the current signed Road in this Holding."}
+    end
+  end
+
   defp authored_subject(cards, holding) do
     proposal = FurnishingSurface.ordinary_proposal(cards)
 

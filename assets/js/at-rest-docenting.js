@@ -122,6 +122,7 @@ export class AtRestDocenting {
   operate(action, button) {
     if (this.busy) return
     if (action.startsWith("furnishing-")) return this.furnishing.operate(action.slice("furnishing-".length))
+    if (action === "return") this.appliance.pulse?.stop()
     if (action === "return") return this.standEntering ? this.leaveStand() : this.leave()
     if (action === "stand-return") return this.leaveStand()
     if (action === "stand-own" || action === "stand-reciprocal") {
@@ -630,6 +631,7 @@ export class AtRestDocenting {
       restep?.token && "Cross LOCKED · sweep downward from the top of the Monitor TOWARD HERE"
     ].filter(Boolean).join(" · ")
     const glass = acquired?.glass_comparison
+    this.element("ray").hidden = !glass?.incidence
     this.element("geometry").textContent = glass
       ? `Filed Eye at the Glass plane · X = ${glass.incidence.point[0].toFixed(9)} · ${glass.incidence.inside ? "inside finite Glass" : "outside finite Glass stock"}`
       : ""

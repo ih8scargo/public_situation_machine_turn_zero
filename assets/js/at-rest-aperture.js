@@ -1,3 +1,4 @@
+import {AtRestScore, OperatorClock} from "./at-rest-score"
 import {AtRestDocenting} from "./at-rest-docenting"
 import {AtRestConjoint} from "./at-rest-conjoint"
 import {AtRestRoomingFashion} from "./at-rest-rooming-fashion"
@@ -339,6 +340,11 @@ class Aperture {
     if (undulation) this.undulation = new AtRestUndulation(this, undulation)
     this.sounding = new AtRestSounding(this.element("sounding"), this.abort.signal,
       changes => this.sendPreference("at-rest-sounding-preference", {changes}))
+    const pulse = this.element("pulse")
+    if (pulse) this.pulse = new OperatorClock(pulse, this.abort.signal)
+    const score = this.element("score")
+    if (score) this.score = new AtRestScore(score, this.sounding,
+      (operation, data) => this.requestOnOn(operation, data), this.abort.signal)
     this.listen(this.aperture, "pointerleave", () => this.hover(null))
     this.disclosure = root.dataset.disclosure
     this.observeDisclosure = new MutationObserver(() => this.updateDisclosure())
@@ -659,6 +665,8 @@ class Aperture {
         status.textContent = "The source Standing changed. Open the current Reading to continue."
       }
     }
+    this.pulse?.observe(current, packet)
+    if (current) this.score?.stop()
     this.context = packet
     this.sounding.receiveScope(packet.scope)
     this.aperture.dataset.contextGeneration = String(packet.generation)
@@ -2565,11 +2573,14 @@ class Aperture {
 
   requestOnOn(operation, data = {}, then) {
     if (operation === "return") {
+      this.score?.clear()
       this.onOnRequest = null
       this.sounding.release()
     }
     if (this.onOnRequest) return
     const architecture = this.architecture
+    this.score?.stop()
+    const scoreSerial = this.score?.serial
     this.sounding.stopNative()
     this.element("on-on-sound-reading").textContent = ""
     const request = this.onOnRequest = Symbol()
@@ -2603,6 +2614,11 @@ class Aperture {
         this.closureViewPrior = null
         architecture.onOn = null
         architecture.closure = null
+      }
+      if (reply.reading || reply.score) this.score?.read(reply.score, architecture.onOn)
+      if (this.score && operation.startsWith("score-") && this.score.serial === scoreSerial) {
+        if (reply.refusal) this.score.stop(reply.refusal)
+        if (reply.plan) this.score.start(reply.plan)
       }
       if (reply.selectioning) this.sounding.selection(reply.selectioning)
       if (reply.refusal) this.sounding.stopNative()
@@ -2642,6 +2658,7 @@ class Aperture {
   }
 
   resetOnOn() {
+    this.score?.clear()
     if (this.onOnRequest || this.onOnToken) this.sounding.release()
     this.onOnTone = null
     this.element("on-on-sound-reading").textContent = ""
@@ -3694,6 +3711,7 @@ class Aperture {
     this.roundabout?.release()
     for (const contact of this.contacts.values()) clearTimeout(contact.disclosure)
     this.onOnRequest = null
+    this.score?.clear()
     this.sounding.destroy()
     this.abort.abort()
     this.observeDisclosure.disconnect()

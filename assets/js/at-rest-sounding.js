@@ -50,7 +50,10 @@ export class AtRestSounding {
     Object.assign(this.preferences, preferences)
     const {level, muted} = this.preferences
     this.output?.gain.rampTo(muted ? 0 : level * 0.0015, 0.025)
-    if (muted || level === 0) this.stopNative()
+    if (muted || level === 0) {
+      this.stopNative()
+      this.stopScore()
+    }
     this.render()
   }
 
@@ -104,9 +107,32 @@ export class AtRestSounding {
     return "Sounding " + hz + " → " + end.toFixed(3) + " Hz."
   }
 
+  scorePulse({event, local, stroke}, level, percussion, pulse, late) {
+    this.disposeVoice(this.beat)
+    if (local === 0 || local >= event.notes) this.disposeVoice(this.note)
+    if (this.destroyed || this.test.disabled || !(level > 0 && level <= .10)) return
+    // Split the elected absolute cap between both voices under the one master.
+    const gain = level / .15
+    if (percussion && stroke !== "." && late < pulse - 50) {
+      this.beat = this.play(160, 80, .05, gain * (stroke === "X" ? .35 : .16))
+    }
+    const remaining = event.notes * pulse - late
+    if (local === 0 && event.hz >= 80 && event.hz <= 880 && remaining >= 50)
+      this.note = this.play(event.hz, event.hz, remaining / 1000, gain * .65)
+  }
+
+  stopScore() {
+    this.disposeVoice(this.note)
+    this.disposeVoice(this.beat)
+    this.note = this.beat = null
+  }
+
   stopNative() {
-    const oscillator = this.nativeVoice
+    this.disposeVoice(this.nativeVoice)
     this.nativeVoice = null
+  }
+
+  disposeVoice(oscillator) {
     const envelope = this.voices.get(oscillator)
     if (!envelope) return
     this.voices.delete(oscillator)
@@ -141,6 +167,7 @@ export class AtRestSounding {
 
   release() {
     ++this.epoch
+    this.stopScore()
     this.nativeVoice = null
     this.context?.removeEventListener("statechange", this.onState)
     const voices = [...this.voices]
