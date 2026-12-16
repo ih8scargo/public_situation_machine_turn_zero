@@ -1,0 +1,677 @@
+{
+  "authority": "ac0c44bace7c25e7907e08182f0209bbb91d7e86",
+  "hallReadback": "bac881f0a9a1a897820935a80186a951bbbdfd04",
+  "interim": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7760058867",
+  "sealed": {
+    "executable": "768b66a03bc5a8f993a30e770358fc24ecc57b13",
+    "fixture": "test/browser/cr091_fixture.exs",
+    "driver": "test/browser/cr091.mjs",
+    "connected": {
+      "build": "768b66a03bc5a8f993a30e770358fc24ecc57b13",
+      "evidence": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "turn": 1,
+          "visitorTurn": 0,
+          "inverse": 5.438959822042073E-16,
+          "rays": [
+            {
+              "uv": [
+                0.5,
+                0.5
+              ],
+              "perch": false,
+              "seventh": "endpoint",
+              "through": [
+                "seventh",
+                "near",
+                "far",
+                "eighth"
+              ],
+              "returnError": 4.440892098500626E-16
+            },
+            {
+              "uv": [
+                0.5,
+                0.5
+              ],
+              "perch": false,
+              "seventh": "endpoint",
+              "through": null,
+              "returnError": null
+            }
+          ]
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "turn": 1,
+          "visitorTurn": 0,
+          "inverse": 5.438959822042073E-16,
+          "rays": [
+            {
+              "uv": [
+                0.5,
+                0.5
+              ],
+              "perch": false,
+              "seventh": "endpoint",
+              "through": [
+                "seventh",
+                "near",
+                "far",
+                "eighth"
+              ],
+              "returnError": 4.440892098500626E-16
+            },
+            {
+              "uv": [
+                0.5,
+                0.5
+              ],
+              "perch": false,
+              "seventh": "endpoint",
+              "through": null,
+              "returnError": null
+            }
+          ]
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "turn": 1,
+          "visitorTurn": 0,
+          "inverse": 5.438959822042073E-16,
+          "rays": [
+            {
+              "uv": [
+                0.5,
+                0.5
+              ],
+              "perch": false,
+              "seventh": "endpoint",
+              "through": [
+                "seventh",
+                "near",
+                "far",
+                "eighth"
+              ],
+              "returnError": 4.440892098500626E-16
+            },
+            {
+              "uv": [
+                0.5,
+                0.5
+              ],
+              "perch": false,
+              "seventh": "endpoint",
+              "through": null,
+              "returnError": null
+            }
+          ]
+        }
+      ]
+    },
+    "javascriptChecks": 3
+  },
+  "firstAdvancing": {
+    "executable": "62981d82814d7a49bc2cc4ed505ffd0d9a54aaf5",
+    "isolatedModules": {
+      "order_and_source": {
+        "exact_return": true,
+        "prior": 1,
+        "isolated_turn": 2,
+        "duplicate_refused": true
+      },
+      "distinct_pose": {
+        "pivot": 31,
+        "local_inverse": 2.5121479338940403E-15,
+        "ray_cut_parameters": {
+          "eye": {
+            "parameters": [
+              0.9786798119934487,
+              1.036675775215213,
+              2.1869290457802024
+            ],
+            "perch": false,
+            "aimed": [
+              0.4999999999999998,
+              0.5
+            ],
+            "seventh": false,
+            "seventh_position": "endpoint",
+            "seventh_parameter": 1.0
+          },
+          "light": {
+            "parameters": [
+              0.0,
+              2.72023695119119,
+              56.67160314981641
+            ],
+            "perch": false,
+            "aimed": [
+              0.5,
+              0.5
+            ],
+            "seventh": false,
+            "seventh_position": "endpoint",
+            "seventh_parameter": 1.0
+          }
+        },
+        "same_local_openings_across_charts": true
+      },
+      "conditional_read": {
+        "applied": false,
+        "without_request": "No RE-SOUNDING request",
+        "without_buttoning": "Gallery floor mixing to particular Pocketing",
+        "with_synthetic_ticket": "Cupping ALONG THROUGH Tunneling · YT TOWARD YT FROM OVER ACROSS THERE TOWARD HERE · Cup UP OVER Horn",
+        "stale_refused": true,
+        "b_refused": true,
+        "duplicate_roll": "The same Letter refuses a duplicate roll.",
+        "mounted_release": "RE-SOUNDING refused. Recover the actual signed hand, steering-column mount, finite opened phase and the same asymmetric Letter on the independently assenting receiving Monitor.",
+        "wrong_receiver": "The Horn refuses the wrong receiving locality."
+      },
+      "directed_sleeve": {
+        "b": {
+          "phase": 0,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "center": "coincident",
+          "road": "endpoint",
+          "lattice": [
+            "through",
+            "through",
+            "beyond",
+            "beyond"
+          ],
+          "toes": [
+            "beyond",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "fashioning": [
+            [
+              "floor",
+              "outside",
+              false
+            ],
+            [
+              "acquiredCeiling",
+              "outside",
+              false
+            ],
+            [
+              "approachingFloor",
+              "outside",
+              false
+            ],
+            [
+              "nextApproachingCeiling",
+              "outside",
+              false
+            ]
+          ],
+          "mounted": null
+        },
+        "a": {
+          "phase": 0,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "center": "coincident",
+          "road": "endpoint",
+          "lattice": [
+            "through",
+            "through",
+            "beyond",
+            "beyond"
+          ],
+          "toes": [
+            "beyond",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "fashioning": [
+            [
+              "floor",
+              "outside",
+              false
+            ],
+            [
+              "acquiredCeiling",
+              "outside",
+              false
+            ],
+            [
+              "approachingFloor",
+              "outside",
+              false
+            ],
+            [
+              "nextApproachingCeiling",
+              "outside",
+              false
+            ]
+          ],
+          "mounted": null
+        }
+      }
+    }
+  },
+  "current": {
+    "executable": "552cb11451cc073b4999c5e2a3403ab7cfebd7f4",
+    "exactNativeReplay": {
+      "order_and_source": {
+        "prior": 1,
+        "isolated_turn": 2,
+        "duplicate_refused": true,
+        "exact_return": true
+      },
+      "distinct_pose": {
+        "pivot": 31,
+        "local_inverse": 2.5121479338940403E-15,
+        "ray_cut_parameters": {
+          "eye": {
+            "parameters": [
+              0.9786798119934487,
+              1.036675775215213,
+              2.1869290457802024
+            ],
+            "seventh": false,
+            "aimed": [
+              0.4999999999999998,
+              0.5
+            ],
+            "seventh_position": "endpoint",
+            "perch": false,
+            "seventh_parameter": 1.0
+          },
+          "light": {
+            "parameters": [
+              0.0,
+              2.72023695119119,
+              56.67160314981641
+            ],
+            "seventh": false,
+            "aimed": [
+              0.5,
+              0.5
+            ],
+            "seventh_position": "endpoint",
+            "perch": false,
+            "seventh_parameter": 1.0
+          }
+        },
+        "same_local_openings_across_charts": true
+      },
+      "conditional_read": {
+        "applied": false,
+        "without_request": "No RE-SOUNDING request",
+        "without_buttoning": "Gallery floor mixing to particular Pocketing",
+        "with_synthetic_ticket": "Cupping ALONG THROUGH Tunneling · YT TOWARD YT FROM OVER ACROSS THERE TOWARD HERE · Cup UP OVER Horn",
+        "stale_refused": true,
+        "b_refused": true,
+        "duplicate_roll": "The same Letter refuses a duplicate roll.",
+        "mounted_release": "RE-SOUNDING refused. Recover the actual signed hand, steering-column mount, finite opened phase and the same asymmetric Letter on the independently assenting receiving Monitor.",
+        "wrong_receiver": "The Horn refuses the wrong receiving locality."
+      },
+      "directed_sleeve": {
+        "a": {
+          "phase": 0,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "mounted": null,
+          "fashioning": [
+            [
+              "floor",
+              "outside",
+              false,
+              null
+            ],
+            [
+              "acquiredCeiling",
+              "outside",
+              false,
+              null
+            ],
+            [
+              "approachingFloor",
+              "outside",
+              false,
+              null
+            ],
+            [
+              "nextApproachingCeiling",
+              "outside",
+              false,
+              null
+            ]
+          ],
+          "center": "coincident",
+          "road": "endpoint",
+          "toes": [
+            "beyond",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "lattice": [
+            "through",
+            "through",
+            "beyond",
+            "beyond"
+          ]
+        },
+        "b": {
+          "phase": 0,
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "mounted": null,
+          "fashioning": [
+            [
+              "floor",
+              "outside",
+              false,
+              null
+            ],
+            [
+              "acquiredCeiling",
+              "outside",
+              false,
+              null
+            ],
+            [
+              "approachingFloor",
+              "outside",
+              false,
+              null
+            ],
+            [
+              "nextApproachingCeiling",
+              "outside",
+              false,
+              null
+            ]
+          ],
+          "center": "coincident",
+          "road": "endpoint",
+          "toes": [
+            "beyond",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "lattice": [
+            "through",
+            "through",
+            "beyond",
+            "beyond"
+          ]
+        }
+      }
+    },
+    "native": {
+      "tests": 11,
+      "failures": 0,
+      "seed": 95094
+    },
+    "javascript": {
+      "tests": 5,
+      "failures": 0
+    },
+    "replay": "Run native-replay.exs with MIX_ENV=dev mix run --no-start --no-deps-check from this exact checkout",
+    "connected": {
+      "build": "552cb11451cc073b4999c5e2a3403ab7cfebd7f4",
+      "sleeve": [
+        {
+          "fashioning": [
+            [
+              "floor",
+              "outside",
+              false,
+              null
+            ],
+            [
+              "acquiredCeiling",
+              "outside",
+              false,
+              null
+            ],
+            [
+              "approachingFloor",
+              "outside",
+              false,
+              null
+            ],
+            [
+              "nextApproachingCeiling",
+              "outside",
+              false,
+              null
+            ]
+          ],
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "center": "coincident",
+          "road": "endpoint",
+          "pointer": null,
+          "toes": [
+            "beyond",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "lattice": [
+            "through",
+            "through",
+            "beyond",
+            "beyond"
+          ]
+        },
+        {
+          "fashioning": [
+            [
+              "floor",
+              "outside",
+              false,
+              null
+            ],
+            [
+              "acquiredCeiling",
+              "outside",
+              false,
+              null
+            ],
+            [
+              "approachingFloor",
+              "outside",
+              false,
+              null
+            ],
+            [
+              "nextApproachingCeiling",
+              "outside",
+              false,
+              null
+            ]
+          ],
+          "regarding": [
+            "boundary",
+            "boundary",
+            "boundary",
+            "boundary"
+          ],
+          "center": "coincident",
+          "road": "endpoint",
+          "pointer": null,
+          "toes": [
+            "beyond",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "lattice": [
+            "through",
+            "through",
+            "beyond",
+            "beyond"
+          ]
+        }
+      ],
+      "eye": {
+        "perch": 4.790271226415097,
+        "passage": 1.317524142757886
+      },
+      "light": {
+        "perch": 4.790271226415097,
+        "passage": null
+      }
+    },
+    "driver": "test/browser/cr094.mjs",
+    "fixture": "test/browser/cr094_fixture.exs"
+  },
+  "distinctDisplayControl": {
+    "scope": "synthetic CSS pixel reference with immutable native material; no alternate mounted aperture",
+    "desktop": {
+      "screen": [
+        1280,
+        920
+      ],
+      "aperture": [
+        960,
+        540
+      ],
+      "near": [
+        [
+          0,
+          510
+        ],
+        [
+          960,
+          510
+        ],
+        [
+          960,
+          30
+        ],
+        [
+          0,
+          30
+        ]
+      ],
+      "projected": [
+        [
+          240,
+          405
+        ],
+        [
+          720,
+          405
+        ],
+        [
+          720,
+          135
+        ],
+        [
+          240,
+          135
+        ]
+      ]
+    },
+    "portrait": {
+      "screen": [
+        390,
+        844
+      ],
+      "aperture": [
+        350,
+        600
+      ],
+      "near": [
+        [
+          0,
+          387.5
+        ],
+        [
+          350,
+          387.5
+        ],
+        [
+          350,
+          212.5
+        ],
+        [
+          0,
+          212.5
+        ]
+      ],
+      "projected": [
+        [
+          87.5,
+          450
+        ],
+        [
+          262.5,
+          450
+        ],
+        [
+          262.5,
+          150
+        ],
+        [
+          87.5,
+          150
+        ]
+      ]
+    },
+    "sameSource": true,
+    "leftToRight": true,
+    "unchangedAspect": 2,
+    "signedOrder": {
+      "appointed": [
+        "seventh",
+        "near",
+        "far",
+        "eighth"
+      ],
+      "lateReadbackRetained": [
+        "near",
+        "far",
+        "seventh",
+        "eighth"
+      ],
+      "lateOrdinaryStation": false
+    }
+  }
+}
