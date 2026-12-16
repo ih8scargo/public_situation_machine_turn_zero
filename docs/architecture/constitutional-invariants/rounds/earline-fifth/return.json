@@ -1,0 +1,799 @@
+{
+  "entry": {
+    "commit": "22e915dfc4f365b7771e694c594fbb93ecb94c66",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-fifth/entry.json"
+  },
+  "candidate": "46dd18a9ab71a17ece98ed19a7087f85e26c7906",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-fifth/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-fifth/README.md",
+    "docs/engineering/hardening-appliance-hallway/earline-fifth/witness.exs",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "77e4bfdc2298f72bdf2c51483f4ff62ee3f3bc03",
+    "profile": "Independent retained Tail and prospective versus confirmed FIFTH Inspectioning"
+  },
+  "register": {
+    "commit": "46dd18a9ab71a17ece98ed19a7087f85e26c7906",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The independent evidence branch preserves the operative sources and documents the exact verified and held scope in the Hallway Return."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Pinned Human commissioning, governing Standing and exact role-issue readbacks. Candidate scopes and verified index are in the Hallway.",
+      "evidence": {
+        "commit": "46dd18a9ab71a17ece98ed19a7087f85e26c7906",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-fifth/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Replayed the six-TURN matrix and two executive controls against the exact seal and candidate executables. The witness records the retained Tail discrepancy and revised remedy, with physical FIFTH and joint fit held.",
+      "evidence": {
+        "commit": "46dd18a9ab71a17ece98ed19a7087f85e26c7906",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-fifth/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Full applicable regression, JavaScript and focused independent witnesses at each exact executable, with scope and results recorded in the Hallway.",
+      "evidence": {
+        "commit": "46dd18a9ab71a17ece98ed19a7087f85e26c7906",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-fifth/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Connected pointer, touch and keyboard on isolated ordinary Line and framing fixtures. Identical fresh-server Return verified where recorded in the Hallway.",
+      "evidence": {
+        "commit": "46dd18a9ab71a17ece98ed19a7087f85e26c7906",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-fifth/README.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Historical Steering blob and SHA-256 and the 48 finite comparison rows retain their earlier verified scope.",
+      "evidence": {
+        "commit": "46dd18a9ab71a17ece98ed19a7087f85e26c7906",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-fifth/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential Operationing",
+    "Occupied physical Fitmenting",
+    "Human acceptance",
+    "Integration and release"
+  ]
+}
