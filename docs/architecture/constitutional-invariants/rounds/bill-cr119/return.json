@@ -1,0 +1,909 @@
+{
+  "entry": {
+    "commit": "5550013da3cad997911ff17d8b7c2d2ab2a2b7ea",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-cr119/entry.json"
+  },
+  "candidate": "74ba60d5407dfd1e979da224a9ef8d9bc431115d",
+  "executable": {
+    "commit": "96eb5dbade46124b034eeecd3903d37177200d1f",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "74ba60d5407dfd1e979da224a9ef8d9bc431115d",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-cr119/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/adverse.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/antecedents.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/atlas.pdf",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/build.py",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/evidence.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/index.html",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/native.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plate-courses.py",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A01.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A01.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A02.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A02.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A03.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A03.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A04.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A04.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A05.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A05.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A06.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A06.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B01.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B01.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B02.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B02.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B03.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B03.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B04.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B04.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B05.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B05.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B06.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B06.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B07.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B07.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B08.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B08.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B09.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B09.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B10.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B10.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C01.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C01.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C02.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C02.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C03.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C03.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C04.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C04.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C05.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C05.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C06.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C06.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D01.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D01.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D02.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D02.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D03.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D03.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D04.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D04.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D05.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D05.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D06.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D06.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E01.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E01.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E02.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E02.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E03.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E03.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E04.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E04.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E05.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E05.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E06.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E06.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F01.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F01.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F02.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F02.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F03.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F03.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F04.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F04.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F05.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F05.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F06.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F06.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G01.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G01.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G02.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G02.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G03.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G03.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G04.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G04.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G05.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G05.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G06.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G06.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G07.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G07.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G08.png",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G08.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/read-native.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-cr119/reflections.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "THIS ONE STANDINGING LANDINGING FROM HERE remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "THIS HERE APPROACHING LANDINGING FROM HERE remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "THIS NEXT APPROACHING LANDINGING FROM HERE remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The two differentiated invariant FOUR × FOUR Squares remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH BEARINGING THROUGH the center of each Square remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-006": {
+      "standing": "held",
+      "account": "C06/D04 retain a signed finite comparison with no source binding of the actual mount."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "THE LAWFUL QUADRANGLING MENTING remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The ordered XT/YT Relationings and reciprocal diagonal references remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The encompassing EIGHT × EIGHT × EIGHT CUBICAL and its FOUR + FOUR division remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX CUBICAL framing and its differentiated Groundward Standing remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references remains in its governing source. The read-only atlas traces A04/F03/G05 and the independent optical refusals."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "THIS ONE CONSTITUTIONING HUMAN FROM HERE remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "THIS ONE GIMBALIZINGINGINGABLE PITTONINGING PIVOTING ON-ON THING remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "F02 retains stock, sacral datum and candidate Cushion. Loaded conjunction stays open."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The registered bodily reference chain, including Eye, ears and differentiated bodily pivots remains in its governing source. The read-only atlas traces A04/F03/G05 and the independent optical refusals."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The transverse swinging bar remains in its governing source. The read-only atlas traces E01–E06 and the declared timing, source and secure limits."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The reliable bodily-to-monitor offset and its supported transformations remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "STEADY PLUS STEADY and particularized PRETEND seating Relationings remains in its governing source. The read-only atlas traces F01–F06 and the A–Z mounted boundaries."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "COMMON ONWARD remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "CLASPED and UN-CLASPED Standing remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The differentiated 45° Bearing and its particular constitutional office remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup remains in its governing source. The read-only atlas traces E01–E06 and the declared timing, source and secure limits."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The JANUSITE Collar and its registered particular purchase angle remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup remains in its governing source. The read-only atlas traces E01–E06 and the declared timing, source and secure limits."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Sail Cloth and the continuing acquired Projectioning surface remains in its governing source. The read-only atlas traces F01–F06 and the A–Z mounted boundaries."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The reliable perpendicular NINTH Flat Presentationing Plane remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The INNER FACE OF NINE remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard remains in its governing source. The read-only atlas traces A04/F03/G05 and the independent optical refusals."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The ordered EIGHT, ZERO locality remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The ordered ZERO, EIGHT locality remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The invariant Camera locality at the ceiling of the Snail House remains in its governing source. The read-only atlas traces A04/F03/G05 and the independent optical refusals."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The particular offset and apparatus affording Regarding THROUGH NINE remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "UP OVER Regarding of the Diorama remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The invariant Camera THREE UP FROM the Table remains in its governing source. The read-only atlas traces A04/F03/G05 and the independent optical refusals."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "The Looking THROUGHING THROUGHING Glass remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The Main Projectioning-er remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The Pretend Projectioning-er standing over the shoulder remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The differentiated Regarding ray and illumination ray remains in its governing source. The read-only atlas traces A04/F03/G05 and the independent optical refusals."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "A03/G01 preserve Crossing, Table and retained source succession as separate signed offices."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The transverse Ribbon-shaped SEAM remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The FOUR-extent constitutional span of the transverse SEAM remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "The hinged NINTH Plane remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The perpendicular Stage Apron remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality remains in its governing source. The read-only atlas traces F01–F06 and the A–Z mounted boundaries."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "The reciprocal Fold DOWN and Fold UP remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "The originating circular Toy Box purchase remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The original suspended Stringing and hollow square tab remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The actual Relationing of the inaugural Pull to the HERE Square remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The originating Theatre Groundward Standing remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-050": {
+      "standing": "held",
+      "account": "F06 retains HALF geometry and adverse reached boundary; exact fixed purchase and physical SIDE-SIDE support remain open."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The differentiated incoming THROUGH and returning OVER ACROSS material courses remains in its governing source. The read-only atlas traces B01–B10/G05–G08 and the assigned source/phase boundaries."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "FLOORING ZERO and the originating Gallery Floor remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The EIGHT Gallery Doors remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding of the encompassing Theatre remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "G02 preserves both the signed ROOMING identity and ordered exact Pocketing offices."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "ROUNDABOUT Regarding WITHIN THIS ONE ROOMING remains in its governing source. The read-only atlas traces G02/G05–G08 and the scoped provenance."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The successively furnished variable number of particular Pocketings remains in its governing source. The read-only atlas traces G02/G05–G08 and the scoped provenance."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The deterministic offsets of particular Pocketings remains in its governing source. The read-only atlas traces G02/G05–G08 and the scoped provenance."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The originating UP OVER succession of newly furnished Pocketings remains in its governing source. The read-only atlas traces G02/G05–G08 and the scoped provenance."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "G07 carries the explicit retained TURN reference beside the current lived source without extending its authority."
+    },
+    "CI-062": {
+      "standing": "held",
+      "account": "C06/D03/D04 preserve source Tube and local Cage entrance, with common finite loaded carrier unqualified."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The Snail House and its inherited curvature remains in its governing source. The read-only atlas traces C01–C06/D01–D06 and the inherited signed support distinctions."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "LONGHOUSE Gallery and the continuing RAIL LINE remains in its governing source. The read-only atlas traces C01–C06/D01–D06 and the inherited signed support distinctions."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "G01 preserves the native stock, signed HALF, separate Crossing and ordinary table consumer."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Its THREE extent and differentiated concentric divisions remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Its four differentiated supporting offices remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Its central bore, axle correspondence and directed PIVOTING remains in its governing source. The read-only atlas traces F01–F06 and the A–Z mounted boundaries."
+    },
+    "CI-069": {
+      "standing": "held",
+      "account": "The A05/G01 appointed ONE and historical 1.01 comparison retain distinct sources. The supported standing stays open."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The continuing Globular and Square COB remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The inherited articulated points of the COB remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "The Pointing-able Thing remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The COB's proximate WEDGING Presentationing remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT as the Nozzle FOR THIS TURN remains in its governing source. The read-only atlas traces B01–B10/G05–G08 and the assigned source/phase boundaries."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "YT TOWARD YT as the newly furnished material remains in its governing source. The read-only atlas traces B01–B10/G05–G08 and the assigned source/phase boundaries."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "THIS ONE QUILLING STITCHING NEEDLE remains in its governing source. The read-only atlas traces F01–F06 and the A–Z mounted boundaries."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "THIS ONE LITTLE POCKET POOFING NEEDLE THROUGH the COB remains in its governing source. The read-only atlas traces G02/G05–G08 and the scoped provenance."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The two reciprocal Consoling Surfaces remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Local ZERO TO ONE XT TO XT remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The inherited six-extent RE-STEP measure remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Little ROUNDING Footings and their lawful appointment and subdivision remains in its governing source. The read-only atlas traces C01–C06/D01–D06 and the inherited signed support distinctions."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "JANUSITE width, thickness, developed material measure and conservation remains in its governing source. The read-only atlas traces B01–B10/G05–G08 and the assigned source/phase boundaries."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head and Tail of String and their differentiated offices remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The twenty-five-letter Projectioning law remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The N-to-M RETURN interval and inherited half-twist remains in its governing source. The read-only atlas traces B01–B10/G05–G08 and the assigned source/phase boundaries."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The differentiated PUFFING and POOFING offices remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "The archived Card paths, exact achieved TURN and the prospective sections read independently on B01–B10 and G07."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "NAV-STEP and its differentiated Regarding office remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "RE-ZIPPERING and continuing material custody remains in its governing source. The read-only atlas traces B01–B10/G05–G08 and the assigned source/phase boundaries."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "RE-SOUNDING remains in its governing source. The read-only atlas traces E01–E06 and the declared timing, source and secure limits."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Discrete TURN Registrationing and its supported interpolationing remains in its governing source. The read-only atlas traces B01–B10/G05–G08 and the assigned source/phase boundaries."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "G07/G08 preserve native Groundward custody, ranked File ancestry and source authority."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "G07/G08 retain the actual current selection and former File provenance. No separate custody writer."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The Constitutioning Human's held piece of Time remains in its governing source. The read-only atlas traces B01–B10/G05–G08 and the assigned source/phase boundaries."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Continuing authored material, identity, revision and provenance remains in its governing source. The read-only atlas traces B01–B10/G05–G08 and the assigned source/phase boundaries."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The situated Affordmentings remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Inscriptionings and their constituted AT REST Standings remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The ordinary default and particularized Coming Aboard pathways remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The distinction between actual qualification and expressly PRETEND AT REST remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball remains in its governing source. The read-only atlas traces A04/F03/G05 and the independent optical refusals."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Stringing and Chaining accounts remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Lanterning Bugs and their differentiated appointments remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "THE OBSERVATIONING CLASS BELL remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Observationary Netting remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "G05/G06 retain the exact Hailing, separate election and zero material receipts in the cited witness."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "Tidings remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "G02/G06–G08 distinguish local scope, authorized history and independent Holders."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Situation Particularizationing remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "G05/G06 cite the independently elected CR-109 receipt and leave current material as measured."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Lawful drifting remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "UN-FOLD and RE-FOLD remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Deferred, prospective and consequential records remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Authorized returning and continuing Situationing remains in its governing source. The read-only atlas traces B01–B10/G05–G08 and the assigned source/phase boundaries."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Separate Tuple Ship identities remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-120": {
+      "standing": "held",
+      "account": "G02/G06 preserve current lawful scope. Broader ROOMING provision and historical visibility remain under Human appointment."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "THREE-through-SIX WEDGING and two distinct circular localities remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Differentiated CUBICAL and Crossing offices remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Finite Pan, Bridge and native RAIL receiver remains in its governing source. The read-only atlas traces C01–C06/D01–D06 and the inherited signed support distinctions."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Hamster Wheel and the NINE Regarding arc remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The invariant aperture and its shared projected picking remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Reciprocal UP ONE THROUGHBY OUT ONE remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "D05/G05 retain the four beyond and the measured nearest shortfall. Actual fit and Landinging remain open."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "SEVENTH absorbs the particular variance from the SIXTH AT REST geometry remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "A05/F03/G01 distinguish fixed Table and independently aimed source; physical optical alignment and receiver remain open."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND remains in its governing source. The read-only atlas traces A04/F03/G05 and the independent optical refusals."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE remains in its governing source. The read-only atlas traces F01–F06 and the A–Z mounted boundaries."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "D05/D06/G07 retain the measured signed J06, SEVENTH and exact source without proof of mounted transfer."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Originating Nozzle FOR IN-Stringing-Mentings from Table center remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Geometrical issuing cursor and separate caret remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Finite letter Cage, Ribbon and Fountaining toward LONGHOUSE remains in its governing source. The read-only atlas traces C01–C06/D01–D06 and the inherited signed support distinctions."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "C06/D04/F06 preserve contrary controls and independently named finite mounting inputs."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Situated disclosure, dismissal and reciprocal RE-disclosure remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "THE PROJECTIONING LAW remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "THE ENABLING-MENTING LAW remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "B01–B10 and E06/G07 keep discrete material TURN, authored clock and source reference distinct."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "A06/D05/G05 distinguish correct signed re-expression from a second independent prepared receiver."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The continuing authored Diorama remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Conjoint originating String Line and Snail House Camera Eye remains in its governing source. The read-only atlas traces A04/F03/G05 and the independent optical refusals."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "RESETTING THE LINE remains in its governing source. The read-only atlas traces A01–A06 and the cross-referenced earlier Atlas."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "The exact commissioning and first fourteen-plate visual Return were independently read through GitHub. The final book and linked series are included in the sealed scope.",
+      "evidence": {
+        "commit": "74ba60d5407dfd1e979da224a9ef8d9bc431115d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr119/evidence.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Generated and checked 48 ordered SVG and PNG pairs, vector-led 49-page A4 PDF, 48 bookmarks, 69 exact historical source blobs and 26 A–Z rows. Seventeen ExUnit and twelve JavaScript cases passed.",
+      "evidence": {
+        "commit": "74ba60d5407dfd1e979da224a9ef8d9bc431115d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr119/evidence.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Measured all twenty HALF rays, fixed purchase displacement, finite trial mouth and arc separation, and checked the preserved CR-109 common line and all-four beyond.",
+      "evidence": {
+        "commit": "74ba60d5407dfd1e979da224a9ef8d9bc431115d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr119/evidence.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Actual ordinary projector inputs and outputs were exported. Historical connected screenshot and published CR-115/118 connected ordinary evidence are identified; no fresh CR-119 connected browser run."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The original Atlas and protected register stayed exact. The preflight accounted for all 145 appointed dependency records and the full original 69 original SVGs are source-pinned.",
+      "evidence": {
+        "commit": "74ba60d5407dfd1e979da224a9ef8d9bc431115d",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr119/evidence.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority"
+  ]
+}
