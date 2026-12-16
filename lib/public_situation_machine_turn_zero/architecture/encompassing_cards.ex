@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     ClosingFraming,
     ClaspedSections,
     Computatorium,
+    GroundwardUpstanding,
     OperativeStringing,
     ProjectioningManifold,
     RoundaboutRegarding,
@@ -66,7 +67,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
   def reference(sources, body \\ TraversalingPurchase.medium()) do
     [zero | _] = Computatorium.native_world()["fixed"]["zero_one"]
     through = Computatorium.stringing_sections()["cob-table-through"] |> hd()
-    voice = CardThreshold.source()["paths"]["c-voice"] |> hd() |> hd()
+    [voice | _] = voice_path = hd(CardThreshold.source()["paths"]["c-voice"])
+    [left, right] = bar = Computatorium.reference().bar
+    cob = sources["bodily-cob"]
+    eye = sources["regarding-eye"]
+    light = sources["projectioning-light"]
     structural = sources["reciprocal-five"]
     path = structural.registration.reciprocal_five
     direct = structural.registration.direct_miss
@@ -80,6 +85,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
         {chart,
          %{
            standings: AtRestRegarding.standings(chart),
+           furnishing: %{
+             cob: sign.(cob.origin),
+             voice: Enum.map(voice_path, sign),
+             cup: sign.(body["soundCup"]),
+             bar: Enum.map(bar, sign),
+             eye: signed_ray(eye.registration, chart),
+             light: signed_ray(light.registration, chart)
+           },
            orientation:
              PublicSituationMachineTurnZero.Architecture.NeedleMixingRegarding.terminal_orientation(
                chart
@@ -114,7 +127,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
 
     %{
       charts: charts,
+      medium: body["standing"],
+      calibration: GroundwardUpstanding.calibration(),
+      bar_extent: norm(sub(right, left)),
       source: %{
+        cob: cob.source,
+        bar: sources["transverse-bar"].source,
+        eye: eye.source,
+        light: light.source,
         zero: "source-world.json#/fixed/zero_one/0",
         human:
           "TraversalingPurchase.medium/0 · Groundward, Seat ONE and sacral; twentieth-c-relationings.json#/paths/c-voice/0",
@@ -127,6 +147,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
       },
       wall_inverse_residual: wall.inverse_residual
     }
+  end
+
+  defp signed_ray(%{"origin" => p, "direction" => d}, chart) do
+    %{origin: CardRelationings.point(p, chart), direction: ClaspedSections.vector(d, chart)}
   end
 
   defp signed_hit(nil, _sign), do: nil
@@ -155,6 +179,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
 
       params["draft_digest"] != current.draft_digest ->
         {:error, :stale_draft}
+
+      # Re-authoring A → B → A restores the digest, not the original occasion.
+      params["receiver_revision"] != current[:receiver_revision] ->
+        {:error, :stale_receiver}
 
       chart not in ["A", "B"] ->
         {:error, :unregistered_chart}

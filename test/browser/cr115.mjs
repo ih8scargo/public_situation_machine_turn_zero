@@ -238,6 +238,8 @@ try {
     const panel=await b.field("comparison").textContent()
     assert.match(panel,/Same A in chart B/)
     assert.match(panel,/B · own preparation/)
+    assert.match(panel,/Visiting YT TOWARD YT.*Directed bearing unavailable/)
+    assert.match(panel,/no microphone, camera or live session/)
     const {issuing,receiving,issuing_in_b}=receipt
     const distance=(a,b)=>Math.hypot(...a.map((x,i)=>x-b[i]))
     const across=([x,y,z])=>[x+3,z+5.02,.4-y]

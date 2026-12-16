@@ -345,7 +345,8 @@ export class EncompassingCards {
   }
 
   showReferences(chart) {
-    const {tenth, fifth} = this.reference.charts[chart]
+    const {tenth, fifth, furnishing} = this.reference.charts[chart]
+    const {medium, calibration, bar_extent} = this.reference
     const source = this.reference.source
     const world = `World ZERO · ${point(tenth.zero)} · ${source.zero}`
     const human = `Human datum references · Groundward ${point(tenth.human.groundward)} · Seat ONE ${point(tenth.human.seat)} · sacral ${point(tenth.human.sacral)} · Voice ${point(tenth.voice)} · ${source.human}`
@@ -360,12 +361,31 @@ export class EncompassingCards {
       }))
     }
 
+    const ray = (label, r, ref) => label + " from " + point(r.origin) + " along " + point(r.direction) + " · " + ref
+    const time = this.reading.purchase?.continuity?.time
+    const rim = this.reading.purchase?.rim
     fill("datum-reading", [
       `View ${chart} · ${this.root.dataset.referenceGeometry}`, world, human, through,
+      medium.join(" · ") + " · Bodily COB " + point(furnishing.cob) + " · " + source.cob,
+      "Calibrated stations " + calibration.stations.join(" → ") + " · " + calibration.offices.join(" · ") +
+        ". Fitted boundaries held. " + calibration.source,
+      "THIS ONE VOICING BOXING THING · " + furnishing.voice.map(point).join(" → ") +
+        " · Sound Cup " + point(furnishing.cup) + " · c-voice and TraversalingPurchase.medium/0",
+      "Sounding · transverse Bar " + furnishing.bar.map(point).join(" → ") + " · " +
+        extent(bar_extent) + " source extents · " + source.bar + ". Tone and score require their own election.",
+      ray("AT REST Eye", furnishing.eye, source.eye),
+      ray("AT REST Projectioning Light", furnishing.light, source.light),
+      "Local references for Regarding only. No device or media session. Internal RE-SOUNDING held.",
+      ...(rim ? ["First civic rim · VII local corners 0–3 " + rim.corners.map(point).join(" → ") +
+        " · edge margin " + extent(rim.clearance) + " · inverse " + rim.inverse.toExponential(3) +
+        ". Receiving face unassigned."] : []),
+      ...(time ? ["TURN " + time.turn + " · ordered revisions " + (time.ordered_revisions ?? "unavailable") +
+        " · Human take-up and relinquishment unrecorded · COB RE-ZIPPERING " + (time.cob.standing ?? "unavailable") + "."] : []),
       "NINTH Perch is the tenth locality counting ZERO. The TENTH datum accompanies each Card."
     ])
     if (this.reading.ordinal === 5) fill("fifth-reading", [
       `View ${chart} · ${chart === "A" ? "originating reference" : "signed reciprocal reading"}`,
+      "The Table is Projectioning. Loaded FIVE origin, normal, patch, both limiting contacts and carried axis before and after FIRST remain unverified.",
       `Structural FIVE → FOUR → THREE · ${fifth.structural.map(point).join(" → ")} · ${source.fifth}`,
       `Prepared FOUR Wall center · ${describe(fifth.wall.contact)} · ${source.wall}`,
       `Off-face refusal · ${describe(fifth.wall.outside)}`,

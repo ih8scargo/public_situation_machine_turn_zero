@@ -34,7 +34,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
          true <- a.plane == Map.take(t["plane"], ~w(center basis corners)),
          true <- a.seventh_phase == AtRestStorybooking.phase(t),
          %{} = held <- bound(cards, chart, source, false) do
-      held
+      # Only the verified present occurrence has a transported first cap.
+      [front | _] = source.frame.faces_and_toes
+      sign = &CardRelationings.point(&1, chart)
+
+      rim =
+        CommonPittoning.rim(Enum.map(front, sign), Enum.map(t["deformation"]["carried"], sign))
+
+      Map.put(held, :rim, rim)
     else
       _ -> %{state: "unavailable"}
     end
@@ -76,8 +83,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
     "Acquired TURN #{hold.turn} · carried phase #{hold.phase.carried}. #{section} #{pointer} " <>
       AcquiredTail.describe(hold.continuity) <>
       " " <>
-      "Pivot unavailable. Loaded FIVE contact, carried Table axis and SIDE-SIDE limits unverified."
+      "Pivot unavailable. Loaded FIVE contact, carried Table axis and SIDE-SIDE limits unverified." <>
+      rim_text(hold)
   end
+
+  defp rim_text(%{rim: %{corners: corners, clearance: margin}}) do
+    depths = Enum.map(corners, &List.last/1)
+
+    " First civic rim in VII · signed depths #{decimal(Enum.min(depths))} to #{decimal(Enum.max(depths))}" <>
+      " · projected edge margin #{decimal(margin)}. Receiving attachment held."
+  end
+
+  defp rim_text(%{rim: nil}), do: " First civic rim unavailable."
+  defp rim_text(_), do: ""
 
   defp decimal(x), do: :erlang.float_to_binary(x * 1.0, decimals: 6)
   defp point(p), do: Enum.map_join(p, ", ", &decimal/1)

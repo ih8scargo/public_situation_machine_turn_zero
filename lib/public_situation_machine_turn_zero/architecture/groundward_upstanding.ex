@@ -174,16 +174,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
         basis: Enum.map(receiver_basis, &direction(&1, chart)),
         corners: Enum.map(footprint, &signed(&1, chart))
       },
-      calibration: %{
-        stations: [0, 1, 4, 5],
-        boundaries: [0.5, 2, 2.5],
-        offices: [
-          "LARGE CURVE · XT TOWARD XT",
-          "BUMP · XT TOWARD YT / reciprocal YT TOWARD XT",
-          "LITTLE BUMP · YT TOWARD YT TOWARD HERE"
-        ],
-        source: "d940eebb3b6dd4cda2a17a130f176929230a1f64 · Bill’s calibrated station succession"
-      },
+      calibration: calibration(),
       weaving_source: @weaving,
       resounding: %{
         office:
@@ -219,6 +210,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
       ]
     }
   end
+
+  def calibration,
+    do: %{
+      stations: [0, 1, 4, 5],
+      boundaries: [0.5, 2, 2.5],
+      offices: [
+        "LARGE CURVE · XT TOWARD XT",
+        "BUMP · XT TOWARD YT / reciprocal YT TOWARD XT",
+        "LITTLE BUMP · YT TOWARD YT TOWARD HERE"
+      ],
+      source: "d940eebb3b6dd4cda2a17a130f176929230a1f64 · Bill’s calibrated station succession"
+    }
 
   defp prepared_step(paths, chart) do
     with %{points: [from, joint]} = here <- Enum.find(paths, &(&1.id == "half-here")),

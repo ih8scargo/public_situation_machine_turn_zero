@@ -46,6 +46,45 @@ defmodule PublicSituationMachineTurnZero.Architecture.CommonPittoning do
     end
   end
 
+  @doc """
+  Re-express an existing ordered carrier rim in the receiver's own VII frame.
+  Retain normal depth and finite edge clearance. Neither a successful inverse
+  nor a positive projected margin assigns this rim to a receiving face.
+  """
+  def rim(points, seventh) do
+    with %{} <- frame(points),
+         %{} = f <- frame(seventh) do
+      basis = [f.u, f.v, f.n]
+
+      rows =
+        for p <- points do
+          offset = sub(p, f.h)
+          [x, y, _] = local = Enum.map(basis, &dot(offset, &1))
+
+          back =
+            Enum.zip(basis, local)
+            |> Enum.reduce(f.h, fn {axis, d}, q -> add(q, scale(axis, d)) end)
+
+          %{
+            local: local,
+            clearance: min(f.width - abs(x), f.height - abs(y)),
+            inverse: norm(sub(back, p))
+          }
+        end
+
+      inverse = rows |> Enum.map(& &1.inverse) |> Enum.max()
+
+      if inverse < @epsilon do
+        %{
+          corners: Enum.map(rows, & &1.local),
+          clearance: Enum.min(Enum.map(rows, & &1.clearance)),
+          inverse: inverse,
+          mounted: nil
+        }
+      end
+    end
+  end
+
   # Compare independently registered sections about World A vertical only
   # when both finite purchases span the same vertical interval through H.
   # This is a change of basis between records, never a LOCK or motion.

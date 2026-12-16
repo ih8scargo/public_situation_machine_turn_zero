@@ -270,6 +270,34 @@ true = course.current.length == course.previous.length
 true = receipt.issuing_tail_in_b == CardRelationings.point(course.pin, "B")
 true = receipt.receiving.turn == 0 and is_nil(receipt.receiving.acquired_tail)
 nil = SameMaterialCourse.read(second, "A", one.token, 1)
+
+# Reusing a frame is local to this occurrence. Neither the same geometry
+# nor an earlier successful read admits stale phase, receipt or material.
+%{binding: active, frame: frame} = SameMaterialSource.read(second)
+path = ["traversaling_purchase", "turns", Access.at(-1)]
+
+for side <- ~w(A B) do
+  read = fn local -> SameMaterialCourse.read(local, side, active.token, 1) end
+  %{binding: ^active, terminal: terminal} = packet = read.(second)
+
+  expected_carrier =
+    for face <- Enum.take(frame.native.paths, 2),
+        do: Enum.map(face, &CardRelationings.point(&1, side))
+
+  ^expected_carrier = terminal.carrier
+
+  for {keys, value} <- [
+        {~w(deformation fraction), 0.75},
+        {~w(reciprocalSuccession material), "other"},
+        {~w(reciprocalSuccession tailLink prior), "other"},
+        {~w(reciprocalSuccession ribbonSection revision), "other"}
+      ] do
+    nil = read.(put_in(second, path ++ keys, value))
+  end
+
+  ^packet = read.(second)
+end
+
 nil = previous.selected
 {:error, _} = exchange.(p, "metadata", %{"invitation" => invitation})
 ^second = cards.(issuer)
@@ -293,6 +321,7 @@ File.write!(
     foreignFileRefused: true,
     oldTokenRefused: true,
     originalOccurrence: true,
+    carrierRechecked: true,
     receiverUnchanged: true,
     noNewSelection: true
   })

@@ -2777,7 +2777,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       restep_read: {restep_key, restep},
       stage_context: if(socket.assigns.stage_registration, do: stage_context),
       encompassing_context:
-        if(socket.assigns.encompassing_cards, do: Map.put(stage_context, :scope, context.scope)),
+        if(socket.assigns.encompassing_cards,
+          do: Map.merge(stage_context, Map.take(context, [:scope, :receiver_revision]))
+        ),
       standing: readback,
       identity: identity,
       holding_folder: standing["folder"],

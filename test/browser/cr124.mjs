@@ -64,6 +64,19 @@ async function approach(profile, width, height, input) {
     assert.equal(a.purchase.pivot,null)
     assert.match(await card("cob").textContent(),/Pivot unavailable/)
     assert.ok(Math.abs(gap(...a.motor.half)-.5)<1e-9)
+    const rim=a.purchase.rim
+    assert.ok(rim.inverse<1e-9 && rim.clearance<0)
+    assert.equal(rim.mounted,null)
+    assert.equal(rim.corners.length,4)
+    if(ordinal===9) {
+      await open(card("datum"))
+      const report=await card("datum-reading").innerText()
+      for(const label of ["STEADY PLUS STEADY", "LITTLE BUMP", "VOICING BOXING", "transverse Bar",
+        "AT REST Projectioning Light","First civic rim","Receiving face unassigned","Human take-up","RE-ZIPPERING held"]) {
+        assert.ok(report.includes(label),label)
+      }
+      await act(card("datum").locator(":scope > summary"))
+    }
     await open(card("approach"))
     const entry=await pose()
     await press("motor")
@@ -88,6 +101,8 @@ async function approach(profile, width, height, input) {
       assert.ok(gap(b.purchase.continuity.pin,[x+3,z+5.02,.4-y])<1e-9)
       assert.match(await card("cob").textContent(),/TURN 1 Tail = PINNING.*24 → 27 CUBICAL.*reliable HERE/)
     }
+    for(const [i,corner] of rim.corners.entries())
+      assert.ok(gap(corner,b.purchase.rim.corners[i])<1e-9)
     assert.deepEqual(b.purchase.phase,a.purchase.phase)
     if(a.purchase.pointer) {
       const p=a.purchase.pointer
@@ -103,7 +118,7 @@ async function approach(profile, width, height, input) {
     await press("reciprocal")
     assert.deepEqual((await at("A")).purchase,a.purchase)
     rows.push({ordinal,turn:a.purchase.turn,phase:a.purchase.phase,half:a.motor.half,
-      continuity:a.purchase.continuity,pointer:a.purchase.pointer,cut:a.purchase.incidence.length})
+      rim,continuity:a.purchase.continuity,pointer:a.purchase.pointer,cut:a.purchase.incidence.length})
   }
   await press("return")
   assert.equal(await pose(),before)
