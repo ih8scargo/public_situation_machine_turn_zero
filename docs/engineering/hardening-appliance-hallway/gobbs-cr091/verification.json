@@ -1,0 +1,947 @@
+{
+  "executable": "768b66a03bc5a8f993a30e770358fc24ecc57b13",
+  "authority": {
+    "commission": "f5d01d77c79411ceaecad0213f69507e62d6cbaf",
+    "priorSeal": "45501ec94a89aea7e2ecd8c6ed582b78d0166508",
+    "Bill": "bb85f4b1b014d3bde7e9f154e06908aa479ba677",
+    "Earline": "6737b4559729e04b31a0f148c9a6b5b957cb2d95"
+  },
+  "matchedDoorway": {
+    "count": 82,
+    "changed": [
+      "doorway:letter-R"
+    ],
+    "checks": [
+      {
+        "exact": true,
+        "pose": "open",
+        "retained_us": 38017,
+        "rebuild_us": 640882
+      },
+      {
+        "exact": true,
+        "pose": "passing",
+        "retained_us": 30286,
+        "rebuild_us": 623177
+      },
+      {
+        "exact": true,
+        "pose": "passed",
+        "retained_us": 27292,
+        "rebuild_us": 604349
+      }
+    ]
+  },
+  "story": [
+    {
+      "layout": [
+        1280,
+        920,
+        "pointer"
+      ],
+      "turn": 1,
+      "visitorTurn": 0,
+      "inverse": 5.438959822042073e-16,
+      "rays": [
+        {
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "perch": false,
+          "seventh": "endpoint",
+          "through": [
+            "seventh",
+            "near",
+            "far",
+            "eighth"
+          ],
+          "returnError": 4.440892098500626e-16
+        },
+        {
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "perch": false,
+          "seventh": "endpoint",
+          "through": null,
+          "returnError": null
+        }
+      ]
+    },
+    {
+      "layout": [
+        390,
+        844,
+        "touch"
+      ],
+      "turn": 1,
+      "visitorTurn": 0,
+      "inverse": 5.438959822042073e-16,
+      "rays": [
+        {
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "perch": false,
+          "seventh": "endpoint",
+          "through": [
+            "seventh",
+            "near",
+            "far",
+            "eighth"
+          ],
+          "returnError": 4.440892098500626e-16
+        },
+        {
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "perch": false,
+          "seventh": "endpoint",
+          "through": null,
+          "returnError": null
+        }
+      ]
+    },
+    {
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "turn": 1,
+      "visitorTurn": 0,
+      "inverse": 5.438959822042073e-16,
+      "rays": [
+        {
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "perch": false,
+          "seventh": "endpoint",
+          "through": [
+            "seventh",
+            "near",
+            "far",
+            "eighth"
+          ],
+          "returnError": 4.440892098500626e-16
+        },
+        {
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "perch": false,
+          "seventh": "endpoint",
+          "through": null,
+          "returnError": null
+        }
+      ]
+    }
+  ],
+  "sameBuildRestart": true,
+  "native": {
+    "bill92": {
+      "prepared": {
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "predecessor": 1,
+        "turn_held": 1
+      },
+      "acquired": {
+        "turn": 2,
+        "occurrence": 1,
+        "road": [
+          0,
+          0.44901407140482286
+        ],
+        "authored_extent": [
+          0,
+          1
+        ],
+        "staging_after": "re-seated",
+        "return_exact": true
+      },
+      "reciprocal": {
+        "inverse": 8.881784197001252e-16,
+        "chart_error": 4.440892098500626e-16,
+        "uv": [
+          0.4999999999999998,
+          0.5000000000000002
+        ],
+        "horn_margin": -0.020827625302982197
+      },
+      "separate_viewing_context": {
+        "foreign_step_refused": true,
+        "token_without_material_refused": true
+      },
+      "j06": {
+        "source": {
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "center": [
+            3.0,
+            2.4,
+            -3.0
+          ]
+        },
+        "inverse": 3.7238012298709097e-16,
+        "receiver": {
+          "basis": [
+            [
+              -0.17658977151660002,
+              0.0,
+              -0.984284538431705
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.984284538431705,
+              0.0,
+              -0.17658977151660002
+            ]
+          ],
+          "center": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "basis_determinants": [
+          1,
+          0.9999999999999997
+        ],
+        "chart_error": 0.0,
+        "received_face_distances": [
+          [
+            -9.71445146547012e-17,
+            1.1102230246251565e-16,
+            1.1102230246251565e-16,
+            -9.71445146547012e-17
+          ],
+          [
+            0.9999999999999997,
+            0.9999999999999999,
+            0.9999999999999999,
+            0.9999999999999997
+          ]
+        ],
+        "screen_uv": [
+          [
+            0.37499999999999994,
+            0.375
+          ],
+          [
+            0.6249999999999999,
+            0.375
+          ],
+          [
+            0.6249999999999999,
+            0.625
+          ],
+          [
+            0.37499999999999994,
+            0.625
+          ]
+        ],
+        "normalized_screen_margin": 0.37499999999999994
+      },
+      "native_cage": {
+        "interface": "EIGHT/face/X/1/0/0",
+        "origin": [
+          1.5,
+          0.5,
+          -6.0
+        ],
+        "inverse": 0.0,
+        "face": "EIGHT/0/0/0/face/X/1",
+        "opposing_face": "EIGHT/1/0/0/face/X/-1",
+        "latticeToCarrier": null
+      }
+    },
+    "pivotControls": {
+      "j06": [
+        {
+          "depth": [
+            -1.1102230246251565e-16,
+            1.1102230246251565e-16,
+            1.1102230246251565e-16,
+            -1.1102230246251565e-16
+          ],
+          "margin": 0.37499999999999994,
+          "on_screen": true
+        },
+        {
+          "depth": [
+            0.9999999999999997,
+            0.9999999999999999,
+            0.9999999999999999,
+            0.9999999999999997
+          ],
+          "margin": 0.37499999999999994,
+          "on_screen": false
+        }
+      ],
+      "replayed": 9.930136612989092e-16,
+      "poses": [
+        {
+          "pivot": 0,
+          "rays": {
+            "eye": {
+              "finite": {
+                "inverse": 9.930136612989092e-16,
+                "order": [
+                  "seventh",
+                  "near",
+                  "far",
+                  "eighth"
+                ]
+              },
+              "t": 1.0000000000000002,
+              "retained": {
+                "parameter": -11.881372331177014,
+                "inside": false
+              },
+              "seventh": "endpoint",
+              "aimed": [
+                0.5,
+                0.5
+              ],
+              "centered_openings": false
+            },
+            "light": {
+              "finite": null,
+              "t": 1.0,
+              "retained": {
+                "parameter": -5.146128065189144,
+                "inside": false
+              },
+              "seventh": "endpoint",
+              "aimed": [
+                0.5,
+                0.5
+              ],
+              "centered_openings": false
+            }
+          },
+          "hipUpperGap": [
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ],
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ],
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ]
+          ]
+        },
+        {
+          "pivot": 9,
+          "rays": {
+            "eye": {
+              "finite": {
+                "inverse": 1.3322676295501878e-15,
+                "order": [
+                  "seventh",
+                  "near",
+                  "far",
+                  "eighth"
+                ]
+              },
+              "t": 1.0,
+              "retained": {
+                "parameter": -6.469999899241507,
+                "inside": false
+              },
+              "seventh": "endpoint",
+              "aimed": [
+                0.4999999999999998,
+                0.5
+              ],
+              "centered_openings": false
+            },
+            "light": {
+              "finite": null,
+              "t": 1.0,
+              "retained": {
+                "parameter": -5.146128065189144,
+                "inside": false
+              },
+              "seventh": "endpoint",
+              "aimed": [
+                0.5,
+                0.5
+              ],
+              "centered_openings": false
+            }
+          },
+          "hipUpperGap": [
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ],
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ],
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ]
+          ]
+        },
+        {
+          "pivot": 17,
+          "rays": {
+            "eye": {
+              "finite": {
+                "inverse": 8.881784197001252e-16,
+                "order": [
+                  "seventh",
+                  "near",
+                  "far",
+                  "eighth"
+                ]
+              },
+              "t": 0.9999999999999996,
+              "retained": {
+                "parameter": -4.701930819876074,
+                "inside": false
+              },
+              "seventh": "endpoint",
+              "aimed": [
+                0.5,
+                0.5
+              ],
+              "centered_openings": false
+            },
+            "light": {
+              "finite": null,
+              "t": 1.0,
+              "retained": {
+                "parameter": -5.146128065189144,
+                "inside": false
+              },
+              "seventh": "endpoint",
+              "aimed": [
+                0.5,
+                0.5
+              ],
+              "centered_openings": false
+            }
+          },
+          "hipUpperGap": [
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ],
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ],
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ]
+          ]
+        },
+        {
+          "pivot": 45,
+          "rays": {
+            "eye": {
+              "finite": {
+                "inverse": 6.280369834735101e-16,
+                "order": [
+                  "seventh",
+                  "near",
+                  "far",
+                  "eighth"
+                ]
+              },
+              "t": 1.0,
+              "retained": {
+                "parameter": -2.6933592026452247,
+                "inside": false
+              },
+              "seventh": "endpoint",
+              "aimed": [
+                0.5,
+                0.5
+              ],
+              "centered_openings": false
+            },
+            "light": {
+              "finite": null,
+              "t": 1.0,
+              "retained": {
+                "parameter": -5.146128065189144,
+                "inside": false
+              },
+              "seventh": "endpoint",
+              "aimed": [
+                0.5,
+                0.5
+              ],
+              "centered_openings": false
+            }
+          },
+          "hipUpperGap": [
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ],
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ],
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ]
+          ]
+        },
+        {
+          "pivot": 90,
+          "rays": {
+            "eye": {
+              "finite": {
+                "inverse": 1.3322676295501878e-15,
+                "order": [
+                  "seventh",
+                  "near",
+                  "far",
+                  "eighth"
+                ]
+              },
+              "t": 0.9999999999999998,
+              "retained": {
+                "parameter": -2.2752317262288573,
+                "inside": false
+              },
+              "seventh": "endpoint",
+              "aimed": [
+                0.5000000000000002,
+                0.5
+              ],
+              "centered_openings": false
+            },
+            "light": {
+              "finite": null,
+              "t": 1.0,
+              "retained": {
+                "parameter": -5.146128065189144,
+                "inside": false
+              },
+              "seventh": "endpoint",
+              "aimed": [
+                0.5,
+                0.5
+              ],
+              "centered_openings": false
+            }
+          },
+          "hipUpperGap": [
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ],
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ],
+            [
+              0.10000000000000009,
+              0.18000000000000016
+            ]
+          ]
+        }
+      ]
+    },
+    "bill90": {
+      "return_exact": true,
+      "axes": {
+        "xt": [
+          -0.1980198019801978,
+          0.0,
+          -0.9801980198019802
+        ],
+        "yt": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "collar": [
+          [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          [
+            4.1609359488049815,
+            7.63,
+            -2.0501433146141057
+          ]
+        ],
+        "receipt_normal": [
+          0.9801980198019802,
+          0.0,
+          -0.1980198019801978
+        ],
+        "collar_terminal_line": [
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          [
+            5.498361316135508,
+            7.63,
+            -0.9558861958891294
+          ]
+        ],
+        "terminal_transport_returns": [
+          0.0,
+          4.440892098500626e-16
+        ],
+        "receipt_center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "collar_start_to_receiver": 1.728035085019827
+      },
+      "held_mount_fields_in_prepared_and_acquired": 8,
+      "on_on_r62_mount": null
+    },
+    "earline90": {
+      "signed_comparisons": {
+        "line_vs_normal": 0.0,
+        "line_vs_xt": 0.0,
+        "line_vs_inverse": -1.0
+      },
+      "closed_eye_hit": true,
+      "closed_light_hit": false,
+      "ordinary_a_return_exact": true,
+      "wrong_source_permission": null,
+      "phase_refusals": [
+        "stale_turn",
+        "stale_draft",
+        "wrong_receiver"
+      ],
+      "reseating": {
+        "phase": "re-seated",
+        "prelock_advance": "unchanged",
+        "step_probe": "unchanged"
+      }
+    }
+  },
+  "priorCourse": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.49999999999999994,
+        0.5000000000000001
+      ],
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.4999999999999998,
+        0.5000000000000002
+      ],
+      "returned": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.49999999999999994,
+        0.5000000000000001
+      ],
+      "returned": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.4999999999999998,
+        0.5000000000000002
+      ],
+      "returned": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.49999999999999994,
+        0.5000000000000001
+      ],
+      "returned": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.4999999999999998,
+        0.5000000000000002
+      ],
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "A",
+      "crossed": true,
+      "turn": 2,
+      "separation": 1.728035085019827,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": null,
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "B",
+      "crossed": true,
+      "turn": 2,
+      "separation": 1.728035085019827,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": null,
+      "returned": true
+    }
+  ],
+  "conditioning": {
+    "twoWayHailing": true,
+    "foreignRefused": true,
+    "withdrawRefused": true,
+    "replayRefused": true,
+    "optionalRegardPreservedStanding": true,
+    "separatelyElectedReceive": true,
+    "harborReturnClearsHailing": true,
+    "layouts": [
+      {
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true,
+        "helmetUnappointedRefused": true,
+        "helmetExactReturn": true,
+        "arcReplyDiscarded": true
+      },
+      {
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true,
+        "helmetUnappointedRefused": true,
+        "helmetExactReturn": true,
+        "arcReplyDiscarded": true
+      },
+      {
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true,
+        "helmetUnappointedRefused": true,
+        "helmetExactReturn": true,
+        "arcReplyDiscarded": true
+      }
+    ]
+  },
+  "ordinaryRoute": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "localities": 9,
+      "facings": 20
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "localities": 9,
+      "facings": 20
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "localities": 9,
+      "facings": 20
+    }
+  ],
+  "isolated": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "turn": 1,
+      "successorTurn": 2,
+      "peerTurn": 2,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "reorderedRefusal": "Recover the current signed Cross LOCK on the originating Face."
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "turn": 1,
+      "peerTurn": 1,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "turn": 1,
+      "peerTurn": 1,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true
+    }
+  ],
+  "tests": {
+    "exUnit": "617 tests, 0 failures, 1 skipped",
+    "seed": 273765,
+    "maxCases": 2,
+    "javascript": 279,
+    "exUnitStatus": 0,
+    "jsStatus": 0,
+    "exUnitRevision": "b020fb100c7c14b5d587a56339700d541eace069",
+    "localGate": 0,
+    "orderingProbe": [
+      {
+        "order": [
+          "seventh",
+          "near",
+          "far",
+          "eighth"
+        ],
+        "inverse": 0.0,
+        "additionalStation": true
+      },
+      {
+        "order": [
+          "near",
+          "far",
+          "seventh",
+          "eighth"
+        ],
+        "inverse": 0.0,
+        "additionalStation": false
+      }
+    ]
+  }
+}
