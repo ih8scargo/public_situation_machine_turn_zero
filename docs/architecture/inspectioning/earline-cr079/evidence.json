@@ -1,0 +1,57 @@
+{
+  "executable": "1b6885d058618db1eae83614f98cf172b93b8990",
+  "reviewed_intake": "d3b46477ce080308daecccf107bb04882a789f06",
+  "archived_receipt_source": "4239eb7ab350f246c68757b7e92d20fa59e62211",
+  "archived_receipt_path": "docs/engineering/hardening-appliance-hallway/bill-nineteenth-cr056/screens-witness.json",
+  "archived_mark_read": {
+    "turns": [
+      1,
+      2
+    ],
+    "mark_counts": [
+      23,
+      50
+    ],
+    "same_file": true,
+    "distinct_drafts_material_road_registrations": true,
+    "retained_predecessor": true,
+    "shared_road_interval": [
+      0,
+      0.44901407140482286
+    ],
+    "shared_road_developed": 3.592112571238583,
+    "derived_extent": [
+      null,
+      null
+    ]
+  },
+  "native_synthetic_diagnostic": {
+    "mark_count": 4,
+    "changed_order_addresses": [
+      2,
+      3
+    ],
+    "same_extent_geometry": true,
+    "pointer_interval": [
+      1.5,
+      1.7280350850198276
+    ],
+    "prepared_seventh_extent": 0.25328329713402115,
+    "stale_draft_refused": true,
+    "refreshed_01_accepted": true,
+    "profile_02_extent_unset": true
+  },
+  "tests": {
+    "seed": 79077,
+    "application_started": false,
+    "count": 15,
+    "failures": 0,
+    "readback": "Running ExUnit with seed: 79077, max_cases: 8\n\n...............\nFinished in 3.9 seconds (3.9s async, 0.00s sync)\n15 tests, 0 failures\n"
+  },
+  "reproduction": {
+    "command": "MIX_ENV=test mix run --no-start --no-deps-check pointer.exs",
+    "instruction": "Extract the Elixir below to pointer.exs and run from an isolated checkout of the exact executable with its pinned dependencies.",
+    "sha256": "5cc95338dd408286eda3a0ac00544b472480c2de59cd3417b8dd4495d087cb7b",
+    "elixir": "alias PublicSituationMachineTurnZero.Architecture.{AuthoredMarkAddresses, GroundwardUpstanding}\nalias PublicSituationMachineTurnZero.Architecture.TenthMaterial.Authorship\n\nsource = %{\n  \"descriptor\" => %{\"id\" => \"synthetic-file\", \"revision\" => \"synthetic-file-revision\"},\n  \"path\" => [\"synthetic-folder\"]\n}\nregion = %{\"pocket\" => \"rooming:pretend/01/pocketing/01\"}\nbefore = AuthoredMarkAddresses.revise(\"ABCA\", nil, region, source)\nreordered = AuthoredMarkAddresses.revise(\"ACBA\", before, region, source)\n{:ok, original} = Authorship.pointer_reading(before[\"marks\"])\n{:ok, changed} = Authorship.pointer_reading(reordered[\"marks\"])\nif before[\"revision\"] == reordered[\"revision\"] or original[\"chart\"] != changed[\"chart\"],\n  do: raise(\"Same-count control did not preserve geometry while changing revision\")\n\nids = fn pointer -> Enum.map(pointer[\"cage\"], & &1[\"identity\"]) end\n[a,b,c,last] = ids.(original)\nunless ids.(changed) == [a,c,b,last], do: raise(\"Cage order was not updated\")\nunless [2,3] == (for {old,new,index} <- Enum.zip_with([ids.(original), ids.(changed), Enum.to_list(1..4)], &List.to_tuple/1), old != new, do: index),\n  do: raise(\"Wrong changed identity addresses\")\n\nplan = %{\n  \"draftDigest\" => before[\"revision\"], \"pocket\" => region[\"pocket\"], \"address\" => [0,0], \"from\" => 0,\n  \"plane\" => %{\"center\" => [3,1,-1], \"basis\" => [[1,0,0],[0,1,0],[0,0,1]],\n    \"corners\" => [[2,0,-1],[4,0,-1],[4,2,-1],[2,2,-1]]}\n}\nread = fn ledger,p ->\n  cards = %{\"furnishing_surface\" => %{\"draftSource\" => source, \"authoredMarks\" => ledger}}\n  GroundwardUpstanding.preparation(cards,p)[\"pointer\"]\nend\nunless read.(before,plan)[\"term\"], do: raise(\"Qualified /01 preparation lost\")\nunless Map.keys(read.(reordered,plan)) == [\"status\"], do: raise(\"Stale /01 draft passed\")\nunless read.(reordered,Map.put(plan,\"draftDigest\",reordered[\"revision\"]))[\"term\"],\n  do: raise(\"New exact /01 draft refused\")\nnext = Map.merge(plan,%{\"pocket\" => \"rooming:pretend/01/pocketing/02\", \"from\" => 1,\n  \"draftDigest\" => reordered[\"revision\"]})\nunless Map.keys(read.(reordered,next)) == [\"status\"], do: raise(\"/02 inherited /01 extent\")\n\nIO.puts(Jason.encode!(%{\n  mark_count: before[\"count\"], changed_order_addresses: [2,3], same_extent_geometry: true,\n  pointer_interval: original[\"pointerInterval\"], prepared_seventh_extent: original[\"preparedSeventh\"][\"developed\"],\n  stale_draft_refused: true, refreshed_01_accepted: true, profile_02_extent_unset: true\n}))\n"
+  }
+}

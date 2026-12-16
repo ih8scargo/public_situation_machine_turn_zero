@@ -126,3 +126,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Earline · CR-079 independent inheritance protection
 
 - [Receiving Return and post-print Human recovery](../../architecture/inspectioning/earline-cr079/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-cr079-pointer/entry.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
+- [First independent Pointer inheritance Return](../../architecture/inspectioning/earline-cr079/pointer-inheritance.md) · [Exact archived receipt and native diagnostic](../../architecture/inspectioning/earline-cr079/evidence.json)
