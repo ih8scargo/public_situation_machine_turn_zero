@@ -1,0 +1,799 @@
+{
+  "entry": {
+    "commit": "bb774addc556ce5ffa8e51dfcdb3c798d9bb4d02",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-tamping/entry.json"
+  },
+  "candidate": "5c069be4b963e4eec23adabd88f3e71cfb7d4aa7",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-tamping/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-tamping/README.md",
+    "docs/engineering/hardening-appliance-hallway/earline-tamping/witness.exs",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "c4fbe64bbe74ef78ee271b6687c309e279e0adea",
+    "profile": "Independent TAMPING, signed Head/Tail and Camera baseline Inspectioning"
+  },
+  "register": {
+    "commit": "5c069be4b963e4eec23adabd88f3e71cfb7d4aa7",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Read-only independent evidence with scoped computational and held outcomes filed in the nine-joint Register."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Read exact prior Returns, live governing Standing, Bill’s evidence and Gobbs’s final verification. Checked the published Receiving and interim Returns through native links.",
+      "evidence": {
+        "commit": "5c069be4b963e4eec23adabd88f3e71cfb7d4aa7",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tamping/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Separate native witnesses at baseline c4fbe64b, interim b8155707 and final sealed executable 77e4bfdc. Prepared versus stamped Needle, authored Head and retained Tail, fixed Camera, independent signed roll/inverse, and finite matrix.",
+      "evidence": {
+        "commit": "5c069be4b963e4eec23adabd88f3e71cfb7d4aa7",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tamping/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Baseline 669 ExUnit zero failures one skip. Interim 674 ExUnit two failures one skip, including an exact Head mismatch and a separate RoomFromHere timeout. Final sealed app 674 ExUnit zero failures one skip and 302 JavaScript passing.",
+      "evidence": {
+        "commit": "5c069be4b963e4eec23adabd88f3e71cfb7d4aa7",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tamping/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Baseline connected TAMP OUT and final connected Line/framing checks. A startup check expired and a first restart login timed out. The unchanged retry recovered the exact TURN 2 keyboard receipt. The separate complete Gobbs connected Needle witness matched the seal.",
+      "evidence": {
+        "commit": "5c069be4b963e4eec23adabd88f3e71cfb7d4aa7",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tamping/README.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Historical steering/restep.mjs blob and SHA-256 preserve the prior bytes and evidenced scope.",
+      "evidence": {
+        "commit": "5c069be4b963e4eec23adabd88f3e71cfb7d4aa7",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-tamping/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential Operationing",
+    "Occupied physical Fitmenting",
+    "Human acceptance",
+    "Integration and release"
+  ]
+}
