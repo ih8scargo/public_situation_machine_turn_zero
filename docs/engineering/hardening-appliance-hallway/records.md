@@ -212,3 +212,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 The review opens at Gobbs’s executable `0f86af71` under evidence seal `9d47ddf0`. First question is the signed pre-SIX COB occurrence across the folded Face. Existing holds continue.
 
 [Interim mathematical Return](bill-xx-closing-cob/interim.md) records the signed Screen-to-SEVENTH inverse, the pre-SIX occurrence still open, the finite receiver and cross-office operands, and the exact Gobbs interim replay.
+
+[Human clarification and FIRST XT readback](bill-xx-closing-cob/interim.md#human-clarification-received--first-xt-through-second-xt) records the appointed antecedent and distinguishes the ordinary receiver’s change of coordinates from the native conjoint geometric dependence.
