@@ -120,3 +120,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-066 / CR-064 · Regarding Framing Plating](gobbs-cr064-regarding-framing-plating/README.md) furnishes the Human’s exact Inscriptioning at the elected NINTH finite Glass face and reciprocal Bearing. [Exact verification](gobbs-cr064-regarding-framing-plating/verification.json) · [Held Hallway Return](returns/gobbs-cr064-regarding-framing-plating.json) · [Constitutional Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-cr064-regarding-framing-plating/return.json)
 
 - [Gobbs CR-068 · Receiving Return](gobbs-cr068/receiving.md) and [NINTH Beam witnesses](gobbs-cr068/README.md) cover executable 88b6349646e0bb8febb20ba8ad1998407ecfe857, native direct inquiry, signed measurement, ordinary and isolated Returns. [Held Hallway Return](returns/gobbs-cr068.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-cr068/return.json) · [#35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35).
+
+## Earline · CR-076 · Hold the Earline through FIVE
+
+- [Receiving Return](../../architecture/inspectioning/earline-cr076/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-cr076-five/entry.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37)
