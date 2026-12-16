@@ -1,0 +1,422 @@
+{
+  "entry": {
+    "commit": "7561ced984822756f014209bbc20e7b845276699",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-cr131/entry.json"
+  },
+  "candidate": "2d2f8f043f6409ef1638f3102a90a2548764769c",
+  "executable": {
+    "commit": "96eb5dbade46124b034eeecd3903d37177200d1f",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "2d2f8f043f6409ef1638f3102a90a2548764769c",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-cr131/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr131/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr131/check.py",
+    "docs/engineering/hardening-appliance-hallway/bill-cr131/plates.py",
+    "docs/engineering/hardening-appliance-hallway/bill-cr131/retention.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr131/stage.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr131/three.cjs",
+    "docs/engineering/hardening-appliance-hallway/bill-cr131/voice.svg",
+    "docs/engineering/hardening-appliance-hallway/bill-cr131/witness.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "Existing isolated prior Tail purchase retained. No physical contact, new acquisition, RE-ZIPPERING or consequential authority."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Retain oriented finite axes, seams, distinct hands, Fold and upstanding Table. No interchange of named angles."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Retain oriented finite axes, seams, distinct hands, Fold and upstanding Table. No interchange of named angles."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Retain oriented finite axes, seams, distinct hands, Fold and upstanding Table. No interchange of named angles."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Each Human retains local HERE, Seat and bodily references. No sensor inference or comfort threshold replaces STEADY PLUS STEADY."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "Each Human retains local HERE, Seat and bodily references. No sensor inference or comfort threshold replaces STEADY PLUS STEADY."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Existing isolated prior Tail purchase retained. No physical contact, new acquisition, RE-ZIPPERING or consequential authority."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Each Human retains local HERE, Seat and bodily references. No sensor inference or comfort threshold replaces STEADY PLUS STEADY."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Each Human retains local HERE, Seat and bodily references. No sensor inference or comfort threshold replaces STEADY PLUS STEADY."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Retain oriented finite axes, seams, distinct hands, Fold and upstanding Table. No interchange of named angles."
+    },
+    "CI-022": {
+      "standing": "held",
+      "account": "Tonal and synthetic PCM comparisons supply no fitted Cup, internal RE-SOUNDING or acoustic permission."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "NINTH, signed presentation and optical order preserved. The finite camera loses a point and cannot supply hidden content."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "NINTH, signed presentation and optical order preserved. The finite camera loses a point and cannot supply hidden content."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "NINTH, signed presentation and optical order preserved. The finite camera loses a point and cannot supply hidden content."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "NINTH, signed presentation and optical order preserved. The finite camera loses a point and cannot supply hidden content."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Retain oriented finite axes, seams, distinct hands, Fold and upstanding Table. No interchange of named angles."
+    },
+    "CI-043": {
+      "standing": "held",
+      "account": "Distinct Stage, Gallery and Rail records remain intact. No installed receiver or occupied passage is inferred."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Retain oriented finite axes, seams, distinct hands, Fold and upstanding Table. No interchange of named angles."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Each Human retains local HERE, Seat and bodily references. No sensor inference or comfort threshold replaces STEADY PLUS STEADY."
+    },
+    "CI-050": {
+      "standing": "held",
+      "account": "Distinct Stage, Gallery and Rail records remain intact. No installed receiver or occupied passage is inferred."
+    },
+    "CI-053": {
+      "standing": "held",
+      "account": "Distinct Stage, Gallery and Rail records remain intact. No installed receiver or occupied passage is inferred."
+    },
+    "CI-054": {
+      "standing": "held",
+      "account": "Distinct Stage, Gallery and Rail records remain intact. No installed receiver or occupied passage is inferred."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "One situated COB retains source ancestry and ordered material. Derived reads create no second writer."
+    },
+    "CI-063": {
+      "standing": "held",
+      "account": "Distinct Stage, Gallery and Rail records remain intact. No installed receiver or occupied passage is inferred."
+    },
+    "CI-064": {
+      "standing": "held",
+      "account": "Distinct Stage, Gallery and Rail records remain intact. No installed receiver or occupied passage is inferred."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Retain oriented finite axes, seams, distinct hands, Fold and upstanding Table. No interchange of named angles."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "One situated COB retains source ancestry and ordered material. Derived reads create no second writer."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "One situated COB retains source ancestry and ordered material. Derived reads create no second writer."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Retain oriented finite axes, seams, distinct hands, Fold and upstanding Table. No interchange of named angles."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "Existing isolated prior Tail purchase retained. No physical contact, new acquisition, RE-ZIPPERING or consequential authority."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "Existing isolated prior Tail purchase retained. No physical contact, new acquisition, RE-ZIPPERING or consequential authority."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Existing isolated prior Tail purchase retained. No physical contact, new acquisition, RE-ZIPPERING or consequential authority."
+    },
+    "CI-090": {
+      "standing": "held",
+      "account": "Existing isolated prior Tail purchase retained. No physical contact, new acquisition, RE-ZIPPERING or consequential authority."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Tonal and synthetic PCM comparisons supply no fitted Cup, internal RE-SOUNDING or acoustic permission."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Preserve File revision and independent Return. Samples, pulse and changed reference confer no TURN."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Preserve File revision and independent Return. Samples, pulse and changed reference confer no TURN."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Preserve File revision and independent Return. Samples, pulse and changed reference confer no TURN."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Each Human retains local HERE, Seat and bodily references. No sensor inference or comfort threshold replaces STEADY PLUS STEADY."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Preserve File revision and independent Return. Samples, pulse and changed reference confer no TURN."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Distinct Stage, Gallery and Rail records remain intact. No installed receiver or occupied passage is inferred."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "NINTH, signed presentation and optical order preserved. The finite camera loses a point and cannot supply hidden content."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "Existing isolated prior Tail purchase retained. No physical contact, new acquisition, RE-ZIPPERING or consequential authority."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "Each Human retains local HERE, Seat and bodily references. No sensor inference or comfort threshold replaces STEADY PLUS STEADY."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "NINTH, signed presentation and optical order preserved. The finite camera loses a point and cannot supply hidden content."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "One situated COB retains source ancestry and ordered material. Derived reads create no second writer."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "One situated COB retains source ancestry and ordered material. Derived reads create no second writer."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Retain oriented finite axes, seams, distinct hands, Fold and upstanding Table. No interchange of named angles."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "NINTH, signed presentation and optical order preserved. The finite camera loses a point and cannot supply hidden content."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Preserve File revision and independent Return. Samples, pulse and changed reference confer no TURN."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "NINTH, signed presentation and optical order preserved. The finite camera loses a point and cannot supply hidden content."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Recovered CR-131, Gobbs and Earline evidence. Published receiving and measured interim in #36. Read upstream interface headers.",
+      "evidence": {
+        "commit": "2d2f8f043f6409ef1638f3102a90a2548764769c",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr131/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Repeated synthetic measurements agree except timing and peak fields excluded. Three SVGs reproduced byte for byte.",
+      "evidence": {
+        "commit": "2d2f8f043f6409ef1638f3102a90a2548764769c",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr131/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Checked signed and inverse transforms, material and recipient substitution, missing bases, sample prediction, clipping and distinct Stage rays.",
+      "evidence": {
+        "commit": "2d2f8f043f6409ef1638f3102a90a2548764769c",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr131/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Inspected CR-130 executable 1e324638 and sealed evidence 5b985ce6 independently of the frozen Atlas. No ordinary connected course rerun."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "All witnesses confined to the new Engineering directory. No original geometry, source, private data or register changed.",
+      "evidence": {
+        "commit": "2d2f8f043f6409ef1638f3102a90a2548764769c",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr131/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority"
+  ]
+}
