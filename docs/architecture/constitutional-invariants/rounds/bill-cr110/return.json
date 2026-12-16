@@ -1,0 +1,277 @@
+{
+  "entry": {
+    "commit": "f7f73cf621ea987654f72175b94471f2230831f6",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-cr110/entry.json"
+  },
+  "candidate": "a76a37fa4cc562108c71cdcfaf392c1ae06894cd",
+  "executable": {
+    "commit": "0f5eaf4774fb1c56827fc4f90982fea5a3515958",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "a76a37fa4cc562108c71cdcfaf392c1ae06894cd",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-cr110/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr110/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr110/ninth-course-witness.exs",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Signed owner and Holding and their exact Return remain distinct from chart and scope."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Card and Cross reference, PRETEND fold and Human-only qualified consequential election remain separate."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Retain empty and adverse optical/material comparisons without treating a response as fit."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Own /02 particular retains exact File, revision, range and scope while the pre-answer read stays separate."
+    },
+    "CI-064": {
+      "standing": "held",
+      "account": "The actual particular cross-Ship purchase is not recovered by the private examples."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Private preparation, signed confirmation and consequential operation remain distinct and available under existing gates."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "No material TURN acquired in either example."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Native authorized Groundward Folder and File ancestry and private continuation verified."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Metadata, exact source and separately authenticated audience checked in their existing office."
+    },
+    "CI-114": {
+      "standing": "held",
+      "account": "Explicit CR-109 receipt and actual independent receiving section are still absent from this sealed executable."
+    },
+    "CI-115": {
+      "standing": "held",
+      "account": "PENDING/RE-SOUNDING and actual physical application are not inferred from project or event authorship."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Distinct FIVE/NINTH to SEVENTH/SIXTH finite source and scope remain from CR-108."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Exact digital authorship and selected extent are preserved without mounted thickness or physical transfer."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "Registration of the selected same-source finite purchase and B-side receipt remain open for Gobbs."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Own TURN 0 survives Return and re-entry while the private project can be explicitly revised."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Use reciprocal signed read and own recipient Standing, preserving existing finite miss and exact chart boundaries."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Exact PRINT and source read. Hosted artifact verification follows publication."
+    },
+    "local": {
+      "result": "passed",
+      "account": "The isolated native two-course witness ran, and twenty ExUnit tests at seed 11020 and four presentation checks passed.",
+      "evidence": {
+        "commit": "a76a37fa4cc562108c71cdcfaf392c1ae06894cd",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr110/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Traced NINTH source offices; verified independent project re-entry, saved ONE/TWO, exact selected event, refusal, separate metadata and Hailing responses, and empty material receipts.",
+      "evidence": {
+        "commit": "a76a37fa4cc562108c71cdcfaf392c1ae06894cd",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr110/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Actual ordinary source and native entries confirmed in isolated fixtures. Gobbs ordinary connected and restart verification are separately attributed. No new browser execution this round."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Verified unchanged Invariants register and 139 locally declared originating dependencies.",
+      "evidence": {
+        "commit": "a76a37fa4cc562108c71cdcfaf392c1ae06894cd",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr110/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority"
+  ]
+}
