@@ -176,6 +176,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
       native_mixing: Enum.map(receiver.origins, point),
       cloth_elevation_trials: cloth_elevation_trials(cloth, point),
       candidates: candidates,
+      support_phases: support_phases(third, probe, chart),
       support_sections:
         Enum.map(candidates ++ [third], &support_section(&1, probe, cushion_face, chart)),
       conjoint_investigation: %{support: signed_probe, trial: third, elected: nil},
@@ -223,6 +224,78 @@ defmodule PublicSituationMachineTurnZero.Architecture.WorkshopNeedleCollar do
       signed_axis: trial.stock.axis,
       axis_error: norm(sub(recovered_axis, axis)),
       contained: Enum.all?(faces, & &1.contains) and norm(sub(recovered_axis, axis)) <= @tolerance
+    }
+  end
+
+  # Bill CR-075. A shared rigid transformation preserves support margins.
+  # Carry the pins and plane normal together. Reprojection along world UP
+  # after the turn is an adverse control, never an alternative attachment.
+  defp support_phases(trial, probe, chart) do
+    [center, flap] = trial.course.native_shaft
+    radius = trial.stock.probe_radius
+    datum = CardRelationings.continuing()["pivot"]
+    pivot = CardRelationings.source()["pivot"]
+
+    rotate = fn v, d, sign ->
+      RoomRibbon.rotate(v, d["axis"], sign * d["step"] * :math.pi() / 180)
+    end
+
+    first = &rotate.(&1, datum["upper"], 1)
+    second = &rotate.(&1, datum["lower"], 1)
+    ordered = &first.(second.(&1))
+    reversed = &second.(first.(&1))
+    undo = fn v -> rotate.(rotate.(v, datum["upper"], -1), datum["lower"], -1) end
+    turn = fn p, f -> add(pivot, f.(sub(p, pivot))) end
+    point = &CardRelationings.point(&1, chart)
+    up = [0, 1, 0]
+    centroid = scale(Enum.reduce(probe.projected_support, &add/2), 1 / 3)
+
+    phases =
+      for {phase, motion} <- [{:over, first}, {:around, ordered}] do
+        carry = &turn.(&1, motion)
+        moved = carry.(center)
+        axis = motion.(unit(sub(flap, center)))
+        normal = motion.(up)
+        face = Enum.map(probe.projected_support, carry)
+
+        vertical =
+          for pin <- probe.three_native_pittons do
+            p = carry.(pin)
+            add(p, scale(up, dot(sub(hd(face), p), normal) / dot(up, normal)))
+          end
+
+        signed_axis = ClaspedSections.vector(axis, chart)
+
+        margins = fn boundary, c ->
+          section_margins(Enum.map(boundary, point), point.(c), signed_axis, radius)
+          |> Enum.map(& &1.clearance)
+        end
+
+        %{
+          phase: phase,
+          center: point.(moved),
+          normal: ClaspedSections.vector(normal, chart),
+          axis: signed_axis,
+          carried: margins.(face, moved),
+          vertical_control: margins.(vertical, moved),
+          centroid_control: margins.(face, carry.(centroid)),
+          native: face,
+          shaft: [moved, carry.(flap)]
+        }
+      end
+
+    errors =
+      for p <- [center, flap | probe.projected_support] do
+        restored = CardRelationings.native_point(point.(turn.(p, ordered)), chart)
+        norm(sub(turn.(restored, undo), p))
+      end
+
+    %{
+      source: "CR-075 · 666ea076 · shared sacral control",
+      chart: chart,
+      phases: phases,
+      order_difference: norm(sub(turn.(center, ordered), turn.(center, reversed))),
+      inverse: Enum.max(errors)
     }
   end
 

@@ -150,6 +150,7 @@ try {
     assert.match(await purchase.textContent(),/85 sections.*HERE .01 and OVER ACROSS .01.*-0.54/)
     await compare("up")
     assert.match(await purchase.textContent(),/Table UP 90°/)
+    assert.match(await purchase.textContent(),/carried margins 0.107568009 .* -0.031351016.*Fixed vertical control 0.009087234/)
     await compare("around")
     assert.match(await purchase.textContent(),/Reversed order differs by 1.837730377/)
     await compare("return")

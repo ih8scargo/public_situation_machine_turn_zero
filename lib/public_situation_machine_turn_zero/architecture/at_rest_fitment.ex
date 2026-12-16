@@ -15,7 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFitment do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, sub: 2, dot: 2, norm: 1, cross: 2]
+    only: [scale: 2, add: 2, sub: 2, dot: 2, norm: 1, cross: 2]
 
   @authority "5d7962620f51a98b9c8957cc60a0fc7f208a5644"
   @tuple RoomToyBox.new()
@@ -69,6 +69,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFitment do
         native: [start, [left, y, near], flap]
       },
       footing: %{
+        stations: interval(chart),
         native: foot["native"],
         signed: Enum.map(foot["native"], point),
         extent: norm(sub(arrival, departure)),
@@ -101,6 +102,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFitment do
     }
   end
 
+  defp interval(chart) do
+    foot = CardRelationings.continuing()["foot"]
+
+    [from, to] =
+      PublicSituationMachineTurnZero.Architecture.CardThreshold.source()["tongue"]["axle"]
+
+    rotation = %{"axis" => [1, 0, 0], "step" => foot["phase"]}
+
+    for fraction <- [0, 0.5, 1] do
+      v = scale(foot["delta"], fraction)
+      native = add(foot["native"], v)
+      mapped = add(from, rotate(v, rotation, 1))
+      signed = CardRelationings.point(mapped, chart)
+      recovered = CardRelationings.native_point(signed, chart)
+      back = add(foot["native"], rotate(sub(recovered, from), rotation, -1))
+
+      %{
+        fraction: fraction,
+        native: native,
+        signed: CardRelationings.point(native, chart),
+        axle: mapped,
+        signed_axle: signed,
+        inverse: norm(sub(back, native)),
+        error: norm(sub(mapped, add(from, scale(sub(to, from), fraction))))
+      }
+    end
+  end
+
   defp course(coil, route, foot, chart) do
     source =
       Enum.map(coil, fn row ->
@@ -130,6 +159,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFitment do
 
     checks = Enum.map(rows, &check_section(&1, chart))
     pairs = Enum.chunk_every(rows, 2, 1, :discard)
+    across = ClaspedSections.vector([1, 0, 0], chart)
+    maximum = Enum.max_by(checks, &abs(dot(&1.up, across)))
 
     advances =
       for [from, to] <- pairs do
@@ -164,6 +195,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFitment do
 
     %{
       count: length(rows),
+      maximum_across: abs(dot(maximum.up, across)),
+      maximum_at: maximum.id,
       shared: shared,
       from: seam.id,
       toward: hd(route).id,
@@ -171,6 +204,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFitment do
       sections: Enum.map(selected, &check_section(&1, chart)),
       max_inverse: Enum.max(Enum.map(checks, & &1.inverse)),
       max_half_error: Enum.max(Enum.map(checks, & &1.half_error)),
+      reservation_control:
+        if(shared,
+          do:
+            reservation_control(
+              Enum.find(rows, &(&1.id == "Mixing · UPSTANDING")),
+              Enum.find(rows, &(&1.id == "RAIL coupling approach")),
+              chart
+            )
+        ),
       corner_minimum: corner_minimum,
       corner_pair: corner_pair,
       corner: corner,
@@ -182,6 +224,43 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFitment do
       phase: foot["phase"],
       contact: Enum.min(for [_, y, _] <- section.vertices, do: y - Enum.at(a, 1)),
       ordered_passage: :unqualified
+    }
+  end
+
+  # Compare vectors about each section's own center. A projected half-width
+  # alone cannot certify the four ordered corners or place the missing joint.
+  defp reservation_control(from, to, chart) do
+    datum = CardRelationings.continuing()["pivot"]
+    lower = datum["lower"]
+    upper = datum["upper"]
+    point = &CardRelationings.point(&1, chart)
+    across = ClaspedSections.vector([1, 0, 0], chart)
+    centered = fn section -> Enum.map(section.vertices, &sub(&1, section.center)) end
+
+    control = fn section ->
+      Enum.map(centered.(section), &rotate(rotate(&1, lower, 1), upper, 1))
+    end
+
+    tail = List.last(ClaspedSections.table("A").sections)
+
+    half = fn section ->
+      signed = ClaspedSections.vector(rotate(rotate(section.up, lower, 1), upper, 1), chart)
+      Enum.map([-0.01, 0.01], &dot(scale(signed, &1), across))
+    end
+
+    projected = control.(from)
+    errors = Enum.zip_with(projected, centered.(to), &norm(sub(&1, &2)))
+    returned = Enum.map(projected, &rotate(rotate(&1, upper, -1), lower, -1))
+
+    %{
+      source: from.id,
+      receiver: to.id,
+      origin: point.(from.center),
+      receiver_origin: point.(to.center),
+      mixing_halves: half.(from),
+      tail_halves: half.(tail),
+      corner_errors: errors,
+      inverse: Enum.max(Enum.zip_with(returned, centered.(from), &norm(sub(&1, &2))))
     }
   end
 

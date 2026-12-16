@@ -1014,6 +1014,11 @@ export class AtRestConjoint {
         (held && (held.data !== data || held.token !== this.token)))
       return refuse("Recover the signed NINTH and receiver before comparing FIVE.")
     const {plan, course, reservations, pivots, footing} = data
+    const support = this.workshopFitment.active_fitment.support_phases
+    if (support.chart !== this.chart || support.inverse > 1e-9 ||
+        support.phases[0]?.phase !== "over" || support.phases[1]?.phase !== "around" ||
+        footing.stations.some(row => row.error > 1e-9 || row.inverse > 1e-9))
+      return refuse("Recover the original phase order and signed axle interval.")
     if (action === "around" && held?.action !== "up")
       return refuse("Turn the comparison Table UP first. The preceding phase stands.")
     if (!course.shared || course.hands <= 0 || course.max_inverse > 1e-9 ||
@@ -1033,11 +1038,14 @@ export class AtRestConjoint {
       draw([start,corner])
       draw([start,flap],0xef9e89)
       draw(footing.native,0x90e1d3)
+      draw(footing.stations.map(row => row.native))
+      draw(footing.stations.map(row => row.axle),0xa3dcff)
       text = "Needle → Cushion " + xyz(plan.gap) + " · " + number(plan.norm) +
         " at " + number(plan.degrees) + "° about native +Y. Recalled sweep remains unappointed. " +
         "Groundward extension past sacral " + number(plan.extension) + " · t " + number(plan.parameter) +
         ". Valve offset " + xyz(plan.valve) + ". Footing " + number(footing.extent) +
-        " · normalized diagonals " + xyz(plan.orthonormal) + "."
+        " · normalized diagonals " + xyz(plan.orthonormal) +
+        ". /12 → axle " + footing.stations.map(row => xyz(row.signed_axle)).join(" → ") + "."
     } else if (action === "coil") {
       draw(course.centers)
       draw(course.platform,0x82ded6,true)
@@ -1047,6 +1055,9 @@ export class AtRestConjoint {
         " · /48 shared socket. HERE .01 and OVER ACROSS .01 leave " + number(reservations.retained) +
         " of " + number(reservations.span) + ". Table half-thickness follows UP " + xyz(reservations.table_up) +
         ". Its ACROSS projection is zero. Tip placement unqualified. " +
+        "Body control · Mixing halves " + xyz(course.reservation_control.mixing_halves) +
+        " ACROSS, Table halves " + xyz(course.reservation_control.tail_halves) +
+        ". Centered corner mismatch " + number(Math.max(...course.reservation_control.corner_errors)) + ". " +
         course.corner_pair.join(" → ") + " · least signed corner advance " + number(course.corner_minimum) + "."
     } else if (action === "up") {
       for (const path of pivots.table) draw(path)
@@ -1061,6 +1072,14 @@ export class AtRestConjoint {
       draw(reverse,0xef9e89)
       text = "Body comparison " + pivots.degrees.join("° → ") + "° · carried axis " + xyz(pivots.inherited) +
         ". Reversed order differs by " + number(pivots.order_gap) + ". " + pivots.limitation
+    }
+    if (action === "up" || action === "around") {
+      const phase = support.phases[action === "up" ? 0 : 1]
+      draw(phase.native,0x90e1d3,true)
+      draw(phase.shaft,0xf5b996)
+      text += " Sacral comparison · carried margins " + xyz(phase.carried) +
+        ". Fixed vertical control " + xyz(phase.vertical_control) +
+        ". Reprojection changes the support. Both carried phases refuse."
     }
     this.purchaseStatus.textContent = data.chart + " · " + text +
       " TWO toward THREE at the SEAM. THROUGH PITON FROM FOUR Wall toward FIVE Purchase. SEVEN Projectioning remains separate."

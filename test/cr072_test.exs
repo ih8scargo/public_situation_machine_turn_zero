@@ -18,6 +18,17 @@ defmodule PublicSituationMachineTurnZero.Cr072Test do
         WorkshopNeedleCollar.read(cards, chart, NeedleMixingRegarding.read(cards, chart)).active_fitment
 
       [_, _, probe] = fit.support_sections
+      [over, around] = fit.support_phases.phases
+      assert fit.support_phases.inverse < 1.0e-9
+      assert_in_delta fit.support_phases.order_difference, 0.187124161, 1.0e-9
+      assert Enum.all?(over.vertical_control, &(&1 > 0))
+      assert List.last(around.vertical_control) < 0
+
+      for phase <- [over, around] do
+        assert Enum.all?(phase.centroid_control, &(&1 > 0))
+        assert Enum.map(phase.carried, &(&1 < 0)) == [false, true, true]
+        assert_in_delta List.last(phase.carried), -0.031351016, 1.0e-9
+      end
 
       assert Enum.all?(fit.support_sections, &(not &1.contained))
       [triangle, cushion] = probe.faces
@@ -76,12 +87,25 @@ defmodule PublicSituationMachineTurnZero.Cr072Test do
       assert_in_delta p.reservations.retained, 0.88, 1.0e-10
       assert abs(p.reservations.residual) < 1.0e-10
       assert p.reservations.thickness_across == 0
+
+      for {station, y} <- Enum.zip(p.footing.stations, [0.94, 0.99, 1.04]) do
+        assert_in_delta Enum.at(station.axle, 1), y, 1.0e-9
+        assert station.error < 1.0e-9 and station.inverse < 1.0e-9
+      end
+
+      assert_in_delta p.course.maximum_across, 0.9122924632567417, 1.0e-9
       assert p.course.count == 85 and p.course.shared
       assert_in_delta p.course.platform_margin, 0.06450179112211352, 1.0e-10
       assert p.course.contact == 0
       assert p.course.max_inverse < 1.0e-9
       assert p.course.max_half_error < 1.0e-9
       assert p.course.hands > 0
+      trial = p.course.reservation_control
+      assert trial.inverse < 1.0e-9
+      assert_in_delta hd(trial.mixing_halves), -0.01, 1.0e-9
+      assert_in_delta List.last(trial.mixing_halves), 0.01, 1.0e-9
+      assert Enum.all?(trial.tail_halves, &(abs(&1) < 1.0e-9))
+      assert_in_delta Enum.max(trial.corner_errors), 0.11549760587, 1.0e-9
       assert p.course.corner_minimum < 0
       assert p.course.limiting_pair == ["Mixing · UPSTANDING", "RAIL coupling approach"]
       assert p.pivots.bar_gap > 2 and p.pivots.support_gap > 2
