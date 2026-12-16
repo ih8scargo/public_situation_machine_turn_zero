@@ -178,3 +178,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-132 interim](gobbs-cr132/interim.md) · fbb01678 · measured reuse and earlier Card request after re-authoring.
 
 - [Gobbs CR-132 · current NINTH, signed civic rim and one Helmet read](gobbs-cr132/README.md) · [source ledger](gobbs-cr132/ledger.md) · [measurements](gobbs-cr132/verification.json) · [Hallway Return](returns/gobbs-cr132.json) · executable defb52e0. Synthetic acquisition only. Ordinary securing, finite transfer and Human acceptance held.
+
+- [Bill Green XX · CR-134 isolated native registration](bill-cr134/registration.exs) · [Body and support](bill-cr134/witness.json) · [Filing regressions](bill-cr134/filing_test.exs) · [Gobbs review diff](bill-cr134/native.patch) · [Receipt](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7779953298)
