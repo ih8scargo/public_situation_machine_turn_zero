@@ -124,3 +124,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-072/074 · Receiving Return](gobbs-cr072/receiving.md) and [FIVE signed comparisons](gobbs-cr072/README.md) cover executable 1b6885d058618db1eae83614f98cf172b93b8990, the Needle support, ordered pivots, Harbor, Gauge, flat recall and expanded isolated recovery. [Held Hallway Return](returns/gobbs-cr072.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-cr072/return.json) · [#35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35).
 
 - [Gobbs CR-078 · Receiving Return](gobbs-cr078/receiving.md), [first Card increment](gobbs-cr078/README.md) and [reciprocal OAG, Card Motor and paired Glass](gobbs-cr078-oag/README.md) cover executable 0b6e7cea9128a09db9fb3b434e19bc144069b16e. Includes corrected View B scene incidence, signed Return, the isolated directed advance and Bill CR-082 cross-read. The common Cushion purchase, /02 tip fold and Human Furnishing remain held. [Hallway Return](returns/gobbs-cr078-oag.json).
+
+## Bill Green the Twentieth · CR-084 Head and Tail Inspectioning
+
+[Bill’s Head and Tail Return](bill-cr084/README.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-cr084/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr084/return.json) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36).
