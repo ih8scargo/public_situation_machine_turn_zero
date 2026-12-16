@@ -1,0 +1,110 @@
+{
+  "entry": {
+    "commit": "b31d3b465c3634f625a325f3fc367435ac253a35",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr072.json"
+  },
+  "candidate": "1b6885d058618db1eae83614f98cf172b93b8990",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "One Aperture reads signed comparisons, finite support margins, roof offsets and adverse phase controls. Mounted FIVE remains unresolved."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "The source-bound Harbor preserves private Hailing and independent elections. Joined occurrence and common YT placement remain open."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Reversal, withdrawal and Return preserve the elected source. The unqualified COB purchase remains held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "1b6885d058618db1eae83614f98cf172b93b8990",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_needle_mixing.mjs",
+      "evidence": {
+        "commit": "513790688be1520d77c93ef8fe726c671950bd2d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr072/README.md"
+      },
+      "account": "Three layouts exercised signed comparison, ray selection, refusal, A/B/A, reconnection and focus Return."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "1b6885d058618db1eae83614f98cf172b93b8990",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_harbor_conditioning.mjs",
+      "evidence": {
+        "commit": "513790688be1520d77c93ef8fe726c671950bd2d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr072/README.md"
+      },
+      "account": "Three layouts exercised Plating and Return. Distinct synthetic profiles offered opposite Hailings, refused foreign and replayed sources and separately elected one receipt."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "1b6885d058618db1eae83614f98cf172b93b8990",
+      "result": "passed",
+      "covers": [
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_observationing_harbor.mjs",
+      "evidence": {
+        "commit": "513790688be1520d77c93ef8fe726c671950bd2d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr072/README.md"
+      },
+      "account": "Directed and unelected fixtures each retained TURN 1 with TURN 2 current in three layouts. Both preserved the held outer encounter."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "1b6885d058618db1eae83614f98cf172b93b8990",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "513790688be1520d77c93ef8fe726c671950bd2d",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr072/README.md"
+      },
+      "account": "All ordinary layouts exercised twenty Card facings and nine localities. A separate expanded isolated pass recovered a lost reply on each layout, with a peer at TURN 2 on desktop and TURN 1 on portrait and landscape."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
