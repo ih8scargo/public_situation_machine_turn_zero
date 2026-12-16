@@ -111,7 +111,13 @@ The full placed Snail trace never intersects the detached preview mouth plane. T
 
 ## CR-121 · C01 supplements
 
-[Conjoint reference, early visual Return](cr121/README.md) · [C01-S1 SVG](cr121/C01-S1.svg) · [PNG](cr121/C01-S1.png)
+[Appointment register and quantitative witness](cr121/README.md) · [Data](cr121/witness.json)
+
+| Supplement | Vector | Preview |
+| --- | --- | --- |
+| C01-S1 · NINTH and the conjoint coiling reference | [SVG](cr121/C01-S1.svg) | [PNG](cr121/C01-S1.png) |
+| C01-S2 · DOWN UNDER and UP OVER | [SVG](cr121/C01-S2.svg) | [PNG](cr121/C01-S2.png) |
+| C01-S3 · Coiling-to-Cage constraint and residual | [SVG](cr121/C01-S3.svg) | [PNG](cr121/C01-S3.png) |
 
 ## Reproduce
 

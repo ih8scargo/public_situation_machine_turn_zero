@@ -30,14 +30,15 @@ REGISTER = {
     "3_6_9": BASE + "69f2270f3bd7c91bfb50cbdb3ef726750e88a5c3/docs/correspondencing/three-six-nine-at-rest-cupping-appointmenting-2026-12-14.md",
     "accounts": BASE + "fef822e52e9b10e55cb9c60b9d77de2b6273b151/" + HALL + "#L2549-L2564",
     "squares": BASE + "06e36b2fd34ddca9ca8b64d4deed14d84e9be827/" + HALL + "#L2353-L2358",
-    "reservations": BASE + "5d796262/" + HALL + "#L2261-L2267",
+    "reservations": BASE + "5d7962620f51a98b9c8957cc60a0fc7f208a5644/" + HALL + "#L2261-L2267",
     "folded": BASE + "9f7811675ca82897efff844807c83f1d58a874d1/" + HALL + "#L2433-L2447",
-    "seated_ray": BASE + "39cad312/"+HALL+"#L2645-L2665",
+    "seated_ray": BASE + "39cad312fc58416c5184085fae7fb6eeea3c32e3/"+HALL+"#L2645-L2665",
     "three_thirteens_return": BASE + "2b1dbcebf7e17bb3739d80602707615b27b514cf/" + courses.HALL + "bill-cr085/README.md",
     "ninth_historical": BASE + "e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a/" + OLDER,
     "ninth_native": ARCH + "ninth_perch.ex#L82-L154",
     "ray_formal": courses.WORKING + "engineering-storybooking/follow-the-material/steering/impression.mjs#L147",
     "cob_table": D_LEDGER + "#L1080-L1102",
+    "table_halves_native": courses.HALL + "gobbs-cr072/README.md#signed-section-replay",
     "framing": courses.OPERATING,
     "seventh": D_LEDGER,
     "coil_cage": courses.HALL + "bill-cr119/adverse.json",
@@ -87,6 +88,23 @@ def witness():
     stock_uv = [[dot(sub(p,stock["origin"]),axis) for axis in (stock["width"], stock["up"])] for p in stock["stockVertices"]]
     stock_margin = [limit/2-max(abs(p[i]) for p in stock_uv) for i,limit in enumerate(stock["dimensions"])]
     assert min(stock_margin) > 0 and abs(min(stock_margin)-stock["margin"]) < 1.0e-9
+    borrowed_fit_shift = 0.10
+    offset_control = stock["dimensions"][0]/2-max(abs(u+borrowed_fit_shift) for u,_ in stock_uv)
+    assert offset_control < 0
+    axle = OPERATING["datum"]["axleFoot"]
+    radial = [[p[0]-axle[0],0,p[2]-axle[2]] for p in courses.coil]
+    winding = math.degrees(sum(math.atan2(cross(a,b)[1],dot(a,b)) for a,b in zip(radial,radial[1:])))
+    placed_length = sum(norm(sub(b,a)) for a,b in zip(courses.coil,courses.coil[1:]))
+    assert abs(winding+540) < 1.0e-9 and len(radial) == 145
+    former = OPERATING["assembly"]["ribbon"][-1]
+    next_section = OPERATING["route"]["ribbon"][0]
+    prepared_seam_errors = {
+        key: norm(sub(former[key],next_section[key])) for key in ("point","normal","width","up")
+    }
+    prepared_seam_errors["ordered_vertices"] = max(
+        norm(sub(a,b)) for a,b in zip(former["vertices"],next_section["vertices"],strict=True)
+    )
+    assert max(prepared_seam_errors.values()) < 1.0e-10
     tail = control["terminal"]
     projected_direction = unit(sub(tail,courses.coil[-2]))
     candidate_normal = stock["axis"]
@@ -178,7 +196,12 @@ def witness():
                                  "rigid_control_side_lengths":rigid, "corners":half["corners"],"rigid":half["rigid"]}},
         "joining":{
             "coil_and_preview":control,"finite_stock_uv":stock_uv,"held_prepared_stock_margins":stock_margin,
-            "signed_gap_world_B_minus_A":residual,
+            "receiver_minus_terminal_world_A":residual,
+            "prepared_stock_offset_control": {"u_shift": borrowed_fit_shift, "remaining_u_margin": offset_control},
+            "prepared_section_48_to_route_section_0": {"from":former["id"], "toward":next_section["id"], "errors":prepared_seam_errors},
+            "signed_native_winding_about_positive_Y_degrees": winding,
+            "native_sample_count":len(radial), "placed_polyline_extent":placed_length,
+            "local_analytic_extent":NATIVE["native_arc"]["length"],
             "receiving_minus_terminal_in_proper_B":sub(courses.signed_b(stock["origin"]),courses.signed_b(tail)),
             "last_chord_vs_preview_axis_degrees":insertion_angles,
             "same_corners_chart_inverse":reverse,"free_rigid_transform_parameters_without_mount":6,
@@ -277,7 +300,7 @@ def make_plates(w, strong, exact):
                             label(centers["native_scene_cob_envelope"]["center"],"native bounded COB")]),
               panel("Half phase · interpolated and rigid controls",[
                    poly(half["corners"],AMBER,2.4,fill=True),poly(half["rigid"],TEAL,1.5,fill=True)
-              ],"axon",[label(half["corners"][0],"interpolation corner"),label(half["rigid"][0],"rigid FOUR corner")])],
+              ],"comparison_face",[label(half["corners"][0],"interpolation 2.828"),label(half["rigid"][2],"rigid FOUR")])],
           "FOUR appears 4 × 2.828427 in both signed 45° views; the native square stays 4 × 4. The separately authored HALF-phase interpolation "
           "shortens one 3-D side to 2.828427 while its rigid control stays FOUR. The native COB envelope clears Ground by 5.94.",
           "Historical NINTH ±45° sightings, Seventeenth D separate Table (1.01 above stock) and phase ledger. Optical hits and material support stay distinct.",
@@ -287,7 +310,7 @@ def make_plates(w, strong, exact):
               label(terminal,"native terminal /144",YELLOW),label(mouth["origin"],"detached mouth",ROSE)
           ]),
           panel("Admitted prepared section at detached aperture",near,"axon",[
-              label(mouth["origin"],".30 × .30 mouth"),label(average(mouth["stockVertices"]),"prepared stock")
+              label(mouth["aperture"][3],".30 × .30 mouth"),label(mouth["stockVertices"][0],"prepared stock")
           ]),
           panel("Native civic face and signed orientation",[
               poly(face,TEAL,2,fill=True),local_normal,
@@ -296,9 +319,9 @@ def make_plates(w, strong, exact):
           panel("Independent local .01 directions · separate roles",[
               poly(office_u,TEAL,3),poly(office_o,AMBER,3)
           ],"front",[label(office_u[1],"UP .01"),label(office_o[1],"OUT .01 test")])],
-          "Prepared portal stock passes by at least .090000 in its local cut. The entire native coil misses even that mouth plane. "
+          "Prepared portal stock clears by .090000; +.10 sideways fails by .010000. The native coil misses even the mouth plane. "
           "Terminal-to-center residual (+2.775128,+1.995552,+.052957). Center + oriented normal would still leave roll.",
-          "Operating-witness aperture and stock; HelicalNext and local first letter face; preserve winding, ordered support, both .01 offices and exact A/B inverse.",
+          "The separate prepared ribbon /48 joins route section 0 exactly. That shared section, the local first-letter face and full /144 have separate custody.",
           [REGISTER["framing"],REGISTER["coil_cage"],REGISTER["reservations"],REGISTER["folded"]]),
     ]
 
@@ -308,6 +331,8 @@ def main():
     parser.add_argument("--only",nargs="+",choices=("C01-S1","C01-S2","C01-S3"))
     opts=parser.parse_args()
     result, ledger, source = witness()
+    atlas.CAMERAS["comparison_face"] = ((1/math.sqrt(2),0,1/math.sqrt(2)),(0,1,0))
+    atlas.VIEWS["comparison_face"] = "FACE VIEW · (X+Z)/√2 RIGHT · +Y UP · LOOK +X/−Z"
     default_dimensions = atlas.dimensions
     atlas.dimensions = lambda drawing, rect: drawing.get("magnification") or default_dimensions(drawing, rect)
     (HERE/"witness.json").write_text(json.dumps(result,indent=2,ensure_ascii=False)+"\n")

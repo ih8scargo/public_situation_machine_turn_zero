@@ -160,3 +160,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-117 · Receiving Return](gobbs-cr117/receiving.md) · 79281ad3 from c53e39c0. Common scaling, authored overlays, Operator Clock and situated Noticingmentings.
 
 - [Bill Green the Twentieth · CR-119 Machine Atlas](bill-cr119/README.md) furnishes the 48 primary plates, printable book, complete gallery and source-backed YELLOW Reflectioning. [Book](bill-cr119/atlas.pdf) · [Evidence](bill-cr119/evidence.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr119/return.json).
+
+- [Bill Green the Twentieth · CR-121 C01 supplement](bill-cr119/cr121/README.md) furnishes three conjoint coiling plates and the quantitative appointment register. [Witness](bill-cr119/cr121/witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr121/return.json).

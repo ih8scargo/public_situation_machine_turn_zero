@@ -6,14 +6,15 @@
     "3_6_9": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/69f2270f3bd7c91bfb50cbdb3ef726750e88a5c3/docs/correspondencing/three-six-nine-at-rest-cupping-appointmenting-2026-12-14.md",
     "accounts": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fef822e52e9b10e55cb9c60b9d77de2b6273b151/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2549-L2564",
     "squares": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/06e36b2fd34ddca9ca8b64d4deed14d84e9be827/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2353-L2358",
-    "reservations": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5d796262/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2261-L2267",
+    "reservations": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5d7962620f51a98b9c8957cc60a0fc7f208a5644/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2261-L2267",
     "folded": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/9f7811675ca82897efff844807c83f1d58a874d1/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2433-L2447",
-    "seated_ray": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/39cad312/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2645-L2665",
+    "seated_ray": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/39cad312fc58416c5184085fae7fb6eeea3c32e3/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2645-L2665",
     "three_thirteens_return": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/2b1dbcebf7e17bb3739d80602707615b27b514cf/docs/engineering/hardening-appliance-hallway/bill-cr085/README.md",
     "ninth_historical": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e8a74e8e9149d04d3e90a0b3ab2ef94102abcf1a/docs/architecture/inspectioning/machine-atlas/third/ninth-perch-seam-and-table.md",
     "ninth_native": "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex#L82-L154",
     "ray_formal": "docs/architecture/inspectioning/one-working-machine/engineering-storybooking/follow-the-material/steering/impression.mjs#L147",
     "cob_table": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-frozen-ledger.json#L1080-L1102",
+    "table_halves_native": "docs/engineering/hardening-appliance-hallway/gobbs-cr072/README.md#signed-section-replay",
     "framing": "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
     "seventh": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-frozen-ledger.json",
     "coil_cage": "docs/engineering/hardening-appliance-hallway/bill-cr119/adverse.json"
@@ -4148,11 +4149,30 @@
       0.08999999999999975,
       0.13999999999999924
     ],
-    "signed_gap_world_B_minus_A": [
+    "receiver_minus_terminal_world_A": [
       2.7751282567614304,
       1.9955521660321311,
       0.05295652509270976
     ],
+    "prepared_stock_offset_control": {
+      "u_shift": 0.1,
+      "remaining_u_margin": -0.010000000000000259
+    },
+    "prepared_section_48_to_route_section_0": {
+      "from": "snail:coil/48",
+      "toward": "Framing to issuing socket",
+      "errors": {
+        "point": 0.0,
+        "normal": 0.0,
+        "width": 0.0,
+        "up": 0.0,
+        "ordered_vertices": 0.0
+      }
+    },
+    "signed_native_winding_about_positive_Y_degrees": -540.0,
+    "native_sample_count": 145,
+    "placed_polyline_extent": 14.214012619926491,
+    "local_analytic_extent": 8.150282364316192,
     "receiving_minus_terminal_in_proper_B": [
       2.7751282567614304,
       0.05295652509270976,
