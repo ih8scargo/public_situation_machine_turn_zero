@@ -138,3 +138,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-094 · Constructioning Return](gobbs-cr094/README.md) records reciprocal private EIGHTH readings, conditional Cupping and the directed sleeve at 552cb114. Includes Earline CR-095 and Bill CR-096. Physical fit and external action remain held.
 
 - [Bill CR-097 · Interim Engineering Return](bill-cr097/README.md) traces Looking-FOR-Findinging from its Workshop appointment to the existing Harbor and Conditioning actions. Includes the distinction between geometric footprint, ordered diagnostic polygon, and passage furnished FOR the particular Human, with [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr097/return.json).
+
+- [Bill CR-098 · Interim Engineering Return](bill-cr098/README.md) records the signed reciprocal Eye/Light ordering candidate, actual finite cuts and retained-ray adverse witnesses, and the exact unresolved comparison locality. Includes the [native witness](bill-cr098/ray-order-witness.exs) and [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr098/return.json).
