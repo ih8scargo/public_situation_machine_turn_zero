@@ -109,7 +109,7 @@ async function undertaking(actor,existing) {
   await part("undertaking-result").getByText(/Correspondencing/).waitFor()
   await click("undertaking-cancel")
   assert.equal(await excerpt.textContent(),"")
-  await click("leave")
+  await click("return")
 }
 async function tone(actor,existing) {
   const {button,page,open,hook}=actor
@@ -126,7 +126,8 @@ async function tone(actor,existing) {
     await el("on-on-hz").fill("360")
     await el("on-on-level").fill("4")
     await button(el("on-on-tone"))
-    await out.getByText(/Tone saved/).waitFor()
+    await out.filter({hasText:/Tone saved|Recover|refused|unavailable|current/}).waitFor()
+    assert.match(await out.textContent(),/Tone saved/)
   }
   assert.equal(await el("on-on-hz").inputValue(),"360")
   assert.equal(await el("on-on-level").inputValue(),"4")
