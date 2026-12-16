@@ -214,3 +214,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Gobbs FROM HERE · FIRST XT through SECOND XT
 
 [Receiving Return](gobbs-first-xt/receiving.md) · [Human clarification](gobbs-first-xt/clarification.md) · [Hallway entry](entries/gobbs-first-xt.json). Continuation from application 0f86af71. FIRST XT is the appointed antecedent. Exact material and mounting claims require the signed native evidence.
+
+## Earline · Independent Needle TAMPING and Stitching
+
+- [Purchasing Surfacing and independent Register](earline-tamping/README.md) · [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7788075859) · [Needle and Camera interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7788153425) · [Head and Tail interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7788197931).
