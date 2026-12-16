@@ -1,0 +1,821 @@
+{
+  "application": "c4fbe64bbe74ef78ee271b6687c309e279e0adea",
+  "browser_checkpoint": "868dd39d169df2efee18128c5fbf40724999ed0a",
+  "complete_native_witness_checkpoint": "9ff534b4dc46ce70fa0eb81576ed1d9e69f28032",
+  "native_exact": {
+    "scope": "isolated signed synthetic Human-control path",
+    "joint_vi": {
+      "current_turn": 2,
+      "calibration": {
+        "source": "d940eebb3b6dd4cda2a17a130f176929230a1f64 · Bill’s calibrated station succession",
+        "stations": [
+          0,
+          1,
+          4,
+          5
+        ],
+        "boundaries": [
+          0.5,
+          2,
+          2.5
+        ],
+        "offices": [
+          "LARGE CURVE · XT TOWARD XT",
+          "BUMP · XT TOWARD YT / reciprocal YT TOWARD XT",
+          "LITTLE BUMP · YT TOWARD YT TOWARD HERE"
+        ]
+      },
+      "observed_turn": 1,
+      "second_xt_ordered_a": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ],
+      "second_yt_reference_a": [
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        [
+          5.498361316135508,
+          7.63,
+          -0.9558861958891294
+        ]
+      ],
+      "same_pose_second_contact": null,
+      "prepared_seam_sweep": [
+        {
+          "station": -5,
+          "signed_degrees_a": -45,
+          "native_seam_contacts_a_b": [
+            1,
+            1
+          ]
+        },
+        {
+          "station": -4,
+          "signed_degrees_a": -36,
+          "native_seam_contacts_a_b": [
+            1,
+            1
+          ]
+        },
+        {
+          "station": -3,
+          "signed_degrees_a": -27,
+          "native_seam_contacts_a_b": [
+            1,
+            1
+          ]
+        },
+        {
+          "station": -2,
+          "signed_degrees_a": -18,
+          "native_seam_contacts_a_b": [
+            1,
+            1
+          ]
+        },
+        {
+          "station": -1,
+          "signed_degrees_a": -9,
+          "native_seam_contacts_a_b": [
+            1,
+            1
+          ]
+        },
+        {
+          "station": 0,
+          "signed_degrees_a": 0,
+          "native_seam_contacts_a_b": [
+            1,
+            1
+          ]
+        },
+        {
+          "station": 1,
+          "signed_degrees_a": 9,
+          "native_seam_contacts_a_b": [
+            1,
+            1
+          ]
+        },
+        {
+          "station": 2,
+          "signed_degrees_a": 18,
+          "native_seam_contacts_a_b": [
+            1,
+            1
+          ]
+        },
+        {
+          "station": 3,
+          "signed_degrees_a": 27,
+          "native_seam_contacts_a_b": [
+            1,
+            1
+          ]
+        },
+        {
+          "station": 4,
+          "signed_degrees_a": 36,
+          "native_seam_contacts_a_b": [
+            1,
+            1
+          ]
+        },
+        {
+          "station": 5,
+          "signed_degrees_a": 45,
+          "native_seam_contacts_a_b": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "responsive_point": {
+      "inverse": 0,
+      "ordered_a": [
+        [
+          2.534941632722929,
+          1.025,
+          2.003845201350538
+        ],
+        [
+          2.487995603719396,
+          1.025,
+          2.5016363928764624
+        ]
+      ],
+      "ordered_b": [
+        [
+          5.534941632722929,
+          7.023845201350538,
+          -0.625
+        ],
+        [
+          5.487995603719396,
+          7.521636392876462,
+          -0.625
+        ]
+      ],
+      "registered_extent": 0.5,
+      "leaves_proposal_unchanged": true,
+      "exchanged_origin_tip_creates_no_fold": true
+    },
+    "continuing_offices": {
+      "native": {
+        "xt_to_xt": [
+          [
+            3,
+            2.4,
+            -3
+          ],
+          [
+            1.7835476582663734,
+            2.4,
+            -8.875393067726684
+          ]
+        ],
+        "xt_toward_yt": [
+          [
+            3,
+            2.4,
+            -3
+          ],
+          [
+            3,
+            8.4,
+            -3
+          ]
+        ],
+        "yt_toward_yt": [
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          [
+            5.498361316135508,
+            7.63,
+            -0.9558861958891294
+          ]
+        ]
+      },
+      "reciprocal": {
+        "xt_to_xt": [
+          [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          [
+            4.783547658266373,
+            -3.855393067726684,
+            -2
+          ]
+        ],
+        "xt_toward_yt": [
+          [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          [
+            6,
+            2.0199999999999996,
+            -8
+          ]
+        ],
+        "yt_toward_yt": [
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -7.23
+          ]
+        ]
+      },
+      "appointed_halves": [
+        0.5,
+        0.5
+      ]
+    },
+    "elected_pointing": {
+      "first_pivot": 4,
+      "second_pivot": 9,
+      "first_bearing": 50.84154879220667,
+      "second_bearing": 50.98675990920441,
+      "maximum_corner_movement": 0.005068822847622778,
+      "same_predecessor_and_draft": true
+    },
+    "turn_zero_lock": {
+      "mark_count": 51,
+      "corners": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ]
+    },
+    "qualified_forward": {
+      "native": {
+        "fold": null,
+        "sacral": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "first_xt": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            2.4,
+            -1
+          ]
+        ],
+        "receiver_corners": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ],
+        "receiver_occasion": 13,
+        "confirmation": 4,
+        "first_address": [
+          0,
+          0
+        ],
+        "first_pocket": "rooming:pretend/01/pocketing/01",
+        "receiver_inverse": 0,
+        "seat_occasion": 1,
+        "zero_to_one": [
+          [
+            3,
+            0,
+            -2
+          ],
+          [
+            3,
+            0,
+            -3
+          ]
+        ]
+      },
+      "head": [
+        4.27512825676143,
+        0.49555216603213137,
+        -2.9470434749072902
+      ],
+      "tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "inverse": 9.930136612989092e-16,
+      "pin": [
+        3,
+        2.4,
+        -3
+      ],
+      "turn": 1,
+      "reciprocal": {
+        "fold": null,
+        "sacral": [
+          6,
+          1.8449999999999998,
+          -0.7
+        ],
+        "seat": [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "first_xt": [
+          [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6,
+            4.02,
+            -2
+          ]
+        ],
+        "receiver_corners": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.77
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ],
+        "receiver_occasion": 13,
+        "confirmation": 4,
+        "first_address": [
+          0,
+          0
+        ],
+        "first_pocket": "rooming:pretend/01/pocketing/01",
+        "receiver_inverse": 0,
+        "seat_occasion": 1,
+        "zero_to_one": [
+          [
+            6,
+            3.0199999999999996,
+            0.3999999999999999
+          ],
+          [
+            6,
+            2.0199999999999996,
+            0.3999999999999999
+          ]
+        ]
+      },
+      "opening": 1,
+      "mounted": null,
+      "saved_ticket_consumed": true,
+      "actual_release": null
+    },
+    "refusals": [
+      "stale LOCK",
+      "separate Confirmationing",
+      "reciprocal sweep",
+      "foreign owner",
+      "duplicate sweep"
+    ],
+    "outside_room_read_withheld": true,
+    "exact_receipt_after_reentry_without_tip": true,
+    "equal_coordinate_substitution_creates_no_fold": true
+  },
+  "tests": {
+    "focused": 15,
+    "precommit": {
+      "tests": 669,
+      "failures": 0,
+      "skipped": 1,
+      "seed": 613243
+    },
+    "javascript": 302,
+    "exact_finite_rows": 48,
+    "extracted_lineage_rows": 6
+  },
+  "ordinary": {
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession",
+    "connected": [
+      {
+        "turn": 0,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "chartInverse": true,
+        "addedBytes": 10057,
+        "receipt_present": false
+      },
+      {
+        "turn": 1,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "chartInverse": true,
+        "addedBytes": 18145,
+        "receipt_present": true
+      },
+      {
+        "turn": 2,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "chartInverse": true,
+        "addedBytes": 18424,
+        "receipt_present": true
+      },
+      {
+        "turn": 2,
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "chartInverse": true,
+        "addedBytes": 18424,
+        "receipt_present": true
+      },
+      {
+        "turn": 2,
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "chartInverse": true,
+        "addedBytes": 18424,
+        "receipt_present": true
+      }
+    ],
+    "footings": [
+      {
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ]
+      },
+      {
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ]
+      },
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ]
+      }
+    ],
+    "restart": {
+      "turn": 2,
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exactReturn": true,
+      "unchanged": true,
+      "stations": 17,
+      "chartInverse": true,
+      "addedBytes": 18424,
+      "receipt_present": true
+    },
+    "receipt_matches": true
+  },
+  "opposite_bar_stage_degrees": [
+    -27,
+    27
+  ],
+  "archive": {
+    "exact": true,
+    "steering_sha256": "08d1cea590bb020cb39bff8d1ef1305fcb416dc0d8c227a6ddefb631d650cccb"
+  },
+  "new_authority": [
+    "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7787319786",
+    "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7787458809",
+    "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7787516760"
+  ],
+  "independent": [
+    "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7785916391",
+    "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7787453032",
+    "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7787512414"
+  ]
+}
