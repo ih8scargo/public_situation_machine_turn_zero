@@ -152,3 +152,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-109 · first connected receipt](gobbs-cr109/interim.md) at d16357c0 preserves the independent TURN 0 and four adverse receiving comparisons.
 
 - [Gobbs CR-109 · Receipt of Hailing](gobbs-cr109/README.md) · [connected evidence](gobbs-cr109/verification.json) · [Hallway Return](returns/gobbs-cr109.json) · c789ed02. Explicit yes at TURN 0, separate answer, eight beyond results and continuing physical holds.
+
+- [Bill Green the Twentieth · CR-114 Forward Engineering Return](bill-cr114/README.md) furnishes the ROOMING and two-Pocketing comparison, the acquired continuity Line and the three ordinary Furnishing operands. [Native and restart witness](bill-cr114/continuity-witness.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr114/return.json).
