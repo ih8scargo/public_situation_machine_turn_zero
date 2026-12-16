@@ -644,8 +644,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   # A reference points into this sender's existing slot. It is never a
   # decrypted invitation, cannot be used by a visitor and carries no rights.
   defp consult_harbor(entrance, caller, holding, expected, action, %{"outgoing" => ref} = request)
-       when action in ~w(outcome withdraw) and is_binary(ref) and
-              not is_map_key(request, "invitation") do
+       when action in ~w(outcome withdraw) and is_binary(ref) and map_size(request) == 2 do
     with %Standing{} = row <- Repo.get(Standing, caller, log: false),
          {:ok, _, _, frame, saved, _} <- current_pathway_room(row, caller),
          true <- holding == frame["holding"],
@@ -732,6 +731,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                outgoing: DirectedHarbor.record(stored),
                metadata: meta,
                term: source.term,
+               occasion: selection["occasion"],
                current: true,
                hailingReceived: is_binary(stored["acceptance"])
              }}

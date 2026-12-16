@@ -94,11 +94,11 @@ export class AtRestSounding {
   native(measurement) {
     this.stopNative()
     const {ratio, hz, level} = measurement
-    const end = hz * ratio
     if (![hz, ratio, level].every(Number.isFinite) || ratio <= 0 || ratio >= 1 ||
-        hz < 80 || hz > 880 || end < 80 || end > 880 || level < 0 || level > .10)
+        hz < 80 || hz > 880 || hz * ratio < 80 || level < 0 || level > .10)
       return "Comparison unavailable within 80–880 Hz and 0–10%."
     if (this.destroyed || this.test.disabled || !level) return "SOUNDING is off, muted or at zero output."
+    const end = hz * ratio
     // The existing master reaches .15 at full gain. The elected level is an absolute cap.
     this.nativeVoice = this.play(hz, end, .27, level / .15)
     return "Sounding " + hz + " → " + end.toFixed(3) + " Hz."

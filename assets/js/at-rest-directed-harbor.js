@@ -147,7 +147,7 @@ export class DirectedHarbor {
       this.request = null
       if (reply.refusal) {
         this.clear(false,true)
-        status.textContent = reply.refusal
+        status.textContent = referenced ? "Current reference unavailable. Read your signed source again." : reply.refusal
         return
       }
       this.ticket = reply.ticket

@@ -123,10 +123,22 @@ async function tone(actor,existing) {
   await el("on-on-sound").and(page.locator(":enabled")).waitFor()
   const out=el("on-on-sound-reading")
   if (!existing) {
+    const previous=await hook.evaluate(el=>window.liveSocket.owner(el).getHook(el).appliance.onOnTone.guard)
+    await el("on-on-hz").fill("80")
+    await el("on-on-level").fill("0")
+    await button(el("on-on-tone"))
+    await out.getByText(/Tone saved/).waitFor()
+    await button(el("on-on-sound"))
+    await out.getByText(/No comparison within/).waitFor()
+    const stale=await hook.evaluate((el,guard)=>new Promise(resolve=>{
+      const app=window.liveSocket.owner(el).getHook(el).appliance
+      app.sendPreference("at-rest-on-on",{operation:"tone",token:app.onOnToken,guard,hz:770,level:2},resolve)
+    }),previous)
+    assert.ok(stale.refusal)
     await el("on-on-hz").fill("360")
     await el("on-on-level").fill("4")
     await button(el("on-on-tone"))
-    await out.filter({hasText:/Tone saved|Recover|refused|unavailable|current/}).waitFor()
+    await out.getByText(/Tone saved/).waitFor()
     assert.match(await out.textContent(),/Tone saved/)
   }
   assert.equal(await el("on-on-hz").inputValue(),"360")

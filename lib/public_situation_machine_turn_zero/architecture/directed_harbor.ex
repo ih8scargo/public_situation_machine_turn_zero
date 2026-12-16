@@ -124,7 +124,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
     # Consult only this custodian's record for this exact occasion. An old
     # entry cannot tell us whether the other Holding is still available.
     answers =
-      for {"harbor:" <> _, grant} <- saved["pathwayOffers"] || %{},
+      for {_, grant} <- saved["pathwayOffers"] || %{},
           particular != nil,
           grant["from"] == frame["identity"],
           grant["binding"] == particular.reference,
@@ -139,7 +139,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
         hailing_preview: if(selection, do: "available", else: "confirm marks first"),
         issuing: "separate election and current recipient required",
         recorded_outcomes: Enum.frequencies_by(answers, &(&1["response"] || "unanswered")),
-        outgoing: Enum.map(answers, &record/1) |> Enum.sort_by(&{&1.issued, &1.reference}, :desc),
+        outgoing:
+          answers
+          |> Enum.filter(&is_binary(&1["nonce"]))
+          |> Enum.map(&record/1)
+          |> Enum.sort_by(&{&1.issued, &1.reference}, :desc),
         hailing_receipts: Enum.count(answers, &is_binary(&1["acceptance"])),
         material_receipt: "separate Cartridge required",
         relinquishment: "undetermined",

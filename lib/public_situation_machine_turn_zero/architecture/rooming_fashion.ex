@@ -272,7 +272,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoomingFashion do
         {:ok, saved}
       else
         next = Map.put(saved, office, snapshot)
-        next = if office == "two", do: Map.drop(next, ~w(pending election)), else: next
+
+        next =
+          if office == "two", do: Map.drop(next, ~w(pending election undertakingNext)), else: next
+
         revised(next)
       end
     else
