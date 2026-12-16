@@ -128,3 +128,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-089 · Receiving Return](gobbs-cr089/receiving.md) continues the sealed CR-078 baseline and the CR-088 RE-SEATING correction.
 
 - [Gobbs CR-089 with CR-090 · Constructioning Return](gobbs-cr089/README.md) records the signed /02 File course, seated Ray, directed Collar controls, SEVENTH and exact Return at cf4f82fe. Physical mounting remains held.
+
+## Bill Green the Twentieth · CR-092 first whole-Machine Storybooking operands
+
+[Bill’s first Return](bill-cr092/README.md) · [Native Storybooking witness](bill-cr092/storybooking-witness.exs) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-cr092/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr092/return.json) · [First Gobbs operand](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7758264555).
