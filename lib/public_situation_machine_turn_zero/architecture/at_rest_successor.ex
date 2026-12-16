@@ -17,7 +17,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSuccessor do
   def read(cards, holding) do
     course = TraversalingPurchase.course(cards) || %{}
     turns = course["turns"] || []
-    frame = ConjointDiorama.framing(turns, "A")
+    current = if course["ship"] == holding, do: cards, else: []
+    frame = ConjointDiorama.framing(current, "A")
     comparison_a = ClosingFraming.read("A")
     comparison_b = ClosingFraming.read("B")
     staircase = RoomFromHere.staircase()
@@ -69,7 +70,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSuccessor do
       prior_boundary_b: CardRelationings.point(frame.ceiling, "B"),
       computational_framing:
         Map.take(
-          (preceding && preceding["wholeFraming"]) || %{},
+          if(preceding && Enum.any?(frame.completed, &(&1.turn == preceding["index"])),
+            do: preceding["wholeFraming"],
+            else: %{}
+          ),
           ~w(standing actualAcquired receipt)
         ),
       acquired: false

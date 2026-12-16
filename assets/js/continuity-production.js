@@ -44,7 +44,7 @@ export function showLine(item, line) {
   item("winding").max = line.stations.length - 1
   showWinding(item, line)
   const f = line.preparation
-  item("footings").textContent = "TENTH · ONE COB · two prepared Footings. " +
+  item("footings").textContent = "TENTH · ONE COB · two prepared Footings. Both FROM WITHIN and ALONGSIDE WITH are lawful. " +
     f.trials.map(t => "/" + t.station + " · extent " + t.extent + " · trial minimum " + number(t.minimum_center_height) +
       " · margin " + number(t.margin) + " · normal " + point(t.normal)).join(" / ") +
     ". " + f.reverse + " references · " + f.wedges + " prospective wedges · framing " + f.extent.framing +

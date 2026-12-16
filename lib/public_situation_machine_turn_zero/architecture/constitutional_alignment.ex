@@ -27,7 +27,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
     turn = List.last(turns)
     preceding = Enum.at(turns, -2)
     valve = ClaspedSections.valve()
-    framing = ConjointDiorama.framing(turns, face)
+    framing = ConjointDiorama.framing(cards, face)
 
     reading =
       read_turn(turn, preceding, face)
@@ -37,7 +37,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConstitutionalAlignment do
         "floor" => framing.floor,
         "ceiling" => framing.ceiling,
         "approachingFloor" => (List.last(framing.completed) || %{})[:point],
-        "acquired" => turn && turn["wholeFraming"],
+        "acquired" =>
+          if(turn && Enum.any?(framing.completed, &(&1.turn == turn["index"])),
+            do: turn["wholeFraming"]
+          ),
         "acquiredBoundaries" => framing.completed,
         "heightDifference" =>
           Enum.at(CardRelationings.native_point(framing.ceiling, face), 1) -

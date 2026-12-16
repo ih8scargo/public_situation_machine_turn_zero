@@ -16,6 +16,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
     ConjointDiorama,
     ConjointRegard,
     HeldPurchase,
+    OrdinaryFraming,
     SameMaterialSource
   }
 
@@ -163,8 +164,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
          %{} = receipt <- receipt(cards, desk, t),
          %{tunnel: %{} = tunnel, buttoning: %{} = button, paired: %{} = pair} <-
            ConjointRegard.section_at(cards, t, chart, HeldPurchase.signed_cap(source, chart)) do
-      turns = cards["traversaling_purchase"]["turns"]
-      framing = ConjointDiorama.framing(turns, chart)
+      framing = ConjointDiorama.framing(cards, chart)
 
       %{
         turn: local.turn,
@@ -204,8 +204,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
            ),
          true <-
            event["side"] == "A" and
-             event["reading"] ==
-               Map.put(Map.delete(t, "reciprocalSuccession"), "material", material),
+             OrdinaryFraming.opening?(cards, t, event, material),
          n when n in 0..9 <- event["toward"]["ordinal"],
          from when from in 0..9 <- event["from"]["ordinal"],
          true <- from == n,

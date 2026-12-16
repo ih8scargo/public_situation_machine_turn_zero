@@ -200,3 +200,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-143 · signed Line and upper Projectioning checkpoint](gobbs-cr143/interim.md)
 
 - [Gobbs CR-143 · Card Continuity and upper Projectioning](gobbs-cr143/README.md) · [numeric readings](gobbs-cr143/evidence.json) · [connected verification](gobbs-cr143/verification.json)
+
+- [Gobbs CR-143 · whole-framing continuation](gobbs-cr143-framing/interim.md) · original Motor and two historical relations.

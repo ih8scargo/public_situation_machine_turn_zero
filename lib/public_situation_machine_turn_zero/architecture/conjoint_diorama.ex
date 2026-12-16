@@ -6,6 +6,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
     CardThreshold,
     ClaspedPassage,
     ClaspedSections,
+    OrdinaryFraming,
     ProjectioningManifold,
     ReciprocalRegistration,
     SeatEqualization,
@@ -311,7 +312,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
       all: for(piece <- cards["versions"], piece["conjoint"], do: history(cards, piece)),
       needle: get_in(current_turn, ["plane", "needle"]),
       course: if(record && record["aperture"], do: points, else: []),
-      recursion: framing(TraversalingPurchase.course(cards)["turns"], face)
+      recursion: framing(cards, face)
     }
   end
 
@@ -428,7 +429,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
   defp phase(nil, %{"conjoint" => %{"from" => turn}}, _, turn), do: "STANDING FOR STAGING"
   defp phase(_, _, _, _), do: "AT REST"
 
-  def framing(turns, face) do
+  # A list is sufficient for the filed, geometry-only ClosingFraming
+  # witness. Material history requires the original Motor and its versions.
+  def framing(cards, face) when is_map(cards) do
+    turns = get_in(cards, ["traversaling_purchase", "turns"]) || []
+    project_frame(turns, face, cards)
+  end
+
+  def framing(turns, face) when is_list(turns), do: project_frame(turns, face, nil)
+
+  defp project_frame(turns, face, cards) do
     source = TraversalingPurchase.medium()
     camera = get_in(source, ["tongue", "cup", "centers", "camera"])
     zero = source["zero"]
@@ -441,17 +451,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointDiorama do
           point = turn["projectedFooting"],
           do: %{turn: turn["index"], point: point}
 
-    {completed, floor} =
-      Enum.reduce(turns, {[], zero}, fn turn, {completed, floor} = acc ->
+    {completed, floor, _} =
+      Enum.reduce(turns, {[], zero, []}, fn turn, {completed, floor, prior} ->
         ceiling = add(floor, [0, rise, 0])
 
-        case turn["wholeFraming"] do
-          %{"standing" => "acquired", "floor" => ^floor, "ceiling" => ^ceiling} ->
-            {[%{turn: turn["index"], point: ceiling} | completed], ceiling}
+        pair = prior ++ [turn]
 
-          _ ->
-            acc
-        end
+        accepted =
+          cond do
+            is_nil(cards) ->
+              Enum.all?(Map.keys(turn), &(&1 in ~w(index wholeFraming))) and
+                turn["wholeFraming"] == %{
+                  "standing" => "acquired",
+                  "floor" => floor,
+                  "ceiling" => ceiling
+                }
+
+            is_map(turn["wholeFraming"]) ->
+              OrdinaryFraming.confirmed?(cards, pair, floor, ceiling)
+
+            true ->
+              false
+          end
+
+        keep = Enum.take(pair, -2)
+
+        if accepted,
+          do: {[%{turn: turn["index"], point: ceiling} | completed], ceiling, keep},
+          else: {completed, floor, keep}
       end)
 
     ceiling = add(floor, [0, rise, 0])
