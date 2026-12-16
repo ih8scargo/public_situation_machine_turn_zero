@@ -62,6 +62,34 @@ try {
     const arch=(name,value)=>el("architecture").locator('[data-architecture="'+name+'"]'+
       (value?'[data-value="'+value+'"]':'')).filter({visible:true})
     const first=!resume && layout===layouts[0]
+    const pulse=k=>el("pulse").locator("[data-pulse="+k+"]")
+    const pending=page.locator('[data-docent="buttoning"]').locator("..")
+    assert.equal(await pending.locator("summary").count(),1)
+    await open(el("pulse"))
+    await pulse("ms").fill("250")
+    await pulse("pattern").fill("X.x.")
+    await button(pulse("start"))
+    await pulse("tick").getByText(/Pulse /).waitFor()
+    const start=await pulse("tick").textContent()
+    const refusal=await hook.evaluate(el=>new Promise(done=>{
+      const app=window.liveSocket.owner(el).getHook(el).appliance
+      app.sendPreference("at-rest-bounded-furnishing",{mode:"pedal",request:3},done)
+    }))
+    assert.match(refusal.refusal,/Pedal is withdrawn/)
+    await page.waitForTimeout(580)
+    const after=await pulse("tick").textContent()
+    assert.notEqual(start,after)
+    await button(pulse("pause"))
+    const held=await pulse("tick").textContent()
+    await page.waitForTimeout(450)
+    assert.equal(await pulse("tick").textContent(),held)
+    await button(pulse("pause"))
+    await page.waitForTimeout(530)
+    assert.notEqual(await pulse("tick").textContent(),held)
+    await button(pulse("stop"))
+    assert.equal(await pulse("tick").textContent(),"")
+    await button(el("pulse").locator(":scope > summary"))
+    assert.deepEqual(await snapshot(),before)
     await open(el("architecture"))
     await button(arch("open","framing"))
     await button(arch("framing-panel","on-on"))
@@ -115,6 +143,14 @@ try {
     await score("clock").getByText(/420.000 Hz/).waitFor()
     await score("word").getByText("independent",{exact:true}).waitFor()
     assert.match(await score("status").textContent(),/quiet/)
+    const anchor=await hook.evaluate(el=>{
+      const app=window.liveSocket.owner(el).getHook(el).appliance
+      const label=document.querySelector("#at-rest-furnishing-mark-1")
+      return {word:label.textContent,visibility:app.standingMark(app.architecture.onOn.grip),
+        hidden:label.hidden}
+    })
+    assert.equal(anchor.word,"independent")
+    assert.equal(anchor.hidden,anchor.visibility!=="visible")
     await button(score("pause"))
     const frozen=await score("clock").textContent()
     await page.waitForTimeout(420)
@@ -142,7 +178,7 @@ try {
     await page.waitForFunction(view=>document.querySelector("#at-rest-aperture").dataset.view===view,before.view)
     assert.deepEqual(await snapshot(),before)
     assert.deepEqual(errors,[])
-    results.push({layout,turn:before.standing.turn,frequencies:[420,null,360],pulse:410,linkedPulses:timeline.length,priorReplayed:first,
+    results.push({layout,turn:before.standing.turn,frequencies:[420,null,360],pulse:410,anchor,clock:{start,after,held,refusal:refusal.refusal},linkedPulses:timeline.length,priorReplayed:first,
       paused:true,repeated:true,quiet:true,reciprocal:true,exactReturn:true})
     await context.close()
     console.log("Completed",layout)
