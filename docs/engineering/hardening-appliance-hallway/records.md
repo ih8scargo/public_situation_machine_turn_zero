@@ -220,3 +220,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Gobbs FROM HERE · issuing section through existing Human controls
 
 [Receiving Return](gobbs-issuing-section/receiving.md) · [Human commission](gobbs-issuing-section/appointment.md) · [Hallway entry](entries/gobbs-issuing-section.json). Application antecedent c4fbe64b. Follow the actual signed native course and the particular pre-SIX issuing section. Inherited holds continue.
+
+[Held issuing-section and Joint VI register](gobbs-issuing-section/README.md) · [Verification](gobbs-issuing-section/verification.json) · [Hallway Return](returns/gobbs-issuing-section.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-issuing-section/return.json). Actual Pointing and signed Cross confirmation retain the elected /02 receiver. The pre-SIX ordered issuing section and the separate same-pose SECOND YT Screen contact with its two material boundaries remain YELLOW.

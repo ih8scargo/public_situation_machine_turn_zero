@@ -1,0 +1,75 @@
+{
+  "entry": {
+    "commit": "bb5f832dbba6448963723bf02b9a2c25c8813a74",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-issuing-section.json"
+  },
+  "candidate": "868dd39d169df2efee18128c5fbf40724999ed0a",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Both Footing arrangements and carrier orders retained their prepared comparison, finite entry refusal and exact Return."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "unresolved",
+      "account": "The signed ordinary receiver and directed Tip readings stand. Pre-SIX issuing section, same-pose SECOND YT Screen contact and the two curvature boundaries are YELLOW."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The /01 Horn and /02 elected File keep their independent holds, stationary release refusal and finite Valve–Collar evidence."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "868dd39d169df2efee18128c5fbf40724999ed0a",
+      "check": "test/browser/cr143.mjs",
+      "evidence": {
+        "commit": "d28ed7bb46f2355fdb687c3a6a277e3550b8b6b4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-issuing-section/verification.json"
+      },
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "account": "Pointer, touch and keyboard and an exact fresh-server Return on the same checkout and the unchanged signed application."
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "868dd39d169df2efee18128c5fbf40724999ed0a",
+      "check": "test/browser/cr143_framing.mjs",
+      "evidence": {
+        "commit": "d28ed7bb46f2355fdb687c3a6a277e3550b8b6b4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-issuing-section/verification.json"
+      },
+      "covers": [
+        "AC-01"
+      ],
+      "encompassing": false,
+      "account": "Both Footing courses and both carrier orders with finite entry refusal in three layouts."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held"
+  ]
+}
