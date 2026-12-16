@@ -1,0 +1,45 @@
+{
+  "entry": {
+    "commit": "7ccfe16a75ee80fe923a1c3ecb9b222878b33d6c",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/bill-cr071.json"
+  },
+  "candidate": "cc9ba1913c86b6f22e45ef63530c4cbadcacb4f8",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-02",
+      "disposition": "continuing",
+      "account": "Ordinary signed A/B Regard and exact Return remain in the current producer and consumer; no new connected qualification in this source increment."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "cc9ba1913c86b6f22e45ef63530c4cbadcacb4f8",
+      "result": "unexecuted",
+      "covers": [
+        "AC-02"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_needle_mixing.mjs",
+      "account": "No connected run in this bounded source increment."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Pan refusal and closed-phase miss",
+    "Public contribution, deployment, integration and release",
+    "Independent reciprocal mounting, actual supported Tail and directed same-pose YT pair",
+    "Joined outer EIGHTH acquisition, awakening and Sounding",
+    "Private Antique remains within duly authorized read-only custody"
+  ]
+}
