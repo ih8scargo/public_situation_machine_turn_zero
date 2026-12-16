@@ -186,6 +186,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       |> Enum.max()
 
     if inverse < @epsilon do
+      issuing = presentation(a, pairs, r.purchase)
+      receiving = presentation(b, converted, r.purchase)
+
       %{
         registration: r.id,
         particular: r.particular,
@@ -195,14 +198,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         receiving_term: b.term,
         purchase: r.purchase,
         inverse: inverse,
-        issuing: presentation(a, pairs, r.purchase),
-        receiving: presentation(b, converted, r.purchase),
+        issuing: issuing,
+        receiving: receiving,
+        issuing_gap: depth_gap(issuing.traces, a.section.bounds),
+        receiving_gap: depth_gap(receiving.traces, a.section.bounds),
         receiving_native: b.seventh,
         reexpressed: traces(pairs, a.seventh, "B"),
         mounted: nil
       }
     end
   end
+
+  # Report a separation only when every finite hit lies strictly on the
+  # same side of the elected span. A missing comparison cannot prove contact.
+  def depth_gap(traces, [first, last]) when length(traces) == 4 and last > first do
+    parameters = for %{hit: %{inside: true, parameter: t}, interval: "beyond"} <- traces, do: t
+
+    if length(parameters) == 4 do
+      {lo, hi} = Enum.min_max(parameters)
+      span = last - first
+
+      cond do
+        hi < 0 -> %{side: "before", distance: -hi * span, depth: first + hi * span}
+        lo > 1 -> %{side: "after", distance: (lo - 1) * span, depth: first + lo * span}
+        true -> nil
+      end
+    end
+  end
+
+  def depth_gap(_, _), do: nil
 
   defp transport(point, from, to) do
     local = CardThreshold.chart(point, from["center"], from["basis"])

@@ -38,10 +38,12 @@ export function traceLabel(trace, bounds) {
 }
 
 export function receiptLines(r) {
-  const rows=(name,side)=>[name+" · TURN "+side.turn+" · "+side.phase.office,
-    ...side.traces.map((t,i)=>(i+1)+"   "+traceLabel(t,r.bounds))]
+  const rows=(name,side,gap)=>[name+" · TURN "+side.turn+" · "+side.phase.office,
+    ...side.traces.map((t,i)=>(i+1)+"   "+traceLabel(t,r.bounds)),
+    ...(gap ? ["Nearest of four hits at depth "+gap.depth.toFixed(7)+" · "+
+      gap.distance.toFixed(7)+" depth units "+gap.side+" the selected span."] : [])]
   return ["Common purchase · "+r.purchase.kind+" · J06 ["+r.bounds.join(", ")+"]",
-    ...rows("A · issued",r.issuing),...rows("B · receiving",r.receiving),
+    ...rows("A · issued",r.issuing,r.issuing_gap),...rows("B · receiving",r.receiving,r.receiving_gap),
     "Inverse residual "+r.inverse.toExponential(3)+" · mounting unqualified"].join("\n")
 }
 

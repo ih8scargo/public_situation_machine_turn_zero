@@ -204,6 +204,12 @@ try {
   assert.deepEqual(record.bounds,[2,10])
   assert.equal(record.purchase.kind,"line")
   assert.equal(record.mounted,null)
+  for (const [side,gap] of [[left,record.issuing_gap],[right,record.receiving_gap]]) {
+    const nearest=Math.max(...side.traces.map(t=>2+8*t.hit.parameter))
+    assert.equal(gap.side,"before")
+    assert.ok(Math.abs(gap.depth-nearest)<1e-9 && Math.abs(gap.distance-(2-nearest))<1e-9)
+  }
+  assert.match(await b.field("comparison").textContent(),/0\.0539495 depth units before the selected span/)
   assert.ok(record.inverse<1e-9)
   for(const side of [left,right]) {
     assert.equal(side.squares.length,2)
@@ -238,7 +244,7 @@ try {
   assert.deepEqual(await b.snapshot(),landing)
   assert.deepEqual(errors,[])
   const compact=side=>side.traces.map(t=>({t:t.hit.parameter,uv:t.hit.uv,interval:t.interval,position:t.position,inverse:t.inverse}))
-  evidence.measured={bounds:record.bounds,issuing:compact(left),receiving:compact(right),
+  evidence.measured={bounds:record.bounds,issuingGap:record.issuing_gap,receivingGap:record.receiving_gap,issuing:compact(left),receiving:compact(right),
     purchase:record.purchase,chartInvariant:true,inverse:record.inverse,exactReturn:true,
     unchangedTurns:[1,0],materialReceipts:0,ownSourceRetained:true}
   await writeFile(process.env.PSM_EVIDENCE,JSON.stringify(evidence))
