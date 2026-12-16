@@ -1,0 +1,103 @@
+{
+  "humanPrint": "875862a0c1e1600a56a24e36063fd35b24f745cf",
+  "executable": "c789ed02640f85742c36b180dcfa8e395143b00f",
+  "finalBuilderSealDocumentationOnly": "0bf43c7963ce45eaf4f297b33516031517adbda1",
+  "historical": {
+    "appointment": "d50257d28c64c6788a04fe15677938e3df592fda",
+    "implementationWitness": "14dfa6c9a4584e6290c0adf0cc872d66c830608d",
+    "zero": "bearing and steady reference",
+    "six": "reliable tonal reference",
+    "seven": "bounded deformation through SIX",
+    "eight": "octave registration",
+    "recoveredOrderedScaleIntervals": null,
+    "authoredStationToDegreeMap": null,
+    "approvedSignedPitchAllocation": null
+  },
+  "standaloneNativeChecks": {
+    "new": 3,
+    "regression": 12,
+    "seed": 113,
+    "fixture": "synthetic signed authored TURN 0"
+  },
+  "samples": {
+    "positive": {
+      "chord": 1.6860901518009057,
+      "developed": 1.8250540527221233,
+      "entered": 0.08337834055273054,
+      "ratio": 0.9528794432265781,
+      "station": 3
+    },
+    "bound": 5,
+    "inverse": 4.440892098500626e-16,
+    "reflected": {
+      "entered": 0.08337834055273081,
+      "ratio": 0.952879443226578,
+      "station": 3
+    },
+    "negative": {
+      "entered": 0.08337834055273068,
+      "ratio": 0.9528794432265781,
+      "station": -3
+    },
+    "boundary": {
+      "entered": 0.13896390092121758,
+      "ratio": 0.923857651934227,
+      "station": -5
+    },
+    "folds": [
+      27,
+      -27,
+      -45
+    ],
+    "repeatedExplicitReadEqual": true,
+    "zeroRatio": {
+      "available": 0.5,
+      "chord": 2,
+      "developed": 2.5,
+      "eligible": false,
+      "entered": 0,
+      "ratio": 1
+    },
+    "purchasedMount": null,
+    "internalResounding": "HELD"
+  },
+  "ordinaryComparisonHz": {
+    "plusAndMinusThree": [
+      440,
+      419.26695501969436
+    ],
+    "negativeBoundary": [
+      440,
+      406.4973668510599
+    ]
+  },
+  "silentConsumer": {
+    "trustedEnableQuiet": true,
+    "mutedOrZeroQuiet": true,
+    "boundedComparison": [
+      [
+        440,
+        352
+      ],
+      [
+        800,
+        80
+      ]
+    ],
+    "selectionCue": [
+      120,
+      46
+    ],
+    "duplicateSelectionDiscarded": true,
+    "repeatedInFlightCollapsed": true,
+    "refusedFromIdleQuiet": true,
+    "priorPreviewPersistsOnNewRefusal": true,
+    "lateEnableBuildsNodesAfterDestroy": true,
+    "changedSourceReplyDiscarded": true,
+    "returnedReplyDiscarded": true,
+    "noAudioDevice": true
+  },
+  "qualifiedSecureAscendingEvent": false,
+  "internalResounding": "held",
+  "externallyAppointedBell": "not exercised"
+}

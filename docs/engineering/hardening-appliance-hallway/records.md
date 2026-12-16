@@ -150,3 +150,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-109 Receiving Return](gobbs-cr109/receiving.md) carries CR-108 and the receiving Human’s distinct election from 19c25756.
 
 - [Gobbs CR-109 · first connected receipt](gobbs-cr109/interim.md) at d16357c0 preserves the independent TURN 0 and four adverse receiving comparisons.
+
+## Continuing Earline Inspectioning
+
+- [CR-113 receipt](../../architecture/inspectioning/earline-cr113/receiving.md) and [SOUNDING special report](../../architecture/inspectioning/earline-cr113/sounding.md) connect the Twenty-Sixth harmonic offices to the measured current ON-ON comparison, signed SEVENTH geometry, and the held causal RE-SOUNDING and Bell offices. [Exact bounded evidence](../../architecture/inspectioning/earline-cr113/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-cr113-sounding/return.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37).
