@@ -1,0 +1,197 @@
+defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
+  @moduledoc "An on-demand, reversible reading of one retained occurrence. No acquisition or material election."
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestFitment,
+    AtRestRegarding,
+    CardRelationings,
+    CardThreshold,
+    ClaspedSections,
+    HeadTailRegistration,
+    HelicalNext,
+    ResoundingReceiver,
+    ResponsiveApproach,
+    RibbonSection,
+    SameMaterialSource,
+    TerminalBearinging,
+    TraversalingPurchase
+  }
+
+  alias PublicSituationMachineTurnZero.Workshop.OneCubicalDoorway
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  def read(cards, chart, token, address)
+      when chart in ~w(A B) and is_binary(token) and is_integer(address) and address > 0 do
+    with %{binding: %{token: ^token} = binding, turn: turn, marks: marks} <-
+           SameMaterialSource.read(cards),
+         %{"address" => ^address} = mark <- Enum.at(marks, address - 1),
+         %{} = receiver <-
+           AtRestRegarding.receiver(
+             %{
+               plane: turn["plane"],
+               turn: binding.turn,
+               material: binding.material,
+               draft_revision: binding.term
+             },
+             chart
+           ),
+         %{} = frame <- HeadTailRegistration.acquired(turn, chart),
+         %{} = terminal <- terminal(turn["reciprocalSuccession"], chart) do
+      pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+
+      staged =
+        if pose.locality,
+          do:
+            ResponsiveApproach.command(ResponsiveApproach.initial(), "arrive", %{
+              "id" => pose.locality
+            })
+
+      occurrence = occurrence(mark, binding.reservation.extent)
+
+      %{
+        chart: chart,
+        binding: binding,
+        occurrence: occurrence,
+        terminal: terminal,
+        frame: frame,
+        receiver: receiver,
+        seventh: turn["deformation"],
+        pointer: pose.pointer,
+        staging: if(staged, do: Map.take(staged, [:locality, :phase, :lock])),
+        presentation: presentation(cards, turn, chart, occurrence),
+        pinning: nil,
+        sleeve: nil
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  def read(_, _, _, _), do: nil
+
+  defp occurrence(%{"address" => i} = mark, count) do
+    h = OneCubicalDoorway.unit_half_extent()
+    # Local source coordinates only. No Road pitch follows from the unit extent.
+    faces =
+      for z <- [i - 1, i] do
+        [[-h, -h, z], [h, -h, z], [h, h, z], [-h, h, z]]
+      end
+
+    %{
+      address: i,
+      mark: mark["mark"],
+      identity: mark["identity"],
+      extent: [i - 1, i],
+      fraction: [(i - 1) / count, i / count],
+      faces: faces
+    }
+  end
+
+  defp terminal(%{"headTail" => head, "road" => road}, chart) do
+    %{here: here} = reservations = AtRestFitment.reservations()
+
+    with [tip, previous | _] <- Enum.reverse(road["path"]),
+         true <- norm(sub(tip, previous)) >= here,
+         %{"from" => ^previous, "point" => ^tip, "direction" => direction} = tail <- head["tail"],
+         true <- direction == unit(sub(tip, previous)),
+         %{"native" => native} <- RibbonSection.section(road),
+         true <- head["carrier"]["nativeToes"] == [native["leadingToe"], native["trailingToe"]] do
+      sign = &CardRelationings.point(&1, chart)
+      start = add(tip, scale(direction, -here))
+      station = Enum.min_by(HelicalNext.reference().stations, &norm(sub(&1.point, tip)))
+      [leading, trailing | _] = native["faces"]
+
+      %{
+        reservations: reservations,
+        signed: tail["charts"][chart],
+        road_comparison: Enum.map([start, tip], sign),
+        nearest_sample: station.index,
+        sample_distance: norm(sub(station.point, tip)),
+        carrier: Enum.map([leading, trailing], fn face -> Enum.map(face, sign) end),
+        finite: head["receiving"]["finite"]
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp presentation(cards, turn, chart, occurrence) do
+    receipt = turn["reciprocalSuccession"]
+
+    with %{head: head} = transfer <- TerminalBearinging.read(cards),
+         true <- head == Map.take(receipt, ~w(turn material revision bearing)),
+         [prior, ^turn] <- Enum.take(TraversalingPurchase.course(cards)["turns"], -2),
+         %{
+           "source" => source,
+           "pocket" => pocket,
+           "address" => address,
+           "eye" => %{"origin" => origin, "direction" => direction}
+         } <- prior["reciprocalSuccession"]["opticalPurchase"],
+         %{
+           "source" => ^source,
+           "pocket" => ^pocket,
+           "address" => ^address,
+           "A" => %{"eye" => ^origin, "direction" => ^direction, "tail" => tail}
+         } = eye <- receipt["priorEyeToTail"],
+         true <-
+           eye["predecessor"] == prior["index"] and eye["successor"] == turn["index"] and
+             eye["bearing"] == prior["bearing"],
+         true <-
+           tail == turn["plane"]["center"] and
+             eye["B"]["tail"] == CardRelationings.point(tail, "B"),
+         true <-
+           eye["B"]["eye"] == CardRelationings.point(origin, "B") and
+             eye["B"]["direction"] == ClaspedSections.vector(direction, "B"),
+         %{gauge: %{} = gauge} = r <- ResoundingReceiver.read(transfer, turn, eye) do
+      key = if chart == "A", do: :a, else: :b
+      roll = gauge.material_presentation[key]
+      f = transfer.charts[chart]
+
+      %{
+        head: head,
+        tail: transfer.terminal,
+        transfer: f,
+        center: gauge[key],
+        prior: eye[chart],
+        five: r.five[key],
+        seventh: r.seventh[key],
+        control: r.five_comparison,
+        historical: r.historical_fitment,
+        hands: gauge.intermediate_contacts.hands,
+        roll: roll,
+        faces: compare(occurrence.faces, f, roll, chart)
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  # Retain all three ordinates. Compare the two unit end faces in the
+  # appointed frames, including the one Gauge roll. No section is welded.
+  defp compare(faces, f, roll, chart) do
+    rolled = [roll.rolled_u, roll.axis, roll.rolled_normal]
+
+    for face <- faces do
+      for local <- face do
+        from = CardThreshold.resolve(local, f.terminal, f.terminal_basis)
+        entered = CardThreshold.chart(from, f.terminal, f.terminal_basis)
+        head = CardThreshold.resolve(entered, f.head, f.head_basis)
+
+        over =
+          CardThreshold.resolve(CardThreshold.chart(head, f.head, f.head_basis), f.head, rolled)
+
+        back = CardThreshold.chart(over, f.head, rolled)
+        restored = CardThreshold.resolve(back, f.terminal, f.terminal_basis)
+
+        %{
+          from: from,
+          head: head,
+          rolled: over,
+          native: CardRelationings.native_point(over, chart),
+          inverse_error: norm(sub(restored, from))
+        }
+      end
+    end
+  end
+end

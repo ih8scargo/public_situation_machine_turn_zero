@@ -1,0 +1,218 @@
+defmodule CR089Test do
+  use ExUnit.Case, async: true
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    SameMaterialSource,
+    SameMaterialCourse,
+    SameMaterialGeometry,
+    CardMotor,
+    FurnishingSurface,
+    TheatreStanding
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [dot: 2, norm: 1, sub: 2]
+
+  defp acquire do
+    cmd = fn cards, op, attrs ->
+      {:ok, next} = CardMotor.command(cards, :ft, op, Map.put(attrs, "holding", "test"))
+      next
+    end
+
+    alias PublicSituationMachineTurnZero.Architecture.{InauguralComingAboard, ResponsiveApproach}
+    door = InauguralComingAboard.prepared()
+    [_, pocket | _] = InauguralComingAboard.pockets(door)
+
+    {:ok, prospect} =
+      InauguralComingAboard.prospect(door, pocket["key"], [0, 0], ResponsiveApproach.initial())
+
+    seated =
+      Enum.reduce(
+        [
+          {"inaugural_seat", %{}},
+          {"inaugural_within", %{"direction" => 1}},
+          {"inaugural_rooming", %{"door" => door}},
+          {"inaugural_confirm", %{"lock" => prospect}}
+        ],
+        CardMotor.initial(),
+        fn {op, d}, s -> cmd.(s, op, d) end
+      )
+
+    source = %{
+      "path" => ["garden"],
+      "descriptor" => %{"id" => "synthetic", "revision" => "synthetic-file-revision"}
+    }
+
+    draft = fn state, text, n ->
+      state
+      |> cmd.("ordinary_text", %{
+        "draft_source" => source,
+        "text" => text,
+        "turn" => Integer.to_string(n)
+      })
+      |> cmd.("ordinary_square", %{"index" => 3})
+    end
+
+    open = fn state ->
+      cmd.(state, "surface_open", %{
+        "token" => FurnishingSurface.token(state, FurnishingSurface.ordinary_proposal(state))
+      })
+    end
+
+    first = seated |> cmd.("ordinary_aboard", %{}) |> draft.("FIRST · synthetic String", 0)
+
+    first =
+      cmd.(first, "ordinary_regarding", %{
+        "occasion" => FurnishingSurface.ordinary_occasion(first),
+        "action" => "point",
+        "along" => 0,
+        "pivot" => 0
+      })
+      |> open.()
+
+    next = draft.(first, "R SECOND · synthetic String", 1)
+    bearing = TheatreStanding.current_turn(first)["bearing"] - 1.25
+    proposal = FurnishingSurface.ordinary_proposal(next, bearing)
+
+    current =
+      cmd.(next, "surface_open", %{
+        "token" => FurnishingSurface.token(next, proposal),
+        "bearing" => bearing
+      })
+
+    {seated, first, current}
+  end
+
+  defp read(cards, chart, i) do
+    %{binding: binding} = SameMaterialSource.read(cards)
+    SameMaterialCourse.read(cards, chart, binding.token, i)
+  end
+
+  test "one CUBICAL per ordered File occurrence, including equal marks, apart from the Road" do
+    {seated, _, cards} = acquire()
+    refute SameMaterialSource.read(seated)
+    a = read(cards, "A", 2)
+    b = read(cards, "B", 9)
+    assert a.occurrence.mark == b.occurrence.mark
+    refute a.occurrence.identity == b.occurrence.identity
+    assert a.binding == b.binding
+    assert a.occurrence.extent == [1, 2]
+    assert a.binding.reservation.extent == String.length("R SECOND · synthetic String")
+    refute a.binding.road["interval"] == a.occurrence.extent
+    assert a.terminal.reservations == %{here: 0.01, over_across: 0.01}
+    [p, q] = a.terminal.road_comparison
+    assert_in_delta norm(sub(p, q)), 0.01, 1.0e-12
+    assert a.terminal.sample_distance > 0
+    refute a.sleeve || a.pinning
+    for i <- [0, -1, 28, 2.0, "1"], do: refute(read(cards, "A", i))
+    refute SameMaterialCourse.read(cards, "A", "stale", 1)
+    refute SameMaterialCourse.read(cards, "C", a.binding.token, 1)
+  end
+
+  test "stale custody, substituted receiver, shifted Road and misordered marks refuse" do
+    {_, _, cards} = acquire()
+
+    for {keys, value} <- [
+          {~w(authoredMarks source descriptor revision), "foreign"},
+          {~w(authoredMarks cubicalReservation extent), 0},
+          {~w(stringingCustody term), "stale"},
+          {~w(groundwardCoursing weaving file entries), []},
+          {~w(headTail receiving frame center), [0, 0, 0]},
+          {~w(road path), []}
+        ] do
+      changed =
+        put_in(
+          cards,
+          ["traversaling_purchase", "turns", Access.at(1), "reciprocalSuccession" | keys],
+          value
+        )
+
+      refute SameMaterialSource.read(changed)
+    end
+  end
+
+  test "RE-SEATING retains SEVENTH, centered Gauge and both directed finite inverses" do
+    {_, _, cards} = acquire()
+    a = read(cards, "A", 1)
+    b = read(cards, "B", 1)
+    assert a.staging.phase == "re-seated"
+    assert a.seventh == TheatreStanding.current_turn(cards)["deformation"]
+    assert a.seventh == b.seventh
+    assert a == read(cards, "A", 1)
+
+    for p <- [a, b] do
+      assert p.presentation.head["turn"] == 2
+      assert p.presentation.tail["turn"] == 1
+      assert p.presentation.roll.positive_mark_depth < 0
+      assert p.presentation.roll.negative_mark_depth > 0
+      assert Enum.all?(p.presentation.center.uv, &(abs(&1 - 0.5) < 1.0e-9))
+      assert p.presentation.center.signed < 0
+      assert p.presentation.historical.horn_margin < 0
+      assert p.presentation.transfer.return_residual < 1.0e-9
+    end
+
+    for {x, y} <- Enum.zip(List.flatten(a.presentation.faces), List.flatten(b.presentation.faces)) do
+      assert x.inverse_error < 1.0e-9 and y.inverse_error < 1.0e-9
+      assert norm(sub(x.native, y.native)) < 1.0e-9
+    end
+
+    for {path, value} <- [
+          {["predecessor"], 0},
+          {["A", "eye"], [0, 0, 0]},
+          {["B", "direction"], [0, 1, 0]}
+        ] do
+      foreign =
+        put_in(
+          cards,
+          [
+            "traversaling_purchase",
+            "turns",
+            Access.at(1),
+            "reciprocalSuccession",
+            "priorEyeToTail" | path
+          ],
+          value
+        )
+
+      refute read(foreign, "A", 1).presentation
+    end
+  end
+
+  test "independent Ray and Light, ordered support and directed Collar trials retain their own phases" do
+    {seated, _, cards} = acquire()
+    a = SameMaterialGeometry.mount(seated, "A")
+    assert a.ray.origin == [3, 1.63, -3] and a.light.origin == [3, 3.63, -1]
+    assert a.ray.sacral_line_distance > 0 and a.light.sacral_line_distance > 0
+    assert_in_delta a.tongue_miss, 1.310419780, 1.0e-9
+    assert a.trial.inside_cushion_face and not a.trial.inside_projected_support
+
+    for {got, expected} <-
+          Enum.zip(a.trial.support_edge_margins, [0.113201313, -0.023194740, -0.027539883]),
+        do: assert_in_delta(got, expected, 1.0e-9)
+
+    [triangle, rect] = a.faces
+    assert rect.contains and not triangle.contains
+
+    for {edge, expected} <- Enum.zip(triangle.edges, [0.107568009, -0.029790189, -0.031351016]),
+        do: assert_in_delta(edge.clearance, expected, 1.0e-9)
+
+    [over, around] = a.phases.phases
+    assert Enum.all?(over.vertical_control, &(&1 > 0))
+    assert Enum.min(over.carried) < 0 and Enum.min(around.carried) < 0
+    assert_in_delta a.phases.order_difference, 0.187124161, 1.0e-9
+    assert a.phases.inverse < 1.0e-9
+
+    for chart <- ~w(A B) do
+      m = SameMaterialGeometry.mount(cards, chart)
+      assert m.collar.opening == 2
+      assert abs(dot(m.collar.axis, m.collar.normal)) < 1.0e-9
+      assert abs(dot(m.collar.axis, m.collar.across)) < 1.0e-9
+
+      for line <- [m.collar.here, m.collar.there] do
+        assert line.axis_error < 1.0e-9 and line.inverse_error < 1.0e-9
+        refute line.contact || line.trial_segment_hit
+      end
+
+      refute m.mounted
+    end
+  end
+end

@@ -1,7 +1,7 @@
 defmodule PublicSituationMachineTurnZero.Architecture.AuthoredMarkAddresses do
   @moduledoc "Ordered occurrence identities for accepted authored grapheme slots."
 
-  alias PublicSituationMachineTurnZero.Architecture.FurnishingSurface
+  alias PublicSituationMachineTurnZero.Architecture.{FurnishingSurface, SameMaterialSource}
 
   def revise(text, earlier, region, source) do
     revision = FurnishingSurface.digest(text)
@@ -44,13 +44,26 @@ defmodule PublicSituationMachineTurnZero.Architecture.AuthoredMarkAddresses do
   def bind(nil, _road, _prior), do: nil
 
   def bind(ledger, road, prior) do
-    Map.merge(ledger, %{
-      "road" => Map.take(road, ~w(registration interval developed)),
-      "priorMaterial" => prior,
-      "reservedMarkAddresses" => Enum.map(ledger["marks"], & &1["address"]),
-      "extentPerMark" => nil,
-      "markDerivedExtent" => nil
-    })
+    bound =
+      Map.merge(ledger, %{
+        "road" => Map.take(road, ~w(registration interval developed)),
+        "priorMaterial" => prior,
+        "reservedMarkAddresses" => Enum.map(ledger["marks"], & &1["address"]),
+        "extentPerMark" => nil,
+        "markDerivedExtent" => nil
+      })
+
+    case SameMaterialSource.reserve(ledger) do
+      nil ->
+        bound
+
+      reservation ->
+        Map.merge(bound, %{
+          "extentPerMark" => 1,
+          "markDerivedExtent" => reservation.extent,
+          "cubicalReservation" => SameMaterialSource.reservation_fields(reservation)
+        })
+    end
   end
 
   defp digest(value),

@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
     HornTunneling,
     NinthPerch,
     ProjectioningManifold,
+    SameMaterialSource,
     TenthMaterial.Authorship,
     TraversalingPurchase,
     TwoZeroLocalities
@@ -361,6 +362,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
 
   defp receiving_comparison(_, _), do: nil
 
+  defp pointer_status(_, %{"cubicalReservation" => _, "status" => status}), do: status
+
   defp pointer_status("rooming:pretend/01/pocketing/02", _pointer),
     do: "/02 count-dependent Pointer chart awaits its signed source."
 
@@ -445,6 +448,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.GroundwardUpstanding do
   end
 
   defp file_trace(_), do: nil
+
+  defp pointer(
+         %{
+           "draftSource" => source,
+           "authoredMarks" => %{"source" => source, "revision" => term} = ledger
+         },
+         %{"pocket" => "rooming:pretend/01/pocketing/02", "draftDigest" => term}
+       ) do
+    case SameMaterialSource.reserve(ledger) do
+      nil ->
+        %{"status" => "No ordered /02 File reservation."}
+
+      reservation ->
+        %{
+          "source" => "AuthoredMarkAddresses · /02 File occurrences",
+          "status" => "CUBICAL Pointer reservation · physical sleeve and folded tip held.",
+          "authoredRevision" => term,
+          "cubicalReservation" => SameMaterialSource.reservation_fields(reservation)
+        }
+    end
+  end
 
   defp pointer(
          %{

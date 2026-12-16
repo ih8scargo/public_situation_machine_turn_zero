@@ -9,6 +9,9 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestConjoint,
     AtRestFurnishing,
     AtRestGlass,
+    SameMaterialCourse,
+    SameMaterialGeometry,
+    SameMaterialSource,
     AtRestDocenting,
     AtRestHarbor,
     AtRestInheritedOffices,
@@ -1681,7 +1684,26 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          _occasion
        )
        when face in ["A", "B"] do
-    {:reply, %{arcs: AtRestGlass.paired_arcs(socket.assigns.cards, face)}, socket}
+    cards = socket.assigns.cards
+    source = SameMaterialSource.read(cards)
+
+    {:reply,
+     %{
+       arcs: AtRestGlass.paired_arcs(cards, face),
+       mount: SameMaterialGeometry.mount(cards, face),
+       binding: source && source.binding
+     }, socket}
+  end
+
+  defp helmet_regarding("course", %{"face" => face, "token" => token, "address" => i}, socket, _) do
+    case SameMaterialCourse.read(socket.assigns.cards, face, token, i) do
+      nil ->
+        {:reply, %{refusal: "Reopen the paired arcs for the current File, TURN and occurrence."},
+         socket}
+
+      course ->
+        {:reply, %{course: course}, socket}
+    end
   end
 
   defp helmet_regarding(

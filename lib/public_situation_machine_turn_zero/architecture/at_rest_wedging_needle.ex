@@ -23,11 +23,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWedgingNeedle do
     finite = CardThreshold.pocket_reference(pocket, [-half, -half], "A")["point"]
     full = CardThreshold.resolve([-1, -1, 0], center, pocket["basis"])
 
-    grounded =
-      Enum.find(ReciprocalRegistration.source()["planes"], &(&1["id"] == "grounded-HERE"))
-
-    waist = FurnishingSurface.geometry(0)
-    joint = TraversalingPurchase.seam()
     body = EmbodiedRegarding.read(0, "monitorPlane", nil, "A")
     eye = body["eye"]["origin"]
     light = body["light"]["origin"]
@@ -52,20 +47,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestWedgingNeedle do
       pocket_center: locality.("Pocketing CENTER", pocket["key"], [0, 0], center),
       receiver_corners: pocket["footprint"],
       distances: %{finite: norm(sub(finite, center)), full_two: norm(sub(full, center))},
-      wedging: %{
-        monitor: monitor,
-        here: reliable["here"]["corners"],
-        seam: reliable["seam"],
-        degrees: 90,
-        waist_seam: waist.seam,
-        waist_lower: FurnishingSurface.geometry(1).pivot_lower,
-        waist_degrees: 45,
-        lip_discrepancy: joint["discrepancy"],
-        actual_pinning: joint["actualPinning"],
-        groundward_boundary: grounded["boundary"]
-      },
+      wedging: wedge(),
       needle: needle(things["rail"].origin, things["seat"].origin, ground),
       optics: %{eye: pair(eye), light: pair(light)}
+    }
+  end
+
+  def wedge do
+    reliable = ProjectioningManifold.reliable()
+    monitor = reliable["monitor"]["corners"]
+
+    grounded =
+      Enum.find(ReciprocalRegistration.source()["planes"], &(&1["id"] == "grounded-HERE"))
+
+    waist = FurnishingSurface.geometry(0)
+    joint = TraversalingPurchase.seam()
+
+    %{
+      monitor: monitor,
+      here: reliable["here"]["corners"],
+      seam: reliable["seam"],
+      degrees: 90,
+      waist_seam: waist.seam,
+      waist_lower: FurnishingSurface.geometry(1).pivot_lower,
+      waist_degrees: 45,
+      lip_discrepancy: joint["discrepancy"],
+      actual_pinning: joint["actualPinning"],
+      groundward_boundary: grounded["boundary"]
     }
   end
 
