@@ -210,3 +210,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Receiving Return](gobbs-closing-cob/receiving.md) · [Human appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7785404909) · [Hallway entry](entries/gobbs-closing-cob.json) · [Invariants entry](../../architecture/constitutional-invariants/rounds/gobbs-closing-cob/entry.json). Exact working executable 0f86af71 and seal 9d47ddf0. The pre-SIX signed COB occurrence, finite attachment and physical fit remain under inquiry. The inherited holds continue.
 
 [Held review and AT REST register](gobbs-closing-cob/README.md) · [Verification](gobbs-closing-cob/verification.json) · [Hallway Return](returns/gobbs-closing-cob.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-closing-cob/return.json). The signed Bar stage is retained on fresh TURN 3. Its opposite angles preserve the same ordered VII. The held pre-SIX COB occurrence is the remaining appointment query. [AWAITING HUMAN](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7785651524)
+
+## Gobbs FROM HERE · FIRST XT through SECOND XT
+
+[Receiving Return](gobbs-first-xt/receiving.md) · [Human clarification](gobbs-first-xt/clarification.md) · [Hallway entry](entries/gobbs-first-xt.json). Continuation from application 0f86af71. FIRST XT is the appointed antecedent. Exact material and mounting claims require the signed native evidence.
