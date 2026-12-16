@@ -253,7 +253,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
   def command(state, :ft, "surface_text", data), do: FurnishingSurface.draft(state, data)
 
   def command(state, :ft, "sounding_profile", %{"profile_guard" => _} = data) do
-    PublicSituationMachineTurnZero.Architecture.ComparisonTone.appoint_profile(state, data)
+    PublicSituationMachineTurnZero.Architecture.AtRestOnOn.appoint_profile(state, data)
   end
 
   def command(state, :ft, "sounding_profile", data) do

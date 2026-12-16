@@ -2,27 +2,47 @@ defmodule PublicSituationMachineTurnZero.Architecture.Undertaking do
   @moduledoc "An optional ordered grapheme interval in the existing locality TWO String."
   alias PublicSituationMachineTurnZero.Architecture.DirectedHarbor
 
-  def guard(source, saved), do: DirectedHarbor.seal({:next, source, saved})
-  def elect(_, _, saved, nil), do: {:ok, saved}
+  # A→empty→A must never authorize a superseded write. Keep the action
+  # counter out of the source seal so a clear leaves the File unchanged.
+  def guard(source, room) do
+    DirectedHarbor.seal({:next, source, room["undertakingNext"], room["nextRevision"] || 0})
+  end
 
-  def elect(text, source, saved, command) do
-    with %{"guard" => guard} <- command, true <- guard == guard(source, saved) do
-      case command do
-        %{"action" => "clear-next"} ->
-          {:ok, nil}
+  def elect(_, _, room, nil), do: {:ok, room}
 
-        %{"action" => "elect-next", "start" => first, "count" => n} ->
-          entry = %{"source" => source, "start" => first, "count" => n}
+  def elect(text, source, room, command) do
+    with %{"guard" => guard} <- command,
+         true <- guard == guard(source, room),
+         {:ok, election} <- selection(text, source, command) do
+      if election == room["undertakingNext"] do
+        {:ok, room}
+      else
+        next = Map.put(room, "nextRevision", (room["nextRevision"] || 0) + 1)
 
-          if read(text, source, entry),
-            do: {:ok, entry},
-            else: {:error, "Choose a nonblank interval in this saved String."}
-
-        _ ->
-          {:error, "Elect an ordered NEXT excerpt."}
+        if election,
+          do: {:ok, Map.put(next, "undertakingNext", election)},
+          else: {:ok, Map.delete(next, "undertakingNext")}
       end
     else
+      {:error, _} = error -> error
       _ -> {:error, "The saved File or NEXT election changed. Read locality TWO again."}
+    end
+  end
+
+  defp selection(text, source, command) do
+    case command do
+      %{"action" => "clear-next"} ->
+        {:ok, nil}
+
+      %{"action" => "elect-next", "start" => first, "count" => n} ->
+        entry = %{"source" => source, "start" => first, "count" => n}
+
+        if read(text, source, entry),
+          do: {:ok, entry},
+          else: {:error, "Choose a nonblank interval in this saved String."}
+
+      _ ->
+        {:error, "Elect an ordered NEXT excerpt."}
     end
   end
 

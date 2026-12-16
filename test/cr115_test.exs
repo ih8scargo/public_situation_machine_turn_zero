@@ -16,7 +16,6 @@ defmodule PublicSituationMachineTurnZero.CR115Test do
     CardRelationings,
     InauguralComingAboard,
     ResponsiveApproach,
-    ComparisonTone,
     SensoryRegarding,
     TheatreStanding
   }
@@ -145,7 +144,7 @@ defmodule PublicSituationMachineTurnZero.CR115Test do
              AtRestDocenting.sounding(cards, a.subject.source)
 
     proposal = FurnishingSurface.ordinary_proposal(cards)
-    token = ComparisonTone.tone_reference(cards)
+    token = AtRestOnOn.tone_reference(cards)
 
     values = %{
       "draft" => proposal["draftDigest"],
@@ -155,9 +154,9 @@ defmodule PublicSituationMachineTurnZero.CR115Test do
       "level" => 4
     }
 
-    assert {:ok, saved} = ComparisonTone.appoint_profile(cards, values)
-    assert {:error, _} = ComparisonTone.appoint_profile(saved, values)
-    assert {:error, _} = ComparisonTone.appoint_profile(changed, values)
+    assert {:ok, saved} = AtRestOnOn.appoint_profile(cards, values)
+    assert {:error, _} = AtRestOnOn.appoint_profile(saved, values)
+    assert {:error, _} = AtRestOnOn.appoint_profile(changed, values)
 
     for delta <- [
           %{"turn" => 1},
@@ -166,13 +165,13 @@ defmodule PublicSituationMachineTurnZero.CR115Test do
           %{"level" => 11},
           %{"level" => -1}
         ] do
-      assert {:error, _} = ComparisonTone.appoint_profile(cards, Map.merge(values, delta))
+      assert {:error, _} = AtRestOnOn.appoint_profile(cards, Map.merge(values, delta))
     end
 
-    updated = ComparisonTone.tone_reference(saved)
+    updated = AtRestOnOn.tone_reference(saved)
 
     assert {:ok, quiet} =
-             ComparisonTone.appoint_profile(saved, %{
+             AtRestOnOn.appoint_profile(saved, %{
                values
                | "profile_guard" => updated.guard,
                  "hz" => 220,
@@ -180,20 +179,20 @@ defmodule PublicSituationMachineTurnZero.CR115Test do
              })
 
     assert {:ok, %{"level" => silent}} =
-             ComparisonTone.comparison(first, ComparisonTone.tone_reference(quiet))
+             AtRestOnOn.comparison(first, AtRestOnOn.tone_reference(quiet))
 
     assert silent == 0
     assert Map.delete(quiet, "sounding_profile") == Map.delete(cards, "sounding_profile")
 
     for measurement <- [first, second, opposite, terminal] do
       assert {:ok, %{"hz" => 360, "level" => 0.04, "endpoint" => endpoint, "secure" => nil}} =
-               ComparisonTone.comparison(measurement, updated)
+               AtRestOnOn.comparison(measurement, updated)
 
       assert_in_delta endpoint, 360 * measurement["ratio"], 1.0e-10
-      assert {:error, _} = ComparisonTone.comparison(measurement, %{hz: 80, level: 0.1})
+      assert {:error, _} = AtRestOnOn.comparison(measurement, %{hz: 80, level: 0.1})
     end
 
-    assert {:error, _} = ComparisonTone.comparison(SensoryRegarding.ratio(2, 2.5, 0), updated)
+    assert {:error, _} = AtRestOnOn.comparison(SensoryRegarding.ratio(2, 2.5, 0), updated)
   end
 
   test "NEXT retains an ordered grapheme range only, with the exact current revision and prior election" do
@@ -203,26 +202,32 @@ defmodule PublicSituationMachineTurnZero.CR115Test do
       "action" => "elect-next",
       "start" => 2,
       "count" => 2,
-      "guard" => Undertaking.guard("one", nil)
+      "guard" => Undertaking.guard("one", %{})
     }
 
-    assert {:ok, saved} = Undertaking.elect(text, "one", nil, cmd)
+    assert {:ok, room} = Undertaking.elect(text, "one", %{}, cmd)
+    saved = room["undertakingNext"]
     assert saved == %{"start" => 2, "count" => 2, "source" => "one"}
     assert %{text: "👩‍🔬é", extent: [2, 3]} = Undertaking.read(text, "one", saved)
     refute Undertaking.read(text, "two", saved)
-    assert {:error, _} = Undertaking.elect(text, "two", nil, cmd)
-    assert {:error, _} = Undertaking.elect(text, "one", saved, cmd)
+    assert {:error, _} = Undertaking.elect(text, "two", %{}, cmd)
+    assert {:error, _} = Undertaking.elect(text, "one", room, cmd)
 
     for {a, b} <- [{0, 1}, {1, 0}, {4, 1}, {5, 2}, {1.2, 1}] do
       assert {:error, _} =
-               Undertaking.elect(text, "one", nil, %{cmd | "start" => a, "count" => b})
+               Undertaking.elect(text, "one", %{}, %{cmd | "start" => a, "count" => b})
     end
 
-    assert {:ok, nil} =
-             Undertaking.elect(text, "one", saved, %{
-               "action" => "clear-next",
-               "guard" => Undertaking.guard("one", saved)
-             })
+    clear = %{"action" => "clear-next", "guard" => Undertaking.guard("one", room)}
+    assert {:ok, cleared} = Undertaking.elect(text, "one", room, clear)
+    refute cleared["undertakingNext"]
+    assert {:error, _} = Undertaking.elect(text, "one", cleared, cmd)
+    current = %{cmd | "guard" => Undertaking.guard("one", cleared)}
+    assert {:ok, again} = Undertaking.elect(text, "one", cleared, current)
+    assert again["undertakingNext"] == saved
+    assert {:error, _} = Undertaking.elect(text, "one", again, clear)
+    same = %{cmd | "guard" => Undertaking.guard("one", again)}
+    assert {:ok, ^again} = Undertaking.elect(text, "one", again, same)
   end
 
   test "sender reference distinguishes issues and never supplies a live timestamp for old slots" do

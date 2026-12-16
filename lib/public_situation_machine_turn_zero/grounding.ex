@@ -295,17 +295,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
            draft["id"], draft["digest"], descriptor, folder}
         )
 
-      saved_step = saved["undertakingNext"]
-
-      with {:ok, election} <- Undertaking.elect(draft["text"], source, saved_step, command) do
-        if election != saved_step do
-          next =
-            if election,
-              do: Map.put(saved, "undertakingNext", election),
-              else: Map.delete(saved, "undertakingNext")
-
-          store_pathway_room(row, scope, lane, frame, next)
-        end
+      with {:ok, next} <- Undertaking.elect(draft["text"], source, saved, command) do
+        if next != saved, do: store_pathway_room(row, scope, lane, frame, next)
 
         steps = [
           %{
@@ -315,8 +306,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
             result: "Saved locality TWO String",
             text: draft["text"],
             file: Map.take(descriptor, ~w(id revision)),
-            next: Undertaking.read(draft["text"], source, election),
-            guard: Undertaking.guard(source, election)
+            next: Undertaking.read(draft["text"], source, next["undertakingNext"]),
+            guard: Undertaking.guard(source, next)
           },
           %{
             operation: "Correspondencing",
