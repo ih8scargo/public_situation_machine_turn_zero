@@ -1,0 +1,262 @@
+{
+  "authority": {
+    "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7785798925",
+    "sha256_body_without_trailing_newline": "9f8feb43ee64449c6638f2cfec2c87da6c1184993a201be98ecfa250a3182da8"
+  },
+  "executable": "0f86af71fed030a9c781f432d0324ca53201e6c1",
+  "gobbs_candidate": "b168fe44f97a9397834da3236f63c3124a60cfd7",
+  "gobbs_seal": "a1c6213556db2c3dd852c936cd369557bb38941b",
+  "scope": "Read-only synthetic controls. The diagnostic prior-basis rotation is not an appointed fold.",
+  "ordinary_receiver": {
+    "address": [
+      0,
+      0
+    ],
+    "pocket": "rooming:pretend/01/pocketing/02",
+    "first_xt_axis": {
+      "mounted": null,
+      "closest_pair": [
+        [
+          3,
+          0.6924590163934425,
+          -2.422950819672131
+        ],
+        [
+          3.18,
+          1.19,
+          -3.02
+        ]
+      ],
+      "finite_lateral_gap": 0.7977560743099112,
+      "native_axis": [
+        [
+          3,
+          0,
+          -3
+        ],
+        [
+          3,
+          2.4,
+          -1
+        ]
+      ]
+    },
+    "bearing": -1.25,
+    "prior_origin": [
+      3,
+      2.4,
+      -3
+    ],
+    "prior_basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "receiver_center": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "receiver_basis": [
+      [
+        0.6499708863149831,
+        0,
+        -0.7599591087308023
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0.7599591087308023,
+        0,
+        0.6499708863149831
+      ]
+    ],
+    "ordered_receiver": [
+      [
+        4.198419543505542,
+        -0.3700000000000001,
+        0.5640320215724752
+      ],
+      [
+        6.798303088765474,
+        -0.3700000000000001,
+        -2.475804413350734
+      ],
+      [
+        6.798303088765474,
+        3.63,
+        -2.475804413350734
+      ],
+      [
+        4.198419543505542,
+        3.63,
+        0.5640320215724752
+      ]
+    ],
+    "first_xt": {
+      "source": "InauguralComingAboard.seat",
+      "phase": "rest",
+      "filed_terrestrial_comparison": [
+        3,
+        2.4,
+        -1
+      ],
+      "lateral_door_reference": [
+        3,
+        0.5215,
+        -2.6087876341103406
+      ],
+      "mounted": null,
+      "seat_taken": false,
+      "signed_seat": [
+        3,
+        1,
+        -3
+      ]
+    },
+    "sacral": [
+      3,
+      1.0999999999999999,
+      -3.175
+    ],
+    "changed_basis_offset": [
+      [
+        0.9831293371557468,
+        -0.1829117449036614,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        -0.1829117449036614,
+        -0.9831293371557468,
+        0
+      ]
+    ],
+    "original_basis_offset": [
+      [
+        0.6499708863149831,
+        0.7599591087308023,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0.7599591087308023,
+        -0.6499708863149831,
+        0
+      ]
+    ],
+    "basis_control_max_error": 2.220446049250313e-16,
+    "shifted_from": [
+      4,
+      2.4,
+      -3
+    ],
+    "chart_roundtrip_max_error": 2.220446049250313e-16
+  },
+  "prepared_conjoint_receiver": {
+    "prepared_conjoint_corner_difference": 4.239960194801,
+    "conjoint_pin": [
+      3,
+      2.4,
+      -3
+    ],
+    "conjoint_center": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "conjoint_base": [
+      [
+        -0.28979643453766046,
+        -0.9570674173671518,
+        -0.006323380696233921
+      ],
+      [
+        0.5909791229122343,
+        -0.1737415426365715,
+        -0.7877547541234841
+      ],
+      [
+        0.7528357741308164,
+        -0.23202550501277747,
+        0.615956542470668
+      ]
+    ],
+    "changed_conjoint_base": [
+      [
+        -0.4475256671840035,
+        0.505781872196894,
+        0.7374994745547396
+      ],
+      [
+        -0.482658341272962,
+        -0.8308723504730254,
+        0.2769333183621335
+      ],
+      [
+        0.7528357741308164,
+        -0.23202550501277747,
+        0.615956542470668
+      ]
+    ]
+  },
+  "controls": {
+    "prior_basis_perturbation_degrees_about_native_Y": 60,
+    "ordinary_prior_origin_shift": [
+      1,
+      0,
+      0
+    ],
+    "prepared_conjoint_purchase_degrees": 0
+  },
+  "focused_exunit": {
+    "result": "passed",
+    "seed": 572,
+    "tests": 13,
+    "failures": 0
+  },
+  "javascript": {
+    "result": "passed",
+    "tests": 302,
+    "failures": 0
+  },
+  "gobbs_invariants_receipt": {
+    "result": "passed"
+  },
+  "first_xt_implementation": {
+    "status": "awaiting a native candidate beyond the Receiving Return",
+    "receiving_commit": "15b17d5cd06405af5b6609bba6db998b328f5703"
+  },
+  "full_exunit": {
+    "result": "passed",
+    "seed": 572,
+    "tests": 666,
+    "failures": 0,
+    "skipped": 1
+  },
+  "exact_tree_comparison": "The Gobbs candidate and evidence seal have identical application, regression and closing witness files.",
+  "connected_browser": "Gobbs recorded connected coverage at the seal. Bill replayed the synthetic and regression lanes."
+}
