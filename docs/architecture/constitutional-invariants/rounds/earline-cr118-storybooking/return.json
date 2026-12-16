@@ -1,0 +1,300 @@
+{
+  "entry": {
+    "commit": "955eb52fdfc00e1b31b5ee1720d0a8754db0d536",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-cr118-storybooking/entry.json"
+  },
+  "candidate": "6b47b37c1adcf23c5e5ca13af203cedde48aa73d",
+  "executable": {
+    "commit": "3112020ab824f87041109aea9b8669e54e9002d2",
+    "profile": "Sealed CR-115 ordinary isolated PRETEND with synthetic adults, plus any separately identified advancing CR-117 executable"
+  },
+  "register": {
+    "commit": "6b47b37c1adcf23c5e5ca13af203cedde48aa73d",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-cr118-storybooking/entry.json",
+    "docs/architecture/inspectioning/earline-cr118/evidence.json",
+    "docs/architecture/inspectioning/earline-cr118/inspection.md",
+    "docs/architecture/inspectioning/earline-cr118/native-replay.exs",
+    "docs/architecture/inspectioning/earline-cr118/ordinary-replay.mjs",
+    "docs/architecture/inspectioning/earline-cr118/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "The sealed ordinary card course identifies the Rail, Seat and native locality distinctions. Physical passage remains held."
+    },
+    "CI-024": {
+      "standing": "held",
+      "account": "The signed ON–ON length witness keeps secure purchase pending with no physical Collar/Cup fitment."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "The ordinary Rail Card returns exact through A/B. Draft Inscriptioning on actual surveyed curved Rail remains open."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Appointed Table and receiver references remain in the bounded ordinary Storybooking. No broader authority follows."
+    },
+    "CI-081": {
+      "standing": "held",
+      "account": "The elected visual Clock changes no material. Its held-ADVANCE witness furnishes no acquired RE-STEP."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Current score selections bind signed source, authorship and presentation timing separately from acquired motion."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "A blocked ADVANCE stayed blocked with clock running. Physical and consequential qualification remains separate."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Quiet checks and substitute audio boundary exercise lifecycle. Audible and consequential RE-SOUNDING remain held."
+    },
+    "CI-099": {
+      "standing": "held",
+      "account": "Both prior NEXT actions stopped replaying. The advancing score's subsequent replacement loses the earlier stationed election."
+    },
+    "CI-101": {
+      "standing": "held",
+      "account": "A provisional Human excerpt appears beside ADVANCE. Signed curved Inscriptioning placement remains open."
+    },
+    "CI-102": {
+      "standing": "held",
+      "account": "Reciprocal story text and exact Motor Card Return were observed. Proposed new curved placements remain without direct witnesses."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "Sound and rhythm produce no new Bug appointment or signaling authority."
+    },
+    "CI-108": {
+      "standing": "held",
+      "account": "The Human appoints common scaling and choice. The historical seven-degree signed station table remains open."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Current Hailing, recorded receipt, separate outcome and unchanged recipient Standing survived the connected sealed replay."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "The connected sender retains the exact own Hailing lookup while external action remains held."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "All four Motor Card courses restored exact native Standing and aperture. The advancing score course is scoped separately."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Retain the earlier finite ordered B miss, held side contact and actual fixed-purchase question."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Reciprocal Card readings and native aperture states keep exact Return and source; finished physical transfer remains held."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Reciprocal viewing, Motor Card presentation and native source remain differentiated from authority and acquired movement."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Authored source, bounded audition and eligible possession remain separate; secure/physical qualification remains held."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The signed source and separate ordinary return remain measurable independently of frame and pulse."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "Quiet presentation conveys no consequential operation, acceptance or release."
+    },
+    "CI-143": {
+      "standing": "held",
+      "account": "Ordinary Card and authored word projection stand in scoped courses. Prior score re-reference and authored sequence in the diorama remain open."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The standing hosted appliance was outside the local PRETEND lane. GitHub record readback is separate."
+    },
+    "independent": {
+      "result": "failed",
+      "account": "The advancing score's one slot exposes no prior stationed score after replacement. Independent score and background clocks give no shared cadence. Positive observations and remaining scopes are recorded.",
+      "evidence": {
+        "commit": "6b47b37c1adcf23c5e5ca13af203cedde48aa73d",
+        "path": "docs/architecture/inspectioning/earline-cr118/evidence.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Synthetic native NEXT, signed comparator, score boundary, replacement and JavaScript timing/quiet-disposal controls ran.",
+      "evidence": {
+        "commit": "6b47b37c1adcf23c5e5ca13af203cedde48aa73d",
+        "path": "docs/architecture/inspectioning/earline-cr118/evidence.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Four separate reciprocal Motor Card courses and connected NINTH on sealed CR-115. The advancing score and clock have their own exact bounded evidence.",
+      "evidence": {
+        "commit": "6b47b37c1adcf23c5e5ca13af203cedde48aa73d",
+        "path": "docs/architecture/inspectioning/earline-cr118/evidence.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The declared independent paths preserve protected source, custody and previous qualifications.",
+      "evidence": {
+        "commit": "6b47b37c1adcf23c5e5ca13af203cedde48aa73d",
+        "path": "docs/architecture/constitutional-invariants/rounds/earline-cr118-storybooking/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing Gate, physical fit, fixed purchase, mounted/occupied/loaded operation and consequential advancement remain held.",
+    "Audible or secure/internal RE-SOUNDING, external actions, credentials, Human acceptance, integration, deployment and release remain held."
+  ]
+}
