@@ -1,0 +1,81 @@
+{
+  "office": "Gobbs FROM HERE · CR-124 — GOBBS FROM HERE — CONTINUING CONSTRUCTIONING: COMMON PITTONING, RETAINED PURCHASE AND ONE CONTINUING HUMAN FURNISHING",
+  "authority": {
+    "commit": "a33433f6fa2e8cf81a996fcdec8617e6ce4dc2fc",
+    "path": "docs/engineering/hardening-appliance-hallway/addenda/cr124-gobbs-common-pittoning-held-purchase-constructioning.md"
+  },
+  "antecedent": "e20840bc75ff6f35989b857743d7607d83147359",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
+        "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-en-furnishing.js",
+        "assets/js/at-rest-architecture.js",
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-harbor.js"
+      ],
+      "affordmenting": "The existing Consoling Surfacing retains the one COB and Aperture.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
+        "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-en-furnishing.js",
+        "assets/js/at-rest-architecture.js",
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-harbor.js"
+      ],
+      "affordmenting": "The filed Harbor occasion and optional appointed Pathway carry their exact native sources and distinct authority.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
+        "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-en-furnishing.js",
+        "assets/js/at-rest-architecture.js",
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-harbor.js"
+      ],
+      "affordmenting": "Exact Return keeps current Standing and refuses missing or unbound observation.",
+      "plan": "carry"
+    }
+  ]
+}
