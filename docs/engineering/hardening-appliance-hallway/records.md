@@ -194,3 +194,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Bill XX · CR-139 Return](bill-cr139/README.md) · [EIGHT Bearings](bill-cr139/plan.svg) · [FOUR, NINTH and station sections](bill-cr139/section.svg) · [independent comparisons](bill-cr139/matrix.json) · [verification](bill-cr139/verification.json). Retain signed acquisition, distinct finite misses and unresolved support.
 
 - [Bill XX · continuing ordered furnishing](bill-ordered/ordered.exs) · [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7782404089) · [native branches and corner controls](bill-ordered/native.json). CR-139 remains sealed.
+
+- [Bill XX · ordered furnishing Return](bill-ordered/README.md) · [finite sections](bill-ordered/sections.svg) · [opening replay](bill-ordered/ordered_test.exs) · [Cage and Rail measurements](bill-ordered/matrix.json) · [verification](bill-ordered/verification.json). Buttoning locates the receiver. Paired mounting and passage remain held.
