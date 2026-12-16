@@ -97,6 +97,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
     elections =
       [
+        {"square", 0},
+        {"square", 1},
+        {"square", 2},
+        {"square", 3},
         {"waist", -90},
         {"waist", 90},
         {"cross", -45},
@@ -112,7 +116,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       for {operation, value} <- elections, operation in account["accepted"] do
         data =
           case operation do
-            "slice" -> %{"index" => value}
+            key when key in ["square", "slice"] -> %{"index" => value}
             "apron" -> %{}
             _ -> %{"delta" => value}
           end
@@ -121,6 +125,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
         {label, paths} =
           case operation do
+            "square" ->
+              square = Enum.fetch!(CardRelationings.source()["squares"], next["square"])
+              {"Motor · #{square["id"]} · #{thing}", [square["boundary"]]}
+
             "slice" ->
               {"#{thing} #{value + 1}", [Enum.fetch!(@source["slice"], next["slice"])["section"]]}
 
@@ -137,6 +145,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
           operation: operation,
           input: data,
           label: label,
+          focus: if(operation == "square", do: next["views"][chart]["focus"]),
           paths: paths,
           signed: CardRelationings.point(hd(hd(paths)), chart)
         }

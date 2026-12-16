@@ -183,8 +183,8 @@ export class EncompassingCards {
       const move = read.motor.moves[this.item("move").selectedIndex]
       if (!move) return this.restoreApproach()
       this.view.motor(read, move)
-      this.view.center(move.paths.flat())
-      status.textContent = identity + " · " + read.motor.bearing + " · " + move.label +
+      this.view.center(move.focus ? [move.focus] : move.paths.flat())
+      status.textContent = label + " · " + read.card + " · TURN " + scope.turn + " · " + read.motor.bearing + " · " + move.label +
         " · first point " + point(move.signed) + ". From rest. Card and material retained."
     } else if (action === "reference") {
       this.measure(this.electedMeasure)

@@ -86,6 +86,17 @@ async function approach(profile, width, height, input) {
       await press("material")
       assert.match(await status(),/SECOND XT toward YT/)
       const obstruction = (await status()).includes("Monitor obstructs")
+      const ray = read.receiver.approaches[id]
+      if (!obstruction && ray.hit?.parameter > 0) {
+        const end = await page.locator("#at-rest-hook").evaluate(el => {
+          const group = window.liveSocket.owner(el).getHook(el).appliance.cardMeasure
+          const points = group.children.at(-1).geometry.getAttribute("position")
+          return [points.getX(1),points.getY(1),points.getZ(1)]
+        })
+        const [x,y,z] = ray.hit.point
+        const native = chart === "A" ? [x,y,z] : [x-3,.4-z,y-5.02]
+        assert.ok(Math.hypot(...end.map((v,i) => v-native[i])) < 1e-5)
+      }
       await press("reference")
       assert.match(await status(),/WEDGING/)
       await press("restore")
@@ -100,13 +111,17 @@ async function approach(profile, width, height, input) {
     for (let side = 0; side < 2; side++) {
       const read = JSON.parse(await page.locator("[data-ninth-course]").getAttribute("data-reading"))
       await open(card("approach"))
-      assert.equal(read.motor.moves.length,ordinal)
+      assert.equal(read.motor.moves.length,ordinal+4)
       assert.equal(read.motor.bearing,ordinal === 8 ? "ROUNDABOUT" : "DOWN UNDER")
       const entry = await pose()
       for (const [index,move] of read.motor.moves.entries()) {
         await card("move").selectOption({index})
         await press("motor")
         assert.ok((await card("approach-status").textContent()).includes(move.label))
+        if (move.operation === "square") {
+          const view = JSON.parse(await pose())
+          assert.ok(Math.hypot(...view.center.map((v,i) => v-move.focus[i])) < 1e-6)
+        }
         await press("restore")
         assert.equal(await pose(),entry)
       }

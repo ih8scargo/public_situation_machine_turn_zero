@@ -3599,17 +3599,20 @@ class Aperture {
     if (!material) return hit.inside ? "Center within the source face." :
       "Upper-right boundary. Finite entry refused."
     const {centered, native, identity, phase} = receiver
+    // Incidence points are chart-local. The ray parameter survives the
+    // signed transform, so reconstruct the intersection in scene coordinates.
+    const contact = hit && vector(eye).addScaledVector(direction, hit.parameter)
     const ray = new THREE.Ray(vector(eye), direction.normalize())
     const monitor = new THREE.Box3(...receiver.monitor.map(vector))
     const stop = ray.intersectBox(monitor, new THREE.Vector3())
     const blocked = monitor.containsPoint(ray.origin) || (stop && hit && hit.parameter > 0 &&
-      stop.distanceTo(ray.origin) < vector(hit.point).distanceTo(ray.origin) - 1e-9)
+      stop.distanceTo(ray.origin) < contact.distanceTo(ray.origin) - 1e-9)
     const verdict = !pose.forward_inside ? "No forward finite contact." :
       blocked ? "Monitor obstructs this direction." : "Forward interior comparison. Visibility remains separate."
     const color = pose.forward_inside && !blocked ? 0x82cbbf : 0xf58f7d
     this.cardMeasure.add(stroke(native, color, {closed: true}), stroke(centered, accent),
       stroke(native.slice(0, 2), 0x76c9c6), marker(centered[1], accent, .035))
-    if (hit && hit.parameter > 0) this.cardMeasure.add(stroke([eye, blocked && stop ? stop.toArray() : hit.point], color, {dashed: true}))
+    if (hit && hit.parameter > 0) this.cardMeasure.add(stroke([eye, blocked && stop ? stop.toArray() : contact.toArray()], color, {dashed: true}))
     return (read.chart === "A" ? "RE-STEPPING Wall pause" : "Purchasing Surfacing") +
       " · " + phase + " · " + identity.pocket + " · " + identity.draft_revision +
       ". SECOND XT toward YT · " + receiver.axes.yt.map(n => n.toFixed(4)).join(" / ") + ". " + verdict

@@ -16,7 +16,7 @@ defmodule PublicSituationMachineTurnZero.Cr078Test do
       controls = CardMotor.regarding_controls(n, side)
 
       expected = if n >= 8, do: n, else: 4
-      assert length(controls.moves) == expected
+      assert length(controls.moves) == expected + 4
 
       for move <- controls.moves do
         assert {:ok, next} = CardMotor.command(state, role, move.operation, move.input)
@@ -24,6 +24,16 @@ defmodule PublicSituationMachineTurnZero.Cr078Test do
         assert event["bearing"] == controls.bearing
         assert event["reference"] == CardMotor.face(n, side)["id"]
         refute event["consequential"]
+
+        if move.operation == "square" do
+          assert move.focus == next["views"][side]["focus"]
+          assert CardRelationings.point(move.focus, side) == event["reading"]["chart"]
+          {:ok, held} = CardMotor.command(next, role, "re_reference", %{})
+          assert held["views"][side]["focus"] == CardRelationings.center()
+          {:ok, returned} = CardMotor.command(held, role, "return_reference", %{})
+          assert returned["views"][side]["focus"] == move.focus
+          assert {:error, _} = CardMotor.command(returned, role, "return_reference", %{})
+        end
 
         assert norm(sub(CardRelationings.native_point(move.signed, side), hd(hd(move.paths)))) <
                  1.0e-9
