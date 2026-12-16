@@ -16,6 +16,7 @@ defmodule PublicSituationMachineTurnZero.CR115Test do
     CardRelationings,
     InauguralComingAboard,
     ResponsiveApproach,
+    ComparisonTone,
     SensoryRegarding,
     TheatreStanding
   }
@@ -144,7 +145,7 @@ defmodule PublicSituationMachineTurnZero.CR115Test do
              AtRestDocenting.sounding(cards, a.subject.source)
 
     proposal = FurnishingSurface.ordinary_proposal(cards)
-    token = SensoryRegarding.tone_reference(cards)
+    token = ComparisonTone.tone_reference(cards)
 
     values = %{
       "draft" => proposal["draftDigest"],
@@ -154,9 +155,9 @@ defmodule PublicSituationMachineTurnZero.CR115Test do
       "level" => 4
     }
 
-    assert {:ok, saved} = SensoryRegarding.appoint_profile(cards, values)
-    assert {:error, _} = SensoryRegarding.appoint_profile(saved, values)
-    assert {:error, _} = SensoryRegarding.appoint_profile(changed, values)
+    assert {:ok, saved} = ComparisonTone.appoint_profile(cards, values)
+    assert {:error, _} = ComparisonTone.appoint_profile(saved, values)
+    assert {:error, _} = ComparisonTone.appoint_profile(changed, values)
 
     for delta <- [
           %{"turn" => 1},
@@ -165,13 +166,13 @@ defmodule PublicSituationMachineTurnZero.CR115Test do
           %{"level" => 11},
           %{"level" => -1}
         ] do
-      assert {:error, _} = SensoryRegarding.appoint_profile(cards, Map.merge(values, delta))
+      assert {:error, _} = ComparisonTone.appoint_profile(cards, Map.merge(values, delta))
     end
 
-    updated = SensoryRegarding.tone_reference(saved)
+    updated = ComparisonTone.tone_reference(saved)
 
     assert {:ok, quiet} =
-             SensoryRegarding.appoint_profile(saved, %{
+             ComparisonTone.appoint_profile(saved, %{
                values
                | "profile_guard" => updated.guard,
                  "hz" => 220,
@@ -179,20 +180,20 @@ defmodule PublicSituationMachineTurnZero.CR115Test do
              })
 
     assert {:ok, %{"level" => silent}} =
-             SensoryRegarding.comparison(first, SensoryRegarding.tone_reference(quiet))
+             ComparisonTone.comparison(first, ComparisonTone.tone_reference(quiet))
 
     assert silent == 0
     assert Map.delete(quiet, "sounding_profile") == Map.delete(cards, "sounding_profile")
 
     for measurement <- [first, second, opposite, terminal] do
       assert {:ok, %{"hz" => 360, "level" => 0.04, "endpoint" => endpoint, "secure" => nil}} =
-               SensoryRegarding.comparison(measurement, updated)
+               ComparisonTone.comparison(measurement, updated)
 
       assert_in_delta endpoint, 360 * measurement["ratio"], 1.0e-10
-      assert {:error, _} = SensoryRegarding.comparison(measurement, %{hz: 80, level: 0.1})
+      assert {:error, _} = ComparisonTone.comparison(measurement, %{hz: 80, level: 0.1})
     end
 
-    assert {:error, _} = SensoryRegarding.comparison(SensoryRegarding.ratio(2, 2.5, 0), updated)
+    assert {:error, _} = ComparisonTone.comparison(SensoryRegarding.ratio(2, 2.5, 0), updated)
   end
 
   test "NEXT retains an ordered grapheme range only, with the exact current revision and prior election" do

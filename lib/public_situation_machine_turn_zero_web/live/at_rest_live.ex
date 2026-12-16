@@ -18,7 +18,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestInscriptioning,
     AtRestNativeIII,
     AtRestOnOn,
-    SensoryRegarding,
+    ComparisonTone,
     AtRestRecursive,
     AtRestRestep,
     AtRestStorybooking,
@@ -1115,7 +1115,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     result =
       case result do
         {:ok, next, %{reading: _} = reply} ->
-          {:ok, next, Map.put(reply, :tone, SensoryRegarding.tone_reference(cards))}
+          {:ok, next, Map.put(reply, :tone, ComparisonTone.tone_reference(cards))}
 
         other ->
           other
@@ -2332,7 +2332,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   end
 
   defp on_on_comparison(socket, state, cards, revision, params) do
-    tone = SensoryRegarding.tone_reference(cards)
+    tone = ComparisonTone.tone_reference(cards)
     holding = socket.assigns.holding
 
     with true <- params["guard"] == tone.guard,
@@ -2356,14 +2356,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                  },
                  cards
                ) do
-          {:ok, next, %{tone: SensoryRegarding.tone_reference(saved)}}
+          {:ok, next, %{tone: ComparisonTone.tone_reference(saved)}}
         else
           _ ->
             {:error,
              "Recover your authenticated current draft and elect 80–880 Hz with a level from 0 to 10."}
         end
       else
-        with {:ok, sound} <- SensoryRegarding.comparison(measurement, tone) do
+        with {:ok, sound} <- ComparisonTone.comparison(measurement, tone) do
           {:ok, next, %{sound: sound}}
         end
       end
