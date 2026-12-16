@@ -11,6 +11,7 @@ alias PublicSituationMachineTurnZero.Architecture.{
   InauguralComingAboard,
   ResponsiveApproach,
   SameMaterialSource,
+  SeventhStaging,
   TheatreStanding,
   TraversalingPurchase
 }
@@ -159,9 +160,69 @@ for face <- ~w(A B) do
   true = ConjointDiorama.framing(fixture.whole, face).floor == start.ceiling
 end
 
+# The existing Bar fold is actually staged, admitted and stored on the next
+# TURN. Reverse its signed station in two isolated runs of the same draft.
+staged_folds =
+  for station <- [-3, 3] do
+    cards = fixture.observe.(fixture.ready, "roundabout", %{"delta" => -1.25})
+    cards = fixture.observe.(cards, "bar-regarding", %{"station" => to_string(station)})
+    responsive = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+    token = SeventhStaging.token(cards, responsive)
+    true = is_binary(token)
+
+    {:ok, staged} =
+      CardMotor.command(cards, :ft, "stage_seventh", %{
+        "holding" => "test",
+        "token" => token,
+        "regarding" => responsive
+      })
+
+    reading = SeventhStaging.current(staged)
+    true = turn.(staged) == turn.(cards)
+    true = reading["inherited"]["turn"] == retained.turn
+    true = reading["inherited"]["material"] == retained.material
+    true = reading["station"] == station
+    false = reading["readings"]["A"]["valve"]["matched"]
+    false = reading["readings"]["B"]["valve"]["matched"]
+
+    drafted = fixture.draft.(staged, "THIRD · synthetic String", 2)
+    proposal = FurnishingSurface.ordinary_proposal(drafted, responsive.yaw)
+
+    args = %{
+      "holding" => "test",
+      "bearing" => responsive.yaw,
+      "token" => FurnishingSurface.token(drafted, proposal),
+      "staging" => SeventhStaging.id(reading)
+    }
+
+    {:error, _} = CardMotor.command(drafted, :ft, "surface_open", %{args | "staging" => "0"})
+    {:ok, opened} = CardMotor.command(drafted, :ft, "surface_open", args)
+    %{"staged" => ^reading} = SeventhStaging.acquired(opened)
+    %{seventh: seventh, opening: opening} = read.(opened)
+    true = opening == 3
+
+    %{
+      station: station,
+      bearing: responsive.yaw,
+      fold_degrees: reading["foldDegrees"],
+      stage_fraction: reading["fraction"],
+      stage_occasion: reading["occasion"],
+      inherited_turn: reading["inherited"]["turn"],
+      admitted_turn: turn.(opened)["index"],
+      valve_attached: false,
+      seventh: seventh
+    }
+  end
+
+[left_fold, right_fold] = staged_folds
+true = left_fold.fold_degrees == -right_fold.fold_degrees
+true = left_fold.stage_fraction == right_fold.stage_fraction
+true = left_fold.seventh == right_fold.seventh
+
 IO.puts(
   Jason.encode!(%{
     openings: [first, retained, fresh],
+    staged_folds: staged_folds,
     poses: poses,
     refused_in_both_charts: Keyword.keys(mutations),
     equal_coordinate_substitution_keeps_separate_pointer: true,
