@@ -204,3 +204,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-143 · whole-framing continuation](gobbs-cr143-framing/interim.md) · original Motor and two historical relations.
 
 - [Gobbs CR-143 · COB and whole-framing Return](gobbs-cr143-framing/README.md) · [SIX lines under EIGHT bearings](gobbs-cr143-framing/matrix.md) · [connected evidence](gobbs-cr143-framing/verification.json)
+
+## Gobbs FROM HERE · closing COB fold recovery
+
+[Receiving Return](gobbs-closing-cob/receiving.md) · [Human appointment](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7785404909) · [Hallway entry](entries/gobbs-closing-cob.json) · [Invariants entry](../../architecture/constitutional-invariants/rounds/gobbs-closing-cob/entry.json). Exact working executable 0f86af71 and seal 9d47ddf0. The pre-SIX signed COB occurrence, finite attachment and physical fit remain under inquiry. The inherited holds continue.
