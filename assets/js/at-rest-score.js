@@ -10,9 +10,11 @@ export function scoreAt(plan, tick, repeat) {
 }
 
 export class AtRestScore {
-  constructor(panel, sound, send, signal) {
+  constructor(panel, sound, send, signal, clock, project) {
     this.panel = panel
     this.sound = sound
+    this.clock = clock
+    this.project = project
     this.field = name => panel.querySelector("[data-score=" + name + "]")
     this.status = this.field("status")
     this.serial = 0
@@ -31,6 +33,11 @@ export class AtRestScore {
     panel.addEventListener("toggle", () => { if (!panel.open) stop() }, {signal})
     document.addEventListener("visibilitychange", () => { if (document.hidden) stop() }, {signal})
     window.addEventListener("pagehide", stop, {signal})
+    window.addEventListener("phx:at-rest:score-guard", ({detail}) => {
+      if (this.source && this.source.guard !== detail.guard) {
+        this.stop("Score changed in another view. Return and read the current station.")
+      }
+    }, {signal})
     signal.addEventListener("abort", stop)
     this.clear()
   }
@@ -42,7 +49,7 @@ export class AtRestScore {
     this.panel.open = false
     this.field("source").textContent = ""
     for (const field of ["frames", "pulse", "pattern"]) this.field(field).value = ""
-    for (const field of ["repeat", "percussion"]) this.field(field).checked = false
+    for (const field of ["repeat", "percussion", "link"]) this.field(field).checked = false
   }
 
   read(source, reading) {
@@ -61,6 +68,8 @@ export class AtRestScore {
       " · station " + source.station + " · " + reading.fold + "° · " +
       (source.elected ? source.hz + " Hz" : "Save a comparison Tone first") +
       " · revision " + source.revision + " · String “" + source.text + "”"
+    this.field("save").textContent = source.occupied ? "Replace current score" : "Save score"
+    this.field("earlier").disabled = !source.earlier
     this.field("replay").disabled = this.field("clear").disabled = !source.choice
     this.field("preview").disabled = this.field("save").disabled = !source.elected || !source.station
     this.status.textContent = source.choice ? "Saved score " + source.version + " · ready for explicit replay." :
@@ -71,11 +80,13 @@ export class AtRestScore {
     ++this.serial
     clearTimeout(this.timer)
     this.sound.stopScore()
+    if (this.clock?.following === this) this.clock.stop()
     this.plan = null
     this.paused = false
     this.field("pause").textContent = "Pause"
     this.field("pause").disabled = true
     this.field("word").textContent = ""
+    this.project?.()
     this.field("clock").textContent = ""
     this.status.textContent = message
   }
@@ -88,6 +99,12 @@ export class AtRestScore {
     this.field("pause").disabled = false
     this.status.textContent = "Presentation only · " + plan.choice.pulse + " ms per pulse · " +
       (this.sound.test.disabled || !plan.level ? "quiet" : "SOUNDING enabled")
+    if (this.field("link").checked && this.clock) {
+      this.clock.stop()
+      this.clock.following = this
+      this.clock.ms = plan.choice.pulse
+      this.clock.reading.textContent = "Following the signed score. Pause or stop at ON–ON."
+    }
     this.origin = performance.now()
     this.last = -1
     this.advance(this.serial)
@@ -105,6 +122,7 @@ export class AtRestScore {
       this.paused = true
       this.field("pause").textContent = "Resume"
       this.elapsed = performance.now() - this.origin
+      if (this.clock?.following === this) this.clock.previous = null
       clearTimeout(this.timer)
       this.sound.stopScore()
     }
@@ -120,7 +138,10 @@ export class AtRestScore {
     if (tick !== this.last) {
       this.last = tick
       const {event, text, stroke, local} = step
+      if (this.clock?.following === this)
+        this.clock.display.textContent = "Pulse " + (tick + 1) + " · " + stroke + " · ON–ON"
       this.field("word").textContent = text
+      this.project?.()
       this.field("clock").textContent = "Operator Clock · pulse " + (tick + 1) + " · " + stroke +
         " · frame " + event.frame + " · marks " + event.marks.join("–") + " · " +
         (local < event.notes ? event.ratio.join("/") + " × 2^" + event.octave +
@@ -186,7 +207,7 @@ export class OperatorClock {
   observe(before, after) {
     if (!before || before.scope !== after.scope || after.standing?.identity === "return_required") return this.stop()
     const acquired = after.restep?.acquired
-    if (!this.ms || this.paused || !acquired || acquired.turn !== before.standing?.turn + 1) return
+    if (!this.ms || this.paused || this.following?.paused || !acquired || acquired.turn !== before.standing?.turn + 1) return
     const now = performance.now()
     const spacing = this.previous == null ? "" :
       " · observed spacing " + ((now - this.previous) / this.ms).toFixed(2) + " pulses"
@@ -196,6 +217,7 @@ export class OperatorClock {
 
   stop() {
     clearTimeout(this.timer)
+    this.following = null
     this.ms = this.previous = null
     this.paused = false
     this.field("pause").disabled = true

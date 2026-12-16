@@ -607,7 +607,7 @@
                 Rhythm · X accent, x beat, . rest
                 <input data-pulse="pattern" maxlength="64" placeholder="X.x." />
               </label>
-              <button type="button" data-pulse="start">Start visual clock</button>
+              <button type="button" data-pulse="start">Start independent visual clock</button>
               <button type="button" data-pulse="pause" disabled>Pause</button>
               <button type="button" data-pulse="stop">Stop clock</button>
               <p data-pulse="tick" aria-live="off"></p>
@@ -1771,11 +1771,16 @@
               <label><input type="checkbox" data-score="percussion" />
               Add percussion when SOUNDING is enabled</label>
               <label><input type="checkbox" data-score="repeat" /> Repeat until stopped</label>
-              <p>Save replaces your one current score. The clock never advances the material.</p>
+              <label><input type="checkbox" data-score="link" />
+              Share these pulses with the Operator Clock beside ADVANCE</label>
+              <p>
+                Replacing keeps one prior score. Return to its source, station and Tone to replay it. Clear removes both. The clock never advances material.
+              </p>
               <button type="button" data-score="preview">Preview edits</button>
               <button type="button" data-score="save">Save score</button>
               <button type="button" data-score="replay">Replay saved score</button>
-              <button type="button" data-score="clear">Clear saved score</button>
+              <button type="button" data-score="earlier">Replay prior score</button>
+              <button type="button" data-score="clear">Clear both scores</button>
               <button type="button" data-score="pause">Pause</button>
               <button type="button" data-score="stop">Stop</button>
               <p data-score="status" role="status"></p>

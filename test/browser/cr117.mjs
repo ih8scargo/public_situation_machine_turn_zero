@@ -92,8 +92,25 @@ try {
       assert.ok(result.refusal)
     }
     assert.equal(await score("frames").inputValue(),frames)
+    if(first) {
+      await score("pulse").fill("410")
+      await button(score("save"))
+      await score("status").getByText(/Saved score 2/).waitFor()
+      await button(score("earlier"))
+      await score("status").getByText(/320 ms per pulse/).waitFor()
+      await button(score("stop"))
+    }
+    assert.equal(await score("pulse").inputValue(),"410")
+    await score("link").check()
     await score("repeat").check()
     await score("percussion").check()
+    await score("clock").evaluate(el=>{
+      window.scoreSteps=[]
+      new MutationObserver(()=>{
+        const text=el.textContent
+        if (text) window.scoreSteps.push([text,document.querySelector("[data-pulse=tick]").textContent])
+      }).observe(el,{childList:true})
+    })
     await button(score("replay"))
     await score("clock").getByText(/420.000 Hz/).waitFor()
     await score("word").getByText("independent",{exact:true}).waitFor()
@@ -105,7 +122,12 @@ try {
     await button(score("pause"))
     await score("clock").getByText(/frame 2 .*rest/).waitFor()
     await score("clock").getByText(/frame 3 .*360.000 Hz/).waitFor()
-    await score("clock").getByText(/pulse 11 /).waitFor()
+    await page.waitForFunction(()=>window.scoreSteps.some(([s])=>/pulse 11 .*frame 1/.test(s)))
+    const timeline=await page.evaluate(()=>window.scoreSteps.slice())
+    for(const [text,clock] of timeline) {
+      const [,tick,accent]=text.match(/pulse (\d+) · ([Xx.])/)
+      assert.equal(clock,"Pulse "+tick+" · "+accent+" · ON–ON")
+    }
     await button(score("stop"))
     assert.equal(await score("clock").textContent(),"")
     await button(el("on-on-reciprocal"))
@@ -117,9 +139,10 @@ try {
     await el("score").waitFor({state:"hidden"})
     assert.equal(await score("word").textContent(),"")
     await button(arch("return"))
+    await page.waitForFunction(view=>document.querySelector("#at-rest-aperture").dataset.view===view,before.view)
     assert.deepEqual(await snapshot(),before)
     assert.deepEqual(errors,[])
-    results.push({layout,turn:before.standing.turn,frequencies:[420,null,360],pulse:320,
+    results.push({layout,turn:before.standing.turn,frequencies:[420,null,360],pulse:410,linkedPulses:timeline.length,priorReplayed:first,
       paused:true,repeated:true,quiet:true,reciprocal:true,exactReturn:true})
     await context.close()
     console.log("Completed",layout)

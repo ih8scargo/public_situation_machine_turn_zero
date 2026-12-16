@@ -39,6 +39,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScore do
       revision: subject.revision,
       text: draft["text"],
       version: saved["version"] || 0,
+      occupied: is_map(saved["choice"]),
+      earlier: if(get_in(saved, ["prior", "key"]) == key, do: saved["prior"]["choice"]),
       choice: if(saved["key"] == key, do: saved["choice"]),
       elected: is_map(cards["sounding_profile"]),
       hz: tone.hz,
@@ -53,8 +55,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScore do
     with true <- guard == source.guard,
          :ok <- AtRestOnOn.check_subject(cards, holding, state.subject),
          {:ok, value} <- replacement(source, data["choice"]) do
+      # A single predecessor, no recursive history. Clearing removes both.
+      prior = if value && source.occupied, do: Map.take(cards["barScore"], ~w(key version choice))
+
       {:ok,
        Map.put(cards, "barScore", %{
+         "prior" => prior,
          "key" => source.key,
          "version" => source.version + 1,
          "choice" => value

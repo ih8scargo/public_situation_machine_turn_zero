@@ -185,6 +185,14 @@ export class BoundedFurnishing {
 
   marks() {
     const {mode, rail, tables, gauge} = this.source
+    // As in draw(), locate the active Rail station in the native A frame.
+    // The reciprocal chart is reported separately, never double-transformed.
+    if (mode === "gauge" && this.offset && this.step !== undefined) {
+      const leg = this.source.resolution.charts.A
+      const station = leg.rail[Math.min(this.step, 2)]
+      return [[station.point, "WITH THIS ONE RAIL LINE standing up FROM XT TO XT"],
+        [gauge.table_regarding.bar.center, "Oscillationing Airiness Gauge"]]
+    }
     if (mode === "gauge") return [[gauge.table_regarding.bar.center, "Oscillationing Airiness Gauge"],
       [gauge.section[0], "Prepared Seat-back comparison"]]
     if (mode === "toy") return [[rail.station.point, "RAIL LINE · THREE"], [rail.seat.anchor, rail.seat.inscription]]

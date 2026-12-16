@@ -121,6 +121,40 @@ defmodule PublicSituationMachineTurnZero.CR117Test do
     assert Map.delete(saved, "barScore") == cards
     assert read.(saved, reciprocal).choice == @choice
     refute read.(saved, minus).choice
+    retimed = %{@choice | "pulse" => 420}
+
+    replacement = %{
+      data
+      | :bar_session => minus,
+        "guard" => read.(saved, minus).guard,
+        "choice" => retimed
+    }
+
+    assert {:ok, other} = save.(saved, replacement)
+    assert read.(other, minus).choice == retimed
+    refute read.(other, minus).earlier
+    assert read.(other, plus).earlier == @choice
+    assert read.(other, reciprocal).earlier == @choice
+
+    assert {:ok, third} =
+             save.(other, %{
+               replacement
+               | "guard" => read.(other, minus).guard,
+                 "choice" => @choice
+             })
+
+    refute read.(third, plus).earlier
+    assert read.(third, minus).earlier == retimed
+
+    assert {:ok, empty} =
+             save.(third, %{
+               replacement
+               | "guard" => read.(third, minus).guard,
+                 "choice" => "clear"
+             })
+
+    refute read.(empty, minus).earlier
+    refute read.(empty, minus).choice
     assert {:error, _} = save.(saved, data)
     assert {:error, _} = save.(cards, %{data | "holding" => "other"})
     assert {:error, _} = save.(cards, %{data | :bar_session => minus})

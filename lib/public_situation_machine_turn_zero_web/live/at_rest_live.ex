@@ -1102,7 +1102,13 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         params["operation"] == "closure" ->
           AtRestOnOn.closure(state, context.receiver_revision, cards, holding, params)
 
-        params["operation"] in ["score-save", "score-preview", "score-replay", "score-clear"] ->
+        params["operation"] in [
+          "score-save",
+          "score-preview",
+          "score-replay",
+          "score-earlier",
+          "score-clear"
+        ] ->
           on_on_score(socket, state, cards, context.receiver_revision, params)
 
         params["operation"] in ["sound", "tone"] ->
@@ -1613,7 +1619,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   defp refresh_after_notification(socket) do
     previous = socket.assigns.context
+    prior = socket.assigns.cards
     socket = refresh_context(socket)
+    cards = socket.assigns.cards
+
+    # Profile edits need not advance the material sequence. Invalidate other
+    # open readers even when the receiver revision remains identical.
+    socket =
+      if socket.assigns.on_on &&
+           Map.take(prior, ~w(barScore sounding_profile)) !=
+             Map.take(cards, ~w(barScore sounding_profile)) do
+        push_event(socket, "at-rest:score-guard", %{
+          guard: AtRestScore.read(cards, socket.assigns.holding, socket.assigns.on_on).guard
+        })
+      else
+        socket
+      end
 
     if previous == socket.assigns.context do
       {:noreply, socket}
@@ -2368,7 +2389,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
           end
 
         command ->
-          choice = if command == "score-replay", do: source.choice, else: params["choice"]
+          choice =
+            case command do
+              "score-replay" -> source.choice
+              "score-earlier" -> source.earlier
+              "score-preview" -> params["choice"]
+            end
 
           with {:ok, plan} <- AtRestScore.compile(source, choice) do
             {:ok, state, %{plan: plan}}

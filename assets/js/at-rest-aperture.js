@@ -344,7 +344,9 @@ class Aperture {
     if (pulse) this.pulse = new OperatorClock(pulse, this.abort.signal)
     const score = this.element("score")
     if (score) this.score = new AtRestScore(score, this.sounding,
-      (operation, data) => this.requestOnOn(operation, data), this.abort.signal)
+      (operation, data) => this.requestOnOn(operation, data), this.abort.signal, this.pulse, () => {
+        if (this.architecture?.onOn) this.placeStanding()
+      })
     this.listen(this.aperture, "pointerleave", () => this.hover(null))
     this.disclosure = root.dataset.disclosure
     this.observeDisclosure = new MutationObserver(() => this.updateDisclosure())
@@ -867,14 +869,20 @@ class Aperture {
     const seat = seated && (architecture.seatReading ?? architecture.source.seat_back)
     const onOn = architecture?.section === "on-on" && architecture.source.on_on
     const markers = this.furnishing?.marks() ?? []
+    const word = this.score?.field("word").textContent
+    if (!this.furnishing && onOn && architecture.onOn && word && !architecture.closure)
+      markers.push([architecture.onOn.grip, word])
     let gaugeVisibility = ""
     for (let i = 0; i < 2; i++) {
       const label = this.element(`furnishing-mark-${i + 1}`)
       label.hidden = !markers[i]
       if (markers[i]) {
         label.textContent = markers[i][1]
+        label.style.whiteSpace = "normal"
+        label.style.maxInlineSize = "min(36ch, 65%)"
+        label.style.overflowWrap = "anywhere"
         const visibility = this.standingMark(markers[i][0], label)
-        if (i === 0 && this.furnishing.gauge && visibility !== "visible") gaugeVisibility = ` · Gauge ${visibility}`
+        if (i === 0 && this.furnishing?.gauge && visibility !== "visible") gaugeVisibility = ` · Gauge ${visibility}`
       }
     }
     if (!seat && !onOn && !this.furnishing) {
