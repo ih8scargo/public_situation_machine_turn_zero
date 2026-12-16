@@ -28,6 +28,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.RoundaboutRegarding do
     }
   end
 
+  @doc "Entire filed line for Regarding, including the destination beyond the five selected stations."
+  def rail_path(chart),
+    do: Enum.map(@rail["samples"], &CardRelationings.point(&1["point"], chart))
+
   def register(placed, native, seat) do
     origin = hd(placed)
 

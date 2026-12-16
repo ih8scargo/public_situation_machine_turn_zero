@@ -21,7 +21,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
 
   @epsilon 1.0e-9
 
-  def current(cards, chart, %{acquired: %{} = a}) when chart in ~w(A B) do
+  def current(cards, chart, restep), do: current(cards, chart, restep, false)
+
+  def current(cards, chart, %{acquired: %{} = a}, sections?) when chart in ~w(A B) do
     with %{binding: b, turn: t} = source <- SameMaterialSource.read(cards),
          true <-
            {b.turn, b.material, b.term, b.address, b.pocket} ==
@@ -38,19 +40,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
       [front | _] = source.frame.faces_and_toes
       sign = &CardRelationings.point(&1, chart)
 
-      rim =
-        CommonPittoning.rim(Enum.map(front, sign), Enum.map(t["deformation"]["carried"], sign))
-
-      Map.put(held, :rim, rim)
+      cap = Enum.map(front, sign)
+      carried = Enum.map(t["deformation"]["carried"], sign)
+      held = Map.put(held, :rim, CommonPittoning.rim(cap, carried))
+      if sections?, do: Map.merge(held, %{cap: cap, seventh: carried}), else: held
     else
       _ -> %{state: "unavailable"}
     end
   end
 
-  def current(_, "A", %{acquired: nil, prepared: %{preceding: n}}),
+  def current(_, "A", %{acquired: nil, prepared: %{preceding: n}}, _),
     do: %{state: "prospective", after_turn: n}
 
-  def current(_, _, _), do: %{state: "unavailable"}
+  def current(_, _, _, _), do: %{state: "unavailable"}
 
   def describe(%{state: "unavailable"}), do: "No current signed SEVENTH for this view."
 

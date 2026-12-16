@@ -1,3 +1,5 @@
+import {regard} from "./reciprocal-bearings.js"
+
 const repo = "https://github.com/ih8scargo/public_situation_machine_turn_zero"
 const sourceURL = ({path, revision}) => `${repo}/blob/${revision}/${path}`
 const point = values => `[${values.map(value => Number(value.toFixed(6))).join(", ")}]`
@@ -24,6 +26,13 @@ export class EncompassingCards {
     const on = (name, event, callback) => this.item(name).addEventListener(event, callback, {signal})
     this.item("card").replaceChildren(...this.cards.map(card =>
       new Option(`${ordinals[card.ordinal]} · ${card.title}`, card.ordinal)))
+    for (const line of ["actual","pretend"]) on(line, "click", () => {
+      this.bearing = line
+      this.elect({}, false, line)
+    })
+    on("station","input", () => {
+      if (this.reading?.bearings) regard(this.item, this.reading, Number(this.item("station").value))
+    })
     on("card", "change", () => this.elect({ordinal: Number(this.item("card").value)}))
     for (const name of measures) on(name, "click", () => { this.restoreApproach(); this.measure(name) })
     for (const name of ["datum", "fifth", "inquiry"]) on(name, "toggle", () => this.regardReference(name))
@@ -108,6 +117,8 @@ export class EncompassingCards {
     this.item("sign").hidden = true
     this.item("open").setAttribute("aria-expanded", "false")
     this.item("approach").open = false
+    this.item("bearings").open = false
+    this.bearing = null
     this.item("source").open = false
     for (const name of ["datum", "fifth", "inquiry"]) this.item(name).open = false
     this.referenceElection = null
@@ -219,6 +230,9 @@ export class EncompassingCards {
     this.restoreApproach()
     this.reading = null
     delete this.root.dataset.reading
+    for (const name of ["plate","bearing","sample","limits"]) this.item(name).replaceChildren()
+    for (const line of ["actual","pretend"]) this.item(line).setAttribute("aria-pressed","false")
+    this.item("stations").hidden = true
     this.item("reading").hidden = true
     this.setUnderside(false)
     this.changed()
@@ -236,9 +250,11 @@ export class EncompassingCards {
     if (open) this.item("story").focus({preventScroll: true})
   }
 
-  elect(change = {}, underside = false) {
+  elect(change = {}, underside = false, focusLine = null) {
     if (!this.entry) return
     const state = {...this.state, ...change}
+    const station = this.reading?.bearings ? Number(this.item("station").value) : null
+    if (!this.item("bearings").open) this.bearing = null
     const card = this.cards[state.ordinal]
     if (!card) return
     if (state.ordinal !== this.state.ordinal) {
@@ -263,6 +279,7 @@ export class EncompassingCards {
     }
     const token = ++this.token
     const signed = {...context, ...state, source: card.charts[state.chart], elected: true}
+    if (this.bearing) signed.bearings = {line:this.bearing, from:"computatorium/0/0", table:"table"}
     this.item("status").textContent = "Reading the native source…"
     const receive = (reply, retry) => {
       if (token !== this.token) return
@@ -291,6 +308,11 @@ export class EncompassingCards {
       this.item("status").textContent =
         state.mode === "pretending" ? "PRETENDING FOR PRETENDING" : "Native Thing · " + reading.title
       this.show(reading)
+      if (reading.bearings) {
+        regard(this.item, reading, station ?? reading.bearings.gallery.length-1)
+        this.item(reading.bearings.line).setAttribute("aria-pressed","true")
+        if (focusLine) this.item(focusLine).focus()
+      }
       this.setUnderside(underside)
     }
     const request = this.comparisons.has(state.chart) ? {...signed, comparison_chart: state.chart} : signed

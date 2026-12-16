@@ -53,7 +53,7 @@ async function approach(profile, width, height, input) {
     return JSON.parse(await page.locator("[data-ninth-course]").getAttribute("data-reading"))
   }
   await at("A")
-  const rows=[]
+  const rows=[], bearings=[]
   const gap=(a,b)=>Math.hypot(...a.map((n,i)=>n-b[i]))
   for(const ordinal of [5,7,9]) {
     await card("card").selectOption(String(ordinal))
@@ -69,6 +69,35 @@ async function approach(profile, width, height, input) {
     assert.equal(rim.mounted,null)
     assert.equal(rim.corners.length,4)
     if(ordinal===9) {
+      await open(card("bearings"))
+      for (const name of ["actual","pretend"]) {
+        await press(name)
+        await page.locator("#ninth-course-"+name+'[aria-pressed="true"]').waitFor()
+        const {bearings:d,purchase,receiver}=await at("A")
+        assert.equal(d.line,name)
+        assert.equal(d.receiving_rail,null)
+        assert.deepEqual(receiver.identity,a.receiver.identity)
+        assert.deepEqual(purchase.phase,a.purchase.phase)
+        assert.equal(purchase.seventh.length,4)
+        assert.equal(purchase.cap.length,4)
+        assert.equal(await card("plate").locator("svg").count(),1)
+        assert.match(await card("bearing").innerText(),name==="actual"?/10.974705819°/:/45.000000000°/)
+        await card("station").press("Home")
+        await card("sample").getByText(/Gallery \/0 /).waitFor()
+        await press("reciprocal")
+        const b=await at("B")
+        assert.equal(b.bearings.line,name)
+        assert.equal(b.bearings[name].extent,d[name].extent)
+        assert.deepEqual(b.receiver.identity,receiver.identity)
+        assert.deepEqual(b.purchase.phase,purchase.phase)
+        for (const key of ["cap","seventh"]) for (const [i,[x,y,z]] of purchase[key].entries())
+          assert.ok(gap(b.purchase[key][i],[x+3,z+5.02,.4-y])<1e-9)
+        assert.match(await card("sample").innerText(),/Gallery \/0 /)
+        bearings.push({name,turn:purchase.turn,elevation:d[name].elevation,extent:d[name].extent,reciprocal:true})
+        await press("reciprocal")
+        await at("A")
+      }
+      await act(card("bearings").locator(":scope > summary"))
       await open(card("datum"))
       const report=await card("datum-reading").innerText()
       for(const label of ["STEADY PLUS STEADY", "LITTLE BUMP", "VOICING BOXING", "transverse Bar",
@@ -155,7 +184,7 @@ async function approach(profile, width, height, input) {
   await operate("helmet-return")
   assert.equal(await pose(),before)
   assert.deepEqual(errors,[])
-  evidence.push({width,height,input,rows,trials,exactReturn:true})
+  evidence.push({width,height,input,rows,trials,bearings,exactReturn:true})
   await context.close()
   console.log("Completed",input)
 }

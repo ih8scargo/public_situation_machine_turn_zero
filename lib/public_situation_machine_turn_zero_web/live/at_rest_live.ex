@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     SameMaterialGeometry,
     SameMaterialSource,
     HeldPurchase,
+    ReciprocalBearings,
     AtRestDocenting,
     AtRestHarbor,
     AtRestInheritedOffices,
@@ -673,8 +674,28 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       reading = Map.put(reading, :receiver, receiver)
 
       reading =
-        if reading.ordinal in [5, 7, 9] and identity == :recognized do
-          held = HeldPurchase.current(socket.assigns.cards, reading.chart, restep)
+        if params["bearings"],
+          do:
+            ReciprocalBearings.attach(
+              reading,
+              params["bearings"],
+              sources,
+              fixed_helix(socket),
+              socket.assigns.cards
+            ),
+          else: reading
+
+      reading =
+        if (reading.ordinal in [5, 7, 9] or Map.has_key?(reading, :bearings)) and
+             identity == :recognized do
+          held =
+            HeldPurchase.current(
+              socket.assigns.cards,
+              reading.chart,
+              restep,
+              Map.has_key?(reading, :bearings)
+            )
+
           Map.merge(reading, %{purchase: held, purchase_reading: HeldPurchase.describe(held)})
         else
           reading

@@ -14,6 +14,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     GroundwardUpstanding,
     OperativeStringing,
     ProjectioningManifold,
+    ReciprocalBearings,
     RoundaboutRegarding,
     TransverseRegarding,
     TraversalingPurchase
@@ -200,6 +201,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
       not is_integer(ordinal) or ordinal not in 0..9 ->
         {:error, :unregistered_ordinal}
 
+      not ReciprocalBearings.valid?(params["bearings"]) ->
+        {:error, :wrong_bearing_source}
+
       params["source"] != CardMotor.face(ordinal, chart)["id"] ->
         {:error, :wrong_source}
 
@@ -281,6 +285,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     rail_chord = norm(sub(rail.toward, rail.from))
     [rail_from, rail_to] = plan_chord(rail.from, rail.toward, chart)
     world_edge = abs(x1 - x0)
+    [lower, upper] = ReciprocalBearings.out()
+    out = sub(upper, lower)
 
     %{
       plan: %{
@@ -291,8 +297,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
       },
       out: %{
         source: "twenty-sixth-computatorium.md · signed OUT",
-        vector: [0, 8, 8],
-        extent: norm([0, 8, 8])
+        vector: out,
+        extent: norm(out)
       },
       rail:
         Map.merge(rail, %{
