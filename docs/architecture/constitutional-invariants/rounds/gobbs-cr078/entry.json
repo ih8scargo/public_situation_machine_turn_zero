@@ -363,7 +363,11 @@
     "assets/js/at-rest-regarding.js",
     "assets/js/at-rest-theatre.js",
     "assets/js/at-rest-groundward-plate.js",
-    "test/browser/appliance_ready_to_pretend.mjs"
+    "test/browser/appliance_ready_to_pretend.mjs",
+    "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_docenting.ex",
+    "assets/js/appliance-encompassing-cards.js",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_encompassing.html.heex"
   ],
   "witnesses": {
     "hosted": "Verify exact GitHub range and publication readback.",
