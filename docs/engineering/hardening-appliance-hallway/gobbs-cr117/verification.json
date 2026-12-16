@@ -1,0 +1,2538 @@
+{
+  "executable": "fc3b05918048e9089a28ecb3af7d560dbfa529da",
+  "profile": "constitutional-succession",
+  "scope": "Local synthetic profiles only. Audio off. No real recipients or physical qualification.",
+  "authority": {
+    "CR117": "4bf64ea8a03051bf8a9c307b58ad902791bad353",
+    "priorSeal": "c53e39c004da77fd344f0aeba377d2f04d50a4b5",
+    "preflight": "79281ad30ae19fe423b9da256e5f32ae23d0a4a4",
+    "receipt": "f642eb24c4d44c88dbd7044c667b2a07951ac094",
+    "bill112": "ca305784a9588e8f3eb0ff8e27d6be15eed1eb8d",
+    "earline116": "5bd76080e86dd99cfba42c832abaa2612be273bd",
+    "earline118": "2ef71a62d9f4f83032e5b8b72bd735902a477178",
+    "bill119": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+    "standing": "9eadaf1f14921d9d89b9eb91018c552e1b9ab3f5"
+  },
+  "human": {
+    "build": "fc3b05918048e9089a28ecb3af7d560dbfa529da",
+    "resume": false,
+    "results": [
+      {
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "turn": 0,
+        "frequencies": [
+          420,
+          null,
+          360
+        ],
+        "pulse": 410,
+        "anchor": {
+          "word": "independent",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        "clock": {
+          "start": "Pulse 1 · X",
+          "after": "Pulse 4 · .",
+          "held": "Pulse 6 · .",
+          "refusal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross."
+        },
+        "linkedPulses": 11,
+        "priorReplayed": true,
+        "paused": true,
+        "repeated": true,
+        "quiet": true,
+        "reciprocal": true,
+        "exactReturn": true
+      },
+      {
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "turn": 0,
+        "frequencies": [
+          420,
+          null,
+          360
+        ],
+        "pulse": 410,
+        "anchor": {
+          "word": "independent",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        "clock": {
+          "start": "Pulse 1 · X",
+          "after": "Pulse 4 · .",
+          "held": "Pulse 4 · .",
+          "refusal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross."
+        },
+        "linkedPulses": 11,
+        "priorReplayed": false,
+        "paused": true,
+        "repeated": true,
+        "quiet": true,
+        "reciprocal": true,
+        "exactReturn": true
+      },
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "turn": 0,
+        "frequencies": [
+          420,
+          null,
+          360
+        ],
+        "pulse": 410,
+        "anchor": {
+          "word": "independent",
+          "visibility": "visible",
+          "hidden": false
+        },
+        "clock": {
+          "start": "Pulse 1 · X",
+          "after": "Pulse 3 · x",
+          "held": "Pulse 3 · x",
+          "refusal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross."
+        },
+        "linkedPulses": 11,
+        "priorReplayed": false,
+        "paused": true,
+        "repeated": true,
+        "quiet": true,
+        "reciprocal": true,
+        "exactReturn": true
+      }
+    ]
+  },
+  "restart": {
+    "build": "fc3b05918048e9089a28ecb3af7d560dbfa529da",
+    "resume": true,
+    "results": [
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "turn": 0,
+        "frequencies": [
+          420,
+          null,
+          360
+        ],
+        "pulse": 410,
+        "anchor": {
+          "word": "independent",
+          "visibility": "visible",
+          "hidden": false
+        },
+        "clock": {
+          "start": "Pulse 1 · X",
+          "after": "Pulse 3 · x",
+          "held": "Pulse 3 · x",
+          "refusal": "The separate PRETEND RE-STEPPING Pedal is withdrawn. Use the appointed Projectioning Cross."
+        },
+        "linkedPulses": 11,
+        "priorReplayed": false,
+        "paused": true,
+        "repeated": true,
+        "quiet": true,
+        "reciprocal": true,
+        "exactReturn": true
+      }
+    ]
+  },
+  "camera": {},
+  "harbor": [
+    {
+      "build": "fc3b05918048e9089a28ecb3af7d560dbfa529da",
+      "resume": false,
+      "layouts": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "explicitNext": true,
+          "declineAndReplace": true,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": true
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "explicitNext": true,
+          "declineAndReplace": true,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": true
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "explicitNext": true,
+          "declineAndReplace": true,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": false
+        }
+      ]
+    },
+    {
+      "build": "fc3b05918048e9089a28ecb3af7d560dbfa529da",
+      "resume": true,
+      "layouts": [
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "explicitNext": true,
+          "declineAndReplace": false,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": true
+        }
+      ]
+    }
+  ],
+  "isolated": {
+    "viewport": [
+      1280,
+      920
+    ],
+    "turn": 1,
+    "exactProspectiveReturn": true,
+    "successorTurn": 2,
+    "peerTurn": 2,
+    "droppedReply": true,
+    "samePlane": true,
+    "repeatSafe": true,
+    "reconstructedReceipt": true,
+    "reorderedRefusal": "Recover the current signed Cross LOCK on the originating Face.",
+    "finiteDoorPointer": true,
+    "visitedCount": 9,
+    "observed": "Receipt Observed acquired TURN 2 · local receipt time only. Pulse 8 · ."
+  },
+  "held": {
+    "viewport": [
+      1280,
+      920
+    ],
+    "held": true,
+    "buttoningRefused": true,
+    "exactProspectiveReturn": true,
+    "initialPulse": "Pulse 1 · X",
+    "finalPulse": "Pulse 5 · X",
+    "visitedCount": 9,
+    "turn": 0,
+    "acquired": null
+  },
+  "rail": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "rows": [
+        {
+          "id": "two",
+          "chart": "A",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "flat",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "inscribed",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "two",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "flat",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "inscribed",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        }
+      ],
+      "arcs": [
+        {
+          "chart": "A",
+          "turn": 2,
+          "marks": 17,
+          "gap": 0.04999999999999982,
+          "helical": 17
+        },
+        {
+          "chart": "B",
+          "turn": 2,
+          "marks": 17,
+          "gap": 0.04999999999999982,
+          "helical": 17
+        }
+      ],
+      "motor": [
+        [
+          "B",
+          8,
+          12
+        ],
+        [
+          "A",
+          8,
+          12
+        ],
+        [
+          "A",
+          9,
+          13
+        ],
+        [
+          "B",
+          9,
+          13
+        ]
+      ],
+      "notices": [
+        {
+          "point": [
+            3,
+            7.333333333333333,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true,
+          "afterApproach": {
+            "point": [
+              3,
+              7.333333333333333,
+              -3
+            ],
+            "visibility": "visible",
+            "hidden": false,
+            "text": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT"
+          }
+        },
+        {
+          "point": [
+            3,
+            6,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            4,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            7.333333333333333,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            6,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            4,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            7.333333333333333,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            6,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            4,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            7.333333333333333,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            6,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            4,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        }
+      ],
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "rows": [
+        {
+          "id": "two",
+          "chart": "A",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "flat",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "inscribed",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "two",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "flat",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "inscribed",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        }
+      ],
+      "arcs": [
+        {
+          "chart": "A",
+          "turn": 2,
+          "marks": 17,
+          "gap": 0.04999999999999982,
+          "helical": 17
+        },
+        {
+          "chart": "B",
+          "turn": 2,
+          "marks": 17,
+          "gap": 0.04999999999999982,
+          "helical": 17
+        }
+      ],
+      "motor": [
+        [
+          "B",
+          8,
+          12
+        ],
+        [
+          "A",
+          8,
+          12
+        ],
+        [
+          "A",
+          9,
+          13
+        ],
+        [
+          "B",
+          9,
+          13
+        ]
+      ],
+      "notices": [
+        {
+          "point": [
+            3,
+            7.333333333333333,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true,
+          "afterApproach": {
+            "point": [
+              3,
+              7.333333333333333,
+              -3
+            ],
+            "visibility": "visible",
+            "hidden": false,
+            "text": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT"
+          }
+        },
+        {
+          "point": [
+            3,
+            6,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            4,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            7.333333333333333,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            6,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            4,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            7.333333333333333,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            6,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            4,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            7.333333333333333,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            6,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            4,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        }
+      ],
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "rows": [
+        {
+          "id": "two",
+          "chart": "A",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "flat",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "inscribed",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "two",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "flat",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "inscribed",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        }
+      ],
+      "arcs": [
+        {
+          "chart": "A",
+          "turn": 2,
+          "marks": 17,
+          "gap": 0.04999999999999982,
+          "helical": 17
+        },
+        {
+          "chart": "B",
+          "turn": 2,
+          "marks": 17,
+          "gap": 0.04999999999999982,
+          "helical": 17
+        }
+      ],
+      "motor": [
+        [
+          "B",
+          8,
+          12
+        ],
+        [
+          "A",
+          8,
+          12
+        ],
+        [
+          "A",
+          9,
+          13
+        ],
+        [
+          "B",
+          9,
+          13
+        ]
+      ],
+      "notices": [
+        {
+          "point": [
+            3,
+            7.333333333333333,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true,
+          "afterApproach": {
+            "point": [
+              3,
+              7.333333333333333,
+              -3
+            ],
+            "visibility": "visible",
+            "hidden": false,
+            "text": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT"
+          }
+        },
+        {
+          "point": [
+            3,
+            6,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            4,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            7.333333333333333,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            6,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            4,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            7.333333333333333,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            6,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            4,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            7.333333333333333,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            6,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        },
+        {
+          "point": [
+            3,
+            4,
+            -3
+          ],
+          "title": "WITH THIS ONE RAIL LINE standing up FROM XT TO XT",
+          "visibility": "outside the aperture",
+          "hidden": true
+        }
+      ],
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true
+    }
+  ],
+  "sweep": {
+    "returned": 0,
+    "samples": [
+      {
+        "fold": 9.0,
+        "inverse": 9.930136612989092e-16,
+        "comparison": 0.9837837347781672,
+        "station": 1,
+        "chartResidual": 4.5102810375396984e-17,
+        "grip": [
+          3.4,
+          1.0999999999999999,
+          -1.0
+        ],
+        "elected": 420.0,
+        "arc": {
+          "fraction": 0.2,
+          "unscrolled": 0.3650108105444247,
+          "re_rolled": 1.4600432421776985,
+          "source_length": 1.8250540527221233
+        }
+      },
+      {
+        "fold": 27.0,
+        "inverse": 6.280369834735101e-16,
+        "comparison": 0.9528794432265781,
+        "station": 3,
+        "chartResidual": 2.7755575615628914e-16,
+        "grip": [
+          4.2,
+          1.0999999999999999,
+          -1.0
+        ],
+        "elected": 420.0,
+        "arc": {
+          "fraction": 0.6,
+          "unscrolled": 1.0950324316332738,
+          "re_rolled": 0.7300216210888493,
+          "source_length": 1.825054052722123
+        }
+      },
+      {
+        "fold": 45.0,
+        "inverse": 7.691850745534255e-16,
+        "comparison": 0.9238576519342269,
+        "station": 5,
+        "chartResidual": 0.0,
+        "grip": [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "elected": 420.0,
+        "arc": {
+          "fraction": 1.0,
+          "unscrolled": 1.8250540527221228,
+          "re_rolled": 0.0,
+          "source_length": 1.8250540527221228
+        }
+      },
+      {
+        "fold": 27.0,
+        "inverse": 6.280369834735101e-16,
+        "comparison": 0.9528794432265781,
+        "station": 3,
+        "chartResidual": 2.7755575615628914e-16,
+        "grip": [
+          4.2,
+          1.0999999999999999,
+          -1.0
+        ],
+        "elected": 420.0,
+        "arc": {
+          "fraction": 0.6,
+          "unscrolled": 1.0950324316332738,
+          "re_rolled": 0.7300216210888493,
+          "source_length": 1.825054052722123
+        }
+      },
+      {
+        "fold": 9.0,
+        "inverse": 9.930136612989092e-16,
+        "comparison": 0.9837837347781672,
+        "station": 1,
+        "chartResidual": 4.5102810375396984e-17,
+        "grip": [
+          3.4,
+          1.0999999999999999,
+          -1.0
+        ],
+        "elected": 420.0,
+        "arc": {
+          "fraction": 0.2,
+          "unscrolled": 0.3650108105444247,
+          "re_rolled": 1.4600432421776985,
+          "source_length": 1.8250540527221233
+        }
+      },
+      {
+        "fold": 0.0,
+        "inverse": 0.0,
+        "comparison": 1.0,
+        "station": 0,
+        "chartResidual": 0.0,
+        "grip": [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "elected": null,
+        "arc": {
+          "fraction": 0.0,
+          "unscrolled": 0.0,
+          "re_rolled": 1.825054052722123,
+          "source_length": 1.825054052722123
+        }
+      },
+      {
+        "fold": -9.0,
+        "inverse": 6.280369834735101e-16,
+        "comparison": 0.9837837347781673,
+        "station": -1,
+        "chartResidual": 0.0,
+        "grip": [
+          2.6,
+          1.0999999999999999,
+          -1.0
+        ],
+        "elected": 420.0,
+        "arc": {
+          "fraction": 0.2,
+          "unscrolled": 0.36501081054442475,
+          "re_rolled": 1.4600432421776988,
+          "source_length": 1.8250540527221235
+        }
+      },
+      {
+        "fold": -27.0,
+        "inverse": 6.280369834735101e-16,
+        "comparison": 0.9528794432265781,
+        "station": -3,
+        "chartResidual": 0.0,
+        "grip": [
+          1.8,
+          1.0999999999999999,
+          -1.0
+        ],
+        "elected": 420.0,
+        "arc": {
+          "fraction": 0.6,
+          "unscrolled": 1.095032431633274,
+          "re_rolled": 0.7300216210888495,
+          "source_length": 1.8250540527221235
+        }
+      },
+      {
+        "fold": -45.0,
+        "inverse": 4.440892098500626e-16,
+        "comparison": 0.9238576519342269,
+        "station": -5,
+        "chartResidual": 2.220446049250313e-16,
+        "grip": [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "elected": 420.0,
+        "arc": {
+          "fraction": 1.0,
+          "unscrolled": 1.825054052722123,
+          "re_rolled": 0.0,
+          "source_length": 1.825054052722123
+        }
+      },
+      {
+        "fold": -27.0,
+        "inverse": 6.280369834735101e-16,
+        "comparison": 0.9528794432265781,
+        "station": -3,
+        "chartResidual": 0.0,
+        "grip": [
+          1.8,
+          1.0999999999999999,
+          -1.0
+        ],
+        "elected": 420.0,
+        "arc": {
+          "fraction": 0.6,
+          "unscrolled": 1.095032431633274,
+          "re_rolled": 0.7300216210888495,
+          "source_length": 1.8250540527221235
+        }
+      },
+      {
+        "fold": -9.0,
+        "inverse": 6.280369834735101e-16,
+        "comparison": 0.9837837347781673,
+        "station": -1,
+        "chartResidual": 0.0,
+        "grip": [
+          2.6,
+          1.0999999999999999,
+          -1.0
+        ],
+        "elected": 420.0,
+        "arc": {
+          "fraction": 0.2,
+          "unscrolled": 0.36501081054442475,
+          "re_rolled": 1.4600432421776988,
+          "source_length": 1.8250540527221235
+        }
+      },
+      {
+        "fold": 0.0,
+        "inverse": 0.0,
+        "comparison": 1.0,
+        "station": 0,
+        "chartResidual": 0.0,
+        "grip": [
+          3.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        "elected": null,
+        "arc": {
+          "fraction": 0.0,
+          "unscrolled": 0.0,
+          "re_rolled": 1.825054052722123,
+          "source_length": 1.825054052722123
+        }
+      },
+      {
+        "fold": 9.0,
+        "inverse": 9.930136612989092e-16,
+        "comparison": 0.9837837347781672,
+        "station": 1,
+        "chartResidual": 4.5102810375396984e-17,
+        "grip": [
+          3.4,
+          1.0999999999999999,
+          -1.0
+        ],
+        "elected": 420.0,
+        "arc": {
+          "fraction": 0.2,
+          "unscrolled": 0.3650108105444247,
+          "re_rolled": 1.4600432421776985,
+          "source_length": 1.8250540527221233
+        }
+      }
+    ],
+    "currentTurn": 0,
+    "overtravel": "ON-ON stops at the signed Bar limits. The held section remains at its last station.",
+    "eighth": -45,
+    "terminals": [
+      [
+        3,
+        1.9385156030822626,
+        -1.1881542504703533
+      ],
+      [
+        3,
+        1.5465197123293954,
+        -1.4957763820213803
+      ],
+      [
+        3,
+        1.2540596878826673,
+        -1.8992776993539597
+      ],
+      [
+        3,
+        1.0847057747390347,
+        -2.36798054855777
+      ],
+      [
+        3,
+        1.0508461128085234,
+        -2.8651223171099667
+      ]
+    ]
+  },
+  "pivot": {
+    "pointer": [
+      {
+        "a": [
+          [
+            2.6457600167776816,
+            1.025,
+            1.9669057399989538
+          ],
+          [
+            2.8038738997861006,
+            1.025,
+            2.441247389024211
+          ]
+        ],
+        "b": [
+          [
+            5.645760016777682,
+            6.986905739998953,
+            -0.625
+          ],
+          [
+            5.803873899786101,
+            7.46124738902421,
+            -0.625
+          ]
+        ],
+        "inverse": 6.280369834735101e-16,
+        "yaw": -24.0,
+        "rooming_triangle_margin": -0.5000000000000001,
+        "pin_gap": 4.3779908668944785
+      },
+      {
+        "a": [
+          [
+            4.414418420294885,
+            1.025,
+            1.3773529388265526
+          ],
+          [
+            4.572532303303304,
+            1.025,
+            1.8516945878518096
+          ]
+        ],
+        "b": [
+          [
+            7.414418420294885,
+            6.397352938826552,
+            -0.625
+          ],
+          [
+            7.572532303303304,
+            6.87169458785181,
+            -0.625
+          ]
+        ],
+        "inverse": 4.440892098500626e-16,
+        "yaw": 0.0,
+        "rooming_triangle_margin": -0.5000000000000001,
+        "pin_gap": 3.0175642856836107
+      },
+      {
+        "a": [
+          [
+            5.717356518251885,
+            1.025,
+            0.9430402395075528
+          ],
+          [
+            5.985443497874256,
+            1.025,
+            1.3650939936159063
+          ]
+        ],
+        "b": [
+          [
+            8.717356518251885,
+            5.963040239507553,
+            -0.625
+          ],
+          [
+            8.985443497874256,
+            6.3850939936159055,
+            -0.625
+          ]
+        ],
+        "inverse": 8.881784197001252e-16,
+        "yaw": 24.0,
+        "rooming_triangle_margin": -0.4851718940662974,
+        "pin_gap": 2.447493226107523
+      }
+    ],
+    "retained": {
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "phase": {
+        "prepared": null,
+        "office": "new-aperture",
+        "carried": 0
+      },
+      "turn": 2,
+      "seventh": {
+        "carried": [
+          [
+            7.541286237625805,
+            0.6039117953136977,
+            0.7095268944153457
+          ],
+          [
+            6.8349271515594054,
+            0.6039117953136977,
+            -3.2276112593114745
+          ],
+          [
+            3.4554363946452114,
+            2.656088204686302,
+            -2.6212992861936044
+          ],
+          [
+            4.161795480711611,
+            2.656088204686302,
+            1.3158388675332158
+          ]
+        ],
+        "fraction": 0,
+        "inverse": 9.930136612989092e-16,
+        "source": [
+          [
+            2.5,
+            -0.9000000000000001,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            -0.9000000000000001,
+            -2.0900000000000003
+          ],
+          [
+            6.5,
+            3.0999999999999996,
+            -2.0900000000000003
+          ],
+          [
+            2.5,
+            3.0999999999999996,
+            -2.0900000000000003
+          ]
+        ]
+      }
+    },
+    "purchase_displacement": [
+      1.8643296526371742,
+      1.3734173465839001
+    ],
+    "gauge": {
+      "a": [
+        [
+          6,
+          3.02,
+          -2
+        ],
+        [
+          6,
+          3.02,
+          -2.5
+        ]
+      ],
+      "b": [
+        [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        [
+          9.0,
+          2.5199999999999996,
+          -2.62
+        ]
+      ],
+      "source": "Finished Table to the EIGHT midplane",
+      "extent": -0.5
+    },
+    "card_read_count": 20,
+    "first_pair": [
+      {
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "tip": [
+          3.3169943519173923,
+          1.386788218175523,
+          -2.9156409847948583
+        ]
+      },
+      {
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "tip": [
+          3.3169943519173923,
+          1.386788218175523,
+          -2.9156409847948583
+        ]
+      }
+    ],
+    "tenth_pair": [
+      {
+        "from": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ],
+        "tip": [
+          6.740533352625247,
+          4.484100974471169,
+          -0.11456362057934383
+        ]
+      },
+      {
+        "from": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ],
+        "tip": [
+          6.740533352625247,
+          4.484100974471169,
+          -0.11456362057934383
+        ]
+      }
+    ],
+    "tamping": {
+      "a": {
+        "a": [
+          [
+            3,
+            1.75,
+            -2.0875
+          ],
+          [
+            3,
+            2.263044102343151,
+            -1.2291377518489586
+          ]
+        ],
+        "from": [
+          3,
+          1.75,
+          -2.0875
+        ],
+        "toward": [
+          3,
+          2.263044102343151,
+          -1.2291377518489586
+        ],
+        "extent": 0.9999999999999998
+      },
+      "inverse": 2.220446049250313e-16,
+      "axis_a": [
+        0,
+        0.5130441023431511,
+        0.8583622481510413
+      ],
+      "axis_b": [
+        0.0,
+        0.8583622481510411,
+        -0.5130441023431511
+      ]
+    }
+  },
+  "finiteDistances": {
+    "issuing": {
+      "eye": {
+        "t": 0.08564944820197606,
+        "uv": [
+          1,
+          0.5
+        ],
+        "distance": 2.092877202224299,
+        "source": [
+          3.0,
+          1.63,
+          -2.914350551798024
+        ],
+        "nearest": [
+          5.092877202224299,
+          1.63,
+          -2.914350551798024
+        ]
+      },
+      "light": {
+        "t": 0,
+        "uv": [
+          0.637430142182242,
+          1
+        ],
+        "distance": 2.437532069530939,
+        "source": [
+          3.0,
+          3.63,
+          -1.0
+        ],
+        "nearest": [
+          5.386909837280593,
+          3.63,
+          -1.4941902656719543
+        ]
+      },
+      "segments": [
+        {
+          "t": 0,
+          "uv": [
+            0.3750000000000001,
+            0.006688363131585293
+          ],
+          "distance": 0.5969070806107818,
+          "source": [
+            7.558196700522204,
+            1.13,
+            -0.8717542208231147
+          ],
+          "nearest": [
+            7.258316973875198,
+            0.6176374963496545,
+            -0.8096665627697389
+          ]
+        },
+        {
+          "t": 0,
+          "uv": [
+            0.625,
+            0.006688363131585125
+          ],
+          "distance": 0.5969070806107817,
+          "source": [
+            7.355454643566601,
+            1.13,
+            -1.8509863987775619
+          ],
+          "nearest": [
+            7.055574916919595,
+            0.6176374963496541,
+            -1.7888987407241859
+          ]
+        },
+        {
+          "t": 0,
+          "uv": [
+            0.625,
+            0.13494938871737297
+          ],
+          "distance": 1.4552693287618232,
+          "source": [
+            7.355454643566601,
+            2.13,
+            -1.8509863987775619
+          ],
+          "nearest": [
+            6.624342913311504,
+            0.880851747298744,
+            -1.6996156622011493
+          ]
+        },
+        {
+          "t": 0,
+          "uv": [
+            0.3750000000000001,
+            0.13494938871737316
+          ],
+          "distance": 1.4552693287618232,
+          "source": [
+            7.558196700522204,
+            2.13,
+            -0.8717542208231147
+          ],
+          "nearest": [
+            6.827084970267107,
+            0.8808517472987444,
+            -0.7203834842467024
+          ]
+        }
+      ]
+    },
+    "receiving": {
+      "eye": {
+        "t": 3.5920284025175127,
+        "uv": [
+          0,
+          0.5
+        ],
+        "distance": 1.231885735620983,
+        "source": [
+          6.0,
+          5.612028402517512,
+          -1.23
+        ],
+        "nearest": [
+          7.231885735620983,
+          5.612028402517512,
+          -1.23
+        ]
+      },
+      "light": {
+        "t": 1.1321131451890758,
+        "uv": [
+          0,
+          0.9238354460840796
+        ],
+        "distance": 1.6921091439119376,
+        "source": [
+          5.636549935397123,
+          5.047992021213534,
+          -2.9253417843363185
+        ],
+        "nearest": [
+          7.231885735620983,
+          5.612028402517512,
+          -2.9253417843363185
+        ]
+      },
+      "segments": [
+        {
+          "t": 0,
+          "uv": [
+            0.809812762726004,
+            0.08233149829222812
+          ],
+          "distance": 0.41605912528418726,
+          "source": [
+            10.558196700522203,
+            4.148245779176885,
+            -0.73
+          ],
+          "nearest": [
+            10.392990344621813,
+            4.013076942531112,
+            -0.37287055385730916
+          ]
+        },
+        {
+          "t": 0,
+          "uv": [
+            0.9671877526269621,
+            0.24906847558545023
+          ],
+          "distance": 0.017423593364760015,
+          "source": [
+            10.3554546435666,
+            3.1690136012224377,
+            -0.73
+          ],
+          "nearest": [
+            10.34853618368541,
+            3.1633530431378265,
+            -0.7150442452285551
+          ]
+        },
+        {
+          "t": 0,
+          "uv": [
+            0.9671877526269621,
+            0.3773295011712381
+          ],
+          "distance": 0.8757858415158013,
+          "source": [
+            10.3554546435666,
+            3.1690136012224377,
+            -1.73
+          ],
+          "nearest": [
+            10.007702656809538,
+            2.884489248421205,
+            -0.978258496177645
+          ]
+        },
+        {
+          "t": 0,
+          "uv": [
+            0.809812762726004,
+            0.21059252387801594
+          ],
+          "distance": 1.2744213734352288,
+          "source": [
+            10.558196700522203,
+            4.148245779176885,
+            -1.73
+          ],
+          "nearest": [
+            10.052156817745942,
+            3.7342131478144895,
+            -0.636084804806399
+          ]
+        }
+      ]
+    }
+  },
+  "native": {
+    "commonPurchase": {
+      "origin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "kind": "line",
+      "area": 0.0,
+      "boundary": [
+        [
+          5.498361316135508,
+          3.63,
+          -0.9558861958891294
+        ],
+        [
+          5.498361316135508,
+          -0.3700000000000001,
+          -0.9558861958891294
+        ]
+      ]
+    },
+    "reexpressed": [
+      {
+        "position": "beyond",
+        "inverse": 0.0,
+        "from": [
+          10.558196700522204,
+          4.148245779176885,
+          -0.73
+        ],
+        "interval": "beyond",
+        "toward": [
+          18.39205412415778,
+          2.5263093235320495,
+          -0.73
+        ],
+        "hit": {
+          "signed": 4.104352818745209,
+          "parameter": -0.1454326923076923,
+          "point": [
+            9.41889772424828,
+            4.384128364673309,
+            -0.73
+          ],
+          "uv": [
+            0.37500000000000006,
+            0.25635622857936413
+          ],
+          "inside": true
+        },
+        "near_edge": false
+      },
+      {
+        "position": "beyond",
+        "inverse": 0.0,
+        "from": [
+          10.3554546435666,
+          3.1690136012224377,
+          -0.73
+        ],
+        "interval": "beyond",
+        "toward": [
+          18.18931206720218,
+          1.5470771455776022,
+          -0.73
+        ],
+        "hit": {
+          "signed": 4.104352818745211,
+          "parameter": -0.14543269230769232,
+          "point": [
+            9.216155667292677,
+            3.404896186718862,
+            -0.73
+          ],
+          "uv": [
+            0.625,
+            0.25635622857936397
+          ],
+          "inside": true
+        },
+        "near_edge": false
+      },
+      {
+        "position": "beyond",
+        "inverse": 0.0,
+        "from": [
+          10.3554546435666,
+          3.1690136012224377,
+          -1.73
+        ],
+        "interval": "beyond",
+        "toward": [
+          18.18931206720218,
+          1.5470771455776022,
+          -1.73
+        ],
+        "hit": {
+          "signed": 4.104352818745211,
+          "parameter": -0.35456730769230765,
+          "point": [
+            7.577824908022736,
+            3.744099243548431,
+            -1.73
+          ],
+          "uv": [
+            0.6249999999999999,
+            0.7436437714206356
+          ],
+          "inside": true
+        },
+        "near_edge": false
+      },
+      {
+        "position": "beyond",
+        "inverse": 2.6645352591003757e-15,
+        "from": [
+          10.558196700522204,
+          4.148245779176885,
+          -1.73
+        ],
+        "interval": "beyond",
+        "toward": [
+          18.39205412415778,
+          2.5263093235320495,
+          -1.73
+        ],
+        "hit": {
+          "signed": 4.104352818745209,
+          "parameter": -0.3545673076923077,
+          "point": [
+            7.78056696497834,
+            4.723331421502879,
+            -1.73
+          ],
+          "uv": [
+            0.37499999999999983,
+            0.7436437714206356
+          ],
+          "inside": true
+        },
+        "near_edge": false
+      }
+    ],
+    "issuing": {
+      "turn": 1,
+      "phase": {
+        "prepared": null,
+        "office": "new-aperture",
+        "carried": 0
+      },
+      "chart": "A",
+      "here": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "screen": [
+        [
+          5.903845430046717,
+          -0.3700000000000001,
+          1.0025781600197652
+        ],
+        [
+          5.092877202224299,
+          -0.3700000000000001,
+          -2.914350551798024
+        ],
+        [
+          5.092877202224299,
+          3.63,
+          -2.914350551798024
+        ],
+        [
+          5.903845430046717,
+          3.63,
+          1.0025781600197652
+        ]
+      ],
+      "purchase": [
+        [
+          5.498361316135508,
+          3.63,
+          -0.9558861958891294
+        ],
+        [
+          5.498361316135508,
+          -0.3700000000000001,
+          -0.9558861958891294
+        ]
+      ],
+      "squares": [
+        [
+          [
+            1.0,
+            1.0999999999999996,
+            -1.0
+          ],
+          [
+            5.0,
+            1.0999999999999996,
+            -1.0
+          ],
+          [
+            5.0,
+            5.1,
+            -1.0
+          ],
+          [
+            1.0,
+            5.1,
+            -1.0
+          ]
+        ],
+        [
+          [
+            1.0,
+            -2.9000000000000004,
+            -1.0
+          ],
+          [
+            5.0,
+            -2.9000000000000004,
+            -1.0
+          ],
+          [
+            5.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          [
+            1.0,
+            1.0999999999999999,
+            -1.0
+          ]
+        ]
+      ],
+      "section": [
+        [
+          7.5849172975083565,
+          0.6039117953136977,
+          0.6545259044134071
+        ],
+        [
+          6.773949069685939,
+          0.6039117953136977,
+          -3.2624028074043823
+        ],
+        [
+          3.4118053347626596,
+          2.656088204686302,
+          -2.5662982961916656
+        ],
+        [
+          4.222773562585077,
+          2.656088204686302,
+          1.3506304156261233
+        ]
+      ],
+      "rays": {
+        "eye": {
+          "origin": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "retained": {
+            "signed": -0.2027420569556045,
+            "parameter": -10.022824006686971,
+            "point": [
+              3.0,
+              1.63,
+              -13.022824006686971
+            ],
+            "uv": [
+              3.5807141764900163,
+              0.5
+            ],
+            "inside": false
+          },
+          "toward_purchase": {
+            "signed": 2.03204795561973,
+            "parameter": 1.0,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "uv": [
+              0.5,
+              0.5
+            ],
+            "inside": true
+          }
+        },
+        "light": {
+          "origin": [
+            3,
+            3.63,
+            -1
+          ],
+          "direction": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "retained": {
+            "signed": -0.4984653854180745,
+            "parameter": -4.890072893399657,
+            "point": [
+              4.56989371298401,
+              4.945946986835544,
+              -5.440329960772489
+            ],
+            "uv": [
+              1.6448877666201371,
+              1.328986746708886
+            ],
+            "inside": false
+          },
+          "toward_purchase": {
+            "signed": 2.437532069530939,
+            "parameter": 1.0,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "uv": [
+              0.5,
+              0.5
+            ],
+            "inside": true
+          }
+        }
+      },
+      "traces": [
+        {
+          "position": "beyond",
+          "inverse": 2.220446049250313e-16,
+          "from": [
+            7.558196700522204,
+            1.13,
+            -0.8717542208231147
+          ],
+          "interval": "beyond",
+          "toward": [
+            15.392054124157783,
+            1.13,
+            -2.49369067646795
+          ],
+          "hit": {
+            "signed": 4.10435281874521,
+            "parameter": -0.14543269230769226,
+            "point": [
+              6.41889772424828,
+              1.13,
+              -0.6358716353266904
+            ],
+            "uv": [
+              0.37500000000000006,
+              0.2563562285793642
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        },
+        {
+          "position": "beyond",
+          "inverse": 0.0,
+          "from": [
+            7.355454643566601,
+            1.13,
+            -1.8509863987775619
+          ],
+          "interval": "beyond",
+          "toward": [
+            15.189312067202179,
+            1.13,
+            -3.4729228544223973
+          ],
+          "hit": {
+            "signed": 4.10435281874521,
+            "parameter": -0.14543269230769235,
+            "point": [
+              6.216155667292677,
+              1.13,
+              -1.6151038132811375
+            ],
+            "uv": [
+              0.6250000000000001,
+              0.2563562285793641
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        },
+        {
+          "position": "beyond",
+          "inverse": 0.0,
+          "from": [
+            7.355454643566601,
+            2.13,
+            -1.8509863987775619
+          ],
+          "interval": "beyond",
+          "toward": [
+            15.189312067202179,
+            2.13,
+            -3.4729228544223973
+          ],
+          "hit": {
+            "signed": 4.10435281874521,
+            "parameter": -0.35456730769230776,
+            "point": [
+              4.577824908022736,
+              2.13,
+              -1.2759007564515685
+            ],
+            "uv": [
+              0.625,
+              0.7436437714206356
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        },
+        {
+          "position": "beyond",
+          "inverse": 2.220446049250313e-16,
+          "from": [
+            7.558196700522204,
+            2.13,
+            -0.8717542208231147
+          ],
+          "interval": "beyond",
+          "toward": [
+            15.392054124157783,
+            2.13,
+            -2.49369067646795
+          ],
+          "hit": {
+            "signed": 4.10435281874521,
+            "parameter": -0.35456730769230765,
+            "point": [
+              4.780566964978339,
+              2.13,
+              -0.29666857849712147
+            ],
+            "uv": [
+              0.37500000000000006,
+              0.7436437714206358
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        }
+      ]
+    },
+    "receiving": {
+      "turn": 0,
+      "phase": {
+        "prepared": 0,
+        "office": "prepared",
+        "carried": null
+      },
+      "chart": "B",
+      "here": [
+        7.1609359488049815,
+        2.969856685385894,
+        -1.23
+      ],
+      "screen": [
+        [
+          7.231885735620983,
+          5.612028402517512,
+          0.77
+        ],
+        [
+          9.764836896650033,
+          2.516199205704228,
+          0.77
+        ],
+        [
+          9.764836896650033,
+          2.516199205704228,
+          -3.23
+        ],
+        [
+          7.231885735620983,
+          5.612028402517512,
+          -3.23
+        ]
+      ],
+      "purchase": [
+        [
+          8.498361316135508,
+          4.06411380411087,
+          -3.23
+        ],
+        [
+          8.498361316135508,
+          4.06411380411087,
+          0.77
+        ]
+      ],
+      "squares": [
+        [
+          [
+            4.0,
+            4.02,
+            -0.6999999999999997
+          ],
+          [
+            8.0,
+            4.02,
+            -0.6999999999999997
+          ],
+          [
+            8.0,
+            4.02,
+            -4.699999999999999
+          ],
+          [
+            4.0,
+            4.02,
+            -4.699999999999999
+          ]
+        ],
+        [
+          [
+            4.0,
+            4.02,
+            3.3000000000000007
+          ],
+          [
+            8.0,
+            4.02,
+            3.3000000000000007
+          ],
+          [
+            8.0,
+            4.02,
+            -0.7
+          ],
+          [
+            4.0,
+            4.02,
+            -0.7
+          ]
+        ]
+      ],
+      "section": [
+        [
+          8.560557190255125,
+          6.699123229036355,
+          -0.20391179531369774
+        ],
+        [
+          11.093508351284175,
+          3.6032940322230713,
+          -0.20391179531369774
+        ],
+        [
+          8.436165442015891,
+          1.429104379185385,
+          -2.2560882046863022
+        ],
+        [
+          5.903214280986841,
+          4.524933575998669,
+          -2.2560882046863022
+        ]
+      ],
+      "rays": {
+        "eye": {
+          "origin": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "retained": {
+            "signed": 0.6332377902572627,
+            "parameter": 5.097666523832047,
+            "point": [
+              6.0,
+              7.117666523832047,
+              -1.23
+            ],
+            "uv": [
+              -0.4863440537560584,
+              0.5
+            ],
+            "inside": false
+          },
+          "toward_purchase": {
+            "signed": 3.228035085019828,
+            "parameter": 0.9999999999999999,
+            "point": [
+              8.498361316135508,
+              4.064113804110869,
+              -1.23
+            ],
+            "uv": [
+              0.5000000000000002,
+              0.5
+            ],
+            "inside": true
+          }
+        },
+        "light": {
+          "origin": [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          "direction": [
+            -0.3210368735204261,
+            0.9080294011088865,
+            0.2691058017993422
+          ],
+          "retained": {
+            "signed": 0.32652969987226965,
+            "parameter": 6.007292767771556,
+            "point": [
+              4.071437511512753,
+              9.474798454205352,
+              -1.6134026630854459
+            ],
+            "uv": [
+              -1.247733581576145,
+              0.5958506657713615
+            ],
+            "inside": false
+          },
+          "toward_purchase": {
+            "signed": 1.9615595045053023,
+            "parameter": 1.0,
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "uv": [
+              0.5,
+              0.5
+            ],
+            "inside": true
+          }
+        }
+      },
+      "traces": [
+        {
+          "position": "beyond",
+          "inverse": 0.0,
+          "from": [
+            10.558196700522203,
+            4.148245779176885,
+            -0.73
+          ],
+          "interval": "beyond",
+          "toward": [
+            18.39205412415778,
+            2.5263093235320504,
+            -0.73
+          ],
+          "hit": {
+            "signed": 2.5836899335999792,
+            "parameter": -0.16103291647867055,
+            "point": [
+              9.296687792316082,
+              4.40943093697245,
+              -0.73
+            ],
+            "uv": [
+              0.5595674445405677,
+              0.2563562285793642
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        },
+        {
+          "position": "beyond",
+          "inverse": 1.831026719408895e-15,
+          "from": [
+            10.3554546435666,
+            3.1690136012224377,
+            -0.73
+          ],
+          "interval": "beyond",
+          "toward": [
+            18.189312067202177,
+            1.5470771455776036,
+            -0.73
+          ],
+          "hit": {
+            "signed": 2.5836899335999783,
+            "parameter": -0.00674368589596308,
+            "point": [
+              10.302625569747844,
+              3.179951431222518,
+              -0.73
+            ],
+            "uv": [
+              0.9567080577938785,
+              0.2563562285793641
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        },
+        {
+          "position": "beyond",
+          "inverse": 8.881784197001252e-16,
+          "from": [
+            10.3554546435666,
+            3.1690136012224377,
+            -1.73
+          ],
+          "interval": "beyond",
+          "toward": [
+            18.189312067202177,
+            1.5470771455776036,
+            -1.73
+          ],
+          "hit": {
+            "signed": 2.5836899335999783,
+            "parameter": -0.3389670835213292,
+            "point": [
+              7.700034839954935,
+              3.718796671249289,
+              -1.73
+            ],
+            "uv": [
+              0.4404325554594328,
+              0.7436437714206358
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        },
+        {
+          "position": "beyond",
+          "inverse": 8.881784197001252e-16,
+          "from": [
+            10.558196700522203,
+            4.148245779176885,
+            -1.73
+          ],
+          "interval": "beyond",
+          "toward": [
+            18.39205412415778,
+            2.5263093235320504,
+            -1.73
+          ],
+          "hit": {
+            "signed": 2.5836899335999792,
+            "parameter": -0.4932563141040366,
+            "point": [
+              6.6940970625231735,
+              4.948276176999221,
+              -1.73
+            ],
+            "uv": [
+              0.04329194220612199,
+              0.7436437714206355
+            ],
+            "inside": true
+          },
+          "near_edge": false
+        }
+      ]
+    }
+  },
+  "tests": {
+    "precommitStartedAt": "65a512acf31ba0eff424710d52414ced906ece53",
+    "browserDriverCorrectionOnly": "fc3b05918048e9089a28ecb3af7d560dbfa529da",
+    "exUnit": "637 tests, 0 failures, 1 skipped",
+    "seed": 516902,
+    "maxCases": 4,
+    "timeoutMs": 180000,
+    "javascript": 290,
+    "assets": "mix assets.build"
+  }
+}

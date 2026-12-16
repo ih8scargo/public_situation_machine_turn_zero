@@ -158,3 +158,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-115 · Continuing NEXT, Hailing reference and comparison Tone](gobbs-cr115/README.md) · [measurements](gobbs-cr115/verification.json) · [Hallway Return](returns/gobbs-cr115.json) · 3112020a. Exact Return, separate receipt and answer, quiet comparison, eight finite misses and continuing holds.
 
 - [Gobbs CR-117 · Receiving Return](gobbs-cr117/receiving.md) · 79281ad3 from c53e39c0. Common scaling, authored overlays, Operator Clock and situated Noticingmentings.
+
+- [Gobbs CR-117 · common scaling, timed words and the Operator Clock](gobbs-cr117/README.md) · [measurements](gobbs-cr117/verification.json) · [Hallway Return](returns/gobbs-cr117.json) · fc3b0591. Explicit replay, projected Rail and Bar labels and separate ADVANCE. Physical fit, secure SOUNDING and Human acceptance remain held.
