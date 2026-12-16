@@ -137,6 +137,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
              pocket: plan["pocket"],
              address: plan["address"],
              preceding: plan["from"],
+             aperture_office: plan["apertureOffice"],
+             prepared_fraction: get_in(plan, ["ordinaryInterpolation", "fraction"]),
              draft_revision: plan["draftDigest"],
              documented_source: FurnishingSurface.read(cards)["draftSource"],
              plane: Map.take(plan["plane"], ~w(center basis corners)),
@@ -160,6 +162,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
         if(is_map(receipt),
           do: %{
             turn: turn["index"],
+            seventh_phase:
+              PublicSituationMachineTurnZero.Architecture.AtRestStorybooking.phase(turn),
             pocket: turn["aperture"],
             address: turn["address"],
             plane: Map.take(turn["plane"] || %{}, ~w(center basis corners)),

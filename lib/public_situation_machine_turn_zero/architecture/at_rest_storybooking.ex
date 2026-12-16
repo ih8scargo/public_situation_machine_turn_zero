@@ -52,7 +52,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStorybooking do
   end
 
   defp retained(%{binding: b, turn: t}) do
-    with {:ok, seventh} <- replay(t) do
+    with %{} <- phase(t), {:ok, seventh} <- replay(t) do
       {:ok,
        %{
          "term" => b.term,
@@ -71,6 +71,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestStorybooking do
   end
 
   defp retained(_), do: :unavailable
+
+  # A retained tunnel inherits its SEVENTH. The new election remains
+  # prospective there. A fresh aperture must actually carry its election.
+  def phase(%{"deformation" => %{"fraction" => carried}} = turn) do
+    office = get_in(turn, ["succession", "office"])
+    prepared = get_in(turn, ["reciprocalSuccession", "interpolation", "fraction"])
+    fractions = Enum.map(CardThreshold.source()["material"], & &1["fraction"])
+
+    if carried in fractions and (is_nil(prepared) or prepared in fractions) and
+         (office == "retained-tunnel" or is_nil(prepared) or prepared == carried) and
+         (get_in(turn, ["regarding", "interpolation"]) || 0) == carried do
+      %{office: office, prepared: prepared, carried: carried}
+    end
+  end
+
+  def phase(_), do: nil
 
   # A receipt attests to a particular signed phase, not merely to four coplanar points.
   def replay(%{

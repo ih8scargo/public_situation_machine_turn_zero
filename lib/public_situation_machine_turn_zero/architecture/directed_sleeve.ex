@@ -12,7 +12,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedSleeve do
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, norm: 1]
 
   def read(turn, face, terminal, pointer, crossing) do
-    with {:ok, %{"carried" => seventh, "fraction" => phase}} <- AtRestStorybooking.replay(turn),
+    with %{prepared: prepared, office: office} <- AtRestStorybooking.phase(turn),
+         {:ok, %{"carried" => seventh, "fraction" => phase}} <- AtRestStorybooking.replay(turn),
          %{faces: [near, far]} <- crossing do
       plane = turn["plane"]
       sign = &CardRelationings.point(&1, face)
@@ -46,6 +47,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedSleeve do
 
       %{
         phase: phase,
+        prepared: prepared,
+        office: office,
         turn: turn["index"],
         fashioning: sixth,
         regarding: toward,
@@ -62,6 +65,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedSleeve do
         pointer: if(pointer, do: interval.(pointer.segment)),
         mounted: nil
       }
+    else
+      _ -> nil
     end
   end
 
@@ -71,13 +76,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedSleeve do
     forward = ProjectioningManifold.incidence(section, a, sub(b, a))
     back = ProjectioningManifold.incidence(section, b, sub(a, b))
 
+    edge =
+      is_map(forward) and not forward.inside and
+        Enum.all?(forward.uv, &(&1 >= -1.0e-9 and &1 <= 1 + 1.0e-9))
+
+    interval = if forward, do: StorybookingCourse.position(%{forward | inside: true})
+
     position =
       cond do
         norm(sub(a, b)) < 1.0e-9 ->
           "coincident"
 
-        is_map(forward) and Enum.all?(forward.uv, &(&1 >= -1.0e-9 and &1 <= 1 + 1.0e-9)) and
-            not forward.inside ->
+        edge and interval == "beyond" ->
+          "beyond"
+
+        edge ->
           "boundary"
 
         true ->
@@ -95,6 +108,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedSleeve do
         ])
       end
 
-    %{from: a, toward: b, position: position, hit: forward, inverse: error}
+    %{
+      from: a,
+      toward: b,
+      position: position,
+      interval: interval,
+      near_edge: edge,
+      hit: forward,
+      inverse: error
+    }
   end
 end

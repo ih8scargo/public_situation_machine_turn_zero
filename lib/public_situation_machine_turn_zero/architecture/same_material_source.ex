@@ -53,6 +53,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialSource do
            "address" => address,
            "reciprocalSuccession" => receipt
          } = turn <- TheatreStanding.current_turn(cards),
+         true <- retained_phase?(cards, turn),
          %{"id" => material} <- cards["piece"],
          %{
            "turn" => ^index,
@@ -165,6 +166,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialSource do
   # The live ClosingFraming SIXTH faces have atom keys. Grounding persists
   # them as JSON. Compare the complete expected receipt in either native
   # representation, without casting any input keys to atoms.
+  defp retained_phase?(cards, %{"succession" => %{"office" => "retained-tunnel"}} = turn) do
+    case Enum.take(cards["traversaling_purchase"]["turns"], -2) do
+      [prior, ^turn] ->
+        prior["index"] == turn["preceding"] and prior["deformation"] == turn["deformation"] and
+          prior["plane"] == turn["plane"] and prior["regarding"] == turn["regarding"]
+
+      _ ->
+        false
+    end
+  end
+
+  defp retained_phase?(_, _), do: true
+
   defp persisted(expected), do: expected |> Jason.encode!() |> Jason.decode!()
 
   # Earlier exact receipts are readable without rewriting their historical ledger.
