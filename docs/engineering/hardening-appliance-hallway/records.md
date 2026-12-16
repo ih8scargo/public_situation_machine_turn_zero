@@ -182,3 +182,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-135 · Receiving Return](gobbs-cr135/receiving.md) · reciprocal Letter Cage and helix investigation from e9cc200c.
 
 - [Gobbs CR-135 · two prepared standings](gobbs-cr135/interim.md) · [plate](gobbs-cr135/plates.svg) · [native arrays](gobbs-cr135/witness.json).
+
+- [Gobbs CR-135 · reliable HERE comparison only](gobbs-cr135/README.md) · [reciprocal plate](gobbs-cr135/reciprocal.svg) · [Gallery and Rail](gobbs-cr135/sections.svg) · [source ledger](gobbs-cr135/ledger.md) · [measurements](gobbs-cr135/verification.json) · [Hallway Return](returns/gobbs-cr135.json) · executable 765c8304. Physical registration held.
