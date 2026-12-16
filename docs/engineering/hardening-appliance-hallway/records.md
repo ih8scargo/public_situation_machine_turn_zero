@@ -146,3 +146,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-103 · continuing CR-101](gobbs-cr101/receiving.md#cr-103--deterministic-cob-inquiry) records the confirmed persistence and restart witness on 3fe47cbb.
 
 - [Gobbs CR-101 with CR-103 · directed Harbors and the prospective COB](gobbs-cr101/README.md) · [executable 0f5eaf47](https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/0f5eaf4774fb1c56827fc4f90982fea5a3515958) · [verification](gobbs-cr101/verification.json) · [Return](returns/gobbs-cr101.json). Exact confirmation, independent TURN 0 reading, signed J06, matched reuse and restart. Physical action and Human acceptance held. Carry CR-104 in succession.
+
+- [Bill CR-110 · Interim Engineering Return](bill-cr110/README.md) RE-TREADs the ordinary NINTH source, witnesses a private project and alongside-with event, and identifies the distinct CR-109 Hailing receipt and finite purchase. Includes the [native witness](bill-cr110/ninth-course-witness.exs) and [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr110/return.json).
