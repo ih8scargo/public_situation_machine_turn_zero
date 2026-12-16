@@ -1,0 +1,320 @@
+{
+  "entry": {
+    "commit": "8a639d1bcfef175e19e6b6deb358b07e4575d392",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-cr114/entry.json"
+  },
+  "candidate": "557367fec99d7c02aa2acbadba32399fd25389db",
+  "executable": {
+    "commit": "c789ed02640f85742c36b180dcfa8e395143b00f",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "557367fec99d7c02aa2acbadba32399fd25389db",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-cr114/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-cr114/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-cr114/continuity-witness.exs",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "held",
+      "account": "Computational predecessor terminal and current incoming pin coincide. Same-purchase mounting and loaded support remain held."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "The recorded Seat and sacral PITTONING remain separate offices. Occupied support was not established."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "R06 and R21 retain their registered source, staged extent and acquired projectioning distinctions."
+    },
+    "CI-050": {
+      "standing": "held",
+      "account": "The two exact signed native Pocketings and refusal were measured. Actual SIDE-SIDE support and signed permitted sweep remain open."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "Identical survey ROOMING and identical point coordinates in two Holders retained distinct scoped signed ROOMING identities."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Signed Regard and reverse preserved current material. CR-112 adverse purchase reselection and support findings continue."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "ONE and TWO retained ordered distinct source occurrences, authored drafts and reciprocal points."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "TURN 1 exact File and signed reference re-read in both charts while TURN 2 stayed current."
+    },
+    "CI-062": {
+      "standing": "held",
+      "account": "The native ordered Pocketing frame is present. Physical passage, loaded support and fitted boundary remain open."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Native ROOMING preserves the Table source. Stock, standing, staging and projection retain their signed offices."
+    },
+    "CI-069": {
+      "standing": "held",
+      "account": "The appointed ONE, historical 1.01 comparison and current one-COB material record remain distinct. Supported standing fit continues."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Only an authorized isolated acquisition furnished TURN 2. Earlier reading and signed Regard took no material TURN."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Ordered history, predecessor receipt and exact current TURN remained recoverable in native provenance."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Authenticated Undertaking recovered exact String, File, Folder and Holding across reauthentication and fresh BEAM."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "ONE and TWO preserved their exact authored File/range ancestry. A source change retired the old Hailing lookup."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Exact outgoing response, separate Hailing receipt and material receipt retain independent native conditions."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "The bounded metadata crossed only for the elected current recipient. No unrelated history or grant was furnished."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "Gobbs and Earline independently qualified explicit CR-109 receipt with unchanged material TURN. The metadata-only round read no physical material."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Fresh authentication recovered exact private Undertaking, current aggregate and retained historical File in scope."
+    },
+    "CI-120": {
+      "standing": "held",
+      "account": "Native draft-only ROOMING appointment was verified. Wider provisioning, recovery, visibility and lifecycle rules await Human decision."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "Four CR-109 beyond comparisons and earliest shortfall upheld. Actual physical Landinging is still held."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "The Table/Crossing and seated independent optics remain distinct. Mounted receiver and optical fit are unqualified."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Exact authored source and one retained material TURN survive the read; participant Hailing did not acquire material."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "Same-purchase support and loaded fit remain open. Native predecessor link and signed reciprocal read are preserved."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "View and historical re-reading retain the one current TURN and carry actual predecessor without restoring former authority."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Both locality source points and retained SECOND XT returned exactly in the paired signed comparison."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "The exact Human PRINT and pinned commissioned Returns were recovered, including Earline\u2019s actual CR-060. Hallway receipt and early operand published.",
+      "evidence": {
+        "commit": "557367fec99d7c02aa2acbadba32399fd25389db",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr114/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "The four-adult native comparison and fresh BEAM readback, 19 targeted ExUnit cases and two JavaScript checks passed.",
+      "evidence": {
+        "commit": "557367fec99d7c02aa2acbadba32399fd25389db",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr114/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Measured A/B inverse, acquired predecessor, prospective and neighboring-source refusal, appointed actor scope and distinct conditional Hailing outcomes.",
+      "evidence": {
+        "commit": "557367fec99d7c02aa2acbadba32399fd25389db",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr114/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Traced ordinary entries and read existing connected verification. CR-114 executed a native synthetic comparison and fresh BEAM, with no new connected browser run."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Protected Invariants register and 138 declared dependencies passed pre-round readback.",
+      "evidence": {
+        "commit": "557367fec99d7c02aa2acbadba32399fd25389db",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-cr114/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority"
+  ]
+}
