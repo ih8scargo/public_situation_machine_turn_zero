@@ -11,7 +11,14 @@ defmodule PublicSituationMachineTurnZero.CR137Test do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2, add: 2]
-  @selection %{"line" => "actual", "from" => "computatorium/0/0", "table" => "table"}
+
+  @selection %{
+    "line" => "actual",
+    "from" => "computatorium/0/0",
+    "table" => "table",
+    "via" => "projectioning-crossing",
+    "toward" => "RE-STEP-Wall-FOUR"
+  }
   setup_all do
     things = Map.new(AtRestScene.read().things, &{&1.id, &1})
     helix = HelicalNext.reference()
@@ -41,7 +48,7 @@ defmodule PublicSituationMachineTurnZero.CR137Test do
       assert norm(sub(b[k].vector, sub(b[k].toward, b[k].from))) < 1.0e-9
     end
 
-    for k <- [:here, :ground, :gallery, :rail, :crossing, :hips],
+    for k <- [:here, :ground, :gallery, :rail, :hips],
         {p, q} <- Enum.zip(a[k], b[k]) do
       assert norm(sub(p, CardRelationings.native_point(q, "B"))) < 1.0e-9
     end
@@ -97,6 +104,32 @@ defmodule PublicSituationMachineTurnZero.CR137Test do
     assert Jason.decode!(File.read!(fixture)) == Jason.decode!(Jason.encode!(d))
   end
 
+  test "FOUR projects the actual rims, but no XT-to-Wall segment can cross FOUR", %{a: a, b: b} do
+    for d <- [a, b] do
+      f = d.four
+      assert f.source == "RE-STEP-Wall-FOUR"
+      assert f.inverse < 1.0e-9
+      assert f.xt_depth < 0 and Enum.max(f.wall_depths) < -0.027
+      assert f.finished.inside and f.structural.inside
+      assert f.finished.parameter > 1
+      assert Enum.map(f.rims, fn ps -> Enum.count(ps, & &1.inside) end) == [8, 33, 6, 33]
+      refute f.straight.inside
+
+      for line <- [f.actual, f.pretend] do
+        refute line.crossing.inside
+        refute line.wall.inside
+      end
+    end
+
+    assert a.four.center == [3, 1.75, -2.0875]
+
+    for {p, q} <- Enum.zip(List.flatten(a.four.rims), List.flatten(b.four.rims)) do
+      assert_in_delta p.parameter, q.parameter, 1.0e-9
+      assert p.inside == q.inside
+      assert norm(sub(p.point, CardRelationings.native_point(q.point, "B"))) < 1.0e-9
+    end
+  end
+
   test "validate the office and occasion before returning a comparison", %{things: things} do
     current = %{
       revision: "build",
@@ -129,6 +162,8 @@ defmodule PublicSituationMachineTurnZero.CR137Test do
           %{"table" => "projectioning-crossing"},
           %{"table" => "world-4"},
           %{"line" => "plan"},
+          %{"via" => "projectioning-cross"},
+          %{"toward" => "table"},
           %{"phase" => 0}
         ] do
       assert {:error, :wrong_bearing_source} =

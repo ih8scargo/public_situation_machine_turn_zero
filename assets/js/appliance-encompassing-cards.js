@@ -279,7 +279,8 @@ export class EncompassingCards {
     }
     const token = ++this.token
     const signed = {...context, ...state, source: card.charts[state.chart], elected: true}
-    if (this.bearing) signed.bearings = {line:this.bearing, from:"computatorium/0/0", table:"table"}
+    if (this.bearing) signed.bearings = {line:this.bearing, from:"computatorium/0/0", table:"table",
+      via:"projectioning-crossing", toward:"RE-STEP-Wall-FOUR"}
     this.item("status").textContent = "Reading the native source…"
     const receive = (reply, retry) => {
       if (token !== this.token) return

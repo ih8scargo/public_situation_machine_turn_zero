@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalBearings do
   """
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestFootings,
+    AtRestHarbor,
     CardRelationings,
     ClaspedSections,
     Computatorium,
@@ -15,12 +16,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalBearings do
 
   alias PublicSituationMachineTurnZero.Workshop
   alias Workshop.{Calibration, CubicalConstruction}
-  import Workshop.MaterialRibbon, only: [sub: 2, norm: 1]
+  import Workshop.MaterialRibbon, only: [sub: 2, norm: 1, dot: 2, unit: 1, cross: 2]
 
   def valid?(nil), do: true
 
-  def valid?(%{"line" => line, "from" => "computatorium/0/0", "table" => "table"} = request)
-      when map_size(request) == 3 and line in ~w(actual pretend),
+  def valid?(
+        %{
+          "line" => line,
+          "from" => "computatorium/0/0",
+          "table" => "table",
+          "via" => "projectioning-crossing",
+          "toward" => "RE-STEP-Wall-FOUR"
+        } = request
+      )
+      when map_size(request) == 5 and line in ~w(actual pretend),
       do: true
 
   def valid?(_), do: false
@@ -66,6 +75,49 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalBearings do
     }
   end
 
+  # Project the actual four Table rims FROM the elected Crossing onto the
+  # incumbent finite Wall. Preserve misses and the signed ray parameter.
+  defp four(sources, chart, lower, actual, pretend, rims) do
+    wall = AtRestHarbor.four_reference(sources["reciprocal-five"].registration.reciprocal_five)
+    sign = &CardRelationings.point(&1, chart)
+    crossing = sources["projectioning-crossing"]
+    center = sign.(crossing.origin)
+    face = Enum.map(wall.face, sign)
+    square = Enum.map(crossing.registration["corners"], sign)
+    hit = fn from, q -> ProjectioningManifold.incidence(face, from, sub(q, from)) end
+    project = &hit.(center, &1)
+
+    incidence = fn line ->
+      %{
+        crossing: ProjectioningManifold.incidence(square, line.from, line.vector),
+        wall: hit.(line.from, line.toward)
+      }
+    end
+
+    [p, q, _, r] = face
+    [a, b, _, d] = square
+    normal = unit(cross(sub(b, a), sub(d, a)))
+    depth = &dot(normal, sub(&1, a))
+
+    %{
+      source: wall.source_id,
+      center: center,
+      crossing: square,
+      wall: face,
+      size: [norm(sub(q, p)), norm(sub(r, p))],
+      sight: [sign.(lower), center, sign.(wall.center.point)],
+      straight: hit.(sign.(lower), center),
+      actual: incidence.(actual),
+      pretend: incidence.(pretend),
+      wall_depths: Enum.map(face, depth),
+      xt_depth: depth.(sign.(lower)),
+      rims: Enum.map(rims, fn points -> Enum.map(points, project) end),
+      structural: project.(sign.(sources["table"].registration.structural_table)),
+      finished: project.(sign.(sources["table"].registration.finished_table)),
+      inverse: wall.inverse_residual
+    }
+  end
+
   def attach(reading, %{"line" => line}, sources, helix, cards) do
     chart = reading.chart
     point = &CardRelationings.point(&1, chart)
@@ -81,13 +133,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalBearings do
     [[_, _, rear], [right, top, _]] = Computatorium.native_world()["stock"]["cb:seat"]["bounds"]
     footings = AtRestFootings.read(cards)
 
-    reading
-    |> Map.put(:bearings, %{
+    actual = measure(List.last(course.spatial).a, rail.destination["point"], chart)
+    pretend = measure(lower, upper, chart)
+    rims = shapes.("table")
+
+    Map.put(reading, :bearings, %{
       line: line,
       chart: chart,
       axes: Enum.map([[1, 0, 0], [0, 1, 0], [0, 0, 1]], &ClaspedSections.vector(&1, chart)),
-      actual: measure(List.last(course.spatial).a, rail.destination["point"], chart),
-      pretend: measure(lower, upper, chart),
+      actual: actual,
+      pretend: pretend,
       gallery: gallery,
       developed: Enum.map(roundabout.stations, & &1.developed),
       gallery_source: helix.source,
@@ -98,11 +153,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReciprocalBearings do
       here: path.(ProjectioningManifold.reliable()["here"]["corners"]),
       mouth: shapes.("letter-cage"),
       cob: shapes.("bodily-cob"),
-      table: shapes.("table"),
+      table: rims,
       table_source: table.source,
       structural: point.(table.registration.structural_table),
       finished: point.(table.registration.finished_table),
-      crossing: path.(sources["projectioning-crossing"].registration["corners"]),
+      four: four(sources, chart, lower, actual, pretend, rims),
       seat_xt: point.([right, top, rear]),
       pan: point.(sources["left-xt-hip"].registration.pan_trial),
       hips: path.([sources["left-xt-hip"].origin, sources["right-yt-hip"].origin]),

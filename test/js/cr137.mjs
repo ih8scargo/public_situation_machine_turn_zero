@@ -12,6 +12,7 @@ test("bearing selection changes the signed line while preserving source arrays",
   assert.match(b,/PRETEND/)
   for (const image of [a,b]) {
     assert.match(image,/TWO line/)
+    assert.match(image,/Crossing → RE-STEPPING Wall/)
     assert.match(image,/YELLOW/)
     assert.doesNotMatch(image,/NaN|undefined|Infinity/)
   }
@@ -20,6 +21,6 @@ test("bearing selection changes the signed line while preserving source arrays",
 })
 test("an unelected section never borrows a cap from another occurrence",()=>{
   const rim = source.mouth[0].slice(0,4)
-  assert.match(plate(source,0,source.here,{cap:rim,seventh:source.crossing}),/#884b98/)
+  assert.match(plate(source,0,source.here,{cap:rim,seventh:source.four.crossing}),/#884b98/)
   assert.doesNotMatch(plate(source,0,source.here,{state:"prospective"}),/#884b98/)
 })
