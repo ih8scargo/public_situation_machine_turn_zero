@@ -1,5 +1,6 @@
 import {storyLines, storyPath, storyLabel, receiptLabel} from "./at-rest-storybooking"
 import {reference as screenReference, describeRegion} from "./at-rest-reciprocal-wedging"
+import {DirectedHarbor} from "./at-rest-directed-harbor"
 import {SameMaterial} from "./at-rest-same-material"
 import {Vector3} from "three"
 import {discard, marker, stroke} from "./at-rest-architecture"
@@ -18,6 +19,7 @@ export class AtRestEnFurnishing {
     this.panel = panel
     this.openFile = openFile
     this.material = new SameMaterial(this,stroke,discard)
+    this.exchange = new DirectedHarbor(this,stroke,discard)
     this.drawn = new Map()
     this.active = new Set()
     const dependencies = this.element("dependencies")
@@ -31,6 +33,7 @@ export class AtRestEnFurnishing {
     })
     for (const field of ["harbor-source", "harbor-chart"]) {
       appliance.listen(this.element(field), "change", () => {
+        this.exchange.clear(false,true)
         this.harborRequest = null
         this.removeHarborDrawing()
         this.element("harbor-read").disabled = !this.element("harbor-source").value
@@ -70,6 +73,7 @@ export class AtRestEnFurnishing {
   }
 
   operate(action) {
+    if (action.startsWith("ex-")) return this.exchange.operate(action.slice(3))
     switch (action) {
       case "prepare": return this.dependencies("prepare")
       case "measure": return this.dependencies("confirm")
@@ -177,6 +181,7 @@ export class AtRestEnFurnishing {
     if (!this.source || !this.element("harbor").open || this.harborRequest) return
     const input = this.element("harbor-source")
     if (read && !input.value) return
+    this.exchange.clear(false,true)
 
     const request = {}
     this.harborRequest = request
@@ -244,6 +249,8 @@ export class AtRestEnFurnishing {
   }
 
   clearHarbor() {
+    this.exchange.clear(true)
+    this.element("exchange").open = false
     if (this.conditioningEntry) {
       this.clearConditioning(true)
       this.element("conditioning").open = false

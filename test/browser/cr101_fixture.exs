@@ -1,0 +1,37 @@
+# Use the independently acquired CR-094 fixture and a third, unrelated
+# synthetic profile. This recipient starts without any material receipt.
+"psm_thirtieth_restep_" <> _ = db = System.fetch_env!("PSM_DEV_DATABASE")
+System.put_env("PSM_COMPOSITION_FIXTURE_DB", db)
+Code.require_file("test/browser/appliance_observationing_harbor_fixture.exs")
+alias PublicSituationMachineTurnZero.Grounding
+alias CR058HarborFixture, as: Fixture
+f = System.fetch_env!("PSM_CR094_FIXTURE_FILE") |> File.read!() |> Jason.decode!()
+visitor = Fixture.profile()
+
+{:ok, _, file} =
+  Grounding.ordinary_resources(visitor.token, "personal", ["garden"], "garden-notes", 0)
+
+{:ok, _} =
+  Fixture.event(visitor.token, "ordinary_text", %{
+    "turn" => "0",
+    "text" => "Other particular",
+    "draft_source" => %{"path" => ["garden"], "descriptor" => file}
+  })
+
+for k <- ~w(one two) do
+  {:ok, read} = Grounding.rooming_fashion(visitor.token, "personal", "read", nil)
+
+  {:ok, _} =
+    Grounding.rooming_operation(visitor.token, :ft, "personal", nil, %{
+      "action" => "save",
+      "frame" => read["frame"]["identity"],
+      "expected" => read["revision"],
+      "locality" => k,
+      "digest" => read["stringRevision"]
+    })
+end
+
+File.write!(
+  System.fetch_env!("PSM_CR101_FIXTURE_FILE"),
+  Jason.encode!(Map.put(f, "visitor", visitor.name))
+)

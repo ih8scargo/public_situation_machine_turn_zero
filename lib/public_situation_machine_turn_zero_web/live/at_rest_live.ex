@@ -1188,6 +1188,56 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event("at-rest-harbor-exchange", %{"action" => "return"}, socket) do
+    {:reply, %{returned: true}, assign(socket, :harbor_preview, nil)}
+  end
+
+  def handle_event("at-rest-harbor-exchange", %{"action" => action} = params, socket) do
+    socket = refresh_context(socket)
+    %{context: context, owner: owner, holding: holding} = socket.assigns
+    previous = socket.assigns[:harbor_preview]
+    socket = assign(socket, :harbor_preview, nil)
+
+    with true <- socket.assigns.succession && socket.assigns.identity == :recognized,
+         true <- current_packet?(socket, params),
+         %{id: "ninth-perch", source: source} <- context.selected,
+         true <- source == params["source"] and is_binary(holding),
+         "harbor-regard" <- params["purpose"],
+         scope <-
+           {owner, holding, source, context.scope, context.geometry_revision,
+            context.receiver_revision},
+         fields <-
+           Map.take(params, ~w(purpose kind reference chart binding occasion pupil invitation)),
+         {:ok, packet} <- harbor_packet(action, params, fields, scope, previous),
+         {:ok, reply} <-
+           Grounding.harbor_exchange(
+             owner,
+             holding,
+             Enum.take(context.receiver_revision, 3),
+             action,
+             packet
+           ) do
+      case Map.pop(reply, :guard) do
+        {nil, read} ->
+          {:reply, read, socket}
+
+        {guard, read} ->
+          ticket = Base.url_encode64(:crypto.strong_rand_bytes(24), padding: false)
+          next = if action == "prepare", do: "hail", else: "respond"
+
+          {:reply, Map.put(read, :ticket, ticket),
+           assign(socket, :harbor_preview, {next, scope, fields, ticket, guard})}
+      end
+    else
+      _ ->
+        {:reply,
+         %{
+           refusal:
+             "This Harbor reference is unavailable. Recover the current signed source or private invitation."
+         }, socket}
+    end
+  end
+
   def handle_event("at-rest-harbor-observation", params, socket) do
     socket = refresh_context(socket)
     %{owner: owner, holding: holding, context: context} = socket.assigns
@@ -1831,6 +1881,21 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp helmet_refusal(socket, reason),
     do: {:reply, %{refusal: reason}, assign(socket, :helmet_regard, nil)}
 
+  defp harbor_packet(
+         action,
+         %{"ticket" => ticket} = params,
+         fields,
+         scope,
+         {action, scope, fields, ticket, guard}
+       )
+       when action in ["hail", "respond"],
+       do: {:ok, Map.merge(fields, %{"guard" => guard, "answer" => params["answer"]})}
+
+  defp harbor_packet(action, _, _, _, _) when action in ["hail", "respond"], do: :stale
+
+  defp harbor_packet(_, params, fields, _, _),
+    do: {:ok, Map.merge(fields, Map.take(params, ~w(start count bearing)))}
+
   defp pathway_confirmation(
          "offer",
          %{"preview" => reference, "purpose" => "situation-pathway"},
@@ -2401,6 +2466,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
         address: thing.id,
         undertaking_course: nil,
         pathway_preview: nil,
+        harbor_preview: nil,
         helmet_regard: nil
       )
       |> refresh_context()
