@@ -20,7 +20,7 @@ GLORIOUS THIRTY-FIFTH COMPOSEMENTING ([CR-082](https://github.com/ih8scargo/publ
 
 ### Current actionable evidence
 
-- [Instant MOBS constitutional Bulletin Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/instant-bulletin-board.md) — stable Human-directed Medium → Instant Markdown PRINT locality, discovered from both Archways. Current active post is the YELLOW-joints handoff below; optional Human-elected read-only Inspectioning by Instant. Not an extra Lanterning, receipt or Engineering charge.
+- [Instant MOBS constitutional Bulletin Board](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/correspondencing/instant-bulletin-board.md) — stable Human-directed Medium → Instant Markdown PRINT locality, discovered from both Archways. Current post carries the J06/EIGHT Bearings recovery (eight material-trace tests distinct from eight optical tests; ROOMING/01 ↔ B Screen signed normal recovered, full mapping unproved). Prior YELLOW-joints handoff remains linked below; optional Human-elected read-only Inspectioning by Instant. Not an extra Lanterning, receipt or Engineering charge.
 
 - [Medium → Instant MOBS current YELLOW Discussioning handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5782f8d3c3f9106ef17190526c53e8b1bd60bdcc/docs/correspondencing/medium-to-instant-yellow-joints-2026-12-16.md) — targeted source inventory, current human hypotheses and Office status; not a new charge or a mandatory additional Lanterning.
 
