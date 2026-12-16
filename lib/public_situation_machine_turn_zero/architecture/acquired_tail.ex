@@ -19,8 +19,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
   defp stamp(turn, receipt) do
     [
       Map.take(turn, ~w(index preceding aperture address ship plane deformation succession)),
-      Map.take(receipt, ~w(turn material revision aperture bearing predecessor pinning
-       authoredMarks road headTail interpolation stringingCustody groundwardCoursing firstXt))
+      Map.take(
+        receipt,
+        ~w(turn material revision aperture bearing predecessor pinning
+       authoredMarks road headTail interpolation stringingCustody groundwardCoursing firstXt needleFrom)
+      )
     ]
     |> Jason.encode!()
     |> Jason.decode!()

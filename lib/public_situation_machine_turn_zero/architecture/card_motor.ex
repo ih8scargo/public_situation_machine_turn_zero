@@ -696,17 +696,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
     road = FurnishingSurface.road_registration(proposal)
     con_jointing = RoadRelationings.read(previous, proposal, road, "A")
 
+    surface = FurnishingSurface.read(previous)
+
+    authored_marks =
+      AuthoredMarkAddresses.bind(surface["authoredMarks"], road, witness["predecessor"])
+
     head_tail =
       proposal
       |> HeadTailRegistration.read(road, prior)
+      |> admit_authored_head(authored_marks, piece, proposal["draftDigest"])
       |> Map.put("acquisition", "qualified computational")
       |> Map.put("result", %{
         "turn" => turn["index"],
         "material" => piece["id"],
         "revision" => proposal["draftDigest"]
       })
-
-    surface = FurnishingSurface.read(previous)
 
     witness =
       Map.merge(witness, %{
@@ -719,12 +723,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
             turn,
             piece["id"]
           ),
-        "authoredMarks" =>
-          AuthoredMarkAddresses.bind(
-            surface["authoredMarks"],
-            road,
-            witness["predecessor"]
-          ),
+        "authoredMarks" => authored_marks,
         "receivingFitment" => fitment,
         "regardingClasp" => proposal["regardingClasp"],
         "interpolation" => proposal["ordinaryInterpolation"],
@@ -752,11 +751,85 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
       })
 
     update_in(next, ["traversaling_purchase", "turns"], fn turns ->
-      witness = FirstXtLineage.bind(previous, turn, witness)
+      witness =
+        witness
+        |> bind_needle_from(previous, prior, turn)
+        |> then(&FirstXtLineage.bind(previous, turn, &1))
+
       linked = AcquiredTail.bind(prior, turn, witness)
       List.update_at(turns, -1, &Map.put(&1, "reciprocalSuccession", linked))
     end)
   end
+
+  defp admit_authored_head(
+         head_tail,
+         %{"revision" => revision, "marks" => [first | _]},
+         %{"head" => head, "id" => material},
+         revision
+       ) do
+    case first do
+      %{"address" => 1, "mark" => ^head} ->
+        put_in(head_tail, ["head", "authoredOccasion"], %{
+          "address" => 1,
+          "identity" => first["identity"],
+          "material" => material,
+          "revision" => revision
+        })
+
+      _ ->
+        head_tail
+    end
+  end
+
+  defp admit_authored_head(head_tail, _, _, _), do: head_tail
+
+  # The Needle reads the same Pocketing as the predecessor, but its appointed
+  # reference and the retained Road Tail have different source offices.
+  defp bind_needle_from(witness, cards, %{"reciprocalSuccession" => prior_receipt} = prior, turn)
+       when is_map(prior_receipt) do
+    pin = turn["succession"]["pin"]
+
+    with {:ok,
+          %{"address" => address, "reference" => reference, "material" => %{"id" => material}} =
+            purchase} <-
+           TraversalingPurchase.appoint_needle_from(cards, %{
+             "preceding" => prior["index"],
+             "holding" => prior["ship"]
+           }),
+         true <- purchase == cards["needle_from"] and address == prior["address"],
+         true <- material == prior_receipt["material"],
+         true <- pin == prior_receipt["headTail"]["tail"]["point"],
+         {%{
+            "side" => "A",
+            "occasion" => occasion,
+            "reading" => ^purchase,
+            "toward" => %{"ordinal" => ordinal, "needle_from" => ^purchase}
+          },
+          offset} = entry <-
+           Enum.with_index(cards["events"])
+           |> Enum.find(fn {event, _} -> event["operation"] == "appoint_needle_from" end),
+         true <- occasion == cards["sequence"] - offset and ordinal in 0..9,
+         {event, _} = entry,
+         reference_face = face(ordinal, "A"),
+         true <-
+           event["source"] == reference_face["source"] and
+             event["reference"] == reference_face["id"] do
+      Map.put(witness, "needleFrom", %{
+        "appointment" => purchase,
+        "occasion" => occasion,
+        "source" => Map.take(event, ~w(reference source)),
+        "preceding" => Map.take(prior_receipt, ~w(turn material revision)),
+        "pinning" => pin,
+        "pinningB" => CardRelationings.point(pin, "B"),
+        "referenceToPinning" => sub(pin, reference),
+        "fittedContact" => nil
+      })
+    else
+      _ -> witness
+    end
+  end
+
+  defp bind_needle_from(witness, _, _, _), do: witness
 
   defp prior_eye_to_tail(prior, turn) do
     optical = get_in(prior, ["reciprocalSuccession", "opticalPurchase"])
