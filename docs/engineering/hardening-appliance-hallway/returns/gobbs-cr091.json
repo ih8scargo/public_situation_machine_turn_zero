@@ -1,0 +1,110 @@
+{
+  "entry": {
+    "commit": "80ac5532a1dc6cfeeaf2a2582d7e8cb54b74f3e5",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr091.json"
+  },
+  "candidate": "768b66a03bc5a8f993a30e770358fc24ecc57b13",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Use the ordinary Helmet to read the locked and acquired File, ordered Screen footprint, exact SEVENTH transfer and finite Eye path."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Conditioning grants a selected derivative only to the named receiving ROOMING after explicit elections. Optical EIGHTH passage gives no joined external authority."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Withdraw and restore the entering view and focus. The same-build restart recovers the received material without a new sweep."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "768b66a03bc5a8f993a30e770358fc24ecc57b13",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr091.mjs",
+      "evidence": {
+        "commit": "dced17a612e75e533c7290a907b8fbea99a360f7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr091/README.md"
+      },
+      "account": "Saved election, one isolated /02 sweep, signed B, directed J06, received visitor and restart on three layouts."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "768b66a03bc5a8f993a30e770358fc24ecc57b13",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr089.mjs",
+      "evidence": {
+        "commit": "dced17a612e75e533c7290a907b8fbea99a360f7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr091/README.md"
+      },
+      "account": "Eight A/B readings on two synthetic File routes, ordered staging, inverse, prior Eye refusal, exact withdrawal and focus."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "768b66a03bc5a8f993a30e770358fc24ecc57b13",
+      "result": "passed",
+      "covers": [
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_harbor_conditioning.mjs",
+      "evidence": {
+        "commit": "dced17a612e75e533c7290a907b8fbea99a360f7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr091/README.md"
+      },
+      "account": "Scoped synthetic Hailing, withdrawal, replay and unappointed Helmet checks."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "768b66a03bc5a8f993a30e770358fc24ecc57b13",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/appliance_ready_to_pretend.mjs",
+      "evidence": {
+        "commit": "dced17a612e75e533c7290a907b8fbea99a360f7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr091/README.md"
+      },
+      "account": "Ordinary nine localities and twenty facings, separately isolated directed trial, peer, lost reply and unchanged prior return."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}

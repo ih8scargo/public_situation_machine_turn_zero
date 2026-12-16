@@ -1,0 +1,819 @@
+{
+  "entry": {
+    "commit": "80ac5532a1dc6cfeeaf2a2582d7e8cb54b74f3e5",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-cr091/entry.json"
+  },
+  "candidate": "dced17a612e75e533c7290a907b8fbea99a360f7",
+  "executable": {
+    "commit": "768b66a03bc5a8f993a30e770358fc24ecc57b13",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "dced17a612e75e533c7290a907b8fbea99a360f7",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-en-furnishing.js",
+    "assets/js/at-rest-same-material.js",
+    "assets/js/at-rest-storybooking.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-cr091/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr091.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-cr091/README.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-cr091/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-cr091/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_storybooking.ex",
+    "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+    "lib/public_situation_machine_turn_zero/architecture/head_tail_registration.ex",
+    "lib/public_situation_machine_turn_zero/architecture/same_material_course.ex",
+    "lib/public_situation_machine_turn_zero/architecture/storybooking_course.ex",
+    "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+    "lib/public_situation_machine_turn_zero/architecture/visiting_tuple_ship.ex",
+    "lib/public_situation_machine_turn_zero/grounding.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/browser/cr091.mjs",
+    "test/browser/cr091_fixture.exs",
+    "test/cr091_test.exs",
+    "test/js/cr091_test.mjs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "Retain THIS ONE STANDINGING LANDINGING FROM HERE under the existing source authority and limits."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Retain THIS HERE APPROACHING LANDINGING FROM HERE under the existing source authority and limits."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "Retain THIS NEXT APPROACHING LANDINGING FROM HERE under the existing source authority and limits."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Retain The two differentiated invariant FOUR × FOUR Squares under the existing source authority and limits."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Retain The ZEROETH BEARINGING THROUGH the center of each Square under the existing source authority and limits."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Retain The continuing central PINNING of the particular Line under the existing source authority and limits."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Retain THE LAWFUL QUADRANGLING MENTING under the existing source authority and limits."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Retain The ordered XT/YT Relationings and reciprocal diagonal references under the existing source authority and limits."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Retain The encompassing EIGHT × EIGHT × EIGHT CUBICAL and its FOUR + FOUR division under the existing source authority and limits."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Retain The rigid SIX CUBICAL framing and its differentiated Groundward Standing under the existing source authority and limits."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Retain The distinct ZERO, Groundward axle foot, Seat ONE and represented Eye TWO references under the existing source authority and limits."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "Retain THIS ONE CONSTITUTIONING HUMAN FROM HERE under the existing source authority and limits."
+    },
+    "CI-013": {
+      "standing": "held",
+      "account": "The carried finite section misses the three-PITTON support. A relative phase and mounted receiver are missing. Keep the Pan refusal."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "The carried finite section misses the three-PITTON support. A relative phase and mounted receiver are missing. Keep the Pan refusal."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Retain The registered bodily reference chain, including Eye, ears and differentiated bodily pivots under the existing source authority and limits."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "Retain The transverse swinging bar under the existing source authority and limits."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Retain The reliable bodily-to-monitor offset and its supported transformations under the existing source authority and limits."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Retain STEADY PLUS STEADY and particularized PRETEND seating Relationings under the existing source authority and limits."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "Retain COMMON ONWARD under the existing source authority and limits."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Retain CLASPED and UN-CLASPED Standing under the existing source authority and limits."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Retain The differentiated 45° Bearing and its particular constitutional office under the existing source authority and limits."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "Retain The Sounding Cup under the existing source authority and limits."
+    },
+    "CI-023": {
+      "standing": "integrated",
+      "account": "Read the signed ordered Screen plane and keep the normal and the XT and YT axes distinct."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Retain The Collar's DEFORMATIONING and its reciprocal availability THROUGH the Sounding Cup under the existing source authority and limits."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Retain Sail Cloth and the continuing acquired Projectioning surface under the existing source authority and limits."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Retain The reliable perpendicular NINTH Flat Presentationing Plane under the existing source authority and limits."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "Retain The INNER FACE OF NINE under the existing source authority and limits."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Retain The Constitutioning Human's own Eyes furnishing the OUTER FACE OF NINE upon Coming Aboard under the existing source authority and limits."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Retain The ordered EIGHT, ZERO locality under the existing source authority and limits."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "Retain The ordered ZERO, EIGHT locality under the existing source authority and limits."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Retain The invariant Camera locality at the ceiling of the Snail House under the existing source authority and limits."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Retain The particular offset and apparatus affording Regarding THROUGH NINE under the existing source authority and limits."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "Retain UP OVER Regarding of the Diorama under the existing source authority and limits."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Retain The invariant Camera THREE UP FROM the Table under the existing source authority and limits."
+    },
+    "CI-035": {
+      "standing": "integrated",
+      "account": "Retain both ordinary Glass arcs and the separately elected finite sightline on the same aperture."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "Retain The Main Projectioning-er under the existing source authority and limits."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "Retain The Pretend Projectioning-er standing over the shoulder under the existing source authority and limits."
+    },
+    "CI-038": {
+      "standing": "integrated",
+      "account": "Read each visiting Eye and Light from its receiving pose. Distinguish retained direction, aimed endpoint and through passage."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Retain The Projectioning Crossing and its inherited TURN succession under the existing source authority and limits."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Retain The transverse Ribbon-shaped SEAM under the existing source authority and limits."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Retain The FOUR-extent constitutional span of the transverse SEAM under the existing source authority and limits."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Retain The hinged NINTH Plane under the existing source authority and limits."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "Retain The perpendicular Stage Apron under the existing source authority and limits."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Retain The descending HERE Square FROM OUT OF the monitor TOWARD the seated locality under the existing source authority and limits."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "Retain The reciprocal Fold DOWN and Fold UP under the existing source authority and limits."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Retain The originating circular Toy Box purchase under the existing source authority and limits."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Retain The original suspended Stringing and hollow square tab under the existing source authority and limits."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Retain The actual Relationing of the inaugural Pull to the HERE Square under the existing source authority and limits."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Retain The originating Theatre Groundward Standing under the existing source authority and limits."
+    },
+    "CI-050": {
+      "standing": "integrated",
+      "account": "Preserve material identity, Holding, predecessor and ordered marks across the isolated RE-STEP and exact Return."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Retain The differentiated incoming THROUGH and returning OVER ACROSS material courses under the existing source authority and limits."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Retain YOUR VERY OWN SITUATIONING DOLLHOUSE THEATRE FROM HERE under the existing source authority and limits."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "Retain FLOORING ZERO and the originating Gallery Floor under the existing source authority and limits."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Retain The EIGHT Gallery Doors under the existing source authority and limits."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Retain ROUNDABOUT Regarding of the encompassing Theatre under the existing source authority and limits."
+    },
+    "CI-056": {
+      "standing": "held",
+      "account": "Independent common YT placement, ordered material receiver and finite curved tip purchase remain unqualified."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Retain ROUNDABOUT Regarding WITHIN THIS ONE ROOMING under the existing source authority and limits."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Retain The successively furnished variable number of particular Pocketings under the existing source authority and limits."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Retain The deterministic offsets of particular Pocketings under the existing source authority and limits."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "Retain The originating UP OVER succession of newly furnished Pocketings under the existing source authority and limits."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Retain Human RE-referencing and rearrangement with retained originating ancestry under the existing source authority and limits."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Retain THE POCKETING IS THE TUBE. THE TUBE IS THE POCKETING under the existing source authority and limits."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "Retain The Snail House and its inherited curvature under the existing source authority and limits."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Retain LONGHOUSE Gallery and the continuing RAIL LINE under the existing source authority and limits."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Retain The native RE-Surfacing Table under the existing source authority and limits."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "Retain Its THREE extent and differentiated concentric divisions under the existing source authority and limits."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Retain Its four differentiated supporting offices under the existing source authority and limits."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Retain Its central bore, axle correspondence and directed PIVOTING under the existing source authority and limits."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Retain The COB's UP ONE Standing FROM the Table reference under the existing source authority and limits."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Retain The continuing Globular and Square COB under the existing source authority and limits."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "Retain The inherited articulated points of the COB under the existing source authority and limits."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Retain The Pointing-able Thing under the existing source authority and limits."
+    },
+    "CI-073": {
+      "standing": "held",
+      "account": "Independent common YT placement, ordered material receiver and finite curved tip purchase remain unqualified."
+    },
+    "CI-074": {
+      "standing": "integrated",
+      "account": "Measure the finite NINTH openings and EIGHTH reference independently of centered Screen acquisition."
+    },
+    "CI-075": {
+      "standing": "integrated",
+      "account": "Use the native SEVENTH producer in both acquisition and signed replay, including its ordered inverse."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "The carried finite section misses the three-PITTON support. A relative phase and mounted receiver are missing. Keep the Pan refusal."
+    },
+    "CI-077": {
+      "standing": "held",
+      "account": "Independent common YT placement, ordered material receiver and finite curved tip purchase remain unqualified."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Retain THIS ONE CO-SITUATIONING DOLL and her differentiated Stitching office under the existing source authority and limits."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Retain The two reciprocal Consoling Surfaces under the existing source authority and limits."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Retain Local ZERO TO ONE XT TO XT under the existing source authority and limits."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Retain The inherited six-extent RE-STEP measure under the existing source authority and limits."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Retain Little ROUNDING Footings and their lawful appointment and subdivision under the existing source authority and limits."
+    },
+    "CI-083": {
+      "standing": "integrated",
+      "account": "Keep unit CUBICAL depth separate from physical stock thickness and sleeve qualification."
+    },
+    "CI-084": {
+      "standing": "integrated",
+      "account": "Require the prior Eye and centered Gauge for the existing single Horn comparison."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Retain The twenty-five-letter Projectioning law under the existing source authority and limits."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Retain The N-to-M RETURN interval and inherited half-twist under the existing source authority and limits."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Retain The differentiated PUFFING and POOFING offices under the existing source authority and limits."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "Retain Qualified RE-STEP and consequential Standing under the existing source authority and limits."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Retain NAV-STEP and its differentiated Regarding office under the existing source authority and limits."
+    },
+    "CI-090": {
+      "standing": "integrated",
+      "account": "Preserve the originating TERM and material across a private, received derivative and independent visiting profile."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Retain RE-SOUNDING under the existing source authority and limits."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Retain Discrete TURN Registrationing and its supported interpolationing under the existing source authority and limits."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Retain THIS ONE REAL REAL TERRESTRIAL COMPUTER FROM HERE under the existing source authority and limits."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "Retain THIS ONE REAL PRETEND TERRESTRIAL COMPUTER FROM HERE under the existing source authority and limits."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "Retain THIS ONE PRETEND PRETEND TERRESTRIAL COMPUTER FROM HERE under the existing source authority and limits."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Retain The Groundward Folder File and GROUNDING EN-STANDING-MENTING under the existing source authority and limits."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Retain The particular TOWARD File File under the existing source authority and limits."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Retain The Constitutioning Human's held piece of Time under the existing source authority and limits."
+    },
+    "CI-099": {
+      "standing": "integrated",
+      "account": "Bind the acquired draft to the consumed saved election, current File and exact receiving ROOMING."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Retain The situated Affordmentings under the existing source authority and limits."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Retain Inscriptionings and their constituted AT REST Standings under the existing source authority and limits."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Retain The reciprocal interpolationing of an Inscriptioning toward transverse Presentationing FOR Regarding under the existing source authority and limits."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Retain The ordinary default and particularized Coming Aboard pathways under the existing source authority and limits."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Retain The distinction between actual qualification and expressly PRETEND AT REST under the existing source authority and limits."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Retain The quiet ordinary appliance and complete Inspectioning THROUGH the same Bug-Eyed Regarding Ball under the existing source authority and limits."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Retain Stringing and Chaining accounts under the existing source authority and limits."
+    },
+    "CI-107": {
+      "standing": "held",
+      "account": "The scoped Jacket and finite Net comparison cannot supply visibility or same-occasion Bug activation and Bell receipt."
+    },
+    "CI-108": {
+      "standing": "held",
+      "account": "The scoped Jacket and finite Net comparison cannot supply visibility or same-occasion Bug activation and Bell receipt."
+    },
+    "CI-109": {
+      "standing": "held",
+      "account": "The scoped Jacket and finite Net comparison cannot supply visibility or same-occasion Bug activation and Bell receipt."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Retain Hailing under the existing source authority and limits."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "Retain Tidings under the existing source authority and limits."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "Retain Correspondencing under the existing source authority and limits."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "Retain Situation Particularizationing under the existing source authority and limits."
+    },
+    "CI-114": {
+      "standing": "held",
+      "account": "Shadowing topology still requires its own source-qualified signed chart."
+    },
+    "CI-115": {
+      "standing": "held",
+      "account": "Lawful drifting still requires its own source-qualified signed chart."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "Retain UN-FOLD and RE-FOLD under the existing source authority and limits."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Retain Deferred, prospective and consequential records under the existing source authority and limits."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Retain Authorized returning and continuing Situationing under the existing source authority and limits."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Retain Separate Tuple Ship identities under the existing source authority and limits."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Retain External authority and constitutional permission under the existing source authority and limits."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "Retain THREE-through-SIX WEDGING and two distinct circular localities under the existing source authority and limits."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Retain Differentiated CUBICAL and Crossing offices under the existing source authority and limits."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "The carried finite section misses the three-PITTON support. A relative phase and mounted receiver are missing. Keep the Pan refusal."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "Retain Hamster Wheel and the NINE Regarding arc under the existing source authority and limits."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Retain The invariant aperture and its shared projected picking under the existing source authority and limits."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Retain Reciprocal UP ONE THROUGHBY OUT ONE under the existing source authority and limits."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Retain SIXTH · appointed Landinging holds AT REST material FOR Resolutioning under the existing source authority and limits."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "Retain THIS ONE PLACE FOR THIS ONE CONSTITUTIONING HUMAN FROM HERE under the existing source authority and limits."
+    },
+    "CI-129": {
+      "standing": "integrated",
+      "account": "Project the carried SEVENTH through the native NINTH and EIGHTH finite cuts. Retain the independent Light refusal."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Retain Conjoint fixed Table and particular Snail House Camera offices under the existing source authority and limits."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Retain Snail House Eye at the FOUR SEAM center, signed 45° in accountable PRETEND under the existing source authority and limits."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Retain THE COB’S BODY IS THE MACHINE · standing THROUGH JANUSITE under the existing source authority and limits."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Retain One String received INTO, held WITHIN and issued FROM COB under the existing source authority and limits."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Retain Originating Nozzle FOR IN-Stringing-Mentings from Table center under the existing source authority and limits."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Retain Geometrical issuing cursor and separate caret under the existing source authority and limits."
+    },
+    "CI-136": {
+      "standing": "integrated",
+      "account": "Measure both signed J06 end faces and the selected opposing Cage interface without assigning carrier pitch."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Retain One registered conjoint PRETEND and accountable Fold under the existing source authority and limits."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Retain Situated disclosure, dismissal and reciprocal RE-disclosure under the existing source authority and limits."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Retain THE PROJECTIONING LAW under the existing source authority and limits."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Retain THE ENABLING-MENTING LAW under the existing source authority and limits."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Retain THE LAW OF SUCCESSION THROUGH THE MOTOR under the existing source authority and limits."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Retain THE LAW OF RECIPROCAL PRESENTATIONING under the existing source authority and limits."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Retain The continuing authored Diorama under the existing source authority and limits."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Retain Conjoint originating String Line and Snail House Camera Eye under the existing source authority and limits."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Retain RESETTING THE LINE under the existing source authority and limits."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "All 17 implementation and test files matched the 768b66a0 GitHub blobs. No deployment.",
+      "evidence": {
+        "commit": "dced17a612e75e533c7290a907b8fbea99a360f7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr091/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "After an initial RoomFromHere timeout, the full same-seed run with two concurrent cases and unchanged limits gave 617 tests, 0 failures, 1 skipped. JavaScript passed 279 tests.",
+      "evidence": {
+        "commit": "dced17a612e75e533c7290a907b8fbea99a360f7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr091/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "One isolated sweep, independently elected private receipt, three visiting layouts and identical same-build restart results. Prior /02, ordinary and isolated controls are recorded separately.",
+      "evidence": {
+        "commit": "dced17a612e75e533c7290a907b8fbea99a360f7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr091/README.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The unchanged constructioning gate completed before ExUnit, including the inherited archive protection checks.",
+      "evidence": {
+        "commit": "dced17a612e75e533c7290a907b8fbea99a360f7",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr091/README.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Bill’s CR-092 and Earline’s CR-093 informed the construction. Earline witnessed b020fb10. The final ordering change awaits any independent successor review."
+    }
+  },
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-cr091.json"
+}
