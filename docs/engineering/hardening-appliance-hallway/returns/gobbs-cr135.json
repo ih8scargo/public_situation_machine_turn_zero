@@ -1,0 +1,110 @@
+{
+  "entry": {
+    "commit": "782ad1358ed1520fe8b52ae83b8b4d49a9b4ecdd",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-cr135.json"
+  },
+  "candidate": "765c8304751040b88c93f8c20a57bfea10ddfe45",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Keep each reliable square and ordered cage on its own Road. The elected HERE comparison admits no bounded civic cap crossing. No new aperture or mount."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "continuing",
+      "account": "Re-read distinct Standing authority under the active receipt. Preserve reciprocal chart geometry, withdrawal and independent local Return. The visiting Rail has no mounted receiving address."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Keep the authorized inquiry separate from purchase or acquisition. Recheck both sources and refuse the earlier reading after succession. Retain ordinary securing refusal."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "765c8304751040b88c93f8c20a57bfea10ddfe45",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr124.mjs",
+      "evidence": {
+        "commit": "b4a8973bc56571210079ee4f493a30a85626b1c0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr135/README.md"
+      },
+      "account": "Isolated synthetic TURN 2 on three layouts. Check retained current Card, signed civic cap and Helmet, exact reciprocal Return and former purchase. No physical fit inferred."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "765c8304751040b88c93f8c20a57bfea10ddfe45",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr115.mjs",
+      "evidence": {
+        "commit": "b4a8973bc56571210079ee4f493a30a85626b1c0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr135/README.md"
+      },
+      "account": "Three layouts and successful retained keyboard restart on retry. TURN 1 issuer, independently prepared TURN 0 visitor, delay, directed receipt, status, withdrawal and exact Return."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "765c8304751040b88c93f8c20a57bfea10ddfe45",
+      "result": "passed",
+      "covers": [
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr109.mjs",
+      "evidence": {
+        "commit": "b4a8973bc56571210079ee4f493a30a85626b1c0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr135/README.md"
+      },
+      "account": "Local directed receipt, altered, stale, replay, refusal, withdrawal, wrong actor and purpose controls. Retained reading after restart."
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "765c8304751040b88c93f8c20a57bfea10ddfe45",
+      "result": "passed",
+      "covers": [
+        "AC-01",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "check": "test/browser/cr132_editor.mjs",
+      "evidence": {
+        "commit": "b4a8973bc56571210079ee4f493a30a85626b1c0",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-cr135/README.md"
+      },
+      "account": "Three layouts and a restarted keyboard pass at TURN 0. Save different and original wording in one File. Check focus, exact pose, refusal of earlier order and generation and a fresh prospective response."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement"
+  ]
+}
