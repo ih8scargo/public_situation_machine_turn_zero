@@ -134,3 +134,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-091 · Constructioning Return](gobbs-cr091/README.md) connects the locked /02 File, acquired SEVENTH and private visiting read at 768b66a0. Includes Bill CR-092 and Earline CR-093. Physical RE-CLASPING remains held.
 
 - [Gobbs CR-094 · Receiving Return](gobbs-cr094/receiving.md) continues the sealed CR-091 Storybooking on the same Office’s review branch.
+
+- [Bill CR-096 · Interim Engineering Return](bill-cr096/README.md) records signed recipient-local WEDGING, ordered finite area, independent conditional elections and the two directed sleeve offices on 552cb114. Includes the [bound witness](bill-cr096/reciprocal-witness.exs) and [Constitutional Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr096/return.json).
