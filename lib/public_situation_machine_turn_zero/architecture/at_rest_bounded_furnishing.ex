@@ -14,7 +14,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
     NinthPerch,
     ProjectioningManifold,
     ResponsiveApproach,
-    TheatreStanding
+    TheatreStanding,
+    TransverseRegarding
   }
 
   alias PublicSituationMachineTurnZero.Floatationing.{Commissioning90544, Diorama, Storybooking}
@@ -51,6 +52,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
         context
         |> Map.put(:gauge, AtRestTableGauge.toy_read(from, instrument, cards))
         |> Map.put(:roof, roof_offsets())
+        |> Map.put(:resolution, resolution(from, sources, on_on, cards))
 
       "tables" ->
         fill(
@@ -63,6 +65,60 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestBoundedFurnishing do
       _ ->
         fill(mode, context, instrument, sources)
     end
+  end
+
+  # The roof addresses, vertical Rail stations and R62 FIVE path are
+  # distinct. Carry the signed Bar station without acquiring its election.
+  defp resolution(proposal, sources, on_on, cards) do
+    rail = Computatorium.vertical_rail().stations
+    five = sources["reciprocal-five"].registration
+    active = on_on && on_on.contact && on_on.approach
+    pose = active || ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+    held = ResponsiveApproach.command(pose, "curvature-lock", %{"reference" => "from"})
+    reference = Computatorium.reference()
+    [tail, far] = AtRestBodilySection.pinning().there
+    station = held.bar_scan
+    course = TransverseRegarding.locked_curve(reference, held, proposal, "A")
+    from = hd(course.approaching)
+    toward = List.last(course.approaching)
+    # Carry the whole prepared YT direction around the same held axis.
+    [_xt, yt_axis, _normal] = proposal["plane"]["basis"]
+
+    yt =
+      RoomRibbon.rotate(
+        scale(yt_axis, norm(sub(far, tail))),
+        course.axis,
+        course.degrees * :math.pi() / 180
+      )
+
+    returning = [add(toward, yt), toward]
+
+    charts =
+      for chart <- ["A", "B"], into: %{} do
+        sign = &CardRelationings.point(&1, chart)
+
+        {chart,
+         %{
+           rail: for(index <- [8, 6, 4], do: Map.update!(Enum.at(rail, index), :point, sign)),
+           five: Enum.map(five.reciprocal_five, sign),
+           seven: Enum.map(course.approaching, sign),
+           toward_here: Enum.map(returning, sign),
+           held: sign.(from)
+         }}
+      end
+
+    %{
+      charts: charts,
+      station: station,
+      degrees: course.degrees,
+      source: course.source,
+      bar_contact: if(active, do: on_on.contact),
+      five_source: sources["reciprocal-five"].source,
+      direct: five.direct_miss.through,
+      origin: course.antecedent,
+      revision: course.revision,
+      plane: Map.take(proposal["plane"], ~w(center basis corners))
+    }
   end
 
   # Bill Sixteenth, roundabout-relief/geometry. The inclined historical FOUR

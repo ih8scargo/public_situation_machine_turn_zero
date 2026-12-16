@@ -2,7 +2,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
   @moduledoc "Glass chart and source-addressed ONE to TWO Projectioning."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestFitment,
     AtRestRibbon,
+    HelicalNext,
     Bearingings,
     CardRelationings,
     CardThreshold,
@@ -45,6 +47,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
     %{
       chart: chart,
       reference: paired_arc(reference.source, reference.path, chart),
+      pocketing: arc_registration(reference.path, excursion.path, turn, chart),
       excursion: paired_arc(excursion.source, excursion.path, chart),
       local_frame: HeadTailRegistration.acquired(turn, chart),
       acquired: acquired_arc(turn, FurnishingSurface.acquired_road(turn), chart),
@@ -57,6 +60,82 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestGlass do
       }
     }
   end
+
+  # Compare ordered sections in the same chart. Neither the first nor the
+  # last historical Glass sample can appoint the current physical COB tip.
+  defp arc_registration(reference, excursion, turn, chart) do
+    helical = HelicalNext.reference()
+    reservations = AtRestFitment.reservations()
+    sign = &CardRelationings.point(&1, chart)
+
+    samples =
+      Enum.zip_with(reference, excursion, fn a, b ->
+        %{reference: sign.(a), traversaling: sign.(b), gap: norm(sub(a, b))}
+      end)
+
+    # One traversal reservation measured back along the terminal segment.
+    [last, previous | _] = Enum.reverse(excursion)
+    segment = sub(previous, last)
+    interval = reservations.over_across
+
+    comparison =
+      if norm(segment) >= interval do
+        along = add(last, scale(unit(segment), interval))
+        %{from: sign.(along), toward: sign.(last), extent: norm(sub(along, last))}
+      end
+
+    %{
+      reservations: reservations,
+      samples: samples,
+      terminal_comparison: comparison,
+      helical_source: helical.source,
+      stations:
+        Enum.map(helical.stations, fn station ->
+          frame = HelicalNext.regarding_station(helical, chart, station.index).station
+
+          %{
+            index: station.index,
+            point: frame.point,
+            basis: frame.basis,
+            reference_gap: norm(sub(station.point, last))
+          }
+        end),
+      binding: arc_binding(turn),
+      fit: :finite_tip_and_fold_unqualified
+    }
+  end
+
+  defp arc_binding(%{"index" => index, "reciprocalSuccession" => receipt}) when is_map(receipt) do
+    ledger = receipt["authoredMarks"]
+    pointer = get_in(receipt, ~w(groundwardCoursing pointer))
+
+    marks =
+      if is_map(ledger) do
+        ordered = Enum.map(ledger["marks"], &Map.take(&1, ~w(identity address)))
+
+        %{
+          revision: ledger["revision"],
+          count: length(ordered),
+          digest: FurnishingSurface.digest(:erlang.term_to_binary(ordered, [:deterministic])),
+          road: ledger["road"],
+          extent: ledger["markDerivedExtent"]
+        }
+      end
+
+    %{
+      turn: index,
+      material: receipt["material"],
+      revision: receipt["revision"],
+      file: get_in(receipt, ~w(authoredOrigin descriptor revision)),
+      marks: marks,
+      pointer:
+        if(pointer && pointer["authoredRevision"] == receipt["revision"],
+          do: Map.take(pointer, ~w(authoredRevision pointerInterval preparedSeventh))
+        )
+    }
+  end
+
+  defp arc_binding(_), do: nil
 
   def regarding_framing(chart) when chart in ["A", "B"] do
     world = Computatorium.native_world()

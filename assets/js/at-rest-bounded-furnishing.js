@@ -37,7 +37,12 @@ export class BoundedFurnishing {
   }
 
   view() {
-    if (this.offset) return [[4.5, 15, 1], this.offset.signed.A.four]
+    if (this.offset) {
+      const path = this.source.resolution.charts.A
+      const target = this.step === 3 ? path.five[0] : this.step === 4 ? path.toward_here[1] :
+        path.rail[this.step]?.point ?? this.offset.signed.A.four
+      return [[4.5, 15, 1], target]
+    }
     if (this.gauge) return [[7.1,4.8,0.2], [3.7,2.4,-2.5]]
     if (this.source.mode === "tables") return [[9,7,8], [3,3,-1.6]]
     return [[6,4.3,2], this.source.rail.station.point]
@@ -64,6 +69,16 @@ export class BoundedFurnishing {
   }
 
   gaugeAction(action) {
+    this.notice = ""
+    if (["roof", "roof-return", "return"].includes(action)) this.step = undefined
+    if (["resolve","five","seven"].includes(action)) {
+      const next = (this.step ?? -1) + 1
+      if (!this.offset || action !== ["resolve","resolve","resolve","five","seven"][next]) {
+        this.notice = "Elect a roof, then EIGHT, SIX, FOUR, FIVE and SEVEN in order. Standing retained. "
+        return
+      }
+      this.step = next
+    }
     if (action === "roof") {
       const rows = this.source.roof
       this.offset = rows[(rows.indexOf(this.offset) + 1) % rows.length]
@@ -99,6 +114,14 @@ export class BoundedFurnishing {
     this.group.add(marker(origin, gold, .055))
     if (mode === "gauge") {
       if (this.offset) {
+        if (this.step !== undefined) {
+          const {rail, five, seven, toward_here, held} = this.source.resolution.charts.A
+          const stations = rail.map(s => s.point)
+          this.group.add(stroke(stations,stock), marker(stations[Math.min(this.step,2)],gold,.085))
+          if (this.step >= 3) this.group.add(stroke(five, mint, comparison), marker(five[0],mint,.07))
+          if (this.step === 4) this.group.add(stroke(seven, gold), marker(held,gold,.07),
+            stroke(toward_here,mint,comparison), marker(toward_here[1],mint,.07))
+        }
         for (const row of this.source.roof) {
           const {six, four} = row.signed.A
           const active = row === this.offset
@@ -198,8 +221,22 @@ export class BoundedFurnishing {
         `Lower NINTH ${offset.ninth.map(hit => number(hit.parameter)).join(" / ")} · ` +
         (offset.ninth.every(hit => hit.parameter < 0) ? "behind Eye" : "outside opening") +
         `. Finite Wall miss ${number(offset.forward.parameter)} · reverse ${number(offset.backward.parameter)}. No mounted receiver. ` : ""
-      return {mode, held, gauge, offset: row, controls: {...this.gauge}, station, finite, signed, variance,
-        status: roof + `A04 ${station.address + 1}/25 · X pivot ${this.gauge.pivot}°. ` +
+      const route = this.source.resolution
+      const side = this.gauge.reciprocal ? "B" : "A"
+      const leg = route.charts[side]
+      let resolution = this.notice || ""
+      const step = this.step
+      if (step !== undefined) {
+        const rail = leg.rail[Math.min(2, step)]
+        resolution += side + " · " + rail.id + " · " + coordinates(rail.point) + " · " + rail.office + ". "
+        if (step === 3) resolution += "FIVE THROUGH FOUR TOWARD THREE · " + leg.five.map(coordinates).join(" → ") +
+          (route.direct ? ". " : ". Direct sightline refused. ")
+        if (step === 4) resolution += "SEVEN · FROM held " + coordinates(leg.held) + " · Bar " + route.station +
+          " (" + route.degrees + "°) · YT TOWARD YT TOWARD HERE " + leg.toward_here.map(coordinates).join(" → ") +
+          (route.bar_contact ? ". ON-ON contact retained. " : ". Prepared comparison without ON-ON purchase. ")
+      }
+      return {mode, held, gauge, offset: row, step, resolution: step !== undefined ? route : undefined, controls: {...this.gauge}, station, finite, signed, variance,
+        status: resolution + roof + `A04 ${station.address + 1}/25 · X pivot ${this.gauge.pivot}°. ` +
           "THREE held Table · FOUR comparison · SIX Reliable Reference. " +
           `${this.gauge.reciprocal ? "B" : "A"} horizontal ${coordinates(signed.horizontal)}, ` +
           `vertical ${coordinates(signed.vertical)}. ` +

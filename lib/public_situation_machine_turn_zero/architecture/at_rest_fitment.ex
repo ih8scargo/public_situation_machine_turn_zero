@@ -23,6 +23,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFitment do
          |> TupleExcursionInheritance.model()
          |> Map.take([:contract, :relations, :operation])
 
+  def reservations, do: %{here: 0.01, over_across: 0.01}
+
   def read(assembly, air, chart) when chart in ["A", "B"] do
     [[x, y, z] = start, _] = shaft = TraversalingPurchase.medium()["needle"]
     [[left, base, _], [_, top, near]] = air["cushionTrial"]
@@ -43,7 +45,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFitment do
     medium = TraversalingPurchase.medium()
     probe = PublicSituationMachineTurnZero.Architecture.ConjointZero.cushion_probe(air, medium)
     [ex, _, ez] = sub(probe.point, medium["sacral"])
-    [here, there] = reservations = [0.01, 0.01]
+    [here, there] = reservations = [reservations().here, reservations().over_across]
 
     %{
       chart: chart,

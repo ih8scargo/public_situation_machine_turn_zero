@@ -1,4 +1,5 @@
-import {discard, stroke} from "./at-rest-architecture"
+import {Vector3} from "three"
+import {discard, marker, stroke} from "./at-rest-architecture"
 
 export function localAzimuth(direction, zero) {
   return ((direction - zero) % 360 + 360) % 360
@@ -37,6 +38,7 @@ export class AtRestEnFurnishing {
     appliance.listen(conditioning, "toggle", () => {
       if (!conditioning.open) this.clearConditioning(true)
     })
+    appliance.listen(this.element("helmet-path"), "change", () => this.withdrawArc())
     const helmet = this.element("helmet")
     appliance.listen(helmet, "toggle", () => {
       if (!helmet.open) this.clearHelmet()
@@ -80,6 +82,11 @@ export class AtRestEnFurnishing {
         return conditioning.querySelector("summary").focus()
       }
       case "helmet-arcs": return this.helmetArcs()
+      case "helmet-point":
+      case "helmet-earlier":
+      case "helmet-later":
+      case "helmet-around": return this.pointArc(action)
+      case "helmet-withdraw": return this.withdrawArc()
       case "helmet-preview": return this.helmet("preview")
       case "helmet-regard": return this.helmet("regard", 0)
       case "helmet-left": return this.helmet("regard", -24)
@@ -517,6 +524,12 @@ export class AtRestEnFurnishing {
           for (const path of local.native.paths) arcs.push(stroke(path,0xf3ca83,{closed:path.length > 2}))
         }
         this.addHelmetDrawing(arcs)
+        this.arcSource = {packet: reply.arcs, eye: eye.from, occasion: this.occasion}
+        this.element("helmet-curvature").hidden = false
+        const {pocketing} = reply.arcs
+        status.textContent += " Side-side Pocketing · Pointer through the COB tip " + pocketing.reservations.here +
+          " alongside Traversaling arc " + pocketing.reservations.over_across +
+          ". Finite fold and sleeve held."
       }
     })
   }
@@ -587,7 +600,72 @@ export class AtRestEnFurnishing {
     })
   }
 
+  pointArc(action) {
+    const app = this.appliance
+    const source = this.arcSource
+    if (!source || source.occasion !== this.occasion || !this.element("helmet").open) return
+    const {packet, eye} = source
+    const name = this.element("helmet-path").value
+    const helical = name === "helical"
+    const path = helical ? packet.pocketing.stations.map(row => row.point.a) : packet[name]?.native
+    const status = this.element("helmet-position")
+    if (!path) {
+      status.textContent = "No acquired Road for this TURN."
+      return
+    }
+    const entry = this.arcEntry
+    if (!entry && action !== "helmet-point") {
+      status.textContent = "Point OUT before moving along the elected course."
+      return
+    }
+    const index = action === "helmet-point" ? 0 :
+      entry.index + (action === "helmet-earlier" ? -1 : action === "helmet-later" ? 1 : 0)
+    if (!path[index]) {
+      status.textContent = "End of the ordered samples. The last station stands."
+      return
+    }
+    const point = path[index]
+    const view = app.model.view
+    this.arcEntry ??= {view: {...view,center:view.center.clone()}}
+    const around = action === "helmet-around" && !entry?.around
+    const origin = new Vector3(...eye)
+    const anchor = new Vector3(...point)
+    if (around) origin.sub(anchor).applyAxisAngle(new Vector3(0,1,0),Math.PI*24/180).add(anchor)
+    app.viewFrom(origin.toArray(), point)
+    this.arcEntry.index = index
+    this.arcEntry.around = around
+    if (!this.arcMarker) {
+      this.arcMarker = marker(point, 0xf3ca83, .027)
+      app.scene.add(this.arcMarker)
+    }
+    this.arcMarker.position.copy(anchor)
+    const signed = helical ? packet.pocketing.stations[index].point.regarded : packet[name].points[index]
+    const sample = packet.pocketing.samples[index]
+    status.textContent = packet.chart + " · " + name + " · station " + (index+1) + "/" + path.length +
+      " · [" + vector(signed) + "] · " + (around ? "AROUND ABOUT 24°" : "Point OUT") +
+      (sample && ["reference","excursion"].includes(name) ? " · paired gap " + sample.gap.toFixed(6) : "") +
+      (packet.acquired ? " · retained TURN " + packet.acquired.turn : " · prospective only") +
+      ". Comparative Regarding only."
+    app.invalidate()
+  }
+
+  withdrawArc() {
+    if (this.arcEntry) {
+      this.appliance.model.view = this.arcEntry.view
+      this.arcEntry = null
+      this.arcMarker.removeFromParent()
+      discard(this.arcMarker)
+      this.arcMarker = null
+      this.appliance.invalidate()
+    }
+    this.element("helmet-position").textContent = ""
+  }
+
   clearHelmet(cancel = true) {
+    this.withdrawArc()
+    this.arcSource = null
+    this.element("helmet-curvature").hidden = true
+    this.element("helmet-path").value = "reference"
     if (cancel && this.source && (this.helmetRequest || this.helmetPrepared)) {
       this.appliance.sendPreference("at-rest-reciprocal-helmet", {
         source: this.source, action: "return"

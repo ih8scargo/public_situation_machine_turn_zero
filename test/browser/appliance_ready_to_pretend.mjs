@@ -247,6 +247,22 @@ try {
           await at(ordinal, chart)
           const reading = JSON.parse(await page.locator("[data-ninth-course]").getAttribute("data-reading"))
           addressed.push(reading.card)
+          if (ordinal === 3 && isolated && !entering.restep.acquired) {
+            const summary = button("approach").locator(":scope > summary")
+            await (touch ? summary.tap() : summary.press("Enter"))
+            for (const id of ["two","monitor","flat","inscribed"]) {
+              await button("square").selectOption(id)
+              for (const name of ["from","through","toward","restore"]) await press(name)
+              assert.deepEqual((await data()).standing,entering.standing)
+            }
+            if (chart === "B") {
+              assert.equal(reading.receiver,null)
+              for (const name of ["from","through","material"]) await press(name)
+              assert.match(await button("approach-status").textContent(), /B requires its receipt/)
+              await press("restore")
+            }
+            await (touch ? summary.tap() : summary.press("Enter"))
+          }
           if (tenthDatum && [0,5].includes(ordinal)) {
             const reference = button(ordinal === 0 ? "datum" : "fifth")
             const label = reference.locator(":scope > summary")

@@ -2419,7 +2419,8 @@ class Aperture {
       if (value === "roof" && !this.furnishing.offset)
         this.furnishing.beforeRoof = {...view, center: view.center.clone(), focus: document.activeElement}
       this.furnishing.gaugeAction(value)
-      if (value === "roof") this.viewFrom(...this.furnishing.view())
+      if (["roof","resolve","five","seven"].includes(value) && !this.furnishing.notice)
+        this.viewFrom(...this.furnishing.view())
       if (!this.furnishing.offset && this.furnishing.beforeRoof) {
         const {focus, ...previous} = this.furnishing.beforeRoof
         this.model.view = previous
