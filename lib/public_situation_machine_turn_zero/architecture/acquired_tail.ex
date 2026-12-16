@@ -119,8 +119,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
     r = t["reciprocalSuccession"]
 
     with true <- valid?(cards, t),
-         %{} = current <- record(t, chart),
-         {:ok, predecessor} <- previous(prior, t, chart),
+         %{} = current <- record(cards, t, chart),
+         {:ok, predecessor} <- previous(cards, prior, t, chart),
          true <- r["pinning"] == t["succession"]["pin"] do
       %{
         current: current,
@@ -150,17 +150,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
 
   def course(_, _, _), do: nil
 
-  defp previous(nil, %{"index" => 1} = t, _) do
+  defp previous(_, nil, %{"index" => 1} = t, _) do
     if t["succession"]["pin"] == ProjectioningManifold.reliable()["here"]["center"],
       do: {:ok, nil}
   end
 
-  defp previous(prior, t, chart) do
+  defp previous(cards, prior, t, chart) do
     p = prior["reciprocalSuccession"]
     r = t["reciprocalSuccession"]
     pin = r["pinning"]
 
-    with %{} = old <- record(prior, chart),
+    with %{} = old <- record(cards, prior, chart),
          true <-
            r["predecessor"] == %{"turn" => p["turn"], "material" => p["material"], "tail" => pin},
          true <- r["stringingCustody"]["preceding"] == Map.take(p, ~w(turn material revision)),
@@ -179,7 +179,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
     end
   end
 
-  defp record(%{"reciprocalSuccession" => r} = t, chart) when is_map(r) do
+  defp record(cards, %{"reciprocalSuccession" => r} = t, chart) when is_map(r) do
     road = r["road"]
     here = ProjectioningManifold.reliable()["here"]
 
@@ -194,27 +194,67 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
            r["authoredMarks"]["road"] == Map.take(road, ~w(registration interval developed)),
          true <- r["revision"] == r["authoredMarks"]["revision"],
          true <- r["headTail"]["result"] == Map.take(r, ~w(turn material revision)),
-         true <- road["fromFrame"] == Map.take(here, ~w(center basis)),
-         [first, _ | _] = path <- road["path"],
-         true <- first == here["center"] and List.last(path) == r["headTail"]["tail"]["point"],
+         true <- registered_departure?(cards, t, road["fromFrame"], here),
+         [first | _] = path <- road["path"],
+         true <- match?([_, _ | _], path) or retained_station?(r, phase),
+         true <-
+           first == road["fromFrame"]["center"] and
+             List.last(path) == r["headTail"]["tail"]["point"],
          measured = Bearingings.arc(path, chart)["developed"],
          true <- abs(measured - road["developed"]) < 1.0e-9 do
       sign = &CardRelationings.point(&1, chart)
 
-      %{
+      record = %{
         turn: t["index"],
         phase: phase,
         extent: extent,
         length: measured,
-        here: sign.(first),
+        here: sign.(here["center"]),
         tail: sign.(List.last(path))
       }
+
+      if first == here["center"], do: record, else: Map.put(record, :departure, sign.(first))
     else
       _ -> nil
     end
   end
 
-  defp record(_, _), do: nil
+  defp record(_, _, _), do: nil
+
+  defp retained_station?(
+         %{"fifth" => %{"phase" => "retained", "tail" => tail, "pinning" => tail}},
+         %{office: "retained-tunnel"}
+       ),
+       do: true
+
+  defp retained_station?(_, _), do: false
+
+  defp registered_departure?(cards, turn, frame, here) do
+    if frame == Map.take(here, ~w(center basis)) do
+      true
+    else
+      # Correspondence starts a same-Pocketing Road in the predecessor's
+      # opening frame. Resolve that frame by its signed TURN instead of a pose.
+      turns = cards["traversaling_purchase"]["turns"]
+
+      with %{} = prior <- Enum.find(turns, &(&1["index"] == turn["preceding"])),
+           %{} = source <- departure_turn(turns, prior, turn["aperture"]),
+           true <- filed?(cards, source) do
+        frame == Map.take(ProjectioningManifold.inherited_plane(source), ~w(center basis))
+      else
+        _ -> false
+      end
+    end
+  end
+
+  defp departure_turn(turns, %{"aperture" => pocket} = prior, pocket) do
+    opening = get_in(prior, ~w(succession tunnel openedAt))
+
+    with %{"preceding" => preceding} <- Enum.find(turns, &(&1["index"] == opening)),
+         do: Enum.find(turns, &(&1["index"] == preceding))
+  end
+
+  defp departure_turn(_, prior, _), do: prior
 
   def describe(nil), do: "No verified Tail link for this occurrence."
 
@@ -226,8 +266,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AcquiredTail do
         "First PINNING at reliable HERE. #{current.extent} CUBICAL."
       end
 
-    prefix <>
-      " Road starts at reliable HERE [#{point(current.here)}] · developed #{decimal(current.length)}."
+    departure =
+      case current do
+        %{departure: frame} -> "the signed opening frame [#{point(frame)}]"
+        _ -> "reliable HERE [#{point(current.here)}]"
+      end
+
+    prefix <> " Road starts at #{departure} · developed #{decimal(current.length)}."
   end
 
   defp point(p), do: Enum.map_join(p, ", ", &decimal/1)

@@ -138,6 +138,13 @@ defmodule PublicSituationMachineTurnZero.GobbsRetainedFifthTest do
     assert receipt(continued)["fifth"]["phase"] == "retained"
     assert receipt(continued)["fifth"]["purchase"] == purchase
     assert receipt(continued)["fifth"]["tail"] == purchase["openingTail"]
+
+    for chart <- ~w(A B) do
+      assert %{current: frame, previous: previous} = AcquiredTail.read(continued, chart)
+      assert frame.here == previous.here
+      [start | _] = receipt(continued)["road"]["path"]
+      assert frame.departure == CardRelationings.point(start, chart)
+    end
   end
 
   test "a borrowed same-coordinate Head is withheld by the signed receipt", s do
