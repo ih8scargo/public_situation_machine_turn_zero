@@ -220,6 +220,27 @@ true = reply.includesSection
 
 b_before = cards.(p)
 
+# Optional inspection of this exact pair while the original grant is current.
+verify_cr135 =
+  if output = System.get_env("PSM_CR135_EVIDENCE") do
+    a_before = cards.(issuer)
+    Code.require_file("cr135_fixture.exs", __DIR__)
+
+    current = fn ->
+      with {:ok, %{receipt: ^receipt}} <-
+             exchange.(p, "metadata", %{"invitation" => invitation}),
+           true <- cards.(p) == b_before and cards.(issuer) == a_before do
+        {receipt, a_before, b_before}
+      else
+        _ -> nil
+      end
+    end
+
+    apply(CR135Fixture, :write!, [current, output])
+    ^b_before = cards.(p)
+    current
+  end
+
 {:ok, %{observations: [%{"reference" => ref}]}} =
   Grounding.harbor_observation(issuer.token, holding, expected.(issuer), nil, "A")
 
@@ -260,6 +281,7 @@ true =
   previous.turn == 1 and previous.extent == 24 and previous.inquiry.term == selected.inquiry.term
 
 ^b_before = cards.(p)
+if verify_cr135, do: nil = verify_cr135.()
 nil = TheatreStanding.current_turn(b_before)
 ^second = cards.(issuer)
 %{current: %{extent: 27}, previous: %{extent: 24}} = course = AcquiredTail.read(second, "A")
