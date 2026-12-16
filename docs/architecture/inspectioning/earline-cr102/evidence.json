@@ -1,0 +1,465 @@
+{
+  "authority": "eb3d1f1659e0b2855de014c8686e0bd41e764223",
+  "hallReadback": "7b25ae12cddfbc8b5b2c80ece4a18842ddc2b7d7",
+  "receiptOnly": "2eaa10aa22a6a05c2c53daf809b81962516cdd99",
+  "gobbsReview": "df68bd0f4954270bb8b2fc1697b4b071fb82761b",
+  "billCR100": "f541634fda470a19852bb800c3ba103e8e9a4559",
+  "interim": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7760929295",
+  "baseline": {
+    "commit": "552cb11451cc073b4999c5e2a3403ab7cfebd7f4",
+    "witness": {
+      "phase": {
+        "new": {
+          "turn": 2,
+          "office": "new-aperture",
+          "recorded": 0.5,
+          "carried": 0.5,
+          "readout_prepared": null,
+          "readout_carried": 0.5
+        },
+        "edge": {
+          "position": "boundary"
+        },
+        "retained": {
+          "turn": 2,
+          "office": "retained-tunnel",
+          "recorded": 0.5,
+          "carried": 0,
+          "readout_prepared": null,
+          "readout_carried": 0
+        },
+        "wrong_return": "unavailable"
+      },
+      "station": {
+        "count": 17,
+        "mounted_wheel": null,
+        "chart_inverse": 4.440892098500626E-16,
+        "gauge_binding": null
+      },
+      "fixture": {
+        "turn": 2,
+        "onward_refusal": "The exact terminal-to-helical address, finite entry, loaded Roller Feet and continuing Line are unregistered.",
+        "predecessor": 1,
+        "same_file_order": true,
+        "physical_sleeve": null,
+        "distinct_reservations": [
+          0.01,
+          0.01000000000000011
+        ]
+      },
+      "economy": {
+        "full_a_b_calls": {
+          "reference": 4,
+          "regarding_station": 34
+        },
+        "full_a_b_samples": [
+          {
+            "reductions": 2032622,
+            "micros": 29248
+          },
+          {
+            "reductions": 2027310,
+            "micros": 35274
+          },
+          {
+            "reductions": 2029486,
+            "micros": 23746
+          },
+          {
+            "reductions": 2027558,
+            "micros": 32256
+          },
+          {
+            "reductions": 2020011,
+            "micros": 32201
+          },
+          {
+            "reductions": 2021356,
+            "micros": 25655
+          },
+          {
+            "reductions": 2021715,
+            "micros": 21917
+          }
+        ],
+        "subset_same_exact_output": true,
+        "subset_samples": [
+          {
+            "share": {
+              "reductions": 238547,
+              "micros": 3693
+            },
+            "recompute": {
+              "reductions": 830009,
+              "micros": 9682
+            }
+          },
+          {
+            "share": {
+              "reductions": 238181,
+              "micros": 1621
+            },
+            "recompute": {
+              "reductions": 826923,
+              "micros": 7481
+            }
+          },
+          {
+            "share": {
+              "reductions": 238031,
+              "micros": 1744
+            },
+            "recompute": {
+              "reductions": 826360,
+              "micros": 12342
+            }
+          },
+          {
+            "share": {
+              "reductions": 236872,
+              "micros": 2126
+            },
+            "recompute": {
+              "reductions": 825113,
+              "micros": 6344
+            }
+          },
+          {
+            "share": {
+              "reductions": 244160,
+              "micros": 4880
+            },
+            "recompute": {
+              "reductions": 830196,
+              "micros": 10182
+            }
+          },
+          {
+            "share": {
+              "reductions": 240162,
+              "micros": 3514
+            },
+            "recompute": {
+              "reductions": 834020,
+              "micros": 10196
+            }
+          },
+          {
+            "share": {
+              "reductions": 239856,
+              "micros": 6039
+            },
+            "recompute": {
+              "reductions": 833647,
+              "micros": 13345
+            }
+          }
+        ],
+        "same_fixture": true,
+        "no_app_started": true
+      }
+    }
+  },
+  "successor": {
+    "commit": "f4b225cd67036c11643d2c457e4e710b61dac553",
+    "witness": {
+      "phase": {
+        "new": {
+          "turn": 2,
+          "office": "new-aperture",
+          "recorded": 0.5,
+          "carried": 0.5,
+          "readout_prepared": 0.5,
+          "readout_carried": 0.5
+        },
+        "edge": {
+          "position": "beyond",
+          "interval": "beyond",
+          "near_edge": true
+        },
+        "retained": {
+          "turn": 2,
+          "office": "retained-tunnel",
+          "recorded": 0.5,
+          "carried": 0,
+          "readout_prepared": 0.5,
+          "readout_carried": 0
+        },
+        "wrong_return": null
+      },
+      "station": {
+        "count": 17,
+        "mounted_wheel": null,
+        "chart_inverse": 4.440892098500626E-16,
+        "gauge_binding": null
+      },
+      "fixture": {
+        "turn": 2,
+        "onward_refusal": "The exact terminal-to-helical address, finite entry, loaded Roller Feet and continuing Line are unregistered.",
+        "predecessor": 1,
+        "same_file_order": true,
+        "physical_sleeve": null,
+        "distinct_reservations": [
+          0.01,
+          0.01000000000000011
+        ]
+      },
+      "economy": {
+        "full_a_b_calls": {
+          "reference": 4,
+          "regarding_station": 34
+        },
+        "full_a_b_samples": [
+          {
+            "reductions": 2033871,
+            "micros": 41944
+          },
+          {
+            "reductions": 2029497,
+            "micros": 44070
+          },
+          {
+            "reductions": 2046178,
+            "micros": 39501
+          },
+          {
+            "reductions": 2030038,
+            "micros": 35490
+          },
+          {
+            "reductions": 2026103,
+            "micros": 29761
+          },
+          {
+            "reductions": 2025126,
+            "micros": 44213
+          },
+          {
+            "reductions": 2025754,
+            "micros": 31231
+          }
+        ],
+        "subset_same_exact_output": true,
+        "subset_samples": [
+          {
+            "share": {
+              "reductions": 238796,
+              "micros": 3308
+            },
+            "recompute": {
+              "reductions": 832994,
+              "micros": 11000
+            }
+          },
+          {
+            "share": {
+              "reductions": 242156,
+              "micros": 3845
+            },
+            "recompute": {
+              "reductions": 835470,
+              "micros": 9504
+            }
+          },
+          {
+            "share": {
+              "reductions": 242712,
+              "micros": 20639
+            },
+            "recompute": {
+              "reductions": 835667,
+              "micros": 10694
+            }
+          },
+          {
+            "share": {
+              "reductions": 239752,
+              "micros": 2444
+            },
+            "recompute": {
+              "reductions": 834738,
+              "micros": 12010
+            }
+          },
+          {
+            "share": {
+              "reductions": 239557,
+              "micros": 2588
+            },
+            "recompute": {
+              "reductions": 838571,
+              "micros": 19197
+            }
+          },
+          {
+            "share": {
+              "reductions": 239326,
+              "micros": 3765
+            },
+            "recompute": {
+              "reductions": 836553,
+              "micros": 21211
+            }
+          },
+          {
+            "share": {
+              "reductions": 244903,
+              "micros": 4247
+            },
+            "recompute": {
+              "reductions": 832246,
+              "micros": 14776
+            }
+          }
+        ],
+        "same_fixture": true,
+        "no_app_started": true
+      }
+    }
+  },
+  "presenter": {
+    "head": "f4b225cd67036c11643d2c457e4e710b61dac553",
+    "scope": "isolated actual presenter, synthetic callback data",
+    "unavailable": {
+      "draws": 0,
+      "refreshed": true
+    },
+    "obsoleteTokenRefused": true,
+    "supersededOccasionDiscarded": true,
+    "valid": {
+      "draws": 1,
+      "prepared": 0.5,
+      "carried": 0
+    }
+  },
+  "connected": {
+    "build": "f4b225cd67036c11643d2c457e4e710b61dac553",
+    "sleeve": [
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      },
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      }
+    ],
+    "eye": {
+      "perch": 4.790271226415097,
+      "passage": 1.317524142757886
+    },
+    "light": {
+      "perch": 4.790271226415097,
+      "passage": null
+    }
+  },
+  "tests": {
+    "native": 13,
+    "javaScript": 5,
+    "failures": 0,
+    "seed": 102101,
+    "nativeFiles": [
+      "test/cr091_test.exs",
+      "test/cr094_test.exs",
+      "test/cr101_test.exs"
+    ],
+    "connectedDriver": "test/browser/cr094.mjs"
+  },
+  "scope": {
+    "graph": "The matched no-start BEAM process measures ordinary read computation and a separate exact-output helical subset.",
+    "connected": "One disposable connected paired private replay of the current corrective executable. Actual standard isolated acquisition, existing private invitation before Receive, reciprocal read and exact Return.",
+    "membrane": "The distinct receiving-Harbor metadata route, sender YT Harbor and own Looking appointment were unavailable in the published operative. Existing private Hailing is separately scoped.",
+    "inherited": "Earlier origin echo, duplicate, withholding and older refresh evidence remains attributed. This run establishes no SQL, renderer, network or end-to-end improvement.",
+    "appSourceChanged": false
+  }
+}
