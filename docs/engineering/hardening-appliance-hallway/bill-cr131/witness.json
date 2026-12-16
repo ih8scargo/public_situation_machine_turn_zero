@@ -1,0 +1,218 @@
+{
+  "sources": {
+    "docs/engineering/hardening-appliance-hallway/gobbs-cr130/verification.json": {
+      "commit": "5b985ce63fd4786dc02e66fdfa9c083ad2497249",
+      "sha256": "a25a47d945df85c1a4e2623b77ee481db59cf13fc69ee9764f72aff762f254f8"
+    },
+    "priv/grounding/twentieth/lawful-relationings.json": {
+      "commit": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+      "sha256": "dee2d5c25eb2270373ca084e2789c4e2dc3eac4817b945f991f5a3df2a20b7e9"
+    },
+    "docs/architecture/inspectioning/machine-atlas/third/rail-source.json": {
+      "commit": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+      "sha256": "78e8c654fc7ec371054d696b8835f563274112682026c806b1c6ae2e7d7e36a8"
+    },
+    "priv/grounding/eighteenth/configurationings.json": {
+      "commit": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+      "sha256": "cd506a34440d6eb42d77dd8d42ff0912d797f1e2a73b0ac0e5d1e784c498a01b"
+    },
+    "priv/grounding/twentieth/twentieth-c-relationings.json": {
+      "commit": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+      "sha256": "915312e1f1bcee59f4f1d711389828155c7e5d0b18a49c6203e69ab7bcbaa752"
+    },
+    "docs/architecture/inspectioning/one-working-machine/composition.json": {
+      "commit": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+      "sha256": "ac8b8e2976d03893c1c14f19b2c1421ccbcc23250faaf72b16a118c8d1f36bf9"
+    }
+  },
+  "signed": {
+    "maxResidual": 4.440892098500626e-16,
+    "plus": [
+      [
+        1.0,
+        0,
+        6.123233995736766e-17
+      ],
+      -0.32
+    ],
+    "minus": [
+      [
+        -1.0,
+        0,
+        6.123233995736766e-17
+      ],
+      0.32
+    ],
+    "controls": {
+      "material": "held: scope/order",
+      "phase": "held: scope/order",
+      "recipient": "held: scope/order",
+      "order": "held: scope/order",
+      "correct": "retain",
+      "sign": "rebuild derived sign from A",
+      "multiple": "held: conflicting witnesses",
+      "ambiguous": "held: underdetermined"
+    },
+    "centerInB": [
+      8.498361316135508,
+      4.06411380411087,
+      -1.23
+    ],
+    "ownBaxisGap": 0.860813615594188,
+    "barA": [
+      [
+        1.8,
+        1.1,
+        -1
+      ],
+      [
+        4.2,
+        1.1,
+        -1
+      ]
+    ],
+    "barImage": [
+      [
+        4.8,
+        4.02,
+        -0.7000000000000002
+      ],
+      [
+        7.2,
+        4.02,
+        -0.7000000000000002
+      ]
+    ],
+    "camera": {
+      "REVISION": "184",
+      "rows": [
+        {
+          "local": [
+            -1.9999999999999991,
+            -8.881784197001254e-16,
+            0
+          ],
+          "ndc": [
+            0.6516333363178988,
+            0,
+            0.9899587775095776
+          ],
+          "inside": true,
+          "forward": 1.1102230246251565e-15,
+          "roundtrip": 3.3401295412136576e-14
+        },
+        {
+          "local": [
+            1.9999999999999991,
+            -8.881784197001254e-16,
+            -8.881784197001254e-16
+          ],
+          "ndc": [
+            -1.861452065716913,
+            0,
+            0.9705425590506076
+          ],
+          "inside": false,
+          "forward": 1.1957467920563633e-15,
+          "roundtrip": 3.66205343881779e-15
+        }
+      ],
+      "flatCollision": 0,
+      "depths": [
+        0.9849242270709607,
+        0.9926704902806358
+      ],
+      "det": 1.0000000000000002
+    }
+  },
+  "retention": {
+    "railSamples": 169,
+    "events": [
+      "rest",
+      "pulse",
+      "stage",
+      "particular",
+      "turn"
+    ],
+    "changed": [
+      [
+        "rail",
+        "bar",
+        "excursion",
+        "registration",
+        "preview",
+        "clock",
+        "wave",
+        "status"
+      ],
+      [
+        "clock",
+        "wave"
+      ],
+      [
+        "preview"
+      ],
+      [
+        "excursion",
+        "wave"
+      ],
+      [
+        "registration",
+        "preview",
+        "status"
+      ]
+    ],
+    "full": {
+      "nodes": 40,
+      "bytes": 91204,
+      "byEvent": [
+        18194,
+        18196,
+        18230,
+        18312,
+        18272
+      ],
+      "medianUs": 5098.19,
+      "peakPythonBytes": 162258
+    },
+    "selective": {
+      "nodes": 16,
+      "bytes": 19008,
+      "byEvent": [
+        18194,
+        46,
+        78,
+        366,
+        324
+      ],
+      "medianUs": 1040.54,
+      "peakPythonBytes": 74014
+    },
+    "lost": {
+      "nodes": 22,
+      "bytes": 36954,
+      "byEvent": [
+        18194,
+        46,
+        78,
+        18312,
+        324
+      ],
+      "medianUs": 1989.69,
+      "peakPythonBytes": 100251
+    },
+    "validationAlone": {
+      "medianUs": 1.72,
+      "peakPythonBytes": 112
+    },
+    "stale": "refused",
+    "equal": true,
+    "glassGaps": [
+      0.0,
+      0.03750000000000009,
+      0.04999999999999982,
+      0.03750000000000009,
+      0.0
+    ]
+  }
+}
