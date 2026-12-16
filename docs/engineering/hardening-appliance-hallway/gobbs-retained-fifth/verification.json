@@ -1,0 +1,590 @@
+{
+  "baseline": "77e4bfdc2298f72bdf2c51483f4ff62ee3f3bc03",
+  "candidate": "4755bcd410e8c4656eff32621c1bfae67718adc1",
+  "native": {
+    "build": "4755bcd410e8c4656eff32621c1bfae67718adc1",
+    "bearings": [
+      50.98675990920441,
+      50.98675990920441,
+      51.22980245596883,
+      51.22980245596883
+    ],
+    "openings": [
+      1,
+      1,
+      3,
+      3
+    ],
+    "turns": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "phases": [
+      "confirmed",
+      "retained",
+      "confirmed",
+      "retained"
+    ],
+    "electedPivotDegrees": 20,
+    "laterRoadDeparture": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "laterRoadDeveloped": 0,
+    "heldFirstTail": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "electedTail": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "electedPinning": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "fourA": [
+      [
+        5.912149352650914,
+        -0.3700000000000001,
+        1.0008405251520907
+      ],
+      [
+        5.084573279620102,
+        -0.3700000000000001,
+        -2.9126129169303496
+      ],
+      [
+        5.084573279620102,
+        3.63,
+        -2.9126129169303496
+      ],
+      [
+        5.912149352650914,
+        3.63,
+        1.0008405251520907
+      ]
+    ],
+    "fourB": [
+      [
+        8.912149352650914,
+        6.0208405251520904,
+        0.77
+      ],
+      [
+        8.084573279620102,
+        2.10738708306965,
+        0.77
+      ],
+      [
+        8.084573279620102,
+        2.10738708306965,
+        -3.23
+      ],
+      [
+        8.912149352650914,
+        6.0208405251520904,
+        -3.23
+      ]
+    ],
+    "clothA": [
+      [
+        2.5449818008678196,
+        1.275,
+        -0.9967643906016479
+      ],
+      [
+        2.346363543340424,
+        1.275,
+        -1.9359932167014333
+      ],
+      [
+        2.346363543340424,
+        1.4949999999999997,
+        -1.9359932167014333
+      ],
+      [
+        2.5449818008678196,
+        1.4949999999999997,
+        -0.9967643906016479
+      ]
+    ],
+    "xtTowardYtA": [
+      [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      [
+        5.498361316135508,
+        7.63,
+        -0.9558861958891294
+      ]
+    ],
+    "ytTowardYtA": [
+      [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      [
+        5.498361316135508,
+        7.63,
+        -0.9558861958891294
+      ]
+    ],
+    "twoTowardThreeA": [
+      [
+        3,
+        1,
+        -3
+      ],
+      [
+        6,
+        3.02,
+        -2
+      ]
+    ],
+    "materialFifthPoint": null,
+    "chartControl": "A/B of one signed Holding",
+    "reReferenceStayedAtTurn": 1,
+    "staleNeedleRefused": true,
+    "cancelAndStaleSweepRefused": true,
+    "reciprocalAndRepeatSweepRefused": true,
+    "signedNeedleAndStitching": true
+  },
+  "tests": {
+    "retry": {
+      "timeoutMs": 180000,
+      "maxCases": 4,
+      "reason": "The first exact-candidate full run reached the default 60-second timeout in the inherited RoomFromHere geometry test under concurrent checks. Its isolated replay passed."
+    },
+    "candidateExUnit": {
+      "total": 680,
+      "failures": 0,
+      "skipped": 1,
+      "seed": 754177
+    },
+    "javascript": {
+      "total": 302,
+      "failures": 0
+    },
+    "focused": {
+      "total": 18,
+      "failures": 0
+    },
+    "interimLimit": "02e9f278 joined the signed purchase and Head but preserved the Tail endpoint only. The addressed adverse replay demonstrated a changed direction. a77c93db retains the exact prior Tail and signs the different Road terminal. 221e9fac preserves the native finite-incidence keys on Cabinet reload. Its retained TURN 4 browser comparison timed out because the continuity reader withheld its native departure; 4755bcd4 recovered the signed preceding opening frame and stationary Road."
+  },
+  "connected": {
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession",
+    "ordinary": {
+      "driver": "test/browser/cr143.mjs",
+      "checks": [
+        {
+          "turn": 0,
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "exactReturn": true,
+          "unchanged": true,
+          "stations": 17,
+          "fifth": null,
+          "chartInverse": true,
+          "addedBytes": 10057,
+          "signedReceiptPresent": false
+        },
+        {
+          "turn": 1,
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "exactReturn": true,
+          "unchanged": true,
+          "stations": 17,
+          "fifth": "confirmed",
+          "chartInverse": true,
+          "addedBytes": 21489,
+          "signedReceiptPresent": true
+        },
+        {
+          "turn": 2,
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "exactReturn": true,
+          "unchanged": true,
+          "stations": 17,
+          "fifth": "confirmed",
+          "chartInverse": true,
+          "addedBytes": 20731,
+          "signedReceiptPresent": true
+        },
+        {
+          "turn": 2,
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "exactReturn": true,
+          "unchanged": true,
+          "stations": 17,
+          "fifth": "confirmed",
+          "chartInverse": true,
+          "addedBytes": 20731,
+          "signedReceiptPresent": true
+        },
+        {
+          "turn": 2,
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "exactReturn": true,
+          "unchanged": true,
+          "stations": 17,
+          "fifth": "confirmed",
+          "chartInverse": true,
+          "addedBytes": 20731,
+          "signedReceiptPresent": true
+        }
+      ]
+    },
+    "retained": {
+      "adaptation": "CR-143 ordinary navigation on the persisted TURN 4 owner with opening 3 and exact chart/Return checks. The extra keyboard probe timed out with Enter; using Space on the details summary and Read the Line button completed the check.",
+      "checks": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "turn": 4,
+          "opening": 3,
+          "phase": "retained",
+          "precedingHeadTurn": 3,
+          "bothCharts": true,
+          "exactReturn": true
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "turn": 4,
+          "opening": 3,
+          "phase": "retained",
+          "precedingHeadTurn": 3,
+          "bothCharts": true,
+          "exactReturn": true
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "turn": 4,
+          "opening": 3,
+          "phase": "retained",
+          "precedingHeadTurn": 3,
+          "bothCharts": true,
+          "exactReturn": true
+        }
+      ]
+    },
+    "footings": {
+      "driver": "test/browser/cr143_framing.mjs",
+      "checks": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "variants": [
+            {
+              "relation": "within",
+              "carrier": "snail-radial-arc-v1/12",
+              "prior": "snail-radial-arc-v1/24",
+              "margins": [
+                0.06540667128785102,
+                0.015406671287851129
+              ],
+              "interval": [
+                -0.15173362761035483,
+                0.04
+              ],
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "within",
+              "carrier": "snail-radial-arc-v1/24",
+              "prior": "snail-radial-arc-v1/12",
+              "margins": [
+                0.06834310678575548,
+                0.008582058108821664
+              ],
+              "interval": [
+                -0.15306870008210352,
+                0.04
+              ],
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "alongside",
+              "carrier": "snail-radial-arc-v1/12",
+              "prior": "snail-radial-arc-v1/24",
+              "margins": [
+                0.06540667128785102,
+                0.015406671287851129
+              ],
+              "interval": null,
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "alongside",
+              "carrier": "snail-radial-arc-v1/24",
+              "prior": "snail-radial-arc-v1/12",
+              "margins": [
+                0.06834310678575548,
+                0.008582058108821664
+              ],
+              "interval": null,
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            }
+          ],
+          "turn": 0,
+          "unchanged": true,
+          "returned": true,
+          "stale": true,
+          "floor": [
+            3,
+            0,
+            -2
+          ]
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "variants": [
+            {
+              "relation": "within",
+              "carrier": "snail-radial-arc-v1/12",
+              "prior": "snail-radial-arc-v1/24",
+              "margins": [
+                0.06540667128785102,
+                0.015406671287851129
+              ],
+              "interval": [
+                -0.15173362761035483,
+                0.04
+              ],
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "within",
+              "carrier": "snail-radial-arc-v1/24",
+              "prior": "snail-radial-arc-v1/12",
+              "margins": [
+                0.06834310678575548,
+                0.008582058108821664
+              ],
+              "interval": [
+                -0.15306870008210352,
+                0.04
+              ],
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "alongside",
+              "carrier": "snail-radial-arc-v1/12",
+              "prior": "snail-radial-arc-v1/24",
+              "margins": [
+                0.06540667128785102,
+                0.015406671287851129
+              ],
+              "interval": null,
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "alongside",
+              "carrier": "snail-radial-arc-v1/24",
+              "prior": "snail-radial-arc-v1/12",
+              "margins": [
+                0.06834310678575548,
+                0.008582058108821664
+              ],
+              "interval": null,
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            }
+          ],
+          "turn": 0,
+          "unchanged": true,
+          "returned": true,
+          "stale": true,
+          "floor": [
+            3,
+            0,
+            -2
+          ]
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "variants": [
+            {
+              "relation": "within",
+              "carrier": "snail-radial-arc-v1/12",
+              "prior": "snail-radial-arc-v1/24",
+              "margins": [
+                0.06540667128785102,
+                0.015406671287851129
+              ],
+              "interval": [
+                -0.15173362761035483,
+                0.04
+              ],
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "within",
+              "carrier": "snail-radial-arc-v1/24",
+              "prior": "snail-radial-arc-v1/12",
+              "margins": [
+                0.06834310678575548,
+                0.008582058108821664
+              ],
+              "interval": [
+                -0.15306870008210352,
+                0.04
+              ],
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "alongside",
+              "carrier": "snail-radial-arc-v1/12",
+              "prior": "snail-radial-arc-v1/24",
+              "margins": [
+                0.06540667128785102,
+                0.015406671287851129
+              ],
+              "interval": null,
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            },
+            {
+              "relation": "alongside",
+              "carrier": "snail-radial-arc-v1/24",
+              "prior": "snail-radial-arc-v1/12",
+              "margins": [
+                0.06834310678575548,
+                0.008582058108821664
+              ],
+              "interval": null,
+              "mounted": null,
+              "receipt": null,
+              "refused": true
+            }
+          ],
+          "turn": 0,
+          "unchanged": true,
+          "returned": true,
+          "stale": true,
+          "floor": [
+            3,
+            0,
+            -2
+          ]
+        }
+      ]
+    },
+    "freshServer": {
+      "driver": "test/browser/cr143.mjs",
+      "exactKeyboardReturn": true,
+      "check": {
+        "turn": 2,
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": "confirmed",
+        "chartInverse": true,
+        "addedBytes": 20731,
+        "signedReceiptPresent": true
+      }
+    }
+  },
+  "archive": {
+    "steeringExact": true,
+    "steeringSHA256": "08d1cea590bb020cb39bff8d1ef1305fcb416dc0d8c227a6ddefb631d650cccb",
+    "sealedMatrixExact": true,
+    "finiteRows": 48,
+    "finiteScreenDoorHits": 0,
+    "carriedVIIDoorHits": 1,
+    "railMismatch": 0.115497606
+  },
+  "sources": {
+    "appointment": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7788690816",
+    "receiving": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7788749049",
+    "interims": [
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7788865980",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7788954922"
+    ],
+    "bill": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7788177450",
+    "earline": [
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7788822142",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7788839643",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7788947516",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7789008272",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7789129957",
+      "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7789263968"
+    ]
+  }
+}
