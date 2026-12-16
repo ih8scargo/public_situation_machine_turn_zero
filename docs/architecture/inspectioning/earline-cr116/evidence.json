@@ -1,0 +1,197 @@
+{
+  "commission": "80a92da92a20b1c2b77fdd898c039fe39d271d9a",
+  "environment": "Isolated local appliance, disposable synthetic adults. No hosted appliance or audible output.",
+  "ordinary": {
+    "baselineProject": {
+      "build": "c789ed02640f85742c36b180dcfa8e395143b00f",
+      "layouts": [
+        "pointer",
+        "touch",
+        "keyboard"
+      ],
+      "explicitDeclineAndElection": true,
+      "fileUnderOwnHolding": true,
+      "stepLimit": true,
+      "relinquishmentAndExactReturn": true,
+      "recoveredOnReentry": true
+    },
+    "baselineOutgoing": {
+      "build": "c789ed02640f85742c36b180dcfa8e395143b00f",
+      "exactOccasionCountRecovered": true,
+      "currentOutcomeNeededRetainedInvitation": true,
+      "withdrawnWithoutStandingChange": true
+    },
+    "threeLayoutsReceiptAndReturn": {
+      "build": "10300fb7be6a180505fdd1fa8f4ead4ab602360e",
+      "resume": false,
+      "layouts": [
+        {
+          "layout": [
+            1280,
+            920,
+            "pointer"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "explicitNext": true,
+          "declineAndReplace": true,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": true
+        },
+        {
+          "layout": [
+            390,
+            844,
+            "touch"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "explicitNext": true,
+          "declineAndReplace": true,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": true
+        },
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "explicitNext": true,
+          "declineAndReplace": true,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": false
+        }
+      ]
+    },
+    "separateProcessReentry": {
+      "build": "10300fb7be6a180505fdd1fa8f4ead4ab602360e",
+      "resume": true,
+      "layouts": [
+        {
+          "layout": [
+            844,
+            390,
+            "keyboard"
+          ],
+          "comparison": "Station 1 · c/(c+q) = 0.9837837347781673 · 360 → 354.162145 Hz · 4.00% cap · SOUNDING is off, muted or at zero output. Secure purchase pending.",
+          "exactReturn": true,
+          "turns": [
+            1,
+            0
+          ],
+          "noMaterial": true,
+          "explicitNext": true,
+          "declineAndReplace": false,
+          "receivedUnreturned": true,
+          "returnedAndWithdrawn": true
+        }
+      ]
+    },
+    "driverForConnectedReceipt": "2d2e620cce2aabec8e2c85dce9182cfda7a97dc8",
+    "latestAuthoringAndOutgoing": {
+      "build": "abaa4faf2f7c69c2a1bc093f18d690b199e69b41",
+      "layouts": [
+        "pointer",
+        "touch",
+        "keyboard"
+      ],
+      "invalidRangeRefused": true,
+      "graphemeExcerpt": true,
+      "explicitReelectionOnChange": true,
+      "restoredIdenticalTextNeededNewElection": true,
+      "outgoingSameRangeFreshReference": true,
+      "senderReentryWithoutInvitation": true,
+      "withdrawalKeepsStanding": true
+    }
+  },
+  "native": {
+    "baseline": {
+      "build": "c789ed02640f85742c36b180dcfa8e395143b00f",
+      "result": "3 tests, 0 failures"
+    },
+    "current": {
+      "build": "abaa4faf2f7c69c2a1bc093f18d690b199e69b41",
+      "result": "7 tests, 0 failures",
+      "restoredSavedBytes": {
+        "electionReappears": false,
+        "formerGuardMatches": false,
+        "initialGuardMatches": false,
+        "staleOriginalCommandAccepted": false
+      },
+      "sameSaveClear": {
+        "oldEmptyGuardMatches": true,
+        "stalePreClearCommandAccepted": true
+      },
+      "matchedQueryTelemetryEvents": {
+        "invitation": 6,
+        "current_reference": 7
+      },
+      "expiry": "Native pure boundary covers exact expiry, one millisecond later, before issuance and missing time. No elapsed-hour browser or timing-privacy witness."
+    },
+    "focusedRegression": {
+      "build": "abaa4faf2f7c69c2a1bc093f18d690b199e69b41",
+      "result": "13 tests, 0 failures"
+    }
+  },
+  "sounding": {
+    "build": "abaa4faf2f7c69c2a1bc093f18d690b199e69b41",
+    "productionConsumerSilentBoundaryReplay": {
+      "trustedEnableQuiet": true,
+      "mutedOrZeroQuiet": true,
+      "boundedProfiles": [
+        [
+          360,
+          342
+        ],
+        [
+          440,
+          418
+        ]
+      ],
+      "noSilentRetuning": true,
+      "duplicateSelectionDiscarded": true,
+      "repeatedInFlightCollapsed": true,
+      "replacedOrRefusedPreviewDisposed": true,
+      "staleSourceIgnored": true,
+      "returnCancelsQueuedReply": true,
+      "lateEnableQuietAfterReturnAndDestroy": true,
+      "noAudioDevice": true
+    },
+    "existingJsTest": "pass 1",
+    "securePurchase": "pending",
+    "originalScaleAndStationPlate": "awaiting Human"
+  },
+  "priorAdverseGeometry": {
+    "receivingSeal": "0bf43c7963ce45eaf4f297b33516031517adbda1",
+    "orderedJ06Interval": [
+      2,
+      10
+    ],
+    "retainedViewBDepth": 1.946050513,
+    "nearEdgeShortfall": 0.053949487,
+    "sharedLineLength": 4,
+    "sharedArea": 0,
+    "retainedViewABeyond": 4,
+    "independentViewBBeyond": 4,
+    "fixedPurchaseSweep": "open",
+    "noNewPhysicalQualification": true
+  }
+}

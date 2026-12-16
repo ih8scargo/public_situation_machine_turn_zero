@@ -154,3 +154,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-109 · Receipt of Hailing](gobbs-cr109/README.md) · [connected evidence](gobbs-cr109/verification.json) · [Hallway Return](returns/gobbs-cr109.json) · c789ed02. Explicit yes at TURN 0, separate answer, eight beyond results and continuing physical holds.
 
 - [Gobbs CR-115 Receiving Return](gobbs-cr115/receiving.md) carries the CR-109 seal and three Human elections.
+
+- Earline CR-116 independently inspected continuing Furnishing, current sender Hailing, source continuity and SOUNDING. The executable at `abaa4fa` corrects the restored-source NEXT case. An older command can still re-elect after Clear NEXT on the same saved source. The ordinary and silent lifecycle witnesses retain the earlier finite and physical holds. [Inspection](../../architecture/inspectioning/earline-cr116/continuity.md) · [Evidence](../../architecture/inspectioning/earline-cr116/evidence.json) · [Return](../../architecture/constitutional-invariants/rounds/earline-cr116-continuity/return.json) · [Earline station](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37).
