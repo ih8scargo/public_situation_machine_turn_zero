@@ -35,3 +35,7 @@ The sources describe the **nozzle** as a mounting-able passage and give a signed
 ## RESETTING THE LINE · fourth Human Appointmenting
 
 Only explicit withdrawal from STAGING FOR STANDING at the particular prospective WEDGING affords its release and restoration of the originating XT TOWARD YT Line. Dismissing Consoling keeps held material and Time. Qualified material RE-STEP has its own securing and relinquishment. The exact earlier formal Inscriptioning and lawful disposition of a still-held uncommitted TERM remain outstanding. [Fourth Human Appointmenting §TEN](round-four-appointmenting.txt)
+
+## Developmental draft bank — December 16
+
+- [HALF-EXTENT HERE / OVER ACROSS — ALONGSIDE WITH](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f6057d960c7cbefa346d60b901905ad99bb24734/docs/architecture/constitutional-operationings/half-extent-alongside-with-inscriptioning-draft-2026-12-16.md) — Human-authored exact draft; opening favored, latter reciprocal passage open to Discussioning. No material surface or operative Card mapping appointed. Earline to recover source-bound candidate OUT-Reading-Mentings.
