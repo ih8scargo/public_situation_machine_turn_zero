@@ -160,6 +160,35 @@ true = AtRestStorybooking.cob(altered, "A").following.tip == drawn
 true = AtRestStorybooking.cob(altered, "A").first_xt_lineage == a.first_xt_lineage
 nil = AtRestStorybooking.cob(altered, "A").first_xt_lineage.fold
 
+# The COB is the Tip of the Pointer. A reversed presentation has a
+# different visible Tip and cannot transfer the acquired occurrence.
+present_a = HeldPurchase.pointer(pose, "A")
+present_b = HeldPurchase.pointer(pose, "B")
+true = present_a.tip == drawn and present_a.origin == origin
+true = present_b.tip == CardRelationings.point(drawn, "B")
+true = present_b.origin == CardRelationings.point(origin, "B")
+true = max(present_a.inverse, present_b.inverse) < 1.0e-9
+true = a.following.tip == present_a.tip and b.following.tip == present_b.tip
+
+exchanged =
+  put_in(acquired, ["native", "A"], %{pose | pointer: %{pointer | tip: origin, cob: drawn}})
+
+exchanged_a = AtRestStorybooking.cob(exchanged, "A")
+true = exchanged_a.following.tip == origin and exchanged_a.following.tip != drawn
+true = exchanged_a.first_xt_lineage == a.first_xt_lineage
+nil = exchanged_a.first_xt_lineage.fold
+^turn = TheatreStanding.current_turn(exchanged)
+
+for name <- [:xt_to_xt, :xt_toward_yt, :yt_toward_yt] do
+  true = b[name] == Enum.map(a[name], &CardRelationings.point(&1, "B"))
+end
+
+halves =
+  a.division |> Enum.chunk_every(2, 1, :discard) |> Enum.map(fn [p, q] -> norm(sub(q, p)) end)
+
+true = Enum.all?(halves, &(abs(&1 - 0.5) < 1.0e-9))
+true = b.division == Enum.map(a.division, &CardRelationings.point(&1, "B"))
+
 returned = observe.(owner, "return", %{})
 nil = AtRestStorybooking.following(returned, "A").tip
 nil = AtRestStorybooking.cob(returned, "A")
@@ -259,7 +288,19 @@ result = %{
     same_pose_second_contact: nil,
     prepared_seam_sweep: seam_sweep
   },
-  responsive_point: %{tip: drawn, leaves_proposal_unchanged: true},
+  responsive_point: %{
+    ordered_a: [present_a.origin, present_a.tip],
+    ordered_b: [present_b.origin, present_b.tip],
+    registered_extent: extent,
+    inverse: max(present_a.inverse, present_b.inverse),
+    leaves_proposal_unchanged: true,
+    exchanged_origin_tip_creates_no_fold: true
+  },
+  continuing_offices: %{
+    native: Map.take(a, [:xt_to_xt, :xt_toward_yt, :yt_toward_yt]),
+    reciprocal: Map.take(b, [:xt_to_xt, :xt_toward_yt, :yt_toward_yt]),
+    appointed_halves: halves
+  },
   elected_pointing: %{
     first_pivot: 4,
     second_pivot: 9,
