@@ -1798,6 +1798,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
            card_evidence(id, scope, row.standing["lanes"], role, operation, data),
          {:ok, next} <-
            CardMotor.command(cards, role, operation, Map.put(evidence, "holding", holding)),
+         false <-
+           operation == "sounding_profile" and is_map_key(data, :bar_session) and next === cards,
          {:ok, next} <- AuthoredOrigin.bind(next, origin, identity),
          next = bind_rooming_receipt(next, pending),
          now = DateTime.utc_now(),
@@ -1815,6 +1817,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       saved = %{row.standing | "lanes" => lanes}
       {:committed, next, save(row, id, saved, row.revision, now)}
     else
+      true -> {:replayed, cards}
       {:error, reason} -> Repo.rollback(reason)
     end
   end

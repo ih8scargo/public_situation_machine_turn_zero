@@ -55,16 +55,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestScore do
     with true <- guard == source.guard,
          :ok <- AtRestOnOn.check_subject(cards, holding, state.subject),
          {:ok, value} <- replacement(source, data["choice"]) do
-      # A single predecessor, no recursive history. Clearing removes both.
-      prior = if value && source.occupied, do: Map.take(cards["barScore"], ~w(key version choice))
+      # Equality is meaningful only after current subject, key and guard checks.
+      if value != nil and value == source.choice do
+        {:ok, cards}
+      else
+        # A single predecessor, no recursive history. Clearing removes both.
+        prior =
+          if value && source.occupied, do: Map.take(cards["barScore"], ~w(key version choice))
 
-      {:ok,
-       Map.put(cards, "barScore", %{
-         "prior" => prior,
-         "key" => source.key,
-         "version" => source.version + 1,
-         "choice" => value
-       })}
+        {:ok,
+         Map.put(cards, "barScore", %{
+           "prior" => prior,
+           "key" => source.key,
+           "version" => source.version + 1,
+           "choice" => value
+         })}
+      end
     else
       false -> {:error, "The score, source or Tone changed. Read the signed station again."}
       error -> error
