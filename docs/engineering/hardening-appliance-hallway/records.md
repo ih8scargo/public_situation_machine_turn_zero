@@ -144,3 +144,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-101 · two private Harbor offices](gobbs-cr101/interim.md#two-private-harbor-offices) records a TURN 0 visitor without a prior receipt, refusals and exact Return on d18e4447.
 
 - [Gobbs CR-103 · continuing CR-101](gobbs-cr101/receiving.md#cr-103--deterministic-cob-inquiry) records the confirmed persistence and restart witness on 3fe47cbb.
+
+## Continuing Earline Inspectioning
+
+- [CR-106 receipt](../../architecture/inspectioning/earline-cr106/receiving.md) and [independent authority, custody and coiling inspection](../../architecture/inspectioning/earline-cr106/authority.md) carry CR-060 and CR-102 forward on Gobbs's `01d3293e`. The separate exact-source prospective COB disposition remains open. [Evidence](../../architecture/inspectioning/earline-cr106/evidence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-cr106-authority/return.json) · [Earline #37](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37).

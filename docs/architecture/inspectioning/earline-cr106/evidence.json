@@ -1,0 +1,165 @@
+{
+  "authority": "0c2f60e4292ac4c87a1767cbf5f66596b935f8e4",
+  "operative": "01d3293e7295ff68c010874081aeeb76bead3f3f",
+  "initialExecutable": "c5aec4cf981293d76ef961cb336107c2d622a4e3",
+  "native": {
+    "fixture": "isolated synthetic adults",
+    "passed": 4,
+    "seed": 106,
+    "controls": [
+      "changed saved source requires a fresh exact preview",
+      "TURN 0 regard has separate recipient optics and no material receipt",
+      "withdrawing a later pending offer preserves a received derivative",
+      "scoped proposal, wrong Holding and actor refused, re-entry preserves authority"
+    ],
+    "queryEventsPerRead": {
+      "own": 5,
+      "visiting": 6,
+      "repetitions": 3,
+      "transactionEventsIncluded": true
+    }
+  },
+  "descriptions": {
+    "passed": 2
+  },
+  "coiling": {
+    "comparison": {
+      "reuse_calls": {
+        "reference": 0,
+        "regarding_station": 0
+      },
+      "same_exact_a_b_output": true,
+      "fresh_calls": {
+        "reference": 4,
+        "regarding_station": 0
+      }
+    },
+    "turn": 2,
+    "signedStations": 17,
+    "inverseResidual": 4.440892098500626e-16,
+    "separateReservations": [
+      0.01,
+      0.01000000000000011
+    ],
+    "carriedAndPrepared": {
+      "new": {
+        "turn": 2,
+        "office": "new-aperture",
+        "recorded": 0.5,
+        "carried": 0.5,
+        "readout_prepared": 0.5,
+        "readout_carried": 0.5
+      },
+      "edge": {
+        "position": "beyond",
+        "interval": "beyond",
+        "near_edge": true
+      },
+      "retained": {
+        "turn": 2,
+        "office": "retained-tunnel",
+        "recorded": 0.5,
+        "carried": 0,
+        "readout_prepared": 0.5,
+        "readout_carried": 0
+      },
+      "wrong_return": null
+    },
+    "nativeSubsetReductions": [
+      [
+        831241,
+        238594
+      ],
+      [
+        831086,
+        237418
+      ],
+      [
+        832471,
+        239019
+      ],
+      [
+        833448,
+        238069
+      ],
+      [
+        836949,
+        239167
+      ],
+      [
+        832925,
+        238472
+      ],
+      [
+        842624,
+        239010
+      ]
+    ],
+    "finiteEntryRefused": true,
+    "mountedSleeve": null,
+    "gaugeBinding": null
+  },
+  "ordinary": {
+    "full": [
+      {
+        "eye": 1.3175241427578879,
+        "light": null,
+        "sail": 0.21119999999999972,
+        "changedPreviewRefused": true,
+        "wrongHoldingRefused": true,
+        "recipientSubstitutionRefused": true,
+        "section": {
+          "bounds": [
+            2,
+            10
+          ],
+          "inverse": 3.552713678800501e-15,
+          "cloth": [
+            "outside",
+            "outside",
+            "outside",
+            "outside"
+          ],
+          "seventh": [
+            "beyond",
+            "beyond",
+            "beyond",
+            "beyond"
+          ]
+        },
+        "gap": 1.0340595063418256,
+        "inverse": 0,
+        "retained": true,
+        "unreturned": true,
+        "lateReplyDiscarded": true,
+        "wrongPurpose": true,
+        "prematureRefused": true,
+        "declined": true,
+        "withdrawn": true,
+        "sourceChanged": true,
+        "returned": true,
+        "visitorTurn": 0
+      },
+      {
+        "filed": true,
+        "draftOnly": true,
+        "cartridgeSubstitutionRefused": true,
+        "wrongFileRefused": true,
+        "staleWithdrawalRefused": true,
+        "replacement": true,
+        "restartVerified": false,
+        "filedEye": 4.790271226415097,
+        "filedLight": null
+      }
+    ],
+    "turnZero": {
+      "bothTurnZero": true,
+      "exactSelectedExtent": true,
+      "receivingOpticsDistinct": true,
+      "privateUnanswered": true,
+      "returnPreservedStanding": true,
+      "continuedLooking": true
+    },
+    "restart": true
+  }
+}
