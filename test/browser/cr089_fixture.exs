@@ -115,6 +115,9 @@ prepare = fn crossed ->
     )
 
   %{binding: %{turn: 2} = binding} = SameMaterialSource.read(second)
+  %{cards: restored} = Grounding.diorama_standing(token)
+  %{binding: %{term: term}} = SameMaterialSource.read(restored)
+  true = binding.term == term
   alias PublicSituationMachineTurnZero.Architecture.{SameMaterialCourse, SameMaterialGeometry}
   read = SameMaterialCourse.read(second, "B", binding.token, 1)
   m = SameMaterialGeometry.mount(second, "A")

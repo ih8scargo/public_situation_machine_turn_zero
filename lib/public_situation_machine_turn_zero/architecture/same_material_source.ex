@@ -82,14 +82,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialSource do
          %{"material" => ^material, "turn" => ^index, "revision" => ^term} = result <-
            head_tail["result"],
          true <- custody["result"] == result,
-         true <-
-           custody ==
-             OperativeStringing.read(
-               %{"draftDigest" => term, "pocket" => @pocket},
-               road,
-               head_tail,
-               source
-             ),
+         expected <-
+           OperativeStringing.read(
+             %{"draftDigest" => term, "pocket" => @pocket},
+             road,
+             head_tail,
+             source
+           ),
+         true <- custody == expected or custody == persisted(expected),
          true <-
            receipt["pinning"] == turn["succession"]["pin"] and
              receipt["bearing"] == turn["bearing"],
@@ -161,6 +161,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialSource do
       _ -> nil
     end
   end
+
+  # The live ClosingFraming SIXTH faces have atom keys. Grounding persists
+  # them as JSON. Compare the complete expected receipt in either native
+  # representation, without casting any input keys to atoms.
+  defp persisted(expected), do: expected |> Jason.encode!() |> Jason.decode!()
 
   # Earlier exact receipts are readable without rewriting their historical ledger.
   defp valid_reservation?(%{"cubicalReservation" => stored} = ledger, reservation) do

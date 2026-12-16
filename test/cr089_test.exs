@@ -151,6 +151,32 @@ defmodule CR089Test do
     assert read(changed, "A", 1).occurrence == a.occurrence
   end
 
+  test "persisted SIXTH faces preserve custody and refuse a changed corner on reload" do
+    {_, _, cards} = acquire()
+    persisted = cards |> Jason.encode!() |> Jason.decode!()
+
+    for chart <- ~w(A B) do
+      assert read(persisted, chart, 1).presentation.center ==
+               read(cards, chart, 1).presentation.center
+    end
+
+    path = [
+      "traversaling_purchase",
+      "turns",
+      Access.at(1),
+      "reciprocalSuccession",
+      "stringingCustody",
+      "machineDatum",
+      "sixth",
+      Access.at(0),
+      "B",
+      "corners",
+      Access.at(0)
+    ]
+
+    refute SameMaterialSource.read(put_in(persisted, path, [0, 0, 0]))
+  end
+
   test "stale custody, substituted receiver, shifted Road and misordered marks refuse" do
     {_, _, cards} = acquire()
 
