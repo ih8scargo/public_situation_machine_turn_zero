@@ -1,0 +1,7 @@
+# CR-089 · Gobbs FROM HERE · Receiving Return
+
+Richard Hines directly commissioned [CR-089](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/6df8252bdef03c1d008ad31f665ccc9871b4bf93/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2620-L2642). The continuing Office recovered development AGENTS at 7c10250011bb79784f18f52d5438ae78712b8282, the Engineering entrance, current Standing and CR-002 at 01a599a0f5158063b7fed8dbb516cd0c37cbca0b. No intervening Gobbs handoff. Only review/gobbs-cr089 is in this Office’s writing custody.
+
+[CR-078](../gobbs-cr078-oag/README.md) at 9127486f3543c33b6cf2dd397ef02657a36eb8f8 sealed executable 0b6e7cea9128a09db9fb3b434e19bc144069b16e. Preserve its signed incidence correction, Card and Gauge, Glass, exact Return and single directed isolated RE-STEP. Continue CR-072/074/080/083 with Bill CR-084 086458af, CR-085 2b1dbceb, CR-087 c861cb1e and Earline CR-086 fd6f7333. The Human’s CR-088 correction governs RE-SEATING for staging. A centered Screen hit alone cannot bind the File, ordered occurrence or TURN.
+
+Source extent, finite tip and sleeve, common SECOND XT supports, ordered sacral PITTONING, FOUR seam, centered FIVE and material through SEVENTH need separate evidence. Retain both adverse support edges and the common TWO break. No loaded passage, consequential actuation, internal RE-SOUNDING, public transmission, integration, deployment or Human acceptance. No private custody transfer.
