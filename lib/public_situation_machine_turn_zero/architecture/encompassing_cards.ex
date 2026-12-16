@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestHarbor,
+    AtRestRegarding,
     AtRestTableGauge,
     CardMotor,
     CardRelationings,
@@ -78,6 +79,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
 
         {chart,
          %{
+           standings: AtRestRegarding.standings(chart),
+           orientation:
+             PublicSituationMachineTurnZero.Architecture.NeedleMixingRegarding.terminal_orientation(
+               chart
+             ),
+           reference: CardRelationings.references(chart),
            tenth: %{
              zero: sign.(zero),
              human:

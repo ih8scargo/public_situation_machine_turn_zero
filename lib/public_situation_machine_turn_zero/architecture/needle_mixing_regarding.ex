@@ -209,6 +209,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.NeedleMixingRegarding do
     Map.merge(read, %{"signedSpan" => span, "finiteContact" => finite})
   end
 
+  def terminal_orientation(chart) when chart in ["A", "B"],
+    do: terminal_roll(&ClaspedSections.vector(&1, chart))
+
   defp terminal_roll(vector) do
     across = unit([-1, 1, 0])
     along = unit([1, 1, 1])

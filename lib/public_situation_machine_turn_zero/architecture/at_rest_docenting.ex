@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
     AtRestBodilySection,
     AtRestConjoint,
     AtRestHarbor,
+    AtRestRegarding,
     CardRelationings,
     GroundwardUpstanding,
     HelicalNext,
@@ -49,6 +50,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestDocenting do
          fixed_eye: eye,
          view: view,
          bearing: bearing,
+         receiver:
+           AtRestRegarding.receiver(
+             if(view == "A", do: restep.prepared, else: restep.acquired),
+             view
+           ),
          prepared_receiving: get_in(restep, [:prepared, :groundward, "receiving"]),
          framing: %{
            source: course,

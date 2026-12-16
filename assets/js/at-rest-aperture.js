@@ -3583,6 +3583,37 @@ class Aperture {
     event.preventDefault()
   }
 
+  regardCard(row, action, receiver, read) {
+    const material = action === "material"
+    const pose = material ? receiver.approaches[row.id] : row[action]
+    const {eye, focus, hit} = pose
+    const direction = vector(focus).sub(vector(eye))
+    if (!direction.lengthSq()) return "Coincident reference refused."
+    this.drawCardMeasure(read, "developed")
+    this.cardMeasure.add(stroke(row.corners, 0x82cbbf, {closed: true}),
+      stroke([row.from.focus, row.through.focus], accent, {dashed: true}),
+      marker(row.through.focus, 0xf8b370, .035))
+    this.viewFrom(eye, focus)
+    this.invalidate()
+    if (!material) return hit.inside ? "Center within the source face." :
+      "Upper-right boundary. Finite entry refused."
+    const {centered, native, identity, phase} = receiver
+    const ray = new THREE.Ray(vector(eye), direction.normalize())
+    const monitor = new THREE.Box3(...receiver.monitor.map(vector))
+    const stop = ray.intersectBox(monitor, new THREE.Vector3())
+    const blocked = monitor.containsPoint(ray.origin) || (stop && hit && hit.parameter > 0 &&
+      stop.distanceTo(ray.origin) < vector(hit.point).distanceTo(ray.origin) - 1e-9)
+    const verdict = !pose.forward_inside ? "No forward finite contact." :
+      blocked ? "Monitor obstructs this direction." : "Forward interior comparison. Visibility remains separate."
+    const color = pose.forward_inside && !blocked ? 0x82cbbf : 0xf58f7d
+    this.cardMeasure.add(stroke(native, color, {closed: true}), stroke(centered, accent),
+      stroke(native.slice(0, 2), 0x76c9c6), marker(centered[1], accent, .035))
+    if (hit && hit.parameter > 0) this.cardMeasure.add(stroke([eye, blocked && stop ? stop.toArray() : hit.point], color, {dashed: true}))
+    return (read.chart === "A" ? "RE-STEPPING Wall pause" : "Purchasing Surfacing") +
+      " · " + phase + " · " + identity.pocket + " · " + identity.draft_revision +
+      ". SECOND XT toward YT · " + receiver.axes.yt.map(n => n.toFixed(4)).join(" / ") + ". " + verdict
+  }
+
   drawCardMeasure(reading, measure, references) {
     if (!this.scene) return
     this.cardMeasure?.removeFromParent()
@@ -3674,6 +3705,7 @@ export const AtRestAperture = {
               const current = this.appliance.model.view
               return {...current, center: current.center.clone()}
             },
+            regard: (...args) => this.appliance.regardCard(...args),
             center: points => {
               const box = new THREE.Box3().setFromPoints(points.map(vector))
               box.getCenter(this.appliance.model.view.center)

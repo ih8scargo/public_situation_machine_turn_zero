@@ -25,11 +25,18 @@ export class EncompassingCards {
     this.item("card").replaceChildren(...this.cards.map(card =>
       new Option(`${ordinals[card.ordinal]} · ${card.title}`, card.ordinal)))
     on("card", "change", () => this.elect({ordinal: Number(this.item("card").value)}))
-    for (const name of measures) on(name, "click", () => this.measure(name))
+    for (const name of measures) on(name, "click", () => { this.restoreApproach(); this.measure(name) })
     for (const name of ["datum", "fifth", "inquiry"]) on(name, "toggle", () => this.regardReference(name))
     if (view) {
+      this.item("approach").hidden = false
+      this.item("square").replaceChildren(...this.reference.charts.A.standings.map(row =>
+        new Option(row.name, row.id)))
+      on("square", "change", () => this.restoreApproach())
+      on("approach", "toggle", () => { if (!this.item("approach").open) this.restoreApproach() })
+      for (const action of ["from", "through", "toward", "material", "reference", "restore"])
+        on(action, "click", () => this.approach(action))
       this.item("center").hidden = false
-      on("center", "click", () => this.view.center(this.reading.measuring.native.perimeter))
+      on("center", "click", () => { this.restoreApproach(); this.view.center(this.reading.measuring.native.perimeter) })
     }
     on("open", "pointerdown", () => { this.focusBeforeOpen = document.activeElement })
     on("open", "click", () => this.entry ? this.close() : this.open())
@@ -84,6 +91,7 @@ export class EncompassingCards {
     this.invalidate()
     this.item("sign").hidden = true
     this.item("open").setAttribute("aria-expanded", "false")
+    this.item("approach").open = false
     this.item("source").open = false
     for (const name of ["datum", "fifth", "inquiry"]) this.item(name).open = false
     this.referenceElection = null
@@ -130,7 +138,60 @@ export class EncompassingCards {
     this.item("status").textContent = "Connection interrupted. Elect the Thing when it returns."
   }
 
+  restoreApproach() {
+    if (!this.view) return
+    if (this.beforeApproach) {
+      this.view.restore(this.beforeApproach)
+      this.beforeApproach = null
+      if (this.reading) this.measure(this.electedMeasure)
+    }
+    this.phase = null
+    this.item("approach-status").textContent = ""
+  }
+
+  approach(action) {
+    const read = this.reading
+    if (!read || !this.entry) return
+    if (action === "restore") return this.restoreApproach()
+    const scope = JSON.parse(this.root.closest("main").dataset.encompassingContext || "null")
+    const status = this.item("approach-status")
+    if (JSON.stringify(scope) !== this.comparisonScope) {
+      this.restoreApproach()
+      status.textContent = "Standing changed. Elect the current Card again."
+      return
+    }
+    const {standings, reference, orientation} = this.reference.charts[read.chart]
+    const row = standings.find(s => s.id === this.item("square").value)
+    if (!row) return
+    const {receiver, chart} = read
+    const previous = {through: "from", toward: "through"}
+    if (previous[action] && previous[action] !== this.phase) {
+      status.textContent = "Begin FROM, then THROUGH, then TOWARD. The current view stands."
+      return
+    }
+    if (action === "material" && (!receiver || receiver.chart !== chart ||
+        (chart === "B" && receiver.phase !== "acquired") || this.phase !== "through")) {
+      status.textContent = "Regard THROUGH first. A requires a prepared or acquired section. B requires its receipt."
+      return
+    }
+    this.beforeApproach ??= this.view.capture()
+    const label = chart === "A" ? "A · FIVE–SIX–NINE UP THROUGH TENTH" : "B · SIX–FIVE–NINE OUT FROM TENTH"
+    const identity = label + " · " + read.card + " · " + row.name + " · TURN " + scope.turn
+    if (action === "reference") {
+      this.view.center([reference.wedgingCenter])
+      status.textContent = identity + " · WEDGING " + point(reference.wedgingChart) + ". Card and material retained."
+    } else {
+      const result = this.view.regard(row, action, receiver, read)
+      status.textContent = identity + " · " + row.source + " · " + row.diagonal.toFixed(6) +
+        "° · " + action.toUpperCase() + " · " + point(row.signed[2]) + ". " + result +
+        " Near transverse " + orientation.over_across.degrees + "° · " + point(orientation.over_across.bearing) +
+        ". Separate terminal roll " + orientation.roll.degrees + "°. No mounted Cloth transfer or RE-STEP."
+    }
+    this.phase = action
+  }
+
   clearReading() {
+    this.restoreApproach()
     this.reading = null
     delete this.root.dataset.reading
     this.item("reading").hidden = true
@@ -256,6 +317,7 @@ export class EncompassingCards {
   }
 
   regardReference(name) {
+    this.restoreApproach()
     if (this.item(name).open) {
       this.referenceElection = name
       for (const other of ["datum", "fifth", "inquiry"]) {

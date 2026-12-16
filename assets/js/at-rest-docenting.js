@@ -421,6 +421,12 @@ export class AtRestDocenting {
     this.clearStandRay()
     if (!app.renderer || app.aperture.dataset.renderer === "fallback") return
     const {fixed_eye, station, string_offices: offices, view} = this.standReading
+    const receiver = this.standReading.receiver
+    if (receiver) {
+      this.standSection = stroke(receiver.native, 0x82cbbf, {closed: true})
+      this.standAxis = stroke(receiver.centered, 0xf8b370)
+      app.scene.add(this.standSection, this.standAxis)
+    }
     this.standRay = stroke([fixed_eye.a, station.point.a], 0x7eacba)
     app.scene.add(this.standRay)
     const tail = offices?.material?.interim_tail
@@ -432,7 +438,7 @@ export class AtRestDocenting {
   }
 
   clearStandRay() {
-    for (const key of ["standRay", "standTail"]) {
+    for (const key of ["standRay", "standTail", "standSection", "standAxis"]) {
       if (!this[key]) continue
       this.appliance.scene.remove(this[key])
       discard(this[key])
@@ -487,6 +493,8 @@ export class AtRestDocenting {
       ? [`View ${reading.view} · ${bearing.role} · ${bearing.office}`,
         `${bearing.phase} · ${reading.stand.office} · native station ${reading.station.index}`,
         material?.file && `${material.file.label ?? material.file.id} · ${material.revision}`,
+        reading.receiver && "SECOND XT toward YT " + coordinate(reading.receiver.axes.yt) +
+          " · receipt normal " + coordinate(reading.receiver.axes.receipt_normal),
         historical && "Historical read · current signed occasion has changed.",
         paused && "Paused"
       ].filter(Boolean).join(" · ")

@@ -31,6 +31,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     InauguralComingAboard,
     SeventhStaging,
     CardMotor,
+    AtRestRegarding,
     EncompassingCards,
     OperativeAtRest,
     PrimitiveRegistration,
@@ -658,7 +659,11 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     with true <- is_map(context) and identity != :return_required,
          {:ok, reading} <- EncompassingCards.read(params, context, sources) do
-      {:reply, %{reading: reading}, socket}
+      # Compare the same acquired plane in both charts. Staging alone never opens B.
+      restep = socket.assigns.context.restep
+      plane = restep.acquired || if(reading.chart == "A", do: restep.prepared)
+      receiver = AtRestRegarding.receiver(plane, reading.chart)
+      {:reply, %{reading: Map.put(reading, :receiver, receiver)}, socket}
     else
       false -> {:reply, %{refusal: :unappointed_profile}, socket}
       {:error, reason} -> {:reply, %{refusal: reason}, socket}
