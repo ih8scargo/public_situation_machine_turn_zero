@@ -154,3 +154,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-109 · Receipt of Hailing](gobbs-cr109/README.md) · [connected evidence](gobbs-cr109/verification.json) · [Hallway Return](returns/gobbs-cr109.json) · c789ed02. Explicit yes at TURN 0, separate answer, eight beyond results and continuing physical holds.
 
 - [Gobbs CR-115 Receiving Return](gobbs-cr115/receiving.md) carries the CR-109 seal and three Human elections.
+
+- [Gobbs CR-115 · Continuing NEXT, Hailing reference and comparison Tone](gobbs-cr115/README.md) · [measurements](gobbs-cr115/verification.json) · [Hallway Return](returns/gobbs-cr115.json) · 3112020a. Exact Return, separate receipt and answer, quiet comparison, eight finite misses and continuing holds.
