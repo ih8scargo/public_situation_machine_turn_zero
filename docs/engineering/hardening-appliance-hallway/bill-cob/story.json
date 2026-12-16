@@ -1,0 +1,548 @@
+{
+  "adjacent": {
+    "altered": {
+      "cob": {
+        "filed": 1,
+        "qualified": 0
+      },
+      "parent": {
+        "filed": 1,
+        "qualified": 0
+      },
+      "tip": {
+        "filed": 1,
+        "qualified": 0
+      },
+      "pending": {
+        "filed": 0,
+        "qualified": 0
+      },
+      "reverse": {
+        "filed": 0,
+        "qualified": 0
+      },
+      "unconfirmed": {
+        "filed": 0,
+        "qualified": 0
+      }
+    },
+    "footings": [
+      {
+        "id": "restep-frame/1/footing/1",
+        "ordinal": 1,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "parent": null,
+        "road": "rooming:pretend/01/road/1",
+        "material": "room-string/1",
+        "term": "rooming:pretend/01/pocketing/01/term/1",
+        "revision": 1,
+        "extent": {
+          "id": "rooming:pretend/01/pocketing/01/term/1/extent/1",
+          "head": {
+            "distance": 1.5,
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          },
+          "interimTail": {
+            "distance": 1.7280350850198276,
+            "point": [
+              4.3374253673305265,
+              1.63,
+              -1.905742881275023
+            ]
+          },
+          "length": 0.22803508501982758,
+          "signedRay": [
+            0.773957299203321,
+            0,
+            0.6332377902572627
+          ],
+          "pointer": {
+            "office": "Pointer / Extenter",
+            "exactReference": "rooming:pretend/01/pocketing/01/term/1/extent/1",
+            "pocketing": "rooming:pretend/01/pocketing/01",
+            "term": "rooming:pretend/01/pocketing/01/term/1",
+            "revision": 1,
+            "world": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+            "interval": [
+              1.5,
+              1.7280350850198276
+            ]
+          }
+        },
+        "sourceInterval": [
+          0,
+          5.721096079278529
+        ],
+        "length": 5.721096079278529,
+        "frame": "restep-frame/1",
+        "localFolding": {
+          "from": 0,
+          "toward": 1,
+          "phaseOffsetDegrees": -45,
+          "inheritedStation": 12
+        },
+        "outerRoomingLevel": 0,
+        "continuity": {
+          "marks": [
+            "r1",
+            "o1",
+            "o2",
+            "m1"
+          ],
+          "chair": "rooming:pretend/01/chair/1",
+          "compactR": {
+            "shape": "projection:compact-opening",
+            "hash": "923fd6aca59eac99c818716ea9c876ac0630bb3d6a4c149404d8954ab11b35a2",
+            "dimensions": [
+              0.18,
+              0.14
+            ],
+            "reservation": {
+              "id": "ROOM/wedge-1",
+              "resolved": false,
+              "letter": "R",
+              "ROOM_hash": "f5797f69b783a940b74e04ef93dab26c34d355938dd1364838693c628d73cf73",
+              "law_hash": "f2c86be8e2209dcb8f435597a57fe3bb77728b2e95a61ba041a7b6ec5303513d",
+              "source_identity": "doorway:letter-R",
+              "source_hash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+              "ordinal": 0,
+              "allocation": {
+                "domain": [
+                  [
+                    -0.5,
+                    0.5
+                  ],
+                  [
+                    -0.5,
+                    0.5
+                  ],
+                  [
+                    -0.5,
+                    0.5
+                  ]
+                ],
+                "measure": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            },
+            "sourceDigest": "b7b94872c80b8dfedb7f733c5f867b095dff3a21100562533de9bf0c7426d408",
+            "resolved": {
+              "id": "doorway:letter-R",
+              "hash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+              "frame": "resolved_Gallery_chart"
+            },
+            "resolvedWouldHit": true
+          }
+        },
+        "standing": "local acquired PRETEND",
+        "actualAcquired": false,
+        "actualAcquisitionDelta": 0,
+        "receipt": null,
+        "payout": null
+      },
+      {
+        "id": "restep-frame/1/footing/2",
+        "ordinal": 2,
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "parent": null,
+        "road": "rooming:pretend/01/road/1",
+        "material": "rooming:pretend/01/pocketing/02/string/1",
+        "term": "rooming:pretend/01/pocketing/02/term/1",
+        "revision": 1,
+        "extent": {
+          "id": "rooming:pretend/01/pocketing/02/term/1/extent/1",
+          "head": {
+            "distance": 3.228035085019828,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          },
+          "interimTail": {
+            "distance": 3.532173211534739,
+            "point": [
+              5.733751239117747,
+              1.63,
+              -0.7632944407218434
+            ]
+          },
+          "length": 0.304138126514911,
+          "signedRay": [
+            0.773957299203321,
+            0,
+            0.6332377902572627
+          ],
+          "pointer": {
+            "office": "Pointer / Extenter",
+            "exactReference": "rooming:pretend/01/pocketing/02/term/1/extent/1",
+            "pocketing": "rooming:pretend/01/pocketing/02",
+            "term": "rooming:pretend/01/pocketing/02/term/1",
+            "revision": 1,
+            "world": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+            "interval": [
+              3.228035085019828,
+              3.532173211534739
+            ]
+          }
+        },
+        "sourceInterval": [
+          5.721096079278529,
+          12.45030923913494
+        ],
+        "length": 6.729213159856411,
+        "frame": "restep-frame/1",
+        "localFolding": {
+          "from": 1,
+          "toward": 2,
+          "phaseOffsetDegrees": -45,
+          "inheritedStation": 24
+        },
+        "outerRoomingLevel": 0,
+        "continuity": null,
+        "standing": "local acquired PRETEND",
+        "actualAcquired": false,
+        "actualAcquisitionDelta": 0,
+        "receipt": null,
+        "payout": null
+      }
+    ],
+    "from": "restep-frame/1",
+    "toward": "restep-frame/2",
+    "actual": false,
+    "receipt": null,
+    "stages": [
+      {
+        "cob": {
+          "id": "THIS ONE NEVER-ENDING BOBBINING STRINGING THING",
+          "ready": false,
+          "side": "HERE"
+        },
+        "count": 1,
+        "frame": 0,
+        "pending": null
+      },
+      {
+        "cob": {
+          "id": "THIS ONE NEVER-ENDING BOBBINING STRINGING THING",
+          "ready": false,
+          "side": "HERE"
+        },
+        "count": 1,
+        "frame": 0,
+        "pending": null
+      },
+      {
+        "cob": {
+          "id": "THIS ONE NEVER-ENDING BOBBINING STRINGING THING",
+          "ready": false,
+          "side": "HERE"
+        },
+        "count": 2,
+        "frame": 0,
+        "pending": null
+      },
+      {
+        "cob": {
+          "id": "THIS ONE NEVER-ENDING BOBBINING STRINGING THING",
+          "ready": false,
+          "side": "HERE"
+        },
+        "count": 2,
+        "frame": 0,
+        "pending": "PRETEND eligible · earlier fixture"
+      },
+      {
+        "cob": {
+          "id": "THIS ONE NEVER-ENDING BOBBINING STRINGING THING",
+          "ready": true,
+          "side": "HERE ALONGSIDE"
+        },
+        "count": 0,
+        "frame": 1,
+        "pending": null
+      }
+    ],
+    "recorded": "PRETEND eligible · earlier fixture"
+  },
+  "within": {
+    "altered": {
+      "cob": {
+        "filed": 1,
+        "qualified": 0
+      },
+      "parent": {
+        "filed": 1,
+        "qualified": 0
+      },
+      "tip": {
+        "filed": 1,
+        "qualified": 0
+      },
+      "pending": {
+        "filed": 0,
+        "qualified": 0
+      },
+      "reverse": {
+        "filed": 0,
+        "qualified": 0
+      },
+      "unconfirmed": {
+        "filed": 0,
+        "qualified": 0
+      }
+    },
+    "footings": [
+      {
+        "id": "restep-frame/1/footing/1",
+        "ordinal": 1,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "parent": null,
+        "road": "rooming:pretend/01/road/1",
+        "material": "room-string/1",
+        "term": "rooming:pretend/01/pocketing/01/term/1",
+        "revision": 1,
+        "extent": {
+          "id": "rooming:pretend/01/pocketing/01/term/1/extent/1",
+          "head": {
+            "distance": 1.5,
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          },
+          "interimTail": {
+            "distance": 1.7280350850198276,
+            "point": [
+              4.3374253673305265,
+              1.63,
+              -1.905742881275023
+            ]
+          },
+          "length": 0.22803508501982758,
+          "signedRay": [
+            0.773957299203321,
+            0,
+            0.6332377902572627
+          ],
+          "pointer": {
+            "office": "Pointer / Extenter",
+            "exactReference": "rooming:pretend/01/pocketing/01/term/1/extent/1",
+            "pocketing": "rooming:pretend/01/pocketing/01",
+            "term": "rooming:pretend/01/pocketing/01/term/1",
+            "revision": 1,
+            "world": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+            "interval": [
+              1.5,
+              1.7280350850198276
+            ]
+          }
+        },
+        "sourceInterval": [
+          0,
+          5.721096079278529
+        ],
+        "length": 5.721096079278529,
+        "frame": "restep-frame/1",
+        "localFolding": {
+          "from": 0,
+          "toward": 1,
+          "phaseOffsetDegrees": -45,
+          "inheritedStation": 12
+        },
+        "outerRoomingLevel": 0,
+        "continuity": {
+          "marks": [
+            "r1",
+            "o1",
+            "o2",
+            "m1"
+          ],
+          "chair": "rooming:pretend/01/chair/1",
+          "compactR": {
+            "shape": "projection:compact-opening",
+            "hash": "923fd6aca59eac99c818716ea9c876ac0630bb3d6a4c149404d8954ab11b35a2",
+            "dimensions": [
+              0.18,
+              0.14
+            ],
+            "reservation": {
+              "id": "ROOM/wedge-1",
+              "resolved": false,
+              "letter": "R",
+              "ROOM_hash": "f5797f69b783a940b74e04ef93dab26c34d355938dd1364838693c628d73cf73",
+              "law_hash": "f2c86be8e2209dcb8f435597a57fe3bb77728b2e95a61ba041a7b6ec5303513d",
+              "source_identity": "doorway:letter-R",
+              "source_hash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+              "ordinal": 0,
+              "allocation": {
+                "domain": [
+                  [
+                    -0.5,
+                    0.5
+                  ],
+                  [
+                    -0.5,
+                    0.5
+                  ],
+                  [
+                    -0.5,
+                    0.5
+                  ]
+                ],
+                "measure": [
+                  1,
+                  1,
+                  1
+                ]
+              }
+            },
+            "sourceDigest": "b7b94872c80b8dfedb7f733c5f867b095dff3a21100562533de9bf0c7426d408",
+            "resolved": {
+              "id": "doorway:letter-R",
+              "hash": "132f61ca73f40efa7e52644f951795debf3f709eeb1ec8d3de18abe48c407ef8",
+              "frame": "resolved_Gallery_chart"
+            },
+            "resolvedWouldHit": true
+          }
+        },
+        "standing": "local acquired PRETEND",
+        "actualAcquired": false,
+        "actualAcquisitionDelta": 0,
+        "receipt": null,
+        "payout": null
+      },
+      {
+        "id": "restep-frame/1/footing/2",
+        "ordinal": 2,
+        "pocket": "rooming:pretend/01/pocketing/01/within/1",
+        "parent": "rooming:pretend/01/pocketing/01",
+        "road": "rooming:pretend/01/road/1",
+        "material": "room-string/1",
+        "term": "rooming:pretend/01/pocketing/01/within/1/term/1",
+        "revision": 1,
+        "extent": {
+          "id": "rooming:pretend/01/pocketing/01/within/1/term/1/extent/1",
+          "head": {
+            "distance": 1.5,
+            "point": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          },
+          "interimTail": {
+            "distance": 1.804138126514911,
+            "point": [
+              4.39632587178722,
+              1.63,
+              -1.8575515594468197
+            ]
+          },
+          "length": 0.304138126514911,
+          "signedRay": [
+            0.773957299203321,
+            0,
+            0.6332377902572627
+          ],
+          "pointer": {
+            "office": "Pointer / Extenter",
+            "exactReference": "rooming:pretend/01/pocketing/01/within/1/term/1/extent/1",
+            "pocketing": "rooming:pretend/01/pocketing/01/within/1",
+            "term": "rooming:pretend/01/pocketing/01/within/1/term/1",
+            "revision": 1,
+            "world": "6ea7042baa2b983a17ebad2a6b14a1d68c2fb01adfa3b1a7d3962d15fee4f927",
+            "interval": [
+              1.5,
+              1.804138126514911
+            ]
+          }
+        },
+        "sourceInterval": [
+          5.721096079278529,
+          12.45030923913494
+        ],
+        "length": 6.729213159856411,
+        "frame": "restep-frame/1",
+        "localFolding": {
+          "from": 1,
+          "toward": 2,
+          "phaseOffsetDegrees": -45,
+          "inheritedStation": 24
+        },
+        "outerRoomingLevel": 0,
+        "continuity": null,
+        "standing": "local acquired PRETEND",
+        "actualAcquired": false,
+        "actualAcquisitionDelta": 0,
+        "receipt": null,
+        "payout": null
+      }
+    ],
+    "from": "restep-frame/1",
+    "toward": "restep-frame/2",
+    "actual": false,
+    "receipt": null,
+    "stages": [
+      {
+        "cob": {
+          "id": "THIS ONE NEVER-ENDING BOBBINING STRINGING THING",
+          "ready": false,
+          "side": "HERE"
+        },
+        "count": 1,
+        "frame": 0,
+        "pending": null
+      },
+      {
+        "cob": {
+          "id": "THIS ONE NEVER-ENDING BOBBINING STRINGING THING",
+          "ready": false,
+          "side": "HERE"
+        },
+        "count": 1,
+        "frame": 0,
+        "pending": null
+      },
+      {
+        "cob": {
+          "id": "THIS ONE NEVER-ENDING BOBBINING STRINGING THING",
+          "ready": false,
+          "side": "HERE"
+        },
+        "count": 2,
+        "frame": 0,
+        "pending": null
+      },
+      {
+        "cob": {
+          "id": "THIS ONE NEVER-ENDING BOBBINING STRINGING THING",
+          "ready": false,
+          "side": "HERE"
+        },
+        "count": 2,
+        "frame": 0,
+        "pending": "PRETEND eligible · earlier fixture"
+      },
+      {
+        "cob": {
+          "id": "THIS ONE NEVER-ENDING BOBBINING STRINGING THING",
+          "ready": true,
+          "side": "HERE ALONGSIDE"
+        },
+        "count": 0,
+        "frame": 1,
+        "pending": null
+      }
+    ],
+    "recorded": "PRETEND eligible · earlier fixture"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "baseline": "65998ed22bfdfc06d5cbbe66ac6863fcbf15df70",
+  "entry": "58a5a53ef405739a88ac648b93e04d14b2b58a10",
+  "authority": [
+    "#35/7784294526",
+    "#36/7784652704"
+  ],
+  "receipts": [
+    7784458245,
+    7784542598,
+    7784702603
+  ],
+  "scope": "Synthetic independent inspection. Focused checks overlap full counts. Historical source restored by Gobbs. No Bill browser, authenticated transfer, installation or acceptance.",
+  "historical": {
+    "commit": "06611f53b903e293a50ef620e5e651fcededacc3",
+    "js": 302,
+    "tests": 664,
+    "failed": 4,
+    "skipped": 1,
+    "reason": "Steering digest refusal for restep.mjs",
+    "mismatch": "add3c4f656d61813c511f6d0efe528418e38a74213871d1409e05c814fd2ee03"
+  },
+  "native": {
+    "commit": "8e98ea70220672355a9e714607e826ae57ee4dc7",
+    "sameApplicationThrough": "9d47ddf0d470f096e3aec36f23054431a07fc45b",
+    "filed": "08d1cea590bb020cb39bff8d1ef1305fcb416dc0d8c227a6ddefb631d650cccb",
+    "commands": [
+      "mix compile --warnings-as-errors",
+      "node --test test/js/*.mjs",
+      "mix test --timeout 240000 --seed 572",
+      "mix precommit --timeout 240000 --seed 572"
+    ],
+    "precommit": "passed",
+    "js": 302,
+    "jsFailures": 0,
+    "exunit": 666,
+    "failures": 0,
+    "skipped": 1,
+    "focused": 25,
+    "reviewTests": 3,
+    "focusedFailures": 0,
+    "replay": "Stable native.json and story.json across repeated runs"
+  },
+  "independent": {
+    "checks": 8969,
+    "largestResidual": 9.999999994736442e-10,
+    "bearingRows": 48,
+    "finite": {
+      "four": {
+        "nonparallel": 32,
+        "on_segment": 0,
+        "through_door": 0,
+        "door": 0,
+        "parallel": 11,
+        "cone": 2,
+        "walls": 0,
+        "aimed": 0
+      },
+      "reference": {
+        "nonparallel": 32,
+        "on_segment": 8,
+        "through_door": 0,
+        "door": 0,
+        "parallel": 6,
+        "cone": 3,
+        "walls": 3,
+        "aimed": 2
+      },
+      "seventh": {
+        "nonparallel": 48,
+        "on_segment": 9,
+        "through_door": 3,
+        "door": 1,
+        "parallel": 9,
+        "cone": 7,
+        "walls": 6,
+        "aimed": 2
+      },
+      "source_seventh": {
+        "nonparallel": 32,
+        "on_segment": 0,
+        "through_door": 0,
+        "door": 0,
+        "parallel": 8,
+        "cone": 2,
+        "walls": 0,
+        "aimed": 0
+      },
+      "CR136_A1_screen": {
+        "nonparallel": 32,
+        "on_segment": 8,
+        "through_door": 0,
+        "door": 0,
+        "parallel": 6,
+        "cone": 3,
+        "walls": 3,
+        "aimed": 2
+      },
+      "CR136_A1_seventh": {
+        "nonparallel": 48,
+        "on_segment": 9,
+        "through_door": 3,
+        "door": 1,
+        "parallel": 9,
+        "cone": 7,
+        "walls": 6,
+        "aimed": 2
+      },
+      "CR136_B0_screen": {
+        "nonparallel": 28,
+        "on_segment": 0,
+        "through_door": 0,
+        "door": 0,
+        "parallel": 6,
+        "cone": 4,
+        "walls": 0,
+        "aimed": 2
+      },
+      "CR136_B0_seventh": {
+        "nonparallel": 46,
+        "on_segment": 10,
+        "through_door": 1,
+        "door": 0,
+        "parallel": 8,
+        "cone": 5,
+        "walls": 9,
+        "aimed": 2
+      }
+    }
+  },
+  "sha256": {
+    "README.md": "fd968c2336909a9c2d2840a8dbd1510a81cd917d021802a9211f082167a02bea",
+    "cob_test.exs": "493c2b3dff79e2b6225685f557706e4392ecfc02d011f5853486fa0db79acae8",
+    "matrix.json": "b125e04b2821529743cf3183c26e8ac1ad8395c3d647ce4132d90db269f9c90a",
+    "native.json": "2e5b49cd07570e1b700f871cc075f7a7bcb4125789225187fdd907dea279b8f5",
+    "story.json": "61de4f64a2b27d89eb5e1aada984f446d148760c9d6f4eae050c8613ce1da981",
+    "story.mjs": "ea11c776bb3d1df659ea26a94e1e592ceed49862663a08b9779ec5f84bd77de3",
+    "verify.py": "ba252eac16c500f59f0bdf9fe7203c964c161c3a0b21a9774bf16008ec44379c"
+  }
+}
