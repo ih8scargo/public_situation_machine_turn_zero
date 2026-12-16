@@ -1,0 +1,38 @@
+{
+  "office": "CR-077 · Common signed mounting, SECOND XT receiving and File-to-Pointer inspection",
+  "authority": {
+    "commit": "06e36b2fd34ddca9ca8b64d4deed14d84e9be827",
+    "path": "docs/engineering/hardening-appliance-hallway/conjoined-regarding.md"
+  },
+  "antecedent": "132cdda12cc1c04bd12db9219850e99d92804698",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-17",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Trace exact Groundward File lineage and reservation through current locality, Pointer and retained receipt.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-33",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+        "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Trace signed receiving section and finite common Cushion/Needle support through the actual phase.",
+      "plan": "carry"
+    }
+  ]
+}
