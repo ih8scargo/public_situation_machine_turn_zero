@@ -88,7 +88,10 @@ async function check(profile,turn,layout) {
     assert.equal(confirmed.turn,turn)
     const cob=confirmed.cob
     assert.equal(cob.turn,turn)
-    assert.equal(cob.opening,1)
+    // This issuer opens a fresh aperture while retaining the first Buttoning.
+    assert.equal(cob.opening,turn)
+    assert.equal(cob.opening,confirmed.tunnel)
+    assert.equal(cob.phase.office,"new-aperture")
     assert.deepEqual(cob.phase,confirmed.phase)
     assert.deepEqual(cob.reference,confirmed.receiver.corners)
     assert.deepEqual(cob.pin,confirmed.tail.pin)
