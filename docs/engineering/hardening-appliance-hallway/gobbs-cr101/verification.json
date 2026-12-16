@@ -1,0 +1,696 @@
+{
+  "executable": "0f5eaf4774fb1c56827fc4f90982fea5a3515958",
+  "authority": {
+    "CR101": "44a09658baccf2368c0c53898d7dcb6a290471f5",
+    "CR103": "a5f1cf3c66b3661dff4176ea67ee96bbf6c22d5b",
+    "CR104": "9b2198628c4713a86dbb9810e19e721e59c016dc",
+    "priorSeal": "0d6975347612c438772ddef5772ab4d1421386d2",
+    "Bill100": "f541634fda470a19852bb800c3ba103e8e9a4559",
+    "Bill105": "5586f14000ea1514cc2a0f1c0dc95d4930f49275",
+    "Earline106Receipt": "25c4fbbbc0484bf6a48471cb059474793bac6ff2",
+    "Earline106": "9ca7f20c0ff840c394d99e65ca257ea0479dbba1",
+    "Earline106First": "e01f5c78ec4d24caa7307c12c2613d62c5bc18ee",
+    "Bill107": "b95b5994fcc48a0825b8e91cbe5864dfbd453134",
+    "CR108": "68bbda86a8117a5874191d12cd230d6832a656f2",
+    "CR107": "4753cde1bb3c70bb9f0b96fc4ad31418b4af2f0b",
+    "Earline60": "2e23cffa4e59589e5e10ce4e120af737c0428362",
+    "Earline99": "eb4bd5d7159fbedd15e6b6645e77a4ed596e73a7",
+    "Earline102": "f9f7cdcff471b98a1a2731ac18fd5858ee7c2705"
+  },
+  "matchedDoorway": {
+    "count": 82,
+    "changed": [
+      "doorway:letter-R"
+    ],
+    "checks": [
+      {
+        "exact": true,
+        "pose": "open",
+        "retained_us": 86886,
+        "rebuild_us": 2790699
+      },
+      {
+        "exact": true,
+        "pose": "passing",
+        "retained_us": 144274,
+        "rebuild_us": 2582456
+      },
+      {
+        "exact": true,
+        "pose": "passed",
+        "retained_us": 122371,
+        "rebuild_us": 3519319
+      }
+    ]
+  },
+  "paired": {
+    "build": "0f5eaf4774fb1c56827fc4f90982fea5a3515958",
+    "sleeve": [
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      },
+      {
+        "fashioning": [
+          [
+            "floor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "acquiredCeiling",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "approachingFloor",
+            "outside",
+            false,
+            null
+          ],
+          [
+            "nextApproachingCeiling",
+            "outside",
+            false,
+            null
+          ]
+        ],
+        "regarding": [
+          "boundary",
+          "boundary",
+          "boundary",
+          "boundary"
+        ],
+        "center": "coincident",
+        "road": "endpoint",
+        "pointer": null,
+        "toes": [
+          "beyond",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "lattice": [
+          "through",
+          "through",
+          "beyond",
+          "beyond"
+        ]
+      }
+    ],
+    "eye": {
+      "perch": 4.790271226415097,
+      "passage": 1.317524142757886
+    },
+    "light": {
+      "perch": 4.790271226415097,
+      "passage": null
+    }
+  },
+  "harbor": [
+    {
+      "eye": 1.3175241427578879,
+      "light": null,
+      "sail": 0.21119999999999972,
+      "changedPreviewRefused": true,
+      "wrongHoldingRefused": true,
+      "recipientSubstitutionRefused": true,
+      "section": {
+        "bounds": [
+          2,
+          10
+        ],
+        "inverse": 3.552713678800501e-15,
+        "cloth": [
+          "outside",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "seventh": [
+          "beyond",
+          "beyond",
+          "beyond",
+          "beyond"
+        ]
+      },
+      "gap": 1.0340595063418256,
+      "inverse": 0,
+      "retained": true,
+      "unreturned": true,
+      "lateReplyDiscarded": true,
+      "wrongPurpose": true,
+      "prematureRefused": true,
+      "declined": true,
+      "withdrawn": true,
+      "sourceChanged": true,
+      "returned": true,
+      "visitorTurn": 0
+    },
+    {
+      "filed": true,
+      "neutralPreview": true,
+      "scopedOutcome": true,
+      "draftOnly": true,
+      "cartridgeSubstitutionRefused": true,
+      "wrongFileRefused": true,
+      "staleWithdrawalRefused": true,
+      "replacement": true,
+      "restartVerified": false,
+      "filedEye": 4.790271226415097,
+      "filedLight": null
+    }
+  ],
+  "restart": [
+    {
+      "eye": 1.3175241427578879,
+      "light": null,
+      "sail": 0.21119999999999972,
+      "changedPreviewRefused": true,
+      "wrongHoldingRefused": true,
+      "recipientSubstitutionRefused": true,
+      "section": {
+        "bounds": [
+          2,
+          10
+        ],
+        "inverse": 3.552713678800501e-15,
+        "cloth": [
+          "outside",
+          "outside",
+          "outside",
+          "outside"
+        ],
+        "seventh": [
+          "beyond",
+          "beyond",
+          "beyond",
+          "beyond"
+        ]
+      },
+      "gap": 1.0340595063418256,
+      "inverse": 0,
+      "retained": true,
+      "unreturned": true,
+      "lateReplyDiscarded": true,
+      "wrongPurpose": true,
+      "prematureRefused": true,
+      "declined": true,
+      "withdrawn": true,
+      "sourceChanged": true,
+      "returned": true,
+      "visitorTurn": 0
+    },
+    {
+      "filed": true,
+      "neutralPreview": true,
+      "scopedOutcome": true,
+      "draftOnly": true,
+      "cartridgeSubstitutionRefused": true,
+      "wrongFileRefused": true,
+      "staleWithdrawalRefused": true,
+      "replacement": true,
+      "restartVerified": true,
+      "filedEye": 4.790271226415097,
+      "filedLight": null
+    }
+  ],
+  "pairedRestart": true,
+  "native": {
+    "phase_only_substitution": "producer refused; DirectedSleeve returned nil",
+    "off_center_positive": {
+      "inverse": 0.0,
+      "area": 2.0,
+      "center_hit": false,
+      "reverse_phase_refused": true
+    },
+    "common_mounted_support": {
+      "here": null,
+      "there": null,
+      "mounted": null
+    },
+    "pointer_elected": false,
+    "boundary_without_finite_segment": {
+      "position": "beyond",
+      "inverse": 0.0,
+      "hit": {
+        "signed": 1.0,
+        "parameter": 2.0,
+        "point": [
+          -1e-10,
+          0.5,
+          2.0
+        ],
+        "uv": [
+          -1e-10,
+          0.5
+        ],
+        "inside": false
+      }
+    },
+    "phase": [
+      {
+        "aperture": "retained",
+        "pivot": 0,
+        "prepared": 0,
+        "carried": 0,
+        "floor": null,
+        "sameSource": true
+      },
+      {
+        "aperture": "retained",
+        "pivot": 0,
+        "prepared": 0.25,
+        "carried": 0,
+        "floor": null,
+        "sameSource": true
+      },
+      {
+        "aperture": "retained",
+        "pivot": 0,
+        "prepared": 0.5,
+        "carried": 0,
+        "floor": null,
+        "sameSource": true
+      },
+      {
+        "aperture": "retained",
+        "pivot": 0,
+        "prepared": 0.75,
+        "carried": 0,
+        "floor": null,
+        "sameSource": true
+      },
+      {
+        "aperture": "retained",
+        "pivot": 0,
+        "prepared": 1,
+        "carried": 0,
+        "floor": null,
+        "sameSource": true
+      },
+      {
+        "aperture": "new",
+        "pivot": 25,
+        "prepared": 0,
+        "carried": 0,
+        "floor": null,
+        "sameSource": true
+      },
+      {
+        "aperture": "new",
+        "pivot": 25,
+        "prepared": 0.25,
+        "carried": 0.25,
+        "floor": null,
+        "sameSource": true
+      },
+      {
+        "aperture": "new",
+        "pivot": 25,
+        "prepared": 0.5,
+        "carried": 0.5,
+        "floor": null,
+        "sameSource": true
+      },
+      {
+        "aperture": "new",
+        "pivot": 25,
+        "prepared": 0.75,
+        "carried": 0.75,
+        "floor": 0.3254838315195756,
+        "sameSource": true
+      },
+      {
+        "aperture": "new",
+        "pivot": 25,
+        "prepared": 1,
+        "carried": 1,
+        "floor": 3.034298507683218,
+        "sameSource": true
+      }
+    ],
+    "bill100": {
+      "cloth_triangle_area": 0.21119999999999975,
+      "fourth_corner_signed_offset": 0.0,
+      "cloth_plane_signed_gap_from_valve_ray": 0.9970453063104632,
+      "native_seat_pan_margin": -0.1499999999999999,
+      "offsetA": [
+        1.3374253673305265,
+        0.0,
+        1.0942571187249763
+      ],
+      "offsetB": [
+        1.3374253673305265,
+        1.0942571187249763,
+        0.0
+      ]
+    }
+  },
+  "helical": {
+    "baseline": "3fe47cbba780df16fb6a3a6cbb0f56fe86e33cfd",
+    "sameDeterministicTerm": true,
+    "trialsPerBuild": 7,
+    "signedStationsPerChart": 17,
+    "stockBuiltOutsideRequestedReads": true,
+    "before": {
+      "calls": {
+        "reference": 4,
+        "regarding_station": 34
+      },
+      "reductions": [
+        2029541,
+        2029631,
+        2029763,
+        2030005,
+        2029776,
+        2027473,
+        2022439
+      ],
+      "median": 2029631
+    },
+    "after": {
+      "calls": {
+        "reference": 0,
+        "regarding_station": 0
+      },
+      "reductions": [
+        1242661,
+        1241624,
+        1242584,
+        1241627,
+        1242573,
+        1243362,
+        1241951
+      ],
+      "median": 1242573
+    },
+    "delta": 787058
+  },
+  "priorCourse": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.49999999999999994,
+        0.5000000000000001
+      ],
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.4999999999999998,
+        0.5000000000000002
+      ],
+      "returned": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.49999999999999994,
+        0.5000000000000001
+      ],
+      "returned": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.4999999999999998,
+        0.5000000000000002
+      ],
+      "returned": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "chart": "A",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.49999999999999994,
+        0.5000000000000001
+      ],
+      "returned": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "chart": "B",
+      "crossed": false,
+      "turn": 2,
+      "separation": 0,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": [
+        0.4999999999999998,
+        0.5000000000000002
+      ],
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "A",
+      "crossed": true,
+      "turn": 2,
+      "separation": 1.728035085019827,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": null,
+      "returned": true
+    },
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "chart": "B",
+      "crossed": true,
+      "turn": 2,
+      "separation": 1.728035085019827,
+      "nearest": 1.8984706022024114,
+      "angle": -16.830565983210665,
+      "cornerMiss": 0.002926938008068734,
+      "inverse": 7.35050053424304e-16,
+      "gauge": null,
+      "returned": true
+    }
+  ],
+  "conditioning": {
+    "twoWayHailing": true,
+    "foreignRefused": true,
+    "withdrawRefused": true,
+    "replayRefused": true,
+    "optionalRegardPreservedStanding": true,
+    "separatelyElectedReceive": true,
+    "harborReturnClearsHailing": true,
+    "layouts": [
+      {
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true,
+        "helmetUnappointedRefused": true,
+        "helmetExactReturn": true,
+        "arcReplyDiscarded": true
+      },
+      {
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true,
+        "helmetUnappointedRefused": true,
+        "helmetExactReturn": true,
+        "arcReplyDiscarded": true
+      },
+      {
+        "turn": 0,
+        "exactReturn": true,
+        "lateReplyDiscarded": true,
+        "helmetUnappointedRefused": true,
+        "helmetExactReturn": true,
+        "arcReplyDiscarded": true
+      }
+    ]
+  },
+  "ordinaryRoute": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "localities": 9,
+      "facings": 20
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "localities": 9,
+      "facings": 20
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "held": true,
+      "exactProspectiveReturn": true,
+      "localities": 9,
+      "facings": 20
+    }
+  ],
+  "isolated": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "turn": 1,
+      "successorTurn": 2,
+      "peerTurn": 2,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true,
+      "reorderedRefusal": "Recover the current signed Cross LOCK on the originating Face."
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "turn": 1,
+      "peerTurn": 1,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "turn": 1,
+      "peerTurn": 1,
+      "droppedReply": true,
+      "samePlane": true,
+      "repeatSafe": true,
+      "exactProspectiveReturn": true,
+      "reconstructedReceipt": true
+    }
+  ],
+  "tests": {
+    "exUnit": "628 tests, 0 failures, 1 skipped",
+    "seed": 516902,
+    "maxCases": 2,
+    "perTestTimeoutMs": 180000,
+    "javascript": 283,
+    "exUnitStatus": 0,
+    "jsStatus": 0
+  }
+}
