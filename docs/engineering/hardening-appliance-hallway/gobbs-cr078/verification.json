@@ -1,0 +1,179 @@
+{
+  "build": "de3fd2254c49553d7440c8a7246ca3d3ac12edd2",
+  "evidence": [
+    {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "rows": [
+        {
+          "id": "two",
+          "chart": "A",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "flat",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "inscribed",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "two",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "flat",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "inscribed",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        }
+      ],
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "input": "touch",
+      "rows": [
+        {
+          "id": "two",
+          "chart": "A",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "flat",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "inscribed",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "two",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "flat",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "inscribed",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        }
+      ],
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "input": "keyboard",
+      "rows": [
+        {
+          "id": "two",
+          "chart": "A",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "flat",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "inscribed",
+          "chart": "A",
+          "obstruction": false,
+          "finite": false
+        },
+        {
+          "id": "two",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "monitor",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "flat",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        },
+        {
+          "id": "inscribed",
+          "chart": "B",
+          "obstruction": false,
+          "finite": true
+        }
+      ],
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true
+    }
+  ]
+}
