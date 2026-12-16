@@ -206,22 +206,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
     turn = source.turn
 
     with %{"cupToCollar" => cup, "valve" => valve} = collar <-
-           CollarRegistration.acquired(cards["traversaling_purchase"]["turns"], turn, face) do
+           CollarRegistration.acquired(cards["traversaling_purchase"]["turns"], turn, "A") do
+      # Preserve the original ordered Cloth for all intersections with J06.
+      # Sign the presentation only after measuring both in the same frame.
+      sign = &CardRelationings.point(&1, face)
       [a, b, _, d] = transported = cup["transported"]
       normal = cross(sub(b, a), sub(d, a))
       route = valve["nativeThrough"]
       local = Enum.map(cup["purchases"], &CardThreshold.chart(&1, cup["cup"], cup["cupBasis"]))
 
       %{
-        yt: collar["ytTowardYt"],
+        chart: face,
+        comparison_chart: "A",
+        yt: Enum.map(collar["ytTowardYt"], sign),
         opening: collar["openedAt"],
-        sail: cup["purchases"],
-        cup: cup["cup"],
+        sail: Enum.map(cup["purchases"], sign),
+        cup: sign.(cup["cup"]),
         local: local,
-        transported: transported,
+        transported: Enum.map(transported, sign),
         area: norm(normal),
         inverse: cup["inverseResidual"],
-        valve: route,
+        native_valve: route,
         attachment: valve["matchedAttachment"],
         signed_gap: dot(unit(normal), sub(route["collarPlane"]["origin"], a)),
         selected_section: comparison(cards, source, selection, transported),

@@ -153,6 +153,9 @@ try {
   assert.equal(signed.source,selected.source)
   assert.deepEqual(signed.offices.eye.polygon,selected.offices.eye.polygon)
   assert.deepEqual(signed.support.selected_section,section)
+  assert.equal(signed.support.signed_gap,selected.support.signed_gap)
+  assert.notDeepEqual(signed.support.transported,selected.support.transported)
+  assert.notDeepEqual(signed.support.yt,selected.support.yt)
   assert.notDeepEqual(signed.offices.eye.signed,selected.offices.eye.signed)
   const offer=async()=>{
     await a.field("pupil").fill(fixture.visitor)
