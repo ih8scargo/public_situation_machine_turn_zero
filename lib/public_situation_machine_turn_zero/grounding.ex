@@ -11,6 +11,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   alias PublicSituationMachineTurnZero.{PubSub, Repo}
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    Undertaking,
     AtRestStorybooking,
     ConditionalCorrespondencing,
     DirectedHarbor,
@@ -253,43 +254,91 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     do: {:error, "Elect the current signed ROOMING and a registered Harbor chart."}
 
   @doc "Read the current saved File-backed undertaking and its authorized source addresses."
-  def continuing_undertaking(entrance, holding, expected) do
+  def continuing_undertaking(entrance, holding, expected, command \\ nil) do
     with true <- enabled?(),
-         %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
-         %Standing{} = row <- Repo.get(Standing, owner, log: false),
+         %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance) do
+      if is_nil(command) do
+        read_undertaking(
+          Repo.get(Standing, owner, log: false),
+          owner,
+          entrance,
+          holding,
+          expected,
+          nil
+        )
+      else
+        Repo.transaction(fn ->
+          case read_undertaking(locked(owner), owner, entrance, holding, expected, command) do
+            {:ok, course} -> course
+            {:error, reason} -> Repo.rollback(reason)
+          end
+        end)
+      end
+    else
+      _ ->
+        {:error,
+         "Recover the authenticated ROOMING and save its exact File-backed String at locality TWO."}
+    end
+  end
+
+  defp read_undertaking(row, owner, entrance, holding, expected, command) do
+    with %Standing{} <- row,
+         %CoStewardingProfile{owner_id: ^owner} <- CoStewardingProfile.active(entrance),
          true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
          {:ok, scope, lane, frame, saved, cards} <- rooming_state(row, owner, holding),
          {:ok, draft, descriptor, folder} <-
            pathway_source(owner, scope, lane, frame, saved, cards, false),
          {:ok, folders, stopping} <- undertaking_folders(scope, lane, folder, holding) do
-      steps = [
-        %{
-          operation: "Recovering",
-          id: draft["id"],
-          revision: draft["digest"],
-          result: "Saved locality TWO String",
-          text: draft["text"]
-        },
-        %{
-          operation: "Correspondencing",
-          id: descriptor["id"],
-          revision: descriptor["revision"],
-          result: descriptor["label"],
-          source: descriptor["source"]
-        }
-        | folders
-      ]
+      source =
+        DirectedHarbor.seal(
+          {owner, scope, holding, frame["identity"], frame["antecedent"], draft["id"],
+           draft["digest"], descriptor, folder}
+        )
 
-      {:ok,
-       %{
-         frame: frame["identity"],
-         scope: scope,
-         turn: frame["antecedent"]["turn"],
-         holding: holding,
-         standing: expected,
-         stopping: stopping,
-         steps: steps
-       }}
+      saved_step = saved["undertakingNext"]
+
+      with {:ok, election} <- Undertaking.elect(draft["text"], source, saved_step, command) do
+        if election != saved_step do
+          next =
+            if election,
+              do: Map.put(saved, "undertakingNext", election),
+              else: Map.delete(saved, "undertakingNext")
+
+          store_pathway_room(row, scope, lane, frame, next)
+        end
+
+        steps = [
+          %{
+            operation: "Recovering",
+            id: draft["id"],
+            revision: draft["digest"],
+            result: "Saved locality TWO String",
+            text: draft["text"],
+            file: Map.take(descriptor, ~w(id revision)),
+            next: Undertaking.read(draft["text"], source, election),
+            guard: Undertaking.guard(source, election)
+          },
+          %{
+            operation: "Correspondencing",
+            id: descriptor["id"],
+            revision: descriptor["revision"],
+            result: descriptor["label"],
+            source: descriptor["source"]
+          }
+          | folders
+        ]
+
+        {:ok,
+         %{
+           frame: frame["identity"],
+           scope: scope,
+           turn: frame["antecedent"]["turn"],
+           holding: holding,
+           standing: expected,
+           stopping: stopping,
+           steps: steps
+         }}
+      end
     else
       _ ->
         {:error,
@@ -539,12 +588,22 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
           {"hail", {grant, _, _}} ->
             if request["guard"] == prepared do
-              issued = Map.put(grant, "nonce", Ecto.UUID.generate())
+              issued =
+                Map.merge(grant, %{
+                  "nonce" => Ecto.UUID.generate(),
+                  "issuedAt" => System.system_time(:second)
+                })
+
               next = put_hail(saved, recipient, issued)
               store_pathway_room(origin, scope, lane, frame, next)
 
               {:ok,
-               %{invitation: Phoenix.Token.encrypt(pathway_endpoint(), @harbor_salt, issued)}}
+               %{
+                 invitation:
+                   Phoenix.Token.encrypt(pathway_endpoint(), @harbor_salt, issued,
+                     signed_at: issued["issuedAt"]
+                   )
+               }}
             end
 
           _ ->
@@ -582,6 +641,31 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     )
   end
 
+  # A reference points into this sender's existing slot. It is never a
+  # decrypted invitation, cannot be used by a visitor and carries no rights.
+  defp consult_harbor(entrance, caller, holding, expected, action, %{"outgoing" => ref} = request)
+       when action in ~w(outcome withdraw) and is_binary(ref) and
+              not is_map_key(request, "invitation") do
+    with %Standing{} = row <- Repo.get(Standing, caller, log: false),
+         {:ok, _, _, frame, saved, _} <- current_pathway_room(row, caller),
+         true <- holding == frame["holding"],
+         %{"owner" => ^caller, "from" => from} = stored <- DirectedHarbor.outgoing(saved, ref),
+         true <- from == frame["identity"],
+         true <- DirectedHarbor.live?(stored, System.system_time(:millisecond), @pathway_age) do
+      consult_grant(
+        entrance,
+        caller,
+        holding,
+        expected,
+        action,
+        request,
+        Map.drop(stored, ~w(response acceptance))
+      )
+    else
+      _ -> {:error, :unauthorized_pathway}
+    end
+  end
+
   defp consult_harbor(
          entrance,
          caller,
@@ -590,114 +674,135 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          action,
          %{"invitation" => token} = request
        )
-       when is_binary(token) and byte_size(token) <= 2048 do
+       when is_binary(token) and byte_size(token) <= 2048 and not is_map_key(request, "outgoing") do
     sender = action in ["withdraw", "outcome"]
 
     with {:ok, %{"owner" => owner, "recipient" => recipient} = grant} <-
            Phoenix.Token.decrypt(pathway_endpoint(), @harbor_salt, token, max_age: @pathway_age),
          true <- caller == if(sender, do: owner, else: recipient) do
-      with_pathway_rows(owner, recipient, fn origin, receiver ->
-        row = if sender, do: origin, else: receiver
-
-        with %CoStewardingProfile{owner_id: ^caller} <- CoStewardingProfile.active(entrance),
-             true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
-             {:ok, scope, lane, frame, saved, cards} = room <-
-               current_pathway_room(origin, owner),
-             true <- frame["identity"] == grant["from"],
-             %{} = stored <- get_in(saved, ["pathwayOffers", "harbor:" <> recipient]),
-             true <- grant == Map.drop(stored, ~w(response acceptance)),
-             {:ok, _, _, toward, _, visitor} = receiving <-
-               current_pathway_room(receiver, recipient),
-             true <- toward["identity"] == grant["toward"],
-             true <- holding == if(sender, do: frame["holding"], else: toward["holding"]),
-             %{} = source <- harbor_source(owner, room, grant),
-             %{} = selection <- DirectedHarbor.current(source, saved),
-             meta <- DirectedHarbor.metadata(source, selection),
-             true <- meta.reference == grant["binding"] do
-          case action do
-            "withdraw" ->
-              store_pathway_room(origin, scope, lane, frame, put_hail(saved, recipient, nil))
-              {:ok, %{withdrawn: true}}
-
-            "outcome" ->
-              {:ok,
-               %{
-                 outcome: stored["response"] || "unreturned",
-                 hailingReceived: is_binary(stored["acceptance"])
-               }}
-
-            incoming when incoming in ["metadata", "respond"] ->
-              with true <-
-                     is_nil(stored["response"]) or
-                       (incoming == "metadata" and is_binary(stored["acceptance"])),
-                   {:ok, section} <-
-                     ReceivedHailing.offer(
-                       is_binary(grant["section"]),
-                       source,
-                       selection,
-                       frame,
-                       cards
-                     ),
-                   true <- ReceivedHailing.binding(section) == grant["section"] do
-                registration = prepare_receiving(section, receiving, grant)
-                accepted = stored["acceptance"]
-                guard = {grant["nonce"], registration && registration.id, accepted}
-                receipt = verified_hailing(registration, receiving, grant, accepted)
-
-                cond do
-                  incoming == "metadata" and is_binary(accepted) and is_nil(receipt) ->
-                    {:error, :unauthorized_pathway}
-
-                  incoming == "metadata" and is_binary(stored["response"]) ->
-                    {:ok, %{receipt: receipt, hailingReceived: true, outcome: stored["response"]}}
-
-                  incoming == "metadata" ->
-                    {:ok,
-                     %{
-                       metadata: meta,
-                       visitor: DirectedHarbor.visitor(visitor, toward),
-                       order: ~w(light eye),
-                       guard: guard,
-                       includesSection: not is_nil(section),
-                       review:
-                         if(registration && !accepted, do: ReceivedHailing.preview(registration)),
-                       hailingReceived: is_binary(accepted),
-                       receipt: receipt
-                     }}
-
-                  request["guard"] != guard ->
-                    {:error, :unauthorized_pathway}
-
-                  request["answer"] == "receive-hailing" and is_map(registration) and
-                      is_nil(accepted) ->
-                    accept_hailing(
-                      registration,
-                      grant,
-                      {origin, scope, lane, frame, saved},
-                      receiver,
-                      receiving
-                    )
-
-                  request["answer"] == "returned" or
-                      (request["answer"] == "declined" and is_nil(accepted)) ->
-                    answer = request["answer"]
-                    next = put_hail(saved, recipient, Map.put(stored, "response", answer))
-                    store_pathway_room(origin, scope, lane, frame, next)
-                    {:ok, %{response: answer}}
-
-                  true ->
-                    {:error, :unauthorized_pathway}
-                end
-              end
-          end
-        end
-      end)
+      consult_grant(entrance, caller, holding, expected, action, request, grant)
     else
       _ -> {:error, :unauthorized_pathway}
     end
   end
 
   defp consult_harbor(_, _, _, _, _, _), do: {:error, :unauthorized_pathway}
+
+  defp consult_grant(
+         entrance,
+         caller,
+         holding,
+         expected,
+         action,
+         request,
+         %{"owner" => owner, "recipient" => recipient} = grant
+       ) do
+    sender = action in ["withdraw", "outcome"]
+
+    with_pathway_rows(owner, recipient, fn origin, receiver ->
+      row = if sender, do: origin, else: receiver
+
+      with %CoStewardingProfile{owner_id: ^caller} <- CoStewardingProfile.active(entrance),
+           true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
+           {:ok, scope, lane, frame, saved, cards} = room <-
+             current_pathway_room(origin, owner),
+           true <- frame["identity"] == grant["from"],
+           %{} = stored <- get_in(saved, ["pathwayOffers", "harbor:" <> recipient]),
+           true <- grant == Map.drop(stored, ~w(response acceptance)),
+           true <-
+             not Map.has_key?(request, "outgoing") or
+               DirectedHarbor.live?(stored, System.system_time(:millisecond), @pathway_age),
+           {:ok, _, _, toward, _, visitor} = receiving <-
+             current_pathway_room(receiver, recipient),
+           true <- toward["identity"] == grant["toward"],
+           true <- holding == if(sender, do: frame["holding"], else: toward["holding"]),
+           %{} = source <- harbor_source(owner, room, grant),
+           %{} = selection <- DirectedHarbor.current(source, saved),
+           meta <- DirectedHarbor.metadata(source, selection),
+           true <- meta.reference == grant["binding"] do
+        case action do
+          "withdraw" ->
+            store_pathway_room(origin, scope, lane, frame, put_hail(saved, recipient, nil))
+            {:ok, %{withdrawn: true}}
+
+          "outcome" ->
+            {:ok,
+             %{
+               outcome: stored["response"] || "unreturned",
+               outgoing: DirectedHarbor.record(stored),
+               metadata: meta,
+               term: source.term,
+               current: true,
+               hailingReceived: is_binary(stored["acceptance"])
+             }}
+
+          incoming when incoming in ["metadata", "respond"] ->
+            with true <-
+                   is_nil(stored["response"]) or
+                     (incoming == "metadata" and is_binary(stored["acceptance"])),
+                 {:ok, section} <-
+                   ReceivedHailing.offer(
+                     is_binary(grant["section"]),
+                     source,
+                     selection,
+                     frame,
+                     cards
+                   ),
+                 true <- ReceivedHailing.binding(section) == grant["section"] do
+              registration = prepare_receiving(section, receiving, grant)
+              accepted = stored["acceptance"]
+              guard = {grant["nonce"], registration && registration.id, accepted}
+              receipt = verified_hailing(registration, receiving, grant, accepted)
+
+              cond do
+                incoming == "metadata" and is_binary(accepted) and is_nil(receipt) ->
+                  {:error, :unauthorized_pathway}
+
+                incoming == "metadata" and is_binary(stored["response"]) ->
+                  {:ok, %{receipt: receipt, hailingReceived: true, outcome: stored["response"]}}
+
+                incoming == "metadata" ->
+                  {:ok,
+                   %{
+                     metadata: meta,
+                     visitor: DirectedHarbor.visitor(visitor, toward),
+                     order: ~w(light eye),
+                     guard: guard,
+                     includesSection: not is_nil(section),
+                     review:
+                       if(registration && !accepted, do: ReceivedHailing.preview(registration)),
+                     hailingReceived: is_binary(accepted),
+                     receipt: receipt
+                   }}
+
+                request["guard"] != guard ->
+                  {:error, :unauthorized_pathway}
+
+                request["answer"] == "receive-hailing" and is_map(registration) and
+                    is_nil(accepted) ->
+                  accept_hailing(
+                    registration,
+                    grant,
+                    {origin, scope, lane, frame, saved},
+                    receiver,
+                    receiving
+                  )
+
+                request["answer"] == "returned" or
+                    (request["answer"] == "declined" and is_nil(accepted)) ->
+                  answer = request["answer"]
+                  next = put_hail(saved, recipient, Map.put(stored, "response", answer))
+                  store_pathway_room(origin, scope, lane, frame, next)
+                  {:ok, %{response: answer}}
+
+                true ->
+                  {:error, :unauthorized_pathway}
+              end
+            end
+        end
+      end
+    end)
+  end
 
   defp prepare_receiving(nil, _, _), do: nil
 

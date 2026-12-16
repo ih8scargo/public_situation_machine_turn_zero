@@ -232,6 +232,16 @@
                 <div data-en-ex-editor hidden>
                   <p data-en-ex-source></p>
                   <p data-en-ex-inquiry></p>
+                  <div data-en-ex-outbox hidden>
+                    <label>
+                      My recorded Hailings for this selection <select data-en-ex-issued></select>
+                    </label>
+                    <button type="button" data-docent="furnishing-ex-recover">Check this reference now</button>
+                    <button type="button" data-docent="furnishing-ex-revoke" hidden>Withdraw this reference</button>
+                    <p>
+                      Recorded only until rechecked. Replaced and withdrawn offers are unavailable.
+                    </p>
+                  </div>
                   <label>First mark, starting at 1
                   <input data-en-ex-start type="number" min="1" value="1" /></label>
                   <label>Number of marks
@@ -545,6 +555,23 @@
                 >Relinquish inquiry</button>
                 <p data-en-undertaking-status role="status"></p>
                 <ol data-en-undertaking-result></ol>
+                <div data-en-undertaking-choice hidden>
+                  <p data-en-undertaking-excerpt role="status"></p>
+                  <label>
+                    First mark for NEXT
+                    <input type="number" min="1" value="1" data-en-undertaking-first />
+                  </label>
+                  <label>
+                    Number of marks
+                    <input type="number" min="1" value="1" data-en-undertaking-count />
+                  </label>
+                  <button type="button" data-docent="furnishing-undertaking-elect">Use these saved marks as NEXT</button>
+                  <button
+                    type="button"
+                    data-docent="furnishing-undertaking-clear"
+                    data-en-undertaking-clear
+                  >Clear NEXT</button>
+                </div>
               </details>
               <details>
                 <summary>Situation Cartridge · authorized Pathway</summary>

@@ -93,6 +93,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
     }
   end
 
+  # The nonce distinguishes repeated issues for exactly the same selection.
+  # Do not expose the nonce, recipient key, profile, invitation or private frame.
+  def record(grant) do
+    %{
+      reference: seal({:outgoing, grant["from"], grant["binding"], grant["nonce"]}),
+      issued: grant["issuedAt"],
+      response: grant["response"] || "unreturned",
+      received: is_binary(grant["acceptance"])
+    }
+  end
+
+  def live?(%{"issuedAt" => t}, now, age) when is_integer(t),
+    do: t * 1000 <= now and now <= (t + age) * 1000
+
+  def live?(_, _, _), do: false
+
+  def outgoing(saved, ref) do
+    Enum.find_value(saved["pathwayOffers"] || %{}, fn
+      {"harbor:" <> id, %{"recipient" => id} = g} -> if record(g).reference == ref, do: g
+      _ -> nil
+    end)
+  end
+
   # This account stays with the custodian. Only metadata/2 may cross.
   def inquiry(source, frame, saved, selection) do
     receipts = saved["pathwayReceipts"] || %{}
@@ -101,11 +124,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
     # Consult only this custodian's record for this exact occasion. An old
     # entry cannot tell us whether the other Holding is still available.
     answers =
-      for {_, grant} <- saved["pathwayOffers"] || %{},
+      for {"harbor:" <> _, grant} <- saved["pathwayOffers"] || %{},
           particular != nil,
           grant["from"] == frame["identity"],
           grant["binding"] == particular.reference,
-          do: {grant["response"] || "unanswered", is_binary(grant["acceptance"])}
+          do: grant
 
     %{
       particular: %{
@@ -115,8 +138,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.DirectedHarbor do
         replace_or_withdraw: if(selection, do: "available", else: "unavailable"),
         hailing_preview: if(selection, do: "available", else: "confirm marks first"),
         issuing: "separate election and current recipient required",
-        recorded_outcomes: Enum.frequencies_by(answers, &elem(&1, 0)),
-        hailing_receipts: Enum.count(answers, &elem(&1, 1)),
+        recorded_outcomes: Enum.frequencies_by(answers, &(&1["response"] || "unanswered")),
+        outgoing: Enum.map(answers, &record/1) |> Enum.sort_by(&{&1.issued, &1.reference}, :desc),
+        hailing_receipts: Enum.count(answers, &is_binary(&1["acceptance"])),
         material_receipt: "separate Cartridge required",
         relinquishment: "undetermined",
         draft_on_original: "unappointed",

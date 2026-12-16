@@ -1220,7 +1220,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
          fields <-
            Map.take(
              params,
-             ~w(purpose kind reference chart binding occasion pupil invitation start count bearing includeSection extent phase section term recipient)
+             ~w(purpose kind reference chart binding occasion pupil invitation outgoing start count bearing includeSection extent phase section term recipient)
            ),
          {:ok, packet} <- harbor_packet(action, params, fields, scope, previous),
          {:ok, reply} <-
@@ -1294,13 +1294,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     with true <- socket.assigns.succession && socket.assigns.identity == :recognized,
          true <- current_packet?(socket, params),
          %{id: "ninth-perch", source: source} <- context.selected,
-         true <- source == params["source"],
+         true <- source == params["source"] and Map.get(params, "holding", holding) == holding,
          {:ok, result, session} <-
            undertaking_reply(action, params, socket.assigns[:undertaking_course], fn ->
              Grounding.continuing_undertaking(
                owner,
                holding,
-               Enum.take(context.receiver_revision, 3)
+               Enum.take(context.receiver_revision, 3),
+               if(action in ~w(elect-next clear-next),
+                 do: Map.take(params, ~w(action guard start count))
+               )
              )
            end) do
       {:reply, result, assign(socket, :undertaking_course, session)}
@@ -1943,8 +1946,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp pathway_confirmation(_, params, _, _),
     do: {:ok, Map.take(params, ~w(pupil invitation purpose acquired paired))}
 
-  defp undertaking_reply("start", %{"limit" => limit}, _, read)
-       when is_integer(limit) and limit in 1..6 do
+  defp undertaking_reply(action, %{"limit" => limit}, _, read)
+       when action in ~w(start elect-next clear-next) and is_integer(limit) and limit in 1..6 do
     with {:ok, course} <- read.() do
       ticket = Base.url_encode64(:crypto.strong_rand_bytes(18), padding: false)
       advance_undertaking(%{ticket: ticket, course: course, limit: limit, index: 0})

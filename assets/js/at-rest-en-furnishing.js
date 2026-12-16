@@ -147,6 +147,8 @@ export class AtRestEnFurnishing {
       case "inquiry": return this.inquire(false)
       case "inquiry-next": return this.inquire(true)
       case "undertaking-start": return this.undertake("start")
+      case "undertaking-elect": return this.undertake("elect-next")
+      case "undertaking-clear": return this.undertake("clear-next")
       case "undertaking-next": return this.undertake("next")
       case "undertaking-cancel": return this.cancelUndertaking(true)
       case "pathway-receive": return this.pathway("receive")
@@ -457,7 +459,12 @@ export class AtRestEnFurnishing {
     this.undertakingRequest = request
     this.undertakingControls()
     this.element("undertaking-status").textContent = "Checking the signed source chain."
-    const packet = action === "start" ? {limit: Number(this.element("undertaking-limit").value)} : {ticket}
+    const packet = action === "next" ? {ticket} : {limit: Number(this.element("undertaking-limit").value)}
+    if (action === "elect-next" || action === "clear-next") {
+      packet.guard = this.nextGuard
+      packet.start = this.element("undertaking-first").valueAsNumber
+      packet.count = this.element("undertaking-count").valueAsNumber
+    }
     this.appliance.sendPreference("at-rest-undertaking", {source: this.source, action, ...packet}, reply => {
       if (this.undertakingRequest !== request) return
       this.undertakingRequest = null
@@ -465,6 +472,7 @@ export class AtRestEnFurnishing {
       this.undertakingControls()
       if (reply.refusal) {
         this.element("undertaking-result").textContent = ""
+        this.hideNext()
         this.element("undertaking-status").textContent = reply.refusal
         return
       }
@@ -473,7 +481,19 @@ export class AtRestEnFurnishing {
       const item = document.createElement("li")
       item.textContent = [step.operation, step.result, step.id, step.revision, step.source, step.text]
         .filter(Boolean).join(" · ")
-      if (action === "start") this.element("undertaking-result").replaceChildren()
+      if (action !== "next") {
+        this.element("undertaking-result").replaceChildren()
+        this.nextGuard = step.guard
+        this.element("undertaking-choice").hidden = false
+        this.element("undertaking-clear").hidden = !step.next
+        const [first,last] = step.next?.extent ?? [1,1]
+        this.element("undertaking-first").value = first
+        this.element("undertaking-count").value = last-first+1
+        this.element("undertaking-excerpt").textContent =
+          step.file.id+" · File revision "+step.file.revision+" · "+
+          (step.next ? "NEXT · marks "+first+"–"+last+" · "+step.next.text :
+            "No NEXT elected for this saved String. Choose marks above or author and save the String at TWO.")
+      }
       this.element("undertaking-result").append(item)
       this.element("undertaking-status").textContent = [
         `TURN ${reply.turn} · ${reply.holding} · signed ROOMING ${reply.frame}`,
@@ -488,7 +508,15 @@ export class AtRestEnFurnishing {
     this.element("undertaking-cancel").disabled = !(this.undertakingTicket || this.undertakingRequest)
   }
 
+  hideNext() {
+    this.nextGuard = null
+    this.element("undertaking-choice").hidden = true
+    this.element("undertaking-excerpt").textContent = ""
+    this.element("undertaking-first").value = this.element("undertaking-count").value = 1
+  }
+
   cancelUndertaking(elected = false) {
+    this.hideNext()
     const active = this.undertakingTicket || this.undertakingRequest
     this.undertakingRequest = this.undertakingTicket = null
     this.element("undertaking-result").replaceChildren()

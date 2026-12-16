@@ -57,6 +57,7 @@ export class DirectedHarbor {
     this.control = key => this.panel.querySelector('[data-docent="furnishing-ex-'+key+'"]')
     const listen = (...args) => host.appliance.listen(...args)
     listen(this.panel,"toggle",() => { if (!this.panel.open) this.clear(true) })
+    listen(this.part("issued"),"change",()=>this.clear())
     for (const key of ["kind","start","count","bearing","pupil","invitation","section"]) {
       listen(this.part(key),"input",() => {
         this.clear(false,key==="kind")
@@ -73,6 +74,8 @@ export class DirectedHarbor {
       this.host.appliance.sendPreference("at-rest-harbor-exchange",{action:"return"},()=>{})
     }
     this.request = this.ticket = null
+    this.control("revoke").hidden = true
+    this.checkedReference = null
     this.part("comparison").hidden = this.control("receive-hailing").hidden = true
     this.control("declined").hidden = false
     this.part("choice").textContent = this.part("comparison").textContent = ""
@@ -81,6 +84,8 @@ export class DirectedHarbor {
     if (forget) {
       this.part("section").checked = false
       this.own = null
+      this.part("outbox").hidden = true
+      this.part("issued").replaceChildren()
       this.part("editor").hidden = true
       this.part("inquiry").textContent = this.part("source").textContent = ""
     }
@@ -101,9 +106,14 @@ export class DirectedHarbor {
   operate(key) {
     const {host,part,control} = this
     if (!host.source || !host.element("harbor").open || !this.panel.open || this.request) return
-    const action = ["returned","declined","receive-hailing"].includes(key) ? "respond" : key
+    const referenced = key === "recover" || key === "revoke"
+    const action = referenced ? (key === "recover" ? "outcome" : "withdraw") :
+      ["returned","declined","receive-hailing"].includes(key) ? "respond" : key
     const packet = {action,source:host.source,purpose:"harbor-regard"}
-    if (["metadata","outcome","withdraw","respond"].includes(action)) {
+    if (referenced) {
+      packet.outgoing = part("issued").value
+      if (!packet.outgoing || (key==="revoke" && this.checkedReference!==packet.outgoing)) return
+    } else if (["metadata","outcome","withdraw","respond"].includes(action)) {
       packet.invitation = part("invitation").value.trim()
       if (action==="respond") packet.answer = key
     } else {
@@ -144,6 +154,13 @@ export class DirectedHarbor {
       const h = reply.harbor
       if (h) {
         this.own = h
+        const offers=h.inquiry.particular.outgoing
+        part("outbox").hidden = !offers.length
+        part("issued").replaceChildren(...offers.map(o=>{
+          const when=o.issued ? new Date(o.issued*1000).toISOString() : "time unavailable"
+          return new Option(when+" · "+o.reference.slice(0,10)+" · "+o.response+
+            (o.received ? " · receipt recorded" : " · no receipt recorded"),o.reference)
+        }))
         part("editor").hidden = false
         part("section-option").hidden = h.kind!=="acquired" || !h.support?.selected_section
         if (part("section-option").hidden) part("section").checked=false
@@ -191,6 +208,17 @@ export class DirectedHarbor {
           host.appliance.scene.add(group)
           host.appliance.invalidate()
         }
+      } else if (reply.outgoing && reply.current) {
+        const m=reply.metadata
+        status.textContent="Current private Hailing · "+reply.outcome+". "+
+          (reply.hailingReceived ? "Receipt of this Hailing recorded separately." : "No explicit receipt recorded.")+
+          " Marks "+m.extent.join("–")+" · "+m.file.id+" · revision "+m.file.revision+
+          " · "+m.purpose+". No material receipt or attendance follows."
+        part("result").textContent=JSON.stringify(reply,null,2)
+        if (referenced && reply.outgoing.reference===packet.outgoing) {
+          this.checkedReference=packet.outgoing
+          control("revoke").hidden=false
+        }
       } else if (reply.preview || reply.metadata) {
         const preview = !!reply.preview
         status.textContent = preview ? "Only these particulars for " + reply.audience + " if eligible. This preview does not confirm a profile exists. File ID, revision, Pocketing and the particular reference are included. Private Regard for up to " +
@@ -214,6 +242,10 @@ export class DirectedHarbor {
         part("invitation").value = reply.invitation
         status.textContent = "Private Hailing available. No outward transmission."
       } else {
+        if (reply.withdrawn) {
+          part("outbox").hidden=true
+          part("issued").replaceChildren()
+        }
         status.textContent = reply.withdrawn ? "Hailing withdrawn. Prior readings cannot be recalled." :
           "Private Hailing · " + (reply.outcome || reply.response) + "."
         if (reply.hailingReceived) status.textContent += " Receipt of this Hailing recorded separately."
