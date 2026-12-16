@@ -162,3 +162,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-117 · common scaling, timed words and the Operator Clock](gobbs-cr117/README.md) · [measurements](gobbs-cr117/verification.json) · [Hallway Return](returns/gobbs-cr117.json) · fc3b0591. Explicit replay, projected Rail and Bar labels and separate ADVANCE. Physical fit, secure SOUNDING and Human acceptance remain held.
 
 - [Gobbs CR-124 · Receiving Return](gobbs-cr124/receiving.md) · preflight d249341c from CR-117 e20840bc. Common PITTONING, retained Purchase, ordinary readings and score custody.
+
+- [Gobbs CR-124 · distinct score predecessor](gobbs-cr124/interim.md) · cdfacede · focused native witness, connected verification pending.
