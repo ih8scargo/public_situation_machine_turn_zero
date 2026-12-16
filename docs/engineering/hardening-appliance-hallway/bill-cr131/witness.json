@@ -23,9 +23,24 @@
     "docs/architecture/inspectioning/one-working-machine/composition.json": {
       "commit": "1e3246383f1f7a20af8aa6f237b556468edb5659",
       "sha256": "ac8b8e2976d03893c1c14f19b2c1421ccbcc23250faaf72b16a118c8d1f36bf9"
+    },
+    "docs/architecture/inspectioning/one-working-machine/operating-witness.json": {
+      "commit": "1e3246383f1f7a20af8aa6f237b556468edb5659",
+      "sha256": "ebb92b789a54ed559dc0f48ce862e8b64e88e629513648efb452b574cda21b27"
     }
   },
   "signed": {
+    "overAcrossB": [
+      -0.7071067811865475,
+      0.0,
+      -0.7071067811865475
+    ],
+    "halfRollB": [
+      0.5773502691896258,
+      0.5773502691896258,
+      -0.5773502691896258
+    ],
+    "distinctHalfTurns": 1.414213562373095,
     "maxResidual": 4.440892098500626e-16,
     "plus": [
       [
@@ -172,7 +187,7 @@
         18312,
         18272
       ],
-      "medianUs": 5098.19,
+      "medianUs": 5738.89,
       "peakPythonBytes": 162258
     },
     "selective": {
@@ -185,7 +200,7 @@
         366,
         324
       ],
-      "medianUs": 1040.54,
+      "medianUs": 1195.6,
       "peakPythonBytes": 74014
     },
     "lost": {
@@ -198,11 +213,11 @@
         18312,
         324
       ],
-      "medianUs": 1989.69,
+      "medianUs": 2178.57,
       "peakPythonBytes": 100251
     },
     "validationAlone": {
-      "medianUs": 1.72,
+      "medianUs": 1.7,
       "peakPythonBytes": 112
     },
     "stale": "refused",
@@ -214,5 +229,734 @@
       0.03750000000000009,
       0.0
     ]
+  },
+  "gallery": {
+    "analyticReference": {
+      "length": 8.150282364316192,
+      "curvature": 1.136621509783861
+    },
+    "placedTrace": {
+      "length": 14.21652169562089,
+      "curvature": 0.6592449468527389
+    },
+    "placedError": 2.9873046363423827e-15,
+    "railInverse": 4.440892098500626e-16,
+    "terminalGap": 10.295435881981879,
+    "reversedRail": "held"
+  },
+  "stage": {
+    "scene": {
+      "wall": [
+        0.9000000000000004,
+        0.9000000000000005,
+        0
+      ],
+      "line": [
+        -2.0,
+        2.0,
+        2
+      ],
+      "emitters": [
+        [
+          -0.26,
+          0.52,
+          0
+        ],
+        [
+          0.24,
+          0.4,
+          0
+        ]
+      ],
+      "mask": [
+        -0.19,
+        0.19,
+        1
+      ],
+      "aperture": [
+        -1.4,
+        1.4,
+        0,
+        1
+      ]
+    },
+    "seats": {
+      "A": [
+        -1.5,
+        0.55,
+        5
+      ],
+      "B": [
+        0,
+        0.65,
+        4
+      ],
+      "C": [
+        3.5,
+        0.6,
+        5
+      ]
+    },
+    "views": {
+      "A": [
+        {
+          "crossing": [
+            -0.756,
+            0.532,
+            2.0
+          ],
+          "maskX": -0.508,
+          "light": "visible",
+          "sight": [
+            0.2407041062297137,
+            -0.005823486441041466,
+            -0.97058107350691
+          ],
+          "depth": 5.0,
+          "image": [
+            0.248,
+            -0.006000000000000005
+          ],
+          "soundOut": [
+            -0.2407041062297137,
+            0.005823486441041466,
+            0.97058107350691
+          ],
+          "range": 5.1515531638526255,
+          "pressure": null
+        },
+        {
+          "crossing": [
+            -0.45599999999999996,
+            0.46,
+            2.0
+          ],
+          "maskX": -0.10799999999999998,
+          "light": "occluded",
+          "sight": [
+            0.32853530111757134,
+            -0.028322008717032013,
+            -0.9440669572344004
+          ],
+          "depth": 5.0,
+          "image": [
+            0.348,
+            -0.030000000000000006
+          ],
+          "soundOut": [
+            -0.32853530111757134,
+            0.028322008717032013,
+            0.9440669572344004
+          ],
+          "range": 5.296234511424131,
+          "pressure": null
+        }
+      ],
+      "B": [
+        {
+          "crossing": [
+            -0.13,
+            0.585,
+            2.0
+          ],
+          "maskX": -0.195,
+          "light": "visible",
+          "sight": [
+            -0.06482903625446693,
+            -0.03241451812723346,
+            -0.9973697885302605
+          ],
+          "depth": 4.0,
+          "image": [
+            -0.065,
+            -0.0325
+          ],
+          "soundOut": [
+            0.06482903625446693,
+            0.03241451812723346,
+            0.9973697885302605
+          ],
+          "range": 4.010548590903743,
+          "pressure": null
+        },
+        {
+          "crossing": [
+            0.12,
+            0.525,
+            2.0
+          ],
+          "maskX": 0.18,
+          "light": "occluded",
+          "sight": [
+            0.059776072357039974,
+            -0.0622667420385833,
+            -0.9962678726173329
+          ],
+          "depth": 4.0,
+          "image": [
+            0.06,
+            -0.0625
+          ],
+          "soundOut": [
+            -0.059776072357039974,
+            0.0622667420385833,
+            0.9962678726173329
+          ],
+          "range": 4.014984433344668,
+          "pressure": null
+        }
+      ],
+      "C": [
+        {
+          "crossing": [
+            1.244,
+            0.552,
+            2.0
+          ],
+          "maskX": 0.492,
+          "light": "visible",
+          "sight": [
+            -0.6009733912271061,
+            -0.01278666789844906,
+            -0.7991667436530666
+          ],
+          "depth": 5.0,
+          "image": [
+            -0.752,
+            -0.015999999999999993
+          ],
+          "soundOut": [
+            0.6009733912271061,
+            0.01278666789844906,
+            0.7991667436530666
+          ],
+          "range": 6.2565166027111285,
+          "pressure": null
+        },
+        {
+          "crossing": [
+            1.5439999999999998,
+            0.48,
+            2.0
+          ],
+          "maskX": 0.8919999999999999,
+          "light": "outside",
+          "sight": [
+            -0.5458592275612287,
+            -0.03348829616940053,
+            -0.8372074042350135
+          ],
+          "depth": 5.0,
+          "image": [
+            -0.6519999999999999,
+            -0.039999999999999994
+          ],
+          "soundOut": [
+            0.5458592275612287,
+            0.03348829616940053,
+            0.8372074042350135
+          ],
+          "range": 5.972235762258553,
+          "pressure": null
+        }
+      ]
+    },
+    "moved": [
+      1.6,
+      0.65,
+      4
+    ],
+    "newB": [
+      {
+        "crossing": [
+          0.67,
+          0.585,
+          2.0
+        ],
+        "maskX": 0.20500000000000002,
+        "light": "visible",
+        "sight": [
+          -0.42146109058452547,
+          -0.029456957944079737,
+          -0.906367936740915
+        ],
+        "depth": 4.0,
+        "image": [
+          -0.465,
+          -0.0325
+        ],
+        "soundOut": [
+          0.42146109058452547,
+          0.029456957944079737,
+          0.906367936740915
+        ],
+        "range": 4.413218779983607,
+        "pressure": null
+      },
+      {
+        "crossing": [
+          0.92,
+          0.525,
+          2.0
+        ],
+        "maskX": 0.5800000000000001,
+        "light": "visible",
+        "sight": [
+          -0.32134064108992,
+          -0.059069970788588236,
+          -0.9451195326174118
+        ],
+        "depth": 4.0,
+        "image": [
+          -0.34,
+          -0.0625
+        ],
+        "soundOut": [
+          0.32134064108992,
+          0.059069970788588236,
+          0.9451195326174118
+        ],
+        "range": 4.232268895049084,
+        "pressure": null
+      }
+    ],
+    "sharedBytes": 209,
+    "copiesBytes": 529,
+    "changedBytes": 18,
+    "vp8": {
+      "raw": 1536,
+      "ivf": 162,
+      "decoded": 1536,
+      "changedBytes": 31
+    },
+    "flatOnly": "hold unseen view",
+    "unmeasuredAcoustics": "hold pressure"
+  },
+  "voice": {
+    "timeline": [
+      {
+        "turns": [
+          1,
+          0
+        ],
+        "reference": 0,
+        "pcm": 0,
+        "stationInB": [
+          5.4,
+          4.02,
+          -0.7000000000000002
+        ],
+        "receiver": [
+          6.84,
+          4.02,
+          -0.7000000000000002
+        ],
+        "outgoing": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "separation": 1.4399999999999995,
+        "stream": "synthetic-1",
+        "grant": 1
+      },
+      {
+        "turns": [
+          1,
+          0
+        ],
+        "reference": 0,
+        "pcm": 960,
+        "stationInB": [
+          5.4,
+          4.02,
+          -0.7000000000000002
+        ],
+        "receiver": [
+          6.84,
+          4.02,
+          -0.7000000000000002
+        ],
+        "outgoing": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "separation": 1.4399999999999995,
+        "stream": "synthetic-1",
+        "grant": 1
+      },
+      {
+        "turns": [
+          1,
+          0
+        ],
+        "reference": 0,
+        "pcm": 1920,
+        "stationInB": [
+          5.4,
+          4.02,
+          -0.7000000000000002
+        ],
+        "receiver": [
+          6.84,
+          4.02,
+          -0.7000000000000002
+        ],
+        "outgoing": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "separation": 1.4399999999999995,
+        "stream": "synthetic-1",
+        "grant": 1
+      },
+      {
+        "turns": [
+          1,
+          0
+        ],
+        "reference": 0,
+        "pcm": 2880,
+        "stationInB": [
+          5.4,
+          4.02,
+          -0.7000000000000002
+        ],
+        "receiver": [
+          6.84,
+          4.02,
+          -0.7000000000000002
+        ],
+        "outgoing": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "separation": 1.4399999999999995,
+        "stream": "synthetic-1",
+        "grant": 1
+      },
+      {
+        "turns": [
+          1,
+          0
+        ],
+        "reference": 1,
+        "pcm": 3840,
+        "stationInB": [
+          7.0200000000000005,
+          4.02,
+          -0.7000000000000002
+        ],
+        "receiver": [
+          6.84,
+          4.02,
+          -0.7000000000000002
+        ],
+        "outgoing": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "separation": 0.1800000000000006,
+        "stream": "synthetic-1",
+        "grant": 1
+      },
+      {
+        "turns": [
+          1,
+          0
+        ],
+        "reference": 1,
+        "pcm": 4800,
+        "stationInB": [
+          7.0200000000000005,
+          4.02,
+          -0.7000000000000002
+        ],
+        "receiver": [
+          6.84,
+          4.02,
+          -0.7000000000000002
+        ],
+        "outgoing": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "separation": 0.1800000000000006,
+        "stream": "synthetic-1",
+        "grant": 1
+      },
+      {
+        "turns": [
+          1,
+          0
+        ],
+        "reference": 1,
+        "pcm": 5760,
+        "stationInB": [
+          7.0200000000000005,
+          4.02,
+          -0.7000000000000002
+        ],
+        "receiver": [
+          6.84,
+          4.02,
+          -0.7000000000000002
+        ],
+        "outgoing": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "separation": 0.1800000000000006,
+        "stream": "synthetic-1",
+        "grant": 1
+      },
+      {
+        "turns": [
+          1,
+          0
+        ],
+        "reference": 1,
+        "pcm": 6720,
+        "stationInB": [
+          7.0200000000000005,
+          4.02,
+          -0.7000000000000002
+        ],
+        "receiver": [
+          6.84,
+          4.02,
+          -0.7000000000000002
+        ],
+        "outgoing": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "separation": 0.1800000000000006,
+        "stream": "synthetic-1",
+        "grant": 1
+      },
+      {
+        "turns": [
+          2,
+          0
+        ],
+        "reference": 1,
+        "pcm": 7680,
+        "stationInB": [
+          7.0200000000000005,
+          4.02,
+          -0.7000000000000002
+        ],
+        "receiver": [
+          6.84,
+          4.02,
+          -0.7000000000000002
+        ],
+        "outgoing": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "separation": 0.1800000000000006,
+        "stream": "synthetic-1",
+        "grant": 2
+      },
+      {
+        "turns": [
+          2,
+          0
+        ],
+        "reference": 1,
+        "pcm": 8640,
+        "stationInB": [
+          7.0200000000000005,
+          4.02,
+          -0.7000000000000002
+        ],
+        "receiver": [
+          6.84,
+          4.02,
+          -0.7000000000000002
+        ],
+        "outgoing": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "separation": 0.1800000000000006,
+        "stream": "synthetic-1",
+        "grant": 2
+      },
+      {
+        "turns": [
+          2,
+          0
+        ],
+        "reference": 1,
+        "pcm": 9600,
+        "stationInB": [
+          7.0200000000000005,
+          4.02,
+          -0.7000000000000002
+        ],
+        "receiver": [
+          6.84,
+          4.02,
+          -0.7000000000000002
+        ],
+        "outgoing": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "separation": 0.1800000000000006,
+        "stream": "synthetic-1",
+        "grant": 2
+      },
+      {
+        "turns": [
+          2,
+          0
+        ],
+        "reference": 1,
+        "pcm": 10560,
+        "stationInB": [
+          7.0200000000000005,
+          4.02,
+          -0.7000000000000002
+        ],
+        "receiver": [
+          6.84,
+          4.02,
+          -0.7000000000000002
+        ],
+        "outgoing": [
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "separation": 0.1800000000000006,
+        "stream": "synthetic-1",
+        "grant": 2
+      }
+    ],
+    "rawBytes": 23040,
+    "oggBytes": 1167,
+    "decodedSamples": 11520,
+    "rmse": 609.0036502410675,
+    "fixed": {
+      "bits": 223128,
+      "maxError": 19709,
+      "exact": true
+    },
+    "adaptive": {
+      "bits": 27004,
+      "maxError": 20299,
+      "exact": true
+    },
+    "reset": {
+      "bits": 8840,
+      "maxError": 10078,
+      "exact": true
+    },
+    "monoCollision": true,
+    "frequencies": [
+      360,
+      1517,
+      420
+    ]
+  },
+  "scope": {
+    "preview": {
+      "source": "A",
+      "recipient": "B",
+      "medium": "voice",
+      "revision": 1,
+      "state": "available"
+    },
+    "elected": {
+      "source": "A",
+      "recipient": "B",
+      "medium": "voice",
+      "revision": 1,
+      "state": "active"
+    },
+    "sendOff": {
+      "source": "A",
+      "recipient": "B",
+      "medium": "voice",
+      "revision": 1,
+      "state": "held"
+    },
+    "reverse": {
+      "source": "B",
+      "recipient": "A",
+      "medium": "voice",
+      "revision": 1,
+      "state": "held"
+    },
+    "video": {
+      "source": "A",
+      "recipient": "B",
+      "medium": "video",
+      "revision": 1,
+      "state": "held"
+    },
+    "expired": {
+      "source": "A",
+      "recipient": "B",
+      "medium": "voice",
+      "revision": 1,
+      "state": "expired"
+    },
+    "lost": {
+      "source": "A",
+      "recipient": "B",
+      "medium": "voice",
+      "revision": 1,
+      "state": "held"
+    },
+    "deviceOff": {
+      "source": "A",
+      "recipient": "B",
+      "medium": "voice",
+      "revision": 1,
+      "state": "held"
+    },
+    "stale": {
+      "source": "A",
+      "recipient": "B",
+      "medium": "voice",
+      "revision": 1,
+      "state": "held"
+    },
+    "returned": {
+      "source": "A",
+      "recipient": "B",
+      "medium": "voice",
+      "revision": 1,
+      "state": "held"
+    },
+    "replacement": {
+      "source": "A",
+      "recipient": "B",
+      "medium": "voice",
+      "revision": 2,
+      "state": "held"
+    },
+    "fresh": {
+      "source": "A",
+      "recipient": "B",
+      "medium": "voice",
+      "revision": 2,
+      "state": "active"
+    }
   }
 }

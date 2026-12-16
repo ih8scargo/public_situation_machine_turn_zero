@@ -168,3 +168,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Bill Green XX · CR-125 and CR-126](bill-cr119/cr125/README.md) records 18 signed views, the two current localities, Cross LOCK and finite handle comparison. [Witness](bill-cr119/cr125/witness.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr125/return.json)
 
 - [Bill Green XX · CR-128 and CR-129](bill-cr128/README.md) distinguishes the prior Tail from Road HERE, independent Table Projectioning, the optical seams and Human/COB timing. [Readback](bill-cr128/witness.json) · [Invariants](../../architecture/constitutional-invariants/rounds/bill-cr128/return.json)
+
+- [Bill Green XX · CR-131](bill-cr131/README.md) · Signed frames, Rail retention, replaceable interfaces, synthetic Voicing and auditorium comparisons. [Measurements](bill-cr131/witness.json) · [Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7778974541) · [Interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7779073187)
