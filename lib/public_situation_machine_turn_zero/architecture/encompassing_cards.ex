@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
     ClaspedSections,
     Computatorium,
     ConjointRegard,
+    ContinuityProduction,
     GroundwardUpstanding,
     OperativeStringing,
     ProjectioningManifold,
@@ -202,6 +203,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.EncompassingCards do
 
       not is_integer(ordinal) or ordinal not in 0..9 ->
         {:error, :unregistered_ordinal}
+
+      not ContinuityProduction.valid?(params["line"], ordinal, chart) ->
+        {:error, :wrong_line_source}
 
       not ConjointRegard.valid?(params["conjoint"], ordinal) ->
         {:error, :wrong_conjoint_source}

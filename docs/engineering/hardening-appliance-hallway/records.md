@@ -196,3 +196,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-141 · Camera, Buttoning and NINTH](gobbs-cr141/README.md) · [source matrix](gobbs-cr141/matrix.md) · [finite measurements](gobbs-cr141/ledger.md) · [opening](gobbs-cr141/cloth.svg) · [verification](gobbs-cr141/verification.json) · [Hallway Return](returns/gobbs-cr141.json) · executable fe2c916c. Material passage and physical support held.
 
 - [Gobbs CR-143 · Receiving Return](gobbs-cr143/receiving.md) · continuing after CR-141 seal.
+
+- [Gobbs CR-143 · signed Line and upper Projectioning checkpoint](gobbs-cr143/interim.md)

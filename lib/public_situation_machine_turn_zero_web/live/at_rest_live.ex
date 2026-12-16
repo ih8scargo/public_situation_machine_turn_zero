@@ -15,6 +15,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     HeldPurchase,
     ReciprocalBearings,
     ConjointRegard,
+    ContinuityProduction,
     AtRestDocenting,
     AtRestHarbor,
     AtRestInheritedOffices,
@@ -723,6 +724,13 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
               fixed_helix(socket)
             ),
           else: reading
+
+      reading =
+        if params["line"] do
+          Map.put(reading, :line, ContinuityProduction.read(reading, socket.assigns, fixed_helix(socket)))
+        else
+          reading
+        end
 
       {:reply, %{reading: reading}, socket}
     else

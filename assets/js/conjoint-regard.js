@@ -57,7 +57,7 @@ export function showStation(item,d) {
   item("step").textContent=[
     "Station "+station.index,station.degrees+"°",point(station.point.regarded),
     "Tangent "+point(station.basis[1]),"Helix curvature "+fmt(d.coiling.curvature),
-    station.gallery===null?"Beyond retained Gallery":"Gallery /"+station.gallery,
+    station.gallery===null?"Beyond retained Gallery · FOR Projectioning by both Tuple Ships":"Gallery /"+station.gallery,
     station.step?"Eye and translated Light step "+station.step.ray_step.toFixed(9):"Departure",
     "No WEDGING or time assignment."
   ].join(" · ")

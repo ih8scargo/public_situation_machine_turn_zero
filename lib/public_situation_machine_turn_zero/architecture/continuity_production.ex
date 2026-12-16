@@ -1,0 +1,274 @@
+defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
+  @moduledoc """
+  Join the existing signed Card, surface_open and Cabinet readings on demand.
+  A selection never runs a Motor command. The prospective Card and the actual
+  source and destination of a purchase may be different.
+  """
+  alias PublicSituationMachineTurnZero.Grounding
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestFootings,
+    AtRestRestep,
+    AtRestStorybooking,
+    CardMotor,
+    CardRelationings,
+    ClosingFraming,
+    ConjointDiorama,
+    ConjointRegard,
+    SameMaterialSource
+  }
+
+  def valid?(nil, _, _), do: true
+
+  def valid?(request, ordinal, chart) do
+    face = CardMotor.face(ordinal, chart)
+    request == %{"from" => face["id"], "return" => face["returnTo"]}
+  end
+
+  defp face(n, chart),
+    do: Map.take(CardMotor.face(n, chart), ~w(id register returnTo source anchoredTurnIndex))
+
+  def navigation(cards, ordinal, chart) do
+    selected = face(ordinal, chart)
+
+    %{
+      from: face(cards["ordinal"], chart),
+      toward: selected,
+      reciprocal: face(ordinal, if(chart == "A", do: "B", else: "A")),
+      next:
+        if("next" in CardRelationings.available(ordinal, chart, cards["piece"]),
+          do: face(ordinal + 1, chart)
+        ),
+      station: nil
+    }
+  end
+
+  def read(%{ordinal: n, chart: chart} = reading, %{cards: cards} = context, h) do
+    line = navigation(cards, n, chart)
+
+    if n == 9 do
+      projection = ConjointRegard.projection(h, chart)
+
+      Map.merge(line, %{
+        optics: Map.drop(projection, [:stations]),
+        stations:
+          Enum.map(projection.stations, fn station ->
+            Map.put(
+              station,
+              :office,
+              cond do
+                station.index < 8 -> "retained"
+                station.index == 8 -> "boundary"
+                true -> "projection-both"
+              end
+            )
+          end),
+        preparation: preparation(cards, chart),
+        material: standing(reading, context)
+      })
+    else
+      line
+    end
+  end
+
+  def preparation(cards, chart) do
+    f = AtRestFootings.read(cards)
+
+    trials =
+      Enum.zip_with(f.footings, f.filed_trials, fn foot, file ->
+        Map.take(foot, [:station, :awake, :acquired, :extent])
+        |> Map.merge(Map.take(foot.trial, [:minimum_center_height, :material_length]))
+        |> Map.merge(%{
+          normal: file["ordered_normal_#{chart}"],
+          margin: file["prepared_footprint_margin"],
+          support: file["mounted_support"]
+        })
+      end)
+
+    %{
+      trials: trials,
+      extent: f.extent,
+      interference: f.interference.reason,
+      intervals: Enum.map(f.signed_intervals, &Map.take(&1, [:first, :last, :developed, :chord])),
+      reverse: length(f.reverse),
+      wedges: length(f.intervals),
+      filed: Map.take(ClosingFraming.read(chart), ~w(acquiredCeiling approachingFloor residual))
+    }
+  end
+
+  # Only the current authenticated scope supplies the lock, Motor and desk.
+  # Neither the private identifiers nor the ledger leave this join.
+  def standing(%{chart: chart} = reading, %{
+        identity: :recognized,
+        owner: owner,
+        holding: holding,
+        cards: cards,
+        context: %{restep: restep}
+      }) do
+    with %{cards: ^cards, folder: %{"id" => ^holding}} <- Grounding.diorama_standing(owner) do
+      %{
+        staged: staged(chart, owner, holding, cards, restep),
+        confirmed: confirmed(reading, owner, holding, cards, restep)
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  def standing(_, _), do: nil
+
+  defp staged(
+         "A",
+         owner,
+         holding,
+         cards,
+         %{token: token, pending_buttoning: %{}, prepared: p} = restep
+       )
+       when is_binary(token) do
+    with true <- AtRestRestep.current_buttoning?(owner, holding, cards, restep),
+         %{phase: "prepared"} = local <- AtRestStorybooking.local(cards, "A", restep, nil) do
+      %{
+        preceding: local.turn,
+        marks: local.count,
+        corners: local.receiver.corners,
+        fraction: p.prepared_fraction
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp staged(_, _, _, _, _), do: nil
+
+  defp confirmed(
+         %{chart: chart, purchase: %{state: "acquired", continuity: %{} = line} = held},
+         owner,
+         holding,
+         cards,
+         %{acquired: a}
+       ) do
+    with %{turn: t} = source <- SameMaterialSource.read(cards),
+         true <- holding == t["ship"] and held.turn == t["index"],
+         %{phase: "acquired"} = local <- AtRestStorybooking.local(cards, chart, nil, source),
+         true <-
+           {local.term, local.pocket, local.address, local.road} ==
+             {a.draft_revision, a.pocket, a.address, a.reservation["registration"]},
+         %{"sameFrame" => true, "receiver" => receiver} <-
+           get_in(t, ~w(reciprocalSuccession conJointing continuity)),
+         true <-
+           receiver["point"] == a.plane["center"] and receiver["basis"] == a.plane["basis"] and
+             receiver["address"] == [a.pocket, a.address],
+         {:ok, %{desk: desk}} <- Grounding.cabinet(owner, :ft),
+         %{} = receipt <- receipt(cards, desk, t),
+         %{tunnel: %{} = tunnel, buttoning: %{} = button, paired: %{} = pair} <-
+           ConjointRegard.section_at(cards, t, chart, held.cap) do
+      turns = cards["traversaling_purchase"]["turns"]
+      framing = ConjointDiorama.framing(turns, chart)
+
+      %{
+        turn: local.turn,
+        marks: local.count,
+        receipt: receipt,
+        tail: line,
+        phase: held.phase,
+        opening: button.opened,
+        tunnel: tunnel.opened,
+        sixth: tunnel.invariant,
+        frame: Map.take(framing, [:floor, :ceiling, :approaching_floor, :completed]),
+        receiver: Map.take(local.receiver, [:axes, :corners]),
+        bodily: Map.take(local.optics, [:sections, :pivot, :sacral]) |> Map.put(:hip_update, nil),
+        cup: pair.origin,
+        collar: pair.receiving,
+        independent_cup: pair.independent_cup,
+        cage: pair.cage.id,
+        letter_phase: pair.letter_phase
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  defp confirmed(_, _, _, _, _), do: nil
+
+  def receipt(cards, desk, t) do
+    index = t["index"]
+    holding = t["ship"]
+    material = get_in(t, ~w(reciprocalSuccession material))
+
+    with true <- desk.scope == holding and desk.turn == index,
+         [event] <-
+           Enum.filter(
+             cards["events"],
+             &(&1["operation"] == "surface_open" and &1["reading"]["index"] == index)
+           ),
+         true <-
+           event["side"] == "A" and
+             event["reading"] ==
+               Map.put(Map.delete(t, "reciprocalSuccession"), "material", material),
+         n when n in 0..9 <- event["toward"]["ordinal"],
+         from when from in 0..9 <- event["from"]["ordinal"],
+         true <- from == n,
+         face = face(n, "A"),
+         true <- event["reference"] == face["id"] and event["source"] == face["source"],
+         [file] <-
+           Enum.filter(
+             desk.files,
+             &(&1["turn"] == index and &1["holding"] == holding and &1["material"] == material)
+           ),
+         true <- file["availability"] == "verified" and is_binary(file["reference"]),
+         [move, save] <-
+           Enum.filter(
+             desk.events,
+             &(&1["turn"] == index and &1["operation"] in ["surface_open", "preserve"])
+           ),
+         true <-
+           {move["kind"], save["kind"]} == {"trajectory", "custody"} and
+             save["occasion"] == move["occasion"] + 1,
+         true <- save["secureReference"] == file["reference"],
+         true <-
+           Enum.all?([move, save], fn row ->
+             row["operationOccasion"] == event["occasion"] and row["face"] == "A" and
+               row["holding"] == holding and
+               row["origin"] == t["origin"] and row["aperture"] == t["aperture"] and
+               row["source"] == face["source"] and row["material"] == material
+           end) do
+      %{
+        approach: approach(cards, event, n),
+        occasion: event["occasion"],
+        trajectory: move["occasion"],
+        custody: save["occasion"],
+        from: face(from, "A")["id"],
+        toward: face["id"]
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  # Look back only as far as the last face change. Selection establishes
+  # navigation provenance, never the authority to open a surface.
+  defp approach(cards, event, n) do
+    previous =
+      Enum.find(cards["events"], fn e ->
+        e["occasion"] < event["occasion"] and
+          (e["operation"] == "surface_open" or e["from"]["ordinal"] != e["toward"]["ordinal"])
+      end)
+
+    with %{
+           "operation" => op,
+           "side" => "A",
+           "from" => %{"ordinal" => old},
+           "toward" => %{"ordinal" => ^n}
+         }
+         when op in ["card", "next"] and old in 0..9 <- previous,
+         true <-
+           previous["reference"] == event["reference"] and previous["source"] == event["source"],
+         true <-
+           op == "card" or
+             (old + 1 == n and previous["reading"]["fromFace"] == face(old, "A")["id"]) do
+      %{occasion: previous["occasion"], from: face(old, "A")["id"], toward: previous["reference"]}
+    else
+      _ -> nil
+    end
+  end
+end

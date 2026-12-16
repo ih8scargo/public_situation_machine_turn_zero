@@ -1,0 +1,155 @@
+import assert from "node:assert/strict"
+import {readFile, writeFile} from "node:fs/promises"
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const entrance = process.env.PSM_BROWSER_MACHINE_URL
+const build = process.env.THIRTIETH_EXPECT_BUILD
+const fixture = JSON.parse(await readFile(process.env.PSM_CR109_FIXTURE_FILE, "utf8"))
+assert.match(entrance, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
+assert.match(build, /^[a-f0-9]{40}$/)
+
+const browser = await chromium.launch({
+  executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
+})
+const errors = []
+
+async function approach(profile, [width,height,input]) {
+  const context = await browser.newContext({viewport:{width,height}, hasTouch:input === "touch", reducedMotion:"reduce"})
+  const page = await context.newPage()
+  page.setDefaultTimeout(60000)
+  page.on("pageerror", error => errors.push(error.message))
+  const button = locator => input === "touch" ? locator.tap() : input === "keyboard" ? locator.press("Enter") : locator.click()
+  const open = async details => {
+    if (await details.getAttribute("open") === null) await button(details.locator(":scope > summary"))
+  }
+
+  assert.equal((await page.goto(entrance)).status(),200)
+  const profilePanel = page.locator(".phx-connected #steward-profile")
+  await profilePanel.waitFor()
+  await open(profilePanel)
+  const form = page.locator("#steward-credentials")
+  await form.locator("#profile_name").fill(profile)
+  await form.locator("#profile_password").fill("synthetic-private-passphrase")
+  await Promise.all([page.waitForNavigation({waitUntil:"domcontentloaded"}),
+    button(form.locator('[name="profile[action]"][value="return"]'))])
+  await page.locator(".phx-connected #steward-authenticated").waitFor({state:"attached"})
+  assert.equal(await page.locator("#at-rest").getAttribute("data-build"),build)
+  await open(page.locator("#at-rest-things"))
+  await button(page.locator("#at-rest-choice-ninth-perch"))
+  await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
+
+  const hook = page.locator("#at-rest-hook")
+  return {context,page,button,open,hook}
+}
+
+// Use only the isolated CR-130 pair after its second authorized synthetic sweep.
+// The two owners never share a page. No acquisition event is sent by this probe.
+async function check(profile,turn,layout) {
+  const {context,page,button,open,hook}=await approach(profile,layout)
+  const card=name=>page.locator("#ninth-course-"+name)
+  const click=name=>button(card(name))
+  const snapshot=()=>hook.evaluate(el=>{
+    const app=window.liveSocket.owner(el).getHook(el).appliance
+    return {turn:app.context.standing.turn,authority:el.closest("main").dataset.encompassingContext,
+      receipt:app.context.restep.acquired,prepared:app.context.restep.prepared,
+      lock:app.context.restep.token,view:app.aperture.dataset.view}
+  })
+  const at=async chart=>{
+    await page.waitForFunction(c=>JSON.parse(document.querySelector("[data-ninth-course]").dataset.reading || "null")?.chart===c,chart)
+    return JSON.parse(await card("open").evaluate(el=>el.closest("[data-ninth-course]").dataset.reading))
+  }
+  // Selecting the Thing and restoring a pose schedule separate Three renders.
+  // Keyboard presses can finish before either render updates the DOM.
+  await page.evaluate(()=>new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(()=>done()))))
+  const before=await snapshot()
+  assert.equal(before.turn,turn)
+  assert.equal(before.lock,null)
+  assert.equal(Boolean(before.receipt),turn>0)
+  await click("open")
+  const original=await at("A")
+  assert.equal(original.ordinal,9)
+  assert.equal(original.line,undefined)
+  await open(card("line"))
+  await click("follow")
+  await card("renewal").waitFor()
+  const {line,...unchanged}=await at("A")
+  assert.deepEqual(unchanged,original)
+  assert.equal(line.stations.length,17)
+  assert.equal(line.next,null)
+  assert.equal(line.toward.id,original.card)
+  assert.equal(line.reciprocal.id,original.native_return_to)
+  assert.equal(line.station,null)
+  assert.deepEqual(line.preparation.trials.map(t=>[t.station,t.awake,t.acquired,t.support]),
+    [[12,false,false,null],[24,false,false,null]])
+  const confirmed=line.material.confirmed
+  assert.equal(line.material.staged,null)
+  if(turn){
+    assert.equal(confirmed.turn,turn)
+    assert.equal(confirmed.opening,1)
+    assert.equal(confirmed.tunnel,turn)
+    assert.deepEqual(confirmed.receiver.corners,before.receipt.plane.corners)
+    assert.deepEqual(confirmed.phase,before.receipt.seventh_phase)
+    assert.equal(confirmed.sixth.length,4)
+    assert.equal(confirmed.bodily.hip_update,null)
+    assert.equal(confirmed.independent_cup,null)
+    assert.equal(confirmed.letter_phase,null)
+    assert.equal(confirmed.receipt.toward,line.from.id)
+    if(turn===1) {
+      assert.equal(confirmed.receipt.approach.toward,line.from.id)
+      assert.match(confirmed.receipt.approach.from,/here\/8$/)
+    } else {
+      assert.equal(confirmed.receipt.approach,null)
+      assert.deepEqual(confirmed.tail.previous.tail,confirmed.tail.pin)
+    }
+  } else assert.equal(confirmed,null)
+  await click("zero")
+  assert.match(await card("recurrence").innerText(),/360°.*angular ZERO.*Gallery 0.*shared boundary/)
+  await card("winding").press("ArrowRight")
+  assert.match(await card("recurrence").innerText(),/Station 9 .*FOR Projectioning.*both Tuple Ships/)
+  await card("winding").press("End")
+  assert.match(await card("recurrence").innerText(),/720°.*rise in A \+2/)
+  assert.deepEqual(await snapshot(),before)
+  await click("back")
+  const eight=await at("A")
+  assert.equal(eight.ordinal,8)
+  assert.deepEqual(eight.line.next,line.toward)
+  assert.equal(eight.line.material,undefined)
+  assert.equal(await card("confirmation").textContent(),"")
+  await click("next")
+  assert.deepEqual((await at("A")).line,line)
+  await click("reciprocal")
+  const b=(await at("B")).line
+  assert.deepEqual(b.toward,line.reciprocal)
+  assert.equal(b.stations[16].gallery,null)
+  assert.equal(b.stations[8].office,"boundary")
+  assert.equal(b.stations[9].office,"projection-both")
+  assert.equal(b.material.staged,null)
+  if(turn) {
+    assert.deepEqual(b.material.confirmed.receipt,confirmed.receipt)
+    assert.notDeepEqual(b.material.confirmed.receiver,confirmed.receiver)
+  } else assert.equal(b.material.confirmed,null)
+  await click("reciprocal")
+  assert.deepEqual((await at("A")).line,line)
+  await click("unfollow")
+  assert.deepEqual(await at("A"),original)
+  assert.equal(await card("confirmation").textContent(),"")
+  await click("return")
+  await page.waitForFunction(view=>document.querySelector("#at-rest-aperture").dataset.view===view,before.view)
+  assert.deepEqual(await snapshot(),before)
+  await context.close()
+  return {turn,layout,exactReturn:true,unchanged:true,stations:line.stations.length,
+    receipt:confirmed?.receipt??null,chartInverse:true,addedBytes:Buffer.byteLength(JSON.stringify(line))}
+}
+try {
+  assert.equal(fixture.turn,2)
+  const layouts=[[1280,920,"pointer"],[390,844,"touch"],[844,390,"keyboard"]]
+  const resume=process.env.PSM_RESUME==="1"
+  const results=resume?[]:[await check(fixture.visitor,0,layouts[0]),await check(fixture.successor,1,layouts[0])]
+  for(const layout of resume?[layouts[2]]:layouts){
+    console.log(layout[2])
+    results.push(await check(fixture.teacher,2,layout))
+  }
+  assert.deepEqual(errors,[])
+  await writeFile(process.env.PSM_EVIDENCE,JSON.stringify({build,resume,results}))
+} finally { await browser.close() }

@@ -110,20 +110,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
   end
 
   defp station_readings(h, chart, z) do
+    Enum.map(projection(h, chart).stations, fn station ->
+      Map.put(station, :step, Enum.find(z.paired_extent.intervals, &(&1.to == station.index)))
+    end)
+  end
+
+  def projection(h, chart) do
     gallery = h.roundabout.spatial
 
-    HelicalNext.regarding(h, chart).stations
-    |> Enum.map(fn station ->
-      match =
-        Enum.find_index(gallery, fn row ->
-          norm(sub(row.a, station.point.a)) < @tolerance
-        end)
+    projection = HelicalNext.regarding(h, chart)
 
-      Map.merge(station, %{
-        gallery: match,
-        step: Enum.find(z.paired_extent.intervals, &(&1.to == station.index))
-      })
-    end)
+    stations =
+      Enum.map(projection.stations, fn station ->
+        match =
+          Enum.find_index(gallery, fn row ->
+            norm(sub(row.a, station.point.a)) < @tolerance
+          end)
+
+        Map.put(station, :gallery, match)
+      end)
+
+    projection
+    |> Map.take([:fixed_eye, :independent_light, :station_step, :next_pitch, :source])
+    |> Map.put(:stations, stations)
   end
 
   # A gauge election is confined to this read. The accepted extent is never
@@ -357,6 +366,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
 
   # Two finite Cloth regions in one calculation. A transported purchase
   # is not the approaching owner's Cup, consent or mounting.
+  def section_at(cards, t, chart, cap) do
+    turns = cards["traversaling_purchase"]["turns"]
+    custody = t["reciprocalSuccession"]["stringingCustody"]
+    tunnel = furnished(turns, t, chart, custody)
+    reference = if tunnel, do: CollarRegistration.acquired(turns, t, chart)
+
+    %{
+      tunnel: tunnel,
+      reference: reference,
+      buttoning: buttoning(cards, t, chart, tunnel, cap),
+      paired: clamshell(cards, chart, reference, t, cap)
+    }
+  end
+
   defp clamshell(_, _, nil, _, _), do: nil
 
   defp clamshell(cards, chart, collar, t, cap) do
@@ -466,18 +489,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.ConjointRegard do
          true <- seventh == signed(t["deformation"]["carried"], chart) do
       s = r["stringingCustody"]
       tail = s["humanDatum"]["tail"]["charts"][chart]
-      turns = cards["traversaling_purchase"]["turns"]
-      tunnel = furnished(turns, t, chart, s)
-      reference = if tunnel, do: CollarRegistration.acquired(turns, t, chart)
+      section = section_at(cards, t, chart, held.cap)
 
       %{
         turn: index,
         phase: held.phase,
-        tunnel: tunnel,
-        buttoning: buttoning(cards, t, chart, tunnel, held.cap),
-        paired: clamshell(cards, chart, reference, t, held.cap),
+        tunnel: section.tunnel,
+        buttoning: section.buttoning,
+        paired: section.paired,
         clip: section(chart, screen, seventh),
-        cloth: transport(reference, camera),
+        cloth: transport(section.reference, camera),
         tail: Map.take(tail, ~w(from point direction)),
         gauge: gauge(cards, chart, extent),
         accounts: %{

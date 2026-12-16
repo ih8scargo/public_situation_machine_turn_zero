@@ -1,3 +1,4 @@
+import {showLine, showWinding} from "./continuity-production.js"
 import {showConjoint, showStation} from "./conjoint-regard.js"
 import {regard} from "./reciprocal-bearings.js"
 
@@ -51,6 +52,20 @@ export class EncompassingCards {
     on("release","click",()=>{
       this.resetConjoint()
       this.elect({},false,"compare")
+    })
+    on("follow", "click", () => {
+      this.follow = true
+      this.elect({}, false, "follow")
+    })
+    on("unfollow", "click", () => {
+      this.follow = false
+      this.item("winding").value = "0"
+      this.elect({}, false, "follow")
+    })
+    on("winding", "input", () => showWinding(this.item, this.reading?.line))
+    on("zero", "click", () => {
+      this.item("winding").value = "8"
+      showWinding(this.item, this.reading?.line)
     })
     on("helical","input",()=>{
       if (this.reading?.conjoint) showStation(this.item,this.reading.conjoint)
@@ -141,6 +156,9 @@ export class EncompassingCards {
     this.item("sign").hidden = true
     this.item("open").setAttribute("aria-expanded", "false")
     this.item("approach").open = false
+    this.follow = false
+    this.item("line").open = false
+    this.item("winding").value = "0"
     this.item("bearings").open = false
     this.item("conjoint").open = false
     this.bearing = null
@@ -263,6 +281,9 @@ export class EncompassingCards {
     this.restoreApproach()
     this.reading = null
     delete this.root.dataset.reading
+    this.item("renewal").hidden = true
+    this.item("unfollow").hidden = true
+    for (const name of ["route","confirmation","recurrence","footings"]) this.item(name).replaceChildren()
     this.item("comparison").hidden = true
     this.item("wedge-extent").value = ""
     for (const key of ["field","opening","cloth","region","accounts","step","variance"]) this.item(key).replaceChildren()
@@ -317,6 +338,8 @@ export class EncompassingCards {
     }
     const token = ++this.token
     const signed = {...context, ...state, source: card.charts[state.chart], elected: true}
+    if (!this.item("line").open) this.follow = false
+    if (this.follow) signed.line = {from:signed.source, return:card.charts[state.chart === "A" ? "B" : "A"]}
     if (this.conjoint) signed.conjoint = this.conjoint
     if (this.bearing) signed.bearings = {line:this.bearing, from:"computatorium/0/0", table:"table",
       via:"projectioning-crossing", toward:"RE-STEP-Wall-FOUR"}
@@ -348,6 +371,7 @@ export class EncompassingCards {
       this.item("status").textContent =
         state.mode === "pretending" ? "PRETENDING FOR PRETENDING" : "Native Thing · " + reading.title
       this.show(reading)
+      if (reading.line) showLine(this.item, reading.line)
       if (reading.bearings) {
         regard(this.item, reading, station ?? reading.bearings.gallery.length-1)
         this.item(reading.bearings.line).setAttribute("aria-pressed","true")
