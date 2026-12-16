@@ -13,7 +13,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
     HeldPurchase,
     ResoundingReceiver,
     ResponsiveApproach,
-    RibbonSection,
     SameMaterialSource,
     TerminalBearinging,
     TraversalingPurchase
@@ -28,8 +27,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
 
   def read(cards, chart, token, address, helical)
       when chart in ~w(A B) and is_binary(token) and is_integer(address) and address > 0 do
-    with %{binding: %{token: ^token} = binding, turn: turn, marks: marks} <-
-           SameMaterialSource.read(cards),
+    with {%{binding: binding, turn: turn, marks: marks, frame: native_frame}, held} <-
+           HeldPurchase.resolve(cards, chart, token),
          %{"address" => ^address} = mark <- Enum.at(marks, address - 1),
          %{} = receiver <-
            AtRestRegarding.receiver(
@@ -41,8 +40,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
              },
              chart
            ),
-         %{} = frame <- HeadTailRegistration.acquired(turn, chart),
-         %{} = terminal <- terminal(turn["reciprocalSuccession"], chart, helical) do
+         %{} = frame <-
+           if(chart == "A", do: native_frame, else: HeadTailRegistration.acquired(turn, chart)),
+         %{} = terminal <- terminal(turn["reciprocalSuccession"], chart, helical, frame) do
       pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
 
       staged =
@@ -56,7 +56,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
       receipt = turn["reciprocalSuccession"]
       crossing = crossing(receipt, occurrence, chart)
       pointer = pointer(pose.pointer, receipt["pinning"], chart)
-      held = HeldPurchase.read(cards, chart, token)
 
       %{
         chart: chart,
@@ -131,22 +130,20 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
     }
   end
 
-  defp terminal(%{"headTail" => head, "road" => road}, chart, helical) do
+  defp terminal(%{"headTail" => head, "road" => road}, chart, helical, frame) do
     %{here: here} = reservations = AtRestFitment.reservations()
 
     with [tip, previous | _] <- Enum.reverse(road["path"]),
          true <- norm(sub(tip, previous)) >= here,
          %{"from" => ^previous, "point" => ^tip, "direction" => direction} = tail <- head["tail"],
          true <- direction == unit(sub(tip, previous)),
-         %{"native" => native} <- RibbonSection.section(road),
-         true <- head["carrier"]["nativeToes"] == [native["leadingToe"], native["trailingToe"]] do
+         [leading, trailing | _] <- frame.faces_and_toes,
+         true <- head["carrier"]["nativeToes"] == List.last(frame.native.paths) do
       sign = &CardRelationings.point(&1, chart)
       start = add(tip, scale(direction, -here))
 
       station =
         Enum.min_by((helical || HelicalNext.reference()).stations, &norm(sub(&1.point, tip)))
-
-      [leading, trailing | _] = native["faces"]
 
       %{
         reservations: reservations,
@@ -154,7 +151,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialCourse do
         road_comparison: Enum.map([start, tip], sign),
         nearest_sample: station.index,
         sample_distance: norm(sub(station.point, tip)),
-        carrier: Enum.map([leading, trailing], fn face -> Enum.map(face, sign) end),
+        carrier: [leading, trailing],
         finite: head["receiving"]["finite"]
       }
     else

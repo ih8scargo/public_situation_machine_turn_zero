@@ -82,15 +82,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.HeldPurchase do
   defp decimal(x), do: :erlang.float_to_binary(x * 1.0, decimals: 6)
   defp point(p), do: Enum.map_join(p, ", ", &decimal/1)
 
-  def read(cards, chart, token) when chart in ~w(A B) and is_binary(token) do
+  def read(cards, chart, token) do
+    with {_, held} <- resolve(cards, chart, token), do: held
+  end
+
+  # A single call owns the signed source and the comparison. There is no
+  # client-supplied source, retained memo or cross-request lookup.
+  def resolve(cards, chart, token) when chart in ~w(A B) and is_binary(token) do
     with %{binding: %{token: ^token}} = source <- SameMaterialSource.read(cards) do
-      bound(cards, chart, source, true)
+      {source, bound(cards, chart, source, true)}
     else
       _ -> nil
     end
   end
 
-  def read(_, _, _), do: nil
+  def resolve(_, _, _), do: nil
 
   defp bound(cards, chart, %{binding: b, turn: t}, compare?) do
     with %{} = phase <- AtRestStorybooking.phase(t),

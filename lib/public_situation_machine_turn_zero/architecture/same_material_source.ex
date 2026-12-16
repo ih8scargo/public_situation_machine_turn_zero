@@ -132,7 +132,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialSource do
          true <- road["receivingAddress"] == [@pocket, address],
          true <- head_tail["receiving"]["frame"] == Map.take(turn["plane"], ~w(center basis)),
          true <- head_tail["tail"]["point"] == turn["plane"]["center"],
-         %{} <- HeadTailRegistration.acquired(turn, "A") do
+         %{} = frame <- HeadTailRegistration.acquired(turn, "A") do
       binding = %{
         turn: index,
         term: term,
@@ -157,6 +157,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameMaterialSource do
                receipt["conJointing"]["weave"], get_in(cards, ["native", "A"])}
             )
           ),
+        frame: frame,
         turn: turn,
         marks: marks
       }
