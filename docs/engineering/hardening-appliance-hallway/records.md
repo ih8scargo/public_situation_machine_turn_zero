@@ -140,3 +140,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-101 · Receiving Return](gobbs-cr101/receiving.md) continues CR-094 with the directed membrane exchange and the two Observationing Harbors.
 
 - [Gobbs CR-101 · phase and interval increment](gobbs-cr101/interim.md) preserves the retained ZERO and the two positive new-aperture floor windows.
+
+- [Gobbs CR-101 · two private Harbor offices](gobbs-cr101/interim.md#two-private-harbor-offices) records a TURN 0 visitor without a prior receipt, refusals and exact Return on d18e4447.
