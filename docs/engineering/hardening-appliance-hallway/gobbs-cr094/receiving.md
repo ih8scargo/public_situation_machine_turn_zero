@@ -1,0 +1,7 @@
+# Gobbs FROM HERE · CR-094 Receiving Return
+
+Richard Hines directly furnished [CR-094](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ef98eaea68e8a9fee5e394b1ed42503b4a9ae38f/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2751-L2777). Gobbs continues in the same Office under CR-002. Recovered live development 7c102500, Engineering Coming-Aboard and current Standing ec754570, the Hallway and #35–37, and [CR-091](../gobbs-cr091/README.md) sealed at 37764c8d on executable 768b66a0. The new review branch starts from that seal. No other Office’s branch is taken over.
+
+The existing build integrates Bill CR-092 bb85f4b1 on the ordered J06 comparison and Earline CR-093 6737b455 on finite order. Carry CR-043-C, 045 and 087 for conditional Cupping, CR-059, 061, 063 and 064 for the two independent HEREs and private elections, and CR-077 and 080 for the directed folded tip. The actual visitor frame and overlap, immutable re-referencing, conditional Hailing and two sleeve orders are received for construction. Preflight 2ac0d746 passed 145 dispositions. No new witness or fit is claimed by receipt.
+
+The independent support footprints, axial transfer, lattice-to-carrier mounting, sleeve and Valve continuation remain open. Preserve absent elections and refusals. No external Hailing, public send, Bug/Bell, loaded motion, consequential internal RE-SOUNDING or advancement beyond bounded isolation. Human acceptance, integration, release and deployment remain separate. Public issue publication awaits explicit scope approval.
