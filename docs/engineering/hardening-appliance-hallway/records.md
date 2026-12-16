@@ -122,3 +122,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-068 · Receiving Return](gobbs-cr068/receiving.md) and [NINTH Beam witnesses](gobbs-cr068/README.md) cover executable 88b6349646e0bb8febb20ba8ad1998407ecfe857, native direct inquiry, signed measurement, ordinary and isolated Returns. [Held Hallway Return](returns/gobbs-cr068.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-cr068/return.json) · [#35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35).
 
 - [Gobbs CR-072/074 · Receiving Return](gobbs-cr072/receiving.md) and [FIVE signed comparisons](gobbs-cr072/README.md) cover executable 1b6885d058618db1eae83614f98cf172b93b8990, the Needle support, ordered pivots, Harbor, Gauge, flat recall and expanded isolated recovery. [Held Hallway Return](returns/gobbs-cr072.json) · [Invariants](../../architecture/constitutional-invariants/rounds/gobbs-cr072/return.json) · [#35](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35).
+
+## Bill Green the Twentieth · CR-082 Receiving Return
+
+[Receiving Return](bill-cr082/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-cr082-receiving/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-cr082-receiving/return.json) · [Bill #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36).
