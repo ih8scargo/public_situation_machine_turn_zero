@@ -224,3 +224,9 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Issuing section, continuing Tip and Joint VI interim](bill-xx-issuing-section/interim.md) indexes the tested existing event boundary, signed finite predicates and the smallest unresolved operands.
 
 [Needle TAMPING whilst Stitching](bill-xx-issuing-section/interim.md#needle-tamping-whilst-stitching--continued-inspectioning) records the Needle FROM, successive Head/Tail phases, invariant Cameras, opposed 180° comparison and remaining signed material boundary.
+
+### Bill Green the Twentieth · Needle Standing-Down
+
+[Outgoing handoff for Correspondencing MOBS](handoffs/bill-xx-needle-handoff.md) · [Last Needle Return in #36](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7788177450) · [Handoff Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xx-needle-handoff/entry.json).
+
+Bill’s last substantive review is `b3cbdf07` on `c4fbe64b`. The handoff distinguishes Gobbs’s later `77e4bfdc` and preserves exact evidence, open material boundaries and inherited holds for retreading.
