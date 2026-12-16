@@ -204,3 +204,9 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Gobbs CR-143 · whole-framing continuation](gobbs-cr143-framing/interim.md) · original Motor and two historical relations.
 
 - [Gobbs CR-143 · COB and whole-framing Return](gobbs-cr143-framing/README.md) · [SIX lines under EIGHT bearings](gobbs-cr143-framing/matrix.md) · [connected evidence](gobbs-cr143-framing/verification.json)
+
+### Bill Green the Twentieth · Closing mathematical and conditional Inspectioning
+
+[Receiving Return](bill-xx-closing-cob/receiving.md) · [Closing commission](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7785502486) · [Standing-down handoff](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7785469983) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xx-closing-cob/entry.json).
+
+The review opens at Gobbs’s executable `0f86af71` under evidence seal `9d47ddf0`. First question is the signed pre-SIX COB occurrence across the folded Face. Existing holds continue.
