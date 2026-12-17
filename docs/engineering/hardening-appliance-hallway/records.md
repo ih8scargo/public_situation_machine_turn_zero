@@ -256,3 +256,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ### Gobbs · Native prospective Table and lawful closure
 
 [Human appointment](gobbs-lawful-closure/appointment.md) · [Receiving Return](gobbs-lawful-closure/receiving.md) · [Hallway entry](entries/gobbs-lawful-closure.json).
+
+[Held native closure Return](gobbs-lawful-closure/README.md) · [Verification](gobbs-lawful-closure/verification.json) · [Hallway Return](returns/gobbs-lawful-closure.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-lawful-closure/return.json). The filed Table and prospective rim share the authenticated piece. The accepted Bar occurrence and carried SEVENTH read separately. The native ordinary UP BY or OUT BY connection, visiting Tongue relation, same-Needle SECOND YT and committed closure Tone remain held.
