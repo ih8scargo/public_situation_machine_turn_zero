@@ -1,0 +1,400 @@
+{
+  "entry": {
+    "commit": "73f8535a97b77590ba461e1f1be5d53cbfe3b50e",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-receiving-bar/entry.json"
+  },
+  "candidate": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-receiving-bar/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-receiving-bar/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/entries/bill-xxii-receiving-bar.json",
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_opening.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+    "test/browser/gobbs_seated_wall_facing.mjs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "The common Landinging still needs an eligible B-owned horizontal interior Wall approach to its own saved TWO."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The same exact native FOUR squares and both aperture widths survived A/B/A in B’s elected WEDGE."
+    },
+    "CI-005": {
+      "standing": "integrated",
+      "account": "Current center and upper ZERO axis remain available under the chart inverse."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The provisional Tail ZERO and existing Bar central reference are carried. Actual PINNING remains absent."
+    },
+    "CI-007": {
+      "standing": "integrated",
+      "account": "The four original ordered local corner circuits retain SIXTEEN addresses, the signed B enclosure reference and exact inverse."
+    },
+    "CI-008": {
+      "standing": "integrated",
+      "account": "The native directed approach and the reversed Regarding are returned together with the separate finite refusal."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The near and over-across scopes retain the inherited EIGHT geometry, without treating the local far-side Table as an independent owner."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "SIX remains the OAG reference, separate from the FOUR measuring section and each Groundward origin."
+    },
+    "CI-011": {
+      "standing": "integrated",
+      "account": "The real Groundward support references, Seated Eye and paired prepared ZEROs retain their existing sources."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Existing disclosed Body/PITTONING and authenticated Standing are preserved. The read introduces no motion."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "The previous finite support refusals are carried. No new occupied support was exercised."
+    },
+    "CI-016": {
+      "standing": "integrated",
+      "account": "The native 2.4 u Bar, signed limit and retained contacts have a distinct current Road comparison."
+    },
+    "CI-017": {
+      "standing": "integrated",
+      "account": "The receiving cap entry, midpoint and exit are read on the existing Table with its distinct axis and offsets."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "The signed prepared owner-local aperture and its measured finite miss remain bound to the same Facing."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The native reversible Upper Regarding and Table pose retain separate registers from the lower Wall and Cup twist."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The existing NINTH to SEVENTH/FIFTH/TWO order retains its exact same-owner receiving prerequisites."
+    },
+    "CI-035": {
+      "standing": "held",
+      "account": "Measured cuts and fixed Gauge remain prepared comparisons and do not establish material fitment."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The existing single forward RE-STEP is unchanged in the read and uses current PENDING, election and guards."
+    },
+    "CI-040": {
+      "standing": "integrated",
+      "account": "The working Monitor SEAM and lower sacral-height near-aperture seam are both signed in their own frames."
+    },
+    "CI-044": {
+      "standing": "integrated",
+      "account": "HERE and the projected monitor-centered FOUR retain distinct signed corners and source paths."
+    },
+    "CI-048": {
+      "standing": "held",
+      "account": "The Bar/HERE comparison is carried. The exact Bump boundary link needs same-occurrence directed contacts."
+    },
+    "CI-051": {
+      "standing": "integrated",
+      "account": "Separate directed incoming and returning references are legible in the same context. Reverse Regarding does not acquire a receipt."
+    },
+    "CI-054": {
+      "standing": "held",
+      "account": "The prior Gallery boundary comparison retains its separate measurement. A common selected and supported Gallery crossing remains held."
+    },
+    "CI-065": {
+      "standing": "integrated",
+      "account": "The THREE Table, four inherited attachment references, both local halves and native placed stock are independently recoverable."
+    },
+    "CI-074": {
+      "standing": "integrated",
+      "account": "Current Collar XT TOWARD YT, its inverse and the separate small-bump YT TOWARD YT retain their original source."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Both prepared Holding ZEROs, zero new occupancy and nil Tail PINNING survived Return and reload."
+    },
+    "CI-085": {
+      "standing": "integrated",
+      "account": "The originating Road is bound to the current saved occurrence and has its own OAG and Bar comparison."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The inherited Cup/Sail Cloth twist and reversible upper ZERO do not alter lower Facing."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "No material movement or TURN comes from the Receiving Bar read."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "The forward operation and reverse Regarding retain differentiated paths and sources."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "The prepared current B course remains TURN ZERO. Later discrete arrivals require their existing predecessor and operation."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "B’s own Groundward Filing remains under the existing Holding and saved receiver. A’s selection is verified under the private grant."
+    },
+    "CI-097": {
+      "standing": "integrated",
+      "account": "Signed course identity uses the exact saved receiver and source binding and survives the signed inverse."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Borrowed references and invalid invitations were refused. No additional writing surface was introduced."
+    },
+    "CI-104": {
+      "standing": "held",
+      "account": "An actual finite Wall refusal remains distinct from the lawful projected read and positive stock comparator."
+    },
+    "CI-118": {
+      "standing": "integrated",
+      "account": "Connected exact ordinary Return and reload preserve the signed course and original Hailing scopes."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "The fixed FOUR width, native THREE stock and independently measured .04 u depth remain separate."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Both native finite boundaries are visible. Entry through the actual lower Wall failed in the elected course."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "The reliable SIX comparison is retained while the prospective terminal and Gauging remain prepared."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Existing held phase, nil particular and absent new material receiver are preserved."
+    },
+    "CI-130": {
+      "standing": "integrated",
+      "account": "The current native Table pose and the upper Regarding state retain separate axes and authority."
+    },
+    "CI-137": {
+      "standing": "integrated",
+      "account": "The source-backed native course reads the paired FOUR and Bar under their existing prepared geometry, with no new movement."
+    },
+    "CI-138": {
+      "standing": "integrated",
+      "account": "The elected NINTH payload adds the course and the exact existing ordinary Return clears and restores it."
+    },
+    "CI-139": {
+      "standing": "integrated",
+      "account": "The signed axes, path direction, native Bar and stock references survived A→B→A at the exact same source."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "A and B retain separately authorized custody. Local reciprocal re-expression is a distinct view of one election."
+    },
+    "CI-143": {
+      "standing": "integrated",
+      "account": "The ordinary dossier reads the existing signed Bar, Bumps, Gauge, Table and exact current owner-local course."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "The preserved original String and two prepared ZEROs carry no material closure, Tail PINNING or new receipt."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "mix precommit · 687 tests, 0 failures and one inherited skip. The native assets built at the exact candidate.",
+      "evidence": {
+        "commit": "b427a72f7b4e856020a4615636dd60f31c57909e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-receiving-bar/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "The exact authenticated ordinary B Facing and independent A Hailing passed. Verified the signed Bar course, stock and different Square offices, chart inverse, stale/reversed refusal, exact Return and reload with zero new material.",
+      "evidence": {
+        "commit": "b427a72f7b4e856020a4615636dd60f31c57909e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-receiving-bar/verification.json"
+      }
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "The exact native candidate was served in an isolated local Cloud browser fixture. The pinned repository records carry its proof.",
+      "evidence": {
+        "commit": "b427a72f7b4e856020a4615636dd60f31c57909e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-receiving-bar/verification.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Earline’s earlier two-S-E-A-Ms proof is carried. Independent inspection of the new Receiving Bar executable remains appointed."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The current preflight, inherited local conformity and protected registers passed. Prior exact positive Table and native signed refusal controls still stood.",
+      "evidence": {
+        "commit": "b427a72f7b4e856020a4615636dd60f31c57909e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-receiving-bar/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing, occupied support, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Preserve the two independent Groundward origins, Holding ZEROs, exact Return, nil prospective particular, nil actual Tail PINNING and nil material receipt or Tone with zero new occupancy.",
+    "Keep the .605 u stock-parallel and finite Wall refusals, .04 u transverse comparison, and differentiated Bump, stock, Gauge and account sources.",
+    "Preserve a single forward RE-STEP through PENDING UN-BUTTONING and current owner, source, revision, consent and phase guards."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/bill-xxii-receiving-bar.json"
+}
