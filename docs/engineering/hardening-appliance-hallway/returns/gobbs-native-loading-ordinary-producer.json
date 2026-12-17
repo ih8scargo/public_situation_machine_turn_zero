@@ -1,0 +1,58 @@
+{
+  "office": "Gobbs · native Loading and source-bound Line continuity",
+  "entry": {
+    "commit": "08adbedf90c5e3be411a755a4b59f991b2d62c5f",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-native-loading-ordinary-producer.json"
+  },
+  "candidate": "87f79cea0556d437c2bfc63f9556bb82c00a1fbc",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-33",
+      "disposition": "continuing",
+      "account": "The existing registered /02 source Line is read in the ordinary connected appliance through all ten Segmentationings and reciprocal A/B Regardings with same Holding, TURN, File, authored revision, lawful inverse and exact Return."
+    },
+    {
+      "id": "AC-31",
+      "disposition": "unresolved",
+      "account": "The connected current Holding lacks the same signed NINTH originating File binding. The ordinary route now returns its exact refusal. No mark-to-Cage Loading, finite extent, issuing or material transfer is declared."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "source-review",
+      "result": "passed",
+      "account": "Focused native regression suite passed 26 tests; the isolated acquired /02 fixture verified ten Segmentationings and exact reciprocal Return.",
+      "evidence": {
+        "commit": "87f79cea0556d437c2bfc63f9556bb82c00a1fbc",
+        "path": "test/browser/cr143_fixture.exs"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "87f79cea0556d437c2bfc63f9556bb82c00a1fbc",
+      "check": "test/browser/cr143.mjs",
+      "result": "passed",
+      "covers": [
+        "AC-33",
+        "AC-31"
+      ],
+      "encompassing": true,
+      "account": "Connected pointer, touch and keyboard layouts preserved the same source Line and exact Return. Inscriptioning with absent originating File binding returned the signed refusal without terminating the LiveView."
+    },
+    {
+      "kind": "independent-review",
+      "result": "unexecuted",
+      "account": "No separate Earline review of this Gobbs candidate is filed."
+    }
+  ],
+  "holds": [
+    "Authenticated finite Cage section, fitted Needle contact, original .01 Tip patch, distinct .01 developed subarc and stitched Toe remain unqualified",
+    "R5 and R6 remain separate Engineering qualifications",
+    "Same-Holding realized Treadmill-to-OAG elected-station relation remains unbound",
+    "Prospective mark-to-Cage Loading remains unresolved without the current signed File binding",
+    "Independent B authority, occupied or loaded passage, consequential acquisition, integration, release, deployment and Human acceptance remain HELD"
+  ]
+}

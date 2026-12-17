@@ -1,8 +1,8 @@
 {
   "round": "gobbs-native-loading-ordinary-producer",
   "checkpoint": "b2a30d7695ebe8ca4016535ed40bfd2d7be1ecab",
-  "candidate": "5585f5cb819dc8cea281ef7f3db4aaeab4097583",
-  "scope": "source-bound /02 Line continuity through ten existing Card Segmentations, reciprocal A/B projection and prospective authenticated Needle Loading; no new stored registration",
+  "candidate": "87f79cea0556d437c2bfc63f9556bb82c00a1fbc",
+  "scope": "existing /02 SIDE-SIDE producer, storage and consumer continuity through ten Segmentationings; reciprocal projection and exact return; safe prospective Needle Loading refusal without the current File binding",
   "preflight": {
     "entry_commit": "08adbedf90c5e3be411a755a4b59f991b2d62c5f",
     "result": "passed",
@@ -13,28 +13,33 @@
     "producer": {
       "path": "lib/public_situation_machine_turn_zero/architecture/same_material_source.ex",
       "function": "read/1",
-      "result": "Existing /02 registration checks the same current material, TURN, Holding, File, authored revision, road registration, Head/Tail and persisted return."
+      "result": "Uses the existing /02 registration and checks the current material, TURN, Holding, File identity, authored revision and retained source lineage."
     },
     "consumer": {
       "path": "lib/public_situation_machine_turn_zero/architecture/continuity_production.ex",
       "function": "read/3 + source_line/3",
-      "result": "Carries one acquired native Road path, its existing Registrationing and exact source identity to the ten ordinary Segmentationings; returns A/B projection and native inverse."
+      "result": "Carries one acquired native path and its exact source identity through all ten existing Segmentationings; returns reciprocal A/B projection and native inverse."
     },
     "origin": {
       "path": "lib/public_situation_machine_turn_zero/architecture/zeroth_issuing.ex",
       "consumer": "Grounding.zeroth_issuing/4",
-      "result": "Reuses the authenticated seated origin and current filed Needle occurrence; source_line refuses if current File, Holding, owner or receiver no longer joins."
+      "result": "Reuses the existing seated ZEROTH origin when available; it does not invent another origin or require a second Pointer."
     },
     "storage": {
       "path": "lib/public_situation_machine_turn_zero/architecture/same_material_source.ex",
-      "result": "No parallel index, origin, Pointer, or durable Line Registrationing was added."
+      "result": "No parallel index, origin, Pointer or durable Line registration was added."
     },
-    "qualification": "The ten-segment source identity and reciprocal inverse are prospective readback. They do not establish finite fitted contact, material transfer, mounted support, Toe stitching, B authority, or Human acceptance."
+    "connected_readback": {
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "layouts": ["pointer", "touch", "keyboard"],
+      "result": "All three layouts passed on the same acquired turn. The Line retained its registration, File, material, TURN, Holding and authored revision across ten Segmentations; reciprocal regard returned the exact native path with inverse residual below 1e-9."
+    }
   },
   "native_loading": {
-    "producer": "AtRestInscriptioning.cages/2 + FurnishingSurface.read/1 authored mark ledger",
-    "consumer": "NativeNeedleLoading.read/4 in the authenticated ordinary NINTH response",
-    "result": "Uses the existing authored File/mark/revision and matched Cage face. Missing registered Loading extent is returned as null with an explicit refusal; issuing and material transfer remain null."
+    "producer": "AtRestInscriptioning.binding/2 + existing authored mark ledger and Cage face",
+    "consumer": "NativeNeedleLoading.read/4 in the ordinary NINTH inscription response",
+    "result": "The connected current Holding had no same signed NINTH originating File binding. The handler now returns its exact source refusal without terminating the LiveView. No prospective mark-to-Cage join, extent, issuing or material transfer was returned."
   },
   "focused_tests": {
     "command": "mix test test/cr143_test.exs test/cr089_test.exs test/cr130_test.exs test/cr141_test.exs test/cr143_framing_test.exs test/public_situation_machine_turn_zero/architecture/native_needle_loading_test.exs",
@@ -42,21 +47,31 @@
     "tests": 26,
     "failures": 0
   },
-  "ordinary_connected": {
-    "result": "unexecuted",
-    "reason": "The local connected appliance process did not open its assigned route; the modified cr143 browser check could not run in this attempt."
+  "isolated_fixture": {
+    "path": "test/browser/cr143_fixture.exs",
+    "result": "passed",
+    "scope": "Existing acquired /02 source across all ten Segmentationings and A/B inverse; exact file, material, registration, TURN, Holding, authored revision and Return."
   },
-  "dependency_registry": {
-    "result": "unavailable during setup",
-    "reason": "The package registry refused metadata requests. Installed dependencies remained sufficient for focused ExUnit runs; direct isolated database creation and migration succeeded."
+  "ordinary_connected": {
+    "result": "passed",
+    "check": "test/browser/cr143.mjs",
+    "candidate": "87f79cea0556d437c2bfc63f9556bb82c00a1fbc",
+    "layout_results": [
+      {"layout": "pointer", "turn": 2, "stations": 17, "exact_return": true, "reciprocal_inverse": true, "restored_unchanged": true},
+      {"layout": "touch", "turn": 2, "stations": 17, "exact_return": true, "reciprocal_inverse": true, "restored_unchanged": true},
+      {"layout": "keyboard", "turn": 2, "stations": 17, "exact_return": true, "reciprocal_inverse": true, "restored_unchanged": true}
+    ],
+    "result_details": "Each layout read the same native Line and completed reciprocal A/B regarding, exact Return and unchanged restoration. The ordinary inscriptioning action safely refused absent current File binding."
+  },
+  "invariants_postflight": {
+    "result": "pending"
   },
   "holds": [
-    "AT REST remains YELLOW",
-    "fitted finite Cage contact, issuing passage, original .01 Tip patch and separate .01 developed subarc",
-    "stitched Toe and R5/R6 independent Engineering qualifications",
-    "same-Holding fixed-step Treadmill-to-OAG station correspondence",
-    "independent B authority and completed elected SEVENTH/Tone",
-    "Human Furnishing gate suspended",
-    "occupied/loaded passage, consequential acquisition, integration, release, deployment and Human acceptance"
+    "AT REST remains YELLOW; Human Furnishing gate remains suspended",
+    "Authenticated finite Cage contact, fitted Needle, issuing passage, original .01 Tip patch, distinct .01 developed subarc and stitched Toe",
+    "R5 and R6 remain independent Engineering qualifications",
+    "Same-Holding realized Treadmill-to-OAG elected-station mapping",
+    "Current ordinary authored File binding for prospective Loading and independent B authority",
+    "Occupied or loaded passage, consequential acquisition, integration, release, deployment and Human acceptance"
   ]
 }

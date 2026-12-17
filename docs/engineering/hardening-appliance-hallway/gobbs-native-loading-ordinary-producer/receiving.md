@@ -22,4 +22,4 @@ The current ordinary Treadmill/OAG common Road-to-Gauge operand remains a separa
 
 The live CR-002 locality was read at blob `29c586eac5257d6364a9ae109f15454dce3d9774`; each source, entry and disposition belongs in Gobbs's own Return, and Correspondencing MOBS retain the shared locality. Live Standing, morphology/deformationing constraints, and current Bill/Earline returns were re-referenced. No shared locality was edited. The Constitutional Invariants register and gate remain unchanged.
 
-**Status:** received; pre-round readback passed; construction resumes. AT REST remains YELLOW. The Human Furnishing gate remains suspended.
+**Status:** received; pre-round readback passed for 145 inherited records and the 139-record dependency closure; source-bound Line construction and connected return filed. AT REST remains YELLOW. The Human Furnishing gate remains suspended.

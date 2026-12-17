@@ -1,0 +1,380 @@
+{
+  "entry": {
+    "commit": "08adbedf90c5e3be411a755a4b59f991b2d62c5f",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-native-loading-ordinary-producer/entry.json"
+  },
+  "candidate": "87f79cea0556d437c2bfc63f9556bb82c00a1fbc",
+  "executable": {
+    "commit": "87f79cea0556d437c2bfc63f9556bb82c00a1fbc",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "87f79cea0556d437c2bfc63f9556bb82c00a1fbc",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/gobbs-native-loading-ordinary-producer/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-native-loading-ordinary-producer.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-native-loading-ordinary-producer/README.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-native-loading-ordinary-producer/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-native-loading-ordinary-producer/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "lib/public_situation_machine_turn_zero/architecture/continuity_production.ex",
+    "lib/public_situation_machine_turn_zero/architecture/native_needle_loading.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "test/browser/cr143.mjs",
+    "test/browser/cr143_fixture.exs",
+    "test/cr143_test.exs",
+    "test/public_situation_machine_turn_zero/architecture/native_needle_loading_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-003": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-062": {
+      "standing": "held",
+      "account": "This inherited qualification remains held: the connected source readback does not furnish the authenticated finite source occurrence or its fitment."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-070": {
+      "standing": "held",
+      "account": "This inherited qualification remains held: the connected source readback does not furnish the authenticated finite source occurrence or its fitment."
+    },
+    "CI-071": {
+      "standing": "held",
+      "account": "This inherited qualification remains held: the connected source readback does not furnish the authenticated finite source occurrence or its fitment."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "This inherited qualification remains held: the connected source readback does not furnish the authenticated finite source occurrence or its fitment."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-132": {
+      "standing": "held",
+      "account": "This inherited qualification remains held: the connected source readback does not furnish the authenticated finite source occurrence or its fitment."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The existing invariant and source authority remain intact; the connected Line readback adds no duplicate origin, Pointer, index, material transition or acquisition."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Ordinary connected appliance route served the candidate and returned the same source Line, TURN, Holding, File and exact Return in pointer, touch and keyboard interaction layouts.",
+      "evidence": {
+        "commit": "87f79cea0556d437c2bfc63f9556bb82c00a1fbc",
+        "path": "test/browser/cr143.mjs"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "No separate Earline Engineering review of this candidate is filed in Gobbs’s return."
+    },
+    "local": {
+      "result": "passed",
+      "account": "The focused native regression suite passed 26 tests with no failures; the isolated acquired /02 fixture verifies ten Segmentations, exact source identity and reciprocal inverse.",
+      "evidence": {
+        "commit": "87f79cea0556d437c2bfc63f9556bb82c00a1fbc",
+        "path": "test/browser/cr143_fixture.exs"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Connected /machine/at-rest checks passed in pointer, touch and keyboard layouts, including source-line exact Return and the signed refusal for missing authored File binding.",
+      "evidence": {
+        "commit": "87f79cea0556d437c2bfc63f9556bb82c00a1fbc",
+        "path": "test/browser/cr143.mjs"
+      }
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "No protected archive source, workflow, historic gate or byte-pinned route was changed."
+    }
+  },
+  "holds": [
+    "Authenticated finite issued Cage section, fitted Needle contact, original .01 Tip patch and distinct .01 developed subarc remain unqualified",
+    "Existing same-Holding Treadmill-to-OAG common frame and elected-station arrival remain unbound unless the existing signed registration supplies that relation",
+    "R5 and R6 remain separate Engineering qualifications; no appointment substitutes for either verification",
+    "B authority, independent HERE, material depth, elected SEVENTH and deterministic Tone remain held",
+    "Occupied or loaded passage, consequential acquisition, integration, release, deployment and Human acceptance remain HELD"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-native-loading-ordinary-producer.json"
+}
