@@ -183,9 +183,47 @@ async function check(profile,turn,layout) {
   await click("return")
   await page.waitForFunction(view=>document.querySelector("#at-rest-aperture").dataset.view===view,before.view)
   assert.deepEqual(await snapshot(),before)
+  if (turn === 2) {
+    await button(page.locator("#at-rest-choice-pointingable"))
+    await page.locator('#at-rest-aperture[data-selected="pointingable"]').waitFor()
+    const tamping = page.locator("#at-rest-tamping")
+    const control = name => button(tamping.locator(`[data-tamping="${name}"]`))
+    const reading = async (position, chart) => {
+      await page.waitForFunction(({position,chart}) => {
+        const panel = document.querySelector("#at-rest-tamping")
+        const text = document.querySelector("#at-rest-tamping-measures")?.textContent
+        return panel?.dataset.position === position && panel.dataset.chart === chart && text &&
+          JSON.parse(text).material_section?.turn === 2
+      }, {position,chart})
+      return JSON.parse(await page.locator("#at-rest-tamping-measures").textContent())
+    }
+    await open(tamping)
+    await control("elect")
+    const square = await reading("square","A")
+    const signed = square.material_section
+    assert.deepEqual(signed.ordered_four,confirmed.receiver.corners)
+    assert.equal(signed.fifth_point,null)
+    assert.equal(signed.issued_cut,null)
+    assert.equal(signed.second_yt_contact,null)
+    assert.deepEqual(square.independent_camera.camera,[6,6,-2])
+    assert.ok(signed.ninth.centered_incidence.inside)
+    assert.ok(signed.ninth.normal_residual > 0)
+    await control("away")
+    const out = await reading("tamp","A")
+    assert.deepEqual(out.material_section,signed)
+    assert.equal(out.joint,null)
+    await control("chart")
+    const across = await reading("tamp","B")
+    assert.equal(across.material_section.opening,signed.opening)
+    assert.notDeepEqual(across.material_section.ordered_four,signed.ordered_four)
+    assert.ok(Math.abs(across.material_section.ninth.normal_residual-signed.ninth.normal_residual)<1e-9)
+    await control("return")
+    await tamping.locator("#at-rest-tamping-status").getByText(/entering reliable-center Regard/).waitFor()
+    assert.deepEqual((await snapshot()).receipt,before.receipt)
+  }
   await context.close()
   return {turn,layout,exactReturn:true,unchanged:true,stations:line.stations.length,
-    receipt:confirmed?.receipt??null,fifth:confirmed?.fifth.phase??null,
+    receipt:confirmed?.receipt??null,fifth:confirmed?.fifth.phase??null,tampingSection:turn===2,
     chartInverse:true,addedBytes:Buffer.byteLength(JSON.stringify(line))}
 }
 try {

@@ -4,17 +4,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestNativeIII,
     AtRestOnOn,
+    AtRestStringing,
     CardRelationings,
     Computatorium,
+    HeldPurchase,
     NinthPerch,
     ProjectioningManifold,
     ReciprocalRegistration,
     ResponsiveApproach,
+    RetainedFifth,
+    SameMaterialSource,
     TransverseRegarding
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [dot: 2, norm: 1, sub: 2]
+    only: [cross: 2, dot: 2, norm: 1, scale: 2, sub: 2]
 
   @source Path.expand(
             "../../../docs/architecture/inspectioning/machine-atlas/third/joints-witness.json",
@@ -95,6 +99,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
     axis = sub(tamp.where, square.where)
     here = NinthPerch.read().groundward.here["center"]
     optics = AtRestOnOn.instrument(sources)
+    situated = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
 
     %{
       source:
@@ -106,8 +111,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
       out_is_away: dot(sub(square.where, here), axis) > @epsilon,
       frames: %{"square" => square, "tamp" => tamp},
       optics: Map.take(optics, [:eye, :light]),
-      situated: ResponsiveApproach.restore(get_in(cards, ["native", "A"])),
+      situated: situated,
       authored: AtRestOnOn.reference_subject(cards, holding),
+      material: held_section(cards, holding, sources["pointingable"].source, situated),
       locative: AtRestNativeIII.locative_receipts(cards)
     }
   end
@@ -151,6 +157,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
       projectioning: tamp_ray(reference.optics.light, face),
       independent_camera: read(Computatorium.reference(), reference.situated, chart),
       authored: reference.authored,
+      material_section: reference.material[chart],
       locative: %{
         first: reference.locative.first && reference.locative.first.sequence,
         successor: reference.locative.successor && reference.locative.successor["occasion"]
@@ -158,6 +165,76 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
       joint: nil,
       refusal:
         "A finite meeting of the independent Rays through the same authored receiving succession remains unregistered."
+    }
+  end
+
+  # Read the filed material alongside the prepared TAMPING interval. The live
+  # Pointer continues to be a view-local observation in either chart.
+  defp held_section(cards, holding, source, situated) do
+    with true <- AtRestStringing.authorized?(cards, holding),
+         %{turn: %{"ship" => ^holding, "reciprocalSuccession" => receipt} = turn} <-
+           SameMaterialSource.read(cards),
+         ^source <- get_in(receipt, ~w(fifth purchase pointingable source)) do
+      eye = NinthPerch.read().groundward.eye
+
+      Map.new(~w(A B), fn chart ->
+        point = &CardRelationings.point(&1, chart)
+        fifth = RetainedFifth.read(cards, turn, chart)
+        [from, toward] = fifth.purchase["xtTowardYt"]
+        pointer = HeldPurchase.pointer(situated, chart)
+        needle = receipt["needleFrom"]
+
+        {chart,
+         %{
+           turn: turn["index"],
+           opening: fifth.purchase["opening"],
+           phase: fifth.phase,
+           receiver: fifth.purchase["receiver"],
+           ordered_four: fifth.purchase["four"],
+           collar_cloth: fifth.purchase["cloth"],
+           xt_toward_yt: [from, toward],
+           second_yt_reference: fifth.purchase["ytTowardYt"],
+           needle_occasion: needle && needle["occasion"],
+           needle_reference: needle && point.(needle["appointment"]["reference"]),
+           pinning: fifth.pinning,
+           tip_comparison: tip_comparison(pointer, from, toward),
+           ninth: facing(fifth.purchase["four"], point.(turn["plane"]["center"]), point.(eye)),
+           fifth_point: fifth.purchase["fifthPoint"],
+           issued_cut: nil,
+           second_yt_contact: nil
+         }}
+      end)
+    else
+      _ -> nil
+    end
+  end
+
+  defp tip_comparison(nil, _, _), do: nil
+
+  defp tip_comparison(pointer, from, toward) do
+    axis = sub(toward, from)
+    offset = sub(pointer.tip, from)
+    station = dot(offset, axis) / dot(axis, axis)
+
+    %{
+      tip: pointer.tip,
+      origin: pointer.origin,
+      station: station,
+      distance: norm(sub(offset, scale(axis, station)))
+    }
+  end
+
+  defp facing([a, b, _, d] = corners, center, eye) do
+    normal = cross(sub(b, a), sub(d, a))
+    ray = sub(center, eye)
+    residual = norm(cross(normal, ray)) / (norm(normal) * norm(ray))
+
+    %{
+      source: "NinthPerch.read/0 · groundward.eye",
+      eye: eye,
+      centered_incidence: ProjectioningManifold.incidence(corners, eye, ray),
+      normal_residual: residual,
+      direct_facing: residual < @epsilon
     }
   end
 
