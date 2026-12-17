@@ -1,0 +1,75 @@
+{
+  "entry": {
+    "commit": "ffef5ae90db9fda54f36151a6d25d7b98cd15e2a",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-seventh-assembly.json"
+  },
+  "candidate": "cbecb8b22fba61d9c4609b37c2a24dc3dfd0b3fe",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Both Footing courses and carrier orders retained prepared comparisons, finite entry refusal and exact Return."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "unresolved",
+      "account": "The same signed Road and Needle read through exact TAMPING. The finite Bar and SEAM miss. Issued .01 intervals, material Fold and SECOND YT remain held."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The filed Harbor observation and original authority continue with the exact connected Return and bounded comparative scope."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "cbecb8b22fba61d9c4609b37c2a24dc3dfd0b3fe",
+      "check": "test/browser/cr143.mjs",
+      "evidence": {
+        "commit": "15dd3d724cfde692e13cf5ee003dec06d3204464",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-seventh-assembly/verification.json"
+      },
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "account": "The ordinary and connected TAMPING comparisons passed in three layouts. The exact signed keyboard Return matched on a fresh server."
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "cbecb8b22fba61d9c4609b37c2a24dc3dfd0b3fe",
+      "check": "test/browser/cr143_framing.mjs",
+      "evidence": {
+        "commit": "15dd3d724cfde692e13cf5ee003dec06d3204464",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-seventh-assembly/verification.json"
+      },
+      "covers": [
+        "AC-01"
+      ],
+      "encompassing": false,
+      "account": "Both Footing courses and both carrier orders in three layouts, with adverse finite entry and Return controls."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held"
+  ]
+}
