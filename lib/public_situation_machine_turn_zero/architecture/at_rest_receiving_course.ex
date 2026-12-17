@@ -1,0 +1,225 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
+  @moduledoc "The signed prepared Receiving Bar course of the current seated FOUR election."
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestOnOn,
+    AtRestRegarding,
+    AtRestTableGauge,
+    CardRelationings,
+    CollarRegistration,
+    Computatorium,
+    ConstitutionalAlignment,
+    DirectedHarbor,
+    GroundwardUpstanding,
+    HeadTailRegistration,
+    NinthPerch,
+    ProjectioningManifold,
+    ResponsiveApproach,
+    SeamContacts,
+    TheatreMotor,
+    TransverseRegarding
+  }
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  @doc "Compose existing owner-local reads without an election, material operation or private visit."
+  def read(%{wall_facing: %{} = wall, chart: chart} = opening, cards, proposal, road) do
+    bar = Computatorium.reference().bar
+    gauge = AtRestTableGauge.gauge()
+    head_tail = HeadTailRegistration.read(proposal, road, nil)
+
+    %{
+      reference: DirectedHarbor.seal({opening.reference, wall.reference, :receiving_bar}),
+      chart: chart,
+      binding: Map.take(wall, [:reference, :frame, :holding, :authored_revision, :phase, :turn]),
+      road: opening.road.registration,
+      positions: receiving_positions(wall, opening.fifth),
+      sequence: sequence(cards, proposal, head_tail, opening),
+      bar: bar_read(bar, cards, road, chart),
+      regard: regard(wall, cards, chart),
+      squares: squares(opening, wall),
+      gauge: %{
+        source: gauge.source,
+        office: gauge.office,
+        fixed_reference: gauge.fixed,
+        section: signed(gauge.section, chart),
+        road_comparison: SeamContacts.finite_course(gauge.section, road["path"], chart),
+        realized_arrival: nil
+      },
+      aperture_disposition: wall.disposition,
+      receipt: wall.receipt,
+      new_occupancy: wall.new_occupancy
+    }
+  end
+
+  def read(_, _, _, _), do: nil
+
+  defp receiving_positions(wall, table) do
+    from = wall.through.from
+    toward = wall.through.toward
+    path = [from, toward]
+
+    %{
+      forward: path,
+      reverse_regarding: Enum.reverse(path),
+      walls: Map.take(wall.through.aperture, [:wall, :two, :through_along]),
+      table_stock: table_stations(table, from)
+    }
+  end
+
+  defp table_stations(%{entry: entry, exit: exit, direction: inward} = table, here) do
+    first = hd(entry.outer)
+    last = hd(exit.outer)
+
+    offsets =
+      Enum.zip([:entry, :midpoint, :exit], [first, midpoint(first, last), last])
+      |> Enum.map(fn {station, point} ->
+        %{station: station, offset: dot(sub(here, point), inward)}
+      end)
+
+    %{
+      source: table.source,
+      axis: inward,
+      depth: table.depth,
+      offsets: offsets,
+      alignment: table.here_to_two_alignment,
+      transverse: table.transverse_pair
+    }
+  end
+
+  defp table_stations(_, _), do: nil
+
+  defp sequence(cards, proposal, %{"tail" => tail}, opening) do
+    chart = opening.chart
+    alignment = ConstitutionalAlignment.read(cards, chart)
+    collar = CollarRegistration.prospective(proposal, alignment, chart)
+    terminal = get_in(tail, ["charts", chart])
+    medium = collar["xtTowardYt"]
+    little = collar["ytTowardYt"]
+
+    %{
+      ordered: [
+        %{
+          station: :medium_bump,
+          directed_reference: medium,
+          inverse_regarding: collar["ytToXt"]
+        },
+        %{station: :little_bump, directed_reference: little},
+        %{
+          station: :tail,
+          directed_reference: if(terminal, do: [terminal["from"], terminal["point"]]),
+          provisional: opening.holding_zeroes.tail.point
+        }
+      ],
+      collar_source: "CollarRegistration.prospective/3 · current saved TWO",
+      tail_source: "HeadTailRegistration.read/3 · current authored Road terminal",
+      offset_reference: %{
+        xt_to_xt: collar["xtToXt"],
+        directed_reference_difference:
+          reference_difference(medium, little, opening.receiver.basis)
+      },
+      calibration_comparison: GroundwardUpstanding.calibration(),
+      bound_intervals: nil,
+      missing: "Two directed same-occurrence boundary contacts on the elected receiving Line."
+    }
+  end
+
+  defp bar_read([left, right] = bar, cards, road, chart) do
+    %{
+      source: "Computatorium.reference/0 · transverse Bar",
+      points: signed([left, midpoint(left, right), right], chart),
+      extent: norm(sub(right, left)),
+      station: AtRestOnOn.initial_station(cards),
+      station_limit: TransverseRegarding.limit(),
+      retained_contacts: SeamContacts.read(bar, chart),
+      road_comparison: SeamContacts.finite_course(bar, road["path"], chart)
+    }
+  end
+
+  defp regard(wall, cards, chart) do
+    pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
+    upper = CardRelationings.continuing()["pivot"]["upper"]
+
+    %{
+      center: wall.receiver.origin,
+      circuit: wall.circuit,
+      reverse_circuit: Enum.reverse(wall.circuit),
+      four_squares: wall.four_squares,
+      upper_zero: %{
+        source: "CardRelationings.continuing/0 · upper pivot · current seated Regarding",
+        axis:
+          sub(
+            CardRelationings.point(upper["axis"], chart),
+            CardRelationings.point([0, 0, 0], chart)
+          ),
+        degrees: pose.human_pivot
+      },
+      table_degrees: pose.table_tilt,
+      condition: condition(cards),
+      forward_operation: wall.next_operation
+    }
+  end
+
+  defp squares(opening, wall) do
+    chart = opening.chart
+    reliable = ProjectioningManifold.reliable()
+    perch = NinthPerch.read()
+    projected = Enum.find(AtRestRegarding.standings(chart), &(&1.id == "monitor"))
+
+    %{
+      here: %{
+        source: "ProjectioningManifold.reliable/0 · HERE and near Monitor seam",
+        corners: signed(reliable["here"]["corners"], chart),
+        monitor_seam: signed(reliable["seam"], chart),
+        lower_wall_seam: wall.pivot.seam
+      },
+      there: %{
+        table: table_halves(opening.aperture_facing.stock, chart),
+        counterpart: "Existing separately authorized reciprocal Hailing"
+      },
+      groundward_here: %{
+        origin: CardRelationings.point(perch.groundward.origin, chart),
+        contacts: Enum.map(perch.groundward.contacts, &signed(&1, chart)),
+        source: perch.ancestry.groundward
+      },
+      projectioning: Map.take(projected, [:source, :signed, :basis])
+    }
+  end
+
+  defp table_halves(%{placed_anchor: point, width: width, source: source}, chart)
+       when is_list(point) do
+    native = CardRelationings.native_point(point, chart)
+    half = scale(unit(Computatorium.axes().across), width / 2)
+
+    %{
+      source: source,
+      here: signed([sub(native, half), native], chart),
+      over_across: signed([native, add(native, half)], chart)
+    }
+  end
+
+  defp table_halves(_, _), do: nil
+
+  defp condition(cards) do
+    if rule = TheatreMotor.stationary_rule(cards) do
+      Map.take(rule, ~w(station source count if branch then status result revision antecedent))
+    end
+  end
+
+  defp reference_difference([from, _], [toward, _], basis) do
+    delta = sub(toward, from)
+
+    %{
+      from: from,
+      toward: toward,
+      signed: delta,
+      in_receiving_axes: Enum.map(basis, &dot(delta, &1))
+    }
+  end
+
+  defp reference_difference(_, _, _), do: nil
+
+  defp midpoint(a, b), do: scale(add(a, b), 0.5)
+  defp signed(points, chart), do: Enum.map(points, &CardRelationings.point(&1, chart))
+end

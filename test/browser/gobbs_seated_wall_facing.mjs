@@ -68,6 +68,7 @@ try {
   await open(panel)
   const unelected = await local("A")
   assert.equal(unelected.wall_facing, null)
+  assert.equal(unelected.receiving_course, null)
   assert.ok((await send("at-rest-conjoint", {action: "elect-wall", order: ["one", "two"],
     local_reference: "different File"})).refusal)
   assert.ok((await send("at-rest-conjoint", {action: "elect-wall", order: ["two", "one"]})).refusal)
@@ -101,17 +102,59 @@ try {
   assert.equal(wall.tone, null)
   assert.equal(wall.new_occupancy, 0)
 
+  const course = a.receiving_course
+  assert.equal(course.binding.reference, wall.reference)
+  assert.equal(course.binding.frame, a.frame)
+  assert.equal(course.road, a.road.registration)
+  assert.deepEqual(course.binding.phase, wall.phase)
+  assert.equal(course.binding.turn, 0)
+  assert.deepEqual(course.sequence.ordered.map(row => row.station), ["medium_bump", "little_bump", "tail"])
+  const [medium, little, tail] = course.sequence.ordered
+  assert.deepEqual(medium.inverse_regarding, [...medium.directed_reference].reverse())
+  assert.ok(little.directed_reference.length === 2 && tail.directed_reference.length === 2)
+  assert.deepEqual(tail.provisional, a.holding_zeroes.tail.point)
+  assert.equal(course.sequence.bound_intervals, null)
+  assert.equal(course.bar.station_limit, 5)
+  near(course.bar.extent, 2.4)
+  assert.deepEqual(course.bar.points[1], wall.pivot.pivot)
+  assert.equal(course.positions.walls.through_along, null)
+  assert.deepEqual(course.positions.reverse_regarding, [...course.positions.forward].reverse())
+  const stock = course.positions.table_stock
+  assert.deepEqual(stock.offsets.map(row => row.station), ["entry", "midpoint", "exit"])
+  stock.offsets.forEach(({offset}, i) => near(offset, -[0.605, 0.625, 0.645][i]))
+  near(stock.alignment, 0)
+  assert.deepEqual(stock.transverse, a.fifth.transverse_pair)
+  assert.equal(course.gauge.realized_arrival, null)
+  assert.notDeepEqual(course.squares.here.monitor_seam, course.squares.here.lower_wall_seam)
+  assert.notDeepEqual(course.squares.here.corners, course.squares.projectioning.signed)
+  const table = course.squares.there.table
+  assert.deepEqual(table.here[1], table.over_across[0])
+  near(table.over_across[1][0] - table.here[0][0], 3)
+  assert.ok(course.squares.groundward_here.contacts.length > 0)
+  assert.equal(course.receipt, null)
+  assert.equal(course.new_occupancy, 0)
+
   const entry = await view()
   await chart("B").click()
-  const b = (await local("B")).wall_facing
+  const reciprocalOpening = await local("B")
+  const b = reciprocalOpening.wall_facing
+  const reciprocalCourse = reciprocalOpening.receiving_course
   assert.equal(b.reference, wall.reference)
   assert.deepEqual(b.wedge, wall.wedge)
   pointNear(b.pivot.pivot, pointB(wall.pivot.pivot))
   pointNear(b.through.aperture.wall[0].point, pointB(wall.through.aperture.wall[0].point))
   pointNear(b.through.aperture.two[0].point, pointB(wall.through.aperture.two[0].point))
   b.wall.corners.forEach((point, i) => pointNear(point, pointB(wall.wall.corners[i])))
+  assert.equal(reciprocalCourse.reference, course.reference)
+  assert.deepEqual(reciprocalCourse.binding, course.binding)
+  reciprocalCourse.bar.points.forEach((point, i) => pointNear(point, pointB(course.bar.points[i])))
+  reciprocalCourse.gauge.section.forEach((point, i) => pointNear(point, pointB(course.gauge.section[i])))
+  reciprocalCourse.squares.there.table.over_across.forEach((point, i) => pointNear(point, pointB(table.over_across[i])))
+  reciprocalCourse.sequence.ordered.forEach((row, i) => row.directed_reference.forEach((point, k) =>
+    pointNear(point, pointB(course.sequence.ordered[i].directed_reference[k]))))
   await chart("A").click()
   assert.deepEqual((await local("A")).wall_facing, wall)
+  assert.deepEqual((await local("A")).receiving_course, course)
   await chart("return").click()
   assert.deepEqual(await view(), entry)
 
@@ -162,6 +205,7 @@ try {
   await chooseNinth()
   await open(panel)
   assert.deepEqual((await local("A")).wall_facing, wall)
+  assert.deepEqual((await local("A")).receiving_course, course)
   await chart("return").click()
   await visit(/this one Hailing received/)
   assert.deepEqual(JSON.parse(await field("result").textContent()), receipt)
@@ -175,6 +219,9 @@ try {
       inverseResidual: wall.inverse_residual},
     table: {entryOffset: a.fifth.here_to_two_offsets[0], depth: a.fifth.depth,
       transverse: a.fifth.transverse_pair.bands[0]},
+    receivingCourse: {bar: course.bar, sequence: course.sequence, squares: course.squares,
+      stockOffsets: stock.offsets, gauge: course.gauge, regard: course.regard,
+      inverse: true, exactReturnAndReload: true},
     controls: {unelected: true, foreignReference: true, reversedElection: true, alteredInvitation: true, chartInverse: true,
       exactReturn: true, reload: true},
     reciprocal: {issuing: issuing.order, receiving: receiving.order, authoredAppointments: issuing.appointments,

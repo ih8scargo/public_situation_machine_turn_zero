@@ -1,0 +1,65 @@
+{
+  "office": "Bill XXII · signed Receiving Bar and TURN-local Regarding",
+  "entry": {
+    "commit": "73f8535a97b77590ba461e1f1be5d53cbfe3b50e",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/bill-xxii-receiving-bar.json"
+  },
+  "candidate": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-30",
+      "disposition": "continuing",
+      "account": "Both Holding ZEROs and distinct Groundward/seated references stood through the signed course."
+    },
+    {
+      "id": "AC-42",
+      "disposition": "continuing",
+      "account": "The signed stock entry, midpoint and exit offsets and finite transverse pair retain the exact source; aperture width is independent."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "Retain separate A furnishing and B receiving custody, exact consent and the two seam references. No acquired material ledger comes from Regarding."
+    },
+    {
+      "id": "AC-47",
+      "disposition": "unresolved",
+      "account": "Exact owner-local finite Wall entry fails. The two directed Bump boundaries and current common span remain unbound."
+    },
+    {
+      "id": "AC-53",
+      "disposition": "continuing",
+      "account": "The native signed Bar and FOUR/SIXTEEN follow the same elected source. OAG realized arrival remains held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The exact authenticated ordinary B Facing and independent A Hailing passed. Verified the signed Bar course, stock and different Square offices, chart inverse, stale/reversed refusal, exact Return and reload with zero new material.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+      "check": "test/browser/gobbs_seated_wall_facing.mjs",
+      "covers": [
+        "AC-30",
+        "AC-42",
+        "AC-46",
+        "AC-47",
+        "AC-53"
+      ],
+      "encompassing": true,
+      "evidence": {
+        "commit": "b427a72f7b4e856020a4615636dd60f31c57909e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-receiving-bar/verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing, occupied support, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Preserve the two independent Groundward origins, Holding ZEROs, exact Return, nil prospective particular, nil actual Tail PINNING and nil material receipt or Tone with zero new occupancy.",
+    "Keep the .605 u stock-parallel and finite Wall refusals, .04 u transverse comparison, and differentiated Bump, stock, Gauge and account sources.",
+    "Preserve a single forward RE-STEP through PENDING UN-BUTTONING and current owner, source, revision, consent and phase guards."
+  ]
+}

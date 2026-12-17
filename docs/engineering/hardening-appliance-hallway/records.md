@@ -353,6 +353,12 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 The Two S-E-A-Ms handoff sets out the same-source bilateral accounts for near Monitor and OVER ACROSS Table through FIVE, plus the existing permission and receipt guards. [Signed account crosswalk](bill-xxii-reciprocal-aperture-facing/handoff.md#two-s-e-a-ms-through-five)
 
+### Bill Green the Twenty-Second · Receiving Bar and TURN-local Regarding
+
+The Human’s Receiving Bar PRINT is received. The signed Bill course starts on Gobbs’s exact verified B-owned seated Facing and retains the finite Wall refusal, THREE stock and annular comparison. [Receiving Return](bill-xxii-receiving-bar/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-receiving-bar/entry.json)
+
+[Signed Receiving Bar and WITHIN Return](bill-xxii-receiving-bar/README.md) · [Exact verification](bill-xxii-receiving-bar/verification.json) · [Hallway Return](returns/bill-xxii-receiving-bar.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-receiving-bar/return.json). The authenticated B course carries the native Bar, ordered Bump and Tail references, the three stock stations, distinct Square offices and the signed OAG comparison. The private reciprocal read preserved both separately scoped Table operands. The finite Wall refusal, unbound Bump boundaries, OAG arrival and ordinary WITHIN signage retain their appointed scopes. AT REST YELLOW.
+
 ### Gobbs · Receiving Bar, WITHIN Standing and TWO S-E-A-Ms
 
 [Receiving Return](gobbs-receiving-bar-two-seams/receiving.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-receiving-bar-receiving/return.json). The commissioned source and actual divergent baselines are recorded. AT REST YELLOW.
