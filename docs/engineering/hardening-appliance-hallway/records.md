@@ -318,4 +318,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ## Earline · Reliable Machine and eligible Material
 
-[Receiving Return](earline-reliable-machine-eligible-material/receiving.md) · [Exact ordinary replay checkpoint](earline-reliable-machine-eligible-material/checkpoint.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-reliable-machine-eligible-material/entry.json).
+[Receiving Return](earline-reliable-machine-eligible-material/receiving.md) · [Exact ordinary replay checkpoint](earline-reliable-machine-eligible-material/checkpoint.md) · [Independent final Return](earline-reliable-machine-eligible-material/README.md) · [Verification](earline-reliable-machine-eligible-material/verification.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-reliable-machine-eligible-material/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-reliable-machine-eligible-material/return.json).
