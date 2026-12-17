@@ -370,3 +370,7 @@ The Human’s Receiving Bar PRINT is received. The signed Bill course starts on 
 [Private Hailing guard](gobbs-receiving-bar-two-seams/hailing-guard.md) · [Exact witness](gobbs-receiving-bar-two-seams/hailing-guard.json). The original prepared metadata remains readable before saved TWO and historical grants require both native operands before displaying paired seam accounts.
 
 [Receiving Bar and TWO S-E-A-Ms verification closeout](gobbs-receiving-bar-two-seams/closeout.md) · [Exact passing gates](gobbs-receiving-bar-two-seams/closeout.json) · [Invariants closeout](../../architecture/constitutional-invariants/rounds/gobbs-receiving-bar-verification-closeout/return.json). The current executable and #35 pointer are verified. The remaining fitment and Human holds are explicit.
+
+### Gobbs · Reliable appliance and truthful Fashioning
+
+[Receiving Return](gobbs-reliable-appliance/receiving.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-reliable-appliance-receiving/return.json). Exact Gobbs, Bill and Earline checkpoints and the held material authority are carried. AT REST YELLOW.
