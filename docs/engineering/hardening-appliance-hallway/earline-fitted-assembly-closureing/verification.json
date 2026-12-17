@@ -1,0 +1,552 @@
+{
+  "commissioning": "3e339332cd919148f487660a598d5307dced3648",
+  "earlinePredecessor": "8c8d4804ce287995182374b88b0f5165e4585a0a",
+  "gobbsExecutable": "b1ddd8bf36133f434efd33e2bcafaccda95699ff",
+  "gobbsCloseout": "ca7b09d36ce2686b16d39dd184604a53a332e68e",
+  "gobbsCloseoutIssueComment": 7824287314,
+  "gobbsInvariantsThroughEighteenth": "verified in Gobbs closeout",
+  "billAssembly": "7635dae8b5f7cf4775d87eb5089a3b43a4a509fb",
+  "reviewedFigures": [
+    "07-needle-opening.png",
+    "08-zero-arcs.png"
+  ],
+  "billSignedCrosswalkRows": 21,
+  "earlineInvariants": {
+    "entry": "5de70c195e3e13e7cbdaf09ef9b7f9b9f1e8fd76",
+    "dependencies": 139,
+    "local": "passed through Eighteenth"
+  },
+  "earlineHostedCheckpoints": {
+    "receiving": {
+      "commit": "2cae64675422aee5b46c640bad9d88276db97294",
+      "issueComment": 7824758268
+    },
+    "interim": {
+      "commit": "69d6f09e7796197b192c1f346f17dcc976f8d500",
+      "issueComment": 7824817959
+    }
+  },
+  "freshExactNativeSuite": {
+    "tests": 693,
+    "failures": 0,
+    "skipped": 1,
+    "timeoutMilliseconds": 180000,
+    "logSha256": "9ec3e20e98d6f8972c403ca0da259cb7c92a033579f56578c8244959006649bf"
+  },
+  "additionalFiniteChecks": {
+    "tests": 2,
+    "failures": 0,
+    "controls": [
+      "parallel",
+      "coplanar",
+      "segment endpoint",
+      "segment interior",
+      "outside face",
+      "outside segment",
+      "signed A/B inverse",
+      "mismatched Needle occasion",
+      "mismatched current TURN"
+    ]
+  },
+  "connected": {
+    "pointer": {
+      "preparedFile": {
+        "passedControls": [
+          "unelected",
+          "foreignReference",
+          "reversedElection",
+          "alteredInvitation",
+          "chartInverse",
+          "exactReturn",
+          "reload",
+          "changedPhaseRefused",
+          "unarmedCrossRefused",
+          "reverseSweepRefused",
+          "repeatedReceiptRefused",
+          "returnedHailingHasSameOccurrence",
+          "distinctSquareLabels",
+          "distinctProspectAndFinitePassage"
+        ],
+        "held": {
+          "turn": 0,
+          "receipt": null,
+          "tail": null,
+          "occupied": 0,
+          "tone": null,
+          "mounted": null
+        },
+        "footingCourses": [
+          "ALONGSIDE WITH TOWARD",
+          "FROM WITHIN"
+        ],
+        "galleryAuthorization": {
+          "scope": "authorized TURN ZERO read",
+          "exactReturn": true,
+          "authorizedLabel": true,
+          "differentPermissionRefused": true,
+          "alteredRefused": true,
+          "expiredRefused": true,
+          "revokedRefused": true,
+          "wrongViewRefused": true,
+          "privateIdentifiersDisplayed": false
+        },
+        "preparedWall": {
+          "width_u": 4,
+          "inverseResidual_u": 0,
+          "neutralWall": "outside_face",
+          "savedTwo": "inside",
+          "throughAlong": null
+        },
+        "pairedSeams": {
+          "offices": [
+            "Near Monitor S-E-A-M",
+            "OVER ACROSS Table S-E-A-M through FIVE"
+          ],
+          "independentFiles": true,
+          "commonForwardLight": false,
+          "reconciliation": null,
+          "debit": null
+        }
+      },
+      "filedNeedle": {
+        "liveVoluntarySweep": true,
+        "oppositeAndReplayRefused": true,
+        "foreignWithheld": true,
+        "exactReloadAndReturn": true,
+        "sameFileAndFiledRevision": true,
+        "distinctAuthoredTerms": true,
+        "precedingTurn": 1,
+        "currentTurn": 2,
+        "needleOccasion": 12,
+        "rooming": "rooming:pretend/01",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "address": [
+          0,
+          0
+        ],
+        "phase": "retained-tunnel",
+        "originalInstalledScreen": null,
+        "installedOpening": null,
+        "signedStitch": null,
+        "qualifiedLanterning": null
+      }
+    },
+    "touch": {
+      "preparedFile": {
+        "passedControls": [
+          "unelected",
+          "foreignReference",
+          "reversedElection",
+          "alteredInvitation",
+          "chartInverse",
+          "exactReturn",
+          "reload",
+          "changedPhaseRefused",
+          "unarmedCrossRefused",
+          "reverseSweepRefused",
+          "repeatedReceiptRefused",
+          "returnedHailingHasSameOccurrence",
+          "distinctSquareLabels",
+          "distinctProspectAndFinitePassage"
+        ],
+        "held": {
+          "turn": 0,
+          "receipt": null,
+          "tail": null,
+          "occupied": 0,
+          "tone": null,
+          "mounted": null
+        },
+        "footingCourses": [
+          "ALONGSIDE WITH TOWARD",
+          "FROM WITHIN"
+        ],
+        "galleryAuthorization": {
+          "scope": "authorized TURN ZERO read",
+          "exactReturn": true,
+          "authorizedLabel": true,
+          "differentPermissionRefused": true,
+          "alteredRefused": true,
+          "expiredRefused": true,
+          "revokedRefused": true,
+          "wrongViewRefused": true,
+          "privateIdentifiersDisplayed": false
+        },
+        "preparedWall": {
+          "width_u": 4,
+          "inverseResidual_u": 0,
+          "neutralWall": "outside_face",
+          "savedTwo": "inside",
+          "throughAlong": null
+        },
+        "pairedSeams": {
+          "offices": [
+            "Near Monitor S-E-A-M",
+            "OVER ACROSS Table S-E-A-M through FIVE"
+          ],
+          "independentFiles": true,
+          "commonForwardLight": false,
+          "reconciliation": null,
+          "debit": null
+        }
+      },
+      "filedNeedle": {
+        "liveVoluntarySweep": true,
+        "oppositeAndReplayRefused": true,
+        "foreignWithheld": true,
+        "exactReloadAndReturn": true,
+        "sameFileAndFiledRevision": true,
+        "distinctAuthoredTerms": true,
+        "precedingTurn": 1,
+        "currentTurn": 2,
+        "needleOccasion": 12,
+        "rooming": "rooming:pretend/01",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "address": [
+          0,
+          0
+        ],
+        "phase": "retained-tunnel",
+        "originalInstalledScreen": null,
+        "installedOpening": null,
+        "signedStitch": null,
+        "qualifiedLanterning": null
+      }
+    },
+    "keyboard": {
+      "preparedFile": {
+        "passedControls": [
+          "unelected",
+          "foreignReference",
+          "reversedElection",
+          "alteredInvitation",
+          "chartInverse",
+          "exactReturn",
+          "reload",
+          "changedPhaseRefused",
+          "unarmedCrossRefused",
+          "reverseSweepRefused",
+          "repeatedReceiptRefused",
+          "returnedHailingHasSameOccurrence",
+          "distinctSquareLabels",
+          "distinctProspectAndFinitePassage"
+        ],
+        "held": {
+          "turn": 0,
+          "receipt": null,
+          "tail": null,
+          "occupied": 0,
+          "tone": null,
+          "mounted": null
+        },
+        "footingCourses": [
+          "ALONGSIDE WITH TOWARD",
+          "FROM WITHIN"
+        ],
+        "galleryAuthorization": {
+          "scope": "authorized TURN ZERO read",
+          "exactReturn": true,
+          "authorizedLabel": true,
+          "differentPermissionRefused": true,
+          "alteredRefused": true,
+          "expiredRefused": true,
+          "revokedRefused": true,
+          "wrongViewRefused": true,
+          "privateIdentifiersDisplayed": false
+        },
+        "preparedWall": {
+          "width_u": 4,
+          "inverseResidual_u": 0,
+          "neutralWall": "outside_face",
+          "savedTwo": "inside",
+          "throughAlong": null
+        },
+        "pairedSeams": {
+          "offices": [
+            "Near Monitor S-E-A-M",
+            "OVER ACROSS Table S-E-A-M through FIVE"
+          ],
+          "independentFiles": true,
+          "commonForwardLight": false,
+          "reconciliation": null,
+          "debit": null
+        }
+      },
+      "filedNeedle": {
+        "liveVoluntarySweep": true,
+        "oppositeAndReplayRefused": true,
+        "foreignWithheld": true,
+        "exactReloadAndReturn": true,
+        "sameFileAndFiledRevision": true,
+        "distinctAuthoredTerms": true,
+        "precedingTurn": 1,
+        "currentTurn": 2,
+        "needleOccasion": 12,
+        "rooming": "rooming:pretend/01",
+        "pocket": "rooming:pretend/01/pocketing/02",
+        "address": [
+          0,
+          0
+        ],
+        "phase": "retained-tunnel",
+        "originalInstalledScreen": null,
+        "installedOpening": null,
+        "signedStitch": null,
+        "qualifiedLanterning": null
+      }
+    }
+  },
+  "ordinaryConnected": {
+    "canonicalApproachLayouts": [
+      "pointer",
+      "touch",
+      "keyboard"
+    ],
+    "camera": "passed",
+    "lawfulSuccessionViewports": [
+      "1280x920",
+      "390x844",
+      "844x390"
+    ],
+    "privateSyntheticTeacherStudent": "independently authored 39/20 passed"
+  },
+  "hereHere": {
+    "observed": "Two contextual readings, directed selector, unchanged same-source readback, exact Return and bounded mobile controls.",
+    "awaitingPresentation": [
+      "RE-REFERENCE FROM A LITTLE TOO SNUG",
+      "FEELING ABOUT RIGHT FROM HERE",
+      "RE-REFERENCE FROM A LITTLE TOO LOOSE"
+    ],
+    "mediumReference": "TraversalingPurchase.medium/0, present deterministic body source"
+  },
+  "keptSeparate": [
+    "Prepared connected File Framing at TURN ZERO",
+    "Authenticated retained /02 Needle TURN 1→2 with occasion 12",
+    "Bill Plates 07–08 synthetic TURN 1 and each historical control"
+  ],
+  "measuredRetainedNeedle": {
+    "case": "Authenticated retained /02, TURN 1→2, Needle occasion 12",
+    "geometry": {
+      "A_to_B_point_map": "(x+3, z+5.02, 0.4−y)",
+      "finite_receiver": {
+        "A": [
+          [
+            5.903845430046717,
+            -0.3700000000000001,
+            1.0025781600197652
+          ],
+          [
+            5.092877202224299,
+            -0.3700000000000001,
+            -2.914350551798024
+          ],
+          [
+            5.092877202224299,
+            3.63,
+            -2.914350551798024
+          ],
+          [
+            5.903845430046717,
+            3.63,
+            1.0025781600197652
+          ]
+        ],
+        "B": [
+          [
+            8.903845430046717,
+            6.022578160019765,
+            0.7700000000000001
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            0.7700000000000001
+          ],
+          [
+            8.0928772022243,
+            2.1056494482019756,
+            -3.23
+          ],
+          [
+            8.903845430046717,
+            6.022578160019765,
+            -3.23
+          ]
+        ]
+      },
+      "maximum_A_B_A_residual_u": 0.0,
+      "ordered_lines": {
+        "xt_toward_yt": {
+          "A": [
+            [
+              3,
+              2.4,
+              -3
+            ],
+            [
+              3,
+              8.4,
+              -3
+            ]
+          ],
+          "B": [
+            [
+              6,
+              2.0199999999999996,
+              -2.0
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -8.0
+            ]
+          ],
+          "A_signed_depth_u": [
+            -2.03204795561973,
+            -2.03204795561973
+          ],
+          "B_signed_depth_u": [
+            -2.03204795561973,
+            -2.03204795561973
+          ],
+          "extent_u": 6.0,
+          "finite_disposition": "parallel"
+        },
+        "yt_toward_yt": {
+          "A": [
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            [
+              5.498361316135508,
+              7.63,
+              -0.9558861958891294
+            ]
+          ],
+          "B": [
+            [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            [
+              8.498361316135508,
+              4.06411380411087,
+              -7.2299999999999995
+            ]
+          ],
+          "A_signed_depth_u": [
+            0.0,
+            0.0
+          ],
+          "B_signed_depth_u": [
+            0.0,
+            0.0
+          ],
+          "extent_u": 6.0,
+          "finite_disposition": "coplanar"
+        },
+        "reverse_regarding": {
+          "A": [
+            [
+              3,
+              8.4,
+              -3
+            ],
+            [
+              3,
+              2.4,
+              -3
+            ]
+          ],
+          "B": [
+            [
+              6,
+              2.0199999999999996,
+              -8.0
+            ],
+            [
+              6,
+              2.0199999999999996,
+              -2.0
+            ]
+          ],
+          "A_signed_depth_u": [
+            -2.03204795561973,
+            -2.03204795561973
+          ],
+          "B_signed_depth_u": [
+            -2.03204795561973,
+            -2.03204795561973
+          ],
+          "extent_u": 6.0,
+          "finite_disposition": "parallel"
+        }
+      }
+    },
+    "roadAtOpening": [
+      {
+        "signed": 0.40029172580530936,
+        "segment": 4,
+        "parameter": 1,
+        "extent": "segment endpoint",
+        "point": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      }
+    ],
+    "stockSection": {
+      "origin": [
+        3,
+        0.12,
+        -3
+      ],
+      "width": 0.1200000000000001,
+      "source": "OneCubicalDoorway.model/2 · doorway:pretend-tc · four v13 floor sections",
+      "bore": 0.2,
+      "fitted_ft_tf": null,
+      "reverse_regarding_components": [
+        0,
+        0,
+        -1
+      ],
+      "xt_toward_yt_components": [
+        0,
+        0,
+        1
+      ]
+    },
+    "physicalShaftComparison": {
+      "length_u": 0.3500000000000001,
+      "intersection": {
+        "signed": 0.2903782792583607,
+        "parameter": 2.809876206219502,
+        "point": [
+          2.3,
+          2.183456672176826,
+          -1.4
+        ],
+        "inside": false,
+        "uv": [
+          0.6686337306432771,
+          10.577994402334808
+        ],
+        "signed_distance_from_tip": 0.6334566721768259,
+        "in_shaft": false,
+        "edge_margin": -2.873398320700446
+      },
+      "supportedContact": null,
+      "region": "pretending"
+    }
+  },
+  "replaySetupCorrection": "Exclude the two browser starts whose inherited optional prepared-loading switch advanced the issuing fixture. Recreate issuing fixtures without it, starting from filed TURN 1."
+}
