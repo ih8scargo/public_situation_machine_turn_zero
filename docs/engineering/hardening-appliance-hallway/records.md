@@ -293,3 +293,7 @@ The stationing source is Bill XX's inherited Engineering checkpoint `54d9cbbe`, 
 ### Bill Green the Twenty-First · PUFFING/Needle-loading source delta
 
 A follow-on Human PRINT adds one source/event dependency ahead of the typed Cage/Road/authorship work. Pinned later source `840fbe76` binds the inaugural Seat/Puffing/confirmation and signed pocket to the same Holding, File, Needle occasion and A/B Monitor/Seat readback. This is a usable computational source for Gobbs’s prepared loading occurrence. It supplies no actual issuing point/basis or finite material loading section; the native readers retain null physical transmission/contact/sweep fields. The old Toy Box PUFFING and Airiness/Wind Bag surveys remain distinct. R5 B and R6 ordinary OAG are independent. The compact delta and exact contrary controls are in the existing Bill XXI [ledger](bill-xxi-relation-ledger/README.md) and [relation source graph](bill-xxi-relation-ledger/relations.json). No source executable or gate was changed.
+
+### Bill Green the Twenty-Second · Machine AT REST build order
+
+[Receiving Return](bill-xxii-green-joint-build-order/receiving.md) · [Source-only Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-green-joint-build-order/entry.json). Bill XXI’s visible closeout is accounted for. Separate committed successor handoff and index remain unevidenced. AT REST YELLOW.
