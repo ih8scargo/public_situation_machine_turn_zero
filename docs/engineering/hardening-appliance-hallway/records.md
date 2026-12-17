@@ -343,3 +343,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Earline · Embodied First TURN and operative Purchasing Registrationing
 
 [Receiving Return](earline-embodied-first-turn/receiving.md) · [Independent Return](earline-embodied-first-turn/README.md) · [Measured divergence plate](earline-embodied-first-turn/swirl-divergence.png) · [Verification](earline-embodied-first-turn/verification.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-embodied-first-turn/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-embodied-first-turn/return.json). Off-viewport touch sent no Swirl. With the canvas in view, the short arc refused and the longer arc reached FROM WITHIN. The signed ONE/ONE center, local camera and private 39/20 scope were reproduced. Actual material passage remains held.
+
+### Earline · JANUSITE and Prepositioning independent Inspectioning
+
+[Receiving Return](earline-janusite/receiving.md) · [Authority extract](earline-janusite/authority.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-janusite/entry.json)
