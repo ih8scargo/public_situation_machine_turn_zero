@@ -5,7 +5,112 @@
     "Gobbs": "1ae58e26eece0518de355d5c6fcd21daf73ce93e",
     "executable": "a790ff9f2f799372ae70279ced6fdd836862959e",
     "ordinary_Fashioning_and_geometry_producers": "byte-identical",
-    "Earline": "4741640379013d146d13618023acf2da5944b246"
+    "Earline": "4741640379013d146d13618023acf2da5944b246",
+    "Gobbs_current": {
+      "seal": "36a15e9a429cba0f537b41696950f4991a4a85a1",
+      "executable": "c444ab573e9c642482454a51448e689b226bfc24",
+      "native_address_Road_and_fixed_Gauge_producers": "byte-identical",
+      "detached_exact_face_module": {
+        "horizontal_height_domain": {
+          "two_normalized_v": [
+            0,
+            0.3675
+          ],
+          "seated_up_u": [
+            -0.3700000000000001,
+            1.0999999999999999
+          ]
+        },
+        "peer_executable": "c444ab573e9c642482454a51448e689b226bfc24",
+        "face_source": "lib/public_situation_machine_turn_zero/architecture/at_rest_aperture_facing.ex",
+        "face_blob": "3104949c746118a5646c9702d362d324a5c27017",
+        "original_endpoints_same": true,
+        "original_endpoints_only_admitted_raised_control": true,
+        "flat_path": [
+          [
+            3.400655473545797,
+            0.5,
+            -1.0176455216443483
+          ],
+          [
+            4.179803357936261,
+            0.5,
+            -0.9947063435066955
+          ],
+          [
+            4.749180658067754,
+            0.5,
+            -0.9779430979445647
+          ],
+          [
+            5.303574345037892,
+            0.5,
+            -0.9616209904235425
+          ],
+          [
+            5.872951645169385,
+            0.5,
+            -0.9448577448614117
+          ]
+        ],
+        "raised_path": [
+          [
+            3.400655473545797,
+            0.5,
+            -1.0176455216443483
+          ],
+          [
+            4.179803357936261,
+            0.5,
+            -0.9947063435066955
+          ],
+          [
+            4.749180658067754,
+            0.8,
+            -0.9779430979445647
+          ],
+          [
+            5.303574345037892,
+            0.5,
+            -0.9616209904235425
+          ],
+          [
+            5.872951645169385,
+            0.5,
+            -0.9448577448614117
+          ]
+        ],
+        "raised_contacts_in_original_endpoint_check": [
+          [
+            4.0,
+            0.5,
+            -1.0
+          ],
+          [
+            5.498361316135508,
+            0.5,
+            -0.9558861958891294
+          ]
+        ],
+        "peer_refused_same_level_contacts_with_raised_vertex_in_both_charts": true,
+        "peer_admitted_original_straight_and_flat_multisegment_control_in_both_charts": true,
+        "peer_refused_reversed_control": true,
+        "peer_exact_inverse": true,
+        "apparent_passage_without_any_join": true,
+        "authority": null
+      }
+    },
+    "Earline_current": {
+      "checkpoint": "35731d2fe808f3c081ba3544a0dac1cae7dec27d",
+      "role_comment": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7813166414",
+      "replayed_executable": "a790ff9f2f799372ae70279ced6fdd836862959e",
+      "independent_input": [
+        "pointer",
+        "touch",
+        "keyboard"
+      ],
+      "Bill_bound_and_effective_tick_replay": "open in checkpoint"
+    }
   },
   "execution": {
     "fresh_two_profile_pointer_touch": {
@@ -3128,5 +3233,33 @@
     },
     "material_election": null,
     "prospective_authority": null
+  },
+  "invariants_checks": {
+    "preflight": {
+      "result": "passed",
+      "entry": "22ad081d5fc97eb4f1e30dc227af0095f03f4ae0",
+      "dependency_closure": 138
+    },
+    "local": {
+      "result": "passed",
+      "tested_return": "15d5f57ce5ef3133b6e41a3bcd6a79ccee9750e0",
+      "inherited_completion": "Eighteenth conformity \u00b7 local evidence",
+      "final_suite_passed": 11,
+      "final_suite_failed": 0
+    },
+    "postflight": {
+      "result": "passed",
+      "tested_return": "15d5f57ce5ef3133b6e41a3bcd6a79ccee9750e0",
+      "exit_code": 0,
+      "inherited_completion": "Eighteenth conformity \u00b7 postflight evidence",
+      "final_suite_passed": 11,
+      "final_suite_failed": 0,
+      "archived_browser_lanes": "The inherited and restored predecessor checks ran through Ninth in desktop, portrait touch and landscape touch, followed by Eighteenth conformity."
+    },
+    "hallway_register": {
+      "result": "passed",
+      "ac_ids": 54,
+      "protected_invariants": 145
+    }
   }
 }
