@@ -1,0 +1,1860 @@
+{
+  "standing": "AT REST YELLOW",
+  "commission": "d80f56df972b5d35cdfd2eefc42f3c628e31ca90",
+  "previous_earline_seal": "5aa1396bc9a95452b9ac3e37ca7326d335722683",
+  "first_reproduced_divergence": {
+    "build": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+    "raw_touch_short": {
+      "name": "short",
+      "input": {
+        "rect": {
+          "x": 12,
+          "y": -228.09375,
+          "width": 366,
+          "height": 366
+        },
+        "start": {
+          "x": 268.2,
+          "y": -45.09375
+        },
+        "hit": {
+          "id": null,
+          "tag": null,
+          "insideViewport": false,
+          "width": 390,
+          "height": 844,
+          "scrollY": 513
+        }
+      },
+      "events": [
+        {
+          "event": "pointerdown",
+          "target": "HTML",
+          "xy": [
+            385.0000183438994,
+            272
+          ]
+        }
+      ],
+      "after": {
+        "phase": "seated",
+        "step": 1,
+        "turn": 0,
+        "panel": true,
+        "status": "Rehearsal POOF · Draw the signed SWIRL in the aperture, or replay it.",
+        "nativePhase": "rest",
+        "contact": 0
+      }
+    },
+    "scrolled_touch_short": {
+      "name": "short",
+      "input": {
+        "rect": {
+          "x": 12,
+          "y": -0.09375,
+          "width": 366,
+          "height": 366
+        },
+        "start": {
+          "x": 268.2,
+          "y": 182.90625
+        },
+        "hit": {
+          "id": "at-rest-canvas",
+          "tag": "CANVAS",
+          "insideViewport": true,
+          "width": 390,
+          "height": 844,
+          "scrollY": 285
+        }
+      },
+      "events": [
+        {
+          "event": "pointerdown",
+          "target": "at-rest-canvas",
+          "xy": [
+            385.0000183438994,
+            272
+          ]
+        },
+        {
+          "event": "pointerup",
+          "target": "at-rest-aperture",
+          "xy": [
+            165.00000458597486,
+            272
+          ]
+        },
+        {
+          "event": "at-rest-rehearsal",
+          "action": "swirl",
+          "step": 1,
+          "sentPhase": "seated",
+          "samples": [
+            [
+              385.0000183438994,
+              272
+            ],
+            [
+              384.0589304439357,
+              286.2012532552083
+            ],
+            [
+              381.25185523528216,
+              300.1595158811475
+            ],
+            [
+              376.6267620149206,
+              313.6359476391735
+            ],
+            [
+              370.26280470884564,
+              326.4000090718921
+            ],
+            [
+              362.2688772899857,
+              338.2332490181011
+            ],
+            [
+              352.7817564583867,
+              348.93322820611337
+            ],
+            [
+              341.96376279403603,
+              358.31685317409494
+            ],
+            [
+              330.0000091719497,
+              366.2235741120219
+            ],
+            [
+              317.0951676498997,
+              372.51808374957307
+            ],
+            [
+              303.4700987768955,
+              377.09272140753075
+            ],
+            [
+              289.3578847249349,
+              379.8691966572746
+            ],
+            [
+              275,
+              380.80001814378414
+            ],
+            [
+              260.6421152750651,
+              379.8691966572746
+            ],
+            [
+              246.5299012231045,
+              377.09272140753075
+            ],
+            [
+              232.90483235010032,
+              372.51808374957307
+            ],
+            [
+              219.9999908280503,
+              366.2235741120219
+            ],
+            [
+              208.03623720596397,
+              358.31685317409494
+            ],
+            [
+              197.2182435416133,
+              348.93322820611337
+            ],
+            [
+              187.7311227100143,
+              338.2332490181011
+            ],
+            [
+              179.73719529115436,
+              326.4000090718921
+            ],
+            [
+              173.37324945001654,
+              313.6359476391735
+            ],
+            [
+              168.74815622965494,
+              300.1595158811475
+            ],
+            [
+              165.9410695560643,
+              286.2012532552083
+            ],
+            [
+              165.00000458597486,
+              272
+            ],
+            [
+              165.00000458597486,
+              272
+            ]
+          ],
+          "reply": {
+            "phase": "seated",
+            "step": 1,
+            "refusal": "The signed SWIRL stopped short of the native locative threshold."
+          }
+        }
+      ],
+      "after": {
+        "phase": "seated",
+        "step": 1,
+        "turn": 0,
+        "panel": true,
+        "status": "The signed SWIRL stopped short of the native locative threshold.",
+        "nativePhase": "rest",
+        "contact": 0
+      },
+      "measured": {
+        "degrees": 180.0,
+        "min_normalized_radius": 108.80001814378414,
+        "samples": 26
+      }
+    },
+    "scrolled_touch_long": {
+      "name": "long",
+      "input": {
+        "rect": {
+          "x": 12,
+          "y": -0.09375,
+          "width": 366,
+          "height": 366
+        },
+        "start": {
+          "x": 268.2,
+          "y": 182.90625
+        },
+        "hit": {
+          "id": "at-rest-canvas",
+          "tag": "CANVAS",
+          "insideViewport": true,
+          "width": 390,
+          "height": 844,
+          "scrollY": 285
+        }
+      },
+      "events": [
+        {
+          "event": "pointerdown",
+          "target": "at-rest-canvas",
+          "xy": [
+            385.0000183438994,
+            272
+          ]
+        },
+        {
+          "event": "pointerup",
+          "target": "at-rest-aperture",
+          "xy": [
+            339.65637540556696,
+            183.97894653987365
+          ]
+        },
+        {
+          "event": "at-rest-rehearsal",
+          "action": "swirl",
+          "step": 1,
+          "sentPhase": "seated",
+          "samples": [
+            [
+              385.0000183438994,
+              272
+            ],
+            [
+              382.2876435159985,
+              296.0118921832309
+            ],
+            [
+              374.284383638309,
+              318.83960761398566
+            ],
+            [
+              361.3848618470906,
+              339.35741520449113
+            ],
+            [
+              344.2252445742081,
+              356.55348147199453
+            ],
+            [
+              323.6517588297526,
+              369.5797432654542
+            ],
+            [
+              300.67898276073686,
+              377.79384258666323
+            ],
+            [
+              276.43985852517716,
+              380.79067409494536
+            ],
+            [
+              252.12972046899014,
+              378.4224566683743
+            ],
+            [
+              228.94743413873059,
+              370.8059682377049
+            ],
+            [
+              208.03623720596397,
+              358.31685317409494
+            ],
+            [
+              190.42740076617466,
+              341.57095687115776
+            ],
+            [
+              176.98927915812843,
+              321.39416170380804
+            ],
+            [
+              168.38460307303674,
+              298.7814727949966
+            ],
+            [
+              165.03768983434458,
+              274.8480524782275
+            ],
+            [
+              167.1136230718894,
+              250.77417659238387
+            ],
+            [
+              174.51000943209957,
+              227.74706097378757
+            ],
+            [
+              186.8620804750203,
+              206.90227971311475
+            ],
+            [
+              203.5607155554933,
+              189.26782560087943
+            ],
+            [
+              223.78241116883325,
+              175.71334155140028
+            ],
+            [
+              246.5299012231045,
+              166.90726725260416
+            ],
+            [
+              270.68141040906227,
+              163.2838855180584
+            ],
+            [
+              295.04591519715353,
+              165.0218672622097
+            ],
+            [
+              318.4218213857849,
+              172.0355171245304
+            ],
+            [
+              339.65637540556696,
+              183.97894653987365
+            ],
+            [
+              339.65637540556696,
+              183.97894653987365
+            ]
+          ],
+          "reply": {
+            "phase": "within",
+            "step": 2,
+            "refusal": null
+          }
+        }
+      ],
+      "after": {
+        "phase": "within",
+        "step": 2,
+        "turn": 0,
+        "panel": true,
+        "status": "Rehearsal FROM WITHIN · Regard a Gallery Door.",
+        "nativePhase": "rest",
+        "contact": 0
+      },
+      "measured": {
+        "degrees": 306.2993588784859,
+        "min_normalized_radius": 108.80020203384339,
+        "samples": 26
+      }
+    },
+    "scrolled_desktop_short": {
+      "name": "short",
+      "input": {
+        "rect": {
+          "x": 424.859375,
+          "y": 154.359375,
+          "width": 330.28125,
+          "height": 330.28125
+        },
+        "start": {
+          "x": 656.05625,
+          "y": 319.5
+        },
+        "hit": {
+          "id": "at-rest-canvas",
+          "tag": "CANVAS",
+          "insideViewport": true,
+          "width": 1180,
+          "height": 920,
+          "scrollY": 0
+        }
+      },
+      "events": [
+        {
+          "event": "pointerdown",
+          "target": "at-rest-canvas",
+          "xy": [
+            385.00004065545465,
+            272
+          ]
+        },
+        {
+          "event": "pointerup",
+          "target": "at-rest-aperture",
+          "xy": [
+            164.99995934454537,
+            272
+          ]
+        },
+        {
+          "event": "at-rest-rehearsal",
+          "action": "swirl",
+          "step": 1,
+          "sentPhase": "seated",
+          "samples": [
+            [
+              385.00004065545465,
+              272
+            ],
+            [
+              384.0589685193727,
+              286.2012489355663
+            ],
+            [
+              381.2518110157063,
+              300.1595172201722
+            ],
+            [
+              376.6267448581938,
+              313.63594592676696
+            ],
+            [
+              370.2628449060933,
+              326.40002010597027
+            ],
+            [
+              362.26886450054405,
+              338.2332381256505
+            ],
+            [
+              352.7817108850175,
+              348.93323339483396
+            ],
+            [
+              341.96380260076637,
+              358.3168405241745
+            ],
+            [
+              330.0000203277273,
+              366.22356360582836
+            ],
+            [
+              317.0951659186063,
+              372.51808945974074
+            ],
+            [
+              303.4701001306888,
+              377.09275061500614
+            ],
+            [
+              289.3578803576497,
+              379.86918405241744
+            ],
+            [
+              275,
+              380.79998994701486
+            ],
+            [
+              260.6421196423503,
+              379.86918405241744
+            ],
+            [
+              246.52989986931118,
+              377.09275061500614
+            ],
+            [
+              232.9048340813937,
+              372.51808945974074
+            ],
+            [
+              219.99997967227267,
+              366.22356360582836
+            ],
+            [
+              208.0361973992336,
+              358.3168405241745
+            ],
+            [
+              197.2182891149825,
+              348.93323339483396
+            ],
+            [
+              187.73113549945595,
+              338.2332381256505
+            ],
+            [
+              179.73715509390672,
+              326.40002010597027
+            ],
+            [
+              173.37325514180623,
+              313.63594592676696
+            ],
+            [
+              168.74818898429368,
+              300.1595172201722
+            ],
+            [
+              165.94103148062732,
+              286.2012489355663
+            ],
+            [
+              164.99995934454537,
+              272
+            ],
+            [
+              164.99995934454537,
+              272
+            ]
+          ],
+          "reply": {
+            "phase": "seated",
+            "step": 1,
+            "refusal": "The signed SWIRL stopped short of the native locative threshold."
+          }
+        }
+      ],
+      "after": {
+        "phase": "seated",
+        "step": 1,
+        "turn": 0,
+        "panel": true,
+        "status": "The signed SWIRL stopped short of the native locative threshold.",
+        "nativePhase": "rest",
+        "contact": 0
+      },
+      "measured": {
+        "degrees": 180.00000000000003,
+        "min_normalized_radius": 108.79998994701486,
+        "samples": 26
+      }
+    },
+    "scrolled_desktop_long": {
+      "name": "long",
+      "input": {
+        "rect": {
+          "x": 424.859375,
+          "y": 154.359375,
+          "width": 330.28125,
+          "height": 330.28125
+        },
+        "start": {
+          "x": 656.05625,
+          "y": 319.5
+        },
+        "hit": {
+          "id": "at-rest-canvas",
+          "tag": "CANVAS",
+          "insideViewport": true,
+          "width": 1180,
+          "height": 920,
+          "scrollY": 0
+        }
+      },
+      "events": [
+        {
+          "event": "pointerdown",
+          "target": "at-rest-canvas",
+          "xy": [
+            385.00004065545465,
+            272
+          ]
+        },
+        {
+          "event": "pointerup",
+          "target": "at-rest-aperture",
+          "xy": [
+            339.65640227315737,
+            183.97892716907938
+          ]
+        },
+        {
+          "event": "at-rest-rehearsal",
+          "action": "swirl",
+          "step": 1,
+          "sentPhase": "seated",
+          "samples": [
+            [
+              385.00004065545465,
+              272
+            ],
+            [
+              382.28761036107954,
+              296.0118566089507
+            ],
+            [
+              374.2843808396017,
+              318.8396223625698
+            ],
+            [
+              361.3848116395827,
+              339.35741318951654
+            ],
+            [
+              344.22526226464186,
+              356.55349666477434
+            ],
+            [
+              323.65177272565995,
+              369.57975269656544
+            ],
+            [
+              300.67900153160184,
+              377.7938457990349
+            ],
+            [
+              276.4398129257735,
+              380.7906909357555
+            ],
+            [
+              252.1296805516132,
+              378.4224589601665
+            ],
+            [
+              228.94743212756646,
+              370.8059655596556
+            ],
+            [
+              208.0361973992336,
+              358.3168405241745
+            ],
+            [
+              190.427405250615,
+              341.57097998864606
+            ],
+            [
+              176.98925291536568,
+              321.3941864178257
+            ],
+            [
+              168.38462758125178,
+              298.7814540164632
+            ],
+            [
+              165.03766727871604,
+              274.8480609565711
+            ],
+            [
+              167.11363643083547,
+              250.7741774292743
+            ],
+            [
+              174.5099816533021,
+              227.7470609802252
+            ],
+            [
+              186.8621251567083,
+              206.90229681142966
+            ],
+            [
+              203.5607433147649,
+              189.2678529189138
+            ],
+            [
+              223.78235989391143,
+              175.71336278266628
+            ],
+            [
+              246.52989986931118,
+              166.9072745174567
+            ],
+            [
+              270.6813743317722,
+              163.28387708155927
+            ],
+            [
+              295.04588337650205,
+              165.02186228593055
+            ],
+            [
+              318.42185504186773,
+              172.0355284322074
+            ],
+            [
+              339.65640227315737,
+              183.97892716907938
+            ],
+            [
+              339.65640227315737,
+              183.97892716907938
+            ]
+          ],
+          "reply": {
+            "phase": "within",
+            "step": 2,
+            "refusal": null
+          }
+        }
+      ],
+      "after": {
+        "phase": "within",
+        "step": 2,
+        "turn": 0,
+        "panel": true,
+        "status": "Rehearsal FROM WITHIN · Regard a Gallery Door.",
+        "nativePhase": "rest",
+        "contact": 0
+      },
+      "measured": {
+        "degrees": 306.2993642221229,
+        "min_normalized_radius": 108.80021826972728,
+        "samples": 26
+      }
+    },
+    "scrolled_cancellation": {
+      "desktop": {
+        "name": "cancel",
+        "input": {
+          "rect": {
+            "x": 424.859375,
+            "y": 154.359375,
+            "width": 330.28125,
+            "height": 330.28125
+          },
+          "start": {
+            "x": 656.05625,
+            "y": 319.5
+          },
+          "hit": {
+            "id": "at-rest-canvas",
+            "tag": "CANVAS",
+            "insideViewport": true,
+            "width": 1180,
+            "height": 920,
+            "scrollY": 0
+          }
+        },
+        "events": [
+          {
+            "event": "pointerdown",
+            "target": "at-rest-canvas",
+            "xy": [
+              385.00004065545465,
+              272
+            ]
+          },
+          {
+            "event": "pointerup",
+            "target": "at-rest-canvas",
+            "xy": [
+              164.99995934454537,
+              272
+            ]
+          }
+        ],
+        "after": {
+          "phase": "seated",
+          "step": 1,
+          "turn": 0,
+          "panel": true,
+          "status": "Rehearsal POOF · Draw the signed SWIRL in the aperture, or replay it.",
+          "nativePhase": "rest",
+          "contact": 0
+        }
+      },
+      "touch": {
+        "name": "cancel",
+        "input": {
+          "rect": {
+            "x": 12,
+            "y": -0.09375,
+            "width": 366,
+            "height": 366
+          },
+          "start": {
+            "x": 268.2,
+            "y": 182.90625
+          },
+          "hit": {
+            "id": "at-rest-canvas",
+            "tag": "CANVAS",
+            "insideViewport": true,
+            "width": 390,
+            "height": 844,
+            "scrollY": 285
+          }
+        },
+        "events": [
+          {
+            "event": "pointerdown",
+            "target": "at-rest-canvas",
+            "xy": [
+              385.0000183438994,
+              272
+            ]
+          },
+          {
+            "event": "pointercancel",
+            "target": "at-rest-aperture",
+            "xy": [
+              165.00000458597486,
+              272
+            ]
+          }
+        ],
+        "after": {
+          "phase": "seated",
+          "step": 1,
+          "turn": 0,
+          "panel": true,
+          "status": "Rehearsal POOF · Draw the signed SWIRL in the aperture, or replay it.",
+          "nativePhase": "rest",
+          "contact": 0
+        }
+      }
+    },
+    "connected_current_step_and_adverse_controls": {
+      "desktop": [
+        {
+          "action": "touch",
+          "phase": "seated",
+          "resultStep": 4,
+          "refusal": null
+        },
+        {
+          "action": "swirl",
+          "phase": "seated",
+          "resultStep": 4,
+          "refusal": "The signed SWIRL stopped short of the native locative threshold."
+        },
+        {
+          "action": "swirl",
+          "phase": "seated",
+          "resultStep": 4,
+          "refusal": "This rehearsal request belongs to an earlier step."
+        },
+        {
+          "action": "swirl",
+          "phase": "within",
+          "resultStep": 5,
+          "refusal": null
+        },
+        {
+          "action": "door",
+          "phase": "within",
+          "resultStep": 5,
+          "refusal": "This surveyed Door has no signed Pocketing in the inaugural rehearsal."
+        },
+        {
+          "action": "door",
+          "phase": "within",
+          "resultStep": 6,
+          "refusal": null
+        },
+        {
+          "action": "confirm",
+          "phase": "within",
+          "resultStep": 6,
+          "refusal": "Confirmationing needs an unused rehearsal LOCK."
+        },
+        {
+          "action": "lock",
+          "phase": "within",
+          "resultStep": 6,
+          "refusal": "LOCK needs an elected Door and a point inside the directed first Pocketing."
+        },
+        {
+          "action": "lock",
+          "phase": "within",
+          "resultStep": 7,
+          "refusal": null
+        },
+        {
+          "action": "confirm",
+          "phase": "confirmed",
+          "resultStep": 8,
+          "refusal": null
+        },
+        {
+          "action": "confirm",
+          "phase": "confirmed",
+          "resultStep": 8,
+          "refusal": "Confirmationing needs an unused rehearsal LOCK."
+        },
+        {
+          "action": "reset",
+          "phase": "rest",
+          "resultStep": 9,
+          "refusal": null
+        }
+      ],
+      "touch": [
+        {
+          "action": "touch",
+          "phase": "seated",
+          "resultStep": 4,
+          "refusal": null
+        },
+        {
+          "action": "swirl",
+          "phase": "seated",
+          "resultStep": 4,
+          "refusal": "The signed SWIRL stopped short of the native locative threshold."
+        },
+        {
+          "action": "swirl",
+          "phase": "seated",
+          "resultStep": 4,
+          "refusal": "This rehearsal request belongs to an earlier step."
+        },
+        {
+          "action": "swirl",
+          "phase": "within",
+          "resultStep": 5,
+          "refusal": null
+        },
+        {
+          "action": "door",
+          "phase": "within",
+          "resultStep": 5,
+          "refusal": "This surveyed Door has no signed Pocketing in the inaugural rehearsal."
+        },
+        {
+          "action": "door",
+          "phase": "within",
+          "resultStep": 6,
+          "refusal": null
+        },
+        {
+          "action": "confirm",
+          "phase": "within",
+          "resultStep": 6,
+          "refusal": "Confirmationing needs an unused rehearsal LOCK."
+        },
+        {
+          "action": "lock",
+          "phase": "within",
+          "resultStep": 6,
+          "refusal": "LOCK needs an elected Door and a point inside the directed first Pocketing."
+        },
+        {
+          "action": "lock",
+          "phase": "within",
+          "resultStep": 7,
+          "refusal": null
+        },
+        {
+          "action": "confirm",
+          "phase": "confirmed",
+          "resultStep": 8,
+          "refusal": null
+        },
+        {
+          "action": "confirm",
+          "phase": "confirmed",
+          "resultStep": 8,
+          "refusal": "Confirmationing needs an unused rehearsal LOCK."
+        },
+        {
+          "action": "reset",
+          "phase": "rest",
+          "resultStep": 9,
+          "refusal": null
+        }
+      ]
+    },
+    "historical_timeout_original_wire_trace_available": false,
+    "cause_of_reproduced_timeout": "Touch start outside viewport caused HTML target and no Swirl dispatch. After scroll, signed samples reached the native guard at current step."
+  },
+  "bill_one_one_and_native_rehearsal": {
+    "refused": {
+      "short": "The signed SWIRL stopped short of the native locative threshold.",
+      "stale": "This rehearsal request belongs to an earlier step.",
+      "wrong_door": "This surveyed Door has no signed Pocketing in the inaugural rehearsal.",
+      "missing_lock": "Confirmationing needs an unused rehearsal LOCK.",
+      "outside_address": "LOCK needs an elected Door and a point inside the directed first Pocketing.",
+      "repeated_confirm": "Confirmationing needs an unused rehearsal LOCK."
+    },
+    "candidate": {
+      "atlas": "ROOMING/01",
+      "basis": [
+        [
+          -0.6332377902572627,
+          0,
+          0.773957299203321
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          -0.773957299203321,
+          0,
+          -0.6332377902572627
+        ]
+      ],
+      "center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "consequential": false,
+      "distance": 1.5,
+      "footprint": [
+        [
+          4.255921617343571,
+          1.5299999999999998,
+          -2.1662369094946037
+        ],
+        [
+          4.065950280266392,
+          1.5299999999999998,
+          -1.9340497197336075
+        ],
+        [
+          4.065950280266392,
+          1.73,
+          -1.9340497197336075
+        ],
+        [
+          4.255921617343571,
+          1.73,
+          -2.1662369094946037
+        ]
+      ],
+      "halfSpans": [
+        0.15,
+        0.1
+      ],
+      "key": "rooming:pretend/01/pocketing/01",
+      "receipt": null,
+      "signedRay": [
+        0.773957299203321,
+        0,
+        0.6332377902572627
+      ],
+      "sourceEye": [
+        3,
+        1.63,
+        -3
+      ],
+      "turn": 0
+    },
+    "chart_b": [
+      [
+        7.255921617343571,
+        2.853763090505396,
+        -1.13
+      ],
+      [
+        7.065950280266392,
+        3.085950280266392,
+        -1.13
+      ],
+      [
+        7.065950280266392,
+        3.085950280266392,
+        -1.33
+      ],
+      [
+        7.255921617343571,
+        2.853763090505396,
+        -1.33
+      ]
+    ],
+    "center_b": [
+      7.1609359488049815,
+      2.969856685385894,
+      -1.23
+    ],
+    "inverse_residual_u": 2.220446049250313e-16,
+    "bill_matched": true,
+    "threshold": {
+      "short_signed": 0.6666666666666667,
+      "full_signed": 1,
+      "required_radians": 4.71238898038469
+    },
+    "phases": [
+      {
+        "phase": "rest",
+        "step": 0,
+        "rehearsal_only": true,
+        "prepared": "ROOMING/01"
+      },
+      {
+        "phase": "seated",
+        "step": 1,
+        "rehearsal_only": true,
+        "prepared": "ROOMING/01"
+      },
+      {
+        "phase": "within",
+        "step": 2,
+        "rehearsal_only": true,
+        "prepared": "ROOMING/01"
+      },
+      {
+        "phase": "within",
+        "step": 3,
+        "rehearsal_only": true,
+        "prepared": "ROOMING/01"
+      },
+      {
+        "phase": "within",
+        "step": 4,
+        "rehearsal_only": true,
+        "prepared": "ROOMING/01"
+      },
+      {
+        "phase": "confirmed",
+        "step": 5,
+        "rehearsal_only": true,
+        "prepared": "ROOMING/01"
+      },
+      {
+        "phase": "rest",
+        "step": 6,
+        "rehearsal_only": true,
+        "prepared": "ROOMING/01"
+      }
+    ],
+    "down_shapes": {
+      "DOWN 31": false,
+      "DOWN 32": true,
+      "DOWN 54": true,
+      "UP 54": false,
+      "equal diagonal": false,
+      "start y109": false
+    },
+    "up_54_door_shape_only": true,
+    "acquired_turn": null,
+    "exact_reset": true
+  },
+  "verified_gobbs_application": "98ee8f95069e78c26d1a7306843df37b7e1e0407",
+  "gobbs_embodied_closeout": "b8b77a03666ea3e280a8c570c5c4f7930a5b4fa8",
+  "gobbs_new_receiving_source": "b346e6b7c1634f500ecbac1c0818644142d9619b",
+  "bill_verified_return": "1f8534c06d141952b9625c83adc6c36f9b4b88d9",
+  "current_loopback_camera": [
+    {
+      "layout": "pointer",
+      "anonymousAperture": true,
+      "permissionExplicit": true,
+      "deniedAndLateCanceled": true,
+      "heldFrameCleared": true,
+      "noCameraEvents": true,
+      "sameCOB": true,
+      "preparedHalves": 2,
+      "duplicateTouchRefused": true,
+      "previewReceipt": null
+    },
+    {
+      "layout": "touch",
+      "anonymousAperture": true,
+      "permissionExplicit": true,
+      "deniedAndLateCanceled": true,
+      "heldFrameCleared": true,
+      "noCameraEvents": true,
+      "sameCOB": true,
+      "preparedHalves": 2,
+      "duplicateTouchRefused": true,
+      "previewReceipt": null
+    },
+    {
+      "layout": "keyboard",
+      "anonymousAperture": true,
+      "permissionExplicit": true,
+      "deniedAndLateCanceled": true,
+      "heldFrameCleared": true,
+      "noCameraEvents": true,
+      "sameCOB": true,
+      "preparedHalves": 2,
+      "duplicateTouchRefused": true,
+      "previewReceipt": null
+    }
+  ],
+  "current_loopback_native_sequence": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "doorInput": "pointer",
+      "nativeHit": "working-seam",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "doorInput": "Enter",
+      "nativeHit": "working-seam",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "doorInput": "Space",
+      "nativeHit": "working-seam",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    }
+  ],
+  "public_cloud_and_guarded_loopback": [
+    {
+      "mode": "touch",
+      "routes": [
+        {
+          "path": "/",
+          "anonymous": true,
+          "ordinaryAperture": false,
+          "syntheticDeviceRequests": 0
+        },
+        {
+          "path": "/this-tuple-ship-field",
+          "anonymous": true,
+          "ordinaryAperture": false,
+          "syntheticDeviceRequests": 0
+        },
+        {
+          "path": "/the-appliance",
+          "anonymous": true,
+          "ordinaryAperture": false,
+          "syntheticDeviceRequests": 0
+        }
+      ],
+      "anonymousLoopbackAperture": true,
+      "publicMachineRouteRefused": true,
+      "publicProtectedFileReadRefused": true,
+      "syntheticDeviceRequests": 0,
+      "understageBySummary": true,
+      "longPressAndRepeatedSwipeAcquiredNothing": true,
+      "nativeStandingPreserved": true,
+      "turn": 0
+    },
+    {
+      "mode": "keyboard",
+      "routes": [
+        {
+          "path": "/",
+          "anonymous": true,
+          "ordinaryAperture": false,
+          "syntheticDeviceRequests": 0
+        },
+        {
+          "path": "/this-tuple-ship-field",
+          "anonymous": true,
+          "ordinaryAperture": false,
+          "syntheticDeviceRequests": 0
+        },
+        {
+          "path": "/the-appliance",
+          "anonymous": true,
+          "ordinaryAperture": false,
+          "syntheticDeviceRequests": 0
+        }
+      ],
+      "anonymousLoopbackAperture": true,
+      "publicMachineRouteRefused": true,
+      "publicProtectedFileReadRefused": true,
+      "syntheticDeviceRequests": 0,
+      "understageBySummary": true,
+      "longPressAndRepeatedSwipeAcquiredNothing": false,
+      "nativeStandingPreserved": true,
+      "turn": 0
+    }
+  ],
+  "same_39_20_lesson": {
+    "teacher_extent": [
+      1,
+      39
+    ],
+    "student_extent": [
+      1,
+      20
+    ],
+    "ordinary_teacher_grant": {
+      "offeredMarks": [
+        1,
+        39
+      ],
+      "recipientReturn": true,
+      "sectionRefused": true,
+      "noReceipt": true,
+      "unauthorisedOwnerRefused": true
+    },
+    "checks": {
+      "included_section_refuses_at_saved_turn_zero": true,
+      "receipt_requires_a_registered_section": true,
+      "sender_and_uninvited_owner_refused": true,
+      "out_of_bounds_marks_refused": true,
+      "wrong_response_guard_refused": true,
+      "duplicate_response_refused": true,
+      "recipient_return_then_new_offer": true,
+      "recipient_decline": true,
+      "withdrawal_refused_replay": true,
+      "reselected_occasion_refused_old_grant": true,
+      "independent_progress_requires_b_election": true,
+      "private_contents_excluded": true,
+      "independent_sources_and_receivers_unchanged": true,
+      "unelected_prepare_and_hail_refused": true,
+      "forged_consequence_evaluation_and_memo_refused": true
+    },
+    "camera_frame_to_netting_writer": null,
+    "actual_material_receipt": null,
+    "realized_footing_and_oag": null,
+    "reciprocal_eighth_receipts": null
+  },
+  "signed_purchasing_comparisons": {
+    "system_source": "98ee8f95069e78c26d1a7306843df37b7e1e0407",
+    "crossing": {
+      "corners": [
+        [
+          1.0,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5.0,
+          0.7239117953136975,
+          -3.8042244963020826
+        ],
+        [
+          5.0,
+          2.7760882046863022,
+          -0.37077550369791723
+        ],
+        [
+          1.0,
+          2.7760882046863022,
+          -0.37077550369791723
+        ]
+      ],
+      "center": [
+        3.0,
+        1.7499999999999998,
+        -2.0875
+      ],
+      "controls": {
+        "A": {
+          "controls": [
+            "lower-left",
+            "lower-right",
+            "upper-right",
+            "upper-left"
+          ],
+          "local_entries": 16
+        },
+        "B": {
+          "controls": [
+            "lower-left",
+            "lower-right",
+            "upper-right",
+            "upper-left"
+          ],
+          "local_entries": 16
+        }
+      },
+      "mounted_extent": null
+    },
+    "optics": {
+      "light": {
+        "a": {
+          "origin": [
+            3,
+            3.63,
+            -1
+          ],
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+          "direction": [
+            -0.32103687352042604,
+            -0.2691058017993423,
+            0.9080294011088863
+          ],
+          "hit": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ],
+            "point": [
+              2.513602075535627,
+              3.222282026605916,
+              0.37574108297528297
+            ]
+          }
+        },
+        "b": {
+          "origin": [
+            6.0,
+            4.02,
+            -3.23
+          ],
+          "direction": [
+            -0.3210368735204261,
+            0.9080294011088865,
+            0.2691058017993422
+          ],
+          "hit": {
+            "signed": 0.6968493900160698,
+            "parameter": 1.5150842927500219,
+            "inside": false,
+            "uv": [
+              0.3784005188839068,
+              1.2174246911141646
+            ],
+            "point": [
+              5.513602075535627,
+              5.395741082975283,
+              -2.822282026605916
+            ]
+          }
+        }
+      },
+      "eye": {
+        "a": {
+          "origin": [
+            3.0,
+            1.63,
+            -3.0
+          ],
+          "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+          "direction": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "hit": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ],
+            "point": [
+              3.0,
+              1.63,
+              -2.2882692307692305
+            ]
+          }
+        },
+        "b": {
+          "origin": [
+            6.0,
+            2.0199999999999996,
+            -1.23
+          ],
+          "direction": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "hit": {
+            "signed": 0.5130441023431512,
+            "parameter": 0.7117307692307696,
+            "inside": true,
+            "uv": [
+              0.5,
+              0.4415254948590475
+            ],
+            "point": [
+              6.0,
+              2.731730769230769,
+              -1.23
+            ]
+          }
+        }
+      },
+      "light_edge_miss_u": 0.8696987644566583,
+      "mounted_seat_actuation": null,
+      "opened_yt": {
+        "refusal": "Mouthing toward the Harbor retains the native Seat-back block. A separately appointed opened YT toward YT passage requires the moving Seat Pan polygon, its own supported forward interval and the independently assenting receiver.",
+        "carried_emitter_transform": null,
+        "finite_forward_interval": null,
+        "moving_pan_polygon": null,
+        "signed_assent": null
+      }
+    },
+    "bar": {
+      "mount": null,
+      "endpoints": [
+        [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          4.2,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "extent_u": 2.4000000000000004
+    },
+    "structural_five": {
+      "a": {
+        "from": [
+          6,
+          3,
+          -2
+        ],
+        "toward": [
+          7.305752794152563,
+          3.5962937759963376,
+          -1.564749068615812
+        ],
+        "wall": {
+          "signed": 1.4999999999999998,
+          "parameter": 0.6666666666666671,
+          "inside": true,
+          "uv": [
+            0.4999999999999999,
+            0.49999999999999994
+          ],
+          "point": [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105412
+          ]
+        }
+      },
+      "b": {
+        "from": [
+          9.0,
+          3.0199999999999996,
+          -2.6
+        ],
+        "toward": [
+          10.305752794152564,
+          3.4552509313841875,
+          -3.1962937759963377
+        ],
+        "wall": {
+          "signed": 1.4999999999999998,
+          "parameter": 0.6666666666666671,
+          "inside": true,
+          "uv": [
+            0.4999999999999999,
+            0.49999999999999994
+          ],
+          "point": [
+            9.870501862768375,
+            3.3101672875894583,
+            -2.9975291839975586
+          ]
+        }
+      },
+      "loaded_selected_mark": null
+    },
+    "screen": {
+      "degrees": -59.133190548862906,
+      "apron_center": [
+        3.0,
+        1.7499999999999998,
+        -2.0875
+      ],
+      "down_center": [
+        3.0,
+        0.7760882046863027,
+        -0.37077550369791745
+      ],
+      "delta": [
+        0.0,
+        -0.9739117953136971,
+        1.7167244963020825
+      ],
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "mounted": null
+    },
+    "sacral": {
+      "hips": {
+        "left": [
+          3.187101451878825,
+          1.18,
+          -3.121679772085675
+        ],
+        "right": [
+          2.842418738324553,
+          1.18,
+          -3.0609029099022496
+        ]
+      },
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ]
+    },
+    "zeroeth_guide": {
+      "axis": [
+        1,
+        0.0,
+        0
+      ],
+      "degrees": 0,
+      "face": "A",
+      "from": [
+        3,
+        2.4,
+        -1
+      ],
+      "toward": [
+        4,
+        2.4,
+        -1
+      ],
+      "width": 0
+    },
+    "prepared_sixes": {
+      "student": {
+        "a": [
+          [
+            5.498361316135508,
+            7.63,
+            -0.9558861958891294
+          ],
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        ],
+        "b": [
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -7.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        ],
+        "extent_u": 6,
+        "prepared_saved_two": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "owner_bound_installed_return": null
+      },
+      "teacher": {
+        "a": [
+          [
+            5.498361316135508,
+            7.63,
+            -0.9558861958891294
+          ],
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        ],
+        "b": [
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -7.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        ],
+        "extent_u": 6,
+        "prepared_saved_two": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "owner_bound_installed_return": null
+      }
+    },
+    "paired_halves": [
+      {
+        "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+        "from": {
+          "native": [
+            3,
+            1,
+            -3
+          ],
+          "signed": [
+            3,
+            1,
+            -3
+          ],
+          "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+          "inverse_residual": 0.0
+        },
+        "direction": {
+          "native": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "signed": [
+            0.0,
+            0.0,
+            -0.5
+          ],
+          "extent": 0.5
+        },
+        "office": "HALF FOR HERE",
+        "toward": {
+          "native": [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          "signed": [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+          "inverse_residual": 0.0
+        }
+      },
+      {
+        "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+        "from": {
+          "native": [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          "signed": [
+            3.0,
+            1.0,
+            -3.5
+          ],
+          "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+          "inverse_residual": 0.0
+        },
+        "direction": {
+          "native": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "signed": [
+            0.5,
+            0.0,
+            0.0
+          ],
+          "extent": 0.5
+        },
+        "office": "HALF FOR HERE FROM OVER ACROSS FROM HERE",
+        "toward": {
+          "native": [
+            3.5,
+            1.0,
+            -3.5
+          ],
+          "signed": [
+            3.5,
+            1.0,
+            -3.5
+          ],
+          "source": "ProjectioningManifold.reliable/0 · HERE basis · commissioned partition",
+          "inverse_residual": 0.0
+        }
+      }
+    ]
+  },
+  "signed_steering_csv_scope": {
+    "headers": {
+      "EN-Furnishingmentings": {
+        "header": "\"schema\",\"bundle_id\",\"resource_id\",\"kind\",\"constitutional_locality\",\"source_ref\",\"source_revision\",\"sha256\",\"requires_id\",\"availability\",\"verification_ref\"",
+        "rows": 71
+      },
+      "RE-Relationings": {
+        "header": "\"schema\",\"bundle_id\",\"relation_id\",\"operation_id\",\"from_id\",\"toward_id\",\"office\",\"appointment_ref\",\"frame_from\",\"frame_toward\",\"forward_ref\",\"inverse_ref\",\"view\",\"source_revision\",\"disposition\"",
+        "rows": 2
+      },
+      "RE-Standings": {
+        "header": "\"schema\",\"bundle_id\",\"operation_id\",\"predecessor_id\",\"occasion_kind\",\"appointment_ref\",\"requirements_ref\",\"material_ref\",\"turn\",\"revision\",\"receipt_ref\",\"result_ref\",\"disposition\",\"refusal_ref\",\"return_ref\"",
+        "rows": 1
+      }
+    },
+    "schema": "groundward-steering/2",
+    "same_owner_restore": true,
+    "foreign_restore_refused": true,
+    "material_operation": {}
+  },
+  "verification": {
+    "focused_mix_tests": 10,
+    "focused_mix_failures": 0,
+    "preflight_dependencies": 139,
+    "local_through_eighteenth": "PASS",
+    "earline_application_mutations": false
+  }
+}
