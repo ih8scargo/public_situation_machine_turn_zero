@@ -1,0 +1,464 @@
+{
+  "entry": {
+    "commit": "5d1dac336c227fc0b653a34b00997221bf68dc27",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-fitted-contact/entry.json"
+  },
+  "candidate": "9bc8bddac13f0c499850123d2a2201d1eac61193",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "9bc8bddac13f0c499850123d2a2201d1eac61193",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-fitted-contact/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/contact-native.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/fitment-plate.png",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/fitment.py",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The finite native CAGE, upper and lower FOUR, R59 and own saved TWO are retained with exact widths, signed frames, released control states and separate incidence conditions."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The finite native CAGE, upper and lower FOUR, R59 and own saved TWO are retained with exact widths, signed frames, released control states and separate incidence conditions."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Independent authenticated scopes and exact native source remain intact without a new writer or TURN."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "The finite native CAGE, upper and lower FOUR, R59 and own saved TWO are retained with exact widths, signed frames, released control states and separate incidence conditions."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The finite native CAGE, upper and lower FOUR, R59 and own saved TWO are retained with exact widths, signed frames, released control states and separate incidence conditions."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Independent authenticated scopes and exact native source remain intact without a new writer or TURN."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Existing independent body, Bar, NINTH and optical sources retain their reversible and directed offices."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Existing independent body, Bar, NINTH and optical sources retain their reversible and directed offices."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "Existing independent body, Bar, NINTH and optical sources retain their reversible and directed offices."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Existing independent body, Bar, NINTH and optical sources retain their reversible and directed offices."
+    },
+    "CI-018": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Existing independent body, Bar, NINTH and optical sources retain their reversible and directed offices."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "Independent authenticated scopes and exact native source remain intact without a new writer or TURN."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Existing independent body, Bar, NINTH and optical sources retain their reversible and directed offices."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Existing independent body, Bar, NINTH and optical sources retain their reversible and directed offices."
+    },
+    "CI-035": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Independent authenticated scopes and exact native source remain intact without a new writer or TURN."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The finite native CAGE, upper and lower FOUR, R59 and own saved TWO are retained with exact widths, signed frames, released control states and separate incidence conditions."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The finite native CAGE, upper and lower FOUR, R59 and own saved TWO are retained with exact widths, signed frames, released control states and separate incidence conditions."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The finite native CAGE, upper and lower FOUR, R59 and own saved TWO are retained with exact widths, signed frames, released control states and separate incidence conditions."
+    },
+    "CI-048": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Independent authenticated scopes and exact native source remain intact without a new writer or TURN."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Existing independent body, Bar, NINTH and optical sources retain their reversible and directed offices."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Existing independent body, Bar, NINTH and optical sources retain their reversible and directed offices."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-074": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Existing independent body, Bar, NINTH and optical sources retain their reversible and directed offices."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Existing independent body, Bar, NINTH and optical sources retain their reversible and directed offices."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Independent authenticated scopes and exact native source remain intact without a new writer or TURN."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-092": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Independent authenticated scopes and exact native source remain intact without a new writer or TURN."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The finite native CAGE, upper and lower FOUR, R59 and own saved TWO are retained with exact widths, signed frames, released control states and separate incidence conditions."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The finite native CAGE, upper and lower FOUR, R59 and own saved TWO are retained with exact widths, signed frames, released control states and separate incidence conditions."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Independent authenticated scopes and exact native source remain intact without a new writer or TURN."
+    },
+    "CI-104": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Independent authenticated scopes and exact native source remain intact without a new writer or TURN."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "The finite native CAGE, upper and lower FOUR, R59 and own saved TWO are retained with exact widths, signed frames, released control states and separate incidence conditions."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "The finite native CAGE, upper and lower FOUR, R59 and own saved TWO are retained with exact widths, signed frames, released control states and separate incidence conditions."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The finite native CAGE, upper and lower FOUR, R59 and own saved TWO are retained with exact widths, signed frames, released control states and separate incidence conditions."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-134": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-135": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Existing independent body, Bar, NINTH and optical sources retain their reversible and directed offices."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Independent authenticated scopes and exact native source remain intact without a new writer or TURN."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "The finite native CAGE, upper and lower FOUR, R59 and own saved TWO are retained with exact widths, signed frames, released control states and separate incidence conditions."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Independent authenticated scopes and exact native source remain intact without a new writer or TURN."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Native geometry and the necessary signed support and authority are carried separately. Dimensioned clearance and adverse controls supply engineering evidence without actual fitted support, issue or acquisition."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "The exact Native Heading, Cage and strip envelopes, finite clearances, stock intersection, R59 pore and Bump residuals, and independent full native SEVENTH transforms were measured.",
+      "evidence": {
+        "commit": "9bc8bddac13f0c499850123d2a2201d1eac61193",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Fresh pointer and touch recovered both independent authorized local Files, exact HERE/TWO and separate rendered Camera Return. Foreign, stale and substituted scope refused.",
+      "evidence": {
+        "commit": "9bc8bddac13f0c499850123d2a2201d1eac61193",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/verification.json"
+      }
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "The provisioned Cloud’s PostgreSQL and Chromium exercised the exact application with no new material writer or acquisition.",
+      "evidence": {
+        "commit": "9bc8bddac13f0c499850123d2a2201d1eac61193",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/verification.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "The peer independent upper FOUR, guarded ordinary source, and inherited Tick results retain their own scope. The new dimensional witness awaits independent replay."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Same-executable inherited browser postflight and fresh Entry/receipt scope. A fresh archive replay on the same application is running.",
+      "evidence": {
+        "commit": "39d30d6eeee8ae3719e95baad271c1d6e5dcf2f5",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-fashion-eligible-line/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Preserve the reliable FOUR Wall, exact saved TWO and independent Groundward origins, both Holding ZEROs and finitely refused inherited occurrence.",
+    "Nil actual Tail PINNING, receipt and Tone and zero new occupancy. One Motor, Bug-Eyed Aperture and forward guarded RE-STEP. No acquisition or appearance-derived authority.",
+    "Occupied support, Needle/Tip/.01 and sacral/Footing fits, Human Furnishing, consequential advancement, integration, deployment, release and Human acceptance remain held."
+  ]
+}
