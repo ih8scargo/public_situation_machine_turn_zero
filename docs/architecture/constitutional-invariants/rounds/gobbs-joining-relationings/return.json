@@ -1,0 +1,372 @@
+{
+  "entry": {
+    "commit": "e80fc7b5dfbe32f5aba60aa769a0d846da3cbcaf",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-joining-relationings/entry.json"
+  },
+  "candidate": "59e5f4c286499349ebc5f586f1e792bd1a910632",
+  "executable": {
+    "commit": "59e5f4c286499349ebc5f586f1e792bd1a910632",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "59e5f4c286499349ebc5f586f1e792bd1a910632",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/gobbs-joining-relationings/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-joining-relationings.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-joining-relationings/interim.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-joining-relationings/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-joining-relationings/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-003": {
+      "standing": "preserved",
+      "account": "The filed originating extent retains its own coordinates and scope in the receipt."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The receiver's physical stock geometry was preserved and the finite matrix reproduced."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "Both signed Bar elections retain their native line contact, prospective miss and distinct actual carried SEVENTH."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The Sounding Cup and distinct native length measurement keep their source offices."
+    },
+    "CI-023": {
+      "standing": "integrated",
+      "account": "The ordinary corner consumer elects four distinct ordered signed entries to the same Crossing target per chart. Its two diagonals retain their own order and occupied mounting remains held."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Ordered Cup Cloth recovered in the opening inverse; the finite Valve attachment remains held."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Original Cup and Valve authority and the finite refusal retain prior scope."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The four corner Regards restore their entering view and focus. No fixed reference Camera changed."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "Square and TAMP OUT keep the existing one-extent interval and reciprocal chart. Historical held SEAM evidence reproduced."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The /02 File and receiver remain signed through the current draft and preceding authored Head."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The /01 Horn remains differentiated. Inverse readback preserves the original material direction."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Both WITHIN and ALONGSIDE stay available as reversible preparations."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The inherited finite comparison retains respective TERM, parent and Tail rather than sharing an offset."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The ordinary sibling stays fixed. Only the original signed whole event raises the computational Floor."
+    },
+    "CI-062": {
+      "standing": "held",
+      "account": "Remains held: prepared references do not furnish an authenticated typed occurrence or actual finite Cage contact."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Signed native frames retain their geometry and round-trip in both charts."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "The Table Camera stayed fixed and the finite NINTH read distinguished centered intersection from the oblique direction."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The one CUBICAL rise is retained as a separate measured office."
+    },
+    "CI-070": {
+      "standing": "held",
+      "account": "Remains held: the signed Needle and Road are not joined to the authenticated typed File/mark and actual finite issuing section."
+    },
+    "CI-071": {
+      "standing": "held",
+      "account": "Remains held: no signed finite entry, through-section and departure are supplied by the prepared Cage comparison."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "Square and TAMP OUT carry the same authorized opening and structural inverse without changing the material TURN."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "The File-bound Pointer and /01 Horn retain independent laws and producer paths."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Both carrier orders passed prepared connected comparison and refused actual entry."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Remains held under the exact prior predicate; neither completed closure nor elected Tone is furnished by this source readback."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "The native registered source is preserved and partial issuing evidence remains held."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "The independent filed reference is used in its existing office."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Actual inaugural events now enter the same existing stamp as the exact verified /02 Folder and File occurrence."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "The existing Bar fold remains signed and read through its own source. No material release is introduced."
+    },
+    "CI-118": {
+      "standing": "integrated",
+      "account": "Exact connected Wall and both signed corner packets reproduce after restart. Ordinary Return and detached BANK exact cab Return remain separate."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "The Hailing fixture verified the independent visitor's ROOMING, own TURN and voluntary exact grant receipt."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "A prospective Hailing review retains no independent acquisition. Foreign File, old grant and duplicate Receive refused."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Both opposed Bar controls retain .2 prepared and filed with carried 0."
+    },
+    "CI-132": {
+      "standing": "held",
+      "account": "Remains held: the prepared Wall THROUGHBY and later TOWARD reference do not furnish the fitted source occurrence and FIFTH purchase."
+    },
+    "CI-133": {
+      "standing": "integrated",
+      "account": "The authenticated ZEROETH File now brings the signed prepared Wall reference into existing TAMPING while the empty material receipt remains held."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Prospective presentation and the authenticated opening remain distinct. Mounted issue remains held."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The signed receiver and its prior ancestry persist under held Regarding and retain the lawful elective comparison."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "Prospective staging remains distinct from computational acquisition and mounted support."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "The existing writer and confirmation authority retain the held, prospective and elected scopes."
+    },
+    "CI-142": {
+      "standing": "held",
+      "account": "The centered Eye remains oblique and the original structural ray misses finite NINTH. Direct-facing presentation remains open."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The prior Head, complete Tail and PINNING, exact authored Road and endpoint-only case retain their signed identity."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The fixture preserves the ordinary Return, exact withdrawal and prior acquisition."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Fetched and verified the exact commission, current development governance, morphology, and complementary peer Returns; source inspection is recorded in this round packet.",
+      "evidence": {
+        "commit": "59e5f4c286499349ebc5f586f1e792bd1a910632",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-joining-relationings/receiving.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Earline\u2019s independent inheritance audit and native Return independently preserve the missing authenticated Cage occurrence and separate ordinary Gauge frame. These remain peer evidence, not acceptance.",
+      "evidence": {
+        "commit": "59e5f4c286499349ebc5f586f1e792bd1a910632",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-joining-relationings/interim.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Fresh Invariants preflight passed for 145 inherited records and the 139-dependency closure. Exact producer/consumer and source paths were read from the sealed executable. No tests were run because no source implementation changed.",
+      "evidence": {
+        "commit": "59e5f4c286499349ebc5f586f1e792bd1a910632",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-joining-relationings/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "No connected ordinary positive witness can be run for either join: the authenticated signed finite occurrence and same-Holding Treadmill-to-OAG registration are absent."
+    },
+    "protected-archive": {
+      "result": "inapplicable",
+      "account": "No protected archive source, workflow, gate or byte-pinned historical route was modified."
+    }
+  },
+  "holds": [
+    "Actual fitted finite issuing contact and stitched Toe material until authenticated signed source occurrence exists",
+    "Same-Holding common Road-to-Gauge registration unless produced and consumed by the native witness",
+    "Independent B HERE, material depth, actual elected SEVENTH and deterministic Tone",
+    "Occupied or loaded passage, physical acquisition outside authorized isolated witness, integration, release, deployment and Human acceptance remain HELD"
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-joining-relationings.json"
+}
