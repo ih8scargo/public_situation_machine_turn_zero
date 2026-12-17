@@ -52,8 +52,8 @@
         "pointingable"
       ],
       "realized": {
-        "current": 3.125e-05,
-        "displacement": 3.125e-05,
+        "current": 0.00003125,
+        "displacement": 0.00003125,
         "previous": 0,
         "velocity": 0.0075,
         "first_stop": 3.592112571238583,
@@ -228,7 +228,7 @@
       ],
       "realized": {
         "current": 3.5920813212385827,
-        "displacement": -3.1250000000149214e-05,
+        "displacement": -0.000031250000000149214,
         "previous": 3.592112571238583,
         "velocity": -0.0075,
         "first_stop": 0,
@@ -555,5 +555,19 @@
       "browser_runtime": "Chromium with a short socket directory in the selected Cloud workspace",
       "completed_through": "Eighteenth conformity"
     }
+  },
+  "latest_mix_precommit": {
+    "candidate": "09631407dfe3e0db846d43b404955eb1bb8ee70f",
+    "result": "passed",
+    "tests": 683,
+    "skipped": 1,
+    "failures": 0,
+    "per_test_timeout_ms": 180000,
+    "prior_default_run": "Two unchanged geometry tests timed out at 60000 ms. Both passed on focused retry."
+  },
+  "supplemental_publish": {
+    "previous_tip": "756f1253e28594dc0b1887e8646e16e9bce3490f",
+    "previous_hosted_outcome": "The immediate push range omitted an Invariants Return for the evidence supplement. Its full construction range passed locally.",
+    "exact_closeout_entry": "3072aa08a079dad73c47fb4797d3d0113393ff3c"
   }
 }
