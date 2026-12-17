@@ -5058,7 +5058,9 @@
     "resound": "lib/public_situation_machine_turn_zero/architecture/resounding_readiness.ex#L39-L95",
     "earlier_janusite": "docs/architecture/geometry/janusite-shared-yt-one-two.md",
     "csv": "lib/public_situation_machine_turn_zero/grounding/steering_account.ex",
-    "fitted": "docs/engineering/hardening-appliance-hallway/bill-xxii-embodied-first-turn/operands.json"
+    "fitted": "docs/engineering/hardening-appliance-hallway/bill-xxii-embodied-first-turn/operands.json",
+    "wall_regarding": "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex#L58-L78",
+    "on_on_tone": "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex#L203-L241"
   },
   "rows": [
     [
@@ -5212,5 +5214,512 @@
     "same_driver_retry_passed": true,
     "evidence_sha256": "19c217370a3f3a01f8f045b7713f981f1db45844ccfc2ecd740bbb7ee50f591f",
     "driver_sha256": "9fdfdeebd994ab1474cc955a65c7e825675fad19c1152c4e4b771df74d9b8651"
+  },
+  "native_finite_section_reads": {
+    "A": {
+      "ordered_turn_sections_common_line": {
+        "normal": [
+          0.9842845384317054,
+          0.0,
+          -0.17658977151659985
+        ],
+        "length": 4.0,
+        "v": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891295
+        ],
+        "purchase": null,
+        "u": [
+          -0.17658977151659985,
+          0.0,
+          -0.9842845384317054
+        ],
+        "ends": [
+          [
+            5.498361316135508,
+            3.63,
+            -0.9558861958891295
+          ],
+          [
+            5.498361316135508,
+            -0.3700000000000001,
+            -0.9558861958891295
+          ]
+        ],
+        "supported_pivot": null
+      },
+      "pocketing_section_read": {
+        "independent_fixed_Eye": {
+          "reverse": {
+            "position": "outside",
+            "inverse": 1.1102230246251565e-16,
+            "hit": {
+              "signed": 1.499999999999999,
+              "point": [
+                3.0,
+                1.63,
+                -0.6312215994080156
+              ],
+              "parameter": -8.14163551391782e-16,
+              "inside": false,
+              "uv": [
+                6.6111111111111205,
+                0.5
+              ]
+            },
+            "from": [
+              3.0,
+              1.63,
+              -0.6312215994080175
+            ],
+            "interval": "origin",
+            "near_edge": false,
+            "toward": [
+              3.0,
+              1.63,
+              -3.0
+            ]
+          },
+          "forward": {
+            "position": "outside",
+            "inverse": 1.1102230246251565e-16,
+            "hit": {
+              "signed": -1.499999999999999,
+              "point": [
+                3.0,
+                1.63,
+                -0.6312215994080157
+              ],
+              "parameter": 1.0000000000000007,
+              "inside": false,
+              "uv": [
+                6.6111111111111205,
+                0.5
+              ]
+            },
+            "from": [
+              3.0,
+              1.63,
+              -3.0
+            ],
+            "interval": "endpoint",
+            "near_edge": false,
+            "toward": [
+              3.0,
+              1.63,
+              -0.6312215994080175
+            ]
+          }
+        },
+        "independent_fixed_Light": {
+          "reverse": {
+            "position": "outside",
+            "inverse": 4.742874840267547e-16,
+            "hit": {
+              "signed": 0.23352441948547423,
+              "point": [
+                2.770403888064038,
+                3.437543460304078,
+                -0.35060412926406165
+              ],
+              "parameter": -5.705046318006405e-15,
+              "inside": false,
+              "uv": [
+                7.819694024030691,
+                9.537717301520383
+              ]
+            },
+            "from": [
+              2.770403888064039,
+              3.437543460304079,
+              -0.35060412926406537
+            ],
+            "interval": "origin",
+            "near_edge": false,
+            "toward": [
+              3,
+              3.63,
+              -1
+            ]
+          },
+          "forward": {
+            "position": "outside",
+            "inverse": 4.742874840267547e-16,
+            "hit": {
+              "signed": -0.23352441948547423,
+              "point": [
+                2.770403888064038,
+                3.4375434603040778,
+                -0.3506041292640615
+              ],
+              "parameter": 1.000000000000006,
+              "inside": false,
+              "uv": [
+                7.819694024030693,
+                9.537717301520383
+              ]
+            },
+            "from": [
+              3,
+              3.63,
+              -1
+            ],
+            "interval": "endpoint",
+            "near_edge": false,
+            "toward": [
+              2.770403888064039,
+              3.437543460304079,
+              -0.35060412926406537
+            ]
+          }
+        },
+        "prepared_Pocketing_ray": {
+          "reverse": {
+            "position": "origin",
+            "inverse": 0.0,
+            "hit": {
+              "signed": 1.5,
+              "point": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              "parameter": -5.551115123125783e-17,
+              "inside": true,
+              "uv": [
+                0.49999999999999967,
+                0.5
+              ]
+            },
+            "from": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ],
+            "interval": "origin",
+            "near_edge": false,
+            "toward": [
+              3,
+              1.63,
+              -3
+            ]
+          },
+          "forward": {
+            "position": "endpoint",
+            "inverse": 0.0,
+            "hit": {
+              "signed": -1.5,
+              "point": [
+                4.1609359488049815,
+                1.63,
+                -2.0501433146141057
+              ],
+              "parameter": 1.0,
+              "inside": true,
+              "uv": [
+                0.49999999999999967,
+                0.5
+              ]
+            },
+            "from": [
+              3,
+              1.63,
+              -3
+            ],
+            "interval": "endpoint",
+            "near_edge": false,
+            "toward": [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          }
+        }
+      }
+    },
+    "B": {
+      "ordered_turn_sections_common_line": {
+        "normal": [
+          0.9842845384317054,
+          -0.17658977151659985,
+          0.0
+        ],
+        "length": 4.0,
+        "v": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "center": [
+          8.498361316135508,
+          4.06411380411087,
+          -1.23
+        ],
+        "purchase": null,
+        "u": [
+          -0.17658977151659985,
+          -0.9842845384317054,
+          0.0
+        ],
+        "ends": [
+          [
+            8.498361316135508,
+            4.06411380411087,
+            -3.23
+          ],
+          [
+            8.498361316135508,
+            4.06411380411087,
+            0.77
+          ]
+        ],
+        "supported_pivot": null
+      },
+      "pocketing_section_read": {
+        "independent_fixed_Eye": {
+          "reverse": {
+            "position": "outside",
+            "inverse": 0.0,
+            "hit": {
+              "signed": 1.5,
+              "point": [
+                6.0,
+                4.388778400591983,
+                -1.23
+              ],
+              "parameter": -2.220446049250313e-16,
+              "inside": false,
+              "uv": [
+                6.611111111111121,
+                0.5
+              ]
+            },
+            "from": [
+              6.0,
+              4.388778400591982,
+              -1.23
+            ],
+            "interval": "origin",
+            "near_edge": false,
+            "toward": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ]
+          },
+          "forward": {
+            "position": "outside",
+            "inverse": 0.0,
+            "hit": {
+              "signed": -1.5,
+              "point": [
+                6.0,
+                4.388778400591983,
+                -1.23
+              ],
+              "parameter": 1.0000000000000002,
+              "inside": false,
+              "uv": [
+                6.611111111111121,
+                0.5
+              ]
+            },
+            "from": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "interval": "endpoint",
+            "near_edge": false,
+            "toward": [
+              6.0,
+              4.388778400591982,
+              -1.23
+            ]
+          }
+        },
+        "independent_fixed_Light": {
+          "reverse": {
+            "position": "outside",
+            "inverse": 4.440892098500626e-16,
+            "hit": {
+              "signed": 0.23352441948547487,
+              "point": [
+                5.770403888064039,
+                4.669395870735935,
+                -3.037543460304079
+              ],
+              "parameter": 0.0,
+              "inside": false,
+              "uv": [
+                7.819694024030685,
+                9.537717301520388
+              ]
+            },
+            "from": [
+              5.770403888064039,
+              4.669395870735935,
+              -3.037543460304079
+            ],
+            "interval": "origin",
+            "near_edge": false,
+            "toward": [
+              6.0,
+              4.02,
+              -3.23
+            ]
+          },
+          "forward": {
+            "position": "outside",
+            "inverse": 4.440892098500626e-16,
+            "hit": {
+              "signed": -0.23352441948547487,
+              "point": [
+                5.770403888064039,
+                4.669395870735935,
+                -3.037543460304079
+              ],
+              "parameter": 1.0000000000000004,
+              "inside": false,
+              "uv": [
+                7.819694024030685,
+                9.537717301520388
+              ]
+            },
+            "from": [
+              6.0,
+              4.02,
+              -3.23
+            ],
+            "interval": "endpoint",
+            "near_edge": false,
+            "toward": [
+              5.770403888064039,
+              4.669395870735935,
+              -3.037543460304079
+            ]
+          }
+        },
+        "prepared_Pocketing_ray": {
+          "reverse": {
+            "position": "origin",
+            "inverse": 2.220446049250313e-16,
+            "hit": {
+              "signed": 1.5000000000000002,
+              "point": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ],
+              "parameter": -9.251858538542969e-18,
+              "inside": true,
+              "uv": [
+                0.5,
+                0.5
+              ]
+            },
+            "from": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ],
+            "interval": "origin",
+            "near_edge": false,
+            "toward": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ]
+          },
+          "forward": {
+            "position": "endpoint",
+            "inverse": 2.220446049250313e-16,
+            "hit": {
+              "signed": -1.5000000000000002,
+              "point": [
+                7.1609359488049815,
+                2.969856685385894,
+                -1.23
+              ],
+              "parameter": 1.0000000000000002,
+              "inside": true,
+              "uv": [
+                0.5,
+                0.5
+              ]
+            },
+            "from": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "interval": "endpoint",
+            "near_edge": false,
+            "toward": [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          }
+        }
+      }
+    }
+  },
+  "bounded_ON_ON_sounding": {
+    "reference_440_hz": {
+      "available": 0.273511885,
+      "chord": 3.318600686,
+      "developed": 3.592112571,
+      "eligible": true,
+      "endpoint": 422.5857006470208,
+      "entered": 0.1367559425,
+      "hz": 440,
+      "level": 0.1,
+      "ratio": 0.9604220469250473,
+      "secure": null
+    },
+    "below_endpoint_cutoff_refused": "No comparison within 80–880 Hz at this Tone. Secure purchase pending.",
+    "issued_tone": null
+  },
+  "earline_interim": {
+    "commit": "3f848567d6c70d63f74e0ff36f4163e0689a1669",
+    "peer_executable": "1a0eca0cc3580cc8e2ba0fd3c5338daa4fea0dc8",
+    "source": "docs/engineering/hardening-appliance-hallway/earline-janusite/interim.md",
+    "scope": "Independent native-source inspection of finite comparison, prepared PINNING and Wall reversal components. Acquired-phase joint and harmonic binding remain open."
+  },
+  "verification": {
+    "preflight_dependency_count": 139,
+    "local_eighteenth": "passed",
+    "postflight_tested_same_executable_receipt": "e72f889ab2df5d3fe1807d4980c928225f186fae",
+    "final_eighteenth_cases": {
+      "passed": 11,
+      "failed": 0
+    },
+    "inherited_viewports": [
+      "1180×920",
+      "390×844",
+      "844×390"
+    ],
+    "protected_browser_replays": 2,
+    "ordinary_refusals_per_replay": 6,
+    "ordinary_same_lesson": "saved independent 39/20 Files and scoped Return with nil actual receipt",
+    "lesson_keyboard_authentication_retry": "first timeout at foreign control authentication; the unchanged driver passed on retry",
+    "independent_matching": "The earlier Office Return remains exact. Independent verification of the new JANUSITE compound remains open.",
+    "interim": {
+      "commit": "c36c2b8ddcbbdeb78861c4afcbb148558d2ae6ea",
+      "comment": 7821092883
+    },
+    "log_sha256": {
+      "preflight": "42ab764991b619362b4540e8464867314a2a707b1e6fc27ea73d66852cc353ff",
+      "local": "706eab771603dfe0655ae95e0b7e5c3418452c977bae68c1f092b7f19568ecfb",
+      "postflight": "c9c3d243487dbca6be84f3cf94f5b2c8ec1d520308136228cc94248f9d23d151",
+      "lesson": "21b814289b2db5662d5114c3249ea600e6146e4f16874f67b8fc72e21cdbd582"
+    }
   }
 }

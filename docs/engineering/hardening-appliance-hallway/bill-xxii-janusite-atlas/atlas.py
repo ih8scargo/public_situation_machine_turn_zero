@@ -69,6 +69,24 @@ def flow(ax, title, cards):
         ax.text(.055,top-.103,fill(text,53),color=INK,fontsize=9,linespacing=1.22,va="top")
 
 
+def enclosure(ax):
+    ax.set(xlim=(0,1),ylim=(0,1))
+    ax.axis("off")
+    ax.set_title("ONE SNAILHOUSE · separate stewards",loc="left",color=INK,weight="bold",fontsize=12,pad=8)
+    ax.add_patch(FancyBboxPatch((.02,.26),.96,.64,boxstyle="round,pad=0,rounding_size=.065",
+                                facecolor="#edf4ef",edgecolor="#9cb6a9",lw=1.45))
+    ax.text(.5,.83,"SHARED ENCLOSURING-MENTING",ha="center",color=TEAL,weight="bold",fontsize=8.9)
+    for left,side,color in [(.087,"A · own Standing",TEAL),(.566,"B · own Standing",BLUE)]:
+        ax.add_patch(FancyBboxPatch((left,.438),.347,.280,boxstyle="round,pad=0,rounding_size=.032",
+                                    facecolor="white",edgecolor=color,lw=1.35))
+        ax.text(left+.026,.660,side,color=color,weight="bold",fontsize=8.5)
+        ax.text(left+.026,.584,"Groundward · Aperture\nCOB · Seat · File",fontsize=7.9,color=INK,va="top")
+    ax.annotate("",(.564,.574),(.436,.574),arrowprops={"arrowstyle":"<->","color":SOFT,"ls":":","lw":1.25})
+    ax.text(.5,.349,"Prepared reciprocal Regarding",ha="center",color=SOFT,fontsize=8.7)
+    ax.text(.03,.183,"Reading diagram · signed common mount held",color=GOLD,fontsize=8.6)
+    ax.text(.03,.096,"Sleeving, Cupping and PINNING retain local sources.",color=SOFT,fontsize=8.5)
+
+
 def infrastructure(d):
     fig, plots=figure("VIEWS 01–02","Prepared infrastructure and retained purchase",
                       "Each Tuple Ship retains its own local registration. Dimensions are native source units.")
@@ -106,11 +124,7 @@ def infrastructure(d):
     point(backwall,head["point"],(2,1),"Current Head ref.",TEAL)
     # Positions are individually surveyed in their recorded comparison frames.
     legend(backwall,"upper left")
-    flow(house,"ONE SNAILHOUSE · separate stewards",[
-        ("A and B at rest","Each retains its own Groundward, Aperture, COB, PINNING, Caging, Cupping and Filings.",TEAL),
-        ("Prepared receiving references","Sleeving can read section incidence. The Collar, Cup and extended opening reference retain their native sources.",BLUE),
-        ("Installed joint held","Common enclosure mount, Back Wall contribution and loaded Sleeving/PITTONING await signed binding.",GOLD)
-    ])
+    enclosure(house)
     save(fig,"01-prepared-infrastructure.png","The A and B plans show separate owner-local evidence. The Back Wall and earlier Road are historical source comparisons. No common physical join is inferred.")
 
 
@@ -130,7 +144,7 @@ def regarding(d):
     for r,c,ls in zip(d["same_history"]["records"],[TEAL,BLUE],["-","--"]):
         corners=r["recorded_section_A"]
         path(sections,corners+[corners[0]],(2,0),c,"TURN "+str(r["turn"]),ls,2.1)
-    point(sections,d["same_history"]["records"][0]["terminal"],(2,0),"Retained terminal",RED)
+    point(sections,d["same_history"]["records"][0]["terminal"],(2,0),"Retained terminal · 4 u common line",RED)
     legend(sections)
     axes(endpoint,"Plate 03 · Endpoint alternatives at station 2","Native A X (u)","Native A Z (u)")
     for k,c in [("from",TEAL),("toward",BLUE)]:
