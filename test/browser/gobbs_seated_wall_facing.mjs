@@ -54,14 +54,22 @@ try {
     await page.locator(`#at-rest-conjoint[data-chart="${name}"]`).waitFor()
     return hook.evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.conjointRegard.measurement.local_opening)
   }
-  const send = (event, input) => hook.evaluate((el, {event, input}) => {
-    const app = window.liveSocket.owner(el).getHook(el).appliance
-    const current = app.conjointRegard
-    return new Promise(resolve => app.sendPreference(event, {
-      source: app.context.selected.source, revision: app.root.dataset.build,
-      token: current.token, chart: current.chart,
-      local_reference: current.measurement?.local_opening?.reference, ...input
-    }, resolve))
+  const send = (event, input) => page.evaluate(async ({event, input}) => {
+    const deadline = performance.now() + 10000
+    while (performance.now() < deadline) {
+      const el = document.querySelector(".phx-connected #at-rest-hook")
+      const app = el && window.liveSocket?.owner(el)?.getHook(el)?.appliance
+      if (app?.context?.selected && app.conjointRegard) {
+        const current = app.conjointRegard
+        return new Promise(resolve => app.sendPreference(event, {
+          source: app.context.selected.source, revision: app.root.dataset.build,
+          token: current.token, chart: current.chart,
+          local_reference: current.measurement?.local_opening?.reference, ...input
+        }, resolve))
+      }
+      await new Promise(resolve => setTimeout(resolve, 25))
+    }
+    throw Error("The connected conjoint Regard did not restore its context")
   }, {event, input})
   const view = () => hook.evaluate(el => {
     const app = window.liveSocket.owner(el).getHook(el).appliance
@@ -146,6 +154,10 @@ try {
   assert.match(await hereStatus.textContent(), /TOWARD → FROM/)
   await press(herePanel.locator('[data-here-here-choice="loose"]'))
   assert.match(await hereStatus.textContent(), /little too loose\. .*TOWARD → FROM/)
+  assert.ok(await herePanel.evaluate(panel => [...panel.querySelectorAll("button")].every(button => {
+    const bounds = button.getBoundingClientRect()
+    return bounds.left >= -1 && bounds.right <= window.innerWidth + 1
+  })), "all HERE HERE controls remain in the viewport")
   if (process.env.PSM_HERE_HERE_CAPTURE && layout === "touch") {
     await herePanel.scrollIntoViewIfNeeded()
     await page.screenshot({path: process.env.PSM_HERE_HERE_CAPTURE, animations: "disabled"})

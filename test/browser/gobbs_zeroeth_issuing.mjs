@@ -33,14 +33,22 @@ async function actor(profile) {
   await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
   assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
 
-  const hook = page.locator("#at-rest-hook")
-  const send = (event, data) => hook.evaluate((el, [event, data]) => new Promise(resolve => {
-    const app = window.liveSocket.owner(el).getHook(el).appliance
-    app.sendPreference(event, data, reply => {
-      if (reply.context) app.acceptReply({context: reply.context})
-      resolve(reply)
-    })
-  }), [event, data])
+  const send = (event, data) => page.evaluate(async ([event, data]) => {
+    const deadline = performance.now() + 10000
+    while (performance.now() < deadline) {
+      const el = document.querySelector(".phx-connected #at-rest-hook")
+      const app = el && window.liveSocket?.owner(el)?.getHook(el)?.appliance
+      if (app?.context) {
+        const input = {source: app.context.selected?.source, ...data}
+        return new Promise(resolve => app.sendPreference(event, input, reply => {
+          if (reply.context) app.acceptReply({context: reply.context})
+          resolve(reply)
+        }))
+      }
+      await new Promise(resolve => setTimeout(resolve, 25))
+    }
+    throw Error("The connected AT REST hook did not restore its context")
+  }, [event, data])
   const select = async name => {
     const menu = page.locator("#at-rest-things")
     if (await menu.getAttribute("open") === null) await use(menu.locator(":scope > summary"))
@@ -147,12 +155,7 @@ try {
 
   const stranger = await actor(fixture.visitor)
   await stranger.select("pointingable")
-  const foreign = await stranger.page.locator("#at-rest-hook").evaluate((el, revision) => {
-    const app = window.liveSocket.owner(el).getHook(el).appliance
-    return new Promise(resolve => app.sendPreference("at-rest-tamping", {
-      action: "elect", revision, source: app.context.selected.source
-    }, resolve))
-  }, build)
+  const foreign = await stranger.send("at-rest-tamping", {action: "elect", revision: build})
   assert.ok(foreign.reading, foreign.refusal)
   assert.equal(foreign.reading.material_section, null)
 

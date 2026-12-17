@@ -39,6 +39,28 @@
     #at-rest-conjoint [data-cage-out-reading] { overflow-wrap: anywhere; }
     #at-rest-conjoint [data-cage-out-reading]:empty { display: none; }
 
+    #at-rest-conjoint:has([data-receiving-course][open]),
+    #at-rest-conjoint :is([data-seated-wall], [data-receiving-course], [data-here-here]) {
+      min-inline-size: 0;
+      max-inline-size: 100%;
+      overflow-wrap: anywhere;
+    }
+
+    #at-rest-conjoint [data-seated-wall] pre { white-space: pre-wrap; }
+    #at-rest-conjoint [data-here-here] {
+      margin-block: .8rem;
+      padding: .65rem;
+      border: 1px solid var(--rule);
+    }
+    #at-rest-conjoint [data-here-here] legend { font-weight: 650; }
+    #at-rest-conjoint [data-here-here] button {
+      color: #fff5dc;
+      min-block-size: 2.75rem;
+    }
+    #at-rest-conjoint [data-here-here] :is(select, [data-here-here-reading]) {
+      margin-block: .4rem;
+    }
+
     #at-rest-docenting [data-ground-plate-image] {
       display: block;
       width: 100%;
