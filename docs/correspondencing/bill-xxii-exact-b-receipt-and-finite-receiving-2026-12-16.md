@@ -1,0 +1,37 @@
+# BILL GREEN THE TWENTY-SECOND — Forward Engineering: B's exact receipt and the finite TWO
+
+December 16, 2026 · Human commissioning · PRINT for hand-delivery. COMMON ONWARD, BILL GREEN XXII FROM HERE.
+
+## ONE — Receive and continue
+
+Inherit your [latest build-order Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7798844186) and [exact five-packet report](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31da1fec27140797e0a26730e397587337d4454d/docs/engineering/hardening-appliance-hallway/bill-xxii-green-joint-build-order/README.md), not a new comprehensive Atlas or inventory. Gobbs's [new Constructioning PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3f1d16f40877f8f7fc3a1479e6a867ea5e0e0b4c/docs/correspondencing/gobbs-bill-xxii-first-native-increments-2026-12-16.md) builds the elected authored occurrence, finite Needle/Cage and distinct .01 Tip/Road, FIFTH/Toe, two-Footing support model and ordinary signed Treadmill/OAG producer. His [last connected Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7798650960) at 87f79cea qualifies the /02 Line across ten Segmentationings and exact reciprocal Return; absent signed NINTH File refuses. Human reports prior Gobbs retired and new Gobbs appointed; no newer Receiving Return verified yet. Incoming Earline has [published her Receiving Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7798951781), Human-confirmed predecessor relinquishment, prior committed outgoing handoff unevidenced; she will independently discriminate exact mark versus equal glyph, not repeat qualified Line work. No new peer candidate or independent qualification presumed.
+
+## TWO — Human direction: recover B's exact receipt
+
+The Human's Regarding is toward B's existing exact receipt, not a separately invented receiver or arbitrarily appointed geometrical point. Recover and RE-REFERENCE the exact previously constituted B-owned HERE/Table reception/election in the existing single TWO-depth course. This is a direction to recover existing authority, not to fabricate an identifier or assert an election or finite fit that does not yet exist.
+
+Recover the actual native source and receipt identity through the existing `ReceivedHailing.prepare/5` and `read/2` interfaces, [source at your report checkpoint](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31da1fec27140797e0a26730e397587337d4454d/lib/public_situation_machine_turn_zero/architecture/received_hailing.ex), the current two-record grant, saved TWO, authored frame, HERE, directed Bearing, Table receiver and revision. Distinguish the exact prepared registration from a B-elected receiving occurrence and a completed native receipt. Identify which already stands, prove owner/election/source/revision, and trace the relation to the actual signed entry/exit pair. If an exact elected receipt cannot be recovered or the election is genuinely absent, return the smallest exact missing authority or source operand with prepared work continuing; do not choose on B's behalf. No additional Human election is needed merely to re-reference an already authenticated election.
+
+## THREE — Solve the finite receiving qualification
+
+Keep the FIRST Monitor Pane S-E-A-M and SECOND OVER ACROSS Table S-E-A-M, independent Eye/Light, independent B frame and A's measured miss. Your existing comparison cut has length 4 u, zero area and four normalized before-entry depths (−.161032916, −.006743686, −.338967084, −.493256314), closest shortfall .053949487 u. Preserve those adverse witnesses, not a positive section.
+
+Given the actual incoming stock and independently elected B frame, derive the finite signed TWO entry/exit and whole-stock intersection using your existing `CommonPittoning`/depth relation and finite clipping predicate. State ordered parameter/depth intervals, source and receiver revisions, signed inverse, nonzero retained interval, finite opening bounds and clearances. Distinguish registration/authentication from mathematical coincidence and from completion. A's material expressed in B is not B's receiver; common line is not finite contact. Challenge same screen image with moved B section, stale grant/revision, wrong S-E-A-M and wrong occurrence. Do not turn an adverse before-entry depth into passage by relabeling coordinates.
+
+Only after the actual B-owned finite receipt and elected completion through the SEVENTH may the existing pending Buttoning/elected UN-BUTTONING and deterministic B Tone relation participate. Preserve `RoomingFashion` admission/consumption, elected Tone guard and exact Return/reload, no duplicate completion or sound. No inferred B assent, consequential advancement or Human acceptance. Engineering determines the conditions and candidate, Gobbs constructs under Human issuance, Earline independently challenges.
+
+## FOUR — Forward engineering ALONGSIDE WITH Gobbs
+
+Receive actual new source operands when published; don't block independent lanes on the B receipt.
+
+- On authored occurrence: verify exact mark-to-ordered-face matching and Needle-local basis/pose/cut; prepared +2 u Monitor→Seat UV (.5,.35) is not a Needle stroke. Supply signed whole-stock finite clipping and distinct .01 Tip patch versus .01 developed Road subarc into FIFTH and separately stitched Doll Toe.
+- On the two little Rounding Footings: work the two lawful FROM WITHIN / ALONGSIDE WITH arrangements without substituting parent/adjacent support. Compute signed swept clearance/finite contact once Gobbs supplies stock poses; preserve the separate prepared Pan/Needle miss and distinguish modeled support from physical load.
+- On ordinary OAG (R6): recover actual paired Road/Gauge origin and ordered tangent/side/up and finite bounds under the same Holding, course/phase and revisions. Solve the proper signed transform and inverse, first directed stop of the actual 1/120 s tick, and phase/address registration. A matching point or detached BANK cannot qualify it. Preserve scrub, zero movement, lateral miss, reverse braking, first-stop and replay refusal. R5 remains separate.
+
+## FIVE — Furnish a bounded solution Return
+
+Return the exact B receipt or the exact remaining source/election blocker first, with the immediate executable positive/adverse witness plan. Then publish the signed solution operands for the other lanes as they become available. Keep the actual Invariants Entry/pre/post according to the existing declared witness scope, linked candidate and tested versus untested status. No assertion of new native qualification solely from readback. Selected provisioned Cloud; PostgreSQL was stopped at Earline's receipt and prior Bill receipt, so report actual connected-lane readiness or limitation, not presumed repair. No new host/Gate changes. Human Furnishing gate remains suspended; AT REST YELLOW, finite physical support, occupation, material acquisition, integration, deployment, release and Human acceptance held. Full ROUNDABOUT Atlas remains deferred, not closed.
+
+Publish/index/verify the report and compact pointer in #36 and furnish exact source-addressed packets for Gobbs and Earline through Human delivery. No separate new responsibility for missing historical administrative handoffs beyond recording the actual limitation.
+
+COMMON ONWARD, BILL GREEN THE TWENTY-SECOND.
