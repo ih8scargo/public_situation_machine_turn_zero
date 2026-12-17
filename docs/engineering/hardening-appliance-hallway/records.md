@@ -350,3 +350,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Native Facing Return](bill-xxii-reciprocal-aperture-facing/README.md) · [Exact verification](bill-xxii-reciprocal-aperture-facing/verification.json) · [Gobbs and Earline PRINT](bill-xxii-reciprocal-aperture-facing/handoff.md) · [Hallway Return](returns/bill-xxii-reciprocal-aperture-facing.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-reciprocal-aperture-facing/return.json). The ordinary NINTH read now signs the owner-local FOUR apertures, source pivot and distinct THREE Table stock. The filed line hits saved TWO and fails the neutral Wall’s finite UV, with positive transverse stock and the .605 u parallel adverse both retained. Actual combined finite approach and mounted support remain open. AT REST YELLOW.
 
 The Two S-E-A-Ms handoff sets out the same-source bilateral accounts for near Monitor and OVER ACROSS Table through FIVE, plus the existing permission and receipt guards. [Signed account crosswalk](bill-xxii-reciprocal-aperture-facing/handoff.md#two-s-e-a-ms-through-five)
+
+### Bill Green the Twenty-Second · Receiving Bar and TURN-local Regarding
+
+The Human’s Receiving Bar PRINT is received. The signed Bill course starts on Gobbs’s exact verified B-owned seated Facing and retains the finite Wall refusal, THREE stock and annular comparison. [Receiving Return](bill-xxii-receiving-bar/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-receiving-bar/entry.json)
