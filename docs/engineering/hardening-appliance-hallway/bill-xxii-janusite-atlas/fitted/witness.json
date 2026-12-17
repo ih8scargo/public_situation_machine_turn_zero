@@ -3753,5 +3753,51 @@
     "census": "lib/public_situation_machine_turn_zero/architecture/cage_census.ex",
     "pittoning": "lib/public_situation_machine_turn_zero/architecture/common_pittoning.ex",
     "NINTH": "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex"
+  },
+  "verification": {
+    "preflight_dependencies": 139,
+    "local_final_Eighteenth": {
+      "passed": 11,
+      "failed": 0
+    },
+    "browser_final_Eighteenth": {
+      "passed": 11,
+      "failed": 0,
+      "receipt_same_executable": "7635dae8b5f7cf4775d87eb5089a3b43a4a509fb"
+    },
+    "focused_tests": {
+      "passed": 20,
+      "failed": 0
+    },
+    "Gobbs_finite_algorithm_replay": {
+      "public_endpoint_comparisons": 12,
+      "chart_expressions": 24,
+      "application_suites_scope": "Gobbs verified hosted closed candidate; Bill ran finite public operands independently."
+    },
+    "ordinary_saved_39_20": {
+      "each_exact_File_and_frame_returned_at_TURN": 0,
+      "crossing_reads_per_owner": 8,
+      "crossing_max_inverse": 0,
+      "grant_checks": {
+        "unauthorisedOwnerRefused": true,
+        "sectionRefused": true,
+        "stalePreviewRefused": true,
+        "recipientReturn": true,
+        "noReceipt": true
+      },
+      "private_output_sha256": "19c217370a3f3a01f8f045b7713f981f1db45844ccfc2ecd740bbb7ee50f591f"
+    },
+    "interim": {
+      "commit": "94faa5ff84af65d21d8b182a84c707a6e89c1ab7",
+      "issue_comment": 7824946368
+    },
+    "log_sha256": {
+      "preflight": "037f381d3e07213800cc6be93a9ddeed2a78aadf6b8a652c633f19060536e872",
+      "local": "2f5c374e8d497d4808f9fcf4eb9276291bb9c4912c4e5c8bfc05fb5d44831db0",
+      "postflight": "2a7b950d545834bba611736284cfec26288dce79c302e821e56b616e65de02a3",
+      "focused": "1fc2955aa271edce73eb6f2ea8c9d00d91f961967c4ccadf1f779d9b0189ba85",
+      "lesson": "21b814289b2db5662d5114c3249ea600e6146e4f16874f67b8fc72e21cdbd582",
+      "native_endpoint_expressions": "b862d9e9b3d8730bdfc8df66cf54d3c89fec50cd4833a2416ad366eebc071647"
+    }
   }
 }
