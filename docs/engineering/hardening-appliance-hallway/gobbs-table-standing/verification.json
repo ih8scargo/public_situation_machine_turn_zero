@@ -1,0 +1,893 @@
+{
+  "priorExecutable": "7a56124e6bdaad76f7a09105d33ffd9da118f8f7",
+  "candidate": "d097f98fae49560eccb18d6e3565a58ccdc70c2b",
+  "native": {
+    "table": {
+      "offset": [
+        2.0000000000000004,
+        1.4142135623730951,
+        1.414213562373095
+      ],
+      "source": "FurnishingSurface.fifth_projection/0 · ClaspedSections.table/1 · A",
+      "inverse": {
+        "table": [
+          6,
+          3,
+          -2
+        ],
+        "zero": [
+          3,
+          4.440892098500626e-16,
+          -2
+        ],
+        "table_residual": 0,
+        "zero_residual": 4.440892098500626e-16
+      },
+      "from": [
+        6,
+        3,
+        -2
+      ],
+      "receiver": {
+        "center": [
+          5.47461489900086,
+          1.5799999999999998,
+          -0.9268627971690049
+        ],
+        "separation": 3.811386822211374,
+        "incidence": {
+          "signed": 1.692285736099138,
+          "parameter": -0.4261109733111757,
+          "point": [
+            5.147778053377649,
+            2.3973880824673355,
+            -2.6026119175326645
+          ],
+          "inside": true,
+          "uv": [
+            0.9268311608569972,
+            0.7043470206168339
+          ]
+        },
+        "local_corners": [
+          [
+            -1.9999999999999991,
+            -2,
+            2.220446049250313e-16
+          ],
+          [
+            1.9999999999999996,
+            -2,
+            -2.220446049250313e-16
+          ],
+          [
+            1.9999999999999996,
+            2,
+            -2.220446049250313e-16
+          ],
+          [
+            -1.9999999999999991,
+            2,
+            2.220446049250313e-16
+          ]
+        ]
+      },
+      "crossing": {
+        "source": "RetainedFifth.read/3 · opening CollarRegistration · TWO–THREE",
+        "finished_to_structural": [
+          0,
+          -0.020000000000000018,
+          0
+        ],
+        "toward_two": [
+          [
+            6,
+            3.02,
+            -2
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ]
+      },
+      "presentation": {
+        "source": "TheatreStanding.screen/2 · fixed chart",
+        "projection": [
+          [
+            363,
+            303
+          ],
+          [
+            486.1543289325507,
+            251.11774900609146
+          ]
+        ],
+        "standing": [
+          [
+            363,
+            303
+          ],
+          [
+            363,
+            255
+          ]
+        ]
+      },
+      "fifth": [
+        8,
+        4.414213562373095,
+        -0.5857864376269051
+      ],
+      "opening_material": {
+        "material": "card-pretend/19",
+        "revision": "8b9edf44d01c336e977a473c4e09eecdd01696ebb8a461f42a309d6cd0c4eb91",
+        "turn": 5
+      },
+      "opening_occasion": 19,
+      "bodily": {
+        "source": "Bodily Standing · 199f5e34a5354eaaef663561bc6de62da796a9a5 · specifications",
+        "chord": [
+          [
+            6,
+            3,
+            -2
+          ],
+          [
+            6,
+            4,
+            -2
+          ]
+        ]
+      },
+      "screen": {
+        "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+        "readable": {
+          "signed": -1.414213562373095,
+          "parameter": 0.7071067811865476,
+          "point": [
+            7.414213562373096,
+            4,
+            -1
+          ],
+          "inside": false,
+          "uv": [
+            -2.702478566101821,
+            0.6216216216216215
+          ]
+        },
+        "apertures": [
+          {
+            "signed": 1.414213562373095,
+            "parameter": 0.7071067811865476,
+            "point": [
+              7.414213562373096,
+              4,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              2.6318903308077037,
+              0.6216216216216215
+            ]
+          },
+          {
+            "signed": 1.414213562373095,
+            "parameter": 0.7919595949289334,
+            "point": [
+              7.583919189857867,
+              4.12,
+              -0.8799999999999999
+            ],
+            "inside": false,
+            "uv": [
+              2.731717170504628,
+              0.7837837837837837
+            ]
+          }
+        ]
+      },
+      "route_cob": [
+        6.9,
+        4.030000000000001,
+        -2
+      ]
+    },
+    "phase": "retained",
+    "turn": 6,
+    "opening": 5,
+    "ninth": {
+      "source": "NinthPerch.read/0 · groundward.eye",
+      "eye": [
+        3,
+        1.63,
+        -3
+      ],
+      "centered_incidence": {
+        "signed": 2.0319838582991863,
+        "parameter": 1,
+        "point": [
+          5.47461489900086,
+          1.5799999999999998,
+          -0.9268627971690049
+        ],
+        "inside": true,
+        "uv": [
+          0.49999999999999994,
+          0.5
+        ]
+      },
+      "direct_facing": false,
+      "normal_residual": 0.7771121447297548
+    },
+    "issued_cut": null,
+    "second_yt_contact": null,
+    "ordinary_table": {
+      "door": "ROOMING/01",
+      "table": [
+        3.7507660503249376,
+        1.025,
+        -0.017704853047303033
+      ],
+      "tableSource": {
+        "entry": "table",
+        "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+        "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+      }
+    },
+    "ordinary_screen": {
+      "A": {
+        "pivot": [
+          314.4150965872882,
+          323.95608742723414
+        ],
+        "outline": [
+          [
+            402.1036789728421,
+            312.73557257801855
+          ],
+          [
+            396.2516248409958,
+            308.256816263181
+          ],
+          [
+            387.2546388228133,
+            304.38137413492535
+          ],
+          [
+            375.4584700454055,
+            301.2581772608674
+          ],
+          [
+            361.31643865952043,
+            299.0072483453682
+          ],
+          [
+            345.3720150003752,
+            297.7150893243151
+          ],
+          [
+            328.2379343274548,
+            297.4313571442358
+          ],
+          [
+            310.5726497521166,
+            298.16695547369204
+          ],
+          [
+            293.055028253785,
+            299.89361568141106
+          ],
+          [
+            276.3582622026456,
+            302.54498318393246
+          ],
+          [
+            261.12399895438944,
+            306.01916741503834
+          ],
+          [
+            247.93768270217367,
+            310.18265742307227
+          ],
+          [
+            237.3060561845997,
+            314.8754526219376
+          ],
+          [
+            229.63768684645288,
+            319.91721152389186
+          ],
+          [
+            225.22726582092736,
+            325.1141821617838
+          ],
+          [
+            224.2442831146413,
+            330.26664786849403
+          ],
+          [
+            226.7265142017343,
+            335.17660227644967
+          ],
+          [
+            232.57856833358056,
+            339.6553585912872
+          ],
+          [
+            241.5755543517631,
+            343.5308007195429
+          ],
+          [
+            253.37172312917087,
+            346.6539975936008
+          ],
+          [
+            267.51375451505595,
+            348.9049265091
+          ],
+          [
+            283.4581781742012,
+            350.1970855301532
+          ],
+          [
+            300.5922588471215,
+            350.48081771023243
+          ],
+          [
+            318.2575434224598,
+            349.74521938077623
+          ],
+          [
+            335.7751649207914,
+            348.01855917305716
+          ],
+          [
+            352.4719309719308,
+            345.36719167053576
+          ],
+          [
+            367.70619422018706,
+            341.8930074394299
+          ],
+          [
+            380.8925104724027,
+            337.72951743139595
+          ],
+          [
+            391.52413698997674,
+            333.0367222325306
+          ],
+          [
+            399.19250632812344,
+            327.9949633305764
+          ],
+          [
+            403.6029273536491,
+            322.79799269268443
+          ],
+          [
+            404.58591005993515,
+            317.64552698597424
+          ],
+          [
+            402.1036789728421,
+            312.73557257801855
+          ]
+        ]
+      },
+      "B": {
+        "pivot": [
+          101.55982808326101,
+          179.63251372437148
+        ],
+        "outline": [
+          [
+            13.871245697707081,
+            190.853028573587
+          ],
+          [
+            15.556157220083776,
+            173.37193602860057
+          ],
+          [
+            20.546141582318057,
+            156.13143397349023
+          ],
+          [
+            28.64943648378471,
+            139.7940652336489
+          ],
+          [
+            39.554636845800644,
+            124.98766572764666
+          ],
+          [
+            52.84266193416019,
+            112.28123708497478
+          ],
+          [
+            68.0028603967283,
+            102.16308023252384
+          ],
+          [
+            84.45263430852549,
+            95.02203026380579
+          ],
+          [
+            101.55982808326101,
+            91.13251372437148
+          ],
+          [
+            118.6670218579965,
+            90.64400255356534
+          ],
+          [
+            135.1167957697937,
+            93.57526996172132
+          ],
+          [
+            150.27699423236174,
+            99.81366898621758
+          ],
+          [
+            163.5650193207214,
+            109.11946145107729
+          ],
+          [
+            174.47021968273737,
+            121.13503097062446
+          ],
+          [
+            182.573514584204,
+            135.3986259466318
+          ],
+          [
+            187.56349894643827,
+            151.36210442328758
+          ],
+          [
+            189.24841046881494,
+            168.4119988751559
+          ],
+          [
+            187.56349894643827,
+            185.8930914201423
+          ],
+          [
+            182.573514584204,
+            203.13359347525267
+          ],
+          [
+            174.47021968273737,
+            219.470962215094
+          ],
+          [
+            163.5650193207214,
+            234.2773617210962
+          ],
+          [
+            150.2769942323618,
+            246.98379036376807
+          ],
+          [
+            135.11679576979378,
+            257.10194721621906
+          ],
+          [
+            118.66702185799656,
+            264.2429971849371
+          ],
+          [
+            101.55982808326101,
+            268.13251372437145
+          ],
+          [
+            84.45263430852549,
+            268.6210248951776
+          ],
+          [
+            68.00286039672827,
+            265.6897574870216
+          ],
+          [
+            52.84266193416025,
+            259.4513584625253
+          ],
+          [
+            39.554636845800644,
+            250.14556599766559
+          ],
+          [
+            28.64943648378471,
+            238.12999647811844
+          ],
+          [
+            20.546141582318057,
+            223.86640150211116
+          ],
+          [
+            15.556157220083776,
+            207.90292302545532
+          ],
+          [
+            13.871245697707081,
+            190.853028573587
+          ]
+        ]
+      }
+    },
+    "exact_return": true,
+    "foreign_holding_refused": true,
+    "foreign_pointingable_refused": true,
+    "prospective_phase_refused": true,
+    "moved_leading_tip_kept_table": true,
+    "receiver_depth": 2.4133872582289597,
+    "flattened_displacement": 2.41338725822896,
+    "material_fifth": null
+  },
+  "tests": {
+    "focused": {
+      "total": 12,
+      "failures": 0
+    },
+    "candidateExUnit": {
+      "total": 681,
+      "failures": 0,
+      "skipped": 1,
+      "seed": 432666
+    },
+    "javascript": {
+      "total": 302,
+      "failures": 0
+    },
+    "setup": "The initial ExUnit run used an unmigrated database. The complete rerun used a separate fully migrated test database."
+  },
+  "connected": {
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession",
+    "ordinary": [
+      {
+        "turn": 0,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": null,
+        "tampingSection": false,
+        "chartInverse": true,
+        "addedBytes": 10057,
+        "signedReceiptPresent": false
+      },
+      {
+        "turn": 1,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": "confirmed",
+        "tampingSection": false,
+        "chartInverse": true,
+        "addedBytes": 21489,
+        "signedReceiptPresent": true
+      },
+      {
+        "turn": 2,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": "confirmed",
+        "tampingSection": true,
+        "chartInverse": true,
+        "addedBytes": 20731,
+        "signedReceiptPresent": true
+      },
+      {
+        "turn": 2,
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": "confirmed",
+        "tampingSection": true,
+        "chartInverse": true,
+        "addedBytes": 20731,
+        "signedReceiptPresent": true
+      },
+      {
+        "turn": 2,
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": "confirmed",
+        "tampingSection": true,
+        "chartInverse": true,
+        "addedBytes": 20731,
+        "signedReceiptPresent": true
+      }
+    ],
+    "exactFreshServerKeyboardReturn": {
+      "turn": 2,
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exactReturn": true,
+      "unchanged": true,
+      "stations": 17,
+      "fifth": "confirmed",
+      "tampingSection": true,
+      "chartInverse": true,
+      "addedBytes": 20731,
+      "signedReceiptPresent": true
+    },
+    "footings": [
+      {
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ]
+      },
+      {
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ]
+      },
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ]
+      }
+    ]
+  },
+  "archive": {
+    "steeringUnchanged": true,
+    "steeringSHA256": "08d1cea590bb020cb39bff8d1ef1305fcb416dc0d8c227a6ddefb631d650cccb",
+    "finiteRows": 48,
+    "compared": "Exact parsed JSON. JSON property order varied.",
+    "recordedRailMismatch": 0.115497606,
+    "recordedScreenDoorHits": 0,
+    "recordedCarriedVIIDoorHits": 1
+  },
+  "retainedHolds": {
+    "status": "held",
+    "materialLink": "The signed retained Table section and native directed finite SECOND YT path from the same material occurrence are still missing."
+  },
+  "nativeWitnessChecksum": "7e9514cbbd2386575f9bf8d61e0dc07ce093ff0ebed66aab06b7587ed35759c7"
+}
