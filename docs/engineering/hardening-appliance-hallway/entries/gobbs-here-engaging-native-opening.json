@@ -1,0 +1,35 @@
+{
+  "office": "Gobbs · owner-scoped HERE ENGAGING-MENTING",
+  "authority": {
+    "commit": "c73805e4b47376aa1e4c942690bae4162fc42a4f",
+    "path": "docs/correspondencing/gobbs-here-engaging-reciprocal-opening-constructioning-2026-12-17.md"
+  },
+  "antecedent": "b7a303ecbe7b979f5963b47f11834ff9c7aa1669",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-47",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+        "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/grounding.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Ordinary HERE, reversible local Regard and finite empty Table section in each authenticated Holding.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended and release, integration, deployment, physical and consequential advancement remain held.",
+    "R5 actual B material election, carried receipt, UN-BUTTONING and Tone remain separate.",
+    "R6 ordinary shared Road-to-Gauge station transform and arrival remain separate from the held local opening.",
+    "Finite Needle stock, the two original .01 operands, Doll Toe and supported full Footing RE-STEP remain at their previously verified scopes."
+  ]
+}
