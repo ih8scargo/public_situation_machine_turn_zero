@@ -1,0 +1,41 @@
+{
+  "office": "Gobbs · ordinary OAG effective tick",
+  "entry": {
+    "commit": "3562946a17e2b0f4aa371dff276247610176d2a8",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-bill-xxii-oag-tick.json"
+  },
+  "candidate": "09631407dfe3e0db846d43b404955eb1bb8ee70f",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-31",
+      "disposition": "unresolved",
+      "account": "The signed tick is ordinary and connected. A common finite Road-to-Gauge mapping is required before station arrival."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The signed same-Holding ordinary Gauge registered one effective 1/120 s tick in each direction with exact source frames. It refused scrub, reset, early SEVEN, zero travel, a lateral submission, foreign ticket, stale receiver, duplicate and late steps. Exact Return preserved the material state. Station arrival remains held at the shared transform.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "09631407dfe3e0db846d43b404955eb1bb8ee70f",
+      "check": "test/browser/cr143.mjs",
+      "covers": [
+        "AC-31"
+      ],
+      "encompassing": true,
+      "evidence": {
+        "commit": "a1e90b33b72bbea0ca074a53af45f3263af62007",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-oag-tick/verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "Finite Needle issuance, stock clipping, the two .01 operands, FIFTH and Doll Toe await their signed occurrence-bound inputs.",
+    "Two-Footing modeled support and ordinary R6 Treadmill-to-OAG arrival require their own evidence.",
+    "R5 actual B TWO election and receipt await Human Discussioning and appointment.",
+    "AT REST YELLOW; physical support, acquisition, integration, deployment, release and Human acceptance remain HELD. Human Furnishing remains suspended."
+  ]
+}
