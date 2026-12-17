@@ -50,7 +50,7 @@ def occasions(data):
         ("READY · ORDINARY / PROPOSED", "Before PUFFING", [
             "Pull reveals the same AI:cob and integral Stage Apron.", "Needle concealment is proposed. The Human already regards UP OVER."], GOLD),
         ("ORDINARY · POSSIBLE EXTENT", "Inaugural PUFFING", [
-            "Particular Bearing TOWARD COB OVER ACROSS FROM HERE.", "One gesture and two HALF clicks are proposed. Opening Slice toward prepared ROOMING ONE / POCKETING ONE."], GOLD),
+            "Particular Bearing TOWARD COB OVER ACROSS FROM HERE.", "Proposed two HALF clicks in one gesture. ROOMING ONE / POCKETING ONE has a .30 × .20 u PRETEND candidate."], GOLD),
         ("ORDINARY · QUALIFIED", "FROM WITHIN", [
             "Elected passage through the same signed S-E-A-M.", "The ensuing local Standing has its own qualification."], BLUE),
         ("ORDINARY · ROOM APPROVAL", "SECOND PUFFING", [
@@ -84,7 +84,7 @@ def prepared_machine(fig, data):
                               (0.360, "PUFFING · PROPOSED REVEAL", True),
                               (0.670, "NINTH · SEATED REGARD", True)]:
         ax = fig.add_axes([left, .079, .272, .138])
-        ax.set(xlim=(-1.29, 1.16), ylim=(-1.00, .86))
+        ax.set(xlim=(-1.29, 1.16), ylim=(-1.00, 1.13))
         ax.axis("off")
         ax.text(.04, 1.04, title, transform=ax.transAxes, fontsize=9, weight="bold", color=TEAL)
 
@@ -175,7 +175,7 @@ def geometry(data):
     one, two = g["archways"]
     plot(arch, one["points"], (0, 1), TEAL, "THIS ONE · ACROSS · X/Y")
     plot(arch, two["points"], (2, 1), BLUE, "THIS ONE OTHER · OVER ACROSS · Z/Y")
-    arch.text(.5, .04, "Two .960 u chords · common mounted Width held", transform=arch.transAxes,
+    arch.text(.5, .04, "Two .960 u chords · mounted Width held", transform=arch.transAxes,
               ha="center", fontsize=8, color=MUTE)
     arch.set(xlim=(-.62,.62), ylim=(-.33,.99), aspect="equal")
     arch.legend(loc="upper left", frameon=False, fontsize=8)

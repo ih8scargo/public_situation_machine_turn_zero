@@ -871,7 +871,106 @@
       "rehearsal_only": true
     },
     "stale_touch": "This rehearsal request belongs to an earlier step.",
-    "confirmation_without_lock": "Confirmationing needs an unused rehearsal LOCK."
+    "confirmation_without_lock": "Confirmationing needs an unused rehearsal LOCK.",
+    "guarded_confirm": {
+      "states": [
+        {
+          "prepared": "ROOMING/01",
+          "lock": null,
+          "step": 0,
+          "phase": "rest",
+          "door": null,
+          "reading": null,
+          "rehearsal_only": true
+        },
+        {
+          "prepared": "ROOMING/01",
+          "lock": null,
+          "step": 1,
+          "phase": "seated",
+          "door": null,
+          "reading": null,
+          "rehearsal_only": true
+        },
+        {
+          "prepared": "ROOMING/01",
+          "lock": null,
+          "step": 2,
+          "phase": "within",
+          "door": null,
+          "reading": null,
+          "rehearsal_only": true
+        },
+        {
+          "prepared": "ROOMING/01",
+          "lock": null,
+          "step": 3,
+          "phase": "within",
+          "door": {
+            "floorSource": "responsive-registration.json#/floor/0",
+            "id": "ROOMING/01",
+            "tableSource": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            },
+            "thresholdSource": "responsive-registration.json#/doors/0/threshold"
+          },
+          "reading": null,
+          "rehearsal_only": true
+        },
+        {
+          "prepared": "ROOMING/01",
+          "lock": {
+            "address": [
+              0.0,
+              0.0
+            ],
+            "door": "ROOMING/01",
+            "doorSource": "measurements.json#/reinspection/roomings",
+            "pocket": "rooming:pretend/01/pocketing/01"
+          },
+          "step": 4,
+          "phase": "within",
+          "door": {
+            "floorSource": "responsive-registration.json#/floor/0",
+            "id": "ROOMING/01",
+            "tableSource": {
+              "entry": "table",
+              "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+              "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+            },
+            "thresholdSource": "responsive-registration.json#/doors/0/threshold"
+          },
+          "reading": null,
+          "rehearsal_only": true
+        },
+        {
+          "prepared": "ROOMING/01",
+          "lock": null,
+          "step": 5,
+          "phase": "confirmed",
+          "door": null,
+          "reading": {
+            "pocket": "rooming:pretend/01/pocketing/01",
+            "rooming": {
+              "door": "ROOMING/01",
+              "here": [
+                3,
+                1.75,
+                -2.0875
+              ],
+              "name": "ROOMING/01",
+              "source": "rooming:pretend/01"
+            }
+          },
+          "rehearsal_only": true
+        }
+      ],
+      "wrong_door": "This surveyed Door has no signed Pocketing in the inaugural rehearsal.",
+      "outside_address": "LOCK needs an elected Door and a point inside the directed first Pocketing.",
+      "repeat_confirmation": "Confirmationing needs an unused rehearsal LOCK."
+    }
   },
   "geometry": {
     "archways": [
@@ -2306,10 +2405,10 @@
       "ROOMING ONE / POCKETING ONE",
       "ready",
       "prepared Opening Slice",
-      "Human proposal with native ROOMING/01 preparation",
-      "isolated native touch reaches seated, with nil door/LOCK/reading",
+      "verified native PRETEND candidate; same-opening join held",
+      "ROOMING/01 contains /pocketing/01 with .30 × .20 u footprint; 1.5 u from its own Eye",
       "rehearsal",
-      "same-opening signed room and particular Pocketing stay separate"
+      "isolated signed center LOCK confirms the exact PRETEND pocket once; actual material receipt held"
     ],
     [
       "Public mobile pointing",
@@ -2374,5 +2473,197 @@
       "steering",
       "actual FIVE, paired YT and supported Footings, phase and Tail, reciprocal receipt and Evaluationing absent"
     ]
-  ]
+  ],
+  "native_routes_and_prepared_room": {
+    "routes": {
+      "/": {
+        "route": "/",
+        "pipelines": [
+          "browser"
+        ],
+        "plug": "Phoenix.LiveView.Plug"
+      },
+      "/machine": {
+        "route": "/machine",
+        "pipelines": [
+          "browser",
+          "private_machine"
+        ],
+        "plug": "Phoenix.LiveView.Plug"
+      },
+      "/machine/at-rest": {
+        "route": "/machine/at-rest",
+        "pipelines": [
+          "browser",
+          "private_machine"
+        ],
+        "plug": "Phoenix.LiveView.Plug"
+      },
+      "/workshop/coming-aboard": {
+        "route": "/workshop/coming-aboard",
+        "pipelines": [
+          "browser"
+        ],
+        "plug": "Phoenix.LiveView.Plug"
+      }
+    },
+    "prepared_room": "ROOMING/01",
+    "registered_pockets": [
+      {
+        "key": "rooming:pretend/01/pocketing/01",
+        "room": "rooming:pretend/01"
+      },
+      {
+        "key": "rooming:pretend/01/pocketing/02",
+        "room": "rooming:pretend/01"
+      }
+    ]
+  },
+  "native_prepared_Pocketing_One_candidate": {
+    "key": "rooming:pretend/01/pocketing/01",
+    "atlas": "ROOMING/01",
+    "authority": "isolated PRETEND witness",
+    "center": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "basis": [
+      [
+        -0.6332377902572627,
+        0,
+        0.773957299203321
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        -0.773957299203321,
+        0,
+        -0.6332377902572627
+      ]
+    ],
+    "footprint": [
+      [
+        4.255921617343571,
+        1.5299999999999998,
+        -2.1662369094946037
+      ],
+      [
+        4.065950280266392,
+        1.5299999999999998,
+        -1.9340497197336075
+      ],
+      [
+        4.065950280266392,
+        1.73,
+        -1.9340497197336075
+      ],
+      [
+        4.255921617343571,
+        1.73,
+        -2.1662369094946037
+      ]
+    ],
+    "halfSpans": [
+      0.15,
+      0.1
+    ],
+    "signedRay": [
+      0.773957299203321,
+      0,
+      0.6332377902572627
+    ],
+    "sourceEye": [
+      3,
+      1.63,
+      -3
+    ],
+    "distance": 1.5,
+    "limit": 7.106335201775948,
+    "road": "rooming:pretend/01/road/1",
+    "ordinal": 1,
+    "receipt": null,
+    "consequential": false,
+    "turn": 0,
+    "center_B_comparison": [
+      7.1609359488049815,
+      2.969856685385894,
+      -1.23
+    ],
+    "footprint_B_comparison": [
+      [
+        7.255921617343571,
+        2.853763090505396,
+        -1.13
+      ],
+      [
+        7.065950280266392,
+        3.085950280266392,
+        -1.13
+      ],
+      [
+        7.065950280266392,
+        3.085950280266392,
+        -1.33
+      ],
+      [
+        7.255921617343571,
+        2.853763090505396,
+        -1.33
+      ]
+    ],
+    "AB_inverse_max_u": 2.220446049250313e-16
+  },
+  "verification": {
+    "preflight_dependency_count": 139,
+    "local_final_eighteenth": "passed",
+    "postflight_same_executable_tested_receipt": "c92a2b1cf822058dab1f1e9a537b104798cecfb8",
+    "postflight_final_eighteenth": {
+      "passed": 11,
+      "failed": 0
+    },
+    "ordinary_coming_aboard": {
+      "viewports": [
+        "1180×920",
+        "390×844",
+        "844×390"
+      ],
+      "native_restored_replays": 2,
+      "adverse_controls_per_replay": 6,
+      "results": [
+        "Ordinary Coming Aboard 1180×920 · integral Stage, immediate COB, qualified succession and direct first edit passed",
+        "Ordinary Coming Aboard 390×844 · integral Stage, immediate COB, qualified succession and direct first edit passed",
+        "Ordinary Coming Aboard 844×390 · integral Stage, immediate COB, qualified succession and direct first edit passed",
+        "Ordinary Coming Aboard expected refusal · omitted integral Stage",
+        "Ordinary Coming Aboard expected refusal · omitted immediate COB",
+        "Ordinary Coming Aboard expected refusal · disconnected actual COB edit",
+        "Ordinary Coming Aboard expected refusal · substituted authored material",
+        "Ordinary Coming Aboard expected refusal · unsigned aperture qualifies",
+        "Ordinary Coming Aboard expected refusal · unauthorized acquisition on Pull"
+      ]
+    },
+    "ordinary_portrait_render_sha256": {
+      "01-immediate-cob-and-stage.png": "59f05b0ae9637249734e4cafb3fc96a3232f56e45473fb5e6a891910010d3314",
+      "02-ribbon-possibility.png": "c45cd5a0dac4e1b93bda0e03645c74d37aed3a984c94e9e4a59933ff45b209f8",
+      "03-first-eligible-edit.png": "8e7a3139fd08bb08dd4a0e7945e48819cbe563009d8c55cadc89b666ced9804d"
+    },
+    "postflight_runtime_recovery": [
+      "Resolved the existing Playwright module by its installed path.",
+      "Used the same Chromium with a short socket directory."
+    ],
+    "prior_approved_strategic_scope": "same exact 39/20 source; current phase work uses the existing isolated ordinary replay",
+    "independent_replay": "unexecuted",
+    "interim": {
+      "commit": "59236e6211f2f67dd42b47b26d2b8071db1763e4",
+      "comment": 7818231766
+    },
+    "log_sha256": {
+      "preflight": "e7b20b542b7d8b08baa0d879ee547487455d272e4b5320887ec64ef06230780d",
+      "local": "676e1b81b031738e20a16e0ea419fa4f7b856dea390f94bbe07b9a6c7ff0d765",
+      "postflight": "50fbb0ed55f42af5437ae81c9ac9fcc0172141600bce084ca0c421e5c818d546"
+    }
+  }
 }
