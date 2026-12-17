@@ -314,3 +314,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ### Gobbs · Bill Green XXII independent B receiver preparation
 
 [B preparation Return](gobbs-bill-xxii-b-receiver/README.md) · [Signed operands and verification](gobbs-bill-xxii-b-receiver/verification.json) · [Hallway Return](returns/gobbs-bill-xxii-b-receiver.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-bill-xxii-b-receiver/return.json).
+
+### Gobbs · Bill Green XXII ordinary OAG effective tick
+
+[Ordinary OAG tick Return](gobbs-bill-xxii-oag-tick/README.md) · [Signed poses and verification](gobbs-bill-xxii-oag-tick/verification.json) · [Hallway Return](returns/gobbs-bill-xxii-oag-tick.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-bill-xxii-oag-tick/return.json).

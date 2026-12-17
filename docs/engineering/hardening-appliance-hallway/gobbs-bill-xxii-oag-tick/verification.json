@@ -1,0 +1,391 @@
+{
+  "candidate": "09631407dfe3e0db846d43b404955eb1bb8ee70f",
+  "route": "/machine/at-rest",
+  "profile": "constitutional-succession",
+  "check": "test/browser/cr143.mjs",
+  "tick_seconds": 0.008333333333333333,
+  "ticks": [
+    {
+      "direction": "forward",
+      "phase": {
+        "carried": [
+          [
+            7.590175349888413,
+            0.6039117953136977,
+            0.647690133568884
+          ],
+          [
+            6.766395386345471,
+            0.6039117953136977,
+            -3.2665641468356457
+          ],
+          [
+            3.4065472823826033,
+            2.656088204686302,
+            -2.5594625253471426
+          ],
+          [
+            4.230327245925545,
+            2.656088204686302,
+            1.3547917550573867
+          ]
+        ],
+        "fraction": 0
+      },
+      "station": {
+        "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+        "thing": "gauge",
+        "station": "toy-box/rail/gauge/gauge",
+        "purpose": "read-prepared-gauge"
+      },
+      "source": {
+        "holding": "personal",
+        "turn": 2,
+        "authored_revision": "da23cff2871e80c3e3efbf88ca84bdcce36d39cad69ad601abd0194f9071bd38",
+        "road_revision": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+      },
+      "geometryRevision": "3e5618083b6951a4b900b1228a61f74eda3699eb413f357064bf361eeb7ececa",
+      "receiverRevision": [
+        "personal",
+        1,
+        13,
+        "pointingable"
+      ],
+      "realized": {
+        "current": 0.00003125,
+        "displacement": 0.00003125,
+        "previous": 0,
+        "velocity": 0.0075,
+        "first_stop": 3.592112571238583,
+        "stop_reached": false
+      },
+      "roadPose": {
+        "up": [
+          -0.1995504279463778,
+          0.9545212272488043,
+          -0.2215149056787248
+        ],
+        "origin": [
+          3,
+          2.4,
+          -3
+        ],
+        "tangent": [
+          0.6388717583508503,
+          0.2981429635786108,
+          0.7091922515441466
+        ],
+        "side": [
+          0.7429821687551529,
+          0,
+          -0.6693112108069682
+        ]
+      },
+      "realizedPose": {
+        "up": [
+          -0.1995504279463778,
+          0.9545212272488043,
+          -0.2215149056787248
+        ],
+        "origin": [
+          3.0000199647424486,
+          2.4000093169676116,
+          -2.999977837742139
+        ],
+        "tangent": [
+          0.6388717583508503,
+          0.2981429635786108,
+          0.7091922515441466
+        ],
+        "side": [
+          0.7429821687551529,
+          0,
+          -0.6693112108069682
+        ]
+      },
+      "roadSegment": [
+        [
+          3,
+          2.4,
+          -3
+        ],
+        [
+          3.459013423462734,
+          2.614208282968721,
+          -2.490463056130661
+        ]
+      ],
+      "gaugePose": {
+        "up": [
+          -0.07496828991145185,
+          0.9831068927024476,
+          0.1669748275300518
+        ],
+        "origin": [
+          3.22,
+          1.73,
+          -3.49
+        ],
+        "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+        "tangent": [
+          -0.4026711482107206,
+          -0.1830323400957821,
+          0.8968584664693319
+        ],
+        "section": [
+          [
+            3.22,
+            1.73,
+            -3.49
+          ],
+          [
+            3,
+            1.63,
+            -3
+          ]
+        ],
+        "seat_back": {
+          "bounds": [
+            [
+              2.65,
+              1.1,
+              -3.4
+            ],
+            [
+              3.35,
+              1.75,
+              -3.34
+            ]
+          ],
+          "id": "cb:seat-back",
+          "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+        },
+        "side": [
+          0.9122695335844623,
+          0,
+          0.40959040283384035
+        ]
+      },
+      "seatBackBounds": [
+        [
+          2.65,
+          1.1,
+          -3.4
+        ],
+        [
+          3.35,
+          1.75,
+          -3.34
+        ]
+      ],
+      "stationArrival": null
+    },
+    {
+      "direction": "reverse",
+      "phase": {
+        "carried": [
+          [
+            7.590175349888413,
+            0.6039117953136977,
+            0.647690133568884
+          ],
+          [
+            6.766395386345471,
+            0.6039117953136977,
+            -3.2665641468356457
+          ],
+          [
+            3.4065472823826033,
+            2.656088204686302,
+            -2.5594625253471426
+          ],
+          [
+            4.230327245925545,
+            2.656088204686302,
+            1.3547917550573867
+          ]
+        ],
+        "fraction": 0
+      },
+      "station": {
+        "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+        "thing": "gauge",
+        "station": "toy-box/rail/gauge/gauge",
+        "purpose": "read-prepared-gauge"
+      },
+      "source": {
+        "holding": "personal",
+        "turn": 2,
+        "authored_revision": "da23cff2871e80c3e3efbf88ca84bdcce36d39cad69ad601abd0194f9071bd38",
+        "road_revision": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17"
+      },
+      "geometryRevision": "3e5618083b6951a4b900b1228a61f74eda3699eb413f357064bf361eeb7ececa",
+      "receiverRevision": [
+        "personal",
+        1,
+        13,
+        "pointingable"
+      ],
+      "realized": {
+        "current": 3.5920813212385827,
+        "displacement": -0.000031250000000149214,
+        "previous": 3.592112571238583,
+        "velocity": -0.0075,
+        "first_stop": 0,
+        "stop_reached": false
+      },
+      "roadPose": {
+        "up": [
+          0.6129307043052342,
+          0.7214317137737429,
+          0.3222611271645552
+        ],
+        "origin": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "tangent": [
+          0.6385514145359777,
+          -0.6924855827823999,
+          0.3357317510046103
+        ],
+        "side": [
+          0.4653687169481757,
+          0,
+          -0.8851169172973753
+        ]
+      },
+      "realizedPose": {
+        "up": [
+          0.6129307043052342,
+          0.7214317137737429,
+          0.3222611271645552
+        ],
+        "origin": [
+          5.498341361403804,
+          1.630021640174462,
+          -0.9558966875063484
+        ],
+        "tangent": [
+          0.6385514145359777,
+          -0.6924855827823999,
+          0.3357317510046103
+        ],
+        "side": [
+          0.4653687169481757,
+          0,
+          -0.8851169172973753
+        ]
+      },
+      "roadSegment": [
+        [
+          5.039645899706738,
+          2.127460040406896,
+          -1.1970654125734312
+        ],
+        [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ]
+      ],
+      "gaugePose": {
+        "up": [
+          -0.07496828991145185,
+          0.9831068927024476,
+          0.1669748275300518
+        ],
+        "origin": [
+          3.22,
+          1.73,
+          -3.49
+        ],
+        "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+        "tangent": [
+          -0.4026711482107206,
+          -0.1830323400957821,
+          0.8968584664693319
+        ],
+        "section": [
+          [
+            3.22,
+            1.73,
+            -3.49
+          ],
+          [
+            3,
+            1.63,
+            -3
+          ]
+        ],
+        "seat_back": {
+          "bounds": [
+            [
+              2.65,
+              1.1,
+              -3.4
+            ],
+            [
+              3.35,
+              1.75,
+              -3.34
+            ]
+          ],
+          "id": "cb:seat-back",
+          "revision": "c976beae3ae9a72d62b2d1aca43ef2f0c354f01895a3b83b8e154cb8bf7c7698"
+        },
+        "side": [
+          0.9122695335844623,
+          0,
+          0.40959040283384035
+        ]
+      },
+      "seatBackBounds": [
+        [
+          2.65,
+          1.1,
+          -3.4
+        ],
+        [
+          3.35,
+          1.75,
+          -3.34
+        ]
+      ],
+      "stationArrival": null
+    }
+  ],
+  "exact_return": true,
+  "refused": [
+    "scrub",
+    "reset",
+    "early SEVEN",
+    "foreign ticket",
+    "zero travel",
+    "lateral payload",
+    "stale receiver",
+    "duplicate tick",
+    "late tick after Return"
+  ],
+  "detached_reducer_tests": {
+    "passed": 8,
+    "includes_reverse_braking": true
+  },
+  "wall_control": {
+    "forward_parameter": 0.6666666666666671,
+    "reverse_parameter": 0.3333333333333331,
+    "uv": [
+      0.5,
+      0.5
+    ],
+    "shifted_miss_uv": [
+      1.0625,
+      0.5
+    ]
+  },
+  "prepared_footing_inverse_residuals": [
+    0,
+    4.440892098500626E-16
+  ]
+}
