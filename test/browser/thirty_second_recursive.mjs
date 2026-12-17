@@ -43,6 +43,43 @@ try {
       await press("open","framing")
       await opened()
     }
+    const checkCoiling = async () => {
+      await press("framing-panel","coiling")
+      const coiling = await read()
+      assert.deepEqual(coiling.footings.map(f=>f.present),[2,2])
+      assert.deepEqual(coiling.footings.map(f=>f.awake),[false,false])
+      assert.equal(coiling.interference.reason,"occupied_common_aperture_contact")
+      assert.deepEqual(coiling.extent,{footing:3,framing:6,alternatives:[3,12]})
+      await press("coiling-source")
+      assert.equal((await read()).nativeCoil,true)
+      await press("coiling-unclasp")
+      await press("coiling-count","1")
+      await press("coiling-footing","1")
+      await press("coiling-count","3")
+      assert.deepEqual((await read()).footings.map(f=>[f.present,f.awake]),[[1,false],[3,false]])
+      for (const [index, name] of ["from","through","toward"].entries()) {
+        await press("coiling-hold",name)
+        const anchored = (await read()).relations
+        const available = ["from","through","toward"].filter(x=>x !== name)
+        assert.deepEqual((await read()).fashionable, available)
+        assert.ok(await button("coiling-shift",name+":1").isDisabled())
+        for (const direction of available)
+          await press("coiling-shift",direction+":1")
+        const varied = (await read()).relations
+        assert.deepEqual(varied[index],anchored[index])
+        assert.equal(varied.filter((part,i)=>part.index !== anchored[i].index).length,2)
+      }
+      await press("coiling-extent","12")
+      assert.equal((await read()).alternative,12)
+      assert.equal((await read()).extent.framing,6)
+      await press("coiling-reclasp")
+      assert.equal((await read()).condition,"prepared-reclasp")
+      assert.deepEqual((await read()).fashionable, [])
+      await press("coiling-cancel")
+      assert.deepEqual((await read()).footings,coiling.footings)
+      assert.deepEqual((await read()).relations,coiling.relations)
+      return coiling
+    }
     const confirmNative = async () => {
       await native.locator(":scope > summary").press("Enter")
       const nativeButton = action => native.locator(`[data-native-iii="${action}"]`)
@@ -119,6 +156,30 @@ try {
       assert.deepEqual(course.infrastructure, diorama.infrastructure)
       assert.deepEqual(await standing(), before)
     }
+    if (janusiteOnly) {
+      await checkCoiling()
+      await press("framing-panel", "on-on")
+      await press("on-on-step", "1")
+      await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
+        .dataset.architectureReading).refused?.includes("Holding"))
+      await press("return")
+      await page.waitForFunction(prior => {
+        const aperture = document.querySelector("#at-rest-aperture")
+        return !aperture.dataset.architectureReading && aperture.dataset.view === prior
+      }, original)
+      assert.deepEqual(errors, [])
+      assert.deepEqual(await standing(), before)
+      results.push({
+        viewport: [width, height],
+        fourRegardingsRetainedStanding: true,
+        eachPreparedHoldRetained: true,
+        preparation: diorama.infrastructure,
+        wrongHoldingOnOnRefused: true,
+        exactReturn: true
+      })
+      await page.close()
+      continue
+    }
     await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
       .dataset.view).center.join(",") === "4,3.2,-2.5")
     const preparation = {view:await view(), reading:await read()}
@@ -183,40 +244,7 @@ try {
     assert.equal(seat.wedgings.length,2)
     assert.equal(seat.toward_wedgings.length,2)
     assert.equal(seat.mounted,false)
-    await press("framing-panel","coiling")
-    const coiling = await read()
-    assert.deepEqual(coiling.footings.map(f=>f.present),[2,2])
-    assert.deepEqual(coiling.footings.map(f=>f.awake),[false,false])
-    assert.equal(coiling.interference.reason,"occupied_common_aperture_contact")
-    assert.deepEqual(coiling.extent,{footing:3,framing:6,alternatives:[3,12]})
-    await press("coiling-source")
-    assert.equal((await read()).nativeCoil,true)
-    await press("coiling-unclasp")
-    await press("coiling-count","1")
-    await press("coiling-footing","1")
-    await press("coiling-count","3")
-    assert.deepEqual((await read()).footings.map(f=>[f.present,f.awake]),[[1,false],[3,false]])
-    for (const [index, name] of ["from","through","toward"].entries()) {
-      await press("coiling-hold",name)
-      const anchored = (await read()).relations
-      const available = ["from","through","toward"].filter(x=>x !== name)
-      assert.deepEqual((await read()).fashionable, available)
-      assert.ok(await button("coiling-shift",name+":1").isDisabled())
-      for (const direction of available)
-        await press("coiling-shift",direction+":1")
-      const varied = (await read()).relations
-      assert.deepEqual(varied[index],anchored[index])
-      assert.equal(varied.filter((part,i)=>part.index !== anchored[i].index).length,2)
-    }
-    await press("coiling-extent","12")
-    assert.equal((await read()).alternative,12)
-    assert.equal((await read()).extent.framing,6)
-    await press("coiling-reclasp")
-    assert.equal((await read()).condition,"prepared-reclasp")
-    assert.deepEqual((await read()).fashionable, [])
-    await press("coiling-cancel")
-    assert.deepEqual((await read()).footings,coiling.footings)
-    assert.deepEqual((await read()).relations,coiling.relations)
+    const coiling = await checkCoiling()
 
     await press("framing-panel","successor")
     assert.ok(await button("successor-floor").isDisabled())
@@ -264,20 +292,6 @@ try {
     await press("return")
     await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, original)
 
-    if (janusiteOnly) {
-      assert.deepEqual(await errors, [])
-      assert.deepEqual(await standing(), before)
-      results.push({
-        viewport: [width, height],
-        fourRegardingsRetainedStanding: true,
-        eachPreparedHoldRetained: true,
-        preparation: diorama.infrastructure,
-        wrongHoldingOnOnRefused: true,
-        exactReturn: true
-      })
-      await page.close()
-      continue
-    }
 
     let drafting
     let onOn
