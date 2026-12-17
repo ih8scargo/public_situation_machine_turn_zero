@@ -343,6 +343,8 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 [Native seated Facing Return](gobbs-seated-wall-facing/README.md) · [Connected evidence](gobbs-seated-wall-facing/verification.json) · [Hallway Return](returns/gobbs-seated-wall-facing-native.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-seated-wall-facing-native/return.json). The exact ordinary election, private paired account and Return pass. The native finite Wall refuses the horizontal route while saved TWO and the separate Table comparisons retain their bounds. AT REST YELLOW.
 
+[Verification closeout](gobbs-seated-wall-facing/closeout.md) · [Exact passing gates](gobbs-seated-wall-facing/closeout.json) · [Invariants verification closeout](../../architecture/constitutional-invariants/rounds/gobbs-seated-wall-facing-verification-closeout/return.json).
+
 ### Bill Green the Twenty-Second · Reciprocal Aperture Facing and 0605
 
 [Receiving Return](bill-xxii-reciprocal-aperture-facing/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-reciprocal-aperture-facing/entry.json). The new isolated Bill candidate inherits Gobbs’s published connected Finite Appointment Register and TEN. The transverse pair and prior parallel adverse retain their source authority. AT REST YELLOW.
