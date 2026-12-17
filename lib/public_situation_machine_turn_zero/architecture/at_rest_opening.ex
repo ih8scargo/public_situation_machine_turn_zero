@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestApertureFacing,
+    AtRestReceivingCourse,
     AtRestWallFacing,
     CardRelationings,
     DirectedHarbor,
@@ -35,7 +36,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
       facing = AtRestApertureFacing.read(cards, receiver, road, table, chart)
       wall = AtRestWallFacing.read(source, frame, cards, receiver, proposal, facing, chart)
 
-      %{
+      opening = %{
         chart: chart,
         reference:
           DirectedHarbor.seal(
@@ -82,6 +83,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
         material_receipt: nil,
         tone: nil
       }
+
+      Map.put(
+        opening,
+        :receiving_course,
+        AtRestReceivingCourse.read(opening, cards, proposal, road)
+      )
     else
       _ -> nil
     end
