@@ -274,3 +274,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ### Gobbs · Finite same-Needle section and Roller preparation
 
 [Human appointment](gobbs-finite-section/appointment.md) · [Receiving Return](gobbs-finite-section/receiving.md) · [Hallway entry](entries/gobbs-finite-section.json).
+
+[Held finite-section Return](gobbs-finite-section/README.md) · [Interim](gobbs-finite-section/interim.md) · [Verification](gobbs-finite-section/verification.json) · [Roller and operative OAG inventory](gobbs-finite-section/roller-inventory.md) · [Hallway Return](returns/gobbs-finite-section.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-finite-section/return.json). The signed TAMPING read now includes the filed Road ribbon. The original finite issuing and the realized-travel binding to the OAG station hold.
