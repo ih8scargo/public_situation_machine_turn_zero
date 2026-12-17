@@ -21,6 +21,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
 
   @tolerance 1.0e-9
   @section "inscription-letter-1"
+  @cage_opening_source "twentieth-c-relationings.json#/paths/c-cage/0"
 
   def section(road) do
     [leading | _] =
@@ -102,7 +103,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
       "standing" => "reserved Head at the addressed UN-VANISHING opening",
       "qualification" =>
         "held · common mounted VOICING/Cage transform and incoming thickness unregistered",
-      "cageSource" => "twentieth-c-relationings.json#/paths/c-cage/0",
+      "cageSource" => @cage_opening_source,
       "voiceSource" => "twentieth-c-relationings.json#/paths/c-voice/0/0",
       "civicSource" => civic["source"],
       "opening" => opening,
@@ -173,6 +174,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
       "eyeRay" => eye
     }
   end
+
+  @doc "Compare the retained, signed Needle shaft to the native CAGE opening."
+  def needle_cage_comparison([from, toward | _], chart) when chart in ~w(A B) do
+    [opening] = CardThreshold.source()["paths"]["c-cage"]
+    [a, b, _, d] = face = Enum.map(Enum.take(opening, 4), &CardRelationings.point(&1, chart))
+    [width, height] = dimensions = [norm(sub(b, a)), norm(sub(d, a))]
+    delta = sub(toward, from)
+    length = norm(delta)
+
+    intersection =
+      case ProjectioningManifold.incidence(face, from, delta) do
+        %{uv: [u, v], parameter: t} = hit ->
+          Map.merge(hit, %{
+            edge_margin: Enum.min([u * width, (1 - u) * width, v * height, (1 - v) * height]),
+            in_shaft: t >= -@tolerance and t <= 1 + @tolerance,
+            signed_distance_from_tip: (t - 1) * length
+          })
+
+        nil ->
+          nil
+      end
+
+    %{
+      chart: chart,
+      source: @cage_opening_source,
+      shaft: [from, toward],
+      shaft_length: length,
+      opening: face,
+      dimensions: dimensions,
+      intersection: intersection,
+      supported_contact: nil
+    }
+  end
+
+  def needle_cage_comparison(_, _), do: nil
 
   def read(cards, proposal, road, cage, relationings, approach, inner, eye) do
     turn = TheatreStanding.current_turn(cards)

@@ -53,6 +53,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     TransverseCircuit,
     RoundaboutRegarding,
     ResponsiveApproach,
+    RibbonSection,
     RoomingFashion,
     TunnelingReference,
     TwoZeroLocalities
@@ -2328,7 +2329,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     do: {:reply, %{refusal: "Elect a registered read-only NINTH Regarding."}, socket}
 
   defp native_loading(owner, cards, holding, binding, chart, receiver, cages, occurrence) do
-    issuing = Grounding.zeroth_issuing(owner, holding, cards, Enum.take(receiver, 3))
+    issuing = Grounding.zeroeth_issuing(owner, holding, cards, Enum.take(receiver, 3))
 
     NativeNeedleLoading.read(
       cards,
@@ -2559,7 +2560,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     reference =
       if reference.material do
-        issuing = Grounding.zeroth_issuing(owner, holding, cards, Enum.take(receiver, 3))
+        issuing = Grounding.zeroeth_issuing(owner, holding, cards, Enum.take(receiver, 3))
 
         Map.update!(reference, :material, fn charts ->
           Map.new(charts, fn {chart, section} ->
@@ -2567,7 +2568,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
             section =
               update_in(section.seventh_assembly, fn assembly ->
-                assembly = Map.put(assembly, :zeroth_issuing, source)
+                assembly = Map.put(assembly, :zeroeth_issuing, source)
 
                 if source do
                   tip =
@@ -2575,7 +2576,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                     |> AtRestHarbor.issuing_reference(chart)
                     |> Map.put(:straight_yt_reference, assembly.second_yt_reference)
 
-                  Map.put(assembly, :furnishing_tip, tip)
+                  shaft = get_in(assembly, [:needle, "shaft"])
+
+                  assembly
+                  |> Map.put(:furnishing_tip, tip)
+                  |> Map.put(
+                    :needle_cage_comparison,
+                    RibbonSection.needle_cage_comparison(shaft, chart)
+                  )
                 else
                   Map.put(assembly, :finite_road_section, nil)
                 end

@@ -7,7 +7,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.NativeNeedleLoading do
     FurnishingSurface,
     ProjectioningManifold,
     SameMaterialSource,
-    ZerothIssuing
+    ZeroethIssuing
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
@@ -57,7 +57,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.NativeNeedleLoading do
          true <- current.file == Map.take(file, ~w(source revision)),
          true <- retained["occasion"] == needle,
          %{pointer: pointer, computer: computer, seat: seat} <- issuing,
-         true <- pointer == ZerothIssuing.loading_pointer(token) and is_integer(needle),
+         true <- pointer == ZeroethIssuing.loading_pointer(token) and is_integer(needle),
          %{
            "source" => %{"path" => ^path, "descriptor" => descriptor} = draft,
            "revision" => revision,

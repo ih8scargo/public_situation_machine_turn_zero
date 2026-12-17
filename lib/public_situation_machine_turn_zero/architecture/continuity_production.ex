@@ -132,7 +132,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
          true <- origin["descriptor"]["id"] == binding.file["id"],
          true <- origin["descriptor"]["revision"] == binding.file["revision"],
          %{cards: ^cards, folder: %{"id" => ^holding}} <- Grounding.diorama_standing(owner),
-         issuing <- Grounding.zeroth_issuing(owner, holding, cards, expected),
+         issuing <- Grounding.zeroeth_issuing(owner, holding, cards, expected),
          issuance <- issuing[chart],
          true <-
            is_nil(issuance) or
@@ -164,7 +164,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
             file_revision: origin["descriptor"]["revision"],
             authored_revision: origin["authoredRevision"]
           },
-          zeroth_issuing:
+          zeroeth_issuing:
             if(issuance,
               do:
                 Map.take(issuance, [

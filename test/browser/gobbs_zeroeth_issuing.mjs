@@ -5,7 +5,12 @@ const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const url = process.env.PSM_BROWSER_MACHINE_URL
 const fixture = JSON.parse(await readFile(process.env.PSM_CR109_FIXTURE_FILE, "utf8"))
 const build = process.env.THIRTIETH_EXPECT_BUILD
-const resume = process.env.PSM_ZEROTH_RESUME === "1"
+const resume = process.env.PSM_ZEROETH_RESUME === "1"
+const layout = process.env.PSM_BAR_LAYOUT || "pointer"
+const viewport = {pointer: {width: 1180, height: 920}, touch: {width: 390, height: 844},
+  keyboard: {width: 844, height: 390}}[layout]
+const use = control => layout === "touch" ? control.tap() : layout === "keyboard" ? control.press("Enter") : control.click()
+const near = (a, b) => assert.ok(Math.abs(a - b) < 1e-9, `${a} differs from ${b}`)
 assert.match(url, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
@@ -15,16 +20,16 @@ const browser = await chromium.launch({
 })
 
 async function actor(profile) {
-  const page = await browser.newPage({viewport: {width: 1180, height: 920}})
+  const page = await browser.newPage({viewport, hasTouch: layout === "touch", reducedMotion: "reduce"})
   page.setDefaultTimeout(60000)
   await page.goto(url)
   const login = page.locator(".phx-connected #steward-profile")
-  if (await login.getAttribute("open") === null) await login.locator(":scope > summary").press("Enter")
+  if (await login.getAttribute("open") === null) await use(login.locator(":scope > summary"))
   const form = page.locator("#steward-credentials")
   await form.locator("#profile_name").fill(profile)
   await form.locator("#profile_password").fill("synthetic-private-passphrase")
   await Promise.all([page.waitForNavigation({waitUntil: "domcontentloaded"}),
-    form.locator('[name="profile[action]"][value="return"]').click()])
+    use(form.locator('[name="profile[action]"][value="return"]'))])
   await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
   assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
 
@@ -38,8 +43,8 @@ async function actor(profile) {
   }), [event, data])
   const select = async name => {
     const menu = page.locator("#at-rest-things")
-    if (await menu.getAttribute("open") === null) await menu.locator(":scope > summary").press("Enter")
-    await page.locator("#at-rest-choice-" + name).press("Enter")
+    if (await menu.getAttribute("open") === null) await use(menu.locator(":scope > summary"))
+    await use(page.locator("#at-rest-choice-" + name))
     await page.locator('#at-rest-aperture[data-selected="' + name + '"]').waitFor()
   }
   return {page, send, select}
@@ -48,20 +53,20 @@ async function actor(profile) {
 async function compare(reader) {
   await reader.select("pointingable")
   const panel = reader.page.locator("#at-rest-tamping")
-  if (await panel.getAttribute("open") === null) await panel.locator(":scope > summary").press("Enter")
-  const command = action => panel.locator('[data-tamping="' + action + '"]').press("Enter")
+  if (await panel.getAttribute("open") === null) await use(panel.locator(":scope > summary"))
+  const command = action => use(panel.locator('[data-tamping="' + action + '"]'))
   const read = async (position, chart) => {
     await reader.page.waitForFunction(([position, chart]) => {
       const view = document.querySelector("#at-rest-tamping")
       const raw = document.querySelector("#at-rest-tamping-measures")?.textContent
       return view?.dataset.position === position && view.dataset.chart === chart && raw &&
-        JSON.parse(raw).material_section?.seventh_assembly?.zeroth_issuing
+        JSON.parse(raw).material_section?.seventh_assembly?.zeroeth_issuing
     }, [position, chart])
     return JSON.parse(await panel.locator("#at-rest-tamping-measures").textContent()).material_section
   }
   await command("elect")
   const a = await read("square", "A")
-  const issuing = a.seventh_assembly.zeroth_issuing
+  const issuing = a.seventh_assembly.zeroeth_issuing
   assert.equal(a.turn, 2)
   assert.equal(issuing.current_file.turn, 2)
   assert.equal(issuing.originating_file.turn, 1)
@@ -70,16 +75,31 @@ async function compare(reader) {
   assert.notEqual(issuing.current_file.term, issuing.originating_file.term)
   const [here, monitor] = [issuing.here.basis[2], issuing.monitor.basis[2]]
   assert.equal(here.reduce((dot, n, axis) => dot + n * monitor[axis], 0), 0)
+  const contact = a.seventh_assembly.needle_cage_comparison
+  assert.deepEqual(contact.shaft, a.seventh_assembly.needle.shaft)
+  near(contact.shaft_length, 0.35)
+  contact.dimensions.forEach(value => near(value, 0.30))
+  near(contact.intersection.parameter, 2.809876206)
+  near(contact.intersection.edge_margin, -2.873398321)
+  assert.equal(contact.intersection.in_shaft, false)
+  assert.equal(contact.supported_contact, null)
+  assert.match(await panel.locator("#at-rest-tamping-status").textContent(), /ZEROETH Needle → CAGE · finite shaft misses the plane/)
   assert.ok(Object.values(a.seventh_assembly.issued).every(value => value === null))
   await command("away")
   assert.deepEqual(await read("tamp", "A"), a)
   await command("chart")
-  const b = (await read("tamp", "B")).seventh_assembly.zeroth_issuing
-  assert.deepEqual(b.originating_file, issuing.originating_file)
-  assert.notDeepEqual(b.here.corners, issuing.here.corners)
+  const b = (await read("tamp", "B")).seventh_assembly
+  assert.deepEqual(b.zeroeth_issuing.originating_file, issuing.originating_file)
+  assert.notDeepEqual(b.zeroeth_issuing.here.corners, issuing.here.corners)
+  const comparison = b.needle_cage_comparison
+  near(comparison.intersection.parameter, contact.intersection.parameter)
+  near(comparison.intersection.edge_margin, contact.intersection.edge_margin)
+  const [x, y, z] = contact.intersection.point
+  comparison.intersection.point.forEach((value, index) => near(value, [x + 3, z + 5.02, 0.4 - y][index]))
+  assert.equal(comparison.supported_contact, null)
   await command("return")
   await panel.locator("#at-rest-tamping-status").getByText(/entering reliable-center Regard/).waitFor()
-  return issuing
+  return {issuing, contact, comparison}
 }
 
 try {
@@ -96,7 +116,8 @@ try {
     assert.equal(confirmed.context?.restep?.acquired?.turn, 2, confirmed.refusal)
     assert.ok((await issuer.send(event, gesture)).refusal)
   }
-  const issuing = await compare(issuer)
+  const measured = await compare(issuer)
+  const {issuing, contact, comparison} = measured
 
   const stranger = await actor(fixture.visitor)
   await stranger.select("pointingable")
@@ -111,12 +132,12 @@ try {
 
   await issuer.page.reload()
   await issuer.page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
-  assert.deepEqual(await compare(issuer), issuing)
+  assert.deepEqual(await compare(issuer), measured)
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
-    build, nativeLiveViewSweep: !resume, oppositeAndReplayRefused: !resume, foreignWithheld: true,
+    build, layout, nativeLiveViewSweep: !resume, oppositeAndReplayRefused: !resume, foreignWithheld: true,
     exactReload: true, openingTurn: issuing.originating_file.turn, currentTurn: issuing.current_file.turn,
     needleOccasion: issuing.needle_occasion, perpendicularPlanes: true,
-    issuing
+    issuing, contact, comparison
   }))
 } finally {
   await browser.close()

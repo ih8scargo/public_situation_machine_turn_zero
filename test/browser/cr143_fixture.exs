@@ -337,7 +337,7 @@ login =
     expected = [standing["scope"], standing["revision"], active["sequence"]]
 
     %{"A" => issuing, "B" => _} =
-      Grounding.zeroth_issuing(profile.token, holding, active, expected)
+      Grounding.zeroeth_issuing(profile.token, holding, active, expected)
 
     2 = issuing.current_file.turn
     1 = issuing.originating_file.turn
@@ -359,7 +359,7 @@ login =
     end
 
     native = fn snapshot ->
-      PublicSituationMachineTurnZero.Architecture.ZerothIssuing.read(
+      PublicSituationMachineTurnZero.Architecture.ZeroethIssuing.read(
         snapshot,
         holding,
         retained_origin["ownerScope"],
@@ -381,7 +381,7 @@ login =
       end)
 
     true = native.(no_puff) == %{}
-    true = Grounding.zeroth_issuing(pair[:issuer].token, holding, active, expected) == %{}
+    true = Grounding.zeroeth_issuing(pair[:issuer].token, holding, active, expected) == %{}
 
     Map.put(login, "preparedLoading", true)
   else

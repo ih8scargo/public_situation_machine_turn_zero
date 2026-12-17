@@ -1,5 +1,5 @@
-defmodule PublicSituationMachineTurnZero.Architecture.ZerothIssuing do
-  @moduledoc "Read the filed same-Needle occurrence back to its signed ordinary ZEROTH locality."
+defmodule PublicSituationMachineTurnZero.Architecture.ZeroethIssuing do
+  @moduledoc "Read the filed same-Needle occurrence back to its signed ordinary ZEROETH locality."
 
   alias PublicSituationMachineTurnZero.Architecture.{
     Bearingings,

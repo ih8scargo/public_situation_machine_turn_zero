@@ -22,7 +22,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     NinthConjoint,
     RoomingFashion,
     TheatreStanding,
-    ZerothIssuing
+    ZeroethIssuing
   }
 
   alias __MODULE__.{
@@ -112,14 +112,14 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   end
 
   @doc "Read the ordinary issuing occurrence under the current authenticated Profile."
-  def zeroth_issuing(owner, holding, cards, expected) do
+  def zeroeth_issuing(owner, holding, cards, expected) do
     with %CoStewardingProfile{owner_id: id} <- CoStewardingProfile.active(owner),
          %Standing{} = row <- Repo.get(Standing, id, log: false),
          {:ok, scope, %{"cardMotor" => ^cards} = lane} <- filing_lane(row, holding),
          true <- resource_standing?(Operation.readback(row.standing, row.revision), expected) do
       owner_scope = FurnishingSurface.digest(id <> ":" <> scope)
 
-      ZerothIssuing.read(cards, holding, owner_scope, fn path, file, turn ->
+      ZeroethIssuing.read(cards, holding, owner_scope, fn path, file, turn ->
         with {:ok, folder} <- resource_path(scope, lane, holding, path, :descend),
              do: resource_selection(id, scope, lane, folder, file["id"], turn, [])
       end)

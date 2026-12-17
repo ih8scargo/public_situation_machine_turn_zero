@@ -261,11 +261,19 @@ export class AtRestTamping {
     const position = prepared ? "Held Square (solid) · prepared TAMP OUT (dashed)" : "Held Square (solid)"
     const issuing = reading.seventh_assembly?.furnishing_tip
     const preparedIssuing = issuing?.prepared_through?.wall
+    const cage = reading.seventh_assembly?.needle_cage_comparison
+    const intersection = cage?.intersection
+    const contact = intersection && !intersection.in_shaft ?
+      `ZEROETH Needle → CAGE · finite shaft misses the plane · root t=${intersection.parameter.toFixed(6)}, edge margin ${intersection.edge_margin.toFixed(6)} u.` :
+      intersection && !intersection.inside ?
+        `ZEROETH Needle → CAGE · outside the finite opening · edge margin ${intersection.edge_margin.toFixed(6)} u.` :
+        cage ? "ZEROETH Needle → CAGE · supported contact unavailable." : ""
     this.output.textContent = "View " + reading.chart + " · " + position +
       ` · Held Square · ${describeSampledOutline(reference)}.` +
       (prepared ? ` Prepared TAMP OUT · ${describeSampledOutline(elected)}.` : "") +
       " Independent finite Ray meeting remains held. Cutting requires signed material and complementary volume operands." +
-      (preparedIssuing ? ` YT TOWARD YT · prepared FOUR at t=${Number(preparedIssuing.parameter.toFixed(6))}. Fitted issuing and receiving joint unavailable.` : "")
+      (preparedIssuing ? ` YT TOWARD YT · prepared FOUR at t=${Number(preparedIssuing.parameter.toFixed(6))}. Fitted issuing and receiving joint unavailable.` : "") +
+      (contact ? " " + contact : "")
     this.panel.querySelector('[data-tamping="elect"]').disabled = true
     for (const button of this.panel.querySelectorAll("[data-tamping-move]")) button.disabled = false
   }

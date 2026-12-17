@@ -41,7 +41,7 @@ try {
   }
   await command("elect")
   const a = await read("square", "A")
-  assert.equal(a.finite_road_section.binding.turn, a.zeroth_issuing.current_file.turn)
+  assert.equal(a.finite_road_section.binding.turn, a.zeroeth_issuing.current_file.turn)
   assert.deepEqual(a.finite_road_section.binding.roadRegistration, a.road.registration)
   assert.equal(a.finite_road_section.ribbon_edges.length, 2)
   assert.equal(a.finite_road_section.leading_cap.length, 4)
