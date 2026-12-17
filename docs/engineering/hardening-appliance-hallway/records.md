@@ -428,3 +428,7 @@ The assembly plates give the canonical Approach, Groundward, native square axle,
 Bill received the Section SIX assembly charge from the verified six-plate Atlas. Gobbs's protected prepared File Framing and Earline's independent exact source witnesses are recovered in their own scopes. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/needle/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-needle-pinning/entry.json)
 
 Plates 07–08 follow one synthetic File through the elected /02 frame, measure the signed same-opening refusals, and keep the historical THROUGH ZERO and M07 arc scopes in their own frames. The native Census supplies the exact nearest comparison interface and preserves the pending functional assignment. [Needle Atlas extension](bill-xxii-janusite-atlas/needle/README.md) · [Build crosswalk](bill-xxii-janusite-atlas/needle/crosswalk.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-needle-pinning/return.json)
+
+### Bill Green the Twenty-Second · Fitted Assembly and Native Closureing
+
+Bill received Section SIX on the Human’s direct instruction after Gobbs’s verified closeout. Gobbs’s b1ddd8bf is the exact external inspection reference. Bill’s earlier Plates 07–08 and Earline’s independent predecessor keep their original scopes. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/fitted/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-fitted-assembly/entry.json)
