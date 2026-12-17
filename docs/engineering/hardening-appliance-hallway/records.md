@@ -246,3 +246,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Human appointment](gobbs-table-standing/appointment.md) · [Receiving Return](gobbs-table-standing/receiving.md) · [Engineering entry](entries/gobbs-table-standing.json) · [Interim](gobbs-table-standing/interim.md).
 
 [Held Return](gobbs-table-standing/README.md) · [Verification](gobbs-table-standing/verification.json) · [Hallway Return](returns/gobbs-table-standing.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-table-standing/return.json). The exact structural inverse returns its Table source. The existing Screen comparison preserves that origin and records a finite miss. The signed physical Table-to-SECOND-YT connection remains open.
+
+### Gobbs · PRETENDING through retained Table
+
+[Receiving Return](gobbs-pretending-table/receiving.md) · [Conjoint Human addendum](../../architecture/constitutional-invariants/rounds/gobbs-pretending-table/commissioning.md).
