@@ -12,13 +12,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
     NinthPerch,
     ProjectioningManifold,
     ResponsiveApproach,
+    SameMaterialSource,
     TheatreStanding,
     TwoArrows,
     UpstandingRegarding
   }
 
   alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [add: 2, sub: 2, norm: 1]
+
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @office "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json"
   @gauge_file Path.expand("../../../#{@office}", __DIR__)
@@ -39,6 +42,104 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
       source: @office,
       purpose: "read-prepared-gauge"
     }
+  end
+
+  @tick 1 / 120
+  @working_acceleration 0.9
+  @max_speed 2.4
+  @tick_tolerance 1.0e-10
+
+  def treadmill_course(cards, holding, direction) when direction in ~w(forward reverse) do
+    with %{turn: %{"ship" => ^holding} = turn, binding: binding} <-
+           SameMaterialSource.read(cards),
+         %{"developed" => length, "path" => [_, _ | _] = path, "registration" => revision}
+         when length > 0 <- FurnishingSurface.acquired_road(turn) do
+      reverse = direction == "reverse"
+      segments = Enum.chunk_every(path, 2, 1, :discard)
+      ordered = if reverse, do: Enum.reverse(segments), else: segments
+      [from, toward] = Enum.find(ordered, fn [a, b] -> norm(sub(b, a)) > @tick_tolerance end)
+      distance = if reverse, do: length, else: 0
+      first_stop = if reverse, do: 0, else: length
+      tangent = unit(sub(toward, from))
+      origin = if reverse, do: toward, else: from
+      gauge = gauge()
+      [gauge_from, gauge_toward] = gauge.section
+
+      %{
+        station: toy_station(),
+        phase: Map.take(turn["deformation"], ~w(fraction carried)),
+        source: %{
+          holding: holding,
+          turn: binding.turn,
+          authored_revision: binding.term,
+          road_revision: revision
+        },
+        tick_seconds: @tick,
+        settings: %{working: @working_acceleration, maxSpeed: @max_speed},
+        drive: %{distance: distance, velocity: 0, reverse: reverse},
+        course: %{length: length, stations: [0, length]},
+        first_stop: first_stop,
+        road_pose: ordered_pose(origin, tangent),
+        road_segment: [from, toward],
+        gauge_pose:
+          Map.merge(ordered_pose(gauge_from, unit(sub(gauge_toward, gauge_from))), %{
+            section: gauge.section,
+            seat_back: gauge.stock,
+            source: gauge.source
+          })
+      }
+    end
+  end
+
+  def treadmill_course(_, _, _), do: nil
+
+  # The ordinary producer starts parked. A worker's effective tick begins
+  # with the same constant acceleration and directed stop as the cab reducer.
+  def treadmill_tick(
+        %{drive: drive, course: course, first_stop: stop} = scope,
+        %{
+          "distance" => distance,
+          "velocity" => velocity,
+          "reverse" => reverse
+        } = realized
+      )
+      when map_size(realized) == 3 and is_number(distance) and is_number(velocity) and
+             reverse == drive.reverse do
+    signed_acceleration = if reverse, do: -@working_acceleration, else: @working_acceleration
+    raw = drive.distance + signed_acceleration * @tick * @tick / 2
+    expected_distance = max(0, min(course.length, raw))
+    expected_velocity = if expected_distance == stop, do: 0, else: signed_acceleration * @tick
+    displacement = expected_distance - drive.distance
+
+    if displacement != 0 and abs(distance - expected_distance) < @tick_tolerance and
+         abs(velocity - expected_velocity) < @tick_tolerance do
+      Map.merge(scope, %{
+        realized: %{
+          previous: drive.distance,
+          current: expected_distance,
+          displacement: displacement,
+          velocity: expected_velocity,
+          first_stop: stop,
+          stop_reached: expected_distance == stop
+        },
+        realized_pose: %{
+          scope.road_pose
+          | origin: add(scope.road_pose.origin, scale(scope.road_pose.tangent, displacement))
+        },
+        station_arrival: nil,
+        refusal:
+          "The ordinary tick is registered. Its common signed Road-to-Gauge transform is held."
+      })
+    end
+  end
+
+  def treadmill_tick(_, _), do: nil
+
+  defp ordered_pose(origin, tangent) do
+    %{up: up, across: across} = Computatorium.axes()
+    reference = if abs(dot(up, tangent)) < 1 - @tick_tolerance, do: up, else: across
+    side = unit(cross(reference, tangent))
+    %{origin: origin, tangent: tangent, side: side, up: cross(tangent, side)}
   end
 
   def toy_read(proposal, instrument, cards) do

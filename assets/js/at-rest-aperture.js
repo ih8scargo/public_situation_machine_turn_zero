@@ -15,6 +15,7 @@ import {CivicRegarding} from "./at-rest-civic"
 import {RecursiveRegarding} from "./at-rest-recursive"
 import {TwoOriginsRegarding} from "./at-rest-two-origins"
 import {BoundedFurnishing, changeGauge} from "./at-rest-bounded-furnishing"
+import {fitmentTreadmillStep} from "./elementary_opening_fitment.js"
 import {RibbonPreview} from "./at-rest-ribbon"
 import {orbitPanScale, pivotOrbit, rangeOrbit, wheelOrbitFactor} from "./at-rest-orbit"
 import {purchasedPosition, takeSurfacePurchase} from "./at-rest-surface-purchase"
@@ -2418,6 +2419,7 @@ class Aperture {
     }
     if (!this.furnishing) return
     if (action === "furnishing-return") return this.closeFurnishing()
+    if (action === "furnishing-treadmill" && this.furnishing.gauge) return this.gaugeTreadmill(value)
     if (action === "furnishing-table-course") {
       const previous = this.furnishing.tableStation
       const stations = ["door", "four", "within", "table"]
@@ -2457,12 +2459,60 @@ class Aperture {
     this.renderArchitecture()
   }
 
+  gaugeTreadmill(direction) {
+    const furnishing = this.furnishing
+    if (furnishing.treadmillBusy) return
+    if (direction === "return") {
+      const ticket = furnishing.treadmillTicket
+      if (!ticket) return
+      this.gaugeTreadmillEvent("return", {ticket}, ({returned, refusal}) => {
+        if (furnishing !== this.furnishing) return
+        if (returned) furnishing.treadmillTicket = furnishing.treadmillReading = null
+        this.element("gauge-treadmill-status").textContent = returned ? "" : refusal
+      })
+      return
+    }
+    if (furnishing.treadmillTicket) return
+    furnishing.treadmillBusy = true
+    this.gaugeTreadmillEvent("begin", {direction}, ({ticket, course, refusal}) => {
+      if (furnishing !== this.furnishing) {
+        if (ticket) this.gaugeTreadmillEvent("return", {ticket}, () => {})
+        return
+      }
+      if (!ticket) {
+        furnishing.treadmillBusy = false
+        this.element("gauge-treadmill-status").textContent = refusal
+        return
+      }
+      furnishing.treadmillTicket = ticket
+      const drive = fitmentTreadmillStep(course.drive, course.course, "working",
+        course.tick_seconds, course.settings)
+      this.gaugeTreadmillEvent("step", {ticket, drive}, ({tick, refusal: stepRefusal}) => {
+        furnishing.treadmillBusy = false
+        if (furnishing !== this.furnishing) return
+        furnishing.treadmillReading = tick
+        this.element("gauge-treadmill-status").textContent = tick?.refusal ?? stepRefusal
+      })
+    })
+  }
+
+  gaugeTreadmillEvent(treadmill, input, read) {
+    const {station, thingId, source, purpose} = this.element("toy-gauge").dataset
+    this.sendPreference("at-rest-bounded-furnishing", {
+      mode: "gauge", treadmill, request: ++this.furnishingSequence,
+      station, thing: thingId, source, purpose, ...input
+    }, read)
+  }
+
   closeFurnishing(focus = true, all = false) {
     this.furnishingRequest = null
     if (!this.furnishing) return
     let prior
     do {
       prior = this.furnishingHistory.pop()
+      const ticket = this.furnishing.treadmillTicket
+      if (ticket) this.gaugeTreadmillEvent("return", {ticket}, () => {})
+      this.element("gauge-treadmill-status").textContent = ""
       this.furnishing.destroy()
       this.furnishing = prior.previous
     } while (all && this.furnishing)

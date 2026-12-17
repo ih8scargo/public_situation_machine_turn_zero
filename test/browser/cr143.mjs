@@ -1,5 +1,6 @@
 import assert from "node:assert/strict"
 import {readFile, writeFile} from "node:fs/promises"
+import {fitmentTreadmillStep} from "../../assets/js/elementary_opening_fitment.js"
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const entrance = process.env.PSM_BROWSER_MACHINE_URL
@@ -284,11 +285,66 @@ async function check(profile,turn,layout) {
     await tamping.locator("#at-rest-tamping-status").getByText(/entering reliable-center Regard/).waitFor()
     assert.deepEqual((await snapshot()).receipt,before.receipt)
   }
+  const beforeTicks = await snapshot()
+  const gaugeTicks = turn === 2 && layout[2] === "pointer" ? await checkGaugeTicks(hook) : null
+  assert.deepEqual(await snapshot(), beforeTicks)
   await context.close()
-  return {turn,layout,exactReturn:true,unchanged:true,stations:line.stations.length,
+  return {turn,layout,gaugeTicks,exactReturn:true,unchanged:true,stations:line.stations.length,
     receipt:confirmed?.receipt??null,fifth:confirmed?.fifth.phase??null,tampingSection:turn===2,
     chartInverse:true,addedBytes:Buffer.byteLength(JSON.stringify(line))}
 }
+async function checkGaugeTicks(hook) {
+  const ask = (treadmill, input = {}) => hook.evaluate((el, [treadmill, input]) => {
+    const app = window.liveSocket.owner(el).getHook(el).appliance
+    return new Promise(resolve => app.gaugeTreadmillEvent(treadmill, input, resolve))
+  }, [treadmill, input])
+  const evidence = []
+  for (const direction of ["forward", "reverse"]) {
+    const {ticket, course, refusal} = await ask("begin", {direction})
+    assert.ok(ticket, refusal)
+    assert.equal(course.source.turn, 2)
+    assert.equal(course.tick_seconds, 1 / 120)
+    assert.ok((await ask("begin", {direction})).refusal)
+    const drive = fitmentTreadmillStep(course.drive, course.course, "working", course.tick_seconds, course.settings)
+    assert.ok((await ask("scrub", {ticket, drive})).refusal)
+    assert.ok((await ask("reset", {ticket, drive})).refusal)
+    assert.ok((await ask("seven", {ticket, drive})).refusal)
+    assert.ok((await ask("step", {ticket: "another-holding", drive})).refusal)
+    assert.ok((await ask("step", {ticket, drive: course.drive})).refusal)
+    assert.ok((await ask("step", {ticket, drive: {...drive, lateral: 1}})).refusal)
+    const stale = await hook.evaluate((el, [ticket, drive]) => {
+      const hook = window.liveSocket.owner(el).getHook(el)
+      const app = hook.appliance
+      const {station, thingId, source, purpose} = app.element("toy-gauge").dataset
+      return new Promise(resolve => hook.pushEvent("at-rest-bounded-furnishing", {
+        mode: "gauge", treadmill: "step", request: 100,
+        station, thing: thingId, source, purpose, ticket, drive, scope: app.context.scope,
+        geometry_revision: app.context.geometry_revision, receiver_revision: []
+      }, resolve))
+    }, [ticket, drive])
+    assert.match(stale.refusal, /current signed Gauge station/)
+    const {tick} = await ask("step", {ticket, drive})
+    assert.equal(tick.station_arrival, null)
+    assert.equal(tick.tick_id, course.tick_id)
+    assert.equal(tick.realized.previous, course.drive.distance)
+    assert.ok(Math.abs(tick.realized.current - drive.distance) < 1e-10)
+    assert.equal(Math.sign(tick.realized.displacement), direction === "forward" ? 1 : -1)
+    assert.deepEqual((await ask("read", {ticket})).tick, tick)
+    assert.ok((await ask("step", {ticket, drive})).refusal)
+    assert.equal((await ask("return", {ticket})).returned, true)
+    assert.ok((await ask("step", {ticket, drive})).refusal)
+    assert.equal(tick.station.station, "toy-box/rail/gauge/gauge")
+    assert.ok(tick.geometry_revision && tick.receiver_revision && tick.source.road_revision)
+    evidence.push({direction, phase: tick.phase, station: tick.station, source: tick.source,
+      geometryRevision: tick.geometry_revision, receiverRevision: tick.receiver_revision,
+      realized: tick.realized, roadPose: tick.road_pose,
+      realizedPose: tick.realized_pose, roadSegment: tick.road_segment,
+      gaugePose: tick.gauge_pose, seatBackBounds: tick.gauge_pose.seat_back.bounds,
+      stationArrival: tick.station_arrival})
+  }
+  return evidence
+}
+
 async function checkPrepared(profile, layout) {
   const {context, page, button, open, hook} = await approach(profile, layout)
   const panel = page.locator("#at-rest-conjoint")

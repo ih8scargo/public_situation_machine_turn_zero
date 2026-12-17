@@ -1129,6 +1129,27 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  def handle_event(
+        "at-rest-bounded-furnishing",
+        %{"mode" => "gauge", "treadmill" => action} = params,
+        socket
+      ) do
+    socket = refresh_context(socket)
+
+    %{context: context, cards: cards, holding: holding, identity: identity, owner: owner} =
+      socket.assigns
+
+    scope = {owner, holding, context.geometry_revision, context.receiver_revision}
+
+    if identity == :recognized and current_packet?(socket, params) and
+         gauge_station?(params, socket) do
+      gauge_treadmill(action, params, socket, scope, cards, holding)
+    else
+      {:reply, %{refusal: "Elect the current signed Gauge station and authenticated Holding."},
+       socket}
+    end
+  end
+
   def handle_event("at-rest-bounded-furnishing", %{"mode" => mode} = params, socket)
       when mode in ~w(toy tables gauge) do
     previous = socket.assigns.context
@@ -2764,6 +2785,66 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   defp groundward_action(%{"action" => "file"}, _reading), do: {:error, :file}
   defp groundward_action(_params, _reading), do: {:error, :folder}
+
+  defp gauge_treadmill(
+         "begin",
+         params,
+         socket,
+         {_, _, geometry, receiver} = scope,
+         cards,
+         holding
+       ) do
+    prior = socket.assigns[:gauge_treadmill]
+
+    with false <- match?(%{scope: ^scope}, prior),
+         %{} = course <- AtRestTableGauge.treadmill_course(cards, holding, params["direction"]) do
+      ticket = Base.url_encode64(:crypto.strong_rand_bytes(18), padding: false)
+
+      course =
+        Map.merge(course, %{
+          tick_id: FurnishingSurface.digest("ordinary-gauge:" <> ticket),
+          geometry_revision: geometry,
+          receiver_revision: receiver
+        })
+
+      state = %{ticket: ticket, scope: scope, course: course, receipt: nil}
+      {:reply, %{ticket: ticket, course: course}, assign(socket, :gauge_treadmill, state)}
+    else
+      _ ->
+        {:reply, %{refusal: "Recover the signed Road or Return from the current tick."}, socket}
+    end
+  end
+
+  defp gauge_treadmill("step", %{"ticket" => ticket, "drive" => drive}, socket, scope, _, _) do
+    with %{ticket: ^ticket, scope: ^scope, course: course, receipt: nil} = motion <-
+           socket.assigns[:gauge_treadmill],
+         %{} = receipt <- AtRestTableGauge.treadmill_tick(course, drive) do
+      {:reply, %{tick: receipt}, assign(socket, :gauge_treadmill, %{motion | receipt: receipt})}
+    else
+      _ ->
+        {:reply, %{refusal: "This Gauge requires one current effective directed tick."}, socket}
+    end
+  end
+
+  defp gauge_treadmill("read", %{"ticket" => ticket}, socket, scope, _, _) do
+    case socket.assigns[:gauge_treadmill] do
+      %{ticket: ^ticket, scope: ^scope, receipt: %{} = tick} -> {:reply, %{tick: tick}, socket}
+      _ -> {:reply, %{refusal: "Recover the same signed ordinary tick."}, socket}
+    end
+  end
+
+  defp gauge_treadmill("return", %{"ticket" => ticket}, socket, scope, _, _) do
+    case socket.assigns[:gauge_treadmill] do
+      %{ticket: ^ticket, scope: ^scope} ->
+        {:reply, %{returned: true}, assign(socket, :gauge_treadmill, nil)}
+
+      _ ->
+        {:reply, %{refusal: "Return from the current signed ordinary tick."}, socket}
+    end
+  end
+
+  defp gauge_treadmill(_, _, socket, _, _, _),
+    do: {:reply, %{refusal: "Elect an effective Treadmill tick at this Gauge."}, socket}
 
   defp gauge_station?(params, socket) do
     %{gauge_station: gauge, sources: sources, holding: holding} = socket.assigns
