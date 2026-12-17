@@ -1,0 +1,42 @@
+{
+  "office": "Gobbs · Hailing preparation and historical seam source guard",
+  "authority": {
+    "commit": "ec2beb8b4fe760ac7d5c4564b4cf2ca57affd24f",
+    "path": "docs/correspondencing/gobbs-receiving-bar-within-two-seams-native-constructioning-2026-12-17.md"
+  },
+  "antecedent": "a0ccd1de39ba0f4064e513694ca37e454fa9c7e6",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Reuse the Hailing and Pathway guards and keep signer-local seam accounts distinct.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-47",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_opening.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Present actual contextual Standing, the finite Wall refusal and exact Return.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual material PINNING, material receipt and Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Retain the actual Wall refusal, distinct .605/.625/.645 parallel witness, finite transverse .04 u cut, unbound Bump intervals and Road/OAG misses. Preserve the earlier Needle, Tip, paired .01, Footing and sacral holds.",
+    "Two owners retain separate Groundward Standing and Holding ZEROs. Treat existing Hailing or Pathway comparisons, exact Return and both seams as readbacks with zero new occupancy and no material debit."
+  ]
+}
