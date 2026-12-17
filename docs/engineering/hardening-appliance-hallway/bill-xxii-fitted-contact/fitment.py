@@ -84,8 +84,13 @@ def native_spans(letters, width):
 def face_sweep(spans, key, corners):
     a, b = frame(corners), frame(bpoint(corners))
     rows = []
+    low_depth, high_depth = float("inf"), -float("inf")
     for span in spans:
         vertices = span[key]
+        depth = (vertices-a[0][0])@a[1]
+        reflected_depth = (bpoint(vertices)-b[0][0])@b[1]
+        assert np.max(np.abs(depth-reflected_depth)) < 1e-8
+        low_depth, high_depth = min(low_depth,float(depth.min())), max(high_depth,float(depth.max()))
         result = cut(vertices, a)
         reflected = cut(bpoint(vertices), b)
         if result is None:
@@ -102,7 +107,7 @@ def face_sweep(spans, key, corners):
                 [unit(a[0][1] - a[0][0]), unit(np.cross(a[1], a[0][1] - a[0][0]))]).T, axis=0),
         })
     return {"A_ordered_corners": a[0], "B_ordered_corners": b[0], "A_normal": a[1],
-            "B_normal": b[1], "cuts": rows,
+            "B_normal": b[1], "swept_signed_depth_range": [low_depth,high_depth], "cuts": rows,
             "min_edge_margin": min((r["min_edge_margin"] for r in rows), default=None)}
 
 
@@ -333,6 +338,9 @@ def fitment(data):
                      "cage": np.vstack([registered[0]+square, registered[-1]+square]),
                      "ribbon": np.vstack([registered[0]+wide_strip, registered[-1]+wide_strip])}]
     coupling = {key:face_sweep(coupon_spans,key,r59["boundary"]) for key in ("cage","ribbon")}
+    upper_border, upper_normal, _ = frame(theta["pivot_upper"])
+    r59_upper_distances = (registered-upper_border[0]) @ upper_normal
+    assert np.min(r59_upper_distances) > 0
     road_stock = {key:stock_sweep(spans, key,data["supporting_stock"]) for key in ("cage","ribbon")}
     r59_stock = {key:stock_sweep(coupon_spans,key,data["supporting_stock"]) for key in ("cage","ribbon")}
     thick_stock = stock_sweep(thickness, "thick_coupon", data["supporting_stock"])
@@ -405,6 +413,8 @@ def fitment(data):
         "R59": {
             "A": registered, "B": bpoint(registered), "axis_A": axis, "axis_B": bvector(axis),
             "length": norm(registered[-1]-registered[0]), "two_thirds": registered[1], "three_thirds": registered[-1],
+            "signed_distance_to_upper_plane_at_three_four_five":r59_upper_distances,
+            "minimum_signed_distance_to_upper_plane":float(np.min(r59_upper_distances)),
             "directed_route_to_actual_road": pair_courses(registered, road),
             "two_thirds_to_medium": pair_courses(registered[:2], bump_medium),
             "two_thirds_to_little": pair_courses(registered[:2], bump_little),
@@ -529,11 +539,15 @@ def plate(data, result, output):
     thick=cage["face_normal_diagonal_capacity"]["max_centered_thickness_at_zero_working_margin"]
     p=vec([i*.18*normal+j*thick/2*across for i,j in ((-1,-1),(1,-1),(1,1),(-1,1))])
     cax.add_patch(Polygon(p,facecolor=teal,edgecolor=teal,alpha=.3,label="Diagonal test coupon"))
-    current = cage["centered_cage_axis_capacity"]["capacity_alternatives"][-1]
-    span = .15-min(current["plane_strip_margins"])
-    cax.plot([0,0],[-span,span],color=red,ls="--",lw=1.9,label="Current .36 oblique strip")
-    cax.text(-.188,-.218,"Opening .30 × .30",color=ink,fontsize=8.5)
-    cax.set(xlim=(-.21,.21),ylim=(-.46,.46),aspect="equal")
+    border, normal_3d, _ = frame(cage["Cage_opening_A"])
+    u_3d = unit(border[1] - border[0])
+    v_3d = np.cross(normal_3d,u_3d)
+    along_3d, across_3d, _ = vec(cage["centered_cage_axis_capacity"]["A_source_frame"]["basis"])
+    oblique = across_3d - along_3d * (normal_3d@across_3d)/(normal_3d@along_3d)
+    end = .18 * vec([oblique@u_3d,oblique@v_3d])
+    cax.plot([-end[0],end[0]],[-end[1],end[1]],color=red,ls="--",lw=1.9,label="Current .36 oblique strip")
+    cax.text(-.142,-.193,"Opening .30 × .30",color=ink,fontsize=8.5)
+    cax.set(xlim=(-.45,.45),ylim=(-.35,.35),aspect="equal")
     cax.legend(loc="lower right",fontsize=7.3,frameon=False)
 
     def local_sheet(ax,name,face,groups):

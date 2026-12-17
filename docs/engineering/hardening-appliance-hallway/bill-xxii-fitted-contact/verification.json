@@ -5946,6 +5946,10 @@
             0.7071067811865477,
             -0.7071067811865475
           ],
+          "swept_signed_depth_range": [
+            -0.9796407649966964,
+            1.1912001818854958
+          ],
           "cuts": [
             {
               "letter": "inscription-letter-1",
@@ -6232,6 +6236,10 @@
             0.7071067811865477,
             -0.7071067811865475
           ],
+          "swept_signed_depth_range": [
+            -0.6014483624080822,
+            0.6363292814192668
+          ],
           "cuts": [
             {
               "letter": "inscription-letter-4",
@@ -6389,6 +6397,10 @@
             0.0,
             0.7071067811865476,
             -0.7071067811865475
+          ],
+          "swept_signed_depth_range": [
+            -0.9796407649966963,
+            1.1912001818854956
           ],
           "cuts": [
             {
@@ -6676,6 +6688,10 @@
             0.7071067811865476,
             -0.7071067811865475
           ],
+          "swept_signed_depth_range": [
+            -0.601448362408082,
+            0.6363292814192666
+          ],
           "cuts": [
             {
               "letter": "inscription-letter-4",
@@ -6833,6 +6849,10 @@
             -0.0,
             1.0,
             0.0
+          ],
+          "swept_signed_depth_range": [
+            -2.488244459903812,
+            0.6333108670603853
           ],
           "cuts": [
             {
@@ -7210,6 +7230,10 @@
             1.0,
             0.0
           ],
+          "swept_signed_depth_range": [
+            -2.1060100318723336,
+            0.09425647815055915
+          ],
           "cuts": [
             {
               "letter": "inscription-letter-24",
@@ -7377,6 +7401,10 @@
             -0.0,
             0.7071067811865477,
             0.7071067811865475
+          ],
+          "swept_signed_depth_range": [
+            -2.917080246489558,
+            0.12195886049613892
           ],
           "cuts": [
             {
@@ -7664,6 +7692,10 @@
             0.7071067811865477,
             0.7071067811865475
           ],
+          "swept_signed_depth_range": [
+            -2.3768995871595666,
+            -0.23498463291017382
+          ],
           "cuts": [],
           "min_edge_margin": null,
           "cut_count": 0
@@ -7724,6 +7756,10 @@
             0.7739572992033211,
             0.6332377902572627,
             0.0
+          ],
+          "swept_signed_depth_range": [
+            -3.4619757397482256,
+            0.4945112404465164
           ],
           "cuts": [
             {
@@ -8041,6 +8077,10 @@
             0.6332377902572627,
             0.0
           ],
+          "swept_signed_depth_range": [
+            -3.2680803356078467,
+            0.07545961804666944
+          ],
           "cuts": [
             {
               "letter": "inscription-letter-25",
@@ -8209,6 +8249,10 @@
             0.2901672875894584,
             -0.39752918399755804
           ],
+          "swept_signed_depth_range": [
+            -4.467381132919601,
+            -1.0523122964110627
+          ],
           "cuts": [],
           "min_edge_margin": null,
           "cut_count": 0
@@ -8267,6 +8311,10 @@
             0.8705018627683757,
             0.2901672875894584,
             -0.39752918399755804
+          ],
+          "swept_signed_depth_range": [
+            -4.212257249602235,
+            -1.5311743841763694
           ],
           "cuts": [],
           "min_edge_margin": null,
@@ -8609,6 +8657,10 @@
             0.0,
             1.0
           ],
+          "swept_signed_depth_range": [
+            -2.2145768843475087,
+            -0.09958130173476887
+          ],
           "cuts": [],
           "min_edge_margin": null,
           "cut_count": 0
@@ -8947,6 +8999,10 @@
             0.0,
             0.0,
             1.0
+          ],
+          "swept_signed_depth_range": [
+            -1.6618220509896577,
+            -0.5015749329613901
           ],
           "cuts": [],
           "min_edge_margin": null,
@@ -9289,6 +9345,10 @@
             0.0,
             1.0
           ],
+          "swept_signed_depth_range": [
+            -2.2145768843475087,
+            -0.09958130173476887
+          ],
           "cuts": [],
           "min_edge_margin": null,
           "cut_count": 0
@@ -9627,6 +9687,10 @@
             0.0,
             0.0,
             1.0
+          ],
+          "swept_signed_depth_range": [
+            -1.6618220509896577,
+            -0.5015749329613901
           ],
           "cuts": [],
           "min_edge_margin": null,
@@ -9969,6 +10033,10 @@
             0.0,
             1.0
           ],
+          "swept_signed_depth_range": [
+            -2.2545768843475087,
+            -0.1395813017347689
+          ],
           "cuts": [],
           "min_edge_margin": null,
           "cut_count": 0
@@ -10307,6 +10375,10 @@
             0.0,
             0.0,
             1.0
+          ],
+          "swept_signed_depth_range": [
+            -1.7018220509896578,
+            -0.5415749329613901
           ],
           "cuts": [],
           "min_edge_margin": null,
@@ -10649,6 +10721,10 @@
             0.0,
             1.0
           ],
+          "swept_signed_depth_range": [
+            -2.2545768843475087,
+            -0.1395813017347689
+          ],
           "cuts": [],
           "min_edge_margin": null,
           "cut_count": 0
@@ -10988,6 +11064,10 @@
             0.0,
             1.0
           ],
+          "swept_signed_depth_range": [
+            -1.7018220509896578,
+            -0.5415749329613901
+          ],
           "cuts": [],
           "min_edge_margin": null,
           "cut_count": 0
@@ -11153,6 +11233,10 @@
             0.0,
             0.7071067811865477,
             -0.7071067811865475
+          ],
+          "swept_signed_depth_range": [
+            -0.6135882289588462,
+            0.6655817483351276
           ],
           "cuts": [
             {
@@ -11389,6 +11473,10 @@
             0.0,
             0.7071067811865476,
             -0.7071067811865475
+          ],
+          "swept_signed_depth_range": [
+            -0.6135882289588456,
+            0.6655817483351275
           ],
           "cuts": [
             {
@@ -11804,6 +11892,10 @@
             0.6332377902572627,
             0.0
           ],
+          "swept_signed_depth_range": [
+            -3.27596578409734,
+            0.09376852771730323
+          ],
           "cuts": [
             {
               "letter": "inscription-letter-25",
@@ -12120,6 +12212,10 @@
             0.2901672875894584,
             -0.39752918399755804
           ],
+          "swept_signed_depth_range": [
+            -4.220419108626595,
+            -1.517212276845923
+          ],
           "cuts": [],
           "min_edge_margin": null,
           "cut_count": 0
@@ -12209,6 +12305,12 @@
         3.5962937759963376,
         -1.564749068615812
       ],
+      "signed_distance_to_upper_plane_at_three_four_five": [
+        0.6363961030678928,
+        1.1226709415251344,
+        1.3658083607537552
+      ],
+      "minimum_signed_distance_to_upper_plane": 0.6363961030678928,
       "directed_route_to_actual_road": {
         "residual": 1.5209773124048886,
         "a": [
@@ -12578,6 +12680,10 @@
             0.2901672875894584,
             -0.39752918399755804
           ],
+          "swept_signed_depth_range": [
+            -1.0000000000000004,
+            0.49999999999999994
+          ],
           "cuts": [
             {
               "letter": "R59 capacity coupon",
@@ -12814,6 +12920,10 @@
             0.8705018627683757,
             0.2901672875894584,
             -0.39752918399755804
+          ],
+          "swept_signed_depth_range": [
+            -1.0000000000000004,
+            0.4999999999999998
           ],
           "cuts": [
             {
@@ -16004,6 +16114,7 @@
   "checks": {
     "current_dependency_closure": 139,
     "native_authoring_holds": "Fresh isolated A and B at TURN ZERO, synthetic RE-STEP disabled",
-    "new_application_changes": false
+    "new_application_changes": false,
+    "local_invariants": "passed through Eighteenth conformity"
   }
 }
