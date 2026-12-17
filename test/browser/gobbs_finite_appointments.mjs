@@ -169,10 +169,33 @@ async function witness(name, input, file) {
   assert.deepEqual(reloaded.opening.fifth, a.opening.fifth)
   const {ledger: reloadedLedger} = await send({action: "references", references: ["one", "two"]})
   assert.deepEqual(reloadedLedger, ledger)
+  let pending = null
+  if (input === "keyboard") {
+    await press(chart("return"))
+    const room = page.locator("#at-rest-rooming-fashion")
+    await open(room)
+    await open(room.locator("details").filter({has: page.getByText("Particular Pocketing", {exact: true})}))
+    const button = room.locator('[data-rooming-fashion="pending"]')
+    await button.and(page.locator(":enabled")).waitFor()
+    await press(button)
+    await room.getByText("PENDING UN-BUTTONING appointed at locality TWO.", {exact: true}).waitFor()
+    const record = await hook.evaluate(el => {
+      const {roomingFashion} = window.liveSocket.owner(el).getHook(el).appliance
+      return roomingFashion.reading.record
+    })
+    assert.equal(record.pending.turn, 0)
+    assert.equal(record.pending.mountedPin, null)
+    assert.equal(record.election, null)
+    assert.equal(record.lastAcquisition, null)
+    assert.deepEqual((await snapshot()).standing, initial.standing)
+    pending = {turn: record.pending.turn, mountedPin: record.pending.mountedPin, elected: false}
+    await press(room.locator('[data-rooming-fashion="return"]'))
+    assert.ok(await room.locator(":scope > summary").evaluate(el => el === document.activeElement))
+  }
   await context.close()
   return {input, file, frame: a.sacral.frame, circuit: forward, ledger,
     sacral: [a.sacral, b.sacral], transverse: [band, reciprocal], parallelOffsets: a.opening.fifth.here_to_two_offsets,
-    exactReturn: true, exactReload: true}
+    exactReturn: true, exactReload: true, pending}
 }
 
 try {
@@ -188,7 +211,8 @@ try {
     for (const read of evidence.sacral) delete read.frame
     return evidence
   })
-  await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build, checks, keyboard: keyboard.exactReload}, null, 2) + "\n")
+  await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build, checks,
+    keyboard: {exactReload: keyboard.exactReload, pending: keyboard.pending}}, null, 2) + "\n")
   console.log("Independent transverse, sacral, circuit and paired accounts passed pointer, touch and keyboard")
 } finally {
   await browser.close()
