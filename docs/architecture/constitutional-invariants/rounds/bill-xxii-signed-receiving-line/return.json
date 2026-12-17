@@ -1,0 +1,375 @@
+{
+  "entry": {
+    "commit": "85220bd26b1aad1b409b00ca3ac98d08aa094c5a",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-signed-receiving-line/entry.json"
+  },
+  "candidate": "7814e45d9ba9a25b73d30b0dfc0e30459bb9bbef",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "7814e45d9ba9a25b73d30b0dfc0e30459bb9bbef",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-signed-receiving-line/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-signed-receiving-line/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-signed-receiving-line/boundary-witness.mjs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-signed-receiving-line/connected-witness.mjs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-signed-receiving-line/plan-elevation.png",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-signed-receiving-line/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-signed-receiving-line/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "The native B approach to the common Landinging fails the lower Wall before reaching saved TWO."
+    },
+    "CI-004": {
+      "standing": "held",
+      "account": "The two exact FOUR widths stand. No actual same-occurrence path joins their finite interiors on the available geometry."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The upper ZERO and exact inverse remain the registered chart and independent Regarding."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The existing central Line, Bar and both prepared ZEROs retain their original scope."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "The existing FOUR/SIXTEEN and both diagonals maintain their circuit and owner-local sources."
+    },
+    "CI-008": {
+      "standing": "held",
+      "account": "The three pivot tests and every exact authored Road segment have a signed finite refusal before the ordered approach."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The fixed SIX and FOUR Gauge section are independently measured."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Each of the two authenticated owner records retains its own Groundward locality, phase and File authority."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Physical lower support and fitted passage remain held; the available lawful scopes are empty preparations."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The 2.4 u Bar and station limit 5 remain fixed and its exact current Road comparison has no contact."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Width FOUR, stock THREE and measured entry/midpoint/exit offsets retain distinct accounts."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "The ordinary B-owned Facing preserved its exact chart and distinct finite refusal."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The two lawful quarter controls, upper Regarding and native Wall pivot retain their separate authority."
+    },
+    "CI-035": {
+      "standing": "held",
+      "account": "The fixed Gauge comparison and actual effective ticks are separate; both ticks retain nil arrival and material receipt."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The existing single forward Cross/RE-STEP remains the only route to material custody."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Both the lower Wall seam and near Monitor seam remain signed in their own offices."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "HERE and the lower aperture require actual finite interior presence; projected images do not supply it."
+    },
+    "CI-048": {
+      "standing": "held",
+      "account": "The two named Bump references touch only the beginning and ending of the authored Road. Interior section boundaries and continuing Tail remain unbound."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Independent source and prepared return order survive the granted comparison."
+    },
+    "CI-054": {
+      "standing": "held",
+      "account": "The historical .90 Gallery comparator refuses independently; no same-occurrence fitted Gallery border was elected."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "XT TOWARD YT and the separate YT TOWARD YT retain the exact Collar references."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Both provisional Holding ZEROs and nil actual Tail PINNING remain visible."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The ordered authored Road and local authority are preserved."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The separate Cup/Sail Cloth 180-degree office is carried."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "No movement is introduced by the geometry read."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Reverse Regarding and the separately realized reverse observation retain exact Return."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "The B prepared phase and independent A realized TURN 1 are separately preserved."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The signed saved Folder, File and Holding guards remain the sole current source authority."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Own saved TWO preserves the source and revision through chart reversal and reload."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Changing scope or using a stale or replayed event earns no new standing."
+    },
+    "CI-104": {
+      "standing": "held",
+      "account": "The positive native stock comparison and model controls supply no supported material passage."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Current ordinary charts, authorized visit, Guarded Return and reload passed."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "FOUR widths, THREE Table stock and saved TWO remain differentiated source extents."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "The required lower-Wall interior and subsequent saved TWO interior could not stand on the examined authored course."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Prior reliable SIX and prepared locality remain through the same independent opening."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "The read, dismissal and re-disclosure use the existing ordinary controls."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The connected native to signed chart inverse and separate granted transport are preserved."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Current geometry predicates issue no new TURN or receipt and use the existing successor guard."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "The two owners remain independently authorized under one prepared relationship."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The authored Diorama retains the source, geometry, condition and ledger fields with their distinct scopes."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "The one authored material and two prepared ZEROs remain; actual Tail PINNING, mounted closure and material receipt stay held."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Three native lawful pivots, the actual authored Road and authorized selected traces, finite Bar and Gauge residuals and 15 isolated positives and refusals were checked.",
+      "evidence": {
+        "commit": "7814e45d9ba9a25b73d30b0dfc0e30459bb9bbef",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-signed-receiving-line/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Fresh loopback authenticated B Facing, exact Return/reload and paired Hailing ran alongside issued Road forward/reverse working ticks with unchanged Standing and nil arrival.",
+      "evidence": {
+        "commit": "7814e45d9ba9a25b73d30b0dfc0e30459bb9bbef",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-signed-receiving-line/verification.json"
+      }
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "Exact sealed application was launched in the provisioned Cloud fixture, with connected executable and scope readback verified.",
+      "evidence": {
+        "commit": "7814e45d9ba9a25b73d30b0dfc0e30459bb9bbef",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-signed-receiving-line/verification.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Earline independently replayed the inherited dc240e4b geometry at 47416403. Independent review of the new boundary reasoning and tick correlations remains with Earline’s Office."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Current preflight and inherited local conformity passed. Application source and the inherited laws and verification remain byte-identical.",
+      "evidence": {
+        "commit": "7814e45d9ba9a25b73d30b0dfc0e30459bb9bbef",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-signed-receiving-line/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing, occupied support, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Both independent Groundward origins, both Holding ZEROs, nil actual Tail PINNING, material receipt and Tone and zero new occupancy remain in force.",
+    "Preserve the single guarded forward RE-STEP, existing conditional and private authority, actual Wall refusal and positive transverse Table comparison."
+  ]
+}
