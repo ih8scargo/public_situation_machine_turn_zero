@@ -80,3 +80,14 @@ test('experimental bump amplitude, spacing and signed travel are independent inp
  assert.deepEqual(workshopBump({amplitude:.06, spacing:.25}, .125, 1), {height:.06, frequency:4})
  assert.deepEqual(workshopBump({amplitude:.06, spacing:.25}, -.125, 0), {height:.06, frequency:0})
 })
+
+test('braking with zero terminal velocity still clamps at the first station in travel order', () => {
+ const shortCourse = {length:2, stations:[1, 1.00001, 2]}
+ const before = {...start, distance:1.00003, velocity:-.012, reverse:true}
+ const reverse = treadmillStep(before, shortCourse, 'brake', 1/120)
+ const forward = treadmillStep({...before, distance:1-.00002, velocity:.012, reverse:false},
+   shortCourse, 'brake', 1/120)
+ assert.deepEqual(reverse, {...before, distance:1.00001, velocity:0})
+ assert.equal(forward.distance, 1)
+ assert.equal(forward.velocity, 0)
+})

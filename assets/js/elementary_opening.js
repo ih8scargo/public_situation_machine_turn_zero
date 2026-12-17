@@ -195,8 +195,9 @@ export function treadmillStep(state,course,command,dt,settings=treadmillSettings
   else distance+=(v+next)*.5*h
  }
  distance=clamp(distance,0,course.length)
- const crossed=[0,...course.stations].filter(s=>next>=0?s>state.distance+1e-9&&s<=distance:s<state.distance-1e-9&&s>=distance)
- if(crossed.length){distance=next>=0?Math.min(...crossed):Math.max(...crossed);next=0}
+ const forward=distance>state.distance
+ const crossed=[0,...course.stations].filter(s=>forward?s>state.distance+1e-9&&s<=distance:s<state.distance-1e-9&&s>=distance)
+ if(crossed.length){distance=forward?Math.min(...crossed):Math.max(...crossed);next=0}
  if(distance===0&&next<0||distance===course.length&&next>0)next=0
  return {...state,distance,velocity:next}
 }
