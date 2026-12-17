@@ -141,7 +141,11 @@ export class RoundaboutRegarding {
     this.pause()
     const point = this.course.rail.destination?.point
     if (point) this.mark(this.appliance.camera.position.toArray(), point)
-    this.condition.textContent = this.course.next_landing.standing + " · " + this.course.next_landing.refusal
+    const {junction, next_landing: landing} = this.course
+    const placement = junction ?
+      "ALONGSIDE WITH · STANDING FROM HERE OVER ACROSS TOWARD NEXT · Bearinging FOR Bearinging FOR Regarding. " :
+      ""
+    this.condition.textContent = placement + landing.standing + " · " + landing.refusal
   }
 
   mark(from, toward) {

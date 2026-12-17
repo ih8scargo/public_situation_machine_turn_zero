@@ -2926,7 +2926,6 @@ class Aperture {
       for (const choice of panel.querySelectorAll("[data-architecture=successor-office]"))
         choice.setAttribute("aria-pressed", String(choice.dataset.value === reading.electedOffice))
       this.element("ceiling-fashioning").hidden = reading.electedOffice !== "nextApproachingCeiling"
-      this.element("next-standing").hidden = reading.electedOffice !== "nextApproachingCeiling"
       this.element("ceiling-reading").textContent = this.architecture.ceilingRefusal ??
         (reading.prospect ? `Held Stringing · ${reading.prospect.section.road}. Mounted Closure and same-Door entry remain open.` : "")
       for (const control of panel.querySelectorAll("[data-architecture=coiling-shift]"))

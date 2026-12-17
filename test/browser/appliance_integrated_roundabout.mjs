@@ -3,6 +3,7 @@ import {writeFile} from "node:fs/promises"
 
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const build = process.env.THIRTIETH_EXPECT_BUILD
+const janusiteLocalityWitness = process.env.PSM_JANUSITE_NEXT_WITNESS === "1"
 assert.match(build, /^[a-f0-9]{40}$/)
 const entrance = process.env.PSM_BROWSER_MACHINE_URL || "http://127.0.0.1:4402/machine/at-rest"
 const browser = await chromium.launch({
@@ -49,6 +50,7 @@ try {
     const entering = await read()
     await press(button("elect"))
     await waitStatus("Placed ZERO")
+    assert.equal(await $("roundabout-condition").textContent(), "")
     for (const [station,angle] of [[24,90],[48,180],[72,270],[96,360],[120,450],[144,540]]) {
       await press(button("next"))
       await waitStatus("Placed " + station + " · " + angle.toFixed(2))
@@ -74,6 +76,12 @@ try {
     assert.match(await button("play").textContent(), /Play course/)
     await press(button("landing"))
     await $("roundabout-condition").filter({hasText:"measured receiving junction"}).waitFor()
+    assert.match(await $("roundabout-condition").textContent(), /ALONGSIDE WITH · STANDING FROM HERE OVER ACROSS TOWARD NEXT/)
+    assert.match(await $("roundabout-condition").textContent(), /Bearinging FOR Bearinging FOR Regarding/)
+    const signedJunctionA = travelled.junction
+    assert.equal(signedJunctionA.finite_entry, null)
+    assert.equal(signedJunctionA.support, null)
+    assert.equal(signedJunctionA.exit, null)
     await press(button("occupied"))
     await $("roundabout-condition").filter({hasText:"Roller Feet and continuing Line"}).waitFor()
     await $("roundabout").locator("details summary").press("Enter")
@@ -85,6 +93,7 @@ try {
     await waitStatus("Returned to the entering Regard")
     await paint()
     assert.deepEqual(await read(),entering)
+    assert.equal(await $("roundabout-condition").textContent(), "")
 
     const refusal = await $("hook").evaluate(el => {
       const app = window.liveSocket.owner(el).getHook(el).appliance
@@ -100,10 +109,29 @@ try {
     await waitStatus("View B")
     await press(button("next"))
     await waitStatus("Placed 24")
+    await press(button("landing"))
+    await $("roundabout-condition").filter({hasText:"STANDING FROM HERE OVER ACROSS TOWARD NEXT"}).waitFor()
+    const signedJunctionB = JSON.parse(await $("roundabout-measures").textContent()).junction
+    for (const key of ["placed_terminal","rail_endpoint"]) {
+      const [x,y,z] = signedJunctionA[key]
+      signedJunctionB[key].forEach((coordinate, index) => near(coordinate, [x+3,z+5.02,.4-y][index]))
+    }
+    assert.equal(signedJunctionB.finite_entry, null)
+    assert.equal(signedJunctionB.support, null)
+    assert.equal(signedJunctionB.exit, null)
     await button("next").press("Escape")
     await waitStatus("Returned to the entering Regard")
     await paint()
     assert.deepEqual(await read(),reciprocal)
+    assert.equal(await $("roundabout-condition").textContent(), "")
+    if (janusiteLocalityWitness) {
+      assert.deepEqual(errors, [])
+      assert.equal(documents.length, 1)
+      results.push({viewport:[width,height], signedJunctionA, signedJunctionB, exactReturn:true,
+        inscriptionAtSignedJunction:true, inscriptionClearedOnReturn:true})
+      await page.close()
+      continue
+    }
     const architecture = $("architecture")
     const arch = (action,value) => architecture.locator('[data-architecture="' + action + '"]' +
       (value ? '[data-value="' + value + '"]' : "")).filter({visible:true})
