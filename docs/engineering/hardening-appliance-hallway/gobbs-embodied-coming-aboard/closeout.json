@@ -1,0 +1,214 @@
+{
+  "executable": "98ee8f95069e78c26d1a7306843df37b7e1e0407",
+  "nativeSeal": "fcdaf8a6b9590c086f68c413fae73b313b4ecccd",
+  "status": "AT REST YELLOW",
+  "pack": "63db222868964046002939abb791a6fcc69ecad0",
+  "local": {
+    "tests": 691,
+    "failures": 0,
+    "skipped": 1
+  },
+  "protected": {
+    "preflight": "passed",
+    "receipt": "passed",
+    "postflightThroughEighteenth": "passed"
+  },
+  "ordinary": {
+    "cameraAndPreparedNeedle": [
+      {
+        "layout": "pointer",
+        "anonymousAperture": true,
+        "permissionExplicit": true,
+        "deniedAndLateCanceled": true,
+        "heldFrameCleared": true,
+        "noCameraEvents": true,
+        "sameCOB": true,
+        "preparedHalves": 2,
+        "duplicateTouchRefused": true,
+        "previewReceipt": null
+      },
+      {
+        "layout": "touch",
+        "anonymousAperture": true,
+        "permissionExplicit": true,
+        "deniedAndLateCanceled": true,
+        "heldFrameCleared": true,
+        "noCameraEvents": true,
+        "sameCOB": true,
+        "preparedHalves": 2,
+        "duplicateTouchRefused": true,
+        "previewReceipt": null
+      },
+      {
+        "layout": "keyboard",
+        "anonymousAperture": true,
+        "permissionExplicit": true,
+        "deniedAndLateCanceled": true,
+        "heldFrameCleared": true,
+        "noCameraEvents": true,
+        "sameCOB": true,
+        "preparedHalves": 2,
+        "duplicateTouchRefused": true,
+        "previewReceipt": null
+      }
+    ],
+    "existingNativeSequence": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "touch": false,
+        "doorInput": "pointer",
+        "nativeHit": "working-seam",
+        "sameDocument": true,
+        "oneAperture": true,
+        "oneEditor": true,
+        "canceledSwirl": true,
+        "nativeRegistration": "G17",
+        "gaugeReturn": true,
+        "reciprocalReturn": true,
+        "signedSave": true,
+        "reconnectSameReceipt": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "touch": true,
+        "doorInput": "Enter",
+        "nativeHit": "working-seam",
+        "sameDocument": true,
+        "oneAperture": true,
+        "oneEditor": true,
+        "canceledSwirl": true,
+        "nativeRegistration": "G17",
+        "gaugeReturn": true,
+        "reciprocalReturn": true,
+        "signedSave": true,
+        "reconnectSameReceipt": true
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "touch": true,
+        "doorInput": "Space",
+        "nativeHit": "working-seam",
+        "sameDocument": true,
+        "oneAperture": true,
+        "oneEditor": true,
+        "canceledSwirl": true,
+        "nativeRegistration": "G17",
+        "gaugeReturn": true,
+        "reciprocalReturn": true,
+        "signedSave": true,
+        "reconnectSameReceipt": true
+      }
+    ],
+    "sameTeacherStudentScope": {
+      "teacherOffer": {
+        "offeredMarks": [
+          1,
+          39
+        ],
+        "surface": "ordinary NINTH Consoling / Harbor",
+        "receiverOwnChart": "B",
+        "unauthorizedOwnerRefused": true,
+        "sectionRefused": true,
+        "stalePreviewRefused": true,
+        "recipientReturn": true,
+        "withdrawnReplayRefused": true,
+        "forgedReceiptAndEvaluationingRefused": true,
+        "noReceipt": true
+      },
+      "studentPreliminaryProgress": {
+        "offeredMarks": [
+          1,
+          20
+        ],
+        "surface": "ordinary NINTH Consoling / Harbor",
+        "receiverOwnChart": "B",
+        "unauthorizedOwnerRefused": true,
+        "sectionRefused": true,
+        "stalePreviewRefused": true,
+        "recipientReturn": true,
+        "withdrawnReplayRefused": true,
+        "forgedReceiptAndEvaluationingRefused": true,
+        "noReceipt": true
+      },
+      "separateFiles": true,
+      "independentExactReturns": [
+        true,
+        true
+      ],
+      "nativeGuards": {
+        "included_section_refuses_at_saved_turn_zero": true,
+        "receipt_requires_a_registered_section": true,
+        "sender_and_uninvited_owner_refused": true,
+        "out_of_bounds_marks_refused": true,
+        "wrong_response_guard_refused": true,
+        "duplicate_response_refused": true,
+        "recipient_return_then_new_offer": true,
+        "recipient_decline": true,
+        "withdrawal_refused_replay": true,
+        "reselected_occasion_refused_old_grant": true,
+        "independent_progress_requires_b_election": true,
+        "private_contents_excluded": true,
+        "independent_sources_and_receivers_unchanged": true
+      },
+      "materialReceipt": null
+    },
+    "sourceEquivalentVerificationCheckout": {
+      "servedCommit": "8b7936e6dff57e3c002893c983e4991141f8b0f0",
+      "directTouch": true,
+      "staleRejected": true,
+      "anonymousProtectedReadRefused": true,
+      "longPressUnderstage": true,
+      "exactUnderstageReturn": true,
+      "nativeActions": 1,
+      "sameCOB": true,
+      "materialReceipt": null,
+      "partsBefore": "rest",
+      "partsAfter": "seated"
+    }
+  },
+  "complementary": {
+    "bill": {
+      "commit": "1f8534c06d141952b9625c83adc6c36f9b4b88d9",
+      "scope": "completed storyboard and signed gesture crosswalk with inherited postflight"
+    },
+    "earline": {
+      "commit": "5aa1396bc9a95452b9ac3e37ca7326d335722683",
+      "scope": "independent archived sequence, source comparison and isolated native phase checks",
+      "retainedAdverse": "separate ordinary connected run stopped at short-Swirl check",
+      "freshExternalExactGobbsReplay": null
+    }
+  },
+  "reportHashes": {
+    "embodied-precommit.log": "d3c2e32a287055e5ea42c8b77f381c5454d7de47c9b44222a35cb64b5657abf9",
+    "embodied-postflight.log": "cde15cffa8eb39ea0ef9a26446e10d630c4bc6861e5b26592b1d12b1d79865e1",
+    "embodied-connected.log": "35eeadf73f5c54767db5718eaf637b898f127eeed7325baa23a76170ad742990",
+    "embodied-lesson-replay.log": "fb57978f9c9c564c68c9c15e303c530d1492848753d993c82edb04cecfb799ef"
+  },
+  "hostedNative": "https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/50139747214",
+  "held": {
+    "publicOperation": "Production path and public capture unverified. Local loopback only.",
+    "cameraNetting": null,
+    "newPublicWriteAuthority": null,
+    "upwardMaterialRestep": null,
+    "preparedNeedleMount": null,
+    "actualTwoHALFContact": null,
+    "fittedFIVE": null,
+    "installedRayWidth": null,
+    "mountedScreenAndSacral": null,
+    "qualifiedFootingAndOAG": null,
+    "reciprocalEIGHTH": null,
+    "tailPinning": null,
+    "jointConsequence": null,
+    "evaluationing": null,
+    "humanFurnishing": "suspended"
+  }
+}
