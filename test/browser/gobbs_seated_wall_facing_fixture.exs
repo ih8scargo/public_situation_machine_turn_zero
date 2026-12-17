@@ -108,11 +108,57 @@ offer =
 {:ok, %{review: %{elected_facing: nil}, receipt: nil}} =
   exchange.(visitor, "metadata", %{"invitation" => invitation})
 
+pathway = fn profile, action, fields ->
+  Grounding.situation_pathway(profile.token, holding, expected.(profile), action, fields)
+end
+
+gallery_text = "Regard the offered return course"
+purpose = %{"pupil" => visitor.name, "purpose" => "situation-pathway", "acquired" => true}
+
+gallery_offer = fn what_for ->
+  {:ok, %{prepared: prepared}} =
+    pathway.(issuer, "preview", Map.put(purpose, "gallery", what_for))
+
+  {:ok, %{invitation: token}} = pathway.(issuer, "offer", Map.put(purpose, "prepared", prepared))
+  token
+end
+
+unoffered = gallery_offer.(nil)
+
+{:error, :unauthorized_pathway} =
+  pathway.(visitor, "gallery-regard", %{"invitation" => unoffered})
+
+stale_invitation = gallery_offer.(gallery_text)
+{:ok, %{revoked: true}} = pathway.(issuer, "revoke", %{"invitation" => stale_invitation})
+gallery_invitation = gallery_offer.(gallery_text)
+
+{:error, :unauthorized_pathway} =
+  pathway.(foreign, "gallery-regard", %{"invitation" => gallery_invitation})
+
+{:ok, %{gallery: %{what_for: ^gallery_text, turn: 0}}} =
+  pathway.(visitor, "gallery-regard", %{"invitation" => gallery_invitation})
+
+endpoint = PublicSituationMachineTurnZeroWeb.Endpoint
+salt = "current ROOMING Situation Cartridge"
+{:ok, offer_grant} = Phoenix.Token.decrypt(endpoint, salt, gallery_invitation, max_age: 3600)
+
+expired =
+  Phoenix.Token.encrypt(endpoint, salt, offer_grant,
+    signed_at: System.system_time(:second) - 7200
+  )
+
+{:error, :unauthorized_pathway} = pathway.(visitor, "gallery-regard", %{"invitation" => expired})
+
 File.write!(
   System.fetch_env!("PSM_SEATED_FIXTURE"),
   Jason.encode!(%{
     visitor: visitor.name,
     invitation: invitation,
+    gallery: gallery_invitation,
+    gallery_text: gallery_text,
+    expired: expired,
+    unoffered: unoffered,
+    revoked: stale_invitation,
     selected: selected.selected.particular
   })
 )

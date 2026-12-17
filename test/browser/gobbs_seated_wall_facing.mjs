@@ -16,19 +16,24 @@ const near = (a, b) => assert.ok(Math.abs(a - b) < 1e-9, `${a} ≠ ${b}`)
 const pointB = ([x, y, z]) => [x + 3, z + 5.02, 0.4 - y]
 const pointNear = (a, b) => a.forEach((value, index) => near(value, b[index]))
 const errors = []
+const layout = process.env.PSM_BAR_LAYOUT || "pointer"
+const viewport = {pointer: {width: 1280, height: 920}, touch: {width: 390, height: 844},
+  keyboard: {width: 844, height: 390}}[layout]
+const press = locator => layout === "touch" ? locator.tap() : layout === "keyboard" ? locator.press("Enter") : locator.click()
+
 
 try {
-  const page = await browser.newPage({viewport: {width: 1280, height: 920}, reducedMotion: "reduce"})
+  const page = await browser.newPage({viewport, hasTouch: layout === "touch", reducedMotion: "reduce"})
   page.setDefaultTimeout(35000)
   page.on("pageerror", error => errors.push(error.message))
   const open = async details => {
-    if (await details.getAttribute("open") === null) await details.locator(":scope > summary").click()
+    if (await details.getAttribute("open") === null) await press(details.locator(":scope > summary"))
   }
   const chooseNinth = async () => {
     await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
     assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
     await open(page.locator("#at-rest-things"))
-    await page.locator("#at-rest-choice-ninth-perch").click()
+    await press(page.locator("#at-rest-choice-ninth-perch"))
     await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
   }
 
@@ -38,7 +43,7 @@ try {
   await form.locator("#profile_name").fill(fixture.visitor)
   await form.locator("#profile_password").fill("synthetic-private-passphrase")
   await Promise.all([page.waitForNavigation({waitUntil: "domcontentloaded"}),
-    form.locator('[name="profile[action]"][value="return"]').click()])
+    press(form.locator('[name="profile[action]"][value="return"]'))])
   await chooseNinth()
 
   const panel = page.locator("#at-rest-conjoint")
@@ -73,7 +78,7 @@ try {
     local_reference: "different File"})).refusal)
   assert.ok((await send("at-rest-conjoint", {action: "elect-wall", order: ["two", "one"]})).refusal)
   await open(wallPanel)
-  await wallPanel.locator("[data-wall-elect]").click()
+  await press(wallPanel.locator("[data-wall-elect]"))
   await page.locator('#at-rest-conjoint:not([open])').waitFor()
   await open(panel)
   await open(wallPanel)
@@ -103,6 +108,15 @@ try {
   assert.equal(wall.new_occupancy, 0)
 
   const course = a.receiving_course
+  const coursePanel = wallPanel.locator("[data-receiving-course]")
+  await open(coursePanel)
+  assert.match(await coursePanel.textContent(), /WITHIN HERE/)
+  assert.match(await coursePanel.textContent(), /authorized counterpart unavailable/)
+  assert.match(await coursePanel.textContent(), /crossing outside finite face/)
+  assert.match(await coursePanel.textContent(), /Medium Bump/)
+  assert.match(await coursePanel.textContent(), /installed support held/)
+  assert.match(await coursePanel.textContent(), /PENDING UN-BUTTONING/)
+
   assert.equal(course.binding.reference, wall.reference)
   assert.equal(course.binding.frame, a.frame)
   assert.equal(course.road, a.road.registration)
@@ -135,7 +149,7 @@ try {
   assert.equal(course.new_occupancy, 0)
 
   const entry = await view()
-  await chart("B").click()
+  await press(chart("B"))
   const reciprocalOpening = await local("B")
   const b = reciprocalOpening.wall_facing
   const reciprocalCourse = reciprocalOpening.receiving_course
@@ -152,10 +166,10 @@ try {
   reciprocalCourse.squares.there.table.over_across.forEach((point, i) => pointNear(point, pointB(table.over_across[i])))
   reciprocalCourse.sequence.ordered.forEach((row, i) => row.directed_reference.forEach((point, k) =>
     pointNear(point, pointB(course.sequence.ordered[i].directed_reference[k]))))
-  await chart("A").click()
+  await press(chart("A"))
   assert.deepEqual((await local("A")).wall_facing, wall)
   assert.deepEqual((await local("A")).receiving_course, course)
-  await chart("return").click()
+  await press(chart("return"))
   assert.deepEqual(await view(), entry)
 
   const harbor = page.locator("[data-docent-furnishing]")
@@ -166,7 +180,7 @@ try {
     await open(harbor.locator("[data-en-harbor]"))
     await open(harbor.locator("[data-en-exchange]"))
     await field("invitation").fill(fixture.invitation)
-    await control("ex-metadata").click()
+    await press(control("ex-metadata"))
     await field("status").getByText(pattern).waitFor()
   }
 
@@ -179,7 +193,7 @@ try {
     invitation: fixture.invitation + "bad"})).refusal)
 
   await visit(/Private Regard/)
-  await control("ex-receive-hailing").click()
+  await press(control("ex-receive-hailing"))
   await field("status").getByText(/this one Hailing received/).waitFor()
   const receipt = JSON.parse(await field("result").textContent())
   const {issuing, receiving} = receipt.reseating
@@ -198,21 +212,63 @@ try {
   assert.equal(receiving.facing.receipt, null)
   assert.deepEqual(Object.keys(receiving.footing_courses).sort(), ["ALONGSIDE WITH TOWARD", "FROM WITHIN"])
   assert.equal(receipt.mounted, null)
+  const ledger = receipt.seam_accounts
+  assert.ok(ledger?.occurrence)
+  assert.equal(ledger.material_receipt, null)
+  assert.equal(ledger.reconciliation, null)
+  assert.equal(ledger.accounting.material_debit, null)
+  assert.equal(ledger.new_occupancy, 0)
+  assert.deepEqual(ledger.seams.map(seam => seam.office),
+    ["Near Monitor S-E-A-M", "OVER ACROSS Table S-E-A-M through FIVE"])
+  for (const seam of ledger.seams) {
+    assert.equal(seam.issuing.local_file.id, "garden-notes")
+    assert.equal(seam.receiving.local_file.id, "garden-log")
+    assert.notEqual(seam.issuing.reference, seam.receiving.reference)
+    assert.equal(seam.accepted_interval, null)
+  }
+  assert.ok(ledger.seams[0].issuing.interval.length === 2)
+  assert.ok(ledger.seams[1].issuing.boundary.length > 3)
+  pointNear(ledger.seams[1].receiving.pivot, pointB(ledger.seams[1].issuing.pivot))
+  assert.equal(ledger.seams[1].common_forward_light, false)
+  assert.match(await field("comparison").textContent(), /Bilateral material reconciliation unavailable/)
+
   assert.equal((await view()).standing.turn, 0)
-  await control("harbor-return").click()
+  await press(control("harbor-return"))
 
   await page.reload({waitUntil: "domcontentloaded"})
   await chooseNinth()
   await open(panel)
   assert.deepEqual((await local("A")).wall_facing, wall)
   assert.deepEqual((await local("A")).receiving_course, course)
-  await chart("return").click()
+  await press(chart("return"))
   await visit(/this one Hailing received/)
   assert.deepEqual(JSON.parse(await field("result").textContent()), receipt)
+  const beforeGallery = await view()
+  await press(control("harbor-return"))
+  const conditioning = harbor.locator("[data-en-conditioning]")
+  await open(conditioning)
+  const galleryField = key => harbor.locator(`[data-en-conditioning-${key}]`)
+  await galleryField("invitation").fill(fixture.gallery)
+  await press(control("conditioning-gallery"))
+  const gallery = galleryField("gallery-reading")
+  await gallery.getByText(fixture.gallery_text, {exact: true}).waitFor()
+  assert.match(await gallery.textContent(), /FROM OVER ACROSS THERE TOWARD HERE · TURN 0/)
+  assert.doesNotMatch(await gallery.textContent(), /garden-notes|garden-log|[0-9a-f]{40}/)
+  for (const invitation of [fixture.revoked, fixture.expired, fixture.unoffered, fixture.gallery + "x"]) {
+    const denied = await send("at-rest-situation-pathway", {action: "gallery-regard", invitation})
+    assert.ok(denied.refusal)
+    assert.equal(denied.gallery, undefined)
+  }
+  const wrongSource = await send("at-rest-situation-pathway",
+    {action: "gallery-regard", invitation: fixture.gallery, source: "wrong-view"})
+  assert.ok(wrongSource.refusal)
+  await press(control("conditioning-return"))
+  assert.equal(await gallery.textContent(), "")
+  assert.deepEqual(await view(), beforeGallery)
   assert.deepEqual(errors, [])
 
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
-    build, route: "/machine/at-rest", view: "authenticated Chromium pointer",
+    build, route: "/machine/at-rest", view: "authenticated Chromium " + layout,
     wall: {width: wall.width, pivot: wall.pivot, bounds: wall.wall.corners,
       neutralHit: wall.through.aperture.wall[0], savedTwo: wall.through.aperture.two[0],
       through_along: wall.through.aperture.through_along, localSquares: wall.four_squares.length,
@@ -227,6 +283,12 @@ try {
     reciprocal: {issuing: issuing.order, receiving: receiving.order, authoredAppointments: issuing.appointments,
       condition: issuing.condition, stringingExtent: issuing.accounts.stringing.extent,
       selectedJ06: issuing.accounts.selected_j06, footingCourses: receiving.footing_courses},
+    pairedSeams: {offices: ledger.seams.map(s => s.office), independentFiles: true,
+      commonForwardLight: ledger.seams[1].common_forward_light, reconciliation: ledger.reconciliation,
+      debit: ledger.accounting.material_debit},
+    gallery: {scope: "authorized TURN ZERO read", exactReturn: true, authorizedLabel: true,
+      differentPermissionRefused: true, alteredRefused: true, expiredRefused: true, revokedRefused: true,
+      wrongViewRefused: true, privateIdentifiersDisplayed: false},
     holds: {turn: 0, receipt: wall.receipt, tail: wall.actual_tail_pinning, occupied: wall.new_occupancy,
       tone: wall.tone, mounted: receipt.mounted}
   }, null, 2) + "\n")
