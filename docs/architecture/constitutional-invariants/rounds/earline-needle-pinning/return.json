@@ -1,0 +1,610 @@
+{
+  "entry": {
+    "commit": "aa74601b07ec9ab3341a67968303c5bef1cca86a",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-needle-pinning/entry.json"
+  },
+  "candidate": "b0b3d0a529c97603c8583491146bc39835477730",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-needle-pinning/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-needle-pinning/README.md",
+    "docs/engineering/hardening-appliance-hallway/earline-needle-pinning/interim.md",
+    "docs/engineering/hardening-appliance-hallway/earline-needle-pinning/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/earline-needle-pinning/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "1d56e50c299a7738ecad5ad9a7475d78baedf37a",
+    "profile": "Earline documentary qualification with exact Gobbs 841d310b synthetic baseline and scope-bound successor inspection"
+  },
+  "register": {
+    "commit": "b0b3d0a529c97603c8583491146bc39835477730",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Directional endpoint order and exact reciprocal inverse witnessed. The appointed axle hand and installed FT/TF pairing stay held."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Prepared File and PENDING, owner-local custody and synthetic acquisition retain their own evidence. The signed Lanterning outcome join stays held."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Current phase, signed File and separate receiver authorization retain their existing authority."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "The 512 census, existing Jacket and its signed Needle frames remain; the installed mating face/interface and Stitch stay held."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Matched prepared signed readback and exact predecessor retain their provenance; the loaded assembly remains held."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Existing authorized source, geometry, phase and consequence boundaries are preserved by the independent documentary Inspectioning."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Read back the exact Receiving and interim Hallway publication and corresponding role issue posts.",
+      "evidence": {
+        "commit": "b0b3d0a529c97603c8583491146bc39835477730",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-needle-pinning/verification.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Exact File/TERM/TURN, signed Collar inverse, finite Wall comparison, changed Pin refusal, predecessor Needle continuity, fixed HERE and prepared Coiling. Physical joins and the successor executable remain held or unavailable at readback.",
+      "evidence": {
+        "commit": "b0b3d0a529c97603c8583491146bc39835477730",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-needle-pinning/verification.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Fresh full 693-test exact executable suite with zero failures and one skip, four signed Collar cases, fixed Workshop/Coiling read and inherited documentary local conformity through Eighteenth.",
+      "evidence": {
+        "commit": "b0b3d0a529c97603c8583491146bc39835477730",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-needle-pinning/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Canonical Approach and prepared File Framing on pointer, touch and keyboard; fixed Camera, connected succession and separate ordinary private 39/20 verified.",
+      "evidence": {
+        "commit": "b0b3d0a529c97603c8583491146bc39835477730",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-needle-pinning/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Historical Workshop and predecessor sources preserved, including fixed optical misses, nested contact and unsatisfied installation scopes.",
+      "evidence": {
+        "commit": "b0b3d0a529c97603c8583491146bc39835477730",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-needle-pinning/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended",
+    "Installed fit, loaded support and actual material acquisition/receipt or consequence remain held",
+    "No public capture, persistence, integration, deployment, release or Human acceptance"
+  ]
+}
