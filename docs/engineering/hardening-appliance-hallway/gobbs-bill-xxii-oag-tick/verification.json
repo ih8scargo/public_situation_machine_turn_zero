@@ -52,8 +52,8 @@
         "pointingable"
       ],
       "realized": {
-        "current": 0.00003125,
-        "displacement": 0.00003125,
+        "current": 3.125e-05,
+        "displacement": 3.125e-05,
         "previous": 0,
         "velocity": 0.0075,
         "first_stop": 3.592112571238583,
@@ -228,7 +228,7 @@
       ],
       "realized": {
         "current": 3.5920813212385827,
-        "displacement": -0.000031250000000149214,
+        "displacement": -3.1250000000149214e-05,
         "previous": 3.592112571238583,
         "velocity": -0.0075,
         "first_stop": 0,
@@ -386,6 +386,174 @@
   },
   "prepared_footing_inverse_residuals": [
     0,
-    4.440892098500626E-16
-  ]
+    4.440892098500626e-16
+  ],
+  "connected_finite_comparison": {
+    "check": "test/browser/gobbs_finite_section.mjs",
+    "road_revision": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+    "road_edges_at_opening": [
+      [],
+      []
+    ],
+    "fitted_contact": null,
+    "returned": true
+  },
+  "connected_prepared_footings": {
+    "check": "test/browser/cr143_framing.mjs",
+    "served": "66627237dda268be0187a21cb9c54588f3e8c169",
+    "layouts": [
+      {
+        "layout": "pointer",
+        "unchanged": true,
+        "returned": true,
+        "turn": 0
+      },
+      {
+        "layout": "touch",
+        "unchanged": true,
+        "returned": true,
+        "turn": 0
+      },
+      {
+        "layout": "keyboard",
+        "unchanged": true,
+        "returned": true,
+        "turn": 0
+      }
+    ],
+    "trials": [
+      {
+        "relation": "within",
+        "carrier": "snail-radial-arc-v1/12",
+        "prior": "snail-radial-arc-v1/24",
+        "margins": [
+          0.06540667128785102,
+          0.015406671287851129
+        ],
+        "interval": [
+          -0.15173362761035483,
+          0.04
+        ],
+        "mounted": null,
+        "receipt": null,
+        "refused": true
+      },
+      {
+        "relation": "within",
+        "carrier": "snail-radial-arc-v1/24",
+        "prior": "snail-radial-arc-v1/12",
+        "margins": [
+          0.06834310678575548,
+          0.008582058108821664
+        ],
+        "interval": [
+          -0.15306870008210352,
+          0.04
+        ],
+        "mounted": null,
+        "receipt": null,
+        "refused": true
+      },
+      {
+        "relation": "alongside",
+        "carrier": "snail-radial-arc-v1/12",
+        "prior": "snail-radial-arc-v1/24",
+        "margins": [
+          0.06540667128785102,
+          0.015406671287851129
+        ],
+        "interval": null,
+        "mounted": null,
+        "receipt": null,
+        "refused": true
+      },
+      {
+        "relation": "alongside",
+        "carrier": "snail-radial-arc-v1/24",
+        "prior": "snail-radial-arc-v1/12",
+        "margins": [
+          0.06834310678575548,
+          0.008582058108821664
+        ],
+        "interval": null,
+        "mounted": null,
+        "receipt": null,
+        "refused": true
+      }
+    ],
+    "full_modeled_restep": "held at the two finite support poses"
+  },
+  "prepared_occurrence_followup": {
+    "candidate": "a9222705e0047ab2dfcd867ad55aefaf1acf4882",
+    "operands": {
+      "read_at": "66627237dda268be0187a21cb9c54588f3e8c169",
+      "file": {
+        "folder": "garden",
+        "id": "garden-notes",
+        "label": "Garden Notes",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "source": "priv/grounding/garden-notes.txt"
+      },
+      "mark": {
+        "address": 2,
+        "identity": "46173daa5ef3875afe97da68226ac3de5782e2b44af84845edf04c29d5bd19b9",
+        "mark": "N"
+      },
+      "current_turn": 2,
+      "authored_revision": "15c841dff8407a197a8be456d43283d973c0ba690724b24da5e5d0d6dbc70423",
+      "folder_path": [
+        "garden"
+      ],
+      "refused_equal_glyph_identity": "517e82f7566b3c4458d83a070902cf99053ca86a92f7ed0c9baa53399711fa4f",
+      "road_revision": "2a2e2e21eae1c092767237864194101d740ce142b25ea6315d4160c2b9467b17",
+      "signed_pocket": "rooming:pretend/01/pocketing/02",
+      "preceding_turn": 1,
+      "retained_needle": {
+        "source": {
+          "reference": "eighteenth:configuration/here/9",
+          "source": {
+            "entry": "rail-line/9",
+            "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+            "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+          }
+        },
+        "occasion": 12,
+        "purchase": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "shaft": [
+          [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          [
+            2.3,
+            1.55,
+            -1.4
+          ]
+        ],
+        "pinning": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "fitted_contact": null
+      }
+    },
+    "mix_precommit": {
+      "result": "passed",
+      "tests": 683,
+      "failures": 0,
+      "skipped": 1
+    },
+    "inherited_postflight": {
+      "result": "passed",
+      "return_commit": "5ad2da100cee4f973a4f8c52fb0a02cfc4ea7e08",
+      "browser_runtime": "Chromium with a short socket directory in the selected Cloud workspace",
+      "completed_through": "Eighteenth conformity"
+    }
+  }
 }
