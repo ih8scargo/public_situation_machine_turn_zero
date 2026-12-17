@@ -268,7 +268,8 @@ try {
   await press(control("conditioning-return"))
   assert.equal(await gallery.textContent(), "")
   assert.deepEqual(await view(), beforeGallery)
-  const refused = await send("at-rest-native-iii", {action: "material-lock"})
+  const refused = await send("at-rest-native-iii", {action: "restep-sweep", token: "unarmed",
+    face: "A", from: [300, 0], toward: [300, 54]})
   assert.ok(refused.refusal)
   assert.deepEqual(await view(), beforeGallery)
   const accepted = await send("at-rest-harbor-exchange",
