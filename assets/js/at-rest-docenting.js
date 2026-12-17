@@ -638,7 +638,7 @@ export class AtRestDocenting {
     const archway = acquired?.archway
     const originating = archway?.from?.point
     this.element("bearinging").textContent = archway
-      ? `ZEROETH Bearinging · ${archway.zeroeth}${originating ? ` Signed FROM ${coordinate(originating)}.` : ""} ${archway.incoming ? `${archway.incoming.inscription} ${archway.incoming.receipt.bearing}° → ` : ""}${archway.outgoing.inscription} ${archway.outgoing.receipt.bearing}°.`
+      ? `ZEROETH Bearinging · ${archway.zeroeth}${originating ? ` Signed FROM ${coordinate(originating)}.` : ""} ${[archway.incoming, archway.outgoing].filter(Boolean).map(office => `${office.inscription} · ${office.relation} · ${office.receipt.bearing}°`).join(" → ")}.`
       : "ZEROETH Bearinging · originating ALONG THROUGH for the Human’s FROM Standing and toward its succeeding standing."
     this.element("pointer").hidden = stop?.office !== "draft"
     this.renderCourseControls()

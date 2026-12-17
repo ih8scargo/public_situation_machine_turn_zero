@@ -37,15 +37,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.TerminalBearinging do
       incoming:
         if(transfer,
           do: %{
-            inscription: "THIS ONE BEARINGING ARCHWAY FOR STANDING UP FROM UNDER FROM HERE.",
+            inscription: "THIS ONE BEARINGING ARCHWAY",
+            relation: "HERE OVER ACROSS HERE",
             receipt: transfer.terminal,
             address: transfer.terminal_address,
             frame: transfer.charts["A"].terminal
           }
         ),
       outgoing: %{
-        inscription:
-          "THIS ONE OTHER BEARINGING ARCHWAY FOR STANDING UP OVER ACROSS FROM HERE, FROM WITHIN FROM HERE.",
+        inscription: "THIS ONE OTHER BEARINGING ARCHWAY",
+        relation: "OVER ACROSS FROM HERE TOWARD THERE",
         receipt: Map.take(receipt, ~w(turn material revision bearing)),
         frame: get_in(receipt, ["needles", "toward"])
       }

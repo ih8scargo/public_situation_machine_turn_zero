@@ -110,6 +110,12 @@
 }
 
 .at-rest-aperture canvas:active { cursor: grabbing; }
+.at-rest-local-regard video,
+.at-rest-local-regard img {
+  max-width: 100%;
+  max-height: 50dvh;
+  object-fit: contain;
+}
 .at-rest-aperture canvas:focus-visible { outline-offset: -3px; }
 
 .at-rest-aperture-caption {

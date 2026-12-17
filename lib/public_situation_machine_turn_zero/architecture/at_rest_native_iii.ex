@@ -2,10 +2,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
   @moduledoc "Ordinary inaugural Holding, directed ROOMING and signed Confirmationing."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    Computatorium,
     FurnishingSurface,
     InauguralComingAboard,
     ResponsiveApproach,
-    StandingLandinging
+    StandingLandinging,
+    TraversalingPurchase
   }
 
   alias PublicSituationMachineTurnZero.Grounding
@@ -22,6 +24,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
 
     %{
       phase: if(phase == "within" && room, do: "rooming", else: phase),
+      preparation: preparation(phase),
       door: room && Map.take(room, ~w(id floorSource thresholdSource tableSource)),
       prospect:
         cond do
@@ -45,6 +48,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
       successor_receipt: receipts.successor
     }
   end
+
+  defp preparation("seated") do
+    halves =
+      Computatorium.registration().inscriptions
+      |> Enum.filter(&(&1.id in ["half-here", "half-across"]))
+      |> Enum.map(&Map.take(&1, [:office, :source, :points]))
+
+    %{
+      machine_piece: "seated-human",
+      cob: "bodily-cob",
+      needle: TraversalingPurchase.medium()["needle"],
+      half_offices: halves,
+      opening_slice: %{rooming: 1, pocketing: 1, phase: "prepared"}
+    }
+  end
+
+  defp preparation(_), do: nil
 
   def operate(owner, cards, _local, %{"action" => "touch"}, _selected) do
     with "rest" <- InauguralComingAboard.phase(cards),

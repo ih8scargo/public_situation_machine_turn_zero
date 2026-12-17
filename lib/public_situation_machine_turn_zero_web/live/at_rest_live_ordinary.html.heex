@@ -112,7 +112,7 @@
       <details id="at-rest-native-iii" class="at-rest-help at-rest-rehearsal" phx-update="ignore">
         <summary>Come Aboard</summary>
         <div class="at-rest-rehearsal-instrument">
-          <button type="button" data-native-iii="touch">TOUCH · Come Aboard</button>
+          <button type="button" data-native-iii="touch">TOUCH · Inaugural PUFFING</button>
           <div id="at-rest-native-doors" class="at-rest-native-doors" hidden>
             <%= for {door, ordinal} <- Enum.with_index(Enum.filter(@scene.things, &String.starts_with?(&1.id, "ROOMING/")), 1) do %>
               <button type="button" data-native-door={door.id} aria-pressed="false">Door {ordinal}</button>
@@ -135,6 +135,10 @@
           <button type="button" data-native-iii="reclasp-unstaged" hidden>RE-CLASP without material</button>
         </div>
         <p id="at-rest-native-status" role="status">AT REST</p>
+        <div id="at-rest-native-preparation" hidden>
+          <p>Prepared Needle · ROOMING ONE · POCKETING ONE</p>
+          <ul></ul>
+        </div>
         <p id="at-rest-restep-status" role="status"></p>
       </details>
       <details :if={@succession} id="at-rest-understage" class="at-rest-help" phx-update="ignore">
@@ -760,6 +764,15 @@
     <section id="at-rest-staging" class="at-rest-staging" aria-label="STAGING">
       <div class="at-rest-square-space">
         <div id="at-rest-hook" phx-hook=".AtRestAperture" phx-update="ignore">
+          <details :if={@succession} id="at-rest-local-regard" class="at-rest-local-regard">
+            <summary>Regard my surroundings</summary>
+            <button type="button" data-local-regard="start">Use this device’s camera</button>
+            <button type="button" data-local-regard="hold" hidden>Hold this frame here</button>
+            <button type="button" data-local-regard="return">Return</button>
+            <p data-local-regard="status" role="status">This view stays on this device.</p>
+            <video aria-label="Local camera Regard" muted playsinline hidden></video>
+            <img alt="Held local Regard" hidden />
+          </details>
           <div id="at-rest-aperture" class="at-rest-aperture">
             <canvas
               id="at-rest-canvas"

@@ -24,6 +24,7 @@ import {AtRestTamping, RoundaboutRegarding} from "./at-rest-roundabout"
 import {AtRestTablePlane} from "./at-rest-table-plane"
 import {AtRestUndulation} from "./at-rest-undulation"
 import {AtRestSounding} from "./at-rest-sounding"
+import {bindLocalRegard} from "./at-rest-local-regard"
 import {fountainGaugeGeometry} from "../../docs/architecture/inspectioning/one-working-machine/fountain-geometry.mjs"
 
 const vector = values => new THREE.Vector3(...values)
@@ -230,7 +231,10 @@ class Aperture {
     })
     for (const id of ["coming-aboard", "native-iii"]) this.element(id)?.addEventListener("toggle", event => {
       if (!event.currentTarget.open) this.cancelRehearsalGesture()
+      if (id === "native-iii") this.renderInauguralPreparation()
     }, {signal: this.abort.signal})
+    const localRegard = this.element("local-regard")
+    if (localRegard) bindLocalRegard(localRegard, this.abort.signal)
     this.listen(this.element("reopen-retained"), "click", () => this.toggleRetained())
     this.listen(this.element("out-bearing"), "click", () => this.toggleBearing(this.selected))
     this.listen(this.element("ninth-measure"), "click", () => this.inspectPerch())
@@ -1885,6 +1889,10 @@ class Aperture {
       } else if (this.context?.restep?.prepared && !this.context.restep.token &&
           (contact.thing === "projectioning-cross" || (!contact.thing && this.hitIds(event, true)[0] === "projectioning-cross"))) {
         this.nativeAction("material-lock")
+      } else if (!this.roomingRegard && !contact.thing && this.native.phase === "rest" &&
+          this.context?.standing.identity === "recognized" && this.element("native-iii").open &&
+          this.hitIds(event)[0] === "seated-human") {
+        this.nativeAction("touch")
       } else if (contact.thing) this.select(contact.thing)
       else if (!this.tablePlane?.pickThree(event)) this.pick(event)
     }
@@ -3122,7 +3130,7 @@ class Aperture {
     this.theatreMode = mode
     this.theatre.show(mode)
     this.stageLight.visible = mode === "machine"
-    for (const drawing of [this.nativeCross,this.comparisonMesh]) {
+    for (const drawing of [this.nativeCross, this.comparisonMesh, this.inauguralDrawing]) {
       if (drawing) drawing.visible = mode === "machine"
     }
     this.aperture.dataset.theatre = mode
@@ -3326,6 +3334,7 @@ class Aperture {
   }
 
   nativeAction(action, data = {}) {
+    if (action === "touch" && (!this.context || this.inauguralTouch)) return
     if (action === "reclasp-unstaged") {
       this.closeArchitecture()
       this.element("restep-status").textContent = "RE-CLASPING · AT REST. Material standing retained."
@@ -3370,6 +3379,7 @@ class Aperture {
     const params = {action, ...data}
     if (action === "touch" && !this.nativeView)
       this.nativeView = {...this.model.view, center: this.model.view.center.clone()}
+    if (action === "touch") this.inauguralTouch = true
     if (action === "pocket") params.address = [0, 0]
     if (action === "successor" && this.native.successor) {
       const view = this.model.view
@@ -3381,6 +3391,7 @@ class Aperture {
       token: this.native.token, face: this.reciprocalNinth ? "B" : "A"
     })
     this.sendPreference("at-rest-native-iii", params, reply => {
+      if (action === "touch") this.inauguralTouch = false
       if (reply.context) this.acceptReply({context:reply.context})
       if (reply.refusal) {
         const target = action.startsWith("material-") || action === "restep-sweep" ?
@@ -3419,6 +3430,7 @@ class Aperture {
   }
 
   renderNative() {
+    this.renderInauguralPreparation()
     const native = this.native
     const panel = this.element("native-iii")
     const rooming = native.phase === "rooming"
@@ -3454,7 +3466,7 @@ class Aperture {
     const doorOrdinal = Number(native.door?.id.split("/")[1])
     const notes = {
       rest: "AT REST",
-      seated: "POOF · Draw the signed SWIRL in the aperture.",
+      seated: "Inaugural PUFFING · draw the signed SWIRL to Regard FROM WITHIN.",
       within: "FROM WITHIN · Elect a Gallery Door.",
       rooming: native.token ? `ROOMING ${doorOrdinal} · HERE Square open · Cross locked for Confirmationing.` :
         native.prospect ? `ROOMING ${doorOrdinal} · Cross unlocked toward Pocketing 1.` :
@@ -3519,6 +3531,35 @@ class Aperture {
     panel.dataset.phase = native.phase
     panel.dataset.hereOpen = String(Boolean(native.token))
     this.renderNativeCross(native.prospect || native.receipt ? native.table : null)
+  }
+
+  renderInauguralPreparation() {
+    const panel = this.element("native-preparation")
+    if (!panel) return
+    const prepared = this.element("native-iii").open ? this.native.preparation : null
+    panel.hidden = !prepared
+    if (this.inauguralDrawing) {
+      this.inauguralDrawing.removeFromParent()
+      discard(this.inauguralDrawing)
+      this.inauguralDrawing = null
+    }
+    if (prepared) {
+      const labels = prepared.half_offices.map(({office}) => {
+        const item = document.createElement("li")
+        item.textContent = office
+        return item
+      })
+      panel.querySelector("ul").replaceChildren(...labels)
+      if (this.scene) {
+        this.inauguralDrawing = new THREE.Group()
+        this.inauguralDrawing.visible = this.theatreMode === "machine"
+        this.inauguralDrawing.add(stroke(prepared.needle, accent, {dashed: true}))
+        for (const half of prepared.half_offices)
+          this.inauguralDrawing.add(stroke(half.points, 0x83dfd3))
+        this.scene.add(this.inauguralDrawing)
+      }
+    }
+    if (this.scene) this.invalidate()
   }
 
   renderNativeCross(table) {
@@ -3892,6 +3933,7 @@ export const AtRestAperture = {
   disconnected() {
     this.encompassing?.disconnected()
     this.appliance.nativeDoorRequest = null
+    this.appliance.inauguralTouch = false
     this.appliance.conjointRegard?.disconnect()
     this.appliance.cancelGroundward(false)
     this.appliance.cancelInput()

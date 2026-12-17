@@ -104,7 +104,8 @@ export class TwoOriginsRegarding {
     if (office === "computering") return reading.real_real.standing + " " + reading.door_assignment.required
     const {archway} = this.aperture.context?.restep?.acquired ?? {}
     return [`Signed terminal through Head in chart ${reading.chart}.`,
-      archway?.incoming?.inscription, archway?.outgoing.inscription,
+      archway?.incoming?.inscription, archway?.incoming?.relation,
+      archway?.outgoing.inscription, archway?.outgoing.relation,
       reading.following_lanterning.required, "Mounted terminal and Landing receipt remain HELD."].filter(Boolean).join(" ")
   }
 
