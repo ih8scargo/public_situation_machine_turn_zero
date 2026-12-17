@@ -392,3 +392,5 @@ The two ordinary synthetic owners saved independent Files and returned through t
 ### Bill Green the Twenty-Second · Strategic Reciprocal Standing and OAG Surfacing
 
 [Receiving Return](bill-xxii-reciprocal-standing-oag/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-reciprocal-standing-oag/entry.json). The Human elected one continuing Teacher–Student undertaking. The signed straight SIX Return, FIVE, two Footings, owner-local apparatus and actual TURN-bound Surfacing each have an appointed scope. **AT REST YELLOW.**
+
+The same 39/20 lesson readback recovered the prepared centered straight SIX Return and native Purchasing Point FIVE in both expressions. Historical TURN 2→3 and the separate Footing references verify their own bounds. TURN ZERO leaves the actual lesson Footings, loaded O₁/FIVE, YT offset, supported ROOMING and consequential receipt held. [Dimensioned Return](bill-xxii-reciprocal-standing-oag/README.md) · [Signed operands](bill-xxii-reciprocal-standing-oag/operands.json) · [CSV office mapping](bill-xxii-reciprocal-standing-oag/operand-register.csv)
