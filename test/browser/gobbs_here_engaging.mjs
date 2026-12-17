@@ -159,11 +159,23 @@ function checked(a, b, file) {
       close(cross(first, second), third)
     }
   }
+  const operands = p => ({
+    chart: p.chart, here: p.here, two: p.two, bearing: p.bearing,
+    receiver: p.receiver, ninth: p.ninth, seventh: p.seventh,
+    tableDirection: p.fifth.direction,
+    tableEntryOutward: p.fifth.entry.outward, tableExitOutward: p.fifth.exit.outward,
+    tableEntryCut: p.fifth.entry.rim_cut, tableExitCut: p.fifth.exit.rim_cut,
+    head: p.holding_zeroes.head,
+    tail: {point: p.holding_zeroes.tail.point, edge: p.holding_zeroes.tail.edge,
+      source: p.holding_zeroes.tail.source, actualPinning: p.holding_zeroes.tail.actual_pinning},
+    roadStations: [0, 3, 8, 17, 18, 24].map(index => p.road.letters[index])
+  })
   return {file: a.file, developed: a.road.developed, closureGap: a.road.closure_gap,
-    nativeLetterCount: ids.length, table: {depth: a.fifth.depth, area: a.fifth.entry.area,
-      hereToTwoAlignment: a.fifth.here_to_two_alignment,
-      entryRimCut: a.fifth.entry.rim_cut[0].length, exitRimCut: a.fifth.exit.rim_cut[0].length}, turn: a.turn,
-    maximumInverseResidual: Math.max(b.receiver.inverse_residual, b.road.inverse_residual)}
+    nativeLetterCount: ids.length, addressOrder: ids, table: {depth: a.fifth.depth, area: a.fifth.entry.area,
+      source: a.fifth.source, hereToTwoAlignment: a.fifth.here_to_two_alignment}, turn: a.turn,
+    prospective: a.prospective, materialReceipt: a.material_receipt, newOccupancy: a.new_occupancy, tone: a.tone,
+    maximumInverseResidual: Math.max(b.receiver.inverse_residual, b.road.inverse_residual),
+    operands: [operands(a), operands(b)]}
 }
 
 try {
@@ -208,7 +220,7 @@ try {
   evidence.refusals = ["foreign token", "foreign local reference", "foreign Holding", "unknown chart",
     "swapped receiver corner order", "stale receiver", "returned token", "replaced File draft"]
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify(evidence, null, 2) + "\n")
-  console.log(JSON.stringify(evidence))
+  console.log(JSON.stringify({build, verifiedProfiles: evidence.profiles.length, refusals: evidence.refusals}))
 } finally {
   await browser.close()
 }
