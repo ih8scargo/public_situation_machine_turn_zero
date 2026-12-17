@@ -1,0 +1,534 @@
+{
+  "entry": {
+    "commit": "2117b1c38a5578981ecbf064f4ca9395648a8236",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-storybooking-phoenix/entry.json"
+  },
+  "candidate": "64a79fd93b0247d932597b92a329e828347ab19e",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-storybooking-phoenix/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-storybooking-phoenix/README.md",
+    "docs/engineering/hardening-appliance-hallway/earline-storybooking-phoenix/crosswalk.md",
+    "docs/engineering/hardening-appliance-hallway/earline-storybooking-phoenix/inventory.json",
+    "docs/engineering/hardening-appliance-hallway/earline-storybooking-phoenix/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "0ec8d8c506b3a6736f467ecb01c98bc6689ac7e8",
+    "profile": "Documentation-only Earline branch; current Gobbs peer executable inspected separately at exact application revision"
+  },
+  "register": {
+    "commit": "64a79fd93b0247d932597b92a329e828347ab19e",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Preserve quiet visible and elected audio, and the existing owner-scoped Lanterning, observation and Hailing distinctions. No external or consequential authority is added."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Preserve quiet visible and elected audio, and the existing owner-scoped Lanterning, observation and Hailing distinctions. No external or consequential authority is added."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Preserve quiet visible and elected audio, and the existing owner-scoped Lanterning, observation and Hailing distinctions. No external or consequential authority is added."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Preserve quiet visible and elected audio, and the existing owner-scoped Lanterning, observation and Hailing distinctions. No external or consequential authority is added."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Preserve quiet visible and elected audio, and the existing owner-scoped Lanterning, observation and Hailing distinctions. No external or consequential authority is added."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Preserve prepared material and ledger identity. Finite issue, mounted support, actual B carriage and material PINNING retain their current holds."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Keep the existing paired chart, addressed events, near/Crossing separated purchases and signed circuit. Local labels and native aperture change readouts remain plan proposals."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Preserve owner-local saved source, aperture selection and the one signed writer. The current HERE/TWO bounded read and the ten-Card Line carry their scoped witnesses."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Preserve signed standing, local camera control, reciprocal framing and exact Return. Keep the Cross LOCK and originating sweep as the ordinary guarded succession."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "The exact December 13 inventory and current Human PRINT, corrective addendum, role records and advancing executable sources were read back.",
+      "evidence": {
+        "commit": "64a79fd93b0247d932597b92a329e828347ab19e",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-storybooking-phoenix/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "All 86 inherited offices and ten supplemental leads were reconciled. The detached reciprocal aperture and source/receipt budgets retained their distinct scopes.",
+      "evidence": {
+        "commit": "64a79fd93b0247d932597b92a329e828347ab19e",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-storybooking-phoenix/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Inherited preflight, 17 ExUnit and four JavaScript tests, 86-row identity/order, source link and Markdown checks passed.",
+      "evidence": {
+        "commit": "64a79fd93b0247d932597b92a329e828347ab19e",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-storybooking-phoenix/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Keyboard, touch and pointer exercised retired Pedal refusal, guarded Cross and exact Return. The signed score course and the advancing owner-local HERE fixture passed in the reported layouts.",
+      "evidence": {
+        "commit": "64a79fd93b0247d932597b92a329e828347ab19e",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-storybooking-phoenix/README.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact scope readback accounts for the documentation paths only and the inherited Invariants, application and archive sources.",
+      "evidence": {
+        "commit": "64a79fd93b0247d932597b92a329e828347ab19e",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-storybooking-phoenix/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Existing AT REST geometry and material fit qualifications",
+    "Human Furnishing acceptance and consequential operations",
+    "Private Holding custody, integration, deployment and release"
+  ]
+}
