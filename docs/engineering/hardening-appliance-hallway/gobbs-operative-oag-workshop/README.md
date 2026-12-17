@@ -23,7 +23,7 @@ Bill’s exact workshop supplies `flick-to-approach-v2` and the separately signe
 
 ## 3. Developmental source inventory and next scope
 
-The [workshop inventory for Bill and Earline](workshop-inventory.md) identifies the existing signal and optional output surfaces, exact authored Letter Caging, lexical range/re-election, scoped Pathway and Hailing, and the limits of the registered Floatationing and known web localities. The native Pathway fixture guards a private authored derivative and optional receipt. Its schema supplies no external connection witness. The smallest future workshop is conditional on the peers’ qualified source Returns and a separate appointment. This round adds source-addressed documentation and a detached deterministic witness. The application remains on the held executable source.
+The [workshop inventory for Bill and Earline](workshop-inventory.md) identifies the existing signal and optional output surfaces, exact authored Letter Caging, lexical range/re-election, scoped Pathway and Hailing, and the limits of the registered Floatationing and known web localities. The native Pathway fixture guards a private authored derivative and optional receipt. Its schema supplies no external connection witness. Earline’s qualified offline cases support a proposal for one separately appointed local Pathway workshop. Bill’s developmental signal and lexical qualification is still at Receiving. This round adds source-addressed documentation and a detached deterministic witness. The application remains on the held executable source.
 
 [Invariants Return](../../../architecture/constitutional-invariants/rounds/gobbs-operative-oag-workshop/return.json) · [Hallway Return](../returns/gobbs-operative-oag-workshop.json)
 
