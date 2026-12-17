@@ -49,21 +49,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.ZerothIssuing do
   end
 
   defp filed(cards, turn, holding, owner_scope, resolve) do
+    receipt = turn["reciprocalSuccession"]
+
     with %{
            "material" => material,
            "revision" => term,
-           "authoredMarks" => %{"source" => %{"descriptor" => file, "path" => path}},
-           "authoredOrigin" => %{
-             "kind" => "groundward-file",
-             "holding" => ^holding,
-             "ownerScope" => ^owner_scope,
-             "descriptor" => ^file,
-             "folderPath" => ^path,
-             "material" => ^material,
-             "authoredRevision" => ^term,
-             "acquisition" => %{"turn" => index, "identity" => identity}
-           }
-         } <- turn["reciprocalSuccession"],
+           "authoredMarks" => %{"source" => %{"descriptor" => file, "path" => path}}
+         } <- receipt,
+         %{
+           "kind" => "groundward-file",
+           "holding" => ^holding,
+           "ownerScope" => ^owner_scope,
+           "descriptor" => ^file,
+           "folderPath" => ^path,
+           "material" => ^material,
+           "authoredRevision" => ^term,
+           "acquisition" => %{"turn" => index, "identity" => identity}
+         } <- receipt["authoredOrigin"],
          true <- index == turn["index"] and is_binary(identity),
          %{"occasion" => occasion} <- Enum.find(cards["versions"], &(&1["id"] == material)),
          true <- is_integer(occasion) and occasion > 0 and occasion <= cards["sequence"],
