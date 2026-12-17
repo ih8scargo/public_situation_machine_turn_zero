@@ -1,0 +1,1219 @@
+{
+  "observed_application": "d097f98fae49560eccb18d6e3565a58ccdc70c2b",
+  "workshop_appointment": "7dd9e7eb9cd16058430681bac425dd48de3e4350",
+  "seventh_seam_appointment": "4202b6834c64628fa92e01b737862f9088e3bb75",
+  "human_delivery": "Direct Atlas puzzle request and subsequent pinned SEVENTH SEAM delivery in the active thread",
+  "source_digests": {
+    "docs/architecture/inspectioning/machine-atlas/junctions.md": "f4bf2af47a46ca0cf2f7ee12b4764c5101a48c8d92deec38f2b0a312c2750f75",
+    "docs/architecture/inspectioning/machine-atlas/second/junctions.md": "77b622f8d274e1d16dd2a78802abeb1c0dd4fe2a5c8374db3eb0167a4cf8778c",
+    "docs/architecture/inspectioning/machine-atlas/third/interim-constitutional-analysis.md": "961b1f51b754de9413725a2e8371af006484158cf14964716d8702d56883ebc1",
+    "docs/architecture/inspectioning/machine-atlas/third/perch-plates/measurements.json": "bc791c1b21fbe5a3fb1ae9b0ca0834e852b54695844b3e1b4bd0197bb699d31d",
+    "docs/architecture/inspectioning/machine-atlas/third/joints-witness.json": "2e59f95a3e14e5d41a6437b3e285215db905781ecfce00f0bfa36f4c7301866e",
+    "docs/architecture/inspectioning/machine-atlas/source-world.json": "005843413b5f5d04348e5b2a6e588db9235c458fc035eeae21412ee16ec1adc7"
+  },
+  "drawing_sha256": "4049c738bc5d3766e4a5d5ef08d0049a34826cafd6fdc77af39afc482030fed4",
+  "coverage": {
+    "Atlas I \u00b7 J01\u2013J08": 8,
+    "Atlas II \u00b7 J01\u2013J08": 8,
+    "Atlas III \u00b7 A\u2013Z": 26,
+    "Later returns \u00b7 remaining cross-joints": 17,
+    "December 16 \u00b7 The two .01 offices through the SEVENTH S-E-A-M": 6
+  },
+  "a": {
+    "table_camera": {
+      "source": "twentieth-c-relationings.json#/tongue/cup/centers",
+      "displacement": [
+        0,
+        3,
+        0
+      ],
+      "finished_table": [
+        6,
+        3.02,
+        -2
+      ],
+      "invariant_camera": [
+        6,
+        6,
+        -2
+      ],
+      "structural_table": [
+        6,
+        3,
+        -2
+      ]
+    },
+    "cabinet": [
+      [
+        4.5,
+        0,
+        -3.5
+      ],
+      [
+        7.5,
+        3,
+        -0.5
+      ]
+    ],
+    "fixed_frames": {
+      "eight": [
+        [
+          0.5,
+          0,
+          -6.5
+        ],
+        [
+          8.5,
+          8,
+          1.5
+        ]
+      ],
+      "fixed": {
+        "flat": {
+          "endpoints": [
+            [
+              3,
+              2.4,
+              -4
+            ],
+            [
+              3,
+              2.4,
+              2
+            ]
+          ],
+          "signed_distance": [
+            -3,
+            3
+          ],
+          "wall": [
+            3,
+            2.4,
+            -1
+          ]
+        },
+        "longhouse": {
+          "distance": 1.5,
+          "endpoint": [
+            3,
+            1.63,
+            -1.5
+          ],
+          "origin": [
+            3,
+            1.63,
+            -3
+          ]
+        },
+        "post": [
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            6,
+            -3
+          ]
+        ],
+        "wall": {
+          "id": "projectioning-wall:axle-rear",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "points": [
+            [
+              2.94,
+              0,
+              -3.06
+            ],
+            [
+              2.94,
+              0.94,
+              -3.06
+            ],
+            [
+              3.06,
+              0.94,
+              -3.06
+            ],
+            [
+              3.06,
+              0,
+              -3.06
+            ]
+          ]
+        },
+        "zero_one": [
+          [
+            3,
+            0,
+            -2
+          ],
+          [
+            3,
+            0,
+            -3
+          ],
+          [
+            3,
+            1,
+            -3
+          ]
+        ]
+      },
+      "six": [
+        [
+          1.5,
+          0,
+          -5.5
+        ],
+        [
+          7.5,
+          6,
+          0.5
+        ]
+      ]
+    },
+    "ninth": {
+      "reference": "perch-plates/measurements.json#/perchTrial",
+      "fitted_mount": null,
+      "joining": [
+        [
+          3,
+          8,
+          -3
+        ],
+        [
+          4.5,
+          8.0,
+          0.0
+        ]
+      ],
+      "down_for_regarding": [
+        [
+          4.5,
+          8.0,
+          0.0
+        ],
+        [
+          4.5,
+          6.5,
+          1.5
+        ]
+      ],
+      "elevation_degrees": -45.0,
+      "historical_slate_refusal": [
+        3,
+        8,
+        -6.635
+      ],
+      "opening": [
+        4.5,
+        6.5,
+        1.5
+      ],
+      "perch": [
+        4.5,
+        8.0,
+        0.0
+      ],
+      "reciprocal": [
+        [
+          4.5,
+          6.5,
+          1.5
+        ],
+        [
+          4.5,
+          8.0,
+          0.0
+        ]
+      ],
+      "signed_direction": [
+        0.0,
+        -0.7071067811865476,
+        0.7071067811865476
+      ],
+      "translation_from_rail": [
+        1.5,
+        0.0,
+        3.0
+      ],
+      "world_source": "source-world.json#/eight"
+    },
+    "native_read_plate_origin": [
+      1.97,
+      3.91,
+      -1.0
+    ],
+    "ordinary_table": [
+      3.7507660503249376,
+      1.025,
+      -0.017704853047303033
+    ],
+    "eye": [
+      3.0,
+      1.63,
+      -3.0
+    ]
+  },
+  "halves": {
+    "a": [
+      [
+        [
+          3,
+          1,
+          -3
+        ],
+        [
+          3.0,
+          1.0,
+          -3.5
+        ]
+      ],
+      [
+        [
+          3.0,
+          1.0,
+          -3.5
+        ],
+        [
+          3.5,
+          1.0,
+          -3.5
+        ]
+      ]
+    ],
+    "b": [
+      [
+        [
+          6.0,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        [
+          6.0,
+          1.5199999999999996,
+          -0.6000000000000001
+        ]
+      ],
+      [
+        [
+          6.0,
+          1.5199999999999996,
+          -0.6000000000000001
+        ],
+        [
+          6.5,
+          1.5199999999999996,
+          -0.6000000000000001
+        ]
+      ]
+    ],
+    "independent_table_half": {
+      "b": [
+        [
+          9.0,
+          3.0199999999999996,
+          -2.62
+        ],
+        [
+          9.0,
+          2.5199999999999996,
+          -2.62
+        ]
+      ],
+      "a": [
+        [
+          6,
+          3.02,
+          -2
+        ],
+        [
+          6,
+          3.02,
+          -2.5
+        ]
+      ],
+      "source": "Finished Table to the EIGHT midplane",
+      "extent": -0.5
+    }
+  },
+  "receiver": {
+    "a_turn": 1,
+    "b_turn": 0,
+    "a_here": [
+      4.1609359488049815,
+      1.63,
+      -2.0501433146141057
+    ],
+    "b_here": [
+      7.1609359488049815,
+      2.969856685385894,
+      -1.23
+    ],
+    "b_chart_basis": {
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "native": [
+        3,
+        2.4,
+        -1
+      ],
+      "source": "seventeenth-c-quarter.mjs \u00b7 proper \u221290\u00b0 X image and ONE UP",
+      "table": [
+        6,
+        4.02,
+        -2
+      ]
+    },
+    "b_native_table_rim_registered_at_this_occurrence": false,
+    "a_screen_in_b": [
+      [
+        8.903845430046717,
+        6.022578160019765,
+        0.77
+      ],
+      [
+        8.0928772022243,
+        2.1056494482019756,
+        0.77
+      ],
+      [
+        8.0928772022243,
+        2.1056494482019756,
+        -3.23
+      ],
+      [
+        8.903845430046717,
+        6.022578160019765,
+        -3.23
+      ]
+    ],
+    "b_own_screen": [
+      [
+        7.231885735620983,
+        5.612028402517512,
+        0.77
+      ],
+      [
+        9.764836896650033,
+        2.516199205704228,
+        0.77
+      ],
+      [
+        9.764836896650033,
+        2.516199205704228,
+        -3.23
+      ],
+      [
+        7.231885735620983,
+        5.612028402517512,
+        -3.23
+      ]
+    ],
+    "b_own_section": [
+      [
+        8.560557190255125,
+        6.699123229036355,
+        -0.20391179531369774
+      ],
+      [
+        11.093508351284175,
+        3.6032940322230713,
+        -0.20391179531369774
+      ],
+      [
+        8.436165442015891,
+        1.429104379185385,
+        -2.2560882046863022
+      ],
+      [
+        5.903214280986841,
+        4.524933575998669,
+        -2.2560882046863022
+      ]
+    ],
+    "normal_separation_degrees": 50.9867599092044,
+    "b_parameters": [
+      -0.16103291647867055,
+      -0.00674368589596308,
+      -0.3389670835213292,
+      -0.4932563141040366
+    ],
+    "independent_shared_cut": {
+      "origin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "kind": "line",
+      "area": 0.0,
+      "boundary": [
+        [
+          5.498361316135508,
+          3.63,
+          -0.9558861958891294
+        ],
+        [
+          5.498361316135508,
+          -0.3700000000000001,
+          -0.9558861958891294
+        ]
+      ]
+    }
+  },
+  "seventh": {
+    "+1": {
+      "b": {
+        "bar": {
+          "grip": [
+            6.4,
+            4.02,
+            -0.7
+          ],
+          "lockings": {
+            "ACROSS": "free",
+            "OUT": "held",
+            "UP": "held"
+          },
+          "order": [
+            "FOUR",
+            "THREE"
+          ],
+          "signedNormal": 0.3920792079207921
+        },
+        "seam": {
+          "nativeFold": {
+            "bar": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1\u21922",
+              "point": [
+                6.4,
+                3.9834756659547086,
+                -0.6200006435950074
+              ],
+              "from": [
+                6.4,
+                3.9834756659547086,
+                -0.6200006435950074
+              ],
+              "residual": 0.08794273138051287,
+              "closest": [
+                6.4,
+                4.02,
+                -0.7
+              ],
+              "toward": [
+                6.4,
+                3.9430699447028688,
+                -0.5418898140463235
+              ],
+              "parameter": 0
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0\u21921",
+                "point": [
+                  6.4,
+                  4.02,
+                  -0.7
+                ],
+                "from": [
+                  6.4,
+                  4.02,
+                  -0.7
+                ],
+                "residual": 0.0,
+                "closest": [
+                  6.4,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  6.4,
+                  3.9834756659547086,
+                  -0.6200006435950074
+                ],
+                "parameter": 0
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "point": [
+                  6.4,
+                  4.02,
+                  -0.7
+                ],
+                "from": [
+                  6.4,
+                  3.837277656989899,
+                  -0.7289403760324427
+                ],
+                "residual": 0.0,
+                "closest": [
+                  6.4,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  6.4,
+                  4.133584159168441,
+                  -0.6820100365203734
+                ],
+                "parameter": 0.6166666666666663
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "prospectiveNearest": {
+            "address": "/stations/4\u21925",
+            "point": [
+              8.756958616748635,
+              4.097039453394237,
+              -1.3796621835357894
+            ],
+            "from": [
+              8.439645899706738,
+              3.9860909514379177,
+              -1.7456381247311579
+            ],
+            "residual": 1.0202264986648442,
+            "closest": [
+              8.0,
+              4.02,
+              -0.7
+            ],
+            "toward": [
+              8.898361316135508,
+              4.146480956450927,
+              -1.2165739011684495
+            ],
+            "parameter": 0.691741994442364
+          }
+        }
+      },
+      "a": {
+        "bar": {
+          "grip": [
+            3.4,
+            1.0999999999999999,
+            -1.0
+          ],
+          "lockings": {
+            "ACROSS": "free",
+            "OUT": "held",
+            "UP": "held"
+          },
+          "order": [
+            "THREE",
+            "FOUR"
+          ],
+          "signedNormal": 0.3920792079207921
+        },
+        "seam": {
+          "nativeFold": {
+            "bar": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1\u21922",
+              "point": [
+                3.4,
+                1.0200006435950073,
+                -1.0365243340452912
+              ],
+              "from": [
+                3.4,
+                1.0200006435950073,
+                -1.0365243340452912
+              ],
+              "residual": 0.08794273138051287,
+              "closest": [
+                3.4,
+                1.0999999999999999,
+                -1.0
+              ],
+              "toward": [
+                3.4,
+                0.9418898140463234,
+                -1.0769300552971308
+              ],
+              "parameter": 0
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0\u21921",
+                "point": [
+                  3.4,
+                  1.0999999999999999,
+                  -1.0
+                ],
+                "from": [
+                  3.4,
+                  1.0999999999999999,
+                  -1.0
+                ],
+                "residual": 0.0,
+                "closest": [
+                  3.4,
+                  1.0999999999999999,
+                  -1.0
+                ],
+                "toward": [
+                  3.4,
+                  1.0200006435950073,
+                  -1.0365243340452912
+                ],
+                "parameter": 0
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "point": [
+                  3.4,
+                  1.0999999999999999,
+                  -1.0
+                ],
+                "from": [
+                  3.4,
+                  1.1289403760324426,
+                  -1.1827223430101004
+                ],
+                "residual": 0.0,
+                "closest": [
+                  3.4,
+                  1.0999999999999999,
+                  -1.0
+                ],
+                "toward": [
+                  3.4,
+                  1.0820100365203733,
+                  -0.886415840831559
+                ],
+                "parameter": 0.6166666666666663
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "prospectiveNearest": {
+            "address": "/stations/4\u21925",
+            "point": [
+              5.756958616748635,
+              1.7796621835357893,
+              -0.9229605466057622
+            ],
+            "from": [
+              5.439645899706738,
+              2.145638124731158,
+              -1.0339090485620817
+            ],
+            "residual": 1.0202264986648442,
+            "closest": [
+              5.0,
+              1.0999999999999999,
+              -1.0
+            ],
+            "toward": [
+              5.898361316135508,
+              1.6165739011684495,
+              -0.8735190435490728
+            ],
+            "parameter": 0.691741994442364
+          }
+        }
+      },
+      "phase": {
+        "prepared": null,
+        "carried": 0,
+        "office": "retained-tunnel"
+      },
+      "bar": [
+        [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          4.2,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "finite_seam": [
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "guide": {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "degrees": 0,
+        "origin": [
+          3,
+          2.4,
+          -1
+        ],
+        "width": 0
+      },
+      "from_ninth": [
+        1.97,
+        3.91,
+        -1.0
+      ],
+      "station": 1,
+      "fold_degrees": 9.0,
+      "prospective_fraction": 0.2,
+      "valve_collar_matched": false,
+      "held_tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "ordinary_turn": 3,
+      "tone_ordinary_reference": {
+        "level": 0.1,
+        "hz": 440
+      },
+      "opening_has_closure_tone": false,
+      "finite_seam_length": 4.0
+    },
+    "-1": {
+      "a": {
+        "bar": {
+          "grip": [
+            2.6,
+            1.0999999999999999,
+            -1.0
+          ],
+          "lockings": {
+            "ACROSS": "free",
+            "OUT": "held",
+            "UP": "held"
+          },
+          "order": [
+            "FOUR",
+            "THREE"
+          ],
+          "signedNormal": -0.3920792079207921
+        },
+        "seam": {
+          "nativeFold": {
+            "bar": [
+              [
+                1.0,
+                1.0999999999999999,
+                -1.0
+              ],
+              [
+                5.0,
+                1.0999999999999999,
+                -1.0
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1\u21922",
+              "point": [
+                2.6,
+                1.0126294508633908,
+                -1.0100155452289141
+              ],
+              "from": [
+                2.6,
+                1.0126294508633908,
+                -1.0100155452289141
+              ],
+              "residual": 0.08794273138051283,
+              "closest": [
+                2.6,
+                1.0999999999999999,
+                -1.0
+              ],
+              "toward": [
+                2.6,
+                0.9258555828910995,
+                -1.0243060959458137
+              ],
+              "parameter": 0
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0\u21921",
+                "point": [
+                  2.6,
+                  1.0999999999999999,
+                  -1.0
+                ],
+                "from": [
+                  2.6,
+                  1.0999999999999999,
+                  -1.0
+                ],
+                "residual": 0.0,
+                "closest": [
+                  2.6,
+                  1.0999999999999999,
+                  -1.0
+                ],
+                "toward": [
+                  2.6,
+                  1.0126294508633908,
+                  -1.0100155452289141
+                ],
+                "parameter": 0
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "point": [
+                  2.6,
+                  1.0999999999999999,
+                  -1.0
+                ],
+                "from": [
+                  2.6,
+                  1.0710596239675572,
+                  -1.1827223430101004
+                ],
+                "residual": 0.0,
+                "closest": [
+                  2.6,
+                  1.0999999999999999,
+                  -1.0
+                ],
+                "toward": [
+                  2.6,
+                  1.1179899634796264,
+                  -0.886415840831559
+                ],
+                "parameter": 0.6166666666666663
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "prospectiveNearest": {
+            "address": "/stations/4\u21925",
+            "point": [
+              5.098361316135508,
+              1.6303757398623966,
+              -1.0393395764917175
+            ],
+            "from": [
+              4.639645899706737,
+              2.0839824799434434,
+              -1.3553693721046152
+            ],
+            "residual": 0.5408520834988451,
+            "closest": [
+              5.0,
+              1.0999999999999999,
+              -1.0
+            ],
+            "toward": [
+              5.098361316135508,
+              1.6303757398623966,
+              -1.0393395764917175
+            ],
+            "parameter": 1
+          }
+        }
+      },
+      "b": {
+        "bar": {
+          "grip": [
+            5.6,
+            4.02,
+            -0.7
+          ],
+          "lockings": {
+            "ACROSS": "free",
+            "OUT": "held",
+            "UP": "held"
+          },
+          "order": [
+            "THREE",
+            "FOUR"
+          ],
+          "signedNormal": -0.3920792079207921
+        },
+        "seam": {
+          "nativeFold": {
+            "bar": [
+              [
+                4.0,
+                4.02,
+                -0.7
+              ],
+              [
+                8.0,
+                4.02,
+                -0.7
+              ]
+            ],
+            "bellowsSegmentCount": 8,
+            "closestSubsequentQuarterSegment": {
+              "address": "/seam/halfSections/0/path/1\u21922",
+              "point": [
+                5.6,
+                4.009984454771086,
+                -0.6126294508633909
+              ],
+              "from": [
+                5.6,
+                4.009984454771086,
+                -0.6126294508633909
+              ],
+              "residual": 0.08794273138051283,
+              "closest": [
+                5.6,
+                4.02,
+                -0.7
+              ],
+              "toward": [
+                5.6,
+                3.995693904054186,
+                -0.5258555828910996
+              ],
+              "parameter": 0
+            },
+            "contacts": [
+              {
+                "address": "/seam/halfSections/0/path/0\u21921",
+                "point": [
+                  5.6,
+                  4.02,
+                  -0.7
+                ],
+                "from": [
+                  5.6,
+                  4.02,
+                  -0.7
+                ],
+                "residual": 0.0,
+                "closest": [
+                  5.6,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  5.6,
+                  4.009984454771086,
+                  -0.6126294508633909
+                ],
+                "parameter": 0
+              },
+              {
+                "address": "/bellows/0/comparator",
+                "point": [
+                  5.6,
+                  4.02,
+                  -0.7
+                ],
+                "from": [
+                  5.6,
+                  3.837277656989899,
+                  -0.6710596239675573
+                ],
+                "residual": 0.0,
+                "closest": [
+                  5.6,
+                  4.02,
+                  -0.7
+                ],
+                "toward": [
+                  5.6,
+                  4.133584159168441,
+                  -0.7179899634796265
+                ],
+                "parameter": 0.6166666666666663
+              }
+            ],
+            "distinctContacts": 1,
+            "quarterSegmentCount": 33
+          },
+          "prospectiveNearest": {
+            "address": "/stations/4\u21925",
+            "point": [
+              8.098361316135508,
+              3.980660423508282,
+              -1.2303757398623967
+            ],
+            "from": [
+              7.639645899706737,
+              3.6646306278953844,
+              -1.6839824799434435
+            ],
+            "residual": 0.5408520834988451,
+            "closest": [
+              8.0,
+              4.02,
+              -0.7
+            ],
+            "toward": [
+              8.098361316135508,
+              3.980660423508282,
+              -1.2303757398623967
+            ],
+            "parameter": 1
+          }
+        }
+      },
+      "phase": {
+        "prepared": null,
+        "carried": 0,
+        "office": "retained-tunnel"
+      },
+      "bar": [
+        [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          4.2,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "finite_seam": [
+        [
+          1.0,
+          1.0999999999999999,
+          -1.0
+        ],
+        [
+          5.0,
+          1.0999999999999999,
+          -1.0
+        ]
+      ],
+      "guide": {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "degrees": 0,
+        "origin": [
+          3,
+          2.4,
+          -1
+        ],
+        "width": 0
+      },
+      "from_ninth": [
+        1.97,
+        3.91,
+        -1.0
+      ],
+      "station": -1,
+      "fold_degrees": -9.0,
+      "prospective_fraction": 0.2,
+      "valve_collar_matched": false,
+      "held_tail": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "ordinary_turn": 3,
+      "tone_ordinary_reference": {
+        "level": 0.1,
+        "hz": 440
+      },
+      "opening_has_closure_tone": false,
+      "finite_seam_length": 4.0
+    }
+  },
+  "preserved_adverse": {
+    "structural_gap": 3.811386822211374,
+    "lost_depth": 2.4133872582289606,
+    "same_pixel_separation": 1.063014581273465,
+    "live_tip_miss": 5.288688716,
+    "rail_mismatch": 0.115497606,
+    "b_depth_miss": 0.053949487
+  },
+  "replayed": {
+    "atlas_conjoint": {
+      "localities": 64,
+      "inherited_finite_and_frozen_pose": true
+    },
+    "human_frame": true,
+    "xml_and_relative_paths": true,
+    "signed_phase_comparison": true
+  },
+  "preceding_application_full_precommit": {
+    "exunit": 681,
+    "failures": 0,
+    "inherited_skipped": 1,
+    "seed": 95975
+  },
+  "inherited_connected_candidate": {
+    "javascript": 302,
+    "finite_rows": 48,
+    "ordinary": [
+      "pointer",
+      "touch",
+      "keyboard"
+    ],
+    "exact_fresh_server_return": true,
+    "independent_evidence": "e2fd51c50d2f0bd303d40dd14ae90382fcd0fa1f"
+  },
+  "new_mounted_fit_or_connected_replay": false,
+  "interim_address": {
+    "bill": 7793696704,
+    "gobbs": 7793696950,
+    "earline": 7793697175
+  }
+}
