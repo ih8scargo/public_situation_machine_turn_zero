@@ -2,11 +2,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
   @moduledoc "Finite computational sight through the retained HERE aperture and TAMPING."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBodilySection,
     AtRestNativeIII,
     AtRestOnOn,
     AtRestStringing,
     CardRelationings,
+    CardThreshold,
     Computatorium,
+    FurnishingSurface,
     HeldPurchase,
     NinthPerch,
     ProjectioningManifold,
@@ -14,11 +17,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
     ResponsiveApproach,
     RetainedFifth,
     SameMaterialSource,
+    TheatreStanding,
     TransverseRegarding
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [cross: 2, dot: 2, norm: 1, scale: 2, sub: 2]
+    only: [cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
+
+  alias PublicSituationMachineTurnZero.Workshop.RoomRibbon
 
   @source Path.expand(
             "../../../docs/architecture/inspectioning/machine-atlas/third/joints-witness.json",
@@ -174,8 +180,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
     with true <- AtRestStringing.authorized?(cards, holding),
          %{turn: %{"ship" => ^holding, "reciprocalSuccession" => receipt} = turn} <-
            SameMaterialSource.read(cards),
-         ^source <- get_in(receipt, ~w(fifth purchase pointingable source)) do
-      eye = NinthPerch.read().groundward.eye
+         ^source <- get_in(receipt, ~w(fifth purchase pointingable source)),
+         %{phase: phase} = native <- RetainedFifth.read(cards, turn, "A"),
+         true <- phase in ~w(confirmed retained) do
+      ninth = NinthPerch.read()
+      table = table_projection(turn["plane"], ninth)
 
       Map.new(~w(A B), fn chart ->
         point = &CardRelationings.point(&1, chart)
@@ -198,7 +207,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
            needle_reference: needle && point.(needle["appointment"]["reference"]),
            pinning: fifth.pinning,
            tip_comparison: tip_comparison(pointer, from, toward),
-           ninth: facing(fifth.purchase["four"], point.(turn["plane"]["center"]), point.(eye)),
+           ninth:
+             facing(
+               fifth.purchase["four"],
+               point.(turn["plane"]["center"]),
+               point.(ninth.groundward.eye)
+             ),
+           table_projection: table_presentation(table, native, fifth, chart),
            fifth_point: fifth.purchase["fifthPoint"],
            issued_cut: nil,
            second_yt_contact: nil
@@ -207,6 +222,68 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
     else
       _ -> nil
     end
+  end
+
+  defp table_projection(plane, ninth) do
+    %{table: table, point: fifth, offset: offset, axis: axis, angle: angle, zero: zero} =
+      FurnishingSurface.fifth_projection()
+
+    # Retread the constructor's carried displacement, then undo its Guide turn.
+    # Keep the producer's Table as the onward origin.
+    returned_table = sub(fifth, offset)
+    outward = offset |> RoomRibbon.rotate(axis, -angle) |> unit()
+    returned_zero = sub(returned_table, scale(outward, norm(sub(table.center, zero))))
+    incidence = &ProjectioningManifold.incidence(&1, table.center, offset)
+
+    %{
+      source: "FurnishingSurface.fifth_projection/0 · ClaspedSections.table/1 · A",
+      from: table.center,
+      route_cob: table.cob,
+      bodily: Map.take(AtRestBodilySection.read(), [:chord, :source]),
+      fifth: fifth,
+      offset: offset,
+      inverse: %{
+        table: returned_table,
+        table_residual: norm(sub(returned_table, table.center)),
+        zero: returned_zero,
+        zero_residual: norm(sub(returned_zero, zero))
+      },
+      screen: %{
+        source: ninth.source,
+        readable: incidence.(ninth.readable.corners),
+        apertures: Enum.map(ninth.aperture, incidence)
+      },
+      receiver: %{
+        center: plane["center"],
+        separation: norm(sub(fifth, plane["center"])),
+        incidence: incidence.(plane["corners"]),
+        local_corners:
+          Enum.map(plane["corners"], &CardThreshold.chart(&1, plane["center"], plane["basis"]))
+      }
+    }
+  end
+
+  defp table_presentation(table, native, signed, chart) do
+    project = fn p ->
+      p |> CardRelationings.point(chart) |> TheatreStanding.screen(chart) |> Tuple.to_list()
+    end
+
+    [_two, finished_table] = native.purchase["twoTowardThree"]
+
+    Map.merge(table, %{
+      crossing: %{
+        source: "RetainedFifth.read/3 · opening CollarRegistration · TWO–THREE",
+        toward_two: Enum.reverse(signed.purchase["twoTowardThree"]),
+        finished_to_structural: sub(table.from, finished_table)
+      },
+      opening_material: native.purchase["openingMaterial"],
+      opening_occasion: native.purchase["establishedAt"],
+      presentation: %{
+        source: "TheatreStanding.screen/2 · fixed chart",
+        standing: Enum.map(table.bodily.chord, project),
+        projection: Enum.map([table.from, table.fifth], project)
+      }
+    })
   end
 
   defp tip_comparison(nil, _, _), do: nil

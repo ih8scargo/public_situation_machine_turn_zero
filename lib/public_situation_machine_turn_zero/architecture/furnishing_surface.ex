@@ -1143,12 +1143,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
     knees = [@body["Lknee"], @body["Rknee"]]
     ground_arc = splay(ground, hips["left"], hips["right"])
     camera = get_in(atlas, ["tongue", "cup", "centers", "camera"])
-    aperture = ClaspedSections.table("A").center
-    outward = unit(sub(aperture, atlas["zero"]))
-    ninth = RoomRibbon.rotate(outward, axis, :math.pi() / 4)
+    projection = fifth_projection(atlas["zero"], axis)
+    aperture = projection.table.center
+    outward = projection.outward
     span = norm(sub(aperture, seam))
-    [from, toward] = TheatreStanding.five_reference()
-    fifth = add(aperture, scale(ninth, norm(sub(from, toward))))
     ninth_from = NinthPerch.origin()
     difference = sub(seam, historic_seam)
 
@@ -1171,9 +1169,36 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       eighth: [add(aperture, scale(outward, span)), aperture, atlas["zero"]],
       ninth: [ninth_from, aperture],
       ninth_origin: ninth_from,
-      fifth: fifth,
+      fifth: projection.point,
       aperture: aperture,
       old_ninth: TheatreStanding.ninth_reference()
+    }
+  end
+
+  @doc "Read the operands of the structural FIFTH Projectioning in its native A chart."
+  def fifth_projection do
+    fifth_projection(
+      TraversalingPurchase.medium()["zero"],
+      ProjectioningManifold.reliable()["guide"]["axis"]
+    )
+  end
+
+  defp fifth_projection(zero, axis) do
+    table = ClaspedSections.table("A")
+    outward = unit(sub(table.center, zero))
+    angle = :math.pi() / 4
+    direction = RoomRibbon.rotate(outward, axis, angle)
+    [from, toward] = TheatreStanding.five_reference()
+    offset = scale(direction, norm(sub(from, toward)))
+
+    %{
+      table: table,
+      outward: outward,
+      axis: axis,
+      angle: angle,
+      offset: offset,
+      point: add(table.center, offset),
+      zero: zero
     }
   end
 
