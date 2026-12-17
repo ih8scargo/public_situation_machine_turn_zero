@@ -1,0 +1,75 @@
+{
+  "office": "Gobbs · YT Issuing, upper Monitor and NINTH Camera source-bound readout",
+  "authority": {
+    "commit": "1bf6a22b9ba815d2e5c1375cbb3ea2fccbcbdb5d",
+    "path": "docs/correspondencing/gobbs-yt-issuing-monitor-camera-native-constructioning-2026-12-17.md"
+  },
+  "antecedent": "3a83c34ceb53dba7c24783f110bcf1d949d0e86c",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Retain the Human NINTH appointment and signed prepared Eye and Light as separate scopes.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-13",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-roundabout.js"
+      ],
+      "affordmenting": "Read actual renderer poses on the existing guarded reversible course and restore the entering pose.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/head_tail_registration.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Read the originating and receiving preparation while the actual same-occurrence issued section remains held.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-51",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Carry the named Harbor source as a separate finite prepared comparison.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-53",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_aperture_facing.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Report both signed native faces and separate Road and chord incidences with no material acquisition.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual Tail PINNING, material reconciliation/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Fitted Needle/stock/CAGE, separate Tip/FIFTH/Toe, paired .01, two-Footing actual support and common sacral PITTONING remain held.",
+    "Retain current finite Wall, separate stock and Road/OAG refusals. Both Holding ZEROs, ZERO B occupancy, one COB and signed forward Cross guard with no new material admission remain."
+  ]
+}
