@@ -368,3 +368,5 @@ The Human’s Receiving Bar PRINT is received. The signed Bill course starts on 
 [Exact HERE and Projectioning Square outreading](gobbs-receiving-bar-two-seams/square-return.md) · [Corrected connected witness](gobbs-receiving-bar-two-seams/square-verification.json). The two native Square labels retain distinct signed sources and saved TWO keeps its own center.
 
 [Private Hailing guard](gobbs-receiving-bar-two-seams/hailing-guard.md) · [Exact witness](gobbs-receiving-bar-two-seams/hailing-guard.json). The original prepared metadata remains readable before saved TWO and historical grants require both native operands before displaying paired seam accounts.
+
+[Receiving Bar and TWO S-E-A-Ms verification closeout](gobbs-receiving-bar-two-seams/closeout.md) · [Exact passing gates](gobbs-receiving-bar-two-seams/closeout.json) · [Invariants closeout](../../architecture/constitutional-invariants/rounds/gobbs-receiving-bar-verification-closeout/return.json). The current executable and #35 pointer are verified. The remaining fitment and Human holds are explicit.
