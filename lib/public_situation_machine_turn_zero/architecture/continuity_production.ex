@@ -6,12 +6,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
   """
   alias PublicSituationMachineTurnZero.Grounding
 
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
+
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestFootings,
     AtRestRestep,
     AtRestStorybooking,
     CardMotor,
     CardRelationings,
+    FurnishingSurface,
     ClosingFraming,
     ConjointDiorama,
     ConjointRegard,
@@ -48,6 +51,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
 
   def read(%{ordinal: n, chart: chart} = reading, %{cards: cards} = context, h) do
     line = navigation(cards, n, chart)
+    source_line = source_line(cards, context, chart)
+
+    line = Map.put(line, :source_line, source_line)
 
     if n == 9 do
       projection = ConjointRegard.projection(h, chart)
@@ -97,6 +103,89 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
       wedges: length(f.intervals),
       filed: Map.take(ClosingFraming.read(chart), ~w(acquiredCeiling approachingFloor residual))
     }
+  end
+
+  @doc "Read the one acquired /02 Line through the existing ten Card Segmentations."
+  def source_line(cards, %{holding: holding} = context, chart)
+      when chart in ["A", "B"] and is_binary(holding) do
+    owner = context[:owner]
+    receiver = context[:receiver_revision]
+    source_line(cards, holding, chart, owner, if(is_list(receiver), do: Enum.take(receiver, 3)))
+  end
+
+  def source_line(_, _, _), do: nil
+
+  def source_line(cards, holding, chart, owner, expected)
+      when chart in ["A", "B"] and is_binary(holding) and is_binary(owner) do
+    with %{binding: binding, turn: %{"ship" => ^holding, "index" => index} = turn} <-
+           SameMaterialSource.read(cards),
+         true <- binding.turn == index,
+         true <- binding.material == get_in(turn, ["reciprocalSuccession", "material"]),
+         true <- binding.term == get_in(turn, ["reciprocalSuccession", "revision"]),
+         %{"path" => [_ | _] = path, "registration" => registration} <-
+           FurnishingSurface.acquired_road(turn),
+         %{"authoredOrigin" => origin} <- turn["reciprocalSuccession"],
+         true <- origin["holding"] == holding,
+         true <- origin["material"] == binding.material,
+         true <- origin["authoredRevision"] == binding.term,
+         true <- origin["folderPath"] == binding.folder,
+         true <- origin["descriptor"]["id"] == binding.file.id,
+         true <- origin["descriptor"]["revision"] == binding.file.revision,
+         %{^chart => issuance} <- Grounding.zeroth_issuing(owner, holding, cards, expected),
+         true <- issuance.current_file.source == origin["descriptor"]["source"],
+         true <- issuance.current_file.revision == origin["descriptor"]["revision"] do
+      a = Enum.map(path, &CardRelationings.point(&1, "A"))
+      b = Enum.map(path, &CardRelationings.point(&1, "B"))
+      inverse_a = Enum.map(a, &CardRelationings.native_point(&1, "A"))
+      inverse_b = Enum.map(b, &CardRelationings.native_point(&1, "B"))
+
+      %{
+        registration: registration,
+        material: binding.material,
+        turn: index,
+        holding: holding,
+        file: %{
+          id: binding.file.id,
+          revision: binding.file.revision,
+          source: origin["descriptor"]["source"],
+          path: origin["folderPath"]
+        },
+        authored_revision: binding.term,
+        pocket: binding.pocket,
+        address: binding.address,
+        origin: %{
+          needle_occasion: issuance.needle_occasion,
+          originating_file: issuance.originating_file,
+          current_file: issuance.current_file,
+          seated_origin: issuance.inaugural
+        },
+        segmentationings: %{first: 0, last: 9, count: 10},
+        native: path,
+        projected: %{a: a, b: b},
+        returned: %{a: inverse_a, b: inverse_b},
+        inverse_residual: max_residual(path, inverse_a, inverse_b),
+        exact_return: %{
+          holding: holding,
+          turn: index,
+          material: binding.material,
+          file_id: binding.file.id,
+          file_revision: binding.file.revision,
+          authored_revision: binding.term,
+          registration: registration
+        }
+      }
+    else
+      _ -> nil
+    end
+  end
+
+  def source_line(_, _, _, _, _), do: nil
+
+  defp max_residual(native, a, b) do
+    Enum.zip_with([native, a, b], fn [original, returned_a, returned_b] ->
+      max(norm(sub(original, returned_a)), norm(sub(original, returned_b)))
+    end)
+    |> Enum.max(fn -> 0.0 end)
   end
 
   # Only the current authenticated scope supplies the lock, Motor and desk.

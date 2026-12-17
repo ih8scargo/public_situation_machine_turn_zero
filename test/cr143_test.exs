@@ -90,6 +90,26 @@ defmodule PublicSituationMachineTurnZero.CR143Test do
     end
   end
 
+  test "the same source-bound /02 Line is carried through all ten Segmentations and returns through A and B" do
+    cards = CardMotor.initial()
+
+    assert is_nil(ContinuityProduction.source_line(cards, %{holding: "same-holding"}, "A"))
+    assert is_nil(ContinuityProduction.source_line(cards, %{holding: "same-holding"}, "B"))
+
+    # The connected CR-143 fixture supplies the acquired same-Holding source;
+    # the ordinary route read below proves the no-material path remains null.
+    for ordinal <- 0..9, chart <- ~w(A B) do
+      reading =
+        ContinuityProduction.read(
+          %{ordinal: ordinal, chart: chart},
+          %{cards: cards, holding: "same-holding"},
+          HelicalNext.reference()
+        )
+
+      assert is_nil(reading.source_line)
+    end
+  end
+
   test "the boundary keeps pitch, fixed Eye, separate Light and proper signed basis" do
     h = HelicalNext.reference()
 

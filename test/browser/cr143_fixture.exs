@@ -10,6 +10,7 @@ alias PublicSituationMachineTurnZero.Architecture.{
   AtRestRestep,
   AtRestStorybooking,
   ContinuityProduction,
+  HelicalNext,
   HeldPurchase,
   SameMaterialSource,
   TheatreStanding
@@ -131,6 +132,37 @@ re = AtRestRestep.read(second, holding, nil)
 %{confirmed: %{turn: 2} = current} = read.(pair[:issuer], second, re, "A")
 %{confirmed: %{turn: 2} = across} = read.(pair[:issuer], second, re, "B")
 
+h = HelicalNext.reference()
+
+source_line_a =
+  ContinuityProduction.source_line(second, %{holding: holding, owner: pair[:issuer].token}, "A")
+
+source_line_b =
+  ContinuityProduction.source_line(second, %{holding: holding, owner: pair[:issuer].token}, "B")
+
+true = source_line_a.segmentationings == %{first: 0, last: 9, count: 10}
+true = source_line_a.exact_return == source_line_b.exact_return
+true = source_line_a.registration == source_line_b.registration
+true = source_line_a.file == source_line_b.file
+true = source_line_a.holding == holding and source_line_a.turn == 2
+true = source_line_a.material == current.receipt.material
+true = source_line_a.authored_revision == current.receipt.revision
+true = source_line_a.returned.a == source_line_a.native
+true = source_line_a.returned.b == source_line_a.native
+true = source_line_a.inverse_residual < 1.0e-9
+
+for ordinal <- 0..9, chart <- ~w(A B) do
+  line_reading =
+    ContinuityProduction.read(
+      %{ordinal: ordinal, chart: chart},
+      %{cards: second, holding: holding, owner: pair[:issuer].token},
+      h
+    )
+
+  true = line_reading.source_line.exact_return == source_line_a.exact_return
+  true = line_reading.source_line.native == source_line_a.native
+end
+
 true =
   current.tail.previous.tail == current.tail.pin and
     current.tail.pin == current.tail.purchase_from
@@ -161,7 +193,6 @@ alias PublicSituationMachineTurnZero.Architecture.{
 }
 
 import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, norm: 1]
-h = HelicalNext.reference()
 turn = TheatreStanding.current_turn(second)
 road = turn["reciprocalSuccession"]["road"]
 letters = InscriptionResolution.transport(road["path"], road["developed"], 2, road["projection"])

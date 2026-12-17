@@ -86,6 +86,18 @@ async function check(profile,turn,layout) {
   assert.equal(line.toward.id,original.card)
   assert.equal(line.reciprocal.id,original.native_return_to)
   assert.equal(line.station,null)
+  const sourceLine=line.source_line
+  if(turn===0) assert.equal(sourceLine,null)
+  else {
+    assert.equal(sourceLine.segmentations.count,10)
+    assert.deepEqual([sourceLine.segmentations.first,sourceLine.segmentations.last],[0,9])
+    assert.equal(sourceLine.turn,turn)
+    assert.equal(sourceLine.exact_return.turn,turn)
+    assert.equal(sourceLine.exact_return.registration,sourceLine.registration)
+    assert.ok(sourceLine.inverse_residual<1e-9)
+    assert.deepEqual(sourceLine.returned.a,sourceLine.native)
+    assert.deepEqual(sourceLine.returned.b,sourceLine.native)
+  }
   assert.deepEqual(line.preparation.trials.map(t=>[t.station,t.awake,t.acquired,t.support]),
     [[12,false,false,null],[24,false,false,null]])
   const confirmed=line.material.confirmed

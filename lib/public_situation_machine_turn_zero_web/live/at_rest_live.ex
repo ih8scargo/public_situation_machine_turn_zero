@@ -33,6 +33,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestSensory,
     AtRestStringing,
     AtRestTableGauge,
+    NativeNeedleLoading,
     BoundedStageOne,
     CardRelationings,
     SituatedCamera,
@@ -2165,10 +2166,19 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     with %{token: ^token, receiver: ^receiver, chart: chart, binding: binding} <-
            socket.assigns.conjoint_regard,
          ^binding <- AtRestInscriptioning.binding(conjoint_groundward(socket), socket.assigns) do
+      cages = AtRestInscriptioning.cages(basis.roundabout, chart)
+
       {:reply,
        %{
          localities: AtRestInscriptioning.localities(sources, cards, holding, chart, binding),
-         cages: AtRestInscriptioning.cages(basis.roundabout, chart)
+         cages: cages,
+         native_loading:
+           NativeNeedleLoading.read(
+             cards,
+             holding,
+             Map.merge(binding, %{chart: chart, receiver: receiver}),
+             cages
+           )
        }, socket}
     else
       _ ->
