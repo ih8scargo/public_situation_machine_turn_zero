@@ -288,3 +288,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Earline · Interrogatory Atlas and native Fitmenting
 
 [Receiving Return](earline-atlas-native/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-atlas-native/entry.json).
+
+- [Atlas and native Fitmenting interim Return](earline-atlas-native/interim.md)
