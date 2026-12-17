@@ -12,3 +12,10 @@ The exact 39-mark A and 20-mark B synthetic lesson continues in its existing Fil
 [bill]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7816369793
 [earline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7815271952
 [gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7816190922
+
+## Ray Archways addendum · Supplementary receipt
+
+Bill received the Human’s hand-delivered Ray Archways, sacral PITTONING, OAG Surfacing and Looking-FOR-Findinging addendum. Continue the existing strategic THREE-PACK at its verified Return `4aa70e4ac7a6a844608c731e7f26c6194737a646`. The same Invariants Entry preflight passed again with 139 dependencies. Preserve the exact executable and Bill’s own Hallway/role custody. The addendum appoints the combined Width through the two Bearing-ing Archways, the CUBICAL center, owner-local sacral/hip Deformationing and elected opening. The finite conjoint Width, original signed Screen offset, same-occurrence mounted transform and operative EIGHTH purchase still require exact source qualification. [Human addendum][archways] · [Prior sealed strategic Return][banked-rotation] · [Existing Invariants Entry](../../../architecture/constitutional-invariants/rounds/bill-xxii-reciprocal-standing-oag/entry.json)
+
+[archways]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/0e4ebe39ba62b58e6762d3f5e5f4ca2e6761e2dc/docs/engineering/hardening-appliance-hallway/addenda/conjoint-ray-archways-sacral-oag-looking-for-findinging-2026-12-17.md
+[banked-rotation]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7817209329
