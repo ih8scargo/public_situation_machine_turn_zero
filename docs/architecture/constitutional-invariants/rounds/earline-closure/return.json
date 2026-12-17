@@ -1,0 +1,801 @@
+{
+  "entry": {
+    "commit": "88789b54ce0355e4491156e5f48ff5ffa072cf52",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-closure/entry.json"
+  },
+  "candidate": "7eccd634fcfa05a89757ab3bce6bf4bb9632bf2d",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-closure/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-closure/README.md",
+    "docs/engineering/hardening-appliance-hallway/earline-closure/interim.md",
+    "docs/engineering/hardening-appliance-hallway/earline-closure/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/earline-closure/witness.exs",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "d097f98fae49560eccb18d6e3565a58ccdc70c2b",
+    "profile": "Independent adverse prospective authority, retained mark, closure and tone"
+  },
+  "register": {
+    "commit": "7eccd634fcfa05a89757ab3bce6bf4bb9632bf2d",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-114",
+    "CI-115",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-124",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-128",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-033": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-036": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-037": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-043": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-053": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-060": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-063": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-066": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-071": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-073": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-094": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-095": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-111": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-112": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-113": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-114": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-115": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-124": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-128": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The independent Return preserves inherited operative sources and records the scoped witnesses and outstanding holds in the Hallway."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Pinned the latest Human commission, live Engineering entrance and role Returns. The verified Receiving and interim index tie to the exact untouched application.",
+      "evidence": {
+        "commit": "7eccd634fcfa05a89757ab3bce6bf4bb9632bf2d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-closure/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Replayed the signed prospective rim in both charts, Tongue samples and authenticated Hailing, both Footings, staged and declined TURN, and deterministic comparison through the absence of a tone-bearing closure receipt.",
+      "evidence": {
+        "commit": "7eccd634fcfa05a89757ab3bce6bf4bb9632bf2d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-closure/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "The exact executable passed 681 ExUnit tests with one inherited skip, 37 targeted cases, and 302 JavaScript tests. Focused native replays reproduced the held joins.",
+      "evidence": {
+        "commit": "7eccd634fcfa05a89757ab3bce6bf4bb9632bf2d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-closure/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "The exact connected CR-143 and CR-117 drivers passed pointer, touch and keyboard with fresh-server keyboard witnesses. The application supplies no observed closure-tone event.",
+      "evidence": {
+        "commit": "7eccd634fcfa05a89757ab3bce6bf4bb9632bf2d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-closure/README.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "All 48 finite rows match the preserved matrix. The Steering blob and SHA-256 remain exact.",
+      "evidence": {
+        "commit": "7eccd634fcfa05a89757ab3bce6bf4bb9632bf2d",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-closure/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Consequential Operationing",
+    "Occupied physical Fitmenting",
+    "Human acceptance",
+    "Integration and release"
+  ]
+}
