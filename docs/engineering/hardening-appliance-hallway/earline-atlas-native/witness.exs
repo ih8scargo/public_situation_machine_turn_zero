@@ -1,7 +1,7 @@
 alias PublicSituationMachineTurnZero.Architecture.{AtRestHarbor, CardRelationings, HelicalNext, ProjectioningManifold, SituatedCamera, TheatreStanding}
 import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2, scale: 2]
 
-[inverse_witness] = System.argv()
+[inverse_witness | candidate_modules] = System.argv()
 {_, binding} = Code.eval_file(inverse_witness)
 cards = Keyword.fetch!(binding, :third)
 sources = Keyword.fetch!(binding, :sources)
@@ -61,3 +61,22 @@ true = wall.inverse_residual < 1.0e-9
 IO.puts(Jason.encode!(%{wall: wall.source_id, center: wall.center, shifted: wall.off_face,
   reciprocal: returned, mixed_frame: mixed, reversed_ray: reverse, opposed_order: opposed,
   degenerate: degenerate, zero_direction: nil, inverse_residual: wall.inverse_residual}))
+
+for candidate_module <- candidate_modules do
+  Code.compile_file(candidate_module)
+
+  for chart <- ["A", "B"] do
+    %{source: source, center: contact, shifted: shifted, boundary: [pa, pb, _pc, pd],
+      prepared_basis: [u, v, _w], fitted_contact: nil} =
+      apply(AtRestHarbor, :issuing_reference, [sources, chart])
+
+    true = source == sources["reciprocal-five"].source
+    true = contact.inside and near.(contact.uv, [0.5, 0.5])
+    false = shifted.inside
+    true = near.(shifted.uv, [1.0625, 0.5])
+    true = near.(sub(pb, pa), scale(u, 1.6))
+    true = near.(sub(pd, pa), scale(v, 2.0))
+    IO.puts(Jason.encode!(%{candidate_wall: chart, center: contact.uv, shifted: shifted.uv,
+      fitted_contact: nil, boundary_basis_agreement: true}))
+  end
+end
