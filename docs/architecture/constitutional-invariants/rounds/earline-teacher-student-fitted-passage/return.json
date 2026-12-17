@@ -3,9 +3,10 @@
     "commit": "d90d33e5c361775085581c680cfba6bb747fd4bf",
     "path": "docs/architecture/constitutional-invariants/rounds/earline-teacher-student-fitted-passage/entry.json"
   },
-  "candidate": "7f3e0a7f42479cd7fd1fb7d8c2258f839def2641",
+  "candidate": "139b683ee802bfc3a50aa26a00853d1bf2303961",
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/earline-teacher-student-fitted-passage/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/earline-teacher-student-fitted-passage/return.json",
     "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/README.md",
     "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/receiving.md",
     "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/verification.json",
@@ -16,7 +17,7 @@
     "profile": "Earline documentation. Peer executables separately checked."
   },
   "register": {
-    "commit": "7f3e0a7f42479cd7fd1fb7d8c2258f839def2641",
+    "commit": "139b683ee802bfc3a50aa26a00853d1bf2303961",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -566,9 +567,9 @@
     },
     "independent": {
       "result": "passed",
-      "account": "Independently replayed Bill’s signed finite comparators and the authored lesson, reciprocal progress and privacy controls. Real lesson fitment is held.",
+      "account": "Independently replayed Bill’s signed finite comparators, authored lesson and reverse disclosure. Checked the FOUR Squares addendum against source and the eight unequal Camera bearings against both synthetic owners. Consequential material remains held at the first contact.",
       "evidence": {
-        "commit": "7f3e0a7f42479cd7fd1fb7d8c2258f839def2641",
+        "commit": "139b683ee802bfc3a50aa26a00853d1bf2303961",
         "path": "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/verification.json"
       }
     },
@@ -576,15 +577,15 @@
       "result": "passed",
       "account": "Current exact local conformity through Eighteenth and 27 focused Mix cases on the native peer application.",
       "evidence": {
-        "commit": "7f3e0a7f42479cd7fd1fb7d8c2258f839def2641",
+        "commit": "139b683ee802bfc3a50aa26a00853d1bf2303961",
         "path": "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/verification.json"
       }
     },
     "ordinary": {
       "result": "passed",
-      "account": "Three Chromium input layouts for both the scoped lesson Regarding and the separate native Gauge, Camera and receiving controls, including exact Return.",
+      "account": "Three Chromium layouts for lesson Hailing, private Gallery, source ownership, Square and receiving readback, plus the separate stock Camera, Gauge and guarded forward controls.",
       "evidence": {
-        "commit": "7f3e0a7f42479cd7fd1fb7d8c2258f839def2641",
+        "commit": "139b683ee802bfc3a50aa26a00853d1bf2303961",
         "path": "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/verification.json"
       }
     },
@@ -592,7 +593,7 @@
       "result": "passed",
       "account": "The sealed Earline predecessor provides the inherited exact browser result through Eighteenth. Its application and assurance sources are unchanged.",
       "evidence": {
-        "commit": "7f3e0a7f42479cd7fd1fb7d8c2258f839def2641",
+        "commit": "139b683ee802bfc3a50aa26a00853d1bf2303961",
         "path": "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/verification.json"
       }
     }
