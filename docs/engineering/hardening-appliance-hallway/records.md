@@ -315,3 +315,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Earline · Receiving Bar, WITHIN Standing and TWO S-E-A-Ms
 
 [Receiving Return](earline-receiving-bar-within/receiving.md) · [Independent Return](earline-receiving-bar-within/README.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-receiving-bar-within/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-receiving-bar-within/return.json).
+
+## Earline · Reliable Machine and eligible Material
+
+[Receiving Return](earline-reliable-machine-eligible-material/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-reliable-machine-eligible-material/entry.json).
