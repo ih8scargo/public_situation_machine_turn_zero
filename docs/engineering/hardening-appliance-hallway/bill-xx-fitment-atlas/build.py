@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Recompose the frozen CR-119 Atlas and render signed supplemental plates."""
 import argparse
+from base64 import b64encode
 import hashlib
 import html
 import io
@@ -17,6 +18,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+from PIL import Image
 from reportlab.lib.pagesizes import A4, landscape
 from reportlab.pdfgen.canvas import Canvas
 
@@ -295,18 +297,24 @@ def common_atlas(meta, base, living):
         line(ax, rel["seam"], dims, INK)
         line(ax, evidence["five"], dims, AMBER, dashed=True)
         line(ax, [[1.8,1.10,-1],[4.2,1.10,-1]], dims, "#6a538b")
-        point(ax, base["optics"]["seat"], dims, "Seat", INK, (5,-8))
+        is_plan = dims == (0,2)
+        point(ax, base["optics"]["seat"], dims, "Seat / Eye" if is_plan else "Seat", INK, (5,-8))
+        if not is_plan:
+            point(ax, base["optics"]["eye"]["origin"], dims, "Eye", TEAL, (-20,-3))
         point(ax, [3,2.4,-1], dims, "Needle FROM", RED, (4,8))
-        point(ax, base["perch"]["origin"], dims, "NINTH", INK, (-9,8))
-        point(ax, base["table"]["finished_table"], dims, "Table", AMBER, (6,-13))
-        point(ax, objects["bodily-cob"]["origin"], dims, "COB", INK, (6,6))
-        point(ax, base["optics"]["camera"], dims, "Camera", INK, (5,8))
+        point(ax, base["perch"]["origin"], dims, "NINTH", INK, (13,12) if dims==(2,1) else (-9,8))
+        point(ax, base["table"]["finished_table"], dims, "Table / Camera" if is_plan else "Table", AMBER, (6,-13))
+        point(ax, objects["bodily-cob"]["origin"], dims, "COB", INK, (-28,4) if dims==(2,1) else (6,6))
+        if is_plan:
+            point(ax, objects["doll-source"]["origin"], dims, "Doll", SILVER, (-25,-14))
+        else:
+            point(ax, base["optics"]["camera"], dims, "Fixed Camera", INK, (5,8))
     axes[2].quiver([-3,-1],[2.4,.4],[0,-1],[1,0],angles="xy",scale_units="xy",scale=2.2,color=[TEAL,RED])
     f.text(.077, .252,"Teal  HERE (+Y normal)  •  rose  Monitor (−Z normal)  •  purple  Bar  •  dashed  staging / R59",fontsize=8.1,color=INK)
     footer(f, meta, [
         "EIGHT bounds [0.5,0,−6.5] to [8.5,8,1.5]; CUBICAL SIX side 6 u, finite HERE and Monitor FOUR side 4 u.",
         "ZEROETH authenticated. Two perpendicular native faces and their opposing sides remain separately signed. A/B normals transform as directions.",
-        "Bar 2.4 u; finite S-E-A-M 4 u; the fixed camera and directed Eye retain separate sources. Camera WITH Eye is appointed and unmounted here.",
+        "Bar 2.4 u; finite S-E-A-M 4 u. Co-projected points retain their own depth. Camera WITH Eye is appointed and unmounted here.",
     ])
     a = np.asarray(rel["here"]["basis"][-1])
     b = np.asarray(rel["monitor"]["basis"][-1])
@@ -363,6 +371,9 @@ def gallery(out, metadata, final):
         "".join('<li><a href="'+e(url(c,p))+'">'+e(c[:8]+" · "+p)+'</a></li>' for c,p in m["sources"])+
         '</ul></details></article>' for m in metadata)
     if final:
+        for m in metadata:
+            src = 'src="plates/' + m["id"] + '.png"'
+            priorities = priorities.replace(src, 'src="' + thumbnails((out/"plates"/(m["id"]+".png")).read_bytes()) + '"')
         inherited = load(OLD, CR119 + "/plate-index.json")
         revs = {m["parent"]: m["id"] for m in metadata if m["parent"]}
         rows = ""
@@ -371,14 +382,28 @@ def gallery(out, metadata, final):
             svg = url(OLD, CR119 + f"/plates/{i}.svg")
             png = url(OLD, CR119 + f"/plates/{i}.png")
             disposition = '<a href="#'+revs[i]+'">Supplemented by '+revs[i]+'</a>' if i in revs else "Carried at inherited scope"
-            rows += f'<tr><th scope="row">{i}</th><td>{e(m["title"])}</td><td>{disposition}</td><td><a href="{svg}">SVG</a> · <a href="{png}">PNG</a></td></tr>'
+            thumb = thumbnails(blob(OLD,CR119 + f"/plates/{i}.png"))
+            rows += (f'<tr><th scope="row">{i}</th><td><details><summary>{e(m["title"])}</summary>'
+                     f'<img loading="lazy" alt="{e(m["title"])}" src="{thumb}">'
+                     f'<p>{e(m["pose"])} · {e(m["finding"])}</p></details></td>'
+                     f'<td>{disposition}</td><td><a href="{svg}">SVG</a> · <a href="{png}">PNG</a></td></tr>')
         final_sections = f'<section><h2>Inherited 48 plates</h2><table><thead><tr><th>ID</th><th>Plate</th><th>Disposition</th><th>Files</th></tr></thead><tbody>{rows}</tbody></table></section>'
         matrix = json.loads((out/"joints.json").read_text())
         matrix_rows = "".join(
-            f'<tr id="{e(r["key"])}"><th scope="row">{e(r["id"]+" · "+r["name"])}</th><td>{e(r["state"])}</td><td>{e(r["readback"])}</td><td>{e(r["next"])}</td><td><a href="{e(r["evidence"])}">Witness</a></td></tr>'
+            f'<tr id="{e(r["key"])}"><th scope="row">{e(r["id"]+" · "+r["name"])}</th><td>{e(r["state"])}</td><td>{e(r["readback"])}</td><td>{e(r["next"])}</td><td><a href="{e(r["evidence"])}">Witness</a> · <a href="#{e(r["current_plate"])}">Plate</a> · <a href="{e(r["inherited"])}">Inherited</a></td></tr>'
             for r in matrix)
         final_sections += '<section id="joints"><h2>65 joint dispositions</h2><table><thead><tr><th>Joint</th><th>State</th><th>Current readback</th><th>Smallest next check</th><th>Source</th></tr></thead><tbody>'+matrix_rows+'</tbody></table></section>'
-        links = '<a href="atlas.pdf">Landscape PDF</a> · <a href="#joints">Joint matrix</a> · <a href="table.md">Table affordmentings</a> · <a href="plates.json">Plate/source index</a>'
+        option_rows = []
+        for ordinal,p in enumerate(bump_options()):
+            y = 58+ordinal*65
+            marks = "".join(f'<rect x="{220 + 140*s:g}" y="{y-p["amplitude"]*370:g}" width="5" height="{p["amplitude"]*370:g}" fill="#06716f"/>' for s in np.arange(0,3,p["spacing"]))
+            option_rows.append(f'<text x="10" y="{y}" fill="#142b3b">{p["id"]} · {p["amplitude"]:.3f} u tall</text><path d="M220 {y}h420" stroke="#536b79"/>{marks}')
+        option_plot = ('<svg viewBox="0 0 660 150" role="img" aria-labelledby="profiles-label"><title id="profiles-label">'
+                       'Two detached amplitude and spacing profiles over the same 3-unit interval</title>'+ "".join(option_rows)+'</svg>')
+        final_sections = ('<section id="options"><h2>OAG surface alternatives</h2>'+option_plot+
+                          '<p>Four .08 u bumps at .75 u spacing, or ten .015 u bumps at .30 u spacing over [0,3) u. '
+                          'The Human can regard either profile at either velocity. No gear-to-profile law is appointed.</p></section>'+final_sections)
+        links = '<a href="atlas.pdf">Landscape PDF</a> · <a href="#options">OAG alternatives</a> · <a href="#joints">Joint matrix</a> · <a href="table.md">Table affordmentings</a> · <a href="plates.json">Plate/source index</a>'
     else:
         final_sections = ""
         links = '<a href="receiving.md">Receiving Return</a>'
@@ -429,6 +454,338 @@ def main():
         gallery(out,metadata,not args.priority)
     put_json(out/"verification.json", {"observed_application":{"commit":APP,"kind":"read-only inherited native evidence and independent calculations","peer_candidate":PEER,"historical_CR119_executable":OLD_APP},
                                        "checks":checks,"source_sha256":SOURCES})
+
+
+
+# One reconciliation per original row, with its current discriminator. The
+# original proposal and signed stock constraints are also retained verbatim.
+REVIEWS = """
+I J01|Conditional / YELLOW|The folding comparison still precedes occupation.|Survey the signed folded crease, loaded threshold and actual /000 entrance.|historic
+I J02|Native reference / YELLOW|The ordered early RAIL admits a reference Return within its registered stop.|Measure the actual swept section and receiver under declared load at /013.|historic
+I J03|Adverse / YELLOW|The .115497606 RAIL discrepancy and separate Table detent survive.|Recover the exact end tangent/rim pair in one authored occasion before testing support.|road
+I J04|Detached positive and adverse / YELLOW|The two .070 comparisons admit the detached ring and the .040 or reverse comparison refuses.|Carry the actual stock and supports across the two signed /28 finite faces.|historic
+I J05|Prepared / YELLOW|The +45° crease is source-bound. The +Z TWO receiver has a separate address.|Register the downstream face and obstruction in the same held hinge state.|historic
+I J06|Independent refusal / YELLOW|The R58 trace survives, while four CR-109 B parameters remain before the receiving interval.|Supply ordered incident stock with same-turn support and B election.|bid
+I J07|Adverse / YELLOW|The R58, 90544 and native Slate locality comparisons remain separately addressed.|Survey both jambs and the same-TURN Floor/Door passage, including Monitor occlusion.|historic
+I J08|Native reference / YELLOW|The NINE orbit and reversed woven seam keep their own source and order.|Provide one finite native interior receiver and a supported join on that weave.|historic
+II J01|Conditional / YELLOW|Inner and outer NINE keep their existing phase-specific opening conditions.|Match the signed S06–S09 crease to the actual first Standing and occupied clearance.|historic
+II J02|Native reference / YELLOW|The Seat, Cushion and represented rollers stand in separate scopes. The native helical outlet still refuses.|Recover the loaded Cushion entry and common moving contacts, mount and Line.|oag
+II J03|Detached positive and adverse / YELLOW|The /28 ring remains an independent reversible reference with sampled refusal.|Fit the actual carried stock and both supporting gates in the same signed frame.|historic
+II J04|Adverse / YELLOW|Perch, Annex and Harbor mouth afford directed Regarding. Native material entry and optical support remain separate.|Register independent HERE, exact finite inlet boundaries and the return line.|bid
+II J05|Adverse / YELLOW|The 90544 approach and R58 traces coexist with Floor Eye obstruction.|Fit an ordered sleeve from the correct Door through the selected lower route and supported Cage.|historic
+II J06|Human-appointed / YELLOW|ZEROETH authorizes the Needle origin. Furnishing contact is appointed through the Wall center from TWO to FIVE by way of SEVEN.|Recover the actual posed mark, Tip patch and separate developed arc at the issuing occurrence.|needle
+II J07|Native reference / YELLOW|The held Table/Seat comparison and its exact Return survive. The Human Furnishing Gate remains suspended.|Measure actual Table receiving support and its permitted sweep in the same datum.|table
+II J08|Native replay / YELLOW|The retained inverse and File scope guard remain independent of a new receive event.|Use one authenticated current/preceding File and prove the finite supported re-entry.|earline
+III A|Native dimensions / YELLOW|EIGHT and SIX have recorded bounds and FOUR/TWO keep their independent offices.|Register mounted oriented FOUR-to-SIX face and measure the actual FOUR/TWO aperture.|world
+III B|Native origin / YELLOW|ZEROETH is authenticated. The World axle, Needle reference and Table are distinct datums.|Pair the actual Collar throat and its supports to the authorized issuing frame.|world
+III C|Adverse / YELLOW|Prepared Seat/Cushion and Groundward reference coexist with the native Pan refusal.|Recover common fitted throat and support for the current ROOMING, Door and load.|historic
+III D|Native custody / YELLOW|The owner-scoped File is authenticated and has its own exact revision/phase.|Carry its authenticated mark into the fitted issued-section receipt with the same PINNING.|needle
+III E|Adverse / YELLOW|Prepared helical stations are available for Regarding. Terminal-to-helical address, finite entry, wheel and Line still refuse.|Register same-source terminal entry and coherent loaded moving frame before testing onward passage.|oag
+III F|Native reference / YELLOW|Signed NINTH, its readable plate and the optical sources retain their own extents.|Prove source-specific directed incidence and both finite entry/exit sides under support.|world
+III G|Native reference / YELLOW|Eye, Light and Camera have distinct origins and rays. Camera travels WITH Eye by Human appointment.|Recover the actual mounted carried Eye/Camera transform and test it against independent rays.|world
+III H|Adverse / YELLOW|The prepared Needle/Cushion plan separation is 1.310419780 u.|Recover the placed support and permitted loaded sweep in the selected native Seat frame.|needle
+III I|Conditional / YELLOW|The prepared Cloth/Collar transport supplies geometry and leaves the support open.|Measure the actual ordered Cloth edge and hinge through both signed Needle supports.|historic
+III J|Native receipt / YELLOW|The retained Head, Tail and PINNING stand. No fitted same-Needle issue accompanies them.|Prove the ordered original boundaries at the appointed Wall center and preserve the full retained Tail.|needle
+III K|Prospective / YELLOW|The compared Helmet and curved body remain separately furnished.|Sample the elected Seat–Cloth–Cup sweep and test closure without adding a connector.|historic
+III L|Conditional / YELLOW|Hook and Cup references are source-addressed. No common loaded Line support is available.|Qualify same-occurrence anchors and a signed finite carried path.|historic
+III M|Adverse / YELLOW|The finite Valve/Collar/Horn still refuses. The held ratio check is distinct from completed Tone.|Fit ordered supported stock and require an actual completed closure with its Tone election.|bid
+III N|Adverse / YELLOW|The Quilling Needle and Wheel axes retain their .700 separation.|Recover the actual axial relation, both shaft ends and supported aperture before coupling.|historic
+III O|Independent refusal / YELLOW|The finite Screen intersection is a zero-area line. B's four selected parameters fall before entry.|Bring B's own Table, grant and authorized signed receiving extent to a common finite test.|bid
+III P|Native guarded Regarding / YELLOW|Hailing, independent acceptance and Return have their own guards.|Verify the actual material event separately from local viewing and revoked access.|earline
+III Q|Native custody / YELLOW|Active Profile, scoped Filing and resource election each keep their sources.|Carry one current authorized resource to a signed occurrence with a refusal for foreign/stale scope.|earline
+III R|Adverse / YELLOW|Ordered R58 and local Wind Bag geometry preserve the zero basin contact.|Recover common inlet/outlet support and pass both swept bends at the actual source.|historic
+III S|Adverse / YELLOW|Intact Pan refusal and a detached aperture comparison have different support.|Fit both Lockings to the actual finite throat and repeat open/closed passage checks.|historic
+III T|Human-appointed / YELLOW|The signed Wall center controls issuing location. The fitted Needle contact is empty.|Measure the actual Needle face and terminal .01 patch at that authenticated Furniture occurrence.|needle
+III U|Conditional / YELLOW|The native Cage and Staging entrance keep their material custody and adverse Door/Screen controls.|Bind the ordered carried section through the actual 45° hinge and occupied support.|historic
+III V|Native receipt / YELLOW|The complete retained Tail and marked Road each have their own source and extent.|Bind the next actual PINNING THROUGH INTERIM INTERIM to the same directed Tail and authored phase.|needle
+III W|Native guard / YELLOW|Pending, elected and accepted are distinct. Premature UN-BUTTONING and reciprocal LOCK substitution refuse.|Require B's own signed election and actual authorized transition separate from A's custody.|bid
+III X|Native guarded read / YELLOW|The returned Pathway evidence keeps obsolete sources and availability distinct.|Trace a same-scope move/withdrawal and independently retained receipt at its current revision.|earline
+III Y|Native Hailing / YELLOW|Discovery and accepted addressed Hailing have separate provenance. The native receive remains optional.|Keep exact source and recipient; test acknowledgement and lawful Return before any proposed material step.|earline
+III Z|Conditional / YELLOW|The named local inquiry and scoped resource authorization remain separate offices.|Resolve one exact authorized ROOMING and show ambiguous and expired local addresses refuse.|earline
+X01|Conditional / YELLOW|Both lawful Footings remain differentiated, with the individually loaded hip unresolved.|Measure both mounted knee/ankle lines while holding the opposite hip and sacral pivot.|historic
+X02|Adverse / YELLOW|Two original clamps at r=1.689511764 miss the r=1.5 Table.|Recover the actual supported finite clamp and Table receiving faces.|historic
+X03|Adverse / YELLOW|The .733052389 hinge miss stays attached to its own held lip/point comparison.|Survey the fitted hinge endpoint and ordered tangent without shifting the Table.|historic
+X04|Adverse / YELLOW|The Needle finite plane incidence still has the stated in-plane miss.|Recover the actual two supports and the signed appointed finite Needle section.|needle
+X05|Conditional / YELLOW|Lamp/Footing addresses survive; modeled cab and OAG rail are independently sourced.|Bind the exact fixed-step crossing to the elected station and retain physical lamp and loaded Footing scope.|oag
+X06|Adverse / YELLOW|The published plane and finite Valve controls still disagree in their respective scopes.|Recover common supported PITON/Valve finite throat under the actual bearing.|historic
+X07|Adverse / YELLOW|Separate Cup/Collar and locking trials do not establish downstream passage.|Carry an actual bidirectional support witness across both signed FT/TF Lockings.|historic
+X08|Adverse / YELLOW|The nominal projected margin and the negative terminal twist are separate controls.|Recover the loaded two-sided support envelope and sweep the same ordered section.|historic
+X09|Conditional / YELLOW|R58 rise, Apron and staged signed approaches remain available.|Resolve both ends of each actual bend and prove common Door/S-E-A-M support.|historic
+X10|Adverse / YELLOW|Bellows and overhead misses remain concrete adverse controls.|Survey the exact roof opening, temporal source and carried finite profile in one basis.|historic
+X11|Adverse / YELLOW|Nine checked exterior faces produce no native incidence.|Pair actual finite outer support with the appointed inner RAIL terminal and Tail.|historic
+X12|Native reference / YELLOW|The sampled coil and Cage intervals remain reversible references.|Measure adjacent mounted WEDGING through the actual same-source closure event.|historic
+X13|Native signed difference / YELLOW|The .90 receiver and ONE extent retain their .10 difference.|Measure actual fitted leading and trailing stock before prescribing any offset.|historic
+X14|Human-appointed / YELLOW|Prepared center meets and shifted control misses. Actual fitted contact remains empty.|Recover the posed authenticated Tip boundary, actual .01 patch, ordered FOUR and finite SECOND YT.|needle
+X15|Native guard / YELLOW|The .2 staged amount and 0 carried remain distinct. No completed SEVENTH Tone is established.|Bind the actual completed signed event and independently elected Tone once.|bid
+X16|Adverse / YELLOW|The Screen–Door miss, carried VII hit and separate Horn refusal retain their sources.|Prove one fitted ordered File passage in the same authored occurrence without replacing the contrary controls.|bid
+X17|Independent refusal / YELLOW|B's own Table rim is not registered at this occurrence even where signed comparison exists.|Elect B's exact independent Table and acquire the same authorized source-bound finite depth.|bid
+S01|Native reference / YELLOW|NINTH at (1.97,3.91,−1), transverse Bar and S-E-A-M are separately signed.|Recover common loaded support and read both signed ends on the same occurrence.|world
+S02|Conditional / YELLOW|±.2 prepared/filed and 0 carried remain distinct from actual arrival or closure.|Bind native ordered stock to the Bar under exact phase and finite receiver authority.|road
+S03|Human-appointed / YELLOW|The Human's Wall-center path is appointed and the prepared UV center agrees.|Measure the actual Tip patch from the signed issued stock at the appointed mark.|needle
+S04|Conditional / YELLOW|The detached leading ribbon is source-addressed with a different developed interval.|Recover a distinct cumulative .01 subarc on the actual elected developed source.|needle
+S05|Adverse / YELLOW|The filed centerline endpoint and both edge misses preserve finite refusal.|Bring the actual Fold/SIDE-SIDE section through independently authorized finite SECOND YT entry and exit.|bid
+S06|Native guard / YELLOW|Both charts return missing actual closure or elected Tone. A displayed preview cannot establish the event.|Bind the completed accepted source and the elected Tone into one exact, nonduplicated receipt.|bid
+""".strip()
+
+
+def joint_matrix():
+    links = {
+        "historic": url(ASM, JOINT + "/joints.md"),
+        "road": url(BILL, HALL + "/bill-xx-seventh-road/verification.json"),
+        "bid": url(ASM, JOINT + "/verification.json#L100"),
+        "oag": url(PEER, HALL + "/gobbs-operative-oag-workshop/README.md"),
+        "earline": url(EAR, HALL + "/earline-reciprocal-addendum/README.md"),
+        "needle": url(BILL, LIVING + "/verification.json"),
+        "table": url(APP, ARCH + "at_rest_table_gauge.ex"),
+        "world": url(OLD, CR119 + "/native.json"),
+    }
+    plates = {"historic":"A01-r2","road":"G08-r2","bid":"G05-r2","oag":"E07-r1",
+              "earline":"G05-r2","needle":"G08-r2","table":"F07-r1","world":"A01-r2"}
+    rev = [line.split("|") for line in REVIEWS.splitlines()]
+    old = blob(ASM, JOINT + "/joints.md").decode()
+    originals = []
+    for n, row in enumerate(old.splitlines(), 1):
+        if row.startswith("| **"):
+            cols = [s.strip() for s in row.split("|")[1:-1]]
+            originals.append((n,cols))
+    assert len(originals) == len(rev) == 65
+    result = []
+    for (n,cols),(key,state,readback,next_step,source) in zip(originals,rev):
+        title = re.search(r"\*\*(.*?)\*\*",cols[0]).group(1)
+        if key.startswith(("I ","II ")):
+            assert title.startswith(key+" ·")
+        if key.startswith("III "):
+            assert title.startswith(key[-1]+" ·")
+        if key.startswith("X") or key.startswith("S"):
+            name = title
+        else:
+            name = title.split(" · ",1)[1].rstrip(".")
+        result.append(dict(id=key,key=key.replace(" ","-").lower(),name=name,state=state,
+                           readback=readback,next=next_step,evidence=links[source],
+                           current_plate=plates[source],
+                           inherited=url(ASM,JOINT+f"/joints.md#L{n}"),
+                           inherited_comparison=cols[1] if len(cols)==3 else None,
+                           inherited_proposal=cols[-1]))
+    assert len({r["id"] for r in result}) == 65
+    return result
+
+def bump_options():
+    """Dimensionless elections and separate toy geometry over a signed Road interval."""
+    window = 3.0
+    profiles = [
+        dict(id="sparse", amplitude=.08, spacing=.75),
+        dict(id="dense", amplitude=.015, spacing=.30),
+    ]
+    for p in profiles:
+        p["count_in_left_closed_3u_interval"] = len(np.arange(0, window, p["spacing"]))
+        p["frequency_hz_at_0.6_u_s"] = .6/p["spacing"]
+        p["frequency_hz_at_1.2_u_s"] = 1.2/p["spacing"]
+    return profiles
+
+
+def thumbnails(raw):
+    with Image.open(io.BytesIO(raw)) as image:
+        image.thumbnail((730, 525))
+        out = io.BytesIO()
+        image.convert("RGB").save(out, format="JPEG", quality=78, optimize=True)
+        return "data:image/jpeg;base64," + b64encode(out.getvalue()).decode("ascii")
+
+
+def old_catalog():
+    return load(OLD, CR119 + "/plate-index.json")
+
+
+def pdf_contents(path, inherited, options, matrix):
+    from reportlab.pdfbase import pdfmetrics
+    from reportlab.pdfbase.ttfonts import TTFont
+    font_root = Path(matplotlib.get_data_path()) / "fonts/ttf"
+    pdfmetrics.registerFont(TTFont("AtlasRegular", str(font_root/"DejaVuSans.ttf")))
+    pdfmetrics.registerFont(TTFont("AtlasBold", str(font_root/"DejaVuSans-Bold.ttf")))
+    w, h = landscape(A4)
+    p = Canvas(str(path), pagesize=(w,h), invariant=1, pageCompression=1)
+    p.setTitle("Machine Atlas · Working Fitmenting")
+    p.setAuthor("Bill Green the Twentieth")
+    targets = []
+
+    def text(x,y,value,size=9,bold=False,color=INK):
+        p.setFont("AtlasBold" if bold else "AtlasRegular",size)
+        p.setFillColor(color)
+        p.drawString(x,y,value)
+
+    def page(label,title,subtitle):
+        p.setFillColor(PAPER)
+        p.rect(0,0,w,h,fill=1,stroke=0)
+        text(48,h-46,label,10,True,TEAL)
+        text(48,h-84,title,25,True)
+        text(48,h-106,subtitle,10,color=SILVER)
+        p.setStrokeColor("#c5d9d9")
+        p.line(48,43,w-48,43)
+        text(48,27,"BILL GREEN THE TWENTIETH   /   WORKING FITMENTING   /   AT REST YELLOW",8,True,TEAL)
+
+    def link(x,y,id,title,num):
+        shown = f"{id}   {title}"
+        while pdfmetrics.stringWidth(shown,"AtlasRegular",10)>315:
+            shown = shown[:-2].rstrip("…") + "…"
+        text(x,y,shown,10)
+        targets.append((p.getPageNumber()-1, [x,h-y-13,x+343,h-y+4],num))
+
+    old_start = 3+len(META)
+    appendix_start = old_start+len(inherited)
+    families = list(dict.fromkeys(row["family"] for row in inherited))
+    page("WORKING MACHINE ATLAS","Fitmenting and Human Regarding",
+         "December 16, 2026  ·  48 inherited plates  ·  5 current signed plates  ·  65 joint dispositions")
+    y = h-148
+    text(48,y,"Current plates",11,True,TEAL)
+    for index,m in enumerate(META):
+        y-=26
+        link(48,y,m["id"],m["title"],3+index)
+    y-=52
+    text(48,y,"Appendices",11,True,TEAL)
+    for idx,title in enumerate(["OAG surface alternatives","RE-Surfacing Table controls","Joint dispositions (65)"]):
+        y-=23
+        link(48,y,["E07","F07","J"][idx],title,appendix_start+idx)
+    y=h-148
+    text(443,y,"Inherited CR-119 families",11,True,TEAL)
+    for family in families:
+        entries = [(i,m) for i,m in enumerate(inherited) if m["family"]==family]
+        y-=26
+        link(443,y,entries[0][1]["id"],family,old_start+entries[0][0])
+    text(443,y-49,"The next two pages index every archived plate.",9,color=SILVER)
+    text(48,75,"Held application b8d8c72d  ·  CR-119 archive b7e6923a  ·  Human election 4931c6ae",9,color=SILVER)
+    p.showPage()
+    for group in range(2):
+        part = inherited[group*24:(group+1)*24]
+        page("INHERITED PLATE INDEX",f"The CR-119 lineage · {group+1} of 2",
+             "These plates retain their original frame, evidence, exact source, and verification scope.")
+        for idx,m in enumerate(part):
+            x = 48 if idx<12 else 443
+            y = h-150-29*(idx%12)
+            link(x,y,m["id"],m["title"],old_start+group*24+idx)
+        p.showPage()
+
+    page("E07-r1  /  DETACHED ALTERNATIVES","Bump size and spacing can vary independently",
+         "Toy profiles on the same signed 3 u interval. Existing course, Gauge, station and contact measurements remain separate.")
+    start, span = 73, 620
+    for i,mode in enumerate(options):
+        y=382-112*i
+        text(start,y+43,f'{mode["id"].title()}  ·  {mode["amplitude"]:.3f} u amplitude  ·  {mode["spacing"]:.2f} u spacing',12,True,TEAL)
+        p.setStrokeColor(SILVER)
+        p.line(start,y,start+span,y)
+        for edge in np.arange(0,3,mode["spacing"]):
+            x=start+edge/3*span
+            p.setFillColor(TEAL)
+            p.rect(x,y,4,mode["amplitude"]*330,fill=1,stroke=0)
+        text(start,y-20,f'{mode["count_in_left_closed_3u_interval"]} bumps in [0,3) u. At .6 u/s: '
+             f'{mode["frequency_hz_at_0.6_u_s"]:.2f} Hz; at 1.2 u/s: '
+             f'{mode["frequency_hz_at_1.2_u_s"]:.2f} Hz.',10)
+    for line_idx,row in enumerate([
+        "Keep gear selection, velocity, amplitude, spacing and event/stop separate. A higher or lower gear can refer to either profile.",
+        "The example frequency is |velocity| / spacing for a constant speed on one uniform interval; profile and gear are independent inputs.",
+        "Replay the same signed address and phase for reverse comparison. Release/coast, brake, BANK attachment and actual stop remain separate.",
+        "No native gear/bump relation is appointed. The two alternative profiles are illustrative parameters for Human Regarding.",
+    ]):
+        text(48,166-18*line_idx,row,9)
+    p.showPage()
+
+    page("F07-r1  /  ORDINARY TABLE","RE-Surfacing Table affordmentings",
+         "The Human Furnishing Gate remains suspended. Existing views, preparation, refusal and Return retain their usual guards.")
+    sections = [
+        ("TWO · Projectioning Cross","Regard the registered plane and finite opening. The originating signed material LOCK has a separate authority."),
+        ("THREE and FOUR · Table and Gauge","Read the fixed datum, finite comparison and signed HALF. Elect and Return in the current Holding."),
+        ("FIFTH and SIXTH · purchase and standing","Regard the signed purchase and held counterpart. The fitted mount and independent B Table need their own record."),
+        ("SEVENTH · staging and SIDE-SIDE","Read the signed Bar state. A prepared .2 and carried 0 do not furnish closure. Require actual event and elected Tone."),
+        ("NINTH · Regarding and Filing","Read the exact origin and retain the current authorized File. A/B copies and oppositely owned elections remain distinct."),
+        ("Originating material RE-STEP","The native path checks Cross LOCK, deliberate directed sweep and release. A wrong or stale scope refuses."),
+    ]
+    y=h-151
+    for title,copy in sections:
+        text(48,y,title,11,True,TEAL)
+        y-=17
+        for row in textwrap.wrap(copy,width=129):
+            text(48,y,row,9.5)
+            y-=14
+        y-=24
+    p.showPage()
+    groups = [matrix[i:i+7] for i in range(0,65,7)]
+    for idx,rows in enumerate(groups):
+        page("ASSEMBLY REGISTER",f"Joint dispositions · {idx+1} of {len(groups)}",
+             "A reference, observed refusal or guarded Regarding keeps its own disposition beside the held physical joint.")
+        y=h-140
+        for r in rows:
+            text(48,y,r["id"]+" · "+r["name"],9.5,True)
+            text(635,y,r["state"],8,color=AMBER)
+            y-=13
+            for line in textwrap.wrap(r["readback"]+"  Next: "+r["next"],width=148):
+                text(48,y,line,8.5)
+                y-=12
+            y-=13
+        assert y>48
+        p.showPage()
+    p.save()
+    return targets,old_start,appendix_start,len(groups)
+
+
+def finish(out,temp,checks):
+    inherited=old_catalog()
+    assert len(inherited)==48
+    lineage = []
+    for i,m in enumerate(inherited):
+        p=m["id"]
+        children=[x["id"] for x in META if x["parent"]==p]
+        lineage.append(dict(
+            id=p,title=m["title"],family=m["family"],frame=m["pose"],revision="CR-119",
+            original_sha=OLD,executable=OLD_APP,evidence=m["finding"],original_yellow=m["yellow"],
+            source=m["source"],source_index=url(OLD,CR119+"/plate-index.json"),
+            disposition="Retained and supplemented" if children else "Retained at inherited scope",
+            supplementary=children,original_pdf_page=i+2,
+            svg=url(OLD,CR119+f"/plates/{p}.svg"),png=url(OLD,CR119+f"/plates/{p}.png")))
+    put_json(out/"plates.json",dict(current=META,inherited=lineage))
+    matrix=joint_matrix()
+    put_json(out/"joints.json",matrix)
+    options=bump_options()
+    targets,old_start,appendix_start,joint_pages=pdf_contents(temp/"guide.pdf",inherited,options,matrix)
+    guide=fitz.open(temp/"guide.pdf")
+    doc=fitz.open()
+    doc.insert_pdf(guide,from_page=0,to_page=2)
+    for m in META:
+        with fitz.open(temp/(m["id"]+".pdf")) as page:
+            doc.insert_pdf(page)
+    with fitz.open(stream=blob(OLD,CR119+"/atlas.pdf"),filetype="pdf") as archive:
+        assert len(archive)==49
+        for index,m in enumerate(inherited,1):
+            assert m["id"] in archive[index].get_text()
+        doc.insert_pdf(archive,from_page=1,to_page=48)
+    doc.insert_pdf(guide,from_page=3,to_page=len(guide)-1)
+    contents=[[1,"Contents",1], [1,"Current signed priority and overview plates",4]]
+    contents += [[2,m["id"]+" · "+m["title"],4+i] for i,m in enumerate(META)]
+    contents += [[1,"Inherited CR-119 plates",old_start+1]]
+    last = None
+    for i,m in enumerate(inherited):
+        if m["family"]!=last:
+            contents.append([2,m["family"],old_start+i+1])
+            last=m["family"]
+        contents.append([3,m["id"]+" · "+m["title"],old_start+i+1])
+    contents += [[1,"Appendices",appendix_start+1],[2,"OAG alternatives",appendix_start+1],
+                 [2,"Table affordmentings",appendix_start+2],[2,"65 joint dispositions",appendix_start+3]]
+    contents += [[3,f"Joint matrix {index+1}",appendix_start+3+index] for index in range(joint_pages)]
+    doc.set_toc(contents)
+    for page,rect,destination in targets:
+        doc[page].insert_link(dict(kind=fitz.LINK_GOTO,**{"from":fitz.Rect(rect)},page=destination))
+    doc.set_metadata(dict(title="Machine Atlas · Working Fitmenting",author="Bill Green the Twentieth",
+                          subject="Signed priority sections, inherited plates and 65 fitmenting dispositions"))
+    path=out/"atlas.pdf"
+    doc.save(path, deflate=True,garbage=4,no_new_id=True)
+    doc.close()
+    guide.close()
+    with fitz.open(path) as verified:
+        assert all(page.rect.width>page.rect.height for page in verified)
+        assert len(verified.get_toc())==len(contents)
+        assert len(verified[0].get_links())==len([x for x in targets if x[0]==0])
+        assert len(verified[1].get_links())==len(verified[2].get_links())==24
+        assert len(verified)==appendix_start+2+joint_pages
+        checks["compiled"]={"landscape_pages":len(verified),"outline_entries":len(contents),
+                            "printed_index_links":len(targets),"inherited":48,"current":5,"joint_dispositions":65}
+    checks["detached_oag_options"]=options
 
 
 if __name__ == "__main__":

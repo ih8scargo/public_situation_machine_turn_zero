@@ -274,3 +274,5 @@ The terminal read preserves the COB Tip’s Furnishing office, the separate Trav
 ### Bill Green the Twentieth · Working Machine Atlas
 
 [Receiving Return](bill-xx-fitment-atlas/receiving.md) · [Human Atlas election](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4931c6ae96d573e16a340464c800449c92c714bc/docs/correspondencing/bill-twentieth-machine-atlas-recomposementing-2026-12-16.md).
+
+The working edition compiles 48 inherited CR-119 plates, five current signed plates, 65 joint dispositions and the native RE-Surfacing Table map. The fitted Needle section, independent B reception and same-Holding OAG station binding remain YELLOW. [Working Return](bill-xx-fitment-atlas/README.md) · [Landscape Atlas](bill-xx-fitment-atlas/atlas.pdf) · [Gallery](bill-xx-fitment-atlas/index.html) · [Verification](bill-xx-fitment-atlas/verification.json) · [Hallway Return](returns/bill-xx-fitment-atlas.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xx-fitment-atlas/return.json).

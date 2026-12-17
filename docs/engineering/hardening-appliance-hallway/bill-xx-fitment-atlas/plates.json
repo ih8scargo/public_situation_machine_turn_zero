@@ -1,0 +1,1285 @@
+{
+  "current": [
+    {
+      "id": "G08-r2",
+      "title": "Needle Furnishing through the Wall center",
+      "parent": "G08",
+      "family": "Priority fitmenting",
+      "stand": "APPOINTED DIRECTION · PREPARED HIT · FITTED CONTACT YELLOW",
+      "frame": "A world model units and dimensionless Wall UV",
+      "joints": [
+        "II J06",
+        "III T",
+        "X14",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "plate_source": "c93c949f · Living Chip verification.json#/native_prepared_read/fifth_furnishing",
+      "sources": [
+        [
+          "702bb73ee1be9cdb0b088c8893946a0c7a16b81d",
+          "docs/correspondencing/needle-wall-center-and-deterministic-oag-fitmenting-2026-12-16.md"
+        ],
+        [
+          "c93c949fded75001fa352d9e0a2df9769c416bc0",
+          "docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json"
+        ],
+        [
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+          "lib/public_situation_machine_turn_zero/architecture/same_needle_assembly.ex"
+        ],
+        [
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+          "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L792-L830"
+        ]
+      ],
+      "missing": "Actual posed Needle face/mark boundaries, .01 issued patch and finite ordered receiving extent."
+    },
+    {
+      "id": "G05-r2",
+      "title": "Reciprocal A/B finite receiving",
+      "parent": "G05",
+      "family": "Priority fitmenting",
+      "stand": "SIGNED NATIVE COMPARISON · INDEPENDENT B TRANSITION YELLOW",
+      "frame": "Common B chart model units; normalized signed B depth parameter",
+      "joints": [
+        "I J06",
+        "III O",
+        "III W",
+        "X17",
+        "S05",
+        "S06"
+      ],
+      "plate_source": "65239c66 · Assembly verification.json#/receiver   |   b7e6923a · CR-109 verification.json#/native",
+      "sources": [
+        [
+          "65239c66a3865268d0bc038d48e0e46a27036996",
+          "docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/verification.json"
+        ],
+        [
+          "b7e6923ac57098aa54a0af341589f026c61d6b08",
+          "docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json"
+        ],
+        [
+          "aa906db307f940026a2a75691b648106c361bcc5",
+          "docs/engineering/hardening-appliance-hallway/earline-reciprocal-addendum/README.md"
+        ],
+        [
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+          "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex#L143-L214"
+        ]
+      ],
+      "missing": "B’s own signed Table receipt and election, actual TWO material depth, complete finite passage and elected Tone."
+    },
+    {
+      "id": "E07-r1",
+      "title": "Realized Treadmill arrival and operative OAG",
+      "parent": null,
+      "family": "Priority fitmenting",
+      "stand": "NATIVE REDUCER · DETACHED CONTACTS · SAME-HOLDING BINDING YELLOW",
+      "frame": "Detached Road u, signed BANK offset in u, independent World A Gauge rail",
+      "joints": [
+        "II J02",
+        "III E",
+        "III H",
+        "X05",
+        "S02"
+      ],
+      "plate_source": "c93c949f · Living Chip verification.json#/detached/station   |   b8d8c72d · HelicalNext",
+      "sources": [
+        [
+          "c93c949fded75001fa352d9e0a2df9769c416bc0",
+          "docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json"
+        ],
+        [
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+          "assets/js/elementary_opening.js#L185-L218"
+        ],
+        [
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+          "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L27-L65"
+        ],
+        [
+          "c6bc613d022ca87ad18d7348df37f437b0991465",
+          "docs/engineering/hardening-appliance-hallway/gobbs-operative-oag-workshop/README.md"
+        ]
+      ],
+      "missing": "Common finite signed section bound to actual fixed-step producer, elected Gauge, same Holding and exact revisions."
+    },
+    {
+      "id": "A01-r2",
+      "title": "ONE Machine · common datum and signed cuts",
+      "parent": "A01",
+      "family": "Whole Machine",
+      "stand": "RELIABLE REFERENCE AND NATIVE STOCK · MOUNTED JOINS YELLOW",
+      "frame": "World chart A, source origin (0,0,0), geometric model units",
+      "joints": [
+        "I J04",
+        "III A",
+        "III B",
+        "III F",
+        "III G",
+        "S01",
+        "S02"
+      ],
+      "plate_source": "b7e6923a · CR-119 native.json#/reliable, /optics, /scene   |   96eb5dba archive scope",
+      "sources": [
+        [
+          "b7e6923ac57098aa54a0af341589f026c61d6b08",
+          "docs/engineering/hardening-appliance-hallway/bill-cr119/native.json"
+        ],
+        [
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+          "lib/public_situation_machine_turn_zero/architecture/zeroth_issuing.ex"
+        ],
+        [
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+          "lib/public_situation_machine_turn_zero/architecture/situated_camera.ex"
+        ],
+        [
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+          "lib/public_situation_machine_turn_zero/architecture/computatorium.ex"
+        ]
+      ],
+      "missing": "Mounted transitions across the declared reference frames and Camera WITH Eye transform."
+    },
+    {
+      "id": "F07-r1",
+      "title": "Situated RE-Surfacing Table",
+      "parent": null,
+      "family": "Table affordmentings",
+      "stand": "NATIVE AFFORDMENTINGS · HUMAN FURNISHING GATE SUSPENDED",
+      "frame": "World A X/Z Plan and X/Y Elevation; signed HALF A/B in respective frames",
+      "joints": [
+        "I J03",
+        "II J07",
+        "III D",
+        "III P",
+        "X17",
+        "S06"
+      ],
+      "plate_source": "b7e6923a · CR-119 native.json#/table, /half   |   b8d8c72d · ordinary guards",
+      "sources": [
+        [
+          "b7e6923ac57098aa54a0af341589f026c61d6b08",
+          "docs/engineering/hardening-appliance-hallway/bill-cr119/native.json"
+        ],
+        [
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+          "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex"
+        ],
+        [
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+          "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+        ],
+        [
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+          "lib/public_situation_machine_turn_zero/architecture/card_motor.ex"
+        ]
+      ],
+      "missing": "B’s independently elected Table and matched material depth; actual material sweep remains held."
+    }
+  ],
+  "inherited": [
+    {
+      "id": "A01",
+      "title": "The conjoint Machine at AT REST",
+      "family": "Whole Machine",
+      "frame": "Native chart A · ordinary shell stock and retained coil witness · no occupied route",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "Registered stock sits within SIX and EIGHT. The retained Snail trace is plotted without bridging it to the receiving cage. The Seat and open rail joins retain their actual separate positions.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+        "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained and supplemented",
+      "supplementary": [
+        "A01-r2"
+      ],
+      "original_pdf_page": 2,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A01.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A01.png"
+    },
+    {
+      "id": "A02",
+      "title": "Groundward plan",
+      "family": "Whole Machine",
+      "frame": "Native +Y overhead · archive extent and surveyed Gallery",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The survey supplies ROOMING, threshold and floor. The exact finite Pocketing on the later F06 plate has its own boundary. Door, passage, Cage and Table remain distinct on this plan.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+        "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex#L272-L309",
+        "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 3,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A02.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A02.png"
+    },
+    {
+      "id": "A03",
+      "title": "Elevation and central stock cut",
+      "family": "Whole Machine",
+      "frame": "World +Y up · parallel cut planes named independently",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "Cut planes use actual stock bounds. The X=6 comparison is displaced from the X=3 seat/axle cut. Apparent overlaid passage does not establish physical support.",
+      "original_yellow": true,
+      "source": [
+        "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 4,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A03.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A03.png"
+    },
+    {
+      "id": "A04",
+      "title": "Appliance Shell and Human Approaching",
+      "family": "Whole Machine",
+      "frame": "Native shell cutaway and separately inherited synthetic body",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The left body is the archived signed synthetic comparator. The ordinary Shell uses native Seat, axes and Eye; current connected approach and confirmation are independently qualified at TURN 0, with occupied Landinging held.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+        "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d10911c3f9126bae32eaaf2791f6ba37cfb0a6c2/docs/architecture/inspectioning/earline-cr118/inspection.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 5,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A04.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A04.png"
+    },
+    {
+      "id": "A05",
+      "title": "Reliable scale and XT",
+      "family": "Whole Machine",
+      "frame": "World/Local A · three independent scale offices",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "CUBICAL unit 6; working card 0.1; native opening 0.25. The 3/6/9 offices, −.50 Table-to-EIGHT and .01 terminal reservation have separate source roles.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/computatorium.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L244-L256",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_fitment.ex"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 6,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A05.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A05.png"
+    },
+    {
+      "id": "A06",
+      "title": "The same section in View A and View B",
+      "family": "Whole Machine",
+      "frame": "CR-109 issuing authored TURN 1 · exact chart change",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The paired plate transforms one issuing section and fixed geometry. B's independently prepared receiving Screen and independent ray belong to G05. The reciprocal view does not produce a second acquired TURN.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex#L63-L94",
+        "docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca305784a9588e8f3eb0ff8e27d6be15eed1eb8d/docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 7,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A06.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A06.png"
+    },
+    {
+      "id": "B01",
+      "title": "Originating Needle Purchase",
+      "family": "Motor Cards",
+      "frame": "Native ordinal 0 · FROM DOWN UNDER through sacral PITTONING · A/B · ordinary geometry layer",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "HALF from each first distinct path direction. Signed source span 1 · boundary [0, 1]. Return eighteenth:configuration/across/0. Seat to source 0.202 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
+      "original_yellow": false,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+        "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+        {
+          "entry": "rail-line/0",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 8,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B01.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B01.png"
+    },
+    {
+      "id": "B02",
+      "title": "Seated locality",
+      "family": "Motor Cards",
+      "frame": "Native ordinal 1 · ACROSS ONE · UP ONE · ONE ON ONE · A/B · ordinary geometry layer",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "HALF from each first distinct path direction. Signed source span 1 · boundary [1, 2]. Return eighteenth:configuration/across/1. Seat to source 0.600 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
+      "original_yellow": false,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+        "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+        {
+          "entry": "rail-line/1",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 9,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B02.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B02.png"
+    },
+    {
+      "id": "B03",
+      "title": "Opening to the Projectioning Cross",
+      "family": "Motor Cards",
+      "frame": "Native ordinal 2 · FROM TWO toward the particular Pocketing · A/B · ordinary geometry layer",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "HALF from each first distinct path direction. Signed source span 1 · boundary [2, 3]. Return eighteenth:configuration/across/2. Seat to source 1.183 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
+      "original_yellow": false,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+        "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+        {
+          "entry": "rail-line/2",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 10,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B03.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B03.png"
+    },
+    {
+      "id": "B04",
+      "title": "SEAM TOWARD Fashioning",
+      "family": "Motor Cards",
+      "frame": "Native ordinal 3 · FROM TWO TOWARD THREE · Table at TWO AND A HALF · A/B · ordinary geometry layer",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "HALF from each first distinct path direction. Signed source span 1 · boundary [3, 4]. Return eighteenth:configuration/across/3. Seat to source 1.778 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
+      "original_yellow": false,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+        "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+        {
+          "entry": "rail-line/3",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 11,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B04.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B04.png"
+    },
+    {
+      "id": "B05",
+      "title": "Intervening reciprocal Relationing",
+      "family": "Motor Cards",
+      "frame": "Native ordinal 4 · FROM FIVE THROUGH FOUR TOWARD THREE · A/B · ordinary geometry layer",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "HALF from each first distinct path direction. Signed source span 1 · boundary [4, 5]. Return eighteenth:configuration/across/4. Seat to source 2.375 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
+      "original_yellow": false,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+        "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+        {
+          "entry": "rail-line/4",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 12,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B05.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B05.png"
+    },
+    {
+      "id": "B06",
+      "title": "Reciprocal Regarding",
+      "family": "Motor Cards",
+      "frame": "Native ordinal 5 · Recover the material fashioned FROM TWO INTO THREE · A/B · ordinary geometry layer",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "HALF from each first distinct path direction. Signed source span 1 · boundary [5, 6]. Return eighteenth:configuration/across/5. Seat to source 2.973 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
+      "original_yellow": false,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+        "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+        {
+          "entry": "rail-line/5",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 13,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B06.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B06.png"
+    },
+    {
+      "id": "B07",
+      "title": "Reliable AT REST",
+      "family": "Motor Cards",
+      "frame": "Native ordinal 6 · SIX stands throughout the TURN · A/B · ordinary geometry layer",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "HALF from each first distinct path direction. Signed source span 1 · boundary [6, 7]. Return eighteenth:configuration/across/6. Seat to source 3.572 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
+      "original_yellow": false,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+        "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+        {
+          "entry": "rail-line/6",
+          "path": "docs/architecture/geometry/six-extent-framing.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 14,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B07.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B07.png"
+    },
+    {
+      "id": "B08",
+      "title": "Particular Deformationing",
+      "family": "Motor Cards",
+      "frame": "Native ordinal 7 · SEVEN restored THROUGHBY Projectioning · A/B · ordinary geometry layer",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "HALF from each first distinct path direction. Signed source span 1 · boundary [7, 8]. Return eighteenth:configuration/across/7. Seat to source 4.171 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
+      "original_yellow": false,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+        "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+        {
+          "entry": "rail-line/7",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 15,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B08.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B08.png"
+    },
+    {
+      "id": "B09",
+      "title": "Bow String",
+      "family": "Motor Cards",
+      "frame": "Native ordinal 8 · Curvature, closure and centerline standing THROUGH EIGHT · A/B · ordinary geometry layer",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "HALF from each first distinct path direction. Signed source span 1 · boundary [8, 9]. Return eighteenth:configuration/across/8. Seat to source 4.771 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
+      "original_yellow": false,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+        "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+        {
+          "entry": "rail-line/8",
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 16,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B09.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B09.png"
+    },
+    {
+      "id": "B10",
+      "title": "NINTH Perch and doorway",
+      "family": "Motor Cards",
+      "frame": "Native ordinal 9 · Conjoint Regarding TOWARD the REAL PRETEND TERRESTRIAL COMPUTER · A/B · ordinary geometry layer",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "HALF from each first distinct path direction. Signed source span 1 · boundary [9, 10]. Return eighteenth:configuration/across/9. Seat to source 5.370 extents. Source face normal (0,+.6707,−.7417); drawn leader .22 extent.",
+      "original_yellow": false,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/card_motor.ex#L159-L215",
+        "lib/public_situation_machine_turn_zero_web/components/card_motor_view.ex#L36-L93",
+        {
+          "entry": "rail-line/9",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 17,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B10.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B10.png"
+    },
+    {
+      "id": "C01",
+      "title": "Snail Shell · native coiling profile",
+      "family": "Snail House",
+      "frame": "Original local SnailBody in the left panel · registered World placement in the right",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "145 ordered samples over 540° (1½ windings). Local profile and placed World path have different scales. The registered placement and full terminal are distinct from a mounted continuation.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/workshop/snail_body.ex#L208-L246",
+        "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L29-L69",
+        "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 18,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C01.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C01.png"
+    },
+    {
+      "id": "C02",
+      "title": "Coil plan, pitch and handedness",
+      "family": "Snail House",
+      "frame": "Native placement · recorded World coordinates and point order",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "World projection drops 1.50 extents over the full registered descending trace, 1.00 per revolution. Signed direction is sample order; viewed from +Y, +X starts toward +Z. Prepared ascent reverses the native address direction.",
+      "original_yellow": true,
+      "source": [
+        "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+        "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L29-L69",
+        "docs/architecture/inspectioning/machine-atlas/third/continuing-plates/measurements.json"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 19,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C02.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C02.png"
+    },
+    {
+      "id": "C03",
+      "title": "Native ordered sections and samples",
+      "family": "Snail House",
+      "frame": "Placed centerline and a separate finite bent-ribbon PRETEND trial",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The complete native trace ends at sample 144. The finite 0–48 transformed trial uses ordered rectangular sections and retains its own transform and endpoint. Neither endpoint can substitute for the other.",
+      "original_yellow": true,
+      "source": [
+        "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_fitment.ex#L135-L158",
+        "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L146-L166"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 20,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C03.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C03.png"
+    },
+    {
+      "id": "C04",
+      "title": "Little ROUNDING and RE-STEPPING",
+      "family": "Snail House",
+      "frame": "Prepared Footing and Framing trial · inherited ⅛ and ¼ offices",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The inherited ⅛ Footing and ¼ Framing are separate offices. This registration uses −45° and −90°; trial Footing margin 0.064502. The lower vertex supplies a prepared plane, with the installed support missing.",
+      "original_yellow": true,
+      "source": [
+        "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+        "docs/architecture/inspectioning/machine-atlas/third/coiling-inheritance.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 21,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C04.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C04.png"
+    },
+    {
+      "id": "C05",
+      "title": "Equal-unit UP/OUT and ROUNDABOUT",
+      "family": "Snail House",
+      "frame": "Signed inherited local comparison beside current prepared stations",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The equal-unit direction has length √2 and 45° elevation in its own chart. Seventeen prepared stations begin at native /96. The station step is 45°, with .125 lift in the placed Y reference. Continuing ROUNDABOUT has its own Return.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L45-L69",
+        "docs/architecture/constitutional-invariants/ninth-geometry-witness.json"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 22,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C05.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C05.png"
+    },
+    {
+      "id": "C06",
+      "title": "Full coil beside the Cage entrance",
+      "family": "Snail House",
+      "frame": "World A and proper reciprocal B · prepared portal retained as comparison",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The World-chart center separation is 3.418533 extents. The plotted mouth is the detached portal comparison. The cage's native letter-local entrance remains unmounted in this World.",
+      "original_yellow": true,
+      "source": [
+        "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+        "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L117-L128",
+        "lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex#L23-L50"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 23,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C06.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C06.png"
+    },
+    {
+      "id": "D01",
+      "title": "CUBICAL Letter Cage · signed adjacency",
+      "family": "CUBICAL Letter Cage",
+      "frame": "Chart A · indexed EIGHT lattice and one native cell-face pair",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "3072 local faces; 1344 paired interior interfaces; 384 boundary faces. The geometric index names candidate neighbours. Signed face office and material seam/stitch appointment are absent.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/cage_census.ex",
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 24,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D01.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D01.png"
+    },
+    {
+      "id": "D02",
+      "title": "Native CUBICAL letter stock",
+      "family": "CUBICAL Letter Cage",
+      "frame": "Civic inscription order · one selected local CUBICAL enclosure",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The 25 ordered civic addresses retain their original marks and orientation. The first CUBICAL allocation is ±.50 on each local axis. A registered letter allocation cannot fix its mount to the helix.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex#L23-L76",
+        "priv/grounding/eighteenth/civic-registration.json"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 25,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D02.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D02.png"
+    },
+    {
+      "id": "D03",
+      "title": "Terminal Rail address and letter-facing entrance",
+      "family": "CUBICAL Letter Cage",
+      "frame": "Two independent signed frames · A World terminal and first letter-local origin",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The full Snail terminal and local first-letter receiving face each resolve. The letter entrance sits at its local (0,0,0), with a signed normal. A common physical receiving frame is absent.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L117-L128",
+        "lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex#L41-L76",
+        "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 26,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D03.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D03.png"
+    },
+    {
+      "id": "D04",
+      "title": "Coil-to-Cage transfer · finite aperture tests",
+      "family": "CUBICAL Letter Cage",
+      "frame": "Same World A comparison for the portal trial; native Table rims in their own panel",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "Portal rims .30×.30. Terminal plane extension is 115.310 last-chord lengths; face coordinates (10.793, -5.726) lie outside ±.15. No direct transfer follows. The two circular Table rims are separately registered stock.",
+      "original_yellow": true,
+      "source": [
+        "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+        "lib/public_situation_machine_turn_zero/architecture/stringing_standing.ex#L20-L63",
+        "lib/public_situation_machine_turn_zero/architecture/helical_next.ex#L117-L128"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 27,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D04.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D04.png"
+    },
+    {
+      "id": "D05",
+      "title": "Acquired J06 through both signed charts",
+      "family": "CUBICAL Letter Cage",
+      "frame": "Isolated acquired TURN 1 · named source depth [2,10] · ordered faces",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The ordered four A traces remain beyond after proper B re-expression. This retained material view is separate from the receiving B preparation on G05. The exact signed inverse preserves source order and carried SEVENTH.",
+      "original_yellow": true,
+      "source": [
+        "docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json",
+        "lib/public_situation_machine_turn_zero/architecture/same_material_course.ex#L89-L110",
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 28,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D05.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D05.png"
+    },
+    {
+      "id": "D06",
+      "title": "The .01 terminal, sleeve and supported passage",
+      "family": "CUBICAL Letter Cage",
+      "frame": "Responsive zero signed sample · independent Table support trial",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The .01 segment follows the existing HALF ray. The folded sleeve and reciprocal PINNING require the same mounted source and support. An endpoint, a two-dimensional overlap or a finite Table specimen supplies no material receipt.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/same_material_course.ex#L233-L261",
+        "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+        "docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca305784a9588e8f3eb0ff8e27d6be15eed1eb8d/docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 29,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D06.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D06.png"
+    },
+    {
+      "id": "E01",
+      "title": "The Oscillationing Airiness Gauge",
+      "family": "OAG, SOUNDING and Time",
+      "frame": "Native source registered at the Seat-back · separate fixed THREE/SIX reference",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The native office exposes a finite signed section against actual Seat-back stock. The apparent line is a reference, with the mounted sensor, actuation, feedback and loaded coupling open.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L218-L255",
+        "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+        "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 30,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E01.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E01.png"
+    },
+    {
+      "id": "E02",
+      "title": "FOUR relative to reliable THREE and SIX",
+      "family": "OAG, SOUNDING and Time",
+      "frame": "A04 source comparison · 25 matched addresses from 0° to 90°",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "FOUR/SIX/EIGHT radii 1, 1.5 and 2 give signed −.50 / 0 / +.50 radial differences at each matched A04 address. The Table is the fixed THREE reference. Geometry here measures variation rather than a variable pitch or sensor response.",
+      "original_yellow": true,
+      "source": [
+        "docs/architecture/constitutional-invariants/ninth-geometry-witness.json",
+        "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 31,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E02.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E02.png"
+    },
+    {
+      "id": "E03",
+      "title": "Gauge, Seat-back and Bellows sections",
+      "family": "OAG, SOUNDING and Time",
+      "frame": "Separate finite native Seat-back and inherited 0°, 12°, 24°, 36° Bellows planes",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The first and reverse points stand .038367 and .050612 below the Seat-back top. The +.10Y opposed control misses above stock. Bellows planes preserve their .62 width and .90 radius. Mechanical coupling is absent.",
+      "original_yellow": true,
+      "source": [
+        "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge.md",
+        "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 32,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E03.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E03.png"
+    },
+    {
+      "id": "E04",
+      "title": "BAR BAR through SEVENTH",
+      "family": "OAG, SOUNDING and Time",
+      "frame": "Local registered Bar and independent signed ON–ON read",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "Native finite Bar length 2.4. ON–ON retains signed fold and particular source. Opposite signs can share magnitude. Pointer reach stays HALF even when AROUND ABOUT moves Purchasing. Neither witness appoints SIDE-SIDE mounting.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_on_on.ex",
+        "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca305784a9588e8f3eb0ff8e27d6be15eed1eb8d/docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 33,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E04.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E04.png"
+    },
+    {
+      "id": "E05",
+      "title": "Length ratio and elected Tone",
+      "family": "OAG, SOUNDING and Time",
+      "frame": "Dimensionless comparison · absolute pitch follows Human election",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "For positive chord and admitted q, ratios at opposite signed stations may match while their station identities differ. ±3 at 440 Hz gives about 419.267 Hz; −5 about 406.497 Hz. Secure, audible physical transition stays held.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/sensory_regarding.ex#L77-L96",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_score.ex",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/4bf64ea8a03051bf8a9c307b58ad902791bad353/docs/engineering/hardening-appliance-hallway/addenda/cr117-common-scaling-percussioning.md",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d10911c3f9126bae32eaaf2791f6ba37cfb0a6c2/docs/architecture/inspectioning/earline-cr118/inspection.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 34,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E05.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E05.png"
+    },
+    {
+      "id": "E06",
+      "title": "Operator Clock and the discrete RE-STEP",
+      "family": "OAG, SOUNDING and Time",
+      "frame": "Quiet native score in seconds · separate material course",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "At the frozen read, Operator Clock and the score have separate browser origins. Earline verified pulses with ADVANCE held. Successor 78872eb shares elected pulse data, retains one occupied prior score and anchors words on Bar/Rail. Later 954cdd40 separates keyboard ADVANCE from clock controls.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_score.ex",
+        "assets/js/at-rest-score.js",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d10911c3f9126bae32eaaf2791f6ba37cfb0a6c2/docs/architecture/inspectioning/earline-cr118/inspection.md",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/78872eb21b07c4114e6a11096851f98609ef0d08",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/commit/954cdd40194ab3f6f008256215cfc93aab086151"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 35,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E06.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E06.png"
+    },
+    {
+      "id": "F01",
+      "title": "Approaching, standing and Landing from HERE",
+      "family": "Body and Bearing",
+      "frame": "Registered Gallery/Rail and separate synthetic Body/Footings",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "Seat, Groundward Rail and standing volume are actual native registrations. The 15 body segments and separate Footings are scoped comparators. Ordinary confirmation can leave TURN 0 exact; occupied bodily passage remains held.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/appliance_shell.ex",
+        "docs/architecture/inspectioning/machine-atlas/third/human/body-witness.json",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d10911c3f9126bae32eaaf2791f6ba37cfb0a6c2/docs/architecture/inspectioning/earline-cr118/inspection.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 36,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F01.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F01.png"
+    },
+    {
+      "id": "F02",
+      "title": "Seat, Cushion, sacral PITTONING and Needle",
+      "family": "Body and Bearing",
+      "frame": "Native Pan and operative reference · signed candidate support enlarged",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The Pan remains rigid stock. The two Body-based L/R contacts are provisional comparators. The Needle and sacral register still need loaded Cushion and both signed XT attachments to qualify conjoint seating.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex",
+        "lib/public_situation_machine_turn_zero/architecture/seat_equalization.ex",
+        "docs/architecture/inspectioning/one-working-machine/composition.json"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 37,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F02.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F02.png"
+    },
+    {
+      "id": "F03",
+      "title": "Independent Eye, Light and aimed purchase",
+      "family": "Body and Bearing",
+      "frame": "CR-109 isolated issuing A and independent prepared receiving B",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The four retained Eye/Light rays miss the actual finite Screens. Separately aimed controls reach the common purchase. The Eye in A is at Y=1.63 and the separate Light at Y=3.63. Neither read establishes mounted alignment.",
+      "original_yellow": true,
+      "source": [
+        "docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json",
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/embodied_regarding.ex"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 38,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F03.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F03.png"
+    },
+    {
+      "id": "F04",
+      "title": "Steering Wheel, axle and monitor SEAM",
+      "family": "Body and Bearing",
+      "frame": "Actual stock and old signed finite monitor/axle comparisons",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The square axle, Wheel and Monitor keep their named source stock and placements. Native solid Pan and finite monitor intersections remain the adverse controls. A trial portal clearance is not a supported path.",
+      "original_yellow": true,
+      "source": [
+        "docs/architecture/inspectioning/machine-atlas/third/joints-witness.json",
+        "docs/architecture/inspectioning/machine-atlas/third/standing-witness.json",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_scene.ex"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 39,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F04.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F04.png"
+    },
+    {
+      "id": "F05",
+      "title": "Post, Mouth, Valve, Collar, Horn and Cloth",
+      "family": "Body and Bearing",
+      "frame": "Ordered finite source offices across the registered stock",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The finite Mouth, Horn, RE-SOUNDING Cup and Collar records each keep their source anchor. The valve is shown as its actual prepared aperture. Cloth and Collar do not furnish a sealed pressure path or occupied fitment.",
+      "original_yellow": true,
+      "source": [
+        "docs/architecture/inspectioning/machine-atlas/third/standing-witness.json",
+        "docs/architecture/inspectioning/one-working-machine/composition.json",
+        "docs/architecture/inspectioning/one-working-machine/operating-witness.json"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 40,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F05.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F05.png"
+    },
+    {
+      "id": "F06",
+      "title": "Fixed purchase and the signed HALF",
+      "family": "Body and Bearing",
+      "frame": "ROOMING/01 · actual native ±24° and a conditional same-origin comparison",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "Native ±24° reselects Purchasing by 1.864330 and 1.373417 extents. Triangle tip margins −.500000, −.500000, −.485172. The right panel translates the same directions to one trial point. Actual prescribed O, boundary and support remain absent.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex#L87-L121",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca305784a9588e8f3eb0ff8e27d6be15eed1eb8d/docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 41,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F06.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F06.png"
+    },
+    {
+      "id": "G01",
+      "title": "RE-Surfacing Table and Crossing HALVES",
+      "family": "Correspondencing and seams",
+      "frame": "Signed fixed Table and separately registered raised COB comparison",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The signed HALF offices [−.5,0] and [0,+.5] preserve their direction. The extent ONE from stock and the historical COB 1.01 above it are independent. The separate Table-to-EIGHT gauge reads −.50. Crossing projection gives no material acquisition.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex#L218-L256",
+        "docs/architecture/geometry/table-crossing-staging.md",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ca305784a9588e8f3eb0ff8e27d6be15eed1eb8d/docs/engineering/hardening-appliance-hallway/bill-cr112/README.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 42,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G01.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G01.png"
+    },
+    {
+      "id": "G02",
+      "title": "ROOMING, Pocketing and the Head–Tail route",
+      "family": "Correspondencing and seams",
+      "frame": "Two surveyed Rooms in A; actual FRAME ONE and TWO from the single signed /01 course",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "Two actual surveyed Rooms; the authored pair belongs to one ROOMING/01. Offset A=(1.337425367,0,1.094257119); B=(1.337425367,1.094257119,0), with zero measured inverse. Two owners with identical survey geometry still had different signed ROOMINGs.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex#L25-L58",
+        "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f562b1d190dbc86cafe4567996fbe5ae9c601bf1/docs/engineering/hardening-appliance-hallway/bill-cr114/README.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 43,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G02.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G02.png"
+    },
+    {
+      "id": "G03",
+      "title": "Three THIRTEENs and the FOUR WEDGE",
+      "family": "Correspondencing and seams",
+      "frame": "13 / 26 / 39 account; developed quarter curves in their retained chart",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "Medium radius 1.791734495 / developed 2.814449963. Little radius .255104145 / developed .400716655. Centers differ by 1.549319407. These are independent quarter comparisons with native stock contacts, not counted material extents.",
+      "original_yellow": true,
+      "source": [
+        "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/fef822e52e9b10e55cb9c60b9d77de2b6273b151/docs/engineering/hardening-appliance-hallway/conjoined-regarding.md#L2549-L2569"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 44,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G03.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G03.png"
+    },
+    {
+      "id": "G04",
+      "title": "NINTH and the exchange rail",
+      "family": "Correspondencing and seams",
+      "frame": "Native SIX, aperture, NINTH and reciprocal support · no forced Card-to-rail mapping",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "TWO → FIVE → SEVEN is regarded from NINTH. FOUR–SIX–EIGHT have their own measured rail and exchange offices. The leading Toe has prepared support and no recovered loaded passage or whole mounted carrier.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "docs/architecture/inspectioning/one-working-machine/operating-witness.json",
+        "docs/architecture/inspectioning/machine-atlas/third/ninth-through-the-exchange.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 45,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G04.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G04.png"
+    },
+    {
+      "id": "G05",
+      "title": "Observationing Harbor and the finite common line",
+      "family": "Correspondencing and seams",
+      "frame": "CR-109 issuing A and independent B · acquired/ prepared separation",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "Common line length 4 and area 0. Four native B parameters −.161032916 / −.006743686 / −.338967084 / −.493256314, all before the selected [2,10] interval. Closest shortfall .053949487 depth extent. The independent optical misses are on F03.",
+      "original_yellow": true,
+      "source": [
+        "docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json",
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex",
+        "docs/engineering/hardening-appliance-hallway/gobbs-cr109/README.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained and supplemented",
+      "supplementary": [
+        "G05-r2"
+      ],
+      "original_pdf_page": 46,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G05.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G05.png"
+    },
+    {
+      "id": "G06",
+      "title": "Directed membrane and independent HEREs",
+      "family": "Correspondencing and seams",
+      "frame": "Signed drafting and receiving localities · native CR-109 separate offices",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "Looking-FOR-Findinging → exact Hailing → separate B yes → optional Return are differentiated offices. The native connected B kept its own File and zero material receipts. A signed screen or known old reference confers no permission.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero/architecture/directed_harbor.ex",
+        "docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json",
+        "docs/engineering/hardening-appliance-hallway/gobbs-cr115/README.md",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f562b1d190dbc86cafe4567996fbe5ae9c601bf1/docs/engineering/hardening-appliance-hallway/bill-cr114/README.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 47,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G06.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G06.png"
+    },
+    {
+      "id": "G07",
+      "title": "The continuity Line across discrete TURNs",
+      "family": "Correspondencing and seams",
+      "frame": "Historical replay separately framed from current acquired geometry",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "The early Atlas reversible archive keeps the same authored item. CR-114 recovered TURN 1’s exact File/TERM and signed SECOND XT while TURN 2 stayed current; TURN 2’s pin matched the prior terminal. Historical Regard restores no former permission.",
+      "original_yellow": true,
+      "source": [
+        "docs/architecture/inspectioning/machine-atlas/continuity.json",
+        "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/f562b1d190dbc86cafe4567996fbe5ae9c601bf1/docs/engineering/hardening-appliance-hallway/bill-cr114/README.md"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained at inherited scope",
+      "supplementary": [],
+      "original_pdf_page": 48,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G07.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G07.png"
+    },
+    {
+      "id": "G08",
+      "title": "Ordinary Storybooking on the whole Machine",
+      "family": "Correspondencing and seams",
+      "frame": "Current source drawing and ordinary presentation; comparison separated from history",
+      "revision": "CR-119",
+      "original_sha": "b7e6923ac57098aa54a0af341589f026c61d6b08",
+      "executable": "96eb5dbade46124b034eeecd3903d37177200d1f",
+      "evidence": "Follow NINTH → Understage → exact File and chosen NEXT → Return. In the current example a prospective receive remains bounded separately from the last retained receipt. The screenshot is an earlier connected observation, not the current source drawing.",
+      "original_yellow": true,
+      "source": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+        "docs/engineering/hardening-appliance-hallway/gobbs-cr115/README.md",
+        "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d10911c3f9126bae32eaaf2791f6ba37cfb0a6c2/docs/architecture/inspectioning/earline-cr118/inspection.md",
+        "docs/architecture/inspectioning/gobbs-appliance-shell/retreading/evidence/held-rail-1280.png"
+      ],
+      "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
+      "disposition": "Retained and supplemented",
+      "supplementary": [
+        "G08-r2"
+      ],
+      "original_pdf_page": 49,
+      "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G08.svg",
+      "png": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G08.png"
+    }
+  ]
+}

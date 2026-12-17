@@ -34,7 +34,40 @@
         -0.004531249923828777
       ],
       "same_address_scrub": "unqualified displacement producer"
-    }
+    },
+    "A01-r2": {
+      "plane_normal_dot": 0.0
+    },
+    "F07-r1": {
+      "signed_HALF": -0.5,
+      "both_HALF_magnitudes": 0.5
+    },
+    "compiled": {
+      "landscape_pages": 68,
+      "outline_entries": 77,
+      "printed_index_links": 63,
+      "inherited": 48,
+      "current": 5,
+      "joint_dispositions": 65
+    },
+    "detached_oag_options": [
+      {
+        "id": "sparse",
+        "amplitude": 0.08,
+        "spacing": 0.75,
+        "count_in_left_closed_3u_interval": 4,
+        "frequency_hz_at_0.6_u_s": 0.7999999999999999,
+        "frequency_hz_at_1.2_u_s": 1.5999999999999999
+      },
+      {
+        "id": "dense",
+        "amplitude": 0.015,
+        "spacing": 0.3,
+        "count_in_left_closed_3u_interval": 10,
+        "frequency_hz_at_0.6_u_s": 2.0,
+        "frequency_hz_at_1.2_u_s": 4.0
+      }
+    ]
   },
   "source_sha256": {
     "c93c949fded75001fa352d9e0a2df9769c416bc0:docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json": "05c51f8e80dcfceb87e7479178fd4195f3da1aa8c41c9a704c8d83238a164363",
@@ -42,6 +75,57 @@
     "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json": "813f5f4c746fb16d94542822c421e0fe758ba1d5570af789b98f0c775bad8110",
     "ee4ba1b28767612f9e452b4a54641fff07f937a3:docs/engineering/hardening-appliance-hallway/bill-xx-roller-workshop/verification.json": "bd6b9479b448b023d90d923c3a5567efed2ded94f288ede9ea9d04751e4f4bf0",
     "b8d8c72daf37903aac332b01e89d7a7c378115a3:docs/visual-witnesses/cob-alongside/course-contract.json": "fd454a82db6144ad8126b71468ec4a298361f7b62a8d0e2eaf6a5681f2166171",
-    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/native.json": "257eabfea1c12935019ddb61838d21d713ad50319272e1fba0474f49db403216"
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/native.json": "257eabfea1c12935019ddb61838d21d713ad50319272e1fba0474f49db403216",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json": "4953bcba00b80470f30723e6dcc08ea5d5d34f26f6819d6eeff031ab55aaa29f",
+    "65239c66a3865268d0bc038d48e0e46a27036996:docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md": "cdf9cd16e82fabfe74529dd5dbf7efd1c124a396b5ce41195177b128e11d4e23",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/atlas.pdf": "06034655a09892a12ea1488ac461b5459dd46546d1d8aa874697eb00d2d11d5c",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A01.png": "e6dd754cd36cd241ea0e17d76918be4765a34c60210e59f678e7ddbb9ea997e0",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A02.png": "b487cbb70deeb1b23d186161a3233f615d255211193ae1cf60e4d5d323b8638d",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A03.png": "822a5c0bba1677aa0d67d73d3ea69457ff9397a07bbcd8cc7b2aa241ef9af6e1",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A04.png": "a896ad12f4c5e125026fde16f5085669f7d1ce477e1fb48831fb8fe9d31a188c",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A05.png": "c354a381a16b01fcb5a495489977cadd823113f9a8a6258212a9dfa008cf412b",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/A06.png": "cb96614a28a2d92530ec995c885e87c54bab63906b1ead30b73442f3d55d2ef0",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B01.png": "20f721594b76d9ba1a37757556305cfb6054a28dc86204d99b0ac65bb88e14bf",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B02.png": "2338c2943267d3971610572e531dce4508c12f2629b151db2620918de2df8563",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B03.png": "16412d17a0636fac5e4e9ffcc510dbe0c010b5ee71563d2f8524c580108ffcd9",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B04.png": "d203a82a5c5714aabff34afb7275fca4d9637677df1e05e9afe5e501ac0bf8c9",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B05.png": "8ebac2f954b2d668bdb4e31c4bb7bf4f05e7c787e90134e297b58f82db94115e",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B06.png": "b044f700281f4b7ff514efd1d16f59e02966d300f868fff16ff6765ec7de7d2c",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B07.png": "66f366d2ddfd8ed0d14e8a50341d7fd52f5ae8a4528ff237ef90509f2eb08f37",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B08.png": "2bc3021458dc769258f5a634d4698e5eb9738405e757db979c2f47d65e387c99",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B09.png": "b7fc0b3a8bb49d005acb5a3be199e419a345c9d7752bc2ff83a1f53e7e6aa1ed",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/B10.png": "31adddfa736ddda2ceb5eada6f458bbcbf6f83029f8664fa2c4ac051233baacc",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C01.png": "4c4fa364809d8c4bc752f30026971ecd61e743aa229932161149b296312a520b",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C02.png": "e2a028fee0c20bc2b500177830f6b4285d8d29d370eabc770442e03fa6a1182b",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C03.png": "e7ead43a0afd2f5499c6523af5ab211d3312688e4cab068f654c05b46716f015",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C04.png": "2caa9e72497ddd0f215857ae133f40c28c971df0ebec3f073fe521b3d915b208",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C05.png": "c7f56695818236b676a63228e1aef1541f86a817e32d078a4cc6b45d0bff214c",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/C06.png": "5652a0f80a7e12125c7603a2e59391360037fb108a85b646df5eb4cbce91150c",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D01.png": "031e99b7170e678751c06e7131e1586da8836bf3f70135d61f803d01af755bdd",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D02.png": "ab3b577d6f457aa435c2787fa09a252c83bebb294ab11140a20c3168cb13b57b",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D03.png": "ab326db919c09a2e1af96507fd1ec3593a1db4c0c447fc72b4c1de8f7b692aab",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D04.png": "208e3fa3e16b2afd4a3b8a79ec82bf57348ecfc49e3e8f90fe3b2d60ec813132",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D05.png": "4d192ef8fc84e541ccd3152377cfbbd3d7ec153e830de5ef0446e6d700c5e9ca",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/D06.png": "ac28709d96b03e5fff40052569d292619649e99a17447d37a58d6ab42140ecd1",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E01.png": "5fcf89e53f523e7b9ffaa968714b9e593a146d368a98228667f529269172b0c3",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E02.png": "604c193ddb55d25a5b5a41ad44f17becea6fa4d20c9f3dfc7528d09461eb2756",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E03.png": "03978246624f57e063ae4d9cf4b9fc04d2666dbbfa9df1df02d02e58c2fbf9a4",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E04.png": "35d8c84e57dfaac17247b2dc70ea89efc939a6ff0cf45e402dd9b66eda3131d8",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E05.png": "b78df432c30de56bd0df22ebb4106a6ed66b738b1a002d68f8112fdc9a80c8b8",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/E06.png": "93b3e9254358799d9e0d361ebda016b35dc7c96119130e760fa454eb9577baf6",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F01.png": "b319a69a71282dd690041d8d0b87b26175b50f46da9464e8848e28e219144eda",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F02.png": "6466d6c73ab43ffb8310ebe453beb85a3ab2897ebf2e6f2b008e28d7bc93dbdc",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F03.png": "61baf5e47a59a9b4f9950a4b8ac03d45880960bc63d4d98cd8b9fef6d81f37be",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F04.png": "8a930bf38b02c1db818b81b3ba10fb85411c41013602373f5d7cf3fee36e7a93",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F05.png": "b683478ee5dcb01f1cc8d119c9bcd18259d2cceb498490f65197d1592cf3aac9",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/F06.png": "bab0ddb689ae9dbdd5bc711976687e02a8c92de1afef497aa5c2eb551c15d663",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G01.png": "10cb671663c09585c2252283c6392c1ce4dc40aa6a6c4c7648269b47b564f2fd",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G02.png": "f254387339561676040373b27ffa36962e90e1006584f677ec7c3fb46ab14e17",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G03.png": "f5a520f172b7c393647c644da825e303f1523b509c8cb7be256b92488721b60f",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G04.png": "18e2aa36db1385fa30cb2dd62329d427e3a5f32558fc9997187a249ec044892c",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G05.png": "8c73884d8344d88037661e903e694905391ba929a628a70733cf84b8274f1992",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G06.png": "f7881baaf31f6f4d4ca706a90ccbf42668cca1bcb6d3a967822afcfcb59cb332",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G07.png": "31ca81d655b90bb2765fdc4883d5f05a3bcb96708915887e120bf242ef77ec68",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G08.png": "e2ae4f7be83fa0e5cd7cb9fe3e9c17e6cc44caf6aba8b06c983fb0293d97accd"
   }
 }
