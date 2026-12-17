@@ -1,0 +1,179 @@
+{
+  "candidate": "a9222705e0047ab2dfcd867ad55aefaf1acf4882",
+  "route": "/machine/at-rest",
+  "profile": "constitutional-succession",
+  "fixture": "test/browser/cr143_fixture.exs",
+  "connected_check": "test/browser/cr143.mjs",
+  "opening_file": {
+    "folder_path": [
+      "garden"
+    ],
+    "id": "garden-notes",
+    "preceding_turn": 1,
+    "current_turn": 2
+  },
+  "authored_string": "NN",
+  "accepted_event": "at-rest-conjoint / elect-loading",
+  "prepared_occurrence": {
+    "adverse": {
+      "equalGlyphIdentity": true,
+      "faceOrder": true,
+      "file": true,
+      "holding": true,
+      "turn": true,
+      "receiver": true,
+      "pointer": true
+    },
+    "turn": 2,
+    "precedingTurn": 1,
+    "needleOccasion": 12,
+    "ordinal": 2,
+    "cage": "inscription-letter-18",
+    "index": 18,
+    "geometry": {
+      "native": {
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "monitor": [
+          3,
+          0.3999999999999999,
+          -1
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "foot": [
+          3,
+          1,
+          -1
+        ]
+      },
+      "signed": {
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "monitor": [
+          3,
+          0.3999999999999999,
+          -1
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "foot": [
+          3,
+          1,
+          -1
+        ]
+      },
+      "chart": "A",
+      "foot_uv": [
+        0.5,
+        0.35
+      ],
+      "normal_offset": 2
+    },
+    "reciprocal": {
+      "native": {
+        "normal": [
+          0,
+          0,
+          -1
+        ],
+        "monitor": [
+          3,
+          0.3999999999999999,
+          -1
+        ],
+        "seat": [
+          3,
+          1,
+          -3
+        ],
+        "foot": [
+          3,
+          1,
+          -1
+        ]
+      },
+      "signed": {
+        "normal": [
+          0,
+          -1,
+          0
+        ],
+        "monitor": [
+          6,
+          4.02,
+          0
+        ],
+        "seat": [
+          6,
+          2.0199999999999996,
+          -0.6000000000000001
+        ],
+        "foot": [
+          6,
+          4.02,
+          -0.6000000000000001
+        ]
+      },
+      "chart": "B",
+      "foot_uv": [
+        0.5,
+        0.35
+      ],
+      "normal_offset": 2
+    },
+    "exactReturn": true,
+    "reload": true
+  },
+  "absent_file_control": "Recover the same signed NINTH and originating File first.",
+  "registered_extent": null,
+  "fixture_controls": {
+    "missing_puffing_refused": true,
+    "foreign_profile_refused": true,
+    "no_turn_on_authoring": true
+  },
+  "inherited_line_controls": [
+    {
+      "layout": "pointer",
+      "turn": 0,
+      "exact_return": true,
+      "restored": true
+    },
+    {
+      "layout": "pointer",
+      "turn": 2,
+      "exact_return": true,
+      "restored": true
+    },
+    {
+      "layout": "touch",
+      "turn": 2,
+      "exact_return": true,
+      "restored": true
+    },
+    {
+      "layout": "keyboard",
+      "turn": 2,
+      "exact_return": true,
+      "restored": true
+    }
+  ],
+  "preflight": {
+    "result": "passed",
+    "register_records": 145,
+    "dependencies": 138
+  },
+  "independent_inspection": "Awaiting Human delivery to Earline."
+}
