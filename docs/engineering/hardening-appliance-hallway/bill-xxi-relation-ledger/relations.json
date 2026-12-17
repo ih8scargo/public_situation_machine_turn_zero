@@ -22,7 +22,7 @@
       "id": "R1-four-crossing",
       "order": 1,
       "relation": "FOUR through FOUR squares along the Projectioning Crossing; four ordered corner approaches resolve through one common OVER ACROSS Bearinging; preserve the distinct A/B diagonals and the independent B election.",
-      "standing": "APPOINTED / RECOVERED / IMPLEMENTED (native digital corner consumer only)",
+      "standing": "APPOINTED / RECOVERED / IMPLEMENTED; independently QUALIFIED at connected digital-consumer scope only",
       "authority": {
         "human": "FOUR fours and common OVER ACROSS Bearinging; original four legs and A/B diagonals",
         "invariants": [
@@ -34,12 +34,13 @@
         "sources": [
           "a0522e967c5dbfa3b11ee54920dd56ba0211b93c:docs/correspondencing/conjoint-four-fours-roundabout-corner-bearinging-constructioning-2026-12-16.md",
           "65239c66a3865268d0bc038d48e0e46a27036996:lib/public_situation_machine_turn_zero_web/components/coming_aboard_panel.ex#L283-L363",
-          "41aaa6056:lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex#corner_regard/3"
+          "41aaa6056:lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex#corner_regard/3",
+          "d2a85ee712ad9b7c3e8f1dbdd25e14957ad7c1e5:docs/engineering/hardening-appliance-hallway/earline-positive-inheritance/README.md"
         ]
       },
       "operands": "Four signed corner entrances, ordered circuit XT→XT, XT→YT, YT→YT, YT→XT, two distinct diagonal vectors; same Crossing and common target in each chart.",
       "implementation": "ProjectioningManifold.corner_regard/3 returns four ordered entrances, circuit, legs, diagonals and common regard. mounted_registration is nil. Gobbs latest native return independently reports digital consumer and exact return.",
-      "verification": "Digital source consumer only. The mounted registration/occupied support has not been demonstrated.",
+      "verification": "Earline independently reports final connected A/B readings for all four ordered corners, shared signed local target, preserved diagonals, inverses, exact Return, restart and stale/invalid refusal. The producer still reports mounted_registration: nil; no material admission or occupied passage is qualified.",
       "dependsOn": [],
       "negative": "Preserve two diagonal identities and the separate B election. A digital common target does not establish mounted registration.",
       "smallestOpen": "Same-source mounted registration and occupied support, under existing authority; no new corner question."
@@ -84,7 +85,7 @@
       "id": "R3-straight-issue-and-road",
       "order": 3,
       "relation": "Keep straight YT→YT issuing ZEROETH toward NINTH separate from the developed traversing Road; Wall is THROUGHBY, and terminal Purchasing Surfacing is TOWARD. Road curvature arises through its authorized discrete TURN history.",
-      "standing": "APPOINTED / RECOVERED; material realization remains UNBOUND",
+      "standing": "APPOINTED / RECOVERED; prepared Wall THROUGHBY read QUALIFIED at that reference scope; material realization remains UNBOUND",
       "authority": {
         "human": "Wall THROUGHBY and straight issuing / curved Road addendum",
         "invariants": [
@@ -97,12 +98,13 @@
         "sources": [
           "3765fdeebd7f44422224d65dbaa58a8df33331e1:docs/correspondencing/conjoint-wall-throughby-straight-issuing-road-refashioning-addendum-2026-12-16.md",
           "54d9cbbe0df27897b76172fb728bc93ed4f879c1:docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/wall-throughby.md",
-          "41aaa6056:lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+          "41aaa6056:lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex",
+          "d2a85ee712ad9b7c3e8f1dbdd25e14957ad7c1e5:docs/engineering/hardening-appliance-hallway/earline-positive-inheritance/README.md"
         ]
       },
       "operands": "Straight zeroeth-to-ninth issuing line; Wall's finite through-section; terminal Purchasing Surfacing TOWARD; separate Road development and signed discrete TURNs.",
       "implementation": "Inherited signed G08-r3 and later native source distinguish straight issue from developed Road and reject terminal-Wall reading.",
-      "verification": "Prepared/signed comparison. Fitted stock and terminal purchase remain YELLOW; no inference from Road endpoint or plate to physical issue.",
+      "verification": "Earline reports same-Needle prepared R59 THREE–FOUR–FIVE plane offsets +.5, 0, −1, center incidence at t=2/3 and UV (.5,.5), plus shifted miss at (1.0625,.5). This is prepared reference geometry, not the authored TWO→SEVEN→FIVE issuing occurrence; fitted contact remains null.",
       "dependsOn": [
         "R2-zeroeth-cage-issuance"
       ],
@@ -180,7 +182,7 @@
       "id": "R6-oag-station-event",
       "order": 6,
       "relation": "Bind realized Treadmill displacement to ordinary OAG in the same Holding and revisions at the actual station event; detached BANK controls and candidate bump profiles remain comparisons.",
-      "standing": "APPOINTED / RECOVERED; ordinary same-Holding station correspondence UNBOUND",
+      "standing": "APPOINTED / RECOVERED; detached BANK fixed-step workshop QUALIFIED; ordinary same-Holding station correspondence UNBOUND",
       "authority": {
         "human": "Needle/Wall center and deterministic OAG clarification; inherited OAG appointment",
         "invariants": [
@@ -193,12 +195,13 @@
         "sources": [
           "702bb73ee1be9cdb0b088c8893946a0c7a16b81d:docs/correspondencing/needle-wall-center-and-deterministic-oag-fitmenting-2026-12-16.md",
           "54d9cbbe0df27897b76172fb728bc93ed4f879c1:docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/README.md#E07-r1",
-          "54d9cbbe0df27897b76172fb728bc93ed4f879c1:docs/engineering/hardening-appliance-hallway/returns/gobbs-operative-oag-workshop.json"
+          "54d9cbbe0df27897b76172fb728bc93ed4f879c1:docs/engineering/hardening-appliance-hallway/returns/gobbs-operative-oag-workshop.json",
+          "d2a85ee712ad9b7c3e8f1dbdd25e14957ad7c1e5:docs/engineering/hardening-appliance-hallway/earline-positive-inheritance/README.md"
         ]
       },
       "operands": "Same Holding/revision, realized signed Treadmill displacement, exact event and OAG station section/return; retain ordinary guarded order.",
       "implementation": "Existing deterministic OAG operation and detached BANK controls exist; atlas E07 distinguishes signed Gauge frame and Treadmill producer.",
-      "verification": "Prepared and synthetic controls only; ordinary same-Holding station event is not bound. No general gear/bump size or spacing law is appointed.",
+      "verification": "Earline independently reports the connected fixed-step Treadmill in detached BANK with restart/replay, forward/reverse direction, scrub refusal and controls. Its inherited boundary says ordinaryGauge.binding remains null; no physical traction or general gear/bump law follows.",
       "dependsOn": [
         "R1-four-crossing",
         "R3-straight-issue-and-road"

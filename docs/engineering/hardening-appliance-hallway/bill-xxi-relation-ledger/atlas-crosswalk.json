@@ -17,7 +17,8 @@
       "R6-oag-station-event"
     ],
     "alreadyDigitallyImplementedScope": [
-      "R1-four-crossing"
+      "R1-four-crossing: current connected native consumer positively qualified; mounted registration and occupied support remain held",
+      "R6-oag-station-event: detached BANK workshop positively qualified; ordinary same-Holding OAG binding remains held"
     ],
     "physicalOrMaterialAcceptance": "Not established by this crosswalk."
   },
@@ -31,7 +32,7 @@
       "relationIds": [
         "R1-four-crossing"
       ],
-      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "coverageDisposition": "current connected FOUR-corner consumer QUALIFIED; mounted-support-held",
       "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
       "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L11",
       "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
@@ -167,7 +168,7 @@
       "relationIds": [
         "R1-four-crossing"
       ],
-      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "coverageDisposition": "current connected FOUR-corner consumer QUALIFIED; mounted-support-held",
       "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c6bc613d022ca87ad18d7348df37f437b0991465/docs/engineering/hardening-appliance-hallway/gobbs-operative-oag-workshop/README.md",
       "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L27",
       "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
@@ -275,7 +276,7 @@
       "relationIds": [
         "R1-four-crossing"
       ],
-      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "coverageDisposition": "current connected FOUR-corner consumer QUALIFIED; mounted-support-held",
       "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a0522e967c5dbfa3b11ee54920dd56ba0211b93c/docs/correspondencing/conjoint-four-fours-roundabout-corner-bearinging-constructioning-2026-12-16.md",
       "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L41",
       "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
@@ -289,7 +290,7 @@
       "relationIds": [
         "R1-four-crossing"
       ],
-      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "coverageDisposition": "current connected FOUR-corner consumer QUALIFIED; mounted-support-held",
       "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/native.json",
       "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L42",
       "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
@@ -547,7 +548,7 @@
       "relationIds": [
         "R1-four-crossing"
       ],
-      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "coverageDisposition": "current connected FOUR-corner consumer QUALIFIED; mounted-support-held",
       "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
       "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L59",
       "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
@@ -681,7 +682,7 @@
       "relationIds": [
         "R1-four-crossing"
       ],
-      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "coverageDisposition": "current connected FOUR-corner consumer QUALIFIED; mounted-support-held",
       "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
       "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L75",
       "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
@@ -711,7 +712,7 @@
       "relationIds": [
         "R1-four-crossing"
       ],
-      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "coverageDisposition": "current connected FOUR-corner consumer QUALIFIED; mounted-support-held",
       "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c93c949fded75001fa352d9e0a2df9769c416bc0/docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json",
       "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L77",
       "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
@@ -739,7 +740,7 @@
       "relationIds": [
         "R1-four-crossing"
       ],
-      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "coverageDisposition": "current connected FOUR-corner consumer QUALIFIED; mounted-support-held",
       "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
       "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L79",
       "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
