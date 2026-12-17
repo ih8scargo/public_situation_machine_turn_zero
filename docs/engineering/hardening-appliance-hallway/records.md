@@ -284,3 +284,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Earline · Supplemental COB and reciprocal Standing
 
 [Supplemental Inspectioning](earline-reciprocal-addendum/README.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-reciprocal-addendum/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-reciprocal-addendum/return.json).
+
+## Earline · Interrogatory Atlas and native Fitmenting
+
+[Receiving Return](earline-atlas-native/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-atlas-native/entry.json).
