@@ -29,6 +29,53 @@ import {fountainGaugeGeometry} from "../../docs/architecture/inspectioning/one-w
 
 const vector = values => new THREE.Vector3(...values)
 const accent = 0xffcf89
+const swirlOrigin = [275, 272]
+const swirlVector = ([x, y]) => [x - swirlOrigin[0], y - swirlOrigin[1]]
+
+function swirlStep(from, toward) {
+  const [a, b] = swirlVector(from)
+  const [c, d] = swirlVector(toward)
+  return Math.atan2(a * d - b * c, a * c + b * d)
+}
+
+function swirlWraps(points) {
+  const bearing = point => {
+    const [x, y] = swirlVector(point)
+    return Math.atan2(y, x)
+  }
+  let wraps = 0
+  for (let i = 1; i < points.length; i++) {
+    const from = points[i - 1], toward = points[i]
+    const difference = bearing(toward) - bearing(from)
+    wraps += Math.round((swirlStep(from, toward) - difference) / (2 * Math.PI))
+  }
+  return wraps
+}
+
+function nativeSwirlSamples(points) {
+  if (points.length <= 96) return points
+
+  // Keep the actual endpoints, extent and closest approach to the origin.
+  // The native reader still checks the selected samples and their winding.
+  const last = points.length - 1
+  const indices = new Set(Array.from({length: 91}, (_, i) => Math.round(i * last / 90)))
+  const extrema = [([x]) => x, ([x]) => -x, ([, y]) => y, ([, y]) => -y,
+    point => Math.hypot(...swirlVector(point))]
+  for (const measure of extrema) {
+    let index = 0, value = measure(points[0])
+    for (let i = 1; i <= last; i++) {
+      const current = measure(points[i])
+      if (current < value) {
+        index = i
+        value = current
+      }
+    }
+    indices.add(index)
+  }
+  const samples = [...indices].sort((a, b) => a - b).map(index => points[index])
+  return swirlWraps(samples) === swirlWraps(points) ? samples : null
+}
+
 const colors = {
   cob: 0xffbd72, here: 0x83dfd3, "working-seam": 0xffd7a3, "transverse-bar": 0x8eb9e9,
   "projectioning-cross": 0xd5bafd, "projectioning-crossing": 0x7e8ec8, table: 0x88d7bc,
@@ -3624,22 +3671,20 @@ class Aperture {
       this.aperture.setPointerCapture(id)
       this.canvas.focus({preventScroll:true})
     } else if (type === "pointermove") {
-      if (contact.samples.length < 95) {
-        const [x, y] = contact.samples.at(-1)
-        const from = [x - 275, y - 272]
-        const to = [sample[0] - 275, sample[1] - 272]
-        contact.radians += Math.atan2(from[0] * to[1] - from[1] * to[0],
-          from[0] * to[0] + from[1] * to[1])
-        contact.samples.push(sample)
-        this.model.view.yaw = contact.yaw + THREE.MathUtils.clamp(contact.radians / 8, -0.6, 0.6)
-        this.invalidate()
-      }
+      contact.radians += swirlStep(contact.samples.at(-1), sample)
+      contact.samples.push(sample)
+      this.model.view.yaw = contact.yaw + THREE.MathUtils.clamp(contact.radians / 8, -0.6, 0.6)
+      this.invalidate()
     } else {
       this.cancelRehearsalGesture()
       if (type === "pointerup") {
         contact.samples.push(sample)
-        if (contact.native) this.nativeAction("swirl", {samples: contact.samples})
-        else this.rehearse("swirl", {samples: contact.samples})
+        const samples = nativeSwirlSamples(contact.samples)
+        if (!samples) {
+          const status = this.element(contact.native ? "native-status" : "rehearsal-status")
+          status.textContent = "The SWIRL could not be read within the native sample range. Draw it again."
+        } else if (contact.native) this.nativeAction("swirl", {samples})
+        else this.rehearse("swirl", {samples})
       }
     }
     return true

@@ -1,0 +1,174 @@
+import assert from "node:assert/strict"
+import {writeFile} from "node:fs/promises"
+
+const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
+const route = process.env.PSM_BROWSER_MACHINE_URL
+const build = process.env.THIRTIETH_EXPECT_BUILD
+assert.match(route, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
+const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
+  args: ["--no-sandbox", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]})
+
+const cases = []
+
+try {
+  for (const layout of ["pointer", "touch", "keyboard"]) {
+    const viewport = {pointer:{width:1280,height:920}, touch:{width:390,height:844},
+      keyboard:{width:844,height:390}}[layout]
+    const page = await browser.newPage({viewport, hasTouch:layout === "touch", reducedMotion:"reduce"})
+    page.setDefaultTimeout(20000)
+    const cdp = await page.context().newCDPSession(page)
+    const packets = []
+    page.on("websocket", connection => connection.on("framesent", ({payload}) => {
+      const row = JSON.parse(payload.toString())
+      if (row[3] === "event" && row[4].event === "at-rest-native-iii") packets.push(row[4].value)
+    }))
+    const $ = short => page.locator("#at-rest-" + short)
+    const panel = $("native-iii"), canvas = $("canvas")
+    const click = item => layout === "touch" ? item.tap() : layout === "keyboard" ? item.press("Enter") : item.click()
+    const use = action => click(panel.locator('[data-native-iii="' + action + '"]'))
+    const phase = name => panel.and(page.locator('[data-phase="' + name + '"]')).waitFor()
+    const read = () => $("hook").evaluate(el => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      return {phase:app.native.phase, turn:app.context.standing.turn, receipt:app.native.receipt,
+        nativeReceiptPresent:app.native.receipt != null, cob:app.things.get("bodily-cob").origin,
+        prepared:app.native.preparation, token:app.native.token, selected:app.selected,
+        receiver:app.context.receiver_revision}
+    })
+    const request = operation => $("hook").evaluate((el, operation) => {
+      const app = window.liveSocket.owner(el).getHook(el).appliance
+      if (operation.action === "stale") {
+        return new Promise(resolve => app.hook.pushEvent("at-rest-native-iii", {
+          action: "swirl", samples: [[385,272],[375,322]],
+          scope: app.context.scope, geometry_revision: app.context.geometry_revision, receiver_revision: ["prior"]
+        }, resolve))
+      }
+      return new Promise(resolve => app.sendPreference("at-rest-native-iii", operation, resolve))
+    }, operation)
+    const winding = samples => samples.slice(1).reduce((sum, [c,d], i) => {
+      const [a,b] = samples[i]
+      const u = a-275, v = b-272, x = c-275, y = d-272
+      return sum + Math.atan2(u*y-v*x,u*x+v*y)
+    },0) / Math.PI
+
+    // Locate a visible canvas starting point and send real browser pointer events.
+    async function swirl(amount, cancel=false, steps=30, nearOrigin=false) {
+      await canvas.evaluate(el => el.scrollIntoView({block:"center",inline:"center"}))
+      const start = await canvas.evaluate(el => {
+        const b = el.getBoundingClientRect()
+        for (let i=0; i<12; i++) {
+          const t=i*Math.PI/6
+          const hit=document.elementFromPoint(b.x+b.width*(.5+.18*Math.cos(t)), b.y+b.height*(.5+.18*Math.sin(t)))
+          if (hit === el) return t
+        }
+        return undefined
+      })
+      assert.notEqual(start,undefined,"a qualified canvas point is visible")
+      const b = await canvas.boundingBox()
+      const point = i => {
+        const radius = nearOrigin && i === Math.floor(steps * .65) ? .015 : .18
+        return {x:b.x+b.width*(.5+radius*Math.cos(start+amount*i/steps)),
+          y:b.y+b.height*(.5+radius*Math.sin(start+amount*i/steps)),id:1}
+      }
+      const p = point(0)
+      if (layout === "touch") {
+        await cdp.send("Input.dispatchTouchEvent",{type:"touchStart",touchPoints:[p]})
+        for(let i=1;i<=steps;i++) await cdp.send("Input.dispatchTouchEvent",{type:"touchMove",touchPoints:[point(i)]})
+        await cdp.send("Input.dispatchTouchEvent",{type:cancel?"touchCancel":"touchEnd",touchPoints:[]})
+      } else {
+        await page.mouse.move(p.x,p.y)
+        await page.mouse.down()
+        for(let i=1;i<=steps;i++) await page.mouse.move(point(i).x,point(i).y)
+        if (cancel) await canvas.press("Escape")
+        await page.mouse.up()
+      }
+    }
+
+    assert.equal((await page.goto(route)).status(),200)
+    await page.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
+    assert.equal(await page.locator("#at-rest").getAttribute("data-build"),build)
+    assert.equal(await $("cob").count(),1)
+    const before=await read()
+    await click(panel.locator(":scope > summary"))
+    await use("touch")
+    await phase("seated")
+    const seated=await read()
+    assert.equal(seated.prepared.half_offices.length,2)
+    const beforeCancel=packets.length
+    await swirl(1.75*Math.PI,true)
+    assert.equal(packets.length,beforeCancel)
+    assert.deepEqual(await read(),seated)
+    await swirl(.75*Math.PI)
+    await $("native-status").getByText(/signed SWIRL stopped short/).waitFor()
+    const short=packets.at(-1)
+    assert.equal(short.action,"swirl")
+    assert.ok(Math.abs(winding(short.samples)) < 1.5)
+    assert.deepEqual(await read(),seated)
+    assert.match((await request({action:"stale"})).refusal,/signed native context has changed/)
+    let innerRefusal=null
+    if (layout === "touch") {
+      await swirl(1.75*Math.PI,false,110,true)
+      await $("native-status").getByText(/signed SWIRL stopped short/).waitFor()
+      innerRefusal=packets.at(-1)
+      assert.equal(innerRefusal.action,"swirl")
+      assert.ok(innerRefusal.samples.length<=96)
+      assert.ok(Math.min(...innerRefusal.samples.map(([x,y])=>Math.hypot(x-275,y-272)))<24)
+      assert.deepEqual(await read(),seated)
+    }
+    if (layout==="touch" && process.env.FIRST_TURN_CAPTURES) {
+      await $("native-status").scrollIntoViewIfNeeded()
+      await page.screenshot({path:process.env.FIRST_TURN_CAPTURES+"/swirl-mobile.png"})
+    }
+    await swirl(1.75*Math.PI,false,layout==="touch"?270:30)
+    await phase("within")
+    const full=packets.at(-1)
+    assert.equal(full.action,"swirl")
+    assert.ok(winding(full.samples)>=1.5)
+    assert.ok(full.samples.length<=96)
+    const within=await read()
+    await click(panel.locator('[data-native-door="ROOMING/02"]'))
+    await page.locator('#at-rest-aperture[data-selected="ROOMING/02"]').waitFor()
+    await use("door")
+    await $("native-status").getByText(/no directed receiver/).waitFor()
+    await click(panel.locator('[data-native-door="ROOMING/01"]'))
+    await page.locator('#at-rest-aperture[data-selected="ROOMING/01"]').waitFor()
+    await use("door")
+    await phase("rooming")
+    assert.ok((await request({action:"pocket",address:[20,20]})).refusal)
+    assert.ok((await request({action:"confirm",token:"absent",face:"A"})).refusal)
+    await use("pocket")
+    await use("lock")
+    await panel.and(page.locator("[data-here-open=true]")).waitFor()
+    const locked=await read()
+    assert.ok(locked.token)
+    await use("confirm")
+    await phase("confirmed")
+    const confirmed=await read()
+    assert.equal(confirmed.nativeReceiptPresent,true)
+    assert.equal(confirmed.turn,before.turn)
+    assert.deepEqual(confirmed.cob,before.cob)
+    const used=await request({action:"confirm",token:locked.token,face:"A"})
+    assert.ok(used.refusal)
+    assert.deepEqual(await read(),confirmed)
+    for (const toward of [[300,0],[300,54]]) {
+      const from = toward[1] === 0 ? [300,54] : [300,0]
+      const response = await request({action:"restep-sweep", from, toward, face:"A",token:null})
+      assert.ok(response.refusal)
+    }
+    assert.deepEqual(await read(),confirmed)
+    if (layout==="touch" && process.env.FIRST_TURN_CAPTURES) {
+      await panel.scrollIntoViewIfNeeded()
+      await page.screenshot({path:process.env.FIRST_TURN_CAPTURES+"/first-pocketing-mobile.png"})
+    }
+
+    cases.push({layout, phase:["rest",seated.phase,within.phase,locked.phase,confirmed.phase],
+      actions:packets.map(x=>x.action), short:{samples:short.samples,windingPi:winding(short.samples),refused:true},
+      full:{samples:full.samples,windingPi:winding(full.samples),admitted:true}, cancelledNoDispatch:true,
+      innerRadiusRefused:innerRefusal!=null, staleRefused:true, wrongDoorRefused:true, outsideAddressRefused:true, missingLockRefused:true,
+      usedLockRefused:true, materialSweepWithoutLockRefused:true, sameCOB:true, turn:confirmed.turn, locativeConfirmation:true, materialReceipt:null})
+    await page.close()
+  }
+} finally {
+  await browser.close()
+}
+
+await writeFile(process.env.PSM_EVIDENCE,JSON.stringify({build,route,cases},null,2)+"\n")
