@@ -1,0 +1,1697 @@
+{
+  "observed_application": {
+    "commit": "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+    "source_sha256": {
+      "assets/js/elementary_opening.js": "1d69a2f98569f94e4ea18525aaf924ca3b6c04a94616d085ba781934ac742046",
+      "assets/js/at-rest-bounded-furnishing.js": "3037ee5b26887ba6bdfd05a9f79f96aeb9437852289bcb4205f8cca530a53cc2",
+      "assets/js/at-rest-aperture.js": "44dc760c1a1c0f56735ea68d1f18e0e61ed44d90c1bf6edd6094654d245800a7",
+      "assets/js/at-rest-sounding.js": "d7ad151baaef1c6da4c671f2e47a104868548b82ed38ab5b131663e6e6d1ade0",
+      "docs/visual-witnesses/cob-alongside/course-contract.json": "fd454a82db6144ad8126b71468ec4a298361f7b62a8d0e2eaf6a5681f2166171",
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json": "ebb92b789a54ed559dc0f48ce862e8b64e88e629513648efb452b574cda21b27",
+      "priv/gallery/eleventh-roundabout.json": "95420733986392cd2de4ed8b6777cec59b8fe6fcce423b024537b312fa9c3563",
+      "lib/public_situation_machine_turn_zero/grounding.ex": "e56e2eadd4b23b64b8e789e1d5540c22aef63cb3e58cadbd5b01ec06854889aa",
+      "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex": "0e49dee24d1a9da7364f05b7f6e4c103ceef8daf471c3b80a3bee1e9ab4c8c51",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex": "051d1dc528e74a2b797972dacb7951bdfd3da5ca265c46bc3143af4abcfcd14f",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_storybooking.ex": "500e74d78ef2e46f6b4d5ca8db93aeeab6d1de0da61d7ef235133373814d4358",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex": "8eca124d9355ea0986b6cb5af85db6d3497c991547c2553496026d9a8f39937f",
+      "lib/public_situation_machine_turn_zero/architecture/authored_mark_addresses.ex": "2740b19f8c9c1078c0b879003fc9f59c9bf59934c1f5f2911575a6adaeb6e44f",
+      "lib/public_situation_machine_turn_zero/architecture/card_motor.ex": "acf5a2bd619c15a7680321bd4a28dfe28a77e1ea64e8cf94942f35496c2c6f5f",
+      "lib/public_situation_machine_turn_zero/architecture/computatorium.ex": "5b4cf7d93c316c34370924bbc61dd21568bddb9aa492c9ab2be981060ad511c1",
+      "lib/public_situation_machine_turn_zero/architecture/helical_next.ex": "92dc5961c94b08ac9ab951194403aa49a03cd4c8f199abfb039fbc419fbfeaf0",
+      "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex": "1a013412561289e7adb3b1edcf23c20bcb68bb5c2e1e582e540846212f22af59",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex": "660a5f393075455977f07f52ba39d89aabdccd99c9df167a1389241e50f1fedd",
+      "lib/public_situation_machine_turn_zero/architecture/conditional_correspondencing.ex": "e961ca0d71770f688733972a4cb96b2edb1f0407726b3d8314b683eef56bd097",
+      "lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex": "3c5415da3237fb2bb99be23908a592a3daa1274218415431d6b4e795315dd8a5",
+      "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex": "ec3f8d6576bc97f1ec8f85a9eb9df3521004e4fdb0720459dd10048d19bf484b",
+      "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex": "5a3f87f81459e570863dc56d4332ad77cce1f834e0f088afcbd1af7a4755bf5e",
+      "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex": "84738589a18f36a82ef18f68cf54b7231eddc8b9e487b5a56a80e469f109c3c1",
+      "lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex": "1c5726e1d3e4878b6fa44359f9bf60bb4b035edf0b2934c06a1e51c5ab14acc4",
+      "lib/public_situation_machine_turn_zero/architecture/roundabout_gallery.ex": "0ee920148d4a2f9290f750bb2b95f207e061bb9f2bdf5b71a2578cf8de0fb625",
+      "lib/public_situation_machine_turn_zero/architecture/same_needle_assembly.ex": "4465eef52a87962b7be04ef47b72c78e48d3b59d3e1fc23b2d188a7f19b11877",
+      "lib/public_situation_machine_turn_zero/architecture/sensory_regarding.ex": "3be7c13d2fc3fd84f2a9a801ce6df94123637b4704c25a382d140aa7e1643b2c",
+      "lib/public_situation_machine_turn_zero/architecture/traversal_course.ex": "a449300b022301a5b43e9ba664d51ab397cc3c8ab6b8434d834abf83677c1146",
+      "lib/public_situation_machine_turn_zero/architecture/zeroth_issuing.ex": "b2a2ac73459b0c58b2a9166dbb7cdb2b2761edb9bfc31f0d85544d9c7bdc4a16"
+    },
+    "focused_elixir": {
+      "tests": 14,
+      "failures": 0,
+      "seed": 322632
+    },
+    "focused_javascript": {
+      "tests": 9,
+      "failures": 0
+    },
+    "precommit": {
+      "status": "finished",
+      "seed": 775845,
+      "tests": 681,
+      "failures": 0,
+      "skipped": 1
+    },
+    "new_connected_browser_run": false
+  },
+  "authority": {
+    "commit": "279f931cb8818a8273d6db8e50e52eadb50538c1",
+    "scope": "read-only Engineering inspection; no new operational mechanism",
+    "supplement": {
+      "commit": "d8dec7045c5ed4f93292ed2642d9f8731f324586",
+      "path": "docs/correspondencing/conjoint-cob-furnishing-traversaling-reciprocal-standing-addendum-2026-12-16.md",
+      "sha256": "1d3fab2fc0b97fb3db54f2e8ff1136990d924e8041f0153c4866903f2a28bca7",
+      "disposition": "Integrated in the same read-only inspection. ZEROETH in new exposition."
+    }
+  },
+  "native_prepared_read": {
+    "scope": "Exact native prepared read. The signed Bar contact is synthetic and independent of acquired File fixtures.",
+    "helical": {
+      "prepared": {
+        "count": 17,
+        "source": "HelicalNext.reference/0 · fixed Eye TWO",
+        "indices": [
+          0,
+          16
+        ],
+        "final_native_sample": 96,
+        "first_native_sample": 96,
+        "prepared_levels": [
+          0,
+          2
+        ],
+        "step_samples": -12
+      },
+      "binding": null,
+      "refusal": "COB ONWARD requires the acquired source and its signed receipt. The prepared Eye course remains available for Regarding.",
+      "mounted_wheel": null
+    },
+    "tone": {
+      "comparison": {
+        "available": 0.20000000000000018,
+        "chord": 4.0,
+        "developed": 4.2,
+        "eligible": true,
+        "entered": 0.1,
+        "ratio": 0.9756097560975611
+      },
+      "from_hz_if_elected": 440,
+      "to_hz": 429.26829268292687,
+      "zero_eligible": false,
+      "outside_eligible": null
+    },
+    "gauge": [
+      {
+        "index": -5,
+        "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        "degrees": -45.0,
+        "synthetic_bar_contact": [
+          3,
+          1.1,
+          -1
+        ],
+        "chart_a": {
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "rail": [
+            {
+              "id": "vertical-rail-8",
+              "index": 8,
+              "source": "source-world.json#/six/1 → /eight/1",
+              "office": "Second division beyond the roof",
+              "ordinal": "EIGHT",
+              "point": [
+                3,
+                7.333333333333333,
+                -3
+              ],
+              "predecessor": "vertical-rail-7",
+              "elevation": 7.333333333333333
+            },
+            {
+              "id": "vertical-rail-6",
+              "index": 6,
+              "source": "source-world.json#/six/1",
+              "office": "Snail House roof · SIX",
+              "ordinal": "SIX",
+              "point": [
+                3,
+                6,
+                -3
+              ],
+              "predecessor": "vertical-rail-5",
+              "elevation": 6
+            },
+            {
+              "id": "vertical-rail-4",
+              "index": 4,
+              "source": "source-world.json#/eight",
+              "office": "World mid-height",
+              "ordinal": "FOUR",
+              "point": [
+                3,
+                4.0,
+                -3
+              ],
+              "predecessor": "vertical-rail-3",
+              "elevation": 4.0
+            }
+          ],
+          "five": [
+            [
+              7.305752794152563,
+              3.5962937759963376,
+              -1.564749068615812
+            ],
+            [
+              6.870501862768376,
+              3.3975291839975585,
+              -1.7098327124105415
+            ],
+            [
+              6,
+              3,
+              -2
+            ]
+          ],
+          "seven_end": [
+            4.1609359488049815,
+            2.527177881878101,
+            -1.7838776750946155
+          ],
+          "yt": [
+            [
+              4.1609359488049815,
+              6.769818568997387,
+              -6.0265183622139
+            ],
+            [
+              4.1609359488049815,
+              2.527177881878101,
+              -1.7838776750946155
+            ]
+          ]
+        },
+        "chart_b": {
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "rail": [
+            {
+              "id": "vertical-rail-8",
+              "index": 8,
+              "source": "source-world.json#/six/1 → /eight/1",
+              "office": "Second division beyond the roof",
+              "ordinal": "EIGHT",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -6.933333333333334
+              ],
+              "predecessor": "vertical-rail-7",
+              "elevation": 7.333333333333333
+            },
+            {
+              "id": "vertical-rail-6",
+              "index": 6,
+              "source": "source-world.json#/six/1",
+              "office": "Snail House roof · SIX",
+              "ordinal": "SIX",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -5.6
+              ],
+              "predecessor": "vertical-rail-5",
+              "elevation": 6
+            },
+            {
+              "id": "vertical-rail-4",
+              "index": 4,
+              "source": "source-world.json#/eight",
+              "office": "World mid-height",
+              "ordinal": "FOUR",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -3.6
+              ],
+              "predecessor": "vertical-rail-3",
+              "elevation": 4.0
+            }
+          ],
+          "five": [
+            [
+              10.305752794152564,
+              3.4552509313841875,
+              -3.1962937759963377
+            ],
+            [
+              9.870501862768375,
+              3.310167287589458,
+              -2.9975291839975586
+            ],
+            [
+              9.0,
+              3.0199999999999996,
+              -2.6
+            ]
+          ],
+          "seven_end": [
+            7.1609359488049815,
+            3.2361223249053843,
+            -2.1271778818781013
+          ],
+          "yt": [
+            [
+              7.1609359488049815,
+              -1.0065183622139005,
+              -6.3698185689973865
+            ],
+            [
+              7.1609359488049815,
+              3.2361223249053843,
+              -2.1271778818781013
+            ]
+          ]
+        },
+        "five_source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+        "max_inverse_residual": 9.155133597044475e-16
+      },
+      {
+        "index": 0,
+        "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        "degrees": 0.0,
+        "synthetic_bar_contact": [
+          3,
+          1.1,
+          -1
+        ],
+        "chart_a": {
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "rail": [
+            {
+              "id": "vertical-rail-8",
+              "index": 8,
+              "source": "source-world.json#/six/1 → /eight/1",
+              "office": "Second division beyond the roof",
+              "ordinal": "EIGHT",
+              "point": [
+                3,
+                7.333333333333333,
+                -3
+              ],
+              "predecessor": "vertical-rail-7",
+              "elevation": 7.333333333333333
+            },
+            {
+              "id": "vertical-rail-6",
+              "index": 6,
+              "source": "source-world.json#/six/1",
+              "office": "Snail House roof · SIX",
+              "ordinal": "SIX",
+              "point": [
+                3,
+                6,
+                -3
+              ],
+              "predecessor": "vertical-rail-5",
+              "elevation": 6
+            },
+            {
+              "id": "vertical-rail-4",
+              "index": 4,
+              "source": "source-world.json#/eight",
+              "office": "World mid-height",
+              "ordinal": "FOUR",
+              "point": [
+                3,
+                4.0,
+                -3
+              ],
+              "predecessor": "vertical-rail-3",
+              "elevation": 4.0
+            }
+          ],
+          "five": [
+            [
+              7.305752794152563,
+              3.5962937759963376,
+              -1.564749068615812
+            ],
+            [
+              6.870501862768376,
+              3.3975291839975585,
+              -1.7098327124105415
+            ],
+            [
+              6,
+              3,
+              -2
+            ]
+          ],
+          "seven_end": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "yt": [
+            [
+              4.1609359488049815,
+              7.63,
+              -2.0501433146141057
+            ],
+            [
+              4.1609359488049815,
+              1.63,
+              -2.0501433146141057
+            ]
+          ]
+        },
+        "chart_b": {
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "rail": [
+            {
+              "id": "vertical-rail-8",
+              "index": 8,
+              "source": "source-world.json#/six/1 → /eight/1",
+              "office": "Second division beyond the roof",
+              "ordinal": "EIGHT",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -6.933333333333334
+              ],
+              "predecessor": "vertical-rail-7",
+              "elevation": 7.333333333333333
+            },
+            {
+              "id": "vertical-rail-6",
+              "index": 6,
+              "source": "source-world.json#/six/1",
+              "office": "Snail House roof · SIX",
+              "ordinal": "SIX",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -5.6
+              ],
+              "predecessor": "vertical-rail-5",
+              "elevation": 6
+            },
+            {
+              "id": "vertical-rail-4",
+              "index": 4,
+              "source": "source-world.json#/eight",
+              "office": "World mid-height",
+              "ordinal": "FOUR",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -3.6
+              ],
+              "predecessor": "vertical-rail-3",
+              "elevation": 4.0
+            }
+          ],
+          "five": [
+            [
+              10.305752794152564,
+              3.4552509313841875,
+              -3.1962937759963377
+            ],
+            [
+              9.870501862768375,
+              3.310167287589458,
+              -2.9975291839975586
+            ],
+            [
+              9.0,
+              3.0199999999999996,
+              -2.6
+            ]
+          ],
+          "seven_end": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "yt": [
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -7.23
+            ],
+            [
+              7.1609359488049815,
+              2.969856685385894,
+              -1.23
+            ]
+          ]
+        },
+        "five_source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+        "max_inverse_residual": 9.155133597044475e-16
+      },
+      {
+        "index": 5,
+        "source": "FurnishingSurface.ordinary_proposal/2 · wedgings",
+        "degrees": 45.0,
+        "synthetic_bar_contact": [
+          3,
+          1.1,
+          -1
+        ],
+        "chart_a": {
+          "from": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "rail": [
+            {
+              "id": "vertical-rail-8",
+              "index": 8,
+              "source": "source-world.json#/six/1 → /eight/1",
+              "office": "Second division beyond the roof",
+              "ordinal": "EIGHT",
+              "point": [
+                3,
+                7.333333333333333,
+                -3
+              ],
+              "predecessor": "vertical-rail-7",
+              "elevation": 7.333333333333333
+            },
+            {
+              "id": "vertical-rail-6",
+              "index": 6,
+              "source": "source-world.json#/six/1",
+              "office": "Snail House roof · SIX",
+              "ordinal": "SIX",
+              "point": [
+                3,
+                6,
+                -3
+              ],
+              "predecessor": "vertical-rail-5",
+              "elevation": 6
+            },
+            {
+              "id": "vertical-rail-4",
+              "index": 4,
+              "source": "source-world.json#/eight",
+              "office": "World mid-height",
+              "ordinal": "FOUR",
+              "point": [
+                3,
+                4.0,
+                -3
+              ],
+              "predecessor": "vertical-rail-3",
+              "elevation": 4.0
+            }
+          ],
+          "five": [
+            [
+              7.305752794152563,
+              3.5962937759963376,
+              -1.564749068615812
+            ],
+            [
+              6.870501862768376,
+              3.3975291839975585,
+              -1.7098327124105415
+            ],
+            [
+              6,
+              3,
+              -2
+            ]
+          ],
+          "seven_end": [
+            4.1609359488049815,
+            1.1838776750946156,
+            -2.8728221181218987
+          ],
+          "yt": [
+            [
+              4.1609359488049815,
+              5.426518362213901,
+              1.369818568997386
+            ],
+            [
+              4.1609359488049815,
+              1.1838776750946156,
+              -2.8728221181218987
+            ]
+          ]
+        },
+        "chart_b": {
+          "from": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "rail": [
+            {
+              "id": "vertical-rail-8",
+              "index": 8,
+              "source": "source-world.json#/six/1 → /eight/1",
+              "office": "Second division beyond the roof",
+              "ordinal": "EIGHT",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -6.933333333333334
+              ],
+              "predecessor": "vertical-rail-7",
+              "elevation": 7.333333333333333
+            },
+            {
+              "id": "vertical-rail-6",
+              "index": 6,
+              "source": "source-world.json#/six/1",
+              "office": "Snail House roof · SIX",
+              "ordinal": "SIX",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -5.6
+              ],
+              "predecessor": "vertical-rail-5",
+              "elevation": 6
+            },
+            {
+              "id": "vertical-rail-4",
+              "index": 4,
+              "source": "source-world.json#/eight",
+              "office": "World mid-height",
+              "ordinal": "FOUR",
+              "point": [
+                6.0,
+                2.0199999999999996,
+                -3.6
+              ],
+              "predecessor": "vertical-rail-3",
+              "elevation": 4.0
+            }
+          ],
+          "five": [
+            [
+              10.305752794152564,
+              3.4552509313841875,
+              -3.1962937759963377
+            ],
+            [
+              9.870501862768375,
+              3.310167287589458,
+              -2.9975291839975586
+            ],
+            [
+              9.0,
+              3.0199999999999996,
+              -2.6
+            ]
+          ],
+          "seven_end": [
+            7.1609359488049815,
+            2.147177881878101,
+            -0.7838776750946157
+          ],
+          "yt": [
+            [
+              7.1609359488049815,
+              6.389818568997386,
+              -5.026518362213901
+            ],
+            [
+              7.1609359488049815,
+              2.147177881878101,
+              -0.7838776750946157
+            ]
+          ]
+        },
+        "five_source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+        "max_inverse_residual": 9.155133597044475e-16
+      }
+    ],
+    "gallery": {
+      "count": 2,
+      "ordered": [
+        {
+          "id": "22:docs/architecture/constitutional-invariants/seventh-lanterning-expectations.json",
+          "label": "seventh lanterning expectations"
+        },
+        {
+          "id": "22:priv/floatationing/lanterning.json",
+          "label": "lanterning"
+        }
+      ],
+      "query": "  LANTERNING ",
+      "bearing": "geometry",
+      "unknown_selection": null,
+      "exact_return": true
+    },
+    "prepared_needle_cushion": {
+      "A": {
+        "source": "SeatEqualization.read/1#/airCourse/cushionTrial",
+        "fitted_contact": null,
+        "fitted_support": null,
+        "plan_separation": 1.3104197800704935,
+        "plan_offset": [
+          0.3600000000000003,
+          0,
+          -1.2600000000000002
+        ],
+        "shaft_vertical_overlap_native": [
+          1.2,
+          1.28
+        ],
+        "permitted_loaded_sweep": null
+      },
+      "B": {
+        "source": "SeatEqualization.read/1#/airCourse/cushionTrial",
+        "fitted_contact": null,
+        "fitted_support": null,
+        "plan_separation": 1.3104197800704935,
+        "plan_offset": [
+          0.3600000000000003,
+          -1.2600000000000002,
+          0.0
+        ],
+        "shaft_vertical_overlap_native": [
+          1.2,
+          1.28
+        ],
+        "permitted_loaded_sweep": null
+      }
+    },
+    "fifth_furnishing": {
+      "source": {
+        "purchase": "canonical_position_five/1 · tuple:purchase-surface-five · R62",
+        "through": "Computatorium.stringing_sections/0 · composition.json#/things/cob-table-through",
+        "fifth": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+        "wall": "RE-STEP-Wall-FOUR"
+      },
+      "chart_a": {
+        "direct": {
+          "through": false,
+          "ray": [
+            [
+              7.305752794152563,
+              3.5962937759963376,
+              -1.564749068615812
+            ],
+            [
+              4.5,
+              6.5,
+              1.5
+            ]
+          ],
+          "hits": [
+            {
+              "signed": 3.064749068615812,
+              "parameter": 0.18427253128129015,
+              "inside": false,
+              "point": [
+                6.7887296246245175,
+                4.131367071990729,
+                -1.0
+              ],
+              "uv": [
+                2.2639586027203045,
+                0.7991446918793631
+              ]
+            },
+            {
+              "signed": 3.064749068615812,
+              "parameter": 0.22342744977978823,
+              "inside": false,
+              "point": [
+                6.678870602642541,
+                4.245061452535174,
+                -0.88
+              ],
+              "uv": [
+                2.1993356486132596,
+                0.9527857466691543
+              ]
+            },
+            {
+              "signed": 3.064749068615812,
+              "parameter": 1.0,
+              "inside": true,
+              "point": [
+                4.5,
+                6.5,
+                1.5
+              ],
+              "uv": [
+                0.45098039215686286,
+                0.43126177024482076
+              ]
+            }
+          ]
+        },
+        "gallery": [
+          3.8343878669267446,
+          0.0,
+          -2.375260705857884
+        ],
+        "wall": {
+          "face": [
+            [
+              6.476769765490615,
+              3.370450118730856,
+              -0.4915381011618758
+            ],
+            [
+              7.264233960046137,
+              2.2454621665520538,
+              -1.3126971903434832
+            ],
+            [
+              7.264233960046137,
+              3.424608249264261,
+              -2.928127323659207
+            ],
+            [
+              6.476769765490615,
+              4.549596201443063,
+              -2.1069682344775993
+            ]
+          ],
+          "contact": {
+            "signed": -0.4999999999999996,
+            "parameter": 0.9999999999999999,
+            "inside": true,
+            "point": [
+              6.870501862768376,
+              3.3975291839975585,
+              -1.7098327124105415
+            ],
+            "uv": [
+              0.4999999999999999,
+              0.5000000000000001
+            ]
+          },
+          "outside": {
+            "signed": -0.4999999999999996,
+            "parameter": 0.9999999999999999,
+            "inside": false,
+            "point": [
+              7.313450472205857,
+              2.764723460896982,
+              -2.171734700075196
+            ],
+            "uv": [
+              1.0625000000000002,
+              0.5
+            ]
+          }
+        },
+        "stringing_joint": {
+          "upper": {
+            "receiver": [
+              5.0,
+              2.4,
+              -1.0
+            ],
+            "office": "reliable S-E-A-M",
+            "residual": [
+              1.0,
+              1.6999999999999997,
+              0.0
+            ],
+            "pickup": [
+              6,
+              4.1,
+              -1
+            ]
+          },
+          "source": "CR-037 · 165f2877aa0771c3a9e296a051338bfd151bd373 · ordered Workshop Stringing joint",
+          "lower": {
+            "stop": [
+              6,
+              3.0,
+              -2
+            ],
+            "receiver": "pp-computer · closed lower THREE",
+            "occupation": 0.20000000000000018,
+            "guide": [
+              6,
+              2.8,
+              -2
+            ]
+          },
+          "installed_continuation": null,
+          "bore": [
+            [
+              6,
+              2.98,
+              -2
+            ],
+            [
+              6,
+              3.02,
+              -2
+            ]
+          ],
+          "centered_margin": 0.2576314872321211
+        },
+        "structural": [
+          [
+            7.305752794152563,
+            3.5962937759963376,
+            -1.564749068615812
+          ],
+          [
+            6.870501862768376,
+            3.3975291839975585,
+            -1.7098327124105415
+          ],
+          [
+            6,
+            3,
+            -2
+          ]
+        ]
+      },
+      "chart_b": {
+        "direct": {
+          "through": false,
+          "ray": [
+            [
+              10.305752794152564,
+              3.4552509313841875,
+              -3.1962937759963377
+            ],
+            [
+              7.5,
+              6.52,
+              -6.1
+            ]
+          ],
+          "hits": [
+            {
+              "signed": 3.064749068615812,
+              "parameter": 0.18427253128129015,
+              "inside": false,
+              "point": [
+                9.788729624624517,
+                4.02,
+                -3.731367071990729
+              ],
+              "uv": [
+                2.2639586027203045,
+                0.7991446918793631
+              ]
+            },
+            {
+              "signed": 3.064749068615812,
+              "parameter": 0.22342744977978823,
+              "inside": false,
+              "point": [
+                9.67887060264254,
+                4.14,
+                -3.8450614525351745
+              ],
+              "uv": [
+                2.1993356486132596,
+                0.9527857466691543
+              ]
+            },
+            {
+              "signed": 3.064749068615812,
+              "parameter": 1.0,
+              "inside": true,
+              "point": [
+                7.5,
+                6.52,
+                -6.1
+              ],
+              "uv": [
+                0.45098039215686286,
+                0.43126177024482076
+              ]
+            }
+          ]
+        },
+        "gallery": [
+          6.834387866926745,
+          2.6447392941421155,
+          0.3999999999999999
+        ],
+        "wall": {
+          "face": [
+            [
+              9.476769765490616,
+              4.528461898838124,
+              -2.9704501187308563
+            ],
+            [
+              10.264233960046138,
+              3.7073028096565164,
+              -1.8454621665520539
+            ],
+            [
+              10.264233960046138,
+              2.0918726763407927,
+              -3.024608249264261
+            ],
+            [
+              9.476769765490616,
+              2.9130317655224003,
+              -4.149596201443064
+            ]
+          ],
+          "contact": {
+            "signed": -0.4999999999999996,
+            "parameter": 0.9999999999999999,
+            "inside": true,
+            "point": [
+              9.870501862768375,
+              3.310167287589458,
+              -2.9975291839975586
+            ],
+            "uv": [
+              0.4999999999999999,
+              0.5000000000000001
+            ]
+          },
+          "outside": {
+            "signed": -0.4999999999999996,
+            "parameter": 0.9999999999999999,
+            "inside": false,
+            "point": [
+              10.313450472205858,
+              2.8482652999248037,
+              -2.364723460896982
+            ],
+            "uv": [
+              1.0625000000000002,
+              0.5
+            ]
+          }
+        },
+        "stringing_joint": {
+          "upper": {
+            "receiver": [
+              8.0,
+              4.02,
+              -2.0
+            ],
+            "office": "reliable S-E-A-M",
+            "residual": [
+              1.0,
+              0.0,
+              -1.6999999999999997
+            ],
+            "pickup": [
+              9.0,
+              4.02,
+              -3.6999999999999997
+            ]
+          },
+          "source": "CR-037 · 165f2877aa0771c3a9e296a051338bfd151bd373 · ordered Workshop Stringing joint",
+          "lower": {
+            "stop": [
+              9.0,
+              3.0199999999999996,
+              -2.6
+            ],
+            "receiver": "pp-computer · closed lower THREE",
+            "occupation": 0.20000000000000018,
+            "guide": [
+              9.0,
+              3.0199999999999996,
+              -2.4
+            ]
+          },
+          "installed_continuation": null,
+          "bore": [
+            [
+              9.0,
+              3.0199999999999996,
+              -2.58
+            ],
+            [
+              9.0,
+              3.0199999999999996,
+              -2.62
+            ]
+          ],
+          "centered_margin": 0.2576314872321211
+        },
+        "structural": [
+          [
+            10.305752794152564,
+            3.4552509313841875,
+            -3.1962937759963377
+          ],
+          [
+            9.870501862768375,
+            3.310167287589458,
+            -2.9975291839975586
+          ],
+          [
+            9.0,
+            3.0199999999999996,
+            -2.6
+          ]
+        ]
+      },
+      "structural_inverse_residual": 9.155133597044475e-16
+    },
+    "lawful_transition_refusals": {
+      "unformed_lock": "Recover the current signed Cross LOCK on the originating Face.",
+      "reciprocal_lock": "Recover the current signed Cross LOCK on the originating Face.",
+      "premature_unbutton": "UN-BUTTONING is premature before the particular Pocketing Confirmationing."
+    }
+  },
+  "advancing_peer_returns": {
+    "gobbs": {
+      "commit": "c6bc613d022ca87ad18d7348df37f437b0991465",
+      "executable": "565e79bdb6cf22a9388309adf431e9474471187a",
+      "fitted_contact": null,
+      "gauge_station_binding": null,
+      "disposition": "retrieved existing Return, no application source diff in inspected files"
+    },
+    "earline": {
+      "commit": "069d7e799d7ced69e61bd1fa31868f9c127690b7",
+      "disposition": "source cross-read, offline Web Pathways retain independent verification scope"
+    }
+  },
+  "existing_connected_reference": {
+    "commit": "fb5250dc9fffcb4839a63ec71b6484f56f8de9ec",
+    "path": "docs/engineering/hardening-appliance-hallway/gobbs-finite-section/verification.json",
+    "file_sha256": "4558de4a831c8e52daa143ef20d4a20e1012291494c4fd2d3f74562fcabcdb99",
+    "scope": "Gobbs's existing synthetic connected fixture, carried as antecedent evidence",
+    "comparison": {
+      "sourceInterval": [
+        0,
+        0.04
+      ],
+      "developedInterval": [
+        0,
+        0.14368450284954332
+      ],
+      "turn": 2
+    },
+    "centerline": {
+      "opening": [
+        {
+          "signed": 0.40029172580530936,
+          "segment": 4,
+          "parameter": 1,
+          "extent": "segment endpoint",
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "seam": 0.7288415665516396,
+      "bar": 1.319541335667773
+    },
+    "edges": [
+      {
+        "bar": 2.266380176135457,
+        "seam": 2.266380176135457,
+        "opening": []
+      },
+      {
+        "bar": 2.3878793488088634,
+        "seam": 2.3878793488088634,
+        "opening": []
+      }
+    ],
+    "staged": [
+      {
+        "station": -1,
+        "staged": 0.2,
+        "carried": 0,
+        "prospective_miss": 0.5408520834988451,
+        "fold": -9,
+        "native_line_contacts": 1
+      },
+      {
+        "station": 1,
+        "staged": 0.2,
+        "carried": 0,
+        "prospective_miss": 1.0202264986648442,
+        "fold": 9,
+        "native_line_contacts": 1
+      }
+    ],
+    "issued": {
+      "tip_patch": null,
+      "traversaling_subarc": null,
+      "material_four": null,
+      "second_yt": null,
+      "folded_face": null
+    },
+    "predicates": {
+      "A": {
+        "tone": "missing_completed_closure_or_elected_tone",
+        "passage": "missing_issuing_source"
+      },
+      "B": {
+        "tone": "missing_completed_closure_or_elected_tone",
+        "passage": "missing_issuing_source"
+      }
+    },
+    "fitted_contact": null
+  },
+  "detached": {
+    "source_sha256": {
+      "reducer": "1d69a2f98569f94e4ea18525aaf924ca3b6c04a94616d085ba781934ac742046",
+      "course": "fd454a82db6144ad8126b71468ec4a298361f7b62a8d0e2eaf6a5681f2166171"
+    },
+    "station": {
+      "scope": "BANK course address and native tick replay; Gauge identity and section assignment are synthetic",
+      "course": "flick-to-approach-v2",
+      "s": 6.9765399155062395,
+      "center": [
+        -0.20735423958260818,
+        -0.5599029969806809,
+        6.552045825506676
+      ],
+      "normal": [
+        0.9919721481339017,
+        -0.010174383381243383,
+        0.12604657571478967
+      ],
+      "gaugeOrder": [
+        8,
+        6,
+        4,
+        5,
+        7
+      ],
+      "held": {
+        "index": 0,
+        "sequence": 0,
+        "address": 6.973539915506239,
+        "velocity": 0.9,
+        "view": "entering-view"
+      },
+      "forward": {
+        "distance": 6.98107116550624,
+        "velocity": 0.9075,
+        "reverse": false,
+        "attached": false
+      },
+      "backward": {
+        "distance": 6.972008665506239,
+        "velocity": -0.9075,
+        "reverse": true,
+        "attached": false
+      },
+      "arrived": {
+        "index": 1,
+        "address": 6.98107116550624,
+        "sequence": 1,
+        "velocity": 0.9075,
+        "view": "comparison-view",
+        "incidence": {
+          "fraction": 0.3983402489626445,
+          "u": -3.4681545954447594e-18,
+          "v": -5.406933545607402e-19
+        }
+      },
+      "reverse_crossing": {
+        "index": 0,
+        "address": 6.972008665506239,
+        "sequence": 2,
+        "velocity": -0.9075,
+        "view": "comparison-view",
+        "incidence": {
+          "fraction": 0.39834024896264447,
+          "u": 3.4681545954447594e-18,
+          "v": 5.406933545607402e-19
+        }
+      },
+      "released": {
+        "distance": 6.981030193284017,
+        "velocity": 0.8976666666666667,
+        "reverse": false,
+        "attached": false
+      },
+      "stopped": {
+        "distance": 6.973539915506239,
+        "velocity": 0,
+        "reverse": false,
+        "attached": false
+      },
+      "exact_return": {
+        "index": 0,
+        "sequence": 0,
+        "address": 6.973539915506239,
+        "velocity": 0.9,
+        "view": "entering-view"
+      },
+      "synthetic_section": {
+        "halfWidth": 0.05,
+        "halfHeight": 0.05,
+        "right": [
+          0.12495343794966633,
+          -0.07436370402041814,
+          -0.9893718602572658
+        ],
+        "up": [
+          0.019480531120971624,
+          0.9971788612021437,
+          -0.07249019022489049
+        ]
+      },
+      "forward_signed_offsets": [
+        -0.002999999949569258,
+        0.004531249923828776
+      ],
+      "reverse_signed_offsets": [
+        0.002999999949569258,
+        -0.004531249923828777
+      ],
+      "refusals": {
+        "native_missing_binding": "unregistered station correspondence",
+        "stale_revision": "stale or foreign context",
+        "wrong_holding": "stale or foreign context",
+        "same_address_scrub": "unqualified displacement producer",
+        "early_seven": "out-of-order station",
+        "repeated_tick": "out-of-order tick",
+        "zero_motion": "no unique ordered crossing",
+        "skipped_multiple": "no unique ordered crossing",
+        "beside_section": "finite section miss",
+        "stale_return": "stale or foreign context"
+      }
+    },
+    "signal": {
+      "units": "synthetic position in model units, time in seconds, frequency in Hz",
+      "fs": 120,
+      "output_hz": 30,
+      "phase_hz": 3,
+      "radius": 0.4,
+      "pitch_per_radian": 0.12,
+      "speed": 7.871805655108582,
+      "curvature": 2.2935779816513757,
+      "torsion": 0.6880733944954127,
+      "samples": 480,
+      "radial_projection_residual": 5.551115123125783e-17,
+      "quantization_step": 0.00048828125,
+      "fir_taps": 81,
+      "cutoff": 10,
+      "delay_s": 0.3333333333333333,
+      "raw_27hz_alias_at_3hz": 0.40002326829978585,
+      "filtered_27hz_alias_at_3hz": 5.1122961611456434e-05,
+      "filtered_3hz_amplitude": 0.39997882581692246,
+      "refused": {
+        "valid": 58,
+        "missing": 21,
+        "clipped": 21
+      },
+      "quarter_phase": {
+        "t": 0.08333333333333333,
+        "phase": 1.5707963267948966,
+        "transverse": [
+          2.4492935982947065e-17,
+          0.4
+        ],
+        "axial": 0.18849555921538758
+      },
+      "seed": null
+    },
+    "lexical": {
+      "normalization": "NFC then per-grapheme lowercase and NFC for this bounded fixture; exact original intervals retained",
+      "unicode": "17.0",
+      "icu": "78.3",
+      "consulted": 6,
+      "segmentation_work": {
+        "cold": 3,
+        "warm": 0,
+        "changed_revision": 1
+      },
+      "phrase": [
+        {
+          "id": "ash",
+          "revision": "1",
+          "digest": "794f1f4733284da76d34ea44ed06e0ffabef4795509f7f24670567010aa69144",
+          "scope": "local",
+          "phase": "held",
+          "bearing": "A",
+          "grapheme": [
+            0,
+            12
+          ],
+          "utf16": [
+            0,
+            12
+          ],
+          "exact": "Café lantern",
+          "hailing": "discovered opportunity",
+          "addressed": false
+        },
+        {
+          "id": "reed",
+          "revision": "1",
+          "digest": "287a9dcb5ba9ff26b74a488c08b6ac0ff1c79af0e45924bd0fca9234d5f98c55",
+          "scope": "local",
+          "phase": "held",
+          "bearing": "A",
+          "grapheme": [
+            0,
+            12
+          ],
+          "utf16": [
+            0,
+            13
+          ],
+          "exact": "Café lantern",
+          "hailing": null,
+          "addressed": false
+        }
+      ],
+      "letter": [
+        {
+          "id": "ash",
+          "revision": "1",
+          "digest": "794f1f4733284da76d34ea44ed06e0ffabef4795509f7f24670567010aa69144",
+          "scope": "local",
+          "phase": "held",
+          "bearing": "A",
+          "grapheme": [
+            3,
+            4
+          ],
+          "utf16": [
+            3,
+            4
+          ],
+          "exact": "é",
+          "hailing": "discovered opportunity",
+          "addressed": false
+        },
+        {
+          "id": "reed",
+          "revision": "1",
+          "digest": "287a9dcb5ba9ff26b74a488c08b6ac0ff1c79af0e45924bd0fca9234d5f98c55",
+          "scope": "local",
+          "phase": "held",
+          "bearing": "A",
+          "grapheme": [
+            3,
+            4
+          ],
+          "utf16": [
+            3,
+            5
+          ],
+          "exact": "é",
+          "hailing": null,
+          "addressed": false
+        }
+      ],
+      "repeated": [
+        {
+          "id": "ash",
+          "revision": "1",
+          "digest": "794f1f4733284da76d34ea44ed06e0ffabef4795509f7f24670567010aa69144",
+          "scope": "local",
+          "phase": "held",
+          "bearing": "A",
+          "grapheme": [
+            5,
+            12
+          ],
+          "utf16": [
+            5,
+            12
+          ],
+          "exact": "lantern",
+          "hailing": "discovered opportunity",
+          "addressed": false
+        },
+        {
+          "id": "branch",
+          "revision": "1",
+          "digest": "bbe61242359009b437c90a20bc6f7aeb294e36578277f3a2cd5a53cc769dc81c",
+          "scope": "local",
+          "phase": "held",
+          "bearing": "A",
+          "grapheme": [
+            0,
+            7
+          ],
+          "utf16": [
+            0,
+            7
+          ],
+          "exact": "lantern",
+          "hailing": null,
+          "addressed": false
+        },
+        {
+          "id": "reed",
+          "revision": "1",
+          "digest": "287a9dcb5ba9ff26b74a488c08b6ac0ff1c79af0e45924bd0fca9234d5f98c55",
+          "scope": "local",
+          "phase": "held",
+          "bearing": "A",
+          "grapheme": [
+            5,
+            12
+          ],
+          "utf16": [
+            6,
+            13
+          ],
+          "exact": "lantern",
+          "hailing": null,
+          "addressed": false
+        },
+        {
+          "id": "reed",
+          "revision": "1",
+          "digest": "287a9dcb5ba9ff26b74a488c08b6ac0ff1c79af0e45924bd0fca9234d5f98c55",
+          "scope": "local",
+          "phase": "held",
+          "bearing": "A",
+          "grapheme": [
+            13,
+            20
+          ],
+          "utf16": [
+            14,
+            21
+          ],
+          "exact": "lantern",
+          "hailing": null,
+          "addressed": false
+        },
+        {
+          "id": "reed",
+          "revision": "1",
+          "digest": "287a9dcb5ba9ff26b74a488c08b6ac0ff1c79af0e45924bd0fca9234d5f98c55",
+          "scope": "local",
+          "phase": "held",
+          "bearing": "A",
+          "grapheme": [
+            26,
+            33
+          ],
+          "utf16": [
+            27,
+            34
+          ],
+          "exact": "lantern",
+          "hailing": null,
+          "addressed": false
+        }
+      ],
+      "elected_priority": [
+        "reed",
+        "ash"
+      ],
+      "overlap_after_edit": [
+        {
+          "id": "reed",
+          "revision": "2",
+          "digest": "9db5fc5e21abff2308263e9c8b1d733f028a5afa46a1811bd2b2b58a21e509e3",
+          "scope": "local",
+          "phase": "held",
+          "bearing": "A",
+          "grapheme": [
+            1,
+            4
+          ],
+          "utf16": [
+            1,
+            4
+          ],
+          "exact": "ana",
+          "hailing": null,
+          "addressed": false
+        },
+        {
+          "id": "reed",
+          "revision": "2",
+          "digest": "9db5fc5e21abff2308263e9c8b1d733f028a5afa46a1811bd2b2b58a21e509e3",
+          "scope": "local",
+          "phase": "held",
+          "bearing": "A",
+          "grapheme": [
+            3,
+            6
+          ],
+          "utf16": [
+            3,
+            6
+          ],
+          "exact": "ana",
+          "hailing": null,
+          "addressed": false
+        },
+        {
+          "id": "reed",
+          "revision": "2",
+          "digest": "9db5fc5e21abff2308263e9c8b1d733f028a5afa46a1811bd2b2b58a21e509e3",
+          "scope": "local",
+          "phase": "held",
+          "bearing": "A",
+          "grapheme": [
+            5,
+            8
+          ],
+          "utf16": [
+            5,
+            8
+          ],
+          "exact": "ana",
+          "hailing": null,
+          "addressed": false
+        }
+      ],
+      "prepared_phase": [
+        {
+          "id": "prior",
+          "revision": "1",
+          "digest": "794f1f4733284da76d34ea44ed06e0ffabef4795509f7f24670567010aa69144",
+          "scope": "local",
+          "phase": "prepared",
+          "bearing": "A",
+          "grapheme": [
+            0,
+            12
+          ],
+          "utf16": [
+            0,
+            12
+          ],
+          "exact": "Café lantern",
+          "hailing": null,
+          "addressed": false
+        }
+      ],
+      "reciprocal_bearing": [
+        {
+          "id": "turn",
+          "revision": "1",
+          "digest": "794f1f4733284da76d34ea44ed06e0ffabef4795509f7f24670567010aa69144",
+          "scope": "local",
+          "phase": "held",
+          "bearing": "B",
+          "grapheme": [
+            0,
+            12
+          ],
+          "utf16": [
+            0,
+            12
+          ],
+          "exact": "Café lantern",
+          "hailing": null,
+          "addressed": false
+        }
+      ],
+      "stale_selection": "refused",
+      "unauthorized_visible_count": 0,
+      "invited_recipients_added": 0
+    },
+    "pathway": {
+      "scope": "detached Human-ordered links, no invitation or native write",
+      "route": [
+        {
+          "from": "HERE",
+          "toward": "MIDDLE"
+        },
+        {
+          "from": "MIDDLE",
+          "toward": "LANDING"
+        }
+      ],
+      "middle": {
+        "outcome": "arrived",
+        "state": {
+          "revision": "1",
+          "address": "MIDDLE",
+          "index": 1
+        }
+      },
+      "lost": {
+        "outcome": "connection lost",
+        "state": {
+          "revision": "1",
+          "address": "MIDDLE",
+          "index": 1
+        }
+      },
+      "blocked": {
+        "outcome": "obstructed or out of order",
+        "state": {
+          "revision": "1",
+          "address": "MIDDLE",
+          "index": 1
+        }
+      },
+      "companion": {
+        "outcome": "no response elected",
+        "state": {
+          "revision": "1",
+          "address": "MIDDLE",
+          "index": 1
+        }
+      },
+      "landing": {
+        "outcome": "arrived",
+        "state": {
+          "revision": "1",
+          "address": "LANDING",
+          "index": 2
+        }
+      }
+    }
+  },
+  "replay": {
+    "two_byte_identical_runs": true,
+    "sha256": "6ae03576d16244aeea43cfcb722f1054543e82c8d05c11b79ef9f5ac6fdf2860",
+    "programs": {
+      "closing.exs": "0d0006d3a368a97319413d8cba2abb89971503177c4dd6fbda108ae50c900369",
+      "witness.mjs": "6d2710059083945044533aa83f8b69f20448661f69fdeb4b631185cbe2722f2e"
+    }
+  }
+}

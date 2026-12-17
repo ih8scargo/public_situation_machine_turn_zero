@@ -268,3 +268,5 @@ The signed Plan and Elevation place all four Roller Feet on the retained referen
 ### Bill Green the Twentieth · Living Chip, Sensory Surfacing, Lexical Purchasing and Hailing
 
 [Receiving Return](bill-xx-living-chip/receiving.md) · [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/279f931cb8818a8273d6db8e50e52eadb50538c1/docs/correspondencing/bill-twentieth-living-chip-sensory-lexical-purchasing-inspectioning-2026-12-16.md).
+
+The terminal read preserves the COB Tip’s Furnishing office, the separate Traversaling Road, the independent B election and the held OAG station correspondence. Detached signed arrival, helical signals, overlapping lexical spans and loss-of-connection controls replay at exact source. [Special Return](bill-xx-living-chip/README.md) · [Measured evidence](bill-xx-living-chip/verification.json) · [Hallway Return](returns/bill-xx-living-chip.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xx-living-chip/return.json).
