@@ -1,0 +1,376 @@
+{
+  "entry": {
+    "commit": "68db057ea8ede61ed0e8003ced701e0accb04edd",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-reciprocal-aperture-facing/entry.json"
+  },
+  "candidate": "86108fe7741b0aa547ec60c3548564999cde21da",
+  "executable": {
+    "commit": "86108fe7741b0aa547ec60c3548564999cde21da",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "86108fe7741b0aa547ec60c3548564999cde21da",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-conjoint.js",
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-reciprocal-aperture-facing/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-aperture-facing/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/entries/bill-xxii-reciprocal-aperture-facing.json",
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_aperture_facing.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_opening.ex",
+    "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/browser/gobbs_finite_appointments.mjs",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_aperture_facing_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "The registered common Landinging remains distinct from saved TWO. The actual owner-to-common receiving join is still held."
+    },
+    "CI-004": {
+      "standing": "integrated",
+      "account": "Both ordered FOUR widths and their native signed corners appear on the same owner-local prepared packet."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Originating ZERO, guide and measured native Square center retain their existing source."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Original four corner addresses, handedness and separate diagonals remain intact."
+    },
+    "CI-008": {
+      "standing": "integrated",
+      "account": "The authored course and the projected point/direction inverse keep signed order. The actual approach records separate Wall and final receiving results."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "The earlier protected EIGHT plates and solid bounds remain their source comparator."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "The rigid SIX and Groundward references are protected independently from the prepared FOUR and THREE reads."
+    },
+    "CI-011": {
+      "standing": "integrated",
+      "account": "Distinct seated, Groundward, sacral and saved Pocketing sources remain visible in owner-local coordinates."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "PITTONING identity and accrued Human Standing retain their scopes across Facing and Return."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "The measured registered Seat and sacral locations and TEN adverse margins are retained. Installed and common support are held."
+    },
+    "CI-016": {
+      "standing": "integrated",
+      "account": "The two FOUR squares use their native shared sacral-height transverse seam, +X axis and exact registered pivot."
+    },
+    "CI-017": {
+      "standing": "integrated",
+      "account": "The native Monitor/Seat and Table source offsets retain their different registers; actual prepared .605 and .645 offsets are carried."
+    },
+    "CI-018": {
+      "standing": "integrated",
+      "account": "The native prepared MEDIUM Facing reads signed geometry and ordered controls at the exact owner and phase."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The existing quarter-turn comparison and separate native/seated optical bearing retain their exact scopes."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "The existing NINTH flat and route hand off to the same owner’s prepared FIVE/TWO and separate physical holds."
+    },
+    "CI-035": {
+      "standing": "held",
+      "account": "Historically adverse Glass/stock remain preserved. A fitted supported aperture passage adds no qualification."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Existing Cross, single Sweep, and quiet PENDING control passed the inherited ordinary path. The new read issues no command."
+    },
+    "CI-040": {
+      "standing": "integrated",
+      "account": "The original full-width seam orientation remains the center/axis of the two native FOUR squares and signed reciprocal read."
+    },
+    "CI-054": {
+      "standing": "held",
+      "account": "The original Gallery Door references and .90 historical wall comparison remain intact. The registered shared FOUR Gallery boundary is still needed."
+    },
+    "CI-065": {
+      "standing": "integrated",
+      "account": "The connected native Table pose and independent THREE diameter, paired annuli and four original/placed support markers are read without turning them into the aperture."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Existing two prepared Holding ZEROs, no material PINNING, and exact chart Return are retained."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The single owner-local 25-address Road and material source remain intact in both charts."
+    },
+    "CI-088": {
+      "standing": "preserved",
+      "account": "The prepared Facing is a read with no new ordinary operation or TURN and no advancement of material."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Prepared Looking and actual material TURN stay separately guarded; the live keyboard pending witness remained TURN 0."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Each independent owner’s actual Groundward, Holding and filed starting source are kept in their own authority."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Saved TWO carries the exact corresponding local File and revision through inverse and Return."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Neither ordinary browser comparison changes authored Standing; shifted, replaced and foreign source controls refuse."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Prepared contact controls contain both a positive modeled case and current native refusals. Mounted support keeps its separate qualification."
+    },
+    "CI-118": {
+      "standing": "integrated",
+      "account": "The exact held files, signed Facing, TEN, stock bands and local A/B read survived Return and reload across the connected layouts."
+    },
+    "CI-122": {
+      "standing": "integrated",
+      "account": "The two FOUR apertures, native THREE stock, actual path length and separate prior .90 comparison retain their exact dimension offices."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "The prepared finite faces are in the ordinary read. The actual fitted approach and mounted passage remain held."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Ready empty SIX standing remains separate from the supposed next authored qualification."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The prior phase-0 prepared SEVENTH and material absence hold through both charts."
+    },
+    "CI-130": {
+      "standing": "integrated",
+      "account": "The existing placed Table axis and ZEROETH +90 tip discriminator have source and sign independent from square Facing."
+    },
+    "CI-137": {
+      "standing": "integrated",
+      "account": "The existing shared-seam geometry reader reports owner-local prepared pivot and both signed face orders without any new moving geometry."
+    },
+    "CI-138": {
+      "standing": "integrated",
+      "account": "Facing shares the existing authenticated ordinary read and Return; the inserted status and outlines clear through that same behavior."
+    },
+    "CI-139": {
+      "standing": "integrated",
+      "account": "The ordered point/direction inverses and position pairs were verified on the same native sources in both charts."
+    },
+    "CI-142": {
+      "standing": "integrated",
+      "account": "Connected owner-specific ordinary A/B/Return did not substitute one Profile’s origin for the other."
+    },
+    "CI-143": {
+      "standing": "integrated",
+      "account": "The opening packet adds prepared facing and finite refusal while the prior authored, circuit and account reads stay in one native Diorama."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "The ready local Holding ZEROs and Eye sources are still present. Actual accepted cross-owner finite receipt and qualified material closure remain open."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Four focused native tests covered positive prepared horizontal/annular cases, reverse, bore, width, finite and pivot refusals. Exact compiled assets built.",
+      "evidence": {
+        "commit": "4bf7e9314feeb7ab3d9be3acf1750a048b6d66ba",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-aperture-facing/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "The isolated exact-candidate ordinary fixture served both independent owners on pointer, touch and keyboard and exercised the held PENDING disclosure. Verified source/frame, prescribed negative cases and exact Return/reload.",
+      "evidence": {
+        "commit": "4bf7e9314feeb7ab3d9be3acf1750a048b6d66ba",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-aperture-facing/verification.json"
+      }
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "Cloud loopback ordinary browser evidence for the exact candidate, with published Receiving Return verified separately. The witness used the isolated loopback fixture.",
+      "evidence": {
+        "commit": "4bf7e9314feeb7ab3d9be3acf1750a048b6d66ba",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-aperture-facing/verification.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Earline’s earlier connected owner-local and empty receipt evidence is inherited. Independent review of this exact candidate remains separate."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Inherited 145 Invariants, earlier signed transverse pair, .605 and finite adverse controls were preserved. The protected executable assurance sources remain byte-identical.",
+      "evidence": {
+        "commit": "4bf7e9314feeb7ab3d9be3acf1750a048b6d66ba",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-aperture-facing/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing, development integration, deployment, release and Human acceptance remain held.",
+    "The independent owner origins, prepared Holding ZEROs, old .605 u parallel adverse, nil prospective value and zero new occupancy remain protected.",
+    "No material advance, receipt, mounted or occupied support, actual PINNING, Tone or additional validation gate.",
+    "The separate R1–R6 and TEN fitments retain their filed scope."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/bill-xxii-reciprocal-aperture-facing.json"
+}

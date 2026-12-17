@@ -11,6 +11,15 @@
     "elixir": "1.18.3 / OTP 27",
     "assets": "Tailwind and esbuild passed"
   },
+  "precommit": {
+    "command": "mix precommit",
+    "result": "passed",
+    "tests": 687,
+    "failures": 0,
+    "skipped": 1,
+    "seed": 441768,
+    "scope": "Exact executable candidate with isolated PostgreSQL test database."
+  },
   "detached": {
     "check": "test/public_situation_machine_turn_zero/architecture/at_rest_aperture_facing_test.exs",
     "passed": 4,
