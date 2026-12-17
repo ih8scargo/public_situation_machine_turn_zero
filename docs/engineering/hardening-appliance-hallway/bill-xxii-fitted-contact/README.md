@@ -61,4 +61,4 @@ The native witness ran on the exact inherited executable with fresh synthetic pr
 [entry]: ../../../architecture/constitutional-invariants/rounds/bill-xxii-fitted-contact/entry.json
 [return]: ../../../architecture/constitutional-invariants/rounds/bill-xxii-fitted-contact/return.json
 
-The ongoing protected archive replay uses the same unchanged executable at the inherited exact receipt. The fitted-contact receipt and range are filed separately. Independent Inspectioning of these new dimensions remains open. [Inherited protected evidence](../bill-xxii-fashion-eligible-line/verification.json)
+The fitted-contact preflight closed 139 dependencies and the exact local check passed through Eighteenth conformity. The fresh protected browser postflight passed on the same unchanged executable at the inherited exact receipt. Its final Eighteenth suite passed all 11 cases. The fitted-contact receipt and ranges cover the published dimensional evidence. Independent Inspectioning of these new dimensions remains open. [Gate and replay evidence](verification.json)

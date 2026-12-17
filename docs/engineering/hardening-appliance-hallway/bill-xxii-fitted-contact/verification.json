@@ -16115,6 +16115,15 @@
     "current_dependency_closure": 139,
     "native_authoring_holds": "Fresh isolated A and B at TURN ZERO, synthetic RE-STEP disabled",
     "new_application_changes": false,
-    "local_invariants": "passed through Eighteenth conformity"
+    "local_invariants": "passed through Eighteenth conformity",
+    "protected_postflight": {
+      "result": "passed",
+      "same_executable_receipt": "44281b1af0d7cde70a4165ae08ffe1325bb626d1",
+      "tested_executable": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+      "completion": "Eighteenth conformity \u00b7 postflight evidence",
+      "last_suite_pass": 11,
+      "last_suite_fail": 0,
+      "archive_scope": "Fresh browser runs on the inherited and restored predecessor, through the Ninth and Eighteenth gates."
+    }
   }
 }
