@@ -2380,8 +2380,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp conjoint_file(nil, _owner, _holding, _turn, _expected), do: nil
 
   defp tamping_reply(socket, receiver, %{"action" => "elect"}) do
-    %{cards: cards, sources: sources, holding: holding} = socket.assigns
+    %{cards: cards, sources: sources, holding: holding, owner: owner} = socket.assigns
     reference = SituatedCamera.tamping_reference(cards, sources, holding)
+
+    reference =
+      if reference.material do
+        issuing = Grounding.zeroth_issuing(owner, holding, cards, Enum.take(receiver, 3))
+
+        Map.update!(reference, :material, fn charts ->
+          Map.new(charts, fn {chart, section} ->
+            {chart, put_in(section, [:seventh_assembly, :zeroth_issuing], issuing[chart])}
+          end)
+        end)
+      else
+        reference
+      end
+
     session = %{receiver: receiver, reference: reference, position: "square", chart: "A"}
     put_tamping_reply(socket, session)
   end

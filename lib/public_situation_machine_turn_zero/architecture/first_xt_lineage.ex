@@ -21,7 +21,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FirstXtLineage do
     with %{"authoredMarks" => %{"source" => %{"descriptor" => %{"id" => id, "revision" => rev}}}} <-
            receipt,
          true <- is_binary(id) and is_binary(rev),
-         %{} = origin <- origin(cards, holding) do
+         %{} = origin <- issuing_origin(cards, holding) do
       Map.put(receipt, "firstXt", %{
         "origin" => origin,
         "occasion" => cards["sequence"] + 1
@@ -39,7 +39,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FirstXtLineage do
     receipt = turn["reciprocalSuccession"]
 
     with %{"origin" => saved, "occasion" => occasion} <- receipt["firstXt"],
-         ^saved <- origin(cards, holding),
+         ^saved <- issuing_origin(cards, holding),
          %{"operation" => "surface_open"} = event <- event_at(cards, occasion),
          true <- saved["confirmation"] < occasion,
          true <- OrdinaryFraming.opening?(cards, turn, event, receipt["material"]) do
@@ -66,7 +66,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.FirstXtLineage do
 
   def read(_, _, _, _), do: nil
 
-  defp origin(cards, holding) do
+  @doc "Read the exact inaugural Seat and Pocketing events for this Holding."
+  def issuing_origin(cards, holding) do
     with %{"holding" => ^holding, "evidence" => lock} <- cards["inaugural_coming_aboard"],
          [confirm, taken] <-
            Enum.filter(
