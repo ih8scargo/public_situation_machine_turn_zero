@@ -376,3 +376,7 @@ Bearing ONE aligns with the neutral plane MISS from the native proxy Eye. Signed
 ### Bill XXII · YT Issuing, Harbor Mouthing and NINTH
 
 The exact authored Road and the HERE→TWO chord each enter the upper FOUR at −45°, at distinct interior stations. The lower Wall and current Harbor Passage refuse. The native issuing locality and the appointed NINTH are recovered. The same-occurrence issuing section, finite Mouthing, assented receiver and Eye–Camera/Ray–Light registration remain held. **AT REST YELLOW.** [Forward Engineering Return](bill-xxii-fashion-eligible-line/upper-monitor/README.md) · [Labeled plate](bill-xxii-fashion-eligible-line/upper-monitor/upper-monitor-plan-elevation.png) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-yt-issuing-upper-monitor/return.json)
+
+### Bill XXII · Dimensioned fitted contact and finite Passaging
+
+[Receiving Return](bill-xxii-fitted-contact/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-fitted-contact/entry.json). The Human delivered the new fitmenting charge. Bill verified the inherited checkout and runtime and received the actual Office Returns. **AT REST YELLOW.**
