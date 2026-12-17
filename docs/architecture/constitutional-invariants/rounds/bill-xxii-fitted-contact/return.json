@@ -3,18 +3,19 @@
     "commit": "5d1dac336c227fc0b653a34b00997221bf68dc27",
     "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-fitted-contact/entry.json"
   },
-  "candidate": "9bc8bddac13f0c499850123d2a2201d1eac61193",
+  "candidate": "446d666db95b135b01bc4e44c7958c629cde84dc",
   "executable": {
     "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
     "profile": "constitutional-succession"
   },
   "register": {
-    "commit": "9bc8bddac13f0c499850123d2a2201d1eac61193",
+    "commit": "446d666db95b135b01bc4e44c7958c629cde84dc",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/bill-xxii-fitted-contact/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-fitted-contact/return.json",
     "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/README.md",
     "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/contact-native.exs",
     "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/fitment-plate.png",
@@ -423,7 +424,7 @@
       "result": "passed",
       "account": "The exact Native Heading, Cage and strip envelopes, finite clearances, stock intersection, R59 bore and Bump residuals, and independent full native SEVENTH transforms were measured.",
       "evidence": {
-        "commit": "9bc8bddac13f0c499850123d2a2201d1eac61193",
+        "commit": "304719a7c22e8ccc40fc0fdb9441ecb2242263c7",
         "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/verification.json"
       }
     },
@@ -431,7 +432,7 @@
       "result": "passed",
       "account": "Fresh pointer and touch recovered both independent authorized local Files, exact HERE/TWO and separate rendered Camera Return. Foreign, stale and substituted scope refused.",
       "evidence": {
-        "commit": "9bc8bddac13f0c499850123d2a2201d1eac61193",
+        "commit": "304719a7c22e8ccc40fc0fdb9441ecb2242263c7",
         "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/verification.json"
       }
     },
@@ -439,7 +440,7 @@
       "result": "passed",
       "account": "The provisioned Cloud’s PostgreSQL and Chromium exercised the exact application with no new material writer or acquisition.",
       "evidence": {
-        "commit": "9bc8bddac13f0c499850123d2a2201d1eac61193",
+        "commit": "304719a7c22e8ccc40fc0fdb9441ecb2242263c7",
         "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/verification.json"
       }
     },
@@ -449,10 +450,10 @@
     },
     "protected-archive": {
       "result": "passed",
-      "account": "Same-executable inherited browser postflight and fresh Entry/receipt scope. A fresh archive replay on the same application is running.",
+      "account": "Fitted-contact formal preflight and local passed. The fresh inherited and restored browser postflight passed through Eighteenth conformity at the exact same executable. Fitted-contact receipt and ranges cover the finalized witness; protected and operative sources are unchanged.",
       "evidence": {
-        "commit": "39d30d6eeee8ae3719e95baad271c1d6e5dcf2f5",
-        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-fashion-eligible-line/verification.json"
+        "commit": "304719a7c22e8ccc40fc0fdb9441ecb2242263c7",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/verification.json"
       }
     }
   },
