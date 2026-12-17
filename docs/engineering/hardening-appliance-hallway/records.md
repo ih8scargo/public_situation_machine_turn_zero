@@ -242,3 +242,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Earline · Inverse Projectioning and retained Table
 
 [Receiving Return](earline-inverse/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-inverse/entry.json) · [Independent interim](earline-inverse/interim.md).
+
+[Independent inverse and retained Table Return](earline-inverse/README.md) · [Native witness](earline-inverse/witness.exs) · [Exact Invariants Return](../../architecture/constitutional-invariants/rounds/earline-inverse/return.json) · [Separate Prepositioning special Return](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7793203603).
