@@ -1,0 +1,288 @@
+{
+  "entry": {
+    "commit": "c211b14041b233ecf2993af6735e22e61f661608",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-finite-appointments-native-registration/entry.json"
+  },
+  "candidate": "25d16e9fa6a77aac1cf995c04979006bdcf550e8",
+  "executable": {
+    "commit": "25d16e9fa6a77aac1cf995c04979006bdcf550e8",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "25d16e9fa6a77aac1cf995c04979006bdcf550e8",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-conjoint.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-finite-appointments-native-registration/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-finite-appointments-native-registration.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_finite_registration.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_opening.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+    "lib/public_situation_machine_turn_zero/architecture/footing_passage.ex",
+    "lib/public_situation_machine_turn_zero/architecture/native_needle_loading.ex",
+    "lib/public_situation_machine_turn_zero/architecture/same_needle_assembly.ex",
+    "lib/public_situation_machine_turn_zero/architecture/transverse_circuit.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/browser/gobbs_finite_appointments.mjs",
+    "test/browser/gobbs_finite_appointments_fixture.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-013": {
+      "standing": "integrated",
+      "account": "The native lower ZERO carries both hips, sacral locality, Groundward reference and owner-local Filing. Existing adverse support remains."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The native Seat and upper Ray stay distinct from the appointed 45 degree prepared comparison."
+    },
+    "CI-032": {
+      "standing": "integrated",
+      "account": "The ordinary NINTH packet carries the source and finite signed legs, reciprocal inverse and exact Return."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Existing guarded Cross and Sweep stay the same. Ordinary PENDING preparation uses its existing ROOMING writer."
+    },
+    "CI-040": {
+      "standing": "integrated",
+      "account": "Both previously filed Table boundaries furnish a receiver-derived transverse pair. The original HERE-to-TWO miss remains independently measured."
+    },
+    "CI-082": {
+      "standing": "integrated",
+      "account": "Both prepared Footing end sections carry signed poses in one held closure. Existing unqualified supported entry remains a refusal."
+    },
+    "CI-093": {
+      "standing": "integrated",
+      "account": "Paired references retain exact independent File and Holding with source and stale checks at the native session boundary."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "The existing authenticated marking, CAGE source and same occurrence govern the prepared Needle read."
+    },
+    "CI-102": {
+      "standing": "integrated",
+      "account": "Existing signed A and B read the same native endpoints and permit reversible source readback."
+    },
+    "CI-106": {
+      "standing": "integrated",
+      "account": "The existing Stringing appointment and directed Chaining reserve and remainder stand through the same owner and both signed charts. Human importance remains unelected."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "The ordinary producer differentiates the actual CUBICAL, Crossing and constrained Regard. It keeps authored WEDGING identity and material rights."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "The lower ZERO support and Seat comparisons retain the adverse margin and the physical support hold."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Phase-0 SEVENTH stays tied to the owner-local saved TWO and prescribed source order with no material advancement."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "No reading displaces the native body, prepared Seat or Table."
+    },
+    "CI-136": {
+      "standing": "integrated",
+      "account": "The registered authored occurrence reads the native Needle shaft and retains its prepared Cage basis, separate from finite stock and the Road subarc."
+    },
+    "CI-142": {
+      "standing": "integrated",
+      "account": "Reversible circuit, bilateral signed readback, same Pocketing material state and exact Return and reload were demonstrated in the ordinary route."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Exact NINTH Return releases a Regard and retains the existing Line, containing no new execution path."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Selected Cloud Phoenix served and measured the exact executable with synthetic independent File profiles.",
+      "evidence": {
+        "commit": "f4b18e68f23c40923fca13964b3747137d9c1d34",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-finite-appointments/verification.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Bill’s pinned detached comparisons and Earline’s earlier independent replay are inherited. Independent connected testing of this executable remains separate."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Signed comparisons, inverse, adverse support, initial Gauge section and realized tick were measured from the scoped ordinary provider.",
+      "evidence": {
+        "commit": "f4b18e68f23c40923fca13964b3747137d9c1d34",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-finite-appointments/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Independent owner-local ordinary circuit, selected Filing accounts, finite transverse geometry and sacral read passed pointer, touch and keyboard. Existing guarded PENDING was prepared through its own ordinary control.",
+      "evidence": {
+        "commit": "f4b18e68f23c40923fca13964b3747137d9c1d34",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-finite-appointments/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact protected Register and workflow remained inherited. The declared preflight passed.",
+      "evidence": {
+        "commit": "c211b14041b233ecf2993af6735e22e61f661608",
+        "path": "docs/architecture/constitutional-invariants/rounds/gobbs-finite-appointments-native-registration/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing, physical and consequential advancement, release, integration, deployment and Human acceptance remain held.",
+    "Preserve independent owner Filing, exact existing RE-STEP guard, failed or held support, historic adverse controls and the Hailing material boundary.",
+    "The TEN sacral appointment is operative authority for modeled registration. Actual occupied support, material PINNING and common acquired Landinging stay separate.",
+    "ELEVEN and TWELVE remain at their inherited scope."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-finite-appointments-native-registration.json"
+}
