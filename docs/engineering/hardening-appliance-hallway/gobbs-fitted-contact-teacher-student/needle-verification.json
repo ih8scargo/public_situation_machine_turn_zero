@@ -1,0 +1,536 @@
+{
+  "executable": "51abed89797d29b45a6ab24a4a46f7d850db3222",
+  "route": "/machine/at-rest",
+  "layouts": [
+    {
+      "layout": "pointer",
+      "needleA": {
+        "intersection": {
+          "signed": 0.2903782792583607,
+          "parameter": 2.809876206219502,
+          "point": [
+            2.3,
+            2.183456672176826,
+            -1.4
+          ],
+          "inside": false,
+          "uv": [
+            0.6686337306432771,
+            10.577994402334808
+          ],
+          "edge_margin": -2.873398320700446,
+          "in_shaft": false,
+          "signed_distance_from_tip": 0.6334566721768259
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "chart": "A",
+        "opening": [
+          [
+            4.466389638664956,
+            0.4118100821035249,
+            -2.9095421793076968
+          ],
+          [
+            4.276676691691278,
+            0.4118100821035249,
+            -3.1419405393504523
+          ],
+          [
+            4.083866874857905,
+            0.5792942499607378,
+            -2.984544770506883
+          ],
+          [
+            4.273579821831583,
+            0.5792942499607378,
+            -2.7521464104641273
+          ]
+        ],
+        "dimensions": [
+          0.29999999999999977,
+          0.3000000000000004
+        ],
+        "shaft": [
+          [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          [
+            2.3,
+            1.55,
+            -1.4
+          ]
+        ],
+        "shaft_length": 0.3500000000000001,
+        "supported_contact": null
+      },
+      "needleB": {
+        "intersection": {
+          "signed": 0.2903782792583607,
+          "parameter": 2.8098762062195046,
+          "point": [
+            5.3,
+            3.6199999999999997,
+            -1.7834566721768268
+          ],
+          "inside": false,
+          "uv": [
+            0.6686337306432771,
+            10.577994402334808
+          ],
+          "edge_margin": -2.8733983207004465,
+          "in_shaft": false,
+          "signed_distance_from_tip": 0.6334566721768268
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "chart": "B",
+        "opening": [
+          [
+            7.466389638664956,
+            2.110457820692303,
+            -0.011810082103524966
+          ],
+          [
+            7.276676691691278,
+            1.8780594606495473,
+            -0.011810082103524966
+          ],
+          [
+            7.083866874857905,
+            2.0354552294931167,
+            -0.17929424996073795
+          ],
+          [
+            7.273579821831583,
+            2.2678535895358722,
+            -0.17929424996073795
+          ]
+        ],
+        "dimensions": [
+          0.29999999999999977,
+          0.30000000000000043
+        ],
+        "shaft": [
+          [
+            5.3,
+            3.6199999999999997,
+            -0.8
+          ],
+          [
+            5.3,
+            3.6199999999999997,
+            -1.1500000000000001
+          ]
+        ],
+        "shaft_length": 0.3500000000000001,
+        "supported_contact": null
+      },
+      "zeroeth": {
+        "nativeLiveViewSweep": true,
+        "oppositeAndReplayRefused": true,
+        "foreignWithheld": true,
+        "exactReload": true,
+        "openingTurn": 1,
+        "currentTurn": 2
+      },
+      "receivingControls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "galleryOffer": {
+        "scope": "authorized TURN ZERO read",
+        "exactReturn": true,
+        "authorizedLabel": true,
+        "differentPermissionRefused": true,
+        "alteredRefused": true,
+        "expiredRefused": true,
+        "revokedRefused": true,
+        "wrongViewRefused": true,
+        "privateIdentifiersDisplayed": false
+      },
+      "seamAccounts": {
+        "offices": [
+          "Near Monitor S-E-A-M",
+          "OVER ACROSS Table S-E-A-M through FIVE"
+        ],
+        "independentFiles": true,
+        "commonForwardLight": false,
+        "reconciliation": null,
+        "debit": null
+      }
+    },
+    {
+      "layout": "touch",
+      "needleA": {
+        "intersection": {
+          "signed": 0.2903782792583607,
+          "parameter": 2.809876206219502,
+          "point": [
+            2.3,
+            2.183456672176826,
+            -1.4
+          ],
+          "inside": false,
+          "uv": [
+            0.6686337306432771,
+            10.577994402334808
+          ],
+          "edge_margin": -2.873398320700446,
+          "in_shaft": false,
+          "signed_distance_from_tip": 0.6334566721768259
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "chart": "A",
+        "opening": [
+          [
+            4.466389638664956,
+            0.4118100821035249,
+            -2.9095421793076968
+          ],
+          [
+            4.276676691691278,
+            0.4118100821035249,
+            -3.1419405393504523
+          ],
+          [
+            4.083866874857905,
+            0.5792942499607378,
+            -2.984544770506883
+          ],
+          [
+            4.273579821831583,
+            0.5792942499607378,
+            -2.7521464104641273
+          ]
+        ],
+        "dimensions": [
+          0.29999999999999977,
+          0.3000000000000004
+        ],
+        "shaft": [
+          [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          [
+            2.3,
+            1.55,
+            -1.4
+          ]
+        ],
+        "shaft_length": 0.3500000000000001,
+        "supported_contact": null
+      },
+      "needleB": {
+        "intersection": {
+          "signed": 0.2903782792583607,
+          "parameter": 2.8098762062195046,
+          "point": [
+            5.3,
+            3.6199999999999997,
+            -1.7834566721768268
+          ],
+          "inside": false,
+          "uv": [
+            0.6686337306432771,
+            10.577994402334808
+          ],
+          "edge_margin": -2.8733983207004465,
+          "in_shaft": false,
+          "signed_distance_from_tip": 0.6334566721768268
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "chart": "B",
+        "opening": [
+          [
+            7.466389638664956,
+            2.110457820692303,
+            -0.011810082103524966
+          ],
+          [
+            7.276676691691278,
+            1.8780594606495473,
+            -0.011810082103524966
+          ],
+          [
+            7.083866874857905,
+            2.0354552294931167,
+            -0.17929424996073795
+          ],
+          [
+            7.273579821831583,
+            2.2678535895358722,
+            -0.17929424996073795
+          ]
+        ],
+        "dimensions": [
+          0.29999999999999977,
+          0.30000000000000043
+        ],
+        "shaft": [
+          [
+            5.3,
+            3.6199999999999997,
+            -0.8
+          ],
+          [
+            5.3,
+            3.6199999999999997,
+            -1.1500000000000001
+          ]
+        ],
+        "shaft_length": 0.3500000000000001,
+        "supported_contact": null
+      },
+      "zeroeth": {
+        "nativeLiveViewSweep": false,
+        "oppositeAndReplayRefused": false,
+        "foreignWithheld": true,
+        "exactReload": true,
+        "openingTurn": 1,
+        "currentTurn": 2
+      },
+      "receivingControls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "galleryOffer": {
+        "scope": "authorized TURN ZERO read",
+        "exactReturn": true,
+        "authorizedLabel": true,
+        "differentPermissionRefused": true,
+        "alteredRefused": true,
+        "expiredRefused": true,
+        "revokedRefused": true,
+        "wrongViewRefused": true,
+        "privateIdentifiersDisplayed": false
+      },
+      "seamAccounts": {
+        "offices": [
+          "Near Monitor S-E-A-M",
+          "OVER ACROSS Table S-E-A-M through FIVE"
+        ],
+        "independentFiles": true,
+        "commonForwardLight": false,
+        "reconciliation": null,
+        "debit": null
+      }
+    },
+    {
+      "layout": "keyboard",
+      "needleA": {
+        "intersection": {
+          "signed": 0.2903782792583607,
+          "parameter": 2.809876206219502,
+          "point": [
+            2.3,
+            2.183456672176826,
+            -1.4
+          ],
+          "inside": false,
+          "uv": [
+            0.6686337306432771,
+            10.577994402334808
+          ],
+          "edge_margin": -2.873398320700446,
+          "in_shaft": false,
+          "signed_distance_from_tip": 0.6334566721768259
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "chart": "A",
+        "opening": [
+          [
+            4.466389638664956,
+            0.4118100821035249,
+            -2.9095421793076968
+          ],
+          [
+            4.276676691691278,
+            0.4118100821035249,
+            -3.1419405393504523
+          ],
+          [
+            4.083866874857905,
+            0.5792942499607378,
+            -2.984544770506883
+          ],
+          [
+            4.273579821831583,
+            0.5792942499607378,
+            -2.7521464104641273
+          ]
+        ],
+        "dimensions": [
+          0.29999999999999977,
+          0.3000000000000004
+        ],
+        "shaft": [
+          [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          [
+            2.3,
+            1.55,
+            -1.4
+          ]
+        ],
+        "shaft_length": 0.3500000000000001,
+        "supported_contact": null
+      },
+      "needleB": {
+        "intersection": {
+          "signed": 0.2903782792583607,
+          "parameter": 2.8098762062195046,
+          "point": [
+            5.3,
+            3.6199999999999997,
+            -1.7834566721768268
+          ],
+          "inside": false,
+          "uv": [
+            0.6686337306432771,
+            10.577994402334808
+          ],
+          "edge_margin": -2.8733983207004465,
+          "in_shaft": false,
+          "signed_distance_from_tip": 0.6334566721768268
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "chart": "B",
+        "opening": [
+          [
+            7.466389638664956,
+            2.110457820692303,
+            -0.011810082103524966
+          ],
+          [
+            7.276676691691278,
+            1.8780594606495473,
+            -0.011810082103524966
+          ],
+          [
+            7.083866874857905,
+            2.0354552294931167,
+            -0.17929424996073795
+          ],
+          [
+            7.273579821831583,
+            2.2678535895358722,
+            -0.17929424996073795
+          ]
+        ],
+        "dimensions": [
+          0.29999999999999977,
+          0.30000000000000043
+        ],
+        "shaft": [
+          [
+            5.3,
+            3.6199999999999997,
+            -0.8
+          ],
+          [
+            5.3,
+            3.6199999999999997,
+            -1.1500000000000001
+          ]
+        ],
+        "shaft_length": 0.3500000000000001,
+        "supported_contact": null
+      },
+      "zeroeth": {
+        "nativeLiveViewSweep": false,
+        "oppositeAndReplayRefused": false,
+        "foreignWithheld": true,
+        "exactReload": true,
+        "openingTurn": 1,
+        "currentTurn": 2
+      },
+      "receivingControls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "galleryOffer": {
+        "scope": "authorized TURN ZERO read",
+        "exactReturn": true,
+        "authorizedLabel": true,
+        "differentPermissionRefused": true,
+        "alteredRefused": true,
+        "expiredRefused": true,
+        "revokedRefused": true,
+        "wrongViewRefused": true,
+        "privateIdentifiersDisplayed": false
+      },
+      "seamAccounts": {
+        "offices": [
+          "Near Monitor S-E-A-M",
+          "OVER ACROSS Table S-E-A-M through FIVE"
+        ],
+        "independentFiles": true,
+        "commonForwardLight": false,
+        "reconciliation": null,
+        "debit": null
+      }
+    }
+  ],
+  "currentRoot": {
+    "module": "ZeroethIssuing",
+    "file": "zeroeth_issuing.ex",
+    "activeLegacySpellingMatches": 0
+  },
+  "currentFit": {
+    "partPair": "retained Needle shaft and native CAGE opening",
+    "disposition": "refused",
+    "finiteLoadedContact": null,
+    "physicalPassage": null,
+    "materialReceipt": null
+  },
+  "scope": {
+    "fourSquares": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3367edb260158bf885f6d3d1b6a74e4ab95beff2/docs/engineering/hardening-appliance-hallway/addenda/conjoint-four-squares-here-over-across-projectioning-surfacing-2026-12-17.md",
+    "bill": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/818fd5e48b5c7540ae6a21bb1304335f6a008e2c/docs/engineering/hardening-appliance-hallway/bill-xxii-fitted-contact/README.md",
+    "earline": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74898561f9e9b1a3afaab56bc58b00a25d200626/docs/engineering/hardening-appliance-hallway/earline-fitted-contact-finite-material/README.md",
+    "independentReplayOfThisExecutable": "open",
+    "fullOneUnitAllocation": "historic comparison only",
+    "teacherProgressAcquired": "not exercised; first contact refused"
+  }
+}
