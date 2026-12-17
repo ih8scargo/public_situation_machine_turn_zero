@@ -311,3 +311,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Earline · TWO S-E-A-Ms and ordinary Groundward Furnishing
 
 [Receiving Return](earline-two-seams-groundward/receiving.md) · [Independent Return and next packets](earline-two-seams-groundward/README.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-two-seams-groundward/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-two-seams-groundward/return.json).
+
+## Earline · Receiving Bar, WITHIN Standing and TWO S-E-A-Ms
+
+[Receiving Return](earline-receiving-bar-within/receiving.md) · [Independent Return](earline-receiving-bar-within/README.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-receiving-bar-within/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-receiving-bar-within/return.json).
