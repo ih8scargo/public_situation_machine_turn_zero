@@ -418,3 +418,5 @@ The Human’s Receiving Bar PRINT is received. The signed Bill course starts on 
 [Gobbs JANUSITE NEXT Landinging locality](gobbs-janusite/locality.md) · [Signed A/B witness](gobbs-janusite/locality.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-janusite-next-locality/return.json). Earline’s NEXT inscription stands at the signed Rail/Coil junction in the existing ROUNDABOUT Regard. AT REST YELLOW.
 
 [Gobbs JANUSITE verification closeout](gobbs-janusite/closeout.md) · [Exact witness and holds](gobbs-janusite/closeout.json) · [Invariants verification Return](../../architecture/constitutional-invariants/rounds/gobbs-janusite-verification/return.json). Exact prepared infrastructure, signed Regardings, unchanged First TURN and fresh inherited postflight verified. AT REST YELLOW.
+
+[Gobbs Canonical Approach Receiving Return](gobbs-canonical-approach/receiving.md) · [Invariants Receiving Return](../../architecture/constitutional-invariants/rounds/gobbs-canonical-approach-receiving/return.json). Verified JANUSITE closeout received before successor native work. AT REST YELLOW.
