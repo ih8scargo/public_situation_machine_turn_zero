@@ -72,7 +72,7 @@ def save(fig, file, footer):
 def opening(w):
     fig, (plan, section, local, sleeves, seam, filing) = axes(
         "07", "Follow the Needle through THIS ONE Pocketing",
-        "ROOMING/01 · Pocketing /02 · Seat 1 → LOCK 4 → opening 7 · TURN 1 · predecessor 0 · new-aperture",
+        "ROOMING/01 · Pocketing /02 · Seat 1 → confirmation 4 → opening 7 · TURN 1 · predecessor 0 · new-aperture",
     )
     opening = w["opening"]["A"]
     curves = opening["chain"]

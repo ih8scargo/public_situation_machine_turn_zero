@@ -36,7 +36,8 @@
     ],
     "occupied_support": null,
     "fold": null,
-    "release": null
+    "release": null,
+    "premature_UN_BUTTONING": "The Lanterning Bugs have not qualified this UN-BUTTONING."
   },
   "opening": {
     "A": {
@@ -740,7 +741,20 @@
         -1.23
       ],
       "native_cob_inverse_u": 8.881784197001252e-16
-    }
+    },
+    "coplanar_reverse_YT_rim_overlap_A": [
+      [
+        5.498361316135508,
+        3.63,
+        -0.9558861958891294
+      ],
+      [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ]
+    ],
+    "coplanar_reverse_YT_rim_overlap_length_u": 2.0
   },
   "max_ordered_A_to_B_u": 8.881784197001252e-16,
   "cage_interface_control": {
@@ -1033,7 +1047,32 @@
       ],
       "sourceDigest": "db6c62b86e1edc9701266157e04351c0c20f45aa4b7846a77a7b4496a99ec369"
     },
-    "functional_HALF_WEDGE_seam_stitch": null
+    "functional_HALF_WEDGE_seam_stitch": null,
+    "intersection_segment_A": [
+      [
+        5.5,
+        2.0,
+        -0.9477747107598942
+      ],
+      [
+        5.5,
+        1.0,
+        -0.9477747107598942
+      ]
+    ],
+    "intersection_segment_B": [
+      [
+        8.5,
+        4.072225289240105,
+        -1.6
+      ],
+      [
+        8.5,
+        4.072225289240105,
+        -0.6
+      ]
+    ],
+    "measured_intersection_segment_u": 1.0
   },
   "medium": {
     "fitment": {
@@ -3736,10 +3775,59 @@
   },
   "Forwardmentings": {
     "retread_ref": "448ee16c7c2d900b6601d6893bda05ced0f9f921",
-    "database_binding": null
+    "database_binding": null,
+    "historical_token_matches_in_docs_lib_priv": 0
   },
   "assembly_file_ordinary_read": {
     "see_Gobbs_executable": "841d310be37a206d4afc0d6e5d7bdfc0a94c93a8",
     "Bill_direct_release_scope": "Synthetic source read; no authorized material release took place."
+  },
+  "verification": {
+    "corrected_entry_heading_passed_dependencies": 139,
+    "local_final_Eighteenth": {
+      "passed": 11,
+      "failed": 0
+    },
+    "browser_final_Eighteenth": {
+      "passed": 11,
+      "failed": 0,
+      "receipt_same_executable": "241d0bfda895bd7a710418bc80533b637cc9420c"
+    },
+    "focused": {
+      "passed": 20,
+      "failed": 0,
+      "sets": [
+        "FIRST XT",
+        "CR143 framing",
+        "Snail Body",
+        "Snail Weave",
+        "Needle and Mixing"
+      ]
+    },
+    "ordinary_saved_39_20": {
+      "each_exact_File_and_frame_returned_at_TURN": 0,
+      "crossing_reads_per_owner": 8,
+      "crossing_max_inverse": 0,
+      "grant_checks": {
+        "unauthorisedOwnerRefused": true,
+        "sectionRefused": true,
+        "stalePreviewRefused": true,
+        "recipientReturn": true,
+        "noReceipt": true
+      },
+      "private_output_sha256": "19c217370a3f3a01f8f045b7713f981f1db45844ccfc2ecd740bbb7ee50f591f"
+    },
+    "scope": "Bill fresh gates on the byte-identical inherited operative appliance. Gobbs verified framing and Earline independently verified predecessor retain distinct executable scopes.",
+    "interim": {
+      "commit": "7d51c6373492dde0c252eb85b2aecd35b0bf1a4b",
+      "issue_comment": 7823733505
+    },
+    "log_sha256": {
+      "preflight": "6ae8253618d6146c5a5ece39bdae3eca37ccd89cd82a318f4c3561ab5627863e",
+      "local": "4492758efd5be2079ea8f757e39906b2428a528274811d251dc1e51df0ccd9ae",
+      "postflight": "529f5eefe6856ca705e65b211f5a77c973f08f4c46a3344b22e15e9f89d93fe0",
+      "focused": "2acf87c57736026ab4153bbadec5c61912cc4d788ba67c47ff883750b0c95e06",
+      "lesson": "21b814289b2db5662d5114c3249ea600e6146e4f16874f67b8fc72e21cdbd582"
+    }
   }
 }
