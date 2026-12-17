@@ -362,3 +362,7 @@ The Human’s Receiving Bar PRINT is received. The signed Bill course starts on 
 The forward Engineering PRINT is received on Bill’s prior sealed Receiving Bar. The same-occurrence finite Wall→TWO, directed Bump boundaries and actual Road/OAG arrival are the present priorities. [Receiving Return](bill-xxii-signed-receiving-line/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-signed-receiving-line/entry.json)
 
 [Signed Line and conditional handoff](bill-xxii-signed-receiving-line/README.md) · [Exact verification](bill-xxii-signed-receiving-line/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-signed-receiving-line/return.json). The owned horizontal path and authored Road remain .53 u above all lawful lower Wall poses, the authorized J06 section and Bump endpoints do not supply a signed receiving span, and the genuine effective forward/reverse ticks had nil OAG arrival. AT REST YELLOW.
+
+### Bill Green the Twenty-Second · Fashioning the eligible authored receiving Line
+
+Received the continuing appointment to establish the current lawful Fashioning domain for an eligible new occurrence through the existing Wall and B’s saved TWO. [Receiving Return](bill-xxii-fashion-eligible-line/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-fashion-eligible-line/entry.json)
