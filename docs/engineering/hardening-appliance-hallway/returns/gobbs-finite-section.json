@@ -1,0 +1,73 @@
+{
+  "entry": {
+    "commit": "6615bcfe147a79f216301472d3d7e8a9c5c5ce97",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-finite-section.json"
+  },
+  "candidate": "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The existing Aperture and ordinary Footing comparisons retain their signed extents and held qualifications."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "unresolved",
+      "account": "The finite filed Road now reads through the authenticated same-Needle receiver. The independent .01 sources, material Fold and terminal SECOND YT remain held."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The filed retained reference and original authority continue through the same ordinary route."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+      "check": "test/browser/gobbs_finite_section.mjs",
+      "evidence": {
+        "commit": "8576dccf77416ec33b2853cf915225ff22637613",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-finite-section/verification.json"
+      },
+      "covers": [
+        "AC-05"
+      ],
+      "encompassing": false,
+      "account": "Two authorized signed charts, both Road edges, caps, exact reversible readback and exact process restart."
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+      "check": "test/browser/cr078.mjs",
+      "evidence": {
+        "commit": "8576dccf77416ec33b2853cf915225ff22637613",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-finite-section/verification.json"
+      },
+      "covers": [
+        "AC-01"
+      ],
+      "encompassing": false,
+      "account": "The isolated original driver’s pointer layout completed all four Gauge roofs, station order, premature refusal, reversed bearing and exact Gauge Return."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held"
+  ]
+}
