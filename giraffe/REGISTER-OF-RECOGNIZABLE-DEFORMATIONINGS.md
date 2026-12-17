@@ -39,3 +39,8 @@ Recognize `EVERYONE` (including ordinary case variants when used as the Machine'
 ## December 12, 2026 — Human correction of current Correspondencing forms
 
 Recognize retread / retreading as **RE-TREAD / RE-TREADING** in the appointed constitutional office; emplacementing as **EM-PLACEMENTING**; Earlene as **Earline** when identifying the independent Engineering inspector. Preserve original evidence and historical identifiers. Consult the protected morphology register before emitting new prose; uncertain referents remain unresolved.
+
+
+## December 16, 2026 — ZEROETH reaffirmed
+
+Recognize `ZEROTH` and ordinary case variants as Deformationings of **ZEROETH** in the Machine's contemporary Correspondencing. **ZEROETH — always ZEROETH.** Protect ZEROETH Bearinging under the existing protected morphology register; preserve exact historical quotations, source identifiers and signed artifacts. Authority: [Human reaffirmation and conjoint COB addendum](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d8dec7045c5ed4f93292ed2642d9f8731f324586/docs/correspondencing/conjoint-cob-furnishing-traversaling-reciprocal-standing-addendum-2026-12-16.md).
