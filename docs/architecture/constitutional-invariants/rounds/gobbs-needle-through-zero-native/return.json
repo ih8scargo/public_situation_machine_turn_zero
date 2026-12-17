@@ -1,0 +1,267 @@
+{
+  "entry": {
+    "commit": "4fd59e7b043bfb33a04760159c364c239603dab3",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-needle-through-zero-native/entry.json"
+  },
+  "candidate": "b9efd1065f1440a1fb34ce5aa99f6bbc382be5cb",
+  "executable": {
+    "commit": "b1ddd8bf36133f434efd33e2bcafaccda95699ff",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "b9efd1065f1440a1fb34ce5aa99f6bbc382be5cb",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-conjoint.js",
+    "assets/js/at-rest-roundabout.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-needle-through-zero-native/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-needle-through-zero-native.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-needle-through-zero/here-here-mobile.png",
+    "docs/engineering/hardening-appliance-hallway/gobbs-needle-through-zero/return.md",
+    "docs/engineering/hardening-appliance-hallway/gobbs-needle-through-zero/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+    "lib/public_situation_machine_turn_zero/architecture/same_needle_assembly.ex",
+    "lib/public_situation_machine_turn_zero/architecture/zeroeth_issuing.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/browser/gobbs_seated_wall_facing.mjs",
+    "test/browser/gobbs_zeroeth_issuing.mjs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Keep one owner-local signed File and native Needle occurrence, authorized predecessor, ordinary phase and protected receiver. Observe bounded signed negatives and same-source contextual re-reference with existing holds."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Keep one owner-local signed File and native Needle occurrence, authorized predecessor, ordinary phase and protected receiver. Observe bounded signed negatives and same-source contextual re-reference with existing holds."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Keep one owner-local signed File and native Needle occurrence, authorized predecessor, ordinary phase and protected receiver. Observe bounded signed negatives and same-source contextual re-reference with existing holds."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Keep one owner-local signed File and native Needle occurrence, authorized predecessor, ordinary phase and protected receiver. Observe bounded signed negatives and same-source contextual re-reference with existing holds."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Keep one owner-local signed File and native Needle occurrence, authorized predecessor, ordinary phase and protected receiver. Observe bounded signed negatives and same-source contextual re-reference with existing holds."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Keep one owner-local signed File and native Needle occurrence, authorized predecessor, ordinary phase and protected receiver. Observe bounded signed negatives and same-source contextual re-reference with existing holds."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Keep one owner-local signed File and native Needle occurrence, authorized predecessor, ordinary phase and protected receiver. Observe bounded signed negatives and same-source contextual re-reference with existing holds."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Keep one owner-local signed File and native Needle occurrence, authorized predecessor, ordinary phase and protected receiver. Observe bounded signed negatives and same-source contextual re-reference with existing holds."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Keep one owner-local signed File and native Needle occurrence, authorized predecessor, ordinary phase and protected receiver. Observe bounded signed negatives and same-source contextual re-reference with existing holds."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Keep one owner-local signed File and native Needle occurrence, authorized predecessor, ordinary phase and protected receiver. Observe bounded signed negatives and same-source contextual re-reference with existing holds."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Keep one owner-local signed File and native Needle occurrence, authorized predecessor, ordinary phase and protected receiver. Observe bounded signed negatives and same-source contextual re-reference with existing holds."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Keep one owner-local signed File and native Needle occurrence, authorized predecessor, ordinary phase and protected receiver. Observe bounded signed negatives and same-source contextual re-reference with existing holds."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Keep one owner-local signed File and native Needle occurrence, authorized predecessor, ordinary phase and protected receiver. Observe bounded signed negatives and same-source contextual re-reference with existing holds."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Assets built. Exact native source, authorized File and prepared and filed signed incidence were read and exercised.",
+      "evidence": {
+        "commit": "b9efd1065f1440a1fb34ce5aa99f6bbc382be5cb",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-needle-through-zero/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Pointer, touch and keyboard verified the protected Needle, exact File, prepared signed Wall, HERE HERE and exact Return. Signed Approach, separate Door, local Camera, NEXT and private 39/20 passed.",
+      "evidence": {
+        "commit": "b9efd1065f1440a1fb34ce5aa99f6bbc382be5cb",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-needle-through-zero/verification.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Bill Plates 07–08 and Earline’s exact 841d310b replay were read at their verified revisions. Its predecessor witness and new Gobbs build keep independent scopes.",
+      "evidence": {
+        "commit": "b9efd1065f1440a1fb34ce5aa99f6bbc382be5cb",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-needle-through-zero/verification.json"
+      }
+    },
+    "hosted": {
+      "result": "unexecuted",
+      "account": "The exact pushed Native Return is subject to its published Invariants check."
+    },
+    "protected-archive": {
+      "result": "unexecuted",
+      "account": "Fresh inherited postflight on the exact sealed Native Return is due."
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Mounted conjoint Ray/Light WIDTH, original installed Screen, fitted common XT opening, loaded axle/FT/TF, functional HALF/WEDGE and exact face/interface/Stitch, disk through ZERO, loaded sacral/FIVE/Back Wall/Sleeving, fitted support, Tip/FIVE/Toe and paired .01 remain held.",
+    "No inferred actual Footings, signed YT/OAG and Road-to-Gauge arrival, reciprocal EIGHTH, actual Tail PINNING, qualified Lanterning release, material reconciliation, receipt, Tone, occupancy, advancement, public capture, integration, deployment, release or Human acceptance.",
+    "Preserve one COB per Standing, native motor and writer, independent owners and single lawful history."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-needle-through-zero-native.json"
+}
