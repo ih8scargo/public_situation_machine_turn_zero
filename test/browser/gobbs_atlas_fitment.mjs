@@ -52,17 +52,18 @@ try {
   }
 
   await appoint()
-  await control("take-cob-regarding").click()
-  const entering = await read()
+  const outside = await read()
   await elect()
   const scrub = host.locator("#cob-skate-purchase")
   await scrub.focus()
   await page.keyboard.press("End")
   assert.match(await result(), /Scrub is outside/)
   await returnCab()
-  assert.deepEqual(await read(), entering)
+  assert.deepEqual(await read(), outside)
   assert.equal(await page.evaluate(() => document.activeElement.id), "gauge-workshop-enter")
 
+  await control("take-cob-regarding").click()
+  const entering = await read()
   await elect()
   await control("gauge-workshop-visual").check()
   await control("gauge-workshop-gear").selectOption("B")
