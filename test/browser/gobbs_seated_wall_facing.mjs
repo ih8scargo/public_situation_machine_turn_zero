@@ -129,6 +129,13 @@ try {
   near(course.eligibility.height_domain.two_normalized_v[1], 0.3675)
   const signedPoint = point => point.map(n => Number(n.toFixed(6))).join(", ")
   const signedInterval = ends => ends.map(signedPoint).join(" → ")
+  const inspectPassageLabels = async current => {
+    const terms = coursePanel.locator("[data-receiving-course-terms]")
+    const reading = label => terms.getByText(label, {exact: true}).locator("xpath=following-sibling::dd[1]")
+    assert.equal(current.positions.walls.through_along, null)
+    assert.equal(await reading("THROUGH ALONG").textContent(), "Finite passage unavailable")
+    assert.equal(await reading("Prospective HERE → TWO").textContent(), signedInterval(current.positions.forward))
+  }
   const inspectSquareLabels = async current => {
     const labels = coursePanel.locator("[data-receiving-course-squares]")
     const projectioning = labels.locator('dt').getByText("Projectioning Square", {exact: true})
@@ -141,6 +148,7 @@ try {
     assert.equal(await here.textContent(), `Lower Wall seam ${signedInterval(current.squares.here.lower_wall_seam)}`)
   }
   await inspectSquareLabels(course)
+  await inspectPassageLabels(course)
 
   assert.equal(course.binding.reference, wall.reference)
   assert.equal(course.binding.frame, a.frame)
@@ -179,6 +187,7 @@ try {
   const b = reciprocalOpening.wall_facing
   const reciprocalCourse = reciprocalOpening.receiving_course
   await inspectSquareLabels(reciprocalCourse)
+  await inspectPassageLabels(reciprocalCourse)
   assert.equal(b.reference, wall.reference)
   assert.deepEqual(b.wedge, wall.wedge)
   pointNear(b.pivot.pivot, pointB(wall.pivot.pivot))
@@ -375,7 +384,7 @@ try {
     controls: {unelected: true, foreignReference: true, reversedElection: true, alteredInvitation: true, chartInverse: true,
       exactReturn: true, reload: true, changedPhaseRefused: true, unarmedCrossRefused: true,
       reverseSweepRefused: true, repeatedReceiptRefused: true, returnedHailingHasSameOccurrence: true,
-      distinctSquareLabels: true},
+      distinctSquareLabels: true, distinctProspectAndFinitePassage: true},
     reciprocal: {issuing: issuing.order, receiving: receiving.order, authoredAppointments: issuing.appointments,
       condition: issuing.condition, stringingExtent: issuing.accounts.stringing.extent,
       selectedJ06: issuing.accounts.selected_j06, footingCourses: receiving.footing_courses},

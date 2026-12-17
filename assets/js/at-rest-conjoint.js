@@ -428,6 +428,7 @@ export class AtRestConjoint {
     const contact = comparison => comparison?.nearest ?
       `${comparison.distinctContacts} contacts · nearest ${comparison.nearest.residual.toFixed(6)} u` : "Unavailable"
     const wall = positions.walls.wall[0]
+    const passage = positions.walls.through_along
     const rule = regard.condition
     const projectedSquare = course.squares.projectioning
     const pending = this.appliance.context.restep.pending_buttoning
@@ -438,7 +439,10 @@ export class AtRestConjoint {
       ["FROM WITHIN", `My saved TWO at ${point(regard.center)} · elected FOUR/WEDGE · ONE → TWO · View ${course.chart}`],
       ["WITHIN HERE", `FIVE · local far side ${interval(course.squares.there.table?.over_across)} · authorized counterpart unavailable in this local Regard`],
       ["Little ROUNDING Footings", "FROM WITHIN and ALONGSIDE WITH TOWARD · installed support held"],
-      ["THROUGH ALONG", interval(positions.forward)],
+      ["THROUGH ALONG", passage ?
+        `Prepared geometric interval · ${interval([passage.entry.point, passage.exit.point])}` :
+        "Finite passage unavailable"],
+      ["Prospective HERE → TWO", interval(positions.forward)],
       ["Reverse Regarding", `${interval(positions.reverse_regarding)} · preserves the current TURN`],
       ["Table and upper ZERO", `Table ${regard.table_degrees}° within 0–90° · upper ZERO ${regard.upper_zero.degrees}° · separate 180° RE-CUPPING/RE-SOUNDING`],
       ["Looking-FOR-Findinging · IF–THEN", rule ? `IF ${rule.if} THEN ${rule.then} · ${rule.station} · ${rule.status}` : "Current authored condition unavailable. Regard the existing Table or Gallery Wall before advancing."],
