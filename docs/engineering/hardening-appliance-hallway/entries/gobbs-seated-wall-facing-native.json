@@ -1,0 +1,81 @@
+{
+  "office": "Gobbs · seated Wall Facing and reciprocal RE-SEATING FOR Standing",
+  "authority": {
+    "commit": "3876663208f574e1682e13d866c56628093bbeff",
+    "path": "docs/engineering/hardening-appliance-hallway/addenda/gobbs-b-seated-wall-facing-re-seating-2026-12-17.md"
+  },
+  "antecedent": "cdd311f8d7f92dcaabef0c2f39e162b5c097e6fa",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-30",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
+        "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Use B’s existing seated sacral-height axis without relocating the originating body or Groundward authority.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-42",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_opening.ex",
+        "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Keep the invariant receiving width and native resolved stocks separate in the same preparation.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_finite_registration.ex",
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Preserve the two owners’ distinct authored and receiving accounts through the existing conditioned route.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-47",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_opening.ex",
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Wire B’s explicit seated Facing, horizontal aperture witness and exact ordinary Return.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-53",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_aperture_facing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Use existing signed FOUR pivot and four-corner order through both finite approach boundaries.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing, physical and consequential advancement, integration, deployment, release and Human acceptance remain held.",
+    "The separate annular .605 parallel miss and neutral Wall adverse remain. Prepared B Facing and RE-SEATING carry no actual Tail PINNING, receipt, occupancy, Tone or new TURN.",
+    "A retains its authorized authored furnishing, conditions and accounts. B retains its own Groundward Standing and File. Actual supported material RE-STANDING remains through the same PENDING UN-BUTTONING and guarded RE-STEP."
+  ]
+}
