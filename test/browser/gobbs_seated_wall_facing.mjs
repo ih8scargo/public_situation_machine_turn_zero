@@ -122,6 +122,30 @@ try {
   assert.equal(framing.projectioning.opening, a.reference)
   assert.equal(framing.projectioning.wall, wall.reference)
   assert.deepEqual(framing.direction.reverse_regarding, framing.direction.forward.slice().reverse())
+  const here = course.here_here
+  assert.deepEqual(here.file, framing.toward.file)
+  assert.deepEqual(here.receiving.address, wall.wedge.address)
+  assert.equal(here.road, a.road.registration)
+  assert.deepEqual(here.comparison.forward.from, here.comparison.reverse.toward)
+  assert.deepEqual(here.comparison.forward.toward, here.comparison.reverse.from)
+  here.comparison.forward.signed.forEach((offset, axis) => near(offset + here.comparison.reverse.signed[axis], 0))
+  assert.equal(here.installed_disk, null)
+  const herePanel = coursePanel.locator("[data-here-here]")
+  const hereStatus = herePanel.locator("[data-here-here-reading]")
+  const sourceRead = await hereStatus.textContent()
+  await press(herePanel.locator('[data-here-here-choice="snug"]'))
+  assert.match(await hereStatus.textContent(), /^FROM HERE HERE, this Relationing stands feeling a little too snug\./)
+  await herePanel.locator("[data-here-here-direction]").selectOption("reverse")
+  assert.match(await hereStatus.textContent(), /TOWARD → FROM/)
+  await press(herePanel.locator('[data-here-here-choice="loose"]'))
+  assert.match(await hereStatus.textContent(), /little too loose\. .*TOWARD → FROM/)
+  if (process.env.PSM_HERE_HERE_CAPTURE && layout === "touch") {
+    await herePanel.scrollIntoViewIfNeeded()
+    await page.screenshot({path: process.env.PSM_HERE_HERE_CAPTURE, animations: "disabled"})
+  }
+  assert.deepEqual((await local("A")).receiving_course.here_here, here)
+  await press(herePanel.locator('[data-here-here-choice="return"]'))
+  assert.equal(await hereStatus.textContent(), sourceRead)
   assert.match(await coursePanel.textContent(), /WITHIN HERE/)
   assert.match(await coursePanel.textContent(), /authorized counterpart unavailable/)
   assert.match(await coursePanel.textContent(), /crossing outside finite face/)
@@ -225,6 +249,13 @@ try {
   const b = reciprocalOpening.wall_facing
   const reciprocalCourse = reciprocalOpening.receiving_course
   const reciprocalFraming = reciprocalCourse.file_framing
+  const bHere = reciprocalCourse.here_here
+  assert.deepEqual(bHere.file, here.file)
+  assert.equal(bHere.road, here.road)
+  pointNear(bHere.fixed_here.center, pointB(here.fixed_here.center))
+  bHere.fixed_here.corners.forEach((corner, index) => pointNear(corner, pointB(here.fixed_here.corners[index])))
+  pointNear(bHere.comparison.forward.from, pointB(here.comparison.forward.from))
+  pointNear(bHere.comparison.forward.toward, pointB(here.comparison.forward.toward))
   assert.deepEqual(reciprocalFraming.from, framing.from)
   assert.deepEqual(reciprocalFraming.toward, framing.toward)
   assert.equal(reciprocalFraming.turn, framing.turn)
@@ -477,6 +508,7 @@ try {
       transverse: a.fifth.transverse_pair.bands[0]},
     receivingCourse: {bar: course.bar, sequence: course.sequence, squares: course.squares,
       stockOffsets: stock.offsets, gauge: course.gauge, regard: course.regard, eligibility: course.eligibility,
+      hereHere: {binding: here, reciprocal: bHere, electedBothReadings: true, exactSourceReturn: true},
       inverse: true, exactReturnAndReload: true,
       upperMonitor: course.upper_monitor, ninthOptics: course.ninth_optics,
       issuing: course.issuing},

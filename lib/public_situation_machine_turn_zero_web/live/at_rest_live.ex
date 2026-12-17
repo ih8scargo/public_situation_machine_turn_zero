@@ -54,6 +54,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     RoundaboutRegarding,
     ResponsiveApproach,
     RibbonSection,
+    SameNeedleAssembly,
     RoomingFashion,
     TunnelingReference,
     TwoZeroLocalities
@@ -2579,6 +2580,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                   shaft = get_in(assembly, [:needle, "shaft"])
 
                   assembly
+                  |> Map.put(
+                    :pinning_course,
+                    SameNeedleAssembly.pinning_course(source, assembly, chart)
+                  )
                   |> Map.put(:furnishing_tip, tip)
                   |> Map.put(
                     :needle_cage_comparison,

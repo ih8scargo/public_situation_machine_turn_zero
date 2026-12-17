@@ -73,6 +73,25 @@ async function compare(reader) {
   assert.equal(issuing.needle_occasion, a.needle_occasion)
   assert.equal(issuing.current_file.file.revision, issuing.originating_file.file.revision)
   assert.notEqual(issuing.current_file.term, issuing.originating_file.term)
+  const pinning = a.seventh_assembly.pinning_course
+  assert.deepEqual(pinning.from, issuing.originating_file)
+  assert.deepEqual(pinning.toward, issuing.current_file)
+  assert.deepEqual(pinning.needle, a.seventh_assembly.needle)
+  assert.equal(pinning.opening.saved_in, a.turn)
+  assert.equal(pinning.opening.pocket, "rooming:pretend/01/pocketing/02")
+  assert.equal(pinning.opening.retained_from, 1)
+  const direction = pinning.finite_receiving_face
+  assert.deepEqual(direction.reverse_regarding.line, [...direction.xt_toward_yt.line].reverse())
+  assert.equal(direction.directed_yt_toward_xt, null)
+  assert.equal(pinning.installed_common_opening, null)
+  assert.equal(pinning.qualified_lanterning, null)
+  assert.equal(pinning.signed_stitch, null)
+  assert.equal(pinning.stock_axle.fitted_ft_tf, null)
+  near(pinning.stock_axle.width, 0.12)
+  near(pinning.stock_axle.bore, 0.20)
+  pinning.stock_axle.xt_toward_yt_components.forEach((value, axis) =>
+    near(value + pinning.stock_axle.reverse_regarding_components[axis], 0))
+  assert.match(await panel.locator("#at-rest-tamping-status").textContent(), /TURN 2 from filed TURN 1 · Needle occasion \d+\. Same installed PINNING opening held/)
   const [here, monitor] = [issuing.here.basis[2], issuing.monitor.basis[2]]
   assert.equal(here.reduce((dot, n, axis) => dot + n * monitor[axis], 0), 0)
   const contact = a.seventh_assembly.needle_cage_comparison
@@ -93,6 +112,9 @@ async function compare(reader) {
   await command("chart")
   const b = (await read("tamp", "B")).seventh_assembly
   assert.deepEqual(b.zeroeth_issuing.originating_file, issuing.originating_file)
+  assert.deepEqual(b.pinning_course.stock_axle.xt_toward_yt_components.map(value => Math.round(value * 1e8)),
+    pinning.stock_axle.xt_toward_yt_components.map(value => Math.round(value * 1e8)))
+  assert.equal(b.pinning_course.finite_receiving_face.xt_toward_yt.disposition, direction.xt_toward_yt.disposition)
   assert.notDeepEqual(b.zeroeth_issuing.here.corners, issuing.here.corners)
   const comparison = b.needle_cage_comparison
   assert.equal(comparison.region, contact.region)
@@ -103,7 +125,7 @@ async function compare(reader) {
   assert.equal(comparison.supported_contact, null)
   await command("return")
   await panel.locator("#at-rest-tamping-status").getByText(/entering reliable-center Regard/).waitFor()
-  return {issuing, contact, comparison}
+  return {issuing, contact, comparison, pinning}
 }
 
 try {
@@ -121,7 +143,7 @@ try {
     assert.ok((await issuer.send(event, gesture)).refusal)
   }
   const measured = await compare(issuer)
-  const {issuing, contact, comparison} = measured
+  const {issuing, contact, comparison, pinning} = measured
 
   const stranger = await actor(fixture.visitor)
   await stranger.select("pointingable")
@@ -141,7 +163,7 @@ try {
     build, layout, nativeLiveViewSweep: !resume, oppositeAndReplayRefused: !resume, foreignWithheld: true,
     exactReload: true, openingTurn: issuing.originating_file.turn, currentTurn: issuing.current_file.turn,
     needleOccasion: issuing.needle_occasion, perpendicularPlanes: true,
-    issuing, contact, comparison
+    issuing, contact, comparison, pinning
   }))
 } finally {
   await browser.close()

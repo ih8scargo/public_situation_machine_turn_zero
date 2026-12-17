@@ -34,6 +34,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     head_tail = HeadTailRegistration.read(proposal, road, nil)
     perch = NinthPerch.read()
     positions = receiving_positions(wall, opening.fifth)
+    sequence = sequence(cards, proposal, road, head_tail, opening)
 
     %{
       reference: DirectedHarbor.seal({opening.reference, wall.reference, :receiving_bar}),
@@ -63,7 +64,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       upper_monitor: upper_monitor(opening.aperture_facing),
       ninth_optics: ninth_optics(perch, chart),
       issuing: issuing(cards, wall, head_tail, chart),
-      sequence: sequence(cards, proposal, road, head_tail, opening),
+      sequence: sequence,
+      here_here:
+        here_here(opening, wall, road, sequence.offset_reference.directed_reference_difference),
       bar: bar_read(bar, cards, road, chart),
       regard: regard(wall, cards, chart),
       standing: standing_references(cards, chart),
@@ -83,6 +86,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   end
 
   def read(_, _, _, _), do: nil
+
+  defp here_here(opening, wall, road, %{from: from, toward: toward} = comparison) do
+    here = ProjectioningManifold.reliable()["here"]
+    chart = opening.chart
+    reverse = reference_difference(toward, from, opening.receiver.basis)
+
+    %{
+      reference:
+        DirectedHarbor.seal({opening.reference, wall.reference, road["registration"], :here_here}),
+      file: opening.file,
+      receiving: %{source: opening.two.source, address: wall.wedge.address},
+      road: road["registration"],
+      comparison: %{
+        source: "CollarRegistration.prospective/3 · signed station origins in saved TWO",
+        forward: comparison,
+        reverse: reverse
+      },
+      fixed_here: %{
+        source: "ProjectioningManifold.reliable/0 · native HERE Square",
+        center: CardRelationings.point(here["center"], chart),
+        corners: signed(here["corners"], chart)
+      },
+      installed_disk: nil
+    }
+  end
+
+  defp here_here(_, _, _, _), do: nil
 
   # The saved receiver is TURN ZERO. Its owner-local Regard can read the
   # invariant center and prepared stock; it carries no acquired succession.
@@ -257,7 +287,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       offset_reference: %{
         xt_to_xt: collar["xtToXt"],
         directed_reference_difference:
-          reference_difference(medium, little, opening.receiver.basis)
+          if(medium && little,
+            do: reference_difference(hd(medium), hd(little), opening.receiver.basis)
+          )
       },
       calibration_comparison: GroundwardUpstanding.calibration(),
       bound_intervals: nil,
@@ -370,7 +402,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     end
   end
 
-  defp reference_difference([from, _], [toward, _], basis) do
+  defp reference_difference(from, toward, basis) do
     delta = sub(toward, from)
 
     %{
@@ -380,8 +412,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       in_receiving_axes: Enum.map(basis, &dot(delta, &1))
     }
   end
-
-  defp reference_difference(_, _, _), do: nil
 
   defp midpoint(a, b), do: scale(add(a, b), 0.5)
   defp signed(points, chart), do: Enum.map(points, &CardRelationings.point(&1, chart))

@@ -2,9 +2,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.ZeroethIssuing do
   @moduledoc "Read the filed same-Needle occurrence back to its signed ordinary ZEROETH locality."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestStorybooking,
     Bearingings,
     CardMotor,
     CardRelationings,
+    CollarRegistration,
     FirstXtLineage,
     FurnishingSurface,
     OrdinaryFraming,
@@ -39,7 +41,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ZeroethIssuing do
            monitor: plane(frame["monitor"], chart),
            originating_file: sender,
            current_file: current,
-           needle_occasion: needle_occasion
+           needle_occasion: needle_occasion,
+           opening: opening(cards, turn, active, chart)
          }}
       end)
     else
@@ -48,6 +51,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.ZeroethIssuing do
   end
 
   def loading_pointer(token), do: FurnishingSurface.digest("prepared-needle-loading:" <> token)
+
+  defp opening(cards, turn, active, chart) do
+    receipt = turn["reciprocalSuccession"]
+    collar = CollarRegistration.acquired(cards["traversaling_purchase"]["turns"], turn, chart)
+    [rooming, _] = String.split(active.pocket, "/pocketing/", parts: 2)
+
+    %{
+      phase: AtRestStorybooking.phase(turn),
+      rooming: rooming,
+      pocket: active.pocket,
+      address: active.address,
+      material: active.material,
+      saved_in: active.turn,
+      retained_from: collar && collar["openedAt"],
+      receiver: plane(turn["plane"], chart),
+      authored_road: active.road["registration"],
+      screen_reference:
+        Map.take(receipt["opticalPurchase"] || %{}, ~w(monitorDatum bearing pivot)),
+      references: collar && Map.take(collar, ~w(xtTowardYt ytToXt ytTowardYt))
+    }
+  end
 
   defp retained_needle?(cards, %{
          "occasion" => occasion,

@@ -23,6 +23,20 @@ export class AtRestConjoint {
     this.wallStatus = this.wall?.querySelector("[data-wall-status]")
     this.wallRegistration = this.wall?.querySelector("[data-wall-registration]")
     this.receivingCourse = this.wall?.querySelector("[data-receiving-course]")
+    this.hereHere = this.receivingCourse?.querySelector("[data-here-here]")
+    if (this.hereHere) {
+      for (const button of this.hereHere.querySelectorAll("[data-here-here-choice]")) {
+        appliance.listen(button, "click", () => {
+          this.hereHereChoice = button.dataset.hereHereChoice
+          if (this.hereHereChoice === "return") this.hereHere.querySelector("[data-here-here-direction]").value = "forward"
+          this.showHereHereReading()
+        })
+      }
+      appliance.listen(this.hereHere.querySelector("[data-here-here-direction]"), "change", () => {
+        this.hereHereChoice = "return"
+        this.showHereHereReading()
+      })
+    }
     if (this.wallElection) appliance.listen(this.wallElection, "click", () => this.electWall())
     this.summary = panel.querySelector(":scope > summary")
     this.indexStatus = panel.querySelector("[data-index-status]")
@@ -416,6 +430,17 @@ export class AtRestConjoint {
     order.replaceChildren()
     squares.replaceChildren()
     evidence.textContent = ""
+    if (this.hereHere) {
+      const reading = course?.here_here
+      if (this.hereHereSource?.reference !== reading?.reference || this.hereHereChart !== course?.chart) {
+        this.hereHereChoice = "return"
+        this.hereHere.querySelector("[data-here-here-direction]").value = "forward"
+      }
+      this.hereHereSource = reading
+      this.hereHereChart = course?.chart
+      this.hereHere.hidden = !reading
+      this.showHereHereReading()
+    }
     if (!course) {
       panel.open = false
       return
@@ -535,6 +560,22 @@ export class AtRestConjoint {
       ["Bounded receiving sequence", sequence.bound_intervals ? interval(sequence.bound_intervals) : sequence.missing]
     ])
     evidence.textContent = JSON.stringify(course, null, 2)
+  }
+
+  showHereHereReading() {
+    const source = this.hereHereSource
+    const output = this.hereHere.querySelector("[data-here-here-reading]")
+    const returnButton = this.hereHere.querySelector('[data-here-here-choice="return"]')
+    const direction = this.hereHere.querySelector("[data-here-here-direction]")
+    const elected = ["snug", "loose"].includes(this.hereHereChoice)
+    returnButton.disabled = !elected && direction.value === "forward"
+    if (!source) {
+      output.textContent = ""
+      return
+    }
+    const offset = source.comparison[direction.value].signed.map(value => Number(value.toFixed(6)))
+    const reading = elected ? `FROM HERE HERE, this Relationing stands feeling a little too ${this.hereHereChoice}. ` : ""
+    output.textContent = `${reading}${source.file.id} · ${direction.selectedOptions[0].textContent} · signed offset (${offset.join(", ")}) u in View ${this.hereHereChart}.`
   }
 
   synchronize(context) {

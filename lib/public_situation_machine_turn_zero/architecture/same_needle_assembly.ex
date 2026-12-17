@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameNeedleAssembly do
   @moduledoc "Read the authenticated Road against the native SEVENTH section beside TAMPING."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestAxleSection,
     CardRelationings,
     FurnishingSurface,
     ProjectioningManifold,
@@ -12,7 +13,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameNeedleAssembly do
 
   alias PublicSituationMachineTurnZero.Workshop.SnailBody
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [dot: 2, sub: 2, unit: 1]
 
   @endpoint_tolerance 1.0e-9
 
@@ -55,6 +56,84 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameNeedleAssembly do
       }
     }
   end
+
+  @doc "Regard one authorized filed Needle and its receiver through the native opening."
+  def pinning_course(
+        %{
+          opening: opening,
+          current_file: file,
+          originating_file: from,
+          needle_occasion: occasion
+        },
+        %{needle: %{"occasion" => occasion} = needle, material: %{"turn" => turn}} = assembly,
+        chart
+      )
+      when turn == file.turn do
+    axle = AtRestAxleSection.read()
+    toward = opening.references || %{}
+
+    %{
+      from: from,
+      toward: file,
+      opening: Map.drop(opening, [:references]),
+      needle: needle,
+      road_at_opening: assembly.ordered_opening,
+      finite_receiving_face: %{
+        xt_toward_yt: finite_reference(toward["xtTowardYt"], opening.receiver.corners),
+        reverse_regarding: finite_reference(toward["ytToXt"], opening.receiver.corners),
+        yt_toward_yt: finite_reference(toward["ytTowardYt"], opening.receiver.corners),
+        directed_yt_toward_xt: nil
+      },
+      stock_axle: %{
+        source: axle.source,
+        origin: CardRelationings.point(axle.origin, chart),
+        width: axle.width,
+        bore: axle.bore,
+        xt_toward_yt_components: axle_components(toward["xtTowardYt"], chart, axle.basis),
+        reverse_regarding_components: axle_components(toward["ytToXt"], chart, axle.basis),
+        fitted_ft_tf: nil
+      },
+      installed_common_opening: nil,
+      signed_stitch: nil,
+      qualified_lanterning: nil
+    }
+  end
+
+  def pinning_course(_, _, _), do: nil
+
+  defp finite_reference([from, toward] = line, corners) do
+    hit = ProjectioningManifold.incidence(corners, from, sub(toward, from))
+
+    disposition =
+      case hit do
+        nil ->
+          :parallel
+
+        %{parameter: t} when t < -@endpoint_tolerance or t > 1 + @endpoint_tolerance ->
+          :outside_segment
+
+        %{inside: false} ->
+          :outside_face
+
+        %{parameter: t} when t <= @endpoint_tolerance or t >= 1 - @endpoint_tolerance ->
+          :segment_endpoint
+
+        _ ->
+          :segment_interior
+      end
+
+    %{line: line, incidence: hit, disposition: disposition}
+  end
+
+  defp finite_reference(nil, _), do: nil
+
+  defp axle_components([from, toward], chart, basis) do
+    native = &CardRelationings.native_point(&1, chart)
+    direction = unit(sub(native.(toward), native.(from)))
+    Enum.map(basis, &dot(direction, &1))
+  end
+
+  defp axle_components(nil, _, _), do: nil
 
   defp terminal_road(
          %{"path" => [_, _ | _] = path, "developed" => developed, "registration" => registration},

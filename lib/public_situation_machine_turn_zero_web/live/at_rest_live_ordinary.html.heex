@@ -1233,6 +1233,22 @@
             <dl data-receiving-course-terms></dl>
             <ol data-receiving-course-order aria-label="Receiving order"></ol>
             <dl data-receiving-course-squares></dl>
+            <fieldset data-here-here hidden>
+              <legend>HERE HERE · re-reference this File</legend>
+              <label>
+                Direction
+                <select data-here-here-direction>
+                  <option value="forward">FROM → TOWARD</option>
+                  <option value="reverse">TOWARD → FROM</option>
+                </select>
+              </label>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" data-here-here-choice="snug">Re-reference as snug</button>
+                <button type="button" data-here-here-choice="loose">Re-reference as loose</button>
+                <button type="button" data-here-here-choice="return" disabled>Return to source</button>
+              </div>
+              <p data-here-here-reading role="status"></p>
+            </fieldset>
             <details>
               <summary>Signed course, bounds and inverse</summary>
               <pre data-receiving-course-verification tabindex="0"></pre>
