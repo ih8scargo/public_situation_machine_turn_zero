@@ -774,7 +774,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
           </div>
           <div
             id="opening-geometry"
-            phx-hook="ElementaryOpening"
+            phx-hook=".ElementaryOpeningFitment"
             phx-update="ignore"
             data-model={Jason.encode!(@model)}
             data-ready={to_string(!is_nil(@record))}
@@ -948,6 +948,42 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
                     class="crossing-range"
                   />
                 </details>
+                <details id="gauge-workshop">
+                  <summary>OAG arrival workshop</summary>
+                  <p>
+                    The BANK section compares EIGHT and SIX in the modeled Road frame. The ordinary Gauge station binding remains open.
+                  </p>
+                  <button id="gauge-workshop-enter" type="button" disabled>Elect BANK comparison</button>
+                  <button id="gauge-workshop-return" type="button" disabled>Return to entering cab</button>
+                  <button id="gauge-workshop-replay" type="button" disabled>Replay last arrival</button>
+                  <output id="gauge-workshop-result" aria-live="polite"></output>
+                  <label for="gauge-workshop-gear">Experimental gear</label>
+                  <select id="gauge-workshop-gear">
+                    <option value="A">Gear A</option>
+                    <option value="B">Gear B</option>
+                  </select>
+                  <label for="gauge-workshop-amplitude">Bump height (u)</label>
+                  <input
+                    id="gauge-workshop-amplitude"
+                    type="range"
+                    min="0"
+                    max="0.1"
+                    step="0.005"
+                    value="0.02"
+                  />
+                  <label for="gauge-workshop-spacing">Bump spacing (u)</label>
+                  <input
+                    id="gauge-workshop-spacing"
+                    type="range"
+                    min="0.05"
+                    max="1"
+                    step="0.05"
+                    value="0.25"
+                  />
+                  <label><input id="gauge-workshop-visual" type="checkbox" />
+                  Show height and frequency</label>
+                  <output id="gauge-workshop-bump"></output>
+                </details>
                 <p id="regarding-wheel-reserve">
                   REGARDING STEERING · four-square purchases retained in the Diorama; separate wheel locality reserved.
                 </p>
@@ -1115,6 +1151,9 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
         <p :if={@message} id="rehearsal-status" role="status">{@message}</p>
         <.link :if={is_nil(@record)} id="fresh-composition" navigate={~p"/experiments/architecture"}>Begin a fresh opening</.link>
         <footer>REGARDING / STAGING FOR STANDING / ACCOMPLISHED STANDING</footer>
+        <script :type={Phoenix.LiveView.ColocatedHook} name=".ElementaryOpeningFitment">
+          export {ElementaryOpeningFitment as default} from "@/js/elementary_opening_fitment"
+        </script>
       </main>
     </Layouts.app>
     """

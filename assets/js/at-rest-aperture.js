@@ -3098,7 +3098,9 @@ class Aperture {
 
   understageAction(action) {
     const room = this.element("understage")
+    if (action.startsWith("corner-")) return this.fourCrossingAction(action.slice(7))
     if (action === "return") {
+      this.fourCrossingAction("return")
       this.docenting?.clearGlass()
       if (this.docenting?.standEntering) return this.docenting.leaveStand(() => this.understageAction("return"))
       if (this.docenting?.entering) return this.docenting.leave(() => this.understageAction("return"))
@@ -3130,6 +3132,52 @@ class Aperture {
       if (action === "seat") this.architectureAction("framing-seat")
       else this.furnishingAction("furnishing-open", action)
     })
+  }
+
+  fourCrossingAction(corner) {
+    const output = this.element("four-crossing-reading")
+    if (!output) return
+    const request = this.fourCrossingRequest = Symbol()
+    if (corner === "return") {
+      const prior = this.fourCrossingPrior
+      this.fourCrossingPrior = null
+      delete output.dataset.reading
+      if (!prior) return
+      const restore = () => {
+        this.model.view = prior.view
+        this.invalidate()
+        prior.focus.focus({preventScroll: true})
+        output.textContent = "Entering Regarding restored"
+      }
+      if (prior.selected !== this.selected) this.select(prior.selected, false, restore)
+      else restore()
+      return
+    }
+
+    const chart = this.element("four-crossing-chart").value
+    this.fourCrossingPrior ??= {
+      view: {...this.model.view, center: this.model.view.center.clone()},
+      focus: document.activeElement, selected: this.selected
+    }
+    const elect = () => {
+      if (request !== this.fourCrossingRequest) return
+      const context = this.context
+      this.sendPreference("at-rest-four-crossing", {
+        corner, chart, revision: this.root.dataset.build, source: context.selected.source
+      }, ({reading, refusal}) => {
+        if (request !== this.fourCrossingRequest || context !== this.context) return
+        if (!reading) {
+          output.textContent = refusal
+          return
+        }
+        this.viewFrom(reading.selected.from, reading.regard.target)
+        output.dataset.reading = JSON.stringify(reading)
+        output.textContent = reading.chart + " · " + reading.selected.corner + " · " + reading.regard.office
+        this.invalidate()
+      })
+    }
+    if (this.selected !== "projectioning-crossing") this.select("projectioning-crossing", false, elect)
+    else elect()
   }
 
   cancelDoorGesture() {

@@ -15,6 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
   @up [0, 1, 0]
   @toward_here [0, 0, -1]
   @origin [0, 0, 0]
+  @crossing_corners ~w(lower-left lower-right upper-right upper-left)
   defp four, do: Computatorium.measures().contiguous_square
 
   def bearing_axis, do: @up
@@ -62,6 +63,67 @@ defmodule PublicSituationMachineTurnZero.Architecture.ProjectioningManifold do
         )
     }
   end
+
+  @doc "Read an ordered corner through the existing Crossing to the common Regard."
+  def corner_regard(%{origin: center, source: source, registration: registration}, corner, chart)
+      when corner in @crossing_corners and chart in ~w(A B) do
+    extent = registration["extent"]
+    basis = registration["basis"]
+    points = Map.new(Enum.zip(@crossing_corners, registration["corners"]))
+    sign = &CardRelationings.point(&1, chart)
+    target = sign.(center)
+    signed_basis = Enum.map(basis, &sub(sign.(add(center, &1)), target))
+
+    entrance = fn name ->
+      native = Map.fetch!(points, name)
+      from = sign.(native)
+
+      %{
+        corner: name,
+        from: from,
+        direction: sub(target, from),
+        local: CardThreshold.chart(native, points["lower-left"], basis),
+        inverse_residual: norm(sub(CardRelationings.native_point(from, chart), native))
+      }
+    end
+
+    circuit = ~w(lower-left upper-left upper-right lower-right)
+    signed_points = Map.new(points, fn {name, native} -> {name, sign.(native)} end)
+
+    local_registrations =
+      for office <- ["FROM HERE", "FOR OVER ACROSS"], level <- ["ON", "UPON"] do
+        %{
+          office: office,
+          level: level,
+          extent: extent,
+          center: [extent / 2, extent / 2, 0],
+          corners: Enum.map(circuit, &entrance.(&1).local),
+          reference: source
+        }
+      end
+
+    %{
+      source: source,
+      chart: chart,
+      selected: entrance.(corner),
+      entrances: Enum.map(circuit, entrance),
+      circuit: Enum.map(circuit ++ [hd(circuit)], &Map.fetch!(signed_points, &1)),
+      legs: ["XT TOWARD XT", "XT TOWARD YT", "YT TOWARD YT", "YT TOWARD XT"],
+      diagonals: %{
+        a: %{from: signed_points["lower-left"], toward: signed_points["upper-right"]},
+        b: %{
+          from: signed_points["upper-left"],
+          toward: signed_points["lower-right"],
+          current_turn: true
+        }
+      },
+      regard: %{office: "OVER ACROSS BEARINGING", target: target, basis: signed_basis},
+      local_registrations: local_registrations,
+      mounted_registration: nil
+    }
+  end
+
+  def corner_regard(_, _, _), do: nil
 
   @doc "Signed incidence in the finite chart of an ordered rectangular opening."
   def incidence([a, b, _, d], origin, direction) do

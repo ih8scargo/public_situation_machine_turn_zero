@@ -46,6 +46,11 @@ try {
   assert.equal(a.finite_road_section.ribbon_edges.length, 2)
   assert.equal(a.finite_road_section.leading_cap.length, 4)
   assert.equal(a.finite_road_section.trailing_cap.length, 4)
+  assert.ok(a.furnishing_tip.center.inside)
+  assert.ok(a.furnishing_tip.center.uv.every(coordinate => Math.abs(coordinate - .5) < 1e-9))
+  assert.ok(!a.furnishing_tip.shifted.inside)
+  assert.ok(Math.abs(a.furnishing_tip.shifted.uv[0] - 1.0625) < 1e-9)
+  assert.equal(a.furnishing_tip.fitted_contact, null)
   assert.ok(Object.values(a.issued).every(value => value === null))
   await command("away")
   assert.deepEqual(await read("tamp", "A"), a)
@@ -53,13 +58,63 @@ try {
   const b = await read("tamp", "B")
   assert.deepEqual(b.finite_road_section.binding, a.finite_road_section.binding)
   assert.notDeepEqual(b.finite_road_section.leading_cap, a.finite_road_section.leading_cap)
+  assert.deepEqual(b.furnishing_tip.center.uv, a.furnishing_tip.center.uv)
+  assert.notDeepEqual(b.furnishing_tip.center.point, a.furnishing_tip.center.point)
   await command("chart")
   assert.deepEqual(await read("tamp", "A"), a)
   await command("toward")
   assert.deepEqual(await read("square", "A"), a)
   await command("return")
   await panel.locator("#at-rest-tamping-status").getByText(/entering reliable-center Regard/).waitFor()
-  await writeFile(process.env.PSM_EVIDENCE, JSON.stringify(a.finite_road_section))
+  const understage = page.locator("#at-rest-understage")
+  if (await understage.getAttribute("open") === null) await understage.locator(":scope > summary").press("Enter")
+  const crossing = page.locator("#at-rest-four-crossing")
+  if (await crossing.getAttribute("open") === null) await crossing.locator(":scope > summary").press("Enter")
+  const view = page.locator("#at-rest-aperture")
+  const entering = await view.getAttribute("data-view")
+  const selected = await view.getAttribute("data-selected")
+  const result = crossing.locator("output")
+  const cornerReadings = {}
+  for (const chart of ["A", "B"]) {
+    await crossing.locator("select").selectOption(chart)
+    const rows = []
+    for (const name of ["lower-left", "upper-left", "upper-right", "lower-right"]) {
+      await crossing.locator(`[data-understage="corner-${name}"]`).press("Enter")
+      await result.getByText(new RegExp(`^${chart} · ${name} · OVER ACROSS`)).waitFor()
+      rows.push(JSON.parse(await result.getAttribute("data-reading")))
+    }
+    assert.equal(new Set(rows.map(row => JSON.stringify(row.selected.from))).size, 4)
+    assert.ok(rows.every(row => row.selected.inverse_residual < 1e-9))
+    assert.ok(rows.every(row => row.regard.office === rows[0].regard.office))
+    assert.ok(rows.every(row => JSON.stringify(row.regard.target) === JSON.stringify(rows[0].regard.target)))
+    assert.deepEqual(rows[0].diagonals.a.from, rows[0].entrances[0].from)
+    assert.deepEqual(rows[0].diagonals.b.from, rows[0].entrances[1].from)
+    assert.ok(rows[0].diagonals.b.current_turn)
+    assert.equal(rows[0].local_registrations.length, 4)
+    assert.equal(rows[0].mounted_registration, null)
+    cornerReadings[chart] = rows
+  }
+  assert.notDeepEqual(cornerReadings.A[0].regard.target, cornerReadings.B[0].regard.target)
+  const refusals = await page.locator("#at-rest-hook").evaluate(async el => {
+    const app = window.liveSocket.owner(el).getHook(el).appliance
+    const {scope, geometry_revision, receiver_revision, selected} = app.context
+    const request = {corner:"lower-left", chart:"A", scope, geometry_revision, receiver_revision,
+      source:selected.source, revision:el.closest("main").dataset.build}
+    const send = changes => new Promise(resolve => app.hook.pushEvent("at-rest-four-crossing",
+      {...request,...changes}, response => resolve(response.refusal)))
+    return Promise.all([send({receiver_revision:[]}), send({corner:"unknown"}), send({chart:"C"})])
+  })
+  assert.ok(refusals.every(refusal => refusal.includes("current signed Projectioning Crossing")))
+  await crossing.locator('[data-understage="corner-return"]').press("Enter")
+  await result.getByText("Entering Regarding restored").waitFor()
+  await page.waitForFunction(([id, pose]) => {
+    const aperture = document.querySelector("#at-rest-aperture")
+    return aperture.dataset.selected === id && aperture.dataset.view === pose
+  }, [selected, entering])
+  assert.equal(await page.evaluate(() => document.activeElement.dataset.understage), "corner-lower-left")
+  await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
+    finite: a.finite_road_section, furnishing: a.furnishing_tip, corners: cornerReadings, refusals, returned: true
+  }))
 } finally {
   await browser.close()
 }

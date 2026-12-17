@@ -3,6 +3,11 @@ import assert from 'node:assert/strict'
 import {readFile} from 'node:fs/promises'
 const source=await readFile(new URL('../../assets/js/elementary_opening.js',import.meta.url),'utf8')
 const {treadmillStep,treadmillSettings,companionPose,companionWheels,shoulderFrame,applianceView}=await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`)
+const direct = 'data:text/javascript;base64,' + Buffer.from(source).toString('base64')
+const fitment = (await readFile(new URL('../../assets/js/elementary_opening_fitment.js',import.meta.url),'utf8'))
+  .replace('./elementary_opening.js', direct)
+const {bankWorkshopSection,bankWorkshopCrossing,workshopBump,fitmentTreadmillStep} =
+  await import('data:text/javascript;base64,' + Buffer.from(fitment).toString('base64'))
 const {course,stick}=JSON.parse(await readFile(new URL('../../docs/visual-witnesses/cob-alongside/course-contract.json',import.meta.url)))
 const start={distance:0,velocity:0,reverse:false,attached:false}
 const advance=(state,command,seconds)=>{let s={...state};for(let i=0;i<seconds*120;i++)s=treadmillStep(s,course,command,1/120);return s}
@@ -52,4 +57,41 @@ test('local camera clips behind-eye lines and faces rather than clamping them in
  assert.ok(line.startsWith('M'));assert.ok(line.includes('L'));assert.ok(!/NaN|Infinity/.test(line))
  const face=localCameraPath([[-1,-1,-1],[1,-1,1],[1,1,1],[-1,1,-1]],view,true)
  assert.ok(face.endsWith(' Z'));assert.ok(!/NaN|Infinity/.test(face))
+})
+
+test('BANK consumes a unique directed finite crossing and rejects an ordered or lateral mismatch', () => {
+ const section = bankWorkshopSection(course, stick)
+ const before = {...start, distance:section.address-.003, velocity:.9}
+ const after = treadmillStep(before, course, 'working', 1/120)
+ const observe = (from, toward, station) => bankWorkshopCrossing(section, course, stick, from, toward, station)
+ assert.equal(observe(before, after, 'EIGHT').station, 'SIX')
+ assert.equal(observe(after, before, 'SIX').station, 'EIGHT')
+ assert.equal(observe(before, after, 'SIX').refusal, 'Out-of-order arrival')
+ assert.equal(observe(after, after, 'EIGHT'), null)
+ const alongside = {...before, lateral:1}
+ assert.equal(observe(alongside, treadmillStep(alongside, course, 'working', 1/120), 'EIGHT').refusal,
+   'Finite BANK section miss')
+ const release = treadmillStep(before, course, 'rest', 1/120)
+ assert.equal(observe(before, release, 'EIGHT').station, 'SIX')
+ assert.ok(release.velocity < before.velocity)
+ assert.deepEqual(observe(before, after, 'EIGHT'), observe(before,
+   treadmillStep(before, course, 'working', 1/120), 'EIGHT'))
+})
+
+test('experimental bump amplitude, spacing and signed travel are independent inputs', () => {
+ assert.deepEqual(workshopBump({amplitude:.02, spacing:.5}, .25, -1), {height:.02, frequency:2})
+ assert.deepEqual(workshopBump({amplitude:.06, spacing:.5}, .25, 1), {height:.06, frequency:2})
+ assert.deepEqual(workshopBump({amplitude:.06, spacing:.25}, .125, 1), {height:.06, frequency:4})
+ assert.deepEqual(workshopBump({amplitude:.06, spacing:.25}, -.125, 0), {height:.06, frequency:0})
+})
+
+test('braking with zero terminal velocity still clamps at the first station in travel order', () => {
+ const shortCourse = {length:2, stations:[1, 1.00001, 2]}
+ const before = {...start, distance:1.00003, velocity:-.012, reverse:true}
+ const reverse = fitmentTreadmillStep(before, shortCourse, 'brake', 1/120)
+ const forward = fitmentTreadmillStep({...before, distance:1-.00002, velocity:.012, reverse:false},
+   shortCourse, 'brake', 1/120)
+ assert.deepEqual(reverse, {...before, distance:1.00001, velocity:0})
+ assert.equal(forward.distance, 1)
+ assert.equal(forward.velocity, 0)
 })

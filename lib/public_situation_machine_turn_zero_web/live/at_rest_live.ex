@@ -45,6 +45,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     EncompassingCards,
     OperativeAtRest,
     PrimitiveRegistration,
+    ProjectioningManifold,
     ProjectioningLaw,
     TheatreStanding,
     TransverseCircuit,
@@ -497,6 +498,24 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       {:reply,
        %{refusal: "Recover the current signed Pointing-able Thing and receiver to RE-Reference."},
        socket}
+    end
+  end
+
+  def handle_event("at-rest-four-crossing", params, socket) when is_map(params) do
+    socket = refresh_context(socket)
+    %{address: id, build: build, sources: sources, operative_stock: stock} = socket.assigns
+
+    with true <- not is_nil(stock) and id == "projectioning-crossing",
+         source <- sources[id],
+         true <- current_packet?(socket, params),
+         true <- params["revision"] == build and params["source"] == source.source,
+         %{} = reading <-
+           ProjectioningManifold.corner_regard(source, params["corner"], params["chart"]) do
+      {:reply, %{reading: reading}, socket}
+    else
+      _ ->
+        {:reply, %{refusal: "Elect a corner of the current signed Projectioning Crossing."},
+         socket}
     end
   end
 
@@ -2394,7 +2413,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
             section =
               update_in(section.seventh_assembly, fn assembly ->
                 assembly = Map.put(assembly, :zeroth_issuing, source)
-                if source, do: assembly, else: Map.put(assembly, :finite_road_section, nil)
+
+                if source do
+                  Map.put(
+                    assembly,
+                    :furnishing_tip,
+                    AtRestHarbor.issuing_reference(sources, chart)
+                  )
+                else
+                  Map.put(assembly, :finite_road_section, nil)
+                end
               end)
 
             {chart, section}
