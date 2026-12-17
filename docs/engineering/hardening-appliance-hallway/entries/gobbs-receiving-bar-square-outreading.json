@@ -1,0 +1,42 @@
+{
+  "office": "Gobbs · exact signed Square outreading",
+  "authority": {
+    "commit": "ec2beb8b4fe760ac7d5c4564b4cf2ca57affd24f",
+    "path": "docs/correspondencing/gobbs-receiving-bar-within-two-seams-native-constructioning-2026-12-17.md"
+  },
+  "antecedent": "ebed75d425aca2dc3bc8498e608679d12747e12c",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-42",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Expose the native Receiving Bar and Table stations through the current ordinary Regarding.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-53",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Keep the native signed four Squares, inverse and discrete limits.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual material PINNING, material receipt and Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Retain the actual Wall refusal, distinct .605/.625/.645 parallel witness, finite transverse .04 u cut, unbound Bump intervals and Road/OAG misses. Preserve the earlier Needle, Tip, paired .01, Footing and sacral holds.",
+    "Two owners retain separate Groundward Standing and Holding ZEROs. Treat existing Hailing or Pathway comparisons, exact Return and both seams as readbacks with zero new occupancy and no material debit."
+  ]
+}
