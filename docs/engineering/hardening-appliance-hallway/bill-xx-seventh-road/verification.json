@@ -1,0 +1,640 @@
+{
+  "observed_application": "cbecb8b22fba61d9c4609b37c2a24dc3dfd0b3fe",
+  "previously_replayed": "ce68351f79b39af168b4ad3a3c661dbe51ba1d43",
+  "gobbs_seal": "dd470839eff8e050958128a054130cb6aec96d81",
+  "source_fixture": "aa0b21928db1e0f94eb133dd0047157b08d7ee8d",
+  "unmodified_replay_equals_sealed_native": true,
+  "instrumented_replay_matches_original": true,
+  "independent_geometry": {
+    "continued": [
+      {
+        "station": -1,
+        "seam": {
+          "distance": 0.7288415665516396,
+          "road_segment": 4,
+          "road_t": 1,
+          "guide_s": 1
+        },
+        "bar": {
+          "distance": 1.319541335667773,
+          "road_segment": 4,
+          "road_t": 0.33618567834526736,
+          "guide_s": 1
+        },
+        "opening_A": {
+          "segment": 4,
+          "parameter": 0.9999999999999999,
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "signed": 0.40187368210655683
+        },
+        "opening_B": {
+          "segment": 4,
+          "parameter": 1.0000000000000002,
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "signed": 0.4018736821065566
+        },
+        "issued": {
+          "second_yt": null,
+          "folded_face": null,
+          "material_four": null,
+          "tip_patch": null,
+          "traversaling_subarc": null
+        }
+      },
+      {
+        "station": 1,
+        "seam": {
+          "distance": 0.7288415665516396,
+          "road_segment": 4,
+          "road_t": 1,
+          "guide_s": 1
+        },
+        "bar": {
+          "distance": 1.319541335667773,
+          "road_segment": 4,
+          "road_t": 0.33618567834526736,
+          "guide_s": 1
+        },
+        "opening_A": {
+          "segment": 4,
+          "parameter": 0.9999999999999999,
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "signed": 0.40187368210655683
+        },
+        "opening_B": {
+          "segment": 4,
+          "parameter": 1.0000000000000002,
+          "uv": [
+            0.5,
+            0.5
+          ],
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ],
+          "signed": 0.4018736821065566
+        },
+        "issued": {
+          "second_yt": null,
+          "folded_face": null,
+          "material_four": null,
+          "tip_patch": null,
+          "traversaling_subarc": null
+        }
+      }
+    ],
+    "separate_election": {
+      "address": [
+        0.125,
+        -0.25
+      ],
+      "turn": 3,
+      "aperture_office": "new-aperture",
+      "prior_pin_preserved": true,
+      "same_needle_reference": true,
+      "confirmed_after_election": true
+    }
+  },
+  "inputs": {
+    "continued": [
+      {
+        "fold": -9.0,
+        "station": -1,
+        "staged": 0.2,
+        "seam": {
+          "contacts": [],
+          "distinctContacts": 0,
+          "nearest": {
+            "address": "/stations/4\u21925",
+            "parameter": 1,
+            "from": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "residual": 0.7288415665516396,
+            "closest": [
+              5.0,
+              1.0999999999999999,
+              -1.0
+            ]
+          }
+        },
+        "bar": {
+          "contacts": [],
+          "distinctContacts": 0,
+          "nearest": {
+            "address": "/stations/4\u21925",
+            "parameter": 0.3361856783452671,
+            "from": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "point": [
+              5.193859453146276,
+              1.9602210992730398,
+              -1.115984414009639
+            ],
+            "residual": 1.319541335667773,
+            "closest": [
+              4.2,
+              1.0999999999999999,
+              -1.0
+            ]
+          }
+        },
+        "issued": {
+          "second_yt": null,
+          "folded_face": null,
+          "material_four": null,
+          "tip_patch": null,
+          "traversaling_subarc": null
+        },
+        "persisted": true,
+        "native_line_contacts": 1,
+        "prospective_miss": 0.5408520834988451,
+        "carried": 0,
+        "road_path": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.459013423462734,
+            2.614208282968721,
+            -2.490463056130661
+          ],
+          [
+            3.9788823931769075,
+            2.6392377215706224,
+            -1.9953320975813427
+          ],
+          [
+            4.519750077955546,
+            2.4731790671944003,
+            -1.552563716375612
+          ],
+          [
+            5.039645899706738,
+            2.127460040406896,
+            -1.1970654125734312
+          ],
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        ],
+        "opening_corners": [
+          [
+            5.8944009200959036,
+            -0.3700000000000001,
+            1.004509843714831
+          ],
+          [
+            5.1023217121751125,
+            -0.3700000000000001,
+            -2.9162822354930897
+          ],
+          [
+            5.1023217121751125,
+            3.63,
+            -2.9162822354930897
+          ],
+          [
+            5.8944009200959036,
+            3.63,
+            1.004509843714831
+          ]
+        ],
+        "seam_edges": [
+          [
+            1.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          [
+            5.0,
+            1.0999999999999999,
+            -1.0
+          ]
+        ],
+        "bar_edges": [
+          [
+            1.8,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            4.2,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "b_opening": [
+          {
+            "signed": 0.4018736821065566,
+            "segment": 4,
+            "parameter": 1.0000000000000002,
+            "extent": "segment endpoint",
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "b_seam": {
+          "contacts": [],
+          "distinctContacts": 0,
+          "nearest": {
+            "address": "/stations/4\u21925",
+            "parameter": 1,
+            "from": [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "residual": 0.7288415665516396,
+            "closest": [
+              8.0,
+              4.02,
+              -0.7
+            ]
+          }
+        },
+        "b_bar": {
+          "contacts": [],
+          "distinctContacts": 0,
+          "nearest": {
+            "address": "/stations/4\u21925",
+            "parameter": 0.3361856783452671,
+            "from": [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "point": [
+              8.193859453146276,
+              3.9040155859903605,
+              -1.5602210992730399
+            ],
+            "residual": 1.319541335667773,
+            "closest": [
+              7.2,
+              4.02,
+              -0.7
+            ]
+          }
+        },
+        "opening": [
+          {
+            "signed": 0.40187368210655683,
+            "segment": 4,
+            "parameter": 0.9999999999999999,
+            "extent": "segment endpoint",
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "exact_return": true,
+        "changed_head": true,
+        "complete_tail_preserved": true,
+        "exact_needle_retained": true
+      },
+      {
+        "fold": 9.0,
+        "station": 1,
+        "staged": 0.2,
+        "seam": {
+          "contacts": [],
+          "distinctContacts": 0,
+          "nearest": {
+            "address": "/stations/4\u21925",
+            "parameter": 1,
+            "from": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "residual": 0.7288415665516396,
+            "closest": [
+              5.0,
+              1.0999999999999999,
+              -1.0
+            ]
+          }
+        },
+        "bar": {
+          "contacts": [],
+          "distinctContacts": 0,
+          "nearest": {
+            "address": "/stations/4\u21925",
+            "parameter": 0.3361856783452671,
+            "from": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "point": [
+              5.193859453146276,
+              1.9602210992730398,
+              -1.115984414009639
+            ],
+            "residual": 1.319541335667773,
+            "closest": [
+              4.2,
+              1.0999999999999999,
+              -1.0
+            ]
+          }
+        },
+        "issued": {
+          "second_yt": null,
+          "folded_face": null,
+          "material_four": null,
+          "tip_patch": null,
+          "traversaling_subarc": null
+        },
+        "persisted": true,
+        "native_line_contacts": 1,
+        "prospective_miss": 1.0202264986648442,
+        "carried": 0,
+        "road_path": [
+          [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          [
+            3.459013423462734,
+            2.614208282968721,
+            -2.490463056130661
+          ],
+          [
+            3.9788823931769075,
+            2.6392377215706224,
+            -1.9953320975813427
+          ],
+          [
+            4.519750077955546,
+            2.4731790671944003,
+            -1.552563716375612
+          ],
+          [
+            5.039645899706738,
+            2.127460040406896,
+            -1.1970654125734312
+          ],
+          [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        ],
+        "opening_corners": [
+          [
+            5.8944009200959036,
+            -0.3700000000000001,
+            1.004509843714831
+          ],
+          [
+            5.1023217121751125,
+            -0.3700000000000001,
+            -2.9162822354930897
+          ],
+          [
+            5.1023217121751125,
+            3.63,
+            -2.9162822354930897
+          ],
+          [
+            5.8944009200959036,
+            3.63,
+            1.004509843714831
+          ]
+        ],
+        "seam_edges": [
+          [
+            1.0,
+            1.0999999999999999,
+            -1.0
+          ],
+          [
+            5.0,
+            1.0999999999999999,
+            -1.0
+          ]
+        ],
+        "bar_edges": [
+          [
+            1.8,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            4.2,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "b_opening": [
+          {
+            "signed": 0.4018736821065566,
+            "segment": 4,
+            "parameter": 1.0000000000000002,
+            "extent": "segment endpoint",
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "b_seam": {
+          "contacts": [],
+          "distinctContacts": 0,
+          "nearest": {
+            "address": "/stations/4\u21925",
+            "parameter": 1,
+            "from": [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "point": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "residual": 0.7288415665516396,
+            "closest": [
+              8.0,
+              4.02,
+              -0.7
+            ]
+          }
+        },
+        "b_bar": {
+          "contacts": [],
+          "distinctContacts": 0,
+          "nearest": {
+            "address": "/stations/4\u21925",
+            "parameter": 0.3361856783452671,
+            "from": [
+              8.039645899706738,
+              3.8229345874265683,
+              -1.7274600404068963
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "point": [
+              8.193859453146276,
+              3.9040155859903605,
+              -1.5602210992730399
+            ],
+            "residual": 1.319541335667773,
+            "closest": [
+              7.2,
+              4.02,
+              -0.7
+            ]
+          }
+        },
+        "opening": [
+          {
+            "signed": 0.40187368210655683,
+            "segment": 4,
+            "parameter": 0.9999999999999999,
+            "extent": "segment endpoint",
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "exact_return": true,
+        "changed_head": true,
+        "complete_tail_preserved": true,
+        "exact_needle_retained": true
+      }
+    ],
+    "elected": {
+      "address": [
+        0.125,
+        -0.25
+      ],
+      "turn": 3,
+      "aperture_office": "new-aperture",
+      "prior_pin_preserved": true,
+      "same_needle_reference": true,
+      "confirmed_after_election": true
+    }
+  },
+  "check_sha256": "a8e0f806446a83a748e2a43efd0e2cf8f4ae28aec008f308effa15cf3e32ea5d",
+  "fresh_browser_rerun": false
+}
