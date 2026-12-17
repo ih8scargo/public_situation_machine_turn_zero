@@ -264,3 +264,7 @@ The exact newer authenticated Road misses both the finite S-E-A-M and the Bar. I
 ### Bill Green the Twentieth · FOUR Roller Feet and operative Mouse Treadmill
 
 The signed Plan and Elevation place all four Roller Feet on the retained reference. The ordinary Gauge’s guarded Regarding and Return stand. Binding Treadmill displacement to the signed Gauge election remains open. The special Return carries reproducible Surfacing comparisons and the independent ZEROTH negative. [Special Return](bill-xx-roller-workshop/README.md) · [Plan and Elevation](bill-xx-roller-workshop/plan-elevation.svg) · [Measured evidence](bill-xx-roller-workshop/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xx-roller-workshop/return.json).
+
+### Bill Green the Twentieth · Living Chip, Sensory Surfacing, Lexical Purchasing and Hailing
+
+[Receiving Return](bill-xx-living-chip/receiving.md) · [Human PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/279f931cb8818a8273d6db8e50e52eadb50538c1/docs/correspondencing/bill-twentieth-living-chip-sensory-lexical-purchasing-inspectioning-2026-12-16.md).
