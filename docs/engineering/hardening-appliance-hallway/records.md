@@ -332,3 +332,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ### Gobbs · Finite Appointment Register and Ledger of Ledgers
 
 [Receiving Return](gobbs-finite-appointments/receiving.md) · [Invariants receiving Return](../../architecture/constitutional-invariants/rounds/gobbs-finite-appointments-receiving/return.json).
+
+### Bill Green the Twenty-Second · Reciprocal Aperture Facing and 0605
+
+[Receiving Return](bill-xxii-reciprocal-aperture-facing/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-reciprocal-aperture-facing/entry.json). The operative Human addendum, prior positive transverse geometry and the signed parallel adverse are banked. This isolated candidate inherits Gobbs’s exact owner-local executable. AT REST YELLOW.
