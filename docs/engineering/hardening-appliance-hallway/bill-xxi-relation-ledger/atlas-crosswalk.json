@@ -6,10 +6,11 @@
     "rows": 65
   },
   "derivedLedger": "relations.json",
-  "principle": "65 inherited rows are coverage references, not 65 independent present blockers. Original state, evidence, negative measurements and proposal are retained verbatim by reference. Repeated or subsumed questions converge on the independently derived relation IDs; genuine dependencies remain distinct.",
+  "principle": "65 inherited rows are coverage references, not 65 independent present blockers. Original state, evidence, negative measurements and proposal are retained verbatim by reference. Repeated or subsumed questions converge on the independently derived relation IDs; genuine dependencies remain distinct. A later Human hand-delivered PUFFING/Needle source adds only the upstream source/event dependency for R2–R4; it does not change the 65 row count or reopen prior qualified scopes.",
   "summary": {
     "rowCount": 65,
     "heldCurrentRelations": [
+      "R0-puffing-seat-needle-loading (source/event provenance recovered; finite load still held)",
       "R2-zeroeth-cage-issuance",
       "R3-straight-issue-and-road",
       "R4-authorship-glass-and-toes",
@@ -532,12 +533,14 @@
       "inheritedState": "Adverse / YELLOW",
       "inheritedReadback": "Ordered R58 and local Wind Bag geometry preserve the zero basin contact.",
       "relationIds": [
+        "R0-puffing-seat-needle-loading",
         "R6-oag-station-event"
       ],
-      "coverageDisposition": "separate-current-dependency",
+      "coverageDisposition": "new upstream PUFFING/Seat/Needle provenance recovered at computational scope; material load and Wind Bag transfer remain held",
       "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
       "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L58",
-      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance.",
+      "supplementalCoverageSource": "840fbe7603c3d441cdea07ab70bf738b9475e1b8:docs/engineering/hardening-appliance-hallway/gobbs-first-xt/README.md"
     },
     {
       "ordinal": 35,
