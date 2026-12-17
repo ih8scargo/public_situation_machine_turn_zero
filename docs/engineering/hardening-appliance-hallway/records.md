@@ -326,3 +326,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Receiving Return](gobbs-here-engaging/receiving.md) · [Invariants receiving Return](../../architecture/constitutional-invariants/rounds/gobbs-here-engaging-receiving/return.json).
 
 [Native opening Return](gobbs-here-engaging/README.md) · [Connected signed operands](gobbs-here-engaging/verification.json) · [Hallway Return](returns/gobbs-here-engaging-native-opening.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-here-engaging-native-opening/return.json). Independent owner-local A and B Regard passed through each saved TWO with both finite Table boundaries. AT REST YELLOW.
+
+[Verification closeout](gobbs-here-engaging/closeout.md) · [Signed bounds and regression results](gobbs-here-engaging/closeout.json) · [Invariants closeout](../../architecture/constitutional-invariants/rounds/gobbs-here-engaging-verification-closeout/return.json). The final Mix and inherited postflight passed. The prepared sacral origin held in reciprocal Regard, and the finite Road-to-Gauge endpoint bound preserves the open station arrival.
