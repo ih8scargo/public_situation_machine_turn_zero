@@ -136,15 +136,19 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          {:ok, _, _, frame, saved, cards} = room <- rooming_state(row, owner, holding),
          true <- is_nil(saved["election"]) and is_nil(cards["piece"]),
          %{kind: "saved"} = source <- harbor_source(owner, room, %{"kind" => "saved"}) do
-      file = get_in(saved, ~w(two authored descriptor))
-      source = %{source | file: Map.take(file, ~w(id source revision))}
-      AtRestOpening.read(source, frame, cards, saved["revision"], chart)
+      receiving_opening(source, frame, saved, cards, chart)
     else
       _ -> nil
     end
   end
 
   def here_engaging(_, _, _, _), do: nil
+
+  defp receiving_opening(source, frame, saved, cards, chart) do
+    file = get_in(saved, ~w(two authored descriptor))
+    source = %{source | file: Map.take(file, ~w(id source revision))}
+    AtRestOpening.read(source, frame, cards, saved["revision"], chart)
+  end
 
   def rooming_fashion(owner, holding, appearance, expected) do
     with {:ok, id} <- owner_id(owner),
@@ -799,6 +803,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
               registration = prepare_receiving(section, receiving, grant, source, meta)
               accepted = stored["acceptance"]
               guard = {grant["nonce"], registration && registration.id, accepted}
+              reseating = get_in(registration, [:reseating, :reference])
+              guard = if reseating, do: {guard, reseating}, else: guard
               receipt = verified_hailing(registration, receiving, grant, accepted)
 
               cond do
@@ -858,7 +864,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          %{} = registration <- ReceivedHailing.prepare(section, source, frame, cards, grant) do
       opening =
         if is_nil(saved["election"]) and is_nil(cards["piece"]) do
-          AtRestOpening.read(source, frame, cards, saved["revision"], "B")
+          receiving_opening(source, frame, saved, cards, "B")
         end
 
       ReceivedHailing.bind_reseating(registration, opening, author, meta)

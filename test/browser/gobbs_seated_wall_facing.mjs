@@ -68,7 +68,9 @@ try {
   await open(panel)
   const unelected = await local("A")
   assert.equal(unelected.wall_facing, null)
-  assert.ok((await send("at-rest-conjoint", {action: "elect-wall", local_reference: "different File"})).refusal)
+  assert.ok((await send("at-rest-conjoint", {action: "elect-wall", order: ["one", "two"],
+    local_reference: "different File"})).refusal)
+  assert.ok((await send("at-rest-conjoint", {action: "elect-wall", order: ["two", "one"]})).refusal)
   await open(wallPanel)
   await wallPanel.locator("[data-wall-elect]").click()
   await page.locator('#at-rest-conjoint:not([open])').waitFor()
@@ -172,7 +174,7 @@ try {
       inverseResidual: wall.inverse_residual},
     table: {entryOffset: a.fifth.here_to_two_offsets[0], depth: a.fifth.depth,
       transverse: a.fifth.transverse_pair.bands[0]},
-    controls: {unelected: true, foreignReference: true, alteredInvitation: true, chartInverse: true,
+    controls: {unelected: true, foreignReference: true, reversedElection: true, alteredInvitation: true, chartInverse: true,
       exactReturn: true, reload: true},
     reciprocal: {issuing: issuing.order, receiving: receiving.order, authoredAppointments: issuing.appointments,
       condition: issuing.condition, stringingExtent: issuing.accounts.stringing.extent,

@@ -2269,9 +2269,10 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     receiver = context.receiver_revision
     expected = Enum.take(receiver, 3)
 
-    with true <- identity == :recognized,
+    with true <- identity == :recognized and params["order"] == ~w(one two),
          %{receiver: ^receiver, token: ^token, chart: chart, local_reference: reference} <-
            socket.assigns.conjoint_regard,
+         true <- chart == params["chart"],
          true <- is_binary(reference) and params["local_reference"] == reference,
          %{reference: ^reference, wall_facing: nil, bearing: %{degrees: bearing}} <-
            Grounding.here_engaging(owner, holding, expected, chart),

@@ -380,7 +380,7 @@ export class AtRestConjoint {
     if (!local || local.wall_facing || !token || this.wallElection.disabled) return
     this.wallElection.disabled = true
     appliance.sendPreference("at-rest-conjoint", {
-      action: "elect-wall", token, chart, local_reference: local.reference,
+      action: "elect-wall", token, chart, order: ["one", "two"], local_reference: local.reference,
       source: appliance.context.selected.source, revision: appliance.root.dataset.build
     }, ({elected, refusal}) => {
       if (this.token !== token) return
