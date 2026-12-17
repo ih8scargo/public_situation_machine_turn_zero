@@ -330,4 +330,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ## Earline · Teacher–student fitted passage
 
-[Receiving Return](earline-teacher-student-fitted-passage/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-teacher-student-fitted-passage/entry.json).
+[Receiving Return](earline-teacher-student-fitted-passage/receiving.md) · [Independent Return](earline-teacher-student-fitted-passage/README.md) · [Verification](earline-teacher-student-fitted-passage/verification.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-teacher-student-fitted-passage/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-teacher-student-fitted-passage/return.json). The scoped lesson and reverse progress offer passed for information. The filed Needle misses the CAGE, so lesson material passage remains held. AT REST YELLOW.
