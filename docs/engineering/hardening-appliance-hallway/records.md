@@ -350,4 +350,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · Canonical Approach, Groundward and JANUSITE assembly
 
-[Receiving Return](earline-canonical-approach/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-canonical-approach/entry.json)
+[Receiving Return](earline-canonical-approach/receiving.md) · [Interim Return](earline-canonical-approach/interim.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-canonical-approach/entry.json)
