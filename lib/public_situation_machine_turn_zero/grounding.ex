@@ -869,6 +869,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
         end
 
       ReceivedHailing.bind_reseating(registration, opening, author, meta)
+    else
+      _ -> nil
     end
   end
 
