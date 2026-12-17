@@ -360,7 +360,7 @@
     },
     "protected-archive": {
       "result": "passed",
-      "account": "Current preflight and inherited local conformity passed. Application source and the inherited laws and verification remain byte-identical.",
+      "account": "Current preflight, inherited local conformity and the browser postflight through Eighteenth passed. The companion verification records the tested seal. The application and protected verifier sources are byte-identical.",
       "evidence": {
         "commit": "7814e45d9ba9a25b73d30b0dfc0e30459bb9bbef",
         "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-signed-receiving-line/verification.json"
