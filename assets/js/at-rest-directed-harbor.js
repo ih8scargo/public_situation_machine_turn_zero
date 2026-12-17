@@ -88,6 +88,9 @@ export function receiptLines(r) {
     incidence("B · own preparation",r.receiving.incidence),
     ...(r.reseating ? ["A THREE → FOUR · B ONE → TWO · " + r.reseating.office +
       " · " + r.reseating.receiving.facing.disposition + "."] : []),
+    ...(r.seam_accounts ? [r.seam_accounts.disposition,
+      ...r.seam_accounts.seams.map(seam => `${seam.office} · A TURN ${seam.issuing.turn} → B TURN ${seam.receiving.turn}`),
+      "WITHIN HERE · both authorized Table readings retained. Bilateral material reconciliation unavailable."] : []),
     ...(r.receiving.seams && !r.receiving.acquired_tail ?
       ["Visiting YT TOWARD YT · B’s own Groundward reference. Directed bearing unavailable. No inherited Tail."] : []),
     "This receipt grants no microphone, camera or live session. Return and withdrawal remain separate.",

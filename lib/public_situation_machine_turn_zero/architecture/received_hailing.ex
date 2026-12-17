@@ -8,6 +8,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
     AcquiredTail,
     ReciprocalOptics,
     AtRestRegarding,
+    AtRestSeamAccounts,
     AtRestStorybooking,
     CommonPittoning,
     CardRelationings,
@@ -358,6 +359,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
     if inverse < @epsilon do
       issuing = presentation(a, pairs, r.purchase)
       receiving = presentation(b, converted, r.purchase)
+      optics = ReciprocalOptics.interface(issuing.seams, receiving.seams)
 
       reading = %{
         registration: r.id,
@@ -369,7 +371,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         purchase: r.purchase,
         inverse: inverse,
         issuing: issuing,
-        optical_course: ReciprocalOptics.interface(issuing.seams, receiving.seams),
+        optical_course: optics,
         issuing_tail_in_b: if(a[:tail], do: CardRelationings.point(a.tail, "B")),
         receiving: receiving,
         issuing_gap: depth_gap(issuing.traces, a.section.bounds),
@@ -381,7 +383,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         mounted: nil
       }
 
-      if r[:reseating], do: Map.put(reading, :reseating, r.reseating), else: reading
+      if r[:reseating] do
+        reading
+        |> Map.put(:reseating, r.reseating)
+        |> Map.put(:seam_accounts, AtRestSeamAccounts.read(r, optics))
+      else
+        reading
+      end
     end
   end
 
