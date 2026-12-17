@@ -414,3 +414,5 @@ The Human’s Receiving Bar PRINT is received. The signed Bill course starts on 
 [Gobbs JANUSITE Receiving Return](gobbs-janusite/receiving.md) · [Direct hand-delivery](gobbs-janusite/human-hand-delivery.md) · [Invariants Receiving Return](../../architecture/constitutional-invariants/rounds/gobbs-janusite-receiving/return.json). AT REST YELLOW.
 
 [Gobbs JANUSITE native Return](gobbs-janusite/return.md) · [Connected and signed source witness](gobbs-janusite/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-janusite-native/return.json). Prepared native infrastructure, signed history Regarding, the three prepared Coiling holds and the inherited First TURN and 39/20 guard witnesses passed. AT REST YELLOW.
+
+[Gobbs JANUSITE NEXT Landinging locality](gobbs-janusite/locality.md) · [Signed A/B witness](gobbs-janusite/locality.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-janusite-next-locality/return.json). Earline’s NEXT inscription stands at the signed Rail/Coil junction in the existing ROUNDABOUT Regard. AT REST YELLOW.

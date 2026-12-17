@@ -1,0 +1,198 @@
+{
+  "executable": "f733bd54fe62f55ddee7b32294cd6bdfbdd53fbd",
+  "status": "AT REST YELLOW",
+  "profile": "constitutional-succession",
+  "roundabout": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "signedJunctionA": {
+        "exit": null,
+        "support": null,
+        "finite_entry": null,
+        "placed_terminal": [
+          1.5,
+          -1.4999999999999998,
+          -2.9999999999999996
+        ],
+        "rail_endpoint": [
+          11.6,
+          0.45999999999999996,
+          -2.62
+        ],
+        "signed_offset": [
+          10.1,
+          1.9599999999999997,
+          0.37999999999999945
+        ]
+      },
+      "signedJunctionB": {
+        "exit": null,
+        "support": null,
+        "finite_entry": null,
+        "placed_terminal": [
+          4.5,
+          2.02,
+          1.8999999999999995
+        ],
+        "rail_endpoint": [
+          14.6,
+          2.3999999999999995,
+          -0.06000000000000005
+        ],
+        "signed_offset": [
+          10.1,
+          0.37999999999999945,
+          -1.9599999999999995
+        ]
+      },
+      "exactReturn": true,
+      "inscriptionAtSignedJunction": true,
+      "inscriptionClearedOnReturn": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "signedJunctionA": {
+        "exit": null,
+        "support": null,
+        "finite_entry": null,
+        "placed_terminal": [
+          1.5,
+          -1.4999999999999998,
+          -2.9999999999999996
+        ],
+        "rail_endpoint": [
+          11.6,
+          0.45999999999999996,
+          -2.62
+        ],
+        "signed_offset": [
+          10.1,
+          1.9599999999999997,
+          0.37999999999999945
+        ]
+      },
+      "signedJunctionB": {
+        "exit": null,
+        "support": null,
+        "finite_entry": null,
+        "placed_terminal": [
+          4.5,
+          2.02,
+          1.8999999999999995
+        ],
+        "rail_endpoint": [
+          14.6,
+          2.3999999999999995,
+          -0.06000000000000005
+        ],
+        "signed_offset": [
+          10.1,
+          0.37999999999999945,
+          -1.9599999999999995
+        ]
+      },
+      "exactReturn": true,
+      "inscriptionAtSignedJunction": true,
+      "inscriptionClearedOnReturn": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "signedJunctionA": {
+        "exit": null,
+        "support": null,
+        "finite_entry": null,
+        "placed_terminal": [
+          1.5,
+          -1.4999999999999998,
+          -2.9999999999999996
+        ],
+        "rail_endpoint": [
+          11.6,
+          0.45999999999999996,
+          -2.62
+        ],
+        "signed_offset": [
+          10.1,
+          1.9599999999999997,
+          0.37999999999999945
+        ]
+      },
+      "signedJunctionB": {
+        "exit": null,
+        "support": null,
+        "finite_entry": null,
+        "placed_terminal": [
+          4.5,
+          2.02,
+          1.8999999999999995
+        ],
+        "rail_endpoint": [
+          14.6,
+          2.3999999999999995,
+          -0.06000000000000005
+        ],
+        "signed_offset": [
+          10.1,
+          0.37999999999999945,
+          -1.9599999999999995
+        ]
+      },
+      "exactReturn": true,
+      "inscriptionAtSignedJunction": true,
+      "inscriptionClearedOnReturn": true
+    }
+  ],
+  "framing": [
+    {
+      "viewport": [
+        1180,
+        920
+      ],
+      "exactReturn": true,
+      "fourRegardingsRetainedStanding": true,
+      "eachPreparedHoldRetained": true
+    },
+    {
+      "viewport": [
+        820,
+        1180
+      ],
+      "exactReturn": true,
+      "fourRegardingsRetainedStanding": true,
+      "eachPreparedHoldRetained": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "exactReturn": true,
+      "fourRegardingsRetainedStanding": true,
+      "eachPreparedHoldRetained": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "exactReturn": true,
+      "fourRegardingsRetainedStanding": true,
+      "eachPreparedHoldRetained": true
+    }
+  ],
+  "earlineVerifiedRegister": "eb2426da63f5347131c688d4ef94bf3bd00779f3",
+  "billVerifiedAtlas": "a52e94885de1edf665a6e8c8611a8c85ea9e938e",
+  "earlineIndependentExecutable": "1a0eca0cc3580cc8e2ba0fd3c5338daa4fea0dc8",
+  "actualMountedEntry": null,
+  "currentNativeSource": "RoundaboutRegarding.read/2 · junction",
+  "eligibleOperation": "Existing prepared NEXT Landinging Regard"
+}
