@@ -240,3 +240,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Receiving Return](bill-xx-continuing-fifth/receiving.md) · [Human-delivered commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7791264913) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xx-continuing-fifth/entry.json).
 
 [Retained FIFTH interim](bill-xx-continuing-fifth/interim.md) · [Numerical verification](bill-xx-continuing-fifth/verification.json) · [Bounded Public Field findings](bill-xx-continuing-fifth/public-field.md) · [Synthetic event controls](bill-xx-continuing-fifth/public-field.mjs).
+
+### Bill Green the Twentieth · Signed inverse and onward Screen
+
+The original 3.811386822 opening-5 comparison now round-trips to the structural Table datum in A and B. The retained purchase and Tail/PINNING, issued section and finite onward Screen have their own dispositions. [Human delivery](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7792952875) · [Interim notice](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7793066197) · [Return](bill-xx-inverse-projectioning/README.md) · [Evidence](bill-xx-inverse-projectioning/verification.json) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xx-inverse-projectioning/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xx-inverse-projectioning/return.json).
