@@ -7,6 +7,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     AtRestBoundedFurnishing,
     AtRestComingAboard,
     AtRestConjoint,
+    AtRestFiniteRegistration,
     AtRestFurnishing,
     AtRestGlass,
     SameMaterialCourse,
@@ -2224,6 +2225,43 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  defp conjoint_reply(socket, _basis, %{"action" => "circuit", "token" => token} = params) do
+    receiver = socket.assigns.context.receiver_revision
+
+    with %{receiver: ^receiver, token: ^token, chart: chart} <- socket.assigns.conjoint_regard,
+         true <- chart == params["chart"],
+         %{} = circuit <- TransverseCircuit.ordinary(chart, params["direction"]) do
+      {:reply, %{circuit: circuit}, socket}
+    else
+      _ ->
+        {:reply, %{refusal: "Recover this NINTH Regard and its registered circuit direction."},
+         socket}
+    end
+  end
+
+  defp conjoint_reply(socket, _basis, %{"action" => "references", "token" => token} = params) do
+    %{context: context, owner: owner, holding: holding, identity: identity, cards: cards} =
+      socket.assigns
+
+    receiver = context.receiver_revision
+
+    with true <- identity == :recognized,
+         %{receiver: ^receiver, token: ^token, chart: chart, local_reference: reference} <-
+           socket.assigns.conjoint_regard,
+         true <- is_binary(reference) and params["local_reference"] == reference,
+         true <- chart == params["chart"],
+         %{reference: ^reference} = opening <-
+           Grounding.here_engaging(owner, holding, Enum.take(receiver, 3), chart),
+         %{} = ledger <- AtRestFiniteRegistration.ledger(cards, opening, params["references"]) do
+      {:reply, %{ledger: ledger}, socket}
+    else
+      _ ->
+        {:reply,
+         %{refusal: "Elect both current saved references in this exact Holding and File."},
+         socket}
+    end
+  end
+
   defp conjoint_reply(socket, basis, %{"action" => action, "token" => token} = params) do
     receiver = socket.assigns.context.receiver_revision
 
@@ -2402,7 +2440,14 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     reading = AtRestConjoint.read(cards, sources, chart, groundward, basis, phase_context)
 
-    {AtRestConjoint.with_local_opening(reading, local), Map.delete(groundward, :comparison)}
+    reading = AtRestConjoint.with_local_opening(reading, local)
+
+    reading =
+      if local,
+        do: Map.put(reading, :local_sacral, AtRestFiniteRegistration.sacral(local, reading)),
+        else: reading
+
+    {reading, Map.delete(groundward, :comparison)}
   end
 
   defp conjoint_groundward(socket) do

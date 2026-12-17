@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
     ProjectioningManifold,
     ResponsiveApproach,
     SameMaterialSource,
+    SeamContacts,
     TheatreStanding,
     TwoArrows,
     UpstandingRegarding
@@ -81,6 +82,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
         first_stop: first_stop,
         road_pose: ordered_pose(origin, tangent),
         road_segment: [from, toward],
+        filed_section_comparison: SeamContacts.finite_course(gauge.section, path, "A"),
         gauge_pose:
           Map.merge(ordered_pose(gauge_from, unit(sub(gauge_toward, gauge_from))), %{
             section: gauge.section,

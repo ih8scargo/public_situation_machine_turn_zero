@@ -19,6 +19,25 @@ export class AtRestConjoint {
     this.status = panel.querySelector("[data-conjoint-status]")
     this.summary = panel.querySelector(":scope > summary")
     this.indexStatus = panel.querySelector("[data-index-status]")
+    this.circuit = panel.querySelector("[data-conjoint-circuit]")
+    this.circuitStatus = this.circuit.querySelector("[data-circuit-status]")
+    this.circuitLegs = this.circuit.querySelector("[data-circuit-legs]")
+    this.circuitAccounts = this.circuit.querySelector("[data-circuit-accounts]")
+    this.circuitReferences = this.circuit.querySelector("[data-circuit-reference-actions]")
+    this.sacralFiling = panel.querySelector("[data-conjoint-sacral-filing]")
+    for (const button of this.circuit.querySelectorAll("[data-circuit-read]"))
+      appliance.listen(button, "click", () => this.readCircuit(button.dataset.circuitRead))
+    appliance.listen(this.circuit.querySelector("[data-circuit-return]"), "click", () => {
+      this.circuit.open = false
+      this.circuit.querySelector(":scope > summary").focus({preventScroll: true})
+    })
+    appliance.listen(this.circuit, "toggle", () => {
+      if (!this.circuit.open) {
+        this.clearCircuit()
+      } else if (!this.circuitLegs.children.length && this.token) {
+        this.readCircuit("forward")
+      }
+    })
     for (const button of panel.querySelectorAll("[data-index-regard]"))
       appliance.listen(button, "click", () => this.indexRegard(button))
     this.filing = panel.querySelector("[data-conjoint-filing]")
@@ -435,9 +454,92 @@ export class AtRestConjoint {
       this.chart = reading.chart
       this.token = token
       this.draw(reading)
+      if (this.circuit.open) {
+        const direction = this.circuitDirection || "forward"
+        const reference = this.circuitElection
+        this.clearCircuit()
+        this.readCircuit(direction)
+        if (reference && reading.local_opening) this.readCircuit(reference)
+      }
       this.readLocalities()
       this.controls()
       afterRead?.()
+    })
+  }
+
+  clearCircuit() {
+    this.circuitRequest = this.accountRequest = null
+    this.circuitDirection = this.circuitElection = null
+    this.circuitLegs.replaceChildren()
+    this.circuitAccounts.replaceChildren()
+    this.circuitStatus.textContent = ""
+  }
+
+  readCircuit(choice) {
+    const {appliance, token, chart} = this
+    if (!this.circuit.open || !token || !chart) return
+    const {context} = appliance
+    const references = ["one", "two"].includes(choice)
+    const slot = references ? "accountRequest" : "circuitRequest"
+    const request = this[slot] = {}
+    const params = {action: references ? "references" : "circuit", chart, token,
+      source: context.selected.source, revision: appliance.root.dataset.build}
+    if (references) {
+      const other = choice === "one" ? "two" : "one"
+      params.references = [choice, other]
+      params.local_reference = this.measurement?.local_opening?.reference
+    } else {
+      params.direction = choice
+    }
+
+    appliance.sendPreference("at-rest-conjoint", params, ({circuit, ledger, refusal}) => {
+      if (this[slot] !== request || token !== this.token || chart !== this.chart ||
+          context !== appliance.context || !this.circuit.open) return
+      this[slot] = null
+      if (refusal) {
+        this.circuitStatus.textContent = refusal
+        return
+      }
+      const point = values => "(" + values.map(value => Number(value.toFixed(6))).join(", ") + ")"
+      if (circuit) {
+        this.circuitDirection = choice
+        this.circuitLegs.replaceChildren(...circuit.legs.map(leg => {
+          const row = document.createElement("li")
+          const title = document.createElement("strong")
+          title.textContent = leg.title
+          const limits = document.createElement("details")
+          const summary = document.createElement("summary")
+          summary.textContent = "Source and limit"
+          limits.append(summary, document.createTextNode(leg.source + " · " + leg.limit))
+          row.dataset.leg = leg.id
+          row.append(title, document.createTextNode(
+            ` · ${point(leg.from)} → ${point(leg.toward)} · ${Number(leg.span.toFixed(6))} u`), limits)
+          return row
+        }))
+        this.circuitStatus.textContent = "View " + chart + " · " + circuit.direction
+      }
+      if (ledger) {
+        this.circuitElection = choice
+        const {chaining, stringing, condition, balances} = ledger
+        const rows = [
+          ["Groundward File", ledger.file.id],
+          ["Elected references", ledger.order.join(" → ").toUpperCase()],
+          ...Object.entries(balances).map(([side, {from, toward}]) =>
+            ["View " + side, `${point(from.point)} → ${point(toward.point)}`]),
+          ["Stringing appointment", stringing.extent + " u"],
+          ["Chaining reserve", `${Number(chaining.developed_reserved.toFixed(6))} u · ${chaining.source}`],
+          ["Chaining remainder", Number(chaining.developed_remaining.toFixed(6)) + " u"],
+          ["IF–THEN", condition ? [condition.if, condition.then, condition.status].join(" · ") : "No current election"]
+        ]
+        this.circuitAccounts.replaceChildren(...rows.flatMap(([label, value]) => {
+          const term = document.createElement("dt")
+          const description = document.createElement("dd")
+          term.textContent = label
+          description.textContent = value
+          return [term, description]
+        }))
+        this.circuitStatus.textContent = "Saved references in View " + chart
+      }
     })
   }
 
@@ -804,6 +906,10 @@ export class AtRestConjoint {
     this.inscription.textContent = reading.material.inscription || ""
     this.inscription.hidden = !reading.material.inscription
     this.measurement = reading
+    this.circuitReferences.hidden = !reading.local_opening
+    this.sacralFiling.hidden = !reading.local_sacral
+    this.sacralFiling.textContent = reading.local_sacral ?
+      `Lower ZERO · ${reading.local_sacral.file.id} · saved revision ${reading.local_sacral.saved_revision}` : ""
     this.drawMeasures()
     this.drawNeedle()
     this.drawWorkshop()
@@ -1233,6 +1339,11 @@ export class AtRestConjoint {
     this.indexEntry = null
     this.indexStatus.textContent = ""
     this.cageEntry = null
+    this.circuit.open = false
+    this.clearCircuit()
+    this.circuitReferences.hidden = true
+    this.sacralFiling.hidden = true
+    this.sacralFiling.textContent = ""
     this.localities.open = false
     this.clearLocalities()
     this.request = this.toyRequest = this.toyReading = this.toyEntry = this.toyToken = null

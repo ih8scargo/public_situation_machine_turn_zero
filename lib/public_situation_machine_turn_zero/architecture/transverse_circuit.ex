@@ -74,6 +74,45 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseCircuit do
     end
   end
 
+  @doc "Read the five filed comparisons in the elected ordinary direction."
+  def ordinary(chart, direction) when chart in ~w(A B) and direction in ~w(forward reverse) do
+    sources = leg_sources()
+    indexed = Enum.with_index(@legs, 1)
+    route = if direction == "reverse", do: Enum.reverse(indexed), else: indexed
+
+    legs =
+      Enum.map(route, fn {{id, title}, order} ->
+        {source, points, _evidence, limit} =
+          leg(id, sources.proposal, sources.collar, sources.neutral)
+
+        ordered = if direction == "reverse", do: Enum.reverse(points), else: points
+        %{path: signed, delta: displacement} = path(ordered, chart)
+
+        inverse =
+          Enum.zip_with(ordered, signed, fn native, shown ->
+            norm(sub(native, CardRelationings.native_point(shown, chart)))
+          end)
+          |> Enum.max()
+
+        %{
+          id: id,
+          title: title,
+          order: order,
+          source: source,
+          from: hd(signed),
+          toward: List.last(signed),
+          displacement: displacement,
+          span: extent(points),
+          inverse_residual: inverse,
+          limit: limit
+        }
+      end)
+
+    %{chart: chart, direction: direction, legs: legs}
+  end
+
+  def ordinary(_, _), do: nil
+
   defp current(%{"revision" => build, "geometry_revision" => geometry}, build, geometry), do: :ok
   defp current(%{"revision" => build}, build, _), do: {:error, :stale_geometry_revision}
   defp current(_, _, _), do: {:error, :stale_revision}
@@ -118,12 +157,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseCircuit do
 
       index ->
         {^id, title} = Enum.at(@legs, index)
-        neutral = neutral()
-        cards = CardMotor.initial()
-        proposal = FurnishingSurface.ordinary_proposal(cards)
-
-        collar =
-          CollarRegistration.prospective(proposal, ConstitutionalAlignment.read(cards, "A"), "A")
+        %{neutral: neutral, proposal: proposal, collar: collar} = leg_sources()
 
         {source, points, evidence, limit} = leg(id, proposal, collar, neutral)
 
@@ -198,6 +232,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.TransverseCircuit do
        do: {:error, :held_consequential_or_unqualified}
 
   defp resolve(_, _), do: {:error, :unregistered_source}
+
+  defp leg_sources do
+    cards = CardMotor.initial()
+    proposal = FurnishingSurface.ordinary_proposal(cards)
+
+    %{
+      neutral: neutral(),
+      proposal: proposal,
+      collar:
+        CollarRegistration.prospective(proposal, ConstitutionalAlignment.read(cards, "A"), "A")
+    }
+  end
 
   defp leg("tunnel", _proposal, collar, _neutral) do
     a = historical("diagonal-A")

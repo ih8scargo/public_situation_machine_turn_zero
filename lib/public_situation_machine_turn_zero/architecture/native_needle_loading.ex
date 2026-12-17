@@ -11,12 +11,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.NativeNeedleLoading do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [add: 2, dot: 2, scale: 2, sub: 2]
+    only: [add: 2, dot: 2, norm: 1, scale: 2, sub: 2]
 
   @pocket "rooming:pretend/01/pocketing/02"
 
   def read(cards, holding, binding, cages) do
-    with %{source: source, marks: marks, monitor_to_seat: geometry} <-
+    with %{source: source, marks: marks, monitor_to_seat: geometry, needle: needle} <-
            prepared_source(cards, holding, binding) do
       case binding[:occurrence] do
         nil ->
@@ -26,7 +26,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.NativeNeedleLoading do
           })
 
         occurrence ->
-          read_occurrence(occurrence, source, marks, cages, geometry, binding)
+          read_occurrence(occurrence, source, marks, cages, geometry, needle, binding)
       end
     else
       _ ->
@@ -48,13 +48,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.NativeNeedleLoading do
          true <- is_list(path) and is_map(file) and is_list(binding[:receiver]),
          %{
            binding: %{turn: index, predecessor: prior, pocket: @pocket, token: token},
-           turn: %{"ship" => ^holding}
+           turn: %{"ship" => ^holding, "reciprocalSuccession" => %{"needleFrom" => retained}}
          } <- SameMaterialSource.read(cards),
          true <- index == binding[:standing],
          %{current_file: current, originating_file: previous, needle_occasion: needle} <- issuing,
          true <- current.turn == index and previous.turn == prior,
          true <- current.path == path and current.file_id == file["id"],
          true <- current.file == Map.take(file, ~w(source revision)),
+         true <- retained["occasion"] == needle,
          %{pointer: pointer, computer: computer, seat: seat} <- issuing,
          true <- pointer == ZerothIssuing.loading_pointer(token) and is_integer(needle),
          %{
@@ -82,7 +83,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.NativeNeedleLoading do
           computer: computer
         },
         marks: Enum.map(marks, &Map.take(&1, ~w(identity mark address cumulativeCount))),
-        monitor_to_seat: monitor_to_seat(seat, chart)
+        monitor_to_seat: monitor_to_seat(seat, chart),
+        needle: retained
       }
     else
       _ -> nil
@@ -120,12 +122,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.NativeNeedleLoading do
          marks,
          cages,
          geometry,
+         needle,
          binding
        ) do
     with true <- expected == json_source(source),
          [%{"mark" => glyph} = mark] <-
            Enum.filter(marks, &(&1["identity"] == identity and &1["address"] == ordinal)),
-         [%{"letter" => ^glyph}] <-
+         [%{"letter" => ^glyph} = cage] <-
            Enum.filter(cages, &(&1["id"] == face_id and &1["index"] == face_index)) do
       %{
         standing: "prospective-authenticated-Needle-Loading",
@@ -141,6 +144,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.NativeNeedleLoading do
         chart: binding.chart,
         receiver_revision: source.receiver_revision,
         prepared_monitor_to_seat: geometry,
+        shaft_comparison: shaft_comparison(needle, cage, binding.chart),
         registered_extent: nil,
         issuing: nil,
         material_transfer: nil,
@@ -154,8 +158,47 @@ defmodule PublicSituationMachineTurnZero.Architecture.NativeNeedleLoading do
     end
   end
 
-  defp read_occurrence(_, _, _, _, _, _),
+  defp read_occurrence(_, _, _, _, _, _, _),
     do: refused("Elect the exact authored occurrence and Cage face.")
+
+  defp shaft_comparison(
+         %{"appointment" => %{"nativeShaft" => [from, toward | _] = shaft}} = needle,
+         %{native: %{anchor: anchor, basis: [_along, across, normal]}} = cage,
+         chart
+       ) do
+    project = &CardRelationings.point(&1, chart)
+    delta = sub(toward, from)
+    sign = dot(delta, normal)
+
+    comparison =
+      if abs(sign) > 1.0e-9 do
+        parameter = dot(sub(anchor, from), normal) / sign
+        tip = add(from, scale(delta, parameter))
+
+        %{
+          point: project.(tip),
+          shaft_parameter: parameter,
+          inside_filed_segment: parameter >= 0 and parameter <= 1,
+          transverse_offset: dot(sub(tip, anchor), across)
+        }
+      end
+
+    %{
+      source: needle["source"],
+      cage: cage["id"],
+      cage_anchor: project.(anchor),
+      shaft: Enum.map(shaft, project),
+      signed_depths: Enum.map(shaft, &dot(sub(&1, anchor), normal)),
+      inverse_residual:
+        shaft
+        |> Enum.map(&norm(sub(&1, CardRelationings.native_point(project.(&1), chart))))
+        |> Enum.max(),
+      crossing: comparison,
+      stock: nil
+    }
+  end
+
+  defp shaft_comparison(_, _, _), do: nil
 
   # The event comes back through JSON, while the signed reader owns the native source.
   defp json_source(source),

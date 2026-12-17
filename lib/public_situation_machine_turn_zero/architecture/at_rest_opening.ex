@@ -29,7 +29,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
       ninth = NinthPerch.reciprocal_regard()
       center = receiver.plane["center"]
       here_to_two = unit(sub(center, receiver.here))
-      table = table(cards, receiver.projection, here_to_two, receiver.plane, project, vector)
+      table = table(cards, receiver, here_to_two, project, vector)
 
       %{
         chart: chart,
@@ -76,6 +76,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
         material_receipt: nil,
         tone: nil
       }
+    else
+      _ -> nil
     end
   end
 
@@ -142,7 +144,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
     }
   end
 
-  defp table(cards, projection, here_to_two, plane, project, vector) do
+  defp table(
+         cards,
+         %{projection: projection, plane: plane, here: here},
+         here_to_two,
+         project,
+         vector
+       ) do
     pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
     room = ResponsiveApproach.rooming_section(%{pose | locality: projection.door})
 
@@ -153,15 +161,17 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
     inward = unit(through)
 
     with true <- norm(through) > @epsilon,
-         %{} = entry <- boundary(upper, inward, plane, project),
-         %{} = exit <- boundary(lower, inward, plane, project) do
+         %{} = entry <- boundary(upper, inward, plane),
+         %{} = exit <- boundary(lower, inward, plane) do
       %{
         source: source,
         depth: norm(through),
         direction: vector.(inward),
-        entry: Map.put(entry, :outward, vector.(scale(inward, -1))),
-        exit: Map.put(exit, :outward, vector.(inward)),
+        entry: signed_boundary(entry, project, vector.(scale(inward, -1))),
+        exit: signed_boundary(exit, project, vector.(inward)),
         here_to_two_alignment: dot(here_to_two, inward),
+        here_to_two_offsets: Enum.map([entry, exit], &dot(sub(here, hd(&1.outer)), inward)),
+        transverse_pair: transverse_pair(plane, entry, exit, inward, project, vector),
         receiving_pair: nil
       }
     else
@@ -169,16 +179,84 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
     end
   end
 
-  defp boundary(%{outer: outer, inner: inner}, inward, plane, project) do
+  defp boundary(%{outer: outer, inner: inner}, inward, plane) do
     outer_area = dot(inward, area_vector(outer))
     inner_area = dot(inward, area_vector(inner))
 
     if inner_area > @epsilon and outer_area - inner_area > @epsilon do
       %{
-        outer: Enum.map(outer, project),
-        inner: Enum.map(inner, project),
+        outer: outer,
+        inner: inner,
         area: outer_area - inner_area,
-        rim_cut: rim_cut(outer, inner, plane, project)
+        rim_cut: rim_cut(outer, inner, plane)
+      }
+    end
+  end
+
+  defp signed_boundary(boundary, project, normal) do
+    %{
+      outer: Enum.map(boundary.outer, project),
+      inner: Enum.map(boundary.inner, project),
+      area: boundary.area,
+      rim_cut:
+        Enum.map(
+          boundary.rim_cut,
+          &Map.update!(&1, :ends, fn ends -> Enum.map(ends, project) end)
+        ),
+      outward: normal
+    }
+  end
+
+  # Sweep the filed TWO face along its ordered V toward both Table faces.
+  # The shared U intervals describe the entire family, and their midpoints
+  # furnish finite witnesses without electing a material passage.
+  defp transverse_pair(
+         %{"center" => center, "basis" => [u, v, _], "corners" => [corner | _]},
+         entry,
+         exit,
+         inward,
+         project,
+         vector
+       ) do
+    alignment = dot(v, inward)
+    span = abs(dot(sub(corner, center), v))
+    direction = if alignment > 0, do: v, else: scale(v, -1)
+
+    if abs(alignment) > @epsilon and span > @epsilon do
+      ordinate = fn cut -> Enum.min_max(Enum.map(cut.ends, &dot(sub(&1, center), u))) end
+
+      plane_parameter = fn surface, from ->
+        dot(sub(hd(surface.outer), from), inward) / abs(alignment)
+      end
+
+      bands =
+        for first <- entry.rim_cut,
+            last <- exit.rim_cut,
+            {a, b} = ordinate.(first),
+            {c, d} = ordinate.(last),
+            lo = max(a, c),
+            hi = min(b, d),
+            hi - lo > @epsilon,
+            from <- [add(add(center, scale(u, (lo + hi) / 2)), scale(direction, -span))],
+            start = plane_parameter.(entry, from),
+            stop = plane_parameter.(exit, from),
+            start > @epsilon and stop - start > @epsilon and stop < 2 * span - @epsilon do
+          %{
+            u: [lo, hi],
+            width: hi - lo,
+            from: project.(from),
+            entry: project.(add(from, scale(direction, start))),
+            exit: project.(add(from, scale(direction, stop))),
+            parameters: [start, stop],
+            exit_margin: 2 * span - stop
+          }
+        end
+
+      %{
+        source: "Saved TWO · ordered receiver V through the filed FIFTH Table faces",
+        direction: vector.(direction),
+        span: 2 * span,
+        bands: bands
       }
     end
   end
@@ -194,7 +272,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
 
   # Intersect each filed annular boundary with the receiver and clip to its
   # two finite in-plane extents. The hole may split the ordered line in two.
-  defp rim_cut(outer, inner, %{"center" => center, "basis" => [u, v, n]} = plane, project) do
+  defp rim_cut(outer, inner, %{"center" => center, "basis" => [u, v, n]} = plane) do
     with [_, _] = ends <- rim_crossings(outer, center, n),
          [a, b] <- Enum.sort_by(ends, &dot(&1, u)),
          true <- norm(sub(b, a)) > @epsilon do
@@ -215,7 +293,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
       for {start, stop} <- spans,
           {lo, hi} <- [Enum.reduce_while(bounds, {start, stop}, &clip_span/2)],
           hi - lo > @epsilon do
-        %{ends: Enum.map([lo, hi], &project.(add(a, scale(axis, &1)))), length: hi - lo}
+        %{ends: Enum.map([lo, hi], &add(a, scale(axis, &1))), length: hi - lo}
       end
     else
       _ -> []

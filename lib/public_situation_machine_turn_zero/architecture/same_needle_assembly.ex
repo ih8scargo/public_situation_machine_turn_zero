@@ -10,6 +10,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameNeedleAssembly do
     SeventhStaging
   }
 
+  alias PublicSituationMachineTurnZero.Workshop.SnailBody
+
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [sub: 2]
 
   @endpoint_tolerance 1.0e-9
@@ -42,6 +44,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameNeedleAssembly do
       bar: SeamContacts.finite_course(frame.bar, path, chart),
       ordered_opening: road_incidence(corners, Enum.map(path, point)),
       finite_road_section: finite_road_section(receipt, road, corners, frame, chart),
+      terminal_road_comparison: terminal_road(road, point),
       second_yt_reference: Enum.map(native.purchase["ytTowardYt"], point),
       issued: %{
         tip_patch: nil,
@@ -52,6 +55,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameNeedleAssembly do
       }
     }
   end
+
+  defp terminal_road(
+         %{"path" => [_, _ | _] = path, "developed" => developed, "registration" => registration},
+         point
+       )
+       when developed >= 0.01 do
+    cut = path |> Enum.reverse() |> Enum.dedup() |> SnailBody.prefix(0.01) |> Enum.reverse()
+
+    %{
+      source: registration,
+      interval: [developed - 0.01, developed],
+      points: Enum.map(cut, point),
+      unit: "u"
+    }
+  end
+
+  defp terminal_road(_, _), do: nil
 
   defp finite_road_section(
          %{"needleFrom" => %{}, "ribbonSection" => binding} = receipt,

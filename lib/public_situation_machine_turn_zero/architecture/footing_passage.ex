@@ -1,7 +1,11 @@
 defmodule PublicSituationMachineTurnZero.Architecture.FootingPassage do
   @moduledoc "Finite local passage checks at the elected Closure boundary."
 
-  alias PublicSituationMachineTurnZero.Architecture.{Computatorium, ProjectioningManifold}
+  alias PublicSituationMachineTurnZero.Architecture.{
+    CardRelationings,
+    Computatorium,
+    ProjectioningManifold
+  }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
     only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
@@ -63,9 +67,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.FootingPassage do
       incoming_pocket: if(parent, do: nil, else: adjacent["key"]),
       parent: parent,
       offset: offset,
+      poses: %{
+        standing: pose(standing, offset, fit),
+        incoming: pose(incoming, [0, 0, 0], fit)
+      },
       contact_interval: interval,
       translation_clear: is_nil(interval),
       installed_clear: nil
+    }
+  end
+
+  defp pose(carrier, offset, fit) do
+    placed = Enum.map(carrier.section, fn face -> Enum.map(face, &add(&1, offset)) end)
+    reciprocal = Enum.map(placed, fn face -> Enum.map(face, &CardRelationings.point(&1, "B")) end)
+
+    inverse =
+      Enum.zip_with(Enum.concat(placed), Enum.concat(reciprocal), fn a, b ->
+        norm(sub(a, CardRelationings.native_point(b, "B")))
+      end)
+      |> Enum.max()
+
+    %{
+      address: carrier.address,
+      source: carrier.source,
+      interval: carrier.interval,
+      closure: fit.a,
+      a: placed,
+      b: reciprocal,
+      inverse_residual: inverse,
+      centered_carrier_margins: carrier.margins
     }
   end
 
