@@ -88,15 +88,26 @@ export function receiptLines(r) {
     incidence("B · own preparation",r.receiving.incidence),
     ...(r.reseating ? ["A THREE → FOUR · B ONE → TWO · " + r.reseating.office +
       " · " + r.reseating.receiving.facing.disposition + "."] : []),
-    ...(r.seam_accounts ? [r.seam_accounts.disposition,
-      ...r.seam_accounts.seams.map(seam => `${seam.office} · A TURN ${seam.issuing.turn} → B TURN ${seam.receiving.turn}`),
-      "WITHIN HERE · both authorized Table readings retained. Bilateral material reconciliation unavailable."] : []),
+    ...(r.seam_accounts ? seamLinesForAccounts(r.seam_accounts) : []),
     ...(r.receiving.seams && !r.receiving.acquired_tail ?
       ["Visiting YT TOWARD YT · B’s own Groundward reference. Directed bearing unavailable. No inherited Tail."] : []),
     "This receipt grants no microphone, camera or live session. Return and withdrawal remain separate.",
     ...(r.frame_comparison ? ["Ordered SEVENTH frames about World A +Y at H · "+
       r.frame_comparison.degrees.toFixed(9)+"° · comparison only. Table LOCK angle unverified."] : []),
     "Inverse residual "+r.inverse.toExponential(3)+" · mounting unqualified"].join("\n")
+}
+
+function seamLinesForAccounts(ledger) {
+  const [monitor, table] = ledger.seams
+  const station = point => point.map(value => value.toFixed(6)).join(", ")
+  const interval = points => points.map(station).join(" → ")
+  const approved = ledger.accounting.selected_j06
+  return [ledger.disposition,
+    `${monitor.office} · A TURN ${monitor.issuing.turn} · ${interval(monitor.issuing.interval)}`,
+    `B TURN ${monitor.receiving.turn} · ${interval(monitor.receiving.interval)}`,
+    `${table.office} · A ${table.issuing.degrees}° at ${station(table.issuing.pivot)} · B ${table.receiving.degrees}° at ${station(table.receiving.pivot)}`,
+    `One offered J06 interval · ${approved.interval.join(" → ")} ${approved.unit}`,
+    "WITHIN HERE · both authorized Table readings retained. Bilateral material reconciliation unavailable."]
 }
 
 export class DirectedHarbor {

@@ -189,6 +189,9 @@ try {
     {action: "metadata", purpose: "harbor-regard", invitation: fixture.invitation})
   assert.equal(metadata.review.elected_facing, wall.reference)
   assert.equal(metadata.receipt, null)
+  assert.equal(metadata.review.seam_accounts, undefined)
+  assert.ok((await send("at-rest-harbor-exchange", {action: "respond", answer: "receive-hailing",
+    purpose: "harbor-regard", invitation: fixture.invitation, ticket: metadata.ticket, phase: "changed"})).refusal)
   assert.ok((await send("at-rest-harbor-exchange", {action: "metadata", purpose: "harbor-regard",
     invitation: fixture.invitation + "bad"})).refusal)
 
@@ -265,6 +268,24 @@ try {
   await press(control("conditioning-return"))
   assert.equal(await gallery.textContent(), "")
   assert.deepEqual(await view(), beforeGallery)
+  const refused = await send("at-rest-native-iii", {action: "material-lock"})
+  assert.ok(refused.refusal)
+  assert.deepEqual(await view(), beforeGallery)
+  const accepted = await send("at-rest-harbor-exchange",
+    {action: "metadata", purpose: "harbor-regard", invitation: fixture.invitation})
+  assert.ok((await send("at-rest-harbor-exchange", {action: "respond", answer: "receive-hailing",
+    purpose: "harbor-regard", invitation: fixture.invitation, ticket: accepted.ticket})).refusal)
+  const checkAgain = await send("at-rest-harbor-exchange",
+    {action: "metadata", purpose: "harbor-regard", invitation: fixture.invitation})
+  assert.deepEqual(checkAgain.receipt.seam_accounts, ledger)
+  const returned = await send("at-rest-harbor-exchange", {action: "respond", answer: "returned",
+    purpose: "harbor-regard", invitation: fixture.invitation, ticket: checkAgain.ticket})
+  assert.equal(returned.response, "returned")
+  const afterReturn = await send("at-rest-harbor-exchange",
+    {action: "metadata", purpose: "harbor-regard", invitation: fixture.invitation})
+  assert.equal(afterReturn.receipt.seam_accounts.disposition, "Hailing returned · prepared seam comparison")
+  assert.equal(afterReturn.receipt.seam_accounts.occurrence, ledger.occurrence)
+  assert.equal(afterReturn.receipt.seam_accounts.material_receipt, null)
   assert.deepEqual(errors, [])
 
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
@@ -279,7 +300,8 @@ try {
       stockOffsets: stock.offsets, gauge: course.gauge, regard: course.regard,
       inverse: true, exactReturnAndReload: true},
     controls: {unelected: true, foreignReference: true, reversedElection: true, alteredInvitation: true, chartInverse: true,
-      exactReturn: true, reload: true},
+      exactReturn: true, reload: true, changedPhaseRefused: true, unarmedCrossRefused: true,
+      reverseSweepRefused: true, repeatedReceiptRefused: true, returnedHailingHasSameOccurrence: true},
     reciprocal: {issuing: issuing.order, receiving: receiving.order, authoredAppointments: issuing.appointments,
       condition: issuing.condition, stringingExtent: issuing.accounts.stringing.extent,
       selectedJ06: issuing.accounts.selected_j06, footingCourses: receiving.footing_courses},

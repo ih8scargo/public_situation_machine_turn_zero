@@ -69,6 +69,14 @@ pending = staged["record"]["pending"]
 
 {:ok, lock} = AtRestRestep.lock(issuer.token, cards.(issuer), holding)
 
+{:error, "Sweep TOWARD HERE, downward from the top of the Monitor."} =
+  AtRestRestep.sweep(issuer.token, cards.(issuer), holding, lock, %{
+    "token" => lock.token,
+    "face" => "A",
+    "from" => [300, 54],
+    "toward" => [300, 0]
+  })
+
 {:ok, _} =
   AtRestRestep.sweep(issuer.token, cards.(issuer), holding, lock, %{
     "token" => lock.token,

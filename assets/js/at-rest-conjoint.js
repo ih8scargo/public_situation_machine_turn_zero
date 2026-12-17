@@ -424,7 +424,7 @@ export class AtRestConjoint {
     const point = xyz => xyz?.map(n => Number(n.toFixed(6))).join(", ")
     const interval = ends => ends?.map(point).join(" → ") || "Unavailable"
     const {bar, sequence, regard, binding, positions, gauge} = course
-    const contact = comparison => comparison ?
+    const contact = comparison => comparison?.nearest ?
       `${comparison.distinctContacts} contacts · nearest ${comparison.nearest.residual.toFixed(6)} u` : "Unavailable"
     const wall = positions.walls.wall[0]
     const rule = regard.condition
