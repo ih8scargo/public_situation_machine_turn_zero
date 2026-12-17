@@ -1,0 +1,47 @@
+{
+  "observed_application": {
+    "commit": "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+    "kind": "read-only inherited native evidence and independent calculations",
+    "peer_candidate": "c6bc613d022ca87ad18d7348df37f437b0991465",
+    "historical_CR119_executable": "96eb5dbade46124b034eeecd3903d37177200d1f"
+  },
+  "checks": {
+    "G08-r2": {
+      "uv_independently_reconstructed": [
+        [
+          0.4999999999999999,
+          0.5
+        ],
+        [
+          1.0624999999999998,
+          0.5000000000000001
+        ]
+      ]
+    },
+    "G05-r2": {
+      "reexpressed_screen_max_residual": 0.0,
+      "common_length": 4.0,
+      "common_area": 0.0,
+      "all_B_parameters_before_entry": true
+    },
+    "E07-r1": {
+      "forward": [
+        -0.002999999949569258,
+        0.004531249923828776
+      ],
+      "reverse": [
+        0.002999999949569258,
+        -0.004531249923828777
+      ],
+      "same_address_scrub": "unqualified displacement producer"
+    }
+  },
+  "source_sha256": {
+    "c93c949fded75001fa352d9e0a2df9769c416bc0:docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json": "05c51f8e80dcfceb87e7479178fd4195f3da1aa8c41c9a704c8d83238a164363",
+    "65239c66a3865268d0bc038d48e0e46a27036996:docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/verification.json": "e9297f627baa37eef75763cbd92c9d2d591fe6ca612651d83db270217919da2f",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/gobbs-cr109/verification.json": "813f5f4c746fb16d94542822c421e0fe758ba1d5570af789b98f0c775bad8110",
+    "ee4ba1b28767612f9e452b4a54641fff07f937a3:docs/engineering/hardening-appliance-hallway/bill-xx-roller-workshop/verification.json": "bd6b9479b448b023d90d923c3a5567efed2ded94f288ede9ea9d04751e4f4bf0",
+    "b8d8c72daf37903aac332b01e89d7a7c378115a3:docs/visual-witnesses/cob-alongside/course-contract.json": "fd454a82db6144ad8126b71468ec4a298361f7b62a8d0e2eaf6a5681f2166171",
+    "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/native.json": "257eabfea1c12935019ddb61838d21d713ad50319272e1fba0474f49db403216"
+  }
+}
