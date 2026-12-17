@@ -11325,7 +11325,30 @@
       "inscription": "giraffe/affordmentings - traversaling craft#L107,L142",
       "reciprocal_EIGHTH_installed_record": null
     },
-    "supplementary_browser_driver_sha256": "9fdfdeebd994ab1474cc955a65c7e825675fad19c1152c4e4b771df74d9b8651"
+    "supplementary_browser_driver_sha256": "9fdfdeebd994ab1474cc955a65c7e825675fad19c1152c4e4b771df74d9b8651",
+    "gates": {
+      "preflight_dependency_count": 139,
+      "local": "Fresh Eighteenth conformity passed",
+      "inherited_postflight": "Fresh same-executable browser archive passed through Eighteenth conformity",
+      "postflight_tested_receipt": "4aa70e4ac7a6a844608c731e7f26c6194737a646",
+      "eighteenth_browser_suite": {
+        "passed": 11,
+        "failed": 0
+      },
+      "ordinary_same_lesson": "Two authenticated owner Files, both charts and all four corners, exact camera and Standing Return",
+      "log_sha256": {
+        "preflight": "f511c39f0ad5cb4c331ebea7269a7c9dca2f6fd2167958e7b62230f68330c1af",
+        "local": "1561186f0f9f7a36b89213505e8df6675d7c2ced9aceaf601dc8af3a55ac8c22",
+        "postflight": "c2b2e47a4e63d50f8ee20e6d886b464e7b58a76309ddbf7e58e2d8d8c03637a0",
+        "ordinary-crossing": "21b814289b2db5662d5114c3249ea600e6146e4f16874f67b8fc72e21cdbd582",
+        "custody": "2eced85707fec49694dfa9fd8ed2594fef95bfe8f8d6849aeaa384e769e6d006"
+      },
+      "independent_supplement_replay": "unexecuted",
+      "published_interim": {
+        "commit": "66a4ca4856a68be6aee32c691c3b30e63bb81334",
+        "issue_comment": 7817628132
+      }
+    }
   },
   "native_custody_replay": {
     "included_section_refuses_at_saved_turn_zero": true,
@@ -11894,6 +11917,16 @@
           "receipt": null
         }
       ]
+    }
+  },
+  "gates": {
+    "preflight_dependency_count": 139,
+    "local": "Eighteenth conformity passed",
+    "postflight": "Fresh inherited exact same-executable archive passed through Eighteenth conformity",
+    "postflight_tested_receipt": "84e015890d4187ec0aa6d8e3bffb51c844ae91a6",
+    "eighteenth_browser_suite": {
+      "passed": 11,
+      "failed": 0
     }
   }
 }
