@@ -1,0 +1,75 @@
+{
+  "office": "Gobbs · Reciprocal Standing and OAG Surfacing",
+  "authority": {
+    "commit": "3fd90b695ac1344188539449cf2241d88ca0dcc2",
+    "path": "docs/correspondencing/conjoint-reciprocal-standing-oag-surfacing-strategic-three-pack-2026-12-17.md"
+  },
+  "antecedent": "0f9e47a34efdd57b39ce39f89269df14a7005b0a",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-31",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Keep Gauge Regarding separate from the authored Road and actual Footing-based OAG Surfacing.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-36",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Keep the two signed prepared references, with acquired Footing succession requiring support and a lawful B RE-STEP.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-48",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-directed-harbor.js"
+      ],
+      "affordmenting": "Carry voluntary, recipient-scoped private Regard, independent Consoling and custody.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-52",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/clasped_sections.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Carry exact center and reciprocal inverse while native straight SIX endpoint registration is held.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-roundabout.js"
+      ],
+      "affordmenting": "Carry the signed Needle/CAGE PRETENDING comparison and preserve actual loading refusal.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual Tail PINNING, material reconciliation/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Fitted Needle/stock/CAGE, separate Tip/FIFTH/Toe, paired .01, two-Footing actual support and common sacral PITTONING remain held.",
+    "Retain current finite Wall, separate stock and Road/OAG refusals. Both Holding ZEROs, ZERO B occupancy, one COB and signed forward Cross guard with no new material admission remain."
+  ]
+}
