@@ -420,3 +420,5 @@ The Atlas consolidates six commissioned views across three plates. It recovers o
 ### Bill Green the Twenty-Second · JANUSITE Machine Atlas assembly extension
 
 Bill received the Canonical Approach, Motor Cards, Groundward Folder and Volumetric PINNING charge through section TWELVE after the verified JANUSITE Atlas. The three original plates remain the assembly inheritance. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/assembly/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-janusite-assembly/entry.json)
+
+The assembly plates give the canonical Approach, Groundward, native square axle, FIRST XT through SECOND XT and all 512 native Census addresses. The particular File framing, directed axle registration, signed HALF/WEDGE and interface assignments retain their exact source dependencies. **AT REST YELLOW.** [Assembly Atlas](bill-xxii-janusite-atlas/assembly/README.md) · [Assembly register](bill-xxii-janusite-atlas/assembly/assembly-register.csv)

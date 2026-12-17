@@ -1,5 +1,7 @@
 # Machine Atlas · JANUSITE Infrastructure AT REST
 
+[Build-ready JANUSITE assembly extension](assembly/README.md) · [Assembly register](assembly/assembly-register.csv)
+
 **AT REST YELLOW.** The Human’s Part FOUR is furnished in three plates containing six Atlas views. They recover the prepared JANUSITE infrastructure, Head of String and Sleeving offices, four signed readings of one archived succession, two-sided Coiling, Hingings, and the native Sounding law. The historical compound title remains provisional. [Formal Human PRINT][print] · [Receiving Return](receiving.md) · [Signed operand register](operands.json) · [Atlas crosswalk](atlas-register.csv)
 
 ![A and B owner-local plan, axle section, retained Head, Back Wall and prepared straight SIX](01-prepared-infrastructure.png)
