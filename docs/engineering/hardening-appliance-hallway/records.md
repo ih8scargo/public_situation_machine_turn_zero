@@ -256,3 +256,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ### Gobbs · Native prospective Table and lawful closure
 
 [Human appointment](gobbs-lawful-closure/appointment.md) · [Receiving Return](gobbs-lawful-closure/receiving.md) · [Hallway entry](entries/gobbs-lawful-closure.json).
+
+## Earline · Independent same-Needle SEVENTH assembly
+
+[Receiving Return](earline-seventh/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-seventh/entry.json).
