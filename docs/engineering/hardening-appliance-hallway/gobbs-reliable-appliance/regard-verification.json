@@ -1,0 +1,725 @@
+{
+  "executable": "d2bf7e9bac49805f049bb5d20c75fbff9f528c68",
+  "route": "/machine/at-rest",
+  "nativePredecessor": "c444ab573e9c642482454a51448e689b226bfc24",
+  "independentFinding": {
+    "testedExecutable": "c444ab573e9c642482454a51448e689b226bfc24",
+    "role": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7813606423",
+    "report": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/48f9e1986afaa9b1c2daffc706dceaf30c217119/docs/engineering/hardening-appliance-hallway/earline-reliable-machine-eligible-material/README.md",
+    "finding": "The THROUGH ALONG row showed the prospective line while finite passage was unavailable."
+  },
+  "readout": {
+    "passage": "Finite passage unavailable",
+    "reference": "Prospective HERE → TWO",
+    "prospectSource": "positions.forward",
+    "passageSource": "positions.walls.through_along",
+    "basis": "Both authenticated owner charts assert current refusal and separate exact signed coordinates."
+  },
+  "layouts": [
+    {
+      "input": "pointer",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "withheld": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      },
+      "gallery": {
+        "scope": "authorized TURN ZERO read",
+        "exactReturn": true,
+        "authorizedLabel": true,
+        "differentPermissionRefused": true,
+        "alteredRefused": true,
+        "expiredRefused": true,
+        "revokedRefused": true,
+        "wrongViewRefused": true,
+        "privateIdentifiersDisplayed": false
+      },
+      "seams": {
+        "offices": [
+          "Near Monitor S-E-A-M",
+          "OVER ACROSS Table S-E-A-M through FIVE"
+        ],
+        "independentFiles": true,
+        "commonForwardLight": false,
+        "reconciliation": null,
+        "debit": null
+      },
+      "finitePassage": null,
+      "measuredRoad": {
+        "wall": [
+          {
+            "signed": 0.5095369438693389,
+            "status": "outside_interval",
+            "address": 2.8201097736831406,
+            "segment": 0,
+            "parameter": 3.925132464021808,
+            "point": [
+              4.8016884898553664,
+              3.2407958855428967,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              0.9504221224638416,
+              1.5351989713857241
+            ]
+          },
+          {
+            "signed": 0.49513095854931843,
+            "status": "outside_interval",
+            "address": 2.880919072686874,
+            "segment": 1,
+            "parameter": 3.0102400797105493,
+            "point": [
+              5.023943832294169,
+              2.689552902220819,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.0059859580735422,
+              1.3973882255552048
+            ]
+          },
+          {
+            "signed": 0.4427683812057306,
+            "status": "outside_interval",
+            "address": 3.051874383577265,
+            "segment": 2,
+            "parameter": 2.247974651827872,
+            "point": [
+              5.194739238552115,
+              2.2659420758162296,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.0486848096380288,
+              1.2914855189540575
+            ]
+          },
+          {
+            "signed": 0.35549830380218084,
+            "status": "outside_interval",
+            "address": 3.2720147422321797,
+            "segment": 3,
+            "parameter": 1.5543357323108058,
+            "point": [
+              5.327842730782512,
+              1.9358156305188658,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.081960682695628,
+              1.2089539076297164
+            ]
+          },
+          {
+            "signed": 0.24117921668430187,
+            "status": "outside_face",
+            "address": 3.460716586262873,
+            "segment": 4,
+            "parameter": 0.8170911875519747,
+            "point": [
+              5.41445822406492,
+              1.720989825231172,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.10361455601623,
+              1.155247456307793
+            ]
+          }
+        ],
+        "two": [
+          {
+            "signed": 0.6779148379115469,
+            "status": "outside_interval",
+            "address": 3.4211711624526733,
+            "segment": 0,
+            "parameter": 4.761711802863674,
+            "point": [
+              5.185689636175361,
+              3.4199981092833207,
+              -0.5737319203822837
+            ],
+            "inside": true,
+            "uv": [
+              0.37655834633893265,
+              0.9474995273208302
+            ]
+          },
+          {
+            "signed": 0.7158920178193258,
+            "status": "outside_interval",
+            "address": 3.277396055649679,
+            "segment": 1,
+            "parameter": 3.5621576769024275,
+            "point": [
+              5.310868664913433,
+              2.703367089833042,
+              -0.7267285110621489
+            ],
+            "inside": true,
+            "uv": [
+              0.42597857625257046,
+              0.7683417724582605
+            ]
+          },
+          {
+            "signed": 0.6989861638481307,
+            "status": "outside_interval",
+            "address": 3.322117331246803,
+            "segment": 2,
+            "parameter": 2.6241266625235786,
+            "point": [
+              5.398187705701932,
+              2.20347877907919,
+              -0.8334517831369812
+            ],
+            "inside": true,
+            "uv": [
+              0.46045181921593825,
+              0.6433696947697976
+            ]
+          },
+          {
+            "signed": 0.6274921264095416,
+            "status": "outside_interval",
+            "address": 3.455106759731973,
+            "segment": 3,
+            "parameter": 1.809173402599625,
+            "point": [
+              5.460331770790478,
+              1.8477133991578207,
+              -0.9094056404674254
+            ],
+            "inside": true,
+            "uv": [
+              0.48498607240039304,
+              0.5544283497894552
+            ]
+          },
+          {
+            "signed": 0.5077499390312827,
+            "status": "inside",
+            "address": 3.592112571238583,
+            "segment": 4,
+            "parameter": 0.9999999999999998,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "above_wall": 0.53,
+        "through_along": null
+      }
+    },
+    {
+      "input": "touch",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "withheld": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      },
+      "gallery": {
+        "scope": "authorized TURN ZERO read",
+        "exactReturn": true,
+        "authorizedLabel": true,
+        "differentPermissionRefused": true,
+        "alteredRefused": true,
+        "expiredRefused": true,
+        "revokedRefused": true,
+        "wrongViewRefused": true,
+        "privateIdentifiersDisplayed": false
+      },
+      "seams": {
+        "offices": [
+          "Near Monitor S-E-A-M",
+          "OVER ACROSS Table S-E-A-M through FIVE"
+        ],
+        "independentFiles": true,
+        "commonForwardLight": false,
+        "reconciliation": null,
+        "debit": null
+      },
+      "finitePassage": null,
+      "measuredRoad": {
+        "wall": [
+          {
+            "signed": 0.5095369438693389,
+            "status": "outside_interval",
+            "address": 2.8201097736831406,
+            "segment": 0,
+            "parameter": 3.925132464021808,
+            "point": [
+              4.8016884898553664,
+              3.2407958855428967,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              0.9504221224638416,
+              1.5351989713857241
+            ]
+          },
+          {
+            "signed": 0.49513095854931843,
+            "status": "outside_interval",
+            "address": 2.880919072686874,
+            "segment": 1,
+            "parameter": 3.0102400797105493,
+            "point": [
+              5.023943832294169,
+              2.689552902220819,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.0059859580735422,
+              1.3973882255552048
+            ]
+          },
+          {
+            "signed": 0.4427683812057306,
+            "status": "outside_interval",
+            "address": 3.051874383577265,
+            "segment": 2,
+            "parameter": 2.247974651827872,
+            "point": [
+              5.194739238552115,
+              2.2659420758162296,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.0486848096380288,
+              1.2914855189540575
+            ]
+          },
+          {
+            "signed": 0.35549830380218084,
+            "status": "outside_interval",
+            "address": 3.2720147422321797,
+            "segment": 3,
+            "parameter": 1.5543357323108058,
+            "point": [
+              5.327842730782512,
+              1.9358156305188658,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.081960682695628,
+              1.2089539076297164
+            ]
+          },
+          {
+            "signed": 0.24117921668430187,
+            "status": "outside_face",
+            "address": 3.460716586262873,
+            "segment": 4,
+            "parameter": 0.8170911875519747,
+            "point": [
+              5.41445822406492,
+              1.720989825231172,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.10361455601623,
+              1.155247456307793
+            ]
+          }
+        ],
+        "two": [
+          {
+            "signed": 0.6779148379115469,
+            "status": "outside_interval",
+            "address": 3.4211711624526733,
+            "segment": 0,
+            "parameter": 4.761711802863674,
+            "point": [
+              5.185689636175361,
+              3.4199981092833207,
+              -0.5737319203822837
+            ],
+            "inside": true,
+            "uv": [
+              0.37655834633893265,
+              0.9474995273208302
+            ]
+          },
+          {
+            "signed": 0.7158920178193258,
+            "status": "outside_interval",
+            "address": 3.277396055649679,
+            "segment": 1,
+            "parameter": 3.5621576769024275,
+            "point": [
+              5.310868664913433,
+              2.703367089833042,
+              -0.7267285110621489
+            ],
+            "inside": true,
+            "uv": [
+              0.42597857625257046,
+              0.7683417724582605
+            ]
+          },
+          {
+            "signed": 0.6989861638481307,
+            "status": "outside_interval",
+            "address": 3.322117331246803,
+            "segment": 2,
+            "parameter": 2.6241266625235786,
+            "point": [
+              5.398187705701932,
+              2.20347877907919,
+              -0.8334517831369812
+            ],
+            "inside": true,
+            "uv": [
+              0.46045181921593825,
+              0.6433696947697976
+            ]
+          },
+          {
+            "signed": 0.6274921264095416,
+            "status": "outside_interval",
+            "address": 3.455106759731973,
+            "segment": 3,
+            "parameter": 1.809173402599625,
+            "point": [
+              5.460331770790478,
+              1.8477133991578207,
+              -0.9094056404674254
+            ],
+            "inside": true,
+            "uv": [
+              0.48498607240039304,
+              0.5544283497894552
+            ]
+          },
+          {
+            "signed": 0.5077499390312827,
+            "status": "inside",
+            "address": 3.592112571238583,
+            "segment": 4,
+            "parameter": 0.9999999999999998,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "above_wall": 0.53,
+        "through_along": null
+      }
+    },
+    {
+      "input": "keyboard",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "withheld": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      },
+      "gallery": {
+        "scope": "authorized TURN ZERO read",
+        "exactReturn": true,
+        "authorizedLabel": true,
+        "differentPermissionRefused": true,
+        "alteredRefused": true,
+        "expiredRefused": true,
+        "revokedRefused": true,
+        "wrongViewRefused": true,
+        "privateIdentifiersDisplayed": false
+      },
+      "seams": {
+        "offices": [
+          "Near Monitor S-E-A-M",
+          "OVER ACROSS Table S-E-A-M through FIVE"
+        ],
+        "independentFiles": true,
+        "commonForwardLight": false,
+        "reconciliation": null,
+        "debit": null
+      },
+      "finitePassage": null,
+      "measuredRoad": {
+        "wall": [
+          {
+            "signed": 0.5095369438693389,
+            "status": "outside_interval",
+            "address": 2.8201097736831406,
+            "segment": 0,
+            "parameter": 3.925132464021808,
+            "point": [
+              4.8016884898553664,
+              3.2407958855428967,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              0.9504221224638416,
+              1.5351989713857241
+            ]
+          },
+          {
+            "signed": 0.49513095854931843,
+            "status": "outside_interval",
+            "address": 2.880919072686874,
+            "segment": 1,
+            "parameter": 3.0102400797105493,
+            "point": [
+              5.023943832294169,
+              2.689552902220819,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.0059859580735422,
+              1.3973882255552048
+            ]
+          },
+          {
+            "signed": 0.4427683812057306,
+            "status": "outside_interval",
+            "address": 3.051874383577265,
+            "segment": 2,
+            "parameter": 2.247974651827872,
+            "point": [
+              5.194739238552115,
+              2.2659420758162296,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.0486848096380288,
+              1.2914855189540575
+            ]
+          },
+          {
+            "signed": 0.35549830380218084,
+            "status": "outside_interval",
+            "address": 3.2720147422321797,
+            "segment": 3,
+            "parameter": 1.5543357323108058,
+            "point": [
+              5.327842730782512,
+              1.9358156305188658,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.081960682695628,
+              1.2089539076297164
+            ]
+          },
+          {
+            "signed": 0.24117921668430187,
+            "status": "outside_face",
+            "address": 3.460716586262873,
+            "segment": 4,
+            "parameter": 0.8170911875519747,
+            "point": [
+              5.41445822406492,
+              1.720989825231172,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.10361455601623,
+              1.155247456307793
+            ]
+          }
+        ],
+        "two": [
+          {
+            "signed": 0.6779148379115469,
+            "status": "outside_interval",
+            "address": 3.4211711624526733,
+            "segment": 0,
+            "parameter": 4.761711802863674,
+            "point": [
+              5.185689636175361,
+              3.4199981092833207,
+              -0.5737319203822837
+            ],
+            "inside": true,
+            "uv": [
+              0.37655834633893265,
+              0.9474995273208302
+            ]
+          },
+          {
+            "signed": 0.7158920178193258,
+            "status": "outside_interval",
+            "address": 3.277396055649679,
+            "segment": 1,
+            "parameter": 3.5621576769024275,
+            "point": [
+              5.310868664913433,
+              2.703367089833042,
+              -0.7267285110621489
+            ],
+            "inside": true,
+            "uv": [
+              0.42597857625257046,
+              0.7683417724582605
+            ]
+          },
+          {
+            "signed": 0.6989861638481307,
+            "status": "outside_interval",
+            "address": 3.322117331246803,
+            "segment": 2,
+            "parameter": 2.6241266625235786,
+            "point": [
+              5.398187705701932,
+              2.20347877907919,
+              -0.8334517831369812
+            ],
+            "inside": true,
+            "uv": [
+              0.46045181921593825,
+              0.6433696947697976
+            ]
+          },
+          {
+            "signed": 0.6274921264095416,
+            "status": "outside_interval",
+            "address": 3.455106759731973,
+            "segment": 3,
+            "parameter": 1.809173402599625,
+            "point": [
+              5.460331770790478,
+              1.8477133991578207,
+              -0.9094056404674254
+            ],
+            "inside": true,
+            "uv": [
+              0.48498607240039304,
+              0.5544283497894552
+            ]
+          },
+          {
+            "signed": 0.5077499390312827,
+            "status": "inside",
+            "address": 3.592112571238583,
+            "segment": 4,
+            "parameter": 0.9999999999999998,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "above_wall": 0.53,
+        "through_along": null
+      }
+    }
+  ],
+  "acquiredGauge": [
+    {
+      "direction": "forward",
+      "displacement": 3.125e-05,
+      "turn": 1,
+      "phase": 0,
+      "stationArrival": null,
+      "exactReturn": true
+    },
+    {
+      "direction": "reverse",
+      "displacement": -3.1250000000149214e-05,
+      "turn": 1,
+      "phase": 0,
+      "stationArrival": null,
+      "exactReturn": true
+    }
+  ],
+  "mix": {
+    "command": "mix precommit --timeout 240000",
+    "tests": 690,
+    "failures": 0,
+    "skipped": 1
+  }
+}
