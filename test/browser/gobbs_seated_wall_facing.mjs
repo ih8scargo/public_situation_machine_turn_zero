@@ -116,6 +116,20 @@ try {
   assert.match(await coursePanel.textContent(), /Medium Bump/)
   assert.match(await coursePanel.textContent(), /installed support held/)
   assert.match(await coursePanel.textContent(), /PENDING UN-BUTTONING/)
+  const signedPoint = point => point.map(n => Number(n.toFixed(6))).join(", ")
+  const signedInterval = ends => ends.map(signedPoint).join(" → ")
+  const inspectSquareLabels = async current => {
+    const labels = coursePanel.locator("[data-receiving-course-squares]")
+    const projectioning = labels.locator('dt').getByText("Projectioning Square", {exact: true})
+      .locator("xpath=following-sibling::dd[1]")
+    const projected = current.squares.projectioning
+    const diagonal = signedInterval([projected.signed[0], projected.signed[2]])
+    assert.equal(await projectioning.textContent(), `Signed diagonal ${diagonal} · ${projected.source}`)
+    assert.ok(!(await projectioning.textContent()).includes(signedPoint(current.regard.center)))
+    const here = labels.locator('dt').getByText("HERE", {exact: true}).locator("xpath=following-sibling::dd[1]")
+    assert.equal(await here.textContent(), `Lower Wall seam ${signedInterval(current.squares.here.lower_wall_seam)}`)
+  }
+  await inspectSquareLabels(course)
 
   assert.equal(course.binding.reference, wall.reference)
   assert.equal(course.binding.frame, a.frame)
@@ -153,6 +167,7 @@ try {
   const reciprocalOpening = await local("B")
   const b = reciprocalOpening.wall_facing
   const reciprocalCourse = reciprocalOpening.receiving_course
+  await inspectSquareLabels(reciprocalCourse)
   assert.equal(b.reference, wall.reference)
   assert.deepEqual(b.wedge, wall.wedge)
   pointNear(b.pivot.pivot, pointB(wall.pivot.pivot))
@@ -302,7 +317,8 @@ try {
       inverse: true, exactReturnAndReload: true},
     controls: {unelected: true, foreignReference: true, reversedElection: true, alteredInvitation: true, chartInverse: true,
       exactReturn: true, reload: true, changedPhaseRefused: true, unarmedCrossRefused: true,
-      reverseSweepRefused: true, repeatedReceiptRefused: true, returnedHailingHasSameOccurrence: true},
+      reverseSweepRefused: true, repeatedReceiptRefused: true, returnedHailingHasSameOccurrence: true,
+      distinctSquareLabels: true},
     reciprocal: {issuing: issuing.order, receiving: receiving.order, authoredAppointments: issuing.appointments,
       condition: issuing.condition, stringingExtent: issuing.accounts.stringing.extent,
       selectedJ06: issuing.accounts.selected_j06, footingCourses: receiving.footing_courses},

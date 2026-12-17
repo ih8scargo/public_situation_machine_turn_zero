@@ -428,12 +428,13 @@ export class AtRestConjoint {
       `${comparison.distinctContacts} contacts · nearest ${comparison.nearest.residual.toFixed(6)} u` : "Unavailable"
     const wall = positions.walls.wall[0]
     const rule = regard.condition
+    const projectedSquare = course.squares.projectioning
     const pending = this.appliance.context.restep.pending_buttoning
     const rows = [
       ["Current Standing", `TURN ${binding.turn} · ${binding.phase.office} SEVENTH · ${facing.file.id}`],
       ["Receiving Bar", `${bar.extent} u · station ${bar.station} of ${bar.station_limit} · authored Road ${contact(bar.road_comparison)}`],
       ["STANDING UP FROM WITHIN", `Wall ${wall?.status === "outside_face" ? "crossing outside finite face" : wall?.status || "unavailable"} · saved TWO ${positions.walls.two[0]?.status || "unavailable"}`],
-      ["FROM WITHIN", `My saved TWO · elected FOUR/WEDGE · ONE → TWO · View ${course.chart}`],
+      ["FROM WITHIN", `My saved TWO at ${point(regard.center)} · elected FOUR/WEDGE · ONE → TWO · View ${course.chart}`],
       ["WITHIN HERE", `FIVE · local far side ${interval(course.squares.there.table?.over_across)} · authorized counterpart unavailable in this local Regard`],
       ["Little ROUNDING Footings", "FROM WITHIN and ALONGSIDE WITH TOWARD · installed support held"],
       ["THROUGH ALONG", interval(positions.forward)],
@@ -458,10 +459,10 @@ export class AtRestConjoint {
       order.append(item)
     }
     writeRows(squares, [
-      ["HERE", `Near Monitor S-E-A-M ${interval(course.squares.here.monitor_seam)}`],
+      ["HERE", `Lower Wall seam ${interval(course.squares.here.lower_wall_seam)}`],
       ["THERE", "Far side of my Table · separate reciprocal Tuple Ship through a current private grant"],
       ["Real Groundward HERE", point(course.squares.groundward_here.origin)],
-      ["Projectioning Square", point(regard.center)],
+      ["Projectioning Square", `Signed diagonal ${interval([projectedSquare.signed[0], projectedSquare.signed[2]])} · ${projectedSquare.source}`],
       ["Airiness Gauge", `Fixed comparison ${contact(gauge.road_comparison)} · measured arrival held`],
       ["Bounded receiving sequence", sequence.bound_intervals ? interval(sequence.bound_intervals) : sequence.missing]
     ])
