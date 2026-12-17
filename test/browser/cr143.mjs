@@ -297,7 +297,7 @@ try {
   const selectedLayouts=requestedLayout ? layouts.filter(([, ,name])=>name===requestedLayout) : layouts
   if(requestedLayout) assert.equal(selectedLayouts.length,1,"Unknown isolated layout")
   const results=resume?[]:[await check(fixture.visitor,0,layouts[0]),await check(fixture.successor,1,layouts[0])]
-  for(const layout of resume?[layouts[2]]:selectedLayouts){
+  for(const layout of resume?(requestedLayout?selectedLayouts:[layouts[2]]):selectedLayouts){
     console.log(layout[2])
     results.push(await check(fixture.teacher,2,layout))
   }
