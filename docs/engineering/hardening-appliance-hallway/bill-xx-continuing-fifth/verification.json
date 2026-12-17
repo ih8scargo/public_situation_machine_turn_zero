@@ -1,0 +1,199 @@
+{
+  "executable": "4755bcd410e8c4656eff32621c1bfae67718adc1",
+  "seal": "1f95164df67226c62d0a96a0f03a3fb9887fdae8",
+  "independent_witness_origin": "aa0b21928db1e0f94eb133dd0047157b08d7ee8d",
+  "matrix": {
+    "phases": [
+      {
+        "turn": 1,
+        "phase": "confirmed",
+        "opening": 1,
+        "fifthPoint": null
+      },
+      {
+        "turn": 2,
+        "phase": "retained",
+        "opening": 1,
+        "fifthPoint": null
+      },
+      {
+        "turn": 3,
+        "phase": "retained",
+        "opening": 1,
+        "fifthPoint": null
+      },
+      {
+        "turn": 4,
+        "phase": "retained",
+        "opening": 1,
+        "fifthPoint": null
+      },
+      {
+        "turn": 5,
+        "phase": "confirmed",
+        "opening": 5,
+        "fifthPoint": null
+      },
+      {
+        "turn": 6,
+        "phase": "retained",
+        "opening": 5,
+        "fifthPoint": null
+      }
+    ],
+    "native_cabinet_comparison": true,
+    "refusals": {
+      "wrong_holding": true,
+      "wrong_turn": true,
+      "reciprocal_writer": true,
+      "stale_regarding": true,
+      "withdrawn_confirmation": true,
+      "changed_term": true,
+      "duplicate_confirmation": true,
+      "altered_receipt": true,
+      "duplicate_occurrence": true
+    }
+  },
+  "bill_math": {
+    "receiver": [
+      "rooming:pretend/01/pocketing/02",
+      [
+        0.125,
+        -0.25
+      ]
+    ],
+    "center": [
+      5.47461489900086,
+      1.58,
+      -0.926862797169005
+    ],
+    "opening_occasion": 19,
+    "axes": [
+      [
+        -0.19143216076761155,
+        0.0,
+        -0.9815058470655402
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.9815058470655402,
+        0.0,
+        -0.19143216076761155
+      ]
+    ],
+    "ordered_offsets": [
+      [
+        -2.0,
+        -2.0,
+        0.0
+      ],
+      [
+        2.0,
+        -2.0,
+        0.0
+      ],
+      [
+        2.0,
+        2.0,
+        0.0
+      ],
+      [
+        -2.0,
+        2.0,
+        0.0
+      ]
+    ],
+    "ordered_lengths": [
+      3.9999999999999996,
+      4.0,
+      3.9999999999999996,
+      4.0,
+      5.656854249492381,
+      5.656854249492381
+    ],
+    "structural_fifth": [
+      8.0,
+      4.414213562373095,
+      -0.5857864376269051
+    ],
+    "structural_fifth_gap": 3.811386822211374,
+    "actual_fifth": null,
+    "common_terminal": [
+      5.47461489900086,
+      1.5799999999999998,
+      -0.9268627971690049
+    ],
+    "road_terminal_direction_difference_degrees": 64.0269996727848,
+    "developed": 0.06765111472438161,
+    "ordered_reservation": 37,
+    "signed_departure": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "ninth_center_uv": [
+      0.5,
+      0.5
+    ],
+    "ninth_normal_cosine": 0.8139018296390393,
+    "camera": [
+      6,
+      6,
+      -2
+    ],
+    "coil_samples": 145,
+    "coil_inverse_residual": 7.195067539997724E-16,
+    "straight_cloth_rail": {
+      "length": 0.96,
+      "source": "sail-cloth:acquisitions/1-to-3",
+      "endpoints": [
+        [
+          2.52,
+          1.81,
+          -3.4899999999999998
+        ],
+        [
+          3.48,
+          1.81,
+          -3.4899999999999998
+        ]
+      ]
+    },
+    "pointingable": {
+      "extent": 0.5,
+      "origin": [
+        3,
+        2.4,
+        -1
+      ],
+      "outComparison": [
+        [
+          3,
+          2.4,
+          -1
+        ],
+        [
+          3.0,
+          2.7535533905932734,
+          -0.6464466094067259
+        ]
+      ],
+      "source": "CivicInstrument.source/0 · Cross; Computatorium.axes/0 · OUT; responsive-registration.json#/pointer"
+    }
+  },
+  "focused_exunit": {
+    "tests": 23,
+    "failures": 0,
+    "seed": 572
+  },
+  "archived_finite": {
+    "rows": 48,
+    "comparisons": 8969,
+    "byte_identical": true
+  },
+  "connected_scope": "Attributed sealed Gobbs and independent Earline Returns. Bill did not repeat the browser qualification."
+}

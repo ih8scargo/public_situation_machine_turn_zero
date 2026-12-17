@@ -238,3 +238,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ### Bill Green the Twentieth · Continuing FIFTH and Public Field Inspectioning
 
 [Receiving Return](bill-xx-continuing-fifth/receiving.md) · [Human-delivered commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7791264913) · [Invariants entry](../../architecture/constitutional-invariants/rounds/bill-xx-continuing-fifth/entry.json).
+
+[Retained FIFTH interim](bill-xx-continuing-fifth/interim.md) · [Numerical verification](bill-xx-continuing-fifth/verification.json) · [Bounded Public Field findings](bill-xx-continuing-fifth/public-field.md) · [Synthetic event controls](bill-xx-continuing-fifth/public-field.mjs).
