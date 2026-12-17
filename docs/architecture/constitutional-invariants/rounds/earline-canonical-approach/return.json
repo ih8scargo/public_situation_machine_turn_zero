@@ -1,0 +1,610 @@
+{
+  "entry": {
+    "commit": "96727cdef422a6bd91a575485c70438eccf837ae",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-canonical-approach/entry.json"
+  },
+  "candidate": "489a06317ece748086fe21bf76e3d0921127a73b",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-canonical-approach/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-canonical-approach/README.md",
+    "docs/engineering/hardening-appliance-hallway/earline-canonical-approach/interim.md",
+    "docs/engineering/hardening-appliance-hallway/earline-canonical-approach/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/earline-canonical-approach/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "eb2426da63f5347131c688d4ef94bf3bd00779f3",
+    "profile": "Earline documentation with separate exact Gobbs executable and isolated synthetic ordinary replay"
+  },
+  "register": {
+    "commit": "489a06317ece748086fe21bf76e3d0921127a73b",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Existing eight surveyed Door sources and same-TURN Gallery returns preserved."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Square axle coupon and prepared signed PINNING preserved. Loaded support remains held."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Existing Sounding measurement, prepared RE-SOUNDING and elected refashioning remain distinct. Acquired operative Tone remains held."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Originating HERE and reciprocal signed Interpolationing sources remain available in their exact scope."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Prepared ONE/ONE, separate signed locative receipt and held material consequence keep distinct states."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Ordinary Profile, drafted custody, voluntary grants and no public capture or integration."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Existing 512-cell geometry and signed partners survive. Functional office and acquired material remain distinct."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Native projection and exact chart preserve seated Regard. Original signed Screen and mounted finite Width remain held."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Existing source and authorization continue unchanged in this documentary inspection."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Exact Receiving and Interim branch checkpoints and #37 posts read back. No hosted application release.",
+      "evidence": {
+        "commit": "489a06317ece748086fe21bf76e3d0921127a73b",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-canonical-approach/verification.json"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Native census resolves 512 addresses and 3,072 faces, checks matching partners and signed inverse. Exact cards, locative guards, Motor, Filing and prepared assembly source addresses carried.",
+      "evidence": {
+        "commit": "489a06317ece748086fe21bf76e3d0921127a73b",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-canonical-approach/verification.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Inherited local conformity through Eighteenth and 31 focused tests at the Gobbs executable. The exact Gobbs predecessor has its own fresh browser postflight.",
+      "evidence": {
+        "commit": "489a06317ece748086fe21bf76e3d0921127a73b",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-canonical-approach/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact connected baseline first-TURN, dense and genuine short Swirl, rear Door Regard and Return, ROOMING/01 reopen, local camera, first signed edit, 39/20 Teacher–Student and Framing/NEXT tests.",
+      "evidence": {
+        "commit": "489a06317ece748086fe21bf76e3d0921127a73b",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-canonical-approach/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The protected sources and assurance files are preserved. Historical workshop, Motor, Groundward and corresponding Field archive inspected at exact referenced heads.",
+      "evidence": {
+        "commit": "489a06317ece748086fe21bf76e3d0921127a73b",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-canonical-approach/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended",
+    "No mounted or acquired fit, actual material, receipt, Tone, occupancy or consequential advancement",
+    "No public capture or persistence, integration, deployment, release or Human acceptance"
+  ]
+}
