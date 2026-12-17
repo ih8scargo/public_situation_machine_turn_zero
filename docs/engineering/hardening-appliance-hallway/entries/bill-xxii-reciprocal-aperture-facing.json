@@ -1,0 +1,35 @@
+{
+  "office": "Bill XXII · reciprocal prepared Aperture Facing",
+  "authority": {
+    "commit": "64542d7ea14336d8914d63acb7d2f9cb12a27279",
+    "path": "docs/engineering/hardening-appliance-hallway/addenda/conjoint-reciprocal-aperture-pivoting-and-0605-retreading-2026-12-17.md"
+  },
+  "antecedent": "be0cd4ed23b605a3186f7b1791dde7651e415f1c",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-47",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_opening.ex",
+        "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+      ],
+      "affordmenting": "Read-only owner-local prepared aperture registration and finite ordered Facing/Return through existing NINTH.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing, development integration, deployment, release and Human acceptance remain held.",
+    "The independent owner origins, prepared Holding ZEROs, old .605 u parallel adverse, nil prospective value and zero new occupancy remain protected.",
+    "No material advance, receipt, mounted or occupied support, actual PINNING, Tone or additional validation gate.",
+    "The separate R1–R6 and TEN fitments retain their filed scope."
+  ]
+}
