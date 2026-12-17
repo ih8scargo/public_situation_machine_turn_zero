@@ -1,0 +1,64 @@
+{
+  "office": "Gobbs · Needle, HERE HERE and PINNING through ZERO",
+  "authority": {
+    "commit": "51a012cc6cb63b99d4e8876284b5e8b7e0c3442d",
+    "path": "docs/correspondencing/conjoint-needle-motor-cards-here-here-pinning-three-pack-2026-12-17.md"
+  },
+  "antecedent": "aea0a3b50bbd546fc4978b18707dd01929997ab0",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-03",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_wall_facing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex"
+      ],
+      "affordmenting": "Carry the signed Rooming and particular elected Pocketing into the fixed prepared File and comparison.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-16",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/zeroeth_issuing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/same_needle_assembly.ex"
+      ],
+      "affordmenting": "Read the exact authored preceding and current File, occurrence and PINNING under the existing authorization and TURN.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-48",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Support elected contextual HERE HERE re-reference and exact Return at the same signed former comparison.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-54",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/same_needle_assembly.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-roundabout.js"
+      ],
+      "affordmenting": "Read the native finite section, Needle and adverse witnesses without introducing a writer or acquired material.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Mounted conjoint Ray/Light WIDTH, original installed Screen, fitted common XT opening, loaded axle/FT/TF, functional HALF/WEDGE and exact face/interface/Stitch, disk through ZERO, loaded sacral/FIVE/Back Wall/Sleeving, fitted support, Tip/FIVE/Toe and paired .01 remain held.",
+    "No inferred actual Footings, signed YT/OAG and Road-to-Gauge arrival, reciprocal EIGHTH, actual Tail PINNING, qualified Lanterning release, material reconciliation, receipt, Tone, occupancy, advancement, public capture, integration, deployment, release or Human acceptance.",
+    "Preserve one COB per Standing, native motor and writer, independent owners and single lawful history."
+  ]
+}
