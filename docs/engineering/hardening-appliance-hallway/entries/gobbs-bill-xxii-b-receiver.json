@@ -1,0 +1,33 @@
+{
+  "office": "Gobbs · independent B receiver preparation",
+  "authority": {
+    "commit": "3f1d16f40877f8f7fc3a1479e6a867ea5e0e0b4c",
+    "path": "docs/correspondencing/gobbs-bill-xxii-first-native-increments-2026-12-16.md"
+  },
+  "antecedent": "5ad2da100cee4f973a4f8c52fb0a02cfc4ea7e08",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-47",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex",
+        "lib/public_situation_machine_turn_zero/grounding.ex"
+      ],
+      "affordmenting": "One B-owned prepared receiver with its own signed source and exact grant.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "Finite Needle issuance, stock clipping, the two .01 operands, FIFTH and Doll Toe await their signed occurrence-bound inputs.",
+    "Two-Footing modeled support and ordinary R6 Treadmill-to-OAG arrival require their own evidence.",
+    "R5 actual B TWO election and receipt await Human Discussioning and appointment.",
+    "AT REST YELLOW; physical support, acquisition, integration, deployment, release and Human acceptance remain HELD. Human Furnishing remains suspended."
+  ]
+}
