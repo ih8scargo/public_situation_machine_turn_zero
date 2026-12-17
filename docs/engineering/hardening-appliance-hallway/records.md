@@ -358,4 +358,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · Needle, HERE HERE and the common PINNING through ZERO
 
-[Receiving Return](earline-needle-pinning/receiving.md) · [Interim Return](earline-needle-pinning/interim.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-needle-pinning/entry.json)
+[Receiving Return](earline-needle-pinning/receiving.md) · [Interim Return](earline-needle-pinning/interim.md) · [Independent Return](earline-needle-pinning/README.md) · [Verification](earline-needle-pinning/verification.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-needle-pinning/entry.json)

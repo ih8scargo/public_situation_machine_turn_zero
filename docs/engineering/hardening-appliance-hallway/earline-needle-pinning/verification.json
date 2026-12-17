@@ -1,0 +1,971 @@
+{
+  "commissioning": "51a012cc6cb63b99d4e8876284b5e8b7e0c3442d",
+  "gobbsExecutable": "841d310be37a206d4afc0d6e5d7bdfc0a94c93a8",
+  "gobbsInheritedVerifiedCloseout": "e012019b03c4c65053cc4a26961033ea5157498d",
+  "gobbsNextRoundAtReadback": {
+    "head": "aea0a3b50bbd546fc4978b18707dd01929997ab0",
+    "roleIssueComment": 7823508693,
+    "executableSuccessor": "unavailable at readback"
+  },
+  "billAssemblyRegister": "241d0bfda895bd7a710418bc80533b637cc9420c",
+  "billNextRoundReceivingComment": 7823528893,
+  "invariants": {
+    "entry": "aa74601b07ec9ab3341a67968303c5bef1cca86a",
+    "dependencies": 139,
+    "inheritedLocal": "passed through Eighteenth",
+    "gobbsInheritedBrowser": "reported passed in exact Gobbs closeout"
+  },
+  "hostedCheckpoints": {
+    "receiving": {
+      "commit": "63f186a12e3d473eb9f30bffae9d41a9eeb3b7ec",
+      "issueComment": 7823511096
+    },
+    "interim": {
+      "commit": "c61fbb4a76d05bba0b28c82c53f0df3b2c85e351",
+      "issueComment": 7823612275
+    }
+  },
+  "freshFullSuite": {
+    "tests": 693,
+    "failures": 0,
+    "skipped": 1
+  },
+  "freshBrowserBaseline": {
+    "canonicalApproach": [
+      "pointer",
+      "touch",
+      "keyboard"
+    ],
+    "camera": "passed",
+    "succession": {
+      "viewports": [
+        "1280x920",
+        "390x844",
+        "844x390"
+      ],
+      "result": "passed"
+    },
+    "independentlyAuthoredPrivateTeacherStudent": "39/20 passed"
+  },
+  "freshConnectedFileFraming": {
+    "entry": "test/browser/gobbs_seated_wall_facing.mjs",
+    "sourcedAssertions": [
+      "Folder, Holding, File, revision and TERM",
+      "TURN and prepared phase",
+      "predecessor, occasion, opening and Wall",
+      "ordered forward, reverse and reciprocal A/B",
+      "exact Return and guarded recipient viewing"
+    ],
+    "layoutResults": {
+      "pointer": {
+        "passingControls": [
+          "unelected",
+          "foreignReference",
+          "reversedElection",
+          "alteredInvitation",
+          "chartInverse",
+          "exactReturn",
+          "reload",
+          "changedPhaseRefused",
+          "unarmedCrossRefused",
+          "reverseSweepRefused",
+          "repeatedReceiptRefused",
+          "returnedHailingHasSameOccurrence",
+          "distinctSquareLabels",
+          "distinctProspectAndFinitePassage"
+        ],
+        "ordinaryAuthorization": {
+          "scope": "authorized TURN ZERO read",
+          "exactReturn": true,
+          "authorizedLabel": true,
+          "differentPermissionRefused": true,
+          "alteredRefused": true,
+          "expiredRefused": true,
+          "revokedRefused": true,
+          "wrongViewRefused": true,
+          "privateIdentifiersDisplayed": false
+        },
+        "footingCourses": [
+          "ALONGSIDE WITH TOWARD",
+          "FROM WITHIN"
+        ],
+        "preparedWall": {
+          "width": 4,
+          "inverseResidual": 0,
+          "neutralWall": "outside_face",
+          "savedTwo": "inside",
+          "throughAlong": null
+        },
+        "occupiedOrAcquired": {
+          "turn": 0,
+          "receipt": null,
+          "tail": null,
+          "occupied": 0,
+          "tone": null,
+          "mounted": null
+        },
+        "pairedSeams": {
+          "offices": [
+            "Near Monitor S-E-A-M",
+            "OVER ACROSS Table S-E-A-M through FIVE"
+          ],
+          "independentFiles": true,
+          "commonForwardLight": false,
+          "reconciliation": null,
+          "debit": null
+        },
+        "separateSignedGauge": [
+          {
+            "direction": "forward",
+            "displacement": 3.125e-05,
+            "turn": 1,
+            "phase": 0,
+            "stationArrival": null,
+            "exactReturn": true
+          },
+          {
+            "direction": "reverse",
+            "displacement": -3.1250000000149214e-05,
+            "turn": 1,
+            "phase": 0,
+            "stationArrival": null,
+            "exactReturn": true
+          }
+        ]
+      },
+      "touch": {
+        "passingControls": [
+          "unelected",
+          "foreignReference",
+          "reversedElection",
+          "alteredInvitation",
+          "chartInverse",
+          "exactReturn",
+          "reload",
+          "changedPhaseRefused",
+          "unarmedCrossRefused",
+          "reverseSweepRefused",
+          "repeatedReceiptRefused",
+          "returnedHailingHasSameOccurrence",
+          "distinctSquareLabels",
+          "distinctProspectAndFinitePassage"
+        ],
+        "ordinaryAuthorization": {
+          "scope": "authorized TURN ZERO read",
+          "exactReturn": true,
+          "authorizedLabel": true,
+          "differentPermissionRefused": true,
+          "alteredRefused": true,
+          "expiredRefused": true,
+          "revokedRefused": true,
+          "wrongViewRefused": true,
+          "privateIdentifiersDisplayed": false
+        },
+        "footingCourses": [
+          "ALONGSIDE WITH TOWARD",
+          "FROM WITHIN"
+        ],
+        "preparedWall": {
+          "width": 4,
+          "inverseResidual": 0,
+          "neutralWall": "outside_face",
+          "savedTwo": "inside",
+          "throughAlong": null
+        },
+        "occupiedOrAcquired": {
+          "turn": 0,
+          "receipt": null,
+          "tail": null,
+          "occupied": 0,
+          "tone": null,
+          "mounted": null
+        },
+        "pairedSeams": {
+          "offices": [
+            "Near Monitor S-E-A-M",
+            "OVER ACROSS Table S-E-A-M through FIVE"
+          ],
+          "independentFiles": true,
+          "commonForwardLight": false,
+          "reconciliation": null,
+          "debit": null
+        }
+      },
+      "keyboard": {
+        "passingControls": [
+          "unelected",
+          "foreignReference",
+          "reversedElection",
+          "alteredInvitation",
+          "chartInverse",
+          "exactReturn",
+          "reload",
+          "changedPhaseRefused",
+          "unarmedCrossRefused",
+          "reverseSweepRefused",
+          "repeatedReceiptRefused",
+          "returnedHailingHasSameOccurrence",
+          "distinctSquareLabels",
+          "distinctProspectAndFinitePassage"
+        ],
+        "ordinaryAuthorization": {
+          "scope": "authorized TURN ZERO read",
+          "exactReturn": true,
+          "authorizedLabel": true,
+          "differentPermissionRefused": true,
+          "alteredRefused": true,
+          "expiredRefused": true,
+          "revokedRefused": true,
+          "wrongViewRefused": true,
+          "privateIdentifiersDisplayed": false
+        },
+        "footingCourses": [
+          "ALONGSIDE WITH TOWARD",
+          "FROM WITHIN"
+        ],
+        "preparedWall": {
+          "width": 4,
+          "inverseResidual": 0,
+          "neutralWall": "outside_face",
+          "savedTwo": "inside",
+          "throughAlong": null
+        },
+        "occupiedOrAcquired": {
+          "turn": 0,
+          "receipt": null,
+          "tail": null,
+          "occupied": 0,
+          "tone": null,
+          "mounted": null
+        },
+        "pairedSeams": {
+          "offices": [
+            "Near Monitor S-E-A-M",
+            "OVER ACROSS Table S-E-A-M through FIVE"
+          ],
+          "independentFiles": true,
+          "commonForwardLight": false,
+          "reconciliation": null,
+          "debit": null
+        }
+      }
+    },
+    "setupCorrections": [
+      "Use distinct here-engaging and seated fixture output paths",
+      "Use a fresh database and cabinet per layout to start with the unelected Wall"
+    ]
+  },
+  "isolatedSignedCollar": {
+    "fixtureBase": "test/gobbs_first_xt_test.exs",
+    "passed": 4,
+    "separateFromConnectedPreparedFixture": true,
+    "sources": [
+      "Architecture.FirstXtLineage",
+      "Architecture.CollarRegistration",
+      "Architecture.AtRestStorybooking",
+      "Architecture.ProjectioningManifold.incidence/3"
+    ],
+    "method": "Use native ordered receiver corners; calculate the normal as unit((corner1 − corner0) × (corner3 − corner0)); take the signed dot products at each endpoint; separately query native transverse incidence.",
+    "cases": [
+      {
+        "case": "first",
+        "turn": 1,
+        "aperture": "rooming:pretend/01/pocketing/02",
+        "charts": {
+          "A": {
+            "reverse": {
+              "length": 6.0,
+              "origin": [
+                3.0,
+                8.4,
+                -3.0
+              ],
+              "terminal": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "signed_plane_start": -2.044113804110871,
+              "signed_plane_end": -2.044113804110871,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "forward": {
+              "length": 6.0,
+              "origin": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "terminal": [
+                3.0,
+                8.4,
+                -3.0
+              ],
+              "signed_plane_start": -2.044113804110871,
+              "signed_plane_end": -2.044113804110871,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "receiver_corners": [
+              [
+                5.8944009200959036,
+                -0.3700000000000001,
+                1.004509843714831
+              ],
+              [
+                5.1023217121751125,
+                -0.3700000000000001,
+                -2.9162822354930897
+              ],
+              [
+                5.1023217121751125,
+                3.63,
+                -2.9162822354930897
+              ],
+              [
+                5.8944009200959036,
+                3.63,
+                1.004509843714831
+              ]
+            ],
+            "receiver_inverse": 0.0,
+            "zero_to_one": [
+              [
+                3,
+                0,
+                -2
+              ],
+              [
+                3,
+                0,
+                -3
+              ]
+            ],
+            "shifted_yt": {
+              "length": 6.0,
+              "origin": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "terminal": [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ],
+              "signed_plane_start": 0.0,
+              "signed_plane_end": 0.0,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "direction_residual": 0.0,
+            "current_file_exact": true
+          },
+          "B": {
+            "reverse": {
+              "length": 6.0,
+              "origin": [
+                6.0,
+                2.0199999999999996,
+                -8.0
+              ],
+              "terminal": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "signed_plane_start": -2.0441138041108697,
+              "signed_plane_end": -2.0441138041108697,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "forward": {
+              "length": 6.0,
+              "origin": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "terminal": [
+                6.0,
+                2.0199999999999996,
+                -8.0
+              ],
+              "signed_plane_start": -2.0441138041108697,
+              "signed_plane_end": -2.0441138041108697,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "receiver_corners": [
+              [
+                8.894400920095904,
+                6.024509843714831,
+                0.77
+              ],
+              [
+                8.102321712175112,
+                2.10371776450691,
+                0.77
+              ],
+              [
+                8.102321712175112,
+                2.10371776450691,
+                -3.23
+              ],
+              [
+                8.894400920095904,
+                6.024509843714831,
+                -3.23
+              ]
+            ],
+            "receiver_inverse": 8.881784197001252e-16,
+            "zero_to_one": [
+              [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "shifted_yt": {
+              "length": 6.0,
+              "origin": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "terminal": [
+                8.498361316135508,
+                4.06411380411087,
+                -7.23
+              ],
+              "signed_plane_start": 0.0,
+              "signed_plane_end": 0.0,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "direction_residual": 0.0,
+            "current_file_exact": true
+          }
+        },
+        "predecessor": 0,
+        "changed_pin_refused": true,
+        "same_file_descriptor_and_custody": true,
+        "exact_needle_from_prior_toward": null
+      },
+      {
+        "case": "retained",
+        "turn": 2,
+        "aperture": "rooming:pretend/01/pocketing/02",
+        "charts": {
+          "A": {
+            "reverse": {
+              "length": 6.0,
+              "origin": [
+                3.0,
+                8.4,
+                -3.0
+              ],
+              "terminal": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "signed_plane_start": -2.044113804110871,
+              "signed_plane_end": -2.044113804110871,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "forward": {
+              "length": 6.0,
+              "origin": [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              "terminal": [
+                3.0,
+                8.4,
+                -3.0
+              ],
+              "signed_plane_start": -2.044113804110871,
+              "signed_plane_end": -2.044113804110871,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "receiver_corners": [
+              [
+                5.8944009200959036,
+                -0.3700000000000001,
+                1.004509843714831
+              ],
+              [
+                5.1023217121751125,
+                -0.3700000000000001,
+                -2.9162822354930897
+              ],
+              [
+                5.1023217121751125,
+                3.63,
+                -2.9162822354930897
+              ],
+              [
+                5.8944009200959036,
+                3.63,
+                1.004509843714831
+              ]
+            ],
+            "receiver_inverse": 0.0,
+            "zero_to_one": [
+              [
+                3,
+                0,
+                -2
+              ],
+              [
+                3,
+                0,
+                -3
+              ]
+            ],
+            "shifted_yt": {
+              "length": 6.0,
+              "origin": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "terminal": [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ],
+              "signed_plane_start": 0.0,
+              "signed_plane_end": 0.0,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "direction_residual": 0.0,
+            "current_file_exact": true
+          },
+          "B": {
+            "reverse": {
+              "length": 6.0,
+              "origin": [
+                6.0,
+                2.0199999999999996,
+                -8.0
+              ],
+              "terminal": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "signed_plane_start": -2.0441138041108697,
+              "signed_plane_end": -2.0441138041108697,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "forward": {
+              "length": 6.0,
+              "origin": [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              "terminal": [
+                6.0,
+                2.0199999999999996,
+                -8.0
+              ],
+              "signed_plane_start": -2.0441138041108697,
+              "signed_plane_end": -2.0441138041108697,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "receiver_corners": [
+              [
+                8.894400920095904,
+                6.024509843714831,
+                0.77
+              ],
+              [
+                8.102321712175112,
+                2.10371776450691,
+                0.77
+              ],
+              [
+                8.102321712175112,
+                2.10371776450691,
+                -3.23
+              ],
+              [
+                8.894400920095904,
+                6.024509843714831,
+                -3.23
+              ]
+            ],
+            "receiver_inverse": 8.881784197001252e-16,
+            "zero_to_one": [
+              [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "shifted_yt": {
+              "length": 6.0,
+              "origin": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "terminal": [
+                8.498361316135508,
+                4.06411380411087,
+                -7.23
+              ],
+              "signed_plane_start": 0.0,
+              "signed_plane_end": 0.0,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "direction_residual": 0.0,
+            "current_file_exact": true
+          }
+        },
+        "predecessor": 1,
+        "changed_pin_refused": true,
+        "same_file_descriptor_and_custody": true,
+        "exact_needle_from_prior_toward": true
+      },
+      {
+        "case": "fresh",
+        "turn": 2,
+        "aperture": "rooming:pretend/01/pocketing/02",
+        "charts": {
+          "A": {
+            "reverse": {
+              "length": 6.0,
+              "origin": [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ],
+              "terminal": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "signed_plane_start": 2.220446049250313e-16,
+              "signed_plane_end": 2.220446049250313e-16,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "forward": {
+              "length": 6.0,
+              "origin": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "terminal": [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ],
+              "signed_plane_start": 2.220446049250313e-16,
+              "signed_plane_end": 2.220446049250313e-16,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "receiver_corners": [
+              [
+                4.198419543505542,
+                -0.3700000000000001,
+                0.5640320215724752
+              ],
+              [
+                6.798303088765474,
+                -0.3700000000000001,
+                -2.475804413350734
+              ],
+              [
+                6.798303088765474,
+                3.63,
+                -2.475804413350734
+              ],
+              [
+                4.198419543505542,
+                3.63,
+                0.5640320215724752
+              ]
+            ],
+            "receiver_inverse": 0.0,
+            "zero_to_one": [
+              [
+                3,
+                0,
+                -2
+              ],
+              [
+                3,
+                0,
+                -3
+              ]
+            ],
+            "shifted_yt": {
+              "length": 6.0,
+              "origin": [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              "terminal": [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ],
+              "signed_plane_start": 2.220446049250313e-16,
+              "signed_plane_end": 2.220446049250313e-16,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "direction_residual": 0.0,
+            "current_file_exact": true
+          },
+          "B": {
+            "reverse": {
+              "length": 6.0,
+              "origin": [
+                8.498361316135508,
+                4.06411380411087,
+                -7.23
+              ],
+              "terminal": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "signed_plane_start": 0.0,
+              "signed_plane_end": 0.0,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "forward": {
+              "length": 6.0,
+              "origin": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "terminal": [
+                8.498361316135508,
+                4.06411380411087,
+                -7.23
+              ],
+              "signed_plane_start": 0.0,
+              "signed_plane_end": 0.0,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "receiver_corners": [
+              [
+                7.198419543505542,
+                5.584032021572475,
+                0.77
+              ],
+              [
+                9.798303088765474,
+                2.5441955866492654,
+                0.77
+              ],
+              [
+                9.798303088765474,
+                2.5441955866492654,
+                -3.23
+              ],
+              [
+                7.198419543505542,
+                5.584032021572475,
+                -3.23
+              ]
+            ],
+            "receiver_inverse": 2.220446049250313e-16,
+            "zero_to_one": [
+              [
+                6.0,
+                3.0199999999999996,
+                0.3999999999999999
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                0.3999999999999999
+              ]
+            ],
+            "shifted_yt": {
+              "length": 6.0,
+              "origin": [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              "terminal": [
+                8.498361316135508,
+                4.06411380411087,
+                -7.23
+              ],
+              "signed_plane_start": 0.0,
+              "signed_plane_end": 0.0,
+              "normal_dot_vector": 0.0,
+              "native_transverse_hit": null
+            },
+            "direction_residual": 0.0,
+            "current_file_exact": true
+          }
+        },
+        "predecessor": 1,
+        "changed_pin_refused": true,
+        "same_file_descriptor_and_custody": true,
+        "exact_needle_from_prior_toward": true
+      }
+    ]
+  },
+  "fixedGeometry": {
+    "body": {
+      "standing": [
+        "MEDIUM CASE",
+        "MEDIUM SHOE",
+        "STEADY PLUS STEADY"
+      ],
+      "groundward": [
+        3,
+        0,
+        -3
+      ],
+      "sacral": [
+        3,
+        1.0999999999999999,
+        -3.175
+      ],
+      "seat": [
+        3,
+        1,
+        -3
+      ]
+    },
+    "workshop": {
+      "offset": {
+        "from": "current-tunnel",
+        "registration": "candidate_not_physical_correspondence",
+        "toward": "prospective-ceiling",
+        "parameter_separation_degrees": 180.0,
+        "vector": [
+          2.5999999999999996,
+          1,
+          0
+        ]
+      },
+      "fixed": {
+        "here": [
+          [
+            -0.7,
+            0,
+            -0.7
+          ],
+          [
+            0.7,
+            0,
+            -0.7
+          ],
+          [
+            0.7,
+            0,
+            0.7
+          ],
+          [
+            -0.7,
+            0,
+            0.7
+          ]
+        ],
+        "landinging": {
+          "center": [
+            0,
+            0,
+            0
+          ],
+          "radius": 0.48
+        }
+      },
+      "reference_arc": {
+        "from": [
+          0.85,
+          -0.55,
+          0.0
+        ],
+        "toward": [
+          -0.85,
+          -2.05,
+          3.1228493378257504e-16
+        ],
+        "address_count": 145,
+        "developed": 8.150282364316192
+      },
+      "folds_and_localities_retaining_both": 30,
+      "surveyed": [
+        {
+          "reference": "prospective-ceiling",
+          "parameter_degrees": 90.0,
+          "reference_gap": 0.3999999999999999,
+          "actual_cob_traversaling": false
+        },
+        {
+          "reference": "current-tunnel",
+          "parameter_degrees": 270.0,
+          "reference_gap": 0.6000000000000001,
+          "actual_cob_traversaling": false
+        }
+      ]
+    },
+    "prepared_coil": {
+      "count": 17,
+      "bind": null,
+      "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+      "station": {
+        "up": [
+          0.0,
+          0.125,
+          5.551115123125783e-17
+        ],
+        "degrees": 45
+      },
+      "mounting": null
+    },
+    "axle": {
+      "width": 0.1200000000000001,
+      "bore": 0.2,
+      "axial_interval": [
+        0.12,
+        0.16
+      ],
+      "inverse_residual": 4.652682298944613e-16
+    }
+  },
+  "standingHolds": [
+    "AT REST YELLOW",
+    "Human Furnishing suspended",
+    "Same-occurrence installed opening, FT/TF hand, fitted support, HALF/WEDGE, Stitch and authorized Lanterning remain held"
+  ]
+}
