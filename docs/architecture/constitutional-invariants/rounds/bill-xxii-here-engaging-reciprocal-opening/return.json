@@ -1,0 +1,333 @@
+{
+  "entry": {
+    "commit": "574e8873967952a4a35735304b90ddf96378040c",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-here-engaging-reciprocal-opening/entry.json"
+  },
+  "candidate": "8e5a9ed4163c6477691d73f88926b1dc17780ba7",
+  "executable": {
+    "commit": "54d9cbbe0df27897b76172fb728bc93ed4f879c1",
+    "profile": "inherited-checkpoint-source-and-detached-reciprocal-witness"
+  },
+  "register": {
+    "commit": "8e5a9ed4163c6477691d73f88926b1dc17780ba7",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-here-engaging-reciprocal-opening/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-here-engaging-reciprocal-opening/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-here-engaging-reciprocal-opening/handoff.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-here-engaging-reciprocal-opening/witness.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Ordered FOUR corners, common Crossing, distinct diagonals and ordinary peer-backed scope remain intact."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The appointed inner U points to exact source letter 13. The native ZEROETH and historic seated references remain unchanged."
+    },
+    "CI-006": {
+      "standing": "held",
+      "account": "Both fallback references and Tail edge reproduce. Gobbs’s owner-local File Pointer connects the provisional grounding office. Actual Tail PINNING remains held."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Retained plates and static EIGHT/SIX comparison preserve FOURfold Quadrangling-Menting and both controlled diagonals."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "The exact native chart and inverse preserve ordered corners and retain independent receiver authority."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Native EIGHT bounds and all eight static corners were read and clipped with normal orientation intact."
+    },
+    "CI-010": {
+      "standing": "held",
+      "account": "Native rigid SIX and its contained solid are recovered. Mounted THROUGHBY and occupied fit still need signed finite support and boundary evidence."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The fallback Head and provisional Tail landmarks, Groundward foot, Seat and represented Eye retain their individual roles."
+    },
+    "CI-035": {
+      "standing": "held",
+      "account": "The ordinary NINTH and prepared crossings retain Glass provenance. Installed passage and the stitched Doll Toe require their own same-source fit."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "TWO Selectioning and Regarding preserve the existing Crossing and do not constitute a new TURN."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The Monitor Pane and OVER ACROSS Table references are retained with independent Eye and Light."
+    },
+    "CI-065": {
+      "standing": "held",
+      "account": "Both prepared B Table annuli and their finite 1.455952434 u rim cuts are recorded at Gobbs’s exact candidate. The authorized directed crossing pair remains open."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "Both Little Rounding Footing trial orders and their exact Returns retain their scope. Installed support and swept clearance are pending."
+    },
+    "CI-083": {
+      "standing": "held",
+      "account": "Preserve JANUSITE stock and the two distinct .01 measurements for the issuing Tip patch and developed Road. Occupied transport still needs the same-occasion stock and support."
+    },
+    "CI-084": {
+      "standing": "held",
+      "account": "The single inaugural String carries its own Head and provisional Tail in Gobbs’s B-local official scope. Actual material Tail PINNING remains a later event."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "The existing owner-local Road preserves all twenty-five source letters and shared PUBLIC. Bill checked six exported signed stations through both charts. The native material passage uses its separate qualification."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "N18 retains an unset physical hand and angle. Trial tangent closure, the placed helix and the Steeling waypoints have signed geometric witnesses. The fitted native N-to-M Return still needs an oriented connection."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "CR-143 discrete authored Line, prepared signed station recurrence and actual TURN authority retain separate source addresses. The Human’s progressive Bar has no new writer."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Gobbs connected each own recognized Groundward File and saved TWO without B depending on an A offer. Bill checked the exported coordinates and distinct File revisions."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The filed prepared occurrence qualification and exact original File identity stay attributed to Gobbs and Earline."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Gobbs’s exact connected pointer and touch witnesses return and reload both owner-local Files. Bill reran the signed export checks independently of Gobbs’s browser."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Empty finite face, physical occupancy and carried material receive separate evidence."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "Rigid SIX provides exact stock references; fitted mounting has its own pending proof."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The native phase-0 prepared SEVENTH matches the archived prepared surface and preserves the adverse carried-stock comparison."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "The finite B Table rim and NINTH rail/perch are distinct source offices."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Signed NINTH reference is reconstructed without supplying a fictional directed traverse or optical purchase."
+    },
+    "CI-135": {
+      "standing": "held",
+      "account": "The authorized Projectioning Cross and originating pointer retain their existing scope. The signed Needle issuing patch and separate Doll Toe remain open."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Native three-cage right-handed basis and ordered edges pass detached chart inverse. Actual same-Letter finite passage and mounting remain open."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "Gobbs’s native Table supplies positive signed depth and a finite rim on each boundary. HERE-to-TWO remains parallel; the authorized directed crossing is open."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Point and direction inverses preserve signed owner-local frames and ordered FOUR corners. The native election keeps ownership and receiver authority through reciprocal Regard."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The peer-qualified ten Segmentationings are carried without a separate origin, index or Line."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Gobbs’s phase-0 local packet gives both provisional Holding ZEROs and B’s exact filed preparation. The actual receiving pair and later Tail PINNING remain held."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Executed native historical/placed Letter and Return comparisons, chart and cage inverses, separate sacral and prepared offset reads, and reran detached B-owned face, SEVENTH and rim, three existing Elixir and two existing JavaScript cases and eight signed stock clips. Audited both exact connected peer exports for ordered Road stations, proper frames, inverse, two finite clips, signed offsets and quiet state.",
+      "evidence": {
+        "commit": "8e5a9ed4163c6477691d73f88926b1dc17780ba7",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-here-engaging-reciprocal-opening/witness.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Gobbs ran the exact connected phase-0 pointer and touch witness at bd0e71675485db19d2979340d924456679f833c3. Bill checked the published signed operands. A new connected run in Bill’s runtime was unexecuted, and the actual directed finite receiving pair remains held."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Bill independently checked Gobbs’s signed export in the detached lane. Earline’s current prepared ordinal and grant-dependent preview keep their prior scopes. Her exact-candidate native replay remains independent."
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "Read Gobbs’s exact connected Return and the published interim issue receipt from GitHub. This lane concerns source publication.",
+      "evidence": {
+        "commit": "8e5a9ed4163c6477691d73f88926b1dc17780ba7",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-here-engaging-reciprocal-opening/README.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The inherited Register, source-only preflight, original civic and EIGHT/SIX/FOUR plates, CR-109 misses and peer checkpoints retain their source scope.",
+      "evidence": {
+        "commit": "8e5a9ed4163c6477691d73f88926b1dc17780ba7",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-here-engaging-reciprocal-opening/README.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST remains YELLOW and the Human Furnishing Gate stays suspended.",
+    "Authenticated B-owned opening, finite depth and grounded local ZEROs await their native readback. Subsequent receipt, UN-BUTTONING, Tone and OAG arrival retain their separate gates.",
+    "Mounted and occupied fit, consequential material operation, integration, deployment, release and Human acceptance remain held.",
+    "The full ROUNDABOUT Atlas remains deferred."
+  ]
+}
