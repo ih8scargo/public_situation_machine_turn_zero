@@ -2159,28 +2159,43 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
-  defp conjoint_reply(socket, basis, %{"action" => "inscriptioning", "token" => token}) do
-    %{context: context, cards: cards, sources: sources, holding: holding} = socket.assigns
+  defp conjoint_reply(socket, basis, %{"action" => action, "token" => token} = params)
+       when action in ["inscriptioning", "elect-loading", "cancel-loading"] do
+    %{context: context, cards: cards, sources: sources, holding: holding, owner: owner} =
+      socket.assigns
+
     receiver = context.receiver_revision
 
-    with %{token: ^token, receiver: ^receiver, chart: chart, binding: binding} <-
+    with %{token: ^token, receiver: ^receiver, chart: chart, binding: binding} = session <-
            socket.assigns.conjoint_regard,
          ^binding when is_map(binding) <-
            AtRestInscriptioning.binding(conjoint_groundward(socket), socket.assigns) do
       cages = AtRestInscriptioning.cages(basis.roundabout, chart)
 
-      {:reply,
-       %{
-         localities: AtRestInscriptioning.localities(sources, cards, holding, chart, binding),
-         cages: cages,
-         native_loading:
-           NativeNeedleLoading.read(
-             cards,
-             holding,
-             Map.merge(binding, %{chart: chart, receiver: receiver}),
-             cages
-           )
-       }, socket}
+      case {action, session[:loading], params["occurrence"]} do
+        {"cancel-loading", _, _} ->
+          {:reply, %{cancelled: true},
+           assign(socket, :conjoint_regard, Map.delete(session, :loading))}
+
+        {"elect-loading", nil, %{} = election} ->
+          loading =
+            native_loading(owner, cards, holding, binding, chart, receiver, cages, election)
+
+          next = if loading.mark, do: Map.put(session, :loading, election), else: session
+          {:reply, %{native_loading: loading}, assign(socket, :conjoint_regard, next)}
+
+        {"inscriptioning", election, expected} when is_nil(expected) or expected == election ->
+          {:reply,
+           %{
+             localities: AtRestInscriptioning.localities(sources, cards, holding, chart, binding),
+             cages: cages,
+             native_loading:
+               native_loading(owner, cards, holding, binding, chart, receiver, cages, election)
+           }, socket}
+
+        _ ->
+          {:reply, %{refusal: "Return to the exact elected authored occurrence."}, socket}
+      end
     else
       _ ->
         {:reply, %{refusal: "Recover the same signed NINTH and originating File first."}, socket}
@@ -2213,6 +2228,22 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
   defp conjoint_reply(socket, _basis, _params),
     do: {:reply, %{refusal: "Elect a registered read-only NINTH Regarding."}, socket}
+
+  defp native_loading(owner, cards, holding, binding, chart, receiver, cages, occurrence) do
+    issuing = Grounding.zeroth_issuing(owner, holding, cards, Enum.take(receiver, 3))
+
+    NativeNeedleLoading.read(
+      cards,
+      holding,
+      Map.merge(binding, %{
+        chart: chart,
+        receiver: receiver,
+        issuing: issuing[chart],
+        occurrence: occurrence
+      }),
+      cages
+    )
+  end
 
   defp remember_regard(socket, session, pose) do
     %{context: context, cards: cards, owner: owner} = socket.assigns

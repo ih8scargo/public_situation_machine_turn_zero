@@ -3,17 +3,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.ZerothIssuing do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     Bearingings,
+    CardMotor,
     CardRelationings,
     FirstXtLineage,
+    FurnishingSurface,
     OrdinaryFraming,
     ProjectioningManifold,
     SameMaterialSource
   }
 
   def read(cards, holding, owner_scope, resolve) do
-    with %{turn: %{"ship" => ^holding, "reciprocalSuccession" => receipt} = turn} <-
+    with %{turn: %{"ship" => ^holding, "reciprocalSuccession" => receipt} = turn, binding: active} <-
            SameMaterialSource.read(cards),
-         %{"preceding" => preceding, "occasion" => needle_occasion} <- receipt["needleFrom"],
+         %{"preceding" => preceding, "occasion" => needle_occasion} = needle <-
+           receipt["needleFrom"],
+         true <- retained_needle?(cards, needle),
          [prior, ^turn] <- Enum.take(cards["traversaling_purchase"]["turns"], -2),
          ^preceding <- Map.take(prior["reciprocalSuccession"], ~w(turn material revision)),
          %{current: current, predecessor: sender} <-
@@ -27,6 +31,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ZerothIssuing do
            source: "Grounding · authenticated Phoenix Profile and ordinary LiveView",
            inaugural:
              Map.take(inaugural, ~w(seatOccasion confirmation pocket address pocketSource)),
+           computer: inaugural["computerSource"],
+           pointer: loading_pointer(active.token),
            seat: CardRelationings.point(inaugural["seat"], chart),
            bearing: Bearingings.zeroeth(chart),
            here: plane(frame["here"], chart),
@@ -40,6 +46,34 @@ defmodule PublicSituationMachineTurnZero.Architecture.ZerothIssuing do
       _ -> %{}
     end
   end
+
+  def loading_pointer(token), do: FurnishingSurface.digest("prepared-needle-loading:" <> token)
+
+  defp retained_needle?(cards, %{
+         "occasion" => occasion,
+         "appointment" => purchase,
+         "source" => source
+       })
+       when is_integer(occasion) and occasion > 0 do
+    with true <- occasion <= cards["sequence"] and cards["needle_from"] == purchase,
+         %{
+           "operation" => "appoint_needle_from",
+           "occasion" => ^occasion,
+           "side" => "A",
+           "reading" => ^purchase,
+           "toward" => %{"ordinal" => ordinal, "needle_from" => ^purchase}
+         } = event <- Enum.at(cards["events"], cards["sequence"] - occasion),
+         true <- ordinal in 0..9 do
+      face = CardMotor.face(ordinal, "A")
+
+      source == Map.take(event, ~w(reference source)) and
+        source == %{"reference" => face["id"], "source" => face["source"]}
+    else
+      _ -> false
+    end
+  end
+
+  defp retained_needle?(_, _), do: false
 
   defp files(cards, previous, current, holding, owner_scope, resolve) do
     with %{} = sender <- filed(cards, previous, holding, owner_scope, resolve),
@@ -77,6 +111,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ZerothIssuing do
         turn: index,
         occasion: occasion,
         term: term,
+        file_id: file["id"],
+        path: path,
         file: Map.take(file, ~w(source revision))
       }
     else

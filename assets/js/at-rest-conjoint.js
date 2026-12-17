@@ -32,6 +32,15 @@ export class AtRestConjoint {
     this.cageLayerStatus = this.cages.querySelector("[data-cage-layer-status]")
     this.cageViewReading = this.cages.querySelector("[data-cage-out-reading]")
     this.cageViewControl = this.cages.querySelector("[data-cage-read-view]")
+    this.loadingPanel = this.cages.querySelector("[data-native-loading]")
+    this.loadingSelect = this.loadingPanel.querySelector("[data-loading-occurrence]")
+    this.loadingElect = this.loadingPanel.querySelector("[data-loading-elect]")
+    this.loadingCancel = this.loadingPanel.querySelector("[data-loading-cancel]")
+    this.loadingStatus = this.loadingPanel.querySelector("[data-loading-status]")
+    appliance.listen(this.loadingSelect, "change", () => this.loadingControls())
+    appliance.listen(this.loadingElect, "click", () => this.prepareLoading())
+    appliance.listen(this.loadingCancel, "click", () => this.prepareLoading("cancel-loading"))
+
     this.localityLayer = new Group()
     this.cageLayer = new Group()
     appliance.listen(this.localities, "toggle", () => {
@@ -439,7 +448,7 @@ export class AtRestConjoint {
     const request = this.localityRequest = {}
     appliance.sendPreference("at-rest-conjoint", {
       action: "inscriptioning", token, source: context.selected.source, revision: appliance.root.dataset.build
-    }, ({localities, cages, refusal}) => {
+    }, ({localities, cages, native_loading: loading, refusal}) => {
       if (this.localityRequest !== request || !this.localities.open ||
           !this.panel.open || token !== this.token || context !== appliance.context || chart !== this.chart) return
       this.localityRequest = null
@@ -454,6 +463,7 @@ export class AtRestConjoint {
       if (JSON.stringify(this.cageReading?.map(cage => cage.native)) !==
           JSON.stringify(cages.map(cage => cage.native))) discard(this.cageLayer)
       this.cageReading = cages
+      this.drawLoading(loading)
       this.localities.querySelector("[data-locality-phrase]").textContent = localities.phrase
       const file = localities.binding
       this.localities.querySelector("[data-locality-binding]").textContent = file
@@ -465,6 +475,53 @@ export class AtRestConjoint {
       this.readSuccession(localities.succession)
       if (this.activeCue) this.highlightLocality(this.activeCue)
       this.drawCages()
+    })
+  }
+
+  drawLoading(reading) {
+    const chosen = this.loadingSelect.value
+    this.loading = reading?.source ? reading : null
+    this.loadingPanel.hidden = !this.loading
+    const marks = this.loading?.marks ?? (this.loading?.mark ? [this.loading.mark] : [])
+    this.loadingSelect.replaceChildren(new Option("Choose an occurrence", ""), ...marks.map(mark =>
+      new Option(`${mark.address} · ${mark.mark}`, mark.identity)))
+    this.loadingSelect.value = this.loading?.mark?.identity ??
+      (marks.some(mark => mark.identity === chosen) ? chosen : "")
+    this.loadingStatus.textContent = this.loading?.mark
+      ? `Prepared occurrence ${this.loading.mark.address} · ${this.loading.cage_face}. Finite Needle extent is held.`
+      : ""
+    this.loadingControls()
+  }
+
+  loadingControls() {
+    const mark = this.loading?.marks?.find(entry => entry.identity === this.loadingSelect.value)
+    const cage = this.cageReading?.find(entry => entry.id === this.activeCage)
+    this.loadingSelect.disabled = Boolean(this.loadingRequest || this.loading?.mark)
+    this.loadingElect.disabled = Boolean(this.loadingRequest || !mark || !cage || cage.letter !== mark.mark)
+    this.loadingCancel.disabled = Boolean(this.loadingRequest || !this.loading?.mark)
+  }
+
+  prepareLoading(action = "elect-loading") {
+    const {appliance, token, loading} = this
+    if (!token || !loading || this.loadingRequest) return
+    const context = appliance.context
+    const request = this.loadingRequest = {}
+    const data = {action, token, source: context.selected.source, revision: appliance.root.dataset.build}
+    if (action === "elect-loading") {
+      const mark = loading.marks.find(entry => entry.identity === this.loadingSelect.value)
+      const cage = this.cageReading.find(entry => entry.id === this.activeCage)
+      data.occurrence = {identity: mark.identity, ordinal: mark.address,
+        cage_face: cage.id, cage_index: cage.index, source: loading.source}
+    }
+    this.loadingControls()
+    appliance.sendPreference("at-rest-conjoint", data, ({native_loading: prepared, cancelled, refusal}) => {
+      if (this.loadingRequest !== request) return
+      this.loadingRequest = null
+      if (token !== this.token || context !== appliance.context || !this.localities.open) return
+      if (cancelled) this.readLocalities()
+      else if (prepared?.mark) this.drawLoading(prepared)
+      else this.loadingStatus.textContent = refusal ?? prepared?.refusal ?? ""
+      this.loadingControls()
     })
   }
 
@@ -573,6 +630,7 @@ export class AtRestConjoint {
     if (!cage) return false
     if (approach || id !== this.activeCage) this.cageViewReading.textContent = ""
     this.activeCage = id
+    this.loadingControls()
     const index = this.cageReading.indexOf(cage)
     for (const step of this.cages.querySelectorAll("[data-cage-step]"))
       step.disabled = !this.cageReading[index + Number(step.dataset.cageStep)]
@@ -644,6 +702,8 @@ export class AtRestConjoint {
     this.restoreCageView()
     this.localityRequest = this.localityReading = this.cageReading = this.activeCue = this.activeCage = null
     this.illuminatedCage = false
+    this.loadingRequest = null
+    this.drawLoading(null)
     this.cageLight.disabled = true
     this.cageLight.setAttribute("aria-pressed", "false")
     this.cageLayerStatus.textContent = ""

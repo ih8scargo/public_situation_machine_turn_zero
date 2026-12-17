@@ -293,4 +293,99 @@ login =
   |> Map.put("successor", profile.name)
   |> Map.put("bar", Map.take(bar, [:center, :source]))
 
+login =
+  if System.get_env("PSM_VERIFY_PREPARED_LOADING") == "1" do
+    # Keep the inherited issuer unbound and furnish a second draft only in the
+    # successor's owner-scoped synthetic fixture.
+    loading_cards = fn -> cards.(profile) end
+
+    edit = fn operation, data ->
+      active = loading_cards.()
+      expected = %{"expected_sequence" => active["sequence"], "expected_holding" => holding}
+      Grounding.card_event(profile.token, :ft, operation, Map.merge(data, expected), active)
+    end
+
+    {:ok, _} = edit.("appoint_needle_from", %{"preceding" => 1})
+
+    author = fn turn, text ->
+      {:ok, _, descriptor} =
+        Grounding.ordinary_resources(profile.token, holding, ["garden"], "garden-notes", turn)
+
+      edit.("ordinary_text", %{
+        "turn" => to_string(turn),
+        "text" => text,
+        "draft_source" => %{"path" => ["garden"], "descriptor" => descriptor}
+      })
+    end
+
+    {:ok, _} = author.(1, "Same Needle source for Loading")
+    {:ok, _} = AtRestRestep.regard(profile.token, loading_cards.(), holding, 17)
+    {:ok, retained_lock} = AtRestRestep.lock(profile.token, loading_cards.(), holding)
+
+    {:ok, _} =
+      AtRestRestep.sweep(profile.token, loading_cards.(), holding, retained_lock, %{
+        sweep
+        | "token" => retained_lock.token
+      })
+
+    %{"index" => 2} = current = TheatreStanding.current_turn(loading_cards.())
+    {:ok, _} = author.(2, "NN")
+    ^current = TheatreStanding.current_turn(loading_cards.())
+
+    {:ok, standing} = Grounding.read(profile.token)
+    active = loading_cards.()
+    expected = [standing["scope"], standing["revision"], active["sequence"]]
+
+    %{"A" => issuing, "B" => _} =
+      Grounding.zeroth_issuing(profile.token, holding, active, expected)
+
+    2 = issuing.current_file.turn
+    1 = issuing.originating_file.turn
+    %{} = issuing.computer
+    %{} = get_in(active, ["furnishing_surface", "draftSource"])
+
+    %{} = retained_origin = get_in(current, ~w(reciprocalSuccession authoredOrigin))
+
+    resolve = fn file_path, descriptor, turn ->
+      with {:ok, _, resolved} <-
+             Grounding.ordinary_resources(
+               profile.token,
+               holding,
+               file_path,
+               descriptor["id"],
+               turn
+             ),
+           do: {:ok, resolved}
+    end
+
+    native = fn snapshot ->
+      PublicSituationMachineTurnZero.Architecture.ZerothIssuing.read(
+        snapshot,
+        holding,
+        retained_origin["ownerScope"],
+        resolve
+      )
+    end
+
+    %{"A" => ^issuing} = native.(active)
+
+    no_puff =
+      update_in(active["events"], fn events ->
+        Enum.map(events, fn
+          %{"operation" => "inaugural_seat"} = event ->
+            put_in(event, ["reading", "puffed"], false)
+
+          event ->
+            event
+        end)
+      end)
+
+    true = native.(no_puff) == %{}
+    true = Grounding.zeroth_issuing(pair[:issuer].token, holding, active, expected) == %{}
+
+    Map.put(login, "preparedLoading", true)
+  else
+    login
+  end
+
 File.write!(path, Jason.encode!(login))

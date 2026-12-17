@@ -289,6 +289,136 @@ async function check(profile,turn,layout) {
     receipt:confirmed?.receipt??null,fifth:confirmed?.fifth.phase??null,tampingSection:turn===2,
     chartInverse:true,addedBytes:Buffer.byteLength(JSON.stringify(line))}
 }
+async function checkPrepared(profile, layout) {
+  const {context, page, button, open, hook} = await approach(profile, layout)
+  const panel = page.locator("#at-rest-conjoint")
+  const summary = panel.locator(":scope > summary")
+  const control = name => panel.locator(`[data-conjoint-action="${name}"]`)
+  const send = (action, data = {}) => hook.evaluate((el, [action, data]) => {
+    const app = window.liveSocket.owner(el).getHook(el).appliance
+    const regard = app.conjointRegard
+    return new Promise(resolve => app.sendPreference("at-rest-conjoint", {
+      action, token: regard.token, source: app.context.selected.source, revision: app.root.dataset.build, ...data
+    }, resolve))
+  }, [action, data])
+  const snapshot = () => hook.evaluate(el => {
+    const app = window.liveSocket.owner(el).getHook(el).appliance
+    const {center, yaw, elevation, range, zoom} = app.model.view
+    return {standing: app.context.standing, receipt: app.context.restep.acquired,
+      receiver: app.context.receiver_revision, selected: app.context.selected.id,
+      view: [center.toArray(), yaw, elevation, range, zoom]}
+  })
+  const ready = async () => {
+    await open(panel)
+    await page.waitForFunction(() => {
+      const el = document.querySelector("#at-rest-hook")
+      return window.liveSocket.owner(el).getHook(el).appliance.conjointRegard?.token
+    })
+  }
+  await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(() => done()))))
+  const before = await snapshot()
+  await ready()
+  const packet = await send("inscriptioning")
+  assert.ok(packet.native_loading?.source, JSON.stringify(packet.native_loading ?? packet))
+  const {source, marks} = packet.native_loading
+  assert.deepEqual(marks.map(mark => [mark.address, mark.mark]), [[1, "N"], [2, "N"]])
+  const [first, second] = marks
+  assert.notEqual(first.identity, second.identity)
+  const face = packet.cages.find(cage => cage.id === "inscription-letter-18")
+  const occurrence = {identity: second.identity, ordinal: second.address,
+    cage_face: face.id, cage_index: face.index, source}
+
+  const changed = {}
+  for (const [label, adverse] of Object.entries({
+    equalGlyphIdentity: {...occurrence, identity: first.identity},
+    faceOrder: {...occurrence, cage_index: face.index - 1},
+    file: {...occurrence, source: {...source, file: {...source.file, id: "other"}}},
+    holding: {...occurrence, source: {...source, holding: "other"}},
+    turn: {...occurrence, source: {...source, turn: 1}},
+    receiver: {...occurrence, source: {...source, receiver_revision: []}},
+    pointer: {...occurrence, source: {...source, pointer: "other"}}
+  })) {
+    const reply = await send("elect-loading", {occurrence: adverse})
+    assert.equal(reply.native_loading?.standing, "refused", label)
+    assert.equal(reply.native_loading?.mark, null, label)
+    changed[label] = true
+  }
+  const stalePacket = await hook.evaluate(el => {
+    const hook = window.liveSocket.owner(el).getHook(el)
+    const app = hook.appliance
+    return new Promise(resolve => hook.pushEvent("at-rest-conjoint", {
+      action: "inscriptioning", token: app.conjointRegard.token, source: app.context.selected.source,
+      revision: app.root.dataset.build, scope: app.context.scope,
+      geometry_revision: app.context.geometry_revision, receiver_revision: []
+    }, resolve))
+  })
+  assert.match(stalePacket.refusal, /current signed NINTH source and receiver/)
+
+  const localities = panel.locator("[data-conjoint-localities]")
+  const cages = localities.locator("[data-native-cages]")
+  await open(localities)
+  await open(cages)
+  await button(cages.locator(`[data-cage-id="${face.id}"]`))
+  await cages.locator("[data-loading-occurrence]").selectOption(second.identity)
+  await button(cages.locator("[data-loading-elect]"))
+  await cages.locator("[data-loading-status]").getByText(/Prepared occurrence 2/).waitFor()
+  const a = (await send("inscriptioning", {occurrence})).native_loading
+  assert.equal(a.standing, "prospective-authenticated-Needle-Loading")
+  assert.equal(a.mark.identity, second.identity)
+  assert.equal(a.cage_face, face.id)
+  assert.equal(a.source.turn, 2)
+  assert.equal(a.source.preceding_turn, 1)
+  assert.ok(a.source.needle_occasion > 0)
+  assert.equal(a.issuing, null)
+  assert.equal(a.material_transfer, null)
+  assert.equal(a.registered_extent, null)
+  assert.equal(a.refusal, "registered-Loading-extent-unavailable")
+  const near = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-9, `${actual} ≠ ${expected}`)
+  const geometry = a.prepared_monitor_to_seat
+  near(geometry.normal_offset, 2)
+  geometry.foot_uv.forEach((value, axis) => near(value, [0.5, 0.35][axis]))
+  assert.ok((await send("inscriptioning", {occurrence: {...occurrence, ordinal: 1}})).refusal)
+  assert.ok((await send("elect-loading", {occurrence})).refusal)
+
+  await button(control("B"))
+  await page.waitForFunction(() => {
+    const el = document.querySelector("#at-rest-hook")
+    return window.liveSocket.owner(el).getHook(el).appliance.conjointRegard?.chart === "B"
+  })
+  const b = (await send("inscriptioning", {occurrence})).native_loading
+  assert.deepEqual(b.source, a.source)
+  assert.deepEqual(b.mark, a.mark)
+  const reciprocal = b.prepared_monitor_to_seat
+  assert.notDeepEqual(reciprocal.signed.seat, geometry.signed.seat)
+  for (const endpoint of ["monitor", "seat", "foot", "normal"]) {
+    reciprocal.native[endpoint].forEach((value, axis) => near(value, geometry.native[endpoint][axis]))
+  }
+  near(reciprocal.normal_offset, 2)
+  await button(cages.locator("[data-loading-cancel]"))
+  await page.waitForFunction(() => document.querySelector("[data-loading-cancel]").disabled)
+  assert.equal((await send("inscriptioning")).native_loading.mark, null)
+  await button(control("return"))
+  assert.equal(await summary.evaluate(el => document.activeElement === el), true)
+  assert.deepEqual(await snapshot(), before)
+
+  await page.reload()
+  await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
+  const menu = page.locator("#at-rest-things")
+  await open(menu)
+  await button(page.locator("#at-rest-choice-ninth-perch"))
+  await page.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
+  await ready()
+  const reloaded = (await send("inscriptioning")).native_loading
+  assert.deepEqual(reloaded.source, source)
+  assert.deepEqual(reloaded.marks, marks)
+  assert.deepEqual((await send("elect-loading", {occurrence})).native_loading, a)
+  assert.deepEqual((await snapshot()).receipt, before.receipt)
+  await context.close()
+  return {adverse: changed, turn: a.source.turn, precedingTurn: a.source.preceding_turn,
+    needleOccasion: a.source.needle_occasion, ordinal: a.mark.address,
+    cage: a.cage_face, index: a.cage_index, geometry, reciprocal, exactReturn: true, reload: true}
+}
+
 try {
   assert.equal(fixture.turn,2)
   const layouts=[[1280,920,"pointer"],[390,844,"touch"],[844,390,"keyboard"]]
@@ -296,11 +426,13 @@ try {
   const requestedLayout=process.env.PSM_LAYOUT
   const selectedLayouts=requestedLayout ? layouts.filter(([, ,name])=>name===requestedLayout) : layouts
   if(requestedLayout) assert.equal(selectedLayouts.length,1,"Unknown isolated layout")
-  const results=resume?[]:[await check(fixture.visitor,0,layouts[0]),await check(fixture.successor,1,layouts[0])]
+  const preparedLoading = fixture.preparedLoading ? await checkPrepared(fixture.successor, layouts[0]) : null
+  const results=resume?[]:[await check(fixture.visitor,0,layouts[0])]
+  if (!resume && !fixture.preparedLoading) results.push(await check(fixture.successor,1,layouts[0]))
   for(const layout of resume?(requestedLayout?selectedLayouts:[layouts[2]]):selectedLayouts){
     console.log(layout[2])
     results.push(await check(fixture.teacher,2,layout))
   }
   assert.deepEqual(errors,[])
-  await writeFile(process.env.PSM_EVIDENCE,JSON.stringify({build,resume,results}))
+  await writeFile(process.env.PSM_EVIDENCE,JSON.stringify({build,resume,results,preparedLoading}))
 } finally { await browser.close() }
