@@ -29,8 +29,6 @@ holding = "personal"
 password = "synthetic-private-passphrase"
 lesson = "Order C A B. A precedes B; C follows B."
 progress = "I placed A before B."
-teacher_text = lesson <> " WITHHELD TEACHER KEY: A B C"
-student_text = progress <> " PRIVATE STUDENT NOTES: checked the first constraint twice."
 cards = fn token -> Grounding.diorama_standing(token).cards end
 fixture_path = System.fetch_env!("BILL_LESSON_FIXTURE")
 
@@ -63,6 +61,9 @@ case System.argv() do
 
   ["read", output] ->
     fixture = fixture_path |> File.read!() |> Jason.decode!()
+    private = "BILL_LESSON_PRIVATE" |> System.fetch_env!() |> File.read!() |> Jason.decode!()
+    teacher_text = lesson <> " WITHHELD TEACHER KEY: " <> Map.fetch!(private, "teacher")
+    student_text = progress <> " PRIVATE STUDENT NOTES: " <> Map.fetch!(private, "student")
 
     tokens =
       Map.new(fixture, fn {role, name} ->

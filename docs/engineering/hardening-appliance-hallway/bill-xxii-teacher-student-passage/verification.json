@@ -98,7 +98,7 @@
               "material_pinning": "held"
             }
           },
-          "frame": "c37570f4f18825d81a2f96e651ee697fc6ced203bef934f2138b1a291a3b1cac",
+          "frame": "d44263cc0df28e92c5b15ca51e6239698b2db9f4e990f0c9fc2387a8da9b06d4",
           "separation": 2.0
         },
         "ninth": {
@@ -1053,7 +1053,7 @@
               "material_pinning": "held"
             }
           },
-          "frame": "c37570f4f18825d81a2f96e651ee697fc6ced203bef934f2138b1a291a3b1cac",
+          "frame": "d44263cc0df28e92c5b15ca51e6239698b2db9f4e990f0c9fc2387a8da9b06d4",
           "separation": 2.0
         },
         "ninth": {
@@ -1918,7 +1918,7 @@
       "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
       "source": "priv/grounding/garden-notes.txt"
     },
-    "frame": "c37570f4f18825d81a2f96e651ee697fc6ced203bef934f2138b1a291a3b1cac",
+    "frame": "d44263cc0df28e92c5b15ca51e6239698b2db9f4e990f0c9fc2387a8da9b06d4",
     "material_receipt": null,
     "new_occupancy": 0,
     "selected_marks": [
@@ -3641,7 +3641,7 @@
               "material_pinning": "held"
             }
           },
-          "frame": "e3d0bccfbd6c132e31e1c50fa3508c8ba1f9e1760d4d97a9cfb8754f836556b8",
+          "frame": "056e104a14dc0dc6510725b1fa5afcae122a53cd8a3a4ea9fccc593982953072",
           "separation": 2.0
         },
         "ninth": {
@@ -4596,7 +4596,7 @@
               "material_pinning": "held"
             }
           },
-          "frame": "e3d0bccfbd6c132e31e1c50fa3508c8ba1f9e1760d4d97a9cfb8754f836556b8",
+          "frame": "056e104a14dc0dc6510725b1fa5afcae122a53cd8a3a4ea9fccc593982953072",
           "separation": 2.0
         },
         "ninth": {
@@ -5461,7 +5461,7 @@
       "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
       "source": "priv/grounding/garden-log.json"
     },
-    "frame": "e3d0bccfbd6c132e31e1c50fa3508c8ba1f9e1760d4d97a9cfb8754f836556b8",
+    "frame": "056e104a14dc0dc6510725b1fa5afcae122a53cd8a3a4ea9fccc593982953072",
     "material_receipt": null,
     "new_occupancy": 0,
     "selected_marks": [
@@ -6979,7 +6979,7 @@
         "id": "garden-notes",
         "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2"
       },
-      "reference": "30c3ee3978426dba4f776716c3ef3dae067f25961cf1f09c5a4d623870f1cb4d",
+      "reference": "3f61f522f2b83af28e9012550c26855f4301474cfd035fa99d35cd8e0f6643df",
       "phase": null,
       "extent": [
         1,
@@ -7034,7 +7034,7 @@
         "id": "garden-log",
         "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625"
       },
-      "reference": "e969b1cc453cfcc7a9989f63666fff64f9f6f287476c833812ff375efa689304",
+      "reference": "903fda1c125461d34b596fcc3f6d60b9db5fc6be47fe76a315147c15b6646bf4",
       "phase": null,
       "extent": [
         1,
@@ -7108,7 +7108,7 @@
         "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
         "source": "priv/grounding/garden-notes.txt"
       },
-      "frame": "c37570f4f18825d81a2f96e651ee697fc6ced203bef934f2138b1a291a3b1cac",
+      "frame": "d44263cc0df28e92c5b15ca51e6239698b2db9f4e990f0c9fc2387a8da9b06d4",
       "localHeres": [
         [
           4.1609359488049815,
@@ -7196,7 +7196,7 @@
         "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
         "source": "priv/grounding/garden-log.json"
       },
-      "frame": "e3d0bccfbd6c132e31e1c50fa3508c8ba1f9e1760d4d97a9cfb8754f836556b8",
+      "frame": "056e104a14dc0dc6510725b1fa5afcae122a53cd8a3a4ea9fccc593982953072",
       "localHeres": [
         [
           4.1609359488049815,
@@ -7289,7 +7289,7 @@
       "recipientReturn": true,
       "noReceipt": true
     },
-    "verifiedOnlyAfterAuthoring": true,
+    "authoredThroughOrdinaryControls": true,
     "noSavedReceiverForKeyboardControl": true
   },
   "fitment_replay": {
@@ -7310,5 +7310,20 @@
     "whole_cubical_adverse_role": "comparison only",
     "actual_loaded_same_occurrence_dimensions": null,
     "actual_through_and_terminal_support": null
+  },
+  "authority": {
+    "commission": "7c3e25c7c53d003fe2b3deae8a51024f5ad335f1",
+    "four_squares_addendum": {
+      "commit": "3367edb260158bf885f6d3d1b6a74e4ab95beff2",
+      "sha256": "ce938d4df134ae6687b2cae4028e64a51e3988f58cab02480fff935838f2b2bc"
+    }
+  },
+  "invariants": {
+    "current_preflight_closed_dependencies": 139,
+    "current_local_check": "passed through Eighteenth conformity",
+    "fresh_browser_postflight": "passed through Eighteenth conformity",
+    "browser_archive_receipt": "818fd5e48b5c7540ae6a21bb1304335f6a008e2c",
+    "last_suite_pass": 11,
+    "last_suite_fail": 0
   }
 }

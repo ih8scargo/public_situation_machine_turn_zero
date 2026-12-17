@@ -183,8 +183,9 @@ async function shareLesson(teacher, student, control) {
 try {
   const teacher = await approach("teacher", "pointer", {width: 1280, height: 920})
   const reuse = process.env.BILL_LESSON_REUSE === "1"
+  const privateSource = reuse ? null : JSON.parse(await readFile(process.env.BILL_LESSON_PRIVATE, "utf8"))
   if (!reuse) {
-    await author(teacher, "Order C A B. A precedes B; C follows B. WITHHELD TEACHER KEY: A B C", [
+    await author(teacher, "Order C A B. A precedes B; C follows B. WITHHELD TEACHER KEY: " + privateSource.teacher, [
       "Garden Situationing", "Garden Notes"
     ])
   }
@@ -193,7 +194,7 @@ try {
 
   const student = await approach("student", "touch", {width: 390, height: 844})
   if (!reuse) {
-    await author(student, "I placed A before B. PRIVATE STUDENT NOTES: checked the first constraint twice.", [
+    await author(student, "I placed A before B. PRIVATE STUDENT NOTES: " + privateSource.student, [
       "Garden Situationing", "Garden observations", "Garden observations File"
     ])
   }
@@ -213,7 +214,7 @@ try {
   await Promise.all([teacher.context.close(), student.context.close(), control.context.close()])
   assert.deepEqual(errors, [])
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({build,
-    teacher: a, student: b, grant, verifiedOnlyAfterAuthoring: true,
+    teacher: a, student: b, grant, authoredThroughOrdinaryControls: !reuse,
     noSavedReceiverForKeyboardControl: true}, null, 2) + "\n")
 } finally {
   await browser.close()
