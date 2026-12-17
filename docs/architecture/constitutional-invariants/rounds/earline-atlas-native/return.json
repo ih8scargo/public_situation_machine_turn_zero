@@ -3,9 +3,10 @@
     "commit": "8ddb59c73e278bd13c637b99d00a532756b7d041",
     "path": "docs/architecture/constitutional-invariants/rounds/earline-atlas-native/entry.json"
   },
-  "candidate": "7ff1647fdcc46bfbe657d0fd5c200ccfa112b128",
+  "candidate": "b7869572cf68874f3c328c36d7fc1dc2d5814937",
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/earline-atlas-native/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/earline-atlas-native/return.json",
     "docs/engineering/hardening-appliance-hallway/earline-atlas-native/README.md",
     "docs/engineering/hardening-appliance-hallway/earline-atlas-native/interim.md",
     "docs/engineering/hardening-appliance-hallway/earline-atlas-native/receiving.md",
@@ -18,7 +19,7 @@
     "profile": "Exact held application, existing synthetic Pathway/Harbor tests, detached Web locality response fixtures"
   },
   "register": {
-    "commit": "7ff1647fdcc46bfbe657d0fd5c200ccfa112b128",
+    "commit": "b7869572cf68874f3c328c36d7fc1dc2d5814937",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
@@ -756,7 +757,7 @@
       "result": "passed",
       "account": "Pinned Human authority, checked peer notices, three source-addressed plates and all six pinned source hashes.",
       "evidence": {
-        "commit": "7ff1647fdcc46bfbe657d0fd5c200ccfa112b128",
+        "commit": "b7869572cf68874f3c328c36d7fc1dc2d5814937",
         "path": "docs/engineering/hardening-appliance-hallway/earline-atlas-native/README.md"
       }
     },
@@ -764,7 +765,7 @@
       "result": "passed",
       "account": "Reproduced Wall controls, Road misses and reciprocal geometry, and documented adverse degenerate and reverse stopping cases with exact scope.",
       "evidence": {
-        "commit": "7ff1647fdcc46bfbe657d0fd5c200ccfa112b128",
+        "commit": "b7869572cf68874f3c328c36d7fc1dc2d5814937",
         "path": "docs/engineering/hardening-appliance-hallway/earline-atlas-native/README.md"
       }
     },
@@ -772,7 +773,7 @@
       "result": "passed",
       "account": "45 focused exact native tests passed. Signed stage replay, numerical 48-row comparison and deterministic detached witnesses reproduced.",
       "evidence": {
-        "commit": "7ff1647fdcc46bfbe657d0fd5c200ccfa112b128",
+        "commit": "b7869572cf68874f3c328c36d7fc1dc2d5814937",
         "path": "docs/engineering/hardening-appliance-hallway/earline-atlas-native/README.md"
       }
     },
@@ -780,7 +781,7 @@
       "result": "passed",
       "account": "Existing native and previously connected receipt witnesses establish the held scope. The missing fitted issuing contact, independent completed closure and authenticated Gauge arrival remain held.",
       "evidence": {
-        "commit": "7ff1647fdcc46bfbe657d0fd5c200ccfa112b128",
+        "commit": "b7869572cf68874f3c328c36d7fc1dc2d5814937",
         "path": "docs/engineering/hardening-appliance-hallway/earline-atlas-native/README.md"
       }
     },
@@ -788,7 +789,7 @@
       "result": "passed",
       "account": "The round adds only independent evidence and Invariants records. Held operative and protected sources remain byte-identical.",
       "evidence": {
-        "commit": "7ff1647fdcc46bfbe657d0fd5c200ccfa112b128",
+        "commit": "b7869572cf68874f3c328c36d7fc1dc2d5814937",
         "path": "docs/engineering/hardening-appliance-hallway/earline-atlas-native/README.md"
       }
     }
