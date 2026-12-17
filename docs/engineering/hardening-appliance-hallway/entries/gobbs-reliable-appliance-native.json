@@ -1,0 +1,75 @@
+{
+  "office": "Gobbs · reliable appliance and eligible material outreading",
+  "authority": {
+    "commit": "8c863a583bc8a762d37ed07c060f952eda969623",
+    "path": "docs/correspondencing/gobbs-reliable-appliance-eligible-material-consolidation-2026-12-17.md"
+  },
+  "antecedent": "25210244b5440a2ec4e663a3e5d492663c4fc534",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-31",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "Describe the existing current acquired Gauge tick and measured arrival disposition.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-42",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Read the authored and owner-local course, endpoint references and separate Table stations.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_seam_accounts.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-directed-harbor.js"
+      ],
+      "affordmenting": "Distinguish scoped authored excerpt, optional recorded amounts and separate material custody.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-47",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_aperture_facing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Read the necessary native Wall height condition and actual two distinct course refusals.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-53",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-conjoint.js"
+      ],
+      "affordmenting": "Preserve exact native Square, directional inverse, signed bounds and source authority.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual Tail PINNING, material reconciliation/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Fitted Needle/stock/CAGE, separate Tip/FIFTH/Toe, paired .01, two-Footing actual support and common sacral PITTONING remain held.",
+    "Retain current finite Wall, separate stock and Road/OAG refusals. Both Holding ZEROs, ZERO B occupancy, one COB and signed forward Cross guard with no new material admission remain."
+  ]
+}
