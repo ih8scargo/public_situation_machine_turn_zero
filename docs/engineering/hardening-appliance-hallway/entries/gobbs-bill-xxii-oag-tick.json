@@ -1,0 +1,34 @@
+{
+  "office": "Gobbs · ordinary OAG effective tick",
+  "authority": {
+    "commit": "3f1d16f40877f8f7fc3a1479e6a867ea5e0e0b4c",
+    "path": "docs/correspondencing/gobbs-bill-xxii-first-native-increments-2026-12-16.md"
+  },
+  "antecedent": "d8b5bf58f7885cc12fdee2d7d93c62fdbf915b1b",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-31",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+        "assets/js/elementary_opening_fitment.js"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+        "assets/js/at-rest-aperture.js"
+      ],
+      "affordmenting": "An effective ordinary same-Holding tick with exact signed source poses and station held until the common transform is appointed.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "Finite Needle issuance, stock clipping, the two .01 operands, FIFTH and Doll Toe await their signed occurrence-bound inputs.",
+    "Two-Footing modeled support and ordinary R6 Treadmill-to-OAG arrival require their own evidence.",
+    "R5 actual B TWO election and receipt await Human Discussioning and appointment.",
+    "AT REST YELLOW; physical support, acquisition, integration, deployment, release and Human acceptance remain HELD. Human Furnishing remains suspended."
+  ]
+}
