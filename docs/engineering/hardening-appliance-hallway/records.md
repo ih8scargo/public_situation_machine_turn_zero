@@ -232,3 +232,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Gobbs FROM HERE · Native executive Registrationing and retained FIFTH
 
 [Receiving Return](gobbs-retained-fifth/receiving.md) · [Human appointment](gobbs-retained-fifth/appointment.md) · [Hallway entry](entries/gobbs-retained-fifth.json). Exact application 77e4bfdc. Trace the signed preceding Head and retained opening through the existing Needle, Regarding, Fashioning and confirming writer.
+
+## Earline · Independent closing and Public Field safeguards
+
+[Receiving Return](earline-public-field/receiving.md) · [Engineering Invariants entry](../../architecture/constitutional-invariants/rounds/earline-public-field/entry.json).
