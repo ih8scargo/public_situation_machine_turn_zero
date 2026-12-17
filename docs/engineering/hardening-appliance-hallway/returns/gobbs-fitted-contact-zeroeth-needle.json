@@ -1,0 +1,52 @@
+{
+  "office": "Gobbs · ZEROETH and first finite Needle-to-CAGE contact",
+  "entry": {
+    "commit": "ef31ae81924eaae431ea13252114816f21a3e87a",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-fitted-contact-zeroeth-needle.json"
+  },
+  "candidate": "51abed89797d29b45a6ab24a4a46f7d850db3222",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "ZEROETH is canonical in the native root, ordinary consumers and tests. Historical signed sources retain their identities."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "unresolved",
+      "account": "Fixed finite shaft misses the owner-local native CAGE plane and edge. No mounted contact inferred."
+    },
+    {
+      "id": "AC-53",
+      "disposition": "continuing",
+      "account": "Exact signed A/B reads, same owner and File guard, refusal and Return hold."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Three authenticated layouts recovered signed ZEROETH, finite contact refusal, unrelated-owner denial and exact Return; three receiving replays retained private offer scope and no material debit.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "51abed89797d29b45a6ab24a4a46f7d850db3222",
+      "check": "test/browser/gobbs_zeroeth_issuing.mjs",
+      "covers": [
+        "AC-01",
+        "AC-46",
+        "AC-53"
+      ],
+      "encompassing": true,
+      "evidence": {
+        "commit": "e5c5c2f169fd132b891ac1d2870f198d132f9c5b",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-fitted-contact-teacher-student/needle-verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual Tail PINNING, material reconciliation/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Fitted Needle/stock/CAGE, separate Tip/FIFTH/Toe, paired .01, two-Footing actual support and common sacral PITTONING remain held.",
+    "Retain current finite Wall, separate stock and Road/OAG refusals. Both Holding ZEROs, ZERO B occupancy, one COB and signed forward Cross guard with no new material admission remain."
+  ]
+}
