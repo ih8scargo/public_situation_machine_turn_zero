@@ -292,3 +292,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Atlas and native Fitmenting interim Return](earline-atlas-native/interim.md)
 - [Independent interrogatory register and native Fitmenting Return](earline-atlas-native/README.md)
 - [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-atlas-native/return.json)
+- [Constitutional Invariants continuity and fitmenting audit](earline-inheritance-audit/README.md)
+- [Constitutional Invariants continuity and fitmenting audit](earline-inheritance-audit/README.md)
