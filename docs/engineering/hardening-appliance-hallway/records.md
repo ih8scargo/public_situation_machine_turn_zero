@@ -346,4 +346,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · JANUSITE and Prepositioning independent Inspectioning
 
-[Receiving Return](earline-janusite/receiving.md) · [Authority extract](earline-janusite/authority.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-janusite/entry.json)
+[Receiving Return](earline-janusite/receiving.md) · [Interim Return](earline-janusite/interim.md) · [Authority extract](earline-janusite/authority.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-janusite/entry.json)
