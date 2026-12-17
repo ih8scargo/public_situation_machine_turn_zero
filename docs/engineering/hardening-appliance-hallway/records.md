@@ -297,3 +297,5 @@ A follow-on Human PRINT adds one source/event dependency ahead of the typed Cage
 ### Bill Green the Twenty-Second · Machine AT REST build order
 
 [Receiving Return](bill-xxii-green-joint-build-order/receiving.md) · [Source-only Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-green-joint-build-order/entry.json). Bill XXI’s visible closeout is accounted for. Separate committed successor handoff and index remain unevidenced. AT REST YELLOW.
+
+[Build order and closure matrix](bill-xxii-green-joint-build-order/README.md) · [Gobbs handoff for Human issuance](bill-xxii-green-joint-build-order/gobbs-handoff.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-green-joint-build-order/return.json). Gobbs’s newer connected §/02§ Line and absent NINTH File refusal are carried at their reported scope. Bill’s signed Monitor/Seat comparison, prepared Wall and B-depth readbacks, Footing inverse and detached reducer checks support the ordered packets. The connected new fitments and Earline’s independent candidate challenges remain pending.
