@@ -347,7 +347,7 @@
     },
     "local": {
       "result": "passed",
-      "account": "Fresh Invariants preflight passed for 145 inherited records and the 139-dependency closure. Exact producer/consumer and source paths were read from the sealed executable. No tests were run because no source implementation changed.",
+      "account": "Fresh preflight passed for 145 inherited records and the 139-dependency closure. Prescribed inherited postflight then passed all numeric, native and ordinary lanes, including 159 JavaScript tests in 19 blocks. No production source changed; neither requested connection has a positive witness.",
       "evidence": {
         "commit": "59e5f4c286499349ebc5f586f1e792bd1a910632",
         "path": "docs/engineering/hardening-appliance-hallway/gobbs-joining-relationings/verification.json"

@@ -6,7 +6,7 @@ The prepared native Cage layout is generated from the registered civic inscripti
 
 The existing modeled Treadmill cab is attached to the Elementary Opening experiment route. Its fixed-step result and replay remain cab-local. The ordinary OAG consumer is a separate guarded LiveView with its own Holding, course packet, geometry and receiver revision. The signed common Road-to-Gauge section registration is still nil in the existing Helical reference. No event from the detached cab qualifies that ordinary guard.
 
-ZEROETH, the four signed native corner approaches, the prepared Wall comparison, the straight issuing reference, retained Road lineage and detached BANK workshop remain within the prior scopes. The narrower local source inspection passed Invariants preflight for 145 inherited records and 139 dependencies. No production code changed. No new tests were run because the source operands for either connected witness are absent.
+ZEROETH, the four signed native corner approaches, the prepared Wall comparison, the straight issuing reference, retained Road lineage and detached BANK workshop remain within the prior scopes. The narrower local source inspection passed Invariants preflight for 145 inherited records and 139 dependencies. The prescribed inherited Invariants postflight then passed, including 159 JavaScript tests in 19 blocks and the existing numeric, native and ordinary browser/refusal courses. No task-specific implementation tests ran because the source operands for either connected witness are absent.
 
 ## Current disposition
 
