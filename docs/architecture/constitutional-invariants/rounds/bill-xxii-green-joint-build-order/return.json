@@ -1,0 +1,297 @@
+{
+  "entry": {
+    "commit": "dc226c6af4f6a3de2e5c39096e15846cd1bd4873",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-green-joint-build-order/entry.json"
+  },
+  "candidate": "413a3a3d199a2662ad783b9a3c21075b9a700add",
+  "executable": {
+    "commit": "54d9cbbe0df27897b76172fb728bc93ed4f879c1",
+    "profile": "inherited-checkpoint-source-only"
+  },
+  "register": {
+    "commit": "413a3a3d199a2662ad783b9a3c21075b9a700add",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-green-joint-build-order/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-green-joint-build-order/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-green-joint-build-order/gobbs-handoff.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-green-joint-build-order/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-004": {
+      "standing": "preserved",
+      "account": "The existing signed FOUR partitions and their digital scope are carried into the plan."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Authenticated ZEROETH and the seated datum remain the only issuing origin used by the plan."
+    },
+    "CI-006": {
+      "standing": "held",
+      "account": "Shared Line and exact Return are inherited from Gobbs; the fitted issuing attachment and PINNING are held."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Independent reciprocal A/B orientations and ordered XT/YT remain in force."
+    },
+    "CI-035": {
+      "standing": "held",
+      "account": "Glass presentation is addressed; connected same-mark material passage and Doll receipt are pending."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Ordinary Crossing and discrete anchored TURN lineage are retained; OAG admission does not supply a material TURN."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "The appointed nozzle relation retains its existing source and its distinct office."
+    },
+    "CI-075": {
+      "standing": "held",
+      "account": "Finite authenticated YT TOWARD YT issuing stock remains pending."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "The same Needle occasion is retained; its fitted issuing pose, finite stroke and boundary remain pending."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "The Doll’s independent same-mark Toe and stitch receipt remain pending."
+    },
+    "CI-083": {
+      "standing": "held",
+      "account": "Whole-stock thickness, finite clearance and authored/staged/carried conservation are conditions of the proposed fit witness."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Head/Tail and the INTERIM INTERIM Tail keep their original identities and Return custody."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Existing civic glyph registrations and Projectioning law remain unchanged."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Prepared helical letters and retained N-to-M anchors keep their respective scopes."
+    },
+    "CI-099": {
+      "standing": "held",
+      "account": "The acquired File/TURN reader is inherited; a positive ordinary NINTH File-to-exact-mark/Cage binding remains pending."
+    },
+    "CI-122": {
+      "standing": "held",
+      "account": "The ordered Cage and Crossing are separately addressed; fitted issuance is pending."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The plan retains the existing COB body, Machine references and support boundaries."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "One String across receiving, holding and issuance is carried as a source constraint; finite joined receipt remains open."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Table nozzle origin retains its own source and office."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Presentation cursor, caret and fitted material proceed with their respective identities."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Cage cap and Ribbon remain prepared references pending authenticated finite carriage."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The existing Projectioning law and native inverse are the source for proposed readback."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Gobbs’s connected /02 Line scope is attributed to the exact peer witness; this report adds signed comparisons."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Eye, Light and separate S-E-A-Ms are retained; independent B receipt and actual fitted scope remain pending."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "No hosted application witness is claimed for the documentation review branch."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Independent Earline candidate challenges are specified in the report and await separate readback; the earlier positive inheritance remains attributed."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Committed entry preflight, Hallway Register, signed source arithmetic and eight detached tests from Gobbs’s sealed reducer source. Executable Mix/precommit and full executable postflight were unexecuted for the report scope.",
+      "evidence": {
+        "commit": "413a3a3d199a2662ad783b9a3c21075b9a700add",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-green-joint-build-order/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "No application or route changed in this round. The peer’s ordinary connected Line and absent-File refusal are separately attributed."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Exact register and workflow, inherited gate preflight, declared source-only paths and unchanged operative source. AT REST YELLOW and all admission holds carried.",
+      "evidence": {
+        "commit": "413a3a3d199a2662ad783b9a3c21075b9a700add",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-green-joint-build-order/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Machine AT REST remains YELLOW and the Human Furnishing Gate stays suspended.",
+    "Authenticated finite issued Cage contact, Doll Toe, loaded and occupied support, independent B completion and ordinary OAG station correspondence retain their existing holds.",
+    "Consequential acquisition, occupied passage, integration, deployment, release and Human acceptance remain held."
+  ],
+  "report": "docs/engineering/hardening-appliance-hallway/bill-xxii-green-joint-build-order/README.md"
+}
