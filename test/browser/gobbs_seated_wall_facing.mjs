@@ -123,6 +123,13 @@ try {
   assert.equal(framing.projectioning.wall, wall.reference)
   assert.deepEqual(framing.direction.reverse_regarding, framing.direction.forward.slice().reverse())
   const here = course.here_here
+  const pinning = course.pinning
+  assert.deepEqual(pinning.address, wall.wedge.address)
+  assert.equal(pinning.fitted_opening, null)
+  assert.equal(pinning.directed_yt_toward_xt, null)
+  assert.deepEqual(pinning.signed_wall.reverse_regarding.signed_depths,
+    [...pinning.signed_wall.xt_toward_yt.signed_depths].reverse())
+  assert.match(await coursePanel.textContent(), /Prepared PINNING comparison.*Installed common opening held/)
   assert.deepEqual(here.file, framing.toward.file)
   assert.deepEqual(here.receiving.address, wall.wedge.address)
   assert.equal(here.road, a.road.registration)
@@ -250,6 +257,8 @@ try {
   const reciprocalCourse = reciprocalOpening.receiving_course
   const reciprocalFraming = reciprocalCourse.file_framing
   const bHere = reciprocalCourse.here_here
+  assert.equal(reciprocalCourse.pinning.signed_wall.xt_toward_yt.disposition,
+    pinning.signed_wall.xt_toward_yt.disposition)
   assert.deepEqual(bHere.file, here.file)
   assert.equal(bHere.road, here.road)
   pointNear(bHere.fixed_here.center, pointB(here.fixed_here.center))
@@ -509,6 +518,7 @@ try {
     receivingCourse: {bar: course.bar, sequence: course.sequence, squares: course.squares,
       stockOffsets: stock.offsets, gauge: course.gauge, regard: course.regard, eligibility: course.eligibility,
       hereHere: {binding: here, reciprocal: bHere, electedBothReadings: true, exactSourceReturn: true},
+      pinning,
       inverse: true, exactReturnAndReload: true,
       upperMonitor: course.upper_monitor, ninthOptics: course.ninth_optics,
       issuing: course.issuing},

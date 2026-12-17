@@ -13,7 +13,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameNeedleAssembly do
 
   alias PublicSituationMachineTurnZero.Workshop.SnailBody
 
-  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [dot: 2, sub: 2, unit: 1]
+  import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
+    only: [cross: 2, dot: 2, sub: 2, unit: 1]
 
   @endpoint_tolerance 1.0e-9
 
@@ -79,9 +80,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameNeedleAssembly do
       needle: needle,
       road_at_opening: assembly.ordered_opening,
       finite_receiving_face: %{
-        xt_toward_yt: finite_reference(toward["xtTowardYt"], opening.receiver.corners),
-        reverse_regarding: finite_reference(toward["ytToXt"], opening.receiver.corners),
-        yt_toward_yt: finite_reference(toward["ytTowardYt"], opening.receiver.corners),
+        xt_toward_yt: opening_incidence(toward["xtTowardYt"], opening.receiver.corners),
+        reverse_regarding: opening_incidence(toward["ytToXt"], opening.receiver.corners),
+        yt_toward_yt: opening_incidence(toward["ytTowardYt"], opening.receiver.corners),
         directed_yt_toward_xt: nil
       },
       stock_axle: %{
@@ -101,13 +102,16 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameNeedleAssembly do
 
   def pinning_course(_, _, _), do: nil
 
-  defp finite_reference([from, toward] = line, corners) do
+  @doc "Compare a finite signed line with a named opening, preserving coplanarity and direction."
+  def opening_incidence([from, toward] = line, [a, b, _, d] = corners) do
+    normal = unit(cross(sub(b, a), sub(d, a)))
+    depths = Enum.map(line, &dot(sub(&1, a), normal))
     hit = ProjectioningManifold.incidence(corners, from, sub(toward, from))
 
     disposition =
       case hit do
         nil ->
-          :parallel
+          if Enum.all?(depths, &(abs(&1) <= @endpoint_tolerance)), do: :coplanar, else: :parallel
 
         %{parameter: t} when t < -@endpoint_tolerance or t > 1 + @endpoint_tolerance ->
           :outside_segment
@@ -122,10 +126,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameNeedleAssembly do
           :segment_interior
       end
 
-    %{line: line, incidence: hit, disposition: disposition}
+    %{line: line, signed_depths: depths, incidence: hit, disposition: disposition}
   end
 
-  defp finite_reference(nil, _), do: nil
+  def opening_incidence(_, _), do: nil
 
   defp axle_components([from, toward], chart, basis) do
     native = &CardRelationings.native_point(&1, chart)

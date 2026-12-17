@@ -19,6 +19,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     NinthPerch,
     ProjectioningManifold,
     ResponsiveApproach,
+    SameNeedleAssembly,
     SeamContacts,
     TheatreMotor,
     TransverseRegarding
@@ -65,6 +66,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       ninth_optics: ninth_optics(perch, chart),
       issuing: issuing(cards, wall, head_tail, chart),
       sequence: sequence,
+      pinning: prepared_pinning(opening, wall, sequence.ordered),
       here_here:
         here_here(opening, wall, road, sequence.offset_reference.directed_reference_difference),
       bar: bar_read(bar, cards, road, chart),
@@ -113,6 +115,37 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   end
 
   defp here_here(_, _, _, _), do: nil
+
+  defp prepared_pinning(opening, wall, [medium, little | _]) do
+    %{
+      source: opening.two.source,
+      address: opening.two.address,
+      signed_wall: %{
+        xt_toward_yt:
+          SameNeedleAssembly.opening_incidence(medium.directed_reference, wall.wall.corners),
+        reverse_regarding:
+          SameNeedleAssembly.opening_incidence(medium.inverse_regarding, wall.wall.corners),
+        yt_toward_yt:
+          SameNeedleAssembly.opening_incidence(little.directed_reference, wall.wall.corners)
+      },
+      receiving_face: %{
+        xt_toward_yt:
+          SameNeedleAssembly.opening_incidence(
+            medium.directed_reference,
+            opening.receiver.corners
+          ),
+        reverse_regarding:
+          SameNeedleAssembly.opening_incidence(medium.inverse_regarding, opening.receiver.corners),
+        yt_toward_yt:
+          SameNeedleAssembly.opening_incidence(
+            little.directed_reference,
+            opening.receiver.corners
+          )
+      },
+      directed_yt_toward_xt: nil,
+      fitted_opening: nil
+    }
+  end
 
   # The saved receiver is TURN ZERO. Its owner-local Regard can read the
   # invariant center and prepared stock; it carries no acquired succession.

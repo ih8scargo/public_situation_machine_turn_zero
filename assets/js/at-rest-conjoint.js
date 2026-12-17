@@ -458,10 +458,12 @@ export class AtRestConjoint {
     const projectedSquare = course.squares.projectioning
     const pending = this.appliance.context.restep.pending_buttoning
     const framing = course.file_framing
+    const pinning = course.pinning
     const rows = [
       ["Current Standing", `TURN ${binding.turn} · ${binding.phase.office} SEVENTH · ${facing.file.id}`],
       [framing.office, `${framing.toward.file.id} · revision ${framing.toward.revision} · TURN ${framing.turn} · View ${framing.chart}`],
       ["Prepared Screen read", `Signed opening ${framing.projectioning.opening} · ${framing.pending_operation}.`],
+      ["Prepared PINNING comparison", `XT TOWARD YT at the signed Wall · ${pinning.signed_wall.xt_toward_yt?.disposition?.replaceAll("_", " ") ?? "unavailable"}. Installed common opening held.`],
       ["Receiving Bar", `${bar.extent} u · station ${bar.station} of ${bar.station_limit} · authored Road ${contact(bar.road_comparison)}`],
       ["STANDING UP FROM WITHIN", `Wall ${wall?.status === "outside_face" ? "crossing outside finite face" : wall?.status || "unavailable"} · saved TWO ${positions.walls.two[0]?.status || "unavailable"}`],
       ["FROM WITHIN", `My saved TWO at ${point(regard.center)} · elected FOUR/WEDGE · ONE → TWO · View ${course.chart}`],
