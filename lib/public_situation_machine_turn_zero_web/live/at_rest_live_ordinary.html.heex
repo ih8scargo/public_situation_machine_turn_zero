@@ -57,6 +57,7 @@
       color: #fff5dc;
       min-block-size: 2.75rem;
     }
+    #at-rest-conjoint [data-here-here] button[aria-pressed="true"] { border-color: #ffd18b; }
     #at-rest-conjoint [data-here-here] :is(select, [data-here-here-reading]) {
       margin-block: .4rem;
     }
@@ -1256,20 +1257,29 @@
             <ol data-receiving-course-order aria-label="Receiving order"></ol>
             <dl data-receiving-course-squares></dl>
             <fieldset data-here-here hidden>
-              <legend>HERE HERE · re-reference this File</legend>
+              <legend>HERE HERE · felt Standing FROM</legend>
+              <div class="flex flex-wrap gap-2">
+                <button type="button" data-here-here-choice="snug" aria-pressed="false">
+                  RE-REFERENCE FROM A LITTLE TOO SNUG
+                </button>
+                <button type="button" data-here-here-choice="medium" aria-pressed="false">
+                  FEELING ABOUT RIGHT FROM HERE
+                </button>
+                <button type="button" data-here-here-choice="loose" aria-pressed="false">
+                  RE-REFERENCE FROM A LITTLE TOO LOOSE
+                </button>
+              </div>
+              <p data-here-here-from role="status" hidden></p>
+              <p data-here-here-medium hidden></p>
               <label>
-                Direction
+                Regard TOWARD a reference
                 <select data-here-here-direction>
                   <option value="forward">FROM → TOWARD</option>
                   <option value="reverse">TOWARD → FROM</option>
                 </select>
               </label>
-              <div class="flex flex-wrap gap-2">
-                <button type="button" data-here-here-choice="snug">Re-reference as snug</button>
-                <button type="button" data-here-here-choice="loose">Re-reference as loose</button>
-                <button type="button" data-here-here-choice="return" disabled>Return to source</button>
-              </div>
               <p data-here-here-reading role="status"></p>
+              <button type="button" data-here-here-return disabled>Return to source</button>
             </fieldset>
             <details>
               <summary>Signed course, bounds and inverse</summary>

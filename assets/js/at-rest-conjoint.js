@@ -25,15 +25,19 @@ export class AtRestConjoint {
     this.receivingCourse = this.wall?.querySelector("[data-receiving-course]")
     this.hereHere = this.receivingCourse?.querySelector("[data-here-here]")
     if (this.hereHere) {
-      for (const button of this.hereHere.querySelectorAll("[data-here-here-choice]")) {
+      this.hereHereDirection = this.hereHere.querySelector("[data-here-here-direction]")
+      this.hereHereChoices = this.hereHere.querySelectorAll("[data-here-here-choice]")
+      this.hereHereReturn = this.hereHere.querySelector("[data-here-here-return]")
+      for (const button of this.hereHereChoices) {
         appliance.listen(button, "click", () => {
-          this.hereHereChoice = button.dataset.hereHereChoice
-          if (this.hereHereChoice === "return") this.hereHere.querySelector("[data-here-here-direction]").value = "forward"
+          this.hereHereFeeling = {button, from: this.hereHereDirection.value}
           this.showHereHereReading()
         })
       }
-      appliance.listen(this.hereHere.querySelector("[data-here-here-direction]"), "change", () => {
-        this.hereHereChoice = "return"
+      appliance.listen(this.hereHereDirection, "change", () => this.showHereHereReading())
+      appliance.listen(this.hereHereReturn, "click", () => {
+        this.hereHereDirection.value = this.hereHereFeeling?.from || "forward"
+        this.hereHereFeeling = null
         this.showHereHereReading()
       })
     }
@@ -433,8 +437,8 @@ export class AtRestConjoint {
     if (this.hereHere) {
       const reading = course?.here_here
       if (this.hereHereSource?.reference !== reading?.reference || this.hereHereChart !== course?.chart) {
-        this.hereHereChoice = "return"
-        this.hereHere.querySelector("[data-here-here-direction]").value = "forward"
+        this.hereHereFeeling = null
+        this.hereHereDirection.value = "forward"
       }
       this.hereHereSource = reading
       this.hereHereChart = course?.chart
@@ -566,18 +570,26 @@ export class AtRestConjoint {
 
   showHereHereReading() {
     const source = this.hereHereSource
+    const feeling = this.hereHereFeeling
+    const direction = this.hereHereDirection
+    const fromReading = this.hereHere.querySelector("[data-here-here-from]")
     const output = this.hereHere.querySelector("[data-here-here-reading]")
-    const returnButton = this.hereHere.querySelector('[data-here-here-choice="return"]')
-    const direction = this.hereHere.querySelector("[data-here-here-direction]")
-    const elected = ["snug", "loose"].includes(this.hereHereChoice)
-    returnButton.disabled = !elected && direction.value === "forward"
-    if (!source) {
-      output.textContent = ""
-      return
+    const medium = this.hereHere.querySelector("[data-here-here-medium]")
+    const appointments = source && this.needleReading?.medium?.appointments
+    medium.hidden = !appointments?.length
+    medium.textContent = appointments?.length ? `Established comparison · ${appointments.join(" · ")}` : ""
+    for (const button of this.hereHereChoices) {
+      button.setAttribute("aria-pressed", String(feeling?.button === button))
     }
-    const offset = source.comparison[direction.value].signed.map(value => Number(value.toFixed(6)))
-    const reading = elected ? `FROM HERE HERE, this Relationing stands feeling a little too ${this.hereHereChoice}. ` : ""
-    output.textContent = `${reading}${source.file.id} · ${direction.selectedOptions[0].textContent} · signed offset (${offset.join(", ")}) u in View ${this.hereHereChart}.`
+    this.hereHereReturn.disabled = !feeling && direction.value === "forward"
+    const describe = value => {
+      const label = [...direction.options].find(option => option.value === value).textContent
+      const offset = source.comparison[value].signed.map(coordinate => Number(coordinate.toFixed(6)))
+      return `${label} · signed offset (${offset.join(", ")}) u`
+    }
+    fromReading.hidden = !source || !feeling
+    fromReading.textContent = source && feeling ? `${feeling.button.textContent.trim()} · ${describe(feeling.from)}.` : ""
+    output.textContent = source ? `${source.file.id} · ${describe(direction.value)} in View ${this.hereHereChart}.` : ""
   }
 
   synchronize(context) {
@@ -1038,9 +1050,9 @@ export class AtRestConjoint {
   }
 
   draw(reading) {
+    this.needleReading = reading.needle_mixing
     this.showWall(reading.local_opening)
     this.workshop = reading.workshop
-    this.needleReading = reading.needle_mixing
     this.workshopFitment = reading.workshop_fitment
     this.zeroReading = reading.conjoint_zero
     this.appointedBody = reading.appointed_body

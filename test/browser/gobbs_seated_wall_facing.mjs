@@ -147,13 +147,39 @@ try {
   assert.equal(here.installed_disk, null)
   const herePanel = coursePanel.locator("[data-here-here]")
   const hereStatus = herePanel.locator("[data-here-here-reading]")
+  const feltFrom = herePanel.locator("[data-here-here-from]")
+  const direction = herePanel.locator("[data-here-here-direction]")
+  const returnFromHere = herePanel.locator("[data-here-here-return]")
+  const chooseFeeling = choice => press(herePanel.locator(`[data-here-here-choice="${choice}"]`))
+  const regardDirection = async value => {
+    if (layout === "keyboard") await direction.press(value === "forward" ? "Home" : "End")
+    else await direction.selectOption(value)
+    assert.equal(await direction.inputValue(), value)
+  }
   const sourceRead = await hereStatus.textContent()
-  await press(herePanel.locator('[data-here-here-choice="snug"]'))
-  assert.match(await hereStatus.textContent(), /^FROM HERE HERE, this Relationing stands feeling a little too snug\./)
-  await herePanel.locator("[data-here-here-direction]").selectOption("reverse")
+  const sourceView = await view()
+  assert.equal(await herePanel.locator("[data-here-here-medium]").textContent(),
+    "Established comparison · MEDIUM CASE · MEDIUM SHOE · STEADY PLUS STEADY")
+  await chooseFeeling("snug")
+  assert.match(await feltFrom.textContent(), /^RE-REFERENCE FROM A LITTLE TOO SNUG · FROM → TOWARD/)
+  assert.equal(await hereStatus.textContent(), sourceRead)
+  await regardDirection("reverse")
   assert.match(await hereStatus.textContent(), /TOWARD → FROM/)
-  await press(herePanel.locator('[data-here-here-choice="loose"]'))
-  assert.match(await hereStatus.textContent(), /little too loose\. .*TOWARD → FROM/)
+  assert.match(await feltFrom.textContent(), /^RE-REFERENCE FROM A LITTLE TOO SNUG · FROM → TOWARD/)
+  await press(returnFromHere)
+  assert.equal(await hereStatus.textContent(), sourceRead)
+
+  await regardDirection("reverse")
+  const reverseRead = await hereStatus.textContent()
+  await chooseFeeling("medium")
+  assert.match(await feltFrom.textContent(), /^FEELING ABOUT RIGHT FROM HERE · TOWARD → FROM/)
+  assert.equal(await hereStatus.textContent(), reverseRead)
+  assert.equal(await herePanel.locator('[data-here-here-choice="medium"]').getAttribute("aria-pressed"), "true")
+  await chooseFeeling("loose")
+  assert.match(await feltFrom.textContent(), /^RE-REFERENCE FROM A LITTLE TOO LOOSE · TOWARD → FROM/)
+  await regardDirection("forward")
+  assert.match(await feltFrom.textContent(), /^RE-REFERENCE FROM A LITTLE TOO LOOSE · TOWARD → FROM/)
+  assert.equal(await hereStatus.textContent(), sourceRead)
   assert.ok(await herePanel.evaluate(panel => [...panel.querySelectorAll("button")].every(button => {
     const bounds = button.getBoundingClientRect()
     return bounds.left >= -1 && bounds.right <= window.innerWidth + 1
@@ -163,8 +189,14 @@ try {
     await page.screenshot({path: process.env.PSM_HERE_HERE_CAPTURE, animations: "disabled"})
   }
   assert.deepEqual((await local("A")).receiving_course.here_here, here)
-  await press(herePanel.locator('[data-here-here-choice="return"]'))
+  await press(returnFromHere)
+  assert.equal(await hereStatus.textContent(), reverseRead)
+  assert.equal(await feltFrom.isVisible(), false)
+  await press(returnFromHere)
   assert.equal(await hereStatus.textContent(), sourceRead)
+  assert.deepEqual(await view(), sourceView)
+  assert.deepEqual((await local("A")).receiving_course.file_framing, framing)
+  assert.equal((await local("A")).material_receipt, null)
   assert.match(await coursePanel.textContent(), /WITHIN HERE/)
   assert.match(await coursePanel.textContent(), /authorized counterpart unavailable/)
   assert.match(await coursePanel.textContent(), /crossing outside finite face/)
@@ -529,7 +561,8 @@ try {
       transverse: a.fifth.transverse_pair.bands[0]},
     receivingCourse: {bar: course.bar, sequence: course.sequence, squares: course.squares,
       stockOffsets: stock.offsets, gauge: course.gauge, regard: course.regard, eligibility: course.eligibility,
-      hereHere: {binding: here, reciprocal: bHere, electedBothReadings: true, exactSourceReturn: true},
+      hereHere: {binding: here, reciprocal: bHere, allThreeFromReadings: true, independentToward: true,
+        exactSourceReturn: true, nativeMediumComparison: true, unchangedMaterial: true},
       pinning,
       inverse: true, exactReturnAndReload: true,
       upperMonitor: course.upper_monitor, ninthOptics: course.ninth_optics,
