@@ -1,0 +1,35 @@
+{
+  "office": "Gobbs · Bill Green XXII prepared authored occurrence",
+  "authority": {
+    "commit": "3f1d16f40877f8f7fc3a1479e6a867ea5e0e0b4c",
+    "path": "docs/correspondencing/gobbs-bill-xxii-first-native-increments-2026-12-16.md"
+  },
+  "antecedent": "2e078e45114045bf0db0ff321f421addc1341e39",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-31",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/authored_mark_addresses.ex",
+        "lib/public_situation_machine_turn_zero/architecture/first_xt_lineage.ex",
+        "lib/public_situation_machine_turn_zero/architecture/zeroth_issuing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero/architecture/native_needle_loading.ex",
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "One authorized authored occurrence at the ordered Cage face with signed prepared Monitor-to-Seat readback and exact Return.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "Finite Needle issuance, stock clipping, the two .01 operands, FIFTH and Doll Toe await their signed occurrence-bound inputs.",
+    "Two-Footing modeled support and ordinary R6 Treadmill-to-OAG arrival require their own evidence.",
+    "R5 actual B TWO election and receipt await Human Discussioning and appointment.",
+    "AT REST YELLOW; physical support, acquisition, integration, deployment, release and Human acceptance remain HELD. Human Furnishing remains suspended."
+  ]
+}
