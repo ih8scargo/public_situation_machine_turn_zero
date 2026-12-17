@@ -334,4 +334,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ## Earline · Reciprocal Standing, Ray Archways and OAG Surfacing
 
-[Receiving Return](earline-reciprocal-standing-oag/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-reciprocal-standing-oag/entry.json).
+[Receiving Return](earline-reciprocal-standing-oag/receiving.md) · [Independent Return](earline-reciprocal-standing-oag/README.md) · [Verification](earline-reciprocal-standing-oag/verification.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-reciprocal-standing-oag/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-reciprocal-standing-oag/return.json). The bounded 39/20-mark lesson, scoped Steering CSV, separate Archway source and signed references passed. Finite Width and acquired OAG Surfacing remain held.
