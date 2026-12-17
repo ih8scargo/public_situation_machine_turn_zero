@@ -6,6 +6,7 @@ import {join} from "node:path"
 const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const build = process.env.THIRTIETH_EXPECT_BUILD
 const url = process.env.PSM_BROWSER_MACHINE_URL
+const janusiteOnly = process.env.PSM_JANUSITE_WITNESS === "1"
 assert.match(build, /^[0-9a-f]{40}$/)
 assert.ok(url)
 const browser = await chromium.launch({executablePath: process.env.STEERING_CHROMIUM,
@@ -262,6 +263,21 @@ try {
     assert.equal((await read()).readback,null)
     await press("return")
     await page.waitForFunction(prior => document.querySelector("#at-rest-aperture").dataset.view === prior, original)
+
+    if (janusiteOnly) {
+      assert.deepEqual(await errors, [])
+      assert.deepEqual(await standing(), before)
+      results.push({
+        viewport: [width, height],
+        fourRegardingsRetainedStanding: true,
+        eachPreparedHoldRetained: true,
+        preparation: diorama.infrastructure,
+        wrongHoldingOnOnRefused: true,
+        exactReturn: true
+      })
+      await page.close()
+      continue
+    }
 
     let drafting
     let onOn
@@ -935,4 +951,4 @@ try {
     await page.close()
   }
 } finally { await browser.close() }
-console.log(JSON.stringify({build,results},null,2))
+console.log(JSON.stringify({build, results}, null, 2))
