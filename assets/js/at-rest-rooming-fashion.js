@@ -30,6 +30,7 @@ export class AtRestRoomingFashion {
     this.road = panel.querySelector("[data-rooming-fashion-road]")
     this.scope = panel.querySelector("[data-rooming-fashion-scope]")
     this.pending = panel.querySelector("[data-rooming-fashion-pending]")
+    this.within = panel.querySelector("[data-rooming-fashion-within]")
     this.correspondence = panel.querySelector("[data-rooming-fashion-correspondence]")
     this.summary = panel.querySelector(":scope > summary")
     this.controls = new Map([...panel.querySelectorAll("[data-rooming-fashion]")].map(button =>
@@ -169,6 +170,8 @@ export class AtRestRoomingFashion {
     this.road.textContent = road.text
     this.road.title = road.placement
     this.scope.textContent = `${road.wall} · ${road.purchasing} · ${road.reciprocal}. ${standing.office} · ${regarding.office}.`
+    this.within.textContent = this.locality === "two" && record.two ?
+      `FROM WITHIN · my saved TWO toward ${frame.two.address.join(", ")} · TURN ${frame.antecedent.turn} · Exact Return restores the entering Regard.` : ""
     this.pending.textContent = record.election?.tailComputation ?
       "Elected at TWO · separate Head and Tail comparisons closed · material Qualificationing held." :
       record.pending?.headComputation ? "TWO retains a closed Head comparison and prospective Tail address." :
@@ -327,7 +330,7 @@ export class AtRestRoomingFashion {
     this.reading = this.inFlight = this.packet = this.entry = null
     this.locality = "one"
     this.saved.replaceChildren()
-    for (const element of [this.status,this.road,this.scope,this.pending,this.correspondence]) element.textContent = ""
+    for (const element of [this.status,this.road,this.scope,this.pending,this.within,this.correspondence]) element.textContent = ""
     this.updateControls()
   }
 }

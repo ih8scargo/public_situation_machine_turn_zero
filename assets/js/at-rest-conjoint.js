@@ -22,6 +22,7 @@ export class AtRestConjoint {
     this.wallElection = this.wall?.querySelector("[data-wall-elect]")
     this.wallStatus = this.wall?.querySelector("[data-wall-status]")
     this.wallRegistration = this.wall?.querySelector("[data-wall-registration]")
+    this.receivingCourse = this.wall?.querySelector("[data-receiving-course]")
     if (this.wallElection) appliance.listen(this.wallElection, "click", () => this.electWall())
     this.summary = panel.querySelector(":scope > summary")
     this.indexStatus = panel.querySelector("[data-index-status]")
@@ -400,6 +401,71 @@ export class AtRestConjoint {
       "ONE → TWO · horizontal THROUGH ALONG · " + facing.width + " u · " + facing.disposition : ""
     this.wallRegistration.hidden = !facing
     this.wallRegistration.textContent = facing ? JSON.stringify(facing, null, 2) : ""
+    this.showReceivingCourse(opening?.receiving_course, facing)
+  }
+
+  showReceivingCourse(course, facing) {
+    const panel = this.receivingCourse
+    if (!panel) return
+    panel.hidden = !course
+    const terms = panel.querySelector("[data-receiving-course-terms]")
+    const order = panel.querySelector("[data-receiving-course-order]")
+    const squares = panel.querySelector("[data-receiving-course-squares]")
+    const evidence = panel.querySelector("[data-receiving-course-verification]")
+    terms.replaceChildren()
+    order.replaceChildren()
+    squares.replaceChildren()
+    evidence.textContent = ""
+    if (!course) {
+      panel.open = false
+      return
+    }
+
+    const point = xyz => xyz?.map(n => Number(n.toFixed(6))).join(", ")
+    const interval = ends => ends?.map(point).join(" → ") || "Unavailable"
+    const {bar, sequence, regard, binding, positions, gauge} = course
+    const contact = comparison => comparison ?
+      `${comparison.distinctContacts} contacts · nearest ${comparison.nearest.residual.toFixed(6)} u` : "Unavailable"
+    const wall = positions.walls.wall[0]
+    const rule = regard.condition
+    const pending = this.appliance.context.restep.pending_buttoning
+    const rows = [
+      ["Current Standing", `TURN ${binding.turn} · ${binding.phase.office} SEVENTH · ${facing.file.id}`],
+      ["Receiving Bar", `${bar.extent} u · station ${bar.station} of ${bar.station_limit} · authored Road ${contact(bar.road_comparison)}`],
+      ["STANDING UP FROM WITHIN", `Wall ${wall?.status === "outside_face" ? "crossing outside finite face" : wall?.status || "unavailable"} · saved TWO ${positions.walls.two[0]?.status || "unavailable"}`],
+      ["FROM WITHIN", `My saved TWO · elected FOUR/WEDGE · ONE → TWO · View ${course.chart}`],
+      ["WITHIN HERE", `FIVE · local far side ${interval(course.squares.there.table?.over_across)} · authorized counterpart unavailable in this local Regard`],
+      ["Little ROUNDING Footings", "FROM WITHIN and ALONGSIDE WITH TOWARD · installed support held"],
+      ["THROUGH ALONG", interval(positions.forward)],
+      ["Reverse Regarding", `${interval(positions.reverse_regarding)} · preserves the current TURN`],
+      ["Table and upper ZERO", `Table ${regard.table_degrees}° within 0–90° · upper ZERO ${regard.upper_zero.degrees}° · separate 180° RE-CUPPING/RE-SOUNDING`],
+      ["Looking-FOR-Findinging · IF–THEN", rule ? `IF ${rule.if} THEN ${rule.then} · ${rule.station} · ${rule.status}` : "Current authored condition unavailable. Regard the existing Table or Gallery Wall before advancing."],
+      ["Forward RE-STEP", pending ? "PENDING UN-BUTTONING · existing signed Cross LOCK and elected ADVANCE" : "Held · PENDING UN-BUTTONING and signed Cross LOCK required"]
+    ]
+    const writeRows = (list, values) => {
+      for (const [label, value] of values) {
+        const term = document.createElement("dt")
+        const description = document.createElement("dd")
+        term.textContent = label
+        description.textContent = value
+        list.append(term, description)
+      }
+    }
+    writeRows(terms, rows)
+    for (const [index, name] of ["Medium Bump", "Little Bump", "Following Tail"].entries()) {
+      const item = document.createElement("li")
+      item.textContent = `${name} · ${interval(sequence.ordered[index].directed_reference)}`
+      order.append(item)
+    }
+    writeRows(squares, [
+      ["HERE", `Near Monitor S-E-A-M ${interval(course.squares.here.monitor_seam)}`],
+      ["THERE", "Far side of my Table · separate reciprocal Tuple Ship through a current private grant"],
+      ["Real Groundward HERE", point(course.squares.groundward_here.origin)],
+      ["Projectioning Square", point(regard.center)],
+      ["Airiness Gauge", `Fixed comparison ${contact(gauge.road_comparison)} · measured arrival held`],
+      ["Bounded receiving sequence", sequence.bound_intervals ? interval(sequence.bound_intervals) : sequence.missing]
+    ])
+    evidence.textContent = JSON.stringify(course, null, 2)
   }
 
   synchronize(context) {
