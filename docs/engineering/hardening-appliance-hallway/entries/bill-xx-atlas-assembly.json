@@ -1,0 +1,82 @@
+{
+  "office": "Bill Green the Twentieth · Machine Atlas PRETEND assembly",
+  "authority": {
+    "commit": "7dd9e7eb9cd16058430681bac425dd48de3e4350",
+    "path": "docs/correspondencing/bill-twentieth-computatorium-workshop-retreading-2026-12-16.md"
+  },
+  "antecedent": "4755bcd410e8c4656eff32621c1bfae67718adc1",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
+        "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-en-furnishing.js",
+        "assets/js/at-rest-architecture.js",
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-harbor.js"
+      ],
+      "affordmenting": "The existing Consoling Surfacing retains the one COB and Aperture.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-05",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
+        "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-en-furnishing.js",
+        "assets/js/at-rest-architecture.js",
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-harbor.js"
+      ],
+      "affordmenting": "The existing Pointingable Thing carries the signed Needle, preceding Head, retained opening, and authored Stringing extent through ordinary controls.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-06",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_glass.ex",
+        "lib/public_situation_machine_turn_zero/architecture/outing_projection.ex",
+        "lib/public_situation_machine_turn_zero/architecture/harbor_mouthing.ex",
+        "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+        "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex",
+        "lib/public_situation_machine_turn_zero/architecture/conjoint_zero.ex",
+        "lib/public_situation_machine_turn_zero/architecture/workshop_needle_collar.ex",
+        "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex",
+        "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-en-furnishing.js",
+        "assets/js/at-rest-architecture.js",
+        "assets/js/at-rest-conjoint.js",
+        "assets/js/at-rest-harbor.js"
+      ],
+      "affordmenting": "Exact Return keeps current Standing and refuses missing or unbound observation.",
+      "plan": "carry"
+    }
+  ],
+  "comparison": "d097f98fae49560eccb18d6e3565a58ccdc70c2b"
+}
