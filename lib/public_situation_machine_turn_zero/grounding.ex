@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
   alias PublicSituationMachineTurnZero.Architecture.{
     Undertaking,
     AtRestStorybooking,
+    AtRestOpening,
     ConditionalCorrespondencing,
     DirectedHarbor,
     ReceivedHailing,
@@ -126,6 +127,24 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       _ -> %{}
     end
   end
+
+  @doc "Read the current Profile's stock-independent NINTH opening and saved TWO."
+  def here_engaging(entrance, holding, [_, _, _] = expected, chart) do
+    with %CoStewardingProfile{owner_id: owner} <- CoStewardingProfile.active(entrance),
+         %Standing{} = row <- Repo.get(Standing, owner, log: false),
+         true <- resource_standing?(Operation.readback(row.standing, row.revision), expected),
+         {:ok, _, _, frame, saved, cards} = room <- rooming_state(row, owner, holding),
+         true <- is_nil(saved["election"]) and is_nil(cards["piece"]),
+         %{kind: "saved"} = source <- harbor_source(owner, room, %{"kind" => "saved"}) do
+      file = get_in(saved, ~w(two authored descriptor))
+      source = %{source | file: Map.take(file, ~w(id source revision))}
+      AtRestOpening.read(source, frame, cards, saved["revision"], chart)
+    else
+      _ -> nil
+    end
+  end
+
+  def here_engaging(_, _, _, _), do: nil
 
   def rooming_fashion(owner, holding, appearance, expected) do
     with {:ok, id} <- owner_id(owner),

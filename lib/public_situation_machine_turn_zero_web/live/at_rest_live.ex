@@ -2150,6 +2150,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
       receiver: receiver,
       token: token,
       groundward: groundward,
+      local_reference: get_in(reading, [:local_opening, :reference]),
       binding: binding,
       fragments: %{}
     }
@@ -2227,14 +2228,17 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     receiver = socket.assigns.context.receiver_revision
 
     case socket.assigns.conjoint_regard do
-      %{receiver: ^receiver, token: ^token, groundward: expected} = session
+      %{receiver: ^receiver, token: ^token, groundward: expected, local_reference: local} =
+          session
       when action in ["A", "B"] ->
-        case conjoint_read(socket, basis, action) do
-          {reading, ^expected} ->
-            conjoint_packet(socket, session, action, reading, params["reference"])
-
+        with true <- params["local_reference"] in [nil, local],
+             {reading, ^expected} <- conjoint_read(socket, basis, action),
+             ^local <- get_in(reading, [:local_opening, :reference]) do
+          conjoint_packet(socket, session, action, reading, params["reference"])
+        else
           _ ->
-            {:reply, %{refusal: "The exact authorized Groundward File or revision has changed."},
+            {:reply,
+             %{refusal: "Recover the exact local HERE, authorized File and receiver revision."},
              assign(socket, conjoint_regard: nil)}
         end
 
@@ -2389,8 +2393,16 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     %{cards: cards, sources: sources, encompassing_context: phase_context} = socket.assigns
     groundward = conjoint_groundward(socket)
 
-    {AtRestConjoint.read(cards, sources, chart, groundward, basis, phase_context),
-     Map.delete(groundward, :comparison)}
+    %{owner: owner, holding: holding, context: context, identity: identity} = socket.assigns
+
+    local =
+      if identity == :recognized do
+        Grounding.here_engaging(owner, holding, Enum.take(context.receiver_revision, 3), chart)
+      end
+
+    reading = AtRestConjoint.read(cards, sources, chart, groundward, basis, phase_context)
+
+    {AtRestConjoint.with_local_opening(reading, local), Map.delete(groundward, :comparison)}
   end
 
   defp conjoint_groundward(socket) do

@@ -394,7 +394,7 @@ export class AtRestConjoint {
     this.controls()
     appliance.sendPreference("at-rest-conjoint", {
       action, token: this.token, source: context.selected.source, revision: appliance.root.dataset.build,
-      reference: this.references.get(action)?.id
+      reference: this.references.get(action)?.id, local_reference: this.measurement?.local_opening?.reference
     }, ({reading, token, reference, reuse, refusal}) => {
       if (this.request !== request) return
       this.request = null
@@ -742,7 +742,7 @@ export class AtRestConjoint {
       this.geometryKey = geometryKey
     }
     const officeRows = reading.sections.map(({name, source, geometry}, index) => {
-      const color = colors[index]
+      const color = colors[index % colors.length]
       if (repaintGeometry) {
         for (const {points, kind} of geometry) {
           if (kind === "point") this.geometry.add(marker(points[0], color, 0.045))
@@ -798,8 +798,9 @@ export class AtRestConjoint {
     this.held.replaceChildren(...heldRows)
     this.panel.dataset.chart = reading.chart
     this.status.textContent = [
-      "View " + reading.chart, reading.material.standing
-    ].join(" · ")
+      "View " + reading.chart, reading.material.standing,
+      reading.local_opening && "Local HERE and saved TWO"
+    ].filter(Boolean).join(" · ")
     this.inscription.textContent = reading.material.inscription || ""
     this.inscription.hidden = !reading.material.inscription
     this.measurement = reading

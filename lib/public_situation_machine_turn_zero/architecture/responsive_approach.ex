@@ -336,13 +336,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.ResponsiveApproach do
     path = if room, do: room.table, else: hd(source["paths"])
     pivot = if room, do: room.table_point, else: source["point"]
     axis = Bearingings.zeroeth("A")["axis"]
-    radians = state.table_tilt * @pi / 180
+
+    %{point: pivot, axis: axis, path: tilted_table(path, pivot, axis, state.table_tilt)}
+  end
+
+  @doc "Read the filed Table rim pairs in the same reversible placement as its displayed rim."
+  def table_boundaries(state, %{table_point: pivot} = room) do
+    source = @source["table"]
+    [upper, upper_inner, lower, lower_inner] = source["paths"]
+    section = table_section(state, room)
+    offset = sub(pivot, source["point"])
+
+    pose = fn rim ->
+      rim
+      |> Enum.map(&add(&1, offset))
+      |> tilted_table(pivot, section.axis, state.table_tilt)
+    end
 
     %{
-      point: pivot,
-      axis: axis,
-      path: Enum.map(path, &add(pivot, RoomRibbon.rotate(sub(&1, pivot), axis, radians)))
+      source: source["filing"],
+      upper: %{outer: pose.(upper), inner: pose.(upper_inner)},
+      lower: %{outer: pose.(lower), inner: pose.(lower_inner)}
     }
+  end
+
+  defp tilted_table(path, pivot, axis, degrees) do
+    radians = degrees * @pi / 180
+    Enum.map(path, &add(pivot, RoomRibbon.rotate(sub(&1, pivot), axis, radians)))
   end
 
   def articulation(door, pointer) do

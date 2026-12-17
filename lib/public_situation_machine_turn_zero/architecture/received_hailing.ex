@@ -81,24 +81,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
   def prepare(a, %{kind: "saved"} = source, frame, cards, grant) do
     with true <- __MODULE__.binding(a) == grant["section"] and grant["from"] == a.frame,
          true <- grant["toward"] == frame["identity"],
-         %{} = plan <- FurnishingSurface.ordinary_proposal(cards),
-         true <- plan["from"] == source.index and source.index == 0,
-         true <- plan["draftDigest"] == source.term and is_map(plan["authoringFrame"]),
-         true <- plan["holdingCourse"] == frame["holding"],
-         true <- plan["pocket"] == source.pocket and plan["address"] == frame["two"]["address"],
-         %{"center" => center, "basis" => basis} = plane <- plan["plane"],
-         {fraction, _, _, _, _, seventh} <-
-           TraversalingPurchase.seventh_transfer(center, basis, plan["control"]),
-         %{} = b <-
-           side(
-             frame,
-             cards,
-             source,
-             plane,
-             seventh,
-             %{office: "prepared", prepared: fraction, carried: nil},
-             "B"
-           ),
+         %{side: b, proposal: plan} <- local_receiver(source, frame, cards, "B"),
          true <- a.frame != b.frame and a.pocket == b.pocket and a.address == b.address,
          %{} = purchase <- common(a.plane, b.plane) do
       # Neither side's private identity or unselected text is a presentation field.
@@ -120,6 +103,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
   end
 
   def prepare(_, _, _, _, _), do: nil
+
+  @doc "Recover the saved TWO receiver in the current owner's own local chart."
+  def local_receiver(%{kind: "saved", index: 0} = source, frame, cards, chart)
+      when chart in ~w(A B) do
+    with %{} = plan <- FurnishingSurface.ordinary_proposal(cards),
+         true <- plan["from"] == source.index,
+         true <- plan["draftDigest"] == source.term and is_map(plan["authoringFrame"]),
+         true <- plan["holdingCourse"] == frame["holding"],
+         true <- plan["pocket"] == source.pocket and plan["address"] == frame["two"]["address"],
+         %{"center" => center, "basis" => basis} = plane <- plan["plane"],
+         {fraction, _, _, _, _, seventh} <-
+           TraversalingPurchase.seventh_transfer(center, basis, plan["control"]),
+         %{} = receiver <-
+           side(
+             frame,
+             cards,
+             source,
+             plane,
+             seventh,
+             %{
+               office: "prepared",
+               prepared: fraction,
+               carried: nil
+             },
+             chart
+           ) do
+      %{side: receiver, proposal: plan}
+    else
+      _ -> nil
+    end
+  end
+
+  def local_receiver(_, _, _, _), do: nil
 
   defp prepared_receiver(b, frame, plan, grant) do
     sign = &CardRelationings.point(&1, "B")

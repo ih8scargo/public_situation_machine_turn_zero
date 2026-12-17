@@ -265,6 +265,18 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
     }
   end
 
+  def with_local_opening(reading, nil), do: reading
+
+  def with_local_opening(reading, %{road: road} = local) do
+    section =
+      section("local-opening", "Local HERE · THE PUBLIC SITUATION MACHINE", road.source, [
+        %{kind: :line, points: road.native, signed: road.signed}
+      ])
+
+    %{reading | sections: reading.sections ++ [section]}
+    |> Map.put(:local_opening, local)
+  end
+
   defp optical_origins(medium, chart) do
     eye = medium["eye"]
     projectioning = medium["projectioning"]
