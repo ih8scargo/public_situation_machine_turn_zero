@@ -15,7 +15,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
   }
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon,
-    only: [cross: 2, dot: 2, norm: 1, sub: 2, unit: 1]
+    only: [add: 2, cross: 2, dot: 2, norm: 1, scale: 2, sub: 2, unit: 1]
 
   @epsilon 1.0e-9
 
@@ -29,7 +29,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
       ninth = NinthPerch.reciprocal_regard()
       center = receiver.plane["center"]
       here_to_two = unit(sub(center, receiver.here))
-      table = table(cards, receiver.projection, here_to_two, project, vector)
+      table = table(cards, receiver.projection, here_to_two, receiver.plane, project, vector)
 
       %{
         chart: chart,
@@ -142,7 +142,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
     }
   end
 
-  defp table(cards, projection, here_to_two, project, vector) do
+  defp table(cards, projection, here_to_two, plane, project, vector) do
     pose = ResponsiveApproach.restore(get_in(cards, ["native", "A"]))
     room = ResponsiveApproach.rooming_section(%{pose | locality: projection.door})
 
@@ -152,33 +152,103 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
     through = sub(hd(lower.outer), hd(upper.outer))
     inward = unit(through)
 
-    %{
-      source: source,
-      depth: norm(through),
-      direction: vector.(inward),
-      entry: boundary(upper, project),
-      exit: boundary(lower, project),
-      here_to_two_alignment: dot(here_to_two, inward),
-      receiving_pair: nil
-    }
+    with true <- norm(through) > @epsilon,
+         %{} = entry <- boundary(upper, inward, plane, project),
+         %{} = exit <- boundary(lower, inward, plane, project) do
+      %{
+        source: source,
+        depth: norm(through),
+        direction: vector.(inward),
+        entry: Map.put(entry, :outward, vector.(scale(inward, -1))),
+        exit: Map.put(exit, :outward, vector.(inward)),
+        here_to_two_alignment: dot(here_to_two, inward),
+        receiving_pair: nil
+      }
+    else
+      _ -> nil
+    end
   end
 
-  defp boundary(%{outer: outer, inner: inner}, project) do
-    %{
-      outer: Enum.map(outer, project),
-      inner: Enum.map(inner, project),
-      area: area(outer) - area(inner)
-    }
+  defp boundary(%{outer: outer, inner: inner}, inward, plane, project) do
+    outer_area = dot(inward, area_vector(outer))
+    inner_area = dot(inward, area_vector(inner))
+
+    if inner_area > @epsilon and outer_area - inner_area > @epsilon do
+      %{
+        outer: Enum.map(outer, project),
+        inner: Enum.map(inner, project),
+        area: outer_area - inner_area,
+        rim_cut: rim_cut(outer, inner, plane, project)
+      }
+    end
   end
 
-  defp area([origin | _] = points) do
+  defp area_vector([origin | _] = points) do
     points
     |> Enum.chunk_every(2, 1, :discard)
     |> Enum.reduce([0, 0, 0], fn [a, b], sum ->
-      Enum.zip_with(sum, cross(sub(a, origin), sub(b, origin)), &Kernel.+/2)
+      add(sum, cross(sub(a, origin), sub(b, origin)))
     end)
-    |> norm()
-    |> Kernel./(2)
+    |> scale(0.5)
+  end
+
+  # Intersect each filed annular boundary with the receiver and clip to its
+  # two finite in-plane extents. The hole may split the ordered line in two.
+  defp rim_cut(outer, inner, %{"center" => center, "basis" => [u, v, n]} = plane, project) do
+    with [_, _] = ends <- rim_crossings(outer, center, n),
+         [a, b] <- Enum.sort_by(ends, &dot(&1, u)),
+         true <- norm(sub(b, a)) > @epsilon do
+      axis = unit(sub(b, a))
+
+      spans =
+        case Enum.sort(Enum.map(rim_crossings(inner, center, n), &dot(sub(&1, a), axis))) do
+          [lo, hi] -> [{0, lo}, {hi, norm(sub(b, a))}]
+          _ -> [{0, norm(sub(b, a))}]
+        end
+
+      bounds =
+        for basis <- [u, v] do
+          extent = abs(dot(sub(hd(plane["corners"]), center), basis))
+          {dot(sub(a, center), basis), dot(axis, basis), extent}
+        end
+
+      for {start, stop} <- spans,
+          {lo, hi} <- [Enum.reduce_while(bounds, {start, stop}, &clip_span/2)],
+          hi - lo > @epsilon do
+        %{ends: Enum.map([lo, hi], &project.(add(a, scale(axis, &1)))), length: hi - lo}
+      end
+    else
+      _ -> []
+    end
+  end
+
+  defp rim_crossings(ring, center, normal) do
+    ring
+    |> Enum.chunk_every(2, 1, :discard)
+    |> Enum.flat_map(fn [a, b] ->
+      p = dot(sub(a, center), normal)
+      q = dot(sub(b, center), normal)
+
+      cond do
+        abs(p) < @epsilon -> [a]
+        p * q < 0 and abs(q) >= @epsilon -> [add(a, scale(sub(b, a), p / (p - q)))]
+        true -> []
+      end
+    end)
+  end
+
+  defp clip_span({origin, slope, extent}, {lo, hi}) do
+    cond do
+      abs(slope) > @epsilon ->
+        [a, b] = Enum.sort([(-extent - origin) / slope, (extent - origin) / slope])
+        {:cont, {max(lo, a), min(hi, b)}}
+
+      abs(origin) <= extent + @epsilon ->
+        {:cont, {lo, hi}}
+
+      true ->
+        {:halt, nil}
+    end
   end
 
   defp residual(points, chart, project) do

@@ -51,7 +51,8 @@ async function approach(name, input) {
   const control = action => panel.locator(`[data-conjoint-action="${action}"]`)
   const read = () => hook.evaluate(el => {
     const {conjointRegard} = window.liveSocket.owner(el).getHook(el).appliance
-    return {packet: conjointRegard.measurement?.local_opening ?? null, token: conjointRegard.token}
+    return {packet: conjointRegard.measurement?.local_opening ?? null, token: conjointRegard.token,
+      sections: conjointRegard.measurement?.sections.map(({id}) => id)}
   })
   const wait = chart => page.waitForFunction(chart => {
     const el = document.querySelector("#at-rest-hook")
@@ -97,6 +98,10 @@ function checked(a, b, file) {
   for (const p of [a, b]) {
     for (const key of ["prospective", "material_receipt", "tone"]) assert.equal(p[key], null)
     assert.equal(p.new_occupancy, 0)
+    const [first, second, , fourth] = p.receiver.corners
+    for (const corner of [second, fourth]) {
+      near(Math.hypot(...corner.map((value, i) => value - first[i])), 4)
+    }
     near(p.receiver.inverse_residual, 0)
     near(p.road.inverse_residual, 0)
     near(p.fifth.depth, 0.04)
@@ -104,7 +109,12 @@ function checked(a, b, file) {
     for (const ring of [p.fifth.entry, p.fifth.exit]) {
       assert.ok(ring.area > 0)
       for (const points of [ring.outer, ring.inner]) close(points.at(0), points.at(-1))
+      const [cut] = ring.rim_cut
+      assert.equal(ring.rim_cut.length, 1)
+      near(cut.length, 1.455952434)
     }
+    close(p.fifth.entry.outward, p.fifth.direction.map(value => -value))
+    close(p.fifth.exit.outward, p.fifth.direction)
     near(p.fifth.entry.area, p.fifth.exit.area)
     assert.equal(p.fifth.receiving_pair, null)
     near(p.holding_zeroes.separation, 2)
@@ -121,6 +131,11 @@ function checked(a, b, file) {
     for (const ring of ["outer", "inner"]) {
       b.fifth[boundary][ring].forEach((p, i) => close(p, point(a.fifth[boundary][ring][i])))
     }
+    b.fifth[boundary].rim_cut.forEach(({ends, length}, i) => {
+      const other = a.fifth[boundary].rim_cut[i]
+      near(length, other.length)
+      ends.forEach((end, j) => close(end, point(other.ends[j])))
+    })
   }
   for (const office of ["head", "tail"]) close(b.holding_zeroes[office].point, point(a.holding_zeroes[office].point))
   assert.deepEqual(b.road.native, a.road.native)
@@ -146,7 +161,8 @@ function checked(a, b, file) {
   }
   return {file: a.file, developed: a.road.developed, closureGap: a.road.closure_gap,
     nativeLetterCount: ids.length, table: {depth: a.fifth.depth, area: a.fifth.entry.area,
-      hereToTwoAlignment: a.fifth.here_to_two_alignment}, turn: a.turn,
+      hereToTwoAlignment: a.fifth.here_to_two_alignment,
+      entryRimCut: a.fifth.entry.rim_cut[0].length, exitRimCut: a.fifth.exit.rim_cut[0].length}, turn: a.turn,
     maximumInverseResidual: Math.max(b.receiver.inverse_residual, b.road.inverse_residual)}
 }
 
@@ -156,7 +172,8 @@ try {
   for (const [name, input, file] of [[fixture.first, "pointer", "garden-notes"], [fixture.second, "touch", "garden-log"]]) {
     const witness = await approach(name, input)
     const before = await witness.snapshot()
-    const {packet: a, token} = await witness.enter()
+    const {packet: a, token, sections} = await witness.enter()
+    assert.deepEqual(sections.slice(-3), ["local-opening", "local-table-entry", "local-table-exit"])
     const {packet: b} = await witness.regard("B")
     const measured = checked(a, b, file)
     assert.deepEqual((await witness.regard("A")).packet, a)
@@ -188,7 +205,8 @@ try {
   assert.deepEqual(await stale.snapshot(), before)
   await stale.context.close()
   assert.deepEqual(errors, [])
-  evidence.refusals = ["foreign token", "foreign local reference", "stale receiver", "returned token", "replaced File draft"]
+  evidence.refusals = ["foreign token", "foreign local reference", "foreign Holding", "unknown chart",
+    "swapped receiver corner order", "stale receiver", "returned token", "replaced File draft"]
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify(evidence, null, 2) + "\n")
   console.log(JSON.stringify(evidence))
 } finally {

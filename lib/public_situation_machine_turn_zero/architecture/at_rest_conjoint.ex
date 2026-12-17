@@ -268,13 +268,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestConjoint do
   def with_local_opening(reading, nil), do: reading
 
   def with_local_opening(reading, %{road: road} = local) do
-    section =
+    opening =
       section("local-opening", "Local HERE · THE PUBLIC SITUATION MACHINE", road.source, [
         %{kind: :line, points: road.native, signed: road.signed}
       ])
 
-    %{reading | sections: reading.sections ++ [section]}
+    %{reading | sections: reading.sections ++ [opening | local_table_sections(local)]}
     |> Map.put(:local_opening, local)
+  end
+
+  defp local_table_sections(%{fifth: nil}), do: []
+
+  defp local_table_sections(%{chart: chart, fifth: table}) do
+    for {key, label} <- [entry: "Table entry boundary", exit: "Table exit boundary"] do
+      boundary = Map.fetch!(table, key)
+      lines = [boundary.outer, boundary.inner | Enum.map(boundary.rim_cut, & &1.ends)]
+
+      geometry =
+        Enum.map(lines, fn line ->
+          %{
+            kind: :line,
+            points: Enum.map(line, &CardRelationings.native_point(&1, chart)),
+            signed: line
+          }
+        end)
+
+      section("local-table-#{key}", label, table.source["path"], geometry)
+    end
   end
 
   defp optical_origins(medium, chart) do
