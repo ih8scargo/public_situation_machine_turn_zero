@@ -280,3 +280,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ### Gobbs · Operative OAG, finite closure and developmental workshops
 
 [Human PRINT](gobbs-operative-oag-workshop/appointment.md) · [Receiving Return](gobbs-operative-oag-workshop/receiving.md) · [Hallway entry](entries/gobbs-operative-oag-workshop.json).
+
+[Held operative OAG and finite closure Return](gobbs-operative-oag-workshop/README.md) · [Interim](gobbs-operative-oag-workshop/interim.md) · [Workshop source inventory](gobbs-operative-oag-workshop/workshop-inventory.md) · [Verification](gobbs-operative-oag-workshop/verification.json) · [Hallway Return](returns/gobbs-operative-oag-workshop.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-operative-oag-workshop/return.json). Exact connected Gauge and finite comparisons retain both source holds. The scope adds a detached motion witness and identifies reusable Pathway, Hailing, Lanterning and sensory sources for peer workshops.

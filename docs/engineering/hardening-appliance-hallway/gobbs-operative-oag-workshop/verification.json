@@ -1,0 +1,211 @@
+{
+  "candidate": "565e79bdb6cf22a9388309adf431e9474471187a",
+  "sourceBaseline": "fb5250dc9fffcb4839a63ec71b6484f56f8de9ec",
+  "authorization": "e107b35863c841b87b650ce6fa5400f03c335de1",
+  "sourceChanges": [],
+  "ordinary": {
+    "connectedFixture": {
+      "build": "e86b05e95ff1e38f0d31c828f0630ea1951834fc",
+      "signedTurn": [
+        1,
+        2
+      ],
+      "foreignWithheld": true,
+      "oppositeAndReplayRefused": true
+    },
+    "exactRestart": {
+      "finite": true,
+      "zeroth": true,
+      "gaugePointerAndGuards": true
+    },
+    "gauge": {
+      "width": 1280,
+      "height": 920,
+      "input": "pointer",
+      "rail": true,
+      "roof": 4,
+      "exactReturn": true,
+      "guardRefusals": [
+        "admitted",
+        "This Furnishing refers to an earlier Standing.",
+        "This Furnishing refers to an earlier Standing.",
+        "This Furnishing refers to an earlier Standing.",
+        "Elect the registered Gauge station and Thing in the current signed Holding.",
+        "Elect the registered Gauge station and Thing in the current signed Holding."
+      ]
+    },
+    "independentBTable": "held",
+    "ordinaryTwoMaterialDepth": "held",
+    "inheritedCombinedDrivers": {
+      "cr143": "authentication timeout in preceding Return",
+      "cr078": "authentication timeout in preceding Return",
+      "combinedRerun": "scope used the signed finite/owner fixtures and an isolated Gauge pointer replay with adverse packets"
+    }
+  },
+  "closing": {
+    "fittedContact": null,
+    "issued": {
+      "tip_patch": null,
+      "traversaling_subarc": null,
+      "material_four": null,
+      "second_yt": null,
+      "folded_face": null
+    },
+    "signedHelical": {
+      "prepared": {
+        "count": 17,
+        "source": "HelicalNext.reference/0 · fixed Eye TWO",
+        "indices": [
+          0,
+          16
+        ],
+        "final_native_sample": 96,
+        "first_native_sample": 96,
+        "prepared_levels": [
+          0,
+          2
+        ],
+        "step_samples": -12
+      },
+      "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+      "onward": "The exact terminal-to-helical address, finite entry, loaded Roller Feet and continuing Line are unregistered."
+    },
+    "bill": {
+      "A": {
+        "tone": "missing_completed_closure_or_elected_tone",
+        "passage": "missing_issuing_source"
+      },
+      "B": {
+        "tone": "missing_completed_closure_or_elected_tone",
+        "passage": "missing_issuing_source"
+      }
+    },
+    "road": {
+      "stage": null,
+      "bar": 1.319541335667773,
+      "seam": 0.7288415665516396,
+      "opening": [
+        {
+          "signed": 0.40029172580530936,
+          "segment": 4,
+          "parameter": 1,
+          "extent": "segment endpoint",
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "ribbon_edges": [
+        {
+          "bar": 2.266380176135457,
+          "seam": 2.266380176135457,
+          "opening": []
+        },
+        {
+          "bar": 2.3878793488088634,
+          "seam": 2.3878793488088634,
+          "opening": []
+        }
+      ]
+    },
+    "preparedControls": [
+      {
+        "station": -1,
+        "staged": 0.2,
+        "carried": 0,
+        "prospective_miss": 0.5408520834988451,
+        "native_line_contacts": 1
+      },
+      {
+        "station": 1,
+        "staged": 0.2,
+        "carried": 0,
+        "prospective_miss": 1.0202264986648442,
+        "native_line_contacts": 1
+      }
+    ]
+  },
+  "oag": {
+    "binding": null,
+    "deterministicTravel": {
+      "course": {
+        "id": "flick-to-approach-v2",
+        "stops": [
+          14.534458157304666
+        ],
+        "bank": 6.9765399155062395
+      },
+      "drive": {
+        "distance": 0.4499999999999997,
+        "velocity": 0.8999999999999978,
+        "reverse": false,
+        "attached": false
+      },
+      "coast": {
+        "distance": 0.8649999999999993,
+        "velocity": 0.7599999999999999,
+        "reverse": false,
+        "attached": false
+      },
+      "brake": {
+        "distance": 0.6749999999999983,
+        "velocity": 0,
+        "reverse": false,
+        "attached": false
+      },
+      "forwardArrival": {
+        "distance": 14.534458157304666,
+        "velocity": 0,
+        "reverse": false,
+        "attached": false
+      },
+      "commandWithoutArrival": {
+        "distance": 14.534458157304666,
+        "velocity": 0,
+        "reverse": false,
+        "attached": false
+      },
+      "reverseDeparture": {
+        "distance": 14.534406073971333,
+        "velocity": -0.0125,
+        "reverse": true,
+        "attached": false
+      },
+      "reverseArrival": {
+        "distance": 0,
+        "velocity": 0,
+        "reverse": true,
+        "attached": false
+      },
+      "sheetHeld": {
+        "distance": 7.19295991703316,
+        "velocity": 0,
+        "reverse": false,
+        "attached": true
+      }
+    }
+  },
+  "suites": {
+    "exUnit": {
+      "tests": 681,
+      "failed": 0,
+      "skipped": 1
+    },
+    "javascript": {
+      "tests": 302,
+      "failed": 0
+    },
+    "focused": [
+      12,
+      9
+    ],
+    "finiteMatrix": 48
+  }
+}
