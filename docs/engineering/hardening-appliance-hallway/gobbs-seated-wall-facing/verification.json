@@ -1,0 +1,172 @@
+{
+  "build": "62d31b250186a54a17e7a7cc39503e7fdc20419f",
+  "route": "/machine/at-rest",
+  "view": "authenticated Chromium pointer",
+  "wall": {
+    "width": 4,
+    "pivot": {
+      "pivot": [
+        3,
+        1.0999999999999999,
+        -1
+      ],
+      "degrees": 0,
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "seam": [
+        [
+          1,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          5,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "road_bearing": 0
+    },
+    "bounds": [
+      [
+        1,
+        -2.9000000000000004,
+        -1
+      ],
+      [
+        5,
+        -2.9000000000000004,
+        -1
+      ],
+      [
+        5,
+        1.0999999999999999,
+        -1
+      ],
+      [
+        1,
+        1.0999999999999999,
+        -1
+      ]
+    ],
+    "neutralHit": {
+      "signed": 1.0942571187249763,
+      "status": "outside_face",
+      "address": 1.6583712007893097,
+      "segment": 0,
+      "parameter": 0.9596860707086176,
+      "point": [
+        5.444444444444444,
+        1.63,
+        -1
+      ],
+      "inside": false,
+      "uv": [
+        1.111111111111111,
+        1.1325
+      ]
+    },
+    "savedTwo": {
+      "signed": 1.7280350850198274,
+      "status": "inside",
+      "address": 1.7280350850198267,
+      "segment": 0,
+      "parameter": 0.9999999999999999,
+      "point": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891296
+      ],
+      "inside": true,
+      "uv": [
+        0.5000000000000001,
+        0.5
+      ]
+    },
+    "through_along": null,
+    "localSquares": 4,
+    "inverseResidual": 0
+  },
+  "table": {
+    "entryOffset": -0.605,
+    "depth": 0.040000000000000036,
+    "transverse": {
+      "exit": [
+        4.692867786529489,
+        0.9849999999999999,
+        0.028605895851560592
+      ],
+      "width": 1.4559524336702179,
+      "parameters": [
+        2.605,
+        2.645
+      ],
+      "entry": [
+        4.692867786529489,
+        1.025,
+        0.028605895851560592
+      ],
+      "from": [
+        4.692867786529489,
+        3.63,
+        0.028605895851560592
+      ],
+      "u": [
+        -2,
+        -0.544047566329782
+      ],
+      "exit_margin": 1.355
+    }
+  },
+  "controls": {
+    "unelected": true,
+    "foreignReference": true,
+    "reversedElection": true,
+    "alteredInvitation": true,
+    "chartInverse": true,
+    "exactReturn": true,
+    "reload": true
+  },
+  "reciprocal": {
+    "issuing": [
+      "THREE",
+      "FOUR"
+    ],
+    "receiving": [
+      "ONE",
+      "TWO"
+    ],
+    "authoredAppointments": {},
+    "condition": {
+      "branch": "single",
+      "count": 2,
+      "if": "seated",
+      "station": "projectioning-cross",
+      "status": "satisfied",
+      "then": "return"
+    },
+    "stringingExtent": 1.5,
+    "selectedJ06": {
+      "bounds": [
+        3,
+        9
+      ],
+      "extent": 6
+    },
+    "footingCourses": {
+      "ALONGSIDE WITH TOWARD": "AtRestClosure · alongside",
+      "FROM WITHIN": "AtRestClosure · within"
+    }
+  },
+  "holds": {
+    "turn": 0,
+    "receipt": null,
+    "tail": null,
+    "occupied": 0,
+    "tone": null,
+    "mounted": null
+  }
+}
