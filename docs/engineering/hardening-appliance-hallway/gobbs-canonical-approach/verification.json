@@ -1,0 +1,361 @@
+{
+  "standing": "AT REST YELLOW. Human Furnishing suspended.",
+  "served": "841d310be37a206d4afc0d6e5d7bdfc0a94c93a8",
+  "route": "/machine/at-rest",
+  "profile": "constitutional-succession",
+  "sources": {
+    "commission": "6cff75f11c54397b41770a2204153c1787cb9bb4",
+    "fileFramingAddendum": "565f60b4a6798b83f80e850b72b20d90002ee7be",
+    "inheritedJanusiteExecutable": "f733bd54fe62f55ddee7b32294cd6bdfbdd53fbd",
+    "inheritedJanusiteCloseout": "15831dd54594235874722eb934648dfdb6b16561",
+    "billAssemblyAtlas": "bf8523651f9f01e950ac167880fd3f28f76a457e",
+    "earlineCanonicalRegister": "53934b3314fa9442ce74a6f48d4e070f6c0192bf",
+    "earlineFirstSecondXtInterim": "9131fd8074f807dd34b2017275525242565f06e5",
+    "approachWitness": "test/browser/gobbs_canonical_approach.mjs",
+    "fileFramingWitness": "test/browser/gobbs_seated_wall_facing.mjs",
+    "signedSampleTest": "test/cr115_test.exs",
+    "materialTurnProducer": "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex",
+    "fileFramingProducer": "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+    "cageSource": "lib/public_situation_machine_turn_zero/architecture/cage_census.ex",
+    "firstXtSource": "lib/public_situation_machine_turn_zero/architecture/first_xt_lineage.ex",
+    "footingSource": "lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex",
+    "signedAxleSource": "lib/public_situation_machine_turn_zero/architecture/at_rest_axle_section.ex",
+    "nativeWriter": "lib/public_situation_machine_turn_zero/grounding/steering_account.ex"
+  },
+  "approach": [
+    {
+      "layout": "pointer",
+      "phase": [
+        "rest",
+        "seated",
+        "within",
+        "rooming",
+        "confirmed"
+      ],
+      "cancelledNoDispatch": true,
+      "innerRadiusRefused": false,
+      "staleRefused": true,
+      "wrongDoorRefused": true,
+      "outsideAddressRefused": true,
+      "missingLockRefused": true,
+      "usedLockRefused": true,
+      "materialSweepWithoutLockRefused": true,
+      "sameCOB": true,
+      "roundaboutReturned": true,
+      "surveyedDoorCount": 8,
+      "farDoorRegardReturned": true,
+      "reopenedSameTrace": true,
+      "terminalBearing": {
+        "bearing": -44.68578730526892,
+        "entry": [
+          374.0000279744466,
+          272
+        ],
+        "extent": 96.18289740321931,
+        "occasion": 2,
+        "origin": [
+          275,
+          272
+        ],
+        "outward": 37.75202810844115,
+        "samples": 32,
+        "source": "StandingLandinging.aperture_origin/0",
+        "swirlDirection": 1,
+        "terminal": [
+          372.2271474202474,
+          175.83344319661458
+        ]
+      },
+      "electedDoor": {
+        "bearing": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "id": "ROOMING/01",
+        "source": "measurements.json#/reinspection/roomings"
+      },
+      "turn": 0,
+      "locativeConfirmation": true,
+      "materialReceipt": null,
+      "short": {
+        "windingPi": 0.7517456260818395,
+        "refused": true
+      },
+      "full": {
+        "windingPi": 1.7517456260818398,
+        "admitted": true
+      }
+    },
+    {
+      "layout": "touch",
+      "phase": [
+        "rest",
+        "seated",
+        "within",
+        "rooming",
+        "confirmed"
+      ],
+      "cancelledNoDispatch": true,
+      "innerRadiusRefused": true,
+      "staleRefused": true,
+      "wrongDoorRefused": true,
+      "outsideAddressRefused": true,
+      "missingLockRefused": true,
+      "usedLockRefused": true,
+      "materialSweepWithoutLockRefused": true,
+      "sameCOB": true,
+      "roundaboutReturned": true,
+      "surveyedDoorCount": 8,
+      "farDoorRegardReturned": true,
+      "reopenedSameTrace": true,
+      "terminalBearing": {
+        "bearing": -44.685766699903304,
+        "entry": [
+          374.0000073375598,
+          272
+        ],
+        "extent": 96.18284121334763,
+        "occasion": 2,
+        "origin": [
+          275,
+          272
+        ],
+        "outward": 37.75201945229594,
+        "samples": 93,
+        "source": "StandingLandinging.aperture_origin/0",
+        "swirlDirection": 1,
+        "terminal": [
+          372.22716117817197,
+          175.83349876195356
+        ]
+      },
+      "electedDoor": {
+        "bearing": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "id": "ROOMING/01",
+        "source": "measurements.json#/reinspection/roomings"
+      },
+      "turn": 0,
+      "locativeConfirmation": true,
+      "materialReceipt": null,
+      "short": {
+        "windingPi": 0.7517457780886384,
+        "refused": true
+      },
+      "full": {
+        "windingPi": 1.751745740556093,
+        "admitted": true
+      }
+    },
+    {
+      "layout": "keyboard",
+      "phase": [
+        "rest",
+        "seated",
+        "within",
+        "rooming",
+        "confirmed"
+      ],
+      "cancelledNoDispatch": true,
+      "innerRadiusRefused": false,
+      "staleRefused": true,
+      "wrongDoorRefused": true,
+      "outsideAddressRefused": true,
+      "missingLockRefused": true,
+      "usedLockRefused": true,
+      "materialSweepWithoutLockRefused": true,
+      "sameCOB": true,
+      "roundaboutReturned": true,
+      "surveyedDoorCount": 8,
+      "farDoorRegardReturned": true,
+      "reopenedSameTrace": true,
+      "terminalBearing": {
+        "bearing": -44.685766699903304,
+        "entry": [
+          374.0000104904175,
+          272
+        ],
+        "extent": 96.1828618557034,
+        "occasion": 2,
+        "origin": [
+          275,
+          272
+        ],
+        "outward": 37.75204613193296,
+        "samples": 32,
+        "source": "StandingLandinging.aperture_origin/0",
+        "swirlDirection": 1,
+        "terminal": [
+          372.22718238830566,
+          175.83347778320314
+        ]
+      },
+      "electedDoor": {
+        "bearing": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "id": "ROOMING/01",
+        "source": "measurements.json#/reinspection/roomings"
+      },
+      "turn": 0,
+      "locativeConfirmation": true,
+      "materialReceipt": null,
+      "short": {
+        "windingPi": 0.7517457405560927,
+        "refused": true
+      },
+      "full": {
+        "windingPi": 1.751745740556093,
+        "admitted": true
+      }
+    }
+  ],
+  "fileFraming": {
+    "pointer": {
+      "result": "passed",
+      "checks": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "width": 4,
+      "preparedSequence": [
+        "Folder FROM and File TOWARD with one revision, TERM and TURN",
+        "exact signed opening and Wall references in each chart",
+        "signed forward and reversed Regard maintaining the same owner and predecessor",
+        "prepared finite comparison and PENDING UN-BUTTONING, with receipt held"
+      ]
+    },
+    "touch": {
+      "result": "passed",
+      "checks": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "width": 4,
+      "preparedSequence": [
+        "Folder FROM and File TOWARD with one revision, TERM and TURN",
+        "exact signed opening and Wall references in each chart",
+        "signed forward and reversed Regard maintaining the same owner and predecessor",
+        "prepared finite comparison and PENDING UN-BUTTONING, with receipt held"
+      ]
+    },
+    "keyboard": {
+      "result": "passed",
+      "checks": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "width": 4,
+      "preparedSequence": [
+        "Folder FROM and File TOWARD with one revision, TERM and TURN",
+        "exact signed opening and Wall references in each chart",
+        "signed forward and reversed Regard maintaining the same owner and predecessor",
+        "prepared finite comparison and PENDING UN-BUTTONING, with receipt held"
+      ]
+    }
+  },
+  "testFixture": "The first touch and keyboard attempts found the pointer's prior preserved Wall election when they reused its authored fixture. Independent new fixtures and cabinets passed those same two witnesses.",
+  "census": {
+    "addresses": 512,
+    "localFaces": 3072,
+    "pairedInterfaces": 1344,
+    "boundaryFaces": 384,
+    "missingAsReportedBySource": [
+      "signedFaceOfficeAssignment",
+      "interfaceSeamAndStitchRegistration"
+    ]
+  },
+  "carriedBrowserWitnesses": {
+    "gobbs_embodied_approach": "passed",
+    "appliance_constitutional_succession": "passed",
+    "appliance_integrated_roundabout": "passed",
+    "thirty_second_recursive": "passed"
+  },
+  "privateSyntheticLesson": {
+    "result": "passed",
+    "teacherMarks": 39,
+    "studentMarks": 20,
+    "eachAuthoredInOrdinaryControls": true,
+    "teacherExactReturn": true,
+    "studentExactReturn": true,
+    "recipientReturns": [
+      true,
+      true
+    ],
+    "scopedRefusals": {
+      "included_section_refuses_at_saved_turn_zero": true,
+      "receipt_requires_a_registered_section": true,
+      "sender_and_uninvited_owner_refused": true,
+      "out_of_bounds_marks_refused": true,
+      "wrong_response_guard_refused": true,
+      "duplicate_response_refused": true,
+      "recipient_return_then_new_offer": true,
+      "recipient_decline": true,
+      "withdrawal_refused_replay": true,
+      "reselected_occasion_refused_old_grant": true,
+      "independent_progress_requires_b_election": true,
+      "private_contents_excluded": true,
+      "independent_sources_and_receivers_unchanged": true
+    },
+    "existingSteeringAccountRead": {
+      "schema": "groundward-steering/2",
+      "sameOwnerRestore": true,
+      "differentOwnerRestoreRefused": true
+    }
+  },
+  "syntheticMobileScreenshot": {
+    "path": "canonical-approach-mobile.png",
+    "sha256": "657d0255774292cf79af1961a447e53d55bce7ac0e2ea1504515602ab5308d75"
+  },
+  "heldJoins": [
+    "Same-view dimensional transform from the signed aperture terminal bearing to the elected finite surveyed Door; native ROOMING/01 receiver presently qualifies the locative path.",
+    "Particular native POOFING occasion bearing the third Human inscriptioning.",
+    "Exact historical Profile/Forwardmentings row and recipient scope.",
+    "Original installed signed Screen and finite same-owner mounted Ray/following Light with annular Folder and loaded sacral/hip through FIVE and Sleeve.",
+    "FirstXtLineage.fold: same signed File/TERM/TURN and Pocketing/Footing, exact directed face and interface/Stitch, signed FT/TF and axle.",
+    "Current Buttoning ticket with qualified release, elected Lanterning Bug locality and same-source authorized OUT-Reading-Menting.",
+    "Same-occurrence elected lock and two freedoms, loaded harmonic Hinging and acquired Tone, signed YT/OAG and reciprocal EIGHTH."
+  ]
+}
