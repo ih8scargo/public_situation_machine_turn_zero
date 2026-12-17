@@ -1,0 +1,400 @@
+{
+  "entry": {
+    "commit": "3a06e3913290ba078e876c47af1eb10206148a1e",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-finite-appointment-register-ledger/entry.json"
+  },
+  "candidate": "7e7dd911ee897dd46d7c8d58ba02483f25ccc25e",
+  "executable": {
+    "commit": "54d9cbbe0df27897b76172fb728bc93ed4f879c1",
+    "profile": "inherited-checkpoint-source-and-detached-finite-register"
+  },
+  "register": {
+    "commit": "7e7dd911ee897dd46d7c8d58ba02483f25ccc25e",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-finite-appointment-register-ledger/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-finite-appointment-register-ledger/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-finite-appointment-register-ledger/handoff.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-finite-appointment-register-ledger/ledger.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-finite-appointment-register-ledger/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-finite-appointment-register-ledger/register.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-finite-appointment-register-ledger/witness.mjs",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Preserve the two ordered FOUR faces, their native sight and the separate smaller near and Crossing purchase rectangles."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The ZEROETH origin, exact signed Monitor-to-Seat measurement and native Cross retain their distinct centers."
+    },
+    "CI-006": {
+      "standing": "held",
+      "account": "The appointed native central PINNING office and provisional Tail reference stand. Actual material PINNING still needs its lawful receipt."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "The original Plate 06 order and both diagonal offices stand in the same reciprocal presentation."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Eight signed frames preserve the appointed XT LEFT and YT RIGHT Relationing. Chart inversion and material reversal have proper distinct roles."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Inherited EIGHT corner bounds and stock, square axes and Camera bearings remain protected independently."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "SIX rigid stock and homologous EIGHT correspondence stay intact. Installed support remains in its own lane."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Native Groundward axle foot, World ZERO, Seating, lower Voicing Boxing and upper Eye retain distinct sources."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "The body frame and lower ZERO were calculated. The same-occurrence supported TEN join is pending and retains two measured adverse support margins."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The earlier Bar and its intermediate Hands stay in scope through discrete progression. FOR/FOUR folding direction remains unelected."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Exact accepted N18 prepared vector retains +2 u along the appointed Monitor normal and independent local components in all eight frames."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "The six MEDIUM STEADY PLUS STEADY cases preserve prepared modeling and source-authorized constraints."
+    },
+    "CI-035": {
+      "standing": "held",
+      "account": "Retain exact Glass, Upper Rail and Toe source roles. Actual same-occurrence finite Glass/Toe passage remains held."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The Projectioning Cross remains the single source Lock for the existing signed Sweep."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Monitor-bottom SEAM, Table and independent Eye and Light retain their exact original scopes."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "All eight Gallery Door source frames and unequal Bearing angles were read and inverse-checked."
+    },
+    "CI-065": {
+      "standing": "held",
+      "account": "Both native annuli and an explicit transverse midpoint pair are known. The filed HERE-to-TWO remains parallel, so the actual directed receiving path is open."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "The appointed SIX framing measure stays distinct from developed Road extent."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "Both prepared Footings and both lawful arrangements stand. The two support poses bound to one elected closure/opening and finite sweep remain open."
+    },
+    "CI-083": {
+      "standing": "held",
+      "account": "Separate the two .01 transverse reservations, .01 Tip and .01 Road, retain authorized stock conservation, and hold actual occupied fitment."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "The Head holds UP and provisional Tail holds OVER ACROSS in each own authorized empty scope with signed 2 u spacing and .12 u Tail reference."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Preserve the full 25-letter source order and occurrence-specific N18 identity."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Retain N-to-M signed order, historical trial and reliable SIX return offices. Installed contact and appointed physical twist remain held."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Both accessible placements and the current pending gate route to the existing guarded Sweep. The actual coupled conditioned operation remains separately authorized."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Regard NEXT and upper ZERO Pivoting preserve actual TURN and authored Standing."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Retain the owner source, custody, no duplicated admission and historical LINE/Toe distinctions through native RE-ZIPPERING."
+    },
+    "CI-091": {
+      "standing": "held",
+      "account": "Tone remains quiet in preparation and requires its exact qualified SEVENTH closure and election."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Actual lawful TURN, prepared station recurrence and Treadmill effective address move keep separate event scopes."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Use the current native File resolver and ordinary controls for rendered measurements and balances."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Keep each Groundward Folder File and source-authenticated account distinct across both independent owners."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The exact File File TOWARD retains its original antecedent, revision and distinct authoring scope."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Ordered authored marks, reservation and exact File provenance are held across data read, inverse and Return."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Prepare deterministic finite geometry and preserve separate consequential and physical guards."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Connected exact Returns and independent empty B replay are retained at their peer scopes."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "CUBICAL stock and Crossing have differentiated dimensions and finite offices; no fixed universal TAMPING maximum is introduced."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Native finite aperture and signed controls stand. An ordinary producer for actual finite resize and selected circuit Leg display remains separate."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "The prepared SIXTH reference stands ready, with empty material occupancy and unchanged authorized source."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Keep the registered SEVENTH prepared variance, transverse references and qualified closure offices distinct."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Fixed Table annuli, receiver frame and situated Camera maintain separate source authority."
+    },
+    "CI-135": {
+      "standing": "held",
+      "account": "The separate issuing Pointer and caret stay in scope. The actual same-occurrence Tip cut still needs stock, ordered boundaries and native pose."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "The prepared N18 Cage, eligible mark lineage and two signed Toe roles remain available. The exact material join and finite Doll stitching are held."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "Support and swept movement remain modeled until qualified. Neither the two Sleeve candidates nor FOR/FOUR geometry was elected by this read."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Published owner-local discourse and chart Return preserve exact File and focus scope. Ordinary leg labels are a separate presentation gap."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Source-bound point and direction projections and reversible body axes preserve proper handedness."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Existing native Card Motor and Groundward writer retain the sole signed succession. Neither IF results nor Regard advance material."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Owner-local A/B and exact Return remain qualified. Cross-owner shared Tunneling requires signed finite corresponding faces."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Current authored Diorama and continued Line retain each occurrence and causal predecessor."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Native Eye and provisional String references keep their distinct sources. No occupied fit or actual material PINNING is inferred."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Verified the remote Receiving Return and exact peer sources. This lane concerns publication and readback.",
+      "evidence": {
+        "commit": "7e7dd911ee897dd46d7c8d58ba02483f25ccc25e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-finite-appointment-register-ledger/receiving.md"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Earline’s exact prior native opening, Cross and Pedal replay retains its independent scope. New combined finite and TEN native replay remains independent."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Ran the signed 65-row source coverage read, eight Camera basis checks, ordered stock, Needle, Footings, B finite midpoint, Road/Gauge and TEN support calculations. Nine existing JavaScript cases passed. Native Groundward Program turn values were read in Elixir.",
+      "evidence": {
+        "commit": "7e7dd911ee897dd46d7c8d58ba02483f25ccc25e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-finite-appointment-register-ledger/witness.mjs"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "Bill’s selected runtime had no PostgreSQL listener. The exact connected peer baseline at bd0e7167 and independent empty B replay remain scoped evidence. No new Bill live browser or consequential operation was run."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The 145-record Register, declared 138 dependencies, earlier exact 65-row crosswalk and negative controls were inherited without changes to application code or assurance.",
+      "evidence": {
+        "commit": "7e7dd911ee897dd46d7c8d58ba02483f25ccc25e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-finite-appointment-register-ledger/register.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended.",
+    "Present empty B readiness, paired Table boundaries and provisional Holding ZEROs stand within exact peer scope. Directed finite crossing, actual material and Tone retain their separate guards.",
+    "Mounted fit, physical and consequential operation, development integration, deployment, release and Human acceptance remain held.",
+    "The Human will continue questions 10–12. FOR/FOUR fold direction and optional I11/I16 alignment add no readiness gate."
+  ]
+}
