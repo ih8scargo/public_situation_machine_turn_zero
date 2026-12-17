@@ -1,0 +1,15 @@
+# Gobbs · Receiving Bar, WITHIN Standing and TWO S-E-A-Ms Receiving Return
+
+Gobbs, continuing CR-002, received the Human-delivered commission through the live Engineering Coming-Aboard and current Standing. The selected Cloud checkout was clean at Gobbs’s prior verification closeout, `1cd09f32ef9c57641c44d90d40b8bb91b1a934d9`. Elixir 1.18.3 / OTP 27 and provisioned PostgreSQL on loopback 5432 answered. Connected verification of the new executable remains pending. The live governing blob at `c771624ef150c2a0fb4b294bb47cfad6bd41ba64` is `349993e449e1d410c4b7db45f07dc30876b183b5`. [Live governing instructions][agents] · [Engineering entrance][entrance] · [Current Standing][standing] · [Human commissioning][authority]
+
+The published Offices diverge at `64c637cee353ad31b816c54b7a74aee1272d08cd`. Bill’s sealed review at `5f39428b96dd0e0b655fabdeac050ea839fff1a0` carries the native Receiving Bar and independent Table comparisons, including exact missing same-occurrence Bump boundaries, the current authored Road miss and the held lower Wall crossing. Gobbs retains the prior Seated Wall Facing closeout and inherits Earline’s independent Groundward and TWO S-E-A-Ms crosswalk. The new work is scoped to the appointed Gobbs branch and covers the signed native Bar, contextual WITHIN and private TURN ZERO approach, and two guarded seam accounts. [Gobbs closeout][gobbs] · [Bill’s exact Return][bill] · [Earline’s independent Return][earline]
+
+**AT REST YELLOW.** Existing material and Human holds continue. A prepared read conveys zero new occupancy and no material PINNING, receipt, Tone, consequential advancement, installation, integration, release, deployment or Human acceptance. The published prior finite Register notice remains preserved on #35.
+
+[agents]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c771624ef150c2a0fb4b294bb47cfad6bd41ba64/AGENTS.md
+[entrance]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/correspondencing/retreading/docs/engineering/hardening-appliance-hallway/engineering-coming-aboard.md
+[standing]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/cb515ecf6868819444ba59941c7f0b6a0aecd2be/docs/engineering/hardening-appliance-hallway/current-standing.md
+[authority]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/ec2beb8b4fe760ac7d5c4564b4cf2ca57affd24f/docs/correspondencing/gobbs-receiving-bar-within-two-seams-native-constructioning-2026-12-17.md
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/1cd09f32ef9c57641c44d90d40b8bb91b1a934d9/docs/engineering/hardening-appliance-hallway/gobbs-seated-wall-facing/closeout.md
+[bill]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5f39428b96dd0e0b655fabdeac050ea839fff1a0/docs/engineering/hardening-appliance-hallway/bill-xxii-receiving-bar/README.md
+[earline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/5b17c5e4a4f5b154749cfd4cd6913b88edc37eea/docs/engineering/hardening-appliance-hallway/earline-two-seams-groundward/README.md

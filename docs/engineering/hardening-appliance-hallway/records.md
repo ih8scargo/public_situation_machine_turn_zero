@@ -352,3 +352,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Native Facing Return](bill-xxii-reciprocal-aperture-facing/README.md) · [Exact verification](bill-xxii-reciprocal-aperture-facing/verification.json) · [Gobbs and Earline PRINT](bill-xxii-reciprocal-aperture-facing/handoff.md) · [Hallway Return](returns/bill-xxii-reciprocal-aperture-facing.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-reciprocal-aperture-facing/return.json). The ordinary NINTH read now signs the owner-local FOUR apertures, source pivot and distinct THREE Table stock. The filed line hits saved TWO and fails the neutral Wall’s finite UV, with positive transverse stock and the .605 u parallel adverse both retained. Actual combined finite approach and mounted support remain open. AT REST YELLOW.
 
 The Two S-E-A-Ms handoff sets out the same-source bilateral accounts for near Monitor and OVER ACROSS Table through FIVE, plus the existing permission and receipt guards. [Signed account crosswalk](bill-xxii-reciprocal-aperture-facing/handoff.md#two-s-e-a-ms-through-five)
+
+### Gobbs · Receiving Bar, WITHIN Standing and TWO S-E-A-Ms
+
+[Receiving Return](gobbs-receiving-bar-two-seams/receiving.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-receiving-bar-receiving/return.json). The commissioned source and actual divergent baselines are recorded. AT REST YELLOW.
