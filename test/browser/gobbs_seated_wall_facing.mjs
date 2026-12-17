@@ -115,6 +115,9 @@ try {
   assert.match(await coursePanel.textContent(), /crossing outside finite face/)
   assert.match(await coursePanel.textContent(), /Medium Bump/)
   assert.match(await coursePanel.textContent(), /installed support held/)
+  assert.match(await coursePanel.textContent(), /Straight COB Return.*Appointed 6 u through HERE.*signed endpoints held/)
+  assert.match(await coursePanel.textContent(), /Groundward → Ceiling.*acquired ROOMING held/)
+  assert.match(await coursePanel.textContent(), /OAG Surfacing.*successive supported Footings/)
   assert.match(await coursePanel.textContent(), /PENDING UN-BUTTONING/)
   assert.match(await coursePanel.textContent(), /0 < normalized V < 0\.3675/)
   assert.match(await coursePanel.textContent(), /Finite passage refused/)
@@ -193,12 +196,30 @@ try {
   assert.ok(course.squares.groundward_here.contacts.length > 0)
   assert.equal(course.receipt, null)
   assert.equal(course.new_occupancy, 0)
+  const standing = course.standing
+  assert.equal(standing.return.appointed_extent, 6)
+  assert.equal(standing.return.registered_endpoints, null)
+  near(standing.return.inverse_residual, 0)
+  assert.deepEqual(standing.groundward_to_ceiling.from, [3, 0, -3])
+  assert.deepEqual(standing.groundward_to_ceiling.toward, [3, 6, -3])
+  assert.deepEqual(standing.groundward_to_ceiling.axis, [0, 1, 0])
+  assert.equal(standing.surfacing.acquired, null)
+  assert.deepEqual(standing.surfacing.prepared_footings.map(f => [f.station, f.acquired]),
+    [[12, false], [24, false]])
 
   const entry = await view()
   await press(chart("B"))
   const reciprocalOpening = await local("B")
   const b = reciprocalOpening.wall_facing
   const reciprocalCourse = reciprocalOpening.receiving_course
+  pointNear(reciprocalCourse.standing.return.center, pointB(standing.return.center))
+  near(reciprocalCourse.standing.return.inverse_residual, 0)
+  assert.equal(reciprocalCourse.standing.return.registered_endpoints, null)
+  pointNear(reciprocalCourse.standing.groundward_to_ceiling.from,
+    pointB(standing.groundward_to_ceiling.from))
+  pointNear(reciprocalCourse.standing.groundward_to_ceiling.toward,
+    pointB(standing.groundward_to_ceiling.toward))
+  assert.deepEqual(reciprocalCourse.standing.surfacing, standing.surfacing)
   await inspectSquareLabels(reciprocalCourse)
   await inspectPassageLabels(reciprocalCourse)
   pointNear(reciprocalCourse.ninth_optics.reference, pointB(course.ninth_optics.reference))

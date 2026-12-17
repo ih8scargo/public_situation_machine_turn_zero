@@ -204,11 +204,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.RibbonSection do
       opening: face,
       dimensions: dimensions,
       intersection: intersection,
+      region: comparison_region(intersection),
       supported_contact: nil
     }
   end
 
   def needle_cage_comparison(_, _), do: nil
+
+  defp comparison_region(%{
+         in_shaft: false,
+         signed_distance_from_tip: shortfall,
+         edge_margin: margin
+       })
+       when shortfall > 0 and margin < 0,
+       do: :pretending
+
+  defp comparison_region(_), do: nil
 
   def read(cards, proposal, road, cage, relationings, approach, inner, eye) do
     turn = TheatreStanding.current_turn(cards)

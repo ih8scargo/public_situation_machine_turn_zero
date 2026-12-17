@@ -2,10 +2,12 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   @moduledoc "The signed prepared Receiving Bar course of the current seated FOUR election."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestFootings,
     AtRestOnOn,
     AtRestRegarding,
     AtRestTableGauge,
     CardRelationings,
+    ClaspedPassage,
     CollarRegistration,
     Computatorium,
     ConstitutionalAlignment,
@@ -45,6 +47,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       sequence: sequence(cards, proposal, road, head_tail, opening),
       bar: bar_read(bar, cards, road, chart),
       regard: regard(wall, cards, chart),
+      standing: standing_references(cards, chart),
       squares: squares(opening, wall, perch),
       gauge: %{
         source: gauge.source,
@@ -61,6 +64,46 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   end
 
   def read(_, _, _, _), do: nil
+
+  # The saved receiver is TURN ZERO. Its owner-local Regard can read the
+  # invariant center and prepared stock; it carries no acquired succession.
+  defp standing_references(cards, chart) do
+    center = ClaspedPassage.frame(nil)["center"]
+    projected = CardRelationings.point(center, chart)
+    [from, toward] = signed(Computatorium.native_world()["fixed"]["post"], chart)
+
+    footings =
+      Enum.map(AtRestFootings.read(cards).footings, fn footing ->
+        %{
+          source: footing.id,
+          station: footing.station,
+          reference_point: footing.native.point,
+          acquired: footing.acquired
+        }
+      end)
+
+    %{
+      return: %{
+        center_source: "ClaspedPassage.frame/1 · original HERE",
+        center: projected,
+        appointed_extent: 6,
+        inverse_residual: norm(sub(CardRelationings.native_point(projected, chart), center)),
+        registered_endpoints: nil
+      },
+      groundward_to_ceiling: %{
+        source: "source-world.json#/fixed/post",
+        from: from,
+        toward: toward,
+        axis: unit(sub(toward, from)),
+        extent: norm(sub(toward, from))
+      },
+      surfacing: %{
+        reference_frame: "SnailBody.reference_arc/0",
+        prepared_footings: footings,
+        acquired: nil
+      }
+    }
+  end
 
   defp upper_monitor(facing) do
     %{

@@ -80,10 +80,13 @@ async function compare(reader) {
   near(contact.shaft_length, 0.35)
   contact.dimensions.forEach(value => near(value, 0.30))
   near(contact.intersection.parameter, 2.809876206)
+  near(contact.intersection.signed_distance_from_tip, 0.633456672)
   near(contact.intersection.edge_margin, -2.873398321)
   assert.equal(contact.intersection.in_shaft, false)
   assert.equal(contact.supported_contact, null)
+  assert.equal(contact.region, "pretending")
   assert.match(await panel.locator("#at-rest-tamping-status").textContent(), /ZEROETH Needle → CAGE · finite shaft misses the plane/)
+  assert.match(await panel.locator("#at-rest-tamping-status").textContent(), /Region FOR PRETENDING · shaft 0\.350 u · short of the plane by 0\.633457 u/)
   assert.ok(Object.values(a.seventh_assembly.issued).every(value => value === null))
   await command("away")
   assert.deepEqual(await read("tamp", "A"), a)
@@ -92,6 +95,7 @@ async function compare(reader) {
   assert.deepEqual(b.zeroeth_issuing.originating_file, issuing.originating_file)
   assert.notDeepEqual(b.zeroeth_issuing.here.corners, issuing.here.corners)
   const comparison = b.needle_cage_comparison
+  assert.equal(comparison.region, contact.region)
   near(comparison.intersection.parameter, contact.intersection.parameter)
   near(comparison.intersection.edge_margin, contact.intersection.edge_margin)
   const [x, y, z] = contact.intersection.point

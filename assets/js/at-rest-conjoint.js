@@ -423,7 +423,7 @@ export class AtRestConjoint {
 
     const point = xyz => xyz?.map(n => Number(n.toFixed(6))).join(", ")
     const interval = ends => ends?.map(point).join(" → ") || "Unavailable"
-    const {bar, sequence, regard, binding, positions, gauge} = course
+    const {bar, sequence, regard, binding, positions, gauge, standing} = course
     const eligibility = course.eligibility
     const contact = comparison => comparison?.nearest ?
       `${comparison.distinctContacts} contacts · nearest ${comparison.nearest.residual.toFixed(6)} u` : "Unavailable"
@@ -438,7 +438,10 @@ export class AtRestConjoint {
       ["STANDING UP FROM WITHIN", `Wall ${wall?.status === "outside_face" ? "crossing outside finite face" : wall?.status || "unavailable"} · saved TWO ${positions.walls.two[0]?.status || "unavailable"}`],
       ["FROM WITHIN", `My saved TWO at ${point(regard.center)} · elected FOUR/WEDGE · ONE → TWO · View ${course.chart}`],
       ["WITHIN HERE", `FIVE · local far side ${interval(course.squares.there.table?.over_across)} · authorized counterpart unavailable in this local Regard`],
-      ["Little ROUNDING Footings", "FROM WITHIN and ALONGSIDE WITH TOWARD · installed support held"],
+      ["Straight COB Return", `Appointed ${standing.return.appointed_extent} u through HERE [${point(standing.return.center)}] · signed endpoints held`],
+      ["Groundward → Ceiling", `Fixed post ${interval([standing.groundward_to_ceiling.from, standing.groundward_to_ceiling.toward])} · axis [${point(standing.groundward_to_ceiling.axis)}] · acquired ROOMING held`],
+      ["Little ROUNDING Footings", `FROM WITHIN and ALONGSIDE WITH TOWARD · prepared stations ${standing.surfacing.prepared_footings.map(foot => foot.station).join(" / ")} · installed support held`],
+      ["OAG Surfacing", "Acquired succession held · requires successive supported Footings through voluntary Traversaling"],
       ["THROUGH ALONG", passage ?
         `Prepared geometric interval · ${interval([passage.entry.point, passage.exit.point])}` :
         "Finite passage unavailable"],

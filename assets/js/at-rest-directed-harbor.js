@@ -311,6 +311,8 @@ export class DirectedHarbor {
           control("receive-hailing").hidden=false
         } else if (!preview && reply.includesSection) {
           part("choice").textContent="Receipt unavailable. Recover the current authored and saved TWO at TURN 0 on the same signed Pocketing and address."
+        } else if (!preview) {
+          part("choice").textContent = "Offered marks FOR Regarding. Use your own NINTH and saved TWO for local RE-SEATING. Traversaling consequence requires your voluntary full RE-STEP."
         }
         control("hail").hidden = !preview
         part("answer").hidden = preview

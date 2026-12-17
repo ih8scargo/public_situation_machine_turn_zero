@@ -264,6 +264,8 @@ export class AtRestTamping {
     const preparedIssuing = issuing?.prepared_through?.wall
     const cage = assembly?.needle_cage_comparison
     const intersection = cage?.intersection
+    const region = cage?.region === "pretending" ?
+      ` Region FOR PRETENDING · shaft ${cage.shaft_length.toFixed(3)} u · short of the plane by ${intersection.signed_distance_from_tip.toFixed(6)} u.` : ""
     const contact = intersection && !intersection.in_shaft ?
       `ZEROETH Needle → CAGE · finite shaft misses the plane · root t=${intersection.parameter.toFixed(6)}, edge margin ${intersection.edge_margin.toFixed(6)} u.` :
       intersection && !intersection.inside ?
@@ -274,7 +276,7 @@ export class AtRestTamping {
       (prepared ? ` Prepared TAMP OUT · ${describeSampledOutline(elected)}.` : "") +
       " Independent finite Ray meeting remains held. Cutting requires signed material and complementary volume operands." +
       (preparedIssuing ? ` YT TOWARD YT · prepared FOUR at t=${Number(preparedIssuing.parameter.toFixed(6))}. Fitted issuing and receiving joint unavailable.` : "") +
-      (contact ? " " + contact : "")
+      (contact ? " " + contact : "") + region
     this.panel.querySelector('[data-tamping="elect"]').disabled = true
     for (const button of this.panel.querySelectorAll("[data-tamping-move]")) button.disabled = false
   }
