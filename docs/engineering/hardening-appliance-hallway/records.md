@@ -334,3 +334,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Receiving Return](gobbs-finite-appointments/receiving.md) · [Invariants receiving Return](../../architecture/constitutional-invariants/rounds/gobbs-finite-appointments-receiving/return.json).
 
 [Finite native Return](gobbs-finite-appointments/README.md) · [Connected signed operands](gobbs-finite-appointments/verification.json) · [Hallway Return](returns/gobbs-finite-appointments-native-registration.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-finite-appointments-native-registration/return.json). The ordinary NINTH circuit, paired Filing, owner-local TEN and finite transverse read passed. Supported material passage and station arrival remain held.
+
+### Bill Green the Twenty-Second · Reciprocal Aperture Facing and 0605
+
+[Receiving Return](bill-xxii-reciprocal-aperture-facing/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-reciprocal-aperture-facing/entry.json). The new isolated Bill candidate inherits Gobbs’s published connected Finite Appointment Register and TEN. The transverse pair and prior parallel adverse retain their source authority. AT REST YELLOW.
