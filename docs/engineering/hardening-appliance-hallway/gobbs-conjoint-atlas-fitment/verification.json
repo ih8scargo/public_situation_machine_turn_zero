@@ -821,7 +821,68 @@
         "carried": 0,
         "prospective_miss": 1.0202264986648442
       }
-    ]
+    ],
+    "roadLineage": {
+      "scope": "Native CardMotor operations on the isolated synthetic profile. The retained and newly elected paths are separate outcomes from the same prior TURN.",
+      "prior": {
+        "developed": 3.592112571238583,
+        "interval": [
+          0,
+          0.44901407140482286
+        ],
+        "registration": "43d544d2203efc536570d94ed98a97b3ae949ef776b0ba12265fdb97112ccba1"
+      },
+      "retained": [
+        {
+          "station": -1,
+          "registration": "43d544d2203efc536570d94ed98a97b3ae949ef776b0ba12265fdb97112ccba1",
+          "developed": 3.592112571238583,
+          "samePath": true
+        },
+        {
+          "station": 1,
+          "registration": "43d544d2203efc536570d94ed98a97b3ae949ef776b0ba12265fdb97112ccba1",
+          "developed": 3.592112571238583,
+          "samePath": true
+        }
+      ],
+      "separatelyElected": {
+        "address": [
+          0.125,
+          -0.25
+        ],
+        "turn": 3,
+        "path_preserved": false,
+        "road": {
+          "developed": 3.605282899069861,
+          "interval": [
+            0,
+            0.45066036238373264
+          ],
+          "registration": "e637be3b4ccbf1406832f29066c1e97ebdbecb53a33c07d421cc29dcdcff9b80"
+        },
+        "source_pair": {
+          "occasion": 11,
+          "preceding": {
+            "material": "card-pretend/10",
+            "revision": "6125b0e94c3d56f5148c249ddcfdecc790e82ece1e67cf7adf1da7c0d8077e5e",
+            "turn": 2
+          },
+          "source": {
+            "reference": "eighteenth:configuration/here/0",
+            "source": {
+              "entry": "rail-line/0",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          }
+        },
+        "aperture_office": "new-aperture",
+        "prior_pin_preserved": true,
+        "same_needle_reference": true,
+        "confirmed_after_election": true
+      }
+    }
   },
   "cab": {
     "forward": true,
@@ -850,7 +911,9 @@
   },
   "suites": {
     "fullExUnit": {
-      "status": "running"
+      "tests": 681,
+      "failed": 0,
+      "skipped": 1
     },
     "javascript": 305,
     "javascriptFailed": 0,
