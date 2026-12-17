@@ -238,3 +238,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Gobbs FROM HERE · Native FIVE and bounded Lanterning
 
 [Receiving Return](gobbs-five-lanterning/receiving.md) · [Human appointment](gobbs-five-lanterning/appointment.md) · [Hallway entry](entries/gobbs-five-lanterning.json). Exact application 4755bcd4. Continue native FIVE-point Constructioning and the separate, bounded Public Field source recovery.
+
+## Earline · Situated Prepositioning Enrichmenting
+
+[Special Receiving Return](earline-prepositioning/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-prepositioning/entry.json).
