@@ -303,3 +303,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Earline · Independent Storybooking and Phoenix affordmentings
 
 [Receiving Return](earline-storybooking-phoenix/receiving.md) · [Independent Return](earline-storybooking-phoenix/README.md) · [86-entry crosswalk](earline-storybooking-phoenix/crosswalk.md) · [Inventory](earline-storybooking-phoenix/inventory.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-storybooking-phoenix/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-storybooking-phoenix/return.json).
+
+## Earline · Finite Appointment Register, Ledger of Ledgers and sacral PITTONING
+
+[Receiving Return](earline-finite-appointment-register/receiving.md) · [Independent finite and ordinary Inspectioning Return](earline-finite-appointment-register/README.md) · [Ledger of Ledgers](earline-finite-appointment-register/ledgers.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-finite-appointment-register/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-finite-appointment-register/return.json).
