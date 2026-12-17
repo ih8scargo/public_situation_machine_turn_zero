@@ -1,0 +1,609 @@
+{
+  "entry": {
+    "commit": "bbe6a08b14f07435cc0f3829cbdefe6effe68d11",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-finite-appointment-register/entry.json"
+  },
+  "candidate": "f951fdca44d89691b1effc299300fe96eeddf9db",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-finite-appointment-register/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-finite-appointment-register/README.md",
+    "docs/engineering/hardening-appliance-hallway/earline-finite-appointment-register/ledgers.md",
+    "docs/engineering/hardening-appliance-hallway/earline-finite-appointment-register/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "7192b69c33eec6619db6988b961cef591049ade4",
+    "profile": "Earline documentation-only branch. Exact advancing Gobbs ordinary executable inspected in separate scratch checkout."
+  },
+  "register": {
+    "commit": "f951fdca44d89691b1effc299300fe96eeddf9db",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "TEN retains separate native hips and sacral PITTONING, paired Groundward scope and the adverse finite support instead of evidencing occupied passage."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "TEN retains separate native hips and sacral PITTONING, paired Groundward scope and the adverse finite support instead of evidencing occupied passage."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "TEN retains separate native hips and sacral PITTONING, paired Groundward scope and the adverse finite support instead of evidencing occupied passage."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "TEN retains separate native hips and sacral PITTONING, paired Groundward scope and the adverse finite support instead of evidencing occupied passage."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "TEN retains separate native hips and sacral PITTONING, paired Groundward scope and the adverse finite support instead of evidencing occupied passage."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "TEN retains separate native hips and sacral PITTONING, paired Groundward scope and the adverse finite support instead of evidencing occupied passage."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "TEN retains separate native hips and sacral PITTONING, paired Groundward scope and the adverse finite support instead of evidencing occupied passage."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "TEN retains separate native hips and sacral PITTONING, paired Groundward scope and the adverse finite support instead of evidencing occupied passage."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "TEN retains separate native hips and sacral PITTONING, paired Groundward scope and the adverse finite support instead of evidencing occupied passage."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "TEN retains separate native hips and sacral PITTONING, paired Groundward scope and the adverse finite support instead of evidencing occupied passage."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "TEN retains separate native hips and sacral PITTONING, paired Groundward scope and the adverse finite support instead of evidencing occupied passage."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Prepared mark and receiver, separate measured extents and guarded material accounts stand within their scopes. Material admission and consequential advancement still require their own proof."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The existing owner, File and action accounts stand. The signed ONE/TWO, conditional read, stale source and exact paired filing tests preserve identity and receipt scope."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "TEN retains separate native hips and sacral PITTONING, paired Groundward scope and the adverse finite support instead of evidencing occupied passage."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Signed ordinary source and reciprocal meaning retain their existing scopes. Reconciliation accounts for the actual reader, finite references and scoped Return without operative changes."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Exact Human commissioning, register and TEN, previous Earline and parallel Bill/Gobbs closeouts were compared with the advancing peer sources.",
+      "evidence": {
+        "commit": "f951fdca44d89691b1effc299300fe96eeddf9db",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-finite-appointment-register/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "The finite appointment matrix, two-Folder scope, deliberately overlapping comparator and recursive Filing account preserve their separate source and permission.",
+      "evidence": {
+        "commit": "f951fdca44d89691b1effc299300fe96eeddf9db",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-finite-appointment-register/ledgers.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "28 focused Mix tests and independent bodily inverse, TAMPING, overlap and historical Bobbin comparisons passed on the pinned application.",
+      "evidence": {
+        "commit": "f951fdca44d89691b1effc299300fe96eeddf9db",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-finite-appointment-register/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Existing ordinary Chromium pointer PENDING controls prepared, elected, refused held confirmation and preserved exact view/focus Return and prepared reload at TURN 0.",
+      "evidence": {
+        "commit": "f951fdca44d89691b1effc299300fe96eeddf9db",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-finite-appointment-register/README.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Existing application, checks, 145-record register and prior 86-office crosswalk retain their bytes on the Earline branch.",
+      "evidence": {
+        "commit": "f951fdca44d89691b1effc299300fe96eeddf9db",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-finite-appointment-register/README.md"
+      }
+    }
+  },
+  "holds": [
+    "No new AT REST prerequisite or Human election by inference",
+    "Actual finite material admission, occupied support and qualified consequential RE-STEP remain held",
+    "Human Furnishing, private capture, integration, deployment, release and Human acceptance remain held"
+  ]
+}
