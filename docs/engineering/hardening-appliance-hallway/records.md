@@ -279,4 +279,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ## Earline · Human-fashioned Web Pathways and Hailing provenance
 
-[Receiving Return](earline-web-pathways/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-web-pathways/entry.json).
+[Receiving Return](earline-web-pathways/receiving.md) · [Native interim Return](earline-web-pathways/native-interim.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-web-pathways/entry.json).
