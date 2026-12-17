@@ -1,0 +1,605 @@
+{
+  "entry": {
+    "commit": "d90d33e5c361775085581c680cfba6bb747fd4bf",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-teacher-student-fitted-passage/entry.json"
+  },
+  "candidate": "7f3e0a7f42479cd7fd1fb7d8c2258f839def2641",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-teacher-student-fitted-passage/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/README.md",
+    "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "74898561f9e9b1a3afaab56bc58b00a25d200626",
+    "profile": "Earline documentation. Peer executables separately checked."
+  },
+  "register": {
+    "commit": "7f3e0a7f42479cd7fd1fb7d8c2258f839def2641",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Documentation preserves the exact inherited register and application. The witnessed lesson preserves separate source and receiver authority and holds consequential material action behind native fit and admission."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "inapplicable",
+      "account": "Public source references are pinned. No hosted executable witness is asserted for this documentation."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Independently replayed Bill’s signed finite comparators and the authored lesson, reciprocal progress and privacy controls. Real lesson fitment is held.",
+      "evidence": {
+        "commit": "7f3e0a7f42479cd7fd1fb7d8c2258f839def2641",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/verification.json"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Current exact local conformity through Eighteenth and 27 focused Mix cases on the native peer application.",
+      "evidence": {
+        "commit": "7f3e0a7f42479cd7fd1fb7d8c2258f839def2641",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Three Chromium input layouts for both the scoped lesson Regarding and the separate native Gauge, Camera and receiving controls, including exact Return.",
+      "evidence": {
+        "commit": "7f3e0a7f42479cd7fd1fb7d8c2258f839def2641",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The sealed Earline predecessor provides the inherited exact browser result through Eighteenth. Its application and assurance sources are unchanged.",
+      "evidence": {
+        "commit": "7f3e0a7f42479cd7fd1fb7d8c2258f839def2641",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-teacher-student-fitted-passage/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "No new AT REST prerequisite or Human election by inference",
+    "Actual finite material admission, occupied support and qualified consequential RE-STEP remain held",
+    "Human Furnishing, private capture, integration, deployment, release and Human acceptance remain held"
+  ]
+}
