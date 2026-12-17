@@ -1,0 +1,574 @@
+{
+  "build": "1a0eca0cc3580cc8e2ba0fd3c5338daa4fea0dc8",
+  "servedRoute": "/machine/at-rest",
+  "profile": "constitutional-succession",
+  "executablePaths": [
+    "assets/js/at-rest-aperture.js"
+  ],
+  "witnessPaths": [
+    "test/browser/gobbs_first_turn.mjs",
+    "test/browser/appliance_constitutional_succession.mjs"
+  ],
+  "adverseBaseline": {
+    "sourceIdenticalEntry": "06bbf6762691cb4624024be603ce6c83b9d4e7a9",
+    "earlineIndependent": "5aa1396bc9a95452b9ac3e37ca7326d335722683",
+    "earlineReportedConnectedTimeout": true,
+    "earlineReportedIsolatedPhasePass": true,
+    "earlineOriginalConnectedSamplesAvailable": false,
+    "earlineSuccessorReproduction": {
+      "source": "84b57483c0c92bd070b7c8d79ab3d60f67ec28bc",
+      "viewport": [
+        390,
+        844
+      ],
+      "initialTouchYCssPx": -45.09,
+      "initialNativeSwirlDispatched": false,
+      "inViewTouchYCssPx": 182.91,
+      "inViewShortSampleCount": 26,
+      "inViewShortRefused": true,
+      "inViewLongAdmitted": true,
+      "oneOneConfirmedAtTurnZero": true
+    },
+    "historicalDriverHitTest": [
+      {
+        "build": "06bbf6762691cb4624024be603ce6c83b9d4e7a9",
+        "width": 1180,
+        "cancel": true,
+        "extent": 3.141592653589793,
+        "discovery": {
+          "originalHit": "at-rest-details-toggle",
+          "originalTag": "SUMMARY",
+          "angle": 1.5707963267948966
+        }
+      },
+      {
+        "build": "06bbf6762691cb4624024be603ce6c83b9d4e7a9",
+        "width": 1180,
+        "cancel": false,
+        "extent": 3.141592653589793,
+        "discovery": {
+          "originalHit": "at-rest-details-toggle",
+          "originalTag": "SUMMARY",
+          "angle": 1.5707963267948966
+        }
+      },
+      {
+        "build": "06bbf6762691cb4624024be603ce6c83b9d4e7a9",
+        "width": 1180,
+        "cancel": false,
+        "extent": 5.340707511102648,
+        "discovery": {
+          "originalHit": "at-rest-details-toggle",
+          "originalTag": "SUMMARY",
+          "angle": 1.5707963267948966
+        }
+      },
+      {
+        "build": "06bbf6762691cb4624024be603ce6c83b9d4e7a9",
+        "width": 390,
+        "cancel": true,
+        "extent": 3.141592653589793,
+        "discovery": {
+          "originalHit": "at-rest-canvas",
+          "originalTag": "CANVAS",
+          "angle": 0
+        }
+      },
+      {
+        "build": "06bbf6762691cb4624024be603ce6c83b9d4e7a9",
+        "width": 390,
+        "cancel": false,
+        "extent": 3.141592653589793,
+        "discovery": {
+          "originalHit": "at-rest-canvas",
+          "originalTag": "CANVAS",
+          "angle": 0
+        }
+      },
+      {
+        "build": "06bbf6762691cb4624024be603ce6c83b9d4e7a9",
+        "width": 390,
+        "cancel": false,
+        "extent": 5.340707511102648,
+        "discovery": {
+          "originalHit": "at-rest-canvas",
+          "originalTag": "CANVAS",
+          "angle": 0
+        }
+      }
+    ],
+    "operativeDenseTouch": {
+      "baseline": "06bbf6762691cb4624024be603ce6c83b9d4e7a9",
+      "transport": "touch",
+      "sentEvents": 270,
+      "retainedSamples": 96,
+      "retainedWindingPi": -0.2482542594439074,
+      "samePhase": true
+    },
+    "ordinary": [
+      {
+        "layout": "pointer",
+        "phase": [
+          "rest",
+          "seated",
+          "within",
+          "rooming",
+          "confirmed"
+        ],
+        "nativeActions": [
+          "touch",
+          "swirl",
+          "swirl",
+          "swirl",
+          "door",
+          "door",
+          "pocket",
+          "confirm",
+          "pocket",
+          "lock",
+          "confirm",
+          "confirm"
+        ],
+        "short": {
+          "samples": 32,
+          "normalizedStart": [
+            373.9999774914877,
+            272
+          ],
+          "normalizedRelease": [
+            204.99638840688843,
+            341.23988017286536
+          ],
+          "minimumRadius": 97.919978,
+          "windingPi": 0.751745868,
+          "nativeResult": "refused"
+        },
+        "full": {
+          "samples": 32,
+          "normalizedStart": [
+            373.9999774914877,
+            272
+          ],
+          "normalizedRelease": [
+            345.0036115931116,
+            202.76011982713462
+          ],
+          "minimumRadius": 97.922957,
+          "windingPi": 1.751745868,
+          "nativeResult": "admitted"
+        },
+        "cancelledNoDispatch": true
+      },
+      {
+        "layout": "touch",
+        "phase": [
+          "rest",
+          "seated",
+          "within",
+          "rooming",
+          "confirmed"
+        ],
+        "nativeActions": [
+          "touch",
+          "swirl",
+          "swirl",
+          "swirl",
+          "swirl",
+          "door",
+          "door",
+          "pocket",
+          "confirm",
+          "pocket",
+          "lock",
+          "confirm",
+          "confirm"
+        ],
+        "short": {
+          "samples": 32,
+          "normalizedStart": [
+            374.0000073375598,
+            272
+          ],
+          "normalizedRelease": [
+            204.99642377342684,
+            341.239900849556
+          ],
+          "minimumRadius": 97.920007,
+          "windingPi": 0.751745741,
+          "nativeResult": "refused"
+        },
+        "full": {
+          "samples": 32,
+          "normalizedStart": [
+            374.0000073375598,
+            272
+          ],
+          "normalizedRelease": [
+            345.00357622657316,
+            202.76009915044398
+          ],
+          "minimumRadius": 97.922959,
+          "windingPi": 1.751745741,
+          "nativeResult": "admitted"
+        },
+        "cancelledNoDispatch": true
+      },
+      {
+        "layout": "keyboard",
+        "phase": [
+          "rest",
+          "seated",
+          "within",
+          "rooming",
+          "confirmed"
+        ],
+        "nativeActions": [
+          "touch",
+          "swirl",
+          "swirl",
+          "swirl",
+          "door",
+          "door",
+          "pocket",
+          "confirm",
+          "pocket",
+          "lock",
+          "confirm",
+          "confirm"
+        ],
+        "short": {
+          "samples": 32,
+          "normalizedStart": [
+            374.0000104904175,
+            272
+          ],
+          "normalizedRelease": [
+            204.9964475631714,
+            341.23990325927736
+          ],
+          "minimumRadius": 97.92001,
+          "windingPi": 0.751745681,
+          "nativeResult": "refused"
+        },
+        "full": {
+          "samples": 32,
+          "normalizedStart": [
+            374.0000104904175,
+            272
+          ],
+          "normalizedRelease": [
+            345.0035524368286,
+            202.76009674072264
+          ],
+          "minimumRadius": 97.922968,
+          "windingPi": 1.751745681,
+          "nativeResult": "admitted"
+        },
+        "cancelledNoDispatch": true
+      }
+    ]
+  },
+  "nativePhaseWitness": [
+    {
+      "layout": "pointer",
+      "phase": [
+        "rest",
+        "seated",
+        "within",
+        "rooming",
+        "confirmed"
+      ],
+      "nativeEvent": "at-rest-native-iii",
+      "nativeActions": [
+        "touch",
+        "swirl",
+        "swirl",
+        "swirl",
+        "door",
+        "door",
+        "pocket",
+        "confirm",
+        "pocket",
+        "lock",
+        "confirm",
+        "confirm",
+        "restep-sweep",
+        "restep-sweep"
+      ],
+      "short": {
+        "samples": 32,
+        "normalizedStart": [
+          373.9999774914877,
+          272
+        ],
+        "normalizedRelease": [
+          204.99638840688843,
+          341.23988017286536
+        ],
+        "minimumRadius": 97.919978,
+        "windingPi": 0.751745868,
+        "nativeResult": "refused"
+      },
+      "full": {
+        "samples": 32,
+        "normalizedStart": [
+          373.9999774914877,
+          272
+        ],
+        "normalizedRelease": [
+          345.0036115931116,
+          202.76011982713462
+        ],
+        "minimumRadius": 97.922957,
+        "windingPi": 1.751745868,
+        "nativeResult": "admitted"
+      },
+      "cancelledNoDispatch": true,
+      "staleRefused": true,
+      "wrongDoorRefused": true,
+      "outsideAddressRefused": true,
+      "missingLockRefused": true,
+      "usedLockRefused": true,
+      "materialSweepWithoutLockRefused": true,
+      "sameCOB": true,
+      "turn": 0,
+      "locativeConfirmation": true,
+      "materialPresent": false
+    },
+    {
+      "layout": "touch",
+      "phase": [
+        "rest",
+        "seated",
+        "within",
+        "rooming",
+        "confirmed"
+      ],
+      "nativeEvent": "at-rest-native-iii",
+      "nativeActions": [
+        "touch",
+        "swirl",
+        "swirl",
+        "swirl",
+        "swirl",
+        "door",
+        "door",
+        "pocket",
+        "confirm",
+        "pocket",
+        "lock",
+        "confirm",
+        "confirm",
+        "restep-sweep",
+        "restep-sweep"
+      ],
+      "short": {
+        "samples": 32,
+        "normalizedStart": [
+          374.0000073375598,
+          272
+        ],
+        "normalizedRelease": [
+          204.99642377342684,
+          341.239900849556
+        ],
+        "minimumRadius": 97.920007,
+        "windingPi": 0.751745741,
+        "nativeResult": "refused"
+      },
+      "full": {
+        "samples": 93,
+        "normalizedStart": [
+          374.0000073375598,
+          272
+        ],
+        "normalizedRelease": [
+          345.00357622657316,
+          202.76009915044398
+        ],
+        "minimumRadius": 97.920022,
+        "windingPi": 1.751745741,
+        "nativeResult": "admitted"
+      },
+      "fullTouchMovementEvents": 270,
+      "innerRadiusRefused": true,
+      "cancelledNoDispatch": true,
+      "staleRefused": true,
+      "wrongDoorRefused": true,
+      "outsideAddressRefused": true,
+      "missingLockRefused": true,
+      "usedLockRefused": true,
+      "materialSweepWithoutLockRefused": true,
+      "sameCOB": true,
+      "turn": 0,
+      "locativeConfirmation": true,
+      "materialPresent": false
+    },
+    {
+      "layout": "keyboard",
+      "phase": [
+        "rest",
+        "seated",
+        "within",
+        "rooming",
+        "confirmed"
+      ],
+      "nativeEvent": "at-rest-native-iii",
+      "nativeActions": [
+        "touch",
+        "swirl",
+        "swirl",
+        "swirl",
+        "door",
+        "door",
+        "pocket",
+        "confirm",
+        "pocket",
+        "lock",
+        "confirm",
+        "confirm",
+        "restep-sweep",
+        "restep-sweep"
+      ],
+      "short": {
+        "samples": 32,
+        "normalizedStart": [
+          374.0000104904175,
+          272
+        ],
+        "normalizedRelease": [
+          204.9964475631714,
+          341.23990325927736
+        ],
+        "minimumRadius": 97.92001,
+        "windingPi": 0.751745681,
+        "nativeResult": "refused"
+      },
+      "full": {
+        "samples": 32,
+        "normalizedStart": [
+          374.0000104904175,
+          272
+        ],
+        "normalizedRelease": [
+          345.0035524368286,
+          202.76009674072264
+        ],
+        "minimumRadius": 97.922968,
+        "windingPi": 1.751745681,
+        "nativeResult": "admitted"
+      },
+      "cancelledNoDispatch": true,
+      "staleRefused": true,
+      "wrongDoorRefused": true,
+      "outsideAddressRefused": true,
+      "missingLockRefused": true,
+      "usedLockRefused": true,
+      "materialSweepWithoutLockRefused": true,
+      "sameCOB": true,
+      "turn": 0,
+      "locativeConfirmation": true,
+      "materialPresent": false
+    }
+  ],
+  "connectedRegression": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "doorInput": "pointer",
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "doorInput": "Enter",
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "doorInput": "Space",
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    }
+  ],
+  "captures": [
+    "swirl-mobile.png",
+    "first-pocketing-mobile.png"
+  ],
+  "peerScopedSources": {
+    "bill": "e72f889ab2df5d3fe1807d4980c928225f186fae",
+    "earline": "84b57483c0c92bd070b7c8d79ab3d60f67ec28bc",
+    "independentExactCandidateReplay": "unexecuted"
+  },
+  "retainedOperandSources": {
+    "inheritedFirstContact": "bc4858980c1bfa06bce11710c95b4c48ab72ca1d",
+    "inheritedRayArchwaysAndOAG": "918f0200a2f69cd660a659e590c62d78b6b8fcdd",
+    "precedingVerifiedComingAboard": "b8b77a03666ea3e280a8c570c5c4f7930a5b4fa8",
+    "actualMountedFiniteWidth": null,
+    "qualifiedOriginalScreenPlane": null,
+    "actualSignedSacralToFIVE": null,
+    "actualPairedEIGHTH": null,
+    "authorizedNettingPersistence": null
+  },
+  "privateLessonReplay": {
+    "sourceBuild": "1a0eca0cc3580cc8e2ba0fd3c5338daa4fea0dc8",
+    "teacherMarkRange": [
+      1,
+      39
+    ],
+    "studentMarkRange": [
+      1,
+      20
+    ],
+    "injectedAcquisition": false,
+    "verifiedOwnerLocalChecks": {
+      "included_section_refuses_at_saved_turn_zero": true,
+      "receipt_requires_a_registered_section": true,
+      "sender_and_uninvited_owner_refused": true,
+      "out_of_bounds_marks_refused": true,
+      "wrong_response_guard_refused": true,
+      "duplicate_response_refused": true,
+      "recipient_return_then_new_offer": true,
+      "recipient_decline": true,
+      "withdrawal_refused_replay": true,
+      "reselected_occasion_refused_old_grant": true,
+      "independent_progress_requires_b_election": true,
+      "private_contents_excluded": true,
+      "independent_sources_and_receivers_unchanged": true
+    }
+  },
+  "deviceRegard": {
+    "sourceBuild": "1a0eca0cc3580cc8e2ba0fd3c5338daa4fea0dc8",
+    "synthetic": true,
+    "localPermissionDenialLateReleaseAndReturn": true,
+    "anonymousProtectedHarborRefusalSource": "b8b77a03666ea3e280a8c570c5c4f7930a5b4fa8",
+    "localCameraEventsToLiveView": 0
+  }
+}
