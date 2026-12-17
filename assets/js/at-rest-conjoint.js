@@ -424,6 +424,7 @@ export class AtRestConjoint {
     const point = xyz => xyz?.map(n => Number(n.toFixed(6))).join(", ")
     const interval = ends => ends?.map(point).join(" → ") || "Unavailable"
     const {bar, sequence, regard, binding, positions, gauge} = course
+    const eligibility = course.eligibility
     const contact = comparison => comparison?.nearest ?
       `${comparison.distinctContacts} contacts · nearest ${comparison.nearest.residual.toFixed(6)} u` : "Unavailable"
     const wall = positions.walls.wall[0]
@@ -443,6 +444,21 @@ export class AtRestConjoint {
       ["Looking-FOR-Findinging · IF–THEN", rule ? `IF ${rule.if} THEN ${rule.then} · ${rule.station} · ${rule.status}` : "Current authored condition unavailable. Regard the existing Table or Gallery Wall before advancing."],
       ["Forward RE-STEP", pending ? "PENDING UN-BUTTONING · existing signed Cross LOCK and elected ADVANCE" : "Held · PENDING UN-BUTTONING and signed Cross LOCK required"]
     ]
+    if (eligibility) {
+      const bounds = eligibility.height_domain
+      const bound = bounds?.two_normalized_v.map(value => Number(value.toFixed(6)))
+      const stock = positions.table_stock
+      rows.push(
+        ["Authored Road to lower Wall", `${eligibility.geometry === "refused" ? "Finite passage refused" : "Prepared geometric interval"} · lowest Road point ${eligibility.road.above_wall.toFixed(6)} u relative to the Wall ceiling`],
+        ["Possible horizontal height at saved TWO", bound ?
+          `${bound[0]} < normalized V < ${bound[1]} at the elected ${eligibility.pivot_degrees}° lower Wall. Necessary height condition. Check signed U, forward finite order and authored authority separately.` : "A vertical receiver height domain is unavailable for this Facing."],
+        ["Authored scope", `My saved WEDGE · ${eligibility.authored_marks ?? "unspecified"} authored marks · Regard authorized · material custody held`]
+      )
+      if (stock) {
+        const offset = stock.offsets.map(row => Number(row.offset.toFixed(6))).join(" / ")
+        rows.push(["Table comparison at FIVE", `${offset} u inward at entry / midpoint / exit · ${stock.depth.toFixed(2)} u separation · ${Math.abs(stock.alignment) < 1e-9 ? "filed line parallel" : "filed line directed"} · separate finite transverse comparison retained`])
+      }
+    }
     const writeRows = (list, values) => {
       for (const [label, value] of values) {
         const term = document.createElement("dt")
@@ -455,7 +471,13 @@ export class AtRestConjoint {
     writeRows(terms, rows)
     for (const [index, name] of ["Medium Bump", "Little Bump", "Following Tail"].entries()) {
       const item = document.createElement("li")
-      item.textContent = `${name} · ${interval(sequence.ordered[index].directed_reference)}`
+      const station = sequence.ordered[index]
+      const contact = station.road_contact
+      const disposition = contact?.developed != null ?
+        ` · ${contact.disposition === "road_start" ? "Road start" : "Road endpoint"} at s=${Number(contact.developed.toFixed(9))} u` :
+        contact ? ` · ${contact.disposition === "miss" ? "Road misses the reference" : "Road reference comparison"}` :
+        index === 2 && !sequence.bound_intervals ? " · continuing Tail interval held" : ""
+      item.textContent = `${name} · ${interval(station.directed_reference)}${disposition}`
       order.append(item)
     }
     writeRows(squares, [
@@ -783,7 +805,7 @@ export class AtRestConjoint {
     if (id === "there") {
       const {prepared, appointed_seventh: appointed, difference} = this.zeroReading.signed_resolution
       supplemental = ` Distances HERE → S-E-A-M, THREE → HERE and THREE → S-E-A-M: ${reading.three.distances.map(n => n.toFixed(6)).join(", ")}.` +
-        ` UP BY and OUT BY · ${prepared}° PRETENDING and ${appointed}° appointed SEVENTH · directed difference ${difference.toFixed(9)}°.`
+        ` SEVENTH bearing · ${prepared}° PRETEND Regarding and ${appointed}° appointed · directed difference ${difference.toFixed(9)}°.`
     } else if (id === "slate") {
       supplemental = ` TAMPING: ${reading.tamping.square.join(", ")} → ${reading.tamping.tamp.join(", ")}.`
     }

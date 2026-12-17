@@ -102,11 +102,16 @@ function seamLinesForAccounts(ledger) {
   const station = point => point.map(value => value.toFixed(6)).join(", ")
   const interval = points => points.map(station).join(" → ")
   const approved = ledger.accounting.selected_j06
+  const authoredValues = [["OUT BY", "out"], ["UP BY", "up"]]
+    .filter(([, axis]) => Number.isFinite(ledger.originating_appointments[axis]))
+    .map(([label, axis]) => `${label} ${ledger.originating_appointments[axis]} u · authorized authored value`)
+  if (ledger.authored_what_for) authoredValues.push(`WHAT-FOR · ${ledger.authored_what_for}`)
   return [ledger.disposition,
     `${monitor.office} · A TURN ${monitor.issuing.turn} · ${interval(monitor.issuing.interval)}`,
     `B TURN ${monitor.receiving.turn} · ${interval(monitor.receiving.interval)}`,
     `${table.office} · A ${table.issuing.degrees}° at ${station(table.issuing.pivot)} · B ${table.receiving.degrees}° at ${station(table.receiving.pivot)}`,
     `One offered J06 interval · ${approved.interval.join(" → ")} ${approved.unit}`,
+    ...authoredValues,
     "WITHIN HERE · both authorized Table readings retained. Bilateral material reconciliation unavailable."]
 }
 

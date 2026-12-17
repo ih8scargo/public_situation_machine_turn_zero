@@ -116,6 +116,17 @@ try {
   assert.match(await coursePanel.textContent(), /Medium Bump/)
   assert.match(await coursePanel.textContent(), /installed support held/)
   assert.match(await coursePanel.textContent(), /PENDING UN-BUTTONING/)
+  assert.match(await coursePanel.textContent(), /0 < normalized V < 0\.3675/)
+  assert.match(await coursePanel.textContent(), /Finite passage refused/)
+  assert.match(await coursePanel.textContent(), /Road start at s=0 u/)
+  assert.match(await coursePanel.textContent(), /Road endpoint at s=3\.592112571 u/)
+  assert.match(await coursePanel.textContent(), /continuing Tail interval held/)
+  assert.equal(course.eligibility.geometry, "refused")
+  assert.equal(course.eligibility.authorization, "saved_owner_regard")
+  assert.equal(course.eligibility.custody, "held")
+  assert.equal(course.eligibility.reciprocal_registration, null)
+  near(course.eligibility.road.above_wall, 0.53)
+  near(course.eligibility.height_domain.two_normalized_v[1], 0.3675)
   const signedPoint = point => point.map(n => Number(n.toFixed(6))).join(", ")
   const signedInterval = ends => ends.map(signedPoint).join(" → ")
   const inspectSquareLabels = async current => {
@@ -232,6 +243,7 @@ try {
   assert.equal(receipt.mounted, null)
   const ledger = receipt.seam_accounts
   assert.ok(ledger?.occurrence)
+  assert.equal(ledger.authored_what_for, null)
   assert.equal(ledger.material_receipt, null)
   assert.equal(ledger.reconciliation, null)
   assert.equal(ledger.accounting.material_debit, null)
@@ -302,6 +314,50 @@ try {
   assert.equal(afterReturn.receipt.seam_accounts.disposition, "Hailing returned · prepared seam comparison")
   assert.equal(afterReturn.receipt.seam_accounts.occurrence, ledger.occurrence)
   assert.equal(afterReturn.receipt.seam_accounts.material_receipt, null)
+  let acquiredGauge = null
+  if (layout === "pointer") {
+    const profiles = JSON.parse(await readFile(process.env.PSM_HERE_FIXTURE, "utf8"))
+    const issuer = await browser.newPage({viewport, reducedMotion: "reduce"})
+    issuer.on("pageerror", error => errors.push(error.message))
+    await issuer.goto(entrance)
+    await open(issuer.locator(".phx-connected #steward-profile"))
+    const registration = issuer.locator("#steward-credentials")
+    await registration.locator("#profile_name").fill(profiles.first)
+    await registration.locator("#profile_password").fill("synthetic-private-passphrase")
+    await Promise.all([issuer.waitForNavigation({waitUntil: "domcontentloaded"}),
+      press(registration.locator('[name="profile[action]"][value="return"]'))])
+    await issuer.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
+    assert.equal(await issuer.locator("#at-rest").getAttribute("data-build"), build)
+    await open(issuer.locator("#at-rest-things"))
+    await press(issuer.locator("#at-rest-choice-ninth-perch"))
+    await issuer.locator('#at-rest-aperture[data-selected="ninth-perch"][data-renderer="three"]').waitFor()
+    const issuerHook = issuer.locator("#at-rest-hook")
+    const scope = () => issuerHook.evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.context.standing)
+    const before = await scope()
+    assert.equal(before.turn, 1)
+    const architecture = issuer.locator("#at-rest-architecture")
+    await open(architecture)
+    await press(architecture.locator('[data-architecture="open"][data-value="framing"]'))
+    await press(architecture.locator("#at-rest-toy-gauge"))
+    const gauge = architecture.locator("#at-rest-furnishing-gauge")
+    const status = gauge.locator("#at-rest-gauge-treadmill-status")
+    acquiredGauge = []
+    for (const direction of ["forward", "reverse"]) {
+      await press(gauge.locator(`[data-architecture="furnishing-treadmill"][data-value="${direction}"]`))
+      const label = `Acquired TURN 1 · realized ${direction === "forward" ? "+" : "-"}0.00003125 u · Gauge station arrival held`
+      await status.getByText(label, {exact: false}).waitFor()
+      const result = await issuerHook.evaluate(el => window.liveSocket.owner(el).getHook(el).appliance.furnishing.treadmillReading)
+      assert.equal(result.station_arrival, null)
+      assert.equal(result.source.turn, 1)
+      near(result.realized.displacement, direction === "forward" ? 0.00003125 : -0.00003125)
+      await press(gauge.locator('[data-architecture="furnishing-treadmill"][data-value="return"]'))
+      await issuer.waitForFunction(() => document.querySelector("#at-rest-gauge-treadmill-status").textContent === "")
+      acquiredGauge.push({direction, displacement: result.realized.displacement, turn: result.source.turn, phase: result.phase.fraction,
+        stationArrival: result.station_arrival, exactReturn: true})
+    }
+    assert.deepEqual(await scope(), before)
+    await issuer.close()
+  }
   assert.deepEqual(errors, [])
 
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
@@ -313,8 +369,9 @@ try {
     table: {entryOffset: a.fifth.here_to_two_offsets[0], depth: a.fifth.depth,
       transverse: a.fifth.transverse_pair.bands[0]},
     receivingCourse: {bar: course.bar, sequence: course.sequence, squares: course.squares,
-      stockOffsets: stock.offsets, gauge: course.gauge, regard: course.regard,
+      stockOffsets: stock.offsets, gauge: course.gauge, regard: course.regard, eligibility: course.eligibility,
       inverse: true, exactReturnAndReload: true},
+    acquiredGauge,
     controls: {unelected: true, foreignReference: true, reversedElection: true, alteredInvitation: true, chartInverse: true,
       exactReturn: true, reload: true, changedPhaseRefused: true, unarmedCrossRefused: true,
       reverseSweepRefused: true, repeatedReceiptRefused: true, returnedHailingHasSameOccurrence: true,

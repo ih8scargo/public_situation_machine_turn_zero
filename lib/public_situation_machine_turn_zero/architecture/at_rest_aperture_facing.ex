@@ -66,6 +66,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestApertureFacing do
       groundward: project.(medium["groundward"]),
       squares: %{standing: standing, wall: wall},
       receiving: receiving,
+      horizontal_height_domain: horizontal_height_domain(wall.native, receiving.native),
       stock: stock(cards, table, chart),
       approach: %{
         from: project.(from),
@@ -155,20 +156,19 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestApertureFacing do
         Enum.find_value(wall_hits, fn entry ->
           if forward?(entry) do
             Enum.find_value(receiver_hits, fn exit ->
-              if forward?(exit) and exit.address > entry.address + @epsilon do
+              if forward?(exit) and exit.address > entry.address + @epsilon and
+                   horizontal_between?(path, entry, exit, chart) do
                 up = dot(sub(exit.point, entry.point), seated_up)
 
-                if abs(up) < @epsilon do
-                  %{
-                    entry: entry,
-                    exit: exit,
-                    up: up,
-                    inverse: %{
-                      from: CardRelationings.native_point(exit.point, chart),
-                      toward: CardRelationings.native_point(entry.point, chart)
-                    }
+                %{
+                  entry: entry,
+                  exit: exit,
+                  up: up,
+                  inverse: %{
+                    from: CardRelationings.native_point(exit.point, chart),
+                    toward: CardRelationings.native_point(entry.point, chart)
                   }
-                end
+                }
               end
             end)
           end
@@ -181,7 +181,35 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestApertureFacing do
     %{wall: wall_hits, two: receiver_hits, through_along: pair, above_wall: path_floor - wall_top}
   end
 
-  defp forward?(%{status: :inside, signed: signed}), do: signed > @epsilon
+  defp horizontal_between?(path, entry, exit, chart) when exit.segment >= entry.segment do
+    height = signed_level(entry.point, chart)
+    vertices = Enum.slice(path, entry.segment + 1, exit.segment - entry.segment)
+
+    abs(signed_level(exit.point, chart) - height) < @epsilon and
+      Enum.all?(vertices, &(abs(Enum.at(&1, 1) - height) < @epsilon))
+  end
+
+  defp horizontal_between?(_, _, _, _), do: false
+
+  defp horizontal_height_domain(wall, [[_, bottom, _], [_, across, _], _, [_, top, _]])
+       when abs(across - bottom) < @epsilon and top - bottom > @epsilon do
+    {wall_bottom, wall_top} = wall |> Enum.map(&Enum.at(&1, 1)) |> Enum.min_max()
+    low = max(0, (wall_bottom - bottom) / (top - bottom))
+    high = min(1, (wall_top - bottom) / (top - bottom))
+
+    if high > low do
+      %{
+        seated_up_u: [max(bottom, wall_bottom), min(top, wall_top)],
+        two_normalized_v: [low, high]
+      }
+    end
+  end
+
+  defp horizontal_height_domain(_, _), do: nil
+
+  defp forward?(%{status: :inside, signed: signed, parameter: parameter}),
+    do: signed > @epsilon and parameter > @epsilon
+
   defp forward?(_), do: false
 
   defp rectangular_hits(path, corners, chart) do

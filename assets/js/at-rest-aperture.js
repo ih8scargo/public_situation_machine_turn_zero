@@ -2491,7 +2491,11 @@ class Aperture {
         furnishing.treadmillBusy = false
         if (furnishing !== this.furnishing) return
         furnishing.treadmillReading = tick
-        this.element("gauge-treadmill-status").textContent = tick?.refusal ?? stepRefusal
+        const movement = tick?.realized
+        const displacement = movement ? `${movement.displacement > 0 ? "+" : ""}${movement.displacement.toFixed(8)}` : ""
+        this.element("gauge-treadmill-status").textContent = movement ?
+          `Acquired TURN ${tick.source.turn} · realized ${displacement} u · ${tick.station_arrival == null ? "Gauge station arrival held" : "Gauge station arrival recorded"}. ${tick.refusal || ""}` :
+          stepRefusal || ""
       })
     })
   }

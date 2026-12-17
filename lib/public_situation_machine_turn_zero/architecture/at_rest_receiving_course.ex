@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     Computatorium,
     ConstitutionalAlignment,
     DirectedHarbor,
+    FurnishingSurface,
     GroundwardUpstanding,
     HeadTailRegistration,
     NinthPerch,
@@ -34,8 +35,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       chart: chart,
       binding: Map.take(wall, [:reference, :frame, :holding, :authored_revision, :phase, :turn]),
       road: opening.road.registration,
+      eligibility: eligibility(opening, wall, cards),
       positions: receiving_positions(wall, opening.fifth),
-      sequence: sequence(cards, proposal, head_tail, opening),
+      sequence: sequence(cards, proposal, road, head_tail, opening),
       bar: bar_read(bar, cards, road, chart),
       regard: regard(wall, cards, chart),
       squares: squares(opening, wall),
@@ -54,6 +56,23 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   end
 
   def read(_, _, _, _), do: nil
+
+  defp eligibility(opening, wall, cards) do
+    facing = opening.aperture_facing
+    authored = facing.authored.aperture
+
+    %{
+      height_domain: facing.horizontal_height_domain,
+      pivot_degrees: facing.facing.degrees,
+      road: authored,
+      saved_two: Map.take(wall.through.aperture, [:wall, :two, :through_along, :above_wall]),
+      geometry: if(authored.through_along, do: :prepared_horizontal, else: :refused),
+      authorization: :saved_owner_regard,
+      reciprocal_registration: facing.inter_ship_passage,
+      custody: :held,
+      authored_marks: get_in(FurnishingSurface.read(cards), ["authoredMarks", "count"])
+    }
+  end
 
   defp receiving_positions(wall, table) do
     from = wall.through.from
@@ -90,7 +109,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
 
   defp table_stations(_, _), do: nil
 
-  defp sequence(cards, proposal, %{"tail" => tail}, opening) do
+  defp sequence(cards, proposal, road, %{"tail" => tail}, opening) do
     chart = opening.chart
     alignment = ConstitutionalAlignment.read(cards, chart)
     collar = CollarRegistration.prospective(proposal, alignment, chart)
@@ -103,9 +122,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
         %{
           station: :medium_bump,
           directed_reference: medium,
+          road_contact: reference_contact(medium, road, chart),
           inverse_regarding: collar["ytToXt"]
         },
-        %{station: :little_bump, directed_reference: little},
+        %{
+          station: :little_bump,
+          directed_reference: little,
+          road_contact: reference_contact(little, road, chart)
+        },
         %{
           station: :tail,
           directed_reference: if(terminal, do: [terminal["from"], terminal["point"]]),
@@ -124,6 +148,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       missing: "Two directed same-occurrence boundary contacts on the elected receiving Line."
     }
   end
+
+  defp reference_contact([_, _] = line, %{"path" => [first | _] = path} = road, chart) do
+    native = Enum.map(line, &CardRelationings.native_point(&1, chart))
+    comparison = SeamContacts.finite_course(native, path, chart)
+    start = CardRelationings.point(first, chart)
+    finish = CardRelationings.point(List.last(path), chart)
+
+    case comparison do
+      %{"distinctContacts" => 0} ->
+        %{disposition: :miss, developed: nil}
+
+      %{"distinctContacts" => 1, "nearest" => %{point: p}} ->
+        cond do
+          norm(sub(p, start)) < 1.0e-9 -> %{disposition: :road_start, developed: 0.0}
+          norm(sub(p, finish)) < 1.0e-9 -> %{disposition: :road_end, developed: road["developed"]}
+          true -> %{disposition: :reference_contact, developed: nil}
+        end
+
+      _ ->
+        %{disposition: :reference_contacts, developed: nil}
+    end
+  end
+
+  defp reference_contact(_, _, _), do: nil
 
   defp bar_read([left, right] = bar, cards, road, chart) do
     %{

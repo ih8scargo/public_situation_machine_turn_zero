@@ -25,7 +25,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts do
         disposition: "Hailing received · prepared seam comparison",
         reconciliation: nil,
         originating_appointments: author.appointments,
-        authored_what_for: author.particular,
+        authored_what_for: nil,
         condition: author.condition,
         accounting: %{
           authored_range: author.extent,

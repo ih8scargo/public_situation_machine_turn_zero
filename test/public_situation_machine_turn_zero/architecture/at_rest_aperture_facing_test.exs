@@ -112,6 +112,39 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestApertureFacingTest d
     assert short.approach.stock.pair == nil
   end
 
+  test "equal-height entry and exit still require a horizontal subpath" do
+    from = [3, 0.4, -2]
+    toward = [3, 0.4, 0]
+    flat = [from, [3, 0.4, -0.75], [3, 0.4, -0.25], toward]
+    rising_between = [from, [3, 0.4, -0.75], [3, 0.9, -0.25], [3, 0.4, -0.1], toward]
+
+    for chart <- ~w(A B) do
+      assert facing(from, toward, flat, chart).authored.aperture.through_along
+      assert facing(from, toward, rising_between, chart).authored.aperture.through_along == nil
+
+      assert facing([3, 0.4, -1], toward, [[3, 0.4, -1], toward], chart).approach.aperture.through_along ==
+               nil
+    end
+  end
+
+  test "the current TWO necessary band comes from the native Wall at all three quarter poses" do
+    from = [4.160935948805, 1.63, -2.050143314614]
+    toward = [5.498361316136, 1.63, -0.955886195889]
+
+    for pivot <- -1..1, chart <- ~w(A B) do
+      reading = facing(from, toward, [from, toward], chart, pivot: pivot)
+
+      %{seated_up_u: [bottom, top], two_normalized_v: [lower, upper]} =
+        reading.horizontal_height_domain
+
+      assert_in_delta bottom, -0.37, 1.0e-9
+      assert_in_delta top, 1.10, 1.0e-9
+      assert lower == 0
+      assert_in_delta upper, 0.3675, 1.0e-9
+      assert reading.approach.aperture.through_along == nil
+    end
+  end
+
   test "the isolated native +90 Table tip leaves both intersections beyond saved TWO" do
     base = %{ResponsiveApproach.initial() | locality: "ROOMING/01"}
     room = ResponsiveApproach.rooming_section(base)
