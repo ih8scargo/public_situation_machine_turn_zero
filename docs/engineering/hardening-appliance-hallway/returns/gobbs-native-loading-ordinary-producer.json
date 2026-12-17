@@ -35,6 +35,10 @@
       "served": "87f79cea0556d437c2bfc63f9556bb82c00a1fbc",
       "check": "test/browser/cr143.mjs",
       "result": "passed",
+      "evidence": {
+        "commit": "87f79cea0556d437c2bfc63f9556bb82c00a1fbc",
+        "path": "test/browser/cr143.mjs"
+      },
       "covers": [
         "AC-33",
         "AC-31"
