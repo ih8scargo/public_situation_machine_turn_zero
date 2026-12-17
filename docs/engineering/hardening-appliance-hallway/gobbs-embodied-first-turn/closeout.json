@@ -1,0 +1,93 @@
+{
+  "status": "AT REST YELLOW",
+  "executable": "1a0eca0cc3580cc8e2ba0fd3c5338daa4fea0dc8",
+  "nativeSeal": "b98847924ed3ffed398086cf7207be0c1577c7d4",
+  "commissioning": "d80f56df972b5d35cdfd2eefc42f3c628e31ca90",
+  "executablePaths": [
+    "assets/js/at-rest-aperture.js"
+  ],
+  "local": {
+    "tests": 691,
+    "failures": 0,
+    "skipped": 1
+  },
+  "protected": {
+    "nativePreflight": "passed",
+    "nativeReceipt": "passed",
+    "nativeRange": "passed",
+    "hallwayReturn": "passed",
+    "postflightThroughEighteenth": "passed",
+    "postflightOutputSHA256": "715f1823a2d5057d6b67b979b4dabd6ca1b0dc18942a53aca06c031495e343a7"
+  },
+  "hostedNative": {
+    "run": 50146768811,
+    "conclusion": "success",
+    "head": "b98847924ed3ffed398086cf7207be0c1577c7d4"
+  },
+  "ordinary": {
+    "connectedPhaseWitness": "verification.json",
+    "operationalSameCOBAndLocativeConfirmation": true,
+    "firstAuthoredEditAndReconnect": true,
+    "cameraRegard": {
+      "sourceBuild": "1a0eca0cc3580cc8e2ba0fd3c5338daa4fea0dc8",
+      "synthetic": true,
+      "localPermissionDenialLateReleaseAndReturn": true,
+      "anonymousProtectedHarborRefusalSource": "b8b77a03666ea3e280a8c570c5c4f7930a5b4fa8",
+      "localCameraEventsToLiveView": 0
+    },
+    "privateScopedLesson": {
+      "sourceBuild": "1a0eca0cc3580cc8e2ba0fd3c5338daa4fea0dc8",
+      "teacherMarkRange": [
+        1,
+        39
+      ],
+      "studentMarkRange": [
+        1,
+        20
+      ],
+      "injectedAcquisition": false,
+      "verifiedOwnerLocalChecks": {
+        "included_section_refuses_at_saved_turn_zero": true,
+        "receipt_requires_a_registered_section": true,
+        "sender_and_uninvited_owner_refused": true,
+        "out_of_bounds_marks_refused": true,
+        "wrong_response_guard_refused": true,
+        "duplicate_response_refused": true,
+        "recipient_return_then_new_offer": true,
+        "recipient_decline": true,
+        "withdrawal_refused_replay": true,
+        "reselected_occasion_refused_old_grant": true,
+        "independent_progress_requires_b_election": true,
+        "private_contents_excluded": true,
+        "independent_sources_and_receivers_unchanged": true
+      }
+    }
+  },
+  "peerEvidence": {
+    "bill": "e72f889ab2df5d3fe1807d4980c928225f186fae",
+    "earline": "84b57483c0c92bd070b7c8d79ab3d60f67ec28bc",
+    "independentExactCandidateReplay": "unexecuted"
+  },
+  "earliestHeldJoint": "Same-owner finite elected Ray/Light mounting and forwarding interval, original Screen and supported Seat Pan/sacral-to-actual-FIVE operand",
+  "remainingHolds": [
+    "Human Furnishing suspended",
+    "mounted Width",
+    "original installed Screen",
+    "fitted support",
+    "Tip/FIVE/Toe",
+    "paired .01 and Footings",
+    "loaded common sacral PITTONING",
+    "signed YT and OAG Surfacing/arrival",
+    "reciprocal EIGHTH",
+    "Tail PINNING",
+    "material reconciliation/receipt/Tone",
+    "joint consequence",
+    "occupancy",
+    "advancement",
+    "public capture and Netting persistence",
+    "integration",
+    "deployment",
+    "release",
+    "Human acceptance"
+  ]
+}
