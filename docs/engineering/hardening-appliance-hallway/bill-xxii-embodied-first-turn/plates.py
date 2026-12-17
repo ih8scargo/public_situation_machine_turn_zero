@@ -164,6 +164,9 @@ def panel_fitted(data):
         mark(ax,comp["A_from"],dims,MUTED,"sacral",(-31,-9))
         mark(ax,comp["A_toward"],dims,WARM,"structural FIVE",(-52,8))
         legend(ax)
+    needle=w["surveyed_needle_to_prepared_pocket_plane"]["endpoints_A"]
+    line(elevation,needle,(0,1),TEAL,width=2.5)
+    mark(elevation,needle[-1],(0,1),TEAL,"surveyed Needle",(-73,6))
     axes(local,"Pocketing ONE · signed section","U (u)","V (u)")
     local.add_patch(Rectangle((-.15,-.10),.30,.20,fill=False,ec=INK,lw=1.8))
     mark(local,[0,0],(0,1),TEAL,"Own ray and [0,0]")

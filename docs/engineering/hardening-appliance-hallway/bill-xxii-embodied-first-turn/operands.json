@@ -2617,6 +2617,32 @@
           }
         ]
       }
+    },
+    "surveyed_needle_to_prepared_pocket_plane": {
+      "endpoints_A": [
+        [
+          2.3,
+          1.2,
+          -1.4
+        ],
+        [
+          2.3,
+          1.55,
+          -1.4
+        ]
+      ],
+      "unit_direction_A": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "normal_dot": 0.0,
+      "endpoint_signed_distances_u": [
+        1.0285896450307046,
+        1.0285896450307046
+      ],
+      "line_has_plane_root": false,
+      "current_same_owner_operating_transform": null
     }
   },
   "source_addresses": {
@@ -2636,8 +2662,8 @@
     "screen": "priv/grounding/eighteenth/responsive-registration.json",
     "sacral": "lib/public_situation_machine_turn_zero/architecture/at_rest_finite_registration.ex",
     "bar": "lib/public_situation_machine_turn_zero/architecture/transverse_regarding.ex",
-    "return": "lib/public_situation_machine_turn_zero/architecture/at_rest_docenting.ex",
-    "coiling": "lib/public_situation_machine_turn_zero/architecture/theatre_standing.ex",
+    "return": "lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex",
+    "coiling": "lib/public_situation_machine_turn_zero/architecture/helical_next.ex",
     "paired_read": "lib/public_situation_machine_turn_zero/architecture/conditional_correspondencing.ex#L50-L75",
     "recorder": "lib/public_situation_machine_turn_zero/grounding/steering_account.ex",
     "ordinary": "docs/architecture/constitutional-invariants/browser-coming-aboard.mjs#L81-L146"
@@ -3608,5 +3634,151 @@
     "the_peer_timeout_is_distinct": "Peer evidence lacks original normalized samples, outbound dispatcher and acknowledged reply. The Bill comparison does not adjudicate its cause.",
     "minimum_connected_capture": "Exact profile, phase before pointerdown, pointer hit/cancel/capture, normalized samples, event label and step, context ref, ack and DOM readout before advancing.",
     "release": "No material receipt or standing advancement on the connected rehearsal."
+  },
+  "native_replay_controls": {
+    "connected_replayed": [
+      {
+        "input": "pointer",
+        "center": [
+          275,
+          272
+        ],
+        "trials": {
+          "long": {
+            "point_count": 26,
+            "degrees": 306.2993637017738,
+            "minimum_radius": 108.80021226179296,
+            "signed_native": 1
+          },
+          "short": {
+            "point_count": 26,
+            "degrees": 180.00000000000003,
+            "minimum_radius": 108.80000000000001,
+            "signed_native": 0.6666666666666667
+          }
+        }
+      },
+      {
+        "input": "touch",
+        "center": [
+          275,
+          272
+        ],
+        "trials": {
+          "long": {
+            "point_count": 26,
+            "degrees": 306.2993588784859,
+            "minimum_radius": 108.80020203384339,
+            "signed_native": 1
+          },
+          "short": {
+            "point_count": 26,
+            "degrees": 180.0,
+            "minimum_radius": 108.80001814378414,
+            "signed_native": 0.6666666666666666
+          }
+        }
+      }
+    ],
+    "signed_DOWN_shapes": {
+      "down_32": true,
+      "down_54": true,
+      "down_31": false,
+      "up_54": false,
+      "low_start": false,
+      "equal_diagonal": false,
+      "door_up_direction_only": true
+    }
+  },
+  "ordinary_exact_saved_lesson": {
+    "prepared_lesson_marks": [
+      39,
+      20
+    ],
+    "separate_same_saved_Files_and_frames": true,
+    "lesson_phase": "TURN ZERO",
+    "teacher_exact_Return": true,
+    "student_exact_Return": true,
+    "crossing_controls_per_owner": 8,
+    "crossing_mounted_registration": null,
+    "grant": {
+      "offeredMarks": [
+        1,
+        39
+      ],
+      "surface": "ordinary NINTH LiveView",
+      "receiverOwnChart": "B",
+      "unauthorisedOwnerRefused": true,
+      "sectionRefused": true,
+      "stalePreviewRefused": true,
+      "recipientReturn": true,
+      "noReceipt": true
+    },
+    "lesson_driver_sha256": "9fdfdeebd994ab1474cc955a65c7e825675fad19c1152c4e4b771df74d9b8651",
+    "private_fixture_contents_published": false,
+    "source_exact_evidence_SHA256": "19c217370a3f3a01f8f045b7713f981f1db45844ccfc2ecd740bbb7ee50f591f"
+  },
+  "verification": {
+    "preflight_dependency_count": 139,
+    "local_eighteenth": "passed",
+    "postflight_tested_same_executable_receipt": "1f8534c06d141952b9625c83adc6c36f9b4b88d9",
+    "final_eighteenth_cases": {
+      "passed": 11,
+      "failed": 0
+    },
+    "inherited_viewports": [
+      "1180×920",
+      "390×844",
+      "844×390"
+    ],
+    "protected_browser_replays": 2,
+    "ordinary_refusals_per_replay": 6,
+    "connected_readout_cases": {
+      "pointer": {
+        "short": {
+          "phase": "seated",
+          "step": 1,
+          "refusal": "The signed SWIRL stopped short of the native locative threshold.",
+          "reading": null
+        },
+        "long": {
+          "phase": "within",
+          "step": 2,
+          "reading": null
+        },
+        "return_unchanged": true
+      },
+      "touch": {
+        "short": {
+          "phase": "seated",
+          "step": 1,
+          "refusal": "The signed SWIRL stopped short of the native locative threshold.",
+          "reading": null
+        },
+        "long": {
+          "phase": "within",
+          "step": 2,
+          "reading": null
+        },
+        "return_unchanged": true
+      }
+    },
+    "connected_view_capture_sha256": {
+      "connected-pointer.png": "dff9d98a313dc761778c93f942f40eeedfc3d974a7710cfb8a7dd31470590103",
+      "connected-touch.png": "5af89b03cb0722a6d283bba541e76597e66fc755ee75f178e1a9ba53b61ff9bb"
+    },
+    "ordinary_exact_fixture_read": "two saved Files usable under own scope, bounded grant and recipient Return, no receipt",
+    "independent_peer_adverse": "Earline’s earlier timeout is recorded. Its actual packet and normalized input are unavailable.",
+    "interim": {
+      "commit": "ea105393302fb0653fd7f38551c60f173750e414",
+      "comment": 7818972833
+    },
+    "log_sha256": {
+      "preflight": "374b0f46f00f077871a6e37fc2f5d4e2139da25a31b1e1f850002d9f31d91189",
+      "local": "3330aa2465b51efebb6a17fd936b13f777c635f0648ca879bf1a891a41a80800",
+      "postflight": "83bcbc0b5c6af656811086e7c5576f6a01b7fac7f07690ae2aa2862d94d577f3",
+      "connected-packets": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lesson": "21b814289b2db5662d5114c3249ea600e6146e4f16874f67b8fc72e21cdbd582"
+    }
   }
 }
