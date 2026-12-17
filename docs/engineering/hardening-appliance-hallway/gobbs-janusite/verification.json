@@ -1,0 +1,904 @@
+{
+  "status": "AT REST YELLOW",
+  "executable": "7521e77f82ea5104b8fcb84ab1d2bfb03240c3ec",
+  "formalPrint": "d8331e06a22aa2f29f00e13220d677a6d7b73616",
+  "directDeliveryReceipt": "fdb16466",
+  "branchSourceIdenticalWitness": "7521e77f82ea5104b8fcb84ab1d2bfb03240c3ec",
+  "applicationSourcePaths": [
+    "assets/js/at-rest-aperture.js",
+    "assets/js/at-rest-recursive.js",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex"
+  ],
+  "connectedFraming": {
+    "build": "7521e77f82ea5104b8fcb84ab1d2bfb03240c3ec",
+    "profile": "constitutional-succession",
+    "cases": [
+      {
+        "viewport": [
+          1180,
+          920
+        ],
+        "fourRegardingsRetainedStanding": true,
+        "eachPreparedHoldRetained": true,
+        "preparation": {
+          "head": null,
+          "issuing": {
+            "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+            "wall": "RE-STEP-Wall-FOUR",
+            "fitted_contact": null,
+            "prepared_route": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                6.870501862768376,
+                3.3975291839975585,
+                -1.7098327124105415
+              ],
+              [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+              ]
+            ],
+            "prepared_through": {
+              "from": [
+                6,
+                3,
+                -2
+              ],
+              "toward": [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+              ],
+              "wall": {
+                "signed": 1.4999999999999998,
+                "parameter": 0.6666666666666671,
+                "point": [
+                  6.870501862768376,
+                  3.3975291839975585,
+                  -1.7098327124105412
+                ],
+                "inside": true,
+                "uv": [
+                  0.4999999999999999,
+                  0.49999999999999994
+                ]
+              }
+            }
+          },
+          "piton": {
+            "source": "R62 · tuple:gimbalizing-piton · SIX Return",
+            "refusal": "The source Bar and R62 PITON have separate identities. Their physical attachment is unregistered.",
+            "mount": null
+          },
+          "bar": {
+            "id": "transverse-bar",
+            "source": "Computatorium.reference/0 · bar",
+            "endpoints": [
+              [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                4.2,
+                1.0999999999999999,
+                -1
+              ]
+            ]
+          },
+          "fixed_optics": {
+            "light": {
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+              "hit": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              }
+            },
+            "eye": {
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+              "hit": {
+                "signed": 0.5130441023431512,
+                "parameter": 0.7117307692307696,
+                "point": [
+                  3,
+                  1.63,
+                  -2.2882692307692305
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.4415254948590475
+                ]
+              }
+            },
+            "installed_screen_offset": null,
+            "mounted_width": null
+          },
+          "groundward_to_ceiling": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              6,
+              -3
+            ]
+          ],
+          "prepared_pinning": {
+            "translated": [
+              [
+                3,
+                1.0999999999999999,
+                -1.5
+              ],
+              [
+                3,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "half": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -2.5
+              ]
+            ],
+            "inverse_residual": 8.881784197001252e-16
+          },
+          "retained_purchase": null,
+          "six_return": {
+            "extent": 6,
+            "center": [
+              3,
+              2.4,
+              -3
+            ],
+            "signed_endpoints": null
+          },
+          "tone_profile": {
+            "level": 0.1,
+            "elected": false,
+            "hz": 440
+          }
+        },
+        "wrongHoldingOnOnRefused": true,
+        "exactReturn": true
+      },
+      {
+        "viewport": [
+          820,
+          1180
+        ],
+        "fourRegardingsRetainedStanding": true,
+        "eachPreparedHoldRetained": true,
+        "preparation": {
+          "head": null,
+          "issuing": {
+            "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+            "wall": "RE-STEP-Wall-FOUR",
+            "fitted_contact": null,
+            "prepared_route": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                6.870501862768376,
+                3.3975291839975585,
+                -1.7098327124105415
+              ],
+              [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+              ]
+            ],
+            "prepared_through": {
+              "from": [
+                6,
+                3,
+                -2
+              ],
+              "toward": [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+              ],
+              "wall": {
+                "signed": 1.4999999999999998,
+                "parameter": 0.6666666666666671,
+                "point": [
+                  6.870501862768376,
+                  3.3975291839975585,
+                  -1.7098327124105412
+                ],
+                "inside": true,
+                "uv": [
+                  0.4999999999999999,
+                  0.49999999999999994
+                ]
+              }
+            }
+          },
+          "piton": {
+            "source": "R62 · tuple:gimbalizing-piton · SIX Return",
+            "refusal": "The source Bar and R62 PITON have separate identities. Their physical attachment is unregistered.",
+            "mount": null
+          },
+          "bar": {
+            "id": "transverse-bar",
+            "source": "Computatorium.reference/0 · bar",
+            "endpoints": [
+              [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                4.2,
+                1.0999999999999999,
+                -1
+              ]
+            ]
+          },
+          "fixed_optics": {
+            "light": {
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+              "hit": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              }
+            },
+            "eye": {
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+              "hit": {
+                "signed": 0.5130441023431512,
+                "parameter": 0.7117307692307696,
+                "point": [
+                  3,
+                  1.63,
+                  -2.2882692307692305
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.4415254948590475
+                ]
+              }
+            },
+            "installed_screen_offset": null,
+            "mounted_width": null
+          },
+          "groundward_to_ceiling": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              6,
+              -3
+            ]
+          ],
+          "prepared_pinning": {
+            "translated": [
+              [
+                3,
+                1.0999999999999999,
+                -1.5
+              ],
+              [
+                3,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "half": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -2.5
+              ]
+            ],
+            "inverse_residual": 8.881784197001252e-16
+          },
+          "retained_purchase": null,
+          "six_return": {
+            "extent": 6,
+            "center": [
+              3,
+              2.4,
+              -3
+            ],
+            "signed_endpoints": null
+          },
+          "tone_profile": {
+            "level": 0.1,
+            "elected": false,
+            "hz": 440
+          }
+        },
+        "wrongHoldingOnOnRefused": true,
+        "exactReturn": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "fourRegardingsRetainedStanding": true,
+        "eachPreparedHoldRetained": true,
+        "preparation": {
+          "head": null,
+          "issuing": {
+            "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+            "wall": "RE-STEP-Wall-FOUR",
+            "fitted_contact": null,
+            "prepared_route": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                6.870501862768376,
+                3.3975291839975585,
+                -1.7098327124105415
+              ],
+              [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+              ]
+            ],
+            "prepared_through": {
+              "from": [
+                6,
+                3,
+                -2
+              ],
+              "toward": [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+              ],
+              "wall": {
+                "signed": 1.4999999999999998,
+                "parameter": 0.6666666666666671,
+                "point": [
+                  6.870501862768376,
+                  3.3975291839975585,
+                  -1.7098327124105412
+                ],
+                "inside": true,
+                "uv": [
+                  0.4999999999999999,
+                  0.49999999999999994
+                ]
+              }
+            }
+          },
+          "piton": {
+            "source": "R62 · tuple:gimbalizing-piton · SIX Return",
+            "refusal": "The source Bar and R62 PITON have separate identities. Their physical attachment is unregistered.",
+            "mount": null
+          },
+          "bar": {
+            "id": "transverse-bar",
+            "source": "Computatorium.reference/0 · bar",
+            "endpoints": [
+              [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                4.2,
+                1.0999999999999999,
+                -1
+              ]
+            ]
+          },
+          "fixed_optics": {
+            "light": {
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+              "hit": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              }
+            },
+            "eye": {
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+              "hit": {
+                "signed": 0.5130441023431512,
+                "parameter": 0.7117307692307696,
+                "point": [
+                  3,
+                  1.63,
+                  -2.2882692307692305
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.4415254948590475
+                ]
+              }
+            },
+            "installed_screen_offset": null,
+            "mounted_width": null
+          },
+          "groundward_to_ceiling": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              6,
+              -3
+            ]
+          ],
+          "prepared_pinning": {
+            "translated": [
+              [
+                3,
+                1.0999999999999999,
+                -1.5
+              ],
+              [
+                3,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "half": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -2.5
+              ]
+            ],
+            "inverse_residual": 8.881784197001252e-16
+          },
+          "retained_purchase": null,
+          "six_return": {
+            "extent": 6,
+            "center": [
+              3,
+              2.4,
+              -3
+            ],
+            "signed_endpoints": null
+          },
+          "tone_profile": {
+            "level": 0.1,
+            "elected": false,
+            "hz": 440
+          }
+        },
+        "wrongHoldingOnOnRefused": true,
+        "exactReturn": true
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "fourRegardingsRetainedStanding": true,
+        "eachPreparedHoldRetained": true,
+        "preparation": {
+          "head": null,
+          "issuing": {
+            "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+            "wall": "RE-STEP-Wall-FOUR",
+            "fitted_contact": null,
+            "prepared_route": [
+              [
+                6,
+                3,
+                -2
+              ],
+              [
+                6.870501862768376,
+                3.3975291839975585,
+                -1.7098327124105415
+              ],
+              [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+              ]
+            ],
+            "prepared_through": {
+              "from": [
+                6,
+                3,
+                -2
+              ],
+              "toward": [
+                7.305752794152563,
+                3.5962937759963376,
+                -1.564749068615812
+              ],
+              "wall": {
+                "signed": 1.4999999999999998,
+                "parameter": 0.6666666666666671,
+                "point": [
+                  6.870501862768376,
+                  3.3975291839975585,
+                  -1.7098327124105412
+                ],
+                "inside": true,
+                "uv": [
+                  0.4999999999999999,
+                  0.49999999999999994
+                ]
+              }
+            }
+          },
+          "piton": {
+            "source": "R62 · tuple:gimbalizing-piton · SIX Return",
+            "refusal": "The source Bar and R62 PITON have separate identities. Their physical attachment is unregistered.",
+            "mount": null
+          },
+          "bar": {
+            "id": "transverse-bar",
+            "source": "Computatorium.reference/0 · bar",
+            "endpoints": [
+              [
+                1.8,
+                1.0999999999999999,
+                -1
+              ],
+              [
+                4.2,
+                1.0999999999999999,
+                -1
+              ]
+            ]
+          },
+          "fixed_optics": {
+            "light": {
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/main-projection",
+              "hit": {
+                "signed": 0.6968493900160698,
+                "parameter": 1.5150842927500219,
+                "point": [
+                  2.513602075535627,
+                  3.222282026605916,
+                  0.37574108297528297
+                ],
+                "inside": false,
+                "uv": [
+                  0.3784005188839068,
+                  1.2174246911141646
+                ]
+              }
+            },
+            "eye": {
+              "source": "TraversalingPurchase.medium/0 · machinePiece/fittings/human-bearing",
+              "hit": {
+                "signed": 0.5130441023431512,
+                "parameter": 0.7117307692307696,
+                "point": [
+                  3,
+                  1.63,
+                  -2.2882692307692305
+                ],
+                "inside": true,
+                "uv": [
+                  0.5,
+                  0.4415254948590475
+                ]
+              }
+            },
+            "installed_screen_offset": null,
+            "mounted_width": null
+          },
+          "groundward_to_ceiling": [
+            [
+              3,
+              0,
+              -3
+            ],
+            [
+              3,
+              6,
+              -3
+            ]
+          ],
+          "prepared_pinning": {
+            "translated": [
+              [
+                3,
+                1.0999999999999999,
+                -1.5
+              ],
+              [
+                3,
+                1.0999999999999999,
+                -1
+              ]
+            ],
+            "half": [
+              [
+                3,
+                1,
+                -3
+              ],
+              [
+                3,
+                1,
+                -2.5
+              ]
+            ],
+            "inverse_residual": 8.881784197001252e-16
+          },
+          "retained_purchase": null,
+          "six_return": {
+            "extent": 6,
+            "center": [
+              3,
+              2.4,
+              -3
+            ],
+            "signed_endpoints": null
+          },
+          "tone_profile": {
+            "level": 0.1,
+            "elected": false,
+            "hz": 440
+          }
+        },
+        "wrongHoldingOnOnRefused": true,
+        "exactReturn": true
+      }
+    ]
+  },
+  "nativePositiveFixture": {
+    "kind": "synthetic signed chart comparison",
+    "sourceTurns": [
+      1,
+      2
+    ],
+    "inverseTolerance": 1e-10,
+    "foreignHoldingRefused": true,
+    "absentHoldingRefused": true,
+    "wrongShipTurnExcluded": true,
+    "materialReceiptClaim": false
+  },
+  "ordinaryFirstTurn": [
+    {
+      "layout": "pointer",
+      "phases": [
+        "rest",
+        "seated",
+        "within",
+        "rooming",
+        "confirmed"
+      ],
+      "shortWindingPi": 0.7517457405560927,
+      "fullWindingPi": 1.7517457405560921,
+      "retainedFullSamples": 32,
+      "shortRefused": true,
+      "fullAdmitted": true,
+      "cancelledNoDispatch": true,
+      "sameCOB": true,
+      "locativeConfirmation": true,
+      "turn": 0,
+      "materialReceipt": null
+    },
+    {
+      "layout": "touch",
+      "phases": [
+        "rest",
+        "seated",
+        "within",
+        "rooming",
+        "confirmed"
+      ],
+      "shortWindingPi": 0.7517457405560927,
+      "fullWindingPi": 1.7517457405560928,
+      "retainedFullSamples": 93,
+      "shortRefused": true,
+      "fullAdmitted": true,
+      "cancelledNoDispatch": true,
+      "sameCOB": true,
+      "locativeConfirmation": true,
+      "turn": 0,
+      "materialReceipt": null
+    },
+    {
+      "layout": "keyboard",
+      "phases": [
+        "rest",
+        "seated",
+        "within",
+        "rooming",
+        "confirmed"
+      ],
+      "shortWindingPi": 0.7517456809340809,
+      "fullWindingPi": 1.751745680934081,
+      "retainedFullSamples": 32,
+      "shortRefused": true,
+      "fullAdmitted": true,
+      "cancelledNoDispatch": true,
+      "sameCOB": true,
+      "locativeConfirmation": true,
+      "turn": 0,
+      "materialReceipt": null
+    }
+  ],
+  "signedEditAndExactReturn": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "signedSave": true,
+      "reconnectSameReceipt": true,
+      "gaugeReturn": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "signedSave": true,
+      "reconnectSameReceipt": true,
+      "gaugeReturn": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "signedSave": true,
+      "reconnectSameReceipt": true,
+      "gaugeReturn": true
+    }
+  ],
+  "localSyntheticDevice": [
+    {
+      "layout": "pointer",
+      "anonymousAperture": true,
+      "permissionExplicit": true,
+      "deniedAndLateCanceled": true,
+      "heldFrameCleared": true,
+      "noCameraEvents": true,
+      "sameCOB": true,
+      "preparedHalves": 2,
+      "duplicateTouchRefused": true,
+      "previewReceipt": null
+    },
+    {
+      "layout": "touch",
+      "anonymousAperture": true,
+      "permissionExplicit": true,
+      "deniedAndLateCanceled": true,
+      "heldFrameCleared": true,
+      "noCameraEvents": true,
+      "sameCOB": true,
+      "preparedHalves": 2,
+      "duplicateTouchRefused": true,
+      "previewReceipt": null
+    },
+    {
+      "layout": "keyboard",
+      "anonymousAperture": true,
+      "permissionExplicit": true,
+      "deniedAndLateCanceled": true,
+      "heldFrameCleared": true,
+      "noCameraEvents": true,
+      "sameCOB": true,
+      "preparedHalves": 2,
+      "duplicateTouchRefused": true,
+      "previewReceipt": null
+    }
+  ],
+  "syntheticPrivateTeacherStudent": {
+    "teacherMarkRange": [
+      1,
+      39
+    ],
+    "studentMarkRange": [
+      1,
+      20
+    ],
+    "injectedAcquisition": false,
+    "ownerScopeChecks": {
+      "included_section_refuses_at_saved_turn_zero": true,
+      "receipt_requires_a_registered_section": true,
+      "sender_and_uninvited_owner_refused": true,
+      "out_of_bounds_marks_refused": true,
+      "wrong_response_guard_refused": true,
+      "duplicate_response_refused": true,
+      "recipient_return_then_new_offer": true,
+      "recipient_decline": true,
+      "withdrawal_refused_replay": true,
+      "reselected_occasion_refused_old_grant": true,
+      "independent_progress_requires_b_election": true,
+      "private_contents_excluded": true,
+      "independent_sources_and_receivers_unchanged": true
+    }
+  },
+  "independentSources": {
+    "earline": "3f848567d6c70d63f74e0ff36f4163e0689a1669",
+    "billAtlasInterim": "c36c2b8ddcbbdeb78861c4afcbb148558d2ae6ea",
+    "billPredecessor": "e72f889ab2df5d3fe1807d4980c928225f186fae",
+    "modifiedExecutableReplayedIndependently": false
+  },
+  "revealedBindings": {
+    "mountedWidth": null,
+    "originalScreenOffset": null,
+    "supportedPivot": null,
+    "sleevingMount": null,
+    "signedSixEndPoints": null,
+    "acquiredYtOffset": null,
+    "twoFiveSevenToSeventh": null,
+    "fourGerundComposition": null
+  },
+  "browserAdverseAndRecovery": {
+    "legacyBroadFraming": "The successor profile uses a separate NINTH signed draft editor. The older broad driver reached an unavailable inline draft input.",
+    "firstTurnEarlierAttempts": "Two attempts timed out reading the visible Cross LOCK after prepared Pocketing. The exact cause remains open.",
+    "firstTurnInstrumentedRetry": "The source-identical runtime passed the native phase and refusal witness with a local state read before requesting LOCK."
+  },
+  "firstApplicationSourceCommit": "1a31d54d204390924bb751d3847503b08d0be5ab"
+}
