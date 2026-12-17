@@ -2415,11 +2415,12 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
                 assembly = Map.put(assembly, :zeroth_issuing, source)
 
                 if source do
-                  Map.put(
-                    assembly,
-                    :furnishing_tip,
-                    AtRestHarbor.issuing_reference(sources, chart)
-                  )
+                  tip =
+                    sources
+                    |> AtRestHarbor.issuing_reference(chart)
+                    |> Map.put(:straight_yt_reference, assembly.second_yt_reference)
+
+                  Map.put(assembly, :furnishing_tip, tip)
                 else
                   Map.put(assembly, :finite_road_section, nil)
                 end

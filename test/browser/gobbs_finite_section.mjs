@@ -51,6 +51,11 @@ try {
   assert.ok(!a.furnishing_tip.shifted.inside)
   assert.ok(Math.abs(a.furnishing_tip.shifted.uv[0] - 1.0625) < 1e-9)
   assert.equal(a.furnishing_tip.fitted_contact, null)
+  const through = a.furnishing_tip.prepared_through
+  assert.ok(through.wall.inside && through.wall.parameter > 0 && through.wall.parameter < 1)
+  assert.notDeepEqual(through.wall.point, through.toward)
+  assert.deepEqual(a.furnishing_tip.straight_yt_reference, a.second_yt_reference)
+  assert.ok(Object.values(a.furnishing_tip.finite_passage).every(value => value === null))
   assert.ok(Object.values(a.issued).every(value => value === null))
   await command("away")
   assert.deepEqual(await read("tamp", "A"), a)

@@ -97,9 +97,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
   def issuing_reference(sources, chart) do
     structural = sources["reciprocal-five"]
     prepared_route = structural.registration.reciprocal_five
+    [toward, _, from] = prepared_route
     wall = four_reference(prepared_route)
     project = &CardRelationings.point(&1, chart)
     reading = &Map.update!(&1, :point, project)
+    through = ProjectioningManifold.incidence(wall.face, from, sub(toward, from))
 
     %{
       office: "Furnishing · YT TOWARD YT",
@@ -108,13 +110,25 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
       source: structural.source,
       chart: chart,
       wall: wall.source_id,
-      prepared_route: Enum.map(prepared_route, project),
+      wall_office: "THROUGHBY · along through toward Purchasing Surfacing",
+      prepared_route: Enum.map(Enum.reverse(prepared_route), project),
       prepared_basis: Enum.map(wall.basis, &ClaspedSections.vector(&1, chart)),
+      prepared_through: %{
+        from: project.(from),
+        wall: reading.(through),
+        toward: project.(toward)
+      },
       boundary: Enum.map(wall.face, project),
       center: reading.(wall.center),
       shifted: reading.(wall.off_face),
       inverse_residual: wall.inverse_residual,
-      fitted_contact: nil
+      fitted_contact: nil,
+      finite_passage: %{
+        entrance: nil,
+        through_section: nil,
+        departure: nil,
+        terminal_purchase: nil
+      }
     }
   end
 
