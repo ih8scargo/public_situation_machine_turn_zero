@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
     AtRestTableGauge,
     CardRelationings,
     CardThreshold,
+    ClaspedSections,
     Computatorium,
     EmbodiedRegarding,
     NinthPerch,
@@ -95,7 +96,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
   @doc "Read the prepared Wall reference for the authorized Furnishing Tip inquiry."
   def issuing_reference(sources, chart) do
     structural = sources["reciprocal-five"]
-    wall = four_reference(structural.registration.reciprocal_five)
+    prepared_route = structural.registration.reciprocal_five
+    wall = four_reference(prepared_route)
     project = &CardRelationings.point(&1, chart)
     reading = &Map.update!(&1, :point, project)
 
@@ -104,7 +106,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
       appointment:
         "THROUGH THE CENTER of the RE-STEPPING WALL FROM HERE · TWO to FIVE BY WAY OF SEVEN",
       source: structural.source,
+      chart: chart,
       wall: wall.source_id,
+      prepared_route: Enum.map(prepared_route, project),
+      prepared_basis: Enum.map(wall.basis, &ClaspedSections.vector(&1, chart)),
       boundary: Enum.map(wall.face, project),
       center: reading.(wall.center),
       shifted: reading.(wall.off_face),
