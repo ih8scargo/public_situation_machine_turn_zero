@@ -1,0 +1,70 @@
+{
+  "office": "Gobbs · Receiving Bar, contextual WITHIN and TWO S-E-A-Ms",
+  "entry": {
+    "commit": "18e125144f170de7b9dee1e35304119f8a494a41",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-receiving-bar-two-seams-native.json"
+  },
+  "candidate": "3f6a499590dd21be90962f47efeeec3c4bec614f",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-30",
+      "disposition": "continuing",
+      "account": "Existing seated body native support and both Holding ZEROs remain."
+    },
+    {
+      "id": "AC-36",
+      "disposition": "continuing",
+      "account": "The existing two Footing controls retain their distinct prepared and held roles."
+    },
+    {
+      "id": "AC-42",
+      "disposition": "continuing",
+      "account": "The ordinary reader recovers the exact signed Bar, current authored Road, retained contact and native Table offsets."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "Private Gallery honors the existing Pathway and independently bound Hailing accounts retain one occurrence and zero material debit."
+    },
+    {
+      "id": "AC-47",
+      "disposition": "unresolved",
+      "account": "The native finite Wall passage and both ordered Bump boundaries remain unqualified, with saved TWO and the measured Table comparator retained."
+    },
+    {
+      "id": "AC-53",
+      "disposition": "continuing",
+      "account": "The two signed charts preserve the registered native center, width, four Squares and exact Return."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Authenticated pointer, touch and keyboard passed the B election, signed course and Return, voluntary Gallery scope/refusals and both separate Hailing seam accounts.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "3f6a499590dd21be90962f47efeeec3c4bec614f",
+      "check": "test/browser/gobbs_seated_wall_facing.mjs",
+      "covers": [
+        "AC-30",
+        "AC-36",
+        "AC-42",
+        "AC-46",
+        "AC-47",
+        "AC-53"
+      ],
+      "encompassing": true,
+      "evidence": {
+        "commit": "b36e3e43e8b9b267270a6ddf9d5fbca8a2b1420e",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-receiving-bar-two-seams/verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual material PINNING, material receipt and Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Retain the actual Wall refusal, distinct .605/.625/.645 parallel witness, finite transverse .04 u cut, unbound Bump intervals and Road/OAG misses. Preserve the earlier Needle, Tip, paired .01, Footing and sacral holds.",
+    "Two owners retain separate Groundward Standing and Holding ZEROs. Treat existing Hailing or Pathway comparisons, exact Return and both seams as readbacks with zero new occupancy and no material debit."
+  ]
+}
