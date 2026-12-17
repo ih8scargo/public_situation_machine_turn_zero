@@ -1,0 +1,294 @@
+{
+  "entry": {
+    "commit": "5d32c65e3ad8a392478c1e88e30239e6d98ecd92",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-exact-b-finite-receiving/entry.json"
+  },
+  "candidate": "77caf28116b35d3001514deaf91726c323f522b4",
+  "executable": {
+    "commit": "54d9cbbe0df27897b76172fb728bc93ed4f879c1",
+    "profile": "inherited-checkpoint-source-only-and-detached-calculation"
+  },
+  "register": {
+    "commit": "77caf28116b35d3001514deaf91726c323f522b4",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-exact-b-finite-receiving/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-exact-b-finite-receiving/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-exact-b-finite-receiving/handoff.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-exact-b-finite-receiving/witness.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Existing ZEROETH and the seated reference remain in their established scopes."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "The inherited /02 Line, PINNING identity and exact Return are banked at the peer’s scope."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Separate A and B owners, ordered signed axes and lawful native inverse were carried."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "Glass presentation and the two separately registered optical roles remain distinct from stock receipt."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "TWO remains the signed Crossing; Hailing election did not take a material TURN."
+    },
+    "CI-040": {
+      "standing": "held",
+      "account": "The two S-E-A-M sources and archived ray misses are retained; actual finite receipt at B is unexecuted."
+    },
+    "CI-065": {
+      "standing": "held",
+      "account": "B’s independent prepared frame is recovered. Current elected finite Table entry and exit remain unverified."
+    },
+    "CI-075": {
+      "standing": "held",
+      "account": "All recorded B depths remain before entry. The modeled whole stock is disjoint from the prepared B plane."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "Same-Needle authored pose, finite stock and section remain to be registered."
+    },
+    "CI-078": {
+      "standing": "held",
+      "account": "Same-occurrence Doll Toe stitch requires its separate native receipt."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "The two synthetic arrangement controls passed. Actual installed Footing support and clearance require their registered stock/cut poses."
+    },
+    "CI-083": {
+      "standing": "held",
+      "account": "Historical before-entry stock and the lack of a finite carried receipt preserve the authored/staging/carried distinction."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Head and Tail retain distinct office and exact former custody."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "The recorded Hailing kept A TURN 1 and B TURN 0. Future history stays anchored to each owner."
+    },
+    "CI-099": {
+      "standing": "held",
+      "account": "Historical File ownership is attributable. The current private B revision and positive exact authored mark join remain unverified."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "The Hailing, authored CUBICAL and finite Crossing remain separately sourced."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Native Gauge/seat-back reference is clipped; signed ordinary Road/Gauge pairing remains open."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Only the referred Hailing was received; ordered finite receiving and carried material remain pending."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Prepared Cage and signed .01 controls retain their scoped evidence while actual finite Needle/Cage stock is missing."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "The signed fixture checks the separate Fold and receiving authority. The same-occurrence native completed fit remains pending."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "The proper signed projection and inverse were exercised at the scope of the native finite trace."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Gobbs’s connected /02 Line and missing-File refusal retain their existing exact peer candidate."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Independent Eye/Light and archived ray misses are carried. Ordinary finite B receipt and its paired completion are pending."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Repository publication/readback is scoped separately. No hosted application witness."
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Archived independent evidence is attributed. Earline’s new substitutions and replay are provided for Human delivery."
+    },
+    "local": {
+      "result": "passed",
+      "account": "Ten detached native tests, two JavaScript readout tests, independent signed archive arithmetic, synthetic arrangement check and Gauge reference clip. Source-only preflight and Hallway Register. Full connected Mix/precommit and executable postflight unexecuted.",
+      "evidence": {
+        "commit": "77caf28116b35d3001514deaf91726c323f522b4",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-exact-b-finite-receiving/witness.md"
+      }
+    },
+    "ordinary": {
+      "result": "unexecuted",
+      "account": "The provisioned PostgreSQL instance did not answer here. No current authenticated B or ordinary joint witness was run in this report round."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Register and inherited source unchanged. The formal Entry, evidence and source-only scope retain all prior qualifications and recite their holds.",
+      "evidence": {
+        "commit": "77caf28116b35d3001514deaf91726c323f522b4",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-exact-b-finite-receiving/README.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST remains YELLOW and the Human Furnishing Gate stays suspended.",
+    "Actual elected B finite receiving, completed SEVENTH and Tone, finite authored issuance and Doll Toe, physical support and ordinary OAG binding retain their evidence requirements.",
+    "Physical occupation, Consequential acquisition, integration, deployment, release and Human acceptance remain held.",
+    "ROUNDABOUT Atlas remains deferred."
+  ],
+  "report": "docs/engineering/hardening-appliance-hallway/bill-xxii-exact-b-finite-receiving/README.md"
+}
