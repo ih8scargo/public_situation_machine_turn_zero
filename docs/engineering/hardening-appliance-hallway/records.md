@@ -320,3 +320,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Ordinary OAG tick Return](gobbs-bill-xxii-oag-tick/README.md) · [Signed poses and verification](gobbs-bill-xxii-oag-tick/verification.json) · [Hallway Return](returns/gobbs-bill-xxii-oag-tick.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-bill-xxii-oag-tick/return.json).
 
 [Bill XXII Verification closeout](../../architecture/constitutional-invariants/rounds/gobbs-bill-xxii-verification-closeout/return.json) records the final Mix run, inherited postflight and exact prepared controls. The mounted fit, full Footing model, common Gauge transform and actual B election remain open.
+
+### Gobbs · HERE ENGAGING-MENTING and reciprocal opening
+
+[Receiving Return](gobbs-here-engaging/receiving.md) · [Invariants receiving Return](../../architecture/constitutional-invariants/rounds/gobbs-here-engaging-receiving/return.json).
