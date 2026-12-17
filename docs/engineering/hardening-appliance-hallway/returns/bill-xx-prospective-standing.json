@@ -1,0 +1,47 @@
+{
+  "entry": {
+    "commit": "741d52116432cb85758a0176a302b218710b47d9",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/bill-xx-prospective-standing.json"
+  },
+  "candidate": "4755bcd410e8c4656eff32621c1bfae67718adc1",
+  "comparison": "d097f98fae49560eccb18d6e3565a58ccdc70c2b",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The registered Table and signed retained mark remain fixed through the ordinary chart read and prospective rim change."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "held",
+      "account": "The authenticated prospective ordinary Table, same-Needle issue and finite SECOND YT remain open."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Both chart inverses and signed view Return retain the acquired Standing. The next election preserves the complete directed Tail."
+    }
+  ],
+  "evidence": {
+    "commit": "325806ac5bab6ceec9a1a2f349f237bdcb300798",
+    "path": "docs/engineering/hardening-appliance-hallway/bill-xx-prospective-standing/verification.json"
+  },
+  "return": "docs/engineering/hardening-appliance-hallway/bill-xx-prospective-standing/README.md",
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held"
+  ]
+}
