@@ -398,3 +398,7 @@ The same 39/20 lesson readback recovered the prepared centered straight SIX Retu
 The Human’s Ray Archways addendum is received into Bill’s existing Strategic Reciprocal Standing and OAG Surfacing record. [Supplementary receipt](bill-xxii-reciprocal-standing-oag/receiving.md#ray-archways-addendum--supplementary-receipt).
 
 The supplementary signed measurements recover both workshop Archways, the finite Crossing and native Screen comparisons, the owner-local hip and sacral points, and the scoped opening and refusal evidence. The mounted Width and Screen operand, loaded FIVE and actual reciprocal EIGHTH await signed operands. **AT REST YELLOW.** [Supplementary measurements](bill-xxii-reciprocal-standing-oag/README.md#ray-archways--supplementary-signed-return) · [Conjoint plate](bill-xxii-reciprocal-standing-oag/one-turn.png) · [Exact operands](bill-xxii-reciprocal-standing-oag/operands.json)
+
+### Bill Green the Twenty-Second · Embodied Coming Aboard
+
+Bill received section SIX of the Human’s successor PRINT after the verified Ray Archways closeout. The existing Coming-Aboard succession and new embodied presentation are the focus of this Forward Engineering round. **AT REST YELLOW.** [Receiving Return](bill-xxii-embodied-coming-aboard/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-embodied-coming-aboard/entry.json)
