@@ -1,0 +1,46 @@
+{
+  "office": "Gobbs · exact signed Square outreading",
+  "entry": {
+    "commit": "c636902de77349841c3ace56d0369cf5943ed0f5",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-receiving-bar-square-outreading.json"
+  },
+  "candidate": "8d529e8f99219932bd6cdcabf7555a5f70afd317",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-42",
+      "disposition": "continuing",
+      "account": "Signed HERE and projected FOUR are read at their actual separate places."
+    },
+    {
+      "id": "AC-53",
+      "disposition": "continuing",
+      "account": "Both signed charts recover the same source pair, while material and finite Wall passage stay held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Pointer, touch and keyboard independently read both signed charts, distinguished the actual Square sources, and retained the private Gallery and Hailing guards and exact Return.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "8d529e8f99219932bd6cdcabf7555a5f70afd317",
+      "check": "test/browser/gobbs_seated_wall_facing.mjs",
+      "covers": [
+        "AC-42",
+        "AC-53"
+      ],
+      "encompassing": true,
+      "evidence": {
+        "commit": "ff23082e2e4e09e0304e920cfb02db1de7266760",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-receiving-bar-two-seams/square-verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual material PINNING, material receipt and Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Retain the actual Wall refusal, distinct .605/.625/.645 parallel witness, finite transverse .04 u cut, unbound Bump intervals and Road/OAG misses. Preserve the earlier Needle, Tip, paired .01, Footing and sacral holds.",
+    "Two owners retain separate Groundward Standing and Holding ZEROs. Treat existing Hailing or Pathway comparisons, exact Return and both seams as readbacks with zero new occupancy and no material debit."
+  ]
+}
