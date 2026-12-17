@@ -1,0 +1,589 @@
+{
+  "baseline": "ce68351f79b39af168b4ad3a3c661dbe51ba1d43",
+  "candidate": "cbecb8b22fba61d9c4609b37c2a24dc3dfd0b3fe",
+  "tests": {
+    "candidateExUnit": {
+      "total": 681,
+      "failures": 0,
+      "skipped": 1,
+      "seed": 189353
+    },
+    "javascript": {
+      "total": 302,
+      "failures": 0
+    }
+  },
+  "native": {
+    "continued": [
+      {
+        "fold": -9,
+        "station": -1,
+        "staged": 0.2,
+        "seam": {
+          "contacts": [],
+          "distinctContacts": 0,
+          "nearest": {
+            "address": "/stations/4→5",
+            "parameter": 1,
+            "from": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "residual": 0.7288415665516396,
+            "closest": [
+              5,
+              1.0999999999999999,
+              -1
+            ]
+          }
+        },
+        "bar": {
+          "contacts": [],
+          "distinctContacts": 0,
+          "nearest": {
+            "address": "/stations/4→5",
+            "parameter": 0.3361856783452671,
+            "from": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "point": [
+              5.193859453146276,
+              1.9602210992730398,
+              -1.115984414009639
+            ],
+            "residual": 1.319541335667773,
+            "closest": [
+              4.2,
+              1.0999999999999999,
+              -1
+            ]
+          }
+        },
+        "issued": {
+          "second_yt": null,
+          "folded_face": null,
+          "material_four": null,
+          "tip_patch": null,
+          "traversaling_subarc": null
+        },
+        "persisted": true,
+        "native_line_contacts": 1,
+        "prospective_miss": 0.5408520834988451,
+        "carried": 0,
+        "opening": [
+          {
+            "signed": 0.40187368210655683,
+            "segment": 4,
+            "parameter": 0.9999999999999999,
+            "extent": "segment endpoint",
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "exact_return": true,
+        "changed_head": true,
+        "complete_tail_preserved": true,
+        "exact_needle_retained": true
+      },
+      {
+        "fold": 9,
+        "station": 1,
+        "staged": 0.2,
+        "seam": {
+          "contacts": [],
+          "distinctContacts": 0,
+          "nearest": {
+            "address": "/stations/4→5",
+            "parameter": 1,
+            "from": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "residual": 0.7288415665516396,
+            "closest": [
+              5,
+              1.0999999999999999,
+              -1
+            ]
+          }
+        },
+        "bar": {
+          "contacts": [],
+          "distinctContacts": 0,
+          "nearest": {
+            "address": "/stations/4→5",
+            "parameter": 0.3361856783452671,
+            "from": [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "point": [
+              5.193859453146276,
+              1.9602210992730398,
+              -1.115984414009639
+            ],
+            "residual": 1.319541335667773,
+            "closest": [
+              4.2,
+              1.0999999999999999,
+              -1
+            ]
+          }
+        },
+        "issued": {
+          "second_yt": null,
+          "folded_face": null,
+          "material_four": null,
+          "tip_patch": null,
+          "traversaling_subarc": null
+        },
+        "persisted": true,
+        "native_line_contacts": 1,
+        "prospective_miss": 1.0202264986648442,
+        "carried": 0,
+        "opening": [
+          {
+            "signed": 0.40187368210655683,
+            "segment": 4,
+            "parameter": 0.9999999999999999,
+            "extent": "segment endpoint",
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "exact_return": true,
+        "changed_head": true,
+        "complete_tail_preserved": true,
+        "exact_needle_retained": true
+      }
+    ],
+    "elected": {
+      "address": [
+        0.125,
+        -0.25
+      ],
+      "turn": 3,
+      "aperture_office": "new-aperture",
+      "prior_pin_preserved": true,
+      "same_needle_reference": true,
+      "confirmed_after_election": true
+    }
+  },
+  "connected": {
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession",
+    "ordinary": [
+      {
+        "turn": 0,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": null,
+        "tampingSection": false,
+        "chartInverse": true,
+        "addedBytes": 10057,
+        "signedReceiptPresent": false
+      },
+      {
+        "turn": 1,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": "confirmed",
+        "tampingSection": false,
+        "chartInverse": true,
+        "addedBytes": 21489,
+        "signedReceiptPresent": true
+      },
+      {
+        "turn": 2,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": "confirmed",
+        "tampingSection": true,
+        "chartInverse": true,
+        "addedBytes": 20731,
+        "signedReceiptPresent": true
+      },
+      {
+        "turn": 2,
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": "confirmed",
+        "tampingSection": true,
+        "chartInverse": true,
+        "addedBytes": 20731,
+        "signedReceiptPresent": true
+      },
+      {
+        "turn": 2,
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": "confirmed",
+        "tampingSection": true,
+        "chartInverse": true,
+        "addedBytes": 20731,
+        "signedReceiptPresent": true
+      }
+    ],
+    "footings": [
+      {
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ]
+      },
+      {
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ]
+      },
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ]
+      }
+    ],
+    "exactFreshServerKeyboardReturn": {
+      "turn": 2,
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exactReturn": true,
+      "unchanged": true,
+      "stations": 17,
+      "fifth": "confirmed",
+      "tampingSection": true,
+      "chartInverse": true,
+      "addedBytes": 20731,
+      "signedReceiptPresent": true
+    },
+    "signedNeedleAcrossTamping": {
+      "build": "cbecb8b22fba61d9c4609b37c2a24dc3dfd0b3fe",
+      "opening": 1,
+      "turn": 2,
+      "phase": "retained",
+      "needleOccasion": 14,
+      "exactTampComparison": true,
+      "reciprocalSource": true,
+      "exactReturn": true,
+      "issued": {
+        "second_yt": null,
+        "folded_face": null,
+        "material_four": null,
+        "tip_patch": null,
+        "traversaling_subarc": null
+      }
+    }
+  },
+  "visiting": {
+    "receiverTurn": 0,
+    "receiverUnchanged": true,
+    "originalOccurrence": true,
+    "formerGrantRefused": true
+  },
+  "archive": {
+    "finiteRows": 48,
+    "exactParsedMatrix": true,
+    "steeringUnchanged": true
+  },
+  "assembly": {
+    "dispositions": 65,
+    "physicalFit": "held",
+    "closureTone": "held",
+    "secondYt": "held"
+  }
+}
