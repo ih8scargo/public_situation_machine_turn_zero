@@ -1,0 +1,5 @@
+# Gobbs · Exact HERE and Projectioning Square outreading
+
+**AT REST YELLOW.** The ordinary Receiving Bar now displays the signed HERE lower Wall seam and the actual projected FOUR Square diagonal from their native sources. Saved TWO retains its own labeled center. Pointer, touch and keyboard recovered the exact labels in the paired signed charts and passed the same private Gallery, two-seam, Return and held-passage checks. Only the ordinary readout changed. [Receiving Bar and TWO S-E-A-Ms Return](README.md) · [Exact corrected witness](square-verification.json) · [Hallway Return](../returns/gobbs-receiving-bar-square-outreading.json)
+
+The lower Wall hit remains outside the finite face, the authored Bump boundaries and Road/OAG arrival remain held, and the private seam read retains nil material reconciliation with zero new occupancy. Human Furnishing, physical support, actual material PINNING/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.

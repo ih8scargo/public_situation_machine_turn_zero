@@ -1,0 +1,164 @@
+{
+  "build": "8d529e8f99219932bd6cdcabf7555a5f70afd317",
+  "route": "/machine/at-rest",
+  "lowerHereSeam": [
+    [
+      1,
+      1.0999999999999999,
+      -1
+    ],
+    [
+      5,
+      1.0999999999999999,
+      -1
+    ]
+  ],
+  "projectioningSquare": {
+    "signed": [
+      [
+        1,
+        0.3999999999999999,
+        -1
+      ],
+      [
+        5,
+        0.3999999999999999,
+        -1
+      ],
+      [
+        5,
+        4.4,
+        -1
+      ],
+      [
+        1,
+        4.4,
+        -1
+      ]
+    ],
+    "source": "Seventeenth C · monitor-FOUR-projected-HERE",
+    "basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "savedTwo": [
+    5.498361316135508,
+    1.63,
+    -0.9558861958891294
+  ],
+  "layouts": [
+    {
+      "input": "pointer",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true
+      },
+      "holds": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      }
+    },
+    {
+      "input": "touch",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true
+      },
+      "holds": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      }
+    },
+    {
+      "input": "keyboard",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true
+      },
+      "holds": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      }
+    }
+  ],
+  "pairedSeams": {
+    "offices": [
+      "Near Monitor S-E-A-M",
+      "OVER ACROSS Table S-E-A-M through FIVE"
+    ],
+    "independentFiles": true,
+    "commonForwardLight": false,
+    "reconciliation": null,
+    "debit": null
+  },
+  "gallery": {
+    "scope": "authorized TURN ZERO read",
+    "exactReturn": true,
+    "authorizedLabel": true,
+    "differentPermissionRefused": true,
+    "alteredRefused": true,
+    "expiredRefused": true,
+    "revokedRefused": true,
+    "wrongViewRefused": true,
+    "privateIdentifiersDisplayed": false
+  }
+}
