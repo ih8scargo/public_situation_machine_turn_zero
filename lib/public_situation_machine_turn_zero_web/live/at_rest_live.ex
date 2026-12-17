@@ -2165,7 +2165,8 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
     with %{token: ^token, receiver: ^receiver, chart: chart, binding: binding} <-
            socket.assigns.conjoint_regard,
-         ^binding <- AtRestInscriptioning.binding(conjoint_groundward(socket), socket.assigns) do
+         ^binding when is_map(binding) <-
+           AtRestInscriptioning.binding(conjoint_groundward(socket), socket.assigns) do
       cages = AtRestInscriptioning.cages(basis.roundabout, chart)
 
       {:reply,

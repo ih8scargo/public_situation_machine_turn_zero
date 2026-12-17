@@ -115,15 +115,8 @@ async function check(profile,turn,layout) {
         revision:app.root.dataset.build
       }, resolve)
     }))
-    const nativeLoading = loading.native_loading
-    assert.equal(nativeLoading.standing,"prospective-authenticated-Needle-Loading")
-    assert.equal(nativeLoading.holding,before.receipt.holding)
-    assert.equal(nativeLoading.chart,"A")
-    assert.equal(nativeLoading.receiver_revision,before.receipt.receiver_revision)
-    assert.equal(nativeLoading.registered_extent,null)
-    assert.equal(nativeLoading.issuing,null)
-    assert.equal(nativeLoading.material_transfer,null)
-    assert.equal(nativeLoading.refusal,"registered-Loading-extent-unavailable")
+    assert.equal(loading.refusal,"Recover the same signed NINTH and originating File first.")
+    assert.equal(loading.native_loading,undefined)
   }
   const confirmed=line.material.confirmed
   assert.equal(line.material.staged,null)
