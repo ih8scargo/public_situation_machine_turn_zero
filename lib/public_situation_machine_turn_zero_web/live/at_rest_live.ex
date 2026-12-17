@@ -2262,6 +2262,40 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
     end
   end
 
+  defp conjoint_reply(socket, _basis, %{"action" => "elect-wall", "token" => token} = params) do
+    %{context: context, owner: owner, holding: holding, identity: identity, cards: cards} =
+      socket.assigns
+
+    receiver = context.receiver_revision
+    expected = Enum.take(receiver, 3)
+
+    with true <- identity == :recognized,
+         %{receiver: ^receiver, token: ^token, chart: chart, local_reference: reference} <-
+           socket.assigns.conjoint_regard,
+         true <- is_binary(reference) and params["local_reference"] == reference,
+         %{reference: ^reference, wall_facing: nil, bearing: %{degrees: bearing}} <-
+           Grounding.here_engaging(owner, holding, expected, chart),
+         {:ok, _} <-
+           Grounding.card_event(
+             owner,
+             :ft,
+             "ordinary_square",
+             %{
+               "index" => 3,
+               "bearing" => bearing,
+               "expected_standing" => expected,
+               "expected_sequence" => cards["sequence"],
+               "expected_holding" => holding
+             },
+             cards
+           ) do
+      {:reply, %{elected: true}, assign(socket, conjoint_regard: nil)}
+    else
+      _ ->
+        {:reply, %{refusal: "Recover your current seated FOUR Square and saved WEDGE."}, socket}
+    end
+  end
+
   defp conjoint_reply(socket, basis, %{"action" => action, "token" => token} = params) do
     receiver = socket.assigns.context.receiver_revision
 

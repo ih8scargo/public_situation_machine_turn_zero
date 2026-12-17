@@ -3,6 +3,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
 
   alias PublicSituationMachineTurnZero.Architecture.{
     AtRestApertureFacing,
+    AtRestWallFacing,
     CardRelationings,
     DirectedHarbor,
     FurnishingSurface,
@@ -32,6 +33,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
       here_to_two = unit(sub(center, receiver.here))
       table = table(cards, receiver, here_to_two, project, vector)
       facing = AtRestApertureFacing.read(cards, receiver, road, table, chart)
+      wall = AtRestWallFacing.read(source, frame, cards, receiver, proposal, facing, chart)
 
       %{
         chart: chart,
@@ -71,6 +73,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
         seventh: %{phase: receiver.phase, corners: Enum.map(receiver.seventh, project)},
         fifth: table,
         aperture_facing: facing,
+        wall_facing: wall,
         route: ~w(NINTH SEVENTH FIFTH TWO),
         road: road_read(road, chart, project, vector),
         holding_zeroes: zeroes(source.file, frame, project),

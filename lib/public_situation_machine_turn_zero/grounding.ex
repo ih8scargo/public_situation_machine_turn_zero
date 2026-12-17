@@ -796,7 +796,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                      cards
                    ),
                  true <- ReceivedHailing.binding(section) == grant["section"] do
-              registration = prepare_receiving(section, receiving, grant)
+              registration = prepare_receiving(section, receiving, grant, source, meta)
               accepted = stored["acceptance"]
               guard = {grant["nonce"], registration && registration.id, accepted}
               receipt = verified_hailing(registration, receiving, grant, accepted)
@@ -851,12 +851,17 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end)
   end
 
-  defp prepare_receiving(nil, _, _), do: nil
+  defp prepare_receiving(nil, _, _, _, _), do: nil
 
-  defp prepare_receiving(section, {:ok, _, _, frame, _, cards} = room, grant) do
-    case harbor_source(grant["recipient"], room, %{"kind" => "saved"}) do
-      %{} = source -> ReceivedHailing.prepare(section, source, frame, cards, grant)
-      _ -> nil
+  defp prepare_receiving(section, {:ok, _, _, frame, saved, cards} = room, grant, author, meta) do
+    with %{} = source <- harbor_source(grant["recipient"], room, %{"kind" => "saved"}),
+         %{} = registration <- ReceivedHailing.prepare(section, source, frame, cards, grant) do
+      opening =
+        if is_nil(saved["election"]) and is_nil(cards["piece"]) do
+          AtRestOpening.read(source, frame, cards, saved["revision"], "B")
+        end
+
+      ReceivedHailing.bind_reseating(registration, opening, author, meta)
     end
   end
 
@@ -1568,6 +1573,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
       (get_in(standing, ["cardMotor", "sequence"]) || CardMotor.initial()["sequence"]) == sequence
   end
 
+  defp resource_standing?(_, _), do: false
+
   defp resource_path(scope, lane, root, path, mode \\ :navigate) when is_list(path) do
     Enum.reduce_while(path, {:ok, Pocketing.folder(scope, lane, root)}, fn id, {:ok, current} ->
       downward =
@@ -1767,6 +1774,11 @@ defmodule PublicSituationMachineTurnZero.Grounding do
           with %Standing{} = row <- locked(id),
                scope when is_binary(scope) <- row.standing["scope"],
                %{"folder" => %{"id" => holding}} = lane <- get_in(row.standing, ["lanes", scope]),
+               true <-
+                 resource_standing?(
+                   Operation.readback(row.standing, row.revision),
+                   data["expected_standing"]
+                 ),
                true <- is_nil(data["expected_holding"]) or data["expected_holding"] == holding do
             cards = lane["cardMotor"] || inherited
 

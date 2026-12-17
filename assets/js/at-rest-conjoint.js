@@ -18,6 +18,11 @@ export class AtRestConjoint {
     this.references = new Map()
     this.status = panel.querySelector("[data-conjoint-status]")
     this.facingStatus = panel.querySelector("[data-conjoint-facing]")
+    this.wall = panel.querySelector("[data-seated-wall]")
+    this.wallElection = this.wall?.querySelector("[data-wall-elect]")
+    this.wallStatus = this.wall?.querySelector("[data-wall-status]")
+    this.wallRegistration = this.wall?.querySelector("[data-wall-registration]")
+    if (this.wallElection) appliance.listen(this.wallElection, "click", () => this.electWall())
     this.summary = panel.querySelector(":scope > summary")
     this.indexStatus = panel.querySelector("[data-index-status]")
     this.circuit = panel.querySelector("[data-conjoint-circuit]")
@@ -367,6 +372,34 @@ export class AtRestConjoint {
   captureEntry() {
     this.entry ??= {view: copyView(this.appliance.model.view), focus: this.summary,
       source: sourceKey(this.appliance.context)}
+  }
+
+  electWall() {
+    const {appliance, token, chart} = this
+    const local = this.measurement?.local_opening
+    if (!local || local.wall_facing || !token || this.wallElection.disabled) return
+    this.wallElection.disabled = true
+    appliance.sendPreference("at-rest-conjoint", {
+      action: "elect-wall", token, chart, local_reference: local.reference,
+      source: appliance.context.selected.source, revision: appliance.root.dataset.build
+    }, ({elected, refusal}) => {
+      if (this.token !== token) return
+      if (elected) this.close(true)
+      else this.wallStatus.textContent = refusal
+      this.wallElection.disabled = false
+    })
+  }
+
+  showWall(opening) {
+    if (!this.wall) return
+    const facing = opening?.wall_facing
+    this.wall.hidden = !opening
+    this.wallElection.hidden = Boolean(facing)
+    this.wallElection.disabled = !opening
+    this.wallStatus.textContent = facing ?
+      "ONE → TWO · horizontal THROUGH ALONG · " + facing.width + " u · " + facing.disposition : ""
+    this.wallRegistration.hidden = !facing
+    this.wallRegistration.textContent = facing ? JSON.stringify(facing, null, 2) : ""
   }
 
   synchronize(context) {
@@ -827,6 +860,7 @@ export class AtRestConjoint {
   }
 
   draw(reading) {
+    this.showWall(reading.local_opening)
     this.workshop = reading.workshop
     this.needleReading = reading.needle_mixing
     this.workshopFitment = reading.workshop_fitment
@@ -1392,6 +1426,7 @@ export class AtRestConjoint {
     this.geometry.clear()
     this.group.add(this.geometry)
     this.geometryKey = this.measurement = null
+    this.showWall(null)
     this.references.clear()
     this.agentDrafts.replaceChildren()
     this.agentDrafts.hidden = true

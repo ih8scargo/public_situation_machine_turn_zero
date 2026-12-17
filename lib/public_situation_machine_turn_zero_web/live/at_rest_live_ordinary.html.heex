@@ -1172,6 +1172,12 @@
             Regard my retained Bearing
           </button>
         </div>
+        <details :if={@identity == :recognized} data-seated-wall hidden>
+          <summary>Seated Wall Facing</summary>
+          <button type="button" data-wall-elect>Elect the saved FOUR Square for Facing</button>
+          <p data-wall-status role="status"></p>
+          <pre data-wall-registration tabindex="0" hidden></pre>
+        </details>
         <details data-conjoint-localities>
           <summary>WHAT MAY I DO FROM HERE?</summary>
           <p data-locality-phrase></p>

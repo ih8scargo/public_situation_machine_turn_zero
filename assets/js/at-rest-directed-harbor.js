@@ -86,6 +86,8 @@ export function receiptLines(r) {
     ...(r.issuing_tail_in_b ? ["A’s Tail in B ["+r.issuing_tail_in_b.map(x=>x.toFixed(6)).join(", ")+"]"] : []),
     ...rows("B · receiving",r.receiving,r.receiving_gap),
     incidence("B · own preparation",r.receiving.incidence),
+    ...(r.reseating ? ["A THREE → FOUR · B ONE → TWO · " + r.reseating.office +
+      " · " + r.reseating.receiving.facing.disposition + "."] : []),
     ...(r.receiving.seams && !r.receiving.acquired_tail ?
       ["Visiting YT TOWARD YT · B’s own Groundward reference. Directed bearing unavailable. No inherited Tail."] : []),
     "This receipt grants no microphone, camera or live session. Return and withdrawal remain separate.",

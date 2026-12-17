@@ -243,6 +243,67 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
     end
   end
 
+  @doc "Attach the receiving owner's prepared Facing to the same privately offered course."
+  def bind_reseating(r, %{wall_facing: %{} = wall, holding_zeroes: zeroes}, author, meta) do
+    %{issuing: a, receiving: b} = r
+    turn = author.turn
+    term = author.term
+
+    with true <- a.source == author.id and a.term == term and a.phase == author.phase,
+         true <- wall.frame == b.frame and wall.source == b.source and wall.phase == b.phase,
+         %{"revision" => ^term, "material" => material} = witness when is_binary(material) <-
+           turn["reciprocalSuccession"] do
+      reseating = %{
+        reference: DirectedHarbor.seal({r.id, wall.reference, meta.reference}),
+        office: "RE-SEATING FOR Standing",
+        issuing: %{
+          order: ~w(THREE FOUR),
+          source: meta.reference,
+          file: meta.file,
+          revision: term,
+          turn: meta.turn,
+          phase: meta.phase,
+          extent: meta.extent,
+          particular: meta.particular,
+          material_reference: DirectedHarbor.seal({r.particular, material}),
+          appointments: Map.take(get_in(turn, ["surface", "extents"]) || %{}, ~w(out up)),
+          condition:
+            Map.take(witness["condition"] || %{}, ~w(station count if branch then status)),
+          accounts: appointed_accounts(witness, meta.extent, a.section.bounds, author.extent)
+        },
+        receiving: %{
+          order: ~w(ONE TWO),
+          facing: wall,
+          holding_zeroes: zeroes,
+          footing_courses: %{
+            "FROM WITHIN" => "AtRestClosure · within",
+            "ALONGSIDE WITH TOWARD" => "AtRestClosure · alongside"
+          },
+          standing_toward: Map.take(turn["footingCorrespondence"] || %{}, ~w(index section))
+        }
+      }
+
+      Map.put(r, :reseating, reseating)
+    else
+      _ -> r
+    end
+  end
+
+  def bind_reseating(r, _, _, _), do: r
+
+  defp appointed_accounts(witness, [first, last], bounds, authored_extent) do
+    custody = witness["stringingCustody"] || %{}
+
+    %{
+      stringing: Map.take(custody["stringing"] || %{}, ~w(appointment extent occasion)),
+      selected_j06: %{bounds: bounds, extent: List.last(bounds) - hd(bounds)},
+      chaining:
+        if(first == 1 and last == authored_extent,
+          do: Map.take(custody["chaining"] || %{}, ~w(source road disposition))
+        )
+    }
+  end
+
   def preview(r) do
     b = r.receiving
 
@@ -254,6 +315,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       phase: b.phase,
       term: b.term,
       frame: b.frame,
+      elected_facing: get_in(r, [:reseating, :receiving, :facing, :reference]),
       prepared_receiver: r[:prepared_receiver],
       signed: Enum.map(b.seventh, &CardRelationings.point(&1, "B"))
     }
@@ -297,7 +359,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       issuing = presentation(a, pairs, r.purchase)
       receiving = presentation(b, converted, r.purchase)
 
-      %{
+      reading = %{
         registration: r.id,
         particular: r.particular,
         bounds: a.section.bounds,
@@ -318,6 +380,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
         reexpressed: traces(pairs, a.seventh, "B"),
         mounted: nil
       }
+
+      if r[:reseating], do: Map.put(reading, :reseating, r.reseating), else: reading
     end
   end
 
