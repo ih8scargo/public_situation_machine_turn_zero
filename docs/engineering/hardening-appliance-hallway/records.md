@@ -235,4 +235,6 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ## Earline · Independent closing and Public Field safeguards
 
-[Receiving Return](earline-public-field/receiving.md) · [Engineering Invariants entry](../../architecture/constitutional-invariants/rounds/earline-public-field/entry.json). · [Exact replay and private Hailing interim](earline-public-field/interim.md).
+[Receiving Return](earline-public-field/receiving.md) · [Engineering Invariants entry](../../architecture/constitutional-invariants/rounds/earline-public-field/entry.json) · [Exact replay and private Hailing interim](earline-public-field/interim.md).
+
+[Independent AT REST Return](earline-public-field/README.md) · [Developmental Public Field safeguards](earline-public-field/public-field.md) · [Exact Invariants Return](../../architecture/constitutional-invariants/rounds/earline-public-field/return.json). Separate held material and synthetic developmental scopes.
