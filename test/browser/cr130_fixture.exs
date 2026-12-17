@@ -200,6 +200,57 @@ end
 {:ok, reply} = exchange.(p, "metadata", %{"invitation" => invitation})
 true = reply.includesSection
 
+if output = System.get_env("PSM_B_PREPARATION_EVIDENCE") do
+  %{review: %{prepared_receiver: prepared}, receipt: nil, hailingReceived: false} = reply
+  %{chart: "B", frame: frame, revision: revision, grant: grant} = prepared
+  true = is_binary(grant) and is_binary(revision)
+  {:ok, %{"frame" => receiving_frame}} = Grounding.rooming_fashion(p.token, holding, "read", nil)
+
+  {:ok, %{"frame" => issuing_frame}} =
+    Grounding.rooming_fashion(issuer.token, holding, "read", nil)
+
+  ^frame = receiving_frame["identity"]
+  true = frame != issuing_frame["identity"]
+  true = prepared.here.point == receiving_frame["one"]["pointB"]
+  true = prepared.receiver.origin == receiving_frame["two"]["pointB"]
+  true = is_number(prepared.bearing.degrees)
+  true = prepared.first_monitor.eye != prepared.first_monitor.light
+  true = prepared.first_monitor.source != prepared.second_table.source
+  true = length(prepared.first_monitor.seam) == 2 and length(prepared.second_table.path) >= 3
+  true = prepared.second_table.source == receiving_frame["room"]["tableSource"]
+  nil = TheatreStanding.current_turn(cards.(p))
+
+  {:ok, %{review: %{prepared_receiver: ^prepared}}} =
+    exchange.(p, "metadata", %{"invitation" => invitation})
+
+  foreign = Fixture.profile()
+  {:error, _} = exchange.(foreign, "metadata", %{"invitation" => invitation})
+
+  alias PublicSituationMachineTurnZero.Architecture.ReceivedHailing
+
+  # Bill's archived depths remain separate adverse controls.
+  before_entry = [-0.161032916, -0.006743686, -0.338967084, -0.493256314]
+  traces = Enum.map(before_entry, &%{hit: %{inside: true, parameter: &1}, interval: "beyond"})
+  %{side: "before", distance: distance} = gap = ReceivedHailing.depth_gap(traces, [2, 10])
+  true = abs(distance - 0.053949488) < 1.0e-9
+
+  File.write!(
+    output,
+    Jason.encode!(%{
+      receiver: Map.drop(prepared, [:frame, :source, :revision, :grant]),
+      independent_frame: true,
+      receiver_revision_bound: true,
+      grant_bound: true,
+      foreign_profile_refused: true,
+      exact_preparation_reread: true,
+      prior_turn: 0,
+      elected_receipt: nil,
+      before_entry_controls: before_entry,
+      before_entry_gap: gap
+    })
+  )
+end
+
 {:ok, %{receipt: receipt}} =
   exchange.(p, "respond", %{
     "answer" => "receive-hailing",

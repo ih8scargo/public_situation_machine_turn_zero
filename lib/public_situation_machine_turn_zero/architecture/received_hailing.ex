@@ -102,15 +102,64 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
          true <- a.frame != b.frame and a.pocket == b.pocket and a.address == b.address,
          %{} = purchase <- common(a.plane, b.plane) do
       # Neither side's private identity or unselected text is a presentation field.
+      prepared_receiver = prepared_receiver(b, frame, plan, grant)
       b = if Map.has_key?(a, :projection), do: b, else: Map.delete(b, :projection)
       id = DirectedHarbor.seal({grant, a, b, purchase})
-      %{id: id, particular: grant["binding"], issuing: a, receiving: b, purchase: purchase}
+
+      %{
+        id: id,
+        particular: grant["binding"],
+        issuing: a,
+        receiving: b,
+        purchase: purchase,
+        prepared_receiver: prepared_receiver
+      }
     else
       _ -> nil
     end
   end
 
   def prepare(_, _, _, _, _), do: nil
+
+  defp prepared_receiver(b, frame, plan, grant) do
+    sign = &CardRelationings.point(&1, "B")
+    direction = &sub(sign.(&1), sign.([0, 0, 0]))
+    [_, _, normal] = b.plane["basis"]
+    reliable = ProjectioningManifold.reliable()
+    table = b.projection
+
+    receiver = %{
+      chart: "B",
+      frame: b.frame,
+      source: b.source,
+      here: %{point: sign.(b.here), source: frame["one"]["source"]},
+      bearing: %{
+        degrees: plan["bearing"],
+        normal: direction.(normal),
+        source: plan["bearingSource"]
+      },
+      receiver: %{
+        origin: sign.(b.plane["center"]),
+        basis: Enum.map(b.plane["basis"], direction),
+        corners: Enum.map(b.plane["corners"], sign)
+      },
+      first_monitor: %{
+        source: "ProjectioningManifold.reliable/0 · seam",
+        seam: Enum.map(reliable["seam"], sign),
+        eye: sign.(b.rays["eye"]["origin"]),
+        light: sign.(b.rays["light"]["origin"])
+      },
+      second_table: %{
+        source: frame["room"]["tableSource"],
+        door: table.door,
+        pivot: sign.(table.pivot),
+        path: Enum.map(table.path, sign)
+      },
+      grant: DirectedHarbor.seal({grant["nonce"], grant["binding"], grant["toward"]})
+    }
+
+    Map.put(receiver, :revision, DirectedHarbor.seal(receiver))
+  end
 
   defp side(frame, cards, source, plane, seventh, phase, chart) do
     with true <- norm(sub(plane["center"], frame["two"]["pointA"])) < @epsilon,
@@ -189,6 +238,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.ReceivedHailing do
       phase: b.phase,
       term: b.term,
       frame: b.frame,
+      prepared_receiver: r[:prepared_receiver],
       signed: Enum.map(b.seventh, &CardRelationings.point(&1, "B"))
     }
   end
