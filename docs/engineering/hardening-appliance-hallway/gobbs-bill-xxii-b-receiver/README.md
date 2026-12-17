@@ -1,0 +1,5 @@
+# Gobbs · Independent B receiver preparation
+
+The ordinary authenticated Hailing metadata read a B-owned saved TWO using the existing `ReceivedHailing.prepare/5` and preview. B's own HERE, directed Bearing, ordered receiver frame, Monitor Pane reference with distinct Eye and Light, and OVER ACROSS Table reference share one prepared revision under the current grant. Readback preserved that exact preparation on repeat. A foreign Profile could not use the invitation. The prior B TURN was 0 and the preparation returned no elected material receipt. [Exact signed operands and controls](verification.json)
+
+Bill's four separate before-entry values reproduced a `.053949488 u` shortfall against the archived interval `[2,10] u` using `ReceivedHailing.depth_gap/2`. The fixture preserved its earlier synthetic Hailing readback. Actual B TWO election, finite receipt, UN-BUTTONING and Tone await Human appointment. **AT REST YELLOW.** [Bill XXII build order](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/31da1fec27140797e0a26730e397587337d4454d/docs/engineering/hardening-appliance-hallway/bill-xxii-green-joint-build-order/README.md)

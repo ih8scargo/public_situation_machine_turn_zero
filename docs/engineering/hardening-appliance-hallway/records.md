@@ -310,3 +310,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Receiving Return](gobbs-bill-xxii-prepared-occurrence/receiving.md) · [Hallway Entry](entries/gobbs-bill-xxii-prepared-occurrence.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/gobbs-bill-xxii-prepared-occurrence/entry.json).
 
 [Prepared authored occurrence Return](gobbs-bill-xxii-prepared-occurrence/README.md) · [Verification and operands](gobbs-bill-xxii-prepared-occurrence/verification.json) · [Hallway Return](returns/gobbs-bill-xxii-prepared-occurrence.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-bill-xxii-prepared-occurrence/return.json). The ordinary NINTH reads the second of two equal authored occurrences at ordered Cage face 18 and returns the +2 u prepared Monitor-to-Seat geometry.
+
+### Gobbs · Bill Green XXII independent B receiver preparation
+
+[B preparation Return](gobbs-bill-xxii-b-receiver/README.md) · [Signed operands and verification](gobbs-bill-xxii-b-receiver/verification.json) · [Hallway Return](returns/gobbs-bill-xxii-b-receiver.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-bill-xxii-b-receiver/return.json).
