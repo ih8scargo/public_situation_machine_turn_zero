@@ -1,0 +1,966 @@
+{
+  "executable": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+  "route": "/machine/at-rest",
+  "profile": "constitutional-succession",
+  "roles": {
+    "teacher": {
+      "input": "pointer",
+      "turn": 0,
+      "predecessor": null,
+      "file": {
+        "id": "garden-notes",
+        "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+        "source": "priv/grounding/garden-notes.txt"
+      },
+      "authoredRevision": "932911786204afb656f2dbdcb6a788db6a06fceae94f2616101fe346ac01d9f6",
+      "frame": "54b5faac16214042c236b61c733616e268ea24c22dcd1616f6c06334385d6e23",
+      "sourcePlane": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "center": [
+          3.0,
+          2.4,
+          -3.0
+        ]
+      },
+      "selectedMark": {
+        "address": 1,
+        "cumulativeCount": 1,
+        "identity": "5063c18267301a6e7399a1949c74c6c97af10e10dfdf800cc236845d5833ca32",
+        "mark": "O"
+      },
+      "A": {
+        "here": {
+          "source": "rooming:pretend/01/pocketing/01",
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        },
+        "two": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "source": "rooming:pretend/01/pocketing/02",
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "bearing": {
+          "source": "FOUR election",
+          "direction": [
+            0.7739572992033211,
+            0.0,
+            0.6332377902572628
+          ],
+          "degrees": 0
+        },
+        "ninth": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "perch": [
+            1.97,
+            3.91,
+            -1.0
+          ],
+          "rail": {
+            "from": [
+              3,
+              1.63,
+              -3
+            ],
+            "direction": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "toward": [
+              3,
+              0,
+              -3
+            ]
+          }
+        },
+        "seventh": {
+          "phase": {
+            "prepared": 0,
+            "office": "prepared",
+            "carried": null
+          },
+          "corners": [
+            [
+              5.560557190255125,
+              0.6039117953136977,
+              1.6791232290363556
+            ],
+            [
+              8.093508351284175,
+              0.6039117953136977,
+              -1.4167059677769285
+            ],
+            [
+              5.436165442015891,
+              2.656088204686302,
+              -3.5908956208146146
+            ],
+            [
+              2.903214280986841,
+              2.656088204686302,
+              -0.4950664240013305
+            ]
+          ]
+        }
+      },
+      "B": {
+        "here": {
+          "source": "rooming:pretend/01/pocketing/01",
+          "point": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        },
+        "two": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "source": "rooming:pretend/01/pocketing/02",
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        },
+        "bearing": {
+          "source": "FOUR election",
+          "direction": [
+            0.773957299203321,
+            0.6332377902572626,
+            0.0
+          ],
+          "degrees": 0
+        },
+        "ninth": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "perch": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "rail": {
+            "from": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "direction": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "toward": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          }
+        },
+        "seventh": {
+          "phase": {
+            "prepared": 0,
+            "office": "prepared",
+            "carried": null
+          },
+          "corners": [
+            [
+              8.560557190255125,
+              6.699123229036355,
+              -0.20391179531369774
+            ],
+            [
+              11.093508351284175,
+              3.6032940322230713,
+              -0.20391179531369774
+            ],
+            [
+              8.436165442015891,
+              1.429104379185385,
+              -2.2560882046863022
+            ],
+            [
+              5.903214280986841,
+              4.524933575998669,
+              -2.2560882046863022
+            ]
+          ]
+        }
+      },
+      "preparedRoadExtent": 3.592112571238583,
+      "preparedRoadReceiving": [
+        "rooming:pretend/01/pocketing/02",
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "exactReturn": true,
+      "loadedNeedle": null,
+      "materialReceipt": null,
+      "receiverAssentToMaterial": null,
+      "actualTailPinning": null,
+      "newOccupancy": 0,
+      "actualFIVE": null,
+      "needleFirstRefusal": "Current same-Holding authored File, mark revision, ordered Cage face, or Needle appointment did not join."
+    },
+    "student": {
+      "input": "touch",
+      "turn": 0,
+      "predecessor": null,
+      "file": {
+        "id": "garden-log",
+        "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625",
+        "source": "priv/grounding/garden-log.json"
+      },
+      "authoredRevision": "11600ddca56f0dd6b635cbf44124faccb5f500039f5dc680cda58d2403994a08",
+      "frame": "902f4e61caaf2a2bc57311b4770dd3c68033997e73c1b4eacb04c989819ad869",
+      "sourcePlane": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "center": [
+          3.0,
+          2.4,
+          -3.0
+        ]
+      },
+      "selectedMark": {
+        "address": 1,
+        "cumulativeCount": 1,
+        "identity": "5eafdf9cac58cc95588ec7bb0c9a446f962e742e0515c160ed46bb4259e32971",
+        "mark": "I"
+      },
+      "A": {
+        "here": {
+          "source": "rooming:pretend/01/pocketing/01",
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ]
+        },
+        "two": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "source": "rooming:pretend/01/pocketing/02",
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "bearing": {
+          "source": "FOUR election",
+          "direction": [
+            0.7739572992033211,
+            0.0,
+            0.6332377902572628
+          ],
+          "degrees": 0
+        },
+        "ninth": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "perch": [
+            1.97,
+            3.91,
+            -1.0
+          ],
+          "rail": {
+            "from": [
+              3,
+              1.63,
+              -3
+            ],
+            "direction": [
+              0.0,
+              -1.0,
+              0.0
+            ],
+            "toward": [
+              3,
+              0,
+              -3
+            ]
+          }
+        },
+        "seventh": {
+          "phase": {
+            "prepared": 0,
+            "office": "prepared",
+            "carried": null
+          },
+          "corners": [
+            [
+              5.560557190255125,
+              0.6039117953136977,
+              1.6791232290363556
+            ],
+            [
+              8.093508351284175,
+              0.6039117953136977,
+              -1.4167059677769285
+            ],
+            [
+              5.436165442015891,
+              2.656088204686302,
+              -3.5908956208146146
+            ],
+            [
+              2.903214280986841,
+              2.656088204686302,
+              -0.4950664240013305
+            ]
+          ]
+        }
+      },
+      "B": {
+        "here": {
+          "source": "rooming:pretend/01/pocketing/01",
+          "point": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ]
+        },
+        "two": {
+          "address": [
+            0.0,
+            0.0
+          ],
+          "source": "rooming:pretend/01/pocketing/02",
+          "point": [
+            8.498361316135508,
+            4.06411380411087,
+            -1.23
+          ]
+        },
+        "bearing": {
+          "source": "FOUR election",
+          "direction": [
+            0.773957299203321,
+            0.6332377902572626,
+            0.0
+          ],
+          "degrees": 0
+        },
+        "ninth": {
+          "source": "NinthPerch.read/0 · Computatorium.vertical_rail/0 · CardRelationings.point/2",
+          "perch": [
+            4.97,
+            4.02,
+            -3.5100000000000002
+          ],
+          "rail": {
+            "from": [
+              6.0,
+              2.0199999999999996,
+              -1.23
+            ],
+            "direction": [
+              0.0,
+              0.0,
+              1.0
+            ],
+            "toward": [
+              6.0,
+              2.0199999999999996,
+              0.3999999999999999
+            ]
+          }
+        },
+        "seventh": {
+          "phase": {
+            "prepared": 0,
+            "office": "prepared",
+            "carried": null
+          },
+          "corners": [
+            [
+              8.560557190255125,
+              6.699123229036355,
+              -0.20391179531369774
+            ],
+            [
+              11.093508351284175,
+              3.6032940322230713,
+              -0.20391179531369774
+            ],
+            [
+              8.436165442015891,
+              1.429104379185385,
+              -2.2560882046863022
+            ],
+            [
+              5.903214280986841,
+              4.524933575998669,
+              -2.2560882046863022
+            ]
+          ]
+        }
+      },
+      "preparedRoadExtent": 3.592112571238583,
+      "preparedRoadReceiving": [
+        "rooming:pretend/01/pocketing/02",
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "exactReturn": true,
+      "loadedNeedle": null,
+      "materialReceipt": null,
+      "receiverAssentToMaterial": null,
+      "actualTailPinning": null,
+      "newOccupancy": 0,
+      "actualFIVE": null,
+      "needleFirstRefusal": "Current same-Holding authored File, mark revision, ordered Cage face, or Needle appointment did not join."
+    }
+  },
+  "teacherOffer": {
+    "text": "Order C A B. A precedes B; C follows B.",
+    "offeredMarks": [
+      1,
+      39
+    ],
+    "surface": "ordinary NINTH Consoling / Harbor",
+    "receiverOwnChart": "B",
+    "unauthorizedOwnerRefused": true,
+    "sectionRefused": true,
+    "stalePreviewRefused": true,
+    "recipientReturn": true,
+    "withdrawnReplayRefused": true,
+    "forgedReceiptAndEvaluationingRefused": true,
+    "noReceipt": true
+  },
+  "studentPreliminaryProgressOffer": {
+    "text": "I placed A before B.",
+    "offeredMarks": [
+      1,
+      20
+    ],
+    "surface": "ordinary NINTH Consoling / Harbor",
+    "receiverOwnChart": "B",
+    "unauthorizedOwnerRefused": true,
+    "sectionRefused": true,
+    "stalePreviewRefused": true,
+    "recipientReturn": true,
+    "withdrawnReplayRefused": true,
+    "forgedReceiptAndEvaluationingRefused": true,
+    "noReceipt": true
+  },
+  "independentKeyboardControlHasNoSavedReceiver": true,
+  "ordinaryReadbackUnchangedByShare": true,
+  "nativeGuards": {
+    "included_section_refuses_at_saved_turn_zero": true,
+    "receipt_requires_a_registered_section": true,
+    "sender_and_uninvited_owner_refused": true,
+    "out_of_bounds_marks_refused": true,
+    "wrong_response_guard_refused": true,
+    "duplicate_response_refused": true,
+    "recipient_return_then_new_offer": true,
+    "recipient_decline": true,
+    "withdrawal_refused_replay": true,
+    "reselected_occasion_refused_old_grant": true,
+    "independent_progress_requires_b_election": true,
+    "private_contents_excluded": true,
+    "independent_sources_and_receivers_unchanged": true
+  },
+  "syntheticControlsByLayout": {
+    "pointer": {
+      "nativeLiveViewSweep": true,
+      "needle": {
+        "intersection": {
+          "signed": 0.2903782792583607,
+          "parameter": 2.809876206219502,
+          "point": [
+            2.3,
+            2.183456672176826,
+            -1.4
+          ],
+          "inside": false,
+          "uv": [
+            0.6686337306432771,
+            10.577994402334808
+          ],
+          "signed_distance_from_tip": 0.6334566721768259,
+          "in_shaft": false,
+          "edge_margin": -2.873398320700446
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "chart": "A",
+        "region": "pretending",
+        "opening": [
+          [
+            4.466389638664956,
+            0.4118100821035249,
+            -2.9095421793076968
+          ],
+          [
+            4.276676691691278,
+            0.4118100821035249,
+            -3.1419405393504523
+          ],
+          [
+            4.083866874857905,
+            0.5792942499607378,
+            -2.984544770506883
+          ],
+          [
+            4.273579821831583,
+            0.5792942499607378,
+            -2.7521464104641273
+          ]
+        ],
+        "dimensions": [
+          0.29999999999999977,
+          0.3000000000000004
+        ],
+        "shaft": [
+          [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          [
+            2.3,
+            1.55,
+            -1.4
+          ]
+        ],
+        "shaft_length": 0.3500000000000001,
+        "supported_contact": null
+      },
+      "reciprocalNeedle": {
+        "intersection": {
+          "signed": 0.2903782792583607,
+          "parameter": 2.8098762062195046,
+          "point": [
+            5.3,
+            3.6199999999999997,
+            -1.7834566721768268
+          ],
+          "inside": false,
+          "uv": [
+            0.6686337306432771,
+            10.577994402334808
+          ],
+          "signed_distance_from_tip": 0.6334566721768268,
+          "in_shaft": false,
+          "edge_margin": -2.8733983207004465
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "chart": "B",
+        "region": "pretending",
+        "opening": [
+          [
+            7.466389638664956,
+            2.110457820692303,
+            -0.011810082103524966
+          ],
+          [
+            7.276676691691278,
+            1.8780594606495473,
+            -0.011810082103524966
+          ],
+          [
+            7.083866874857905,
+            2.0354552294931167,
+            -0.17929424996073795
+          ],
+          [
+            7.273579821831583,
+            2.2678535895358722,
+            -0.17929424996073795
+          ]
+        ],
+        "dimensions": [
+          0.29999999999999977,
+          0.30000000000000043
+        ],
+        "shaft": [
+          [
+            5.3,
+            3.6199999999999997,
+            -0.8
+          ],
+          [
+            5.3,
+            3.6199999999999997,
+            -1.1500000000000001
+          ]
+        ],
+        "shaft_length": 0.3500000000000001,
+        "supported_contact": null
+      },
+      "distinctSyntheticAcquiredGaugeComparison": [
+        {
+          "direction": "forward",
+          "displacement": 3.125e-05,
+          "turn": 1,
+          "phase": 0,
+          "stationArrival": null,
+          "exactReturn": true
+        },
+        {
+          "direction": "reverse",
+          "displacement": -3.1250000000149214e-05,
+          "turn": 1,
+          "phase": 0,
+          "stationArrival": null,
+          "exactReturn": true
+        }
+      ],
+      "wallFacingRefusalsAndReturn": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      }
+    },
+    "touch": {
+      "nativeLiveViewSweep": false,
+      "needle": {
+        "intersection": {
+          "signed": 0.2903782792583607,
+          "parameter": 2.809876206219502,
+          "point": [
+            2.3,
+            2.183456672176826,
+            -1.4
+          ],
+          "inside": false,
+          "uv": [
+            0.6686337306432771,
+            10.577994402334808
+          ],
+          "signed_distance_from_tip": 0.6334566721768259,
+          "in_shaft": false,
+          "edge_margin": -2.873398320700446
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "chart": "A",
+        "region": "pretending",
+        "opening": [
+          [
+            4.466389638664956,
+            0.4118100821035249,
+            -2.9095421793076968
+          ],
+          [
+            4.276676691691278,
+            0.4118100821035249,
+            -3.1419405393504523
+          ],
+          [
+            4.083866874857905,
+            0.5792942499607378,
+            -2.984544770506883
+          ],
+          [
+            4.273579821831583,
+            0.5792942499607378,
+            -2.7521464104641273
+          ]
+        ],
+        "dimensions": [
+          0.29999999999999977,
+          0.3000000000000004
+        ],
+        "shaft": [
+          [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          [
+            2.3,
+            1.55,
+            -1.4
+          ]
+        ],
+        "shaft_length": 0.3500000000000001,
+        "supported_contact": null
+      },
+      "reciprocalNeedle": {
+        "intersection": {
+          "signed": 0.2903782792583607,
+          "parameter": 2.8098762062195046,
+          "point": [
+            5.3,
+            3.6199999999999997,
+            -1.7834566721768268
+          ],
+          "inside": false,
+          "uv": [
+            0.6686337306432771,
+            10.577994402334808
+          ],
+          "signed_distance_from_tip": 0.6334566721768268,
+          "in_shaft": false,
+          "edge_margin": -2.8733983207004465
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "chart": "B",
+        "region": "pretending",
+        "opening": [
+          [
+            7.466389638664956,
+            2.110457820692303,
+            -0.011810082103524966
+          ],
+          [
+            7.276676691691278,
+            1.8780594606495473,
+            -0.011810082103524966
+          ],
+          [
+            7.083866874857905,
+            2.0354552294931167,
+            -0.17929424996073795
+          ],
+          [
+            7.273579821831583,
+            2.2678535895358722,
+            -0.17929424996073795
+          ]
+        ],
+        "dimensions": [
+          0.29999999999999977,
+          0.30000000000000043
+        ],
+        "shaft": [
+          [
+            5.3,
+            3.6199999999999997,
+            -0.8
+          ],
+          [
+            5.3,
+            3.6199999999999997,
+            -1.1500000000000001
+          ]
+        ],
+        "shaft_length": 0.3500000000000001,
+        "supported_contact": null
+      },
+      "distinctSyntheticAcquiredGaugeComparison": null,
+      "wallFacingRefusalsAndReturn": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      }
+    },
+    "keyboard": {
+      "nativeLiveViewSweep": false,
+      "needle": {
+        "intersection": {
+          "signed": 0.2903782792583607,
+          "parameter": 2.809876206219502,
+          "point": [
+            2.3,
+            2.183456672176826,
+            -1.4
+          ],
+          "inside": false,
+          "uv": [
+            0.6686337306432771,
+            10.577994402334808
+          ],
+          "signed_distance_from_tip": 0.6334566721768259,
+          "in_shaft": false,
+          "edge_margin": -2.873398320700446
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "chart": "A",
+        "region": "pretending",
+        "opening": [
+          [
+            4.466389638664956,
+            0.4118100821035249,
+            -2.9095421793076968
+          ],
+          [
+            4.276676691691278,
+            0.4118100821035249,
+            -3.1419405393504523
+          ],
+          [
+            4.083866874857905,
+            0.5792942499607378,
+            -2.984544770506883
+          ],
+          [
+            4.273579821831583,
+            0.5792942499607378,
+            -2.7521464104641273
+          ]
+        ],
+        "dimensions": [
+          0.29999999999999977,
+          0.3000000000000004
+        ],
+        "shaft": [
+          [
+            2.3,
+            1.2,
+            -1.4
+          ],
+          [
+            2.3,
+            1.55,
+            -1.4
+          ]
+        ],
+        "shaft_length": 0.3500000000000001,
+        "supported_contact": null
+      },
+      "reciprocalNeedle": {
+        "intersection": {
+          "signed": 0.2903782792583607,
+          "parameter": 2.8098762062195046,
+          "point": [
+            5.3,
+            3.6199999999999997,
+            -1.7834566721768268
+          ],
+          "inside": false,
+          "uv": [
+            0.6686337306432771,
+            10.577994402334808
+          ],
+          "signed_distance_from_tip": 0.6334566721768268,
+          "in_shaft": false,
+          "edge_margin": -2.8733983207004465
+        },
+        "source": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "chart": "B",
+        "region": "pretending",
+        "opening": [
+          [
+            7.466389638664956,
+            2.110457820692303,
+            -0.011810082103524966
+          ],
+          [
+            7.276676691691278,
+            1.8780594606495473,
+            -0.011810082103524966
+          ],
+          [
+            7.083866874857905,
+            2.0354552294931167,
+            -0.17929424996073795
+          ],
+          [
+            7.273579821831583,
+            2.2678535895358722,
+            -0.17929424996073795
+          ]
+        ],
+        "dimensions": [
+          0.29999999999999977,
+          0.30000000000000043
+        ],
+        "shaft": [
+          [
+            5.3,
+            3.6199999999999997,
+            -0.8
+          ],
+          [
+            5.3,
+            3.6199999999999997,
+            -1.1500000000000001
+          ]
+        ],
+        "shaft_length": 0.3500000000000001,
+        "supported_contact": null
+      },
+      "distinctSyntheticAcquiredGaugeComparison": null,
+      "wallFacingRefusalsAndReturn": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      }
+    }
+  },
+  "actualBTraversal": null,
+  "evaluationingDisclosed": null,
+  "actualJointReceipt": null
+}

@@ -1,0 +1,329 @@
+{
+  "executable": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+  "commission": "3fd90b695ac1344188539449cf2241d88ca0dcc2",
+  "independentInputs": {
+    "BillFittedPassage": "84e015890d4187ec0aa6d8e3bffb51c844ae91a6",
+    "BillStrategicReceivingOnly": "7a954b243c0c026c80a97fa611d16525e777988e",
+    "EarlineIndependentFittedContact": "74898561f9e9b1a3afaab56bc58b00a25d200626",
+    "newIndependentOrdinaryReplay": null
+  },
+  "offices": {
+    "straightCOBReturn": {
+      "phase": "appointed office and exact prepared center, same-TURN signed endpoints held",
+      "who": "own COB within each independent Holding",
+      "source": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/clasped_passage.ex"
+      },
+      "preparedTongueComparison": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/anchored_projectioning.ex"
+      },
+      "unsignedR62Operand": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "docs/architecture/inspectioning/one-working-machine/fountain-geometry-sources.json",
+        "address": "#/offices/wall/4 · tuple:six-return-reference and #/offices/wall/1 · tuple:gimbalizing-piton",
+        "geometry": null
+      },
+      "A": {
+        "center": [
+          3,
+          2.4,
+          -3
+        ],
+        "inverse_residual": 0,
+        "appointed_extent": 6,
+        "center_source": "ClaspedPassage.frame/1 · original HERE",
+        "registered_endpoints": null
+      },
+      "B": {
+        "center": [
+          6,
+          2.0199999999999996,
+          -2
+        ],
+        "inverse_residual": 0,
+        "appointed_extent": 6,
+        "center_source": "ClaspedPassage.frame/1 · original HERE",
+        "registered_endpoints": null
+      },
+      "firstHeld": "An exact owner-bound ordered endpoint pair for the straight SIX line through the retained HERE center"
+    },
+    "authoredRoadIssuingAndOptics": {
+      "phase": "prepared, owner-local",
+      "roadSource": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/furnishing_surface.ex"
+      },
+      "authoredDevelopedExtentByOwner": {
+        "teacher": 3.592112571238583,
+        "student": 3.592112571238583
+      },
+      "preparedIssuingSource": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/head_tail_registration.ex"
+      },
+      "preparedIssuing": {
+        "source": "FirstXtLineage.issuing_origin/2 · HeadTailRegistration.read/3",
+        "thickness": null,
+        "inaugural": {
+          "pocket": "rooming:pretend/01/pocketing/01",
+          "seat": [
+            3,
+            1,
+            -3
+          ]
+        },
+        "prepared_cage": "twentieth-c-relationings.json#/paths/c-cage/0",
+        "receiving_pocket": "rooming:pretend/01/pocketing/02",
+        "same_occurrence_joint": null
+      },
+      "opticalSource": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/ninth_perch.ex"
+      },
+      "separateGaugeReference": {
+        "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+        "office": "R35 / A04 · FOUR return-inspection",
+        "section": [
+          [
+            3.22,
+            1.73,
+            -3.49
+          ],
+          [
+            3,
+            1.63,
+            -3
+          ]
+        ],
+        "road_comparison": {
+          "contacts": [],
+          "distinctContacts": 0,
+          "nearest": {
+            "address": "/stations/0→1",
+            "parameter": 0,
+            "from": [
+              3,
+              2.4,
+              -3
+            ],
+            "toward": [
+              3.459013423462734,
+              2.614208282968721,
+              -2.490463056130661
+            ],
+            "point": [
+              3,
+              2.4,
+              -3
+            ],
+            "closest": [
+              3.056750418760469,
+              1.6557956448911222,
+              -3.1263986599664992
+            ],
+            "residual": 0.7569923073808847
+          }
+        },
+        "fixed_reference": "THREE · invariant Table; SIX · Reliable Reference Arc",
+        "realized_arrival": null
+      },
+      "sameOccurrenceCamera": null,
+      "actualRoadToGaugeArrival": null
+    },
+    "PRETENDING": {
+      "phase": "retained source comparison in the separately qualified TAMPING fixture",
+      "source": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex"
+      },
+      "actualLoadingGuard": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/native_needle_loading.ex"
+      },
+      "roles": "owner-local signed Shaft and ordered CAGE opening",
+      "actualSupport": null,
+      "firstHeld": "A same-Holding source-bound acquired successor, its lawful retained predecessor Needle, and registered finite fit for the selected authored mark"
+    },
+    "FIVEAndContinuity": {
+      "phase": "prepared TURN ZERO and separate acquired-owner producer",
+      "source": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex"
+      },
+      "continuity": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/continuity_production.ex"
+      },
+      "selectedNativePurchasingPoint": null,
+      "operativeFrame": null,
+      "actualAperture": null,
+      "actualTailPinning": null,
+      "precedingPocketing": null,
+      "actualPocketingContinuity": null,
+      "supportedFootingPair": null,
+      "firstHeld": "A signed AcquiredTail and matching positive successor purchase and receipt at the owner’s FOUR/FIVE"
+    },
+    "ROOMINGAndSurfacing": {
+      "phase": "fixed post and prepared references, acquired B succession held",
+      "who": "B on qualified own Traversaling and lawful successor",
+      "A": {
+        "source": "source-world.json#/fixed/post",
+        "from": [
+          3,
+          0,
+          -3
+        ],
+        "toward": [
+          3,
+          6,
+          -3
+        ],
+        "extent": 6,
+        "axis": [
+          0,
+          1,
+          0
+        ]
+      },
+      "B": {
+        "source": "source-world.json#/fixed/post",
+        "from": [
+          6,
+          2.0199999999999996,
+          0.3999999999999999
+        ],
+        "toward": [
+          6,
+          2.0199999999999996,
+          -5.6
+        ],
+        "extent": 6,
+        "axis": [
+          0,
+          0,
+          -1
+        ]
+      },
+      "preparedSurfacingReferences": {
+        "acquired": null,
+        "prepared_footings": [
+          {
+            "acquired": false,
+            "source": "snail-radial-arc-v1/12",
+            "station": 12,
+            "reference_point": [
+              0.6010407640085654,
+              -0.675,
+              0.6010407640085653
+            ]
+          },
+          {
+            "acquired": false,
+            "source": "snail-radial-arc-v1/24",
+            "station": 24,
+            "reference_point": [
+              5.204748896376251e-17,
+              -0.8,
+              0.85
+            ]
+          }
+        ],
+        "reference_frame": "SnailBody.reference_arc/0"
+      },
+      "footingSource": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_footings.ex"
+      },
+      "preparedHelicalStationDegrees": 45,
+      "preparedGallerySampleDegrees": 3.75,
+      "helicalSource": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/helical_next.ex"
+      },
+      "gallerySource": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex"
+      },
+      "gaugeSource": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/upstanding_regarding.ex"
+      },
+      "volumesSource": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/volumetric_standing.ex"
+      },
+      "acquiredEnteringYT": null,
+      "acquiredSucceedingYT": null,
+      "acquiredSignedOffsetDegrees": null,
+      "acquiredVerticalSpan": null,
+      "acquiredRoomingInterval": null,
+      "acquiredCoilingStation": null,
+      "acquiredGalleryAddress": null,
+      "acquiredFootingCourse": null,
+      "acquiredOAGSurfacing": null,
+      "firstHeld": "An incoming and succeeding supported, owner-bound Footing pair with registered YT, vertical and Pocketing succession through one lawful B RE-STEP"
+    },
+    "privateRegardAndConsequence": {
+      "phase": "TURN ZERO scoped Regard",
+      "who": "A offers the lesson, B independently offers only preliminary progress",
+      "source": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex"
+      },
+      "harborSource": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/directed_harbor.ex"
+      },
+      "restepSource": {
+        "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+        "path": "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex"
+      },
+      "authority": "authored mark range, named recipient and current invitation with recipient Return",
+      "coStewardedPhysicalReceipt": null,
+      "actualJointConsequence": null,
+      "firstHeld": "B’s voluntary, signed forward RE-STEP with current receiver assent, finite acquisition and the reciprocal retained receipt",
+      "evaluationing": "separate Human election",
+      "handMemo": null,
+      "deferredReadFirstHeld": "No evaluated undertaking result, Human-authored update, elected audience and native readback joined by the same ordinary source"
+    }
+  },
+  "csv": {
+    "source": {
+      "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+      "path": "lib/public_situation_machine_turn_zero/grounding/steering_account.ex"
+    },
+    "ordinarySteeringConsumer": {
+      "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+      "path": "lib/public_situation_machine_turn_zero_web/live/human_appliance_live.ex"
+    },
+    "downloadConsumer": {
+      "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+      "path": "lib/public_situation_machine_turn_zero_web/components/upstanding_view.ex"
+    },
+    "scope": "Direct owner-signed Steering snapshot and restore using the same synthetic A TURN ZERO identity and no Steering operation. Existing headers and exact row counts are public. The signed Return token and identifying row data stay private.",
+    "nativeSample": {
+      "schema": "groundward-steering/2",
+      "sample_headers": {
+        "EN-Furnishingmentings": {
+          "header": "\"schema\",\"bundle_id\",\"resource_id\",\"kind\",\"constitutional_locality\",\"source_ref\",\"source_revision\",\"sha256\",\"requires_id\",\"availability\",\"verification_ref\"",
+          "row_count": 71
+        },
+        "RE-Relationings": {
+          "header": "\"schema\",\"bundle_id\",\"relation_id\",\"operation_id\",\"from_id\",\"toward_id\",\"office\",\"appointment_ref\",\"frame_from\",\"frame_toward\",\"forward_ref\",\"inverse_ref\",\"view\",\"source_revision\",\"disposition\"",
+          "row_count": 2
+        },
+        "RE-Standings": {
+          "header": "\"schema\",\"bundle_id\",\"operation_id\",\"predecessor_id\",\"occasion_kind\",\"appointment_ref\",\"requirements_ref\",\"material_ref\",\"turn\",\"revision\",\"receipt_ref\",\"result_ref\",\"disposition\",\"refusal_ref\",\"return_ref\"",
+          "row_count": 1
+        }
+      },
+      "same_owner_restore": true,
+      "different_owner_restore_refused": true,
+      "represented_operation": {}
+    },
+    "lessonSurfacingExport": null,
+    "firstHeld": "An ordinary Consoling producer joining supported B Footing succession, selected FIVE, paired YT, native Rooming, actual Tail/Pocketing, reciprocal consequence and elected disclosure to the same owner-signed export"
+  }
+}
