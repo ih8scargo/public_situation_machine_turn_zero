@@ -372,3 +372,7 @@ The current bounded TURN ZERO Fashioning domain stays .436 u above the reliable 
 ### Bill XXII · Camera Standing THROUGHBY EIGHT
 
 Bearing ONE aligns with the neutral plane MISS from the native proxy Eye. Signed Gallery and ordinary renderer travel verify their own poses and exact Return. The missing source is the owner-bound Eye–Camera pose and travel on the same occurrence. **AT REST YELLOW.** [Camera Return](bill-xxii-fashion-eligible-line/camera/README.md) · [Plan and elevation](bill-xxii-fashion-eligible-line/camera/roundabout-plan-elevation.png) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-eight-bearings-camera/return.json)
+
+### Bill XXII · YT Issuing, Harbor Mouthing and NINTH
+
+The exact authored Road and the HERE→TWO chord each enter the upper FOUR at −45°, at distinct interior stations. The lower Wall and current Harbor Passage refuse. The native issuing locality and the appointed NINTH are recovered. The same-occurrence issuing section, finite Mouthing, assented receiver and Eye–Camera/Ray–Light registration remain held. **AT REST YELLOW.** [Forward Engineering Return](bill-xxii-fashion-eligible-line/upper-monitor/README.md) · [Labeled plate](bill-xxii-fashion-eligible-line/upper-monitor/upper-monitor-plan-elevation.png) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-yt-issuing-upper-monitor/return.json)
