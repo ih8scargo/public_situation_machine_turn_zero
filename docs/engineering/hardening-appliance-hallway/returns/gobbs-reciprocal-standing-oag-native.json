@@ -1,0 +1,64 @@
+{
+  "office": "Gobbs · Reciprocal Standing and OAG Surfacing",
+  "entry": {
+    "commit": "555fb6b1c9355971918e02181598cb0878b021e5",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-reciprocal-standing-oag-native.json"
+  },
+  "candidate": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-31",
+      "disposition": "continuing",
+      "account": "Existing Gauge Regarding and prepared Footing references retain distinct sources. Acquired OAG Surfacing holds."
+    },
+    {
+      "id": "AC-36",
+      "disposition": "unresolved",
+      "account": "Both prepared footings read without acquired support or a succeeding signed Footing pair."
+    },
+    {
+      "id": "AC-48",
+      "disposition": "continuing",
+      "account": "The shared lesson retains independent owner readbacks, prepared private Regard, recipient Return and existing grant refusals."
+    },
+    {
+      "id": "AC-52",
+      "disposition": "unresolved",
+      "account": "The exact HERE center and chart inverse read. An owner-bound endpoint pair for the straight SIX Return remains held."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "Scoped native PRETENDING reports actual shaft and CAGE non-contact with the actual acquisition refusal intact."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "The exact ordinary 39/20 lesson, owner-local NINTH Consoling, exact Return and stale, wrong-owner, unoffered, revoked, unsupported physical and forged offices refused. Pointer, touch and keyboard replayed signed seated Facing and PRETENDING in connected fixtures.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+      "check": "test/browser/gobbs_seated_wall_facing.mjs",
+      "covers": [
+        "AC-31",
+        "AC-36",
+        "AC-48",
+        "AC-52",
+        "AC-54"
+      ],
+      "encompassing": true,
+      "evidence": {
+        "commit": "343e2c59a430688125963f1149c1ea4fd299d747",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-reciprocal-standing-oag/ordinary-lesson.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual Tail PINNING, material reconciliation/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Fitted Needle/stock/CAGE, separate Tip/FIFTH/Toe, paired .01, two-Footing actual support and common sacral PITTONING remain held.",
+    "Retain current finite Wall, separate stock and Road/OAG refusals. Both Holding ZEROs, ZERO B occupancy, one COB and signed forward Cross guard with no new material admission remain."
+  ]
+}
