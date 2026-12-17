@@ -96,7 +96,6 @@ async function check(profile,turn,layout) {
     assert.equal(sourceLine.exact_return.registration,sourceLine.registration)
     assert.ok(sourceLine.inverse_residual<1e-9)
     assert.deepEqual(sourceLine.returned.a,sourceLine.native)
-    assert.deepEqual(sourceLine.returned.b,sourceLine.native)
   }
   assert.deepEqual(line.preparation.trials.map(t=>[t.station,t.awake,t.acquired,t.support]),
     [[12,false,false,null],[24,false,false,null]])

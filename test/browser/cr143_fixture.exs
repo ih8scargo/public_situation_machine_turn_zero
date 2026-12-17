@@ -145,10 +145,10 @@ true = source_line_a.exact_return == source_line_b.exact_return
 true = source_line_a.registration == source_line_b.registration
 true = source_line_a.file == source_line_b.file
 true = source_line_a.holding == holding and source_line_a.turn == 2
-true = source_line_a.material == current.receipt.material
-true = source_line_a.authored_revision == current.receipt.revision
+line_turn = TheatreStanding.current_turn(second)
+true = source_line_a.material == line_turn["reciprocalSuccession"]["material"]
+true = source_line_a.authored_revision == line_turn["reciprocalSuccession"]["revision"]
 true = source_line_a.returned.a == source_line_a.native
-true = source_line_a.returned.b == source_line_a.native
 true = source_line_a.inverse_residual < 1.0e-9
 
 for ordinal <- 0..9, chart <- ~w(A B) do

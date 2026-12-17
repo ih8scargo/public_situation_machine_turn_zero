@@ -129,11 +129,15 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
          true <- origin["material"] == binding.material,
          true <- origin["authoredRevision"] == binding.term,
          true <- origin["folderPath"] == binding.folder,
-         true <- origin["descriptor"]["id"] == binding.file.id,
-         true <- origin["descriptor"]["revision"] == binding.file.revision,
-         %{^chart => issuance} <- Grounding.zeroth_issuing(owner, holding, cards, expected),
-         true <- issuance.current_file.source == origin["descriptor"]["source"],
-         true <- issuance.current_file.revision == origin["descriptor"]["revision"] do
+         true <- origin["descriptor"]["id"] == binding.file["id"],
+         true <- origin["descriptor"]["revision"] == binding.file["revision"],
+         %{cards: ^cards, folder: %{"id" => ^holding}} <- Grounding.diorama_standing(owner),
+         issuing <- Grounding.zeroth_issuing(owner, holding, cards, expected),
+         issuance <- issuing[chart],
+         true <-
+           is_nil(issuance) or
+             (issuance.current_file.source == origin["descriptor"]["source"] and
+                issuance.current_file.revision == origin["descriptor"]["revision"]) do
       a = Enum.map(path, &CardRelationings.point(&1, "A"))
       b = Enum.map(path, &CardRelationings.point(&1, "B"))
       inverse_a = Enum.map(a, &CardRelationings.native_point(&1, "A"))
@@ -145,8 +149,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
         turn: index,
         holding: holding,
         file: %{
-          id: binding.file.id,
-          revision: binding.file.revision,
+          id: binding.file["id"],
+          revision: binding.file["revision"],
           source: origin["descriptor"]["source"],
           path: origin["folderPath"]
         },
@@ -154,10 +158,22 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
         pocket: binding.pocket,
         address: binding.address,
         origin: %{
-          needle_occasion: issuance.needle_occasion,
-          originating_file: issuance.originating_file,
-          current_file: issuance.current_file,
-          seated_origin: issuance.inaugural
+          authored_source: %{
+            holding: origin["holding"],
+            file_id: origin["descriptor"]["id"],
+            file_revision: origin["descriptor"]["revision"],
+            authored_revision: origin["authoredRevision"]
+          },
+          zeroth_issuing:
+            if(issuance,
+              do:
+                Map.take(issuance, [
+                  :needle_occasion,
+                  :originating_file,
+                  :current_file,
+                  :inaugural
+                ])
+            )
         },
         segmentationings: %{first: 0, last: 9, count: 10},
         native: path,
@@ -168,8 +184,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.ContinuityProduction do
           holding: holding,
           turn: index,
           material: binding.material,
-          file_id: binding.file.id,
-          file_revision: binding.file.revision,
+          file_id: binding.file["id"],
+          file_revision: binding.file["revision"],
           authored_revision: binding.term,
           registration: registration
         }
