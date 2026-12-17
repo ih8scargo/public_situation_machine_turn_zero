@@ -346,4 +346,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ### Earline · JANUSITE and Prepositioning independent Inspectioning
 
-[Receiving Return](earline-janusite/receiving.md) · [Interim Return](earline-janusite/interim.md) · [Authority extract](earline-janusite/authority.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-janusite/entry.json)
+[Receiving Return](earline-janusite/receiving.md) · [Interim Return](earline-janusite/interim.md) · [Verified independent Return](earline-janusite/README.md) · [Signed and ordinary verification](earline-janusite/verification.json) · [Authority extract](earline-janusite/authority.md) · [Formal PRINT](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/d8331e06a22aa2f29f00e13220d677a6d7b73616/docs/correspondencing/conjoint-janusite-infrastructure-recursioning-harmonic-resolutioning-three-pack-2026-12-17.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-janusite/entry.json)

@@ -1,0 +1,721 @@
+{
+  "profile": "Documentation-only Earline branch. Separate read-only source inspection and isolated synthetic runtime.",
+  "humanAuthority": {
+    "handDelivery": "authority.md",
+    "formalPrint": {
+      "commit": "d8331e06a22aa2f29f00e13220d677a6d7b73616",
+      "path": "docs/correspondencing/conjoint-janusite-infrastructure-recursioning-harmonic-resolutioning-three-pack-2026-12-17.md",
+      "sha256": "c1d427bff849b3d3c662c389e4264f88a94781412a743da4223bfb623fe4d904"
+    },
+    "hallwayStanding": "6ca2df7fbd9a768a1fa499ec1f964efea0fcc6f1"
+  },
+  "executable": "1a0eca0cc3580cc8e2ba0fd3c5338daa4fea0dc8",
+  "publishedReceivingIssue": 7820857105,
+  "publishedInterimIssue": 7820902152,
+  "invariants": {
+    "preflightDependencies": 139,
+    "localInheritedConformity": "passed through Eighteenth",
+    "operativeSourceChangesInEarlineRound": 0
+  },
+  "focusedMix": {
+    "tests": 36,
+    "failures": 0,
+    "seed": 426002,
+    "modules": [
+      "AtRestRestep",
+      "EmbodiedRegarding",
+      "HeadTailRegistration",
+      "ResoundingReadiness",
+      "ReciprocalRegistration",
+      "ClaspedPassage",
+      "HelicalNext",
+      "SensoryRegarding",
+      "JanusiteInheritance",
+      "GobbsRetainedFifth"
+    ]
+  },
+  "signedIndependent": {
+    "bar": {
+      "pivot": [
+        3.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      "mounting": null
+    },
+    "prepared_atlas_replay": {
+      "floor": {
+        "width": 0.1200000000000001,
+        "bore": 0.2,
+        "axial_interval": [
+          0.12,
+          0.16
+        ],
+        "inverse_residual": 4.652682298944613e-16
+      },
+      "endpoint_locks": [
+        {
+          "lock": "from",
+          "degrees": 18.0,
+          "station": 2,
+          "held": [
+            3.0,
+            2.4,
+            -3.0
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "lock": "from",
+          "degrees": 18.0,
+          "station": 2,
+          "held": [
+            6.0,
+            2.0199999999999996,
+            -2.0
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "lock": "toward",
+          "degrees": 18.0,
+          "station": 2,
+          "held": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "lock": "toward",
+          "degrees": 18.0,
+          "station": 2,
+          "held": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "axis": [
+            1.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "transverse_bar_axes": {
+        "ACROSS": "free",
+        "OUT": "held",
+        "UP": "held"
+      }
+    },
+    "executable": "1a0eca0cc3580cc8e2ba0fd3c5338daa4fea0dc8",
+    "acquired_fixture": {
+      "courses": {
+        "reverse": [
+          {
+            "pair": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ]
+            ],
+            "turn": 2
+          },
+          {
+            "pair": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                3.0,
+                2.4,
+                -3.0
+              ]
+            ],
+            "turn": 1
+          }
+        ],
+        "forward": [
+          {
+            "pair": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "turn": 1
+          },
+          {
+            "pair": [
+              [
+                3.0,
+                2.4,
+                -3.0
+              ],
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ]
+            ],
+            "turn": 2
+          }
+        ],
+        "reciprocal": [
+          {
+            "pair": [
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "turn": 1
+          },
+          {
+            "pair": [
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ],
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ]
+            ],
+            "turn": 2
+          }
+        ],
+        "reverse_reciprocal": [
+          {
+            "pair": [
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ]
+            ],
+            "turn": 2
+          },
+          {
+            "pair": [
+              [
+                8.498361316135508,
+                4.06411380411087,
+                -1.23
+              ],
+              [
+                6.0,
+                2.0199999999999996,
+                -2.0
+              ]
+            ],
+            "turn": 1
+          }
+        ]
+      },
+      "turns": [
+        1,
+        2
+      ],
+      "chart_roundtrip_u": 0.0,
+      "retained_tail_a": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "retained_tail_b": [
+        8.498361316135508,
+        4.06411380411087,
+        -1.23
+      ],
+      "retained_opening": 1,
+      "phase_guard": "30-degree prospect preserved first TURN. A/B rereference and Return preserved full two-TURN history.",
+      "scope": "Two ordinary synthetic surface_open captures. Four analytical views using the native signed map and reversed order. Both source-bound native A/B RE-REFERENCING and Return separately exercised."
+    },
+    "angular_control_degrees": {
+      "reversed": {
+        "A": -90.0,
+        "B": -90.0
+      },
+      "forward": {
+        "A": 90.0,
+        "B": 90.0
+      },
+      "axial": null
+    },
+    "sleeve_control": {
+      "position": "through",
+      "inverse": 0.0,
+      "from": [
+        0,
+        0,
+        -1
+      ],
+      "interval": "through",
+      "toward": [
+        0,
+        0,
+        3
+      ],
+      "hit": {
+        "signed": 4.0,
+        "parameter": 0.25,
+        "point": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.5
+        ]
+      },
+      "near_edge": false
+    },
+    "pittoning_control": {
+      "length": 6.0,
+      "supported_pivot": null,
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ends": [
+        [
+          -3.0,
+          0.0,
+          0.0
+        ],
+        [
+          3.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "scope": "Perpendicular synthetic finite section test. Separate from the appointed SIX Return."
+    },
+    "coiling": {
+      "prepared": {
+        "count": 17,
+        "source": "HelicalNext.reference/0 · fixed Eye TWO",
+        "indices": [
+          0,
+          16
+        ],
+        "final_native_sample": 96,
+        "first_native_sample": 96,
+        "prepared_levels": [
+          0,
+          2
+        ],
+        "step_samples": -12
+      },
+      "source": "docs/architecture/inspectioning/one-working-machine/operating-witness.json#/assembly/coil",
+      "step": {
+        "up": [
+          0.0,
+          0.125,
+          5.551115123125783e-17
+        ],
+        "degrees": 45
+      },
+      "pitch_a": [
+        0.0,
+        1,
+        4.440892098500626e-16
+      ],
+      "mounted_wheel": null
+    },
+    "tone_control": {
+      "deterministic_comparison": {
+        "available": 3,
+        "chord": 6,
+        "developed": 9,
+        "eligible": true,
+        "endpoint": 293.3333333333333,
+        "entered": 3,
+        "hz": 440,
+        "level": 0.1,
+        "ratio": 0.6666666666666666,
+        "secure": null
+      },
+      "refashion_hz": 469.3333333333333,
+      "zero_eligible": false,
+      "out_of_bounds": null,
+      "low_endpoint_refused": true,
+      "unelected_score_refused": true,
+      "scope": "Synthetic comparison and score compilation only."
+    },
+    "missing_bilateral_eighth_refused": true,
+    "clasped_plane_center_and_extent": {
+      "center": [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      "extent": 4
+    }
+  },
+  "connectedOrdinary": {
+    "camera": [
+      {
+        "layout": "pointer",
+        "anonymousAperture": true,
+        "permissionExplicit": true,
+        "deniedAndLateCanceled": true,
+        "heldFrameCleared": true,
+        "noCameraEvents": true,
+        "sameCOB": true,
+        "preparedHalves": 2,
+        "duplicateTouchRefused": true,
+        "previewReceipt": null
+      },
+      {
+        "layout": "touch",
+        "anonymousAperture": true,
+        "permissionExplicit": true,
+        "deniedAndLateCanceled": true,
+        "heldFrameCleared": true,
+        "noCameraEvents": true,
+        "sameCOB": true,
+        "preparedHalves": 2,
+        "duplicateTouchRefused": true,
+        "previewReceipt": null
+      },
+      {
+        "layout": "keyboard",
+        "anonymousAperture": true,
+        "permissionExplicit": true,
+        "deniedAndLateCanceled": true,
+        "heldFrameCleared": true,
+        "noCameraEvents": true,
+        "sameCOB": true,
+        "preparedHalves": 2,
+        "duplicateTouchRefused": true,
+        "previewReceipt": null
+      }
+    ],
+    "succession": [
+      {
+        "viewport": [
+          1280,
+          920
+        ],
+        "sameDocument": true,
+        "oneAperture": true,
+        "oneEditor": true,
+        "canceledSwirl": true,
+        "nativeRegistration": "G17",
+        "gaugeReturn": true,
+        "reciprocalReturn": true,
+        "signedSave": true,
+        "reconnectSameReceipt": true
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "sameDocument": true,
+        "oneAperture": true,
+        "oneEditor": true,
+        "canceledSwirl": true,
+        "nativeRegistration": "G17",
+        "gaugeReturn": true,
+        "reciprocalReturn": true,
+        "signedSave": true,
+        "reconnectSameReceipt": true
+      },
+      {
+        "viewport": [
+          844,
+          390
+        ],
+        "sameDocument": true,
+        "oneAperture": true,
+        "oneEditor": true,
+        "canceledSwirl": true,
+        "nativeRegistration": "G17",
+        "gaugeReturn": true,
+        "reciprocalReturn": true,
+        "signedSave": true,
+        "reconnectSameReceipt": true
+      }
+    ],
+    "authoredTeacherMarks": [
+      1,
+      39
+    ],
+    "authoredStudentMarks": [
+      1,
+      20
+    ],
+    "ordinaryGrant": {
+      "offeredMarks": [
+        1,
+        39
+      ],
+      "surface": "ordinary NINTH LiveView",
+      "receiverOwnChart": "B",
+      "unauthorisedOwnerRefused": true,
+      "sectionRefused": true,
+      "stalePreviewRefused": true,
+      "recipientReturn": true,
+      "noReceipt": true
+    },
+    "nativeScopeRefusalsAndControls": {
+      "included_section_refuses_at_saved_turn_zero": true,
+      "receipt_requires_a_registered_section": true,
+      "sender_and_uninvited_owner_refused": true,
+      "out_of_bounds_marks_refused": true,
+      "wrong_response_guard_refused": true,
+      "duplicate_response_refused": true,
+      "recipient_return_then_new_offer": true,
+      "recipient_decline": true,
+      "withdrawal_refused_replay": true,
+      "reselected_occasion_refused_old_grant": true,
+      "independent_progress_requires_b_election": true,
+      "private_contents_excluded": true,
+      "independent_sources_and_receivers_unchanged": true,
+      "unelected_prepare_and_hail_refused": true,
+      "forged_consequence_evaluation_and_memo_refused": true
+    },
+    "browserRehearsalWithVisibleStart": [
+      {
+        "layout": "desktop",
+        "cases": {
+          "cancel": {
+            "start_in_canvas": true,
+            "start_in_viewport": true,
+            "samples_sent": [],
+            "rehearsal_step": 1,
+            "refused": false
+          },
+          "short": {
+            "start_in_canvas": true,
+            "start_in_viewport": true,
+            "samples_sent": [
+              26
+            ],
+            "rehearsal_step": 1,
+            "refused": true
+          },
+          "long": {
+            "start_in_canvas": true,
+            "start_in_viewport": true,
+            "samples_sent": [
+              26
+            ],
+            "rehearsal_step": 2,
+            "refused": false
+          }
+        },
+        "turn_unchanged": true
+      },
+      {
+        "layout": "touch",
+        "cases": {
+          "cancel": {
+            "start_in_canvas": true,
+            "start_in_viewport": true,
+            "samples_sent": [],
+            "rehearsal_step": 1,
+            "refused": false
+          },
+          "short": {
+            "start_in_canvas": true,
+            "start_in_viewport": true,
+            "samples_sent": [
+              26
+            ],
+            "rehearsal_step": 1,
+            "refused": true
+          },
+          "long": {
+            "start_in_canvas": true,
+            "start_in_viewport": true,
+            "samples_sent": [
+              26
+            ],
+            "rehearsal_step": 2,
+            "refused": false
+          }
+        },
+        "turn_unchanged": true
+      }
+    ],
+    "outOfViewportWitness": {
+      "layout": "touch",
+      "cases": {
+        "cancel": {
+          "start_in_canvas": false,
+          "start_in_viewport": false,
+          "samples_sent": [],
+          "rehearsal_step": 1,
+          "refused": false
+        },
+        "short": {
+          "start_in_canvas": false,
+          "start_in_viewport": false,
+          "samples_sent": [],
+          "rehearsal_step": 1,
+          "refused": false
+        },
+        "long": {
+          "start_in_canvas": false,
+          "start_in_viewport": false,
+          "samples_sent": [],
+          "rehearsal_step": 1,
+          "refused": false
+        }
+      },
+      "turn_unchanged": true
+    },
+    "nativeFirstTurn": [
+      {
+        "layout": "pointer",
+        "phase": [
+          "rest",
+          "seated",
+          "within",
+          "rooming",
+          "confirmed"
+        ],
+        "short": {
+          "samples": 32,
+          "windingPi": 0.7517457405560927,
+          "refused": true
+        },
+        "dense": {
+          "samples": 32,
+          "windingPi": 1.7517457405560921,
+          "admitted": true
+        },
+        "innerRadiusRefused": false,
+        "cancelledNoDispatch": true,
+        "staleRefused": true,
+        "wrongDoorRefused": true,
+        "outsideAddressRefused": true,
+        "missingLockRefused": true,
+        "usedLockRefused": true,
+        "materialSweepWithoutLockRefused": true,
+        "sameCOB": true,
+        "turn": 0,
+        "locativeConfirmation": true,
+        "materialReceipt": null
+      },
+      {
+        "layout": "touch",
+        "phase": [
+          "rest",
+          "seated",
+          "within",
+          "rooming",
+          "confirmed"
+        ],
+        "short": {
+          "samples": 32,
+          "windingPi": 0.7517457405560927,
+          "refused": true
+        },
+        "dense": {
+          "samples": 93,
+          "windingPi": 1.7517457405560928,
+          "admitted": true
+        },
+        "innerRadiusRefused": true,
+        "cancelledNoDispatch": true,
+        "staleRefused": true,
+        "wrongDoorRefused": true,
+        "outsideAddressRefused": true,
+        "missingLockRefused": true,
+        "usedLockRefused": true,
+        "materialSweepWithoutLockRefused": true,
+        "sameCOB": true,
+        "turn": 0,
+        "locativeConfirmation": true,
+        "materialReceipt": null
+      },
+      {
+        "layout": "keyboard",
+        "phase": [
+          "rest",
+          "seated",
+          "within",
+          "rooming",
+          "confirmed"
+        ],
+        "short": {
+          "samples": 32,
+          "windingPi": 0.7517456809340809,
+          "refused": true
+        },
+        "dense": {
+          "samples": 32,
+          "windingPi": 1.751745680934081,
+          "admitted": true
+        },
+        "innerRadiusRefused": false,
+        "cancelledNoDispatch": true,
+        "staleRefused": true,
+        "wrongDoorRefused": true,
+        "outsideAddressRefused": true,
+        "missingLockRefused": true,
+        "usedLockRefused": true,
+        "materialSweepWithoutLockRefused": true,
+        "sameCOB": true,
+        "turn": 0,
+        "locativeConfirmation": true,
+        "materialReceipt": null
+      }
+    ]
+  },
+  "qualificationsHeld": [
+    "Installed Rod, Back Wall–Sleeve join and loaded supporting PITTONING",
+    "Original installed signed Screen offset and mounted conjoint Ray/Light WIDTH",
+    "Signed acquired YT, fitted support, Little ROUNDING Footings, OAG and reciprocal EIGHTH",
+    "Conjoint operative lock and two freedoms, full acquired RE-STEPPING four-course readback",
+    "FOUR-gerund numerical composition and exact operative TWO–FIVE–SEVEN hinge/Tone"
+  ]
+}
