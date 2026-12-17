@@ -1,0 +1,97 @@
+{
+  "executable": {
+    "commit": "dbb0fcf4749cfe04b3c78d20929ade36c60709e1",
+    "profile": "constitutional-succession"
+  },
+  "nativeReturn": "a5d0e275c7abf5654ca77f34a7a7527d24f56cc4",
+  "mix": {
+    "command": "mix precommit --timeout 240000",
+    "tests": 691,
+    "failures": 0,
+    "skipped": 1
+  },
+  "focusedGeometry": {
+    "check": "test/public_situation_machine_turn_zero/architecture/at_rest_aperture_facing_test.exs",
+    "tests": 7,
+    "failures": 0,
+    "pivots": [
+      -45,
+      0,
+      45
+    ],
+    "signedViews": [
+      "A",
+      "B"
+    ],
+    "negativePivot": {
+      "prospectiveUpperUV": [
+        0.949166667,
+        0.187383297
+      ],
+      "authoredUpperUV": [
+        0.610988434,
+        0.532868727
+      ],
+      "authoredDevelopedStation": 0.694902739,
+      "authoredSignedUpToSavedTwo": -0.977180362
+    },
+    "adverse": [
+      "neutral width",
+      "positive-pivot interval",
+      "shared edge",
+      "reverse direction"
+    ],
+    "lowerWallThroughAlong": null,
+    "materialAdmission": null
+  },
+  "ordinary": {
+    "layouts": [
+      "pointer",
+      "touch",
+      "keyboard"
+    ],
+    "exactRenderedPoseReturn": true,
+    "foreignSessionCameraBasisRefused": true,
+    "signedBReturn": true,
+    "historicalHailingBeforeSavedTwo": "passed",
+    "privateGalleryAndTwoSeams": "passed",
+    "finiteRoadFootingsAndGauge": "passed",
+    "acquiredGauge": [
+      {
+        "direction": "forward",
+        "displacement": 3.125e-05,
+        "turn": 1,
+        "phase": 0,
+        "stationArrival": null,
+        "exactReturn": true
+      },
+      {
+        "direction": "reverse",
+        "displacement": -3.1250000000149214e-05,
+        "turn": 1,
+        "phase": 0,
+        "stationArrival": null,
+        "exactReturn": true
+      }
+    ]
+  },
+  "postflight": {
+    "result": "passed through Eighteenth conformity",
+    "readback": "a5d0e275c7abf5654ca77f34a7a7527d24f56cc4"
+  },
+  "hostedInvariants": {
+    "result": "passed",
+    "head": "a5d0e275c7abf5654ca77f34a7a7527d24f56cc4",
+    "run": "https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/50117439732"
+  },
+  "independent": {
+    "billSignedUpperAndHarbor": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/44281b1af0d7cde70a4165ae08ffe1325bb626d1/docs/engineering/hardening-appliance-hallway/bill-xxii-fashion-eligible-line/upper-monitor/README.md",
+    "earlineReplayAtPredecessor": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b4b2c07984b497d9c1e949748a4f402ac427ae59/docs/engineering/hardening-appliance-hallway/earline-yt-issuing-monitor-camera/README.md",
+    "newExactCandidateReplay": "open"
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual Tail PINNING, material reconciliation/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Fitted Needle/stock/CAGE, separate Tip/FIFTH/Toe, paired .01, two-Footing actual support and common sacral PITTONING remain held.",
+    "Retain current finite Wall, separate stock and Road/OAG refusals. Both Holding ZEROs, ZERO B occupancy, one COB and signed forward Cross guard with no new material admission remain."
+  ]
+}
