@@ -1,0 +1,72 @@
+{
+  "authority": "7faea5ecf1566359cd9c955f3057ced501a27303",
+  "invariants": {
+    "revision": "constitutional-invariants/2026-12-12.1",
+    "commit": "aa906db307f940026a2a75691b648106c361bcc5",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "identities": 145,
+    "closedDependencies": 137
+  },
+  "candidate": "565d64be2e699bcabfa3d45273df66319c6fe0a4",
+  "gobbsReturn": "95e9d8b3005470d83d47439a755f8c9231eb26df",
+  "exactBuild": "41aaa6056e8c38e19f3e10237a4a21f93cc99d3a",
+  "verified": {
+    "fullExUnit": {"tests": 681, "failed": 0, "skipped": 1},
+    "javascript": {"tests": 305, "failed": 0},
+    "archiveCompatibility": 15,
+    "historicalInvariantsPostflight": "passed",
+    "cornerReturn": true,
+    "connectedCornerConsumer": true,
+    "currentCabBrowser": true,
+    "currentRestart": true,
+    "ordinaryGaugeAcrossRestart": true,
+    "archiveSteeringBytes": true,
+    "finiteMatrixRows": 48
+  },
+  "positiveQualifications": [
+    {
+      "relation": "FOUR individually addressed ordinary Regarding paths through the registered Crossing",
+      "status": "IMPLEMENTED scoped",
+      "scope": "A and B coordinate charts, four signed corner selections, shared chart-local OVER ACROSS Bearing target, A/B distinct diagonals, exact inverse and Return, stale/invalid receiver and corner refusal",
+      "evidence": "95e9d8b3 verification.json#/verified/cornerReturn, #/cornerRegarding",
+      "downstream": "ordinary chart-local Regarding by selected source corner"
+    },
+    {
+      "relation": "Treadmill fixed-step BANK comparison",
+      "status": "IMPLEMENTED scoped",
+      "scope": "Connected companion cab consumes fixed-step callback in named detached BANK section, ordered forward/reverse crossing, scrub refusal, replay after reload, exact cab/focus Return, archived Steering preserved",
+      "evidence": "95e9d8b3 verification.json#/verified/currentCabBrowser, #/cab",
+      "downstream": "deterministic local cab comparison"
+    },
+    {
+      "relation": "Human-appointed Wall-centered prepared comparison",
+      "status": "IMPLEMENTED scoped",
+      "scope": "Authenticated same-Needle File exposes prepared R59 Wall basis and ordered THROUGHBY segment. Three points yield signed distances +.5, 0, -1. UV center is (.5,.5), shifted miss is (1.0625,.5)",
+      "evidence": "95e9d8b3 verification.json#/furnishingWall",
+      "downstream": "prepared finite Wall interrogation"
+    },
+    {
+      "relation": "Historical inherited finite matrix and source archive",
+      "status": "RECOVERED scoped",
+      "scope": "48 source rows retained and compared, 15 archive compatibility cases passed, Steering source bytes unchanged",
+      "evidence": "95e9d8b3 verification.json#/verified/finiteMatrix, #/verified/archiveSteeringBytes"
+    }
+  ],
+  "retained": [
+    "Needle fitted contact and fitted issuing face remain nil",
+    "Actual entrance, through-section, departure and terminal FIFTH purchase remain nil",
+    "Tip .01 patch and developed .01 Traversaling subarc retain separate provenance and remain nil",
+    "Material FOUR, folded SIDE-SIDE Face and finite SECOND YT remain nil",
+    "Retained Road centerline ends at t=1 and both finite ribbon edges miss",
+    "Prepared/filed Bar fraction .2 has carried fraction 0",
+    "Independent B material depth, B Table election and completed event with elected Tone remain held",
+    "Ordinary Gauge station binding remains nil despite independently connected/detached BANK workshop evidence",
+    "Mounted registration, physical support, loaded passage, Human Gate, acceptance and release remain held"
+  ],
+  "regressions": [],
+  "unverified": [
+    "Independent fresh browser restart and exact Return performed by Earline on Gobbs final checkpoint",
+    "Authenticated Cage issuance and stitched Toe in the typed same-source finite occurrence",
+    "Occupied and mounted fitment or physical load"
+  ]
+}

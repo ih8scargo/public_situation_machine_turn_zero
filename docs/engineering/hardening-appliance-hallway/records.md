@@ -294,3 +294,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-atlas-native/return.json)
 - [Constitutional Invariants continuity and fitmenting audit](earline-inheritance-audit/README.md)
 - [Constitutional Invariants continuity and fitmenting audit](earline-inheritance-audit/README.md)
+- [Positive qualification and inheritance Return](earline-positive-inheritance/README.md)
