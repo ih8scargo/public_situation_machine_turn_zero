@@ -1,0 +1,59 @@
+{
+  "office": "Gobbs · Embodied First TURN through the existing signed gestures",
+  "entry": {
+    "commit": "06bbf6762691cb4624024be603ce6c83b9d4e7a9",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-embodied-first-turn-native.json"
+  },
+  "candidate": "1a0eca0cc3580cc8e2ba0fd3c5338daa4fea0dc8",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-03",
+      "disposition": "continuing",
+      "account": "The finite Door, prepared Pocketing, locative Cross LOCK and confirmation follow separate choices and qualified phase order."
+    },
+    {
+      "id": "AC-12",
+      "disposition": "continuing",
+      "account": "The 270-event connected touch Swirl preserves its winding within the existing sample limit. Short signed Swirl, cancellation, closest approach and stale-receiver controls keep native scope."
+    },
+    {
+      "id": "AC-16",
+      "disposition": "continuing",
+      "account": "Absent and replayed LOCK and attempted material sweeps refused. Every entry keeps signed face and distinct directed material release."
+    },
+    {
+      "id": "AC-54",
+      "disposition": "continuing",
+      "account": "The three connected layouts confirm ROOMING 1 and Pocketing 1 with the same COB. The standard first authored File and edit still work, with a distinct material receipt."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Connected desktop, mobile touch and reduced-motion keyboard reproduce the short refusal, dense touch repair, prepared ROOMING 1/Pocketing 1, same-COB native guards and standard first authored edit, plus the private 39/20 lesson.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "1a0eca0cc3580cc8e2ba0fd3c5338daa4fea0dc8",
+      "check": "test/browser/gobbs_first_turn.mjs",
+      "covers": [
+        "AC-03",
+        "AC-12",
+        "AC-16",
+        "AC-54"
+      ],
+      "encompassing": true,
+      "evidence": {
+        "commit": "8443581d8b1e9d871429b451fe628ad38dd58089",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-embodied-first-turn/verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual Tail PINNING, material reconciliation/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Fitted Needle/stock/CAGE, separate Tip/FIFTH/Toe, paired .01, two-Footing actual support and common sacral PITTONING remain held.",
+    "Retain current finite Wall, separate stock and Road/OAG refusals. Both Holding ZEROs, ZERO B occupancy, one COB and signed forward Cross guard with no new material admission remain.",
+    "Public capture, production changes and new anonymous write authority are held. Distinct elections and owner-local custody govern both PUFFINGs, POOFING and every RE-STEP."
+  ]
+}
