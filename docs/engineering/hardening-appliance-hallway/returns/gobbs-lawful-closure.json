@@ -1,0 +1,75 @@
+{
+  "entry": {
+    "commit": "5134cd9aed5e8c96a19e19afd49336a10396d570",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-lawful-closure.json"
+  },
+  "candidate": "ce68351f79b39af168b4ad3a3c661dbe51ba1d43",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Both Footing courses and carrier orders retained prepared comparisons, finite entry refusal and exact Return."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "unresolved",
+      "account": "The signed Table and existing prospective rim read through TAMPING. The ordinary UP BY or OUT BY section, same-Needle SECOND YT and committed Tone remain held."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The filed Harbor observation and original authority continue with the exact connected Return and bounded comparative scope."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "ce68351f79b39af168b4ad3a3c661dbe51ba1d43",
+      "check": "test/browser/cr143.mjs",
+      "evidence": {
+        "commit": "624df35bda7629c8f8bd68f2784853dd8e42f154",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-lawful-closure/verification.json"
+      },
+      "covers": [
+        "AC-01",
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "account": "The ordinary and connected TAMPING comparisons passed in three layouts. The exact signed keyboard Return matched on a fresh server."
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "ce68351f79b39af168b4ad3a3c661dbe51ba1d43",
+      "check": "test/browser/cr143_framing.mjs",
+      "evidence": {
+        "commit": "624df35bda7629c8f8bd68f2784853dd8e42f154",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-lawful-closure/verification.json"
+      },
+      "covers": [
+        "AC-01"
+      ],
+      "encompassing": false,
+      "account": "Both Footing courses and both carrier orders in three layouts, with adverse finite entry and Return controls."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held"
+  ]
+}
