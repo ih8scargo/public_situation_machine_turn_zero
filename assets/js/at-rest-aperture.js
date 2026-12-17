@@ -3374,6 +3374,15 @@ class Aperture {
         : acquired ? `COMMON ONWARD · RE-CLASPED at TURN ${acquired.turn} · ${acquired.pocket}`
         : restep?.prepared ? "Prospective standing · elect the Projectioning Cross when ready."
         : ""
+      if (restep?.seventh_staging) {
+        const {prepared, filed, carried_fraction: carried} = restep.seventh_staging
+        const phases = [
+          prepared && `Prepared SEVENTH fraction ${prepared.fraction}`,
+          filed && `Filed Bar fraction ${filed.fraction}`,
+          `Carried SEVENTH fraction ${carried}`
+        ].filter(Boolean)
+        standing.textContent = [standing.textContent, ...phases].filter(Boolean).join(" · ")
+      }
     }
     const localSource = this.element("understage-source")
     if (localSource) {

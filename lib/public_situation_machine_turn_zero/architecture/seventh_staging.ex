@@ -2,7 +2,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhStaging do
   @moduledoc "The signed TOWARD election of the existing Transverse Bar in the ordinary Card Motor."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AcquiredTail,
     AnchoredProjectioning,
+    AtRestStorybooking,
     Bearingings,
     ClaspedSections,
     CollarRegistration,
@@ -125,6 +127,76 @@ defmodule PublicSituationMachineTurnZero.Architecture.SeventhStaging do
   def acquired(cards) do
     turn = TraversalingPurchase.current(TraversalingPurchase.course(cards))
     turn && turn["seventhStaging"]
+  end
+
+  @doc "Read an elected Bar occasion and a filed one beside the actual carried SEVENTH."
+  def observation(cards, holding) when is_binary(holding) do
+    with %{"ship" => ^holding, "index" => index, "preceding" => previous} = turn <-
+           TraversalingPurchase.current(TraversalingPurchase.course(cards)),
+         true <- AcquiredTail.valid?(cards, turn),
+         %{carried: carried} <- AtRestStorybooking.phase(turn) do
+      prepared = staged_event(cards, pending(cards, id(current(cards))))
+      filed = filed_event(cards, turn, previous, holding)
+
+      if prepared || filed do
+        %{
+          turn: index,
+          carried_fraction: carried,
+          prepared: selected_measure(prepared),
+          filed: selected_measure(filed)
+        }
+      end
+    else
+      _ -> nil
+    end
+  end
+
+  def observation(_, _), do: nil
+
+  defp filed_event(
+         cards,
+         %{"index" => index, "seventhStaging" => filed} = turn,
+         previous,
+         holding
+       ) do
+    material = get_in(turn, ~w(reciprocalSuccession material))
+
+    with %{"id" => ^material, "occasion" => occasion} <- cards["piece"],
+         %{"turn" => ^index, "staged" => %{"inherited" => inherited} = stage} <- filed,
+         %{"turn" => ^previous, "holding" => ^holding} <- inherited,
+         %{
+           "side" => "A",
+           "operation" => "surface_open",
+           "reading" => %{"index" => ^index, "material" => ^material, "seventhStaging" => ^filed}
+         } <- event(cards, occasion) do
+      staged_event(cards, stage)
+    else
+      _ -> nil
+    end
+  end
+
+  defp filed_event(_, _, _, _), do: nil
+
+  defp staged_event(cards, %{"occasion" => occasion} = stage) do
+    case event(cards, occasion) do
+      %{"side" => "A", "operation" => "stage_seventh", "reading" => ^stage} -> stage
+      _ -> nil
+    end
+  end
+
+  defp staged_event(_, _), do: nil
+
+  defp event(%{"sequence" => sequence, "events" => events}, occasion)
+       when is_integer(occasion) and occasion > 0 and occasion <= sequence do
+    Enum.at(events, sequence - occasion)
+  end
+
+  defp event(_, _), do: nil
+
+  defp selected_measure(nil), do: nil
+
+  defp selected_measure(stage) do
+    %{occasion: stage["occasion"], station: stage["station"], fraction: stage["fraction"]}
   end
 
   defp pending(cards, elected) when is_binary(elected) do

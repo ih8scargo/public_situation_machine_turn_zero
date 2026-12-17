@@ -13,6 +13,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
     OperativeStringing,
     InauguralComingAboard,
     RetainedFifth,
+    SeventhStaging,
     TerminalBearinging,
     TwoZeroLocalities,
     TheatreStanding
@@ -156,7 +157,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
           {nil, nil}
       end
 
-    %{
+    reading = %{
       prepared: prepared,
       token: token,
       pending_buttoning: if(token && local, do: local.pending),
@@ -188,6 +189,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRestep do
         ),
       isolated: synthetic?()
     }
+
+    if seventh = SeventhStaging.observation(cards, holding),
+      do: Map.put(reading, :seventh_staging, seventh),
+      else: reading
   end
 
   @doc "Regards a signed existing Road and Head/Tail in a disposable interpolation reading."

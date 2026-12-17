@@ -219,6 +219,12 @@ async function check(profile,turn,layout) {
     assert.ok(table.screen.readable.parameter > 0)
     assert.equal(table.screen.readable.inside,false)
     assert.ok(table.screen.apertures.every(hit=>hit.parameter>0&&!hit.inside))
+    const ordinaryTable = table.ordinary
+    assert.equal(ordinaryTable.turn,signed.turn)
+    assert.equal(ordinaryTable.locality,"ROOMING/01")
+    assert.notDeepEqual(ordinaryTable.filed_pivot,table.from)
+    assert.deepEqual(ordinaryTable.prospective.pivot,ordinaryTable.filed_pivot)
+    assert.equal(ordinaryTable.prospective.screen_rim.length,ordinaryTable.filed_rim.length)
     await control("away")
     const out = await reading("tamp","A")
     assert.deepEqual(out.material_section,signed)
@@ -231,6 +237,10 @@ async function check(profile,turn,layout) {
     assert.deepEqual(across.material_section.table_projection.opening_material,table.opening_material)
     assert.deepEqual(across.material_section.table_projection.inverse,table.inverse)
     assert.notDeepEqual(across.material_section.table_projection.presentation,table.presentation)
+    const reciprocalTable = across.material_section.table_projection.ordinary
+    assert.deepEqual(reciprocalTable.source,ordinaryTable.source)
+    assert.equal(reciprocalTable.turn,ordinaryTable.turn)
+    assert.notDeepEqual(reciprocalTable.prospective.screen_pivot,ordinaryTable.prospective.screen_pivot)
     await control("return")
     await tamping.locator("#at-rest-tamping-status").getByText(/entering reliable-center Regard/).waitFor()
     assert.deepEqual((await snapshot()).receipt,before.receipt)

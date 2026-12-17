@@ -5,7 +5,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
     AtRestBodilySection,
     AtRestNativeIII,
     AtRestOnOn,
+    AtRestStorybooking,
     AtRestStringing,
+    CardMotor,
     CardRelationings,
     CardThreshold,
     Computatorium,
@@ -213,7 +215,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
                point.(turn["plane"]["center"]),
                point.(ninth.groundward.eye)
              ),
-           table_projection: table_presentation(table, native, fifth, chart),
+           table_projection:
+             table_presentation(table, native, fifth, chart)
+             |> Map.put(:ordinary, ordinary_table(cards, receipt, chart)),
            fifth_point: fifth.purchase["fifthPoint"],
            issued_cut: nil,
            second_yt_contact: nil
@@ -284,6 +288,42 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
         projection: Enum.map([table.from, table.fifth], project)
       }
     })
+  end
+
+  defp ordinary_table(cards, %{"turn" => turn, "material" => material}, chart) do
+    with %{
+           "id" => ^material,
+           "furnishing" => %{"turn" => ^turn},
+           "ordinaryTable" => %{"door" => door} = table
+         } = filed <- cards["piece"],
+         [^filed | _] <- cards["versions"],
+         ^table <- FurnishingSurface.ordinary_table(%{"rooming" => %{"door" => door}}) do
+      following = AtRestStorybooking.following(cards, chart)
+
+      [pivot | rim] =
+        CardMotor.project(
+          [following.pivot | following.table],
+          chart,
+          CardMotor.view(cards, chart)
+        )
+
+      %{
+        source: table["tableSource"],
+        locality: door,
+        turn: turn,
+        filed_pivot: CardRelationings.point(table["table"], chart),
+        filed_rim: Enum.map(table["tablePath"], &CardRelationings.point(&1, chart)),
+        prospective: %{
+          degrees: following.degrees,
+          pivot: following.pivot,
+          rim: following.table,
+          screen_pivot: pivot,
+          screen_rim: rim
+        }
+      }
+    else
+      _ -> nil
+    end
   end
 
   defp tip_comparison(nil, _, _), do: nil
