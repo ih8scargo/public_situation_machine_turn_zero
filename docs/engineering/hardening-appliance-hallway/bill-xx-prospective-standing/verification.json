@@ -1,0 +1,616 @@
+{
+  "declared_ancestral_executable": "4755bcd410e8c4656eff32621c1bfae67718adc1",
+  "observed_application": "d097f98fae49560eccb18d6e3565a58ccdc70c2b",
+  "prior_c500": "c500181405cb9344e841f3e06c233fae5236640a",
+  "source_fixture": "aa0b21928db1e0f94eb133dd0047157b08d7ee8d",
+  "gobbs_inverse_seal": "26976159dc981327a96cd1bdc646a0ff43e545b2",
+  "gobbs_pretending_seal": "3aa8c67b533a4b654c2f98bd10fce076f72d5154",
+  "earline_inverse_seal": "9d763cbefe503d6d21ddc240e09df3e560d3ceb0",
+  "local_comparison": {
+    "tone": {
+      "comparison_ratio": 0.984251968503937,
+      "comparison_endpoint": 433.07086614173227,
+      "score_seven_over_six": 420.0,
+      "closed_comparison_refuses": true
+    },
+    "bodily": [
+      [
+        6,
+        3,
+        -2
+      ],
+      [
+        6,
+        4,
+        -2
+      ]
+    ],
+    "framing": {
+      "held_floor": [
+        3,
+        0,
+        -2
+      ],
+      "prepared_ceiling": [
+        3,
+        6,
+        -2
+      ],
+      "elected_floor": [
+        3,
+        6,
+        -2
+      ],
+      "ordinary_floor": [
+        3,
+        0,
+        -2
+      ]
+    },
+    "structural": [
+      6,
+      3,
+      -2
+    ],
+    "signed_finished_to_structural": [
+      0,
+      -0.020000000000000018,
+      0
+    ],
+    "structural_gap": 3.811386822211374,
+    "opening_incidence": {
+      "signed": 1.692285736099138,
+      "parameter": -0.4261109733111757,
+      "point": [
+        5.147778053377649,
+        2.3973880824673355,
+        -2.6026119175326645
+      ],
+      "inside": true,
+      "uv": [
+        0.9268311608569972,
+        0.7043470206168339
+      ]
+    },
+    "ninth_misses": {
+      "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1",
+      "readable": {
+        "signed": -1.414213562373095,
+        "parameter": 0.7071067811865476,
+        "point": [
+          7.414213562373096,
+          4.0,
+          -1.0
+        ],
+        "inside": false,
+        "uv": [
+          -2.702478566101821,
+          0.6216216216216215
+        ]
+      },
+      "apertures": [
+        {
+          "signed": 1.414213562373095,
+          "parameter": 0.7071067811865476,
+          "point": [
+            7.414213562373096,
+            4.0,
+            -1.0
+          ],
+          "inside": false,
+          "uv": [
+            2.6318903308077037,
+            0.6216216216216215
+          ]
+        },
+        {
+          "signed": 1.414213562373095,
+          "parameter": 0.7919595949289334,
+          "point": [
+            7.583919189857867,
+            4.12,
+            -0.8799999999999999
+          ],
+          "inside": false,
+          "uv": [
+            2.731717170504628,
+            0.7837837837837837
+          ]
+        }
+      ]
+    },
+    "same_opening_on_return": true,
+    "centered_opening": {
+      "signed": 2.0319838582991863,
+      "parameter": 1.0,
+      "point": [
+        5.47461489900086,
+        1.5799999999999998,
+        -0.9268627971690049
+      ],
+      "inside": true,
+      "uv": [
+        0.49999999999999994,
+        0.5
+      ]
+    },
+    "eye_normal_residual": 0.7771121447297548,
+    "gauge": {
+      "available": 0.005151114724381442,
+      "axis": [
+        0,
+        0.7071067811865469,
+        0.707106781186548
+      ],
+      "entered": 0.001,
+      "particular": {
+        "available": 0.005151114724381442,
+        "four": {
+          "developed": 0.06765111472438161,
+          "return": 0.06350000000000017
+        },
+        "humanFraction": 0.19413273699123104,
+        "particular": 0.001,
+        "reciprocalResidual": 0.0,
+        "remaining": 0.004151114724381442,
+        "three": {
+          "projected": 0.06350000000000017,
+          "reliable": 0.06250000000000017
+        }
+      }
+    },
+    "gauge_refusals": {
+      "stale": "The PINNING no longer belongs to this exact material TURN.",
+      "negative": "Enter an extent within the signed SEVEN WEDGING bounds.",
+      "excess": "Enter an extent within the signed SEVEN WEDGING bounds.",
+      "unregistered_up": "Take hold of the exact current PINNING and elect its WEDGING."
+    },
+    "chronology": {
+      "acquired": 3,
+      "after": 13,
+      "held": 2,
+      "stage_occasion": 11,
+      "tail_equal": true,
+      "head_changed": true,
+      "replay_refused": true,
+      "tone_field": null
+    },
+    "fifth_phases": {
+      "retained": 6,
+      "looked_from": 4,
+      "confirmed": 5
+    },
+    "selection": {
+      "bounded_marks": true,
+      "metadata_only_section": null,
+      "saved_source_refused_as_issue": true
+    }
+  },
+  "independent_inverse_replayed": {
+    "gap": 3.811386822211374,
+    "structural_inverse": 0.0,
+    "loss_without_depth": 2.4133872582289606,
+    "ambiguity": {
+      "projection": [
+        570.9108050787545,
+        101.31972354598759
+      ],
+      "native_separation": 1.063014581273465
+    },
+    "rays": {
+      "light": {
+        "table": {
+          "signed": 0.2691058017993423,
+          "forward": false,
+          "t": 9.680207496761472,
+          "inside": false,
+          "margin": -7.21179711115345
+        },
+        "two": {
+          "signed": 0.9080294011088863,
+          "parameter": 0.0,
+          "point": [
+            3.0,
+            3.63,
+            -1.0
+          ],
+          "inside": false,
+          "uv": [
+            0.5,
+            1.115
+          ]
+        },
+        "front": {
+          "signed": 0.9080294011088863,
+          "parameter": 0.0,
+          "point": [
+            3.0,
+            3.63,
+            -1.0
+          ],
+          "inside": true,
+          "uv": [
+            0.03529411764705886,
+            0.12162162162162139
+          ]
+        },
+        "rear": {
+          "signed": 0.9080294011088863,
+          "parameter": 0.13215431114174925,
+          "point": [
+            2.9575735931288074,
+            3.5944365081389598,
+            -0.88
+          ],
+          "inside": true,
+          "uv": [
+            0.01033740772282792,
+            0.07356284883643203
+          ]
+        }
+      },
+      "eye": {
+        "table": null,
+        "two": {
+          "signed": 1.0,
+          "parameter": 2.0,
+          "point": [
+            3.0,
+            1.63,
+            -1.0
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.11499999999999999
+          ]
+        },
+        "front": {
+          "signed": 1.0,
+          "parameter": 2.0,
+          "point": [
+            3.0,
+            1.63,
+            -1.0
+          ],
+          "inside": false,
+          "uv": [
+            0.03529411764705886,
+            -2.5810810810810803
+          ]
+        },
+        "rear": {
+          "signed": 1.0,
+          "parameter": 2.12,
+          "point": [
+            3.0,
+            1.63,
+            -0.8799999999999999
+          ],
+          "inside": false,
+          "uv": [
+            0.03529411764705886,
+            -2.5810810810810803
+          ]
+        }
+      }
+    },
+    "retained_table": {
+      "bearing": [
+        0.773957299203321,
+        0,
+        0.6332377902572627
+      ],
+      "door": "ROOMING/01",
+      "floor": [
+        [
+          3,
+          0,
+          -3
+        ],
+        [
+          5.717356518251885,
+          0,
+          0.9430402395075528
+        ],
+        [
+          6.294243704427226,
+          0,
+          0.23795590084880286
+        ],
+        [
+          6.826163448243326,
+          0,
+          -0.41216823048198653
+        ],
+        [
+          2.534941632722929,
+          0,
+          2.003845201350538
+        ],
+        [
+          3,
+          0,
+          -3
+        ]
+      ],
+      "floorSource": "responsive-registration.json#/floor/0",
+      "reciprocal": [
+        6.750766050324938,
+        5.002295146952696,
+        -0.625
+      ],
+      "source": "measurements.json#/reinspection/roomings",
+      "sourceTable": [
+        6,
+        3.02,
+        -2
+      ],
+      "table": [
+        3.7507660503249376,
+        1.025,
+        -0.017704853047303033
+      ],
+      "tablePath": [
+        [
+          5.250766050324938,
+          1.025,
+          -0.017704853047303033
+        ],
+        [
+          5.221943970929783,
+          1.025,
+          0.2749306299768894
+        ],
+        [
+          5.136585349091868,
+          1.025,
+          0.5563202955003316
+        ],
+        [
+          4.997970468778755,
+          1.025,
+          0.8156504964821002
+        ],
+        [
+          4.811426222104759,
+          1.025,
+          1.0429553187325182
+        ],
+        [
+          4.584121399854341,
+          1.025,
+          1.2294995654065148
+        ],
+        [
+          4.324791198872572,
+          1.025,
+          1.368114445719627
+        ],
+        [
+          4.04340153334913,
+          1.025,
+          1.4534730675575427
+        ],
+        [
+          3.7507660503249376,
+          1.025,
+          1.482295146952697
+        ],
+        [
+          3.4581305673007456,
+          1.025,
+          1.4534730675575427
+        ],
+        [
+          3.176740901777303,
+          1.025,
+          1.368114445719627
+        ],
+        [
+          2.9174107007955348,
+          1.025,
+          1.229499565406515
+        ],
+        [
+          2.6901058785451166,
+          1.025,
+          1.0429553187325185
+        ],
+        [
+          2.5035616318711194,
+          1.025,
+          0.8156504964821002
+        ],
+        [
+          2.3649467515580076,
+          1.025,
+          0.5563202955003318
+        ],
+        [
+          2.279588129720092,
+          1.025,
+          0.27493062997688983
+        ],
+        [
+          2.2507660503249376,
+          1.025,
+          -0.01770485304730281
+        ],
+        [
+          2.279588129720092,
+          1.025,
+          -0.3103403360714954
+        ],
+        [
+          2.3649467515580076,
+          1.025,
+          -0.5917300015949375
+        ],
+        [
+          2.5035616318711194,
+          1.025,
+          -0.8510602025767059
+        ],
+        [
+          2.6901058785451166,
+          1.025,
+          -1.078365024827124
+        ],
+        [
+          2.917410700795534,
+          1.025,
+          -1.2649092715011208
+        ],
+        [
+          3.1767409017773023,
+          1.025,
+          -1.403524151814233
+        ],
+        [
+          3.4581305673007448,
+          1.025,
+          -1.4888827736521486
+        ],
+        [
+          3.7507660503249376,
+          1.025,
+          -1.517704853047303
+        ],
+        [
+          4.04340153334913,
+          1.025,
+          -1.4888827736521486
+        ],
+        [
+          4.324791198872573,
+          1.025,
+          -1.403524151814233
+        ],
+        [
+          4.58412139985434,
+          1.025,
+          -1.2649092715011212
+        ],
+        [
+          4.811426222104759,
+          1.025,
+          -1.0783650248271244
+        ],
+        [
+          4.997970468778755,
+          1.025,
+          -0.8510602025767063
+        ],
+        [
+          5.136585349091868,
+          1.025,
+          -0.5917300015949384
+        ],
+        [
+          5.221943970929783,
+          1.025,
+          -0.31034033607149586
+        ],
+        [
+          5.250766050324938,
+          1.025,
+          -0.017704853047303033
+        ]
+      ],
+      "tableSource": {
+        "entry": "table",
+        "path": "docs/architecture/inspectioning/one-working-machine/composition.json",
+        "revision": "eff574df390b8af1c31dbe432a3658f17ce2b8aa"
+      },
+      "threshold": [
+        5.321871897609963,
+        1.63,
+        -1.1002866292282119
+      ],
+      "thresholdSource": "responsive-registration.json#/doors/0/threshold"
+    },
+    "camera": [
+      6,
+      6,
+      -2
+    ]
+  },
+  "gobbs_pretending_replayed": {
+    "ordinary_rim": true,
+    "exact_view_return": true,
+    "ordinary_prospect_return": true,
+    "foreign_and_ordinary_developed_route_refused": true,
+    "unregistered_miss_refused": true
+  },
+  "focused_exunit": [
+    {
+      "seed": 672950,
+      "tests": 15,
+      "failures": 0,
+      "scope": "CR143 framing, retained Table, FIRST XT and FIFTH"
+    },
+    {
+      "seed": 37872,
+      "tests": 20,
+      "failures": 0,
+      "scope": "CR109, CR115, CR117, CR130, CR132 and Grounding Situation Pathway"
+    }
+  ],
+  "inherited_application_verification": {
+    "exunit": 681,
+    "failures": 0,
+    "skipped": 1,
+    "javascript": 302,
+    "finite_rows": 48,
+    "connected": [
+      "pointer",
+      "touch",
+      "keyboard"
+    ],
+    "fresh_server_exact_return": true,
+    "source_comment": "7793307508"
+  },
+  "current_connected_replay": false,
+  "finite_archive": "2a6cbe46c44ec508e19eb5ea115e2419ba4a9dc8",
+  "public_field": {
+    "result": {
+      "pathways": {
+        "found": {
+          "confirmations": 3,
+          "distinctActors": 2,
+          "lastConfirmation": 30
+        },
+        "cold": {
+          "confirmations": 0,
+          "distinctActors": 0,
+          "lastConfirmation": null
+        },
+        "unexpected": {
+          "confirmations": 1,
+          "distinctActors": 1,
+          "lastConfirmation": 60
+        }
+      },
+      "refused": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "unexamined": 0
+    },
+    "pressure": {
+      "unexamined": 20
+    },
+    "idle": {
+      "elapsedSinceLastConfirmation": 50
+    }
+  },
+  "hall_notices": {
+    "early_gobbs": "7793477136",
+    "early_bill": "7793477339"
+  }
+}
