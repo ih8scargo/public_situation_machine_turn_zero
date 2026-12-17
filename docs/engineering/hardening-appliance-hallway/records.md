@@ -245,4 +245,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ## Earline · Prospective authority, retained mark, closure and tone
 
-[Receiving Return](earline-closure/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-closure/entry.json).
+[Receiving Return](earline-closure/receiving.md) · [Interim Return](earline-closure/interim.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-closure/entry.json).
