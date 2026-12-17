@@ -1,0 +1,87 @@
+{
+  "entry": {
+    "commit": "673ae9a87ddb43a63ef1672eb67217604d6d2617",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/bill-xx-roller-workshop.json"
+  },
+  "candidate": "4755bcd410e8c4656eff32621c1bfae67718adc1",
+  "comparison": {
+    "commit": "cbecb8b22fba61d9c4609b37c2a24dc3dfd0b3fe",
+    "result": "held, source inspection and existing focused checks",
+    "note": "Native Treadmill and signed Gauge affordments replay separately. No current Treadmill station or displacement consumer in the inspected Gauge paths.",
+    "source_sha256": {
+      "assets/js/elementary_opening.js": "1d69a2f98569f94e4ea18525aaf924ca3b6c04a94616d085ba781934ac742046",
+      "assets/js/at-rest-aperture.js": "44dc760c1a1c0f56735ea68d1f18e0e61ed44d90c1bf6edd6094654d245800a7",
+      "assets/js/at-rest-bounded-furnishing.js": "3037ee5b26887ba6bdfd05a9f79f96aeb9437852289bcb4205f8cca530a53cc2",
+      "docs/visual-witnesses/cob-alongside/course-contract.json": "fd454a82db6144ad8126b71468ec4a298361f7b62a8d0e2eaf6a5681f2166171",
+      "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json": "a53af5a9e39684ff7042dca309d663c7b363025877c2ec37e7e772e2cbd1d8e5",
+      "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex": "f6c6495f0dfe1ff1314b9f14c1c20ac5fe8521c7508fa05dec2512a62b1754e8",
+      "lib/public_situation_machine_turn_zero_web/live/architecture_live.ex": "6fa132d64c045e83805d2f66da5a83c64b98f9b3eb00d16ea67c72c492b58dd4",
+      "lib/public_situation_machine_turn_zero_web/components/traversaling_purchase_view.ex": "2710be8222bd741a0dfffe4de837f1960505b20d3280e7e9f880c860f8f42057",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex": "051d1dc528e74a2b797972dacb7951bdfd3da5ca265c46bc3143af4abcfcd14f",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex": "8eca124d9355ea0986b6cb5af85db6d3497c991547c2553496026d9a8f39937f",
+      "lib/public_situation_machine_turn_zero/architecture/volumetric_standing.ex": "e4d1f2116414a56ed2799856ce44fde850e32f897aacba3b6ad7de2443a90675",
+      "lib/public_situation_machine_turn_zero/architecture/traversal_course.ex": "a449300b022301a5b43e9ba664d51ab397cc3c8ab6b8434d834abf83677c1146",
+      "lib/public_situation_machine_turn_zero/architecture/tunneling_reference.ex": "ae0a10ebcd4c2fd6d732cd9f31cc1025a99bb6a922a5ad039e80d380ee6c11f0",
+      "lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex": "578fd7cf0f1d8efc02f0f7e329caab0ed74ff4529a871b38a10a20b6b791f19d"
+    },
+    "checks": [
+      {
+        "command": "node --test test/js/cob_alongside_test.mjs test/js/fourteenth_gauge_test.mjs",
+        "tests": 9,
+        "failures": 0
+      },
+      {
+        "command": "mix test test/cr078_test.exs",
+        "tests": 5,
+        "failures": 0,
+        "seed": 442032
+      },
+      {
+        "command": "mix test test/public_situation_machine_turn_zero/architecture/helical_next_test.exs",
+        "tests": 6,
+        "failures": 0,
+        "seed": 853686
+      }
+    ],
+    "connected_browser_run": false
+  },
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The isolated Plate and model preserve the original geometry and present four signed Roller references for one COB."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "held",
+      "account": "The Guarded OAG and retained Treadmill have distinct operative paths. A same-source binding and loaded contact and continuing Line remain held."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The Gauge chart inverses, retained phase and Guarded Return keep their source addresses. The same-Needle finite issuing gap remains independently held."
+    }
+  ],
+  "evidence": {
+    "commit": "59c373471d4e866e05f1048a5f128bdb96b6f887",
+    "path": "docs/engineering/hardening-appliance-hallway/bill-xx-roller-workshop/verification.json"
+  },
+  "return": "docs/engineering/hardening-appliance-hallway/bill-xx-roller-workshop/README.md",
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held"
+  ]
+}
