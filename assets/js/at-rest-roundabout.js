@@ -259,9 +259,10 @@ export class AtRestTamping {
     const elected = measureSampledOutline(reading.native_boundary)
     this.measures.textContent = JSON.stringify({...reading, outline_measures: {reference, elected}}, null, 2)
     const position = prepared ? "Held Square (solid) · prepared TAMP OUT (dashed)" : "Held Square (solid)"
-    const issuing = reading.seventh_assembly?.furnishing_tip
+    const assembly = reading.material_section?.seventh_assembly
+    const issuing = assembly?.furnishing_tip
     const preparedIssuing = issuing?.prepared_through?.wall
-    const cage = reading.seventh_assembly?.needle_cage_comparison
+    const cage = assembly?.needle_cage_comparison
     const intersection = cage?.intersection
     const contact = intersection && !intersection.in_shaft ?
       `ZEROETH Needle → CAGE · finite shaft misses the plane · root t=${intersection.parameter.toFixed(6)}, edge margin ${intersection.edge_margin.toFixed(6)} u.` :
