@@ -322,4 +322,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ## Earline · YT TOWARD YT Issuing, upper Monitor and Camera
 
-[Receiving Return](earline-yt-issuing-monitor-camera/receiving.md) · [Upper Monitor and Gallery checkpoint](earline-yt-issuing-monitor-camera/checkpoint.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-yt-issuing-monitor-camera/entry.json).
+[Receiving Return](earline-yt-issuing-monitor-camera/receiving.md) · [Upper Monitor and Gallery checkpoint](earline-yt-issuing-monitor-camera/checkpoint.md) · [Independent Return](earline-yt-issuing-monitor-camera/README.md) · [Verification](earline-yt-issuing-monitor-camera/verification.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-yt-issuing-monitor-camera/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-yt-issuing-monitor-camera/return.json).
