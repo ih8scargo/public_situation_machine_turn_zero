@@ -270,3 +270,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Human clarification](gobbs-zeroth-issuing/appointment.md) · [Receiving Return](gobbs-zeroth-issuing/receiving.md) · [Hallway entry](entries/gobbs-zeroth-issuing.json).
 
 [Held ZEROTH issuing Return](gobbs-zeroth-issuing/README.md) · [Interim](gobbs-zeroth-issuing/interim.md) · [Verification](gobbs-zeroth-issuing/verification.json) · [Hallway Return](returns/gobbs-zeroth-issuing.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-zeroth-issuing/return.json). The owner-scoped File and ZEROTH locality now read through the exact Needle. The issued .01 intervals, folded Face, finite SECOND YT and completed closure Tone remain held.
+
+### Gobbs · Finite same-Needle section and Roller preparation
+
+[Human appointment](gobbs-finite-section/appointment.md) · [Receiving Return](gobbs-finite-section/receiving.md) · [Hallway entry](entries/gobbs-finite-section.json).
