@@ -135,6 +135,7 @@ try {
   assert.ok((await send("at-rest-harbor-exchange", {action: "metadata", purpose: "harbor-regard",
     invitation: fixture.invitation + "bad"})).refusal)
 
+  await visit(/Private Regard/)
   await control("ex-receive-hailing").click()
   await field("status").getByText(/this one Hailing received/).waitFor()
   const receipt = JSON.parse(await field("result").textContent())
