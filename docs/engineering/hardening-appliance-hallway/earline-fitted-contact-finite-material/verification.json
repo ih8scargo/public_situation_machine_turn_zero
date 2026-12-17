@@ -1,0 +1,933 @@
+{
+  "standing": "AT REST YELLOW",
+  "print": "3c675f4bd4623ca83429c9e15f833b9fb59f7eeb",
+  "contactAndDetachedEnvelope": {
+    "cage": {
+      "capProjectedSize": [
+        0.4528857799049555,
+        1.328044758933386
+      ],
+      "capSizeMinusOpening": [
+        0.15288577990495572,
+        1.0280447589333854
+      ],
+      "lowestSignedDepth": -0.29072893164184443,
+      "worstRimMargin": -0.8401094013627968,
+      "needleLine": {
+        "t": 2.8098762062195015,
+        "signed": 0.29037827925836074,
+        "uv": [
+          0.6686337306432772,
+          10.577994402334806
+        ],
+        "margins": [
+          0.09940988080701676,
+          -2.8733983207004457
+        ],
+        "interval": false,
+        "interior": false
+      },
+      "needleEndpointToCageCenter": 2.72145831834151,
+      "voiceToCageCenter": 1.6661919337716586,
+      "localCap": [
+        [
+          -0.07644288995247688,
+          -0.8401094013627969,
+          0.4673403373591616
+        ],
+        [
+          0.3764428899524783,
+          -0.16423868622161897,
+          1.0487982006428511
+        ],
+        [
+          0.3764428899524781,
+          0.48793535757058903,
+          0.2907289316418449
+        ],
+        [
+          -0.07644288995247718,
+          -0.18793535757058863,
+          -0.29072893164184443
+        ]
+      ],
+      "openingWidthHeightU": [
+        0.29999999999999977,
+        0.3000000000000004
+      ]
+    },
+    "leadingRoadControl": {
+      "dimensions": [
+        1.0000000000000002,
+        0.9999999999999999,
+        0.1436845028495433
+      ],
+      "layout": "Detached rigid native-size box in the local tangent frame. No source-bound transported pose or stock clearance inferred.",
+      "upper": {
+        "signedChartParity": true,
+        "span": [
+          4.0,
+          4.0
+        ],
+        "minMargins": [
+          0.6400913200022442,
+          1.2069070114710123
+        ],
+        "cornerParameters": [
+          -0.10159375600117188,
+          2.0359761160982477
+        ],
+        "axialOverrunU": 0.7443229998198441,
+        "lastCornerProjectedPoint": [
+          3.9345403671386174,
+          2.836122947994731,
+          -1.9625949520123325
+        ],
+        "allCornersInFiniteSegment": false,
+        "allCornersInsideFace": true,
+        "signedCenterline": {
+          "t": 0.9671911800485383,
+          "signed": 0.5117651577485883,
+          "uv": [
+            0.6109884336742603,
+            0.5328687272138701
+          ],
+          "margins": [
+            1.556046265302959,
+            1.8685250911445195
+          ],
+          "interval": true,
+          "interior": true
+        }
+      },
+      "terminal": {
+        "signedChartParity": true,
+        "span": [
+          3.9999999999999996,
+          4.0
+        ],
+        "minMargins": [
+          1.489656228302151,
+          1.2088064786413772
+        ],
+        "cornerParameters": [
+          0.03464128008104393,
+          1.965358719918956
+        ],
+        "axialOverrunU": 0.6934835897788438,
+        "lastCornerProjectedPoint": [
+          5.9411862433462765,
+          1.1497726121819665,
+          -0.7230617359997152
+        ],
+        "allCornersInFiniteSegment": false,
+        "allCornersInsideFace": true,
+        "signedCenterline": {
+          "t": 1.0,
+          "signed": 0.5077499390312827,
+          "uv": [
+            0.5000000000000001,
+            0.5
+          ],
+          "margins": [
+            1.9999999999999996,
+            2.0
+          ],
+          "interval": true,
+          "interior": true
+        }
+      }
+    },
+    "harbor": {
+      "r59Center": {
+        "signed": 1.4999999999999998,
+        "parameter": 0.6666666666666671,
+        "point": [
+          6.870501862768376,
+          3.3975291839975585,
+          -1.7098327124105412
+        ],
+        "inside": true,
+        "uv": [
+          0.4999999999999999,
+          0.49999999999999994
+        ]
+      },
+      "roadHits": [
+        {
+          "t": 6.544958390800517,
+          "signed": 0.6325770370232611,
+          "uv": [
+            -0.6000857072299645,
+            -0.2065520245667509
+          ],
+          "margins": [
+            -0.960137131567943,
+            -0.41310404913350174
+          ],
+          "interval": false,
+          "interior": false
+        },
+        {
+          "t": 5.7865400305673305,
+          "signed": 0.6061676460788197,
+          "uv": [
+            -0.012081486615896116,
+            -0.5300441763749141
+          ],
+          "margins": [
+            -0.01933037858543378,
+            -1.060088352749828
+          ],
+          "interval": false,
+          "interior": false
+        },
+        {
+          "t": 5.440652073734835,
+          "signed": 0.5332900659459537,
+          "uv": [
+            0.564832688989,
+            -0.8474351091817585
+          ],
+          "margins": [
+            0.6962676976175999,
+            -1.6948702183635167
+          ],
+          "interval": false,
+          "interior": false
+        },
+        {
+          "t": 5.6615046595866705,
+          "signed": 0.4182908572255734,
+          "uv": [
+            1.252594005706754,
+            -1.2258089039193076
+          ],
+          "margins": [
+            -0.40415040913080613,
+            -2.451617807838615
+          ],
+          "interval": false,
+          "interior": false
+        },
+        {
+          "t": 7.180762876564897,
+          "signed": 0.2715400596757042,
+          "uv": [
+            2.357951993568295,
+            -1.833924664786208
+          ],
+          "margins": [
+            -2.1727231897092714,
+            -3.6678493295724155
+          ],
+          "interval": false,
+          "interior": false
+        }
+      ],
+      "closestSignedPlaneDistance": -1.678324720343809,
+      "roadToSurveyedInlet": 1.0992473904287083,
+      "nearestSegment": 1,
+      "blockedGaugeLength": 0.06690018798194818,
+      "gaugeParameter": [
+        0.18367346938775564,
+        0.30612244897959245
+      ]
+    },
+    "historicalTable": {
+      "center": [
+        6,
+        3,
+        -2
+      ],
+      "top": 3.02,
+      "bore": 0.32,
+      "radius": 1.5,
+      "contact": 0.0,
+      "rim_margin": 0.598002217297625,
+      "bore_exclusion": 0.2800000000000005,
+      "upright": 0.008,
+      "twisted": -0.016,
+      "raised_twist": 0.007573593
+    },
+    "twoProjectionReservations": {
+      "here": 0.01,
+      "over_across": 0.01
+    },
+    "rotatedComparison": {
+      "origin": [
+        3.18,
+        1.47,
+        -3.02
+      ],
+      "source": "Mixing · UPSTANDING",
+      "inverse": 3.469446951953614e-18,
+      "receiver": "RAIL coupling approach",
+      "corner_errors": [
+        0.11549760587114818,
+        0.10790106898042898,
+        0.11549760587114818,
+        0.10790106898042898
+      ],
+      "mixing_halves": [
+        -0.01,
+        0.01
+      ],
+      "receiver_origin": [
+        2.7,
+        1.63,
+        -2.62
+      ],
+      "tail_halves": [
+        0.0,
+        0.0
+      ]
+    },
+    "historicalSupport": {
+      "platformMargin": 0.06450179112211352,
+      "signedCornerAdvance": -0.54,
+      "contact": 0.0
+    },
+    "differenceHypothesis": {
+      "lowestAuthoredTarget": 1.536,
+      "inletHeight": 1.55,
+      "delta": 0.014,
+      "equalHalfHypothesis": 0.007
+    },
+    "preparedLoading": {
+      "standing": "refused",
+      "refusal": "Current same-Holding authored File, mark revision, ordered Cage face, or Needle appointment did not join.",
+      "issuing": null,
+      "registered_extent": null,
+      "material_transfer": null
+    }
+  },
+  "pocketing02TemplateMatchesLiveRoad": true,
+  "needleShaft": [
+    [
+      2.3,
+      1.2,
+      -1.4
+    ],
+    [
+      2.3,
+      1.55,
+      -1.4
+    ]
+  ],
+  "nativeCageOpening": [
+    [
+      4.466389638664956,
+      0.4118100821035249,
+      -2.9095421793076968
+    ],
+    [
+      4.276676691691278,
+      0.4118100821035249,
+      -3.1419405393504523
+    ],
+    [
+      4.083866874857905,
+      0.5792942499607378,
+      -2.984544770506883
+    ],
+    [
+      4.273579821831583,
+      0.5792942499607378,
+      -2.7521464104641273
+    ],
+    [
+      4.466389638664956,
+      0.4118100821035249,
+      -2.9095421793076968
+    ]
+  ],
+  "fifthHistoricalToe": {
+    "id": "Tail at Table receiving address",
+    "up": [
+      0,
+      1,
+      0
+    ],
+    "vertices": [
+      [
+        6.9,
+        3.02,
+        -1.94
+      ],
+      [
+        6.9,
+        3.02,
+        -2.06
+      ],
+      [
+        6.9,
+        3.0400000000000014,
+        -2.06
+      ],
+      [
+        6.9,
+        3.0400000000000014,
+        -1.94
+      ]
+    ],
+    "onward": [
+      1,
+      0,
+      0
+    ],
+    "center": [
+      6.9,
+      3.0300000000000007,
+      -2
+    ]
+  },
+  "sleeveComparisons": [
+    {
+      "name": "Posterior-aligned upper-face sleeve",
+      "center": [
+        3.0000000000000004,
+        1.28,
+        -3.0900000000000003
+      ],
+      "stock": {
+        "length": 0.21307275752662505,
+        "axis": [
+          0.8447818580350768,
+          -0.42239092901753944,
+          0.32852627812475393
+        ],
+        "cushion_stock_interval": [
+          0,
+          1
+        ],
+        "ends": [
+          [
+            3.0000000000000004,
+            1.28,
+            -3.0900000000000003
+          ],
+          [
+            3.18,
+            1.19,
+            -3.02
+          ]
+        ],
+        "expanded_occupied_pan_interval": null,
+        "isolated_sleeve": {
+          "installed": null,
+          "axis": [
+            [
+              3.0000000000000004,
+              1.28,
+              -3.0900000000000003
+            ],
+            [
+              3.18,
+              1.19,
+              -3.02
+            ]
+          ],
+          "bore_radius": 0.007893522173763786,
+          "cushion_lateral_edge_margin": 0.1521064778262359,
+          "shaft_radius": 0.003946761086881893,
+          "simulated_radial_clearance": 0.003946761086881893
+        },
+        "maximum_radius_from_faces": 0.007893522173763786,
+        "occupied_pan_centerline": null,
+        "probe_radius": 0.003946761086881893,
+        "support_pan_centerline": null
+      },
+      "qualified": false,
+      "sweep": [
+        {
+          "degrees_about_native_xt": -45,
+          "endpoint_separation": 0.08726524903505278,
+          "finite_reach": false
+        },
+        {
+          "degrees_about_native_xt": -2,
+          "endpoint_separation": 0.003979760985726499,
+          "finite_reach": false
+        },
+        {
+          "degrees_about_native_xt": -1,
+          "endpoint_separation": 0.0019899562643003405,
+          "finite_reach": false
+        },
+        {
+          "degrees_about_native_xt": 0,
+          "endpoint_separation": 0.0,
+          "finite_reach": true
+        },
+        {
+          "degrees_about_native_xt": 1,
+          "endpoint_separation": 0.001989956264300145,
+          "finite_reach": true
+        },
+        {
+          "degrees_about_native_xt": 2,
+          "endpoint_separation": 0.003979760985726499,
+          "finite_reach": true
+        },
+        {
+          "degrees_about_native_xt": 45,
+          "endpoint_separation": 0.08726524903505307,
+          "finite_reach": false
+        }
+      ]
+    },
+    {
+      "name": "Sacral-aligned upper-face sleeve",
+      "center": [
+        3,
+        1.28,
+        -3.175
+      ],
+      "stock": {
+        "length": 0.2540177159176108,
+        "axis": [
+          0.7086119932610612,
+          -0.3543059966305306,
+          0.6101936608636902
+        ],
+        "cushion_stock_interval": [
+          0,
+          1
+        ],
+        "ends": [
+          [
+            3,
+            1.28,
+            -3.175
+          ],
+          [
+            3.18,
+            1.19,
+            -3.02
+          ]
+        ],
+        "expanded_occupied_pan_interval": null,
+        "isolated_sleeve": {
+          "installed": null,
+          "axis": [
+            [
+              3,
+              1.28,
+              -3.175
+            ],
+            [
+              3.18,
+              1.19,
+              -3.02
+            ]
+          ],
+          "bore_radius": 0.005021355173865384,
+          "cushion_lateral_edge_margin": 0.15497864482613433,
+          "shaft_radius": 0.002510677586932692,
+          "simulated_radial_clearance": 0.002510677586932692
+        },
+        "maximum_radius_from_faces": 0.005021355173865384,
+        "occupied_pan_centerline": null,
+        "probe_radius": 0.002510677586932692,
+        "support_pan_centerline": null
+      },
+      "qualified": false,
+      "sweep": [
+        {
+          "degrees_about_native_xt": -45,
+          "endpoint_separation": 0.13718013452670288,
+          "finite_reach": false
+        },
+        {
+          "degrees_about_native_xt": -2,
+          "endpoint_separation": 0.006256146099884285,
+          "finite_reach": false
+        },
+        {
+          "degrees_about_native_xt": -1,
+          "endpoint_separation": 0.003128192161914372,
+          "finite_reach": false
+        },
+        {
+          "degrees_about_native_xt": 0,
+          "endpoint_separation": 0.0,
+          "finite_reach": true
+        },
+        {
+          "degrees_about_native_xt": 1,
+          "endpoint_separation": 0.003128192161914606,
+          "finite_reach": true
+        },
+        {
+          "degrees_about_native_xt": 2,
+          "endpoint_separation": 0.0062561460998845075,
+          "finite_reach": false
+        },
+        {
+          "degrees_about_native_xt": 45,
+          "endpoint_separation": 0.13718013452670302,
+          "finite_reach": false
+        }
+      ]
+    }
+  ],
+  "gobbsPredecessor": {
+    "executable": "d2bf7e9bac49805f049bb5d20c75fbff9f528c68",
+    "focusedTests": 23,
+    "layouts": {
+      "pointer": {
+        "controls": {
+          "unelected": true,
+          "foreignReference": true,
+          "reversedElection": true,
+          "alteredInvitation": true,
+          "chartInverse": true,
+          "exactReturn": true,
+          "reload": true,
+          "changedPhaseRefused": true,
+          "unarmedCrossRefused": true,
+          "reverseSweepRefused": true,
+          "repeatedReceiptRefused": true,
+          "returnedHailingHasSameOccurrence": true,
+          "distinctSquareLabels": true,
+          "distinctProspectAndFinitePassage": true
+        },
+        "holds": {
+          "turn": 0,
+          "receipt": null,
+          "tail": null,
+          "occupied": 0,
+          "tone": null,
+          "mounted": null
+        },
+        "gallery": {
+          "scope": "authorized TURN ZERO read",
+          "exactReturn": true,
+          "authorizedLabel": true,
+          "differentPermissionRefused": true,
+          "alteredRefused": true,
+          "expiredRefused": true,
+          "revokedRefused": true,
+          "wrongViewRefused": true,
+          "privateIdentifiersDisplayed": false
+        },
+        "preparedSeams": {
+          "offices": [
+            "Near Monitor S-E-A-M",
+            "OVER ACROSS Table S-E-A-M through FIVE"
+          ],
+          "independentFiles": true,
+          "commonForwardLight": false,
+          "reconciliation": null,
+          "debit": null
+        }
+      },
+      "touch": {
+        "controls": {
+          "unelected": true,
+          "foreignReference": true,
+          "reversedElection": true,
+          "alteredInvitation": true,
+          "chartInverse": true,
+          "exactReturn": true,
+          "reload": true,
+          "changedPhaseRefused": true,
+          "unarmedCrossRefused": true,
+          "reverseSweepRefused": true,
+          "repeatedReceiptRefused": true,
+          "returnedHailingHasSameOccurrence": true,
+          "distinctSquareLabels": true,
+          "distinctProspectAndFinitePassage": true
+        },
+        "holds": {
+          "turn": 0,
+          "receipt": null,
+          "tail": null,
+          "occupied": 0,
+          "tone": null,
+          "mounted": null
+        },
+        "gallery": {
+          "scope": "authorized TURN ZERO read",
+          "exactReturn": true,
+          "authorizedLabel": true,
+          "differentPermissionRefused": true,
+          "alteredRefused": true,
+          "expiredRefused": true,
+          "revokedRefused": true,
+          "wrongViewRefused": true,
+          "privateIdentifiersDisplayed": false
+        },
+        "preparedSeams": {
+          "offices": [
+            "Near Monitor S-E-A-M",
+            "OVER ACROSS Table S-E-A-M through FIVE"
+          ],
+          "independentFiles": true,
+          "commonForwardLight": false,
+          "reconciliation": null,
+          "debit": null
+        }
+      },
+      "keyboard": {
+        "controls": {
+          "unelected": true,
+          "foreignReference": true,
+          "reversedElection": true,
+          "alteredInvitation": true,
+          "chartInverse": true,
+          "exactReturn": true,
+          "reload": true,
+          "changedPhaseRefused": true,
+          "unarmedCrossRefused": true,
+          "reverseSweepRefused": true,
+          "repeatedReceiptRefused": true,
+          "returnedHailingHasSameOccurrence": true,
+          "distinctSquareLabels": true,
+          "distinctProspectAndFinitePassage": true
+        },
+        "holds": {
+          "turn": 0,
+          "receipt": null,
+          "tail": null,
+          "occupied": 0,
+          "tone": null,
+          "mounted": null
+        },
+        "gallery": {
+          "scope": "authorized TURN ZERO read",
+          "exactReturn": true,
+          "authorizedLabel": true,
+          "differentPermissionRefused": true,
+          "alteredRefused": true,
+          "expiredRefused": true,
+          "revokedRefused": true,
+          "wrongViewRefused": true,
+          "privateIdentifiersDisplayed": false
+        },
+        "preparedSeams": {
+          "offices": [
+            "Near Monitor S-E-A-M",
+            "OVER ACROSS Table S-E-A-M through FIVE"
+          ],
+          "independentFiles": true,
+          "commonForwardLight": false,
+          "reconciliation": null,
+          "debit": null
+        }
+      }
+    }
+  },
+  "gobbsUpperMonitor": {
+    "executable": "dbb0fcf4749cfe04b3c78d20929ade36c60709e1",
+    "publishedSeal": "a5d0e275c7abf5654ca77f34a7a7527d24f56cc4",
+    "focusedTests": 24,
+    "layouts": {
+      "pointer": {
+        "controls": {
+          "unelected": true,
+          "foreignReference": true,
+          "reversedElection": true,
+          "alteredInvitation": true,
+          "chartInverse": true,
+          "exactReturn": true,
+          "reload": true,
+          "changedPhaseRefused": true,
+          "unarmedCrossRefused": true,
+          "reverseSweepRefused": true,
+          "repeatedReceiptRefused": true,
+          "returnedHailingHasSameOccurrence": true,
+          "distinctSquareLabels": true,
+          "distinctProspectAndFinitePassage": true
+        },
+        "holds": {
+          "turn": 0,
+          "receipt": null,
+          "tail": null,
+          "occupied": 0,
+          "tone": null,
+          "mounted": null
+        },
+        "gallery": {
+          "scope": "authorized TURN ZERO read",
+          "exactReturn": true,
+          "authorizedLabel": true,
+          "differentPermissionRefused": true,
+          "alteredRefused": true,
+          "expiredRefused": true,
+          "revokedRefused": true,
+          "wrongViewRefused": true,
+          "privateIdentifiersDisplayed": false
+        },
+        "preparedSeams": {
+          "offices": [
+            "Near Monitor S-E-A-M",
+            "OVER ACROSS Table S-E-A-M through FIVE"
+          ],
+          "independentFiles": true,
+          "commonForwardLight": false,
+          "reconciliation": null,
+          "debit": null
+        }
+      },
+      "touch": {
+        "controls": {
+          "unelected": true,
+          "foreignReference": true,
+          "reversedElection": true,
+          "alteredInvitation": true,
+          "chartInverse": true,
+          "exactReturn": true,
+          "reload": true,
+          "changedPhaseRefused": true,
+          "unarmedCrossRefused": true,
+          "reverseSweepRefused": true,
+          "repeatedReceiptRefused": true,
+          "returnedHailingHasSameOccurrence": true,
+          "distinctSquareLabels": true,
+          "distinctProspectAndFinitePassage": true
+        },
+        "holds": {
+          "turn": 0,
+          "receipt": null,
+          "tail": null,
+          "occupied": 0,
+          "tone": null,
+          "mounted": null
+        },
+        "gallery": {
+          "scope": "authorized TURN ZERO read",
+          "exactReturn": true,
+          "authorizedLabel": true,
+          "differentPermissionRefused": true,
+          "alteredRefused": true,
+          "expiredRefused": true,
+          "revokedRefused": true,
+          "wrongViewRefused": true,
+          "privateIdentifiersDisplayed": false
+        },
+        "preparedSeams": {
+          "offices": [
+            "Near Monitor S-E-A-M",
+            "OVER ACROSS Table S-E-A-M through FIVE"
+          ],
+          "independentFiles": true,
+          "commonForwardLight": false,
+          "reconciliation": null,
+          "debit": null
+        }
+      },
+      "keyboard": {
+        "controls": {
+          "unelected": true,
+          "foreignReference": true,
+          "reversedElection": true,
+          "alteredInvitation": true,
+          "chartInverse": true,
+          "exactReturn": true,
+          "reload": true,
+          "changedPhaseRefused": true,
+          "unarmedCrossRefused": true,
+          "reverseSweepRefused": true,
+          "repeatedReceiptRefused": true,
+          "returnedHailingHasSameOccurrence": true,
+          "distinctSquareLabels": true,
+          "distinctProspectAndFinitePassage": true
+        },
+        "holds": {
+          "turn": 0,
+          "receipt": null,
+          "tail": null,
+          "occupied": 0,
+          "tone": null,
+          "mounted": null
+        },
+        "gallery": {
+          "scope": "authorized TURN ZERO read",
+          "exactReturn": true,
+          "authorizedLabel": true,
+          "differentPermissionRefused": true,
+          "alteredRefused": true,
+          "expiredRefused": true,
+          "revokedRefused": true,
+          "wrongViewRefused": true,
+          "privateIdentifiersDisplayed": false
+        },
+        "preparedSeams": {
+          "offices": [
+            "Near Monitor S-E-A-M",
+            "OVER ACROSS Table S-E-A-M through FIVE"
+          ],
+          "independentFiles": true,
+          "commonForwardLight": false,
+          "reconciliation": null,
+          "debit": null
+        }
+      }
+    }
+  },
+  "gaugeFocused": {
+    "gaugeShifts": {
+      "address": [
+        12,
+        13,
+        12
+      ],
+      "exactHeldPacket": true,
+      "exactEnteringView": true,
+      "beforeView": [
+        [
+          4,
+          3.2,
+          -2.5
+        ],
+        0.5554937352655436,
+        0.42869940989278305,
+        18.76406139405859,
+        1
+      ],
+      "afterView": [
+        [
+          4,
+          3.2,
+          -2.5
+        ],
+        0.5554937352655436,
+        0.42869940989278305,
+        18.76406139405859,
+        1
+      ]
+    },
+    "acquiredGauge": [
+      {
+        "direction": "forward",
+        "displacement": 3.125e-05,
+        "turn": 1,
+        "phase": 0,
+        "stationArrival": null,
+        "exactReturn": true
+      },
+      {
+        "direction": "reverse",
+        "displacement": -3.1250000000149214e-05,
+        "turn": 1,
+        "phase": 0,
+        "stationArrival": null,
+        "exactReturn": true
+      }
+    ]
+  },
+  "knownLimits": {
+    "legacyGauge": "Timed out in selecting the older standalone Gauge route. The current focused authenticated ups/down and Return passed.",
+    "horn": "Prior broader Horn Ribbon timeout remains inherited.",
+    "billFitment": "Receipt published. Dimensioned fitment candidate unavailable at readback.",
+    "gobbsFitment": "Exact upper Monitor and Camera readouts replayed. New physical fitted candidate unavailable at readback."
+  },
+  "gates": {
+    "preflightDependencies": 139,
+    "currentLocalConformity": "passed through Eighteenth",
+    "inheritedPostflight": "verified on unchanged Earline assurance/application paths in the sealed predecessor b4b2c07984b497d9c1e949748a4f402ac427ae59",
+    "newPeerConnectedEvidence": "independent focused replay on each exact application"
+  }
+}

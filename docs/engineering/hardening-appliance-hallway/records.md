@@ -326,4 +326,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ## Earline · Fitted contact and finite material Passaging
 
-[Receiving Return](earline-fitted-contact-finite-material/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-fitted-contact-finite-material/entry.json).
+[Receiving Return](earline-fitted-contact-finite-material/receiving.md) · [Independent dimensioned Return](earline-fitted-contact-finite-material/README.md) · [Signed verification](earline-fitted-contact-finite-material/verification.json) · [Fitment drawing](earline-fitted-contact-finite-material/fitment-sections.png) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-fitted-contact-finite-material/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-fitted-contact-finite-material/return.json).
