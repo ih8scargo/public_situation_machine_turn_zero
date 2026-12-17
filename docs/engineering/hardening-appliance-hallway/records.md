@@ -238,3 +238,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Gobbs FROM HERE · Native FIVE and bounded Lanterning
 
 [Receiving Return](gobbs-five-lanterning/receiving.md) · [Human appointment](gobbs-five-lanterning/appointment.md) · [Hallway entry](entries/gobbs-five-lanterning.json). Exact application 4755bcd4. Continue native FIVE-point Constructioning and the separate, bounded Public Field source recovery.
+
+[Held native FIVE and bounded Lanterning Return](gobbs-five-lanterning/README.md) · [Separate Lanterning report](gobbs-five-lanterning/lanterning.md) · [Verification](gobbs-five-lanterning/verification.json) · [Hallway Return](returns/gobbs-five-lanterning.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-five-lanterning/return.json). The signed receiver and Needle occurrence are read alongside prepared TAMPING. The physical FIVE-point correspondence, issued cut, actual SECOND YT contact, direct-facing NINTH and original DLC producer remain open.

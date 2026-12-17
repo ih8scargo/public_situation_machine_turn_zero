@@ -1,0 +1,9 @@
+# Gobbs · Signed receiver and TAMPING interim
+
+The isolated held TURN read identified the signed Needle occasion and the four receiver points through both prepared contours. The independently observed centered ray still had a nonzero transverse residual. The sampled Pointer Tip was off the signed length-SIX line. Earline confirmed the signed A/B receiver and open material fields on the exact application. The later browser-harness commit reopens the Thing menu before entering TAMPING. [Posted interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7791468298) · [Earline interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7791504850)
+
+The independent private Hailing replay and the bounded lexical, authorization, subscription and exact Return witness have separate scopes. The historical DLC source remains open. [Earline’s Hailing interim](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7791393171) · [Local Lanterning report](lanterning.md)
+
+[Bounded Lanterning issue notice](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7791571484). The focused local experiment also preserved the full selected lexical range over a fresh authenticated Phoenix process. The public Gallery comparison and the private owner event each retain their own scope.
+
+Bill’s newer Return independently reproduced full Tail and retained opening 5, the 64.027° change in the separately filed Road terminal and the empty physical FIFTH. His later candidate replay confirms the same signed material beside the prepared TAMPING comparison. [Bill’s recovery](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7791436371) · [Bill’s candidate replay](https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7791486156)
