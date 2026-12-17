@@ -917,7 +917,11 @@
     },
     "javascript": 305,
     "javascriptFailed": 0,
-    "archiveCompatibility": 15
+    "archiveCompatibility": 15,
+    "historicalInvariantsPostflight": {
+      "result": "passed",
+      "roundSeal": "fd4b0b6c1149269b639c5e89ba9828b144710f5e"
+    }
   },
   "earlierFailures": [
     "The earlier review branch modified the pinned elementary_opening.js source. Exact source restored.",
