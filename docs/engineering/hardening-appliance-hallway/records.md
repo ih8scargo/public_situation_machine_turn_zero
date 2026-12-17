@@ -336,3 +336,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Finite native Return](gobbs-finite-appointments/README.md) · [Connected signed operands](gobbs-finite-appointments/verification.json) · [Hallway Return](returns/gobbs-finite-appointments-native-registration.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-finite-appointments-native-registration/return.json). The ordinary NINTH circuit, paired Filing, owner-local TEN and finite transverse read passed. Supported material passage and station arrival remain held.
 
 [Verification closeout](gobbs-finite-appointments/closeout.md) · [Signed recheck and passing gates](gobbs-finite-appointments/closeout.json) · [Invariants verification closeout](../../architecture/constitutional-invariants/rounds/gobbs-finite-appointments-verification-closeout/return.json). The final Mix and inherited browser postflight passed. The finite Shaft, two-Footing, transverse, sacral and Gauge comparisons retain their separate scope and support refusals.
+
+### Gobbs · B seated Wall Facing and reciprocal RE-SEATING
+
+[Receiving Return](gobbs-seated-wall-facing/receiving.md) · [Invariants receiving Return](../../architecture/constitutional-invariants/rounds/gobbs-seated-wall-facing-receiving/return.json).
