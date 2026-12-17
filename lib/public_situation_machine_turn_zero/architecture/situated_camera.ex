@@ -18,6 +18,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
     ReciprocalRegistration,
     ResponsiveApproach,
     RetainedFifth,
+    SameNeedleAssembly,
     SameMaterialSource,
     TheatreStanding,
     TransverseRegarding
@@ -205,6 +206,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SituatedCamera do
            collar_cloth: fifth.purchase["cloth"],
            xt_toward_yt: [from, toward],
            second_yt_reference: fifth.purchase["ytTowardYt"],
+           seventh_assembly: SameNeedleAssembly.read(cards, turn, native, chart),
            needle_occasion: needle && needle["occasion"],
            needle_reference: needle && point.(needle["appointment"]["reference"]),
            pinning: fifth.pinning,

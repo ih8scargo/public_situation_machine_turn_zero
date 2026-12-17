@@ -206,6 +206,11 @@ async function check(profile,turn,layout) {
     assert.equal(signed.fifth_point,null)
     assert.equal(signed.issued_cut,null)
     assert.equal(signed.second_yt_contact,null)
+    const assembly=signed.seventh_assembly
+    assert.equal(assembly.material.turn,signed.turn)
+    assert.equal(assembly.road.registration,before.receipt.reservation.registration)
+    assert.deepEqual(assembly.second_yt_reference,signed.second_yt_reference)
+    assert.ok(Object.values(assembly.issued).every(value=>value===null))
     assert.deepEqual(square.independent_camera.camera,[6,6,-2])
     assert.ok(signed.ninth.centered_incidence.inside)
     assert.ok(signed.ninth.normal_residual > 0)
@@ -232,6 +237,10 @@ async function check(profile,turn,layout) {
     await control("chart")
     const across = await reading("tamp","B")
     assert.equal(across.material_section.opening,signed.opening)
+    const assemblyB=across.material_section.seventh_assembly
+    assert.deepEqual(assemblyB.material,assembly.material)
+    assert.equal(assemblyB.seam.distinctContacts,assembly.seam.distinctContacts)
+    assert.ok(Math.abs(assemblyB.seam.nearest.residual-assembly.seam.nearest.residual)<1e-9)
     assert.notDeepEqual(across.material_section.ordered_four,signed.ordered_four)
     assert.ok(Math.abs(across.material_section.ninth.normal_residual-signed.ninth.normal_residual)<1e-9)
     assert.deepEqual(across.material_section.table_projection.opening_material,table.opening_material)
