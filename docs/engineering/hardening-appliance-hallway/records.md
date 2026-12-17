@@ -362,3 +362,5 @@ The Human’s Receiving Bar PRINT is received. The signed Bill course starts on 
 ### Gobbs · Receiving Bar, WITHIN Standing and TWO S-E-A-Ms
 
 [Receiving Return](gobbs-receiving-bar-two-seams/receiving.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-receiving-bar-receiving/return.json). The commissioned source and actual divergent baselines are recorded. AT REST YELLOW.
+
+[Native Return](gobbs-receiving-bar-two-seams/README.md) · [Connected evidence](gobbs-receiving-bar-two-seams/verification.json) · [Hallway Return](returns/gobbs-receiving-bar-two-seams-native.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-receiving-bar-two-seams-native/return.json). The three packets passed authenticated pointer, touch and keyboard. The native Wall and Road/OAG refusals, the unbound Bump intervals, nil material reconciliation and all YELLOW holds continue.
