@@ -241,4 +241,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ## Earline · Situated Prepositioning Enrichmenting
 
-[Special Receiving Return](earline-prepositioning/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-prepositioning/entry.json).
+[Special Receiving Return](earline-prepositioning/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-prepositioning/entry.json) · [Source-retreading interim](earline-prepositioning/interim.md).
