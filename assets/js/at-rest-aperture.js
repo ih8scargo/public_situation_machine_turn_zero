@@ -1368,7 +1368,25 @@ class Aperture {
       reading.innerHTML = basis
       this.helicalSource = JSON.parse(reading.querySelector("[data-basis]").dataset.basis).helical
       if (this.helicalIndex !== undefined) this.drawHelical()
+      if (token && this.inauguralRoundabout === this.context && this.native.phase === "seated") {
+        this.inauguralRoundabout = null
+        this.roundabout.elect()
+      }
     })
+  }
+
+  regardInauguralRoundabout() {
+    if (!this.roundabout || this.native.phase !== "seated" || this.reciprocalNinth) return
+    const open = () => {
+      if (this.native.phase !== "seated" || this.selected !== "bodily-cob") return
+      this.inauguralRoundabout = this.context
+      this.roundabout.panel.open = true
+      const basis = this.element("native-basis")
+      if (basis.open) this.readNativeBasis()
+      else basis.open = true
+    }
+    if (this.selected === "bodily-cob") open()
+    else this.select("bodily-cob", false, open)
   }
 
   readSeatPhase(action) {
@@ -2969,14 +2987,16 @@ class Aperture {
       return row
     }))
 
-    const {bar, piton, prepared_pinning, fixed_optics, issuing, head, retained_purchase, six_return, tone_profile} = infrastructure
+    const {bar, piton, prepared_pinning, axle, fixed_optics, issuing, head, retained_purchase, six_return, tone_profile} = infrastructure
     const face = sight => {
       if (!sight.hit) return "no plane incidence"
       return sight.hit.inside ? "finite hit" : "finite miss"
     }
     this.element("janusite-bar").textContent =
       `Prepared PINNING HALF ${formatValue(prepared_pinning.half)}. ` +
-      `Bar ${bar.source} · ${formatValue(bar.endpoints)}. ${piton.source}. ${piton.refusal}`
+      `Bar ${bar.source} · ${formatValue(bar.endpoints)}. ${piton.source}. ${piton.refusal} ` +
+      `JANUSITE Rodding (provisional) · signed floor coupon · ${formatValue(axle.width)} u axle, ` +
+      `${formatValue(axle.bore)} u bore, Y ${formatValue(axle.axial_interval)}. Loaded axle and annular Folder contact held.`
     this.element("janusite-optics").textContent =
       `Fixed Eye · ${face(fixed_optics.eye)}. Fixed Light · ${face(fixed_optics.light)}. ` +
       "Mounted WIDTH, original installed Screen and succeeding angular readback held."
@@ -3421,6 +3441,10 @@ class Aperture {
 
   nativeAction(action, data = {}) {
     if (action === "touch" && (!this.context || this.inauguralTouch)) return
+    if (action === "approach-roundabout") {
+      this.regardInauguralRoundabout()
+      return
+    }
     if (action === "reclasp-unstaged") {
       this.closeArchitecture()
       this.element("restep-status").textContent = "RE-CLASPING · AT REST. Material standing retained."
@@ -3524,6 +3548,7 @@ class Aperture {
     const selectedDoor = this.selected?.startsWith("ROOMING/")
     const ordinal = selectedDoor && Number(this.selected.split("/")[1])
     const visible = {touch: native.phase === "rest" && this.context?.standing.identity !== "return_required",
+      "approach-roundabout": native.phase === "seated" && Boolean(this.roundabout) && !this.reciprocalNinth,
       door: within && selectedDoor,
       pocket: rooming && !native.token,
       successor: Boolean(native.successor) && !native.successor_pending &&
@@ -3543,6 +3568,19 @@ class Aperture {
     visible["regard-rooming"] = selectedDoor && !regarding
     visible["back-gallery"] = Boolean(regarding)
     this.element("native-doors").hidden = !within || Boolean(regarding)
+    const offer = this.element("first-turn-offer")
+    offer.hidden = !native.gallery || Boolean(regarding)
+    offer.textContent = native.gallery ?
+      `FIRST TURN · ${native.gallery.doors} surveyed ROOMINGs. ROOMING 01 / POCKETING 01 Crossing prepared. Elect your Door from within.` : ""
+    const observation = this.element("approach-terminal")
+    const trace = native.approach?.terminal
+    const elected = native.approach?.door
+    observation.hidden = !trace || Boolean(regarding)
+    observation.textContent = trace ?
+      `Aperture terminal ${formatValue(trace.terminal)} · outward change ${formatValue(trace.outward)} · ` +
+      `bearing ${formatValue(trace.bearing)}°. ` +
+      (elected ? `Elected ${elected.id} · native Bearing ${formatValue(elected.bearing)}.` : "Awaiting a separate Door election.") : ""
+    this.element("approach-relationings").hidden = !native.gallery && !trace
     for (const button of panel.querySelectorAll("[data-native-door]"))
       button.setAttribute("aria-pressed", String(button.dataset.nativeDoor === this.selected))
     for (const button of panel.querySelectorAll("[data-native-iii]")) {

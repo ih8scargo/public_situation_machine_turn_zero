@@ -2,23 +2,32 @@ export class AtRestUndulation {
   constructor(app, control) {
     this.app = app
     this.control = control
+    this.rest = JSON.parse(control.dataset.restPhase || "null")
     this.motion = matchMedia("(prefers-reduced-motion: reduce)")
-    app.listen(control, "click", () => this.phase ? this.finish() : this.start())
+    app.listen(control, "click", () => {
+      this.stilled = Boolean(this.phase)
+      if (this.stilled) this.finish()
+      else this.start()
+    })
     this.motion.addEventListener("change", () => {
       if (this.phase) this.run()
     }, {signal:app.abort.signal})
   }
 
   synchronize(id) {
+    const prepared = !id && this.app.context?.native_iii?.phase === "rest" && this.rest
     this.finish()
-    this.control.hidden = !["cob","bodily-cob"].includes(id)
+    this.control.hidden = !prepared && !["cob","bodily-cob"].includes(id)
+    if (prepared && !this.stilled) this.present(this.rest)
   }
 
   start() {
     if (this.pending || !this.app.meshes) return
-    const globe = this.app.meshes.get("cob")?.children.find(part => part.geometry?.type === "SphereGeometry")
-    if (!globe) return
     const context = this.app.context
+    if (!context?.selected) {
+      if (this.rest && context?.native_iii?.phase === "rest") this.present(this.rest)
+      return
+    }
     const token = this.pending = Symbol()
     this.app.sendPreference("at-rest-sensory", {
       source:context.selected.source, action:"phase", revision:this.app.root.dataset.build
@@ -26,13 +35,19 @@ export class AtRestUndulation {
       if (token !== this.pending) return
       this.pending = null
       if (!reading || context !== this.app.context) return
-      this.globe = globe
-      this.prior = globe.material.emissiveIntensity
-      this.phase = reading
-      this.control.textContent = "Still COB"
-      this.control.setAttribute("aria-pressed","true")
-      this.run()
+      this.present(reading)
     })
+  }
+
+  present(reading) {
+    const globe = this.app.meshes?.get("cob")?.children.find(part => part.geometry?.type === "SphereGeometry")
+    if (!globe) return
+    this.globe = globe
+    this.prior = globe.material.emissiveIntensity
+    this.phase = reading
+    this.control.textContent = "Still COB"
+    this.control.setAttribute("aria-pressed","true")
+    this.run()
   }
 
   sample(milliseconds) {

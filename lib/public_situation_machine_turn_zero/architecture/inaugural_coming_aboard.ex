@@ -12,6 +12,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     ResponsiveApproach,
     SeatEqualization,
     SeventhStaging,
+    StandingLandinging,
     TheatreStanding
   }
 
@@ -46,6 +47,41 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
   end
 
   def within(cards, direction \\ nil) when direction in [nil, -1, 1] do
+    within(cards, direction, nil)
+  end
+
+  def within_swirl(cards, samples) do
+    origin = StandingLandinging.aperture_origin()
+    signed = signed_swirl(samples, origin)
+
+    if abs(signed) == 1 do
+      direction = if signed < 0, do: -1, else: 1
+      [first | _] = samples
+      [x, y] = terminal = List.last(samples)
+      [ox, oy] = origin
+
+      trace = %{
+        "source" => "StandingLandinging.aperture_origin/0",
+        "occasion" => cards["sequence"] + 1,
+        "samples" => length(samples),
+        "origin" => origin,
+        "entry" => first,
+        "terminal" => terminal,
+        "extent" => distance(first, terminal),
+        "outward" => distance(origin, terminal) - distance(origin, first),
+        "bearing" => :math.atan2(y - oy, x - ox) * 180 / :math.pi(),
+        "swirlDirection" => direction
+      }
+
+      within(cards, direction, trace)
+    else
+      {:error, "The signed SWIRL stopped short of the native locative threshold."}
+    end
+  end
+
+  defp distance([a, b], [x, y]), do: :math.sqrt((x - a) * (x - a) + (y - b) * (y - b))
+
+  defp within(cards, direction, trace) do
     if phase(cards) == "seated" && SeatEqualization.read(cards)["taken"] do
       evidence = %{
         "seam" => Computatorium.reference().seam,
@@ -54,6 +90,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
       }
 
       evidence = if direction, do: Map.put(evidence, "swirlDirection", direction), else: evidence
+      evidence = if trace, do: Map.put(evidence, "approach", trace), else: evidence
+
       record(cards, "within", "Inaugural RE-STEP · FROM WITHIN the Theatre", evidence)
     else
       {:error, "Inaugural RE-STEP requires the appointed PUFFING and occupied Seat."}
@@ -64,6 +102,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     do: get_in(cards, ["inaugural_coming_aboard", "evidence", "swirlDirection"]) || 1
 
   def elected_rooming(cards), do: get_in(cards, ["inaugural_coming_aboard", "rooming"])
+
+  def approach(cards) do
+    standing = cards["inaugural_coming_aboard"]
+    room = elected_rooming(cards)
+    door = (room && room["id"]) || get_in(standing, ["evidence", "door"])
+
+    with %{} = trace <- get_in(standing, ["approach"]) do
+      registered = Enum.find(ResponsiveApproach.source()["doors"], &(&1["id"] == door))
+
+      %{
+        terminal: trace,
+        door: if(registered, do: Map.take(registered, ~w(id source bearing)))
+      }
+    end
+  end
 
   def elect_rooming(cards, %{"door" => id}) do
     with "within" <- phase(cards),
@@ -267,8 +320,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.InauguralComingAboard do
     do: FurnishingSurface.digest(:erlang.term_to_binary(record, [:deterministic]))
 
   defp record(cards, phase, office, evidence) do
-    {:ok, Map.put(cards, "inaugural_coming_aboard", %{"phase" => phase, "evidence" => evidence}),
-     office, evidence}
+    state =
+      (cards["inaugural_coming_aboard"] || %{})
+      |> Map.take(["approach"])
+      |> Map.merge(Map.take(evidence, ["approach"]))
+      |> Map.merge(%{"phase" => phase, "evidence" => evidence})
+
+    {:ok, Map.put(cards, "inaugural_coming_aboard", state), office, evidence}
   end
 
   def swirl(samples, origin), do: abs(signed_swirl(samples, origin))

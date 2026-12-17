@@ -6,7 +6,6 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     FurnishingSurface,
     InauguralComingAboard,
     ResponsiveApproach,
-    StandingLandinging,
     TraversalingPurchase
   }
 
@@ -25,6 +24,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
     %{
       phase: if(phase == "within" && room, do: "rooming", else: phase),
       preparation: preparation(phase),
+      approach: InauguralComingAboard.approach(cards),
+      gallery: if(phase in ["seated", "within"], do: gallery()),
       door: room && Map.take(room, ~w(id floorSource thresholdSource tableSource)),
       prospect:
         cond do
@@ -46,6 +47,21 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
       successor: successor,
       successor_pending: successor_pending,
       successor_receipt: receipts.successor
+    }
+  end
+
+  defp gallery do
+    id = InauguralComingAboard.prepared()
+    [pocket | _] = InauguralComingAboard.pockets(id)
+
+    %{
+      doors: length(ResponsiveApproach.source()["doors"]),
+      prepared: %{
+        door: id,
+        pocket: pocket["key"],
+        center: pocket["center"],
+        footprint: pocket["footprint"]
+      }
     }
   end
 
@@ -78,13 +94,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestNativeIII do
   end
 
   def operate(owner, cards, _local, %{"action" => "swirl", "samples" => samples}, _selected) do
-    signed = InauguralComingAboard.signed_swirl(samples, StandingLandinging.aperture_origin())
-
-    if abs(signed) == 1 do
-      advance(owner, cards, "inaugural_within", %{"direction" => if(signed < 0, do: -1, else: 1)})
-    else
-      {:error, "The signed SWIRL stopped short of the native locative threshold."}
-    end
+    advance(owner, cards, "inaugural_within", %{"samples" => samples})
   end
 
   def operate(owner, cards, local, %{"action" => "door-sweep"} = params, selected) do

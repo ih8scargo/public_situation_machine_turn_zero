@@ -113,6 +113,7 @@
         <summary>Come Aboard</summary>
         <div class="at-rest-rehearsal-instrument">
           <button type="button" data-native-iii="touch">TOUCH · Inaugural PUFFING</button>
+          <button type="button" data-native-iii="approach-roundabout" hidden>Regard ROUNDABOUT from the Seat</button>
           <div id="at-rest-native-doors" class="at-rest-native-doors" hidden>
             <%= for {door, ordinal} <- Enum.with_index(Enum.filter(@scene.things, &String.starts_with?(&1.id, "ROOMING/")), 1) do %>
               <button type="button" data-native-door={door.id} aria-pressed="false">Door {ordinal}</button>
@@ -135,6 +136,21 @@
           <button type="button" data-native-iii="reclasp-unstaged" hidden>RE-CLASP without material</button>
         </div>
         <p id="at-rest-native-status" role="status">AT REST</p>
+        <p id="at-rest-first-turn-offer" hidden></p>
+        <output id="at-rest-approach-terminal" hidden></output>
+        <details id="at-rest-approach-relationings" hidden>
+          <summary>Prepared Approach Relationings</summary>
+          <ol>
+            <li>FIRST PUFFING: TOWARD STANDING FROM WITHIN.</li>
+            <li>SECOND PUFFING: TOWARD STANDING TOWARD FROM THERE.</li>
+            <li>
+              THIRD PUFFING: TOWARD STANDING FROM WITHIN HERE OVER ACROSS FROM THERE, HERE WITHIN, HERE WITHIN.
+            </li>
+          </ol>
+          <p>
+            Human inscriptionings. The native phase and signed elections carry their own readout above.
+          </p>
+        </details>
         <div id="at-rest-native-preparation" hidden>
           <p>Prepared Needle · ROOMING ONE · POCKETING ONE</p>
           <ul></ul>
@@ -986,6 +1002,20 @@
         <summary>Needle Ruler and native basis</summary>
         <p id="at-rest-native-basis-status" role="status"></p>
         <div id="at-rest-native-basis-reading"></div>
+        <details>
+          <summary>EIGHT · prepared Letter Cage census</summary>
+          <p>
+            {@operative_stock.census["addresses"]} prepared Cage addresses · {@operative_stock.census[
+              "localFaces"
+            ]} local faces · {@operative_stock.census["interiorInterfaces"]} paired interfaces · {@operative_stock.census[
+              "boundaryFaces"
+            ]} boundary faces.
+          </p>
+          <p>
+            {@operative_stock.census["geometrySource"]}. ONE HALF FOR HERE. ONE HALF FOR Projectioning.
+            Signed face-office allocation and seam/stitch Registrationing remain held.
+          </p>
+        </details>
         <details id="at-rest-roundabout">
           <summary>ROUNDABOUT Regarding</summary>
           <div class="at-rest-draft-actions">
@@ -1040,6 +1070,7 @@
         :if={@operative_stock}
         type="button"
         id="at-rest-undulation"
+        data-rest-phase={Jason.encode!(@operative_stock.at_rest_undulation)}
         aria-pressed="false"
         hidden
       >

@@ -33,14 +33,33 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     gauge = AtRestTableGauge.gauge()
     head_tail = HeadTailRegistration.read(proposal, road, nil)
     perch = NinthPerch.read()
+    positions = receiving_positions(wall, opening.fifth)
 
     %{
       reference: DirectedHarbor.seal({opening.reference, wall.reference, :receiving_bar}),
       chart: chart,
       binding: Map.take(wall, [:reference, :frame, :holding, :authored_revision, :phase, :turn]),
+      file_framing: %{
+        office: "The File is the Projectioning Framing FOR THIS ONE discrete TURN",
+        from: %{folder: opening.folder_path, source: wall.source, holding: wall.holding},
+        toward: %{
+          file: opening.file,
+          term: wall.authored_revision,
+          revision: opening.saved_revision
+        },
+        turn: wall.turn,
+        phase: wall.phase,
+        chart: chart,
+        predecessor: wall.wedge.from_occasion,
+        occasion: wall.wedge.toward_occasion,
+        projectioning: %{opening: opening.reference, wall: wall.reference},
+        direction: Map.take(positions, [:forward, :reverse_regarding]),
+        locality: wall.groundward,
+        pending_operation: wall.next_operation
+      },
       road: opening.road.registration,
       eligibility: eligibility(opening, wall, cards),
-      positions: receiving_positions(wall, opening.fifth),
+      positions: positions,
       upper_monitor: upper_monitor(opening.aperture_facing),
       ninth_optics: ninth_optics(perch, chart),
       issuing: issuing(cards, wall, head_tail, chart),

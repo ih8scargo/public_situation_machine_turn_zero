@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
   @moduledoc "Source-bound Diorama and prospective recursive framing in the ordinary Machine."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestAxleSection,
     AtRestBodilySection,
     AtRestFootings,
     AtRestHarbor,
@@ -134,6 +135,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       piton: instrument.piton,
       prepared_pinning:
         AtRestBodilySection.pinning() |> Map.take([:half, :translated, :inverse_residual]),
+      axle:
+        Map.take(AtRestAxleSection.read(), [:source, :origin, :width, :bore, :axial_interval]),
       issuing:
         Map.take(wall, [:source, :wall, :prepared_route, :prepared_through, :fitted_contact]),
       head: get_in(material, [:section, :head, "source"]),

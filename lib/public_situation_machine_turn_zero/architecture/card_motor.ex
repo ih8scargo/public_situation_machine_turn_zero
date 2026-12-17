@@ -523,6 +523,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.CardMotor do
 
   defp inaugural(state, "inaugural_seat", _), do: InauguralComingAboard.seat(state)
 
+  defp inaugural(state, "inaugural_within", %{"samples" => samples}),
+    do: InauguralComingAboard.within_swirl(state, samples)
+
   defp inaugural(state, "inaugural_within", data),
     do: InauguralComingAboard.within(state, data["direction"])
 

@@ -2,12 +2,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
   @moduledoc "Immutable AT REST geometry and elective native-basis readback for the ordinary aperture."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestSensory,
     ApplianceShell,
     AtRestConjoint,
     AtRestOnOn,
     AtRestScene,
     AtRestWedgingNeedle,
     CageCensus,
+    CardMotor,
     CardRelationings,
     ClaspedSections,
     ConjointDiorama,
@@ -36,20 +38,29 @@ defmodule PublicSituationMachineTurnZero.Architecture.OperativeAtRest do
     helical = HelicalNext.reference()
     references = AtRestConjoint.reference_reads(helical.roundabout, perch)
 
+    census =
+      Map.take(
+        CageCensus.summary(),
+        ~w(sourceDigest bounds addresses localFaces interiorInterfaces boundaryFaces geometrySource missing)
+      )
+
+    cell = CageCensus.resolve("EIGHT/0/0/0")
+
     %{
       build: build,
       scene: scene,
       sources: sources,
       card_reference: EncompassingCards.reference(sources, body),
       json: Jason.encode!(scene),
-      census: Map.take(CageCensus.summary(), ["sourceDigest"]),
+      census: census,
+      at_rest_undulation: AtRestSensory.phase(census, cell, CardMotor.initial()),
       invariant_basis: %{
         bar: AtRestOnOn.instrument(sources),
         body: body,
         needle: AtRestWedgingNeedle.read(scene, perch),
         arc: SnailBody.reference_arc(),
         letter: InscriptionResolution.curved_cage("inscription-letter-18"),
-        cell: CageCensus.resolve("EIGHT/0/0/0"),
+        cell: cell,
         helical: Map.put(helical, :conjoint_references, references),
         horn_trials: ProjectioningLaw.horn_trials()
       }

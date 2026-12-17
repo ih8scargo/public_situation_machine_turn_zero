@@ -110,6 +110,18 @@ try {
   const course = a.receiving_course
   const coursePanel = wallPanel.locator("[data-receiving-course]")
   await open(coursePanel)
+  const framing = course.file_framing
+  assert.match(await coursePanel.textContent(), /The File is the Projectioning Framing FOR THIS ONE discrete TURN/)
+  assert.deepEqual(framing.from.folder, a.folder_path)
+  assert.equal(framing.from.holding, wall.holding)
+  assert.deepEqual(framing.toward.file, a.file)
+  assert.equal(framing.toward.revision, a.saved_revision)
+  assert.equal(framing.toward.term, wall.authored_revision)
+  assert.equal(framing.predecessor, wall.wedge.from_occasion)
+  assert.equal(framing.occasion, wall.wedge.toward_occasion)
+  assert.equal(framing.projectioning.opening, a.reference)
+  assert.equal(framing.projectioning.wall, wall.reference)
+  assert.deepEqual(framing.direction.reverse_regarding, framing.direction.forward.slice().reverse())
   assert.match(await coursePanel.textContent(), /WITHIN HERE/)
   assert.match(await coursePanel.textContent(), /authorized counterpart unavailable/)
   assert.match(await coursePanel.textContent(), /crossing outside finite face/)
@@ -212,6 +224,14 @@ try {
   const reciprocalOpening = await local("B")
   const b = reciprocalOpening.wall_facing
   const reciprocalCourse = reciprocalOpening.receiving_course
+  const reciprocalFraming = reciprocalCourse.file_framing
+  assert.deepEqual(reciprocalFraming.from, framing.from)
+  assert.deepEqual(reciprocalFraming.toward, framing.toward)
+  assert.equal(reciprocalFraming.turn, framing.turn)
+  assert.equal(reciprocalFraming.projectioning.wall, framing.projectioning.wall)
+  assert.equal(reciprocalFraming.projectioning.opening, reciprocalOpening.reference)
+  reciprocalFraming.direction.forward.forEach((point, index) =>
+    pointNear(point, pointB(framing.direction.forward[index])))
   pointNear(reciprocalCourse.standing.return.center, pointB(standing.return.center))
   near(reciprocalCourse.standing.return.inverse_residual, 0)
   assert.equal(reciprocalCourse.standing.return.registered_endpoints, null)

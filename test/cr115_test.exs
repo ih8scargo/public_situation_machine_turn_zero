@@ -65,6 +65,52 @@ defmodule PublicSituationMachineTurnZero.CR115Test do
 
   defp sound(state), do: AtRestOnOn.sound(state, :current, %{"token" => state.token})
 
+  test "qualified terminal extent follows the same inaugural Holding through separate Door election and Return" do
+    {:ok, seated} =
+      CardMotor.command(CardMotor.initial(), :ft, "inaugural_seat", %{"holding" => "personal"})
+
+    samples =
+      for i <- 0..40 do
+        angle = 1.75 * :math.pi() * i / 40
+        radius = 90 + i
+        [275 + radius * :math.cos(angle), 272 + radius * :math.sin(angle)]
+      end
+
+    assert {:error, reason} = InauguralComingAboard.within_swirl(seated, Enum.take(samples, 12))
+    assert reason =~ "stopped short"
+    assert {:ok, opened, _, _} = InauguralComingAboard.within_swirl(seated, samples)
+
+    assert %{terminal: terminal, door: nil} = InauguralComingAboard.approach(opened)
+    assert terminal["samples"] == 41
+    assert terminal["terminal"] == List.last(samples)
+    assert_in_delta terminal["outward"], 40, 1.0e-9
+    assert_in_delta terminal["bearing"], -45, 1.0e-9
+    assert nil == InauguralComingAboard.elected_rooming(opened)
+
+    door = InauguralComingAboard.prepared()
+    assert {:ok, room, _, _} = InauguralComingAboard.elect_rooming(opened, %{"door" => door})
+    assert %{terminal: ^terminal, door: %{"id" => ^door}} = InauguralComingAboard.approach(room)
+    assert {:ok, closed, _, _} = InauguralComingAboard.close_rooming(room)
+    assert %{terminal: ^terminal, door: nil} = InauguralComingAboard.approach(closed)
+    assert {:ok, reopened, _, _} = InauguralComingAboard.elect_rooming(closed, %{"door" => door})
+    [pocket | _] = InauguralComingAboard.pockets(door)
+
+    assert {:ok, lock} =
+             InauguralComingAboard.prospect(
+               door,
+               pocket["key"],
+               [0, 0],
+               ResponsiveApproach.initial()
+             )
+
+    assert {:ok, confirmed, _, _} = InauguralComingAboard.confirm(reopened, lock)
+
+    assert %{terminal: ^terminal, door: %{"id" => ^door}} =
+             InauguralComingAboard.approach(confirmed)
+
+    assert TheatreStanding.current_turn(confirmed) == nil
+  end
+
   test "signed movement and reciprocal chart reads have distinct effects in native ON-ON" do
     cards = signed_room()
     sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
