@@ -1,0 +1,608 @@
+{
+  "entry": {
+    "commit": "d925a4f9b77f21f95a57a334c5de487e7103cbe2",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-two-seams-groundward/entry.json"
+  },
+  "candidate": "6f93432540717f6f80bb90027a2c8a2d944cdbfb",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-two-seams-groundward/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-two-seams-groundward/README.md",
+    "docs/engineering/hardening-appliance-hallway/earline-two-seams-groundward/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "02280bfc03b105bfdae6f2041ead8f690700efef",
+    "profile": "Documentation-only Earline branch, separately pinned ordinary Gobbs executable replay"
+  },
+  "register": {
+    "commit": "6f93432540717f6f80bb90027a2c8a2d944cdbfb",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-116",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-018": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-035": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-038": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-042": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-045": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-046": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-047": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-048": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-049": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-051": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-052": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-056": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-058": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-059": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-061": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-062": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-064": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-065": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-069": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-070": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-072": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-074": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-075": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-077": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-079": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-085": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-086": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-089": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-090": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-091": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-100": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-103": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-105": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-107": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-108": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-109": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-110": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-116": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-119": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-120": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-125": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-126": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-127": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-131": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-133": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-134": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-137": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Independent readback preserves the existing signed source, authorization and phase boundaries. The exact Gallery, seam, finite and custody findings are recorded in the Return."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Pinned Human appointment, current Gobbs checkpoint and exact Gate scope were read.",
+      "evidence": {
+        "commit": "6f93432540717f6f80bb90027a2c8a2d944cdbfb",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-two-seams-groundward/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Owner-local reciprocal read distinguished from the actual bilateral seam join and B Facing.",
+      "evidence": {
+        "commit": "6f93432540717f6f80bb90027a2c8a2d944cdbfb",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-two-seams-groundward/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "14 focused tests passed on the pinned application.",
+      "evidence": {
+        "commit": "6f93432540717f6f80bb90027a2c8a2d944cdbfb",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-two-seams-groundward/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Exact connected pointer, touch and keyboard synthetic witness passed; future Gallery and Wall remain unexecuted.",
+      "evidence": {
+        "commit": "6f93432540717f6f80bb90027a2c8a2d944cdbfb",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-two-seams-groundward/README.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Audit documentation only; operative, archive and assurance sources preserved.",
+      "evidence": {
+        "commit": "6f93432540717f6f80bb90027a2c8a2d944cdbfb",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-two-seams-groundward/README.md"
+      }
+    }
+  },
+  "holds": [
+    "No new AT REST prerequisite or Human election by inference",
+    "Actual finite material admission, occupied support and qualified consequential RE-STEP remain held",
+    "Human Furnishing, private capture, integration, deployment, release and Human acceptance remain held"
+  ]
+}
