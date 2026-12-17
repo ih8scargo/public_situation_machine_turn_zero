@@ -307,3 +307,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ## Earline · Finite Appointment Register, Ledger of Ledgers and sacral PITTONING
 
 [Receiving Return](earline-finite-appointment-register/receiving.md) · [Independent finite and ordinary Inspectioning Return](earline-finite-appointment-register/README.md) · [Ledger of Ledgers](earline-finite-appointment-register/ledgers.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-finite-appointment-register/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-finite-appointment-register/return.json).
+
+## Earline · TWO S-E-A-Ms and ordinary Groundward Furnishing
+
+[Receiving Return](earline-two-seams-groundward/receiving.md) · [Independent Return and next packets](earline-two-seams-groundward/README.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-two-seams-groundward/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-two-seams-groundward/return.json).
