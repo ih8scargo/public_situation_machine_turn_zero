@@ -1,0 +1,64 @@
+{
+  "office": "Gobbs · seated Wall Facing and reciprocal RE-SEATING FOR Standing",
+  "entry": {
+    "commit": "cd9b8267618be978871f7aff617e29519de7b4ae",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-seated-wall-facing-native.json"
+  },
+  "candidate": "62d31b250186a54a17e7a7cc39503e7fdc20419f",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-30",
+      "disposition": "continuing",
+      "account": "B retained the existing seated sacral axis and both Holding ZEROs."
+    },
+    {
+      "id": "AC-42",
+      "disposition": "continuing",
+      "account": "FOUR width, the prepared TWO aperture, and the distinct .605 u stock adverse and .04 u transverse separation survived the same read."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "A’s authorized authored meaning, condition and custody survived the paired private read. Separate B preparation preserved both Footing courses and the existing single operation."
+    },
+    {
+      "id": "AC-47",
+      "disposition": "unresolved",
+      "account": "Current local line reaches its registered TWO but the actual elected finite Wall refuses its entry. An eligible same-occurrence joined passage remains held."
+    },
+    {
+      "id": "AC-53",
+      "disposition": "continuing",
+      "account": "Signed native Wall center, axis, orientation and vertices, plus the shared ordered FOUR squares, survived inverse and reload."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Authenticated Chromium elected B’s existing FOUR Square, read the native Wall refusal, preserved both owner-local holdings via a current private grant, and recovered the exact joined dossier after Return and reload.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "62d31b250186a54a17e7a7cc39503e7fdc20419f",
+      "check": "test/browser/gobbs_seated_wall_facing.mjs",
+      "covers": [
+        "AC-30",
+        "AC-42",
+        "AC-46",
+        "AC-47",
+        "AC-53"
+      ],
+      "encompassing": true,
+      "evidence": {
+        "commit": "b3c496e522e56b2f8639dc00197629446aaf4cca",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-seated-wall-facing/verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing, physical and consequential advancement, integration, deployment, release and Human acceptance remain held.",
+    "The separate annular .605 parallel miss and neutral Wall adverse remain. Prepared B Facing and RE-SEATING carry no actual Tail PINNING, receipt, occupancy, Tone or new TURN.",
+    "A retains its authorized authored furnishing, conditions and accounts. B retains its own Groundward Standing and File. Actual supported material RE-STANDING remains through the same PENDING UN-BUTTONING and guarded RE-STEP."
+  ]
+}
