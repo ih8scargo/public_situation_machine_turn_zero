@@ -92,6 +92,27 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestHarbor do
     }
   end
 
+  @doc "Read the prepared Wall reference for the authorized Furnishing Tip inquiry."
+  def issuing_reference(sources, chart) do
+    structural = sources["reciprocal-five"]
+    wall = four_reference(structural.registration.reciprocal_five)
+    project = &CardRelationings.point(&1, chart)
+    reading = &Map.update!(&1, :point, project)
+
+    %{
+      office: "Furnishing · YT TOWARD YT",
+      appointment:
+        "THROUGH THE CENTER of the RE-STEPPING WALL FROM HERE · TWO to FIVE BY WAY OF SEVEN",
+      source: structural.source,
+      wall: wall.source_id,
+      boundary: Enum.map(wall.face, project),
+      center: reading.(wall.center),
+      shifted: reading.(wall.off_face),
+      inverse_residual: wall.inverse_residual,
+      fitted_contact: nil
+    }
+  end
+
   defp harbor(r59, world, gauge, perch, body) do
     [g0, g1] = gauge.section
     axle = world["stock"]["cb:square-axle"]["bounds"]

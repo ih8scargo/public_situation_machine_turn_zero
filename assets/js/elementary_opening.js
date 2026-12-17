@@ -210,6 +210,47 @@ export function companionWheels(course,distance,stick,lateral=0){
   return {id:`cob-wheel-${axle===-1?'rear':'front'}-${side===-1?'left':'right'}`,contact,center:add(contact,scale(p.up,.10)),right:p.right,up:p.up,direction:p.direction,angle:distance/.10,radius:.10}
  }))
 }
+
+// This is Bill's detached BANK aperture expressed in the cab's Road frame.
+// The ordinary Gauge still requires an independently registered common frame.
+export function bankWorkshopSection(course, stick) {
+  const bank = course.signs.find(sign => sign.id === 'banking-notice')
+  if (!bank) return null
+  const {center, direction, right, up} = companionPose(course, bank.distance, stick)
+  return {address: bank.distance, center, direction, right, up, halfWidth: .05}
+}
+
+export function bankWorkshopCrossing(section, course, stick, before, after, station) {
+  const {distance: from} = before
+  const {distance: toward} = after
+  const {address, center, direction, right, up, halfWidth} = section
+  const forward = from < address && address <= toward
+  const reverse = toward <= address && address < from
+  if (!forward && !reverse) return null
+  if ((forward && station !== 'EIGHT') || (reverse && station !== 'SIX'))
+    return {refusal: 'Out-of-order arrival'}
+
+  const relative = drive => companionPose(course, drive.distance, stick, drive.lateral)
+    .center.map((coordinate, i) => coordinate - center[i])
+  const a = relative(before)
+  const b = relative(after)
+  const first = dot(a, direction)
+  const last = dot(b, direction)
+  if (forward ? first >= 0 || last < 0 : first <= 0 || last > 0)
+    return {refusal: 'The directed path missed the section plane'}
+  const fraction = -first / (last - first)
+  const hit = a.map((value, i) => value + (b[i] - value) * fraction)
+  const uv = [dot(hit, right), dot(hit, up)]
+  if (uv.some(value => Math.abs(value) >= halfWidth)) return {refusal: 'Finite BANK section miss'}
+
+  return {station: forward ? 'SIX' : 'EIGHT', direction: forward ? 'forward' : 'reverse', from, toward, uv}
+}
+
+export function workshopBump(profile, address, velocity) {
+  const phase = ((address / profile.spacing) % 1 + 1) % 1
+  return {height: profile.amplitude * (1 - Math.cos(phase * 2 * Math.PI)) / 2,
+    frequency: Math.abs(velocity) / profile.spacing}
+}
 export function shoulderFrame(pose){
  const up=pose.up,forward=pose.direction
  return {origin:add(pose.center,add(scale(forward,-1.35),scale(up,.65))),direction:unit(add(forward,scale(up,-.14))),up,local:true}
@@ -247,6 +288,11 @@ export const ElementaryOpening={
     this.swing=zeroSwing();this.offset=[0,0,0];this.target=[0,0,0];this.velocity=0;this.acceleration=0
     this.draft=furnishedStick(0,0,0);this.reduced=matchMedia('(prefers-reduced-motion: reduce)')
     this.drive={velocity:0,reverse:false,lateral:0,attached:false};this.purchase='rest';this.cobRegarding=false;this.handoffHeld=false;this.settings={...treadmillSettings}
+    this.gaugeWorkshopProfiles = {
+      A: {amplitude: .02, spacing: .25},
+      B: {amplitude: .04, spacing: .5}
+    }
+    this.gaugeWorkshopGear = 'A'
     this.endPurchase=()=>{this.purchase='rest';this.purchasePointer=null;this.purchaseSince=0;if(this.model?.refurbished)this.draw()}
     this.driveLoop=()=>{
       if(this.driveFrame)return
@@ -257,7 +303,18 @@ export const ElementaryOpening={
         const state=this.model.traversal,course=state?.course
         if(course&&state.appointed&&(!this.model.inaugural||this.model.inaugural.across)){
           const command=this.purchase!=='rest'&&now-this.purchaseSince>=this.settings.dwell*1000?this.purchase:'rest'
-          while(accumulator>=1/120){const wasMoving=Math.abs(this.drive.velocity)>0;this.drive=treadmillStep({...this.drive,distance:this.navDistance},course,command,1/120,this.settings);this.navDistance=this.drive.distance;if(this.model.inaugural?.across&&!this.model.inaugural.detent&&wasMoving&&Math.abs(this.navDistance-course.base_length)<1e-7&&this.drive.velocity===0){this.purchase='rest';this.purchasePointer=null;this.inauguralOperate('detent',{distance:this.navDistance})}accumulator-=1/120}
+          while (accumulator >= 1/120) {
+            const before = {...this.drive, distance: this.navDistance}
+            this.drive = treadmillStep(before, course, command, 1/120, this.settings)
+            this.navDistance = this.drive.distance
+            this.gaugeWorkshopTick(state, before, this.drive, command)
+            if (this.model.inaugural?.across && !this.model.inaugural.detent && Math.abs(before.velocity)>0 &&
+                Math.abs(this.navDistance-course.base_length)<1e-7 && this.drive.velocity===0) {
+              this.purchase='rest';this.purchasePointer=null
+              this.inauguralOperate('detent',{distance:this.navDistance})
+            }
+            accumulator -= 1/120
+          }
           this.motion.progress=this.navDistance/course.length;this.draw()
         }
         if(this.purchase!=='rest'||Math.abs(this.drive.velocity)>.00001)this.driveFrame=requestAnimationFrame(step)
@@ -282,6 +339,10 @@ export const ElementaryOpening={
     this.el.addEventListener('pointerdown',this.purchaseDown);document.addEventListener('pointermove',this.purchaseMove);document.addEventListener('pointerup',this.purchaseUp);document.addEventListener('pointercancel',this.purchaseUp);window.addEventListener('blur',this.lostFocus);document.addEventListener('visibilitychange',this.hidden);this.el.addEventListener('keydown',this.purchaseKey);this.el.addEventListener('keyup',this.purchaseKey)
 
     this.read=()=>{this.model=JSON.parse(this.el.dataset.model);
+      const traversal = this.model.traversal
+      this.gaugeWorkshopSource = traversal?.appointed && JSON.stringify([
+        location.pathname + location.search, traversal.revision, traversal.course, this.model.stick
+      ])
       if(this.model.inaugural&&!this.inauguralBearingSet){this.regard.bearing=45;this.bearings.flat=45;this.inauguralBearingSet=true}
       const state=this.model.diorama?.mechanical
       if(state){this.mechanical=state;if(!this.pushing&&!this.saving){this.opening=state.progress;this.detent=state.detent}}
@@ -307,6 +368,7 @@ if(this.model.accomplished){this.handoffHeld=true;this.offset=[0,0,0];this.targe
     this.chooseTarget=id=>{this.inspectedResolution=id||null;if(this.model.accomplished)this.motion.target=id||null;this.el.querySelector('#resolution-target').value=id||'';this.draw()}
     this.skate=direction=>{
       if(!this.model.accomplished||(this.model.refurbished&&!this.model.traversal?.appointed)||(this.model.inaugural&&!this.model.inaugural.across))return
+      this.invalidateGaugeWorkshop('Play is outside the elected Treadmill purchase')
       if(this.model.refurbished){this.drive.velocity=direction*1;this.drive.attached=false;this.purchase='rest';this.driveLoop();return}
       this.motion.play=direction
       if(this.skateFrame)return
@@ -325,6 +387,16 @@ if(this.model.accomplished){this.handoffHeld=true;this.offset=[0,0,0];this.targe
       if(e.target.id==='cob-handoff-depth'&&!this.model.accomplished&&this.handoffHeld){this.feed={handoff:true};this.draft=furnishedStick(0,0,Number(e.target.value)/100,2.6);this.draw()}
       if(e.target.id==='cob-lateral-steering'){this.drive.lateral=Number(e.target.value);this.draw()}
       if(e.target.id==='treadmill-strength'){const factor=Number(e.target.value);this.settings={...treadmillSettings,gentle:.45*factor,working:.9*factor,strong:1.5*factor};this.draw()}
+      if (e.target.id === 'gauge-workshop-gear') {
+        this.gaugeWorkshopGear = e.target.value
+        this.draw()
+      }
+      if (e.target.id === 'gauge-workshop-amplitude' || e.target.id === 'gauge-workshop-spacing') {
+        const key = e.target.id.endsWith('amplitude') ? 'amplitude' : 'spacing'
+        this.gaugeWorkshopProfiles[this.gaugeWorkshopGear][key] = Number(e.target.value)
+        this.draw()
+      }
+      if (e.target.id === 'gauge-workshop-visual') this.draw()
 if(e.target.id==='resolution-target')this.chooseTarget(e.target.value);if(e.target.id==='crossing-width'){this.crossingHalf=Number(e.target.value);this.draw()}}
     this.el.addEventListener('change',this.earlyChange);this.el.addEventListener('input',this.earlyChange)
     this.inauguralOperate=(action,extra={})=>{if(this.inauguralSaving||!this.model.inaugural||this.offline)return;this.inauguralSaving=true;this.pushEvent('inaugural',{action,...extra,revision:this.model.inaugural.revision},()=>{this.inauguralSaving=false;this.read()})}
@@ -401,7 +473,7 @@ if(e.target.id==='resolution-target')this.chooseTarget(e.target.value);if(e.targ
         this.svg.setPointerCapture(e.pointerId);return
       }
       if(e.target.closest('#cob-skate-purchase')&&this.model.accomplished){
-        e.preventDefault();this.skating={id:e.pointerId,x:e.clientX,start:this.motion.progress};this.drive.velocity=0;this.motion.play=0;this.svg.setPointerCapture(e.pointerId);return
+        e.preventDefault();this.invalidateGaugeWorkshop('Scrub is outside the elected Treadmill purchase');this.skating={id:e.pointerId,x:e.clientX,start:this.motion.progress};this.drive.velocity=0;this.motion.play=0;this.svg.setPointerCapture(e.pointerId);return
       }
       const compose=e.target.closest('[data-compose]')
       if(compose){e.preventDefault();this.composing={id:e.pointerId,side:compose.dataset.compose};this.svg.setPointerCapture(e.pointerId);return}
@@ -474,7 +546,10 @@ if(e.target.id==='resolution-target')this.chooseTarget(e.target.value);if(e.targ
         e.preventDefault();this.motion.play=0;this.drive.velocity=0
         if(this.model.refurbished&&(!this.model.traversal?.appointed||(this.model.inaugural&&!this.model.inaugural.across)))return
         this.motion.progress=e.key==='Home'?0:e.key==='End'?1:e.key===' '?this.motion.progress:clamp(Math.round((this.motion.progress+(['ArrowRight','ArrowUp'].includes(e.key)?.05:-.05))*100)/100,0,1)
-        if(this.model.refurbished)this.navDistance=this.motion.progress*this.model.traversal.course.length
+        if(this.model.refurbished){
+          this.invalidateGaugeWorkshop('Scrub is outside the elected Treadmill purchase')
+          this.navDistance=this.motion.progress*this.model.traversal.course.length
+        }
         this.draw();return
       }
       const resolution=e.target.closest('[data-resolution-id]')
@@ -527,6 +602,9 @@ if(e.target.id==='resolution-target')this.chooseTarget(e.target.value);if(e.targ
     this.activate=target=>{
       if(this.offline)return
       if(this.model.refurbished){
+        if (target.closest('#gauge-workshop-enter')) this.enterGaugeWorkshop()
+        if (target.closest('#gauge-workshop-return')) this.returnGaugeWorkshop()
+        if (target.closest('#gauge-workshop-replay')) this.replayGaugeWorkshop()
         if(target.closest('#inaugural-first-puff'))this.pushEvent('puff',{})
         if(target.closest('#inaugural-second-puff'))this.inauguralOperate('puff-across')
         if(target.closest('#inaugural-third-puff'))this.inauguralOperate('puff-over-across')
@@ -555,7 +633,7 @@ if(e.target.id==='resolution-target')this.chooseTarget(e.target.value);if(e.targ
       if(target.closest('#regard-upside')){this.motion.through=false;this.motion.elevation=0;this.turn(180-this.regard.bearing)}
       if(target.closest('#regard-through-cob')&&this.model.accomplished){this.cobRegarding=false;this.motion.through=!this.motion.through;this.draw()}
       if(target.closest('#human-quarter-rehearsal')){this.motion.leaf=(this.motion.leaf+.25)%1.25;this.draw()}
-      if(target.closest('#reset-cob-rehearsal')){this.endPurchase();this.drive.velocity=0;this.drive.attached=false;this.navDistance=0;this.motion.progress=0;this.motion.play=0;this.motion.target=null;this.inspectedResolution=null;this.el.querySelector('#resolution-target').value='';this.draw()}
+      if(target.closest('#reset-cob-rehearsal')){this.invalidateGaugeWorkshop('Reset is outside the elected Treadmill purchase');this.endPurchase();this.drive.velocity=0;this.drive.attached=false;this.navDistance=0;this.motion.progress=0;this.motion.play=0;this.motion.target=null;this.inspectedResolution=null;this.el.querySelector('#resolution-target').value='';this.draw()}
       if(target.closest('#skate-forward'))this.skate(1)
       if(target.closest('#skate-reverse'))this.skate(-1)
       if(target.closest('#skate-pause')){this.endPurchase();this.drive.velocity=0;this.motion.play=0;this.draw()}
@@ -965,6 +1043,111 @@ if(e.target.id==='resolution-target')this.chooseTarget(e.target.value);if(e.targ
       label('paired-bends-reading',add(points[4],[0,.45,0]),'2 APPROXIMATE BENDS · 8 SEGMENTS','appliance-world-label')
     }
   },
+  gaugeWorkshopKey(state) {
+    if (!state?.appointed || (this.model.inaugural && !this.model.inaugural.across)) return null
+    return this.gaugeWorkshopSource
+  },
+  enterGaugeWorkshop() {
+    const state = this.model.traversal
+    const key = this.gaugeWorkshopKey(state)
+    if (!key || this.gaugeWorkshop || this.drive.velocity || this.drive.attached ||
+        this.motion.play || this.purchase !== 'rest') return
+    const section = bankWorkshopSection(state.course, this.model.stick)
+    if (!section || this.navDistance >= section.address) return
+    const saved = {
+      motion: {...this.motion}, drive: {...this.drive}, regard: {...this.regard},
+      bearings: {...this.bearings}, navDistance: this.navDistance, zoom: this.zoom,
+      cobRegarding: this.cobRegarding, signIndex: this.signIndex, signReverse: this.signReverse
+    }
+    this.gaugeWorkshop = {key, section, saved, station:'EIGHT', focus:document.activeElement}
+    this.gaugeWorkshopNotice = 'EIGHT · regard the forward BANK crossing'
+    this.draw()
+  },
+  invalidateGaugeWorkshop(reason) {
+    if (!this.gaugeWorkshop) return
+    this.gaugeWorkshop.refused = true
+    this.gaugeWorkshopNotice = reason
+  },
+  returnGaugeWorkshop() {
+    const workshop = this.gaugeWorkshop
+    if (!workshop) return
+    this.gaugeWorkshop = null
+    this.endPurchase()
+    cancelAnimationFrame(this.driveFrame)
+    this.driveFrame = null
+    if (workshop.key === this.gaugeWorkshopKey(this.model.traversal)) {
+      Object.assign(this, workshop.saved)
+      this.gaugeWorkshopNotice = 'Entering cab state restored'
+    } else {
+      this.drive.velocity = 0
+      this.gaugeWorkshopNotice = 'Course changed · the earlier state cannot Return'
+    }
+    this.draw()
+    workshop.focus?.focus({preventScroll:true})
+  },
+  gaugeWorkshopTick(state, before, after, command) {
+    const workshop = this.gaugeWorkshop
+    if (!workshop || workshop.refused) return
+    if (workshop.key !== this.gaugeWorkshopKey(state)) {
+      this.invalidateGaugeWorkshop('Course changed · elect the current course')
+      return
+    }
+    const crossing = bankWorkshopCrossing(workshop.section, state.course, this.model.stick,
+      before, after, workshop.station)
+    if (!crossing) return
+    if (crossing.refusal) {
+      this.gaugeWorkshopNotice = crossing.refusal
+      return
+    }
+    const replay = {key:workshop.key, fromStation:workshop.station, before, command,
+      settings:{...this.settings}, gear:this.gaugeWorkshopGear,
+      profile:{...this.gaugeWorkshopProfiles[this.gaugeWorkshopGear]}}
+    workshop.station = crossing.station
+    this.gaugeWorkshopNotice = crossing.station + ' · ' + crossing.direction + ' BANK arrival'
+    try { sessionStorage.setItem('companion-bank-replay', JSON.stringify(replay)) } catch { /* storage may be disabled */ }
+  },
+  replayGaugeWorkshop() {
+    if (this.gaugeWorkshop) return
+    const state = this.model.traversal
+    try {
+      const record = JSON.parse(sessionStorage.getItem('companion-bank-replay'))
+      if (!record || record.key !== this.gaugeWorkshopKey(state)) {
+        this.gaugeWorkshopNotice = 'No replay for the current course revision'
+      } else {
+        const after = treadmillStep(record.before, state.course, record.command, 1/120, record.settings)
+        const section = bankWorkshopSection(state.course, this.model.stick)
+        const crossing = bankWorkshopCrossing(section, state.course, this.model.stick,
+          record.before, after, record.fromStation)
+        const bump = workshopBump(record.profile, after.distance, after.velocity)
+        this.gaugeWorkshopNotice = crossing?.station
+          ? 'Replay · ' + crossing.station + ' · ' + crossing.direction + ' · Gear ' + record.gear +
+            ' · bump ' + bump.height.toFixed(3) + ' u at ' + bump.frequency.toFixed(2) + ' Hz'
+          : 'Replay refused this section'
+      }
+    } catch {
+      this.gaugeWorkshopNotice = 'Replay data unavailable'
+    }
+    this.draw()
+  },
+  drawGaugeWorkshop(ready) {
+    const get = id => this.el.querySelector('#gauge-workshop-' + id)
+    const state = this.model.traversal
+    const bank = state?.course.signs.find(sign => sign.id === 'banking-notice')
+    const profile = this.gaugeWorkshopProfiles[this.gaugeWorkshopGear]
+    const bump = workshopBump(profile, this.navDistance, this.drive.velocity)
+    get('enter').disabled = !ready || !!this.gaugeWorkshop || !bank ||
+      this.navDistance >= bank.distance || !!this.drive.velocity || this.drive.attached ||
+      !!this.motion.play || this.purchase !== 'rest'
+    get('return').disabled = !this.gaugeWorkshop
+    get('replay').disabled = !ready || !!this.gaugeWorkshop
+    get('amplitude').value = profile.amplitude
+    get('spacing').value = profile.spacing
+    get('result').textContent = this.gaugeWorkshopNotice ?? 'Start at rest before BANK'
+    get('result').dataset.station = this.gaugeWorkshop?.station ?? ''
+    get('bump').textContent = get('visual').checked
+      ? 'Height ' + bump.height.toFixed(3) + ' u · ' + bump.frequency.toFixed(2) + ' Hz'
+      : ''
+  },
   drawAlongside(){
     const m=this.model,state=m.traversal,ready=!!state?.appointed&&(!m.inaugural||m.inaugural.across),complete=m.accomplished,available=!!m.janusite
     const get=id=>this.el.querySelector('#'+id)
@@ -989,6 +1172,7 @@ if(e.target.id==='resolution-target')this.chooseTarget(e.target.value);if(e.targ
     get('grasp-stopping-sheet').disabled=!reachable||this.drive.attached;get('release-stopping-sheet').disabled=!this.drive.attached
     get('stopping-sheet-status').textContent=this.drive.attached?(Math.abs(this.drive.velocity)<.035?'Sheet held · COB at rest. Inspect, release, then engage the treadmill.':'Sheet held · furnished purchase is slowing COB.'):reachable?'BANK notice within reach · take stopping purchase.':sign?`BANK stopping sheet ${gap>0?'approaching':'behind'} · ${Math.abs(gap).toFixed(1)} units away`:'Stopping sheet available on the appointed course.'
     this.el.dataset.purchase=this.purchase;this.el.dataset.navVelocity=String(this.drive.velocity);this.el.dataset.cobRegarding=String(this.cobRegarding);this.el.dataset.stoppingPurchase=String(this.drive.attached);this.el.dataset.handoff=complete?'retained':this.handoffHeld?'reaching':'available'
+    this.drawGaugeWorkshop(ready)
   },
   drawCompanion({path,label,center,direction,pose,arrival,stick}){
     const frame=pose||{center,direction,right:rightOf(direction),up:unit(cross(direction,rightOf(direction)))},at=(x,y,z)=>add(center,add(scale(frame.right,x),add(scale(frame.up,y),scale(direction,z))))
