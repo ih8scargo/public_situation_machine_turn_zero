@@ -774,7 +774,7 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
           </div>
           <div
             id="opening-geometry"
-            phx-hook=".ElementaryOpeningFitment"
+            phx-hook="ElementaryOpening"
             phx-update="ignore"
             data-model={Jason.encode!(@model)}
             data-ready={to_string(!is_nil(@record))}
@@ -1151,9 +1151,6 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
         <p :if={@message} id="rehearsal-status" role="status">{@message}</p>
         <.link :if={is_nil(@record)} id="fresh-composition" navigate={~p"/experiments/architecture"}>Begin a fresh opening</.link>
         <footer>REGARDING / STAGING FOR STANDING / ACCOMPLISHED STANDING</footer>
-        <script :type={Phoenix.LiveView.ColocatedHook} name=".ElementaryOpeningFitment">
-          export {ElementaryOpeningFitment as default} from "@/js/elementary_opening_fitment"
-        </script>
       </main>
     </Layouts.app>
     """
