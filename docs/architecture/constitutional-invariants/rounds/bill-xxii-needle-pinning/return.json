@@ -1,0 +1,526 @@
+{
+  "entry": {
+    "commit": "6425dca6bfc3f5bc0d8a036ed926eb8a1e78f175",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-needle-pinning/entry.json"
+  },
+  "candidate": "53c2642d06a9f48857ff446339e091f594920809",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "53c2642d06a9f48857ff446339e091f594920809",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-needle-pinning/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/07-needle-opening.png",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/08-zero-arcs.png",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/crosswalk.csv",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/render.py",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/witness.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-018": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-035": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-048": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-074": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-092": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-104": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-134": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-135": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The new same-File and signed opening comparisons retain exact custody, authority, phase and mounted/actual restrictions."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Fresh local Eighteenth, 20 focused native Workshop/Needle/lineage/Footing tests, signed finite /02 in both charts, scoped native release refusal, exact Cage comparison and source-bound figures.",
+      "evidence": {
+        "commit": "53c2642d06a9f48857ff446339e091f594920809",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/witness.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Ordinary authenticated exact saved Files and frames in the 39/20 exercise, eight signed zero-residual Crossing reads per owner, foreign/stale/section refusal, exact scoped Return and nil receipt. Inherited Coming Aboard across three viewports.",
+      "evidence": {
+        "commit": "53c2642d06a9f48857ff446339e091f594920809",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/witness.json"
+      }
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "GitHub readback of issued interim plates, witness, role issue comment and same-executable protected postflight. No hosted deployment was authorized.",
+      "evidence": {
+        "commit": "53c2642d06a9f48857ff446339e091f594920809",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/witness.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Earline’s independent predecessor and Gobbs’s later verified File-Framing source both retained. Cross-Office qualification of same-File mounted common PINNING, actual FT/TF, interface Stitch and qualified Lanterning remains open."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Fresh 139-dependency preflight and same-executable local/browser Eighteenth passed 11 locally and 11 in the browser, no failures.",
+      "evidence": {
+        "commit": "53c2642d06a9f48857ff446339e091f594920809",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/needle/witness.json"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing remains suspended. No forced acquired TURN, no new geometry, supplemental motor, duplicate recorder or recorder write.",
+    "Keep both Holding ZEROs, independent Filed scope and stewardly Apertureing, no added occupancy, actual appointed fitment/receipt/Tail PINNING, Tone, integration, deployment, release or Human acceptance.",
+    "Preserve physical shared XT fold, actual fitted axle and FT/TF, HALF/WEDGE/Stitch, mounted Ray/Light WIDTH and original Screen, supported sacral/FIVE/Sleeving, authorized same-File Lanterning release and all other inherited holds."
+  ]
+}
