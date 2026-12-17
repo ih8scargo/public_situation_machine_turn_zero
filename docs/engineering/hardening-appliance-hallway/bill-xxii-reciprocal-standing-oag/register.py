@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+import hashlib
 import json
 from pathlib import Path
 
@@ -221,6 +222,134 @@ def historical_comparisons(evidence, ordinary, footings):
     evidence["historical_succession"] = register
 
 
+def ray_supplement(evidence, ordinary):
+    common = evidence["common"]["archway_crossing"]
+    cross_a = common["native_crossing"]["A"]
+    cross_b = common["native_crossing"]["B"]
+    center = np.asarray(cross_a["regard"]["target"])
+    circuit = np.asarray(cross_a["circuit"])
+    assert residual(circuit, inverse(cross_b["circuit"])) < 1e-11
+    assert magnitude(center - inverse(cross_b["regard"]["target"])) < 1e-11
+    lengths = [magnitude(b-a) for a, b in zip(circuit, circuit[1:])]
+    assert np.allclose(lengths, [4]*4, atol=1e-11, rtol=0)
+    assert len(cross_a["local_registrations"]) == 4
+    rows = sum(len(local["corners"]) for local in cross_a["local_registrations"])
+    assert rows == 16 and cross_a["mounted_registration"] is None
+    for chart in ["A", "B"]:
+        assert common["zeroeth_reference"][chart]["width"] == 0
+    native_box = np.asarray(common["cubical_bounds"])
+    box_center = native_box.mean(axis=0)
+    assert np.allclose(native_box[1] - native_box[0], [6]*3, rtol=0, atol=1e-11)
+    arches = common["sampled_archways"]
+    widths = [magnitude(np.asarray(a["points"][-1]) - a["points"][0]) for a in arches]
+    assert np.allclose(widths, [.96,.96], atol=1e-11, rtol=0)
+    for arch, fixed_axis in zip(arches, [2, 0]):
+        assert np.max(np.abs(np.asarray(arch["points"])[:, fixed_axis])) < 1e-11
+
+    screen = common["screen_filing"]
+    a, b = np.asarray(screen["apron"]), np.asarray(screen["down"])
+    hinge = np.asarray(screen["hinge"])
+    assert np.allclose(a[2:], b[2:], atol=1e-11)
+    assert np.allclose(np.array([a[3], a[2]]), hinge, atol=1e-11)
+    signed_offset = b.mean(axis=0) - a.mean(axis=0)
+    across = hinge[1] - hinge[0]
+    closure = signed_angle(a[0]-a[3], b[0]-b[3], across)
+    assert abs(abs(closure) - 59.134) < .01
+    assert residual(a, inverse(transform(a))) < 1e-11
+    detached = np.asarray(common["detached_radical_comparator"]["corners"])
+    delta = detached[3] - detached[0]
+    assert abs(magnitude(delta) - 1.5) < 1e-11
+    assert np.allclose(delta, [0, 1.5/np.sqrt(2), 1.5/np.sqrt(2)], atol=1e-11)
+
+    local = {}
+    for role, owner in evidence["owners"].items():
+        surfacing = owner["apprenticeship_surfacing"]
+        optics = surfacing["prepared_optics"]
+        a_eye, b_eye = optics["closed_eye"]["a"], optics["closed_eye"]["b"]
+        a_light, b_light = optics["closed_light"]["a"], optics["closed_light"]["b"]
+        assert a_eye["hit"]["inside"] and b_eye["hit"]["inside"]
+        assert not (a_light["hit"]["inside"] or b_light["hit"]["inside"])
+        assert magnitude(a_eye["hit"]["point"] - inverse(b_eye["hit"]["point"])) < 1e-11
+        assert magnitude(a_light["hit"]["point"] - inverse(b_light["hit"]["point"])) < 1e-11
+        paired = surfacing["paired_eye_and_light_comparison"]
+        assert paired["installed_transverse_section"] is None
+        transverse = [magnitude(s["transverse"]) for s in paired["stations"]]
+        p = surfacing["owner_local_sacral_pittoning"]
+        natural = {k:p[k]["native"] for k in ["left_hip", "right_hip", "sacral", "groundward"]}
+        signed = {k:p[k]["signed"] for k in natural}
+        assert p["acquired_landing"] is None and p["originating_pinning"] is None
+        assert surfacing["author_opening_controls"]["unelected_refused"]
+        assert surfacing["looked_furnished_phase"]["opened"] is False
+        assert surfacing["held_purchase"] != "acquired"
+        chart = owner["chart"]
+        chart_points = np.array(list(signed.values()))
+        chart_native = chart_points if chart == "A" else inverse(chart_points)
+        assert residual(list(natural.values()), chart_native) < 1e-11
+        bar = np.asarray(surfacing["second_and_seventh"]["bar"])
+        local[role] = {
+            "chart": chart, "file": owner["file"], "phase": owner["phase"],
+            "signed_landmarks": signed, "read_only_cushion_minimum": p["support"]["support_minimum"],
+            "hip_to_hip": magnitude(np.asarray(natural["left_hip"]) - natural["right_hip"]),
+            "right_hip_to_sacral": magnitude(np.asarray(natural["right_hip"]) - natural["sacral"]),
+            "left_hip_to_sacral": magnitude(np.asarray(natural["left_hip"]) - natural["sacral"]),
+            "bar_extent": magnitude(bar[1] - bar[0]),
+            "prepared_transverse_origin_offset_norm_interval": [min(transverse), max(transverse)],
+            "fitted_sacral_deformationing_transform": None,
+        }
+    for sample in ordinary.get("crossing", []):
+        assert sample["exactReturn"] and len(sample["results"]) == 8
+        for result in sample["results"]:
+            target_a = result["target"] if result["chart"] == "A" else inverse(result["target"])
+            assert magnitude(target_a - center) < 1e-11
+    evidence["ray_archways_supplement"] = {
+        "authority": {
+            "commit": "0e4ebe39ba62b58e6762d3f5e5f4ca2e6761e2dc",
+            "sha256": "af3462c76808184b5a1fa6e05fefdc130a9b968ae03d56693e0c581ef432a27a",
+            "archway_sketch_commit": "51abed89797d29b45a6ab24a4a46f7d850db3222",
+        },
+        "archways": {
+            "canonical_short_titles": ["THIS ONE BEARINGING ARCHWAY ACROSS",
+                                        "THIS ONE OTHER BEARINGING ARCHWAY OVER ACROSS"],
+            "length_key_observed_segment": "STANDING UP FROM HERE TOWARD STANDING UP FROM HERE BY-WAY-OF STANDING UP FROM WITHIN HERE FOR SITUATIONING",
+            "exact_THREE_UP_UNDER_sequence": None,
+            "sampled_chords_workshop_u": widths,
+            "mounted_common_basis": None,
+            "conjoint_finite_width_u": None,
+        },
+        "crossing": {
+            "center_A": center.tolist(), "center_B": cross_b["regard"]["target"],
+            "edge_extents": lengths,
+            "diagonal_lengths": [magnitude(circuit[2]-circuit[0]), magnitude(circuit[3]-circuit[1])],
+            "inverse_residual": residual(circuit, inverse(cross_b["circuit"])),
+            "four_local_corners_times_four_registrations": rows,
+            "cubical_BOX_center_A": box_center.tolist(),
+            "cubical_BOX_center_B": transform(box_center).tolist(),
+            "BOX_to_Crossing_center_A": (center - box_center).tolist(),
+            "BOX_to_Crossing_center_B": vector(center - box_center).tolist(),
+            "mounted_common_center": None,
+        },
+        "screen": {
+            "source": "ResponsiveApproach.source/0#/screens; detached comparator AtRestTheatre.read/2",
+            "apron_center_A": a.mean(axis=0).tolist(), "down_center_A": b.mean(axis=0).tolist(),
+            "apron_center_B": transform(a.mean(axis=0)).tolist(),
+            "down_center_B": transform(b.mean(axis=0)).tolist(),
+            "down_minus_apron_A": signed_offset.tolist(),
+            "down_minus_apron_B": vector(signed_offset).tolist(),
+            "from_apron_toward_down_angle_about_hinge": closure,
+            "chart_inverse_residual": max(residual(a, inverse(transform(a))), residual(b, inverse(transform(b)))),
+            "detached_CAB_radical_A": delta.tolist(), "detached_CAB_radical_B": vector(delta).tolist(),
+            "detached_CAB_root": "1.5/sqrt(2) u for each raised ordinate",
+            "installed_deterministic_signed_Screen_offset": None,
+        },
+        "owner_local": local,
+        "ordered_prepositioning": {
+            "exact": "OUTING AMONG WITH",
+            "inscription": "giraffe/affordmentings - traversaling craft#L107,L142",
+            "reciprocal_EIGHTH_installed_record": None,
+        },
+    }
+
+
 def export_offices(evidence, output):
     fields = ["office", "owner", "phase", "chart", "value", "units", "source", "qualification"]
     def row(office, owner, phase, chart, value, units, source, qualification):
@@ -259,6 +388,38 @@ def export_offices(evidence, output):
         records.append(row("archived_two_footings_" + label, "historical workshop fixture", "prepared", "A and B",
                            [item["sourceInterval"] for item in items], "u", "gobbs-cr143-framing/historical.json",
                            "distinct preparation, actual support unregistered"))
+    if supplement := evidence.get("ray_archways_supplement"):
+        guides = evidence["common"]["archway_crossing"]["zeroeth_reference"]
+        subjects = [
+            ("two_workshop_Archways", supplement["archways"], "workshop u", "M03 · SnailWeaveGeometry.model/6",
+             "Exact short titles and two sampled chords; full UNDER sequence and mount held."),
+            ("ZEROETH_line_reference", guides, "u", "Bearingings.zeroeth/1",
+             "Reference line read in both charts with width zero."),
+            ("conjoint_Ray_Light_Width", None, "u", "SnailWeaveGeometry.model/6 · Bearingings.zeroeth/1",
+             "Zero-width reference and two workshop lines verified. Installed finite Width absent."),
+            ("cubical_crossing_signed_center", supplement["crossing"], "u",
+             "AtRestScene.read/0 · ProjectioningManifold.corner_regard/3", "16 native corner entries; mounting held"),
+            ("deterministic_screen_offset", None, "u", "ResponsiveApproach.source/0 · screens · AtRestTheatre.read/2",
+             "Historical and detached comparator recovered. Appointed source and transform absent."),
+            ("filed_and_detached_Screen_comparisons", supplement["screen"], "u and degrees",
+             "ResponsiveApproach.source/0 · screens · AtRestTheatre.read/2", "Signed comparison frames; installed offset held."),
+            ("outing_among_with_EIGHTH", None, "none", "Traversaling Craft historical inscription · ConditionalCorrespondencing.mutual/2",
+             "Inscription and ordered Human office established. Paired material receipts and installed EIGHTH binding held."),
+        ]
+        records.extend(row(office, "shared named office", "bounded supplement", "A and B", value, unit, source, qualification)
+                       for office, value, unit, source, qualification in subjects)
+        for role, local in supplement["owner_local"].items():
+            surfacing = evidence["owners"][role]["apprenticeship_surfacing"]
+            records.append(row("owner_local_sacral_hip_pittoning", role, local["phase"], local["chart"],
+                               local["signed_landmarks"], "u", "AtRestFiniteRegistration.sacral/2",
+                               "Native landmarks and signed prepared support control; mount held"))
+            records.append(row("author_election_and_reciprocal_controls", role, local["phase"], local["chart"],
+                               surfacing["author_opening_controls"], "none",
+                               "BoundedStageOne · ConditionalCorrespondencing · OutingProjection",
+                               "Refusals retained; lawful opening and paired receipt held."))
+            records.append(row("SECOND_SEVENTH_and_Bar_extent", role, local["phase"], local["chart"],
+                               local["bar_extent"], "u", "TransverseRegarding",
+                               "Native Bar reading; mounting to the finite conjoint Width held."))
     with output.open("w", newline="") as file:
         writer = csv.writer(file)
         writer.writerow(fields)
@@ -302,8 +463,12 @@ def one_turn(data, output):
     a = data["owners"]["teacher"]
     return_a = a["native_return"]["charts"]["A"]
     compare = data["pretending_comparison"]
-    fig, axes = new_figure("One TURN · native Purchasing Point FIVE and centered SIX", ncols=3, figsize=(17.2, 6.15),
-                           gridspec_kw={"width_ratios": [1.2, 1.2, 1]})
+    supplementary = "ray_archways_supplement" in data
+    fig, panels = new_figure("One TURN · native FIVE, centered SIX, Archways and finite Crossing",
+                             ncols=3, nrows=2 if supplementary else 1,
+                             figsize=(16.4, 10.2 if supplementary else 6.15),
+                             gridspec_kw={"width_ratios": [1.15, 1.15, 1]})
+    axes = panels[0] if supplementary else panels
     for ax, dims, title, xy in [
         (axes[0], (0, 2), "A · plan and finite issuing", ("X (u)", "Z (u)")),
         (axes[1], (0, 1), "A · elevation and straight Return", ("X (u)", "Y (u)"))
@@ -353,11 +518,55 @@ def one_turn(data, output):
         assert abs(.15 - np.max(np.abs(points)) - design["edge_margin"]) < 1e-12
         size = f'{design["width"]:.2f} × {design["thickness"]:.2f} u'
         section.add_patch(Polygon(points, closed=True, color=color, alpha=.35, label=size))
-    section.set(xlim=(-.19,.19), ylim=(-.23,.183), aspect="equal")
+    section.set(xlim=(-.19,.19), ylim=(-.23,.21), aspect="equal")
     section.text(0, -.183, "Surveyed .350 u Needle", ha="center", va="top", fontsize=9, color=RED)
     section.text(0, -.206, "plane gap .633457 u · rim miss 2.873398 u", ha="center", va="top", fontsize=8.1, color=RED)
-    section.legend(loc="upper left", frameon=False, fontsize=8)
+    section.legend(loc="upper center", bbox_to_anchor=(.5, 1.01), ncols=2, frameon=False, fontsize=7.3)
+    if supplementary:
+        ray_panels(data, panels[1])
     save(fig, output)
+
+
+def ray_panels(data, axes):
+    arch_ax, cross_ax, screen_ax = axes
+    common = data["common"]["archway_crossing"]
+    supplement = data["ray_archways_supplement"]
+    archways = common["sampled_archways"]
+    style(arch_ax, "Two Archways · independent workshop planes", ("Local spanning coordinate (workshop u)", "Local UP (workshop u)"))
+    course(arch_ax, archways[0]["points"], (0,1), TEAL, "I · ACROSS · X/Y", lw=2)
+    course(arch_ax, archways[1]["points"], (2,1), BLUE, "II · OVER ACROSS · Z/Y", lw=2)
+    arch_ax.set(ylim=(-.34,.88), xlim=(-.61,.61), aspect="equal")
+    arch_ax.text(0, -.24, "Two 0.96 u chords. Operative common Width held.",
+                 color=INK, ha="center", fontsize=8.2)
+    arch_ax.legend(loc="upper left", frameon=False, fontsize=8)
+    style(cross_ax, "CUBICAL Projectioning Crossing · native FOUR", ("Signed local U (u)", "Signed local V (u)"))
+    face = np.array([[0,0],[4,0],[4,4],[0,4]])
+    cross_ax.add_patch(Polygon(face, closed=True, fill=False, linewidth=2, edgecolor=INK))
+    course(cross_ax, [[0,0],[4,4]], (0,1), GRAY, "4√2 u diagonals", "--", lw=.8)
+    course(cross_ax, [[0,4],[4,0]], (0,1), GRAY, line="--", lw=.8)
+    mark(cross_ax, [2,2], (0,1), "Crossing center", BLUE, at=(8,7))
+    optics = data["owners"]["teacher"]["apprenticeship_surfacing"]["prepared_optics"]
+    marks = [
+        ("closed_eye", TEAL, "Fixed Eye hits", (6,-14)),
+        ("closed_light", RED, "Fixed Light outside", (6,4)),
+    ]
+    for name, color, label, offset in marks:
+        hit = optics[name]["a"]["hit"]
+        mark(cross_ax, np.asarray(hit["uv"])*4, (0,1), label, color, at=offset)
+    cross_ax.set(ylim=(-.55,5.35), xlim=(-.6,4.62), aspect="equal")
+    cross_ax.text(.08,-.32,"4 corner references × 4 local registrations",fontsize=8.1,color=INK)
+    style(screen_ax, "Screen · signed source comparisons", ("Native Z (u)", "Native Y (u)"))
+    screen = common["screen_filing"]
+    course(screen_ax, screen["apron"], (2,1), TEAL, "Filed apron", close=True)
+    course(screen_ax, screen["down"], (2,1), BLUE, "Filed down plane", close=True)
+    course(screen_ax, common["detached_radical_comparator"]["corners"], (2,1), AMBER,
+           "Detached 45° CAB cut", line="--", close=True, lw=1.4)
+    centers = [supplement["screen"][which] for which in ["apron_center_A", "down_center_A"]]
+    x,z = [p[2] for p in centers], [p[1] for p in centers]
+    screen_ax.annotate("", (x[1],z[1]), (x[0],z[0]), arrowprops={"arrowstyle":"->", "color":GRAY, "lw":1.2})
+    screen_ax.scatter(x,z,color=[TEAL,BLUE],s=19,zorder=8)
+    screen_ax.set_aspect("equal", adjustable="datalim")
+    screen_ax.legend(loc="lower left", frameon=False, fontsize=7.4)
 
 
 def succession(data, output):
@@ -425,6 +634,12 @@ def reciprocal(data, output):
         mark(ax,local["two"]["point"],dims,"Own TWO",BLUE)
         mark(ax,local["holding_zeroes"]["tail"]["point"],dims,"Own Tail reference",RED,(4,-13))
         reference = data["reciprocal_reference_planes"]
+        if supplement := data.get("ray_archways_supplement"):
+            landmarks = supplement["owner_local"][role]["signed_landmarks"]
+            signed = np.array([landmarks[k] for k in ["left_hip", "sacral", "right_hip"]])
+            course(ax,signed,dims,RED,"Two hips / one sacral",lw=1.2)
+            ax.scatter(signed[:,dims[0]], signed[:,dims[1]], color=RED, zorder=9, s=13)
+            mark(ax,signed[1],dims,"Own sacral",RED,at=(7,-13))
         square = reference["A_real_here_in_A"] if role == "teacher" else reference["B_real_here_in_B"]
         course(ax, square["corners"], dims, GRAY, "Reliable HERE square", "--", close=True, lw=1)
         if role == "student":
@@ -465,12 +680,21 @@ def main():
     parser.add_argument("ordinary", type=Path)
     parser.add_argument("custody", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--browser-driver", type=Path)
     args = parser.parse_args()
     data = take_json(args.native)
     previous = take_json(HALLWAY / "bill-xxii-teacher-student-passage/verification.json")
     fit = take_json(HALLWAY / "bill-xxii-fitted-contact/verification.json")
     camera = take_json(HALLWAY / "bill-xxii-fashion-eligible-line/camera/verification.json")
-    connect_native(data, take_json(args.ordinary), previous, fit, camera)
+    ordinary = take_json(args.ordinary)
+    connect_native(data, ordinary, previous, fit, camera)
+    if "archway_crossing" in data["common"]:
+        ray_supplement(data, ordinary)
+        if args.browser_driver:
+            assert len(ordinary["crossing"]) == 2
+            data["ray_archways_supplement"]["supplementary_browser_driver_sha256"] = hashlib.sha256(
+                args.browser_driver.read_bytes()
+            ).hexdigest()
     custody = take_json(args.custody)
     assert all(custody["checks"].values())
     for name, owner in data["owners"].items():
