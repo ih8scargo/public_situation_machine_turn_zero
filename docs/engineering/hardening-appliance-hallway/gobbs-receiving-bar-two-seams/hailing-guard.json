@@ -1,0 +1,115 @@
+{
+  "build": "a790ff9f2f799372ae70279ced6fdd836862959e",
+  "route": "/machine/at-rest",
+  "legacyHailing": {
+    "initialMetadataBeforeSavedTwo": "passed",
+    "afterExactSavedTwo": "passed",
+    "duplicateReceiptRefused": true,
+    "staleInvitationRefused": true
+  },
+  "historicalSeamOperandUnit": {
+    "tests": 1,
+    "failures": 0
+  },
+  "layouts": [
+    {
+      "input": "pointer",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true
+      },
+      "holds": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      }
+    },
+    {
+      "input": "touch",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true
+      },
+      "holds": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      }
+    },
+    {
+      "input": "keyboard",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true
+      },
+      "holds": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      }
+    }
+  ],
+  "pairedSeams": {
+    "offices": [
+      "Near Monitor S-E-A-M",
+      "OVER ACROSS Table S-E-A-M through FIVE"
+    ],
+    "independentFiles": true,
+    "commonForwardLight": false,
+    "reconciliation": null,
+    "debit": null
+  },
+  "gallery": {
+    "scope": "authorized TURN ZERO read",
+    "exactReturn": true,
+    "authorizedLabel": true,
+    "differentPermissionRefused": true,
+    "alteredRefused": true,
+    "expiredRefused": true,
+    "revokedRefused": true,
+    "wrongViewRefused": true,
+    "privateIdentifiersDisplayed": false
+  }
+}
