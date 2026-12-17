@@ -1,0 +1,13 @@
+# Gobbs · native Loading and source-bound Line continuity
+
+This Return is built from sealed predecessor `b2a30d7695ebe8ca4016535ed40bfd2d7be1ecab` under the commission at `5a5e8fc86bf94db21744afa3f5d2daa68bd0275b`. The candidate preserves one current `/02` SIDE-SIDE acquired Line through the existing ten Card Segmentations. `SameMaterialSource.read/1` remains its storage reader; `ContinuityProduction.read/3` carries the same material, TURN, Holding, File identity and authored revision through the successive ordinary Regardings. The new projection readback uses the existing route and Registrationing, carries both A/B presentations, checks the existing ZEROTH issuer, and reconstructs the same native path as its exact inverse/Return.
+
+The ordinary NINTH inscription response now also includes a prospective Needle Loading readback from the current authored mark and ordered Cage face. It uses the existing mark ledger and does not persist another pointer, index, origin, material event or acquisition. A missing or mismatched source boundary returns a refusal and leaves extent, issuing and material transfer null.
+
+**Positive scope:** existing `/02` material source and same-Holding readback when the authenticated owner, source and TURN are present; both chart inverses; shared registration identity over all ten Segmentationings. **Held:** finite fitted contact and issuing passage, separate `.01` Tip patch and `.01` developed subarc, stitched Toe, R5 and R6 as independent Engineering qualifications, same-Holding fixed-step Treadmill-to-OAG station binding, independent B authority, loaded/occupied passage, consequential acquisition, integration, release, deployment and Human acceptance. AT REST remains YELLOW; the Human Furnishing gate remains suspended.
+
+## Evidence and disposition
+
+Focused native regressions passed, including the no-source refusal and prior `/02` storage/consumer and ten-card controls. The positive isolated fixture now checks source identity, registration, file, TURN, Holding, ten Segmentations and A/B inverse/Return. The local connected app did not start on its assigned port, so the updated ordinary browser fixture remains unexecuted here. The inherited Invariants postflight and final Hallway checks are recorded in [verification.json](verification.json) after execution.
+
+The [source-addressed Receiving Return](receiving.md) preserves the predecessor, authority and recovered cross-office standing. Gobbs files its own durable Return in #35. Bill XXI's reciprocal #36 Return remains under Bill's Engineering custody; no Bill-authored result is inferred here.
