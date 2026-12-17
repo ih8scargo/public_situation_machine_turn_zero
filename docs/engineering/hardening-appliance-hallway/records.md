@@ -280,3 +280,7 @@ The working edition compiles 48 inherited CR-119 plates, five current signed pla
 ### Bill Green the Twentieth · FOUR fours and the Crossing
 
 Plate 06-r2 records four distinct signed corner approaches that share the Crossing and appointed OVER ACROSS Bearing. The native corner consumer and mounted fit remain open. [Signed plate](bill-xx-fitment-atlas/plates/06-r2.svg) · [Corner register](bill-xx-fitment-atlas/corners.md) · [Atlas III A](bill-xx-fitment-atlas/index.html#iii-a) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xx-four-corners/return.json).
+
+### Bill Green the Twentieth · Wall THROUGHBY and straight issuing Line
+
+G08-r3 carries the Wall as a through-section, Purchasing Surfacing as the terminal TOWARD office, and the straight ZEROETH-to-NINTH issuing Relationing alongside the separately developed Road and earlier two-TURN witness. The fitted issuing stock and terminal purchase remain YELLOW. [Signed plate](bill-xx-fitment-atlas/plates/G08-r3.svg) · [Exact withdrawal of the terminal-Wall reading](bill-xx-fitment-atlas/wall-throughby.md) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xx-wall-throughby/return.json).

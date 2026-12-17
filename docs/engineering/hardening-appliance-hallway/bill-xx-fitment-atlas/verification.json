@@ -58,12 +58,37 @@
         -2.0
       ]
     },
+    "G08-r3": {
+      "prepared_wall_normal_from_ordered_uv": [
+        0.8705018627683757,
+        0.39752918399755804,
+        0.2901672875894585
+      ],
+      "prepared_R59_signed_distances_world_A": [
+        0.4999999999999996,
+        0.0,
+        -1.0000000000000002
+      ],
+      "prepared_wall_uv_center_and_miss": [
+        [
+          0.4999999999999999,
+          0.5000000000000001
+        ],
+        [
+          1.0625000000000002,
+          0.5
+        ]
+      ],
+      "filed_road_points": 6,
+      "separate_two_turn_weave_boundary": 1.3583803940526986,
+      "observed_wall_fit": null
+    },
     "compiled": {
-      "landscape_pages": 69,
-      "outline_entries": 78,
-      "printed_index_links": 64,
+      "landscape_pages": 70,
+      "outline_entries": 79,
+      "printed_index_links": 65,
       "inherited": 48,
-      "current": 6,
+      "current": 7,
       "joint_dispositions": 65
     },
     "detached_oag_options": [
@@ -100,6 +125,10 @@
     "b8d8c72daf37903aac332b01e89d7a7c378115a3:lib/public_situation_machine_turn_zero/architecture/bearingings.ex": "34d434c36fb6c82a1b8438d0622540f38fc5cf2d3bcbcabd90aa6348ae391b02",
     "2affd5017cde00dec51c31237fcbfdef01523cf5:lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex": "660a5f393075455977f07f52ba39d89aabdccd99c9df167a1389241e50f1fedd",
     "b8d8c72daf37903aac332b01e89d7a7c378115a3:lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex": "660a5f393075455977f07f52ba39d89aabdccd99c9df167a1389241e50f1fedd",
+    "4e5d3bed482daf0403416992ff9bc672f64ec045:docs/engineering/hardening-appliance-hallway/bill-xx-seventh-road/verification.json": "93781904705af9b5be049490fb4569ba6d437af02964b23a7b1c533751129ff7",
+    "65239c66a3865268d0bc038d48e0e46a27036996:docs/architecture/inspectioning/machine-atlas/continuity.json": "950964cd1ebc9887f34e36bd915ea614bea6782040521a4f0542a9c580119314",
+    "2affd5017cde00dec51c31237fcbfdef01523cf5:lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex": "81b7ff0528e4597f93be3bb367f85fd5fd9e0bb09590d408bc8b242e89e42e9a",
+    "3765fdeebd7f44422224d65dbaa58a8df33331e1:docs/correspondencing/conjoint-wall-throughby-straight-issuing-road-refashioning-addendum-2026-12-16.md": "e3f22cbfba13db6e190447fd5656a3b2bf80e9123c88b5b1708cdf3537b33a5e",
     "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json": "4953bcba00b80470f30723e6dcc08ea5d5d34f26f6819d6eeff031ab55aaa29f",
     "65239c66a3865268d0bc038d48e0e46a27036996:docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md": "cdf9cd16e82fabfe74529dd5dbf7efd1c124a396b5ce41195177b128e11d4e23",
     "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/atlas.pdf": "06034655a09892a12ea1488ac461b5459dd46546d1d8aa874697eb00d2d11d5c",

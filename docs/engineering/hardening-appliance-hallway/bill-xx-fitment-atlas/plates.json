@@ -216,6 +216,46 @@
         ]
       ],
       "missing": "Same-occurrence native corner consumer and its common elected Bearing; installed support and material transfer remain open."
+    },
+    {
+      "id": "G08-r3",
+      "title": "Wall THROUGHBY · straight issue and developed Road",
+      "parent": "G08",
+      "family": "Priority fitmenting",
+      "stand": "HUMAN-APPOINTED ORDER · PREPARED WALL AND FILED ROAD · ACTUAL FINITE ISSUE YELLOW",
+      "frame": "R59 World A section and Wall UV; straight Relationing order and separate developed Road witnesses",
+      "joints": [
+        "II J06",
+        "III T",
+        "X14",
+        "S03",
+        "S04",
+        "S05"
+      ],
+      "plate_source": "3765fdee · Human order   |   c93c949f · prepared Wall   |   4e5d3bed · filed Road   |   65239c66 · two TURNs",
+      "sources": [
+        [
+          "3765fdeebd7f44422224d65dbaa58a8df33331e1",
+          "docs/correspondencing/conjoint-wall-throughby-straight-issuing-road-refashioning-addendum-2026-12-16.md"
+        ],
+        [
+          "2affd5017cde00dec51c31237fcbfdef01523cf5",
+          "lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex#L68-L120"
+        ],
+        [
+          "c93c949fded75001fa352d9e0a2df9769c416bc0",
+          "docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json"
+        ],
+        [
+          "4e5d3bed482daf0403416992ff9bc672f64ec045",
+          "docs/engineering/hardening-appliance-hallway/bill-xx-seventh-road/verification.json"
+        ],
+        [
+          "65239c66a3865268d0bc038d48e0e46a27036996",
+          "docs/architecture/inspectioning/machine-atlas/continuity.json"
+        ]
+      ],
+      "missing": "Source-bound entry, through-section, exit and actual terminal purchase at the authentic issuing mark."
     }
   ],
   "inherited": [
@@ -1312,7 +1352,8 @@
       "source_index": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json",
       "disposition": "Retained and supplemented",
       "supplementary": [
-        "G08-r2"
+        "G08-r2",
+        "G08-r3"
       ],
       "original_pdf_page": 49,
       "svg": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/plates/G08.svg",

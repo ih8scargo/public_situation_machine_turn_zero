@@ -37,6 +37,7 @@ APPOINT = "702bb73ee1be9cdb0b088c8893946a0c7a16b81d"
 ELECTION = "4931c6ae96d573e16a340464c800449c92c714bc"
 CORNERS = "a0522e967c5dbfa3b11ee54920dd56ba0211b93c"
 CORNER_APP = "2affd5017cde00dec51c31237fcbfdef01523cf5"
+THROUGHBY = "3765fdeebd7f44422224d65dbaa58a8df33331e1"
 ARCH = "lib/public_situation_machine_turn_zero/architecture/"
 LIVING = HALL + "/bill-xx-living-chip"
 CR119 = HALL + "/bill-cr119"
@@ -180,6 +181,17 @@ META = [
                   (APP, ARCH + "projectioning_manifold.ex#L22"),
                   (APP, ARCH + "card_relationings.ex#L63-L94")],
          missing="Same-occurrence native corner consumer and its common elected Bearing; installed support and material transfer remain open."),
+    dict(id="G08-r3", title="Wall THROUGHBY · straight issue and developed Road", parent="G08",
+         family="Priority fitmenting", stand="HUMAN-APPOINTED ORDER · PREPARED WALL AND FILED ROAD · ACTUAL FINITE ISSUE YELLOW",
+         frame="R59 World A section and Wall UV; straight Relationing order and separate developed Road witnesses",
+         joints=["II J06", "III T", "X14", "S03", "S04", "S05"],
+         plate_source="3765fdee · Human order   |   c93c949f · prepared Wall   |   4e5d3bed · filed Road   |   65239c66 · two TURNs",
+         sources=[(THROUGHBY, "docs/correspondencing/conjoint-wall-throughby-straight-issuing-road-refashioning-addendum-2026-12-16.md"),
+                  (CORNER_APP, ARCH + "at_rest_harbor.ex#L68-L120"),
+                  (BILL, LIVING + "/verification.json"),
+                  ("4e5d3bed482daf0403416992ff9bc672f64ec045", HALL + "/bill-xx-seventh-road/verification.json"),
+                  (ASM,"docs/architecture/inspectioning/machine-atlas/continuity.json")],
+         missing="Source-bound entry, through-section, exit and actual terminal purchase at the authentic issuing mark."),
 ]
 
 
@@ -394,6 +406,65 @@ def corner_plate(meta, readback):
                "R05_chord":readback["r05_trial"]["length"],"chart_B_crossing":readback["chart_b_center"]}
 
 
+def wall_throughby(meta, living, recorded, woven):
+    f, axes = sheet(meta, "THROUGHBY the RE-STEPPING Wall, TOWARD the Purchasing Surfacing   /   Three source scopes")
+    wall = living["native_prepared_read"]["fifth_furnishing"]["chart_a"]["wall"]
+    boundary = np.asarray(wall["face"])
+    origin = np.asarray(wall["contact"]["point"])
+    along_u, along_v = boundary[1]-boundary[0], boundary[3]-boundary[0]
+    normal = np.cross(along_u,along_v)
+    normal /= np.linalg.norm(normal)
+    prepared = living["native_prepared_read"]["fifth_furnishing"]["chart_a"]["structural"]
+    signs = ((np.asarray(prepared)-origin) @ normal).tolist()
+    assert signs[0]*signs[2] < 0 and abs(signs[1]) < 1e-12
+    ax = axes[0]
+    frame(ax,"Prepared Wall face","+U (fraction)","+V (fraction)")
+    line(ax,[(0,0),(1,0),(1,1),(0,1)],(0,1),SILVER,close=True)
+    point(ax,wall["contact"]["uv"],(0,1),"center (.5,.5)",TEAL,(-42,10))
+    point(ax,wall["outside"]["uv"],(0,1),"shifted miss",RED,(-49,-16))
+    ax.set(xlim=(-.15,1.24),ylim=(-.15,1.18))
+    ax = axes[1]
+    ax.set_title("Issued line and Wall office",color=INK)
+    ax.set(xlim=(0,1),ylim=(0,1))
+    ax.axis("off")
+    ax.annotate("",xy=(.90,.75),xytext=(.10,.75),
+                arrowprops={"arrowstyle":"->","color":TEAL,"lw":2})
+    ax.text(.10,.80,"ZEROETH",color=INK,fontsize=9,weight="bold")
+    ax.text(.90,.80,"NINTH",color=INK,fontsize=9,ha="right",weight="bold")
+    ax.text(.5,.67,"Straight YT TOWARD YT\nAppointed order only",ha="center",color=TEAL,fontsize=8.5)
+    for index,(title,copy) in enumerate([
+        ("FROM HERE · Tip","TWO → by way of SEVEN"),
+        ("THROUGHBY · Wall","Entry, section and departure held"),
+        ("TOWARD · Surfacing","FIFTH terminal purchase held"),
+    ]):
+        y=.51-index*.17
+        ax.text(.10,y,title,color=INK,fontsize=9,weight="bold")
+        ax.text(.10,y-.058,copy,color=SILVER,fontsize=8)
+    ax = axes[2]
+    frame(ax,"Filed Road · separate witness","+X (u)","+Y (u)",equal=False)
+    path = recorded["inputs"]["continued"][0]["road_path"]
+    line(ax,path,(0,1),AMBER)
+    for p in path[1:-1]:
+        ax.scatter(p[0],p[1],s=9,color=AMBER)
+    point(ax,path[0],(0,1),"Road FROM",AMBER,(5,-13))
+    point(ax,path[-1],(0,1),"t = 1",RED,(-24,6))
+    first, second = woven["turns"]
+    assert first["addresses"][-1] == second["addresses"][0]
+    assert first["material"] == second["material"]
+    a,b,c=first["addresses"][0],first["addresses"][-1],second["addresses"][-1]
+    f.text(.077,.252,f"Earlier two-TURN weave fixture, developed addresses {a:.3f} → {b:.6f} → {c:.6f}; same material and boundary address.",fontsize=8.3,color=INK)
+    footer(f,meta,[
+        "R59 signed center and shifted miss are prepared comparisons. The authenticated Tip and its .01 patch still need original signed bounds at that section.",
+        "The filed Traversaling centerline ends at t=1, both edges miss, .2 prepared/filed and 0 carried. The independent developed .01 subarc and Fold/SECOND YT remain open.",
+        "The Snail Shell structures Curving-Menting. Curvature develops ALONG THROUGH the Road by RE-Fashioning across discrete elected TURNs.",
+    ])
+    return f, {"prepared_wall_normal_from_ordered_uv":normal.tolist(),
+               "prepared_R59_signed_distances_world_A":signs,
+               "prepared_wall_uv_center_and_miss":[wall["contact"]["uv"],wall["outside"]["uv"]],
+               "filed_road_points":len(path),
+               "separate_two_turn_weave_boundary":b,"observed_wall_fit":None}
+
+
 def render(fig, plate, out, temp):
     name = plate["id"]
     folder = out / "plates"
@@ -500,6 +571,11 @@ def main():
             assert blob(CORNER_APP,path) == blob(APP,path),path
         checks["corner_source"] = {"application_replayed":APP,"advancing_application_compared":CORNER_APP,
                                    "native_corner_event":None,"commission":CORNERS}
+        road = load("4e5d3bed482daf0403416992ff9bc672f64ec045", HALL+"/bill-xx-seventh-road/verification.json")
+        woven = load(ASM,"docs/architecture/inspectioning/machine-atlas/continuity.json")
+        blob(CORNER_APP,ARCH+"at_rest_harbor.ex")
+        blob(THROUGHBY,"docs/correspondencing/conjoint-wall-throughby-straight-issuing-road-refashioning-addendum-2026-12-16.md")
+        painters.append((wall_throughby,(living,road,woven)))
     with TemporaryDirectory(dir=out) as directory:
         temp = Path(directory)
         for meta,(painter,inputs) in zip(metadata, painters):
@@ -551,7 +627,7 @@ III P|Native guarded Regarding / YELLOW|Hailing, independent acceptance and Retu
 III Q|Native custody / YELLOW|Active Profile, scoped Filing and resource election each keep their sources.|Carry one current authorized resource to a signed occurrence with a refusal for foreign/stale scope.|earline
 III R|Adverse / YELLOW|Ordered R58 and local Wind Bag geometry preserve the zero basin contact.|Recover common inlet/outlet support and pass both swept bends at the actual source.|historic
 III S|Adverse / YELLOW|Intact Pan refusal and a detached aperture comparison have different support.|Fit both Lockings to the actual finite throat and repeat open/closed passage checks.|historic
-III T|Human-appointed / YELLOW|The signed Wall center controls issuing location. The fitted Needle contact is empty.|Measure the actual Needle face and terminal .01 patch at that authenticated Furniture occurrence.|needle
+III T|Human-appointed / YELLOW|The straight Furnishing issue stands THROUGHBY the Wall center, TOWARD the Purchasing Surfacing. The fitted contact is empty.|Measure the authenticated mark and .01 patch at finite entry, section and exit, and independently prove terminal purchase.|wall
 III U|Conditional / YELLOW|The native Cage and Staging entrance keep their material custody and adverse Door/Screen controls.|Bind the ordered carried section through the actual 45° hinge and occupied support.|historic
 III V|Native receipt / YELLOW|The complete retained Tail and marked Road each have their own source and extent.|Bind the next actual PINNING THROUGH INTERIM INTERIM to the same directed Tail and authored phase.|needle
 III W|Native guard / YELLOW|Pending, elected and accepted are distinct. Premature UN-BUTTONING and reciprocal LOCK substitution refuse.|Require B's own signed election and actual authorized transition separate from A's custody.|bid
@@ -577,9 +653,9 @@ X16|Adverse / YELLOW|The Screen–Door miss, carried VII hit and separate Horn r
 X17|Independent refusal / YELLOW|B's own Table rim is not registered at this occurrence even where signed comparison exists.|Elect B's exact independent Table and acquire the same authorized source-bound finite depth.|bid
 S01|Native reference / YELLOW|NINTH at (1.97,3.91,−1), transverse Bar and S-E-A-M are separately signed.|Recover common loaded support and read both signed ends on the same occurrence.|world
 S02|Conditional / YELLOW|±.2 prepared/filed and 0 carried remain distinct from actual arrival or closure.|Bind native ordered stock to the Bar under exact phase and finite receiver authority.|road
-S03|Human-appointed / YELLOW|The Human's Wall-center path is appointed and the prepared UV center agrees.|Measure the actual Tip patch from the signed issued stock at the appointed mark.|needle
-S04|Conditional / YELLOW|The detached leading ribbon is source-addressed with a different developed interval.|Recover a distinct cumulative .01 subarc on the actual elected developed source.|needle
-S05|Adverse / YELLOW|The filed centerline endpoint and both edge misses preserve finite refusal.|Bring the actual Fold/SIDE-SIDE section through independently authorized finite SECOND YT entry and exit.|bid
+S03|Human-appointed / YELLOW|The Wall-center reference agrees with the THROUGHBY appointment. Surfacing is the terminal TOWARD office.|Measure original issued Tip bounds and finite passage on the actual signed occurrence.|wall
+S04|Conditional / YELLOW|The straight issuing reference and developed Road across discrete TURNs have distinct sources.|Recover the distinct .01 subarc on the actual elected developed source and prove its ordered endpoints.|wall
+S05|Adverse / YELLOW|The filed centerline endpoint and both edge misses preserve finite refusal.|Bring actual Fold/SIDE-SIDE through authorized finite SECOND YT entry and exit, then qualify the terminal purchase.|wall
 S06|Native guard / YELLOW|Both charts return missing actual closure or elected Tone. A displayed preview cannot establish the event.|Bind the completed accepted source and the elected Tone into one exact, nonduplicated receipt.|bid
 """.strip()
 
@@ -595,9 +671,10 @@ def joint_matrix():
         "table": url(APP, ARCH + "at_rest_table_gauge.ex"),
         "world": url(OLD, CR119 + "/native.json"),
         "corners": url(CORNERS,"docs/correspondencing/conjoint-four-fours-roundabout-corner-bearinging-constructioning-2026-12-16.md"),
+        "wall": url(THROUGHBY,"docs/correspondencing/conjoint-wall-throughby-straight-issuing-road-refashioning-addendum-2026-12-16.md"),
     }
     plates = {"historic":"A01-r2","road":"G08-r2","bid":"G05-r2","oag":"E07-r1",
-              "earline":"G05-r2","needle":"G08-r2","table":"F07-r1","world":"A01-r2","corners":"06-r2"}
+              "earline":"G05-r2","needle":"G08-r2","table":"F07-r1","world":"A01-r2","corners":"06-r2","wall":"G08-r3"}
     rev = [line.split("|") for line in REVIEWS.splitlines()]
     old = blob(ASM, JOINT + "/joints.md").decode()
     originals = []
