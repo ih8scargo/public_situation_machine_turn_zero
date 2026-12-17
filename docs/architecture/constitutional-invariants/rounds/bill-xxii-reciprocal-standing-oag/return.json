@@ -3,18 +3,19 @@
     "commit": "3074b3154e43ed11f10f84029518e4edbd411a17",
     "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-reciprocal-standing-oag/entry.json"
   },
-  "candidate": "5b7fd46660751733a366966ef1ebc7dda8dd51da",
+  "candidate": "4eeec9e671a227e3ac3d33f52d3e1067023d86af",
   "executable": {
     "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
     "profile": "constitutional-succession"
   },
   "register": {
-    "commit": "5b7fd46660751733a366966ef1ebc7dda8dd51da",
+    "commit": "4eeec9e671a227e3ac3d33f52d3e1067023d86af",
     "blob": "fdd906f1a20ed1e527e398b93149864167841756",
     "revision": "constitutional-invariants/2026-12-12.1"
   },
   "changedPaths": [
     "docs/architecture/constitutional-invariants/rounds/bill-xxii-reciprocal-standing-oag/entry.json",
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-reciprocal-standing-oag/return.json",
     "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-standing-oag/README.md",
     "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-standing-oag/one-turn.png",
     "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-standing-oag/operand-register.csv",
@@ -424,37 +425,37 @@
   "witnesses": {
     "local": {
       "result": "passed",
-      "account": "Read both exact native independent owner records, centered SIX Return and FIVE, Cupping, Gauge, the historical signed distinct succession and Footing controls, and the existing CSV producer. Actual lesson support and OAG arrival remain held.",
+      "account": "Read both native independent owner records, the two workshop Archways and zero-width ZEROETH guides, finite Crossing, signed filed and detached Screen comparisons, separate owner-local sacral and hips, and the existing Bar and structural FIVE. The exact installed operands and actual receipt remain held.",
       "evidence": {
-        "commit": "5b7fd46660751733a366966ef1ebc7dda8dd51da",
+        "commit": "4eeec9e671a227e3ac3d33f52d3e1067023d86af",
         "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-standing-oag/operands.json"
       }
     },
     "ordinary": {
       "result": "passed",
-      "account": "Same saved synthetic 39/20 lesson replayed through the normal inherited UI and authenticated native source. The second unchanged run recovered the keyboard control and passed scoped grant and Return. Native short tests refused wrong Standing revision, stale and revoked scope.",
+      "account": "The same saved synthetic 39/20 lesson exercised eight corner readings for each owner, with exact local camera and Standing Return. Scope, revision, election and actual reciprocal receipt refusals were checked separately in native replay.",
       "evidence": {
-        "commit": "5b7fd46660751733a366966ef1ebc7dda8dd51da",
+        "commit": "4eeec9e671a227e3ac3d33f52d3e1067023d86af",
         "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-standing-oag/operands.json"
       }
     },
     "hosted": {
       "result": "passed",
-      "account": "Loopback Cloud used the verified byte-identical exact executable with synthetic RE-STEP disabled. Immutable Hallway artifacts and role Return constitute public evidence.",
+      "account": "Authenticated loopback Cloud used the byte-identical declared executable with synthetic RE-STEP disabled. Published Hallway artifacts preserve the signed readback and explicit held fields.",
       "evidence": {
-        "commit": "5b7fd46660751733a366966ef1ebc7dda8dd51da",
+        "commit": "4eeec9e671a227e3ac3d33f52d3e1067023d86af",
         "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-standing-oag/operands.json"
       }
     },
     "independent": {
       "result": "unexecuted",
-      "account": "Exact prior independent fitment and Gobbs’s later verified closeout retain their own scopes. This new strategic combination awaits independent Inspectioning."
+      "account": "The exact earlier independent fitment remains in its own scope. The Ray Archways supplement awaits independent Inspectioning."
     },
     "protected-archive": {
       "result": "passed",
-      "account": "Preflight with 139 dependencies, local and the fresh browser postflight on the inherited same-executable receipt passed. The final Eighteenth suite passed all 11 cases. Exact receipt and scoped ranges cover this evidence.",
+      "account": "Fresh preflight with 139 dependencies and local conformity passed. Fresh inherited browser postflight ran on the banked 4aa70e4 Return for the same executable and passed Eighteenth with 11 cases and zero failures.",
       "evidence": {
-        "commit": "5b7fd46660751733a366966ef1ebc7dda8dd51da",
+        "commit": "4eeec9e671a227e3ac3d33f52d3e1067023d86af",
         "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-standing-oag/operands.json"
       }
     }
