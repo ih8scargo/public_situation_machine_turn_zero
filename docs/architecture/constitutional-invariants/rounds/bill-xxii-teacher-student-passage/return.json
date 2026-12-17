@@ -1,0 +1,464 @@
+{
+  "entry": {
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-teacher-student-passage/entry.json",
+    "commit": "b440b0744ce46480828ad78958e528f819fac7eb"
+  },
+  "candidate": "e86842f3d3463d224ac93bdbeddf4eaf19a4b53e",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "e86842f3d3463d224ac93bdbeddf4eaf19a4b53e",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-teacher-student-passage/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-teacher-student-passage/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-teacher-student-passage/assembly.png",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-teacher-student-passage/assembly.py",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-teacher-student-passage/lesson-native.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-teacher-student-passage/lesson-ordinary.mjs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-teacher-student-passage/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-teacher-student-passage/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-018": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-035": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-048": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-074": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-092": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-104": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-134": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-135": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Existing protected source, native producer, scalar scope and recipient authority retained. This round adds record-only signed evidence and refuses substitution of a projected or foreign source."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "Retain the exact native prerequisite and authority. This round shows prepared geometry and bounded Regard while same-occurrence installed support, physical issuing, acquired receipt and its advancement remain held."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Read two separate authenticated native owners, exact selected appearances, signed frames, finite optics, inherited stock and the exact loaded-source refusal. Replayed the two nominal fit comparators.",
+      "evidence": {
+        "commit": "e86842f3d3463d224ac93bdbeddf4eaf19a4b53e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-teacher-student-passage/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Fresh pointer and touch saved distinct Files, recovered their own NINTH and exact Return, and used ordinary private Hailing and recipient Return. The separate keyboard owner and stale guard refused. Native tests also exercised withdrawal and independent progress metadata. Actual material admission remains held.",
+      "evidence": {
+        "commit": "e86842f3d3463d224ac93bdbeddf4eaf19a4b53e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-teacher-student-passage/verification.json"
+      }
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "Isolated migrated Engineering Cloud served the exact executable with synthetic RE-STEP disabled. Public evidence is immutable and omits private unoffered contents and grants.",
+      "evidence": {
+        "commit": "e86842f3d3463d224ac93bdbeddf4eaf19a4b53e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-teacher-student-passage/verification.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Existing independent dimensional and near-contact results are cited in their own scope. This new exact same-lesson witness has not yet been independently replayed."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Current Entry and local passed. A fresh inherited same-executable browser postflight and restored archive ran through Eighteenth conformity. Exact receipt and scoped ranges surround this final witness.",
+      "evidence": {
+        "commit": "e86842f3d3463d224ac93bdbeddf4eaf19a4b53e",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-teacher-student-passage/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing, actual material receipt, occupancy, PINNING, Tone, registered physical support, integration, deployment, release and acceptance are held.",
+    "Separate native Files, both Holding ZEROs, source-held Tail and one voluntary existing guarded writer. No cross-owner view or grant by chart conversion."
+  ]
+}
