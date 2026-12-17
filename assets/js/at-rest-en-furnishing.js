@@ -116,6 +116,7 @@ export class AtRestEnFurnishing {
       case "conditioning-preview": return this.conditioning("preview")
       case "conditioning-offer": return this.confirmConditioning()
       case "conditioning-regard": return this.conditioning("regard")
+      case "conditioning-gallery": return this.conditioning("gallery-regard")
       case "conditioning-return": {
         const conditioning = this.element("conditioning")
         const entering = this.conditioningEntry || conditioning.querySelector("summary")
@@ -804,6 +805,7 @@ export class AtRestEnFurnishing {
       packet.pupil = part("pupil").value
       packet.acquired = part("acquired").checked
       packet.paired = part("paired").checked
+      packet.gallery = part("gallery").value
       if (packet.paired && !packet.acquired) {
         this.conditioningRequest = null
         status.textContent = "Select the acquired /02 String to include a shared region."
@@ -827,6 +829,26 @@ export class AtRestEnFurnishing {
           part("derivative").hidden = true
           part("result").textContent = JSON.stringify(reply,null,2)
         }
+        return
+      }
+      if (action === "gallery-regard" && reply.gallery) {
+        const gallery = reply.gallery
+        const reading = part("gallery-reading")
+        const rows = [
+          [gallery.office, `${gallery.direction} · TURN ${gallery.turn}`],
+          ["Offered furnishing", gallery.label],
+          ["WHAT-FOR", gallery.what_for],
+          ["Offered extent", `${gallery.extent.count} ${gallery.extent.unit}`]
+        ]
+        for (const [name, value] of rows) {
+          const label = document.createElement("dt")
+          const description = document.createElement("dd")
+          label.textContent = name
+          description.textContent = value
+          reading.append(label, description)
+        }
+        reading.hidden = false
+        status.textContent = gallery.standing
         return
       }
       const reading = reply.conditioning || reply.hailing
@@ -887,6 +909,9 @@ export class AtRestEnFurnishing {
     this.conditioningRequest = null
     this.element("conditioning-offer").hidden = true
     this.element("conditioning-reading").hidden = true
+    const gallery = this.element("conditioning-gallery-reading")
+    gallery.hidden = true
+    gallery.replaceChildren()
     for (const key of ["status", "purpose", "source", "audience", "authority", "excluded", "string", "result"]) {
       this.element(`conditioning-${key}`).textContent = ""
     }
@@ -895,6 +920,7 @@ export class AtRestEnFurnishing {
       this.element("conditioning-paired").checked = false
       this.element("conditioning-acquired").checked = false
       this.element("conditioning-pupil").value = ""
+      this.element("conditioning-gallery").value = ""
       this.element("conditioning-invitation").value = ""
     }
   }

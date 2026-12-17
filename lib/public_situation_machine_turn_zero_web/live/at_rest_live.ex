@@ -2086,7 +2086,7 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
   defp pathway_confirmation("offer", _, _, _), do: {:error, :fresh_pathway_preview}
 
   defp pathway_confirmation(_, params, _, _),
-    do: {:ok, Map.take(params, ~w(pupil invitation purpose acquired paired))}
+    do: {:ok, Map.take(params, ~w(pupil invitation purpose acquired paired gallery))}
 
   defp undertaking_reply(action, %{"limit" => limit}, _, read)
        when action in ~w(start elect-next clear-next) and is_integer(limit) and limit in 1..6 do

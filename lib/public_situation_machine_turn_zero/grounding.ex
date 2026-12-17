@@ -806,6 +806,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
               reseating = get_in(registration, [:reseating, :reference])
               guard = if reseating, do: {guard, reseating}, else: guard
               receipt = verified_hailing(registration, receiving, grant, accepted)
+              receipt = hailing_seam_disposition(receipt, stored["response"])
 
               cond do
                 incoming == "metadata" and is_binary(accepted) and is_nil(receipt) ->
@@ -878,6 +879,15 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   defp verified_hailing(_, _, _, _), do: nil
 
+  defp hailing_seam_disposition(%{seam_accounts: %{} = accounts} = receipt, "returned") do
+    %{
+      receipt
+      | seam_accounts: %{accounts | disposition: "Hailing returned · prepared seam comparison"}
+    }
+  end
+
+  defp hailing_seam_disposition(receipt, _), do: receipt
+
   # Under the same ordered two-row lock. Persist the agreed reference only.
   # A String receipt and an outward response have their own separate writers.
   defp accept_hailing(
@@ -945,15 +955,18 @@ defmodule PublicSituationMachineTurnZero.Grounding do
              Map.get(request, "paired", false)
            ),
          true <- AtRestStorybooking.addressed?(draft, pupil_frame) do
+      gallery = gallery_what_for(request["gallery"])
+
       {:ok,
        %{
-         prepared: prepared_pathway(origin, receiver, frame, pupil_frame, draft),
+         prepared: prepared_pathway(origin, receiver, frame, pupil_frame, draft, gallery),
          conditioning:
            pathway_conditioning(draft, frame, pupil_frame)
            |> Map.merge(%{
              state: "Prepared locally",
              audience: recipient_name,
-             derivative: pathway_receipt(draft, frame, pupil_frame)
+             derivative: pathway_receipt(draft, frame, pupil_frame),
+             gallery: gallery
            })
        }}
     else
@@ -997,7 +1010,9 @@ defmodule PublicSituationMachineTurnZero.Grounding do
                  pupil_frame,
                  prepared[:derivative]["paired"] == true
                ),
-             true <- prepared == prepared_pathway(teacher, pupil, frame, pupil_frame, draft) do
+             gallery = prepared[:gallery],
+             true <-
+               prepared == prepared_pathway(teacher, pupil, frame, pupil_frame, draft, gallery) do
           grant = %{
             "teacher" => owner,
             "recipient" => recipient,
@@ -1008,6 +1023,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
             "paired" => draft["paired"] == true,
             "nonce" => Base.url_encode64(:crypto.strong_rand_bytes(24), padding: false)
           }
+
+          grant = if gallery, do: Map.put(grant, "gallery", gallery), else: grant
 
           next =
             Map.update(
@@ -1032,8 +1049,8 @@ defmodule PublicSituationMachineTurnZero.Grounding do
 
   def situation_pathway(_, _, _, "offer", _), do: {:error, :fresh_pathway_preview}
 
-  def situation_pathway(entrance, holding, expected, "regard", %{"invitation" => token})
-      when is_binary(token) and byte_size(token) <= 2048 do
+  def situation_pathway(entrance, holding, expected, action, %{"invitation" => token})
+      when action in ~w(regard gallery-regard) and is_binary(token) and byte_size(token) <= 2048 do
     with true <- enabled?(),
          %CoStewardingProfile{owner_id: pupil} <- CoStewardingProfile.active(entrance),
          {:ok, %{"teacher" => teacher, "recipient" => ^pupil} = grant} <- pathway_grant(token),
@@ -1043,18 +1060,7 @@ defmodule PublicSituationMachineTurnZero.Grounding do
          ^grant <- get_in(saved, ["pathwayOffers", pupil]),
          {:ok, draft, receiver_frame, _, _} <-
            pathway_receiving(grant, holding, expected, source_room, receiver) do
-      {:ok,
-       %{
-         hailing:
-           pathway_conditioning(draft, frame, receiver_frame)
-           |> Map.merge(%{
-             state: "Available private Hailing",
-             source: Map.take(draft["authored"]["descriptor"], ~w(id source revision)),
-             originating: %{rooming: frame["identity"]},
-             response: "Optional through the existing Situation Cartridge",
-             disclosure: "The authored String remains in its originating ROOMING until Receive."
-           })
-       }}
+      regard_pathway(action, grant, draft, frame, receiver_frame)
     else
       _ -> {:error, :unauthorized_pathway}
     end
@@ -1231,15 +1237,65 @@ defmodule PublicSituationMachineTurnZero.Grounding do
     end
   end
 
-  defp prepared_pathway(origin, receiver, origin_frame, receiver_frame, draft) do
-    %{
+  defp prepared_pathway(origin, receiver, origin_frame, receiver_frame, draft, gallery) do
+    prepared = %{
       purpose: "situation-pathway",
       origin: {origin.id, origin.revision, origin.updated_at, origin_frame},
       receiver: {receiver.id, receiver.revision, receiver.updated_at, receiver_frame},
       authored: draft["authored"],
       derivative: pathway_receipt(draft, origin_frame, receiver_frame)
     }
+
+    if gallery, do: Map.put(prepared, :gallery, gallery), else: prepared
   end
+
+  defp gallery_what_for(value) when is_binary(value) and byte_size(value) <= 480 do
+    case String.trim(value) do
+      "" -> nil
+      text -> String.slice(text, 0, 120)
+    end
+  end
+
+  defp gallery_what_for(_), do: nil
+
+  defp regard_pathway("gallery-regard", %{"gallery" => what_for}, draft, _origin, receiver)
+       when is_binary(what_for) do
+    if get_in(receiver, ~w(antecedent turn)) == 0 do
+      {:ok,
+       %{
+         gallery: %{
+           office: "STANDING UP FROM WITHIN",
+           direction: "FROM OVER ACROSS THERE TOWARD HERE",
+           turn: 0,
+           label: get_in(draft, ~w(authored descriptor label)) || "Offered String",
+           what_for: what_for,
+           extent: %{count: String.length(draft["text"]), unit: "authored marks"},
+           standing: "Available for private Regard",
+           material_receipt: nil,
+           new_occupancy: 0
+         }
+       }}
+    else
+      {:error, :unauthorized_pathway}
+    end
+  end
+
+  defp regard_pathway("regard", _, draft, origin, receiver) do
+    {:ok,
+     %{
+       hailing:
+         pathway_conditioning(draft, origin, receiver)
+         |> Map.merge(%{
+           state: "Available private Hailing",
+           source: Map.take(draft["authored"]["descriptor"], ~w(id source revision)),
+           originating: %{rooming: origin["identity"]},
+           response: "Optional through the existing Situation Cartridge",
+           disclosure: "The authored String remains in its originating ROOMING until Receive."
+         })
+     }}
+  end
+
+  defp regard_pathway(_, _, _, _, _), do: {:error, :unauthorized_pathway}
 
   defp pathway_conditioning(draft, origin, receiving) do
     %{
