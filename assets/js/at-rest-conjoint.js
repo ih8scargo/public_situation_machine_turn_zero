@@ -463,6 +463,42 @@ export class AtRestConjoint {
         rows.push(["Table comparison at FIVE", `${offset} u inward at entry / midpoint / exit · ${stock.depth.toFixed(2)} u separation · ${Math.abs(stock.alignment) < 1e-9 ? "filed line parallel" : "filed line directed"} · separate finite transverse comparison retained`])
       }
     }
+    const {upper_monitor: upper, ninth_optics: ninth, issuing} = course
+    if (upper) {
+      const disposition = trace => {
+        if (trace.entry) {
+          const {uv, address} = trace.entry
+          const delta = trace.seated_up_to_two
+          return `Interior at UV (${point(uv)}) · s=${address.toFixed(6)} u` +
+            (delta == null ? "" : ` · ${Number(delta.toFixed(6))} u signed UP to saved TWO`)
+        }
+        const reasons = {
+          outside_face: "outside finite face", outside_interval: "outside segment",
+          edge: "at the finite edge", wrong_direction: "opposite direction",
+          departure: "departure contact", parallel: "parallel"
+        }
+        return trace.intersections.map(hit =>
+          reasons[hit.status] + (hit.uv ? ` at UV (${point(hit.uv)})` : "")).join(" · ")
+      }
+      rows.push(
+        ["Upper Monitor · prospective HERE → TWO", `${upper.pivot_degrees}° · ${disposition(upper.chord)}`],
+        ["Upper Monitor · authored Road", `${upper.pivot_degrees}° · ${disposition(upper.road)}`]
+      )
+    }
+    if (ninth) {
+      const {eye, aimed_light: light} = ninth.prepared
+      rows.push(
+        ["Camera UP FROM UPON the NINTH", `Signed Perch ${point(ninth.reference)} · mounted owner-local Camera WITH Eye unavailable`],
+        ["SEVENTH · Ray FOR Regarding", `TOWARD the material standing OVER ACROSS FROM HERE · prepared Eye ${interval([eye.from, eye.toward])}`],
+        ["SEVENTH · Light FOR Projectioning", `ALONG THROUGH this Ray FOR Regarding FROM OVER ACROSS THERE TOWARD HERE · prepared Light ${interval([light.from, light.toward])} · same-occurrence SEVENTH binding unavailable`]
+      )
+    }
+    if (issuing) {
+      const origin = issuing.inaugural ? `Inaugural Pocketing ${issuing.inaugural.pocket}` : "Exact inaugural source unavailable"
+      const cage = issuing.prepared_cage ? "prepared Cage" : "prepared Cage source unavailable"
+      const receiver = issuing.receiving_pocket != null ? "saved receiving section" : "saved receiving section unavailable"
+      rows.push(["YT TOWARD YT Issuing", `${origin} · ${cage} · ${receiver} · same-occurrence finite joint unavailable · material custody held`])
+    }
     const writeRows = (list, values) => {
       for (const [label, value] of values) {
         const term = document.createElement("dt")

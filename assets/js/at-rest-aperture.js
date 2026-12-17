@@ -832,7 +832,9 @@ class Aperture {
     this.readStoryScreen?.()
     this.placeLabels()
     this.aperture.dataset.renderer = "three"
-    this.aperture.dataset.view = JSON.stringify(snapshot(this.model, this.camera))
+    const view = snapshot(this.model, this.camera)
+    this.aperture.dataset.view = JSON.stringify(view)
+    this.roundabout?.readCamera(view, this.camera)
     this.aperture.dataset.draws = String(++this.renderCount)
     this.aperture.dataset.firstFrameMs ??= String(Math.round(performance.now()))
     if (this.pointerTime !== undefined) {

@@ -12,6 +12,7 @@ export class RoundaboutRegarding {
     this.condition = panel.querySelector("#at-rest-roundabout-condition")
     this.law = panel.querySelector("#at-rest-roundabout-law")
     this.measures = panel.querySelector("#at-rest-roundabout-measures")
+    this.cameraReading = panel.querySelector("#at-rest-roundabout-camera")
     appliance.listen(panel, "toggle", () => {
       if (!panel.open) this.release()
     })
@@ -125,6 +126,17 @@ export class RoundaboutRegarding {
     }, null, 2)
   }
 
+  readCamera(view, camera) {
+    if (!this.prior || !this.cameraReading) return
+    const format = value => value.map(n => Number(n.toFixed(6))).join(", ")
+    const direction = camera.getWorldDirection(camera.position.clone()).toArray()
+    const identity = this.appliance.context.standing.identity
+    const scope = identity === "recognized" ? "Authenticated local session" : "Current local session"
+    this.cameraReading.textContent = `${scope} · rendered scene Eye (${format(view.eye)}) · target (${format(view.center)}) · ` +
+      `direction (${format(direction)}) · reference UP (${format(camera.up.toArray())}) · yaw ${(view.yaw * 180 / Math.PI).toFixed(2)}°`
+    this.cameraReading.hidden = false
+  }
+
   regardLanding() {
     this.pause()
     const point = this.course.rail.destination?.point
@@ -156,6 +168,10 @@ export class RoundaboutRegarding {
     this.prior = null
     this.course = null
     this.status.textContent = "Returned to the entering Regard."
+    if (this.cameraReading) {
+      this.cameraReading.hidden = true
+      this.cameraReading.textContent = ""
+    }
     this.condition.textContent = ""
     this.law.textContent = ""
     this.measures.textContent = ""
@@ -243,10 +259,13 @@ export class AtRestTamping {
     const elected = measureSampledOutline(reading.native_boundary)
     this.measures.textContent = JSON.stringify({...reading, outline_measures: {reference, elected}}, null, 2)
     const position = prepared ? "Held Square (solid) · prepared TAMP OUT (dashed)" : "Held Square (solid)"
+    const issuing = reading.seventh_assembly?.furnishing_tip
+    const preparedIssuing = issuing?.prepared_through?.wall
     this.output.textContent = "View " + reading.chart + " · " + position +
       ` · Held Square · ${describeSampledOutline(reference)}.` +
       (prepared ? ` Prepared TAMP OUT · ${describeSampledOutline(elected)}.` : "") +
-      " Independent finite Ray meeting remains held. Cutting requires signed material and complementary volume operands."
+      " Independent finite Ray meeting remains held. Cutting requires signed material and complementary volume operands." +
+      (preparedIssuing ? ` YT TOWARD YT · prepared FOUR at t=${Number(preparedIssuing.parameter.toFixed(6))}. Fitted issuing and receiving joint unavailable.` : "")
     this.panel.querySelector('[data-tamping="elect"]').disabled = true
     for (const button of this.panel.querySelectorAll("[data-tamping-move]")) button.disabled = false
   }

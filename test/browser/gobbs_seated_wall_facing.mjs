@@ -149,6 +149,19 @@ try {
   }
   await inspectSquareLabels(course)
   await inspectPassageLabels(course)
+  assert.equal(course.upper_monitor.chord.entry, null)
+  assert.equal(course.upper_monitor.road.entry, null)
+  assert.equal(course.upper_monitor.chord.intersections[0].status, "outside_face")
+  assert.notDeepEqual(course.ninth_optics.prepared.eye.from, course.ninth_optics.prepared.aimed_light.from)
+  assert.equal(course.ninth_optics.prepared.aimed_light.hits[0].parameter, 0)
+  assert.equal(course.ninth_optics.mounted_camera, null)
+  assert.equal(course.ninth_optics.same_occurrence_seventh, null)
+  assert.equal(course.issuing.same_occurrence_joint, null)
+  assert.match(await coursePanel.textContent(), /Camera UP FROM UPON the NINTH/)
+  assert.match(await coursePanel.textContent(), /mounted owner-local Camera WITH Eye unavailable/)
+  assert.match(await coursePanel.textContent(), /TOWARD the material standing OVER ACROSS FROM HERE/)
+  assert.match(await coursePanel.textContent(), /ALONG THROUGH this Ray FOR Regarding FROM OVER ACROSS THERE TOWARD HERE/)
+  assert.match(await coursePanel.textContent(), /YT TOWARD YT Issuing.*same-occurrence finite joint unavailable/)
 
   assert.equal(course.binding.reference, wall.reference)
   assert.equal(course.binding.frame, a.frame)
@@ -188,6 +201,11 @@ try {
   const reciprocalCourse = reciprocalOpening.receiving_course
   await inspectSquareLabels(reciprocalCourse)
   await inspectPassageLabels(reciprocalCourse)
+  pointNear(reciprocalCourse.ninth_optics.reference, pointB(course.ninth_optics.reference))
+  pointNear(reciprocalCourse.ninth_optics.prepared.eye.from,
+    pointB(course.ninth_optics.prepared.eye.from))
+  reciprocalCourse.upper_monitor.corners.forEach((point, index) =>
+    pointNear(point, pointB(course.upper_monitor.corners[index])))
   assert.equal(b.reference, wall.reference)
   assert.deepEqual(b.wedge, wall.wedge)
   pointNear(b.pivot.pivot, pointB(wall.pivot.pivot))
@@ -367,6 +385,45 @@ try {
     assert.deepEqual(await scope(), before)
     await issuer.close()
   }
+  await open(page.locator("#at-rest-things"))
+  await press(page.locator('#at-rest-thing-list [data-thing="bodily-cob"]'))
+  await page.locator('#at-rest-aperture[data-selected="bodily-cob"]').waitFor()
+  const basisPanel = page.locator("#at-rest-native-basis")
+  await open(basisPanel)
+  await page.locator("#at-rest-native-basis-status").filter({hasText: "View A"}).waitFor()
+  const orbit = page.locator("#at-rest-roundabout")
+  const pose = orbit.locator("#at-rest-roundabout-camera")
+  const moveCamera = action => press(orbit.locator(`[data-roundabout="${action}"]`))
+  const renderedView = async () => JSON.parse(await page.locator("#at-rest-aperture").getAttribute("data-view"))
+  await open(orbit)
+  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))
+  const enteringPose = await renderedView()
+  const enteringStanding = (await view()).standing
+  await moveCamera("elect")
+  await pose.filter({hasText: "Authenticated local session"}).waitFor()
+  const zeroPose = await renderedView()
+  const initialPoseLabel = await pose.textContent()
+  assert.match(initialPoseLabel, /rendered scene Eye.*target.*direction.*reference UP/)
+  await moveCamera("next")
+  await pose.filter({hasNotText: initialPoseLabel}).waitFor()
+  const movedPose = await renderedView()
+  assert.notDeepEqual(movedPose.eye, zeroPose.eye)
+  assert.deepEqual(movedPose.center, zeroPose.center)
+  near(movedPose.yaw - zeroPose.yaw, Math.PI / 2)
+  await moveCamera("previous")
+  await pose.filter({hasText: initialPoseLabel}).waitFor()
+  await moveCamera("return")
+  await pose.waitFor({state: "hidden"})
+  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))))
+  assert.deepEqual(await renderedView(), enteringPose)
+  assert.deepEqual((await view()).standing, enteringStanding)
+  const staleRoundabout = await hook.evaluate(el => {
+    const app = window.liveSocket.owner(el).getHook(el).appliance
+    return new Promise(resolve => app.sendPreference("at-rest-roundabout-read", {
+      chart: "A", a: "stale", revision: app.root.dataset.build, source: app.context.selected.source
+    }, resolve))
+  })
+  assert.match(staleRoundabout.refusal, /current signed native-basis/)
   assert.deepEqual(errors, [])
 
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
@@ -379,7 +436,10 @@ try {
       transverse: a.fifth.transverse_pair.bands[0]},
     receivingCourse: {bar: course.bar, sequence: course.sequence, squares: course.squares,
       stockOffsets: stock.offsets, gauge: course.gauge, regard: course.regard, eligibility: course.eligibility,
-      inverse: true, exactReturnAndReload: true},
+      inverse: true, exactReturnAndReload: true,
+      upperMonitor: course.upper_monitor, ninthOptics: course.ninth_optics,
+      issuing: course.issuing},
+    roundaboutCamera: {entering: enteringPose, moved: movedPose, restored: true, staleBasisRefused: true},
     acquiredGauge,
     controls: {unelected: true, foreignReference: true, reversedElection: true, alteredInvitation: true, chartInverse: true,
       exactReturn: true, reload: true, changedPhaseRefused: true, unarmedCrossRefused: true,

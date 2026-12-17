@@ -46,6 +46,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestApertureFacing do
         width_preserved
       )
 
+    authored_aperture =
+      aperture_path(path, pose.pivot_lower, receiver.plane["corners"], chart, width_preserved)
+
     %{
       source: "FurnishingSurface.geometry/1 · saved TWO · FurnishingSurface.road_registration/1",
       width: wall.width,
@@ -74,17 +77,46 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestApertureFacing do
         path: Enum.map([from, toward], project),
         extent: norm(sub(toward, from)),
         aperture: aperture,
+        upper_monitor: monitor_path([from, toward], standing.native, aperture.two, chart),
         stock: table_path([from, toward], table, chart)
       },
       authored: %{
         path: Enum.map(path, project),
-        aperture:
-          aperture_path(path, pose.pivot_lower, receiver.plane["corners"], chart, width_preserved),
+        aperture: authored_aperture,
+        upper_monitor: monitor_path(path, standing.native, authored_aperture.two, chart),
         stock: table_path(path, table, chart)
       },
       inter_ship_passage: nil
     }
   end
+
+  defp monitor_path(path, face, receiver_hits, chart) do
+    intersections = Enum.map(rectangular_hits(path, face, chart), &monitor_disposition/1)
+    entry = Enum.find(intersections, &forward?/1)
+
+    delta =
+      if entry do
+        Enum.find_value(receiver_hits, fn exit ->
+          if forward?(exit) and exit.address > entry.address + @epsilon do
+            signed_level(exit.point, chart) - signed_level(entry.point, chart)
+          end
+        end)
+      end
+
+    %{intersections: intersections, entry: entry, seated_up_to_two: delta}
+  end
+
+  defp monitor_disposition(%{status: :outside_face, uv: uv} = hit) do
+    if Enum.all?(uv, &inside_parameter?/1), do: %{hit | status: :edge}, else: hit
+  end
+
+  defp monitor_disposition(%{status: :inside, parameter: t} = hit) when t <= @epsilon,
+    do: %{hit | status: :departure}
+
+  defp monitor_disposition(%{status: :inside, signed: signed} = hit) when signed < 0,
+    do: %{hit | status: :wrong_direction}
+
+  defp monitor_disposition(hit), do: hit
 
   defp face([a, b, c, d] = corners, chart) do
     u = unit(sub(b, a))

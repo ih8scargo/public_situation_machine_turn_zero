@@ -10,6 +10,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     Computatorium,
     ConstitutionalAlignment,
     DirectedHarbor,
+    FirstXtLineage,
     FurnishingSurface,
     GroundwardUpstanding,
     HeadTailRegistration,
@@ -29,6 +30,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     bar = Computatorium.reference().bar
     gauge = AtRestTableGauge.gauge()
     head_tail = HeadTailRegistration.read(proposal, road, nil)
+    perch = NinthPerch.read()
 
     %{
       reference: DirectedHarbor.seal({opening.reference, wall.reference, :receiving_bar}),
@@ -37,10 +39,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
       road: opening.road.registration,
       eligibility: eligibility(opening, wall, cards),
       positions: receiving_positions(wall, opening.fifth),
+      upper_monitor: upper_monitor(opening.aperture_facing),
+      ninth_optics: ninth_optics(perch, chart),
+      issuing: issuing(cards, wall, head_tail, chart),
       sequence: sequence(cards, proposal, road, head_tail, opening),
       bar: bar_read(bar, cards, road, chart),
       regard: regard(wall, cards, chart),
-      squares: squares(opening, wall),
+      squares: squares(opening, wall, perch),
       gauge: %{
         source: gauge.source,
         office: gauge.office,
@@ -56,6 +61,55 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
   end
 
   def read(_, _, _, _), do: nil
+
+  defp upper_monitor(facing) do
+    %{
+      source: facing.source,
+      corners: facing.squares.standing.corners,
+      shared_seam: facing.facing.seam,
+      pivot_degrees: facing.facing.degrees,
+      chord: facing.approach.upper_monitor,
+      road: facing.authored.upper_monitor
+    }
+  end
+
+  defp ninth_optics(perch, chart) do
+    point = &CardRelationings.point(&1, chart)
+    rail = NinthPerch.reciprocal_regard()
+
+    readings =
+      perch.optics
+      |> Map.take([:eye, :aimed_light, :reciprocal_eye])
+      |> Map.new(fn {office, ray} ->
+        hits = Enum.map(ray.hits, fn hit -> if hit, do: Map.update!(hit, :point, point) end)
+        {office, %{from: point.(ray.from), toward: point.(ray.toward), hits: hits}}
+      end)
+
+    %{
+      source: "NinthPerch.read/0 · NinthPerch.reciprocal_regard/0",
+      reference: point.(perch.origin),
+      rail: signed([rail.away, rail.toward], chart),
+      prepared: readings,
+      mounted_camera: nil,
+      same_occurrence_seventh: nil
+    }
+  end
+
+  defp issuing(cards, wall, head_tail, chart) do
+    origin = FirstXtLineage.issuing_origin(cards, wall.holding)
+
+    %{
+      source: "FirstXtLineage.issuing_origin/2 · HeadTailRegistration.read/3",
+      inaugural:
+        if(origin,
+          do: %{pocket: origin["pocket"], seat: CardRelationings.point(origin["seat"], chart)}
+        ),
+      prepared_cage: head_tail["head"]["source"],
+      receiving_pocket: head_tail["receiving"]["pocket"],
+      thickness: head_tail["carrier"]["thickness"],
+      same_occurrence_joint: nil
+    }
+  end
 
   defp eligibility(opening, wall, cards) do
     facing = opening.aperture_facing
@@ -209,10 +263,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestReceivingCourse do
     }
   end
 
-  defp squares(opening, wall) do
+  defp squares(opening, wall, perch) do
     chart = opening.chart
     reliable = ProjectioningManifold.reliable()
-    perch = NinthPerch.read()
     projected = Enum.find(AtRestRegarding.standings(chart), &(&1.id == "monitor"))
 
     %{

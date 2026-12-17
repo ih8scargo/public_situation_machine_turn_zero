@@ -13,13 +13,82 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestApertureFacingTest d
   defp facing(from, toward, path, chart, opts \\ []) do
     receiver = %{
       here: from,
-      plane: ProjectioningManifold.square(toward, @basis, Keyword.get(opts, :width, 4)),
+      plane:
+        ProjectioningManifold.square(
+          toward,
+          Keyword.get(opts, :basis, @basis),
+          Keyword.get(opts, :width, 4)
+        ),
       phase: %{office: "prepared", carried: nil}
     }
 
     road = %{"path" => path, "registration" => "finite-fixture", "bearing" => 0}
     cards = %{"furnishing_surface" => %{"pivot" => Keyword.get(opts, :pivot, 0)}}
     AtRestApertureFacing.read(cards, receiver, road, Keyword.get(opts, :table), chart)
+  end
+
+  test "the signed upper Monitor separates authored Road, chord, seam and reverse direction" do
+    from = [4.1609359488049815, 1.63, -2.0501433146141057]
+    toward = [5.498361316135508, 1.63, -0.9558861958891294]
+
+    road = [
+      [3, 2.4, -3],
+      [3.459013423462734, 2.614208282968721, -2.490463056130661],
+      [3.9788823931769075, 2.6392377215706224, -1.9953320975813427],
+      [4.519750077955546, 2.4731790671944003, -1.552563716375612],
+      [5.039645899706738, 2.127460040406896, -1.1970654125734312],
+      toward
+    ]
+
+    basis = [
+      [0.6332378449822625, 0, -0.7739576567068218],
+      [0, 1, 0],
+      [0.7739576567068218, 0, 0.6332378449822625]
+    ]
+
+    for chart <- ~w(A B) do
+      hit = facing(from, toward, road, chart, basis: basis, pivot: -1)
+
+      assert %{entry: %{uv: [chord_u, chord_v], address: chord_s}, seated_up_to_two: chord_up} =
+               hit.approach.upper_monitor
+
+      assert %{entry: %{uv: [road_u, road_v], address: road_s}, seated_up_to_two: road_up} =
+               hit.authored.upper_monitor
+
+      assert_in_delta chord_u, 0.949166667, 1.0e-9
+      assert_in_delta chord_v, 0.187383297, 1.0e-9
+      assert_in_delta road_u, 0.610988434, 1.0e-9
+      assert_in_delta road_v, 0.532868727, 1.0e-9
+      assert_in_delta road_s, 0.694902739, 1.0e-9
+      assert road_s < chord_s
+      assert_in_delta chord_up, 0.0, 1.0e-9
+      assert_in_delta road_up, -0.977180362, 1.0e-9
+      assert hit.authored.aperture.through_along == nil
+      assert hit.inter_ship_passage == nil
+
+      reverse = facing(from, toward, Enum.reverse(road), chart, basis: basis, pivot: -1)
+      assert reverse.authored.upper_monitor.entry == nil
+
+      assert Enum.any?(
+               reverse.authored.upper_monitor.intersections,
+               &(&1.status == :wrong_direction)
+             )
+
+      for pivot <- -1..1 do
+        seam = [[3, 1.1, -2], [3, 1.1, 0]]
+        edge = facing(from, toward, seam, chart, basis: basis, pivot: pivot)
+        assert [%{status: :edge}] = edge.authored.upper_monitor.intersections
+        assert edge.authored.upper_monitor.entry == nil
+      end
+
+      neutral = facing(from, toward, road, chart, basis: basis)
+      assert [%{status: :outside_face}] = neutral.approach.upper_monitor.intersections
+      assert neutral.authored.upper_monitor.entry == nil
+
+      positive = facing(from, toward, road, chart, basis: basis, pivot: 1)
+      assert [%{status: :outside_interval}] = positive.approach.upper_monitor.intersections
+      assert positive.authored.upper_monitor.entry == nil
+    end
   end
 
   test "an ordered horizontal path through the two finite FOUR faces has its local inverse" do
