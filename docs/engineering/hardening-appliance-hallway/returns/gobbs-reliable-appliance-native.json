@@ -1,0 +1,64 @@
+{
+  "office": "Gobbs · reliable appliance and eligible material outreading",
+  "entry": {
+    "commit": "4232eb3974914b67c12b8912668928991c3e08e8",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-reliable-appliance-native.json"
+  },
+  "candidate": "c444ab573e9c642482454a51448e689b226bfc24",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-31",
+      "disposition": "unresolved",
+      "account": "The acquired signed ordinary ticks returned. Measured current Road-to-Gauge arrival remains held."
+    },
+    {
+      "id": "AC-42",
+      "disposition": "continuing",
+      "account": "The native Bar and Bump reference lines read the separate current finite controls and original ordered Table stations."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "continuing",
+      "account": "The private comparison keeps one authored occurrence, exact File scope and held material custody."
+    },
+    {
+      "id": "AC-47",
+      "disposition": "unresolved",
+      "account": "The ordinary display gives the native necessary height condition and refuses the authored Road and saved TWO center course at the lower Wall."
+    },
+    {
+      "id": "AC-53",
+      "disposition": "continuing",
+      "account": "Both signed chart expressions, true piecewise height condition, exact Square provenance and Return retain their source."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Authenticated pointer, touch and keyboard checked the native course, private offers, before-saved-TWO Hailing and exact Return. The acquired pointer run verified both signed ordinary Gauge ticks and nil station arrival.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "c444ab573e9c642482454a51448e689b226bfc24",
+      "check": "test/browser/gobbs_seated_wall_facing.mjs",
+      "covers": [
+        "AC-31",
+        "AC-42",
+        "AC-46",
+        "AC-47",
+        "AC-53"
+      ],
+      "encompassing": true,
+      "evidence": {
+        "commit": "f44f808d7cb77933806151702726504ecd1a1d1e",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-reliable-appliance/verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual Tail PINNING, material reconciliation/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Fitted Needle/stock/CAGE, separate Tip/FIFTH/Toe, paired .01, two-Footing actual support and common sacral PITTONING remain held.",
+    "Retain current finite Wall, separate stock and Road/OAG refusals. Both Holding ZEROs, ZERO B occupancy, one COB and signed forward Cross guard with no new material admission remain."
+  ]
+}
