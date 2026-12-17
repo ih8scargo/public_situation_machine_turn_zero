@@ -1151,6 +1151,10 @@ defmodule PublicSituationMachineTurnZeroWeb.ArchitectureLive do
         <p :if={@message} id="rehearsal-status" role="status">{@message}</p>
         <.link :if={is_nil(@record)} id="fresh-composition" navigate={~p"/experiments/architecture"}>Begin a fresh opening</.link>
         <footer>REGARDING / STAGING FOR STANDING / ACCOMPLISHED STANDING</footer>
+        <div :if={@refurbished?} id="atlas-cab-fitment" phx-hook=".AtlasCabFitment" hidden></div>
+        <script :type={Phoenix.LiveView.ColocatedHook} name=".AtlasCabFitment">
+          export {AtlasCabFitment as default} from "@/js/elementary_opening_fitment"
+        </script>
       </main>
     </Layouts.app>
     """

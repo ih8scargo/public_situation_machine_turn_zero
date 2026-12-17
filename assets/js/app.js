@@ -49,7 +49,7 @@ import {ApproachingRegarding} from "./workshop/inspection_hook"
 import {WorkshopRenderer} from "./workshop/hook"
 import topbar from "../vendor/topbar"
 import {CrossingRehearsal} from "./crossing_rehearsal"
-import {ElementaryOpeningFitment as ElementaryOpening} from "./elementary_opening_fitment"
+import {ElementaryOpening} from "./elementary_opening"
 
 const csrfToken = document.querySelector("meta[name='csrf-token']").getAttribute("content")
 import {GroundwardReturn} from "./workshop/groundward-return"

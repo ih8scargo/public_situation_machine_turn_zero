@@ -1,4 +1,4 @@
-import {ElementaryOpening, companionPose, treadmillStep} from "./elementary_opening.js"
+import {companionPose, treadmillStep} from "./elementary_opening.js"
 
 const dot = (a, b) => a.reduce((sum, value, i) => sum + value * b[i], 0)
 const tick = 1 / 120
@@ -55,92 +55,117 @@ export function workshopBump(profile, address, velocity) {
   return {height: profile.amplitude * (1 - Math.cos(phase * 2 * Math.PI)) / 2,
     frequency: Math.abs(velocity) / profile.spacing}
 }
-export const ElementaryOpeningFitment = {
-  ...ElementaryOpening,
-
-  mounted() {
-    this.gaugeWorkshopProfiles = {A: {amplitude: .02, spacing: .25}, B: {amplitude: .04, spacing: .5}}
-    this.gaugeWorkshopGear = 'A'
-    ElementaryOpening.mounted.call(this)
-
-    // The retained handlers resolve this method when a purchase starts.
-    this.driveLoop = () => {
-      if (this.driveFrame) return
-      let last = performance.now(), accumulator = 0
-      const step = now => {
-        this.driveFrame = null
-        if (this.gone || this.offline) return
-        accumulator += Math.min(.1, (now - last) / 1000)
-        last = now
-        const state = this.model.traversal
-        if (state?.appointed && (!this.model.inaugural || this.model.inaugural.across)) {
-          const command = this.purchase !== 'rest' && now - this.purchaseSince >= this.settings.dwell * 1000
-            ? this.purchase : 'rest'
-          while (accumulator >= tick) {
-            const before = {...this.drive, distance: this.navDistance}
-            this.drive = fitmentTreadmillStep(before, state.course, command, tick, this.settings)
-            this.navDistance = this.drive.distance
-            this.gaugeWorkshopTick(state, before, this.drive, command)
-            if (this.model.inaugural?.across && !this.model.inaugural.detent && Math.abs(before.velocity) > 0 &&
-                Math.abs(this.navDistance - state.course.base_length) < 1e-7 && this.drive.velocity === 0) {
-              this.purchase = 'rest'
-              this.purchasePointer = null
-              this.inauguralOperate('detent', {distance: this.navDistance})
-            }
-            accumulator -= tick
-          }
-          this.motion.progress = this.navDistance / state.course.length
-          this.draw()
-        }
-        if (this.purchase !== 'rest' || Math.abs(this.drive.velocity) > .00001)
-          this.driveFrame = requestAnimationFrame(step)
-      }
-      this.driveFrame = requestAnimationFrame(step)
-    }
-
-    const activate = this.activate
-    this.activate = target => {
-      if (this.offline) return
-      if (target.closest('#gauge-workshop-enter')) return this.enterGaugeWorkshop()
-      if (target.closest('#gauge-workshop-return')) return this.returnGaugeWorkshop()
-      if (target.closest('#gauge-workshop-replay')) return this.replayGaugeWorkshop()
-      if (target.closest('#reset-cob-rehearsal,#skate-forward,#skate-reverse'))
-        this.invalidateGaugeWorkshop('Play and reset are outside the elected Treadmill purchase')
-      activate(target)
-    }
-    this.workshopScrub = event => {
-      if (event.target.closest('#cob-skate-purchase') && (event.type === 'pointerdown' ||
-          ['ArrowRight','ArrowLeft','ArrowUp','ArrowDown','Home','End',' '].includes(event.key)))
-        this.invalidateGaugeWorkshop('Scrub is outside the elected Treadmill purchase')
-    }
-    this.el.addEventListener('pointerdown', this.workshopScrub, true)
-    this.el.addEventListener('keydown', this.workshopScrub, true)
-
-    this.workshopInput = event => {
-      const {id, value} = event.target
-      if (id === 'gauge-workshop-gear') this.gaugeWorkshopGear = value
-      else if (id === 'gauge-workshop-amplitude' || id === 'gauge-workshop-spacing') {
-        const key = id.endsWith('amplitude') ? 'amplitude' : 'spacing'
-        this.gaugeWorkshopProfiles[this.gaugeWorkshopGear][key] = Number(value)
-      } else if (id !== 'gauge-workshop-visual') return
-      this.draw()
-    }
-    this.el.addEventListener('input', this.workshopInput)
-  },
-
-  destroyed() {
-    this.el.removeEventListener('pointerdown', this.workshopScrub, true)
-    this.el.removeEventListener('keydown', this.workshopScrub, true)
-    this.el.removeEventListener('input', this.workshopInput)
-    ElementaryOpening.destroyed.call(this)
-  },
-
-  drawAlongside() {
-    ElementaryOpening.drawAlongside.call(this)
+function installFitment(cab) {
+  const original = {driveLoop: cab.driveLoop, activate: cab.activate, drawAlongside: cab.drawAlongside}
+  Object.assign(cab, workshop)
+  cab.drawAlongside = function() {
+    original.drawAlongside.call(this)
     const state = this.model.traversal
     this.drawGaugeWorkshop(!!state?.appointed && (!this.model.inaugural || this.model.inaugural.across))
-  },
+  }
+  configureFitment.call(cab, original)
+  cab.draw()
 
+  return () => {
+    cancelAnimationFrame(cab.driveFrame)
+    cab.driveFrame = null
+    cab.el.removeEventListener('pointerdown', cab.workshopScrub, true)
+    cab.el.removeEventListener('keydown', cab.workshopScrub, true)
+    cab.el.removeEventListener('input', cab.workshopInput)
+    Object.assign(cab, original)
+    cab.gaugeWorkshop = null
+  }
+}
+
+function configureFitment(original) {
+  this.gaugeWorkshopProfiles = {A: {amplitude: .02, spacing: .25}, B: {amplitude: .04, spacing: .5}}
+  this.gaugeWorkshopGear = 'A'
+
+  // The retained handlers resolve this method when a purchase starts.
+  this.driveLoop = () => {
+    if (this.driveFrame) return
+    let last = performance.now(), accumulator = 0
+    const step = now => {
+      this.driveFrame = null
+      if (this.gone || this.offline) return
+      accumulator += Math.min(.1, (now - last) / 1000)
+      last = now
+      const state = this.model.traversal
+      if (state?.appointed && (!this.model.inaugural || this.model.inaugural.across)) {
+        const command = this.purchase !== 'rest' && now - this.purchaseSince >= this.settings.dwell * 1000
+          ? this.purchase : 'rest'
+        while (accumulator >= tick) {
+          const before = {...this.drive, distance: this.navDistance}
+          this.drive = fitmentTreadmillStep(before, state.course, command, tick, this.settings)
+          this.navDistance = this.drive.distance
+          this.gaugeWorkshopTick(state, before, this.drive, command)
+          if (this.model.inaugural?.across && !this.model.inaugural.detent && Math.abs(before.velocity) > 0 &&
+              Math.abs(this.navDistance - state.course.base_length) < 1e-7 && this.drive.velocity === 0) {
+            this.purchase = 'rest'
+            this.purchasePointer = null
+            this.inauguralOperate('detent', {distance: this.navDistance})
+          }
+          accumulator -= tick
+        }
+        this.motion.progress = this.navDistance / state.course.length
+        this.draw()
+      }
+      if (this.purchase !== 'rest' || Math.abs(this.drive.velocity) > .00001)
+        this.driveFrame = requestAnimationFrame(step)
+    }
+    this.driveFrame = requestAnimationFrame(step)
+  }
+
+  this.activate = target => {
+    if (this.offline) return
+    if (target.closest('#gauge-workshop-enter')) return this.enterGaugeWorkshop()
+    if (target.closest('#gauge-workshop-return')) return this.returnGaugeWorkshop()
+    if (target.closest('#gauge-workshop-replay')) return this.replayGaugeWorkshop()
+    if (target.closest('#reset-cob-rehearsal,#skate-forward,#skate-reverse'))
+      this.invalidateGaugeWorkshop('Play and reset are outside the elected Treadmill purchase')
+    original.activate.call(this, target)
+  }
+  this.workshopScrub = event => {
+    if (event.target.closest('#cob-skate-purchase') && (event.type === 'pointerdown' ||
+        ['ArrowRight','ArrowLeft','ArrowUp','ArrowDown','Home','End',' '].includes(event.key)))
+      this.invalidateGaugeWorkshop('Scrub is outside the elected Treadmill purchase')
+  }
+  this.el.addEventListener('pointerdown', this.workshopScrub, true)
+  this.el.addEventListener('keydown', this.workshopScrub, true)
+
+  this.workshopInput = event => {
+    const {id, value} = event.target
+    if (id === 'gauge-workshop-gear') this.gaugeWorkshopGear = value
+    else if (id === 'gauge-workshop-amplitude' || id === 'gauge-workshop-spacing') {
+      const key = id.endsWith('amplitude') ? 'amplitude' : 'spacing'
+      this.gaugeWorkshopProfiles[this.gaugeWorkshopGear][key] = Number(value)
+    } else if (id !== 'gauge-workshop-visual') return
+    this.draw()
+  }
+  this.el.addEventListener('input', this.workshopInput)
+}
+
+
+export const AtlasCabFitment = {
+  mounted() {
+    const install = () => {
+      const opening = this.el.closest('main')?.querySelector('#opening-geometry')
+      const cab = opening && window.liveSocket?.owner(opening)?.getHook(opening)
+      if (!cab?.model) {
+        this.attachFrame = requestAnimationFrame(install)
+        return
+      }
+      this.detachFitment = installFitment(cab)
+    }
+    this.attachFrame = requestAnimationFrame(install)
+  },
+  destroyed() {
+    cancelAnimationFrame(this.attachFrame)
+    this.detachFitment?.()
+  }
+}
+
+const workshop = {
   gaugeWorkshopKey(state) {
     if (!state?.appointed || (this.model.inaugural && !this.model.inaugural.across)) return null
     if (this.gaugeWorkshopTraversal !== state) {
