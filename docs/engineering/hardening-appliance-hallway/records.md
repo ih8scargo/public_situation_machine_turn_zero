@@ -374,3 +374,5 @@ The Human’s Receiving Bar PRINT is received. The signed Bill course starts on 
 ### Gobbs · Reliable appliance and truthful Fashioning
 
 [Receiving Return](gobbs-reliable-appliance/receiving.md) · [Invariants readback](../../architecture/constitutional-invariants/rounds/gobbs-reliable-appliance-receiving/return.json). Exact Gobbs, Bill and Earline checkpoints and the held material authority are carried. AT REST YELLOW.
+
+[Native consolidation Return](gobbs-reliable-appliance/README.md) · [Connected witness](gobbs-reliable-appliance/verification.json) · [Hallway Return](returns/gobbs-reliable-appliance-native.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-reliable-appliance-native/return.json). The ordinary read distinguishes the necessary height condition, the actual finite refusal and existing authored Regard; acquired Gauge ticks remain held at station arrival.

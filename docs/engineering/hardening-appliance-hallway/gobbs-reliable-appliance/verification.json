@@ -1,0 +1,1268 @@
+{
+  "build": "c444ab573e9c642482454a51448e689b226bfc24",
+  "route": "/machine/at-rest",
+  "view": "authenticated Chromium pointer",
+  "wall": {
+    "width": 4,
+    "pivot": {
+      "pivot": [
+        3,
+        1.0999999999999999,
+        -1
+      ],
+      "degrees": 0,
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "seam": [
+        [
+          1,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          5,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "road_bearing": 0
+    },
+    "bounds": [
+      [
+        1,
+        -2.9000000000000004,
+        -1
+      ],
+      [
+        5,
+        -2.9000000000000004,
+        -1
+      ],
+      [
+        5,
+        1.0999999999999999,
+        -1
+      ],
+      [
+        1,
+        1.0999999999999999,
+        -1
+      ]
+    ],
+    "neutralHit": {
+      "signed": 1.0942571187249763,
+      "status": "outside_face",
+      "address": 1.6583712007893097,
+      "segment": 0,
+      "parameter": 0.9596860707086176,
+      "point": [
+        5.444444444444444,
+        1.63,
+        -1
+      ],
+      "inside": false,
+      "uv": [
+        1.111111111111111,
+        1.1325
+      ]
+    },
+    "savedTwo": {
+      "signed": 1.7280350850198274,
+      "status": "inside",
+      "address": 1.7280350850198267,
+      "segment": 0,
+      "parameter": 0.9999999999999999,
+      "point": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891296
+      ],
+      "inside": true,
+      "uv": [
+        0.5000000000000001,
+        0.5
+      ]
+    },
+    "through_along": null,
+    "localSquares": 4,
+    "inverseResidual": 0
+  },
+  "table": {
+    "entryOffset": -0.605,
+    "depth": 0.040000000000000036,
+    "transverse": {
+      "exit": [
+        4.692867786529489,
+        0.9849999999999999,
+        0.028605895851560592
+      ],
+      "width": 1.4559524336702179,
+      "parameters": [
+        2.605,
+        2.645
+      ],
+      "entry": [
+        4.692867786529489,
+        1.025,
+        0.028605895851560592
+      ],
+      "from": [
+        4.692867786529489,
+        3.63,
+        0.028605895851560592
+      ],
+      "u": [
+        -2,
+        -0.544047566329782
+      ],
+      "exit_margin": 1.355
+    }
+  },
+  "receivingCourse": {
+    "bar": {
+      "source": "Computatorium.reference/0 · transverse Bar",
+      "station": 0,
+      "extent": 2.4000000000000004,
+      "station_limit": 5,
+      "points": [
+        [
+          1.8,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          3,
+          1.0999999999999999,
+          -1
+        ],
+        [
+          4.2,
+          1.0999999999999999,
+          -1
+        ]
+      ],
+      "retained_contacts": {
+        "bar": [
+          [
+            1.8,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            4.2,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "bellowsSegmentCount": 8,
+        "closestSubsequentQuarterSegment": {
+          "address": "/seam/halfSections/0/path/1→2",
+          "parameter": 0,
+          "from": [
+            3,
+            1.015271903766348,
+            -1.0235600023617584
+          ],
+          "toward": [
+            3,
+            0.9318019007583025,
+            -1.0512490363012406
+          ],
+          "point": [
+            3,
+            1.015271903766348,
+            -1.0235600023617584
+          ],
+          "closest": [
+            3,
+            1.0999999999999999,
+            -1
+          ],
+          "residual": 0.0879427313805128
+        },
+        "contacts": [
+          {
+            "address": "/seam/halfSections/0/path/0→1",
+            "parameter": 0,
+            "from": [
+              3,
+              1.0999999999999999,
+              -1
+            ],
+            "toward": [
+              3,
+              1.015271903766348,
+              -1.0235600023617584
+            ],
+            "point": [
+              3,
+              1.0999999999999999,
+              -1
+            ],
+            "closest": [
+              3,
+              1.0999999999999999,
+              -1
+            ],
+            "residual": 0
+          },
+          {
+            "address": "/bellows/0/comparator",
+            "parameter": 0.6166666666666663,
+            "from": [
+              3,
+              1.0999999999999999,
+              -1.1849999999999998
+            ],
+            "toward": [
+              3,
+              1.0999999999999999,
+              -0.8849999999999999
+            ],
+            "point": [
+              3,
+              1.0999999999999999,
+              -1
+            ],
+            "closest": [
+              3,
+              1.0999999999999999,
+              -1
+            ],
+            "residual": 0
+          }
+        ],
+        "distinctContacts": 1,
+        "quarterSegmentCount": 33
+      },
+      "road_comparison": {
+        "contacts": [],
+        "distinctContacts": 0,
+        "nearest": {
+          "address": "/stations/4→5",
+          "parameter": 0.3361856783452671,
+          "from": [
+            5.039645899706738,
+            2.127460040406896,
+            -1.1970654125734312
+          ],
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "point": [
+            5.193859453146276,
+            1.9602210992730398,
+            -1.115984414009639
+          ],
+          "closest": [
+            4.2,
+            1.0999999999999999,
+            -1
+          ],
+          "residual": 1.319541335667773
+        }
+      }
+    },
+    "sequence": {
+      "missing": "Two directed same-occurrence boundary contacts on the elected receiving Line.",
+      "ordered": [
+        {
+          "station": "medium_bump",
+          "directed_reference": [
+            [
+              3,
+              2.4,
+              -3
+            ],
+            [
+              3,
+              8.4,
+              -3
+            ]
+          ],
+          "inverse_regarding": [
+            [
+              3,
+              8.4,
+              -3
+            ],
+            [
+              3,
+              2.4,
+              -3
+            ]
+          ],
+          "road_contact": {
+            "developed": 0,
+            "disposition": "road_start"
+          }
+        },
+        {
+          "station": "little_bump",
+          "directed_reference": [
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            [
+              5.498361316135508,
+              7.63,
+              -0.9558861958891294
+            ]
+          ],
+          "road_contact": {
+            "developed": 3.592112571238583,
+            "disposition": "road_end"
+          }
+        },
+        {
+          "station": "tail",
+          "directed_reference": [
+            [
+              5.039645899706738,
+              2.127460040406896,
+              -1.1970654125734312
+            ],
+            [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ]
+          ],
+          "provisional": [
+            3,
+            2.4,
+            -1
+          ]
+        }
+      ],
+      "bound_intervals": null,
+      "calibration_comparison": {
+        "source": "d940eebb3b6dd4cda2a17a130f176929230a1f64 · Bill’s calibrated station succession",
+        "stations": [
+          0,
+          1,
+          4,
+          5
+        ],
+        "boundaries": [
+          0.5,
+          2,
+          2.5
+        ],
+        "offices": [
+          "LARGE CURVE · XT TOWARD XT",
+          "BUMP · XT TOWARD YT / reciprocal YT TOWARD XT",
+          "LITTLE BUMP · YT TOWARD YT TOWARD HERE"
+        ]
+      },
+      "collar_source": "CollarRegistration.prospective/3 · current saved TWO",
+      "offset_reference": {
+        "xt_to_xt": [
+          [
+            3,
+            2.4,
+            -3
+          ],
+          [
+            6.799426741543576,
+            2.4,
+            -7.643743795219926
+          ]
+        ],
+        "directed_reference_difference": {
+          "signed": [
+            2.498361316135508,
+            -0.77,
+            2.0441138041108706
+          ],
+          "from": [
+            3,
+            2.4,
+            -3
+          ],
+          "toward": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "in_receiving_axes": [
+            -2.220446049250313e-16,
+            -0.77,
+            3.228035085019827
+          ]
+        }
+      },
+      "tail_source": "HeadTailRegistration.read/3 · current authored Road terminal"
+    },
+    "squares": {
+      "here": {
+        "source": "ProjectioningManifold.reliable/0 · HERE and near Monitor seam",
+        "corners": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            1,
+            2.4,
+            -5
+          ]
+        ],
+        "lower_wall_seam": [
+          [
+            1,
+            1.0999999999999999,
+            -1
+          ],
+          [
+            5,
+            1.0999999999999999,
+            -1
+          ]
+        ],
+        "monitor_seam": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ]
+        ]
+      },
+      "there": {
+        "table": {
+          "source": "composition.json#/things/table",
+          "here": [
+            [
+              2.2507660503249376,
+              1.025,
+              -0.017704853047303033
+            ],
+            [
+              3.7507660503249376,
+              1.025,
+              -0.017704853047303033
+            ]
+          ],
+          "over_across": [
+            [
+              3.7507660503249376,
+              1.025,
+              -0.017704853047303033
+            ],
+            [
+              5.250766050324938,
+              1.025,
+              -0.017704853047303033
+            ]
+          ]
+        },
+        "counterpart": "Existing separately authorized reciprocal Hailing"
+      },
+      "projectioning": {
+        "signed": [
+          [
+            1,
+            0.3999999999999999,
+            -1
+          ],
+          [
+            5,
+            0.3999999999999999,
+            -1
+          ],
+          [
+            5,
+            4.4,
+            -1
+          ],
+          [
+            1,
+            4.4,
+            -1
+          ]
+        ],
+        "source": "Seventeenth C · monitor-FOUR-projected-HERE",
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "groundward_here": {
+        "origin": [
+          3,
+          0,
+          -3
+        ],
+        "source": "source-world.json#/fixed/post/0",
+        "contacts": [
+          [
+            [
+              1,
+              0,
+              -1
+            ],
+            [
+              1.12,
+              0,
+              -1
+            ],
+            [
+              1.12,
+              0,
+              -0.88
+            ],
+            [
+              1,
+              0,
+              -0.88
+            ]
+          ],
+          [
+            [
+              4.64,
+              0,
+              -1
+            ],
+            [
+              4.76,
+              0,
+              -1
+            ],
+            [
+              4.76,
+              0,
+              -0.88
+            ],
+            [
+              4.64,
+              0,
+              -0.88
+            ]
+          ]
+        ]
+      }
+    },
+    "stockOffsets": [
+      {
+        "offset": -0.605,
+        "station": "entry"
+      },
+      {
+        "offset": -0.625,
+        "station": "midpoint"
+      },
+      {
+        "offset": -0.645,
+        "station": "exit"
+      }
+    ],
+    "gauge": {
+      "source": "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json",
+      "office": "R35 / A04 · FOUR return-inspection",
+      "section": [
+        [
+          3.22,
+          1.73,
+          -3.49
+        ],
+        [
+          3,
+          1.63,
+          -3
+        ]
+      ],
+      "road_comparison": {
+        "contacts": [],
+        "distinctContacts": 0,
+        "nearest": {
+          "address": "/stations/0→1",
+          "parameter": 0,
+          "from": [
+            3,
+            2.4,
+            -3
+          ],
+          "toward": [
+            3.459013423462734,
+            2.614208282968721,
+            -2.490463056130661
+          ],
+          "point": [
+            3,
+            2.4,
+            -3
+          ],
+          "closest": [
+            3.056750418760469,
+            1.6557956448911222,
+            -3.1263986599664992
+          ],
+          "residual": 0.7569923073808847
+        }
+      },
+      "fixed_reference": "THREE · invariant Table; SIX · Reliable Reference Arc",
+      "realized_arrival": null
+    },
+    "regard": {
+      "circuit": [
+        [
+          4.231885735620983,
+          -0.3700000000000001,
+          0.5920284025175127
+        ],
+        [
+          4.231885735620983,
+          3.63,
+          0.5920284025175127
+        ],
+        [
+          6.764836896650033,
+          3.63,
+          -2.5038007942957714
+        ],
+        [
+          6.764836896650033,
+          -0.3700000000000001,
+          -2.5038007942957714
+        ],
+        [
+          4.231885735620983,
+          -0.3700000000000001,
+          0.5920284025175127
+        ]
+      ],
+      "condition": null,
+      "center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "table_degrees": 0,
+      "four_squares": [
+        {
+          "level": "ON",
+          "reference": "91c5ef6a667c973f2d2d4e297cb4fed3a980a29ca616a3f18daad125f43fd419",
+          "office": "FROM HERE",
+          "extent": 4,
+          "center": [
+            2,
+            2,
+            0
+          ],
+          "corners": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0
+            ],
+            [
+              3.9999999999999996,
+              4,
+              -4.440892098500626e-16
+            ],
+            [
+              3.9999999999999996,
+              0,
+              -4.440892098500626e-16
+            ]
+          ]
+        },
+        {
+          "level": "UPON",
+          "reference": "91c5ef6a667c973f2d2d4e297cb4fed3a980a29ca616a3f18daad125f43fd419",
+          "office": "FROM HERE",
+          "extent": 4,
+          "center": [
+            2,
+            2,
+            0
+          ],
+          "corners": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0
+            ],
+            [
+              3.9999999999999996,
+              4,
+              -4.440892098500626e-16
+            ],
+            [
+              3.9999999999999996,
+              0,
+              -4.440892098500626e-16
+            ]
+          ]
+        },
+        {
+          "level": "ON",
+          "reference": "91c5ef6a667c973f2d2d4e297cb4fed3a980a29ca616a3f18daad125f43fd419",
+          "office": "FOR OVER ACROSS",
+          "extent": 4,
+          "center": [
+            2,
+            2,
+            0
+          ],
+          "corners": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0
+            ],
+            [
+              3.9999999999999996,
+              4,
+              -4.440892098500626e-16
+            ],
+            [
+              3.9999999999999996,
+              0,
+              -4.440892098500626e-16
+            ]
+          ]
+        },
+        {
+          "level": "UPON",
+          "reference": "91c5ef6a667c973f2d2d4e297cb4fed3a980a29ca616a3f18daad125f43fd419",
+          "office": "FOR OVER ACROSS",
+          "extent": 4,
+          "center": [
+            2,
+            2,
+            0
+          ],
+          "corners": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0
+            ],
+            [
+              3.9999999999999996,
+              4,
+              -4.440892098500626e-16
+            ],
+            [
+              3.9999999999999996,
+              0,
+              -4.440892098500626e-16
+            ]
+          ]
+        }
+      ],
+      "forward_operation": "PENDING UN-BUTTONING · guarded RE-STEP",
+      "reverse_circuit": [
+        [
+          4.231885735620983,
+          -0.3700000000000001,
+          0.5920284025175127
+        ],
+        [
+          6.764836896650033,
+          -0.3700000000000001,
+          -2.5038007942957714
+        ],
+        [
+          6.764836896650033,
+          3.63,
+          -2.5038007942957714
+        ],
+        [
+          4.231885735620983,
+          3.63,
+          0.5920284025175127
+        ],
+        [
+          4.231885735620983,
+          -0.3700000000000001,
+          0.5920284025175127
+        ]
+      ],
+      "upper_zero": {
+        "source": "CardRelationings.continuing/0 · upper pivot · current seated Regarding",
+        "degrees": 0,
+        "axis": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "eligibility": {
+      "geometry": "refused",
+      "authorization": "saved_owner_regard",
+      "pivot_degrees": 0,
+      "road": {
+        "wall": [
+          {
+            "signed": 0.5095369438693389,
+            "status": "outside_interval",
+            "address": 2.8201097736831406,
+            "segment": 0,
+            "parameter": 3.925132464021808,
+            "point": [
+              4.8016884898553664,
+              3.2407958855428967,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              0.9504221224638416,
+              1.5351989713857241
+            ]
+          },
+          {
+            "signed": 0.49513095854931843,
+            "status": "outside_interval",
+            "address": 2.880919072686874,
+            "segment": 1,
+            "parameter": 3.0102400797105493,
+            "point": [
+              5.023943832294169,
+              2.689552902220819,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.0059859580735422,
+              1.3973882255552048
+            ]
+          },
+          {
+            "signed": 0.4427683812057306,
+            "status": "outside_interval",
+            "address": 3.051874383577265,
+            "segment": 2,
+            "parameter": 2.247974651827872,
+            "point": [
+              5.194739238552115,
+              2.2659420758162296,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.0486848096380288,
+              1.2914855189540575
+            ]
+          },
+          {
+            "signed": 0.35549830380218084,
+            "status": "outside_interval",
+            "address": 3.2720147422321797,
+            "segment": 3,
+            "parameter": 1.5543357323108058,
+            "point": [
+              5.327842730782512,
+              1.9358156305188658,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.081960682695628,
+              1.2089539076297164
+            ]
+          },
+          {
+            "signed": 0.24117921668430187,
+            "status": "outside_face",
+            "address": 3.460716586262873,
+            "segment": 4,
+            "parameter": 0.8170911875519747,
+            "point": [
+              5.41445822406492,
+              1.720989825231172,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.10361455601623,
+              1.155247456307793
+            ]
+          }
+        ],
+        "two": [
+          {
+            "signed": 0.6779148379115469,
+            "status": "outside_interval",
+            "address": 3.4211711624526733,
+            "segment": 0,
+            "parameter": 4.761711802863674,
+            "point": [
+              5.185689636175361,
+              3.4199981092833207,
+              -0.5737319203822837
+            ],
+            "inside": true,
+            "uv": [
+              0.37655834633893265,
+              0.9474995273208302
+            ]
+          },
+          {
+            "signed": 0.7158920178193258,
+            "status": "outside_interval",
+            "address": 3.277396055649679,
+            "segment": 1,
+            "parameter": 3.5621576769024275,
+            "point": [
+              5.310868664913433,
+              2.703367089833042,
+              -0.7267285110621489
+            ],
+            "inside": true,
+            "uv": [
+              0.42597857625257046,
+              0.7683417724582605
+            ]
+          },
+          {
+            "signed": 0.6989861638481307,
+            "status": "outside_interval",
+            "address": 3.322117331246803,
+            "segment": 2,
+            "parameter": 2.6241266625235786,
+            "point": [
+              5.398187705701932,
+              2.20347877907919,
+              -0.8334517831369812
+            ],
+            "inside": true,
+            "uv": [
+              0.46045181921593825,
+              0.6433696947697976
+            ]
+          },
+          {
+            "signed": 0.6274921264095416,
+            "status": "outside_interval",
+            "address": 3.455106759731973,
+            "segment": 3,
+            "parameter": 1.809173402599625,
+            "point": [
+              5.460331770790478,
+              1.8477133991578207,
+              -0.9094056404674254
+            ],
+            "inside": true,
+            "uv": [
+              0.48498607240039304,
+              0.5544283497894552
+            ]
+          },
+          {
+            "signed": 0.5077499390312827,
+            "status": "inside",
+            "address": 3.592112571238583,
+            "segment": 4,
+            "parameter": 0.9999999999999998,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "above_wall": 0.53,
+        "through_along": null
+      },
+      "custody": "held",
+      "authored_marks": 34,
+      "height_domain": {
+        "seated_up_u": [
+          -0.3700000000000001,
+          1.0999999999999999
+        ],
+        "two_normalized_v": [
+          0,
+          0.3675
+        ]
+      },
+      "reciprocal_registration": null,
+      "saved_two": {
+        "wall": [
+          {
+            "signed": 1.0942571187249763,
+            "status": "outside_face",
+            "address": 1.6583712007893097,
+            "segment": 0,
+            "parameter": 0.9596860707086176,
+            "point": [
+              5.444444444444444,
+              1.63,
+              -1
+            ],
+            "inside": false,
+            "uv": [
+              1.111111111111111,
+              1.1325
+            ]
+          }
+        ],
+        "two": [
+          {
+            "signed": 1.7280350850198274,
+            "status": "inside",
+            "address": 1.7280350850198267,
+            "segment": 0,
+            "parameter": 0.9999999999999999,
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891296
+            ],
+            "inside": true,
+            "uv": [
+              0.5000000000000001,
+              0.5
+            ]
+          }
+        ],
+        "above_wall": 0.53,
+        "through_along": null
+      }
+    },
+    "inverse": true,
+    "exactReturnAndReload": true
+  },
+  "acquiredGauge": [
+    {
+      "direction": "forward",
+      "displacement": 3.125e-05,
+      "turn": 1,
+      "phase": 0,
+      "stationArrival": null,
+      "exactReturn": true
+    },
+    {
+      "direction": "reverse",
+      "displacement": -3.1250000000149214e-05,
+      "turn": 1,
+      "phase": 0,
+      "stationArrival": null,
+      "exactReturn": true
+    }
+  ],
+  "controls": {
+    "unelected": true,
+    "foreignReference": true,
+    "reversedElection": true,
+    "alteredInvitation": true,
+    "chartInverse": true,
+    "exactReturn": true,
+    "reload": true,
+    "changedPhaseRefused": true,
+    "unarmedCrossRefused": true,
+    "reverseSweepRefused": true,
+    "repeatedReceiptRefused": true,
+    "returnedHailingHasSameOccurrence": true,
+    "distinctSquareLabels": true
+  },
+  "reciprocal": {
+    "issuing": [
+      "THREE",
+      "FOUR"
+    ],
+    "receiving": [
+      "ONE",
+      "TWO"
+    ],
+    "authoredAppointments": {},
+    "condition": {
+      "branch": "single",
+      "count": 2,
+      "if": "seated",
+      "station": "projectioning-cross",
+      "status": "satisfied",
+      "then": "return"
+    },
+    "stringingExtent": 1.5,
+    "selectedJ06": {
+      "bounds": [
+        3,
+        9
+      ],
+      "extent": 6
+    },
+    "footingCourses": {
+      "ALONGSIDE WITH TOWARD": "AtRestClosure · alongside",
+      "FROM WITHIN": "AtRestClosure · within"
+    }
+  },
+  "pairedSeams": {
+    "offices": [
+      "Near Monitor S-E-A-M",
+      "OVER ACROSS Table S-E-A-M through FIVE"
+    ],
+    "independentFiles": true,
+    "commonForwardLight": false,
+    "reconciliation": null,
+    "debit": null
+  },
+  "gallery": {
+    "scope": "authorized TURN ZERO read",
+    "exactReturn": true,
+    "authorizedLabel": true,
+    "differentPermissionRefused": true,
+    "alteredRefused": true,
+    "expiredRefused": true,
+    "revokedRefused": true,
+    "wrongViewRefused": true,
+    "privateIdentifiersDisplayed": false
+  },
+  "holds": {
+    "turn": 0,
+    "receipt": null,
+    "tail": null,
+    "occupied": 0,
+    "tone": null,
+    "mounted": null
+  },
+  "layouts": [
+    {
+      "input": "pointer",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true
+      },
+      "holds": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      }
+    },
+    {
+      "input": "touch",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true
+      },
+      "holds": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      }
+    },
+    {
+      "input": "keyboard",
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true
+      },
+      "holds": {
+        "turn": 0,
+        "receipt": null,
+        "tail": null,
+        "occupied": 0,
+        "tone": null,
+        "mounted": null
+      }
+    }
+  ],
+  "focusedNativeTests": {
+    "tests": 6,
+    "failures": 0
+  },
+  "historicalHailingBeforeSavedTwo": "passed"
+}
