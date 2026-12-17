@@ -1,0 +1,366 @@
+{
+  "entry": {
+    "commit": "89c2df95eda42feae30c39fa8259af679630481b",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-eight-bearings-camera/entry.json"
+  },
+  "candidate": "42f2789d8e44f4e6ac62064a3ebb59c7039a3f62",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "42f2789d8e44f4e6ac62064a3ebb59c7039a3f62",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-eight-bearings-camera/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-fashion-eligible-line/camera/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-fashion-eligible-line/camera/camera-native.exs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-fashion-eligible-line/camera/camera-ordinary.mjs",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-fashion-eligible-line/camera/camera-plates.py",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-fashion-eligible-line/camera/roundabout-plan-elevation.png",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-fashion-eligible-line/camera/verification.json",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "The owner-bound traveling Eye–Camera pose, source occurrence and consequential acquisition remain held."
+    },
+    "CI-002": {
+      "standing": "held",
+      "account": "The owner-bound traveling Eye–Camera pose, source occurrence and consequential acquisition remain held."
+    },
+    "CI-003": {
+      "standing": "held",
+      "account": "The owner-bound traveling Eye–Camera pose, source occurrence and consequential acquisition remain held."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "The existing source or material guard and TURN ZERO were preserved on the exact executable."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Both signed charts retained native winding, geometry, exact finite refusal and the chart inverse with independent owner-local sources."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "The separate prepared Eye, unequal native Gallery frames, reversible renderer travel and retained fixed structural Camera were source-checked."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "The separate prepared Eye, unequal native Gallery frames, reversible renderer travel and retained fixed structural Camera were source-checked."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "The existing source or material guard and TURN ZERO were preserved on the exact executable."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The existing source or material guard and TURN ZERO were preserved on the exact executable."
+    },
+    "CI-028": {
+      "standing": "held",
+      "account": "The owner-bound traveling Eye–Camera pose, source occurrence and consequential acquisition remain held."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "The separate prepared Eye, unequal native Gallery frames, reversible renderer travel and retained fixed structural Camera were source-checked."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "The separate prepared Eye, unequal native Gallery frames, reversible renderer travel and retained fixed structural Camera were source-checked."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "The separate prepared Eye, unequal native Gallery frames, reversible renderer travel and retained fixed structural Camera were source-checked."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "The separate prepared Eye, unequal native Gallery frames, reversible renderer travel and retained fixed structural Camera were source-checked."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Both signed charts retained native winding, geometry, exact finite refusal and the chart inverse with independent owner-local sources."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Both signed charts retained native winding, geometry, exact finite refusal and the chart inverse with independent owner-local sources."
+    },
+    "CI-049": {
+      "standing": "held",
+      "account": "The owner-bound traveling Eye–Camera pose, source occurrence and consequential acquisition remain held."
+    },
+    "CI-050": {
+      "standing": "held",
+      "account": "The owner-bound traveling Eye–Camera pose, source occurrence and consequential acquisition remain held."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "The separate prepared Eye, unequal native Gallery frames, reversible renderer travel and retained fixed structural Camera were source-checked."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "The separate prepared Eye, unequal native Gallery frames, reversible renderer travel and retained fixed structural Camera were source-checked."
+    },
+    "CI-057": {
+      "standing": "preserved",
+      "account": "The separate prepared Eye, unequal native Gallery frames, reversible renderer travel and retained fixed structural Camera were source-checked."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Both signed charts retained native winding, geometry, exact finite refusal and the chart inverse with independent owner-local sources."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The owner-bound traveling Eye–Camera pose, source occurrence and consequential acquisition remain held."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "The existing source or material guard and TURN ZERO were preserved on the exact executable."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "The existing source or material guard and TURN ZERO were preserved on the exact executable."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "The existing source or material guard and TURN ZERO were preserved on the exact executable."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "The owner-bound traveling Eye–Camera pose, source occurrence and consequential acquisition remain held."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "The owner-bound traveling Eye–Camera pose, source occurrence and consequential acquisition remain held."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Both signed charts retained native winding, geometry, exact finite refusal and the chart inverse with independent owner-local sources."
+    },
+    "CI-130": {
+      "standing": "preserved",
+      "account": "The separate prepared Eye, unequal native Gallery frames, reversible renderer travel and retained fixed structural Camera were source-checked."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "The owner-bound traveling Eye–Camera pose, source occurrence and consequential acquisition remain held."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The existing source or material guard and TURN ZERO were preserved on the exact executable."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "The existing source or material guard and TURN ZERO were preserved on the exact executable."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Both signed charts retained native winding, geometry, exact finite refusal and the chart inverse with independent owner-local sources."
+    },
+    "CI-140": {
+      "standing": "preserved",
+      "account": "The existing source or material guard and TURN ZERO were preserved on the exact executable."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "The existing source or material guard and TURN ZERO were preserved on the exact executable."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Both signed charts retained native winding, geometry, exact finite refusal and the chart inverse with independent owner-local sources."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "The existing source or material guard and TURN ZERO were preserved on the exact executable."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "The owner-bound traveling Eye–Camera pose, source occurrence and consequential acquisition remain held."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Exact EIGHT, adjacent wrap, negative controls, registered sample inverse, finite Wall and TWO, structural and conditional Camera sources.",
+      "evidence": {
+        "commit": "42f2789d8e44f4e6ac62064a3ebb59c7039a3f62",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-fashion-eligible-line/camera/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Fresh separately authenticated pointer and touch Gallery travel and exact Return in both signed charts, independent saved Files and stale basis refusal.",
+      "evidence": {
+        "commit": "42f2789d8e44f4e6ac62064a3ebb59c7039a3f62",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-fashion-eligible-line/camera/verification.json"
+      }
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "Fresh provisioned Cloud loopback Playwright and PostgreSQL on the unchanged executable.",
+      "evidence": {
+        "commit": "42f2789d8e44f4e6ac62064a3ebb59c7039a3f62",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-fashion-eligible-line/camera/verification.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "CR-139 and Earline’s exact prior independent Fashioning and tick witnesses are retained. The new Camera read has no independent replay."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Camera preflight and exact same-executable inherited full browser postflight from the immediately preceding eligible Line filing, with unchanged protected paths.",
+      "evidence": {
+        "commit": "39d30d6eeee8ae3719e95baad271c1d6e5dcf2f5",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-fashion-eligible-line/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Preserve the reliable FOUR Wall, exact saved TWO and independent Groundward origins, both Holding ZEROs and finitely refused inherited occurrence.",
+    "Nil actual Tail PINNING, receipt and Tone and zero new occupancy. One Motor, Bug-Eyed Aperture and forward guarded RE-STEP. No acquisition or appearance-derived authority.",
+    "Occupied support, Needle/Tip/.01 and sacral/Footing fits, Human Furnishing, consequential advancement, integration, deployment, release and Human acceptance remain held."
+  ]
+}
