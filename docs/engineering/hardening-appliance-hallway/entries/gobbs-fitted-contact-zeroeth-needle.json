@@ -1,0 +1,53 @@
+{
+  "office": "Gobbs · ZEROETH and first finite Needle-to-CAGE contact",
+  "authority": {
+    "commit": "7c3e25c7c53d003fe2b3deae8a51024f5ad335f1",
+    "path": "docs/correspondencing/conjoint-teacher-student-fitted-passage-three-pack-2026-12-17.md"
+  },
+  "antecedent": "99554e8282ec6068a449bdb0b77e9edf25944d7d",
+  "entrance": {
+    "kind": "ordinary-connected",
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession"
+  },
+  "fitments": [
+    {
+      "id": "AC-01",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/zeroth_issuing.ex"
+      ],
+      "consumers": [
+        "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex"
+      ],
+      "affordmenting": "Correct active ZEROETH at the native root and its ordinary signed readout.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-46",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex"
+      ],
+      "consumers": [
+        "assets/js/at-rest-roundabout.js"
+      ],
+      "affordmenting": "Measure the retained same-occurrence Needle against the finite existing CAGE mouth.",
+      "plan": "carry"
+    },
+    {
+      "id": "AC-53",
+      "producers": [
+        "lib/public_situation_machine_turn_zero/architecture/native_needle_loading.ex"
+      ],
+      "consumers": [
+        "test/browser/gobbs_finite_section.mjs"
+      ],
+      "affordmenting": "Keep authenticated authored scope, finite first-contact refusal, exact Return and existing custody.",
+      "plan": "carry"
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual Tail PINNING, material reconciliation/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Fitted Needle/stock/CAGE, separate Tip/FIFTH/Toe, paired .01, two-Footing actual support and common sacral PITTONING remain held.",
+    "Retain current finite Wall, separate stock and Road/OAG refusals. Both Holding ZEROs, ZERO B occupancy, one COB and signed forward Cross guard with no new material admission remain."
+  ]
+}
