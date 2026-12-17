@@ -107,6 +107,31 @@ async function witness(name, input, file) {
   near(band.width, 1.455952433670218)
   close(band.parameters, [2.605, 2.645])
   assert.ok(band.exit_margin > 0)
+  const facing = a.opening.aperture_facing
+  const facingStatus = panel.locator("[data-conjoint-facing]")
+  await facingStatus.waitFor({state: "visible"})
+  assert.match(await facingStatus.textContent(), /Aperture Facing/)
+  assert.equal(facing.width_preserved, true)
+  close([facing.squares.wall.width, facing.receiving.width, facing.stock.width], [4, 4, 3])
+  close(facing.facing.pivot, [3, 1.1, -1])
+  near(facing.stock.upper_from_seat, 0.025)
+  near(facing.stock.diagonal_excess, 0.6213203435596426)
+  assert.equal(facing.stock.supports.installed, null)
+  assert.deepEqual(facing.stock.supports.references.map(row => row.rim_vertex), [4, 12, 20, 28])
+  for (const row of facing.stock.supports.references) close(row.placed_reference, a.opening.fifth.exit.outer[row.rim_vertex])
+  assert.equal(facing.approach.aperture.wall[0].status, "outside_face")
+  close(facing.approach.aperture.wall[0].uv, [1.111111111111111, 1.1325])
+  near(facing.approach.aperture.above_wall, 0.53)
+  assert.equal(facing.approach.aperture.two[0].status, "inside")
+  assert.equal(facing.approach.aperture.through_along, null)
+  assert.equal(facing.authored.aperture.through_along, null)
+  assert.equal(facing.approach.stock.pair, null)
+  assert.equal(facing.inter_ship_passage, null)
+  assert.equal(facing.approach.stock.entry[0].status, "parallel")
+  near(facing.approach.stock.entry[0].offset, 0.605)
+  near(facing.approach.stock.exit[0].offset, -0.645)
+  assert.match(await facingStatus.textContent(), /Table stock parallel · 0.605 u/)
+
 
   await open(circuit)
   await circuit.locator('[data-leg="road-return"]').waitFor()
@@ -151,6 +176,14 @@ async function witness(name, input, file) {
   const [reciprocal] = b.opening.fifth.transverse_pair.bands
   for (const office of ["from", "entry", "exit"]) close(reciprocal[office], toB(band[office]))
   close(reciprocal.parameters, band.parameters)
+  const facingB = b.opening.aperture_facing
+  close(facingB.facing.pivot, toB(facing.facing.pivot))
+  close(facingB.stock.placed_anchor, toB(facing.stock.placed_anchor))
+  facing.squares.wall.corners.forEach((point, i) => close(facingB.squares.wall.corners[i], toB(point)))
+  close(facingB.approach.aperture.wall[0].point, toB(facing.approach.aperture.wall[0].point))
+  assert.equal(facingB.approach.aperture.through_along, null)
+  close(facingB.stock.supports.references[0].placed_reference, toB(facing.stock.supports.references[0].placed_reference))
+
   await press(chart("A"))
   assert.deepEqual((await readChart("A")).sacral, a.sacral)
   await press(circuit.locator("[data-circuit-return]"))
@@ -167,6 +200,7 @@ async function witness(name, input, file) {
   const reloaded = await readChart("A")
   assert.deepEqual(reloaded.sacral, a.sacral)
   assert.deepEqual(reloaded.opening.fifth, a.opening.fifth)
+  assert.deepEqual(reloaded.opening.aperture_facing, facing)
   const {ledger: reloadedLedger} = await send({action: "references", references: ["one", "two"]})
   assert.deepEqual(reloadedLedger, ledger)
   let pending = null
@@ -198,6 +232,10 @@ async function witness(name, input, file) {
   await context.close()
   return {input, file, frame: a.sacral.frame, circuit: forward, ledger,
     sacral: [a.sacral, b.sacral], transverse: [band, reciprocal], parallelOffsets: a.opening.fifth.here_to_two_offsets,
+    facing: [facing, facingB].map(row => ({width: row.width, pivot: row.facing,
+      wall: row.approach.aperture.wall[0], aboveWall: row.approach.aperture.above_wall,
+      authoredWall: row.authored.aperture.wall, approach: row.approach.aperture.through_along,
+      stock: row.approach.stock, supportReferences: row.stock.supports})),
     exactReturn: true, exactReload: true, pending}
 }
 

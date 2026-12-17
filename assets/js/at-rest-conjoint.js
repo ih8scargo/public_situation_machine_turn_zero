@@ -17,6 +17,7 @@ export class AtRestConjoint {
     this.group.add(this.geometry)
     this.references = new Map()
     this.status = panel.querySelector("[data-conjoint-status]")
+    this.facingStatus = panel.querySelector("[data-conjoint-facing]")
     this.summary = panel.querySelector(":scope > summary")
     this.indexStatus = panel.querySelector("[data-index-status]")
     this.circuit = panel.querySelector("[data-conjoint-circuit]")
@@ -836,14 +837,24 @@ export class AtRestConjoint {
     this.originReading = reading.optical_origins
     this.showZeroes()
     this.stringReading = reading.string_regarding
-    const geometryKey = JSON.stringify(reading.sections.map(section =>
+    const facing = reading.local_opening?.aperture_facing
+    const sections = [...reading.sections]
+    if (facing) {
+      for (const [name, face] of [
+        ["RE-STEPPING Wall · prepared Facing", facing.squares.wall],
+        ["Receiving aperture · saved TWO", facing.receiving]
+      ]) {
+        sections.push({name, source: facing.source, geometry: [{kind: "face", points: face.native}]})
+      }
+    }
+    const geometryKey = JSON.stringify(sections.map(section =>
       section.geometry.map(({kind, points}) => [kind, points])))
     const repaintGeometry = this.geometryKey !== geometryKey
     if (repaintGeometry) {
       discard(this.geometry)
       this.geometryKey = geometryKey
     }
-    const officeRows = reading.sections.map(({name, source, geometry}, index) => {
+    const officeRows = sections.map(({name, source, geometry}, index) => {
       const color = colors[index % colors.length]
       if (repaintGeometry) {
         for (const {points, kind} of geometry) {
@@ -903,6 +914,22 @@ export class AtRestConjoint {
       "View " + reading.chart, reading.material.standing,
       reading.local_opening && "Local HERE and saved TWO"
     ].filter(Boolean).join(" · ")
+    if (this.facingStatus) {
+      this.facingStatus.hidden = !facing
+      if (facing) {
+        const approach = facing.approach
+        const stockEntry = approach.stock?.entry[0]
+        const width = `Wall ${facing.squares.wall.width.toFixed(3)} u · saved TWO ${facing.receiving.width.toFixed(3)} u`
+        const crossing = approach.aperture.through_along
+          ? "Prepared aperture pair stands THROUGH ALONG."
+          : "HERE to TWO has no ordered aperture pair."
+        const stock = stockEntry?.status === "parallel"
+          ? `Table stock parallel · ${Math.abs(stockEntry.offset).toFixed(3)} u from entry.`
+          : (approach.stock?.pair ? "Ordered Table stock intersections." : "No ordered Table stock pair.")
+        this.facingStatus.textContent =
+          `Aperture Facing · ${width} · Pivot ${facing.facing.degrees}°. ${crossing} ${stock}`
+      }
+    }
     this.inscription.textContent = reading.material.inscription || ""
     this.inscription.hidden = !reading.material.inscription
     this.measurement = reading
@@ -1390,6 +1417,10 @@ export class AtRestConjoint {
     this.entry = this.resume = this.fromA = this.chart = this.token = this.bound = null
     delete this.panel.dataset.chart
     this.inscription.textContent = this.measures.textContent = this.status.textContent = ""
+    if (this.facingStatus) {
+      this.facingStatus.hidden = true
+      this.facingStatus.textContent = ""
+    }
     this.inscription.hidden = true
     this.filing?.replaceChildren()
     this.computering.replaceChildren()
