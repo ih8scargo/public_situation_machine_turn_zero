@@ -60,6 +60,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestSeamAccounts do
         actual_tail_pinning: nil,
         tone: nil
       }
+    else
+      _ -> nil
     end
   end
 
