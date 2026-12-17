@@ -1,0 +1,1830 @@
+{
+  "standing": "AT REST YELLOW. Human Furnishing suspended.",
+  "served": "b1ddd8bf36133f434efd33e2bcafaccda95699ff",
+  "route": "/machine/at-rest",
+  "profile": "constitutional-succession",
+  "sources": {
+    "commission": "51a012cc6cb63b99d4e8876284b5e8b7e0c3442d",
+    "governingCR002": "af7e980206be702459fc837077c23adf69686acd",
+    "inheritedExecutable": "841d310be37a206d4afc0d6e5d7bdfc0a94c93a8",
+    "inheritedCloseout": "e012019b03c4c65053cc4a26961033ea5157498d",
+    "billAtlas": "241d0bfda895bd7a710418bc80533b637cc9420c",
+    "billNeedlePlates07and08": "7635dae8b5f7cf4775d87eb5089a3b43a4a509fb",
+    "earlineFirstSecondXt": "1d56e50c299a7738ecad5ad9a7475d78baedf37a",
+    "earlineExactPredecessorReplay": "8c8d4804ce287995182374b88b0f5165e4585a0a",
+    "motorRegister": "b5a093ede2c82f00075bffea89dd32de3b33a1fe",
+    "needleTrial": "9df3cb1e1013f75f449c704d8921951567470f86",
+    "workshopBodyAndWeaving": "c771624ef150c2a0fb4b294bb47cfad6bd41ba64",
+    "nativeAuthorization": "lib/public_situation_machine_turn_zero/architecture/zeroeth_issuing.ex",
+    "nativeNeedleRead": "lib/public_situation_machine_turn_zero/architecture/same_needle_assembly.ex",
+    "nativePreparedRead": "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+    "nativeWriter": "lib/public_situation_machine_turn_zero/grounding/steering_account.ex",
+    "connectedNeedle": "test/browser/gobbs_zeroeth_issuing.mjs",
+    "connectedHereHere": "test/browser/gobbs_seated_wall_facing.mjs"
+  },
+  "witnesses": {
+    "pointer": {
+      "needle": {
+        "result": "passed",
+        "openingTurn": 1,
+        "currentTurn": 2,
+        "needleOccasion": 12,
+        "foreignWithheld": true,
+        "exactReload": true,
+        "nativeLiveViewSweep": true,
+        "oppositeAndReplayRefused": true,
+        "fromFile": {
+          "file_id": "garden-notes",
+          "file": {
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "turn": 1,
+          "occasion": 11,
+          "term": "2b1f3a7abcd9c1eeddbcaa0aaca5e4ab28da3b5d40296ce5d68415e3897f2915"
+        },
+        "towardFile": {
+          "file_id": "garden-notes",
+          "file": {
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "turn": 2,
+          "occasion": 14,
+          "term": "0eb09a430ff558bbaeac82d4a121d73bd986678cd2cae7a3b27f769b9607a5c0"
+        },
+        "opening": {
+          "phase": {
+            "prepared": null,
+            "office": "retained-tunnel",
+            "carried": 0
+          },
+          "rooming": "rooming:pretend/01",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "address": [
+            0,
+            0
+          ],
+          "retained_from": 1,
+          "receiver": {
+            "basis": [
+              [
+                -0.20274205695560443,
+                0,
+                -0.9792321779544473
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9792321779544473,
+                0,
+                -0.20274205695560443
+              ]
+            ],
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "corners": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ]
+          },
+          "screen_reference": {}
+        },
+        "needleSource": {
+          "source": {
+            "reference": "eighteenth:configuration/here/9",
+            "source": {
+              "entry": "rail-line/9",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "occasion": 12,
+          "shaft": [
+            [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            [
+              2.3,
+              1.55,
+              -1.4
+            ]
+          ],
+          "pinning": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "finiteDirections": {
+          "xt_toward_yt": {
+            "line": [
+              [
+                3,
+                2.4,
+                -3
+              ],
+              [
+                3,
+                8.4,
+                -3
+              ]
+            ],
+            "incidence": null,
+            "disposition": "parallel",
+            "signed_depths": [
+              -2.03204795561973,
+              -2.03204795561973
+            ]
+          },
+          "yt_toward_yt": {
+            "line": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ]
+            ],
+            "incidence": null,
+            "disposition": "coplanar",
+            "signed_depths": [
+              5.551115123125783e-17,
+              5.551115123125783e-17
+            ]
+          },
+          "reverse_regarding": {
+            "line": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "incidence": null,
+            "disposition": "parallel",
+            "signed_depths": [
+              -2.03204795561973,
+              -2.03204795561973
+            ]
+          },
+          "directed_yt_toward_xt": null
+        },
+        "referenceAxle": {
+          "origin": [
+            3,
+            0.12,
+            -3
+          ],
+          "width": 0.1200000000000001,
+          "source": "OneCubicalDoorway.model/2 · doorway:pretend-tc · four v13 floor sections",
+          "bore": 0.2,
+          "fitted_ft_tf": null,
+          "reverse_regarding_components": [
+            0,
+            0,
+            -1
+          ],
+          "xt_toward_yt_components": [
+            0,
+            0,
+            1
+          ]
+        },
+        "roadAtOpening": [
+          {
+            "signed": 0.40029172580530936,
+            "segment": 4,
+            "parameter": 1,
+            "extent": "segment endpoint",
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "cage": {
+          "shaft_length": 0.3500000000000001,
+          "dimensions": [
+            0.29999999999999977,
+            0.3000000000000004
+          ],
+          "supported_contact": null,
+          "intersection": {
+            "signed": 0.2903782792583607,
+            "parameter": 2.809876206219502,
+            "point": [
+              2.3,
+              2.183456672176826,
+              -1.4
+            ],
+            "inside": false,
+            "uv": [
+              0.6686337306432771,
+              10.577994402334808
+            ],
+            "signed_distance_from_tip": 0.6334566721768259,
+            "in_shaft": false,
+            "edge_margin": -2.873398320700446
+          }
+        }
+      },
+      "preparedWall": {
+        "result": "passed",
+        "exactReturn": true,
+        "foreignRefused": true,
+        "stalePhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "repeatedReceiptRefused": true,
+        "wall": {
+          "address": [
+            0,
+            0
+          ],
+          "source": "rooming:pretend/01/pocketing/02",
+          "directed_yt_toward_xt": null,
+          "fitted_opening": null,
+          "receiving_face": {
+            "xt_toward_yt": {
+              "line": [
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  3,
+                  8.4,
+                  -3
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                -3.2280350850198274,
+                -3.2280350850198274
+              ]
+            },
+            "yt_toward_yt": {
+              "line": [
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                [
+                  5.498361316135508,
+                  7.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "incidence": null,
+              "disposition": "coplanar",
+              "signed_depths": [
+                1.1102230246251565e-16,
+                1.1102230246251565e-16
+              ]
+            },
+            "reverse_regarding": {
+              "line": [
+                [
+                  3,
+                  8.4,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -3
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                -3.2280350850198274,
+                -3.2280350850198274
+              ]
+            }
+          },
+          "signed_wall": {
+            "xt_toward_yt": {
+              "line": [
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  3,
+                  8.4,
+                  -3
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                -2,
+                -2
+              ]
+            },
+            "yt_toward_yt": {
+              "line": [
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                [
+                  5.498361316135508,
+                  7.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                0.044113804110870625,
+                0.044113804110870625
+              ]
+            },
+            "reverse_regarding": {
+              "line": [
+                [
+                  3,
+                  8.4,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -3
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                -2,
+                -2
+              ]
+            }
+          }
+        },
+        "signedHereHereA": {
+          "reverse": {
+            "signed": [
+              -2.498361316135508,
+              0.77,
+              -2.0441138041108706
+            ],
+            "from": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "toward": [
+              3,
+              2.4,
+              -3
+            ],
+            "in_receiving_axes": [
+              2.220446049250313e-16,
+              0.77,
+              -3.228035085019827
+            ]
+          },
+          "source": "CollarRegistration.prospective/3 · signed station origins in saved TWO",
+          "forward": {
+            "signed": [
+              2.498361316135508,
+              -0.77,
+              2.0441138041108706
+            ],
+            "from": [
+              3,
+              2.4,
+              -3
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "in_receiving_axes": [
+              -2.220446049250313e-16,
+              -0.77,
+              3.228035085019827
+            ]
+          }
+        },
+        "signedHereHereB": {
+          "reverse": {
+            "signed": [
+              -2.498361316135508,
+              -2.0441138041108706,
+              -0.77
+            ],
+            "from": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "toward": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "in_receiving_axes": [
+              6.661338147750939e-16,
+              0.77,
+              -3.228035085019827
+            ]
+          },
+          "source": "CollarRegistration.prospective/3 · signed station origins in saved TWO",
+          "forward": {
+            "signed": [
+              2.498361316135508,
+              2.0441138041108706,
+              0.77
+            ],
+            "from": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "in_receiving_axes": [
+              -6.661338147750939e-16,
+              -0.77,
+              3.228035085019827
+            ]
+          }
+        },
+        "fixedHereA": {
+          "source": "ProjectioningManifold.reliable/0 · native HERE Square",
+          "center": [
+            3,
+            2.4,
+            -3
+          ],
+          "corners": [
+            [
+              1,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              2.4,
+              -5
+            ],
+            [
+              1,
+              2.4,
+              -5
+            ]
+          ]
+        },
+        "fixedHereB": {
+          "source": "ProjectioningManifold.reliable/0 · native HERE Square",
+          "center": [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          "corners": [
+            [
+              4,
+              4.02,
+              -2
+            ],
+            [
+              8,
+              4.02,
+              -2
+            ],
+            [
+              8,
+              0.019999999999999574,
+              -2
+            ],
+            [
+              4,
+              0.019999999999999574,
+              -2
+            ]
+          ]
+        },
+        "electedBothReadings": true,
+        "exactSourceReturn": true
+      }
+    },
+    "touch": {
+      "needle": {
+        "result": "passed",
+        "openingTurn": 1,
+        "currentTurn": 2,
+        "needleOccasion": 12,
+        "foreignWithheld": true,
+        "exactReload": true,
+        "nativeLiveViewSweep": false,
+        "oppositeAndReplayRefused": false,
+        "fromFile": {
+          "file_id": "garden-notes",
+          "file": {
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "turn": 1,
+          "occasion": 11,
+          "term": "2b1f3a7abcd9c1eeddbcaa0aaca5e4ab28da3b5d40296ce5d68415e3897f2915"
+        },
+        "towardFile": {
+          "file_id": "garden-notes",
+          "file": {
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "turn": 2,
+          "occasion": 14,
+          "term": "0eb09a430ff558bbaeac82d4a121d73bd986678cd2cae7a3b27f769b9607a5c0"
+        },
+        "opening": {
+          "phase": {
+            "prepared": null,
+            "office": "retained-tunnel",
+            "carried": 0
+          },
+          "rooming": "rooming:pretend/01",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "address": [
+            0,
+            0
+          ],
+          "retained_from": 1,
+          "receiver": {
+            "basis": [
+              [
+                -0.20274205695560443,
+                0,
+                -0.9792321779544473
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9792321779544473,
+                0,
+                -0.20274205695560443
+              ]
+            ],
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "corners": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ]
+          },
+          "screen_reference": {}
+        },
+        "needleSource": {
+          "source": {
+            "reference": "eighteenth:configuration/here/9",
+            "source": {
+              "entry": "rail-line/9",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "occasion": 12,
+          "shaft": [
+            [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            [
+              2.3,
+              1.55,
+              -1.4
+            ]
+          ],
+          "pinning": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "finiteDirections": {
+          "xt_toward_yt": {
+            "line": [
+              [
+                3,
+                2.4,
+                -3
+              ],
+              [
+                3,
+                8.4,
+                -3
+              ]
+            ],
+            "incidence": null,
+            "disposition": "parallel",
+            "signed_depths": [
+              -2.03204795561973,
+              -2.03204795561973
+            ]
+          },
+          "yt_toward_yt": {
+            "line": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ]
+            ],
+            "incidence": null,
+            "disposition": "coplanar",
+            "signed_depths": [
+              5.551115123125783e-17,
+              5.551115123125783e-17
+            ]
+          },
+          "reverse_regarding": {
+            "line": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "incidence": null,
+            "disposition": "parallel",
+            "signed_depths": [
+              -2.03204795561973,
+              -2.03204795561973
+            ]
+          },
+          "directed_yt_toward_xt": null
+        },
+        "referenceAxle": {
+          "origin": [
+            3,
+            0.12,
+            -3
+          ],
+          "width": 0.1200000000000001,
+          "source": "OneCubicalDoorway.model/2 · doorway:pretend-tc · four v13 floor sections",
+          "bore": 0.2,
+          "fitted_ft_tf": null,
+          "reverse_regarding_components": [
+            0,
+            0,
+            -1
+          ],
+          "xt_toward_yt_components": [
+            0,
+            0,
+            1
+          ]
+        },
+        "roadAtOpening": [
+          {
+            "signed": 0.40029172580530936,
+            "segment": 4,
+            "parameter": 1,
+            "extent": "segment endpoint",
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "cage": {
+          "shaft_length": 0.3500000000000001,
+          "dimensions": [
+            0.29999999999999977,
+            0.3000000000000004
+          ],
+          "supported_contact": null,
+          "intersection": {
+            "signed": 0.2903782792583607,
+            "parameter": 2.809876206219502,
+            "point": [
+              2.3,
+              2.183456672176826,
+              -1.4
+            ],
+            "inside": false,
+            "uv": [
+              0.6686337306432771,
+              10.577994402334808
+            ],
+            "signed_distance_from_tip": 0.6334566721768259,
+            "in_shaft": false,
+            "edge_margin": -2.873398320700446
+          }
+        }
+      },
+      "preparedWall": {
+        "result": "passed",
+        "exactReturn": true,
+        "foreignRefused": true,
+        "stalePhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "repeatedReceiptRefused": true,
+        "wall": {
+          "address": [
+            0,
+            0
+          ],
+          "source": "rooming:pretend/01/pocketing/02",
+          "directed_yt_toward_xt": null,
+          "fitted_opening": null,
+          "receiving_face": {
+            "xt_toward_yt": {
+              "line": [
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  3,
+                  8.4,
+                  -3
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                -3.2280350850198274,
+                -3.2280350850198274
+              ]
+            },
+            "yt_toward_yt": {
+              "line": [
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                [
+                  5.498361316135508,
+                  7.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "incidence": null,
+              "disposition": "coplanar",
+              "signed_depths": [
+                1.1102230246251565e-16,
+                1.1102230246251565e-16
+              ]
+            },
+            "reverse_regarding": {
+              "line": [
+                [
+                  3,
+                  8.4,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -3
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                -3.2280350850198274,
+                -3.2280350850198274
+              ]
+            }
+          },
+          "signed_wall": {
+            "xt_toward_yt": {
+              "line": [
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  3,
+                  8.4,
+                  -3
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                -2,
+                -2
+              ]
+            },
+            "yt_toward_yt": {
+              "line": [
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                [
+                  5.498361316135508,
+                  7.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                0.044113804110870625,
+                0.044113804110870625
+              ]
+            },
+            "reverse_regarding": {
+              "line": [
+                [
+                  3,
+                  8.4,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -3
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                -2,
+                -2
+              ]
+            }
+          }
+        },
+        "signedHereHereA": {
+          "reverse": {
+            "signed": [
+              -2.498361316135508,
+              0.77,
+              -2.0441138041108706
+            ],
+            "from": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "toward": [
+              3,
+              2.4,
+              -3
+            ],
+            "in_receiving_axes": [
+              2.220446049250313e-16,
+              0.77,
+              -3.228035085019827
+            ]
+          },
+          "source": "CollarRegistration.prospective/3 · signed station origins in saved TWO",
+          "forward": {
+            "signed": [
+              2.498361316135508,
+              -0.77,
+              2.0441138041108706
+            ],
+            "from": [
+              3,
+              2.4,
+              -3
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "in_receiving_axes": [
+              -2.220446049250313e-16,
+              -0.77,
+              3.228035085019827
+            ]
+          }
+        },
+        "signedHereHereB": {
+          "reverse": {
+            "signed": [
+              -2.498361316135508,
+              -2.0441138041108706,
+              -0.77
+            ],
+            "from": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "toward": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "in_receiving_axes": [
+              6.661338147750939e-16,
+              0.77,
+              -3.228035085019827
+            ]
+          },
+          "source": "CollarRegistration.prospective/3 · signed station origins in saved TWO",
+          "forward": {
+            "signed": [
+              2.498361316135508,
+              2.0441138041108706,
+              0.77
+            ],
+            "from": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "in_receiving_axes": [
+              -6.661338147750939e-16,
+              -0.77,
+              3.228035085019827
+            ]
+          }
+        },
+        "fixedHereA": {
+          "source": "ProjectioningManifold.reliable/0 · native HERE Square",
+          "center": [
+            3,
+            2.4,
+            -3
+          ],
+          "corners": [
+            [
+              1,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              2.4,
+              -5
+            ],
+            [
+              1,
+              2.4,
+              -5
+            ]
+          ]
+        },
+        "fixedHereB": {
+          "source": "ProjectioningManifold.reliable/0 · native HERE Square",
+          "center": [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          "corners": [
+            [
+              4,
+              4.02,
+              -2
+            ],
+            [
+              8,
+              4.02,
+              -2
+            ],
+            [
+              8,
+              0.019999999999999574,
+              -2
+            ],
+            [
+              4,
+              0.019999999999999574,
+              -2
+            ]
+          ]
+        },
+        "electedBothReadings": true,
+        "exactSourceReturn": true
+      }
+    },
+    "keyboard": {
+      "needle": {
+        "result": "passed",
+        "openingTurn": 1,
+        "currentTurn": 2,
+        "needleOccasion": 12,
+        "foreignWithheld": true,
+        "exactReload": true,
+        "nativeLiveViewSweep": true,
+        "oppositeAndReplayRefused": true,
+        "fromFile": {
+          "file_id": "garden-notes",
+          "file": {
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "turn": 1,
+          "occasion": 11,
+          "term": "2b1f3a7abcd9c1eeddbcaa0aaca5e4ab28da3b5d40296ce5d68415e3897f2915"
+        },
+        "towardFile": {
+          "file_id": "garden-notes",
+          "file": {
+            "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+            "source": "priv/grounding/garden-notes.txt"
+          },
+          "turn": 2,
+          "occasion": 14,
+          "term": "0eb09a430ff558bbaeac82d4a121d73bd986678cd2cae7a3b27f769b9607a5c0"
+        },
+        "opening": {
+          "phase": {
+            "prepared": null,
+            "office": "retained-tunnel",
+            "carried": 0
+          },
+          "rooming": "rooming:pretend/01",
+          "pocket": "rooming:pretend/01/pocketing/02",
+          "address": [
+            0,
+            0
+          ],
+          "retained_from": 1,
+          "receiver": {
+            "basis": [
+              [
+                -0.20274205695560443,
+                0,
+                -0.9792321779544473
+              ],
+              [
+                0,
+                1,
+                0
+              ],
+              [
+                0.9792321779544473,
+                0,
+                -0.20274205695560443
+              ]
+            ],
+            "center": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "corners": [
+              [
+                5.903845430046717,
+                -0.3700000000000001,
+                1.0025781600197652
+              ],
+              [
+                5.092877202224299,
+                -0.3700000000000001,
+                -2.914350551798024
+              ],
+              [
+                5.092877202224299,
+                3.63,
+                -2.914350551798024
+              ],
+              [
+                5.903845430046717,
+                3.63,
+                1.0025781600197652
+              ]
+            ]
+          },
+          "screen_reference": {}
+        },
+        "needleSource": {
+          "source": {
+            "reference": "eighteenth:configuration/here/9",
+            "source": {
+              "entry": "rail-line/9",
+              "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+              "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+            }
+          },
+          "occasion": 12,
+          "shaft": [
+            [
+              2.3,
+              1.2,
+              -1.4
+            ],
+            [
+              2.3,
+              1.55,
+              -1.4
+            ]
+          ],
+          "pinning": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ]
+        },
+        "finiteDirections": {
+          "xt_toward_yt": {
+            "line": [
+              [
+                3,
+                2.4,
+                -3
+              ],
+              [
+                3,
+                8.4,
+                -3
+              ]
+            ],
+            "incidence": null,
+            "disposition": "parallel",
+            "signed_depths": [
+              -2.03204795561973,
+              -2.03204795561973
+            ]
+          },
+          "yt_toward_yt": {
+            "line": [
+              [
+                5.498361316135508,
+                1.63,
+                -0.9558861958891294
+              ],
+              [
+                5.498361316135508,
+                7.63,
+                -0.9558861958891294
+              ]
+            ],
+            "incidence": null,
+            "disposition": "coplanar",
+            "signed_depths": [
+              5.551115123125783e-17,
+              5.551115123125783e-17
+            ]
+          },
+          "reverse_regarding": {
+            "line": [
+              [
+                3,
+                8.4,
+                -3
+              ],
+              [
+                3,
+                2.4,
+                -3
+              ]
+            ],
+            "incidence": null,
+            "disposition": "parallel",
+            "signed_depths": [
+              -2.03204795561973,
+              -2.03204795561973
+            ]
+          },
+          "directed_yt_toward_xt": null
+        },
+        "referenceAxle": {
+          "origin": [
+            3,
+            0.12,
+            -3
+          ],
+          "width": 0.1200000000000001,
+          "source": "OneCubicalDoorway.model/2 · doorway:pretend-tc · four v13 floor sections",
+          "bore": 0.2,
+          "fitted_ft_tf": null,
+          "reverse_regarding_components": [
+            0,
+            0,
+            -1
+          ],
+          "xt_toward_yt_components": [
+            0,
+            0,
+            1
+          ]
+        },
+        "roadAtOpening": [
+          {
+            "signed": 0.40029172580530936,
+            "segment": 4,
+            "parameter": 1,
+            "extent": "segment endpoint",
+            "point": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "inside": true,
+            "uv": [
+              0.5,
+              0.5
+            ]
+          }
+        ],
+        "cage": {
+          "shaft_length": 0.3500000000000001,
+          "dimensions": [
+            0.29999999999999977,
+            0.3000000000000004
+          ],
+          "supported_contact": null,
+          "intersection": {
+            "signed": 0.2903782792583607,
+            "parameter": 2.809876206219502,
+            "point": [
+              2.3,
+              2.183456672176826,
+              -1.4
+            ],
+            "inside": false,
+            "uv": [
+              0.6686337306432771,
+              10.577994402334808
+            ],
+            "signed_distance_from_tip": 0.6334566721768259,
+            "in_shaft": false,
+            "edge_margin": -2.873398320700446
+          }
+        }
+      },
+      "preparedWall": {
+        "result": "passed",
+        "exactReturn": true,
+        "foreignRefused": true,
+        "stalePhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "repeatedReceiptRefused": true,
+        "wall": {
+          "address": [
+            0,
+            0
+          ],
+          "source": "rooming:pretend/01/pocketing/02",
+          "directed_yt_toward_xt": null,
+          "fitted_opening": null,
+          "receiving_face": {
+            "xt_toward_yt": {
+              "line": [
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  3,
+                  8.4,
+                  -3
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                -3.2280350850198274,
+                -3.2280350850198274
+              ]
+            },
+            "yt_toward_yt": {
+              "line": [
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                [
+                  5.498361316135508,
+                  7.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "incidence": null,
+              "disposition": "coplanar",
+              "signed_depths": [
+                1.1102230246251565e-16,
+                1.1102230246251565e-16
+              ]
+            },
+            "reverse_regarding": {
+              "line": [
+                [
+                  3,
+                  8.4,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -3
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                -3.2280350850198274,
+                -3.2280350850198274
+              ]
+            }
+          },
+          "signed_wall": {
+            "xt_toward_yt": {
+              "line": [
+                [
+                  3,
+                  2.4,
+                  -3
+                ],
+                [
+                  3,
+                  8.4,
+                  -3
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                -2,
+                -2
+              ]
+            },
+            "yt_toward_yt": {
+              "line": [
+                [
+                  5.498361316135508,
+                  1.63,
+                  -0.9558861958891294
+                ],
+                [
+                  5.498361316135508,
+                  7.63,
+                  -0.9558861958891294
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                0.044113804110870625,
+                0.044113804110870625
+              ]
+            },
+            "reverse_regarding": {
+              "line": [
+                [
+                  3,
+                  8.4,
+                  -3
+                ],
+                [
+                  3,
+                  2.4,
+                  -3
+                ]
+              ],
+              "incidence": null,
+              "disposition": "parallel",
+              "signed_depths": [
+                -2,
+                -2
+              ]
+            }
+          }
+        },
+        "signedHereHereA": {
+          "reverse": {
+            "signed": [
+              -2.498361316135508,
+              0.77,
+              -2.0441138041108706
+            ],
+            "from": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "toward": [
+              3,
+              2.4,
+              -3
+            ],
+            "in_receiving_axes": [
+              2.220446049250313e-16,
+              0.77,
+              -3.228035085019827
+            ]
+          },
+          "source": "CollarRegistration.prospective/3 · signed station origins in saved TWO",
+          "forward": {
+            "signed": [
+              2.498361316135508,
+              -0.77,
+              2.0441138041108706
+            ],
+            "from": [
+              3,
+              2.4,
+              -3
+            ],
+            "toward": [
+              5.498361316135508,
+              1.63,
+              -0.9558861958891294
+            ],
+            "in_receiving_axes": [
+              -2.220446049250313e-16,
+              -0.77,
+              3.228035085019827
+            ]
+          }
+        },
+        "signedHereHereB": {
+          "reverse": {
+            "signed": [
+              -2.498361316135508,
+              -2.0441138041108706,
+              -0.77
+            ],
+            "from": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "toward": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "in_receiving_axes": [
+              6.661338147750939e-16,
+              0.77,
+              -3.228035085019827
+            ]
+          },
+          "source": "CollarRegistration.prospective/3 · signed station origins in saved TWO",
+          "forward": {
+            "signed": [
+              2.498361316135508,
+              2.0441138041108706,
+              0.77
+            ],
+            "from": [
+              6,
+              2.0199999999999996,
+              -2
+            ],
+            "toward": [
+              8.498361316135508,
+              4.06411380411087,
+              -1.23
+            ],
+            "in_receiving_axes": [
+              -6.661338147750939e-16,
+              -0.77,
+              3.228035085019827
+            ]
+          }
+        },
+        "fixedHereA": {
+          "source": "ProjectioningManifold.reliable/0 · native HERE Square",
+          "center": [
+            3,
+            2.4,
+            -3
+          ],
+          "corners": [
+            [
+              1,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              2.4,
+              -1
+            ],
+            [
+              5,
+              2.4,
+              -5
+            ],
+            [
+              1,
+              2.4,
+              -5
+            ]
+          ]
+        },
+        "fixedHereB": {
+          "source": "ProjectioningManifold.reliable/0 · native HERE Square",
+          "center": [
+            6,
+            2.0199999999999996,
+            -2
+          ],
+          "corners": [
+            [
+              4,
+              4.02,
+              -2
+            ],
+            [
+              8,
+              4.02,
+              -2
+            ],
+            [
+              8,
+              0.019999999999999574,
+              -2
+            ],
+            [
+              4,
+              0.019999999999999574,
+              -2
+            ]
+          ]
+        },
+        "electedBothReadings": true,
+        "exactSourceReturn": true
+      }
+    }
+  },
+  "witnessSetup": {
+    "keyboard": "Independent authored cabinet and database. The browser waited for the connected hook after LiveView remount before sending a request.",
+    "mobile": "The final layout and witness require all HERE HERE actions to fit in the viewport.",
+    "mix": "The dedicated database was created and migrated under MIX_ENV=test after an earlier setup omitted that environment."
+  },
+  "approach": [
+    {
+      "layout": "pointer",
+      "terminalBearing": {
+        "bearing": -44.68578730526892,
+        "entry": [
+          374.0000279744466,
+          272
+        ],
+        "extent": 96.18289740321931,
+        "occasion": 2,
+        "origin": [
+          275,
+          272
+        ],
+        "outward": 37.75202810844115,
+        "samples": 32,
+        "source": "StandingLandinging.aperture_origin/0",
+        "swirlDirection": 1,
+        "terminal": [
+          372.2271474202474,
+          175.83344319661458
+        ]
+      },
+      "electedDoor": {
+        "bearing": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "id": "ROOMING/01",
+        "source": "measurements.json#/reinspection/roomings"
+      },
+      "sameCOB": true,
+      "surveyedDoorCount": 8,
+      "reopenedSameTrace": true,
+      "roundaboutReturned": true
+    },
+    {
+      "layout": "touch",
+      "terminalBearing": {
+        "bearing": -44.685766699903304,
+        "entry": [
+          374.0000073375598,
+          272
+        ],
+        "extent": 96.18284121334763,
+        "occasion": 2,
+        "origin": [
+          275,
+          272
+        ],
+        "outward": 37.75201945229594,
+        "samples": 93,
+        "source": "StandingLandinging.aperture_origin/0",
+        "swirlDirection": 1,
+        "terminal": [
+          372.22716117817197,
+          175.83349876195356
+        ]
+      },
+      "electedDoor": {
+        "bearing": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "id": "ROOMING/01",
+        "source": "measurements.json#/reinspection/roomings"
+      },
+      "sameCOB": true,
+      "surveyedDoorCount": 8,
+      "reopenedSameTrace": true,
+      "roundaboutReturned": true
+    },
+    {
+      "layout": "keyboard",
+      "terminalBearing": {
+        "bearing": -44.685766699903304,
+        "entry": [
+          374.0000104904175,
+          272
+        ],
+        "extent": 96.1828618557034,
+        "occasion": 2,
+        "origin": [
+          275,
+          272
+        ],
+        "outward": 37.75204613193296,
+        "samples": 32,
+        "source": "StandingLandinging.aperture_origin/0",
+        "swirlDirection": 1,
+        "terminal": [
+          372.22718238830566,
+          175.83347778320314
+        ]
+      },
+      "electedDoor": {
+        "bearing": [
+          0.773957299203321,
+          0,
+          0.6332377902572627
+        ],
+        "id": "ROOMING/01",
+        "source": "measurements.json#/reinspection/roomings"
+      },
+      "sameCOB": true,
+      "surveyedDoorCount": 8,
+      "reopenedSameTrace": true,
+      "roundaboutReturned": true
+    }
+  ],
+  "regressions": {
+    "gobbs_embodied_approach": "passed",
+    "appliance_constitutional_succession": "passed",
+    "appliance_integrated_roundabout": "passed",
+    "thirty_second_recursive": "passed"
+  },
+  "syntheticPrivateLesson": {
+    "result": "passed",
+    "teacherMarks": 39,
+    "studentMarks": 20,
+    "exactAuthorReturns": [
+      true,
+      true
+    ],
+    "exactRecipientReturns": [
+      true,
+      true
+    ],
+    "nativeChecks": {
+      "included_section_refuses_at_saved_turn_zero": true,
+      "receipt_requires_a_registered_section": true,
+      "sender_and_uninvited_owner_refused": true,
+      "out_of_bounds_marks_refused": true,
+      "wrong_response_guard_refused": true,
+      "duplicate_response_refused": true,
+      "recipient_return_then_new_offer": true,
+      "recipient_decline": true,
+      "withdrawal_refused_replay": true,
+      "reselected_occasion_refused_old_grant": true,
+      "independent_progress_requires_b_election": true,
+      "private_contents_excluded": true,
+      "independent_sources_and_receivers_unchanged": true
+    },
+    "writer": {
+      "schema": "groundward-steering/2",
+      "same_owner_restore": true,
+      "different_owner_restore_refused": true
+    }
+  },
+  "syntheticMobileWitness": {
+    "path": "here-here-mobile.png",
+    "sha256": "82a9369c7f1e930e02b0d3606d16a821b01b6e93d77ebd2d27b9f918b54a8951"
+  },
+  "held": [
+    "Elected finite opening that admits both appointed lines in their own directions with physical incidence and support.",
+    "Exact signed FT/TF-to-axle hand, functional HALF/WEDGE and S-E-A-M/Stitch with same File, TERM and TURN.",
+    "Actual installed signed Screen and common mounted Ray/Light, fitted sacral through FIVE and Sleeving, distinct disk through ZERO and loaded Section.",
+    "Current qualified release with its exact elected Lanterning locality, named guard and same-source authorized OUT-Reading-Menting.",
+    "The inherited acquisition, consequence and release holds."
+  ]
+}
