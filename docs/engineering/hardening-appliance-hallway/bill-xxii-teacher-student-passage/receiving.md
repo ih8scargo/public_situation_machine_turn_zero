@@ -1,0 +1,12 @@
+# Bill Green the Twenty-Second · Teacher–Student Fitted Passage · Receiving Return
+
+Bill received the Human’s direct delivery of the shared premise and section TWO after verifying his previous Return. Start on this same appointed Engineering review branch at `818fd5e48b5c7540ae6a21bb1304335f6a008e2c`, with operative source `dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d`. The banked fitment Return has a passing inherited browser postflight and an open independent fitted-contact replay. The new Entry preflight passed with 139 closed dependencies. [Human PRINT][print] · [Banked Bill Return][predecessor] · [New Entry](../../../architecture/constitutional-invariants/rounds/bill-xxii-teacher-student-passage/entry.json)
+
+Earline's independent dimensional record and Gobbs's native readout carry their tested scopes. The .350 u surveyed Needle misses the .300 × .300 u fixed Cage. The .12 u oblique and .36 u diagonal comparators carry strictly positive clearance only below their listed depth limits. The authored upper Road and R59 remain separate. Bind a particular synthetic lesson’s offered authored extent to its real same-occasion Needle and carrier before seating either fitment. [Earline][earline] · [Gobbs][gobbs]
+
+**AT REST YELLOW.** Work with two independently authenticated synthetic adult owners and an unauthorized control, with the ordinary scoped offer, recipient assent and own receiving section. Hold Human Furnishing, material receipt, registered physical support, Tail PINNING, Tone, occupancy and acceptance. Bill’s publication custody remains the Engineering Hallway review branch and role issue #36.
+
+[print]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/7c3e25c7c53d003fe2b3deae8a51024f5ad335f1/docs/correspondencing/conjoint-teacher-student-fitted-passage-three-pack-2026-12-17.md#two--bill-green-xxii--forward-engineering
+[predecessor]: https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7815690998
+[earline]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/74898561f9e9b1a3afaab56bc58b00a25d200626/docs/engineering/hardening-appliance-hallway/earline-fitted-contact-finite-material/README.md
+[gobbs]: https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a5d0e275c7abf5654ca77f34a7a7527d24f56cc4/docs/engineering/hardening-appliance-hallway/gobbs-yt-issuing-monitor-camera/README.md
