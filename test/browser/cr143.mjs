@@ -184,6 +184,7 @@ async function check(profile,turn,layout) {
   await page.waitForFunction(view=>document.querySelector("#at-rest-aperture").dataset.view===view,before.view)
   assert.deepEqual(await snapshot(),before)
   if (turn === 2) {
+    await open(page.locator("#at-rest-things"))
     await button(page.locator("#at-rest-choice-pointingable"))
     await page.locator('#at-rest-aperture[data-selected="pointingable"]').waitFor()
     const tamping = page.locator("#at-rest-tamping")
