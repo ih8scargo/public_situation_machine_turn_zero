@@ -312,17 +312,23 @@ def one_turn(data, output):
         course(ax, return_a["charted_road"], dims, TEAL, "Authored Road · 3.592113 u")
         course(ax, [return_a["charted_road"][0], return_a["charted_road"][-1]], dims, GRAY, "Road chord", "--", lw=1)
         course(ax, return_a["return_line"], dims, BLUE, "Straight Return · 6.000 u", lw=2.5)
+        if dims == (0, 1):
+            end = np.asarray(return_a["return_line"][-1])[list(dims)]
+            ax.annotate("", end, end + [0, .8], arrowprops={"arrowstyle":"-|>", "color":BLUE, "lw":1.5})
         route = a["operative_five"]["structural_issuing"]
         course(ax, route["prepared_route"], dims, AMBER, "YT Issuing · 1.500 u")
         course(ax, route["boundary"], dims, AMBER, "Finite FOUR", ":", close=True, lw=1.1)
         course(ax, a["signed_owners"]["A"]["receiver"]["corners"], dims, GRAY, "Own TWO", ":", close=True, lw=1)
         course(ax, compare["shaft"], dims, RED, "Surveyed Needle", "-", lw=1.4)
+        if dims == (0, 2):
+            mark(ax, compare["shaft"][0], dims, "Needle in plan", RED, at=(3,-13))
         mouth_center = np.asarray(compare["mouth"]).mean(axis=0)
         mark(ax, mouth_center, dims, "Fixed CAGE", RED, at=(-53,-12))
         mark(ax, route["prepared_through"]["toward"], dims, "FIVE", AMBER)
         mark(ax, a["seat"], dims, "Seat", TEAL)
         mark(ax, return_a["return_line"][-1], dims, "Center", BLUE, at=(6, -13))
-        ax.legend(loc="lower left", fontsize=7.5, frameon=False)
+        ax.legend(loc="upper center", bbox_to_anchor=(.5, -.16), ncols=2,
+                  fontsize=7.5, frameon=False)
         ax.set_aspect("equal", adjustable="datalim")
     section = axes[2]
     style(section, "CAGE · local signed section", ("U (u)", "V (u)"))
@@ -376,7 +382,7 @@ def succession(data, output):
         history.axhline(point[1], lw=1, ls=":", color=color)
         history.text(3.1, point[1]+.22, label, color=color, fontsize=8.2)
     history.set(xlim=(3,6), ylim=(-.5,12.75))
-    history.legend(loc="center left", frameon=False, fontsize=8)
+    history.legend(loc="center left", bbox_to_anchor=(.00,.68), frameon=False, fontsize=8)
     history.text(.04,.08,"Two line strokes offset for legibility.\nTheir measured centers coincide.",transform=history.transAxes,fontsize=8.5,color=GRAY)
     styles = [item["point"]["regarded"] for item in owner["coiling"]["stations"]]
     style(arc, "Prepared stations · fixed seated Eye", ("X (u)", "Y (u)"))
@@ -431,8 +437,8 @@ def reciprocal(data, output):
     flow.axis("off")
     flow.set_title("Shared undertaking · grant and receipt offices",loc="left",color=INK,fontsize=12)
     labels = [
-        ("A · Filed Billboard lesson", "B elects private Regard · 39 marks", TEAL),
-        ("B · independent RE-SEATING", "Own NINTH, saved TWO and offered scope", BLUE),
+        ("A · Filed lesson / Billboard approach", "B elects private Regard · 39 marks", TEAL),
+        ("B · independent RE-SEATING", "Own NINTH and TWO · physical approach held", BLUE),
         ("Voluntary full RE-STEP", "Actual consequence / source Tail held", RED),
         ("Separate Human Evaluationing", "Private Hand Memo or later update · held", AMBER),
     ]

@@ -7967,5 +7967,15 @@
         }
       ]
     }
+  },
+  "gates": {
+    "preflight_dependency_count": 139,
+    "local": "Eighteenth conformity passed",
+    "postflight": "Fresh inherited exact same-executable archive passed through Eighteenth conformity",
+    "postflight_tested_receipt": "84e015890d4187ec0aa6d8e3bffb51c844ae91a6",
+    "eighteenth_browser_suite": {
+      "passed": 11,
+      "failed": 0
+    }
   }
 }
