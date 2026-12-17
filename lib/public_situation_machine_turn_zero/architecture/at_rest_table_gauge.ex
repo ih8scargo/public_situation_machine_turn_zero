@@ -148,7 +148,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
 
   def treadmill_tick(_, _), do: nil
 
-  defp seat_back_hits(%{bounds: [[left, low, near], [right, high, far]]}, [from, toward]) do
+  defp seat_back_hits(%{"bounds" => [[left, low, near], [right, high, far]]}, [from, toward]) do
     direction = sub(toward, from)
 
     hits =
