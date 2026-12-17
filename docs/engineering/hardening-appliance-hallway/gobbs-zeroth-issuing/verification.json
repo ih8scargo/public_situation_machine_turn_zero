@@ -1,0 +1,651 @@
+{
+  "baseline": "cbecb8b22fba61d9c4609b37c2a24dc3dfd0b3fe",
+  "candidate": "840fbe7603c3d441cdea07ab70bf738b9475e1b8",
+  "tests": {
+    "regressionExecutable": "c88681c0ad14f57ce702d476a5d8d1211d492c22",
+    "applicationBytesEqual": true,
+    "focused": {
+      "total": 10,
+      "failures": 0
+    },
+    "candidateExUnit": {
+      "total": 681,
+      "failures": 0,
+      "skipped": 1,
+      "seed": 352428
+    },
+    "javascript": {
+      "total": 302,
+      "failures": 0
+    }
+  },
+  "native": {
+    "issuing": {
+      "monitor": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "center": [
+          3,
+          0.3999999999999999,
+          -1
+        ],
+        "corners": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            -1.6,
+            -1
+          ],
+          [
+            1,
+            -1.6,
+            -1
+          ]
+        ]
+      },
+      "source": "Grounding · authenticated Phoenix Profile and ordinary LiveView",
+      "here": {
+        "basis": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "center": [
+          3,
+          2.4,
+          -3
+        ],
+        "corners": [
+          [
+            1,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -1
+          ],
+          [
+            5,
+            2.4,
+            -5
+          ],
+          [
+            1,
+            2.4,
+            -5
+          ]
+        ]
+      },
+      "seat": [
+        3,
+        1,
+        -3
+      ],
+      "bearing": {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "degrees": 0,
+        "face": "A",
+        "from": [
+          3,
+          2.4,
+          -1
+        ],
+        "toward": [
+          4,
+          2.4,
+          -1
+        ],
+        "width": 0
+      },
+      "inaugural": {
+        "address": [
+          0,
+          0
+        ],
+        "confirmation": 4,
+        "pocket": "rooming:pretend/01/pocketing/01",
+        "pocketSource": {
+          "cross": [
+            3,
+            2.4,
+            -1
+          ],
+          "crossing": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "cupBearing": [
+            0,
+            1,
+            0
+          ],
+          "hereToPocketAxes": [
+            [
+              -0.6332377902572627,
+              0,
+              -0.773957299203321
+            ],
+            [
+              0.6643357273170708,
+              0.5130441023431512,
+              -0.5435474132594216
+            ],
+            [
+              0.39707422782169755,
+              -0.8583622481510413,
+              -0.324878913672298
+            ]
+          ],
+          "hereToPocketOrigin": [
+            0.7062360355230303,
+            0.1200000000000001,
+            0.9221705163902478
+          ],
+          "inHereBasis": [
+            1.1609359488049815,
+            -0.0294997238298709,
+            0.12216909689844666
+          ],
+          "localView": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "nativeOrdinates": [
+            0,
+            0,
+            0
+          ],
+          "pocketBasis": [
+            [
+              -0.6332377902572627,
+              0,
+              0.773957299203321
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              -0.773957299203321,
+              0,
+              -0.6332377902572627
+            ]
+          ],
+          "pocketCenter": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "point": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "reciprocal": [
+            7.1609359488049815,
+            2.969856685385894,
+            -1.23
+          ],
+          "reciprocalReturn": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "recoveredPoint": [
+            4.1609359488049815,
+            1.63,
+            -2.0501433146141057
+          ],
+          "road": "rooming:pretend/01/road/1",
+          "signedApproach": [
+            0.773957299203321,
+            0,
+            0.6332377902572627
+          ],
+          "source": "rooming:pretend/01/pocketing/01",
+          "sourceAddress": [
+            0,
+            0
+          ],
+          "sourceTurn": 0
+        },
+        "seatOccasion": 1
+      },
+      "originating_file": {
+        "file": {
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+          "source": "priv/grounding/garden-notes.txt"
+        },
+        "term": "2b1f3a7abcd9c1eeddbcaa0aaca5e4ab28da3b5d40296ce5d68415e3897f2915",
+        "turn": 1,
+        "occasion": 11
+      },
+      "current_file": {
+        "file": {
+          "revision": "sha256:08a3396a1ba0c65ee17471b4abab4b8bc11e75e2be19b4057a8a7b3a63887bf2",
+          "source": "priv/grounding/garden-notes.txt"
+        },
+        "term": "0eb09a430ff558bbaeac82d4a121d73bd986678cd2cae7a3b27f769b9607a5c0",
+        "turn": 2,
+        "occasion": 14
+      },
+      "needle_occasion": 12
+    },
+    "changedMaterialRefused": true,
+    "foreignProfileRefused": true,
+    "staleRevisionRefused": true,
+    "billPredicate": "missing_issuing_source in A and B",
+    "closureTone": "missing_completed_closure_or_elected_tone",
+    "mountedSection": {
+      "tip_patch": null,
+      "traversaling_subarc": null,
+      "folded_face": null,
+      "material_four": null,
+      "second_yt": null
+    }
+  },
+  "connected": {
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession",
+    "ordinary": [
+      {
+        "turn": 0,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": null,
+        "tampingSection": false,
+        "chartInverse": true,
+        "addedBytes": 10057,
+        "signedReceiptPresent": false
+      },
+      {
+        "turn": 1,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": "confirmed",
+        "tampingSection": false,
+        "chartInverse": true,
+        "addedBytes": 21489,
+        "signedReceiptPresent": true
+      },
+      {
+        "turn": 2,
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": "confirmed",
+        "tampingSection": true,
+        "chartInverse": true,
+        "addedBytes": 20731,
+        "signedReceiptPresent": true
+      },
+      {
+        "turn": 2,
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": "confirmed",
+        "tampingSection": true,
+        "chartInverse": true,
+        "addedBytes": 20731,
+        "signedReceiptPresent": true
+      },
+      {
+        "turn": 2,
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "exactReturn": true,
+        "unchanged": true,
+        "stations": 17,
+        "fifth": "confirmed",
+        "tampingSection": true,
+        "chartInverse": true,
+        "addedBytes": 20731,
+        "signedReceiptPresent": true
+      }
+    ],
+    "footings": [
+      {
+        "layout": [
+          1280,
+          920,
+          "pointer"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ]
+      },
+      {
+        "layout": [
+          390,
+          844,
+          "touch"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ]
+      },
+      {
+        "layout": [
+          844,
+          390,
+          "keyboard"
+        ],
+        "variants": [
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": [
+              -0.15173362761035483,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "within",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": [
+              -0.15306870008210352,
+              0.04
+            ],
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/12",
+            "prior": "snail-radial-arc-v1/24",
+            "margins": [
+              0.06540667128785102,
+              0.015406671287851129
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          },
+          {
+            "relation": "alongside",
+            "carrier": "snail-radial-arc-v1/24",
+            "prior": "snail-radial-arc-v1/12",
+            "margins": [
+              0.06834310678575548,
+              0.008582058108821664
+            ],
+            "interval": null,
+            "mounted": null,
+            "receipt": null,
+            "refused": true
+          }
+        ],
+        "turn": 0,
+        "unchanged": true,
+        "returned": true,
+        "stale": true,
+        "floor": [
+          3,
+          0,
+          -2
+        ]
+      }
+    ],
+    "exactFreshServerKeyboardReturn": {
+      "turn": 2,
+      "layout": [
+        844,
+        390,
+        "keyboard"
+      ],
+      "exactReturn": true,
+      "unchanged": true,
+      "stations": 17,
+      "fifth": "confirmed",
+      "tampingSection": true,
+      "chartInverse": true,
+      "addedBytes": 20731,
+      "signedReceiptPresent": true
+    },
+    "zeroth": {
+      "build": "840fbe7603c3d441cdea07ab70bf738b9475e1b8",
+      "nativeLiveViewSweep": true,
+      "oppositeAndReplayRefused": true,
+      "foreignWithheld": true,
+      "exactReload": true,
+      "openingTurn": 1,
+      "currentTurn": 2,
+      "needleOccasion": 12,
+      "perpendicularPlanes": true
+    },
+    "exactFreshServerIssuingOccurrence": true
+  },
+  "visiting": {
+    "receiverTurn": 0,
+    "receiverUnchanged": true,
+    "originalOccurrence": true
+  },
+  "archive": {
+    "finiteRows": 48,
+    "exactParsedMatrix": true,
+    "steeringUnchanged": true
+  },
+  "DLC": {
+    "historicalCoolingDown": "none per Human correction",
+    "originalConditioning": "source still unverified",
+    "partOfAtRestGate": false
+  }
+}
