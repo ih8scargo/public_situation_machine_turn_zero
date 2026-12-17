@@ -262,3 +262,5 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 ### Gobbs · Carried same-Needle SEVENTH assembly
 
 [Human appointment](gobbs-seventh-assembly/appointment.md) · [Receiving Return](gobbs-seventh-assembly/receiving.md) · [Hallway entry](entries/gobbs-seventh-assembly.json).
+
+[Held same-Needle Return](gobbs-seventh-assembly/README.md) · [65 joint dispositions](gobbs-seventh-assembly/joints.md) · [Verification](gobbs-seventh-assembly/verification.json) · [Hallway Return](returns/gobbs-seventh-assembly.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-seventh-assembly/return.json). The exact computational Road and Needle are read together. Both finite Bar comparisons miss, the ordered opening receives a Road endpoint, and both original .01 intervals and the mounted SECOND YT remain held.
