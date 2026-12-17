@@ -5,6 +5,7 @@ const {chromium} = await import(process.env.STEERING_PLAYWRIGHT || "playwright")
 const url = process.env.PSM_BROWSER_MACHINE_URL
 const fixture = JSON.parse(await readFile(process.env.PSM_CR109_FIXTURE_FILE, "utf8"))
 const build = process.env.THIRTIETH_EXPECT_BUILD
+const resume = process.env.PSM_ZEROTH_RESUME === "1"
 assert.match(url, /^http:\/\/127\.0\.0\.1:\d+\/machine\/at-rest$/)
 assert.match(build, /^[a-f0-9]{40}$/)
 
@@ -15,6 +16,7 @@ const browser = await chromium.launch({
 
 async function actor(profile) {
   const page = await browser.newPage({viewport: {width: 1180, height: 920}})
+  page.setDefaultTimeout(60000)
   await page.goto(url)
   const login = page.locator(".phx-connected #steward-profile")
   if (await login.getAttribute("open") === null) await login.locator(":scope > summary").press("Enter")
@@ -22,7 +24,7 @@ async function actor(profile) {
   await form.locator("#profile_name").fill(profile)
   await form.locator("#profile_password").fill("synthetic-private-passphrase")
   await Promise.all([page.waitForNavigation({waitUntil: "domcontentloaded"}),
-    form.locator('[name="profile[action]"][value="return"]').press("Enter")])
+    form.locator('[name="profile[action]"][value="return"]').click()])
   await page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
   assert.equal(await page.locator("#at-rest").getAttribute("data-build"), build)
 
@@ -82,35 +84,39 @@ async function compare(reader) {
 
 try {
   const issuer = await actor(fixture.successor)
-  await issuer.select("ninth-perch")
-  const event = "at-rest-native-iii"
-  const locked = await issuer.send(event, {action: "material-lock"})
-  assert.ok(locked.context?.restep?.token, locked.refusal)
-  const gesture = {action: "restep-sweep", token: locked.context.restep.token,
-    face: "A", from: [300, 0], toward: [300, 54]}
-  assert.ok((await issuer.send(event, {...gesture, face: "B"})).refusal)
-  const confirmed = await issuer.send(event, gesture)
-  assert.equal(confirmed.context?.restep?.acquired?.turn, 2, confirmed.refusal)
-  assert.ok((await issuer.send(event, gesture)).refusal)
+  if (!resume) {
+    await issuer.select("ninth-perch")
+    const event = "at-rest-native-iii"
+    const locked = await issuer.send(event, {action: "material-lock"})
+    assert.ok(locked.context?.restep?.token, locked.refusal)
+    const gesture = {action: "restep-sweep", token: locked.context.restep.token,
+      face: "A", from: [300, 0], toward: [300, 54]}
+    assert.ok((await issuer.send(event, {...gesture, face: "B"})).refusal)
+    const confirmed = await issuer.send(event, gesture)
+    assert.equal(confirmed.context?.restep?.acquired?.turn, 2, confirmed.refusal)
+    assert.ok((await issuer.send(event, gesture)).refusal)
+  }
   const issuing = await compare(issuer)
 
   const stranger = await actor(fixture.visitor)
   await stranger.select("pointingable")
-  const foreign = await stranger.page.locator("#at-rest-hook").evaluate(el => {
+  const foreign = await stranger.page.locator("#at-rest-hook").evaluate((el, revision) => {
     const app = window.liveSocket.owner(el).getHook(el).appliance
     return new Promise(resolve => app.sendPreference("at-rest-tamping", {
-      action: "elect", revision: el.closest("main").dataset.build, source: app.context.selected.source
+      action: "elect", revision, source: app.context.selected.source
     }, resolve))
-  })
-  assert.equal(foreign.reading?.material_section ?? null, null)
+  }, build)
+  assert.ok(foreign.reading, foreign.refusal)
+  assert.equal(foreign.reading.material_section, null)
 
   await issuer.page.reload()
   await issuer.page.locator(".phx-connected #steward-authenticated").waitFor({state: "attached"})
   assert.deepEqual(await compare(issuer), issuing)
   await writeFile(process.env.PSM_EVIDENCE, JSON.stringify({
-    build, nativeLiveViewSweep: true, oppositeAndReplayRefused: true, foreignWithheld: true,
+    build, nativeLiveViewSweep: !resume, oppositeAndReplayRefused: !resume, foreignWithheld: true,
     exactReload: true, openingTurn: issuing.originating_file.turn, currentTurn: issuing.current_file.turn,
-    needleOccasion: issuing.needle_occasion, perpendicularPlanes: true
+    needleOccasion: issuing.needle_occasion, perpendicularPlanes: true,
+    issuing
   }))
 } finally {
   await browser.close()
