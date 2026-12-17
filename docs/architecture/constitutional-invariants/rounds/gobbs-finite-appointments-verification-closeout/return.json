@@ -1,0 +1,277 @@
+{
+  "entry": {
+    "commit": "2ae89ecf16cd29c270ba8c3b0f97cc90a3baf5de",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-finite-appointments-verification-closeout/entry.json"
+  },
+  "candidate": "4ce078b4c172cad1ee23aae2b0709fdda6e37875",
+  "executable": {
+    "commit": "25d16e9fa6a77aac1cf995c04979006bdcf550e8",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "4ce078b4c172cad1ee23aae2b0709fdda6e37875",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/gobbs-finite-appointments-verification-closeout/entry.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-finite-appointments/closeout.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-finite-appointments/closeout.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-013": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-102": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The exact native Registrationing and owner-local guards retain their witnessed scope through this documentation-only readback."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "The published native Return passed hosted Constructioning gate run 50026905551.",
+      "evidence": {
+        "commit": "4ce078b4c172cad1ee23aae2b0709fdda6e37875",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-finite-appointments/closeout.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Bill’s independent detached body, Table, and Gauge operands agree with the connected export. A separate ordinary replay on this exact candidate remains open."
+    },
+    "local": {
+      "result": "passed",
+      "account": "The exact final Mix run completed 683 tests with zero failures and one existing skip. The inherited browser postflight completed through Eighteenth conformity.",
+      "evidence": {
+        "commit": "4ce078b4c172cad1ee23aae2b0709fdda6e37875",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-finite-appointments/closeout.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "The scoped ordinary circuit and both owner-local sources retained exact Return and reload in pointer, touch and keyboard, including existing ROOMING PENDING preparation.",
+      "evidence": {
+        "commit": "4ce078b4c172cad1ee23aae2b0709fdda6e37875",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-finite-appointments/closeout.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The exact inherited 145-record Register and workflow remain intact, with a documentary-only changed path scope.",
+      "evidence": {
+        "commit": "4ce078b4c172cad1ee23aae2b0709fdda6e37875",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-finite-appointments/closeout.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing, physical and consequential advancement, release, integration, deployment and Human acceptance remain held.",
+    "Preserve independent owner Filing, exact existing RE-STEP guard, failed or held support, historic adverse controls and the Hailing material boundary.",
+    "The TEN sacral appointment is operative authority for modeled registration. Actual occupied support, material PINNING and common acquired Landinging stay separate.",
+    "ELEVEN and TWELVE remain at their inherited scope."
+  ]
+}
