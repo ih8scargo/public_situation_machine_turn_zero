@@ -422,7 +422,3 @@ The Atlas consolidates six commissioned views across three plates. It recovers o
 Bill received the Canonical Approach, Motor Cards, Groundward Folder and Volumetric PINNING charge through section TWELVE after the verified JANUSITE Atlas. The three original plates remain the assembly inheritance. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/assembly/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-janusite-assembly/entry.json)
 
 The assembly plates give the canonical Approach, Groundward, native square axle, FIRST XT through SECOND XT and all 512 native Census addresses. The particular File framing, directed axle registration, signed HALF/WEDGE and interface assignments retain their exact source dependencies. **AT REST YELLOW.** [Assembly Atlas](bill-xxii-janusite-atlas/assembly/README.md) · [Assembly register](bill-xxii-janusite-atlas/assembly/assembly-register.csv) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-janusite-assembly/return.json)
-
-### Bill Green the Twenty-Second · Follow the Needle and the PINNING through ZERO
-
-Bill received the Section SIX assembly charge from the verified six-plate Atlas. Gobbs's protected prepared File Framing and Earline's independent exact source witnesses are recovered in their own scopes. **AT REST YELLOW.** [Receiving Return](bill-xxii-janusite-atlas/needle/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-needle-pinning/entry.json)
