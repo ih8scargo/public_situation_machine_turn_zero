@@ -366,3 +366,5 @@ The forward Engineering PRINT is received on Bill’s prior sealed Receiving Bar
 ### Bill Green the Twenty-Second · Fashioning the eligible authored receiving Line
 
 Received the continuing appointment to establish the current lawful Fashioning domain for an eligible new occurrence through the existing Wall and B’s saved TWO. [Receiving Return](bill-xxii-fashion-eligible-line/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-fashion-eligible-line/entry.json)
+
+[Signed Fashioning Return](bill-xxii-fashion-eligible-line/README.md) · [Exact verification](bill-xxii-fashion-eligible-line/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xxii-fashion-eligible-line/return.json). The current bounded TURN ZERO Fashioning domain stays .436 u above the reliable lower Wall. The existing producer admitted a detached finite geometry control at Y=.50 in both charts. No current authored occurrence qualifies. The Bump boundaries, continuing Tail and matched OAG arrival remain open. AT REST YELLOW.

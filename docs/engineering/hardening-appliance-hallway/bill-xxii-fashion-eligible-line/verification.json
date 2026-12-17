@@ -1,0 +1,3132 @@
+{
+  "inherited_application_executable": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+  "application_served_from": "5f39428b96dd0e0b655fabdeac050ea839fff1a0",
+  "peer_compared": {
+    "Gobbs": "1ae58e26eece0518de355d5c6fcd21daf73ce93e",
+    "executable": "a790ff9f2f799372ae70279ced6fdd836862959e",
+    "ordinary_Fashioning_and_geometry_producers": "byte-identical",
+    "Earline": "4741640379013d146d13618023acf2da5944b246"
+  },
+  "execution": {
+    "fresh_two_profile_pointer_touch": {
+      "scopes": [
+        {
+          "nativeLetterCount": 25,
+          "turn": 0,
+          "materialReceipt": null,
+          "newOccupancy": 0,
+          "tone": null,
+          "maximumInverseResidual": 2.220446049250313e-16,
+          "input": "pointer",
+          "exactReturn": true,
+          "reloaded": true
+        },
+        {
+          "nativeLetterCount": 25,
+          "turn": 0,
+          "materialReceipt": null,
+          "newOccupancy": 0,
+          "tone": null,
+          "maximumInverseResidual": 2.220446049250313e-16,
+          "input": "touch",
+          "exactReturn": true,
+          "reloaded": true
+        }
+      ],
+      "refusals": [
+        "foreign token",
+        "foreign local reference",
+        "foreign Holding",
+        "unknown chart",
+        "swapped receiver corner order",
+        "stale receiver",
+        "returned token",
+        "replaced File draft"
+      ]
+    },
+    "fresh_material_regard_pointer": {
+      "served": "5f39428b96dd0e0b655fabdeac050ea839fff1a0",
+      "input": "pointer",
+      "authorized_scope": true,
+      "issued_optical_election": true,
+      "invalid_pivot_refused": true,
+      "before_bearing": {
+        "source": "native view",
+        "direction": [
+          0.7739572992033211,
+          0,
+          0.6332377902572628
+        ],
+        "degrees": 0
+      },
+      "after_bearing": {
+        "source": "directed optical election",
+        "direction": [
+          0.7739572992033211,
+          0,
+          0.6332377902572628
+        ],
+        "degrees": 50.98675990920441
+      },
+      "saved_address": [
+        0,
+        0
+      ],
+      "same_authored_road": true,
+      "signed_inverse_exact_return_and_reload": true,
+      "receiver_phase": {
+        "prepared": 0,
+        "office": "prepared",
+        "carried": null
+      },
+      "turn": 0,
+      "material_receipt": null,
+      "occupancy": 0
+    },
+    "controlled_prepared_fixture_guard": "Synthetic RE-STEP disabled; no material writer called.",
+    "native_address_probe_counts": {
+      "accepted": 120,
+      "refused": 24
+    }
+  },
+  "application": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+  "natural_source": {
+    "pockets": [
+      {
+        "pocket": 1,
+        "center": [
+          4.1609359488049815,
+          1.63,
+          -2.0501433146141057
+        ],
+        "corners": [
+          [
+            4.250222477231255,
+            1.5359999999999998,
+            -2.159271293801774
+          ],
+          [
+            4.250222477231255,
+            1.724,
+            -2.159271293801774
+          ],
+          [
+            4.071649420378708,
+            1.5359999999999998,
+            -1.9410153354264374
+          ],
+          [
+            4.071649420378708,
+            1.724,
+            -1.9410153354264374
+          ]
+        ],
+        "stock_padded_address_bounds": [
+          [
+            -0.47,
+            0.47
+          ],
+          [
+            -0.47,
+            0.47
+          ]
+        ],
+        "y_bounds": [
+          1.5359999999999998,
+          1.724
+        ]
+      },
+      {
+        "pocket": 2,
+        "center": [
+          5.498361316135508,
+          1.63,
+          -0.9558861958891294
+        ],
+        "corners": [
+          [
+            5.587647844561782,
+            1.5359999999999998,
+            -1.0650141750767976
+          ],
+          [
+            5.587647844561782,
+            1.724,
+            -1.0650141750767976
+          ],
+          [
+            5.409074787709234,
+            1.5359999999999998,
+            -0.8467582167014611
+          ],
+          [
+            5.409074787709234,
+            1.724,
+            -0.8467582167014611
+          ]
+        ],
+        "stock_padded_address_bounds": [
+          [
+            -0.47,
+            0.47
+          ],
+          [
+            -0.47,
+            0.47
+          ]
+        ],
+        "y_bounds": [
+          1.5359999999999998,
+          1.724
+        ]
+      }
+    ],
+    "road_departure": [
+      3.0,
+      2.4,
+      -3.0
+    ],
+    "normalized_trace_coefficients": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.2636374293281326,
+        0.42292455169432064
+      ],
+      [
+        0.0,
+        0.4009527342688042,
+        0.9019200226710111
+      ],
+      [
+        0.0,
+        0.4014255314759846,
+        1.400263233170872
+      ],
+      [
+        0.0,
+        0.2639382760552642,
+        1.8792834450050997
+      ],
+      [
+        0.0,
+        0.0,
+        2.3019334197811894
+      ]
+    ],
+    "native_chord_length": 2.30193341978119,
+    "authored_floor_for_entire_TURN_ZERO_domain": 1.536,
+    "wall_ceiling": 1.1,
+    "minimum_remaining_clearance": 0.436
+  },
+  "locative": {
+    "material_receipt": null,
+    "first_address": [
+      0.0,
+      0.0
+    ],
+    "successor_address": [
+      0,
+      0
+    ],
+    "saved_file_scopes_distinct": true,
+    "receiver_phase": {
+      "prepared": 0,
+      "office": "prepared",
+      "carried": null
+    },
+    "local_receiving_chart": {
+      "origin": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "basis": [
+        [
+          0.6332377902572627,
+          0.0,
+          -0.773957299203321
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.773957299203321,
+          0.0,
+          0.6332377902572627
+        ]
+      ],
+      "corners": [
+        [
+          4.231885735620983,
+          -0.3700000000000001,
+          0.5920284025175127
+        ],
+        [
+          6.764836896650033,
+          -0.3700000000000001,
+          -2.5038007942957714
+        ],
+        [
+          6.764836896650033,
+          3.63,
+          -2.5038007942957714
+        ],
+        [
+          4.231885735620983,
+          3.63,
+          0.5920284025175127
+        ]
+      ],
+      "inverse_residual": 0.0
+    },
+    "saved_two_point": [
+      5.498361316135508,
+      1.63,
+      -0.9558861958891294
+    ],
+    "outer_wall": [
+      [
+        1.0,
+        -2.9000000000000004,
+        -1.0
+      ],
+      [
+        5.0,
+        -2.9000000000000004,
+        -1.0
+      ],
+      [
+        5.0,
+        1.0999999999999999,
+        -1.0
+      ],
+      [
+        1.0,
+        1.0999999999999999,
+        -1.0
+      ]
+    ],
+    "wall_pivot": 0,
+    "old_road": [
+      [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      [
+        3.459013423462734,
+        2.614208282968721,
+        -2.490463056130661
+      ],
+      [
+        3.9788823931769075,
+        2.6392377215706224,
+        -1.9953320975813427
+      ],
+      [
+        4.519750077955546,
+        2.4731790671944003,
+        -1.552563716375612
+      ],
+      [
+        5.039645899706738,
+        2.127460040406896,
+        -1.1970654125734312
+      ],
+      [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ]
+    ],
+    "old_parallel": {
+      "exit": [
+        {
+          "offset": -0.645,
+          "status": "parallel",
+          "segment": 0
+        }
+      ],
+      "pair": null,
+      "entry": [
+        {
+          "offset": 0.605,
+          "status": "parallel",
+          "segment": 0
+        }
+      ]
+    },
+    "old_wall_and_two": {
+      "wall": [
+        {
+          "signed": 1.0942571187249763,
+          "status": "outside_face",
+          "address": 1.6583712007893097,
+          "segment": 0,
+          "parameter": 0.9596860707086176,
+          "point": [
+            5.444444444444444,
+            1.63,
+            -1.0
+          ],
+          "inside": false,
+          "uv": [
+            1.111111111111111,
+            1.1325
+          ]
+        }
+      ],
+      "two": [
+        {
+          "signed": 1.7280350850198274,
+          "status": "inside",
+          "address": 1.7280350850198267,
+          "segment": 0,
+          "parameter": 0.9999999999999999,
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891296
+          ],
+          "inside": true,
+          "uv": [
+            0.5000000000000001,
+            0.5
+          ]
+        }
+      ],
+      "through_along": null,
+      "above_wall": 0.53
+    },
+    "table_transverse": {
+      "source": "Saved TWO · ordered receiver V through the filed FIFTH Table faces",
+      "span": 4.0,
+      "direction": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "bands": [
+        {
+          "exit": [
+            4.692867786529489,
+            0.9849999999999999,
+            0.028605895851560592
+          ],
+          "width": 1.4559524336702179,
+          "parameters": [
+            2.605,
+            2.645
+          ],
+          "entry": [
+            4.692867786529489,
+            1.025,
+            0.028605895851560592
+          ],
+          "from": [
+            4.692867786529489,
+            3.63,
+            0.028605895851560592
+          ],
+          "u": [
+            -2.0,
+            -0.544047566329782
+          ],
+          "exit_margin": 1.355
+        }
+      ]
+    },
+    "holding_zero_points": [
+      [
+        3.0,
+        2.4,
+        -3.0
+      ],
+      [
+        3,
+        2.4,
+        -1
+      ]
+    ],
+    "new_file_revision_same_native_road": true,
+    "projection_cases": [
+      {
+        "index": 0,
+        "phase": 0,
+        "same_native_path": true
+      },
+      {
+        "index": 1,
+        "phase": 0,
+        "same_native_path": true
+      },
+      {
+        "index": 2,
+        "phase": 0,
+        "same_native_path": true
+      },
+      {
+        "index": 3,
+        "phase": 0,
+        "same_native_path": true
+      },
+      {
+        "index": 4,
+        "phase": 0,
+        "same_native_path": true
+      }
+    ],
+    "exact_readback": true,
+    "wrong_holding_and_stale_revision_refused": true,
+    "occupancy": 0
+  },
+  "next_locative_prospect": {
+    "material_receipt": null,
+    "first_address": [
+      0.0,
+      0.0
+    ],
+    "ordinary_frame_two_address": [
+      0.0,
+      0.0
+    ],
+    "prospective_successor_address": [
+      0,
+      -0.47
+    ],
+    "prospective_height": 1.5359999999999998,
+    "prepared_address_mismatch": true,
+    "outside_stock_guard_refused": true,
+    "lock_checked_on_copy": true
+  },
+  "lawful_pointing_comparators": [
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.63,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.250222477231255,
+        1.5359999999999998,
+        -2.159271293801774
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.250222477231255,
+        1.5359999999999998,
+        -2.159271293801774
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.250222477231255,
+        1.5359999999999998,
+        -2.159271293801774
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.250222477231255,
+        1.5359999999999998,
+        -2.159271293801774
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.250222477231255,
+        1.5359999999999998,
+        -2.159271293801774
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.250222477231255,
+        1.5359999999999998,
+        -2.159271293801774
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.250222477231255,
+        1.5359999999999998,
+        -2.159271293801774
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.250222477231255,
+        1.5359999999999998,
+        -2.159271293801774
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.250222477231255,
+        1.5359999999999998,
+        -2.159271293801774
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.250222477231255,
+        1.5359999999999998,
+        -2.159271293801774
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.250222477231255,
+        1.5359999999999998,
+        -2.159271293801774
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.250222477231255,
+        1.5359999999999998,
+        -2.159271293801774
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.5359999999999998,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.5359999999999998,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.5359999999999998,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.5359999999999998,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.5359999999999998,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.5359999999999998,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.5359999999999998,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.5359999999999998,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.5359999999999998,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.5359999999999998,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.5359999999999998,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.5359999999999998,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.071649420378708,
+        1.5359999999999998,
+        -1.9410153354264374
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.071649420378708,
+        1.5359999999999998,
+        -1.9410153354264374
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.071649420378708,
+        1.5359999999999998,
+        -1.9410153354264374
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.071649420378708,
+        1.5359999999999998,
+        -1.9410153354264374
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.071649420378708,
+        1.5359999999999998,
+        -1.9410153354264374
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.071649420378708,
+        1.5359999999999998,
+        -1.9410153354264374
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.071649420378708,
+        1.5359999999999998,
+        -1.9410153354264374
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.071649420378708,
+        1.5359999999999998,
+        -1.9410153354264374
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.071649420378708,
+        1.5359999999999998,
+        -1.9410153354264374
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.071649420378708,
+        1.5359999999999998,
+        -1.9410153354264374
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.071649420378708,
+        1.5359999999999998,
+        -1.9410153354264374
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.071649420378708,
+        1.5359999999999998,
+        -1.9410153354264374
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 0,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": -1
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 0,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": -1
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 0,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": -1
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 9,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": -1
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 9,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": -1
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 9,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": -1
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 45,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": -1
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 45,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": -1
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 45,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": -1
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 90,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": -1
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 90,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": -1
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 90,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": -1
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.724,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.724,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.724,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.724,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.724,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.724,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.724,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.724,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.724,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.724,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.724,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": -1,
+      "matches_saved_Two": false,
+      "plane_center": [
+        4.1609359488049815,
+        1.724,
+        -2.0501433146141057
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": false
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": true,
+      "plane_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": true,
+      "plane_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": true,
+      "plane_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": true,
+      "plane_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": true,
+      "plane_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": true,
+      "plane_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": true,
+      "plane_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": true,
+      "plane_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": true,
+      "plane_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": true,
+      "plane_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": true,
+      "plane_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": true,
+      "plane_center": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.63,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.587647844561782,
+        1.5359999999999998,
+        -1.0650141750767976
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.587647844561782,
+        1.5359999999999998,
+        -1.0650141750767976
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.587647844561782,
+        1.5359999999999998,
+        -1.0650141750767976
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.587647844561782,
+        1.5359999999999998,
+        -1.0650141750767976
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.587647844561782,
+        1.5359999999999998,
+        -1.0650141750767976
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.587647844561782,
+        1.5359999999999998,
+        -1.0650141750767976
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.587647844561782,
+        1.5359999999999998,
+        -1.0650141750767976
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.587647844561782,
+        1.5359999999999998,
+        -1.0650141750767976
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.587647844561782,
+        1.5359999999999998,
+        -1.0650141750767976
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.587647844561782,
+        1.5359999999999998,
+        -1.0650141750767976
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.587647844561782,
+        1.5359999999999998,
+        -1.0650141750767976
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        -0.47,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.587647844561782,
+        1.5359999999999998,
+        -1.0650141750767976
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.5359999999999998,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.5359999999999998,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.5359999999999998,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.5359999999999998,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.5359999999999998,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.5359999999999998,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.5359999999999998,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.5359999999999998,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.5359999999999998,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.5359999999999998,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.5359999999999998,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.5359999999999998,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.409074787709234,
+        1.5359999999999998,
+        -0.8467582167014611
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.409074787709234,
+        1.5359999999999998,
+        -0.8467582167014611
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.409074787709234,
+        1.5359999999999998,
+        -0.8467582167014611
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.409074787709234,
+        1.5359999999999998,
+        -0.8467582167014611
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.409074787709234,
+        1.5359999999999998,
+        -0.8467582167014611
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.409074787709234,
+        1.5359999999999998,
+        -0.8467582167014611
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.409074787709234,
+        1.5359999999999998,
+        -0.8467582167014611
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.409074787709234,
+        1.5359999999999998,
+        -0.8467582167014611
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.409074787709234,
+        1.5359999999999998,
+        -0.8467582167014611
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.409074787709234,
+        1.5359999999999998,
+        -0.8467582167014611
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.409074787709234,
+        1.5359999999999998,
+        -0.8467582167014611
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0.47,
+        -0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.409074787709234,
+        1.5359999999999998,
+        -0.8467582167014611
+      ],
+      "road_floor": 1.5359999999999998,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 0,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": 0
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 0,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": 0
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 0,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": 0
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 9,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": 0
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 9,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": 0
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 9,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": 0
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 45,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": 0
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 45,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": 0
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 45,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": 0
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 90,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": 0
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 90,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": 0
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        -0.48
+      ],
+      "pivot": 90,
+      "accepted": false,
+      "refusal": "The requested Bearing or WEDGING lies outside the finite Pocketing.",
+      "along": 0
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.724,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.724,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 0,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.724,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.724,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.724,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 9,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.724,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.724,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.724,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 45,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.724,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "nearPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.724,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "monitorPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.724,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": true
+    },
+    {
+      "monitor": "farPlane",
+      "address": [
+        0,
+        0.47
+      ],
+      "pivot": 90,
+      "accepted": true,
+      "along": 0,
+      "matches_saved_Two": false,
+      "plane_center": [
+        5.498361316135508,
+        1.724,
+        -0.9558861958891294
+      ],
+      "road_floor": 1.724,
+      "authoring_frame_present": true
+    }
+  ],
+  "mathematical_only": {
+    "start": [
+      3.400655473545797,
+      0.5,
+      -1.0176455216443483
+    ],
+    "tail": [
+      5.872951645169385,
+      0.5,
+      -0.9448577448614117
+    ],
+    "bar": {
+      "contacts": [],
+      "distinctContacts": 0,
+      "nearest": {
+        "address": "/stations/0→1",
+        "parameter": 0.24242424242424288,
+        "from": [
+          3.400655473545797,
+          0.5,
+          -1.0176455216443483
+        ],
+        "toward": [
+          5.872951645169385,
+          0.5,
+          -0.9448577448614117
+        ],
+        "point": [
+          4.000000000000001,
+          0.5,
+          -1.0
+        ],
+        "closest": [
+          4.000000000000001,
+          1.0999999999999999,
+          -1.0
+        ],
+        "residual": 0.5999999999999999
+      }
+    },
+    "wall": [
+      4.0,
+      0.5,
+      -1.0
+    ],
+    "two": [
+      5.498361316135508,
+      0.5,
+      -0.9558861958891294
+    ],
+    "chart_B": [
+      [
+        6.400655473545797,
+        4.0023544783556515,
+        -0.10000000000000009
+      ],
+      [
+        8.872951645169385,
+        4.075142255138588,
+        -0.10000000000000009
+      ]
+    ],
+    "required_current_pocket_v_for_same_height": -5.6499999999999995,
+    "upper_limit_current_pocket_v_for_any_horizontal_crossing": -2.649999999999999,
+    "local_width": 4.0,
+    "native_positive": {
+      "exit": {
+        "signed": 1.9595436387482688,
+        "status": "inside",
+        "address": 2.0986147851267867,
+        "segment": 0,
+        "parameter": 0.8484848484848484,
+        "point": [
+          5.498361316135508,
+          0.5,
+          -0.9558861958891294
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.21750000000000003
+        ]
+      },
+      "up": 0.0,
+      "inverse": {
+        "from": [
+          5.498361316135508,
+          0.5,
+          -0.9558861958891294
+        ],
+        "toward": [
+          4.000000000000001,
+          0.5,
+          -1.0
+        ]
+      },
+      "entry": {
+        "signed": 0.07278777678293658,
+        "status": "inside",
+        "address": 0.5996042243219402,
+        "segment": 0,
+        "parameter": 0.24242424242424288,
+        "point": [
+          4.000000000000001,
+          0.5,
+          -1.0
+        ],
+        "inside": true,
+        "uv": [
+          0.7500000000000002,
+          0.8500000000000001
+        ]
+      }
+    },
+    "reciprocal_positive": {
+      "exit": {
+        "signed": 1.9595436387482688,
+        "status": "inside",
+        "address": 2.0986147851267867,
+        "segment": 0,
+        "parameter": 0.8484848484848484,
+        "point": [
+          8.498361316135508,
+          4.06411380411087,
+          -0.10000000000000009
+        ],
+        "inside": true,
+        "uv": [
+          0.5,
+          0.21750000000000003
+        ]
+      },
+      "up": 0.0,
+      "inverse": {
+        "from": [
+          5.498361316135508,
+          0.5,
+          -0.9558861958891294
+        ],
+        "toward": [
+          4.000000000000001,
+          0.5,
+          -1.0
+        ]
+      },
+      "entry": {
+        "signed": 0.07278777678293658,
+        "status": "inside",
+        "address": 0.5996042243219402,
+        "segment": 0,
+        "parameter": 0.24242424242424288,
+        "point": [
+          7.000000000000001,
+          4.02,
+          -0.10000000000000009
+        ],
+        "inside": true,
+        "uv": [
+          0.7500000000000002,
+          0.8500000000000001
+        ]
+      }
+    },
+    "opening_context_carries_no_join": true,
+    "reversed_boundary_rising_refused": true,
+    "fixed_gauge": {
+      "contacts": [],
+      "distinctContacts": 0,
+      "nearest": {
+        "address": "/stations/0→1",
+        "parameter": 0,
+        "from": [
+          3.400655473545797,
+          0.5,
+          -1.0176455216443483
+        ],
+        "toward": [
+          5.872951645169385,
+          0.5,
+          -0.9448577448614117
+        ],
+        "point": [
+          3.400655473545797,
+          0.5,
+          -1.0176455216443483
+        ],
+        "closest": [
+          3.0,
+          1.63,
+          -3.0
+        ],
+        "residual": 2.3167119126768685
+      }
+    },
+    "material_election": null,
+    "prospective_authority": null
+  }
+}
