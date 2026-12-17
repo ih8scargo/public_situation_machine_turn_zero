@@ -1,0 +1,145 @@
+{
+  "status": "AT REST YELLOW",
+  "executable": "f733bd54fe62f55ddee7b32294cd6bdfbdd53fbd",
+  "nativeSeal": "02362e63a5333eaf32bb22105575dfe15268543c",
+  "nextLocalitySeal": "98577a0bf35c06a6d6f60cf784a3e922741f661c",
+  "formalPrint": "d8331e06a22aa2f29f00e13220d677a6d7b73616",
+  "applicationPaths": [
+    "assets/js/at-rest-aperture.js",
+    "assets/js/at-rest-recursive.js",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_recursive.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "assets/js/at-rest-roundabout.js"
+  ],
+  "local": {
+    "exactApplicationCommit": "f733bd54fe62f55ddee7b32294cd6bdfbdd53fbd",
+    "tests": 692,
+    "failures": 0,
+    "skipped": 1
+  },
+  "protected": {
+    "nativePreflight": "passed",
+    "nativeReceipt": "passed",
+    "nativeRange": "passed",
+    "hallwayReturn": "passed",
+    "freshPostflightThroughEighteenth": "passed",
+    "postflightOutputSHA256": "50a313a16fa9c01597c833767980281c98cbe241dd245721bb4b5d1dd524f54c"
+  },
+  "hostedNative": {
+    "id": 50159637525,
+    "head": "02362e63a5333eaf32bb22105575dfe15268543c",
+    "result": "success"
+  },
+  "hostedNextLocality": {
+    "id": 50161293035,
+    "head": "98577a0bf35c06a6d6f60cf784a3e922741f661c",
+    "result": "success"
+  },
+  "connectedWitness": {
+    "source": "verification.json",
+    "retreadSource": "locality.json",
+    "framing": "f733bd54fe62f55ddee7b32294cd6bdfbdd53fbd",
+    "framingLayouts": [
+      [
+        1180,
+        920
+      ],
+      [
+        820,
+        1180
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "nextLocalityLayouts": [
+      [
+        1280,
+        920
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        844,
+        390
+      ]
+    ],
+    "firstTurnRegressionsBuild": "5705e117ad89cd7e79184829973bc18c9b8d43a1",
+    "connectedCameraBuild": "98577a0bf35c06a6d6f60cf784a3e922741f661c",
+    "connectedSuccessionBuild": "98577a0bf35c06a6d6f60cf784a3e922741f661c",
+    "allFirstTurnPhasesRetained": true,
+    "keyboardDriverWait": "Wait for the signed Pocketing prospect before focusing the distinct Cross LOCK and pressing Enter.",
+    "denseTouchSwirl": {
+      "windingPi": 1.7517457405560928,
+      "retainedSamples": 93,
+      "shortRefused": true,
+      "locativeConfirmation": true,
+      "sameCOB": true,
+      "turn": 0
+    },
+    "privateLesson": {
+      "build": "5705e117ad89cd7e79184829973bc18c9b8d43a1",
+      "teacherMarks": [
+        1,
+        39
+      ],
+      "studentMarks": [
+        1,
+        20
+      ],
+      "checks": {
+        "included_section_refuses_at_saved_turn_zero": true,
+        "receipt_requires_a_registered_section": true,
+        "sender_and_uninvited_owner_refused": true,
+        "out_of_bounds_marks_refused": true,
+        "wrong_response_guard_refused": true,
+        "duplicate_response_refused": true,
+        "recipient_return_then_new_offer": true,
+        "recipient_decline": true,
+        "withdrawal_refused_replay": true,
+        "reselected_occasion_refused_old_grant": true,
+        "independent_progress_requires_b_election": true,
+        "private_contents_excluded": true,
+        "independent_sources_and_receivers_unchanged": true
+      }
+    },
+    "allPermissionedCameraReturnsPassed": true
+  },
+  "peerSources": {
+    "earlineVerified": "eb2426da63f5347131c688d4ef94bf3bd00779f3",
+    "billVerified": "a52e94885de1edf665a6e8c8611a8c85ea9e938e",
+    "earlineVerifiedPredecessorBuild": "1a0eca0cc3580cc8e2ba0fd3c5338daa4fea0dc8",
+    "independentReplayOfFinalExecutable": false
+  },
+  "earliestHeld": "Finite same-owner elected Ray/Light mount and its following interval, original installed Screen, and loaded sacral/hip through actual FIVE and mounted Sleeving",
+  "remainingHolds": [
+    "Human Furnishing suspended",
+    "mounted Width and installed original Screen",
+    "mounted Back Wall and Sleeving",
+    "signed SIX endpoints",
+    "loaded sacral/hip through FIVE",
+    "actual fitted support",
+    "Tip/FIVE/Toe",
+    "paired .01 and acquired Footings",
+    "signed YT and OAG arrival",
+    "reciprocal EIGHTH",
+    "Tail PINNING",
+    "material reconciliation and receipt",
+    "operative Tone",
+    "occupancy and advancement",
+    "public capture",
+    "integration",
+    "deployment",
+    "release",
+    "Human acceptance",
+    "native FOUR-gerund composition and joined dogleg/TWO–FIVE–SEVEN binding",
+    "fresh independent replay of the new executable"
+  ]
+}
