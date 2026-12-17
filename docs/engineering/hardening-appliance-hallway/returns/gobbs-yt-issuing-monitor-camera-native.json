@@ -1,0 +1,64 @@
+{
+  "office": "Gobbs · YT Issuing, upper Monitor and NINTH Camera source-bound readout",
+  "entry": {
+    "commit": "1088ed0710e3be0c1425497ac3c4548d8635e58a",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-yt-issuing-monitor-camera-native.json"
+  },
+  "candidate": "dbb0fcf4749cfe04b3c78d20929ade36c60709e1",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "NINTH reference and prepared Eye and Light retain their distinct finite sources."
+    },
+    {
+      "id": "AC-13",
+      "disposition": "continuing",
+      "account": "Ordinary rendered pose is read in the signed current session with exact restoration."
+    },
+    {
+      "id": "AC-46",
+      "disposition": "unresolved",
+      "account": "Prepared Cage and receiver are legible. Actual same-occurrence issuing fit remains unavailable."
+    },
+    {
+      "id": "AC-51",
+      "disposition": "unresolved",
+      "account": "The prepared native issuing read and Harbor R59 witness have exact sources. Actual mounted fit is held."
+    },
+    {
+      "id": "AC-53",
+      "disposition": "continuing",
+      "account": "Upper Monitor and lower Wall read the same native signed dimensions, with authored path and prospect separate."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Authenticated pointer, touch and keyboard checked the ordinary current readout, rendered Camera, stale basis and exact Return.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "dbb0fcf4749cfe04b3c78d20929ade36c60709e1",
+      "check": "test/browser/gobbs_seated_wall_facing.mjs",
+      "covers": [
+        "AC-06",
+        "AC-13",
+        "AC-46",
+        "AC-51",
+        "AC-53"
+      ],
+      "encompassing": true,
+      "evidence": {
+        "commit": "cbc34e13f4cc36389f0c19a7ef71d6467857fc69",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-yt-issuing-monitor-camera/verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual Tail PINNING, material reconciliation/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Fitted Needle/stock/CAGE, separate Tip/FIFTH/Toe, paired .01, two-Footing actual support and common sacral PITTONING remain held.",
+    "Retain current finite Wall, separate stock and Road/OAG refusals. Both Holding ZEROs, ZERO B occupancy, one COB and signed forward Cross guard with no new material admission remain."
+  ]
+}

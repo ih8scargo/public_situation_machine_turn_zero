@@ -1,0 +1,262 @@
+{
+  "entry": {
+    "commit": "1088ed0710e3be0c1425497ac3c4548d8635e58a",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-yt-issuing-monitor-camera-native/entry.json"
+  },
+  "candidate": "dbb0fcf4749cfe04b3c78d20929ade36c60709e1",
+  "executable": {
+    "commit": "dbb0fcf4749cfe04b3c78d20929ade36c60709e1",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "dbb0fcf4749cfe04b3c78d20929ade36c60709e1",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-aperture.js",
+    "assets/js/at-rest-conjoint.js",
+    "assets/js/at-rest-roundabout.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-yt-issuing-monitor-camera-native/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-yt-issuing-monitor-camera-native.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_aperture_facing.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live_ordinary.html.heex",
+    "test/browser/gobbs_seated_wall_facing.mjs",
+    "test/public_situation_machine_turn_zero/architecture/at_rest_aperture_facing_test.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Native finite geometry, one renderer and one authorized current source retain the existing custody and all holds."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Native finite geometry, one renderer and one authorized current source retain the existing custody and all holds."
+    },
+    "CI-032": {
+      "standing": "preserved",
+      "account": "Native finite geometry, one renderer and one authorized current source retain the existing custody and all holds."
+    },
+    "CI-034": {
+      "standing": "held",
+      "account": "The actual renderer supplies its pose, and the appointed mounted NINTH Camera WITH the same-occurrence Eye remains unavailable."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Native finite geometry, one renderer and one authorized current source retain the existing custody and all holds."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Native finite geometry, one renderer and one authorized current source retain the existing custody and all holds."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Native finite geometry, one renderer and one authorized current source retain the existing custody and all holds."
+    },
+    "CI-106": {
+      "standing": "preserved",
+      "account": "Native finite geometry, one renderer and one authorized current source retain the existing custody and all holds."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "Upper-face incidence and lower-Wall refusal are separate native measurements. Actual finite material passage remains held."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Native finite geometry, one renderer and one authorized current source retain the existing custody and all holds."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Native finite geometry, one renderer and one authorized current source retain the existing custody and all holds."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Native finite geometry, one renderer and one authorized current source retain the existing custody and all holds."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Seven focused native tests verified both signed charts, three pivots, chord and Road, reverse, edge, and independent lower refusal.",
+      "evidence": {
+        "commit": "cbc34e13f4cc36389f0c19a7ef71d6467857fc69",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-yt-issuing-monitor-camera/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Authenticated pointer, touch and keyboard checked the ordinary current readout, rendered Camera, stale basis and exact Return.",
+      "evidence": {
+        "commit": "cbc34e13f4cc36389f0c19a7ef71d6467857fc69",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-yt-issuing-monitor-camera/verification.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Bill’s signed native proof and Earline’s independent replay have exact prior scopes. This new executable is available for independent replay."
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "The private connected Engineering Cloud served the exact executable.",
+      "evidence": {
+        "commit": "cbc34e13f4cc36389f0c19a7ef71d6467857fc69",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-yt-issuing-monitor-camera/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The inherited Register, entry and native scope preflight passed. Full postflight is subsequent verification.",
+      "evidence": {
+        "commit": "cbc34e13f4cc36389f0c19a7ef71d6467857fc69",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-yt-issuing-monitor-camera/verification.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual Tail PINNING, material reconciliation/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Fitted Needle/stock/CAGE, separate Tip/FIFTH/Toe, paired .01, two-Footing actual support and common sacral PITTONING remain held.",
+    "Retain current finite Wall, separate stock and Road/OAG refusals. Both Holding ZEROs, ZERO B occupancy, one COB and signed forward Cross guard with no new material admission remain."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-yt-issuing-monitor-camera-native.json"
+}
