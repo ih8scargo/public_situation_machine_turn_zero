@@ -1,0 +1,65 @@
+{
+  "status": "verified bounded native Return",
+  "standing": "AT REST YELLOW. Human Furnishing suspended.",
+  "exactExecutable": "841d310be37a206d4afc0d6e5d7bdfc0a94c93a8",
+  "nativeSeal": "1d43d0a2fe0266a8a4d95ddaea3c21f6e26820bb",
+  "verificationEntry": "3dfc588206fc6eed6f8f33d755968ab40f2928d7",
+  "roleInterim": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35#issuecomment-7822640362",
+  "nativeWitness": {
+    "commit": "1d43d0a2fe0266a8a4d95ddaea3c21f6e26820bb",
+    "path": "docs/engineering/hardening-appliance-hallway/gobbs-canonical-approach/verification.json"
+  },
+  "mix": {
+    "tests": 693,
+    "failures": 0,
+    "skipped": 1,
+    "logSha256": "b3a0ed7f5213c53275fcb33df1d9d81ddae247d0fc0f71cb418ee38d5f00f885"
+  },
+  "mandatoryHostedReadback": {
+    "executableSeal": "1d43d0a2fe0266a8a4d95ddaea3c21f6e26820bb",
+    "workflowRun": 50168763807,
+    "jobId": 154710889183,
+    "jobName": "Mandatory Engineering Invariants readback",
+    "jobUrl": "https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/50168763807/job/154710889183",
+    "conclusion": "success"
+  },
+  "protectedArchive": {
+    "fresh": true,
+    "through": "Eighteenth conformity",
+    "exitStatus": 0,
+    "logSha256": "43c682940c1884a58b9d98a62db74e518c7b8ad6b906a24b7c73324b2ab0f66f"
+  },
+  "identicalApplicationPaths": [
+    "lib",
+    "assets",
+    "priv",
+    "config",
+    "scripts",
+    "test",
+    "mix.exs",
+    "mix.lock"
+  ],
+  "peerEvidence": {
+    "billAssemblyAtlas": "241d0bfda895bd7a710418bc80533b637cc9420c",
+    "earlineCanonicalRegister": "53934b3314fa9442ce74a6f48d4e070f6c0192bf",
+    "earlineFirstSecondXtVerified": "1d56e50c299a7738ecad5ad9a7475d78baedf37a",
+    "scope": "Independent source witnesses and predecessor checks. Fresh connected replay of this exact Gobbs executable was conducted by Gobbs."
+  },
+  "heldJoins": [
+    "Same-view dimensional transform from the signed aperture terminal bearing to the elected finite surveyed Door; native ROOMING/01 receiver presently qualifies the locative path.",
+    "Particular native POOFING occasion bearing the third Human inscriptioning.",
+    "Exact historical Profile/Forwardmentings row and recipient scope.",
+    "Original installed signed Screen and finite same-owner mounted Ray/following Light with annular Folder and loaded sacral/hip through FIVE and Sleeve.",
+    "FirstXtLineage.fold: same signed File/TERM/TURN and Pocketing/Footing, exact directed face and interface/Stitch, signed FT/TF and axle.",
+    "Current Buttoning ticket with qualified release, elected Lanterning Bug locality and same-source authorized OUT-Reading-Menting.",
+    "Same-occurrence elected lock and two freedoms, loaded harmonic Hinging and acquired Tone, signed YT/OAG and reciprocal EIGHTH."
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended.",
+    "Mounted conjoint Ray and Light WIDTH and original installed signed Screen.",
+    "Same-owner loaded sacral and hip through FIVE, fitted support and Sleeve, paired .01 and distinct Tip/FIVE/Toe.",
+    "Actual XT fold, installed directional FT/TF-to-axle join, functional HALF/WEDGE with signed face/interface/Stitch and same-occurrence qualified Lanterning release.",
+    "Actual Tail PINNING, acquired Little ROUNDING Footings, signed YT or OAG arrival, reciprocal EIGHTH, material reconciliation, receipt and operative Tone.",
+    "Occupancy, consequential advancement, public capture or persistence, integration, deployment, release and Human acceptance."
+  ]
+}
