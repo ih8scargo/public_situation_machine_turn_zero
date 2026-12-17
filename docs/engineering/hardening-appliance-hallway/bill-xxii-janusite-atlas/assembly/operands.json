@@ -24318,5 +24318,41 @@
     "same_turn_Screen_result_FT_TF_axle_registration": null,
     "signed_FACE_HALF_WEDGE_SEAM_STITCH_registration": null,
     "same_Frame_Lanterning_OUT_Reading_Menting": null
+  },
+  "verification": {
+    "preflight_dependency_count": 139,
+    "postflight_same_executable_receipt": "a52e94885de1edf665a6e8c8611a8c85ea9e938e",
+    "local_eighteenth": {
+      "passed": 11,
+      "failed": 0
+    },
+    "postflight_eighteenth": {
+      "passed": 11,
+      "failed": 0
+    },
+    "focused_FIRST_XT_and_CR143": {
+      "passed": 8,
+      "failed": 0
+    },
+    "inherited_viewports": [
+      "1180×920",
+      "390×844",
+      "844×390"
+    ],
+    "protected_browser_replays": 2,
+    "ordinary_refusals_per_replay": 6,
+    "plates": "Decoded after visual review and referenced with the 26 source-register rows.",
+    "independent_matching": "Earline published independent assembly Inspectioning. Cross-Office matching of this final XT and axle registry against one operative File remains open.",
+    "interim": {
+      "commit": "bf8523651f9f01e950ac167880fd3f28f76a457e",
+      "comment": 7822495605
+    },
+    "log_sha256": {
+      "preflight": "cda4186e8e3de81dc54ff119a96444b815608c74716d5a9cba6c676753214881",
+      "local": "3a6c0d971087ce129fa69c2c5e5271e8beff4f1ba2cca111cf6757fc062a2f21",
+      "postflight": "eb776b540d7f62eda0cc5b1225bb073029816b13e7ff514aa9937af732c81848",
+      "lesson": "21b814289b2db5662d5114c3249ea600e6146e4f16874f67b8fc72e21cdbd582",
+      "xt-tests": "ab3aabe85a5d0db82b5e7831a1895721a4b19226b2d6e3d0a94dd7582884416f"
+    }
   }
 }
