@@ -1,0 +1,3490 @@
+{
+  "scope": "Deterministic exact native Card Motor; signed local A/B readback; analytical sections; no independently elected private recipient or mounted acquisition",
+  "basis": {
+    "basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "native": [
+      3,
+      2.4,
+      -1
+    ],
+    "source": "seventeenth-c-quarter.mjs · proper −90° X image and ONE UP",
+    "table": [
+      6,
+      4.02,
+      -2
+    ]
+  },
+  "executable": "840fbe7603c3d441cdea07ab70bf738b9475e1b8",
+  "account_turn_note": "CardMotor.view account turn is the Motor sequence in this read; originating_held_turn names actual material TURN.",
+  "faces": [
+    {
+      "native": {
+        "boundary": [
+          0,
+          1
+        ],
+        "course": "here",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/here/0",
+        "office": "FROM DOWN UNDER through sacral PITTONING",
+        "register": "rail-line/0",
+        "returnTo": "eighteenth:configuration/across/0",
+        "source": {
+          "entry": "rail-line/0",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Origin retained; fitted departure YELLOW",
+        "title": "Originating Needle Purchase"
+      },
+      "face": "A",
+      "subject": {
+        "id": "sacral",
+        "name": "Sacral PITTONING"
+      },
+      "cardinal": 0,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "fashion",
+          "select",
+          "next"
+        ],
+        "bearing": "FROM HERE",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "FROM DOWN UNDER through sacral PITTONING",
+        "previous": null,
+        "reciprocal": "eighteenth:configuration/across/0",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "sacral",
+        "toward": [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ]
+        ],
+        "card_path_chart": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            3.3169943519173923,
+            1.386788218175523,
+            -2.9156409847948583
+          ],
+          "upon": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/here/0#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            2.9535994615949814,
+            1.1349206799554612,
+            -3.1569020402483408
+          ],
+          [
+            3.3339926838958536,
+            1.4790665417660889,
+            -2.845671222002172
+          ],
+          [
+            3.4267937607058907,
+            1.422640147669982,
+            -2.896700842735708
+          ],
+          [
+            3.0464005384050186,
+            1.0784942858593543,
+            -3.2079316609818767
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          0,
+          0.6
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          0,
+          1
+        ],
+        "course": "across",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/across/0",
+        "office": "Reciprocal signed chart can return the same datum. Independent fitted reverse face YELLOW.",
+        "register": "rail-line/0",
+        "returnTo": "eighteenth:configuration/here/0",
+        "source": {
+          "entry": "rail-line/0",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-b-support.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Origin retained; fitted departure YELLOW",
+        "title": "Groundward ancestry"
+      },
+      "face": "B",
+      "subject": {
+        "id": "sacral",
+        "name": "Sacral PITTONING"
+      },
+      "cardinal": 0,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "bearing": "FROM HERE",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "Reciprocal signed chart can return the same datum. Independent fitted reverse face YELLOW.",
+        "previous": null,
+        "reciprocal": "eighteenth:configuration/here/0",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "sacral",
+        "toward": [
+          3.380393222300872,
+          1.4441458618106275,
+          -2.863769181753831
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            6.380393222300873,
+            2.1562308182461685,
+            -1.0441458618106276
+          ]
+        ],
+        "card_path_chart": [
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            6.380393222300873,
+            2.1562308182461685,
+            -1.0441458618106276
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            3.3169943519173923,
+            1.386788218175523,
+            -2.9156409847948583
+          ],
+          "upon": [
+            3,
+            1.0999999999999999,
+            -3.175
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/across/0#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            5.953599461594981,
+            1.8779316609818766,
+            -0.7215057141406456
+          ],
+          [
+            6.333992683895854,
+            2.1891624792280453,
+            -1.0656515759512732
+          ],
+          [
+            6.426793760705891,
+            2.1381328584945094,
+            -1.0092251818551663
+          ],
+          [
+            6.046400538405019,
+            1.8269020402483407,
+            -0.6650793200445386
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          0,
+          0.6
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          1,
+          2
+        ],
+        "course": "here",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/here/1",
+        "office": "ACROSS ONE · UP ONE · ONE ON ONE",
+        "register": "rail-line/1",
+        "returnTo": "eighteenth:configuration/across/1",
+        "source": {
+          "entry": "rail-line/1",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Signed seats and Pan registered; pivot mounting YELLOW",
+        "title": "Seated locality"
+      },
+      "face": "A",
+      "subject": {
+        "id": "seat",
+        "name": "Traversaling Craft Seat"
+      },
+      "cardinal": 1,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "next"
+        ],
+        "bearing": "UP UPON",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "ACROSS ONE · UP ONE · ONE ON ONE",
+        "previous": "eighteenth:configuration/here/0",
+        "reciprocal": "eighteenth:configuration/across/1",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "seat",
+        "toward": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ]
+        ],
+        "card_path_chart": [
+          [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ],
+          [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            3.6973875742182676,
+            1.7309340799861506,
+            -2.6044101665486927
+          ],
+          "upon": [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/here/1#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            3.3339926838958536,
+            1.4790665417660889,
+            -2.845671222002172
+          ],
+          [
+            3.7143859061967257,
+            1.8232124035767163,
+            -2.5344404037560038
+          ],
+          [
+            3.807186983006763,
+            1.7667860094806094,
+            -2.5854700244895397
+          ],
+          [
+            3.4267937607058907,
+            1.422640147669982,
+            -2.896700842735708
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          0.6,
+          1.2
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          1,
+          2
+        ],
+        "course": "across",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/across/1",
+        "office": "Carried frame and ONE ON ONE. Fitted pivot support YELLOW.",
+        "register": "rail-line/1",
+        "returnTo": "eighteenth:configuration/here/1",
+        "source": {
+          "entry": "rail-line/1",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Signed seats and Pan registered; pivot mounting YELLOW",
+        "title": "Seated bearing"
+      },
+      "face": "B",
+      "subject": {
+        "id": "seat",
+        "name": "Traversaling Craft Seat"
+      },
+      "cardinal": 1,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "bearing": "UP UPON",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "Carried frame and ONE ON ONE. Fitted pivot support YELLOW.",
+        "previous": "eighteenth:configuration/across/0",
+        "reciprocal": "eighteenth:configuration/here/1",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "seat",
+        "toward": [
+          3.7607864446017443,
+          1.788291723621255,
+          -2.552538363507663
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            6.760786444601744,
+            2.4674616364923367,
+            -1.388291723621255
+          ]
+        ],
+        "card_path_chart": [
+          [
+            6.380393222300873,
+            2.1562308182461685,
+            -1.0441458618106276
+          ],
+          [
+            6.760786444601744,
+            2.4674616364923367,
+            -1.388291723621255
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            3.6973875742182676,
+            1.7309340799861506,
+            -2.6044101665486927
+          ],
+          "upon": [
+            3.380393222300872,
+            1.4441458618106275,
+            -2.863769181753831
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/across/1#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            6.333992683895854,
+            2.1891624792280453,
+            -1.0656515759512732
+          ],
+          [
+            6.714385906196726,
+            2.5003932974742136,
+            -1.4097974377619007
+          ],
+          [
+            6.807186983006763,
+            2.4493636767406777,
+            -1.3533710436657937
+          ],
+          [
+            6.426793760705891,
+            2.1381328584945094,
+            -1.0092251818551663
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          0.6,
+          1.2
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          2,
+          3
+        ],
+        "course": "here",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/here/2",
+        "office": "FROM TWO toward the particular Pocketing",
+        "register": "rail-line/2",
+        "returnTo": "eighteenth:configuration/across/2",
+        "source": {
+          "entry": "rail-line/2",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Cross and aperture charts retained",
+        "title": "Opening to the Projectioning Cross"
+      },
+      "face": "A",
+      "subject": {
+        "id": "cross",
+        "name": "TWO Projectioning Cross"
+      },
+      "cardinal": 2,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "fashion",
+          "select",
+          "next"
+        ],
+        "bearing": "TOWARD",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "FROM TWO toward the particular Pocketing",
+        "previous": "eighteenth:configuration/here/1",
+        "reciprocal": "eighteenth:configuration/across/2",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "cross",
+        "toward": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ]
+        ],
+        "card_path_chart": [
+          [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ],
+          [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            4.077780796519138,
+            2.075079941796777,
+            -2.2931793483025222
+          ],
+          "upon": [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/here/2#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            3.7143859061967257,
+            1.8232124035767163,
+            -2.5344404037560038
+          ],
+          [
+            4.094779128497598,
+            2.167358265387344,
+            -2.223209585509835
+          ],
+          [
+            4.187580205307635,
+            2.1109318712912373,
+            -2.274239206243371
+          ],
+          [
+            3.807186983006763,
+            1.7667860094806094,
+            -2.5854700244895397
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          1.2,
+          1.8
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          2,
+          3
+        ],
+        "course": "across",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/across/2",
+        "office": "Retained A/B cross bases supply a reciprocal comparison. Physical plane transfer YELLOW.",
+        "register": "rail-line/2",
+        "returnTo": "eighteenth:configuration/here/2",
+        "source": {
+          "entry": "rail-line/2",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Cross and aperture charts retained",
+        "title": "Projectioning Cross"
+      },
+      "face": "B",
+      "subject": {
+        "id": "cross",
+        "name": "TWO Projectioning Cross"
+      },
+      "cardinal": 2,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "bearing": "TOWARD",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "Retained A/B cross bases supply a reciprocal comparison. Physical plane transfer YELLOW.",
+        "previous": "eighteenth:configuration/across/1",
+        "reciprocal": "eighteenth:configuration/here/2",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "cross",
+        "toward": [
+          4.141179666902617,
+          2.132437585431883,
+          -2.241307545261494
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            7.141179666902617,
+            2.7786924547385055,
+            -1.732437585431883
+          ]
+        ],
+        "card_path_chart": [
+          [
+            6.760786444601744,
+            2.4674616364923367,
+            -1.388291723621255
+          ],
+          [
+            7.141179666902617,
+            2.7786924547385055,
+            -1.732437585431883
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            4.077780796519138,
+            2.075079941796777,
+            -2.2931793483025222
+          ],
+          "upon": [
+            3.7607864446017443,
+            1.788291723621255,
+            -2.552538363507663
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/across/2#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            6.714385906196726,
+            2.5003932974742136,
+            -1.4097974377619007
+          ],
+          [
+            7.094779128497598,
+            2.8116241157203823,
+            -1.7539432995725286
+          ],
+          [
+            7.187580205307635,
+            2.7605944949868464,
+            -1.6975169054764216
+          ],
+          [
+            6.807186983006763,
+            2.4493636767406777,
+            -1.3533710436657937
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          1.2,
+          1.8
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          3,
+          4
+        ],
+        "course": "here",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/here/3",
+        "office": "FROM TWO TOWARD THREE · Table at TWO AND A HALF",
+        "register": "rail-line/3",
+        "returnTo": "eighteenth:configuration/across/3",
+        "source": {
+          "entry": "rail-line/3",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Tuple address and World Table kept separately",
+        "title": "SEAM TOWARD Fashioning"
+      },
+      "face": "A",
+      "subject": {
+        "id": "seam",
+        "name": "SEAM"
+      },
+      "cardinal": 3,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "fashion",
+          "select",
+          "next"
+        ],
+        "bearing": "ALONG THROUGH",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "FROM TWO TOWARD THREE · Table at TWO AND A HALF",
+        "previous": "eighteenth:configuration/here/2",
+        "reciprocal": "eighteenth:configuration/across/3",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "seam",
+        "toward": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ]
+        ],
+        "card_path_chart": [
+          [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ],
+          [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            4.458174018820014,
+            2.4192258036074037,
+            -1.9819485300563549
+          ],
+          "upon": [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/here/3#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            4.094779128497598,
+            2.167358265387344,
+            -2.223209585509835
+          ],
+          [
+            4.47517235079847,
+            2.5115041271979717,
+            -1.911978767263667
+          ],
+          [
+            4.567973427608507,
+            2.4550777331018647,
+            -1.9630083879972025
+          ],
+          [
+            4.187580205307635,
+            2.1109318712912373,
+            -2.274239206243371
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          1.8,
+          2.4
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          3,
+          4
+        ],
+        "course": "across",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/across/3",
+        "office": "B's prospective and qualified placements retain the same TERM and TURN.",
+        "register": "rail-line/3",
+        "returnTo": "eighteenth:configuration/here/3",
+        "source": {
+          "entry": "rail-line/3",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-lip.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Tuple address and World Table kept separately",
+        "title": "Particular Table readback"
+      },
+      "face": "B",
+      "subject": {
+        "id": "seam",
+        "name": "SEAM"
+      },
+      "cardinal": 3,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "bearing": "ALONG THROUGH",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "B's prospective and qualified placements retain the same TERM and TURN.",
+        "previous": "eighteenth:configuration/across/2",
+        "reciprocal": "eighteenth:configuration/here/3",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "seam",
+        "toward": [
+          4.5215728892034885,
+          2.4765834472425103,
+          -1.9300767270153258
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            7.5215728892034885,
+            3.0899232729846737,
+            -2.0765834472425104
+          ]
+        ],
+        "card_path_chart": [
+          [
+            7.141179666902617,
+            2.7786924547385055,
+            -1.732437585431883
+          ],
+          [
+            7.5215728892034885,
+            3.0899232729846737,
+            -2.0765834472425104
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            4.458174018820014,
+            2.4192258036074037,
+            -1.9819485300563549
+          ],
+          "upon": [
+            4.141179666902617,
+            2.132437585431883,
+            -2.241307545261494
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/across/3#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            7.094779128497598,
+            2.8116241157203823,
+            -1.7539432995725286
+          ],
+          [
+            7.47517235079847,
+            3.1228549339665506,
+            -2.098089161383156
+          ],
+          [
+            7.567973427608507,
+            3.071825313233015,
+            -2.041662767287049
+          ],
+          [
+            7.187580205307635,
+            2.7605944949868464,
+            -1.6975169054764216
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          1.8,
+          2.4
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          4,
+          5
+        ],
+        "course": "here",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/here/4",
+        "office": "FROM FIVE THROUGH FOUR TOWARD THREE",
+        "register": "rail-line/4",
+        "returnTo": "eighteenth:configuration/across/4",
+        "source": {
+          "entry": "rail-line/4",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Perpendicular FOURs stay differentiated",
+        "title": "Intervening reciprocal Relationing"
+      },
+      "face": "A",
+      "subject": {
+        "id": "here-square",
+        "name": "HERE Square"
+      },
+      "cardinal": 4,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "next"
+        ],
+        "bearing": "OVER ACROSS",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "FROM FIVE THROUGH FOUR TOWARD THREE",
+        "previous": "eighteenth:configuration/here/3",
+        "reciprocal": "eighteenth:configuration/across/4",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "here-square",
+        "toward": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ]
+        ],
+        "card_path_chart": [
+          [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ],
+          [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            4.838567241120882,
+            2.7633716654180343,
+            -1.6707177118101861
+          ],
+          "upon": [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/here/4#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            4.47517235079847,
+            2.5115041271979717,
+            -1.911978767263667
+          ],
+          [
+            4.855565573099343,
+            2.855649989008599,
+            -1.6007479490174983
+          ],
+          [
+            4.94836664990938,
+            2.799223594912492,
+            -1.6517775697510337
+          ],
+          [
+            4.567973427608507,
+            2.4550777331018647,
+            -1.9630083879972025
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          2.4,
+          3
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          4,
+          5
+        ],
+        "course": "across",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/across/4",
+        "office": "The several FOURs retain separate signed relations. Material interface YELLOW.",
+        "register": "rail-line/4",
+        "returnTo": "eighteenth:configuration/here/4",
+        "source": {
+          "entry": "rail-line/4",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-quarter.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Perpendicular FOURs stay differentiated",
+        "title": "Transverse reference"
+      },
+      "face": "B",
+      "subject": {
+        "id": "here-square",
+        "name": "HERE Square"
+      },
+      "cardinal": 4,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "bearing": "OVER ACROSS",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "The several FOURs retain separate signed relations. Material interface YELLOW.",
+        "previous": "eighteenth:configuration/across/3",
+        "reciprocal": "eighteenth:configuration/here/4",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "here-square",
+        "toward": [
+          4.901966111504361,
+          2.820729309053138,
+          -1.6188459087691571
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            7.901966111504361,
+            3.4011540912308424,
+            -2.420729309053138
+          ]
+        ],
+        "card_path_chart": [
+          [
+            7.5215728892034885,
+            3.0899232729846737,
+            -2.0765834472425104
+          ],
+          [
+            7.901966111504361,
+            3.4011540912308424,
+            -2.420729309053138
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            4.838567241120882,
+            2.7633716654180343,
+            -1.6707177118101861
+          ],
+          "upon": [
+            4.5215728892034885,
+            2.4765834472425103,
+            -1.9300767270153258
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/across/4#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            7.47517235079847,
+            3.1228549339665506,
+            -2.098089161383156
+          ],
+          [
+            7.855565573099343,
+            3.4340857522127193,
+            -2.4422350231937835
+          ],
+          [
+            7.94836664990938,
+            3.383056131479184,
+            -2.3858086290976765
+          ],
+          [
+            7.567973427608507,
+            3.071825313233015,
+            -2.041662767287049
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          2.4,
+          3
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          5,
+          6
+        ],
+        "course": "here",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/here/5",
+        "office": "Recover the material fashioned FROM TWO INTO THREE",
+        "register": "rail-line/5",
+        "returnTo": "eighteenth:configuration/across/5",
+        "source": {
+          "entry": "rail-line/5",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "A/B bound readbacks; fitted purchase YELLOW",
+        "title": "Reciprocal Regarding"
+      },
+      "face": "A",
+      "subject": {
+        "id": "five",
+        "name": "FIVE reciprocal confirmation"
+      },
+      "cardinal": 5,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "fashion",
+          "select",
+          "next"
+        ],
+        "bearing": "BY WAY OF THERE OVER ACROSS ENGAGING-MENTING",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "Recover the material fashioned FROM TWO INTO THREE",
+        "previous": "eighteenth:configuration/here/4",
+        "reciprocal": "eighteenth:configuration/across/5",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "five",
+        "toward": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ]
+        ],
+        "card_path_chart": [
+          [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ],
+          [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            5.218960463421755,
+            3.107517527228662,
+            -1.3594868935640185
+          ],
+          "upon": [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/here/5#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            4.855565573099343,
+            2.855649989008599,
+            -1.6007479490174983
+          ],
+          [
+            5.235958795400215,
+            3.1997958508192275,
+            -1.2895171307713298
+          ],
+          [
+            5.328759872210252,
+            3.1433694567231205,
+            -1.3405467515048652
+          ],
+          [
+            4.94836664990938,
+            2.799223594912492,
+            -1.6517775697510337
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          3,
+          3.6
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          5,
+          6
+        ],
+        "course": "across",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/across/5",
+        "office": "Exact inherited material address and Bearing survive reciprocal Regarding.",
+        "register": "rail-line/5",
+        "returnTo": "eighteenth:configuration/here/5",
+        "source": {
+          "entry": "rail-line/5",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "A/B bound readbacks; fitted purchase YELLOW",
+        "title": "Return THROUGH FOUR"
+      },
+      "face": "B",
+      "subject": {
+        "id": "five",
+        "name": "FIVE reciprocal confirmation"
+      },
+      "cardinal": 5,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "bearing": "BY WAY OF THERE OVER ACROSS ENGAGING-MENTING",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "Exact inherited material address and Bearing survive reciprocal Regarding.",
+        "previous": "eighteenth:configuration/across/4",
+        "reciprocal": "eighteenth:configuration/here/5",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "five",
+        "toward": [
+          5.282359333805234,
+          3.164875170863766,
+          -1.3076150905229886
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            8.282359333805234,
+            3.712384909477011,
+            -2.764875170863766
+          ]
+        ],
+        "card_path_chart": [
+          [
+            7.901966111504361,
+            3.4011540912308424,
+            -2.420729309053138
+          ],
+          [
+            8.282359333805234,
+            3.712384909477011,
+            -2.764875170863766
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            5.218960463421755,
+            3.107517527228662,
+            -1.3594868935640185
+          ],
+          "upon": [
+            4.901966111504361,
+            2.820729309053138,
+            -1.6188459087691571
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/across/5#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            7.855565573099343,
+            3.4340857522127193,
+            -2.4422350231937835
+          ],
+          [
+            8.235958795400215,
+            3.7453165704588876,
+            -2.786380885004412
+          ],
+          [
+            8.328759872210252,
+            3.694286949725352,
+            -2.729954490908305
+          ],
+          [
+            7.94836664990938,
+            3.383056131479184,
+            -2.3858086290976765
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          3,
+          3.6
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          6,
+          7
+        ],
+        "course": "here",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/here/6",
+        "office": "SIX stands throughout the TURN",
+        "register": "rail-line/6",
+        "returnTo": "eighteenth:configuration/across/6",
+        "source": {
+          "entry": "rail-line/6",
+          "path": "docs/architecture/geometry/six-extent-framing.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Reliable framing remains present",
+        "title": "Reliable AT REST"
+      },
+      "face": "A",
+      "subject": {
+        "id": "six",
+        "name": "Reliable SIX"
+      },
+      "cardinal": 6,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "next"
+        ],
+        "bearing": "THROUGHBY",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "SIX stands throughout the TURN",
+        "previous": "eighteenth:configuration/here/5",
+        "reciprocal": "eighteenth:configuration/across/6",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "six",
+        "toward": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ]
+        ],
+        "card_path_chart": [
+          [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ],
+          [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            5.599353685722626,
+            3.4516633890392887,
+            -1.0482560753178463
+          ],
+          "upon": [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/here/6#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            5.235958795400215,
+            3.1997958508192275,
+            -1.2895171307713298
+          ],
+          [
+            5.616352017701088,
+            3.543941712629855,
+            -0.9782863125251612
+          ],
+          [
+            5.709153094511125,
+            3.487515318533748,
+            -1.0293159332586967
+          ],
+          [
+            5.328759872210252,
+            3.1433694567231205,
+            -1.3405467515048652
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          3.6,
+          4.2
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          6,
+          7
+        ],
+        "course": "across",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/across/6",
+        "office": "SIX and invariant Camera persist through this comparison.",
+        "register": "rail-line/6",
+        "returnTo": "eighteenth:configuration/here/6",
+        "source": {
+          "entry": "rail-line/6",
+          "path": "docs/architecture/geometry/six-extent-framing.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Reliable framing remains present",
+        "title": "Reliable AT REST"
+      },
+      "face": "B",
+      "subject": {
+        "id": "six",
+        "name": "Reliable SIX"
+      },
+      "cardinal": 6,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "bearing": "THROUGHBY",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "SIX and invariant Camera persist through this comparison.",
+        "previous": "eighteenth:configuration/across/5",
+        "reciprocal": "eighteenth:configuration/here/6",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "six",
+        "toward": [
+          5.662752556106106,
+          3.5090210326743936,
+          -0.9963842722768201
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            8.662752556106106,
+            4.023615727723179,
+            -3.1090210326743937
+          ]
+        ],
+        "card_path_chart": [
+          [
+            8.282359333805234,
+            3.712384909477011,
+            -2.764875170863766
+          ],
+          [
+            8.662752556106106,
+            4.023615727723179,
+            -3.1090210326743937
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            5.599353685722626,
+            3.4516633890392887,
+            -1.0482560753178463
+          ],
+          "upon": [
+            5.282359333805234,
+            3.164875170863766,
+            -1.3076150905229886
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/across/6#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            8.235958795400215,
+            3.7453165704588876,
+            -2.786380885004412
+          ],
+          [
+            8.616352017701088,
+            4.056547388705056,
+            -3.1305267468150393
+          ],
+          [
+            8.709153094511125,
+            4.00551776797152,
+            -3.0741003527189323
+          ],
+          [
+            8.328759872210252,
+            3.694286949725352,
+            -2.729954490908305
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          3.6,
+          4.2
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          7,
+          8
+        ],
+        "course": "here",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/here/7",
+        "office": "SEVEN restored THROUGHBY Projectioning",
+        "register": "rail-line/7",
+        "returnTo": "eighteenth:configuration/across/7",
+        "source": {
+          "entry": "rail-line/7",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Exact inherited interpolation; loaded law YELLOW",
+        "title": "Particular Deformationing"
+      },
+      "face": "A",
+      "subject": {
+        "id": "seven",
+        "name": "Particular SEVEN"
+      },
+      "cardinal": 7,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "next"
+        ],
+        "bearing": "UP OVER ACROSS",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "SEVEN restored THROUGHBY Projectioning",
+        "previous": "eighteenth:configuration/here/6",
+        "reciprocal": "eighteenth:configuration/across/7",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "seven",
+        "toward": [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ]
+        ],
+        "card_path_chart": [
+          [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ],
+          [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            5.979746908023499,
+            3.7958092508499157,
+            -0.7370252570716767
+          ],
+          "upon": [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/here/7#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            5.616352017701088,
+            3.543941712629855,
+            -0.9782863125251612
+          ],
+          [
+            5.996745240001959,
+            3.8880875744404824,
+            -0.6670554942789929
+          ],
+          [
+            6.0895463168119965,
+            3.8316611803443754,
+            -0.7180851150125286
+          ],
+          [
+            5.709153094511125,
+            3.487515318533748,
+            -1.0293159332586967
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          4.2,
+          4.8
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          7,
+          8
+        ],
+        "course": "across",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/across/7",
+        "office": "Same interpolated and rigid corners through the proper Table map.",
+        "register": "rail-line/7",
+        "returnTo": "eighteenth:configuration/here/7",
+        "source": {
+          "entry": "rail-line/7",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-d-material.mjs",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Exact inherited interpolation; loaded law YELLOW",
+        "title": "SEVEN Projectioning"
+      },
+      "face": "B",
+      "subject": {
+        "id": "seven",
+        "name": "Particular SEVEN"
+      },
+      "cardinal": 7,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "next"
+        ],
+        "bearing": "UP OVER ACROSS",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "Same interpolated and rigid corners through the proper Table map.",
+        "previous": "eighteenth:configuration/across/6",
+        "reciprocal": "eighteenth:configuration/here/7",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "seven",
+        "toward": [
+          6.043145778406978,
+          3.853166894485021,
+          -0.6851534540306519
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            9.043145778406977,
+            4.334846545969348,
+            -3.453166894485021
+          ]
+        ],
+        "card_path_chart": [
+          [
+            8.662752556106106,
+            4.023615727723179,
+            -3.1090210326743937
+          ],
+          [
+            9.043145778406977,
+            4.334846545969348,
+            -3.453166894485021
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            5.979746908023499,
+            3.7958092508499157,
+            -0.7370252570716767
+          ],
+          "upon": [
+            5.662752556106106,
+            3.5090210326743936,
+            -0.9963842722768201
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/across/7#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            8.616352017701088,
+            4.056547388705056,
+            -3.1305267468150393
+          ],
+          [
+            8.99674524000196,
+            4.3677782069512245,
+            -3.4746726086256667
+          ],
+          [
+            9.089546316811997,
+            4.316748586217689,
+            -3.41824621452956
+          ],
+          [
+            8.709153094511125,
+            4.00551776797152,
+            -3.0741003527189323
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          4.2,
+          4.8
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          8,
+          9
+        ],
+        "course": "here",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/here/8",
+        "office": "Curvature, closure and centerline standing THROUGH EIGHT",
+        "register": "rail-line/8",
+        "returnTo": "eighteenth:configuration/across/8",
+        "source": {
+          "entry": "rail-line/8",
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Native Closure Bow; loaded transfer YELLOW",
+        "title": "Bow String"
+      },
+      "face": "A",
+      "subject": {
+        "id": "bow-string",
+        "name": "Bow String",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "cardinal": 8,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "slice",
+          "next"
+        ],
+        "bearing": "ROUNDABOUT",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "Curvature, closure and centerline standing THROUGH EIGHT",
+        "previous": "eighteenth:configuration/here/7",
+        "reciprocal": "eighteenth:configuration/across/8",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "glass",
+        "toward": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ]
+        ],
+        "card_path_chart": [
+          [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ],
+          [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            6.360140130324373,
+            4.139955112660541,
+            -0.42579443882551044
+          ],
+          "upon": [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/here/8#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            5.996745240001959,
+            3.8880875744404824,
+            -0.6670554942789929
+          ],
+          [
+            6.377138462302832,
+            4.23223343625111,
+            -0.3558246760328242
+          ],
+          [
+            6.469939539112869,
+            4.175807042155003,
+            -0.4068542967663598
+          ],
+          [
+            6.0895463168119965,
+            3.8316611803443754,
+            -0.7180851150125286
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          4.8,
+          5.4
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          8,
+          9
+        ],
+        "course": "across",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/across/8",
+        "office": "Native curved Closure Bow behind the comparison. Loaded reciprocal Bow YELLOW.",
+        "register": "rail-line/8",
+        "returnTo": "eighteenth:configuration/here/8",
+        "source": {
+          "entry": "rail-line/8",
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Native Closure Bow; loaded transfer YELLOW",
+        "title": "Bow String inquiry"
+      },
+      "face": "B",
+      "subject": {
+        "id": "bow-string",
+        "name": "Bow String",
+        "source": {
+          "path": "docs/architecture/inspectioning/one-working-machine/motor-witness.json",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        }
+      },
+      "cardinal": 8,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "slice",
+          "next"
+        ],
+        "bearing": "ROUNDABOUT",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "Native curved Closure Bow behind the comparison. Loaded reciprocal Bow YELLOW.",
+        "previous": "eighteenth:configuration/across/7",
+        "reciprocal": "eighteenth:configuration/here/8",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "glass",
+        "toward": [
+          6.4235390007078506,
+          4.1973127562956485,
+          -0.37392263578448315
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            9.423539000707851,
+            4.646077364215516,
+            -3.7973127562956486
+          ]
+        ],
+        "card_path_chart": [
+          [
+            9.043145778406977,
+            4.334846545969348,
+            -3.453166894485021
+          ],
+          [
+            9.423539000707851,
+            4.646077364215516,
+            -3.7973127562956486
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            6.360140130324373,
+            4.139955112660541,
+            -0.42579443882551044
+          ],
+          "upon": [
+            6.043145778406978,
+            3.853166894485021,
+            -0.6851534540306519
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/across/8#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            8.99674524000196,
+            4.3677782069512245,
+            -3.4746726086256667
+          ],
+          [
+            9.377138462302831,
+            4.679009025197393,
+            -3.818818470436294
+          ],
+          [
+            9.469939539112868,
+            4.627979404463858,
+            -3.7623920763401872
+          ],
+          [
+            9.089546316811997,
+            4.316748586217689,
+            -3.41824621452956
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          4.8,
+          5.4
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "PRETEND Regarding",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          9,
+          10
+        ],
+        "course": "here",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/here/9",
+        "office": "Conjoint Regarding TOWARD the REAL PRETEND TERRESTRIAL COMPUTER",
+        "register": "rail-line/9",
+        "returnTo": "eighteenth:configuration/across/9",
+        "source": {
+          "entry": "rail-line/9",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Read-only resource and NINTH references; mounted Door YELLOW",
+        "title": "NINTH Perch and doorway"
+      },
+      "face": "A",
+      "subject": {
+        "id": "ninth-perch",
+        "name": "NINTH PERCH",
+        "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+      },
+      "cardinal": 9,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "originate_rooming",
+          "elect_pocket",
+          "particularize",
+          "slice",
+          "apron",
+          "file"
+        ],
+        "bearing": "DOWN UNDER",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "Conjoint Regarding TOWARD the REAL PRETEND TERRESTRIAL COMPUTER",
+        "previous": "eighteenth:configuration/here/8",
+        "reciprocal": "eighteenth:configuration/across/9",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "understage",
+        "toward": [
+          6.803932223008722,
+          4.541458618106276,
+          -0.06269181753831443
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            3,
+            1.0999999999999999,
+            -3.175
+          ],
+          [
+            6.803932223008722,
+            4.541458618106276,
+            -0.06269181753831443
+          ]
+        ],
+        "card_path_chart": [
+          [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ],
+          [
+            6.803932223008722,
+            4.541458618106276,
+            -0.06269181753831443
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            6.740533352625247,
+            4.484100974471169,
+            -0.11456362057934383
+          ],
+          "upon": [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/here/9#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            6.377138462302832,
+            4.23223343625111,
+            -0.3558246760328242
+          ],
+          [
+            6.757531684603704,
+            4.576379298061737,
+            -0.044593857786655505
+          ],
+          [
+            6.850332761413741,
+            4.51995290396563,
+            -0.0956234785201911
+          ],
+          [
+            6.469939539112869,
+            4.175807042155003,
+            -0.4068542967663598
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          5.4,
+          6
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "refused",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    },
+    {
+      "native": {
+        "boundary": [
+          9,
+          10
+        ],
+        "course": "across",
+        "filing": {
+          "entry": "20 signed Configurationings",
+          "path": "priv/grounding/eighteenth/configurationings.json",
+          "revision": "eighteenth:configurationings/1"
+        },
+        "id": "eighteenth:configuration/across/9",
+        "office": "Native NINTH Flat and read-only resource ancestry. Opposite Door mount YELLOW.",
+        "register": "rail-line/9",
+        "returnTo": "eighteenth:configuration/here/9",
+        "source": {
+          "entry": "rail-line/9",
+          "path": "docs/architecture/inspectioning/one-working-machine/seventeenth-c-passage.md",
+          "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
+        },
+        "standing": "Read-only resource and NINTH references; mounted Door YELLOW",
+        "title": "Perch and resource inquiry"
+      },
+      "face": "B",
+      "subject": {
+        "id": "ninth-perch",
+        "name": "NINTH PERCH",
+        "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
+      },
+      "cardinal": 9,
+      "signed_account": {
+        "accepted": [
+          "card",
+          "chamber",
+          "waist",
+          "cross",
+          "distance",
+          "eye",
+          "hold",
+          "volume",
+          "tunnel",
+          "return",
+          "observe",
+          "history",
+          "square",
+          "machine",
+          "pose",
+          "reciprocal",
+          "regard",
+          "re_reference",
+          "return_reference",
+          "joint",
+          "interpolate",
+          "regard_pocket",
+          "seam_half",
+          "ready_threshold",
+          "tongue_sample",
+          "preview_aperture",
+          "slice",
+          "apron"
+        ],
+        "bearing": "DOWN UNDER",
+        "from": [
+          3,
+          1.0999999999999999,
+          -3.175
+        ],
+        "office": "Native NINTH Flat and read-only resource ancestry. Opposite Door mount YELLOW.",
+        "previous": "eighteenth:configuration/across/8",
+        "reciprocal": "eighteenth:configuration/here/9",
+        "refused": [
+          "qualified mechanical passage",
+          "consequential RE-STEP",
+          "receipt",
+          "another Human's private ROOMING"
+        ],
+        "thing": "understage",
+        "toward": [
+          6.803932223008722,
+          4.541458618106276,
+          -0.06269181753831443
+        ]
+      },
+      "endpoints": {
+        "bearing_chart": [
+          [
+            6.0,
+            1.8449999999999998,
+            -0.7
+          ],
+          [
+            9.803932223008722,
+            4.957308182461685,
+            -4.141458618106276
+          ]
+        ],
+        "card_path_chart": [
+          [
+            9.423539000707851,
+            4.646077364215516,
+            -3.7973127562956486
+          ],
+          [
+            9.803932223008722,
+            4.957308182461685,
+            -4.141458618106276
+          ]
+        ],
+        "cob_half_native": {
+          "toward": [
+            6.740533352625247,
+            4.484100974471169,
+            -0.11456362057934383
+          ],
+          "upon": [
+            6.4235390007078506,
+            4.1973127562956485,
+            -0.37392263578448315
+          ]
+        }
+      },
+      "section": {
+        "profile": {
+          "thickness": 0.020000000000000948,
+          "width": 0.12000000000000005
+        },
+        "address": "eighteenth:configuration/across/9#/face",
+        "perimeter_points_including_closure": 19,
+        "landmarks_in_registered_order": [
+          [
+            9.377138462302831,
+            4.679009025197393,
+            -3.818818470436294
+          ],
+          [
+            9.757531684603704,
+            4.990239843443562,
+            -4.162964332246922
+          ],
+          [
+            9.85033276141374,
+            4.9392102227100265,
+            -4.106537938150815
+          ],
+          [
+            9.469939539112868,
+            4.627979404463858,
+            -3.7623920763401872
+          ]
+        ],
+        "path_samples": 9,
+        "probe_interval": [
+          5.4,
+          6
+        ],
+        "profile_authority": "E bounded analytical comparison",
+        "permanent_stock_length": null,
+        "anchored_turn": null
+      },
+      "ordinary_controls": {
+        "exact_regarding_return": true,
+        "originating_held_turn": 2,
+        "retained_opening": 1,
+        "material_file_scope": "synthetic signed fixture; no grant to an independent recipient",
+        "actual_receipt_unchanged": true,
+        "chart_is_local_regarding": true,
+        "adjacent_step": "refused",
+        "unregistered_re_step": "refused",
+        "absent_reference_return": "refused"
+      }
+    }
+  ]
+}
