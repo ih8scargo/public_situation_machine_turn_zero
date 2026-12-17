@@ -338,4 +338,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ## Earline · Embodied Coming-Aboard and BEARINGING ARCHWAYS
 
-[Receiving Return](earline-embodied-coming-aboard/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-embodied-coming-aboard/entry.json).
+[Receiving Return](earline-embodied-coming-aboard/receiving.md) · [Independent Return](earline-embodied-coming-aboard/README.md) · [Verification](earline-embodied-coming-aboard/verification.json) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-embodied-coming-aboard/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-embodied-coming-aboard/return.json). The archived two PUFFINGs and one POOFING, guarded loopback rehearsal and public mobile route were inspected in their own scopes. The mobile capture gesture and actual supported purchase remain held.
