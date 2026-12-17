@@ -1,0 +1,71 @@
+{
+  "entry": {
+    "commit": "cd4655bc34a47e3dbe3755f6c33f0ae7f754d057",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-conjoint-atlas-fitment.json"
+  },
+  "candidate": "565d64be2e699bcabfa3d45273df66319c6fe0a4",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The ordinary Gauge keeps its guarded view and separate Return. The current cab demonstrates the detached BANK comparison while the ordinary same-Holding station binding is held."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "unresolved",
+      "account": "Authenticated Wall Reference and straight YT comparison are read alongside the filed signed Road. The mounted actual issuing section and receiving material remain held."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The registered ordinary Crossing resolves all four separate signed entries. Independent receiving authority is preserved and no material advance is attached to Regarding."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "565d64be2e699bcabfa3d45273df66319c6fe0a4",
+      "check": "test/browser/gobbs_finite_section.mjs",
+      "evidence": {
+        "commit": "57af4e530a17a88ef98ea17ba009f6b7b9ac3e27",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-conjoint-atlas-fitment/verification.json"
+      },
+      "covers": [
+        "AC-05",
+        "AC-06"
+      ],
+      "encompassing": false,
+      "account": "Authenticated Wall center/miss/through read, A and B exact four-corner circuits, stale guard refusal and exact Return. The full packet reproduced after restart."
+    },
+    {
+      "kind": "detached-workshop",
+      "result": "passed",
+      "check": "test/browser/gobbs_atlas_fitment.mjs",
+      "evidence": {
+        "commit": "57af4e530a17a88ef98ea17ba009f6b7b9ac3e27",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-conjoint-atlas-fitment/verification.json"
+      },
+      "covers": [],
+      "encompassing": false,
+      "account": "The current companion cab rehearses BANK crossings in the modeled Road frame and verifies scrub refusal, both motion directions, exact return and replay after reload."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held",
+    "Dev workshops require their own Human appointment. Physical traction, automatic advance, new outward contributions and private disclosure remain held.",
+    "Dev workshops require their own Human appointment. Physical traction, automatic advance, new outward contributions and private disclosure remain held."
+  ]
+}
