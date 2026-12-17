@@ -1160,6 +1160,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.FurnishingSurface do
       seam: Enum.map(reliable["seam"], &add(&1, difference)),
       chest: chest_reference(),
       seam_center: seam,
+      axis: axis,
       pivot: turn,
       ground_arc: ground_arc,
       body: [hd(knees), hips["left"], pitton, hips["right"], List.last(knees)],

@@ -1,0 +1,133 @@
+defmodule PublicSituationMachineTurnZero.Architecture.AtRestApertureFacingTest do
+  use ExUnit.Case, async: true
+
+  alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestApertureFacing,
+    CardRelationings,
+    ProjectioningManifold,
+    ResponsiveApproach
+  }
+
+  @basis [[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+
+  defp facing(from, toward, path, chart, opts \\ []) do
+    receiver = %{
+      here: from,
+      plane: ProjectioningManifold.square(toward, @basis, Keyword.get(opts, :width, 4)),
+      phase: %{office: "prepared", carried: nil}
+    }
+
+    road = %{"path" => path, "registration" => "finite-fixture", "bearing" => 0}
+    cards = %{"furnishing_surface" => %{"pivot" => Keyword.get(opts, :pivot, 0)}}
+    AtRestApertureFacing.read(cards, receiver, road, Keyword.get(opts, :table), chart)
+  end
+
+  test "an ordered horizontal path through the two finite FOUR faces has its local inverse" do
+    from = [3, 0.4, -2]
+    toward = [3, 0.4, 0]
+    a = facing(from, toward, [from, toward], "A")
+    b = facing(from, toward, [from, toward], "B")
+
+    assert a.width_preserved
+
+    assert %{entry: %{point: [3.0, 0.4, -1.0]}, exit: %{point: [3.0, 0.4, z]}} =
+             a.approach.aperture.through_along
+
+    assert_in_delta z, 0, 1.0e-9
+
+    pair = b.approach.aperture.through_along
+    assert pair.entry.point == CardRelationings.point([3, 0.4, -1], "B")
+
+    for {actual, expected} <- [
+          {pair.inverse.from, [3, 0.4, 0]},
+          {pair.inverse.toward, [3, 0.4, -1]}
+        ],
+        {value, reference} <- Enum.zip(actual, expected) do
+      assert_in_delta value, reference, 1.0e-9
+    end
+
+    assert a.inter_ship_passage == nil
+  end
+
+  test "an above-wall, reversed, rising or resized path supplies no THROUGH ALONG pair" do
+    from = [3, 0.4, -2]
+    toward = [3, 0.4, 0]
+
+    assert facing(from, toward, [toward, from], "A").authored.aperture.through_along == nil
+
+    high = facing([3, 1.63, -2], [3, 1.63, 0], [[3, 1.63, -2], [3, 1.63, 0]], "A")
+    assert [%{status: :outside_face}] = high.approach.aperture.wall
+
+    slope = facing(from, [3, 0.8, 0], [from, [3, 0.8, 0]], "A")
+    assert slope.approach.aperture.through_along == nil
+
+    mismatch = facing(from, toward, [from, toward], "A", width: 3)
+    refute mismatch.width_preserved
+    assert mismatch.approach.aperture.through_along == nil
+
+    for index <- [-1, 1] do
+      pivoted = facing(from, toward, [from, toward], "A", pivot: index)
+      assert pivoted.facing.degrees == index * 45
+      assert pivoted.facing.pivot == [3, 1.0999999999999999, -1]
+      assert pivoted.width_preserved
+      assert_in_delta pivoted.squares.wall.width, 4, 1.0e-9
+
+      high_pivoted =
+        facing([3, 1.63, -2], [3, 1.63, 0], [[3, 1.63, -2], [3, 1.63, 0]], "A", pivot: index)
+
+      assert high_pivoted.approach.aperture.through_along == nil
+      assert_in_delta high_pivoted.approach.aperture.above_wall, 0.53, 1.0e-9
+    end
+  end
+
+  test "annular stock independently refuses bore, parallel, reverse and beyond-end contacts" do
+    rim = fn x, z ->
+      [[-x, -x, z], [x, -x, z], [x, x, z], [-x, x, z], [-x, -x, z]]
+    end
+
+    table = %{
+      entry: %{outer: rim.(2, 0), inner: rim.(0.5, 0), outward: [0, 0, -1]},
+      exit: %{outer: rim.(2, 0.04), inner: rim.(0.5, 0.04), outward: [0, 0, 1]}
+    }
+
+    from = [1, 0, -1]
+    toward = [1, 0, 1]
+
+    assert %{entry: %{status: :inside}, exit: %{status: :inside}} =
+             facing(from, toward, [from, toward], "A", table: table).approach.stock.pair
+
+    bore = facing([0, 0, -1], [0, 0, 1], [from, toward], "A", table: table)
+    assert [%{status: :bore}] = bore.approach.stock.entry
+    assert bore.approach.stock.pair == nil
+
+    reversed = facing(toward, from, [from, toward], "A", table: table)
+    assert [%{status: :wrong_direction}] = reversed.approach.stock.entry
+    assert reversed.approach.stock.pair == nil
+
+    parallel = facing(from, [1, 1, -1], [from, toward], "A", table: table)
+    assert [%{status: :parallel}] = parallel.approach.stock.entry
+
+    short = facing(from, [1, 0, 0.02], [from, toward], "A", table: table)
+    assert [%{status: :outside_interval}] = short.approach.stock.exit
+    assert short.approach.stock.pair == nil
+  end
+
+  test "the isolated native +90 Table tip leaves both intersections beyond saved TWO" do
+    base = %{ResponsiveApproach.initial() | locality: "ROOMING/01"}
+    room = ResponsiveApproach.rooming_section(base)
+    tipped = ResponsiveApproach.command(base, "tip-table", %{"delta" => 90})
+    %{upper: upper, lower: lower} = ResponsiveApproach.table_boundaries(tipped, room)
+    [_, _, upper_z] = hd(upper.outer)
+    [_, _, lower_z] = hd(lower.outer)
+    from = room.landinging
+
+    assert_in_delta upper_z, -0.017704852809403, 1.0e-9
+    assert_in_delta lower_z, -0.057704852809403, 1.0e-9
+    [_x, _y, from_z] = from
+    toward = [5.498361316135508, 1.63, -0.9558861958891294]
+    [_x, _y, toward_z] = toward
+    entry = (upper_z - from_z) / (toward_z - from_z)
+    exit = (lower_z - from_z) / (toward_z - from_z)
+    assert entry > exit and exit > 1
+  end
+end

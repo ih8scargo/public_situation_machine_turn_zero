@@ -2,6 +2,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
   @moduledoc "The local HERE, signed authored Road and finite empty Table at NINTH."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestApertureFacing,
     CardRelationings,
     DirectedHarbor,
     FurnishingSurface,
@@ -30,13 +31,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
       center = receiver.plane["center"]
       here_to_two = unit(sub(center, receiver.here))
       table = table(cards, receiver, here_to_two, project, vector)
+      facing = AtRestApertureFacing.read(cards, receiver, road, table, chart)
 
       %{
         chart: chart,
         reference:
           DirectedHarbor.seal(
             {frame["identity"], source.id, saved_revision, road["registration"], receiver.plane,
-             receiver.projection}
+             receiver.projection, facing.facing.degrees, facing.stock.placement_degrees}
           ),
         frame: frame["identity"],
         holding: frame["holding"],
@@ -68,6 +70,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
         },
         seventh: %{phase: receiver.phase, corners: Enum.map(receiver.seventh, project)},
         fifth: table,
+        aperture_facing: facing,
         route: ~w(NINTH SEVENTH FIFTH TWO),
         road: road_read(road, chart, project, vector),
         holding_zeroes: zeroes(source.file, frame, project),
@@ -165,6 +168,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestOpening do
          %{} = exit <- boundary(lower, inward, plane) do
       %{
         source: source,
+        placed_anchor: project.(room.table_point),
         depth: norm(through),
         direction: vector.(inward),
         entry: signed_boundary(entry, project, vector.(scale(inward, -1))),

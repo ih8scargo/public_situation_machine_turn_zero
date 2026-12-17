@@ -1,0 +1,1055 @@
+{
+  "executable": "86108fe7741b0aa547ec60c3548564999cde21da",
+  "inheritedExecutable": "25d16e9fa6a77aac1cf995c04979006bdcf550e8",
+  "registration": "Bill XXII · reciprocal Aperture Facing",
+  "application": {
+    "route": "/machine/at-rest",
+    "profile": "constitutional-succession",
+    "fixture": "isolated synthetic Profiles"
+  },
+  "compilation": {
+    "elixir": "1.18.3 / OTP 27",
+    "assets": "Tailwind and esbuild passed"
+  },
+  "precommit": {
+    "command": "mix precommit",
+    "result": "passed",
+    "tests": 687,
+    "failures": 0,
+    "skipped": 1,
+    "seed": 441768,
+    "scope": "Exact executable candidate with isolated PostgreSQL test database."
+  },
+  "detached": {
+    "check": "test/public_situation_machine_turn_zero/architecture/at_rest_aperture_facing_test.exs",
+    "passed": 4,
+    "failures": 0,
+    "scope": "Positive horizontal prepared pair and inverse; positive annulus and bore; reversed, out-of-bounds, rising and width refusals; existing ±45 FOUR pivot and +90 Table tip discriminators."
+  },
+  "ordinary": {
+    "check": "test/browser/gobbs_finite_appointments.mjs",
+    "cases": [
+      {
+        "input": "pointer",
+        "file": "garden-notes",
+        "facing": [
+          {
+            "width": 4,
+            "pivot": {
+              "pivot": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "seam": [
+                [
+                  1,
+                  1.0999999999999999,
+                  -1
+                ],
+                [
+                  5,
+                  1.0999999999999999,
+                  -1
+                ]
+              ],
+              "degrees": 0,
+              "road_bearing": 0
+            },
+            "wall": {
+              "signed": 1.0942571187249763,
+              "status": "outside_face",
+              "address": 1.6583712007893097,
+              "segment": 0,
+              "parameter": 0.9596860707086176,
+              "point": [
+                5.444444444444444,
+                1.63,
+                -1
+              ],
+              "inside": false,
+              "uv": [
+                1.111111111111111,
+                1.1325
+              ]
+            },
+            "aboveWall": 0.53,
+            "authoredWall": [
+              {
+                "signed": 0.5095369438693389,
+                "status": "outside_interval",
+                "address": 2.8201097736831406,
+                "segment": 0,
+                "parameter": 3.925132464021808,
+                "point": [
+                  4.8016884898553664,
+                  3.2407958855428967,
+                  -1
+                ],
+                "inside": false,
+                "uv": [
+                  0.9504221224638416,
+                  1.5351989713857241
+                ]
+              },
+              {
+                "signed": 0.49513095854931843,
+                "status": "outside_interval",
+                "address": 2.880919072686874,
+                "segment": 1,
+                "parameter": 3.0102400797105493,
+                "point": [
+                  5.023943832294169,
+                  2.689552902220819,
+                  -1
+                ],
+                "inside": false,
+                "uv": [
+                  1.0059859580735422,
+                  1.3973882255552048
+                ]
+              },
+              {
+                "signed": 0.4427683812057306,
+                "status": "outside_interval",
+                "address": 3.051874383577265,
+                "segment": 2,
+                "parameter": 2.247974651827872,
+                "point": [
+                  5.194739238552115,
+                  2.2659420758162296,
+                  -1
+                ],
+                "inside": false,
+                "uv": [
+                  1.0486848096380288,
+                  1.2914855189540575
+                ]
+              },
+              {
+                "signed": 0.35549830380218084,
+                "status": "outside_interval",
+                "address": 3.2720147422321797,
+                "segment": 3,
+                "parameter": 1.5543357323108058,
+                "point": [
+                  5.327842730782512,
+                  1.9358156305188658,
+                  -1
+                ],
+                "inside": false,
+                "uv": [
+                  1.081960682695628,
+                  1.2089539076297164
+                ]
+              },
+              {
+                "signed": 0.24117921668430187,
+                "status": "outside_face",
+                "address": 3.460716586262873,
+                "segment": 4,
+                "parameter": 0.8170911875519747,
+                "point": [
+                  5.41445822406492,
+                  1.720989825231172,
+                  -1
+                ],
+                "inside": false,
+                "uv": [
+                  1.10361455601623,
+                  1.155247456307793
+                ]
+              }
+            ],
+            "approach": null,
+            "stock": {
+              "exit": [
+                {
+                  "offset": -0.645,
+                  "status": "parallel",
+                  "segment": 0
+                }
+              ],
+              "pair": null,
+              "entry": [
+                {
+                  "offset": 0.605,
+                  "status": "parallel",
+                  "segment": 0
+                }
+              ]
+            },
+            "supportReferences": {
+              "source": "composition.json#/things/table-supports",
+              "references": [
+                {
+                  "original": [
+                    7.060660171779821,
+                    2.98,
+                    -0.9393398282201788
+                  ],
+                  "placed_reference": [
+                    4.811426222104759,
+                    0.9849999999999999,
+                    1.0429553187325182
+                  ],
+                  "rim_vertex": 4
+                },
+                {
+                  "original": [
+                    4.939339828220179,
+                    2.98,
+                    -0.9393398282201786
+                  ],
+                  "placed_reference": [
+                    2.6901058785451166,
+                    0.9849999999999999,
+                    1.0429553187325185
+                  ],
+                  "rim_vertex": 12
+                },
+                {
+                  "original": [
+                    4.939339828220179,
+                    2.98,
+                    -3.060660171779821
+                  ],
+                  "placed_reference": [
+                    2.6901058785451166,
+                    0.9849999999999999,
+                    -1.078365024827124
+                  ],
+                  "rim_vertex": 20
+                },
+                {
+                  "original": [
+                    7.060660171779821,
+                    2.98,
+                    -3.0606601717798214
+                  ],
+                  "placed_reference": [
+                    4.811426222104759,
+                    0.9849999999999999,
+                    -1.0783650248271244
+                  ],
+                  "rim_vertex": 28
+                }
+              ],
+              "installed": null
+            }
+          },
+          {
+            "width": 4,
+            "pivot": {
+              "pivot": [
+                6,
+                4.02,
+                -0.7
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "seam": [
+                [
+                  4,
+                  4.02,
+                  -0.7
+                ],
+                [
+                  8,
+                  4.02,
+                  -0.7
+                ]
+              ],
+              "degrees": 0,
+              "road_bearing": 0
+            },
+            "wall": {
+              "signed": 1.0942571187249763,
+              "status": "outside_face",
+              "address": 1.6583712007893097,
+              "segment": 0,
+              "parameter": 0.9596860707086176,
+              "point": [
+                8.444444444444443,
+                4.02,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                1.111111111111111,
+                1.1325
+              ]
+            },
+            "aboveWall": 0.53,
+            "authoredWall": [
+              {
+                "signed": 0.5095369438693389,
+                "status": "outside_interval",
+                "address": 2.8201097736831406,
+                "segment": 0,
+                "parameter": 3.925132464021808,
+                "point": [
+                  7.8016884898553664,
+                  4.02,
+                  -2.8407958855428967
+                ],
+                "inside": false,
+                "uv": [
+                  0.9504221224638416,
+                  1.5351989713857241
+                ]
+              },
+              {
+                "signed": 0.49513095854931843,
+                "status": "outside_interval",
+                "address": 2.880919072686874,
+                "segment": 1,
+                "parameter": 3.0102400797105493,
+                "point": [
+                  8.023943832294169,
+                  4.02,
+                  -2.289552902220819
+                ],
+                "inside": false,
+                "uv": [
+                  1.0059859580735422,
+                  1.3973882255552048
+                ]
+              },
+              {
+                "signed": 0.4427683812057306,
+                "status": "outside_interval",
+                "address": 3.051874383577265,
+                "segment": 2,
+                "parameter": 2.247974651827872,
+                "point": [
+                  8.194739238552115,
+                  4.02,
+                  -1.8659420758162297
+                ],
+                "inside": false,
+                "uv": [
+                  1.0486848096380288,
+                  1.2914855189540575
+                ]
+              },
+              {
+                "signed": 0.35549830380218084,
+                "status": "outside_interval",
+                "address": 3.2720147422321797,
+                "segment": 3,
+                "parameter": 1.5543357323108058,
+                "point": [
+                  8.327842730782512,
+                  4.02,
+                  -1.535815630518866
+                ],
+                "inside": false,
+                "uv": [
+                  1.081960682695628,
+                  1.2089539076297164
+                ]
+              },
+              {
+                "signed": 0.24117921668430187,
+                "status": "outside_face",
+                "address": 3.460716586262873,
+                "segment": 4,
+                "parameter": 0.8170911875519747,
+                "point": [
+                  8.41445822406492,
+                  4.02,
+                  -1.320989825231172
+                ],
+                "inside": false,
+                "uv": [
+                  1.10361455601623,
+                  1.155247456307793
+                ]
+              }
+            ],
+            "approach": null,
+            "stock": {
+              "exit": [
+                {
+                  "offset": -0.645,
+                  "status": "parallel",
+                  "segment": 0
+                }
+              ],
+              "pair": null,
+              "entry": [
+                {
+                  "offset": 0.605,
+                  "status": "parallel",
+                  "segment": 0
+                }
+              ]
+            },
+            "supportReferences": {
+              "source": "composition.json#/things/table-supports",
+              "references": [
+                {
+                  "original": [
+                    10.060660171779821,
+                    4.0806601717798205,
+                    -2.58
+                  ],
+                  "placed_reference": [
+                    7.811426222104759,
+                    6.062955318732518,
+                    -0.585
+                  ],
+                  "rim_vertex": 4
+                },
+                {
+                  "original": [
+                    7.939339828220179,
+                    4.0806601717798205,
+                    -2.58
+                  ],
+                  "placed_reference": [
+                    5.690105878545117,
+                    6.062955318732518,
+                    -0.585
+                  ],
+                  "rim_vertex": 12
+                },
+                {
+                  "original": [
+                    7.939339828220179,
+                    1.9593398282201786,
+                    -2.58
+                  ],
+                  "placed_reference": [
+                    5.690105878545117,
+                    3.9416349751728754,
+                    -0.585
+                  ],
+                  "rim_vertex": 20
+                },
+                {
+                  "original": [
+                    10.060660171779821,
+                    1.9593398282201782,
+                    -2.58
+                  ],
+                  "placed_reference": [
+                    7.811426222104759,
+                    3.9416349751728754,
+                    -0.585
+                  ],
+                  "rim_vertex": 28
+                }
+              ],
+              "installed": null
+            }
+          }
+        ],
+        "parallelOffsets": [
+          -0.605,
+          -0.645
+        ],
+        "transverse": [
+          {
+            "exit": [
+              4.692867786529489,
+              0.9849999999999999,
+              0.028605895851560592
+            ],
+            "width": 1.4559524336702179,
+            "parameters": [
+              2.605,
+              2.645
+            ],
+            "entry": [
+              4.692867786529489,
+              1.025,
+              0.028605895851560592
+            ],
+            "from": [
+              4.692867786529489,
+              3.63,
+              0.028605895851560592
+            ],
+            "u": [
+              -2,
+              -0.544047566329782
+            ],
+            "exit_margin": 1.355
+          },
+          {
+            "exit": [
+              7.692867786529489,
+              5.04860589585156,
+              -0.585
+            ],
+            "width": 1.4559524336702179,
+            "parameters": [
+              2.605,
+              2.645
+            ],
+            "entry": [
+              7.692867786529489,
+              5.04860589585156,
+              -0.625
+            ],
+            "from": [
+              7.692867786529489,
+              5.04860589585156,
+              -3.23
+            ],
+            "u": [
+              -2,
+              -0.544047566329782
+            ],
+            "exit_margin": 1.355
+          }
+        ],
+        "exactReturn": true,
+        "exactReload": true
+      },
+      {
+        "input": "touch",
+        "file": "garden-log",
+        "facing": [
+          {
+            "width": 4,
+            "pivot": {
+              "pivot": [
+                3,
+                1.0999999999999999,
+                -1
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "seam": [
+                [
+                  1,
+                  1.0999999999999999,
+                  -1
+                ],
+                [
+                  5,
+                  1.0999999999999999,
+                  -1
+                ]
+              ],
+              "degrees": 0,
+              "road_bearing": 0
+            },
+            "wall": {
+              "signed": 1.0942571187249763,
+              "status": "outside_face",
+              "address": 1.6583712007893097,
+              "segment": 0,
+              "parameter": 0.9596860707086176,
+              "point": [
+                5.444444444444444,
+                1.63,
+                -1
+              ],
+              "inside": false,
+              "uv": [
+                1.111111111111111,
+                1.1325
+              ]
+            },
+            "aboveWall": 0.53,
+            "authoredWall": [
+              {
+                "signed": 0.5095369438693389,
+                "status": "outside_interval",
+                "address": 2.8201097736831406,
+                "segment": 0,
+                "parameter": 3.925132464021808,
+                "point": [
+                  4.8016884898553664,
+                  3.2407958855428967,
+                  -1
+                ],
+                "inside": false,
+                "uv": [
+                  0.9504221224638416,
+                  1.5351989713857241
+                ]
+              },
+              {
+                "signed": 0.49513095854931843,
+                "status": "outside_interval",
+                "address": 2.880919072686874,
+                "segment": 1,
+                "parameter": 3.0102400797105493,
+                "point": [
+                  5.023943832294169,
+                  2.689552902220819,
+                  -1
+                ],
+                "inside": false,
+                "uv": [
+                  1.0059859580735422,
+                  1.3973882255552048
+                ]
+              },
+              {
+                "signed": 0.4427683812057306,
+                "status": "outside_interval",
+                "address": 3.051874383577265,
+                "segment": 2,
+                "parameter": 2.247974651827872,
+                "point": [
+                  5.194739238552115,
+                  2.2659420758162296,
+                  -1
+                ],
+                "inside": false,
+                "uv": [
+                  1.0486848096380288,
+                  1.2914855189540575
+                ]
+              },
+              {
+                "signed": 0.35549830380218084,
+                "status": "outside_interval",
+                "address": 3.2720147422321797,
+                "segment": 3,
+                "parameter": 1.5543357323108058,
+                "point": [
+                  5.327842730782512,
+                  1.9358156305188658,
+                  -1
+                ],
+                "inside": false,
+                "uv": [
+                  1.081960682695628,
+                  1.2089539076297164
+                ]
+              },
+              {
+                "signed": 0.24117921668430187,
+                "status": "outside_face",
+                "address": 3.460716586262873,
+                "segment": 4,
+                "parameter": 0.8170911875519747,
+                "point": [
+                  5.41445822406492,
+                  1.720989825231172,
+                  -1
+                ],
+                "inside": false,
+                "uv": [
+                  1.10361455601623,
+                  1.155247456307793
+                ]
+              }
+            ],
+            "approach": null,
+            "stock": {
+              "exit": [
+                {
+                  "offset": -0.645,
+                  "status": "parallel",
+                  "segment": 0
+                }
+              ],
+              "pair": null,
+              "entry": [
+                {
+                  "offset": 0.605,
+                  "status": "parallel",
+                  "segment": 0
+                }
+              ]
+            },
+            "supportReferences": {
+              "source": "composition.json#/things/table-supports",
+              "references": [
+                {
+                  "original": [
+                    7.060660171779821,
+                    2.98,
+                    -0.9393398282201788
+                  ],
+                  "placed_reference": [
+                    4.811426222104759,
+                    0.9849999999999999,
+                    1.0429553187325182
+                  ],
+                  "rim_vertex": 4
+                },
+                {
+                  "original": [
+                    4.939339828220179,
+                    2.98,
+                    -0.9393398282201786
+                  ],
+                  "placed_reference": [
+                    2.6901058785451166,
+                    0.9849999999999999,
+                    1.0429553187325185
+                  ],
+                  "rim_vertex": 12
+                },
+                {
+                  "original": [
+                    4.939339828220179,
+                    2.98,
+                    -3.060660171779821
+                  ],
+                  "placed_reference": [
+                    2.6901058785451166,
+                    0.9849999999999999,
+                    -1.078365024827124
+                  ],
+                  "rim_vertex": 20
+                },
+                {
+                  "original": [
+                    7.060660171779821,
+                    2.98,
+                    -3.0606601717798214
+                  ],
+                  "placed_reference": [
+                    4.811426222104759,
+                    0.9849999999999999,
+                    -1.0783650248271244
+                  ],
+                  "rim_vertex": 28
+                }
+              ],
+              "installed": null
+            }
+          },
+          {
+            "width": 4,
+            "pivot": {
+              "pivot": [
+                6,
+                4.02,
+                -0.7
+              ],
+              "axis": [
+                1,
+                0,
+                0
+              ],
+              "seam": [
+                [
+                  4,
+                  4.02,
+                  -0.7
+                ],
+                [
+                  8,
+                  4.02,
+                  -0.7
+                ]
+              ],
+              "degrees": 0,
+              "road_bearing": 0
+            },
+            "wall": {
+              "signed": 1.0942571187249763,
+              "status": "outside_face",
+              "address": 1.6583712007893097,
+              "segment": 0,
+              "parameter": 0.9596860707086176,
+              "point": [
+                8.444444444444443,
+                4.02,
+                -1.23
+              ],
+              "inside": false,
+              "uv": [
+                1.111111111111111,
+                1.1325
+              ]
+            },
+            "aboveWall": 0.53,
+            "authoredWall": [
+              {
+                "signed": 0.5095369438693389,
+                "status": "outside_interval",
+                "address": 2.8201097736831406,
+                "segment": 0,
+                "parameter": 3.925132464021808,
+                "point": [
+                  7.8016884898553664,
+                  4.02,
+                  -2.8407958855428967
+                ],
+                "inside": false,
+                "uv": [
+                  0.9504221224638416,
+                  1.5351989713857241
+                ]
+              },
+              {
+                "signed": 0.49513095854931843,
+                "status": "outside_interval",
+                "address": 2.880919072686874,
+                "segment": 1,
+                "parameter": 3.0102400797105493,
+                "point": [
+                  8.023943832294169,
+                  4.02,
+                  -2.289552902220819
+                ],
+                "inside": false,
+                "uv": [
+                  1.0059859580735422,
+                  1.3973882255552048
+                ]
+              },
+              {
+                "signed": 0.4427683812057306,
+                "status": "outside_interval",
+                "address": 3.051874383577265,
+                "segment": 2,
+                "parameter": 2.247974651827872,
+                "point": [
+                  8.194739238552115,
+                  4.02,
+                  -1.8659420758162297
+                ],
+                "inside": false,
+                "uv": [
+                  1.0486848096380288,
+                  1.2914855189540575
+                ]
+              },
+              {
+                "signed": 0.35549830380218084,
+                "status": "outside_interval",
+                "address": 3.2720147422321797,
+                "segment": 3,
+                "parameter": 1.5543357323108058,
+                "point": [
+                  8.327842730782512,
+                  4.02,
+                  -1.535815630518866
+                ],
+                "inside": false,
+                "uv": [
+                  1.081960682695628,
+                  1.2089539076297164
+                ]
+              },
+              {
+                "signed": 0.24117921668430187,
+                "status": "outside_face",
+                "address": 3.460716586262873,
+                "segment": 4,
+                "parameter": 0.8170911875519747,
+                "point": [
+                  8.41445822406492,
+                  4.02,
+                  -1.320989825231172
+                ],
+                "inside": false,
+                "uv": [
+                  1.10361455601623,
+                  1.155247456307793
+                ]
+              }
+            ],
+            "approach": null,
+            "stock": {
+              "exit": [
+                {
+                  "offset": -0.645,
+                  "status": "parallel",
+                  "segment": 0
+                }
+              ],
+              "pair": null,
+              "entry": [
+                {
+                  "offset": 0.605,
+                  "status": "parallel",
+                  "segment": 0
+                }
+              ]
+            },
+            "supportReferences": {
+              "source": "composition.json#/things/table-supports",
+              "references": [
+                {
+                  "original": [
+                    10.060660171779821,
+                    4.0806601717798205,
+                    -2.58
+                  ],
+                  "placed_reference": [
+                    7.811426222104759,
+                    6.062955318732518,
+                    -0.585
+                  ],
+                  "rim_vertex": 4
+                },
+                {
+                  "original": [
+                    7.939339828220179,
+                    4.0806601717798205,
+                    -2.58
+                  ],
+                  "placed_reference": [
+                    5.690105878545117,
+                    6.062955318732518,
+                    -0.585
+                  ],
+                  "rim_vertex": 12
+                },
+                {
+                  "original": [
+                    7.939339828220179,
+                    1.9593398282201786,
+                    -2.58
+                  ],
+                  "placed_reference": [
+                    5.690105878545117,
+                    3.9416349751728754,
+                    -0.585
+                  ],
+                  "rim_vertex": 20
+                },
+                {
+                  "original": [
+                    10.060660171779821,
+                    1.9593398282201782,
+                    -2.58
+                  ],
+                  "placed_reference": [
+                    7.811426222104759,
+                    3.9416349751728754,
+                    -0.585
+                  ],
+                  "rim_vertex": 28
+                }
+              ],
+              "installed": null
+            }
+          }
+        ],
+        "parallelOffsets": [
+          -0.605,
+          -0.645
+        ],
+        "transverse": [
+          {
+            "exit": [
+              4.692867786529489,
+              0.9849999999999999,
+              0.028605895851560592
+            ],
+            "width": 1.4559524336702179,
+            "parameters": [
+              2.605,
+              2.645
+            ],
+            "entry": [
+              4.692867786529489,
+              1.025,
+              0.028605895851560592
+            ],
+            "from": [
+              4.692867786529489,
+              3.63,
+              0.028605895851560592
+            ],
+            "u": [
+              -2,
+              -0.544047566329782
+            ],
+            "exit_margin": 1.355
+          },
+          {
+            "exit": [
+              7.692867786529489,
+              5.04860589585156,
+              -0.585
+            ],
+            "width": 1.4559524336702179,
+            "parameters": [
+              2.605,
+              2.645
+            ],
+            "entry": [
+              7.692867786529489,
+              5.04860589585156,
+              -0.625
+            ],
+            "from": [
+              7.692867786529489,
+              5.04860589585156,
+              -3.23
+            ],
+            "u": [
+              -2,
+              -0.544047566329782
+            ],
+            "exit_margin": 1.355
+          }
+        ],
+        "exactReturn": true,
+        "exactReload": true
+      }
+    ],
+    "keyboard": {
+      "exactReload": true,
+      "pending": {
+        "turn": 0,
+        "mountedPin": null,
+        "elected": false
+      }
+    }
+  },
+  "opening": {
+    "check": "test/browser/gobbs_here_engaging.mjs",
+    "owners": [
+      {
+        "input": "pointer",
+        "file": "garden-notes",
+        "exactReturn": true,
+        "reloaded": true,
+        "maximumInverseResidual": 2.220446049250313e-16
+      },
+      {
+        "input": "touch",
+        "file": "garden-log",
+        "exactReturn": true,
+        "reloaded": true,
+        "maximumInverseResidual": 2.220446049250313e-16
+      }
+    ],
+    "refusals": [
+      "foreign token",
+      "foreign local reference",
+      "foreign Holding",
+      "unknown chart",
+      "swapped receiver corner order",
+      "stale receiver",
+      "returned token",
+      "replaced File draft"
+    ]
+  },
+  "limits": {
+    "supportedCommonPath": null,
+    "directedReceivingPair": null,
+    "materialReceipt": null,
+    "tone": null,
+    "occupancy": 0,
+    "physicalSupport": null
+  }
+}

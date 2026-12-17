@@ -1,0 +1,58 @@
+{
+  "office": "Bill XXII · reciprocal prepared Aperture Facing",
+  "entry": {
+    "commit": "68db057ea8ede61ed0e8003ced701e0accb04edd",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/bill-xxii-reciprocal-aperture-facing.json"
+  },
+  "candidate": "86108fe7741b0aa547ec60c3548564999cde21da",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-47",
+      "disposition": "continuing",
+      "account": "The owner-local native prepared Facing and signed finite stock and aperture controls are wired and connected. The actual filed HERE-to-TWO and authored Road fail finite Wall incidence; the same-source owner-to-common complete path remains held."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Pointer, touch and keyboard exercised the exact authenticated prepared Facing, signed inverse, two separate owners, finite negative Wall and stock checks, exact Return/reload and held pending control.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "86108fe7741b0aa547ec60c3548564999cde21da",
+      "check": "test/browser/gobbs_finite_appointments.mjs",
+      "covers": [
+        "AC-47"
+      ],
+      "encompassing": true,
+      "evidence": {
+        "commit": "4bf7e9314feeb7ab3d9be3acf1750a048b6d66ba",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-aperture-facing/verification.json"
+      }
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "account": "Exact independent owners and initial receiver scope, eight borrowed/stale/wrong-shape refusals, inverse, two annuli and Return/reload.",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "86108fe7741b0aa547ec60c3548564999cde21da",
+      "check": "test/browser/gobbs_here_engaging.mjs",
+      "covers": [
+        "AC-47"
+      ],
+      "encompassing": true,
+      "evidence": {
+        "commit": "4bf7e9314feeb7ab3d9be3acf1750a048b6d66ba",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-reciprocal-aperture-facing/verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "AT REST YELLOW. Human Furnishing, development integration, deployment, release and Human acceptance remain held.",
+    "The independent owner origins, prepared Holding ZEROs, old .605 u parallel adverse, nil prospective value and zero new occupancy remain protected.",
+    "No material advance, receipt, mounted or occupied support, actual PINNING, Tone or additional validation gate.",
+    "The separate R1–R6 and TEN fitments retain their filed scope."
+  ]
+}
