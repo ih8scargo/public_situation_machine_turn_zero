@@ -295,3 +295,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 - [Constitutional Invariants continuity and fitmenting audit](earline-inheritance-audit/README.md)
 - [Constitutional Invariants continuity and fitmenting audit](earline-inheritance-audit/README.md)
 - [Positive qualification and inheritance Return](earline-positive-inheritance/README.md)
+
+## Earline · Independent GREEN-joint Inspectioning
+
+[Receiving Return](earline-green-joints/receiving.md) · [Independent witness and remaining joints](earline-green-joints/README.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/earline-green-joints/entry.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/earline-green-joints/return.json).
