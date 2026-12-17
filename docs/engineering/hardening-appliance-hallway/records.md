@@ -259,4 +259,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ## Earline · Independent same-Needle SEVENTH assembly
 
-[Receiving Return](earline-seventh/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-seventh/entry.json).
+[Receiving Return](earline-seventh/receiving.md) · [Interim Return](earline-seventh/interim.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-seventh/entry.json).
