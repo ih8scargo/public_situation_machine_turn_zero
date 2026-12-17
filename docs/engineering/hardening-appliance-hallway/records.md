@@ -252,3 +252,7 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 [Receiving Return](gobbs-pretending-table/receiving.md) · [Conjoint Human addendum](../../architecture/constitutional-invariants/rounds/gobbs-pretending-table/commissioning.md).
 
 [Held read-only Return](gobbs-pretending-table/README.md) · [Reproducible witness](gobbs-pretending-table/witness.exs) · [Invariants Return](../../architecture/constitutional-invariants/rounds/gobbs-pretending-table/return.json).
+
+### Gobbs · Native prospective Table and lawful closure
+
+[Human appointment](gobbs-lawful-closure/appointment.md) · [Receiving Return](gobbs-lawful-closure/receiving.md) · [Hallway entry](entries/gobbs-lawful-closure.json).
