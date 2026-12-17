@@ -1,0 +1,526 @@
+{
+  "entry": {
+    "commit": "5dcf00d17cca98c81337311d3d82674ca55a864b",
+    "path": "docs/architecture/constitutional-invariants/rounds/bill-xxii-janusite-assembly/entry.json"
+  },
+  "candidate": "a90aeea7740a655acdcd151afcd156ae7a5d4818",
+  "executable": {
+    "commit": "dc240e4bfe4e21a0bb9faaf75564796b52e3bd3d",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "a90aeea7740a655acdcd151afcd156ae7a5d4818",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/bill-xxii-janusite-assembly/entry.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/assembly/04-canonical-approach.png",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/assembly/05-groundward-and-pinning.png",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/assembly/06-fractional-and-cubical.png",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/assembly/README.md",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/assembly/assembly-register.csv",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/assembly/atlas-assembly.py",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/assembly/operands.json",
+    "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/assembly/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-121",
+    "CI-122",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144"
+  ],
+  "dispositions": {
+    "CI-001": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-002": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-003": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-004": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-008": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-009": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-010": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-012": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-014": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-015": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-016": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-017": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-018": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-019": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-020": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-022": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-023": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-024": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-025": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-026": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-027": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-028": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-029": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-030": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-034": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-035": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-041": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-044": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-048": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-054": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-055": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-068": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-074": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-076": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-080": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-081": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-082": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-084": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-085": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-086": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-088": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-092": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-098": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-104": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-121": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-122": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-123": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-125": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-127": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-130": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-131": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-133": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-134": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-135": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-136": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-137": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-138": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-139": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-140": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Inherited operative source is byte-identical. The assembled plates retain exact owner, phase and source and guard mounted, loaded and acquired evidence independently."
+    },
+    "CI-144": {
+      "standing": "held",
+      "account": "The source retains the confirmed architectural office. Acquired same-lesson FIVE, Footing support, TURN-bound signed YT, material receipt, Tail PINNING and Evaluationing require their actual qualifying source and assent."
+    }
+  },
+  "witnesses": {
+    "local": {
+      "result": "passed",
+      "account": "Fresh local Eighteenth, eight focused native tests, exact owner-local FIRST/SECOND XT finite section, 512 addresses, 3072 signed face origins and 1344 paired interfaces. Plates and source register verified.",
+      "evidence": {
+        "commit": "a90aeea7740a655acdcd151afcd156ae7a5d4818",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/assembly/operands.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Fresh ordinary saved 39/20 lesson returned each owner and exact frame with nil receipt after bounded offer. Each owner passed eight Crossing reads. Foreign owner, unauthorized section and stale preview were refused. Inherited Coming Aboard passed across three viewports.",
+      "evidence": {
+        "commit": "a90aeea7740a655acdcd151afcd156ae7a5d4818",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/assembly/operands.json"
+      }
+    },
+    "hosted": {
+      "result": "passed",
+      "account": "Authenticated isolated local browser replay and inherited browser postflight used the byte-identical declared executable. The issued interim records were read back on GitHub.",
+      "evidence": {
+        "commit": "a90aeea7740a655acdcd151afcd156ae7a5d4818",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/assembly/operands.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Earline published independent predecessor and assembly Inspectioning. The exact same-File Screen result, directional axle registration, actual Lanterning binding and mounted HALF/WEDGE/STITCH are still open for cross-Office verification."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Fresh 139-dependency preflight and same-executable local and browser gates passed. Final Eighteenth suites each passed 11 cases, zero failures.",
+      "evidence": {
+        "commit": "a90aeea7740a655acdcd151afcd156ae7a5d4818",
+        "path": "docs/engineering/hardening-appliance-hallway/bill-xxii-janusite-atlas/assembly/operands.json"
+      }
+    }
+  },
+  "holds": [
+    "Human Furnishing remains suspended. No forced acquired TURN, no new geometry, supplemental motor, duplicate recorder or recorder write.",
+    "Keep both Holding ZEROs, independent Filed scope and stewardly Apertureing, no added occupancy, actual appointed fitment/receipt/Tail PINNING, Tone, integration, deployment, release or Human acceptance."
+  ]
+}
