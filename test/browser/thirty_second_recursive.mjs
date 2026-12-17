@@ -38,19 +38,29 @@ try {
     const ready = () => page.locator(".phx-connected #at-rest-aperture[data-context-generation][data-renderer=three]").waitFor()
     const opened = () => aperture.and(page.locator("[data-architecture-reading]")).waitFor()
     const architecture = async () => {
-      await panel.locator("summary").press("Enter")
+      await panel.locator(":scope > summary").press("Enter")
       await press("open","framing")
       await opened()
     }
     const confirmNative = async () => {
-      await native.locator("summary").press("Enter")
+      await native.locator(":scope > summary").press("Enter")
       const nativeButton = action => native.locator(`[data-native-iii="${action}"]`)
       await nativeButton("touch").press("Enter")
       await native.and(page.locator("[data-phase=seated]")).waitFor()
-      await canvas.scrollIntoViewIfNeeded()
+      await canvas.evaluate(element => element.scrollIntoView({block:"center", inline:"center"}))
+      const start = await canvas.evaluate(element => {
+        const bounds = element.getBoundingClientRect()
+        for (let i = 0; i < 12; i++) {
+          const angle = i * Math.PI / 6
+          const x = bounds.x + bounds.width * (.5 + .18 * Math.cos(angle))
+          const y = bounds.y + bounds.height * (.5 + .18 * Math.sin(angle))
+          if (document.elementFromPoint(x, y) === element) return angle
+        }
+      })
+      assert.notEqual(start, undefined, "a signed Swirl can start on the exposed canvas")
       const box = await canvas.boundingBox()
       for (let i = 0; i <= 25; i++) {
-        const angle = i*Math.PI*1.75/25
+        const angle = start + i*Math.PI*1.75/25
         await page.mouse.move(box.x+box.width*(.5+.18*Math.cos(angle)),box.y+box.height*(.5+.18*Math.sin(angle)))
         if (i === 0) await page.mouse.down()
       }
@@ -68,7 +78,7 @@ try {
           await native.and(page.locator('[data-here-open="false"]')).waitFor()
       }
       await native.and(page.locator("[data-phase=confirmed]")).waitFor()
-      await native.locator("summary").press("Enter")
+      await native.locator(":scope > summary").press("Enter")
     }
     assert.equal((await page.goto(url)).status(),200)
     await ready()
@@ -256,7 +266,7 @@ try {
     let drafting
     let onOn
     if (width === 1180) {
-      await panel.locator("summary").press("Enter")
+      await panel.locator(":scope > summary").press("Enter")
       await confirmNative()
       await architecture()
       await press("framing-panel","stringing")
@@ -790,7 +800,7 @@ try {
     }
     let groundward
     if ([1180,390].includes(width)) {
-      if (await panel.evaluate(el => el.open)) await panel.locator("summary").press("Enter")
+      if (await panel.evaluate(el => el.open)) await panel.locator(":scope > summary").press("Enter")
       if (width === 390) await confirmNative()
       const things = page.locator("#at-rest-things")
       await things.locator("summary").first().press("Enter")
@@ -879,7 +889,7 @@ try {
         const passphrase = randomUUID()
         const credentials = async (target, password, action) => {
           const details = target.locator("#steward-profile")
-          if (!await details.evaluate(el => el.open)) await details.locator("summary").press("Enter")
+          if (!await details.evaluate(el => el.open)) await details.locator(":scope > summary").press("Enter")
           await target.locator("#profile_name").fill(profileName)
           await target.locator("#profile_password").fill(password)
           await Promise.all([target.waitForNavigation(), details.locator(`button[value="${action}"]`).click()])
