@@ -1,0 +1,210 @@
+{
+  "title": "Bill Green XXI independent one-machine Relationing ledger",
+  "baseline": "54d9cbbe0df27897b76172fb728bc93ed4f879c1",
+  "commission": "147133e2639802fba3260a3abc57d12299701e1d:docs/correspondencing/bill-twenty-first-inaugural-constitutional-reconstruction-2026-12-16.md",
+  "inheritedRegister": {
+    "commit": "54d9cbbe0df27897b76172fb728bc93ed4f879c1",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1",
+    "records": 145
+  },
+  "method": "Derived first from current Human appointments, inherited Invariants, original native source and current source-bound Returns. Atlas rows were consulted afterward for coverage only. Status axes remain distinct; qualification, acceptance and adverse witnesses do not promote one another.",
+  "traversal": [
+    "R1-four-crossing",
+    "R2-zeroeth-cage-issuance",
+    "R3-straight-issue-and-road",
+    "R4-authorship-glass-and-toes",
+    "R5-reciprocal-b-receiving",
+    "R6-oag-station-event"
+  ],
+  "relations": [
+    {
+      "id": "R1-four-crossing",
+      "order": 1,
+      "relation": "FOUR through FOUR squares along the Projectioning Crossing; four ordered corner approaches resolve through one common OVER ACROSS Bearinging; preserve the distinct A/B diagonals and the independent B election.",
+      "standing": "APPOINTED / RECOVERED / IMPLEMENTED (native digital corner consumer only)",
+      "authority": {
+        "human": "FOUR fours and common OVER ACROSS Bearinging; original four legs and A/B diagonals",
+        "invariants": [
+          "CI-004",
+          "CI-005",
+          "CI-006",
+          "CI-008"
+        ],
+        "sources": [
+          "a0522e967c5dbfa3b11ee54920dd56ba0211b93c:docs/correspondencing/conjoint-four-fours-roundabout-corner-bearinging-constructioning-2026-12-16.md",
+          "65239c66a3865268d0bc038d48e0e46a27036996:lib/public_situation_machine_turn_zero_web/components/coming_aboard_panel.ex#L283-L363",
+          "41aaa6056:lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex#corner_regard/3"
+        ]
+      },
+      "operands": "Four signed corner entrances, ordered circuit XT→XT, XT→YT, YT→YT, YT→XT, two distinct diagonal vectors; same Crossing and common target in each chart.",
+      "implementation": "ProjectioningManifold.corner_regard/3 returns four ordered entrances, circuit, legs, diagonals and common regard. mounted_registration is nil. Gobbs latest native return independently reports digital consumer and exact return.",
+      "verification": "Digital source consumer only. The mounted registration/occupied support has not been demonstrated.",
+      "dependsOn": [],
+      "negative": "Preserve two diagonal identities and the separate B election. A digital common target does not establish mounted registration.",
+      "smallestOpen": "Same-source mounted registration and occupied support, under existing authority; no new corner question."
+    },
+    {
+      "id": "R2-zeroeth-cage-issuance",
+      "order": 2,
+      "relation": "Recover the finite issuing section THROUGH the Letter CUBICAL Caging in the exact appointed ordered opening; distinguish flat cursor presentation from Road material and the prepared cap from issued, fitted material.",
+      "standing": "APPOINTED / RECOVERED / IMPLEMENTED (prepared native geometry only) / UNBOUND / UNFURNISHED",
+      "authority": {
+        "human": "Inaugural commissioning, THREE; finite issuing section and ordered opening",
+        "invariants": [
+          "CI-035",
+          "CI-074",
+          "CI-075",
+          "CI-076",
+          "CI-078",
+          "CI-083",
+          "CI-084",
+          "CI-085",
+          "CI-086",
+          "CI-122",
+          "CI-136",
+          "CI-139"
+        ],
+        "sources": [
+          "147133e2639802fba3260a3abc57d12299701e1d:docs/correspondencing/bill-twenty-first-inaugural-constitutional-reconstruction-2026-12-16.md#THREE",
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3:lib/public_situation_machine_turn_zero/architecture/inscription_resolution.ex#L62-L147",
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3:lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex#L42-L175"
+        ]
+      },
+      "operands": "Opening: TOWARD YT TOWARD YT BY WAY OF XT TOWARD YT FROM XT TO XT; finite section THROUGH CUBICAL Caging; signed source frames, interval, material face and separate leading/trailing Toe.",
+      "implementation": "InscriptionResolution constructs source and projection Cage faces, centerline, ribbon, glyph and leading/trailing toes. RibbonSection.head prepares an addressed UN-VANISHING opening/cap transform and explicitly qualifies common mounted VOICING/Cage transform and incoming thickness as held.",
+      "verification": "Prepared geometry and source-addressed interval only; it is not authenticated as the actual issuing face, same-source fitted passage or occupied support.",
+      "dependsOn": [
+        "R1-four-crossing"
+      ],
+      "negative": "The prepared cap is only a candidate. One-CUBICAL v13's constructed bounded unit-letter passage/17 sweeps do not establish completed Needle purchase, stitching or acquisition. Flat Presentationing cursor is not the material Road.",
+      "smallestOpen": "Bind the appointed issued face to one exact authored source occurrence and finite ordered passage at the actual Caging, retaining distinct fitted stock and Doll Toe evidence."
+    },
+    {
+      "id": "R3-straight-issue-and-road",
+      "order": 3,
+      "relation": "Keep straight YT→YT issuing ZEROETH toward NINTH separate from the developed traversing Road; Wall is THROUGHBY, and terminal Purchasing Surfacing is TOWARD. Road curvature arises through its authorized discrete TURN history.",
+      "standing": "APPOINTED / RECOVERED; material realization remains UNBOUND",
+      "authority": {
+        "human": "Wall THROUGHBY and straight issuing / curved Road addendum",
+        "invariants": [
+          "CI-039",
+          "CI-074",
+          "CI-075",
+          "CI-122",
+          "CI-139"
+        ],
+        "sources": [
+          "3765fdeebd7f44422224d65dbaa58a8df33331e1:docs/correspondencing/conjoint-wall-throughby-straight-issuing-road-refashioning-addendum-2026-12-16.md",
+          "54d9cbbe0df27897b76172fb728bc93ed4f879c1:docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/wall-throughby.md",
+          "41aaa6056:lib/public_situation_machine_turn_zero/architecture/at_rest_harbor.ex"
+        ]
+      },
+      "operands": "Straight zeroeth-to-ninth issuing line; Wall's finite through-section; terminal Purchasing Surfacing TOWARD; separate Road development and signed discrete TURNs.",
+      "implementation": "Inherited signed G08-r3 and later native source distinguish straight issue from developed Road and reject terminal-Wall reading.",
+      "verification": "Prepared/signed comparison. Fitted stock and terminal purchase remain YELLOW; no inference from Road endpoint or plate to physical issue.",
+      "dependsOn": [
+        "R2-zeroeth-cage-issuance"
+      ],
+      "negative": "Road is not the flat typing surface or straight issued material; Wall is not terminal purchase. Preserve distinct .01 Tip patch and .01 developed subarc.",
+      "smallestOpen": "Same-source fitted issuing stock through the actual Wall section to terminal purchase; preserve existing discrete Road TURN lineage."
+    },
+    {
+      "id": "R4-authorship-glass-and-toes",
+      "order": 4,
+      "relation": "Trace original Human-authored marks through the COB and Looking THROUGHING THROUGHING Glass while retaining separate COB Furnishing, Traversaling, and Doll stitching Toe offices.",
+      "standing": "APPOINTED / RECOVERED / IMPLEMENTED (authored address ledger only) / UNBOUND / UNFURNISHED",
+      "authority": {
+        "human": "Differentiated COB Furnishing/Traversaling/reciprocal Standing addendum; current historical JANUSITE R28/R29 clarifications",
+        "invariants": [
+          "CI-035",
+          "CI-078",
+          "CI-083",
+          "CI-084",
+          "CI-085",
+          "CI-099",
+          "CI-132",
+          "CI-133",
+          "CI-134",
+          "CI-135",
+          "CI-136"
+        ],
+        "sources": [
+          "d8dec7045c5ed4f93292ed2642d9f8731f324586:docs/correspondencing/conjoint-cob-furnishing-traversaling-reciprocal-standing-addendum-2026-12-16.md",
+          "65239c66a3865268d0bc038d48e0e46a27036996:docs/architecture/inspectioning/convergence/README.md",
+          "65239c66a3865268d0bc038d48e0e46a27036996:docs/architecture/geometry/janusite-shared-yt-one-two.md",
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3:lib/public_situation_machine_turn_zero/architecture/authored_mark_addresses.ex"
+        ]
+      },
+      "operands": "Human authored text, immutable source/revision, ordered same-mark occurrence identity; actual COB Tip and issued mark; Doll's independently sourced Toe and stitch event.",
+      "implementation": "AuthoredMarkAddresses.revise/4 persists ordered mark identities and revision; bind/3 records road and reserved addresses but extent can remain nil. Convergence and R28/R29 distinguish cursor WHERE, COB source, Glass, Road, and Toe offices.",
+      "verification": "Source addressing and historical/digital tracing only. It does not bind actual same-occurrence physical emission, finite material length, Glass passage or Doll-stitched Toe.",
+      "dependsOn": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road"
+      ],
+      "negative": "Head/Tail are not Doll Toe. Cursor address furnishes WHERE, not finite material extent. A traversing Road/subarc does not furnish a COB Tip patch.",
+      "smallestOpen": "One exact authored occurrence, same-source issued face/mark, finite passage, and Doll's separate same-occurrence Toe/stitch receipt."
+    },
+    {
+      "id": "R5-reciprocal-b-receiving",
+      "order": 5,
+      "relation": "B's receiving Table, elected signed depth, independent HERE and completed Tone form a separate recipient-owned branch; A's transformed view is not B's own receipt.",
+      "standing": "APPOINTED / RECOVERED; independent B receiving, elected depth and Tone remain UNBOUND or UNFURNISHED",
+      "authority": {
+        "human": "Commissioning THREE; reciprocal B receiving clarified in Human and current standing",
+        "invariants": [
+          "CI-006",
+          "CI-008",
+          "CI-099",
+          "CI-122",
+          "CI-143",
+          "CI-144"
+        ],
+        "sources": [
+          "d8dec7045c5ed4f93292ed2642d9f8731f324586:docs/correspondencing/conjoint-cob-furnishing-traversaling-reciprocal-standing-addendum-2026-12-16.md",
+          "54d9cbbe0df27897b76172fb728bc93ed4f879c1:docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/README.md#G05-r2"
+        ]
+      },
+      "operands": "B's own HERE/election, same-source receiving Table, signed material depth, carried closure and elected Tone.",
+      "implementation": "G05-r2 preserves adverse receiver depth comparison and A/B source differentiation; it is evidence/comparison, not a B-owned accepted receipt.",
+      "verification": "The common line and depth adverse comparisons are prepared; B's actual native receiving and elected closure/Tone are not complete.",
+      "dependsOn": [
+        "R1-four-crossing",
+        "R4-authorship-glass-and-toes"
+      ],
+      "negative": "A's re-expression in B coordinates, common zero-area line, or detached depth cannot establish B's independently elected receiving occurrence.",
+      "smallestOpen": "B's own signed receiving event with same-source material depth, elected closure and Tone."
+    },
+    {
+      "id": "R6-oag-station-event",
+      "order": 6,
+      "relation": "Bind realized Treadmill displacement to ordinary OAG in the same Holding and revisions at the actual station event; detached BANK controls and candidate bump profiles remain comparisons.",
+      "standing": "APPOINTED / RECOVERED; ordinary same-Holding station correspondence UNBOUND",
+      "authority": {
+        "human": "Needle/Wall center and deterministic OAG clarification; inherited OAG appointment",
+        "invariants": [
+          "CI-005",
+          "CI-006",
+          "CI-039",
+          "CI-099",
+          "CI-143"
+        ],
+        "sources": [
+          "702bb73ee1be9cdb0b088c8893946a0c7a16b81d:docs/correspondencing/needle-wall-center-and-deterministic-oag-fitmenting-2026-12-16.md",
+          "54d9cbbe0df27897b76172fb728bc93ed4f879c1:docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/README.md#E07-r1",
+          "54d9cbbe0df27897b76172fb728bc93ed4f879c1:docs/engineering/hardening-appliance-hallway/returns/gobbs-operative-oag-workshop.json"
+        ]
+      },
+      "operands": "Same Holding/revision, realized signed Treadmill displacement, exact event and OAG station section/return; retain ordinary guarded order.",
+      "implementation": "Existing deterministic OAG operation and detached BANK controls exist; atlas E07 distinguishes signed Gauge frame and Treadmill producer.",
+      "verification": "Prepared and synthetic controls only; ordinary same-Holding station event is not bound. No general gear/bump size or spacing law is appointed.",
+      "dependsOn": [
+        "R1-four-crossing",
+        "R3-straight-issue-and-road"
+      ],
+      "negative": "Detached BANK controls, candidate bump profiles, or prepared Road event do not bind the ordinary OAG to the exact Holding and realized station event.",
+      "smallestOpen": "One source-addressed ordinary event joining realized displacement and OAG station under the same Holding/revision; no new global law."
+    }
+  ]
+}

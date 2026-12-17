@@ -1,0 +1,1006 @@
+{
+  "title": "Single coverage crosswalk of Bill XX's inherited fitment Atlas",
+  "atlas": {
+    "commit": "54d9cbbe0df27897b76172fb728bc93ed4f879c1",
+    "path": "docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/joints.json",
+    "rows": 65
+  },
+  "derivedLedger": "relations.json",
+  "principle": "65 inherited rows are coverage references, not 65 independent present blockers. Original state, evidence, negative measurements and proposal are retained verbatim by reference. Repeated or subsumed questions converge on the independently derived relation IDs; genuine dependencies remain distinct.",
+  "summary": {
+    "rowCount": 65,
+    "heldCurrentRelations": [
+      "R2-zeroeth-cage-issuance",
+      "R3-straight-issue-and-road",
+      "R4-authorship-glass-and-toes",
+      "R5-reciprocal-b-receiving",
+      "R6-oag-station-event"
+    ],
+    "alreadyDigitallyImplementedScope": [
+      "R1-four-crossing"
+    ],
+    "physicalOrMaterialAcceptance": "Not established by this crosswalk."
+  },
+  "rows": [
+    {
+      "ordinal": 1,
+      "id": "I J01",
+      "name": "Toy Box → Quiet Alcove",
+      "inheritedState": "Conditional / YELLOW",
+      "inheritedReadback": "The folding comparison still precedes occupation.",
+      "relationIds": [
+        "R1-four-crossing"
+      ],
+      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L11",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 2,
+      "id": "I J02",
+      "name": "Initial RAIL",
+      "inheritedState": "Native reference / YELLOW",
+      "inheritedReadback": "The ordered early RAIL admits a reference Return within its registered stop.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L12",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 3,
+      "id": "I J03",
+      "name": "RAIL → Table",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "The .115497606 RAIL discrepancy and separate Table detent survive.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c93c949fded75001fa352d9e0a2df9769c416bc0/docs/engineering/hardening-appliance-hallway/bill-xx-seventh-road/verification.json",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L13",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 4,
+      "id": "I J04",
+      "name": "EIGHTH ↔ SEVENTH ↔ SIXTH",
+      "inheritedState": "Detached positive and adverse / YELLOW",
+      "inheritedReadback": "The two .070 comparisons admit the detached ring and the .040 or reverse comparison refuses.",
+      "relationIds": [
+        "R6-oag-station-event"
+      ],
+      "coverageDisposition": "separate-current-dependency",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L14",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 5,
+      "id": "I J05",
+      "name": "Flat hinge → LONGHOUSE",
+      "inheritedState": "Prepared / YELLOW",
+      "inheritedReadback": "The +45° crease is source-bound. The +Z TWO receiver has a separate address.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L15",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 6,
+      "id": "I J06",
+      "name": "R58 /62 material handoff",
+      "inheritedState": "Independent refusal / YELLOW",
+      "inheritedReadback": "The R58 trace survives, while four CR-109 B parameters remain before the receiving interval.",
+      "relationIds": [
+        "R5-reciprocal-b-receiving"
+      ],
+      "coverageDisposition": "separate-recipient-owned-dependency",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/verification.json#L100",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L16",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 7,
+      "id": "I J07",
+      "name": "Gallery Floor → Door",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "The R58, 90544 and native Slate locality comparisons remain separately addressed.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L17",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 8,
+      "id": "I J08",
+      "name": "NINE and woven Return",
+      "inheritedState": "Native reference / YELLOW",
+      "inheritedReadback": "The NINE orbit and reversed woven seam keep their own source and order.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L18",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 9,
+      "id": "II J01",
+      "name": "Toy Box and Alcove",
+      "inheritedState": "Conditional / YELLOW",
+      "inheritedReadback": "Inner and outer NINE keep their existing phase-specific opening conditions.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance"
+      ],
+      "coverageDisposition": "historical-context-only; no new blocker inferred",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L26",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 10,
+      "id": "II J02",
+      "name": "Seat and Chain",
+      "inheritedState": "Native reference / YELLOW",
+      "inheritedReadback": "The Seat, Cushion and represented rollers stand in separate scopes. The native helical outlet still refuses.",
+      "relationIds": [
+        "R1-four-crossing"
+      ],
+      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c6bc613d022ca87ad18d7348df37f437b0991465/docs/engineering/hardening-appliance-hallway/gobbs-operative-oag-workshop/README.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L27",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 11,
+      "id": "II J03",
+      "name": "SEVEN–SIX–EIGHT",
+      "inheritedState": "Detached positive and adverse / YELLOW",
+      "inheritedReadback": "The /28 ring remains an independent reversible reference with sampled refusal.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L28",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 12,
+      "id": "II J04",
+      "name": "NINE → Harbor",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "Perch, Annex and Harbor mouth afford directed Regarding. Native material entry and optical support remain separate.",
+      "relationIds": [
+        "R5-reciprocal-b-receiving"
+      ],
+      "coverageDisposition": "separate-recipient-owned-dependency",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/verification.json#L100",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L29",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 13,
+      "id": "II J05",
+      "name": "Gallery mixing/Fountaining",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "The 90544 approach and R58 traces coexist with Floor Eye obstruction.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L30",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 14,
+      "id": "II J06",
+      "name": "Head/Tail → Pocketing",
+      "inheritedState": "Human-appointed / YELLOW",
+      "inheritedReadback": "ZEROETH authorizes the Needle origin. Furnishing contact is appointed through the Wall center from TWO to FIVE by way of SEVEN.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c93c949fded75001fa352d9e0a2df9769c416bc0/docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L31",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 15,
+      "id": "II J07",
+      "name": "RE-Surfacing and Return",
+      "inheritedState": "Native reference / YELLOW",
+      "inheritedReadback": "The held Table/Seat comparison and its exact Return survive. The Human Furnishing Gate remains suspended.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b8d8c72daf37903aac332b01e89d7a7c378115a3/lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L32",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 16,
+      "id": "II J08",
+      "name": "Woven Return and File File",
+      "inheritedState": "Native replay / YELLOW",
+      "inheritedReadback": "The retained inverse and File scope guard remain independent of a new receive event.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/aa906db307f940026a2a75691b648106c361bcc5/docs/engineering/hardening-appliance-hallway/earline-reciprocal-addendum/README.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L33",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 17,
+      "id": "III A",
+      "name": "EIGHT/SIX/FOUR",
+      "inheritedState": "Human-appointed / native reference / YELLOW",
+      "inheritedReadback": "The clockwise circuit generates FOUR. Four signed local entrances share the Crossing and resolve to the same OVER ACROSS office. Grounded FOUR remains a trial.",
+      "relationIds": [
+        "R1-four-crossing"
+      ],
+      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/a0522e967c5dbfa3b11ee54920dd56ba0211b93c/docs/correspondencing/conjoint-four-fours-roundabout-corner-bearinging-constructioning-2026-12-16.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L41",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 18,
+      "id": "III B",
+      "name": "Entrance and Groundward",
+      "inheritedState": "Native origin / YELLOW",
+      "inheritedReadback": "ZEROETH is authenticated. The World axle, Needle reference and Table are distinct datums.",
+      "relationIds": [
+        "R1-four-crossing"
+      ],
+      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/native.json",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L42",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 19,
+      "id": "III C",
+      "name": "ROOMING / Seat / Floor / Door",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "Prepared Seat/Cushion and Groundward reference coexist with the native Pan refusal.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L43",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 20,
+      "id": "III D",
+      "name": "Folder Files",
+      "inheritedState": "Native custody / YELLOW",
+      "inheritedReadback": "The owner-scoped File is authenticated and has its own exact revision/phase.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c93c949fded75001fa352d9e0a2df9769c416bc0/docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L44",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 21,
+      "id": "III E",
+      "name": "Pocketing and terminus",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "Prepared helical stations are available for Regarding. Terminal-to-helical address, finite entry, wheel and Line still refuse.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c6bc613d022ca87ad18d7348df37f437b0991465/docs/engineering/hardening-appliance-hallway/gobbs-operative-oag-workshop/README.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L45",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 22,
+      "id": "III F",
+      "name": "NINTH and central post",
+      "inheritedState": "Native reference / YELLOW",
+      "inheritedReadback": "Signed NINTH, its readable plate and the optical sources retain their own extents.",
+      "relationIds": [
+        "R3-straight-issue-and-road"
+      ],
+      "coverageDisposition": "historical-or-road-context; not a distinct blocker to appointed letter chain",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/native.json",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L46",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 23,
+      "id": "III G",
+      "name": "Regarding / Appointmenting rays",
+      "inheritedState": "Native reference / YELLOW",
+      "inheritedReadback": "Eye, Light and Camera have distinct origins and rays. Camera travels WITH Eye by Human appointment.",
+      "relationIds": [
+        "R5-reciprocal-b-receiving"
+      ],
+      "coverageDisposition": "separate-recipient-owned-dependency",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/native.json",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L47",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 24,
+      "id": "III H",
+      "name": "Traversaling Seat",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "The prepared Needle/Cushion plan separation is 1.310419780 u.",
+      "relationIds": [
+        "R3-straight-issue-and-road"
+      ],
+      "coverageDisposition": "historical-or-road-context; not a distinct blocker to appointed letter chain",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c93c949fded75001fa352d9e0a2df9769c416bc0/docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L48",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 25,
+      "id": "III I",
+      "name": "Cloth PITTONING",
+      "inheritedState": "Conditional / YELLOW",
+      "inheritedReadback": "The prepared Cloth/Collar transport supplies geometry and leaves the support open.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L49",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 26,
+      "id": "III J",
+      "name": "ONE bend and successive RE-STEPs",
+      "inheritedState": "Native receipt / YELLOW",
+      "inheritedReadback": "The retained Head, Tail and PINNING stand. No fitted same-Needle issue accompanies them.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c93c949fded75001fa352d9e0a2df9769c416bc0/docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L50",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 27,
+      "id": "III K",
+      "name": "Heart shape and Donut Helmet",
+      "inheritedState": "Prospective / YELLOW",
+      "inheritedReadback": "The compared Helmet and curved body remain separately furnished.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L51",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 28,
+      "id": "III L",
+      "name": "Telephone / Cup-on-the-String",
+      "inheritedState": "Conditional / YELLOW",
+      "inheritedReadback": "Hook and Cup references are source-addressed. No common loaded Line support is available.",
+      "relationIds": [
+        "R3-straight-issue-and-road"
+      ],
+      "coverageDisposition": "historical-or-road-context; not a distinct blocker to appointed letter chain",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L52",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 29,
+      "id": "III M",
+      "name": "Mouth Cup, SOUNDING and RE-SOUNDING",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "The finite Valve/Collar/Horn still refuses. The held ratio check is distinct from completed Tone.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/verification.json#L100",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L53",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 30,
+      "id": "III N",
+      "name": "Steering column aperture",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "The Quilling Needle and Wheel axes retain their .700 separation.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L54",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 31,
+      "id": "III O",
+      "name": "Exchange Membrane",
+      "inheritedState": "Independent refusal / YELLOW",
+      "inheritedReadback": "The finite Screen intersection is a zero-area line. B's four selected parameters fall before entry.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/verification.json#L100",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L55",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 32,
+      "id": "III P",
+      "name": "Gate duration and closure",
+      "inheritedState": "Native guarded Regarding / YELLOW",
+      "inheritedReadback": "Hailing, independent acceptance and Return have their own guards.",
+      "relationIds": [
+        "R3-straight-issue-and-road"
+      ],
+      "coverageDisposition": "historical-or-road-context; not a distinct blocker to appointed letter chain",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/aa906db307f940026a2a75691b648106c361bcc5/docs/engineering/hardening-appliance-hallway/earline-reciprocal-addendum/README.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L56",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 33,
+      "id": "III Q",
+      "name": "Profile and resource authority",
+      "inheritedState": "Native custody / YELLOW",
+      "inheritedReadback": "Active Profile, scoped Filing and resource election each keep their sources.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/aa906db307f940026a2a75691b648106c361bcc5/docs/engineering/hardening-appliance-hallway/earline-reciprocal-addendum/README.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L57",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 34,
+      "id": "III R",
+      "name": "Mixing Chamber / Wind Bag",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "Ordered R58 and local Wind Bag geometry preserve the zero basin contact.",
+      "relationIds": [
+        "R6-oag-station-event"
+      ],
+      "coverageDisposition": "separate-current-dependency",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L58",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 35,
+      "id": "III S",
+      "name": "Square axle, Valve and Seat Pan",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "Intact Pan refusal and a detached aperture comparison have different support.",
+      "relationIds": [
+        "R1-four-crossing"
+      ],
+      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L59",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 36,
+      "id": "III T",
+      "name": "Inkwell and two Needles",
+      "inheritedState": "Human-appointed / YELLOW",
+      "inheritedReadback": "The straight Furnishing issue stands THROUGHBY the Wall center, TOWARD the Purchasing Surfacing. The fitted contact is empty.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3765fdeebd7f44422224d65dbaa58a8df33331e1/docs/correspondencing/conjoint-wall-throughby-straight-issuing-road-refashioning-addendum-2026-12-16.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L60",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 37,
+      "id": "III U",
+      "name": "Globular section / Cage / LONGHOUSE",
+      "inheritedState": "Conditional / YELLOW",
+      "inheritedReadback": "The native Cage and Staging entrance keep their material custody and adverse Door/Screen controls.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L61",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 38,
+      "id": "III V",
+      "name": "Interim Tail and accounts",
+      "inheritedState": "Native receipt / YELLOW",
+      "inheritedReadback": "The complete retained Tail and marked Road each have their own source and extent.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c93c949fded75001fa352d9e0a2df9769c416bc0/docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L62",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 39,
+      "id": "III W",
+      "name": "Staging and RE-ZIPPERING",
+      "inheritedState": "Native guard / YELLOW",
+      "inheritedReadback": "Pending, elected and accepted are distinct. Premature UN-BUTTONING and reciprocal LOCK substitution refuse.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/verification.json#L100",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L63",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 40,
+      "id": "III X",
+      "name": "Interrupted Groundward source",
+      "inheritedState": "Native guarded read / YELLOW",
+      "inheritedReadback": "The returned Pathway evidence keeps obsolete sources and availability distinct.",
+      "relationIds": [
+        "R5-reciprocal-b-receiving"
+      ],
+      "coverageDisposition": "separate-recipient-owned-dependency",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/aa906db307f940026a2a75691b648106c361bcc5/docs/engineering/hardening-appliance-hallway/earline-reciprocal-addendum/README.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L64",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 41,
+      "id": "III Y",
+      "name": "Harbor and Hailing",
+      "inheritedState": "Native Hailing / YELLOW",
+      "inheritedReadback": "Discovery and accepted addressed Hailing have separate provenance. The native receive remains optional.",
+      "relationIds": [
+        "R5-reciprocal-b-receiving"
+      ],
+      "coverageDisposition": "separate-recipient-owned-dependency",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/aa906db307f940026a2a75691b648106c361bcc5/docs/engineering/hardening-appliance-hallway/earline-reciprocal-addendum/README.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L65",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 42,
+      "id": "III Z",
+      "name": "Conversational ROOMING",
+      "inheritedState": "Conditional / YELLOW",
+      "inheritedReadback": "The named local inquiry and scoped resource authorization remain separate offices.",
+      "relationIds": [
+        "R3-straight-issue-and-road"
+      ],
+      "coverageDisposition": "historical-or-road-context; not a distinct blocker to appointed letter chain",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/aa906db307f940026a2a75691b648106c361bcc5/docs/engineering/hardening-appliance-hallway/earline-reciprocal-addendum/README.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L66",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 43,
+      "id": "X01",
+      "name": "Individual HIP, knee, ankle and operative Footing",
+      "inheritedState": "Conditional / YELLOW",
+      "inheritedReadback": "Both lawful Footings remain differentiated, with the individually loaded hip unresolved.",
+      "relationIds": [
+        "R3-straight-issue-and-road"
+      ],
+      "coverageDisposition": "historical-or-road-context; not a distinct blocker to appointed letter chain",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L74",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 44,
+      "id": "X02",
+      "name": "Four Groundward clamps → Table",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "Two original clamps at r=1.689511764 miss the r=1.5 Table.",
+      "relationIds": [
+        "R1-four-crossing"
+      ],
+      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L75",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 45,
+      "id": "X03",
+      "name": "HERE lip, fold and COB",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "The .733052389 hinge miss stays attached to its own held lip/point comparison.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L76",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 46,
+      "id": "X04",
+      "name": "FOUR HERE / complementary TWO / Needle",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "The Needle finite plane incidence still has the stated in-plane miss.",
+      "relationIds": [
+        "R1-four-crossing"
+      ],
+      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c93c949fded75001fa352d9e0a2df9769c416bc0/docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L77",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 47,
+      "id": "X05",
+      "name": "Lanterning gauges / Pointing and first Footings",
+      "inheritedState": "Conditional / YELLOW",
+      "inheritedReadback": "Lamp/Footing addresses survive; modeled cab and OAG rail are independently sourced.",
+      "relationIds": [
+        "R3-straight-issue-and-road"
+      ],
+      "coverageDisposition": "historical-or-road-context; not a distinct blocker to appointed letter chain",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c6bc613d022ca87ad18d7348df37f437b0991465/docs/engineering/hardening-appliance-hallway/gobbs-operative-oag-workshop/README.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L78",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 48,
+      "id": "X06",
+      "name": "Pinned Wall / Gimbalizing PITON / incoming Valve",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "The published plane and finite Valve controls still disagree in their respective scopes.",
+      "relationIds": [
+        "R1-four-crossing"
+      ],
+      "coverageDisposition": "digital-consumer-implemented; mounted-support-held",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L79",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 49,
+      "id": "X07",
+      "name": "Cup / Collar / Cushion / both LOCKINGS",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "Separate Cup/Collar and locking trials do not establish downstream passage.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance"
+      ],
+      "coverageDisposition": "historical-context-only; no new blocker inferred",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L80",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 50,
+      "id": "X08",
+      "name": "Footing terminal and finite twisted stock",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "The nominal projected margin and the negative terminal twist are separate controls.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L81",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 51,
+      "id": "X09",
+      "name": "ONWARD / UPSTANDING / Bridge / Apron / Wall",
+      "inheritedState": "Conditional / YELLOW",
+      "inheritedReadback": "R58 rise, Apron and staged signed approaches remain available.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L82",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 52,
+      "id": "X10",
+      "name": "Ceiling / Bellows / UNDERSTAGE",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "Bellows and overhead misses remain concrete adverse controls.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L83",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 53,
+      "id": "X11",
+      "name": "Exterior faces / continuing RAIL",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "Nine checked exterior faces produce no native incidence.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L84",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 54,
+      "id": "X12",
+      "name": "Quarter arcs / EIGHT Closure Bow / whole Snail House UN-FOLDING",
+      "inheritedState": "Native reference / YELLOW",
+      "inheritedReadback": "The sampled coil and Cage intervals remain reversible references.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L85",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 55,
+      "id": "X13",
+      "name": ".90 native receiver and ONE comparison",
+      "inheritedState": "Native signed difference / YELLOW",
+      "inheritedReadback": "The .90 receiver and ONE extent retain their .10 difference.",
+      "relationIds": [
+        "R3-straight-issue-and-road"
+      ],
+      "coverageDisposition": "historical-or-road-context; not a distinct blocker to appointed letter chain",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L86",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 56,
+      "id": "X14",
+      "name": "FIFTH, FOUR about actual Tip, folded Face, SECOND YT",
+      "inheritedState": "Human-appointed / YELLOW",
+      "inheritedReadback": "Prepared center meets and shifted control misses. Actual fitted contact remains empty.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c93c949fded75001fa352d9e0a2df9769c416bc0/docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L87",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 57,
+      "id": "X15",
+      "name": "FRAMING closure, SEVENTH sound and next Standing",
+      "inheritedState": "Native guard / YELLOW",
+      "inheritedReadback": "The .2 staged amount and 0 carried remain distinct. No completed SEVENTH Tone is established.",
+      "relationIds": [
+        "R5-reciprocal-b-receiving"
+      ],
+      "coverageDisposition": "separate-recipient-owned-dependency",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/verification.json#L100",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L88",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 58,
+      "id": "X16",
+      "name": "Screen–Door, carried VII and fitted File",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "The Screen–Door miss, carried VII hit and separate Horn refusal retain their sources.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/verification.json#L100",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L89",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 59,
+      "id": "X17",
+      "name": "Both Tables and reciprocal direct-facing",
+      "inheritedState": "Independent refusal / YELLOW",
+      "inheritedReadback": "B's own Table rim is not registered at this occurrence even where signed comparison exists.",
+      "relationIds": [
+        "R5-reciprocal-b-receiving"
+      ],
+      "coverageDisposition": "separate-recipient-owned-dependency",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/verification.json#L100",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L90",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 60,
+      "id": "S01",
+      "name": "NINTH DOWN/OUT → SEVENTH Bar and finite S-E-A-M",
+      "inheritedState": "Native reference / YELLOW",
+      "inheritedReadback": "NINTH at (1.97,3.91,−1), transverse Bar and S-E-A-M are separately signed.",
+      "relationIds": [
+        "R6-oag-station-event"
+      ],
+      "coverageDisposition": "separate-current-dependency",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/b7e6923ac57098aa54a0af341589f026c61d6b08/docs/engineering/hardening-appliance-hallway/bill-cr119/native.json",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L98",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 61,
+      "id": "S02",
+      "name": "Bar → SIDE-SIDE receiving body",
+      "inheritedState": "Conditional / YELLOW",
+      "inheritedReadback": "±.2 prepared/filed and 0 carried remain distinct from actual arrival or closure.",
+      "relationIds": [
+        "R6-oag-station-event"
+      ],
+      "coverageDisposition": "separate-current-dependency",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c93c949fded75001fa352d9e0a2df9769c416bc0/docs/engineering/hardening-appliance-hallway/bill-xx-seventh-road/verification.json",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L99",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 62,
+      "id": "S03",
+      "name": "Terminal COB Tip patch .01",
+      "inheritedState": "Human-appointed / YELLOW",
+      "inheritedReadback": "The Wall-center reference agrees with the THROUGHBY appointment. Surfacing is the terminal TOWARD office.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3765fdeebd7f44422224d65dbaa58a8df33331e1/docs/correspondencing/conjoint-wall-throughby-straight-issuing-road-refashioning-addendum-2026-12-16.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L100",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 63,
+      "id": "S04",
+      "name": "Traversaling subarc .01",
+      "inheritedState": "Conditional / YELLOW",
+      "inheritedReadback": "The straight issuing reference and developed Road across discrete TURNs have distinct sources.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3765fdeebd7f44422224d65dbaa58a8df33331e1/docs/correspondencing/conjoint-wall-throughby-straight-issuing-road-refashioning-addendum-2026-12-16.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L101",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 64,
+      "id": "S05",
+      "name": "SEVENTH → SIXTH / Wall → actual SECOND YT",
+      "inheritedState": "Adverse / YELLOW",
+      "inheritedReadback": "The filed centerline endpoint and both edge misses preserve finite refusal.",
+      "relationIds": [
+        "R2-zeroeth-cage-issuance",
+        "R3-straight-issue-and-road",
+        "R4-authorship-glass-and-toes"
+      ],
+      "coverageDisposition": "covered-by-source-chain; retain distinct issuance-road-authorship-toe scopes",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/3765fdeebd7f44422224d65dbaa58a8df33331e1/docs/correspondencing/conjoint-wall-throughby-straight-issuing-road-refashioning-addendum-2026-12-16.md",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L102",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    },
+    {
+      "ordinal": 65,
+      "id": "S06",
+      "name": "Completed SEVENTH → Tone",
+      "inheritedState": "Native guard / YELLOW",
+      "inheritedReadback": "Both charts return missing actual closure or elected Tone. A displayed preview cannot establish the event.",
+      "relationIds": [
+        "R5-reciprocal-b-receiving"
+      ],
+      "coverageDisposition": "separate-recipient-owned-dependency",
+      "sourceEvidence": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/verification.json#L100",
+      "inheritedSource": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/65239c66a3865268d0bc038d48e0e46a27036996/docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md#L103",
+      "authorityNote": "Coverage only; inherited row, measurement, state and proposal remain unchanged. This mapping does not promote qualification or acceptance."
+    }
+  ]
+}
