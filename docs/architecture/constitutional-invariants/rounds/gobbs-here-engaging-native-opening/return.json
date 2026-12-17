@@ -1,0 +1,264 @@
+{
+  "entry": {
+    "commit": "fac77e37fc42ef64b03aaed7b5b66dddbac0a67a",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-here-engaging-native-opening/entry.json"
+  },
+  "candidate": "bd0e71675485db19d2979340d924456679f833c3",
+  "executable": {
+    "commit": "bd0e71675485db19d2979340d924456679f833c3",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "bd0e71675485db19d2979340d924456679f833c3",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "assets/js/at-rest-conjoint.js",
+    "docs/architecture/constitutional-invariants/rounds/gobbs-here-engaging-native-opening/entry.json",
+    "docs/engineering/hardening-appliance-hallway/entries/gobbs-here-engaging-native-opening.json",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_conjoint.ex",
+    "lib/public_situation_machine_turn_zero/architecture/at_rest_opening.ex",
+    "lib/public_situation_machine_turn_zero/architecture/received_hailing.ex",
+    "lib/public_situation_machine_turn_zero/architecture/responsive_approach.ex",
+    "lib/public_situation_machine_turn_zero/grounding.ex",
+    "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex",
+    "test/browser/gobbs_here_engaging.mjs",
+    "test/browser/gobbs_here_engaging_fixture.exs"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Independent owner origins and exact inverse remained bound to each saved File. Physical PITTONING support remains held."
+    },
+    "CI-021": {
+      "standing": "preserved",
+      "account": "The native NinthPerch reference and authored bearing remain differentiated. Reciprocal Regarding preserved the existing chart transform."
+    },
+    "CI-032": {
+      "standing": "integrated",
+      "account": "The NINTH read carries an ordered separate rail and a signed owner-local empty receiver. Its existing ordered face validator rejects corner exchange."
+    },
+    "CI-040": {
+      "standing": "preserved",
+      "account": "The FIRST Monitor SEAM and provisional Tail landmark are separate from the SECOND Table surfaces. No material PINNING was inferred."
+    },
+    "CI-093": {
+      "standing": "integrated",
+      "account": "The ordinary Groundward read uses the recognized owner, exact Holding, filed descriptor, saved revision and current receiver guard."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "The native inscription and its 25 source-addressed letters stand through the existing Road and inscription producer. Actual material support remains held."
+    },
+    "CI-102": {
+      "standing": "integrated",
+      "account": "Both existing charts re-express the same owner-local course and registered Table. Return restores the original Regarding."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "The saved TWO reconstructs its phase-0 SEVENTH through the existing transfer producer, without an elected variance or carried receiving TURN."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "The reframed Table uses the existing ResponsiveApproach room and pivot. That read does not relocate the body or appoint a support."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "The ordered N18 and M19 retain distinct source addresses. Finite stock, TIP and Needle issuing remain separate from the read."
+    },
+    "CI-142": {
+      "standing": "integrated",
+      "account": "Two independent profiles passed A to B to A, exact Return and reload. Holding, File, current receiver revision and preceding camera were retained."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "The existing Return and Card Motor preserve the signed Line and material Standing. No prospective WEDGING or new TURN was acquired."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "The selected Cloud ran the exact local Phoenix candidate with two independent browser profiles.",
+      "evidence": {
+        "commit": "6b0fc5d1033e9f01942444728e7dd691a0e57e67",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-here-engaging/verification.json"
+      }
+    },
+    "independent": {
+      "result": "unexecuted",
+      "account": "Bill’s detached calculation is a predecessor witness. Independent inspection of this candidate awaits Human delivery."
+    },
+    "local": {
+      "result": "passed",
+      "account": "The fixture and browser checked signed geometry, proper bases, source binding, positive Table depth, exact inverse and Holding ZERO endpoints.",
+      "evidence": {
+        "commit": "6b0fc5d1033e9f01942444728e7dd691a0e57e67",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-here-engaging/verification.json"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Two independently authenticated profiles recovered their own saved TWO/File through A and B without Hailing. The route rendered both signed finite Table rims and the single native Road and then restored the exact local entry. Eight wrong or stale owner, File, Holding, chart, corner or receiver cases refused.",
+      "evidence": {
+        "commit": "6b0fc5d1033e9f01942444728e7dd691a0e57e67",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-here-engaging/verification.json"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "The exact pre-round preflight retained the 145-record Register and protected workflow.",
+      "evidence": {
+        "commit": "fac77e37fc42ef64b03aaed7b5b66dddbac0a67a",
+        "path": "docs/architecture/constitutional-invariants/rounds/gobbs-here-engaging-native-opening/entry.json"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended and release, integration, deployment, physical and consequential advancement remain held.",
+    "R5 actual B material election, carried receipt, UN-BUTTONING and Tone remain separate.",
+    "R6 ordinary shared Road-to-Gauge station transform and arrival remain separate from the held local opening.",
+    "Finite Needle stock, the two original .01 operands, Doll Toe and supported full Footing RE-STEP remain at their previously verified scopes."
+  ],
+  "hallwayReturn": "docs/engineering/hardening-appliance-hallway/returns/gobbs-here-engaging-native-opening.json"
+}
