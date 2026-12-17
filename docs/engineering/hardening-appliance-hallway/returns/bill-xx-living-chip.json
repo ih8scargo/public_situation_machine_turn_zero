@@ -1,0 +1,97 @@
+{
+  "entry": {
+    "commit": "90e47752abfb687522fb04680b9ec2242772eed4",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/bill-xx-living-chip.json"
+  },
+  "candidate": "4755bcd410e8c4656eff32621c1bfae67718adc1",
+  "comparison": {
+    "commit": "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+    "source_sha256": {
+      "assets/js/elementary_opening.js": "1d69a2f98569f94e4ea18525aaf924ca3b6c04a94616d085ba781934ac742046",
+      "assets/js/at-rest-bounded-furnishing.js": "3037ee5b26887ba6bdfd05a9f79f96aeb9437852289bcb4205f8cca530a53cc2",
+      "assets/js/at-rest-aperture.js": "44dc760c1a1c0f56735ea68d1f18e0e61ed44d90c1bf6edd6094654d245800a7",
+      "assets/js/at-rest-sounding.js": "d7ad151baaef1c6da4c671f2e47a104868548b82ed38ab5b131663e6e6d1ade0",
+      "docs/visual-witnesses/cob-alongside/course-contract.json": "fd454a82db6144ad8126b71468ec4a298361f7b62a8d0e2eaf6a5681f2166171",
+      "docs/architecture/inspectioning/one-working-machine/operating-witness.json": "ebb92b789a54ed559dc0f48ce862e8b64e88e629513648efb452b574cda21b27",
+      "priv/gallery/eleventh-roundabout.json": "95420733986392cd2de4ed8b6777cec59b8fe6fcce423b024537b312fa9c3563",
+      "lib/public_situation_machine_turn_zero/grounding.ex": "e56e2eadd4b23b64b8e789e1d5540c22aef63cb3e58cadbd5b01ec06854889aa",
+      "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex": "0e49dee24d1a9da7364f05b7f6e4c103ceef8daf471c3b80a3bee1e9ab4c8c51",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex": "051d1dc528e74a2b797972dacb7951bdfd3da5ca265c46bc3143af4abcfcd14f",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_storybooking.ex": "500e74d78ef2e46f6b4d5ca8db93aeeab6d1de0da61d7ef235133373814d4358",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex": "8eca124d9355ea0986b6cb5af85db6d3497c991547c2553496026d9a8f39937f",
+      "lib/public_situation_machine_turn_zero/architecture/authored_mark_addresses.ex": "2740b19f8c9c1078c0b879003fc9f59c9bf59934c1f5f2911575a6adaeb6e44f",
+      "lib/public_situation_machine_turn_zero/architecture/card_motor.ex": "acf5a2bd619c15a7680321bd4a28dfe28a77e1ea64e8cf94942f35496c2c6f5f",
+      "lib/public_situation_machine_turn_zero/architecture/computatorium.ex": "5b4cf7d93c316c34370924bbc61dd21568bddb9aa492c9ab2be981060ad511c1",
+      "lib/public_situation_machine_turn_zero/architecture/helical_next.ex": "92dc5961c94b08ac9ab951194403aa49a03cd4c8f199abfb039fbc419fbfeaf0",
+      "lib/public_situation_machine_turn_zero/architecture/encompassing_cards.ex": "1a013412561289e7adb3b1edcf23c20bcb68bb5c2e1e582e540846212f22af59",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex": "660a5f393075455977f07f52ba39d89aabdccd99c9df167a1389241e50f1fedd",
+      "lib/public_situation_machine_turn_zero/architecture/conditional_correspondencing.ex": "e961ca0d71770f688733972a4cb96b2edb1f0407726b3d8314b683eef56bd097",
+      "lib/public_situation_machine_turn_zero/architecture/operative_stringing.ex": "3c5415da3237fb2bb99be23908a592a3daa1274218415431d6b4e795315dd8a5",
+      "lib/public_situation_machine_turn_zero/architecture/retained_fifth.ex": "ec3f8d6576bc97f1ec8f85a9eb9df3521004e4fdb0720459dd10048d19bf484b",
+      "lib/public_situation_machine_turn_zero/architecture/rooming_fashion.ex": "5a3f87f81459e570863dc56d4332ad77cce1f834e0f088afcbd1af7a4755bf5e",
+      "lib/public_situation_machine_turn_zero/architecture/needle_mixing_regarding.ex": "84738589a18f36a82ef18f68cf54b7231eddc8b9e487b5a56a80e469f109c3c1",
+      "lib/public_situation_machine_turn_zero/architecture/ribbon_section.ex": "1c5726e1d3e4878b6fa44359f9bf60bb4b035edf0b2934c06a1e51c5ab14acc4",
+      "lib/public_situation_machine_turn_zero/architecture/roundabout_gallery.ex": "0ee920148d4a2f9290f750bb2b95f207e061bb9f2bdf5b71a2578cf8de0fb625",
+      "lib/public_situation_machine_turn_zero/architecture/same_needle_assembly.ex": "4465eef52a87962b7be04ef47b72c78e48d3b59d3e1fc23b2d188a7f19b11877",
+      "lib/public_situation_machine_turn_zero/architecture/sensory_regarding.ex": "3be7c13d2fc3fd84f2a9a801ce6df94123637b4704c25a382d140aa7e1643b2c",
+      "lib/public_situation_machine_turn_zero/architecture/traversal_course.ex": "a449300b022301a5b43e9ba664d51ab397cc3c8ab6b8434d834abf83677c1146",
+      "lib/public_situation_machine_turn_zero/architecture/zeroth_issuing.ex": "b2a2ac73459b0c58b2a9166dbb7cdb2b2761edb9bfc31f0d85544d9c7bdc4a16"
+    },
+    "focused_elixir": {
+      "tests": 14,
+      "failures": 0,
+      "seed": 322632
+    },
+    "focused_javascript": {
+      "tests": 9,
+      "failures": 0
+    },
+    "precommit": {
+      "status": "finished",
+      "seed": 775845,
+      "tests": 681,
+      "failures": 0,
+      "skipped": 1
+    },
+    "new_connected_browser_run": false
+  },
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "The prior Roller references stand, and detached signal Projectioning and lexical reading carry no new mount or material consequence."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "held",
+      "account": "The OAG station binding awaits a common-frame finite section with exact context and provenance. The authenticated Needle still lacks the fitted section."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Gauge signed inverses, native Gallery and Pathway Return conserve present source and election. Detached overlap and connection loss add no receipt or grant."
+    }
+  ],
+  "evidence": {
+    "commit": "b44c611ae9d266e352ef4e62c79997ab8991b472",
+    "path": "docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/verification.json"
+  },
+  "return": "docs/engineering/hardening-appliance-hallway/bill-xx-living-chip/README.md",
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held"
+  ]
+}
