@@ -1,0 +1,235 @@
+{
+  "entry": {
+    "commit": "67692aa3a593c107607991fa27debdca7d89a89b",
+    "path": "docs/architecture/constitutional-invariants/rounds/gobbs-embodied-coming-aboard-receiving/entry.json"
+  },
+  "candidate": "0270313192eee7bf56128bd01ea0dbcf0d37b6f2",
+  "executable": {
+    "commit": "a3bc4364ed7c3c21d4f9019a9bfda6a5b61514cb",
+    "profile": "constitutional-succession"
+  },
+  "register": {
+    "commit": "0270313192eee7bf56128bd01ea0dbcf0d37b6f2",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/gobbs-embodied-coming-aboard-receiving/entry.json",
+    "docs/engineering/hardening-appliance-hallway/gobbs-embodied-coming-aboard/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-031": {
+      "standing": "preserved",
+      "account": "Receive the superseding Embodied Coming Aboard Inscriptioning and native charge after the verified Ray and Archways closeout."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Receive the superseding Embodied Coming Aboard Inscriptioning and native charge after the verified Ray and Archways closeout."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Receive the superseding Embodied Coming Aboard Inscriptioning and native charge after the verified Ray and Archways closeout."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Receive the superseding Embodied Coming Aboard Inscriptioning and native charge after the verified Ray and Archways closeout."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Receive the superseding Embodied Coming Aboard Inscriptioning and native charge after the verified Ray and Archways closeout."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Receive the superseding Embodied Coming Aboard Inscriptioning and native charge after the verified Ray and Archways closeout."
+    },
+    "CI-132": {
+      "standing": "preserved",
+      "account": "Receive the superseding Embodied Coming Aboard Inscriptioning and native charge after the verified Ray and Archways closeout."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Receive the superseding Embodied Coming Aboard Inscriptioning and native charge after the verified Ray and Archways closeout."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "unexecuted",
+      "account": "Documentation-only Receiving Return will be verified at publication."
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Recovered immutable Bill and Earline Returns. Independent replay of this new commissioning is pending.",
+      "evidence": {
+        "commit": "0270313192eee7bf56128bd01ea0dbcf0d37b6f2",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-embodied-coming-aboard/receiving.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "Recovered the clean elected Engineering checkout, actual verified executable, live role thread and exact Human and peer sources.",
+      "evidence": {
+        "commit": "0270313192eee7bf56128bd01ea0dbcf0d37b6f2",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-embodied-coming-aboard/receiving.md"
+      }
+    },
+    "ordinary": {
+      "result": "inapplicable",
+      "account": "Receipt readback did not execute a new candidate."
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Inherited register and preflight verified.",
+      "evidence": {
+        "commit": "0270313192eee7bf56128bd01ea0dbcf0d37b6f2",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-embodied-coming-aboard/receiving.md"
+      }
+    }
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual Tail PINNING, material reconciliation/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Fitted Needle/stock/CAGE, separate Tip/FIFTH/Toe, paired .01, two-Footing actual support and common sacral PITTONING remain held.",
+    "Retain current finite Wall, separate stock and Road/OAG refusals. Both Holding ZEROs, ZERO B occupancy, one COB and signed forward Cross guard with no new material admission remain.",
+    "Public capture, production changes and new anonymous write authority are held. Distinct elections and owner-local custody govern both PUFFINGs, POOFING and every RE-STEP."
+  ]
+}
