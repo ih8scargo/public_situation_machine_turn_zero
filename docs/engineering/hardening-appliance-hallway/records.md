@@ -402,3 +402,5 @@ The supplementary signed measurements recover both workshop Archways, the finite
 ### Bill Green the Twenty-Second · Embodied Coming Aboard
 
 Bill received section SIX of the Human’s successor PRINT after the verified Ray Archways closeout. The existing Coming-Aboard succession and new embodied presentation are the focus of this Forward Engineering round. **AT REST YELLOW.** [Receiving Return](bill-xxii-embodied-coming-aboard/receiving.md) · [Invariants Entry](../../architecture/constitutional-invariants/rounds/bill-xxii-embodied-coming-aboard/entry.json)
+
+The embodied storyboard retains both PUFFINGs, POOFING, each qualified RE-STEP and the first authored edit. Native readback preserves two .5 u HALF offices and the fixed Light adverse. The proposed public mobile path records a conflict between upward exit and the current downward signed material sweep. Mounted Width, Screen and loaded FIVE remain held. [Dimensioned storyboard](bill-xxii-embodied-coming-aboard/README.md) · [Gesture crosswalk](bill-xxii-embodied-coming-aboard/gesture-crosswalk.csv)
