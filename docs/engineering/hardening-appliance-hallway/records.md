@@ -273,4 +273,4 @@ The named origin job runs the range check from the reviewed base. Any appliance 
 
 ## Earline · TEN Motor Cards and THIS ONE COB
 
-[Receiving Return](earline-ten-outreading/receiving.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-ten-outreading/entry.json).
+[Receiving Return](earline-ten-outreading/receiving.md) · [SEVENTH worked Card](earline-ten-outreading/seventh.md) · [Invariants entry](../../architecture/constitutional-invariants/rounds/earline-ten-outreading/entry.json).
