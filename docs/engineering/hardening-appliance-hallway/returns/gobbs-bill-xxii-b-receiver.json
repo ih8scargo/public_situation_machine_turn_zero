@@ -1,0 +1,33 @@
+{
+  "office": "Gobbs · independent B receiver preparation",
+  "entry": {
+    "commit": "56dfb4237278279a465e1eba78d3ae7586002dff",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-bill-xxii-b-receiver.json"
+  },
+  "candidate": "923ce9fc6082f46a37a12a17649b762ad4159ad4",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-47",
+      "disposition": "unresolved",
+      "account": "B now reads its own prepared receiver through the current grant. Actual finite receipt and material election await Human appointment."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "source-review",
+      "result": "passed",
+      "account": "The owner-scoped synthetic ordinary Hailing metadata accepted B's prepared HERE, Bearing, Table geometry and exact revision from the current grant. It reread the same proof, refused a foreign Profile and reproduced the four prepared depths before entry.",
+      "evidence": {
+        "commit": "2c81ca07bbae5cd256ce2af3c95ddd535ca712a4",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-bill-xxii-b-receiver/verification.json"
+      }
+    }
+  ],
+  "holds": [
+    "Finite Needle issuance, stock clipping, the two .01 operands, FIFTH and Doll Toe await their signed occurrence-bound inputs.",
+    "Two-Footing modeled support and ordinary R6 Treadmill-to-OAG arrival require their own evidence.",
+    "R5 actual B TWO election and receipt await Human Discussioning and appointment.",
+    "AT REST YELLOW; physical support, acquisition, integration, deployment, release and Human acceptance remain HELD. Human Furnishing remains suspended."
+  ]
+}
