@@ -12,6 +12,9 @@ December 17, 2026 · Medium Correspondencing MOBS · live discovery index, not i
 
 ## TWO — Current Engineering Offices
 
+**[Conjoint Human appointmenting — Camera UP FROM UPON the NINTH; SEVENTH Ray and Light](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/e7b2d8f7129749c63514a13c1f5830dd63a485e7/docs/engineering/hardening-appliance-hallway/addenda/conjoint-camera-up-from-upon-ninth-seventh-ray-light-2026-12-17.md)** — Human appoints Regarding FROM Perch in Bill's lower-left plate. Material through SEVENTH stands through by way of THIS ONE Ray FOR Regarding TOWARD material OVER ACROSS FROM HERE, by way of THIS ONE Light FOR Projectioning ALONG THROUGH Ray FROM OVER ACROSS THERE TOWARD HERE. Exact NINTH source and reciprocal Regard, owner-local Eye–Camera pose, distinct signed optical/material incidences, Mouthing of Observationing Harbor and Issuing operative registration remain to be qualified. No new geometry/motor, receipt or release; all holds intact. Hand-delivery pending.
+
+
 **[Conjoint Human recovery — Mouthing of THIS ONE Observationing Harbor FROM HERE](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/837915b4aa58143c6eee9f08f5ae441486c38a8c/docs/engineering/hardening-appliance-hallway/addenda/conjoint-observationing-harbor-mouthing-from-here-2026-12-17.md)** — Human identifies existing locality for .436 minimum clearance inquiry. Recover signed finite Mouthing, common seam/upper Monitor, Sail Cloth/RE-SOUNDING Cup, actual YT TOWARD YT Issuing, approaching material and reciprocal Regard. .436 is not an appointed opening dimension; optical and material passages distinct, chord/Road separate. Current Bill, Gobbs and Earline charges continue, Human hand-delivery pending; all holds unchanged.
 
 
