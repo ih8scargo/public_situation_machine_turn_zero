@@ -5,6 +5,7 @@ const vector = xyz => new THREE.Vector3(...xyz)
 const outlined = {closed: true}
 const comparison = {dashed: true}
 const color = {outer: 0x889eb4, six: 0x73b3aa, four: 0xf2cc85, active: 0xffe3a1, blocked: 0xf58f7d}
+const coilingRelations = ["from", "through", "toward"]
 
 function envelope([[x0,y0,z0],[x1,y1,z1]], ink) {
   const volume = new THREE.Box3Helper(new THREE.Box3(vector([x0,y0,z0]), vector([x1,y1,z1])), ink)
@@ -21,6 +22,7 @@ export class RecursiveRegarding {
     this.seatReading = null
     this.seatRefusal = null
     this.side = "A"
+    this.reverseCourse = false
     this.footing = 0
     this.hold = "from"
     this.stations = [0,12,24]
@@ -52,6 +54,7 @@ export class RecursiveRegarding {
       this.seatReading = this.seatRefusal = this.seatPrior = null
     }
     if (action === "side") this.side = this.side === "A" ? "B" : "A"
+    if (action === "framing-course-order") this.reverseCourse = !this.reverseCourse
     if (action === "coiling-footing") this.footing = Number(value)
     if (action === "coiling-source") this.nativeCoil = !this.nativeCoil
     if (action === "successor-pocket") {
@@ -100,7 +103,7 @@ export class RecursiveRegarding {
     if (action === "coiling-shift") {
       const [relation, direction] = value.split(":")
       if (relation === this.hold) return
-      const index = ["from","through","toward"].indexOf(relation)
+      const index = coilingRelations.indexOf(relation)
       const next = this.stations[index] + Number(direction)
       const allowed = next >= 0 && next <= 144 && (index === 0 || next > this.stations[index - 1]) &&
         (index === 2 || next < this.stations[index + 1])
@@ -300,6 +303,7 @@ export class RecursiveRegarding {
       const appointment = coiling.appointments[this.counts[this.footing]]
       return {mode: "framing", section: this.section, source, reference: coiling.source,
         selected: foot.id, selectedIndex: this.footing, footings, hold: this.hold, condition: this.condition,
+        fashionable: this.condition === "unclasped" ? coilingRelations.filter(relation => relation !== this.hold) : [],
         nativeClasped: coiling.native_clasped, extent: coiling.extent, alternative: this.dimension,
         relations: this.stations.map(index => coiling.native[index]),
         objective: coiling.native[this.stations[2]], progress: foot.native,
@@ -344,16 +348,21 @@ export class RecursiveRegarding {
     }
     const corner = this.source.corners[this.corner]
     const receiver = seat.receivers.find(item => item.key === seat.pocket)
+    const ordered = this.reverseCourse ? chronology.slice().reverse() : chronology
+    const pointKey = this.side === "A" ? "point" : "reciprocal_point"
     return {mode: "framing", section: this.section, source, side: this.side, volumes, divisions,
       corner: corner && {location: corner.location, office: corner.office, point: corner[this.side.toLowerCase()]},
-      chronology, seat: this.seat ? seat : null, purchasing, table, gauge,
+      chronology: ordered.map(entry => ({...entry, regard_point: entry[pointKey]})),
+      chronologyOrder: this.reverseCourse ? "reverse" : "forward",
+      infrastructure: this.source.infrastructure,
+      seat: this.seat ? seat : null, purchasing, table, gauge,
       seventh: this.source.seventh[this.side],
       status: this.seat ? this.seatRefusal ?? (this.seatReading
         ? `HERE-HERE · Pocketing ${receiver.ordinal} · signed Seat depth ${receiver.signed_seat_depth.toFixed(3)}. ` +
           `Flat diagonal √2 · finite Seat chord ${seat.seat_chord.toFixed(6)}. ` +
           "The direct Seat-back rays and opaque Monitor refuse mounted transfer."
         : "Seat-back · two WEDGINGS · Regard an elected Pocketing from the held FROM HERE.") :
-        corner ? `${corner.location} · ${corner.office} · ${chronology.length ? "signed TURN stack" : "no acquired TURN in this Holding"}.` :
+        corner ? `${corner.location} · ${corner.office} · ${chronology.length ? "signed TURN history" : "no signed TURN in this Holding"}.` :
           "FOUR Resolutioning · SIX RE-STEPPING · EIGHT enclosure. Table quarter divisions and midplane retain their signed World coordinates."}
   }
 }

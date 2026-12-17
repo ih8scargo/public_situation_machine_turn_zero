@@ -77,6 +77,14 @@ try {
     const before = await standing()
     await architecture()
     const diorama = await read()
+    assert.equal(diorama.infrastructure.piton.mount, null)
+    assert.equal(diorama.infrastructure.fixed_optics.eye.hit.inside, true)
+    assert.equal(diorama.infrastructure.fixed_optics.light.hit.inside, false)
+    assert.equal(diorama.infrastructure.fixed_optics.installed_screen_offset, null)
+    assert.equal(diorama.infrastructure.issuing.fitted_contact, null)
+    assert.equal(diorama.infrastructure.six_return.extent, 6)
+    assert.equal(diorama.infrastructure.six_return.signed_endpoints, null)
+    assert.equal(diorama.infrastructure.groundward_to_ceiling.length, 2)
     assert.equal(diorama.seventh.zero.qualified,true)
     assert.ok(diorama.seventh.remainder.available > 0)
     assert.ok(Math.abs(diorama.seventh.cubical.elevation - 35.264389682754654) < 1e-10)
@@ -85,6 +93,21 @@ try {
     await press("framing-corner","0")
     assert.equal((await read()).corner.office,"TOWARD Folder")
     assert.deepEqual((await read()).chronology,[])
+    for (const [chart, order, action] of [
+      ["A", "forward", null],
+      ["A", "reverse", "framing-course-order"],
+      ["B", "reverse", "side"],
+      ["B", "forward", "framing-course-order"],
+      ["A", "forward", "side"]
+    ]) {
+      if (action) await press(action)
+      const course = await read()
+      assert.equal(course.side, chart)
+      assert.equal(course.chronologyOrder, order)
+      assert.deepEqual(course.chronology, [])
+      assert.deepEqual(course.infrastructure, diorama.infrastructure)
+      assert.deepEqual(await standing(), before)
+    }
     await page.waitForFunction(() => JSON.parse(document.querySelector("#at-rest-aperture")
       .dataset.view).center.join(",") === "4,3.2,-2.5")
     const preparation = {view:await view(), reading:await read()}
@@ -165,7 +188,10 @@ try {
     for (const [index, name] of ["from","through","toward"].entries()) {
       await press("coiling-hold",name)
       const anchored = (await read()).relations
-      for (const direction of ["from","through","toward"].filter(x=>x !== name))
+      const available = ["from","through","toward"].filter(x=>x !== name)
+      assert.deepEqual((await read()).fashionable, available)
+      assert.ok(await button("coiling-shift",name+":1").isDisabled())
+      for (const direction of available)
         await press("coiling-shift",direction+":1")
       const varied = (await read()).relations
       assert.deepEqual(varied[index],anchored[index])
@@ -176,6 +202,7 @@ try {
     assert.equal((await read()).extent.framing,6)
     await press("coiling-reclasp")
     assert.equal((await read()).condition,"prepared-reclasp")
+    assert.deepEqual((await read()).fashionable, [])
     await press("coiling-cancel")
     assert.deepEqual((await read()).footings,coiling.footings)
     assert.deepEqual((await read()).relations,coiling.relations)

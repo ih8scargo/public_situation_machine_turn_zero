@@ -4,11 +4,15 @@ defmodule PublicSituationMachineTurnZero.Grounding.RecursivePocketingTest do
   alias PublicSituationMachineTurnZero.{Grounding, Repo}
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestRecursive,
+    AtRestScene,
     CardMotor,
+    CardRelationings,
     FurnishingSurface,
     InauguralComingAboard,
     ResponsiveApproach,
-    TheatreStanding
+    TheatreStanding,
+    TraversalingPurchase
   }
 
   @moduletag :tmp_dir
@@ -37,6 +41,39 @@ defmodule PublicSituationMachineTurnZero.Grounding.RecursivePocketingTest do
     end)
 
     %{owner: seat()}
+  end
+
+  test "TURN Regarding keeps the native Holding and preserves identity through the reciprocal chart" do
+    holding = "synthetic Holding"
+    [comparison | _] = TraversalingPurchase.comparison_courses()
+    turns = Enum.map(comparison["turns"], &Map.put(&1, "ship", holding))
+    forged = List.last(turns) |> Map.put("ship", "different Holding") |> Map.put("index", 3)
+    course = %{"ship" => holding, "turns" => turns ++ [forged]}
+    cards = Map.put(CardMotor.initial(), "traversaling_purchase", course)
+    sources = Map.new(AtRestScene.read().things, &{&1.id, &1})
+
+    assert AtRestRecursive.read(cards, sources, nil).chronology == []
+    assert AtRestRecursive.read(cards, sources, "different Holding").chronology == []
+
+    reading = AtRestRecursive.read(cards, sources, holding)
+    assert Enum.map(reading.chronology, & &1.turn) == [1, 2]
+    assert Enum.map(reading.chronology, & &1.predecessor) == [0, 1]
+    assert Enum.map(reading.chronology, & &1.source) == Enum.map(turns, & &1["aperture"])
+
+    for entry <- reading.chronology do
+      assert entry.point_office == "projected Footing"
+      assert entry.reciprocal_point == CardRelationings.point(entry.point, "B")
+
+      for {native, inverse} <-
+            Enum.zip(entry.point, CardRelationings.native_point(entry.reciprocal_point, "B")) do
+        assert_in_delta native, inverse, 1.0e-10
+      end
+    end
+
+    assert reading.infrastructure.retained_purchase == nil
+    assert reading.infrastructure.issuing.fitted_contact == nil
+    assert reading.infrastructure.six_return.signed_endpoints == nil
+    assert cards["traversaling_purchase"] == course
   end
 
   test "an interrupted pair stays private, then exact retry furnishes one child at each depth and a sibling",

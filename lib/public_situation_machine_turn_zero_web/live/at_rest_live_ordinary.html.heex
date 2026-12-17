@@ -1689,7 +1689,7 @@
             data-purpose={@gauge_station.purpose}
           >Oscillationing Airiness Gauge</button>
           <button type="button" data-architecture="furnishing-open" data-value="tables">Two full Table Regards</button>
-          <button type="button" data-architecture="side">Reciprocal Regard</button>
+          <button type="button" data-architecture="side" aria-pressed="false">Reciprocal Regard</button>
           <div class="at-rest-theatre-controls" data-architecture-section="furnishing" hidden>
             <div id="at-rest-furnishing-gauge" class="at-rest-theatre-controls" hidden>
               <button type="button" data-architecture="furnishing-gauge" data-value="roof">UP OVER · next roof comparison</button>
@@ -1757,9 +1757,29 @@
               >Regard Pocketing 2</button>
               <button type="button" data-architecture="seat-return">Return to original HERE-HERE</button>
             </div>
-            <ol id="at-rest-framing-history" aria-label="Source TURNs, oldest beneath" hidden>
-            </ol>
+            <div id="at-rest-framing-course" hidden>
+              <button type="button" data-architecture="framing-course-order" aria-pressed="false">
+                Regard source TURNs in reverse
+              </button>
+              <p id="at-rest-framing-course-status" role="status"></p>
+              <ol id="at-rest-framing-history" aria-label="Signed source TURNs"></ol>
+            </div>
             <output id="at-rest-seventh-reading" hidden></output>
+            <details>
+              <summary>JANUSITE · prepared PITTONING Rodding (provisional)</summary>
+              <dl>
+                <dt>PINNING and Barring</dt>
+                <dd id="at-rest-janusite-bar"></dd>
+                <dt>Ray FOR Regarding and succeeding Light</dt>
+                <dd id="at-rest-janusite-optics"></dd>
+                <dt>Head of String, Wall and Sleeving</dt>
+                <dd id="at-rest-janusite-purchase"></dd>
+                <dt>Return ALONG THROUGH SIX</dt>
+                <dd id="at-rest-janusite-return"></dd>
+                <dt>Sounding RE-REFERENCING</dt>
+                <dd id="at-rest-janusite-tone"></dd>
+              </dl>
+            </details>
           </div>
           <div class="at-rest-theatre-controls" data-architecture-section="on-on" hidden>
             <button
@@ -1993,6 +2013,7 @@
               <button type="button" data-architecture="coiling-reclasp">Prepare RE-CLASPING</button>
             </div>
             <button type="button" data-architecture="coiling-cancel">Cancel re-reference</button>
+            <output id="at-rest-coiling-referencing" aria-live="polite"></output>
             <details>
               <summary>Read registered Snail intervals and finite Footing trial</summary>
               <p id="at-rest-coiling-measure"></p>
@@ -2001,7 +2022,7 @@
           </div>
           <div class="at-rest-theatre-controls" data-architecture-section="successor" hidden>
             <fieldset id="at-rest-successor-framings">
-              <legend>Framing FOR Regarding</legend>
+              <legend>Framing FOR Regarding · HERE and NEXT</legend>
               <%= for {key, label} <- [
                 {"floor", "Grounding Flooring FROM HERE"},
                 {"acquiredCeiling", "Acquired Ceiling FROM HERE"},
@@ -2016,6 +2037,10 @@
                 >{label}</button>
               <% end %>
             </fieldset>
+            <p id="at-rest-next-standing" hidden>
+              ALONGSIDE WITH · STANDING FROM HERE OVER ACROSS TOWARD NEXT.
+              The prepared Bearinging stands FOR the subsequent Regarding.
+            </p>
             <div id="at-rest-ceiling-fashioning" class="at-rest-theatre-controls" hidden>
               <.input
                 id="at-rest-ceiling-string"

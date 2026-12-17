@@ -2870,8 +2870,13 @@ class Aperture {
       const output = this.element("coiling-measure")
       if (output.textContent !== text) output.textContent = text
       this.element("coiling-measure-source").href = trial.filing
+      this.element("coiling-referencing").textContent = reading.fashionable.length ?
+        `Prepared RE-REFERENCING · ${reading.hold.toUpperCase()} held · ${reading.fashionable.join(" and ").toUpperCase()} available.` :
+        reading.condition === "prepared-reclasp" ? "Prepared RE-CLASPING · selected stations retained." : ""
     }
     if (reading.mode === "framing") {
+      panel.querySelector('[data-architecture-tools="framing"] > [data-architecture="side"]')
+        .setAttribute("aria-pressed", String(reading.side === "B"))
       this.element("seat-receivers").hidden = !reading.seat || !this.context?.native_iii.receipt
       for (const choice of panel.querySelectorAll('[data-architecture="seat-receiver"]')) {
         const receiver = reading.seat?.receivers[Number(choice.dataset.value)]
@@ -2906,7 +2911,7 @@ class Aperture {
           `PITTONING PIVOTING ON-ON BAR · What-FOR upon What-FOUR · ${appointed.extents.letter_extents}/${appointed.extents.bar_extents} · middle ${appointed.middle.glyph}${appointed.middle.index} at ${formatValue(appointed.pivot)} · ` +
           "ordered Bar-to-Letter measure and PITON mount remain YELLOW."
       }
-      const list = this.element("framing-history")
+      if (reading.infrastructure) this.renderFramingCourse(panel, reading)
       const seventhReading = this.element("seventh-reading")
       const seventh = reading.seventh
       seventhReading.hidden = !seventh
@@ -2921,10 +2926,13 @@ class Aperture {
       for (const choice of panel.querySelectorAll("[data-architecture=successor-office]"))
         choice.setAttribute("aria-pressed", String(choice.dataset.value === reading.electedOffice))
       this.element("ceiling-fashioning").hidden = reading.electedOffice !== "nextApproachingCeiling"
+      this.element("next-standing").hidden = reading.electedOffice !== "nextApproachingCeiling"
       this.element("ceiling-reading").textContent = this.architecture.ceilingRefusal ??
         (reading.prospect ? `Held Stringing · ${reading.prospect.section.road}. Mounted Closure and same-Door entry remain open.` : "")
       for (const control of panel.querySelectorAll("[data-architecture=coiling-shift]"))
         control.disabled = control.dataset.value.startsWith(`${reading.hold}:`)
+      for (const control of panel.querySelectorAll("[data-architecture=coiling-hold]"))
+        control.setAttribute("aria-pressed", String(control.dataset.value === reading.hold))
       const draftInput = this.element("native-string")
       const draft = reading.material
       if (draft && !this.localDraftEdited && draftInput.dataset.readRevision !== draft.draft_revision) {
@@ -2937,12 +2945,6 @@ class Aperture {
       sourceReading.hidden = !source
       sourceReading.textContent = source ? `${source.label} · ${source.revision}` : ""
       panel.querySelector('[data-architecture="stringing-save"]').disabled = !draft?.eligible
-      list.hidden = !reading.corner || !reading.chronology?.length
-      list.replaceChildren(...(reading.chronology ?? []).slice().reverse().map(entry => {
-        const row = document.createElement("li")
-        row.textContent = `TURN ${entry.turn} · ${entry.source ?? "signed source"}`
-        return row
-      }))
     }
     panel.querySelector('[data-architecture="return"]').hidden = false
     panel.querySelector('[data-architecture="profile"]').setAttribute("aria-pressed", String(reading.profile))
@@ -2951,6 +2953,44 @@ class Aperture {
     if (this.element("architecture-status").textContent !== status)
       this.element("architecture-status").textContent = status
     if (redraw) this.invalidate()
+  }
+
+  renderFramingCourse(panel, reading) {
+    const {side, chronology, chronologyOrder, corner, infrastructure} = reading
+    const course = this.element("framing-course")
+    course.hidden = !corner
+    panel.querySelector('[data-architecture="framing-course-order"]')
+      .setAttribute("aria-pressed", String(chronologyOrder === "reverse"))
+    this.element("framing-course-status").textContent = chronology.length ?
+      `Chart ${side} · ${chronologyOrder} Regarding of ${chronology.length} source TURNs.` :
+      `Chart ${side} · ${chronologyOrder} Regarding · no signed TURN in this Holding.`
+    this.element("framing-history").replaceChildren(...chronology.map(entry => {
+      const row = document.createElement("li")
+      row.textContent = `TURN ${entry.turn} · ${entry.source ?? "signed source"} · ${entry.point_office} ${formatValue(entry.regard_point)}`
+      return row
+    }))
+
+    const {bar, piton, prepared_pinning, fixed_optics, issuing, head, retained_purchase, six_return, tone_profile} = infrastructure
+    const face = sight => {
+      if (!sight.hit) return "no plane incidence"
+      return sight.hit.inside ? "finite hit" : "finite miss"
+    }
+    this.element("janusite-bar").textContent =
+      `Prepared PINNING HALF ${formatValue(prepared_pinning.half)}. ` +
+      `Bar ${bar.source} · ${formatValue(bar.endpoints)}. ${piton.source}. ${piton.refusal}`
+    this.element("janusite-optics").textContent =
+      `Fixed Eye · ${face(fixed_optics.eye)}. Fixed Light · ${face(fixed_optics.light)}. ` +
+      "Mounted WIDTH, original installed Screen and succeeding angular readback held."
+    this.element("janusite-purchase").textContent = (retained_purchase ?
+      `${retained_purchase.phase} opening purchase · TURN ${retained_purchase.opening}. ` :
+      head ? `Prepared Head · ${head}. ` : "Head awaits the signed opening. ") +
+      `Prepared Wall comparison · ${issuing.wall}. The installed Back Wall and Sleeve joint remain held.`
+    this.element("janusite-return").textContent =
+      `${six_return.extent} extents through HERE ${formatValue(six_return.center)}. Signed owner-local endpoints held. ` +
+      `Groundward TOWARD Ceiling ${formatValue(infrastructure.groundward_to_ceiling)}.`
+    this.element("janusite-tone").textContent =
+      `${tone_profile.elected ? "Elected" : "Default"} local comparison profile · ${tone_profile.hz} Hz. ` +
+      "The signed SEVENTH comparison and operative RE-SOUNDING have separate elections."
   }
 
   renderClosure(reading) {

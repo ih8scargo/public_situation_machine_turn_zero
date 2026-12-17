@@ -2,7 +2,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
   @moduledoc "Source-bound Diorama and prospective recursive framing in the ordinary Machine."
 
   alias PublicSituationMachineTurnZero.Architecture.{
+    AtRestBodilySection,
     AtRestFootings,
+    AtRestHarbor,
     AtRestOnOn,
     AtRestSeatBack,
     AtRestSuccessor,
@@ -11,9 +13,11 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
     AtRestTableGauge,
     CardRelationings,
     CardThreshold,
+    ClaspedPassage,
     Computatorium,
     NinthPerch,
     ProjectioningManifold,
+    RetainedFifth,
     SeventhReference,
     TraversalingPurchase
   }
@@ -26,6 +30,9 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
     reference = ProjectioningManifold.reliable()
     table = Computatorium.registration().optics
     perch = NinthPerch.read()
+    course = held_course(cards, holding)
+    instrument = AtRestOnOn.instrument(sources)
+    material = AtRestStringing.read(cards, sources, holding)
 
     %{
       source: @revision,
@@ -43,13 +50,14 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
       seventh: SeventhReference.registered_zero(cards),
       gauge: AtRestTableGauge.gauge(),
       corners: corners(reference["here"]["corners"]),
-      chronology: chronology(cards),
+      chronology: chronology(course),
       coiling: AtRestFootings.read(cards),
-      on_on: Map.put(AtRestOnOn.instrument(sources), :station, AtRestOnOn.initial_station(cards)),
+      on_on: Map.put(instrument, :station, AtRestOnOn.initial_station(cards)),
       successor: AtRestSuccessor.read(cards, holding),
-      material: AtRestStringing.read(cards, sources, holding),
+      material: material,
       draft_occasion: FurnishingSurface.ordinary_occasion(cards),
-      seat_back: AtRestSeatBack.read(cards, sources)
+      seat_back: AtRestSeatBack.read(cards, sources),
+      infrastructure: infrastructure(cards, sources, world, instrument, material, course)
     }
   end
 
@@ -77,22 +85,73 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestRecursive do
     end
   end
 
-  defp chronology(cards) do
-    for turn <- get_in(TraversalingPurchase.course(cards), ["turns"]) || [],
+  defp held_course(cards, holding) when is_binary(holding) do
+    case TraversalingPurchase.course(cards) do
+      %{"ship" => ^holding} = course -> course
+      _ -> nil
+    end
+  end
+
+  defp held_course(_, _), do: nil
+
+  defp chronology(course) do
+    for turn <- (course && course["turns"]) || [],
+        turn["ship"] == course["ship"],
         is_integer(turn["index"]),
         point = turn["projectedFooting"] || get_in(turn, ["plane", "center"]),
-        is_list(point) do
+        match?([_, _, _], point) do
       %{
         turn: turn["index"],
         point: point,
+        reciprocal_point: reciprocal(point),
+        point_office: if(turn["projectedFooting"], do: "projected Footing", else: "plane center"),
         revision: turn["revision"] || turn["ordinaryRevision"],
         material: turn["material"],
         predecessor: turn["preceding"],
-        source: turn["pocket"] || turn["source"],
-        acquired: true
+        source: turn["pocket"] || turn["source"] || turn["aperture"]
       }
     end
     |> Enum.sort_by(& &1.turn)
+  end
+
+  defp infrastructure(cards, sources, world, instrument, material, course) do
+    turn = TraversalingPurchase.current(course)
+    wall = AtRestHarbor.issuing_reference(sources, "A")
+
+    retained =
+      if turn && turn["ship"] == course["ship"], do: RetainedFifth.read(cards, turn, "A")
+
+    center = ClaspedPassage.frame(nil)["center"]
+
+    %{
+      fixed_optics: %{
+        eye: Map.take(instrument.eye, [:source, :hit]),
+        light: Map.take(instrument.light, [:source, :hit]),
+        mounted_width: nil,
+        installed_screen_offset: nil
+      },
+      bar: Map.take(instrument.bar, [:id, :source, :endpoints]),
+      piton: instrument.piton,
+      prepared_pinning:
+        AtRestBodilySection.pinning() |> Map.take([:half, :translated, :inverse_residual]),
+      issuing:
+        Map.take(wall, [:source, :wall, :prepared_route, :prepared_through, :fitted_contact]),
+      head: get_in(material, [:section, :head, "source"]),
+      retained_purchase:
+        retained &&
+          %{
+            phase: retained.phase,
+            opening: retained.purchase["opening"],
+            established_at: retained.purchase["establishedAt"]
+          },
+      six_return: %{center: center, extent: 6, signed_endpoints: nil},
+      groundward_to_ceiling: world["fixed"]["post"],
+      tone_profile:
+        cards
+        |> AtRestOnOn.tone_reference()
+        |> Map.take([:hz, :level])
+        |> Map.put(:elected, is_map(cards["sounding_profile"]))
+    }
   end
 
   defp paths(sources, addresses) do
