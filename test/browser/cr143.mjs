@@ -89,8 +89,8 @@ async function check(profile,turn,layout) {
   const sourceLine=line.source_line
   if(turn===0) assert.equal(sourceLine,null)
   else {
-    assert.equal(sourceLine.segmentations.count,10)
-    assert.deepEqual([sourceLine.segmentations.first,sourceLine.segmentations.last],[0,9])
+    assert.equal(sourceLine.segmentationings.count,10)
+    assert.deepEqual([sourceLine.segmentationings.first,sourceLine.segmentationings.last],[0,9])
     assert.equal(sourceLine.turn,turn)
     assert.equal(sourceLine.exact_return.turn,turn)
     assert.equal(sourceLine.exact_return.registration,sourceLine.registration)
@@ -99,6 +99,32 @@ async function check(profile,turn,layout) {
   }
   assert.deepEqual(line.preparation.trials.map(t=>[t.station,t.awake,t.acquired,t.support]),
     [[12,false,false,null],[24,false,false,null]])
+  if (turn === 2) {
+    const conjoint = page.locator("#at-rest-conjoint")
+    await open(conjoint)
+    await page.waitForFunction(() => {
+      const hook = document.querySelector("#at-rest-hook")
+      return window.liveSocket.owner(hook).getHook(hook).appliance.conjointRegard?.token
+    })
+    const loading = await page.evaluate(() => new Promise(resolve => {
+      const hook = document.querySelector("#at-rest-hook")
+      const app = window.liveSocket.owner(hook).getHook(hook).appliance
+      const regard = app.conjointRegard
+      app.sendPreference("at-rest-conjoint", {
+        action:"inscriptioning", token:regard.token, source:app.context.selected.source,
+        revision:app.root.dataset.build
+      }, resolve)
+    }))
+    const nativeLoading = loading.native_loading
+    assert.equal(nativeLoading.standing,"prospective-authenticated-Needle-Loading")
+    assert.equal(nativeLoading.holding,before.receipt.holding)
+    assert.equal(nativeLoading.chart,"A")
+    assert.equal(nativeLoading.receiver_revision,before.receipt.receiver_revision)
+    assert.equal(nativeLoading.registered_extent,null)
+    assert.equal(nativeLoading.issuing,null)
+    assert.equal(nativeLoading.material_transfer,null)
+    assert.equal(nativeLoading.refusal,"registered-Loading-extent-unavailable")
+  }
   const confirmed=line.material.confirmed
   assert.equal(line.material.staged,null)
   if(turn){
@@ -274,8 +300,11 @@ try {
   assert.equal(fixture.turn,2)
   const layouts=[[1280,920,"pointer"],[390,844,"touch"],[844,390,"keyboard"]]
   const resume=process.env.PSM_RESUME==="1"
+  const requestedLayout=process.env.PSM_LAYOUT
+  const selectedLayouts=requestedLayout ? layouts.filter(([, ,name])=>name===requestedLayout) : layouts
+  if(requestedLayout) assert.equal(selectedLayouts.length,1,"Unknown isolated layout")
   const results=resume?[]:[await check(fixture.visitor,0,layouts[0]),await check(fixture.successor,1,layouts[0])]
-  for(const layout of resume?[layouts[2]]:layouts){
+  for(const layout of resume?[layouts[2]]:selectedLayouts){
     console.log(layout[2])
     results.push(await check(fixture.teacher,2,layout))
   }
