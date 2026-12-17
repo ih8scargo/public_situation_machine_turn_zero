@@ -174,6 +174,7 @@ async function witness(name, input, file) {
     await press(chart("return"))
     const room = page.locator("#at-rest-rooming-fashion")
     await open(room)
+    await press(room.locator('[data-rooming-fashion="two"]'))
     await open(room.locator("details").filter({has: page.getByText("Particular Pocketing", {exact: true})}))
     const button = room.locator('[data-rooming-fashion="pending"]')
     await button.and(page.locator(":enabled")).waitFor()

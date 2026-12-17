@@ -83,6 +83,13 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
         road_pose: ordered_pose(origin, tangent),
         road_segment: [from, toward],
         filed_section_comparison: SeamContacts.finite_course(gauge.section, path, "A"),
+        seat_back_comparison: %{
+          stock: gauge.stock,
+          fixed_ray: seat_back_hits(gauge.stock, gauge.section),
+          filed_road:
+            seat_back_hits(gauge.stock, if(reverse, do: [toward, from], else: [from, toward])),
+          station_binding: nil
+        },
         gauge_pose:
           Map.merge(ordered_pose(gauge_from, unit(sub(gauge_toward, gauge_from))), %{
             section: gauge.section,
@@ -115,6 +122,8 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
 
     if displacement != 0 and abs(distance - expected_distance) < @tick_tolerance and
          abs(velocity - expected_velocity) < @tick_tolerance do
+      position = add(scope.road_pose.origin, scale(scope.road_pose.tangent, displacement))
+
       Map.merge(scope, %{
         realized: %{
           previous: drive.distance,
@@ -126,8 +135,10 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
         },
         realized_pose: %{
           scope.road_pose
-          | origin: add(scope.road_pose.origin, scale(scope.road_pose.tangent, displacement))
+          | origin: position
         },
+        realized_seat_back:
+          seat_back_hits(scope.gauge_pose.seat_back, [scope.road_pose.origin, position]),
         station_arrival: nil,
         refusal:
           "The ordinary tick is registered. Its common signed Road-to-Gauge transform is held."
@@ -136,6 +147,30 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestTableGauge do
   end
 
   def treadmill_tick(_, _), do: nil
+
+  defp seat_back_hits(%{bounds: [[left, low, near], [right, high, far]]}, [from, toward]) do
+    direction = sub(toward, from)
+
+    hits =
+      for z <- [near, far] do
+        face = [[left, low, z], [right, low, z], [right, high, z], [left, high, z]]
+        ProjectioningManifold.incidence(face, from, direction)
+      end
+
+    %{
+      from: from,
+      toward: toward,
+      hits: hits,
+      crosses_both:
+        case hits do
+          [%{inside: true, parameter: a}, %{inside: true, parameter: b}] ->
+            min(a, b) >= 0 and max(a, b) <= 1 and abs(a - b) > @tick_tolerance
+
+          _ ->
+            false
+        end
+    }
+  end
 
   defp ordered_pose(origin, tangent) do
     %{up: up, across: across} = Computatorium.axes()
