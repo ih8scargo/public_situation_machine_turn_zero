@@ -1,0 +1,211 @@
+{
+  "executable": "98ee8f95069e78c26d1a7306843df37b7e1e0407",
+  "predecessorSeal": "918f0200a2f69cd660a659e590c62d78b6b8fcdd",
+  "route": "/machine/at-rest",
+  "routeScope": "appointed private loopback test service; production public approach unverified",
+  "nativeArchwayReadback": {
+    "outgoing": {
+      "relation": "OVER ACROSS FROM HERE TOWARD THERE",
+      "inscription": "THIS ONE OTHER BEARINGING ARCHWAY"
+    },
+    "incoming": {
+      "relation": "HERE OVER ACROSS HERE",
+      "inscription": "THIS ONE BEARINGING ARCHWAY"
+    },
+    "receipt_binding_retained": true,
+    "unavailable_without_receipt": true
+  },
+  "ordinaryAperture": [
+    {
+      "layout": "pointer",
+      "anonymousAperture": true,
+      "permissionExplicit": true,
+      "deniedAndLateCanceled": true,
+      "heldFrameCleared": true,
+      "noCameraEvents": true,
+      "sameCOB": true,
+      "preparedHalves": 2,
+      "duplicateTouchRefused": true,
+      "previewReceipt": null
+    },
+    {
+      "layout": "touch",
+      "anonymousAperture": true,
+      "permissionExplicit": true,
+      "deniedAndLateCanceled": true,
+      "heldFrameCleared": true,
+      "noCameraEvents": true,
+      "sameCOB": true,
+      "preparedHalves": 2,
+      "duplicateTouchRefused": true,
+      "previewReceipt": null
+    },
+    {
+      "layout": "keyboard",
+      "anonymousAperture": true,
+      "permissionExplicit": true,
+      "deniedAndLateCanceled": true,
+      "heldFrameCleared": true,
+      "noCameraEvents": true,
+      "sameCOB": true,
+      "preparedHalves": 2,
+      "duplicateTouchRefused": true,
+      "previewReceipt": null
+    }
+  ],
+  "ordinarySuccession": [
+    {
+      "viewport": [
+        1280,
+        920
+      ],
+      "touch": false,
+      "doorInput": "pointer",
+      "nativeHit": "working-seam",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touch": true,
+      "doorInput": "Enter",
+      "nativeHit": "working-seam",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    },
+    {
+      "viewport": [
+        844,
+        390
+      ],
+      "touch": true,
+      "doorInput": "Space",
+      "nativeHit": "working-seam",
+      "sameDocument": true,
+      "oneAperture": true,
+      "oneEditor": true,
+      "canceledSwirl": true,
+      "nativeRegistration": "G17",
+      "gaugeReturn": true,
+      "reciprocalReturn": true,
+      "signedSave": true,
+      "reconnectSameReceipt": true
+    }
+  ],
+  "sharedLesson": {
+    "teacherOffer": {
+      "offeredMarks": [
+        1,
+        39
+      ],
+      "surface": "ordinary NINTH Consoling / Harbor",
+      "receiverOwnChart": "B",
+      "unauthorizedOwnerRefused": true,
+      "sectionRefused": true,
+      "stalePreviewRefused": true,
+      "recipientReturn": true,
+      "withdrawnReplayRefused": true,
+      "forgedReceiptAndEvaluationingRefused": true,
+      "noReceipt": true
+    },
+    "studentPreliminaryProgress": {
+      "offeredMarks": [
+        1,
+        20
+      ],
+      "surface": "ordinary NINTH Consoling / Harbor",
+      "receiverOwnChart": "B",
+      "unauthorizedOwnerRefused": true,
+      "sectionRefused": true,
+      "stalePreviewRefused": true,
+      "recipientReturn": true,
+      "withdrawnReplayRefused": true,
+      "forgedReceiptAndEvaluationingRefused": true,
+      "noReceipt": true
+    },
+    "separateFiles": true,
+    "independentExactReturns": [
+      true,
+      true
+    ],
+    "nativeGuards": {
+      "included_section_refuses_at_saved_turn_zero": true,
+      "receipt_requires_a_registered_section": true,
+      "sender_and_uninvited_owner_refused": true,
+      "out_of_bounds_marks_refused": true,
+      "wrong_response_guard_refused": true,
+      "duplicate_response_refused": true,
+      "recipient_return_then_new_offer": true,
+      "recipient_decline": true,
+      "withdrawal_refused_replay": true,
+      "reselected_occasion_refused_old_grant": true,
+      "independent_progress_requires_b_election": true,
+      "private_contents_excluded": true,
+      "independent_sources_and_receivers_unchanged": true
+    },
+    "materialReceipt": null
+  },
+  "sourceAudit": {
+    "aperture": {
+      "producer": "lib/public_situation_machine_turn_zero_web/router.ex#private_machine_browser",
+      "host": "127.0.0.1",
+      "permission": "native explicit browser election, no audio",
+      "frame": "volatile browser pixels",
+      "captureEvent": null,
+      "observationaryNettingBinding": null
+    },
+    "inaugural": {
+      "producer": "lib/public_situation_machine_turn_zero/architecture/at_rest_native_iii.ex",
+      "preparedHALFs": 2,
+      "actualLoadedNeedle": null,
+      "openingSlice": {
+        "rooming": 1,
+        "pocketing": 1,
+        "phase": "prepared"
+      },
+      "distinctRouteOrder": [
+        "TOUCH",
+        "signed SWIRL",
+        "elected Door",
+        "Pocketing preparation",
+        "Cross LOCK",
+        "Confirmationing",
+        "eligible File/edit"
+      ],
+      "historicalBrowser": "docs/architecture/constitutional-invariants/browser-coming-aboard.mjs"
+    },
+    "understage": {
+      "producer": "assets/js/at-rest-aperture.js · pointer, openUnderstage, understageAction",
+      "existingAction": "long press on a registered Cross or COB; Current Return restores the entering view",
+      "requestedUpwardRestep": "held: existing guarded material sweep is downward from the top of the Monitor with a current Cross LOCK"
+    },
+    "heldLoads": {
+      "finiteRayLightWidth": null,
+      "mountedScreen": null,
+      "hipSacralToFIVE": null,
+      "signedFootingYTSuccession": null,
+      "actualOAG": null,
+      "reciprocalEIGHTH": null,
+      "actualTail": null,
+      "jointConsequence": null,
+      "evaluationingProducer": null
+    }
+  }
+}
