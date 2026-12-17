@@ -1,0 +1,358 @@
+{
+  "entrances": [
+    {
+      "id": "LL",
+      "local": [
+        0,
+        0
+      ],
+      "scope": "signed HERE reference correspondence, no live corner admission",
+      "relation": "XT TOWARD XT",
+      "source_side": "XT",
+      "next_perimeter": "UL",
+      "approach_uv": [
+        2,
+        2
+      ],
+      "chart_a": {
+        "from": [
+          1.0,
+          2.4,
+          -1.0
+        ],
+        "toward": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "vector": [
+          2.0,
+          0.0,
+          -2.0
+        ]
+      },
+      "chart_b": {
+        "from": [
+          4.0,
+          4.02,
+          -2.0
+        ],
+        "toward": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "vector": [
+          2.0,
+          -2.0,
+          0.0
+        ]
+      },
+      "bearing_office": "OVER ACROSS"
+    },
+    {
+      "id": "UL",
+      "local": [
+        0,
+        4
+      ],
+      "scope": "signed HERE reference correspondence, no live corner admission",
+      "relation": "XT TOWARD YT",
+      "source_side": "XT",
+      "next_perimeter": "UR",
+      "approach_uv": [
+        2,
+        -2
+      ],
+      "chart_a": {
+        "from": [
+          1.0,
+          2.4,
+          -5.0
+        ],
+        "toward": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "vector": [
+          2.0,
+          0.0,
+          2.0
+        ]
+      },
+      "chart_b": {
+        "from": [
+          4.0,
+          0.019999999999999574,
+          -2.0
+        ],
+        "toward": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "vector": [
+          2.0,
+          2.0,
+          0.0
+        ]
+      },
+      "bearing_office": "OVER ACROSS"
+    },
+    {
+      "id": "UR",
+      "local": [
+        4,
+        4
+      ],
+      "scope": "signed HERE reference correspondence, no live corner admission",
+      "relation": "YT TOWARD YT",
+      "source_side": "YT",
+      "next_perimeter": "LR",
+      "approach_uv": [
+        -2,
+        -2
+      ],
+      "chart_a": {
+        "from": [
+          5.0,
+          2.4,
+          -5.0
+        ],
+        "toward": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "vector": [
+          -2.0,
+          0.0,
+          2.0
+        ]
+      },
+      "chart_b": {
+        "from": [
+          8.0,
+          0.019999999999999574,
+          -2.0
+        ],
+        "toward": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "vector": [
+          -2.0,
+          2.0,
+          0.0
+        ]
+      },
+      "bearing_office": "OVER ACROSS"
+    },
+    {
+      "id": "LR",
+      "local": [
+        4,
+        0
+      ],
+      "scope": "signed HERE reference correspondence, no live corner admission",
+      "relation": "YT TOWARD XT",
+      "source_side": "YT",
+      "next_perimeter": "LL",
+      "approach_uv": [
+        -2,
+        2
+      ],
+      "chart_a": {
+        "from": [
+          5.0,
+          2.4,
+          -1.0
+        ],
+        "toward": [
+          3.0,
+          2.4,
+          -3.0
+        ],
+        "vector": [
+          -2.0,
+          0.0,
+          -2.0
+        ]
+      },
+      "chart_b": {
+        "from": [
+          8.0,
+          4.02,
+          -2.0
+        ],
+        "toward": [
+          6.0,
+          2.0199999999999996,
+          -2.0
+        ],
+        "vector": [
+          -2.0,
+          -2.0,
+          0.0
+        ]
+      },
+      "bearing_office": "OVER ACROSS"
+    }
+  ],
+  "method": "native R05, reliable HERE, signed chart and originating sweep readbacks; four entrance paths are a detached reference comparison",
+  "reliable_here": {
+    "basis": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "center": [
+      3.0,
+      2.4,
+      -3.0
+    ],
+    "corners": [
+      [
+        1.0,
+        2.4,
+        -1.0
+      ],
+      [
+        5.0,
+        2.4,
+        -1.0
+      ],
+      [
+        5.0,
+        2.4,
+        -5.0
+      ],
+      [
+        1.0,
+        2.4,
+        -5.0
+      ]
+    ],
+    "extent": 4
+  },
+  "chart_b_center": [
+    6.0,
+    2.0199999999999996,
+    -2.0
+  ],
+  "coordinate_bases": {
+    "a": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "b": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0
+      ]
+    ]
+  },
+  "r05_trial": {
+    "length": 8.48528137423857,
+    "a": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        6,
+        0
+      ]
+    ],
+    "b": [
+      [
+        0,
+        6,
+        0
+      ],
+      [
+        6,
+        0,
+        0
+      ]
+    ],
+    "frame": "exploration-six-v1",
+    "center": [
+      3.0,
+      3.0,
+      0.0
+    ]
+  },
+  "local_diagonals": {
+    "a": [
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "b": [
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "chord": 5.656854249492381
+  },
+  "controls": {
+    "reverse_a_is_b": false,
+    "originating_sweep_without_lock": "Recover the current signed Cross LOCK on the originating Face.",
+    "b_word_office_swaps_endpoints": true,
+    "mounted_stock": null,
+    "independent_b_here": null,
+    "incoming_corner_event_native": null,
+    "native_b_election_and_invalid_alias_preserve_state": true
+  }
+}

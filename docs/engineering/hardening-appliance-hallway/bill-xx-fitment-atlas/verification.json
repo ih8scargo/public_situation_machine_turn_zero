@@ -6,6 +6,12 @@
     "historical_CR119_executable": "96eb5dbade46124b034eeecd3903d37177200d1f"
   },
   "checks": {
+    "corner_source": {
+      "application_replayed": "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+      "advancing_application_compared": "2affd5017cde00dec51c31237fcbfdef01523cf5",
+      "native_corner_event": null,
+      "commission": "a0522e967c5dbfa3b11ee54920dd56ba0211b93c"
+    },
     "G08-r2": {
       "uv_independently_reconstructed": [
         [
@@ -42,12 +48,22 @@
       "signed_HALF": -0.5,
       "both_HALF_magnitudes": 0.5
     },
+    "06-r2": {
+      "entrances": 4,
+      "local_chord": 5.656854249492381,
+      "R05_chord": 8.48528137423857,
+      "chart_B_crossing": [
+        6.0,
+        2.0199999999999996,
+        -2.0
+      ]
+    },
     "compiled": {
-      "landscape_pages": 68,
-      "outline_entries": 77,
-      "printed_index_links": 63,
+      "landscape_pages": 69,
+      "outline_entries": 78,
+      "printed_index_links": 64,
       "inherited": 48,
-      "current": 5,
+      "current": 6,
       "joint_dispositions": 65
     },
     "detached_oag_options": [
@@ -76,6 +92,14 @@
     "ee4ba1b28767612f9e452b4a54641fff07f937a3:docs/engineering/hardening-appliance-hallway/bill-xx-roller-workshop/verification.json": "bd6b9479b448b023d90d923c3a5567efed2ded94f288ede9ea9d04751e4f4bf0",
     "b8d8c72daf37903aac332b01e89d7a7c378115a3:docs/visual-witnesses/cob-alongside/course-contract.json": "fd454a82db6144ad8126b71468ec4a298361f7b62a8d0e2eaf6a5681f2166171",
     "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/native.json": "257eabfea1c12935019ddb61838d21d713ad50319272e1fba0474f49db403216",
+    "2affd5017cde00dec51c31237fcbfdef01523cf5:lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex": "aa809fdc9d28773894ed3d0623154d4264b8c7f874debde2d8841dc2ad178bdc",
+    "b8d8c72daf37903aac332b01e89d7a7c378115a3:lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex": "aa809fdc9d28773894ed3d0623154d4264b8c7f874debde2d8841dc2ad178bdc",
+    "2affd5017cde00dec51c31237fcbfdef01523cf5:lib/public_situation_machine_turn_zero/architecture/card_relationings.ex": "439b4d85b9db165617c374b87d57f61fbcd634709a71baa7856d483187094c3d",
+    "b8d8c72daf37903aac332b01e89d7a7c378115a3:lib/public_situation_machine_turn_zero/architecture/card_relationings.ex": "439b4d85b9db165617c374b87d57f61fbcd634709a71baa7856d483187094c3d",
+    "2affd5017cde00dec51c31237fcbfdef01523cf5:lib/public_situation_machine_turn_zero/architecture/bearingings.ex": "34d434c36fb6c82a1b8438d0622540f38fc5cf2d3bcbcabd90aa6348ae391b02",
+    "b8d8c72daf37903aac332b01e89d7a7c378115a3:lib/public_situation_machine_turn_zero/architecture/bearingings.ex": "34d434c36fb6c82a1b8438d0622540f38fc5cf2d3bcbcabd90aa6348ae391b02",
+    "2affd5017cde00dec51c31237fcbfdef01523cf5:lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex": "660a5f393075455977f07f52ba39d89aabdccd99c9df167a1389241e50f1fedd",
+    "b8d8c72daf37903aac332b01e89d7a7c378115a3:lib/public_situation_machine_turn_zero/architecture/at_rest_restep.ex": "660a5f393075455977f07f52ba39d89aabdccd99c9df167a1389241e50f1fedd",
     "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/plate-index.json": "4953bcba00b80470f30723e6dcc08ea5d5d34f26f6819d6eeff031ab55aaa29f",
     "65239c66a3865268d0bc038d48e0e46a27036996:docs/engineering/hardening-appliance-hallway/bill-xx-atlas-assembly/joints.md": "cdf9cd16e82fabfe74529dd5dbf7efd1c124a396b5ce41195177b128e11d4e23",
     "b7e6923ac57098aa54a0af341589f026c61d6b08:docs/engineering/hardening-appliance-hallway/bill-cr119/atlas.pdf": "06034655a09892a12ea1488ac461b5459dd46546d1d8aa874697eb00d2d11d5c",

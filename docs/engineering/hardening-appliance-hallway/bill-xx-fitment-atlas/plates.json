@@ -179,6 +179,43 @@
         ]
       ],
       "missing": "B’s independently elected Table and matched material depth; actual material sweep remains held."
+    },
+    {
+      "id": "06-r2",
+      "title": "FOUR fours through the Projectioning Crossing",
+      "parent": null,
+      "family": "Whole Machine",
+      "stand": "COMMON BEARING APPOINTED · NATIVE REFERENCE FIT · CORNER CONSUMER YELLOW",
+      "frame": "Local UV; reliable HERE World A and its proper B re-expression, in u",
+      "joints": [
+        "III A",
+        "I J04",
+        "II J03"
+      ],
+      "plate_source": "65239c66 · original Plate 06 / Coming Aboard circuit   |   b8d8c72d · reliable HERE and R05",
+      "sources": [
+        [
+          "a0522e967c5dbfa3b11ee54920dd56ba0211b93c",
+          "docs/correspondencing/conjoint-four-fours-roundabout-corner-bearinging-constructioning-2026-12-16.md"
+        ],
+        [
+          "65239c66a3865268d0bc038d48e0e46a27036996",
+          "docs/architecture/inspectioning/machine-atlas/plates/06-quadrangling.svg"
+        ],
+        [
+          "65239c66a3865268d0bc038d48e0e46a27036996",
+          "lib/public_situation_machine_turn_zero_web/components/coming_aboard_panel.ex#L283-L363"
+        ],
+        [
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+          "lib/public_situation_machine_turn_zero/architecture/projectioning_manifold.ex#L22"
+        ],
+        [
+          "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+          "lib/public_situation_machine_turn_zero/architecture/card_relationings.ex#L63-L94"
+        ]
+      ],
+      "missing": "Same-occurrence native corner consumer and its common elected Bearing; installed support and material transfer remain open."
     }
   ],
   "inherited": [

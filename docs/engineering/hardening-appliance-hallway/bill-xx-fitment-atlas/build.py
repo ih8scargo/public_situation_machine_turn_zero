@@ -35,6 +35,8 @@ PEER = "c6bc613d022ca87ad18d7348df37f437b0991465"
 EAR = "aa906db307f940026a2a75691b648106c361bcc5"
 APPOINT = "702bb73ee1be9cdb0b088c8893946a0c7a16b81d"
 ELECTION = "4931c6ae96d573e16a340464c800449c92c714bc"
+CORNERS = "a0522e967c5dbfa3b11ee54920dd56ba0211b93c"
+CORNER_APP = "2affd5017cde00dec51c31237fcbfdef01523cf5"
 ARCH = "lib/public_situation_machine_turn_zero/architecture/"
 LIVING = HALL + "/bill-xx-living-chip"
 CR119 = HALL + "/bill-cr119"
@@ -167,6 +169,17 @@ META = [
          sources=[(OLD, CR119 + "/native.json"), (APP, ARCH + "at_rest_table_gauge.ex"),
                   (APP, ARCH + "at_rest_restep.ex"), (APP, ARCH + "card_motor.ex")],
          missing="B’s independently elected Table and matched material depth; actual material sweep remains held."),
+    dict(id="06-r2", title="FOUR fours through the Projectioning Crossing", parent=None,
+         family="Whole Machine", stand="COMMON BEARING APPOINTED · NATIVE REFERENCE FIT · CORNER CONSUMER YELLOW",
+         frame="Local UV; reliable HERE World A and its proper B re-expression, in u",
+         joints=["III A", "I J04", "II J03"],
+         plate_source="65239c66 · original Plate 06 / Coming Aboard circuit   |   b8d8c72d · reliable HERE and R05",
+         sources=[(CORNERS, "docs/correspondencing/conjoint-four-fours-roundabout-corner-bearinging-constructioning-2026-12-16.md"),
+                  (ASM, "docs/architecture/inspectioning/machine-atlas/plates/06-quadrangling.svg"),
+                  (ASM, "lib/public_situation_machine_turn_zero_web/components/coming_aboard_panel.ex#L283-L363"),
+                  (APP, ARCH + "projectioning_manifold.ex#L22"),
+                  (APP, ARCH + "card_relationings.ex#L63-L94")],
+         missing="Same-occurrence native corner consumer and its common elected Bearing; installed support and material transfer remain open."),
 ]
 
 
@@ -346,6 +359,41 @@ def table_plate(meta, base):
     return f, {"signed_HALF":half["extent"],"both_HALF_magnitudes":.5}
 
 
+def corner_plate(meta, readback):
+    f, axes = sheet(meta, "SIXTEEN · THE LAWFUL QUADRANGLING MENTING   /   Four separate entrances, one appointed OVER ACROSS office")
+    rows = readback["entrances"]
+    for ax, patch, pair, title, x, y in [
+        (axes[0],None,(0,1),"Local FOUR · clockwise","+U (u)","+V (u)"),
+        (axes[1],"chart_a",(0,2),"Reliable HERE · A plan","+X (u)","+Z (u)"),
+        (axes[2],"chart_b",(0,1),"Same reference in B","+Xᴮ (u)","+Yᴮ (u)"),
+    ]:
+        frame(ax,title,x,y)
+        points = [r["local"] if patch is None else r[patch]["from"] for r in rows]
+        center = [2,2] if patch is None else rows[0][patch]["toward"]
+        line(ax,points,pair,SILVER,close=True)
+        for row,p in zip(rows,points):
+            line(ax,[p,center],pair,TEAL if row["id"] in ("LL","UR") else AMBER,
+                 dashed=row["id"] in ("UL","LR"))
+            ax.annotate("", xy=(center[pair[0]],center[pair[1]]),
+                        xytext=(p[pair[0]],p[pair[1]]),
+                        arrowprops={"arrowstyle":"->","color":TEAL if row["id"] in ("LL","UR") else AMBER,"shrinkA":5,"shrinkB":9,"lw":.9})
+            point(ax,p,pair,row["id"]+" "+row["source_side"],INK,(3,5))
+        point(ax,center,pair,"Crossing",TEAL,(6,6))
+        if patch is None:
+            for p,q in zip(points,points[1:]+points[:1]):
+                mid=np.add(p,np.multiply(np.subtract(q,p),.56))
+                prev=np.add(p,np.multiply(np.subtract(q,p),.38))
+                ax.annotate("",xy=mid,xytext=prev,arrowprops={"arrowstyle":"->","color":SILVER,"lw":1.1})
+    f.text(.077,.252,"ON  [FOUR] [FOUR]     /     UPON  [FOUR] [FOUR]     ·     Two FROM HERE, two FOR Regarding OVER ACROSS",fontsize=8.5,color=INK)
+    footer(f,meta,[
+        "Clockwise: LL XT → UL XT → UR YT → LR YT → LL XT. A LL→UR and B UL→LR are distinct XT TOWARD YT.",
+        "Both local chords 4√2 u. Source R05 trial chords 6√2 extents; B is the current-TURN measure. XT TO XT stays separate.",
+        "The four arrows use one reference center, with distinct signed vectors. Native corner election, exact held Return and support require joint evidence.",
+    ])
+    return f, {"entrances":4,"local_chord":readback["local_diagonals"]["chord"],
+               "R05_chord":readback["r05_trial"]["length"],"chart_B_crossing":readback["chart_b_center"]}
+
+
 def render(fig, plate, out, temp):
     name = plate["id"]
     folder = out / "plates"
@@ -444,6 +492,14 @@ def main():
     metadata = META[:3] if args.priority else META
     painters = [(needle,(living,)), (reciprocal,(assembly,harbor)), (oag,(living,roller,fixture)),
                 (common_atlas,(base,living)), (table_plate,(base,))]
+    if not args.priority:
+        native_corners = json.loads((HERE/"corners.json").read_text())
+        painters.append((corner_plate,(native_corners,)))
+        for name in ("projectioning_manifold", "card_relationings", "bearingings", "at_rest_restep"):
+            path = ARCH+name+".ex"
+            assert blob(CORNER_APP,path) == blob(APP,path),path
+        checks["corner_source"] = {"application_replayed":APP,"advancing_application_compared":CORNER_APP,
+                                   "native_corner_event":None,"commission":CORNERS}
     with TemporaryDirectory(dir=out) as directory:
         temp = Path(directory)
         for meta,(painter,inputs) in zip(metadata, painters):
@@ -476,7 +532,7 @@ II J05|Adverse / YELLOW|The 90544 approach and R58 traces coexist with Floor Eye
 II J06|Human-appointed / YELLOW|ZEROETH authorizes the Needle origin. Furnishing contact is appointed through the Wall center from TWO to FIVE by way of SEVEN.|Recover the actual posed mark, Tip patch and separate developed arc at the issuing occurrence.|needle
 II J07|Native reference / YELLOW|The held Table/Seat comparison and its exact Return survive. The Human Furnishing Gate remains suspended.|Measure actual Table receiving support and its permitted sweep in the same datum.|table
 II J08|Native replay / YELLOW|The retained inverse and File scope guard remain independent of a new receive event.|Use one authenticated current/preceding File and prove the finite supported re-entry.|earline
-III A|Native dimensions / YELLOW|EIGHT and SIX have recorded bounds and FOUR/TWO keep their independent offices.|Register mounted oriented FOUR-to-SIX face and measure the actual FOUR/TWO aperture.|world
+III A|Human-appointed / native reference / YELLOW|The clockwise circuit generates FOUR. Four signed local entrances share the Crossing and resolve to the same OVER ACROSS office. Grounded FOUR remains a trial.|Register each original corner and exact directed path to the current native common Bearing and inverse/Return. The mount and occupied support are separate.|corners
 III B|Native origin / YELLOW|ZEROETH is authenticated. The World axle, Needle reference and Table are distinct datums.|Pair the actual Collar throat and its supports to the authorized issuing frame.|world
 III C|Adverse / YELLOW|Prepared Seat/Cushion and Groundward reference coexist with the native Pan refusal.|Recover common fitted throat and support for the current ROOMING, Door and load.|historic
 III D|Native custody / YELLOW|The owner-scoped File is authenticated and has its own exact revision/phase.|Carry its authenticated mark into the fitted issued-section receipt with the same PINNING.|needle
@@ -538,9 +594,10 @@ def joint_matrix():
         "needle": url(BILL, LIVING + "/verification.json"),
         "table": url(APP, ARCH + "at_rest_table_gauge.ex"),
         "world": url(OLD, CR119 + "/native.json"),
+        "corners": url(CORNERS,"docs/correspondencing/conjoint-four-fours-roundabout-corner-bearinging-constructioning-2026-12-16.md"),
     }
     plates = {"historic":"A01-r2","road":"G08-r2","bid":"G05-r2","oag":"E07-r1",
-              "earline":"G05-r2","needle":"G08-r2","table":"F07-r1","world":"A01-r2"}
+              "earline":"G05-r2","needle":"G08-r2","table":"F07-r1","world":"A01-r2","corners":"06-r2"}
     rev = [line.split("|") for line in REVIEWS.splitlines()]
     old = blob(ASM, JOINT + "/joints.md").decode()
     originals = []
@@ -633,7 +690,7 @@ def pdf_contents(path, inherited, options, matrix):
     appendix_start = old_start+len(inherited)
     families = list(dict.fromkeys(row["family"] for row in inherited))
     page("WORKING MACHINE ATLAS","Fitmenting and Human Regarding",
-         "December 16, 2026  ·  48 inherited plates  ·  5 current signed plates  ·  65 joint dispositions")
+         f"December 16, 2026  ·  48 inherited plates  ·  {len(META)} current signed plates  ·  65 joint dispositions")
     y = h-148
     text(48,y,"Current plates",11,True,TEAL)
     for index,m in enumerate(META):
@@ -784,7 +841,7 @@ def finish(out,temp,checks):
         assert len(verified[1].get_links())==len(verified[2].get_links())==24
         assert len(verified)==appendix_start+2+joint_pages
         checks["compiled"]={"landscape_pages":len(verified),"outline_entries":len(contents),
-                            "printed_index_links":len(targets),"inherited":48,"current":5,"joint_dispositions":65}
+                            "printed_index_links":len(targets),"inherited":48,"current":len(META),"joint_dispositions":65}
     checks["detached_oag_options"]=options
 
 
