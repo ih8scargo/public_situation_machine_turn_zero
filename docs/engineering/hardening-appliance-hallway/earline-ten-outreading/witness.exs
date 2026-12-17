@@ -39,6 +39,10 @@ records =
     true = source["returnTo"] == counterpart["id"]
     true = source["standing"] == counterpart["standing"]
 
+    true =
+      source["across"] ==
+        Enum.map(source["paths"], fn path -> Enum.map(path, &CardRelationings.point(&1, "B")) end)
+
     ordered = source["paths"] |> hd()
     [first | _] = ordered
     last = List.last(ordered)
@@ -133,6 +137,18 @@ output = %{
   scope:
     "Deterministic exact native Card Motor; signed local A/B readback; analytical sections; no independently elected private recipient or mounted acquisition",
   basis: CardRelationings.source()["chart"],
+  common_material_scope: %{
+    held: Map.take(retained, ~w(turn material revision authoredHead tailLink pinning)),
+    term_and_synthetic_file:
+      Map.take(retained["stringingCustody"], ~w(term authoredSource pocket turn)),
+    ordered_road:
+      Map.take(retained["road"], ~w(registration developed interval receivingAddress)),
+    source_note:
+      "Synthetic fixture only. The Card source and material File revision are distinct.",
+    opening: retained["fifth"]["purchase"]["opening"],
+    tenth_datum:
+      Map.take(retained["stringingCustody"]["machineDatum"], ~w(office zeroA zeroB sixthSource))
+  },
   account_turn_note:
     "CardMotor.view account turn is the Motor sequence in this read; originating_held_turn names actual material TURN.",
   faces: records

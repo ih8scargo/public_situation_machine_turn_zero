@@ -1,5 +1,6 @@
 {
   "scope": "Deterministic exact native Card Motor; signed local A/B readback; analytical sections; no independently elected private recipient or mounted acquisition",
+  "executable": "840fbe7603c3d441cdea07ab70bf738b9475e1b8",
   "basis": {
     "basis": [
       [
@@ -30,7 +31,73 @@
       -2
     ]
   },
-  "executable": "840fbe7603c3d441cdea07ab70bf738b9475e1b8",
+  "common_material_scope": {
+    "held": {
+      "authoredHead": {
+        "address": 1,
+        "identity": "91e652c38f7e35e5237eda9cced9bf3243787ac88bc190038e8bd9e14e613b10",
+        "material": "card-pretend/10",
+        "revision": "6125b0e94c3d56f5148c249ddcfdecc790e82ece1e67cf7adf1da7c0d8077e5e"
+      },
+      "material": "card-pretend/10",
+      "pinning": [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      "revision": "6125b0e94c3d56f5148c249ddcfdecc790e82ece1e67cf7adf1da7c0d8077e5e",
+      "tailLink": {
+        "current": "250207027744a31ff02a8a70d67a494f16f9408f02e2fe49abe328126552dd91",
+        "prior": "37aff56eb99cb2f24b1fe8c9e43f1dbfee3c28136242b00f79404356354f79d9"
+      },
+      "turn": 2
+    },
+    "term_and_synthetic_file": {
+      "authoredSource": {
+        "descriptor": {
+          "id": "synthetic",
+          "revision": "synthetic-file-revision"
+        },
+        "path": [
+          "garden"
+        ]
+      },
+      "pocket": "rooming:pretend/01/pocketing/02",
+      "term": "6125b0e94c3d56f5148c249ddcfdecc790e82ece1e67cf7adf1da7c0d8077e5e",
+      "turn": 2
+    },
+    "ordered_road": {
+      "developed": 3.592112571238583,
+      "interval": [
+        0,
+        0.44901407140482286
+      ],
+      "receivingAddress": [
+        "rooming:pretend/01/pocketing/02",
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "registration": "43d544d2203efc536570d94ed98a97b3ae949ef776b0ba12265fdb97112ccba1"
+    },
+    "source_note": "Synthetic fixture only. The Card source and material File revision are distinct.",
+    "opening": 1,
+    "tenth_datum": {
+      "office": "TENTH · ONE ZERO · READY-ING-MENTING",
+      "sixthSource": "ClosingFraming.offices/0",
+      "zeroA": [
+        3,
+        0,
+        -2
+      ],
+      "zeroB": [
+        6.0,
+        3.0199999999999996,
+        0.3999999999999999
+      ]
+    }
+  },
   "account_turn_note": "CardMotor.view account turn is the Motor sequence in this read; originating_held_turn names actual material TURN.",
   "faces": [
     {
@@ -58,11 +125,11 @@
         "title": "Originating Needle Purchase"
       },
       "face": "A",
+      "cardinal": 0,
       "subject": {
         "id": "sacral",
         "name": "Sacral PITTONING"
       },
-      "cardinal": 0,
       "signed_account": {
         "accepted": [
           "card",
@@ -233,11 +300,11 @@
         "title": "Groundward ancestry"
       },
       "face": "B",
+      "cardinal": 0,
       "subject": {
         "id": "sacral",
         "name": "Sacral PITTONING"
       },
-      "cardinal": 0,
       "signed_account": {
         "accepted": [
           "card",
@@ -403,11 +470,11 @@
         "title": "Seated locality"
       },
       "face": "A",
+      "cardinal": 1,
       "subject": {
         "id": "seat",
         "name": "Traversaling Craft Seat"
       },
-      "cardinal": 1,
       "signed_account": {
         "accepted": [
           "card",
@@ -576,11 +643,11 @@
         "title": "Seated bearing"
       },
       "face": "B",
+      "cardinal": 1,
       "subject": {
         "id": "seat",
         "name": "Traversaling Craft Seat"
       },
-      "cardinal": 1,
       "signed_account": {
         "accepted": [
           "card",
@@ -746,11 +813,11 @@
         "title": "Opening to the Projectioning Cross"
       },
       "face": "A",
+      "cardinal": 2,
       "subject": {
         "id": "cross",
         "name": "TWO Projectioning Cross"
       },
-      "cardinal": 2,
       "signed_account": {
         "accepted": [
           "card",
@@ -921,11 +988,11 @@
         "title": "Projectioning Cross"
       },
       "face": "B",
+      "cardinal": 2,
       "subject": {
         "id": "cross",
         "name": "TWO Projectioning Cross"
       },
-      "cardinal": 2,
       "signed_account": {
         "accepted": [
           "card",
@@ -1091,11 +1158,11 @@
         "title": "SEAM TOWARD Fashioning"
       },
       "face": "A",
+      "cardinal": 3,
       "subject": {
         "id": "seam",
         "name": "SEAM"
       },
-      "cardinal": 3,
       "signed_account": {
         "accepted": [
           "card",
@@ -1266,11 +1333,11 @@
         "title": "Particular Table readback"
       },
       "face": "B",
+      "cardinal": 3,
       "subject": {
         "id": "seam",
         "name": "SEAM"
       },
-      "cardinal": 3,
       "signed_account": {
         "accepted": [
           "card",
@@ -1436,11 +1503,11 @@
         "title": "Intervening reciprocal Relationing"
       },
       "face": "A",
+      "cardinal": 4,
       "subject": {
         "id": "here-square",
         "name": "HERE Square"
       },
-      "cardinal": 4,
       "signed_account": {
         "accepted": [
           "card",
@@ -1609,11 +1676,11 @@
         "title": "Transverse reference"
       },
       "face": "B",
+      "cardinal": 4,
       "subject": {
         "id": "here-square",
         "name": "HERE Square"
       },
-      "cardinal": 4,
       "signed_account": {
         "accepted": [
           "card",
@@ -1779,11 +1846,11 @@
         "title": "Reciprocal Regarding"
       },
       "face": "A",
+      "cardinal": 5,
       "subject": {
         "id": "five",
         "name": "FIVE reciprocal confirmation"
       },
-      "cardinal": 5,
       "signed_account": {
         "accepted": [
           "card",
@@ -1954,11 +2021,11 @@
         "title": "Return THROUGH FOUR"
       },
       "face": "B",
+      "cardinal": 5,
       "subject": {
         "id": "five",
         "name": "FIVE reciprocal confirmation"
       },
-      "cardinal": 5,
       "signed_account": {
         "accepted": [
           "card",
@@ -2124,11 +2191,11 @@
         "title": "Reliable AT REST"
       },
       "face": "A",
+      "cardinal": 6,
       "subject": {
         "id": "six",
         "name": "Reliable SIX"
       },
-      "cardinal": 6,
       "signed_account": {
         "accepted": [
           "card",
@@ -2297,11 +2364,11 @@
         "title": "Reliable AT REST"
       },
       "face": "B",
+      "cardinal": 6,
       "subject": {
         "id": "six",
         "name": "Reliable SIX"
       },
-      "cardinal": 6,
       "signed_account": {
         "accepted": [
           "card",
@@ -2467,11 +2534,11 @@
         "title": "Particular Deformationing"
       },
       "face": "A",
+      "cardinal": 7,
       "subject": {
         "id": "seven",
         "name": "Particular SEVEN"
       },
-      "cardinal": 7,
       "signed_account": {
         "accepted": [
           "card",
@@ -2640,11 +2707,11 @@
         "title": "SEVEN Projectioning"
       },
       "face": "B",
+      "cardinal": 7,
       "subject": {
         "id": "seven",
         "name": "Particular SEVEN"
       },
-      "cardinal": 7,
       "signed_account": {
         "accepted": [
           "card",
@@ -2810,6 +2877,7 @@
         "title": "Bow String"
       },
       "face": "A",
+      "cardinal": 8,
       "subject": {
         "id": "bow-string",
         "name": "Bow String",
@@ -2818,7 +2886,6 @@
           "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
         }
       },
-      "cardinal": 8,
       "signed_account": {
         "accepted": [
           "card",
@@ -2988,6 +3055,7 @@
         "title": "Bow String inquiry"
       },
       "face": "B",
+      "cardinal": 8,
       "subject": {
         "id": "bow-string",
         "name": "Bow String",
@@ -2996,7 +3064,6 @@
           "revision": "2916b5d2aeb5fe956376867b9f5e847ea8648a12"
         }
       },
-      "cardinal": 8,
       "signed_account": {
         "accepted": [
           "card",
@@ -3163,12 +3230,12 @@
         "title": "NINTH Perch and doorway"
       },
       "face": "A",
+      "cardinal": 9,
       "subject": {
         "id": "ninth-perch",
         "name": "NINTH PERCH",
         "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
       },
-      "cardinal": 9,
       "signed_account": {
         "accepted": [
           "card",
@@ -3339,12 +3406,12 @@
         "title": "Perch and resource inquiry"
       },
       "face": "B",
+      "cardinal": 9,
       "subject": {
         "id": "ninth-perch",
         "name": "NINTH PERCH",
         "source": "NinthPerch.read/0 · Thirty-First issued NINTH · mounting/1"
       },
-      "cardinal": 9,
       "signed_account": {
         "accepted": [
           "card",
