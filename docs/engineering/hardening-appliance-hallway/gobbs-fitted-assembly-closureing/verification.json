@@ -1,0 +1,251 @@
+{
+  "standing": "AT REST YELLOW. Human Furnishing remains suspended.",
+  "served": "33f898dcc1f670cf6d67b1cf9c49b4609e092242",
+  "route": "/machine/at-rest",
+  "profile": "constitutional-succession",
+  "commission": "3e339332cd919148f487660a598d5307dced3648",
+  "governingCR002": "2b0838d36735b1b54c934baa48054f14a15f66e9",
+  "baseline": {
+    "executable": "b1ddd8bf36133f434efd33e2bcafaccda95699ff",
+    "verifiedCloseout": "ca7b09d36ce2686b16d39dd184604a53a332e68e",
+    "receivingSeal": "e33068c49aeaa7927bf94fba374e7dcd40cf7045",
+    "billAssemblyCrosswalk": "7635dae8b5f7cf4775d87eb5089a3b43a4a509fb",
+    "earlineIndependentPredecessor": "8c8d4804ce287995182374b88b0f5165e4585a0a"
+  },
+  "humanFromReadings": [
+    "RE-REFERENCE FROM A LITTLE TOO SNUG",
+    "FEELING ABOUT RIGHT FROM HERE",
+    "RE-REFERENCE FROM A LITTLE TOO LOOSE"
+  ],
+  "nativeMediumReference": [
+    "MEDIUM CASE",
+    "MEDIUM SHOE",
+    "STEADY PLUS STEADY"
+  ],
+  "producer": "lib/public_situation_machine_turn_zero/architecture/at_rest_receiving_course.ex",
+  "mediumSource": "lib/public_situation_machine_turn_zero/architecture/traversaling_purchase.ex",
+  "browser": "test/browser/gobbs_seated_wall_facing.mjs",
+  "hereHere": {
+    "pointer": {
+      "threeHumanFromReadings": true,
+      "independentToward": true,
+      "mediumFromRetainedView": true,
+      "reverseEntryReturn": true,
+      "baselineReturn": true,
+      "nativeFileFramingUnchanged": true,
+      "receiptNil": true,
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "syntheticFile": {
+        "id": "garden-log",
+        "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625"
+      },
+      "hereHereReferenceA": "81d195e8248d5a2d45708a761cffee990999b3dfa29ef3f5dfc3738869204138",
+      "hereHereReferenceB": "81d195e8248d5a2d45708a761cffee990999b3dfa29ef3f5dfc3738869204138",
+      "receivingAddress": [
+        0,
+        0
+      ],
+      "registeredRoad": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+      "offsetForwardA": [
+        2.498361316135508,
+        -0.77,
+        2.0441138041108706
+      ],
+      "offsetReverseA": [
+        -2.498361316135508,
+        0.77,
+        -2.0441138041108706
+      ],
+      "offsetForwardB": [
+        2.498361316135508,
+        2.0441138041108706,
+        0.77
+      ],
+      "offsetReverseB": [
+        -2.498361316135508,
+        -2.0441138041108706,
+        -0.77
+      ]
+    },
+    "touch": {
+      "threeHumanFromReadings": true,
+      "independentToward": true,
+      "mediumFromRetainedView": true,
+      "reverseEntryReturn": true,
+      "baselineReturn": true,
+      "nativeFileFramingUnchanged": true,
+      "receiptNil": true,
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "syntheticFile": {
+        "id": "garden-log",
+        "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625"
+      },
+      "hereHereReferenceA": "ff109452cc1235532953c0458613006da45744138c11439c20185b975bad5945",
+      "hereHereReferenceB": "ff109452cc1235532953c0458613006da45744138c11439c20185b975bad5945",
+      "receivingAddress": [
+        0,
+        0
+      ],
+      "registeredRoad": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+      "offsetForwardA": [
+        2.498361316135508,
+        -0.77,
+        2.0441138041108706
+      ],
+      "offsetReverseA": [
+        -2.498361316135508,
+        0.77,
+        -2.0441138041108706
+      ],
+      "offsetForwardB": [
+        2.498361316135508,
+        2.0441138041108706,
+        0.77
+      ],
+      "offsetReverseB": [
+        -2.498361316135508,
+        -2.0441138041108706,
+        -0.77
+      ]
+    },
+    "keyboard": {
+      "threeHumanFromReadings": true,
+      "independentToward": true,
+      "mediumFromRetainedView": true,
+      "reverseEntryReturn": true,
+      "baselineReturn": true,
+      "nativeFileFramingUnchanged": true,
+      "receiptNil": true,
+      "controls": {
+        "unelected": true,
+        "foreignReference": true,
+        "reversedElection": true,
+        "alteredInvitation": true,
+        "chartInverse": true,
+        "exactReturn": true,
+        "reload": true,
+        "changedPhaseRefused": true,
+        "unarmedCrossRefused": true,
+        "reverseSweepRefused": true,
+        "repeatedReceiptRefused": true,
+        "returnedHailingHasSameOccurrence": true,
+        "distinctSquareLabels": true,
+        "distinctProspectAndFinitePassage": true
+      },
+      "syntheticFile": {
+        "id": "garden-log",
+        "revision": "sha256:3c72dfe051b779ca6e66577c1dc279b5ad6da2315062f0542842d1fc9c7a0625"
+      },
+      "hereHereReferenceA": "014ace16a3a4754c9545d453b730190ba156eda9c25c26a90e7d5748533879f4",
+      "hereHereReferenceB": "014ace16a3a4754c9545d453b730190ba156eda9c25c26a90e7d5748533879f4",
+      "receivingAddress": [
+        0,
+        0
+      ],
+      "registeredRoad": "60399f7f7479365c0b3580193eceb526f63d1c8d72e71fdfd47d810d56361d40",
+      "offsetForwardA": [
+        2.498361316135508,
+        -0.77,
+        2.0441138041108706
+      ],
+      "offsetReverseA": [
+        -2.498361316135508,
+        0.77,
+        -2.0441138041108706
+      ],
+      "offsetForwardB": [
+        2.498361316135508,
+        2.0441138041108706,
+        0.77
+      ],
+      "offsetReverseB": [
+        -2.498361316135508,
+        -2.0441138041108706,
+        -0.77
+      ]
+    }
+  },
+  "ordinaryApproach": {
+    "pointer": {
+      "sameCOB": true,
+      "sameSignedTraceOnReopening": true,
+      "signedRoundaboutReturn": true,
+      "registeredDoor": "ROOMING/01"
+    },
+    "touch": {
+      "sameCOB": true,
+      "sameSignedTraceOnReopening": true,
+      "signedRoundaboutReturn": true,
+      "registeredDoor": "ROOMING/01"
+    },
+    "keyboard": {
+      "sameCOB": true,
+      "sameSignedTraceOnReopening": true,
+      "signedRoundaboutReturn": true,
+      "registeredDoor": "ROOMING/01"
+    }
+  },
+  "privateLesson": {
+    "teacherMarks": 39,
+    "studentMarks": 20,
+    "exactAuthorReturns": [
+      true,
+      true
+    ],
+    "exactRecipientReturns": [
+      true,
+      true
+    ],
+    "nativeChecks": {
+      "included_section_refuses_at_saved_turn_zero": true,
+      "receipt_requires_a_registered_section": true,
+      "sender_and_uninvited_owner_refused": true,
+      "out_of_bounds_marks_refused": true,
+      "wrong_response_guard_refused": true,
+      "duplicate_response_refused": true,
+      "recipient_return_then_new_offer": true,
+      "recipient_decline": true,
+      "withdrawal_refused_replay": true,
+      "reselected_occasion_refused_old_grant": true,
+      "independent_progress_requires_b_election": true,
+      "private_contents_excluded": true,
+      "independent_sources_and_receivers_unchanged": true
+    },
+    "writerSchema": "groundward-steering/2"
+  },
+  "mobileWitness": {
+    "path": "here-here-mobile.png",
+    "sha256": "f5b8675299516cbdc0718c986439f03be4617eed86c3501f801db6322b8c6d39"
+  },
+  "firstHeldOperand": "The ordered finite entry and exit of both appointed lines through the same elected /02 on one File/TERM/TURN, signed to the same mounted Needle, Collar and axle hand in the authorized receiver."
+}
