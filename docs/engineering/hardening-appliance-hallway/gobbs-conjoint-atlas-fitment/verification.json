@@ -1,0 +1,864 @@
+{
+  "candidate": "565d64be2e699bcabfa3d45273df66319c6fe0a4",
+  "exactGaugeBuild": "41aaa6056e8c38e19f3e10237a4a21f93cc99d3a",
+  "exactEarlierRestartBuild": "41aaa6056e8c38e19f3e10237a4a21f93cc99d3a",
+  "verified": {
+    "exactOrdinaryReadAcrossRestart": true,
+    "exactCurrentRestart": true,
+    "exactCurrentOrdinaryDriver": true,
+    "cornerReturn": true,
+    "currentCabBrowser": true,
+    "gaugePointerAndAdverse": true,
+    "finiteMatrix": 48,
+    "archivedSteeringBytes": true
+  },
+  "source": {
+    "fourFours": "a0522e967c5dbfa3b11ee54920dd56ba0211b93c",
+    "wallThroughby": "3765fdeebd7f44422224d65dbaa58a8df33331e1",
+    "billAtlas": "54d9cbbe0df27897b76172fb728bc93ed4f879c1",
+    "predicateBlob": "4fd3f8a539cad1578abf6cda172da6b7a0f72ef2"
+  },
+  "cornerRegarding": {
+    "charts": {
+      "A": {
+        "source": "CardThreshold.source/0 · historical HERE frame",
+        "common": {
+          "target": [
+            3,
+            1.75,
+            -2.0875
+          ],
+          "office": "OVER ACROSS BEARINGING",
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0.5130441023431511,
+              0.8583622481510413
+            ],
+            [
+              0,
+              -0.8583622481510413,
+              0.5130441023431511
+            ]
+          ]
+        },
+        "circuit": [
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            1,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            5,
+            2.7760882046863022,
+            -0.37077550369791723
+          ],
+          [
+            5,
+            0.7239117953136975,
+            -3.8042244963020826
+          ],
+          [
+            1,
+            0.7239117953136975,
+            -3.8042244963020826
+          ]
+        ],
+        "diagonals": {
+          "a": {
+            "from": [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "toward": [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ]
+          },
+          "b": {
+            "from": [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "toward": [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "current_turn": true
+          }
+        },
+        "entries": [
+          {
+            "local": [
+              0,
+              0,
+              0
+            ],
+            "from": [
+              1,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "direction": [
+              2,
+              1.0260882046863025,
+              1.7167244963020827
+            ],
+            "inverse_residual": 0,
+            "corner": "lower-left"
+          },
+          {
+            "local": [
+              0,
+              3.9999999999999987,
+              2.220446049250313e-16
+            ],
+            "from": [
+              1,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "direction": [
+              2,
+              -1.0260882046863022,
+              -1.7167244963020827
+            ],
+            "inverse_residual": 0,
+            "corner": "upper-left"
+          },
+          {
+            "local": [
+              4,
+              3.9999999999999987,
+              2.220446049250313e-16
+            ],
+            "from": [
+              5,
+              2.7760882046863022,
+              -0.37077550369791723
+            ],
+            "direction": [
+              -2,
+              -1.0260882046863022,
+              -1.7167244963020827
+            ],
+            "inverse_residual": 0,
+            "corner": "upper-right"
+          },
+          {
+            "local": [
+              4,
+              0,
+              0
+            ],
+            "from": [
+              5,
+              0.7239117953136975,
+              -3.8042244963020826
+            ],
+            "direction": [
+              -2,
+              1.0260882046863025,
+              1.7167244963020827
+            ],
+            "inverse_residual": 0,
+            "corner": "lower-right"
+          }
+        ],
+        "registrations": [
+          {
+            "level": "ON",
+            "reference": "CardThreshold.source/0 · historical HERE frame",
+            "office": "FROM HERE",
+            "extent": 4,
+            "center": [
+              2,
+              2,
+              0
+            ],
+            "corners": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "CardThreshold.source/0 · historical HERE frame",
+            "office": "FROM HERE",
+            "extent": 4,
+            "center": [
+              2,
+              2,
+              0
+            ],
+            "corners": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "level": "ON",
+            "reference": "CardThreshold.source/0 · historical HERE frame",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "center": [
+              2,
+              2,
+              0
+            ],
+            "corners": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "CardThreshold.source/0 · historical HERE frame",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "center": [
+              2,
+              2,
+              0
+            ],
+            "corners": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "mountedRegistration": null
+      },
+      "B": {
+        "source": "CardThreshold.source/0 · historical HERE frame",
+        "common": {
+          "target": [
+            6,
+            2.9324999999999997,
+            -1.35
+          ],
+          "office": "OVER ACROSS BEARINGING",
+          "basis": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0.8583622481510411,
+              -0.5130441023431511
+            ],
+            [
+              0,
+              0.5130441023431511,
+              0.8583622481510413
+            ]
+          ]
+        },
+        "circuit": [
+          [
+            4,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            4,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            8,
+            4.649224496302082,
+            -2.3760882046863023
+          ],
+          [
+            8,
+            1.215775503697917,
+            -0.3239117953136976
+          ],
+          [
+            4,
+            1.215775503697917,
+            -0.3239117953136976
+          ]
+        ],
+        "diagonals": {
+          "a": {
+            "from": [
+              4,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "toward": [
+              8,
+              4.649224496302082,
+              -2.3760882046863023
+            ]
+          },
+          "b": {
+            "from": [
+              4,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            "toward": [
+              8,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "current_turn": true
+          }
+        },
+        "entries": [
+          {
+            "local": [
+              0,
+              0,
+              0
+            ],
+            "from": [
+              4,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "direction": [
+              2,
+              1.7167244963020827,
+              -1.0260882046863025
+            ],
+            "inverse_residual": 0,
+            "corner": "lower-left"
+          },
+          {
+            "local": [
+              0,
+              3.9999999999999987,
+              2.220446049250313e-16
+            ],
+            "from": [
+              4,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            "direction": [
+              2,
+              -1.7167244963020827,
+              1.0260882046863022
+            ],
+            "inverse_residual": 0,
+            "corner": "upper-left"
+          },
+          {
+            "local": [
+              4,
+              3.9999999999999987,
+              2.220446049250313e-16
+            ],
+            "from": [
+              8,
+              4.649224496302082,
+              -2.3760882046863023
+            ],
+            "direction": [
+              -2,
+              -1.7167244963020827,
+              1.0260882046863022
+            ],
+            "inverse_residual": 0,
+            "corner": "upper-right"
+          },
+          {
+            "local": [
+              4,
+              0,
+              0
+            ],
+            "from": [
+              8,
+              1.215775503697917,
+              -0.3239117953136976
+            ],
+            "direction": [
+              -2,
+              1.7167244963020827,
+              -1.0260882046863025
+            ],
+            "inverse_residual": 0,
+            "corner": "lower-right"
+          }
+        ],
+        "registrations": [
+          {
+            "level": "ON",
+            "reference": "CardThreshold.source/0 · historical HERE frame",
+            "office": "FROM HERE",
+            "extent": 4,
+            "center": [
+              2,
+              2,
+              0
+            ],
+            "corners": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "CardThreshold.source/0 · historical HERE frame",
+            "office": "FROM HERE",
+            "extent": 4,
+            "center": [
+              2,
+              2,
+              0
+            ],
+            "corners": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "level": "ON",
+            "reference": "CardThreshold.source/0 · historical HERE frame",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "center": [
+              2,
+              2,
+              0
+            ],
+            "corners": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                0,
+                0
+              ]
+            ]
+          },
+          {
+            "level": "UPON",
+            "reference": "CardThreshold.source/0 · historical HERE frame",
+            "office": "FOR OVER ACROSS",
+            "extent": 4,
+            "center": [
+              2,
+              2,
+              0
+            ],
+            "corners": [
+              [
+                0,
+                0,
+                0
+              ],
+              [
+                0,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                3.9999999999999987,
+                2.220446049250313e-16
+              ],
+              [
+                4,
+                0,
+                0
+              ]
+            ]
+          }
+        ],
+        "mountedRegistration": null
+      }
+    },
+    "guardRefusals": [
+      "Elect a corner of the current signed Projectioning Crossing.",
+      "Elect a corner of the current signed Projectioning Crossing.",
+      "Elect a corner of the current signed Projectioning Crossing."
+    ]
+  },
+  "furnishingWall": {
+    "source": "R59 · TWO–THREE and FOUR–FIVE · NinthPerch.read/0 negative",
+    "office": "Furnishing · YT TOWARD YT",
+    "chart": "A",
+    "straight_yt_reference": [
+      [
+        5.498361316135508,
+        1.63,
+        -0.9558861958891294
+      ],
+      [
+        5.498361316135508,
+        7.63,
+        -0.9558861958891294
+      ]
+    ],
+    "center": {
+      "signed": -0.4999999999999996,
+      "parameter": 0.9999999999999999,
+      "point": [
+        6.870501862768376,
+        3.3975291839975585,
+        -1.7098327124105415
+      ],
+      "inside": true,
+      "uv": [
+        0.4999999999999999,
+        0.5000000000000001
+      ]
+    },
+    "inverse_residual": 1.7798229048217483e-15,
+    "wall": "RE-STEP-Wall-FOUR",
+    "boundary": [
+      [
+        6.476769765490615,
+        3.370450118730856,
+        -0.4915381011618758
+      ],
+      [
+        7.264233960046137,
+        2.2454621665520538,
+        -1.3126971903434832
+      ],
+      [
+        7.264233960046137,
+        3.424608249264261,
+        -2.928127323659207
+      ],
+      [
+        6.476769765490615,
+        4.549596201443063,
+        -2.1069682344775993
+      ]
+    ],
+    "appointment": "THROUGH THE CENTER of the RE-STEPPING WALL FROM HERE · TWO to FIVE BY WAY OF SEVEN",
+    "finite_passage": {
+      "departure": null,
+      "entrance": null,
+      "terminal_purchase": null,
+      "through_section": null
+    },
+    "fitted_contact": null,
+    "prepared_basis": [
+      [
+        0.49216512159720144,
+        -0.7031174701117515,
+        -0.5132244307385047
+      ],
+      [
+        0,
+        0.5895730413561036,
+        -0.8077150666578619
+      ],
+      [
+        0.8705018627683756,
+        0.39752918399755843,
+        0.29016728758945864
+      ]
+    ],
+    "prepared_route": [
+      [
+        6,
+        3,
+        -2
+      ],
+      [
+        6.870501862768376,
+        3.3975291839975585,
+        -1.7098327124105415
+      ],
+      [
+        7.305752794152563,
+        3.5962937759963376,
+        -1.564749068615812
+      ]
+    ],
+    "prepared_through": {
+      "from": [
+        6,
+        3,
+        -2
+      ],
+      "toward": [
+        7.305752794152563,
+        3.5962937759963376,
+        -1.564749068615812
+      ],
+      "wall": {
+        "signed": 1.4999999999999998,
+        "parameter": 0.6666666666666671,
+        "point": [
+          6.870501862768376,
+          3.3975291839975585,
+          -1.7098327124105412
+        ],
+        "inside": true,
+        "uv": [
+          0.4999999999999999,
+          0.49999999999999994
+        ]
+      }
+    },
+    "shifted": {
+      "signed": -0.4999999999999996,
+      "parameter": 0.9999999999999999,
+      "point": [
+        7.313450472205857,
+        2.764723460896982,
+        -2.171734700075196
+      ],
+      "inside": false,
+      "uv": [
+        1.0625000000000002,
+        0.5
+      ]
+    },
+    "wall_office": "THROUGHBY · along through toward Purchasing Surfacing"
+  },
+  "finite": {
+    "road": {
+      "stage": null,
+      "bar": 1.319541335667773,
+      "seam": 0.7288415665516396,
+      "opening": [
+        {
+          "signed": 0.40029172580530936,
+          "segment": 4,
+          "parameter": 1,
+          "extent": "segment endpoint",
+          "point": [
+            5.498361316135508,
+            1.63,
+            -0.9558861958891294
+          ],
+          "inside": true,
+          "uv": [
+            0.5,
+            0.5
+          ]
+        }
+      ]
+    },
+    "ribbonEdges": [
+      {
+        "bar": 2.266380176135457,
+        "seam": 2.266380176135457,
+        "opening": []
+      },
+      {
+        "bar": 2.3878793488088634,
+        "seam": 2.3878793488088634,
+        "opening": []
+      }
+    ],
+    "issued": {
+      "tip_patch": null,
+      "traversaling_subarc": null,
+      "material_four": null,
+      "second_yt": null,
+      "folded_face": null
+    },
+    "bill": {
+      "A": {
+        "tone": "missing_completed_closure_or_elected_tone",
+        "passage": "missing_issuing_source"
+      },
+      "B": {
+        "tone": "missing_completed_closure_or_elected_tone",
+        "passage": "missing_issuing_source"
+      }
+    },
+    "staged": [
+      {
+        "station": -1,
+        "staged": 0.2,
+        "carried": 0,
+        "prospective_miss": 0.5408520834988451
+      },
+      {
+        "station": 1,
+        "staged": 0.2,
+        "carried": 0,
+        "prospective_miss": 1.0202264986648442
+      }
+    ]
+  },
+  "cab": {
+    "forward": true,
+    "reverse": true,
+    "scrubRefused": true,
+    "restoredCabAndFocus": true,
+    "replayAfterReload": true,
+    "replay": "Replay · EIGHT · reverse · Gear B · bump 0.001 u at 2.90 Hz"
+  },
+  "ordinaryGauge": {
+    "binding": null,
+    "case": [
+      "admitted",
+      "This Furnishing refers to an earlier Standing.",
+      "This Furnishing refers to an earlier Standing.",
+      "This Furnishing refers to an earlier Standing.",
+      "Elect the registered Gauge station and Thing in the current signed Holding.",
+      "Elect the registered Gauge station and Thing in the current signed Holding."
+    ],
+    "exactReturn": true
+  },
+  "independentB": {
+    "materialDepth": "held",
+    "tableElection": "held",
+    "nativeHoldAndRefusal": "17 related focused cases passed"
+  },
+  "suites": {
+    "fullExUnit": {
+      "status": "running"
+    },
+    "javascript": 305,
+    "javascriptFailed": 0,
+    "archiveCompatibility": 15
+  },
+  "earlierFailures": [
+    "The earlier review branch modified the pinned elementary_opening.js source. Exact source restored.",
+    "The first alternative modified the pinned app.js entry. Exact source restored and the present cab attaches through a LiveView hook.",
+    "One ordinary browser attempt timed out at authentication. Later focused ordinary replays exercised the guarded source and exact Return."
+  ]
+}
