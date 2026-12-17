@@ -1,0 +1,52 @@
+{
+  "entry": {
+    "commit": "34c92d47a508aec04fd21c0cac4005ef627c56fb",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/bill-xx-four-corners.json"
+  },
+  "candidate": "4755bcd410e8c4656eff32621c1bfae67718adc1",
+  "comparison": {
+    "commit": "b8d8c72daf37903aac332b01e89d7a7c378115a3",
+    "kind": "read-only inherited native evidence and independent calculations",
+    "peer_candidate": "c6bc613d022ca87ad18d7348df37f437b0991465",
+    "historical_CR119_executable": "96eb5dbade46124b034eeecd3903d37177200d1f"
+  },
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Revised Plate 06 gives signed native reference coordinates for all four corner entrances and the common Crossing."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "held",
+      "account": "The Needle Wall center is appointed. The fitted issued face remains open, as do the independent B Table and same-Holding OAG station correspondence."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "The 65 joint reviews carry their prior source, existing refusal and next required operand. A/B chart agreement does not confer election or custody."
+    }
+  ],
+  "evidence": {
+    "commit": "1a04fa40d4e6e803fff1be2810cfe5f262326deb",
+    "path": "docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/verification.json"
+  },
+  "return": "docs/engineering/hardening-appliance-hallway/bill-xx-fitment-atlas/corners.md",
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Closed-phase miss and Pan refusal",
+    "Separate Human identity, election and actual acquisition",
+    "Public contribution, integration, release and deployment",
+    "Bug/Bell/SOUNDING, public transmission and consequential advancement outside existing isolated authority",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held"
+  ]
+}
