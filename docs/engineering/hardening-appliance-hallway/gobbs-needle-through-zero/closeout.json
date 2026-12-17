@@ -1,0 +1,49 @@
+{
+  "standing": "AT REST YELLOW. Human Furnishing remains suspended.",
+  "exactExecutable": "b1ddd8bf36133f434efd33e2bcafaccda95699ff",
+  "nativeSeal": "36bd931b6ddefc7f15471dbb35956d241e398b50",
+  "verificationEntry": "3c1291c68590bdaac660c3f57b23419a96c5399f",
+  "scope": "https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/36bd931b6ddefc7f15471dbb35956d241e398b50/docs/engineering/hardening-appliance-hallway/gobbs-needle-through-zero/return.md",
+  "mix": {
+    "tests": 693,
+    "failures": 0,
+    "skipped": 1,
+    "logSha256": "80e1fe5c973c6149f7a03905c73630c1f4420bc063487b40dd74797a25a748d2"
+  },
+  "suiteExecution": "The dedicated test database was migrated in MIX_ENV=test. Two historical Workshop cases reached the default timeout while several Chromium runs overlapped. The fresh full Mix replay used a 180-second per-test allowance.",
+  "mandatoryHostedNative": {
+    "nativeSeal": "36bd931b6ddefc7f15471dbb35956d241e398b50",
+    "workflowRun": 50179001135,
+    "jobId": 154746633494,
+    "jobName": "Mandatory Engineering Invariants readback",
+    "jobUrl": "https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/50179001135/job/154746633494",
+    "conclusion": "success"
+  },
+  "freshInheritedPostflight": {
+    "through": "Eighteenth conformity",
+    "result": "passed",
+    "logSha256": "ef417b70c65a0bce150f1efc206093c7d3787f0af85c54e9b1c64ff7005296a9"
+  },
+  "exactApplicationPathsCompared": [
+    "lib",
+    "assets",
+    "priv",
+    "config",
+    "scripts",
+    "test",
+    "mix.exs",
+    "mix.lock"
+  ],
+  "peerSources": {
+    "BillPlates07and08": "7635dae8b5f7cf4775d87eb5089a3b43a4a509fb",
+    "EarlineExactPredecessorReplay": "8c8d4804ce287995182374b88b0f5165e4585a0a",
+    "scope": "Bill verified the Assembly Atlas extension and Earline independently replayed 841d310b. The connected replay of this successor is Gobbs’s witness."
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing remains suspended.",
+    "Mounted conjoint Ray/Light WIDTH, the original installed Screen, physical XT fold and common finite PINNING opening, actual axle hand and FT/TF, functional HALF/WEDGE with correct signed face/interface/Stitch and fitted disk through ZERO.",
+    "Same-owner loaded sacral through FIVE, Back Wall and Sleeve, installed support, paired .01 and separate Tip/FIVE/Toe.",
+    "Actual Footings, signed YT/OAG, Road-to-Gauge, reciprocal EIGHTH, actual Tail PINNING, qualified Lanterning release and existing authorized output, material reconciliation, receipt and operative Tone.",
+    "Occupancy, consequential advancement, public capture/persistence, integration, deployment, release and Human acceptance."
+  ]
+}
