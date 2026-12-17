@@ -1,0 +1,349 @@
+{
+  "entry": {
+    "commit": "1b8d717e6af988c8f87223ea3fed4258abd6a637",
+    "path": "docs/architecture/constitutional-invariants/rounds/earline-green-joints/entry.json"
+  },
+  "candidate": "909b115e92d25a3d350eec562a1835adbb04c7d7",
+  "changedPaths": [
+    "docs/architecture/constitutional-invariants/rounds/earline-green-joints/entry.json",
+    "docs/engineering/hardening-appliance-hallway/earline-green-joints/README.md",
+    "docs/engineering/hardening-appliance-hallway/earline-green-joints/receiving.md",
+    "docs/engineering/hardening-appliance-hallway/records.md"
+  ],
+  "executable": {
+    "commit": "aebaae2f9ba0c22fa3ec805c22c32bfd0a56c9fd",
+    "profile": "Read-only independent peer review with isolated native fixture replay of the separately pinned Gobbs 87f79cea candidate when available"
+  },
+  "register": {
+    "commit": "909b115e92d25a3d350eec562a1835adbb04c7d7",
+    "blob": "fdd906f1a20ed1e527e398b93149864167841756",
+    "revision": "constitutional-invariants/2026-12-12.1"
+  },
+  "dependencyClosure": [
+    "CI-001",
+    "CI-002",
+    "CI-003",
+    "CI-004",
+    "CI-005",
+    "CI-006",
+    "CI-007",
+    "CI-008",
+    "CI-009",
+    "CI-010",
+    "CI-011",
+    "CI-012",
+    "CI-013",
+    "CI-014",
+    "CI-015",
+    "CI-016",
+    "CI-017",
+    "CI-018",
+    "CI-019",
+    "CI-020",
+    "CI-021",
+    "CI-022",
+    "CI-023",
+    "CI-024",
+    "CI-025",
+    "CI-026",
+    "CI-027",
+    "CI-028",
+    "CI-029",
+    "CI-030",
+    "CI-031",
+    "CI-032",
+    "CI-033",
+    "CI-034",
+    "CI-035",
+    "CI-036",
+    "CI-037",
+    "CI-038",
+    "CI-039",
+    "CI-040",
+    "CI-041",
+    "CI-042",
+    "CI-043",
+    "CI-044",
+    "CI-045",
+    "CI-046",
+    "CI-047",
+    "CI-048",
+    "CI-049",
+    "CI-050",
+    "CI-051",
+    "CI-052",
+    "CI-053",
+    "CI-054",
+    "CI-055",
+    "CI-056",
+    "CI-057",
+    "CI-058",
+    "CI-059",
+    "CI-060",
+    "CI-061",
+    "CI-062",
+    "CI-063",
+    "CI-064",
+    "CI-065",
+    "CI-066",
+    "CI-067",
+    "CI-068",
+    "CI-069",
+    "CI-070",
+    "CI-071",
+    "CI-072",
+    "CI-073",
+    "CI-074",
+    "CI-075",
+    "CI-076",
+    "CI-077",
+    "CI-078",
+    "CI-079",
+    "CI-080",
+    "CI-081",
+    "CI-082",
+    "CI-083",
+    "CI-084",
+    "CI-085",
+    "CI-086",
+    "CI-087",
+    "CI-088",
+    "CI-089",
+    "CI-090",
+    "CI-091",
+    "CI-092",
+    "CI-093",
+    "CI-094",
+    "CI-095",
+    "CI-096",
+    "CI-097",
+    "CI-098",
+    "CI-099",
+    "CI-100",
+    "CI-101",
+    "CI-102",
+    "CI-103",
+    "CI-104",
+    "CI-105",
+    "CI-106",
+    "CI-107",
+    "CI-108",
+    "CI-109",
+    "CI-110",
+    "CI-111",
+    "CI-112",
+    "CI-113",
+    "CI-117",
+    "CI-118",
+    "CI-119",
+    "CI-120",
+    "CI-123",
+    "CI-125",
+    "CI-126",
+    "CI-127",
+    "CI-129",
+    "CI-130",
+    "CI-131",
+    "CI-132",
+    "CI-133",
+    "CI-134",
+    "CI-135",
+    "CI-136",
+    "CI-137",
+    "CI-138",
+    "CI-139",
+    "CI-140",
+    "CI-141",
+    "CI-142",
+    "CI-143",
+    "CI-144",
+    "CI-145"
+  ],
+  "dispositions": {
+    "CI-005": {
+      "standing": "preserved",
+      "account": "Retain the adopted origin, Pointer, PINNING and separate Holding ZEROs. The newly appointed conjoint Head/Tail relationship requires a stock-independent signed receiver witness."
+    },
+    "CI-006": {
+      "standing": "preserved",
+      "account": "Retain the adopted origin, Pointer, PINNING and separate Holding ZEROs. The newly appointed conjoint Head/Tail relationship requires a stock-independent signed receiver witness."
+    },
+    "CI-007": {
+      "standing": "preserved",
+      "account": "Retain the adopted origin, Pointer, PINNING and separate Holding ZEROs. The newly appointed conjoint Head/Tail relationship requires a stock-independent signed receiver witness."
+    },
+    "CI-011": {
+      "standing": "preserved",
+      "account": "Retain the adopted origin, Pointer, PINNING and separate Holding ZEROs. The newly appointed conjoint Head/Tail relationship requires a stock-independent signed receiver witness."
+    },
+    "CI-013": {
+      "standing": "preserved",
+      "account": "Retain the adopted origin, Pointer, PINNING and separate Holding ZEROs. The newly appointed conjoint Head/Tail relationship requires a stock-independent signed receiver witness."
+    },
+    "CI-014": {
+      "standing": "preserved",
+      "account": "Retain the adopted origin, Pointer, PINNING and separate Holding ZEROs. The newly appointed conjoint Head/Tail relationship requires a stock-independent signed receiver witness."
+    },
+    "CI-039": {
+      "standing": "preserved",
+      "account": "Independent B owner and revision passed in the grant-scoped fixture. Empty stock-independent B, material completion and Tone, and ordinary OAG arrival remain open. Exact Return preserves prior authority."
+    },
+    "CI-050": {
+      "standing": "preserved",
+      "account": "Exact peer fixture and independent pointer replay preserved the /02 source and exact Return and proved the prepared elected mark, ordinal and Cage face within its declared scope."
+    },
+    "CI-067": {
+      "standing": "preserved",
+      "account": "Prepared geometry and prospective Loading advance within their original references. Issuing extent, full finite material passage, Doll Toe and occupied support require a separate fitted witness."
+    },
+    "CI-068": {
+      "standing": "preserved",
+      "account": "Prepared geometry and prospective Loading advance within their original references. Issuing extent, full finite material passage, Doll Toe and occupied support require a separate fitted witness."
+    },
+    "CI-076": {
+      "standing": "preserved",
+      "account": "Prepared geometry and prospective Loading advance within their original references. Issuing extent, full finite material passage, Doll Toe and occupied support require a separate fitted witness."
+    },
+    "CI-078": {
+      "standing": "preserved",
+      "account": "Prepared geometry and prospective Loading advance within their original references. Issuing extent, full finite material passage, Doll Toe and occupied support require a separate fitted witness."
+    },
+    "CI-082": {
+      "standing": "preserved",
+      "account": "Prepared geometry and prospective Loading advance within their original references. Issuing extent, full finite material passage, Doll Toe and occupied support require a separate fitted witness."
+    },
+    "CI-083": {
+      "standing": "preserved",
+      "account": "Prepared geometry and prospective Loading advance within their original references. Issuing extent, full finite material passage, Doll Toe and occupied support require a separate fitted witness."
+    },
+    "CI-087": {
+      "standing": "preserved",
+      "account": "Prepared geometry and prospective Loading advance within their original references. Issuing extent, full finite material passage, Doll Toe and occupied support require a separate fitted witness."
+    },
+    "CI-092": {
+      "standing": "preserved",
+      "account": "Exact peer fixture and independent pointer replay preserved the /02 source and exact Return and proved the prepared elected mark, ordinal and Cage face within its declared scope."
+    },
+    "CI-093": {
+      "standing": "preserved",
+      "account": "Retain the adopted origin, Pointer, PINNING and separate Holding ZEROs. The newly appointed conjoint Head/Tail relationship requires a stock-independent signed receiver witness."
+    },
+    "CI-096": {
+      "standing": "preserved",
+      "account": "Exact peer fixture and independent pointer replay preserved the /02 source and exact Return and proved the prepared elected mark, ordinal and Cage face within its declared scope."
+    },
+    "CI-097": {
+      "standing": "preserved",
+      "account": "Exact peer fixture and independent pointer replay preserved the /02 source and exact Return and proved the prepared elected mark, ordinal and Cage face within its declared scope."
+    },
+    "CI-099": {
+      "standing": "preserved",
+      "account": "Exact peer fixture and independent pointer replay preserved the /02 source and exact Return and proved the prepared elected mark, ordinal and Cage face within its declared scope."
+    },
+    "CI-101": {
+      "standing": "preserved",
+      "account": "Exact peer fixture and independent pointer replay preserved the /02 source and exact Return and proved the prepared elected mark, ordinal and Cage face within its declared scope."
+    },
+    "CI-104": {
+      "standing": "preserved",
+      "account": "Independent B owner and revision passed in the grant-scoped fixture. Empty stock-independent B, material completion and Tone, and ordinary OAG arrival remain open. Exact Return preserves prior authority."
+    },
+    "CI-117": {
+      "standing": "preserved",
+      "account": "Independent B owner and revision passed in the grant-scoped fixture. Empty stock-independent B, material completion and Tone, and ordinary OAG arrival remain open. Exact Return preserves prior authority."
+    },
+    "CI-118": {
+      "standing": "preserved",
+      "account": "Exact peer fixture and independent pointer replay preserved the /02 source and exact Return and proved the prepared elected mark, ordinal and Cage face within its declared scope."
+    },
+    "CI-123": {
+      "standing": "preserved",
+      "account": "Prepared geometry and prospective Loading advance within their original references. Issuing extent, full finite material passage, Doll Toe and occupied support require a separate fitted witness."
+    },
+    "CI-129": {
+      "standing": "preserved",
+      "account": "Independent B owner and revision passed in the grant-scoped fixture. Empty stock-independent B, material completion and Tone, and ordinary OAG arrival remain open. Exact Return preserves prior authority."
+    },
+    "CI-135": {
+      "standing": "preserved",
+      "account": "Exact peer fixture and independent pointer replay preserved the /02 source and exact Return and proved the prepared elected mark, ordinal and Cage face within its declared scope."
+    },
+    "CI-136": {
+      "standing": "preserved",
+      "account": "Prepared geometry and prospective Loading advance within their original references. Issuing extent, full finite material passage, Doll Toe and occupied support require a separate fitted witness."
+    },
+    "CI-139": {
+      "standing": "preserved",
+      "account": "Independent B owner and revision passed in the grant-scoped fixture. Empty stock-independent B, material completion and Tone, and ordinary OAG arrival remain open. Exact Return preserves prior authority."
+    },
+    "CI-141": {
+      "standing": "preserved",
+      "account": "Independent B owner and revision passed in the grant-scoped fixture. Empty stock-independent B, material completion and Tone, and ordinary OAG arrival remain open. Exact Return preserves prior authority."
+    },
+    "CI-142": {
+      "standing": "preserved",
+      "account": "Independent B owner and revision passed in the grant-scoped fixture. Empty stock-independent B, material completion and Tone, and ordinary OAG arrival remain open. Exact Return preserves prior authority."
+    },
+    "CI-143": {
+      "standing": "preserved",
+      "account": "Exact peer fixture and independent pointer replay preserved the /02 source and exact Return and proved the prepared elected mark, ordinal and Cage face within its declared scope."
+    },
+    "CI-144": {
+      "standing": "preserved",
+      "account": "Retain the adopted origin, Pointer, PINNING and separate Holding ZEROs. The newly appointed conjoint Head/Tail relationship requires a stock-independent signed receiver witness."
+    },
+    "CI-145": {
+      "standing": "preserved",
+      "account": "Retain the adopted origin, Pointer, PINNING and separate Holding ZEROs. The newly appointed conjoint Head/Tail relationship requires a stock-independent signed receiver witness."
+    }
+  },
+  "witnesses": {
+    "hosted": {
+      "result": "passed",
+      "account": "Read the latest branch and exact peer packet and replayed the exact candidate on a private loopback browser.",
+      "evidence": {
+        "commit": "909b115e92d25a3d350eec562a1835adbb04c7d7",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-green-joints/README.md"
+      }
+    },
+    "independent": {
+      "result": "passed",
+      "account": "Reproduced the prepared mark discriminator, B preview and archived A and B adverse controls. The stock-independent receiver remains open.",
+      "evidence": {
+        "commit": "909b115e92d25a3d350eec562a1835adbb04c7d7",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-green-joints/README.md"
+      }
+    },
+    "local": {
+      "result": "passed",
+      "account": "The inherited preflight, 26 focused predecessor native tests and exact native receiver, nil/zero and archived stock controls passed.",
+      "evidence": {
+        "commit": "909b115e92d25a3d350eec562a1835adbb04c7d7",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-green-joints/README.md"
+      }
+    },
+    "ordinary": {
+      "result": "passed",
+      "account": "Pointer replay accepted the chosen occurrence and refused equal-glyph and other substitutions. The B metadata fixture was independently run as an ordinary native operation under an A offer.",
+      "evidence": {
+        "commit": "909b115e92d25a3d350eec562a1835adbb04c7d7",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-green-joints/README.md"
+      }
+    },
+    "protected-archive": {
+      "result": "passed",
+      "account": "Only Entry, report and Hallway index paths changed. Inherited registry, workflow, archive and app bytes were preserved.",
+      "evidence": {
+        "commit": "909b115e92d25a3d350eec562a1835adbb04c7d7",
+        "path": "docs/engineering/hardening-appliance-hallway/earline-green-joints/README.md"
+      }
+    }
+  },
+  "holds": [
+    "Finite issuing Cage contact, actual FIFTH purchase and Doll Toe",
+    "Mounted or occupied support, finite stock and real physical fit",
+    "Independent B receipt, elected depth, completion and Tone",
+    "Ordinary same-Holding signed Road to OAG station mapping",
+    "Human Furnishing, consequential operation, acquisition, integration and release"
+  ]
+}
