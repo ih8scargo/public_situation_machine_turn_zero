@@ -87,6 +87,15 @@ async function witness(name, input, file) {
   assert.equal(a.sacral.acquired_landing, null)
   assert.notDeepEqual(a.sacral.left_hip.native, a.sacral.right_hip.native)
   assert.notDeepEqual(a.sacral.sacral.native, a.sacral.groundward.native)
+  const prepared = a.sacral.prepared_tunneling
+  assert.equal(prepared.entry.source, a.opening.here.source)
+  assert.equal(prepared.exit.source, a.opening.two.source)
+  assert.equal(prepared.occupied, null)
+  for (const face of [prepared.entry, prepared.exit]) {
+    assert.ok(face.elected_ray.inside && face.elected_ray.parameter > 0)
+    assert.ok(face.center_reverse.parameter < 0)
+    assert.equal(face.exterior.inside, false)
+  }
   near(a.sacral.support.support_minimum, -0.027539882582141254)
   assert.equal(a.opening.new_occupancy, 0)
   assert.equal(a.opening.material_receipt, null)
@@ -138,6 +147,7 @@ async function witness(name, input, file) {
     close(b.sacral[id].signed, toB(a.sacral[id].signed))
   }
   assert.equal(b.sacral.frame, a.sacral.frame)
+  a.sacral.prepared_tunneling.through.forEach((p, i) => close(b.sacral.prepared_tunneling.through[i], toB(p)))
   const [reciprocal] = b.opening.fifth.transverse_pair.bands
   for (const office of ["from", "entry", "exit"]) close(reciprocal[office], toB(band[office]))
   close(reciprocal.parameters, band.parameters)

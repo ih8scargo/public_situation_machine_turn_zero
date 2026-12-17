@@ -11,7 +11,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiniteRegistration d
 
   import PublicSituationMachineTurnZero.Workshop.MaterialRibbon, only: [norm: 1, sub: 2]
 
-  def sacral(opening, %{conjoint_zero: zero, workshop_fitment: workshop}) do
+  def sacral(opening, %{conjoint_zero: zero, workshop_fitment: workshop, route: route}) do
     lower = zero.lower
     [mouth, sacrum, ground] = lower.through_sacral
     %{left_hip: left, right_hip: right} = lower.bodily
@@ -37,10 +37,28 @@ defmodule PublicSituationMachineTurnZero.Architecture.AtRestFiniteRegistration d
       prepared_bearing: zero.upper.pretend.degrees,
       support: support && Map.take(support, [:source, :support_minimum, :support_edge_margins]),
       originating_pinning: lower.originating_pinning,
+      prepared_tunneling: prepared_tunneling(route.tunnel, opening),
       common_tunneling: nil,
       acquired_landing: nil
     }
   end
+
+  defp prepared_tunneling(%{entry: %{source: from}, exit: %{source: toward}} = tunnel, opening) do
+    if from == opening.here.source and toward == opening.two.source do
+      Map.take(tunnel, [
+        :source,
+        :chart,
+        :comparisons_chart,
+        :room,
+        :entry,
+        :exit,
+        :through,
+        :occupied
+      ])
+    end
+  end
+
+  defp prepared_tunneling(_, _), do: nil
 
   def ledger(cards, opening, [first, second] = order) when first != second do
     references = %{"one" => opening.here, "two" => opening.two}
