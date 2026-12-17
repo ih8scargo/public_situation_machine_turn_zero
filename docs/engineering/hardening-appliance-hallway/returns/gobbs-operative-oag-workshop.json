@@ -1,0 +1,74 @@
+{
+  "entry": {
+    "commit": "0ecfda1f026fc41e86e49f177dd3fa86bb179ba0",
+    "path": "docs/engineering/hardening-appliance-hallway/entries/gobbs-operative-oag-workshop.json"
+  },
+  "candidate": "565e79bdb6cf22a9388309adf431e9474471187a",
+  "standing": "held",
+  "fitments": [
+    {
+      "id": "AC-01",
+      "disposition": "continuing",
+      "account": "Ordinary Gauge custody, ordered station Regarding, refusal and exact Return stand through focused connected verification. The realized Treadmill station binding remains unregistered."
+    },
+    {
+      "id": "AC-05",
+      "disposition": "unresolved",
+      "account": "Exact connected signed Road and authenticated Needle custody reproduce. The first fitted contact and two original .01 boundaries remain held."
+    },
+    {
+      "id": "AC-06",
+      "disposition": "continuing",
+      "account": "Native Pathway and Harbor evidence retain the exact receiving custody. The offline Web comparison is a proposed separately appointed workshop."
+    }
+  ],
+  "witnesses": [
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "565e79bdb6cf22a9388309adf431e9474471187a",
+      "check": "test/browser/gobbs_finite_section.mjs",
+      "evidence": {
+        "commit": "066c8f5f14aae543592b01d6a73b4e3b4d2d3f9f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-operative-oag-workshop/verification.json"
+      },
+      "covers": [
+        "AC-05"
+      ],
+      "encompassing": false,
+      "account": "The exact both-chart signed finite source, caps and edges reproduced byte for byte after restart."
+    },
+    {
+      "kind": "ordinary-connected",
+      "result": "passed",
+      "route": "/machine/at-rest",
+      "profile": "constitutional-succession",
+      "served": "565e79bdb6cf22a9388309adf431e9474471187a",
+      "check": "test/browser/cr078.mjs",
+      "evidence": {
+        "commit": "066c8f5f14aae543592b01d6a73b4e3b4d2d3f9f",
+        "path": "docs/engineering/hardening-appliance-hallway/gobbs-operative-oag-workshop/verification.json"
+      },
+      "covers": [
+        "AC-01"
+      ],
+      "encompassing": false,
+      "account": "The isolated pointer Gauge sequence and added stale-packet and wrong-station requests retained exact refusal and Return before and after restart."
+    }
+  ],
+  "holds": [
+    "Consequential material RE-STEP and RE-STOMPING",
+    "Occupied passage and bodily Landinging",
+    "Internal RE-SOUNDING",
+    "Registry succession",
+    "Switch of the standing Appliance and production cutover",
+    "Final Human Furnishing acceptance",
+    "Full RE-CLASPING readiness requires same-source mounted qualification",
+    "Human Furnishing acceptance gate remains suspended pending Human reinstatement",
+    "Physical folded Face transport, mounted receiver and individual hip succession pending exact signed source qualification",
+    "Integration, deployment and any new release law remain held",
+    "Dev workshops require their own Human appointment. Physical traction, automatic advance, new outward contributions and private disclosure remain held."
+  ]
+}
