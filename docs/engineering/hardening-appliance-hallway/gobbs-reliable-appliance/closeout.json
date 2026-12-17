@@ -1,0 +1,97 @@
+{
+  "executable": {
+    "commit": "d2bf7e9bac49805f049bb5d20c75fbff9f528c68",
+    "profile": "constitutional-succession"
+  },
+  "native": {
+    "executable": "c444ab573e9c642482454a51448e689b226bfc24",
+    "return": "36a15e9a429cba0f537b41696950f4991a4a85a1",
+    "mix": {
+      "command": "mix precommit --timeout 240000",
+      "tests": 690,
+      "failures": 0,
+      "skipped": 1
+    },
+    "postflight": {
+      "result": "passed through Eighteenth conformity",
+      "readback": "36a15e9a429cba0f537b41696950f4991a4a85a1"
+    },
+    "hosted": {
+      "head": "36a15e9a429cba0f537b41696950f4991a4a85a1",
+      "run": "https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/50105785977",
+      "result": "passed"
+    },
+    "layouts": [
+      "pointer",
+      "touch",
+      "keyboard"
+    ],
+    "focusedGeometry": {
+      "tests": 6,
+      "failures": 0
+    }
+  },
+  "readoutClarification": {
+    "executable": "d2bf7e9bac49805f049bb5d20c75fbff9f528c68",
+    "return": "69a2a49ad944c9ee6d3926b4f781e63b4d035b59",
+    "mix": {
+      "command": "mix precommit --timeout 240000",
+      "tests": 690,
+      "failures": 0,
+      "skipped": 1
+    },
+    "postflight": {
+      "result": "passed through Eighteenth conformity",
+      "readback": "69a2a49ad944c9ee6d3926b4f781e63b4d035b59"
+    },
+    "hosted": {
+      "head": "69a2a49ad944c9ee6d3926b4f781e63b4d035b59",
+      "run": "https://github.com/ih8scargo/public_situation_machine_turn_zero/actions/runs/50111846034",
+      "result": "passed"
+    },
+    "layouts": [
+      "pointer",
+      "touch",
+      "keyboard"
+    ],
+    "acquiredGauge": [
+      {
+        "direction": "forward",
+        "displacement": 3.125e-05,
+        "turn": 1,
+        "phase": 0,
+        "stationArrival": null,
+        "exactReturn": true
+      },
+      {
+        "direction": "reverse",
+        "displacement": -3.1250000000149214e-05,
+        "turn": 1,
+        "phase": 0,
+        "stationArrival": null,
+        "exactReturn": true
+      }
+    ]
+  },
+  "connectedInheritedRegressions": {
+    "originalHailingBeforeSavedTwo": "passed",
+    "privateGalleryAndTwoSeams": "passed",
+    "finiteRoadFootingsAndGauge": "passed"
+  },
+  "independent": {
+    "nativeExecutable": "c444ab573e9c642482454a51448e689b226bfc24",
+    "layouts": [
+      "pointer",
+      "touch",
+      "keyboard"
+    ],
+    "nativeReplay": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37#issuecomment-7813606423",
+    "wordingCorrection": "Exact independent replay open",
+    "billFashioning": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36#issuecomment-7813820001"
+  },
+  "holds": [
+    "AT REST YELLOW. Human Furnishing suspended. Physical support, actual Tail PINNING, material reconciliation/receipt/Tone, consequential advancement, development integration, deployment, release and Human acceptance remain held.",
+    "Fitted Needle/stock/CAGE, separate Tip/FIFTH/Toe, paired .01, two-Footing actual support and common sacral PITTONING remain held.",
+    "Retain current finite Wall, separate stock and Road/OAG refusals. Both Holding ZEROs, ZERO B occupancy, one COB and signed forward Cross guard with no new material admission remain."
+  ]
+}
