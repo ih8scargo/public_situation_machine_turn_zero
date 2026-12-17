@@ -260,3 +260,7 @@ The Atlas’s 65 interfaces now carry prioritized qualification tests. The exact
 ### Bill Green the Twentieth · Finite signed Road follow-up
 
 The exact newer authenticated Road misses both the finite S-E-A-M and the Bar. Independent A/B calculation finds only the same ordered-opening segment endpoint. [Same commissioning](https://github.com/ih8scargo/public_situation_machine_turn_zero/blob/c2ccdb7c0470ea84fdd8f03700d0ace34e8b0389/docs/correspondencing/bill-twentieth-at-rest-signed-seventh-joint-closure-2026-12-16.md) · [Read and replay](bill-xx-seventh-road/README.md) · [Evidence](bill-xx-seventh-road/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xx-seventh-road/return.json).
+
+### Bill Green the Twentieth · FOUR Roller Feet and operative Mouse Treadmill
+
+The signed Plan and Elevation place all four Roller Feet on the retained reference. The ordinary Gauge’s guarded Regarding and Return stand. Binding Treadmill displacement to the signed Gauge election remains open. The special Return carries reproducible Surfacing comparisons and the independent ZEROTH negative. [Special Return](bill-xx-roller-workshop/README.md) · [Plan and Elevation](bill-xx-roller-workshop/plan-elevation.svg) · [Measured evidence](bill-xx-roller-workshop/verification.json) · [Invariants Return](../../architecture/constitutional-invariants/rounds/bill-xx-roller-workshop/return.json).

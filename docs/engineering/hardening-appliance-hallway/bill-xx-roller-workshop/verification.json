@@ -1,0 +1,1387 @@
+{
+  "source_digests": {
+    "assets/js/elementary_opening.js": "1d69a2f98569f94e4ea18525aaf924ca3b6c04a94616d085ba781934ac742046",
+    "docs/visual-witnesses/cob-alongside/course-contract.json": "fd454a82db6144ad8126b71468ec4a298361f7b62a8d0e2eaf6a5681f2166171"
+  },
+  "scope": "native rehearsal exports plus separate parameterized toy",
+  "native": {
+    "course": {
+      "length": 14.534458157304666,
+      "stations": [
+        14.534458157304666
+      ],
+      "stopping_sheet_station": 6.9765399155062395,
+      "sample_count": 169
+    },
+    "settings": {
+      "gentle": 0.45,
+      "working": 0.9,
+      "strong": 1.5,
+      "brake": 1.8,
+      "coast": 0.28,
+      "maxSpeed": 2.4,
+      "dwell": 0.12
+    },
+    "drive": {
+      "distance": 0.4499999999999997,
+      "velocity": 0.8999999999999978,
+      "reverse": false,
+      "attached": false
+    },
+    "release": {
+      "distance": 0.8649999999999993,
+      "velocity": 0.7599999999999999,
+      "reverse": false,
+      "attached": false
+    },
+    "brake": {
+      "distance": 0.6749999999999983,
+      "velocity": 0,
+      "reverse": false,
+      "attached": false
+    },
+    "reverse": {
+      "distance": 0.5999999999999985,
+      "velocity": -0.6000000000000011,
+      "reverse": true,
+      "attached": false
+    },
+    "sheet": {
+      "distance": 7.19295991703316,
+      "velocity": 0,
+      "reverse": false,
+      "attached": true
+    },
+    "station_stop": {
+      "distance": 14.534458157304666,
+      "velocity": 0,
+      "reverse": false,
+      "attached": false
+    },
+    "fixed_shouldered_camera": {
+      "origin": [
+        -1.2533861204701493,
+        0.09832616125737581,
+        6.422391780900523
+      ],
+      "direction": [
+        0.9815691202831288,
+        -0.14663583450394646,
+        0.12255608571562472
+      ],
+      "up": [
+        0.007805961960990068,
+        0.9999661876907524,
+        0.0025865871504011594
+      ],
+      "local": true
+    },
+    "pose": {
+      "center": [
+        0.08105753179634499,
+        -0.5625473173065496,
+        6.588263721950265
+      ],
+      "tip": [
+        0.07855962396882817,
+        -0.8825364973675904,
+        6.587436014062137
+      ],
+      "direction": [
+        0.992235205586028,
+        -0.008070708566619511,
+        0.12411349829444673
+      ],
+      "pointDirection": [
+        0.992235205586028,
+        -0.008070708566619511,
+        0.12411349829444673
+      ],
+      "up": [
+        0.007805961960990068,
+        0.9999661876907524,
+        0.0025865871504011594
+      ],
+      "right": [
+        0.12413017732255419,
+        0.0015976775864257507,
+        -0.9922646554746375
+      ],
+      "origin": [
+        -2.5012519105548447,
+        -0.8615526550943797,
+        6.264740918496575
+      ],
+      "distance": 7.267229078652333,
+      "bank": -0.0015983979469843008,
+      "lateral": 0
+    },
+    "wheels": [
+      {
+        "id": "cob-wheel-rear-left",
+        "contact": [
+          -0.16944429235994976,
+          -0.8478448490734367,
+          6.79517556969595
+        ],
+        "center": [
+          -0.1678051480563989,
+          -0.7480056338575273,
+          6.789749308457911
+        ],
+        "right": [
+          0.12407244888230519,
+          -0.05588145781218728,
+          -0.9906983850300416
+        ],
+        "up": [
+          0.016391443035508727,
+          0.9983921521590945,
+          -0.05426261238039345
+        ],
+        "direction": [
+          0.992138029079235,
+          -0.00949048911169659,
+          0.12478806782377855
+        ],
+        "angle": 72.67229078652332,
+        "radius": 0.1
+      },
+      {
+        "id": "cob-wheel-rear-right",
+        "contact": [
+          -0.11485241485173547,
+          -0.8724326905107991,
+          6.359268280282732
+        ],
+        "center": [
+          -0.1132132705481846,
+          -0.7725934752948896,
+          6.353842019044693
+        ],
+        "right": [
+          0.12407244888230519,
+          -0.05588145781218728,
+          -0.9906983850300416
+        ],
+        "up": [
+          0.016391443035508727,
+          0.9983921521590945,
+          -0.05426261238039345
+        ],
+        "direction": [
+          0.992138029079235,
+          -0.00949048911169659,
+          0.12478806782377855
+        ],
+        "angle": 72.67229078652332,
+        "radius": 0.1
+      },
+      {
+        "id": "cob-wheel-front-left",
+        "contact": [
+          0.27122066664062233,
+          -0.8767340178693224,
+          6.815822677415362
+        ],
+        "center": [
+          0.27120534403938235,
+          -0.7769122413206364,
+          6.82179031445879
+        ],
+        "right": [
+          0.1278665990334391,
+          0.059206067782341124,
+          -0.990022613069709
+        ],
+        "up": [
+          -0.00015322601239972094,
+          0.9982177654868599,
+          0.05967637043428132
+        ],
+        "direction": [
+          0.9917913693714265,
+          -0.007520644460395283,
+          0.12764528799470423
+        ],
+        "angle": 72.67229078652332,
+        "radius": 0.1
+      },
+      {
+        "id": "cob-wheel-front-right",
+        "contact": [
+          0.32748197021533554,
+          -0.8506833480450924,
+          6.38021272766469
+        ],
+        "center": [
+          0.32746664761409555,
+          -0.7508615714964064,
+          6.3861803647081175
+        ],
+        "right": [
+          0.1278665990334391,
+          0.059206067782341124,
+          -0.990022613069709
+        ],
+        "up": [
+          -0.00015322601239972094,
+          0.9982177654868599,
+          0.05967637043428132
+        ],
+        "direction": [
+          0.9917913693714265,
+          -0.007520644460395283,
+          0.12764528799470423
+        ],
+        "angle": 72.67229078652332,
+        "radius": 0.1
+      }
+    ],
+    "extremes": {
+      "first": [
+        {
+          "id": "cob-wheel-rear-left",
+          "contact": [
+            -0.22,
+            0.020000000000000018,
+            2.6
+          ],
+          "center": [
+            -0.22,
+            0.12000000000000002,
+            2.6
+          ],
+          "right": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "angle": 0,
+          "radius": 0.1
+        },
+        {
+          "id": "cob-wheel-rear-right",
+          "contact": [
+            0.22,
+            0.020000000000000018,
+            2.6
+          ],
+          "center": [
+            0.22,
+            0.12000000000000002,
+            2.6
+          ],
+          "right": [
+            1,
+            0,
+            0
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "angle": 0,
+          "radius": 0.1
+        },
+        {
+          "id": "cob-wheel-front-left",
+          "contact": [
+            -0.19621685257071558,
+            0.010789223456895536,
+            2.8369818743085298
+          ],
+          "center": [
+            -0.19379629565428025,
+            0.11026188580364774,
+            2.846948335559311
+          ],
+          "right": [
+            0.974673321250173,
+            -0.0013114812484874877,
+            -0.22362959745993377
+          ],
+          "up": [
+            0.02420556916435345,
+            0.9947266234675219,
+            0.09966461250781176
+          ],
+          "direction": [
+            0.22231909945968695,
+            -0.10257433965799406,
+            0.9695631608405717
+          ],
+          "angle": 0,
+          "radius": 0.1
+        },
+        {
+          "id": "cob-wheel-front-right",
+          "contact": [
+            0.23263940877936057,
+            0.010212171707561002,
+            2.738584851426159
+          ],
+          "center": [
+            0.2350599656957959,
+            0.1096848340543132,
+            2.74855131267694
+          ],
+          "right": [
+            0.974673321250173,
+            -0.0013114812484874877,
+            -0.22362959745993377
+          ],
+          "up": [
+            0.02420556916435345,
+            0.9947266234675219,
+            0.09966461250781176
+          ],
+          "direction": [
+            0.22231909945968695,
+            -0.10257433965799406,
+            0.9695631608405717
+          ],
+          "angle": 0,
+          "radius": 0.1
+        }
+      ],
+      "last": [
+        {
+          "id": "cob-wheel-rear-left",
+          "contact": [
+            -0.2407670826975078,
+            -1.1503753474014162,
+            11.029056764303057
+          ],
+          "center": [
+            -0.24093375028904143,
+            -1.0503754932875513,
+            11.02909416911119
+          ],
+          "right": [
+            0.9767693896830297,
+            0.0017081139082801816,
+            -0.21428635450050998
+          ],
+          "up": [
+            -0.001666675915336483,
+            0.9999985411386486,
+            0.00037404808133037113
+          ],
+          "direction": [
+            0.2142866671078198,
+            0,
+            0.9767708146232782
+          ],
+          "angle": 145.34458157304664,
+          "radius": 0.1
+        },
+        {
+          "id": "cob-wheel-rear-right",
+          "contact": [
+            0.18901144876302528,
+            -1.1496237772817728,
+            10.934770768322833
+          ],
+          "center": [
+            0.18884478117149164,
+            -1.0496239231679079,
+            10.934808173130966
+          ],
+          "right": [
+            0.9767693896830297,
+            0.0017081139082801816,
+            -0.21428635450050998
+          ],
+          "up": [
+            -0.001666675915336483,
+            0.9999985411386486,
+            0.00037404808133037113
+          ],
+          "direction": [
+            0.2142866671078198,
+            0,
+            0.9767708146232782
+          ],
+          "angle": 145.34458157304664,
+          "radius": 0.1
+        },
+        {
+          "id": "cob-wheel-front-left",
+          "contact": [
+            -0.22,
+            -1.15,
+            11.2
+          ],
+          "center": [
+            -0.22,
+            -1.0499999999999998,
+            11.2
+          ],
+          "right": [
+            1,
+            4.95902524678229e-48,
+            0
+          ],
+          "up": [
+            -4.95902524678229e-48,
+            1,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "angle": 145.34458157304664,
+          "radius": 0.1
+        },
+        {
+          "id": "cob-wheel-front-right",
+          "contact": [
+            0.22,
+            -1.15,
+            11.2
+          ],
+          "center": [
+            0.22,
+            -1.0499999999999998,
+            11.2
+          ],
+          "right": [
+            1,
+            4.95902524678229e-48,
+            0
+          ],
+          "up": [
+            -4.95902524678229e-48,
+            1,
+            0
+          ],
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "angle": 145.34458157304664,
+          "radius": 0.1
+        }
+      ]
+    },
+    "right_steer_delta": 0.17999999999999988,
+    "replay_equal": true
+  },
+  "detached": {
+    "dt": 0.008333333333333333,
+    "randomness": "none",
+    "profile_phase": 0,
+    "offsets_fore_side": [
+      [
+        -0.22,
+        -0.22
+      ],
+      [
+        -0.22,
+        0.22
+      ],
+      [
+        0.22,
+        -0.22
+      ],
+      [
+        0.22,
+        0.22
+      ]
+    ],
+    "radius_native_reference": 0.1,
+    "parameters": [
+      {
+        "id": "uniform",
+        "traction": 0.85,
+        "tack": 0.08,
+        "rolling": 0.03,
+        "compliance": 0.02,
+        "roughness": 0,
+        "period": 0.8,
+        "initial_gap": -0.02
+      },
+      {
+        "id": "slick",
+        "traction": 0.3,
+        "tack": 0.02,
+        "rolling": 0.01,
+        "compliance": 0.02,
+        "roughness": 0,
+        "period": 0.8,
+        "initial_gap": -0.02
+      },
+      {
+        "id": "tacky",
+        "traction": 0.8,
+        "tack": 0.3,
+        "rolling": 0.1,
+        "compliance": 0.02,
+        "roughness": 0,
+        "period": 0.8,
+        "initial_gap": -0.02
+      },
+      {
+        "id": "rough-compliant",
+        "traction": 0.75,
+        "tack": 0.07,
+        "rolling": 0.04,
+        "compliance": 0.035,
+        "roughness": 0.009,
+        "period": 0.8,
+        "initial_gap": -0.02
+      },
+      {
+        "id": "separated",
+        "traction": 0.85,
+        "tack": 0.08,
+        "rolling": 0.03,
+        "compliance": 0.02,
+        "roughness": 0,
+        "period": 0.8,
+        "initial_gap": 0.02
+      }
+    ],
+    "scenarios": {
+      "uniform": {
+        "last": {
+          "tick": 360,
+          "x": 2.5650000000000017,
+          "speed": 1.2000000000000002,
+          "command_acceleration": 0,
+          "reference_speed": 1.8000000000000038,
+          "lateral_drive_proxy": 0.0,
+          "status": "detached support comparison",
+          "contacts": [
+            {
+              "surface": "uniform",
+              "s": 2.334996180555557,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": -0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.6000000000000036
+            },
+            {
+              "surface": "uniform",
+              "s": 2.334996180555557,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": -0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.6000000000000036
+            },
+            {
+              "surface": "uniform",
+              "s": 2.7749961805555574,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": 0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.6000000000000036
+            },
+            {
+              "surface": "uniform",
+              "s": 2.7749961805555574,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": 0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.6000000000000036
+            }
+          ]
+        },
+        "peak_abs_slip_proxy": 0.6000000000000036,
+        "peak_abs_lateral_drive_proxy": 0.0,
+        "surface_combinations": [
+          [
+            "uniform",
+            "uniform",
+            "uniform",
+            "uniform"
+          ]
+        ],
+        "refused_ticks": 0,
+        "maximum_abs_speed": 1.3100000000000014,
+        "trace_sha256": "166f1460fd3dd4df56ac3416b8e34e4ff3b1a049e7d437fb0fb4eb0c58eb4d62"
+      },
+      "slippery": {
+        "last": {
+          "tick": 360,
+          "x": 0.9450000000000025,
+          "speed": 0.45000000000000373,
+          "command_acceleration": 0,
+          "reference_speed": 1.8000000000000038,
+          "lateral_drive_proxy": 0.0,
+          "status": "detached support comparison",
+          "contacts": [
+            {
+              "surface": "slick",
+              "s": 0.7212489583333358,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.3,
+              "resistance": 0.03,
+              "fore": -0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 1.35
+            },
+            {
+              "surface": "slick",
+              "s": 0.7212489583333358,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.3,
+              "resistance": 0.03,
+              "fore": -0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 1.35
+            },
+            {
+              "surface": "slick",
+              "s": 1.1612489583333359,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.3,
+              "resistance": 0.03,
+              "fore": 0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 1.35
+            },
+            {
+              "surface": "slick",
+              "s": 1.1612489583333359,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.3,
+              "resistance": 0.03,
+              "fore": 0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 1.35
+            }
+          ]
+        },
+        "peak_abs_slip_proxy": 1.35,
+        "peak_abs_lateral_drive_proxy": 0.0,
+        "surface_combinations": [
+          [
+            "slick",
+            "slick",
+            "slick",
+            "slick"
+          ]
+        ],
+        "refused_ticks": 0,
+        "maximum_abs_speed": 0.4800000000000004,
+        "trace_sha256": "78f9bc9eef7e812278d45f79a67d2e783d00cef2552eeaa7abaf37b70b4db7ab"
+      },
+      "tacky": {
+        "last": {
+          "tick": 360,
+          "x": 1.0800000000000025,
+          "speed": 0.24000000000000107,
+          "command_acceleration": 0,
+          "reference_speed": 1.8000000000000038,
+          "lateral_drive_proxy": 0.0,
+          "status": "detached support comparison",
+          "contacts": [
+            {
+              "surface": "tacky",
+              "s": 0.8579861111111136,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.8,
+              "resistance": 0.4,
+              "fore": -0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 1.5600000000000027
+            },
+            {
+              "surface": "tacky",
+              "s": 0.8579861111111136,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.8,
+              "resistance": 0.4,
+              "fore": -0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 1.5600000000000027
+            },
+            {
+              "surface": "tacky",
+              "s": 1.2979861111111135,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.8,
+              "resistance": 0.4,
+              "fore": 0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 1.5600000000000027
+            },
+            {
+              "surface": "tacky",
+              "s": 1.2979861111111135,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.8,
+              "resistance": 0.4,
+              "fore": 0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 1.5600000000000027
+            }
+          ]
+        },
+        "peak_abs_slip_proxy": 1.5600000000000027,
+        "peak_abs_lateral_drive_proxy": 0.0,
+        "surface_combinations": [
+          [
+            "tacky",
+            "tacky",
+            "tacky",
+            "tacky"
+          ]
+        ],
+        "refused_ticks": 0,
+        "maximum_abs_speed": 0.6400000000000012,
+        "trace_sha256": "fcc946034648757e26fcad4163a694ca01a0a38ce9495166426dae03fdd02887"
+      },
+      "differential": {
+        "last": {
+          "tick": 360,
+          "x": 1.754999999999999,
+          "speed": 0.8249999999999954,
+          "command_acceleration": 0,
+          "reference_speed": 1.8000000000000038,
+          "lateral_drive_proxy": 0.0,
+          "status": "detached support comparison",
+          "contacts": [
+            {
+              "surface": "slick",
+              "s": 1.5281225694444436,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.3,
+              "resistance": 0.03,
+              "fore": -0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.9750000000000084
+            },
+            {
+              "surface": "uniform",
+              "s": 1.5281225694444436,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": -0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.9750000000000084
+            },
+            {
+              "surface": "slick",
+              "s": 1.9681225694444435,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.3,
+              "resistance": 0.03,
+              "fore": 0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.9750000000000084
+            },
+            {
+              "surface": "uniform",
+              "s": 1.9681225694444435,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": 0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.9750000000000084
+            }
+          ]
+        },
+        "peak_abs_slip_proxy": 0.9750000000000084,
+        "peak_abs_lateral_drive_proxy": 0.05445,
+        "surface_combinations": [
+          [
+            "slick",
+            "uniform",
+            "slick",
+            "uniform"
+          ]
+        ],
+        "refused_ticks": 0,
+        "maximum_abs_speed": 0.895000000000001,
+        "trace_sha256": "6366bb0b2470be218cf77316ac3a84a29fda3395d7f7eb62b5a17e26167c3c43"
+      },
+      "adjoining_transition": {
+        "last": {
+          "tick": 360,
+          "x": 2.270658420138884,
+          "speed": 1.0327291666666576,
+          "command_acceleration": 0,
+          "reference_speed": 1.8000000000000038,
+          "lateral_drive_proxy": 0.0,
+          "status": "detached support comparison",
+          "contacts": [
+            {
+              "surface": "slick",
+              "s": 2.0420513020833284,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.3,
+              "resistance": 0.03,
+              "fore": -0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.7672708333333462
+            },
+            {
+              "surface": "slick",
+              "s": 2.0420513020833284,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.3,
+              "resistance": 0.03,
+              "fore": -0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.7672708333333462
+            },
+            {
+              "surface": "slick",
+              "s": 2.482051302083329,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.3,
+              "resistance": 0.03,
+              "fore": 0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.7672708333333462
+            },
+            {
+              "surface": "slick",
+              "s": 2.482051302083329,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.3,
+              "resistance": 0.03,
+              "fore": 0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.7672708333333462
+            }
+          ]
+        },
+        "peak_abs_slip_proxy": 0.7672708333333462,
+        "peak_abs_lateral_drive_proxy": 0.0,
+        "surface_combinations": [
+          [
+            "slick",
+            "slick",
+            "slick",
+            "slick"
+          ],
+          [
+            "uniform",
+            "uniform",
+            "slick",
+            "slick"
+          ],
+          [
+            "uniform",
+            "uniform",
+            "uniform",
+            "uniform"
+          ]
+        ],
+        "refused_ticks": 0,
+        "maximum_abs_speed": 1.0627291666666676,
+        "trace_sha256": "f3aee09dcfb520edd44b3324fa6b9b97395a3824b65f3759f1b0e0714f00b1ed"
+      },
+      "rough_compliant": {
+        "last": {
+          "tick": 360,
+          "x": 2.2049999999999925,
+          "speed": 1.019999999999995,
+          "command_acceleration": 0,
+          "reference_speed": 1.8000000000000038,
+          "lateral_drive_proxy": 0.0,
+          "status": "detached support comparison",
+          "contacts": [
+            {
+              "surface": "rough-compliant",
+              "s": 1.976496180555548,
+              "engaged": true,
+              "profile_height": 0.0016519674143447797,
+              "compliance_proxy": 0.0007578188595020674,
+              "drive_gain": 0.75,
+              "resistance": 0.11000000000000001,
+              "fore": -0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.7800000000000089
+            },
+            {
+              "surface": "rough-compliant",
+              "s": 1.976496180555548,
+              "engaged": true,
+              "profile_height": 0.0016519674143447797,
+              "compliance_proxy": 0.0007578188595020674,
+              "drive_gain": 0.75,
+              "resistance": 0.11000000000000001,
+              "fore": -0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.7800000000000089
+            },
+            {
+              "surface": "rough-compliant",
+              "s": 2.4164961805555483,
+              "engaged": true,
+              "profile_height": 0.001162786824958807,
+              "compliance_proxy": 0.0007406975388735584,
+              "drive_gain": 0.75,
+              "resistance": 0.11000000000000001,
+              "fore": 0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.7800000000000089
+            },
+            {
+              "surface": "rough-compliant",
+              "s": 2.4164961805555483,
+              "engaged": true,
+              "profile_height": 0.001162786824958807,
+              "compliance_proxy": 0.0007406975388735584,
+              "drive_gain": 0.75,
+              "resistance": 0.11000000000000001,
+              "fore": 0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 0.7800000000000089
+            }
+          ]
+        },
+        "peak_abs_slip_proxy": 0.7800000000000089,
+        "peak_abs_lateral_drive_proxy": 0.0,
+        "surface_combinations": [
+          [
+            "rough-compliant",
+            "rough-compliant",
+            "rough-compliant",
+            "rough-compliant"
+          ]
+        ],
+        "refused_ticks": 0,
+        "maximum_abs_speed": 1.1299999999999961,
+        "trace_sha256": "26e6f4b2fb0efb907c5ab0c45a72c7c60b525cdfa1bcbb59acaeb8e4d69fb733"
+      },
+      "reversal": {
+        "last": {
+          "tick": 360,
+          "x": -0.8738777777777786,
+          "speed": -1.777666666666673,
+          "command_acceleration": -1.5,
+          "reference_speed": -2.0999999999999974,
+          "lateral_drive_proxy": 0.0,
+          "status": "detached support comparison",
+          "contacts": [
+            {
+              "surface": "uniform",
+              "s": -1.0791043402777787,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": -0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": -20.99999999999997,
+              "slip_proxy": -0.3223333333333245
+            },
+            {
+              "surface": "uniform",
+              "s": -1.0791043402777787,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": -0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": -20.99999999999997,
+              "slip_proxy": -0.3223333333333245
+            },
+            {
+              "surface": "uniform",
+              "s": -0.6391043402777786,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": 0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": -20.99999999999997,
+              "slip_proxy": -0.3223333333333245
+            },
+            {
+              "surface": "uniform",
+              "s": -0.6391043402777786,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": 0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": -20.99999999999997,
+              "slip_proxy": -0.3223333333333245
+            }
+          ]
+        },
+        "peak_abs_slip_proxy": 0.3223333333333245,
+        "peak_abs_lateral_drive_proxy": 0.0,
+        "surface_combinations": [
+          [
+            "uniform",
+            "uniform",
+            "uniform",
+            "uniform"
+          ]
+        ],
+        "refused_ticks": 0,
+        "maximum_abs_speed": 1.777666666666673,
+        "trace_sha256": "c0446acaf9df15d93cc1811ddf50203d8aefaaa8df546196ed1b637a17c89a5d"
+      },
+      "zero": {
+        "last": {
+          "tick": 240,
+          "x": 0.0,
+          "speed": 0,
+          "command_acceleration": 0,
+          "reference_speed": 0.0,
+          "lateral_drive_proxy": 0.0,
+          "status": "detached support comparison",
+          "contacts": [
+            {
+              "surface": "uniform",
+              "s": -0.22,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": -0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 0.0,
+              "slip_proxy": 0.0
+            },
+            {
+              "surface": "uniform",
+              "s": -0.22,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": -0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 0.0,
+              "slip_proxy": 0.0
+            },
+            {
+              "surface": "uniform",
+              "s": 0.22,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": 0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 0.0,
+              "slip_proxy": 0.0
+            },
+            {
+              "surface": "uniform",
+              "s": 0.22,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": 0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": 0.0,
+              "slip_proxy": 0.0
+            }
+          ]
+        },
+        "peak_abs_slip_proxy": 0,
+        "peak_abs_lateral_drive_proxy": 0.0,
+        "surface_combinations": [
+          [
+            "uniform",
+            "uniform",
+            "uniform",
+            "uniform"
+          ]
+        ],
+        "refused_ticks": 0,
+        "maximum_abs_speed": 0,
+        "trace_sha256": "480130f5b92989f57a6dbc5ca3e5677144626b9b111a493ec81c44d4d6ef1e0d"
+      },
+      "lost_front_right": {
+        "last": {
+          "tick": 360,
+          "x": 1.7366276475694447,
+          "speed": 0.7869479166666666,
+          "command_acceleration": 0,
+          "reference_speed": 1.8000000000000038,
+          "lateral_drive_proxy": 0.0,
+          "status": "refused: missing contact",
+          "contacts": [
+            {
+              "surface": "uniform",
+              "s": 1.5100678385416668,
+              "engaged": true,
+              "profile_height": -0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": -0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 1.0130520833333372
+            },
+            {
+              "surface": "separated",
+              "s": 1.5100678385416668,
+              "engaged": false,
+              "profile_height": -0.0,
+              "compliance_proxy": 0,
+              "drive_gain": 0,
+              "resistance": 0,
+              "fore": -0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": null,
+              "slip_proxy": null
+            },
+            {
+              "surface": "uniform",
+              "s": 1.9500678385416668,
+              "engaged": true,
+              "profile_height": 0.0,
+              "compliance_proxy": 0.0004,
+              "drive_gain": 0.85,
+              "resistance": 0.11,
+              "fore": 0.22,
+              "side": -0.22,
+              "wheel_rate_proxy": 18.000000000000036,
+              "slip_proxy": 1.0130520833333372
+            },
+            {
+              "surface": "separated",
+              "s": 1.9500678385416668,
+              "engaged": false,
+              "profile_height": 0.0,
+              "compliance_proxy": 0,
+              "drive_gain": 0,
+              "resistance": 0,
+              "fore": 0.22,
+              "side": 0.22,
+              "wheel_rate_proxy": null,
+              "slip_proxy": null
+            }
+          ]
+        },
+        "peak_abs_slip_proxy": 1.0130520833333372,
+        "peak_abs_lateral_drive_proxy": 0.08415,
+        "surface_combinations": [
+          [
+            "uniform",
+            "separated",
+            "uniform",
+            "separated"
+          ],
+          [
+            "uniform",
+            "uniform",
+            "uniform",
+            "separated"
+          ]
+        ],
+        "refused_ticks": 360,
+        "maximum_abs_speed": 0.8419479166666672,
+        "trace_sha256": "1a0ff9da5cda710e94d18655033d90fc6495bed66837b57637607c2d439735b3"
+      }
+    }
+  },
+  "observed_application": {
+    "commit": "cbecb8b22fba61d9c4609b37c2a24dc3dfd0b3fe",
+    "result": "held, source inspection and existing focused checks",
+    "note": "Native Treadmill and signed Gauge affordments replay separately. No current Treadmill station or displacement consumer in the inspected Gauge paths.",
+    "source_sha256": {
+      "assets/js/elementary_opening.js": "1d69a2f98569f94e4ea18525aaf924ca3b6c04a94616d085ba781934ac742046",
+      "assets/js/at-rest-aperture.js": "44dc760c1a1c0f56735ea68d1f18e0e61ed44d90c1bf6edd6094654d245800a7",
+      "assets/js/at-rest-bounded-furnishing.js": "3037ee5b26887ba6bdfd05a9f79f96aeb9437852289bcb4205f8cca530a53cc2",
+      "docs/visual-witnesses/cob-alongside/course-contract.json": "fd454a82db6144ad8126b71468ec4a298361f7b62a8d0e2eaf6a5681f2166171",
+      "docs/architecture/inspectioning/one-working-machine/fourteenth-gauge-office.json": "a53af5a9e39684ff7042dca309d663c7b363025877c2ec37e7e772e2cbd1d8e5",
+      "lib/public_situation_machine_turn_zero_web/live/at_rest_live.ex": "f6c6495f0dfe1ff1314b9f14c1c20ac5fe8521c7508fa05dec2512a62b1754e8",
+      "lib/public_situation_machine_turn_zero_web/live/architecture_live.ex": "6fa132d64c045e83805d2f66da5a83c64b98f9b3eb00d16ea67c72c492b58dd4",
+      "lib/public_situation_machine_turn_zero_web/components/traversaling_purchase_view.ex": "2710be8222bd741a0dfffe4de837f1960505b20d3280e7e9f880c860f8f42057",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_bounded_furnishing.ex": "051d1dc528e74a2b797972dacb7951bdfd3da5ca265c46bc3143af4abcfcd14f",
+      "lib/public_situation_machine_turn_zero/architecture/at_rest_table_gauge.ex": "8eca124d9355ea0986b6cb5af85db6d3497c991547c2553496026d9a8f39937f",
+      "lib/public_situation_machine_turn_zero/architecture/volumetric_standing.ex": "e4d1f2116414a56ed2799856ce44fde850e32f897aacba3b6ad7de2443a90675",
+      "lib/public_situation_machine_turn_zero/architecture/traversal_course.ex": "a449300b022301a5b43e9ba664d51ab397cc3c8ab6b8434d834abf83677c1146",
+      "lib/public_situation_machine_turn_zero/architecture/tunneling_reference.ex": "ae0a10ebcd4c2fd6d732cd9f31cc1025a99bb6a922a5ad039e80d380ee6c11f0",
+      "lib/public_situation_machine_turn_zero/architecture/roundabout_regarding.ex": "578fd7cf0f1d8efc02f0f7e329caab0ed74ff4529a871b38a10a20b6b791f19d"
+    },
+    "checks": [
+      {
+        "command": "node --test test/js/cob_alongside_test.mjs test/js/fourteenth_gauge_test.mjs",
+        "tests": 9,
+        "failures": 0
+      },
+      {
+        "command": "mix test test/cr078_test.exs",
+        "tests": 5,
+        "failures": 0,
+        "seed": 442032
+      },
+      {
+        "command": "mix test test/public_situation_machine_turn_zero/architecture/helical_next_test.exs",
+        "tests": 6,
+        "failures": 0,
+        "seed": 853686
+      }
+    ],
+    "connected_browser_run": false
+  },
+  "ordinary_gauge": {
+    "station": "toy-box/rail/gauge/gauge",
+    "thing": "gauge",
+    "purpose": "read-prepared-gauge",
+    "server_guard": [
+      "holding",
+      "scope",
+      "geometry_revision",
+      "receiver_revision",
+      "exact elected station",
+      "exact Thing source",
+      "positive integer request"
+    ],
+    "resolution": [
+      "EIGHT",
+      "SIX",
+      "FOUR",
+      "FIVE",
+      "SEVEN"
+    ],
+    "rail_world_y": [
+      7.333333333333333,
+      6,
+      4
+    ],
+    "bar_station_angle_degrees": [
+      [
+        -5,
+        -45
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        45
+      ]
+    ],
+    "bar_contact": "synthetic focused CR-078 fixture",
+    "same_native_ab_inverse_bound": 1e-10,
+    "permitted_return": "restores held Gauge, view and focus at the entering scope",
+    "standing_oag": {
+      "readOnly": true,
+      "materialDebit": null
+    }
+  },
+  "authority_sha256": {
+    "3226174e17a31e25a2dc5d11e5942c7d90b4c12e": "9821c44ac7ca33cbeaad393c6ae8577c09b1a66c00b13fb10990697925380c46",
+    "cb01b4cb0f166f70fbd06a551ec93f2cac414951": "99a541c31bdcfb89d8f073620548f7f67435b3207b3fe66bf75e85ecb1672698"
+  },
+  "replay": {
+    "complete_file_matched_twice": true,
+    "artifact_sha256": {
+      "plan-elevation.svg": "b816a3cdeb01523b33917819b289678d802bee52972764e47b350a8c1d078d59",
+      "traction.py": "bbb071d9793b29faf6626b6a852c16eaa48b9ca0aadf27a439f1dc97b8445586"
+    }
+  }
+}
