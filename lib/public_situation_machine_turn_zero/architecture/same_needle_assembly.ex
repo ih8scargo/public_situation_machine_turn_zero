@@ -5,6 +5,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameNeedleAssembly do
     CardRelationings,
     FurnishingSurface,
     ProjectioningManifold,
+    RibbonSection,
     SeamContacts,
     SeventhStaging
   }
@@ -40,6 +41,7 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameNeedleAssembly do
       seam: SeamContacts.finite_course(frame.seam, path, chart),
       bar: SeamContacts.finite_course(frame.bar, path, chart),
       ordered_opening: road_incidence(corners, Enum.map(path, point)),
+      finite_road_section: finite_road_section(receipt, road, corners, frame, chart),
       second_yt_reference: Enum.map(native.purchase["ytTowardYt"], point),
       issued: %{
         tip_patch: nil,
@@ -50,6 +52,45 @@ defmodule PublicSituationMachineTurnZero.Architecture.SameNeedleAssembly do
       }
     }
   end
+
+  defp finite_road_section(
+         %{"needleFrom" => %{}, "ribbonSection" => binding} = receipt,
+         road,
+         corners,
+         frame,
+         chart
+       )
+       when is_map(binding) do
+    identity =
+      Map.merge(RibbonSection.identity(road), Map.take(receipt, ~w(turn material revision)))
+
+    if Map.take(binding, Map.keys(identity)) == identity do
+      %{"native" => native, "source" => source} = RibbonSection.section(road)
+      [leading, trailing | _] = native["faces"]
+      point = &CardRelationings.point(&1, chart)
+
+      %{
+        source: source,
+        binding: binding,
+        chart: chart,
+        leading_cap: Enum.map(leading, point),
+        trailing_cap: Enum.map(trailing, point),
+        ribbon_edges:
+          Enum.map(native["ribbon"], fn edge ->
+            points = Enum.map(edge, point)
+
+            %{
+              points: points,
+              ordered_opening: road_incidence(corners, points),
+              seam: SeamContacts.finite_course(frame.seam, edge, chart),
+              bar: SeamContacts.finite_course(frame.bar, edge, chart)
+            }
+          end)
+      }
+    end
+  end
+
+  defp finite_road_section(_, _, _, _, _), do: nil
 
   # The filed Road can end on the receiving square. Keep an endpoint
   # comparison distinct from a finite through-hit on a segment interior.

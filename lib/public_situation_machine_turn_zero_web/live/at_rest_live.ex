@@ -2389,7 +2389,15 @@ defmodule PublicSituationMachineTurnZeroWeb.AtRestLive do
 
         Map.update!(reference, :material, fn charts ->
           Map.new(charts, fn {chart, section} ->
-            {chart, put_in(section, [:seventh_assembly, :zeroth_issuing], issuing[chart])}
+            source = issuing[chart]
+
+            section =
+              update_in(section.seventh_assembly, fn assembly ->
+                assembly = Map.put(assembly, :zeroth_issuing, source)
+                if source, do: assembly, else: Map.put(assembly, :finite_road_section, nil)
+              end)
+
+            {chart, section}
           end)
         end)
       else
